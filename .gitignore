@@ -1,0 +1,18 @@
+# Lake build artifacts
+.lake/
+
+# Local Codex run logs, PIDs, and cycle transcripts
+.codex-runs/
+
+# Local packaging and Finder artifacts (not source material).
+.DS_Store
+/*.zip
+/Vasiu3-shipped-repo/
+/Users/
+
+# Local Vasiu research corpus.  Track the catalog and retrieval metadata, but
+# keep downloaded arXiv bundles and extracted TeX out of Git.
+/references/vasiu/papers/
+/references/vasiu/archives/
+/references/vasiu/extracted/
+/references/vasiu/.cache/

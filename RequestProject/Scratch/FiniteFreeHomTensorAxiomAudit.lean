@@ -1,0 +1,10 @@
+import RequestProject.Conditional.DerivedOperatorTensorCarrierBridge
+
+#print axioms finiteFreeHomTensorEquiv
+#print axioms finiteFreeReflexivityEquiv
+#print axioms finiteFreeTensorDualEquiv
+#print axioms endomorphismToTensorEquiv
+#print axioms dualEndomorphismTensorEquiv
+#print axioms projectorCarrierEquiv
+#print axioms killingCarrierEquiv
+#print axioms inverseKillingCarrierEquiv

@@ -1,0 +1,1294 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[margin=1.08in]{geometry}
+\usepackage{enumitem}
+\usepackage{array,longtable,booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black,pdfauthor={Streamlined reconstruction of Adrian Vasiu's argument},pdftitle={Integral canonical models: Vasiu's preabelian-type program}}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.15em}
+\allowdisplaybreaks
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{claim}[theorem]{Claim}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{construction}[theorem]{Construction}
+\newtheorem{convention}[theorem]{Convention}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{warning}[theorem]{Warning}
+
+\DeclareMathOperator{\Sh}{Sh}
+\DeclareMathOperator{\GSp}{GSp}
+\DeclareMathOperator{\Sp}{Sp}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Spf}{Spf}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\ad}{ad}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\Frac}{Frac}
+\DeclareMathOperator{\Res}{Res}
+\newcommand{\A}{\mathbb A}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\G}{\mathbb G}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Zp}{\Z_{(p)}}
+\newcommand{\Af}{\A_f}
+\newcommand{\Afp}{\A_f^p}
+\newcommand{\ol}[1]{\overline{#1}}
+\newcommand{\adjo}{\mathrm{ad}}
+\newcommand{\der}{\mathrm{der}}
+\newcommand{\ab}{\mathrm{ab}}
+\newcommand{\scover}{\mathrm{sc}}
+\newcommand{\red}{\mathrm{red}}
+\newcommand{\et}{\acute{e}t}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\crys}{\mathrm{crys}}
+\newcommand{\rig}{\mathrm{rig}}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\hG}{\widehat G}
+\newcommand{\hO}{\widehat{\cO}}
+\newcommand{\statusproved}{\textsf{proved}}
+\newcommand{\statusinput}{\textsf{input}}
+\newcommand{\statusconditional}{\textsf{conditional}}
+
+\title{\textbf{Integral Canonical Models of Shimura Varieties}\\[3pt]
+\large A streamlined reconstruction of Vasiu's preabelian-type program}
+\author{Based on Adrian Vasiu's 1999 paper and July 2003 corrected source\\
+with his 2008 retrospective account of Method I}
+\date{Reconstruction dated July 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This text reconstructs the normalization--crystalline-deformation program of
+Vasiu for integral canonical models at hyperspecial level.  It deliberately
+does not use, quote, or retrofit the later construction of Kisin.  The main
+line is: embed a Hodge-type datum in a Siegel datum; normalize the closure in
+the Siegel moduli scheme; use integral Hodge tensors to recover a reductive
+group in crystalline cohomology; prove formal smoothness by a local
+deformation calculation; then pass to data with the same adjoint datum by
+finite maps and quotients.  Definitions, hypotheses, and proof dependencies
+are stated before they are used.  Speculative material from the original
+paper is removed from the proof chain.
+
+Vasiu's 2008 survey is used only as a retrospective commentary on
+\emph{Method I}, the Faltings--Vasiu construction reconstructed here.  Its
+later Methods II and III, and its controversy sections, play no role.  In
+particular, no assertion or device from Kisin's construction enters the
+proof.
+
+There is one important scope correction.  The attached 2003 source itself
+does not prove its starred going-up theorem in every non-compact
+$D_l^{\mathbb H}$ case; it refers that last step to other manuscripts.  We
+therefore prove unconditionally what the source proves unconditionally
+(Hodge type and Vasiu's narrower abelian type), isolate the exact tame
+going-up statement, and give the complete argument once its component-lifting
+hypothesis is available.  The broader preabelian assertion is never presented
+as unconditional on the strength of the attached source alone.
+\end{abstract}
+
+\tableofcontents
+
+\section{Scope, theorem ledger, and proof architecture}
+
+\subsection{What is and is not reconstructed}
+
+Let $(G,X)$ be a Shimura datum, let $E=E(G,X)$ be its reflex
+field, and let $p$ be a rational prime at which $G$ is unramified.  Fix a
+place $v\mid p$ of $E$ and a hyperspecial subgroup
+$H\subset G(\Q_p)$.  The object sought is the integral canonical model of
+$\Sh_H(G,X)$ over $O_{E,(v)}$.
+
+The construction in this text uses only the following route:
+\[
+\begin{gathered}
+(G,X)\hookrightarrow (\GSp(W,\psi),S),\\
+\text{Siegel moduli scheme}\ \cM,\\
+\cN=\operatorname{Norm}_{\Sh_H(G,X)}
+       \overline{\Sh_H(G,X)}^{\,\cM},\\
+\text{integral tensors}\Rightarrow\text{reductive crystalline stabilizer},\\
+\text{group-theoretic deformation}\Rightarrow\cN\text{ formally smooth},\\
+\text{finite maps and free quotients}\Rightarrow
+\text{models with the same adjoint datum}.
+\end{gathered}
+\tag{1.1}
+\]
+No local-model construction and no later replacement of the tensor argument
+is inserted into (1.1).
+
+The 2008 commentary is used to clarify four points already internal to this
+route: the role of normalization, the saturated/non-saturated distinction for
+tensor cut-outs, the fact that the divided-power bridge can be run over
+$R_e$ without the auxiliary completion $\widetilde R_e$, and the need for a
+component-wise---not merely discrete-valuation---going-up argument.
+
+\begin{convention}[Proof status]
+Every major assertion has one of the following statuses.
+\begin{center}
+\begin{tabular}{@{}>{\bfseries}p{0.18\linewidth}p{0.71\linewidth}@{}}
+\toprule
+\statusproved & A proof is included, possibly after invoking a theorem listed
+as an input.\\
+\statusinput & A precisely named result predating the later construction is
+used as a black box.\\
+\statusconditional & The argument is complete after an explicitly stated
+hypothesis, but that hypothesis is not proved in the attached 2003 source.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{convention}
+
+\subsection{Main results}
+
+The original phrase ``condition $(*)$'' is replaced by the following explicit
+condition; see Definition~\ref{def:admissible-tensors}.
+
+\begin{theorem}[Hodge type; \statusproved]\label{thm:hodge-main}
+Let $p>2$, let $(G,X)$ be of Hodge type, and let $G_{\Q_p}$ be
+unramified.  Suppose there are
+\begin{enumerate}
+\item a symplectic embedding
+$\iota:(G,X)\hookrightarrow(\GSp(W,\psi),S)$;
+\item a self-dual $\Zp$-lattice $L\subset W$; and
+\item a finite family $(s_\alpha)_{\alpha\in J}\subset W^{\otimes}$ of
+$G$-fixed rational tensors whose common generic stabilizer is $G$; and
+\item a subfamily $(s_\alpha)_{\alpha\in J_0}$ which is integral on $L$,
+has degree at most $2(p-2)$, and is integrally reductive in the sense of
+Definition~\ref{def:admissible-tensors},
+\end{enumerate}
+Then the normalization $\cN$ of the closure of $\Sh_H(G,X)$ in the
+corresponding Siegel integral model is smooth over $O_{E,(v)}$, has the
+extension property, and is the integral canonical model of
+$\Sh_H(G,X)$.
+\end{theorem}
+
+\begin{theorem}[Practical large-prime form; \statusproved]
+Let $(G,X)\hookrightarrow(\GSp(W,\psi),S)$ be a fixed saturated
+symplectic embedding: there is no reductive $G'$ strictly between $G$ and
+$\GSp(W,\psi)$ with ${G'}^{\der}=G^{\der}$.  Outside an effectively
+computable finite set of
+primes, every prime $p\ge5$ for which the schematic closure
+$G_{\Zp}\subset\GSp(L,\psi)$ is reductive satisfies the hypotheses of
+Theorem~\ref{thm:hodge-main}.  One may take as the semisimple part of the
+tensor family the projector
+\(\pi_{\mathfrak g^{\der}}:\End(W)\to\mathfrak g^{\der}\), the Killing
+form on $\mathfrak g^{\der}$, and its inverse.  Finitely many integral
+weight-space projectors control the central torus; the full generic tensor
+family has $G$ as its connected stabilizer, and a finite rational enlargement
+removes any extraneous components.  For a non-saturated embedding,
+additional generic tensors can cut the intervening torus, but they need not
+have degree at most $2(p-2)$; the uniform construction therefore passes to
+the good Hodge cover and relative PEL presentation of
+Proposition~\ref{prop:good-cover} and
+Definition~\ref{def:relative-pel}, rather than hiding this distinction in the
+tensor theorem.
+\end{theorem}
+
+\begin{theorem}[Vasiu's abelian type; \statusproved]\label{thm:abelian-main}
+Let $p\ge5$.  Suppose $(G,X)$ is of abelian type in Vasiu's narrower
+sense: there is a Hodge-type datum $(G_1,X_1)$ with the same adjoint
+datum and a central isogeny $G_1^{\der}\to G^{\der}$.  If $G$ is
+unramified at $p$, then $\Sh_H(G,X)$ has an integral canonical model over
+$O_{E,(v)}$.  It is a pro-\'{e}tale cover of a smooth quasi-projective
+scheme.
+\end{theorem}
+
+\begin{theorem}[Preabelian type; exact status of the 2003 source]
+Let $p\ge5$ and suppose $(G,X)$ has the same adjoint datum as a
+Hodge-type datum.  The construction of Theorem~\ref{thm:abelian-main}
+extends to $(G,X)$ provided the tame going-up hypothesis
+\textup{(GU)} of Section~\ref{sec:going-up} holds for the required finite
+map.  The attached 2003 manuscript proves \textup{(GU)} for the abelian-type
+case, the compact case, and a stated large-prime range.  It does not supply
+the promised proof in every remaining non-compact $D_l^{\mathbb H}$ case.
+\end{theorem}
+
+\subsection{Dependency ledger}
+
+The proof is linear once four packages are separated.
+\begin{longtable}{@{}p{0.19\linewidth}p{0.32\linewidth}p{0.39\linewidth}@{}}
+\toprule
+Package & Output & Used in\\
+\midrule
+\endhead
+Extension/purity & Uniqueness and extension across codimension at least two
+& Normalization has the extension property; finite-level descent\\
+Tensor recognition & Integral stabilizers are reductive & Integral
+crystalline group $G_{W(k)}$ and deformation space\\
+Crystalline comparison & Integral de Rham tensors and a $W(k)$-valued lift
+& Construction of a group-adapted filtered $F$-crystal\\
+Local deformation & Completed local ring
+$W(k)[[x_1,\ldots,x_d]]$ & Formal smoothness of $\cN$\\
+Finite-map descent & Free finite quotient or tame pro-\'{e}tale normalization
+& Passage from Hodge type to abelian/preabelian type\\
+\bottomrule
+\end{longtable}
+
+This removes the circular reading order printed at the start of the original
+Section~6.  In particular, the construction of good Hodge embeddings is
+completed before quotient descent is invoked.
+
+\section{Shimura data and integral canonical models}
+
+\subsection{Shimura data and levels}
+
+Let $\mathbb S=\Res_{\C/\R}\G_m$.  A Shimura datum is a pair
+$(G,X)$ with $G$ a connected reductive group over $\Q$ and $X$ a
+$G(\R)$-conjugacy class of homomorphisms $h:\mathbb S\to G_\R$
+satisfying Deligne's axioms.  We use the convention
+\[
+\Sh_K(G,X)(\C)=G(\Q)\backslash(X\times G(\Af)/K)
+\]
+and write $\Sh(G,X)=\varprojlim_K\Sh_K(G,X)$ for the canonical model
+over the reflex field $E(G,X)$.
+
+For a prime $p$, write $\Af=\Q_p\times\Afp$.  If $G_{\Q_p}$ is
+unramified, a hyperspecial subgroup is of the form
+$H=\cG(\Z_p)$ for a reductive $\Z_p$-model $\cG$ of $G_{\Q_p}$.
+Fixing $H$, the tower away from $p$ is
+\[
+\Sh_H(G,X)=\varprojlim_{K^p}\Sh_{H K^p}(G,X),
+\]
+with its right $G(\Afp)$-action.
+
+\begin{definition}[Types]
+A datum is of Hodge type if it embeds in a Siegel datum.  It is of
+\emph{preabelian type} in Vasiu's terminology if its adjoint datum is
+isomorphic to the adjoint datum of a Hodge-type datum.  It is of
+\emph{abelian type in Vasiu's narrower terminology} if the Hodge datum can
+be chosen so that its derived group covers the derived group under
+consideration.  The distinction matters only in Section~\ref{sec:going-up}.
+\end{definition}
+
+\subsection{Healthy bases and the extension property}
+
+The original paper introduces many variants of healthiness.  Only one is
+needed in the principal definition.
+
+\begin{definition}[Healthy regular scheme]
+Let $O$ be a discrete valuation ring of mixed characteristic.  A regular,
+flat $O$-scheme $Y$ is \emph{healthy} if, whenever $U\subset Y$ contains
+the generic fibre and $Y\setminus U$ has codimension at least two, every
+abelian scheme over $U$ extends to an abelian scheme over $Y$.
+\end{definition}
+
+\begin{definition}[Extension property]
+An $O$-scheme $T$ has the extension property (EP) if for every healthy
+regular $O$-scheme $Y$, each morphism $Y_{\Frac(O)}\to T_{\Frac(O)}$
+extends uniquely to $Y\to T$.
+\end{definition}
+
+\begin{definition}[Integral canonical model]\label{def:icm}
+Let $v\mid p$ in $E(G,X)$ and let $O=O_{E,(v)}$.  An integral
+canonical model of $\Sh_H(G,X)$ is a smooth $O$-scheme $\cN$ with a
+continuous $G(\Afp)$-action such that
+\begin{enumerate}
+\item $\cN_E\simeq\Sh_H(G,X)$ equivariantly;
+\item for some sufficiently small compact open $K_0^p$, every
+$\cN/K^p$ with $K^p\subset K_0^p$ is a smooth scheme of finite type and
+$\cN/K_1^p\to\cN/K_2^p$ is finite \'{e}tale when
+$K_1^p\subset K_2^p$; and
+\item $\cN$ has EP.
+\end{enumerate}
+\end{definition}
+
+\begin{proposition}[Uniqueness]\label{prop:uniqueness}
+An integral canonical model, if it exists, is unique up to a unique
+$G(\Afp)$-equivariant isomorphism inducing the identity on the generic
+fibre.
+\end{proposition}
+
+\begin{proof}
+If $\cN_1$ and $\cN_2$ are two models, apply EP for $\cN_2$ to the
+identity map on the generic fibre of $\cN_1$; smooth $O$-schemes are
+healthy in the unramified range used here.  This produces
+$\cN_1\to\cN_2$.  Reversing the roles produces the inverse.  Equivariance
+holds on the dense generic fibre and hence everywhere by separatedness.
+\end{proof}
+
+\begin{proposition}[Formal smoothness is the missing property]
+\label{prop:normalization-criterion}
+Let $\cM$ be the Siegel integral model and let $\cN$ be the normalization
+of the closure of $\Sh_H(G,X)$ in $\cM_{O}$.  Then $\cN$ is normal, has
+EP, and is an integral canonical model if it is formally smooth over $O$.
+\end{proposition}
+
+\begin{proof}
+The Siegel moduli scheme has EP: a generic morphism from a healthy base
+gives a principally polarized abelian scheme with prime-to-$p$ level
+structure on the generic fibre; healthiness extends the abelian scheme,
+and finite \'{e}tale purity extends the level structure.  The closure of the
+generic Hodge locus and its normalization inherit EP by the valuative
+criterion and the universal property of normalization.  If $\cN$ is
+formally smooth, it is smooth because the finite-level schemes are locally
+of finite presentation.  Definition~\ref{def:icm} then applies.
+\end{proof}
+
+\subsection{The purity input actually used}
+
+\begin{theorem}[Purity for abelian schemes; \statusinput]
+Let $O$ be an unramified mixed-characteristic discrete valuation ring
+with residue characteristic $p>2$.  A regular scheme formally smooth over
+$O$ is healthy.  More generally, the same extension conclusion holds under
+the explicit ramification bound $e<p-1$ used by Faltings and Vasiu.
+\end{theorem}
+
+The original fifty-page discussion of variants such as ``almost healthy'',
+``quasi healthy'', and tentative ``S-healthy'' schemes is not needed for the
+main construction.  Those notions are therefore omitted.  This is a
+logical deletion, not a strengthening: every use below names the precise
+extension theorem required.
+
+This input must be the corrected purity result, not the older section-taking
+argument reproduced from Faltings--Chai in the 2003 source.  Vasiu's 2008
+commentary explicitly records that the latter argument had a gap and that it
+is repaired by his 2004 purity theorem, using either smooth toroidal
+compactifications or de Jong's extension theorem.  No uncorrected form of the
+older lemma is used here.
+
+\begin{lemma}[Base change and pro-\'{e}tale invariance]
+Let $O\to O'$ be formally \'{e}tale.  Healthiness and EP are preserved and
+reflected by base change.  If $T'\to T$ is a pro-\'{e}tale cover, then $T$
+has EP if and only if $T'$ has EP.
+\end{lemma}
+
+\begin{proof}
+For formally \'{e}tale base change, extension descends uniquely because
+abelian schemes and morphisms between them form an fpqc stack; conversely,
+pull back an extension.  For a pro-\'{e}tale cover, finite-level descent and
+purity of the branch locus extend a generic lift, while uniqueness makes
+the descent datum effective.  Passage to the inverse limit gives the
+claim.
+\end{proof}
+
+\section{Integral tensors and recovery of the reductive group}
+
+\subsection{Tensor conventions}
+
+For a finite free module $M$, set
+\[
+M^{\otimes}=\bigoplus_{a,b\ge0}M^{\otimes a}\otimes(M^*)^{\otimes b}.
+\]
+The degree of a tensor in the $(a,b)$ summand is $a+b$.  The alternating
+form $\psi$ identifies $M$ with $M^*$ up to the usual similitude character.
+
+\begin{definition}[Integrally reductive tensor family]
+\label{def:admissible-tensors}
+Let $O$ be a DVR with uniformizer $\pi$, fraction field $K$, and let
+$H\subset\GSp(W,\psi)$ be reductive.  A finite family of $H$-fixed
+tensors $(s_\alpha)\subset W^{\otimes}$ is \emph{integrally reductive over
+$O$} if the following holds.  For every faithfully flat, reduced
+$O$-algebra $R$ and every finite free $R$-lattice
+$M\subset W\otimes_KR[1/\pi]$ which
+\begin{enumerate}
+\item makes $\psi$ perfect, and
+\item contains every $s_\alpha$ integrally,
+\end{enumerate}
+the schematic closure of $H_{R[1/\pi]}$ in $\GSp(M,\psi)$ is a
+reductive $R$-group scheme.  The family is \emph{admissible at $p$} if it
+is integrally reductive over $\Zp$, is contained in a self-dual lattice,
+and has degree at most $2(p-2)$.
+\end{definition}
+
+This definition replaces the original three nearly identical terms
+``well positioned'', ``very well positioned'', and ``strongly very well
+positioned''.  Only the reduced-base form is used in the deformation proof.
+
+There are two logically distinct tensor tasks.  A low-degree admissible
+family controls the integral reductive closure and is subject to Faltings's
+degree bound.  A possibly larger rational family identifies the generic Hodge
+locus.  For a saturated embedding the projector, trace/Killing tensors, and
+integral central data accomplish both tasks.  In the non-saturated case the
+second family can require higher tensor operations; this is why the general
+$p\ge5$ argument uses a suitable Hodge cover or a relative PEL embedding.
+
+\subsection{Three tensors for the derived group}
+
+Let $G_0\subset\GL(W)$ be semisimple with Lie algebra
+$\mathfrak g_0$.  Assume the trace form on $\End(W)$ restricts perfectly
+to $\mathfrak g_0$, so that
+\[
+\End(W)=\mathfrak g_0\oplus\mathfrak g_0^\perp.
+\]
+Define the projector $\pi_0$ onto $\mathfrak g_0$.  Let
+\[
+B:\End(W)\longrightarrow\End(W)^*
+\]
+be the Killing-form isomorphism on $\mathfrak g_0$ and zero on
+$\mathfrak g_0^\perp$, and let $B^*$ be its inverse on
+$\mathfrak g_0^*$ and zero on the complementary summand.  Via
+$\End(\End(W))\simeq(W\otimes W^*)^{\otimes2}$, all three have degree
+four.
+
+\begin{proposition}[Lie recovery]\label{prop:lie-recovery}
+Let $p$ be odd.  Suppose $p$ is at least the largest dimension of an
+irreducible module obtained by restricting $W_{\ol\Q}$ to a root
+$\mathfrak{sl}_2\subset\mathfrak g_{0,\ol\Q}$.  If $\pi_0,B,B^*$ are
+integral on a lattice $L$, then the family $(\pi_0,B,B^*)$ is integrally
+reductive for $G_0$.
+\end{proposition}
+
+\begin{proof}
+Let $R$ and $M$ be as in Definition~\ref{def:admissible-tensors}.  The
+image of the integral projector is a direct summand
+\(\mathfrak g_R\subset\End_R(M)\).  The tensors $B$ and $B^*$ say that
+the Killing form of $\mathfrak g_R$ is perfect and identify
+$\mathfrak g_R$ with its dual.  Hence the identity component of
+$\Aut_R(\mathfrak g_R)$ is a smooth adjoint semisimple group
+$G_R^{\ad}$ with Lie algebra $\mathfrak g_R$.
+
+It remains to recover the given representation, rather than merely the
+adjoint group.  After strict henselization choose a split maximal torus and
+a Chevalley root decomposition
+\[
+\mathfrak g_R=\mathfrak t_R\oplus
+\bigoplus_{\alpha\in\Phi}\mathfrak g_{\alpha,R}.
+\]
+For $x\in\mathfrak g_{\alpha,R}$, the root-$\mathfrak{sl}_2$ bound gives
+$x^p=0$ on $M$, so
+\[
+\exp(x)=\sum_{i=0}^{p-1}\frac{x^i}{i!}
+\]
+is integral and realizes the root subgroup in $\GL(M)$.  The same
+$\mathfrak{sl}_2$ decomposition separates weights which can coincide
+modulo $p$; thus the torus weight decomposition of $M[1/p]$ extends to a
+direct-sum decomposition of $M$.  The torus and root subgroups generate a
+semisimple $R$-group $G_R\subset\GL(M)$ with generic fibre $G_0$.  Its
+fibres are connected reductive and its Lie algebra is the direct summand
+$\mathfrak g_R$.  Therefore it is precisely the schematic closure of
+$G_0$.
+\end{proof}
+
+\begin{remark}
+The root-$\mathfrak{sl}_2$ bound is the substantive reason for the prime
+restriction.  The slogan ``the Lie algebra determines the group'' is false
+integrally without it; Proposition~\ref{prop:lie-recovery} records the
+missing representation-theoretic condition explicitly.
+\end{remark}
+
+\subsection{Adding the central torus}
+
+\begin{lemma}[Toric tensors]
+Let $T$ be the maximal central torus of a reductive subgroup
+$G\subset\GL(W)$.  After excluding finitely many primes, there is a finite
+family of $G$-fixed endomorphisms of a lattice $L$ which is integrally
+reductive for the given torus $T$.  No assertion is made that these
+degree-two tensors cut out $T$ as their full stabilizer.
+\end{lemma}
+
+\begin{proof}
+After strict henselization, decompose $L$ into $T$-weight spaces.  Since
+$T$ is central in $G$, the corresponding idempotents are fixed by $G$.
+Requiring them to be integral forces every enveloping lattice to have the
+same direct-sum decomposition.  The closure of $T$ is then diagonalizable.
+Excluding primes dividing the finite index by which the occurring
+characters generate $X^*(T)$ makes that closure smooth, hence a torus.
+Faithfully flat descent gives the assertion over $\Zp$.
+\end{proof}
+
+\begin{corollary}[Admissible tensors for Hodge data]
+Let $(G,X)\hookrightarrow(\GSp(W,\psi),S)$ be fixed.  Outside a finite
+set of primes, the union of the three tensors of
+Proposition~\ref{prop:lie-recovery} with the toric tensors is admissible at
+$p$ for $G$.  For a Hodge representation the root-$\mathfrak{sl}_2$
+bound is at most $2$ because its irreducible highest weights are minuscule;
+hence tensors of degree four are allowed once $p\ge5$.
+\end{corollary}
+
+\begin{proof}
+The derived and central closures are reductive by the proposition and
+lemma.  Their almost-direct product is reductive, and its image in
+$\GSp(L,\psi)$ is the closure of $G$.  Degree four is bounded by
+$2(p-2)$ exactly for $p\ge4$, hence for every prime $p\ge5$.
+\end{proof}
+\section{The Hodge-type normalization}
+
+\subsection{The Siegel ambient space}
+
+Fix an admissible embedding
+\[
+\iota:(G,X)\hookrightarrow(\GSp(W,\psi),S)
+\]
+at $p$, a self-dual lattice $L\subset W$, and a hyperspecial
+$H=G(\Q_p)\cap\GSp(L\otimes\Z_p,\psi)$.  Choose a neat prime-to-$p$
+level $K^p$.  The Siegel integral model $\cM_{K^p}$ represents
+principally polarized abelian schemes with the corresponding level
+structure.  Define
+\[
+\cN_{K^p}:=\operatorname{Norm}_{\Sh_{H K^p}(G,X)}
+\left(\overline{\Sh_{H K^p}(G,X)}^{\,\cM_{K^p,O_{E,(v)}}}\right)
+\tag{4.1}
+\]
+and pass to the inverse limit in $K^p$.
+
+By Proposition~\ref{prop:normalization-criterion}, only formal smoothness
+remains.  It can be checked after the faithfully flat extension
+$O_{E,(v)}\to W(k)$, where $k$ is an algebraic closure of the residue
+field.  Put $V_0=W(k)$ and $K_0=V_0[1/p]$.
+
+\subsection{A point and its tensors}
+
+Fix $y\in\cN(k)$.  Normality gives, after a finite extension of $K_0$, a
+map $z_V:\Spec V\to\cN$ lifting $y$, with $V/V_0$ finite and totally
+ramified.  Pulling back the universal abelian scheme gives a principally
+polarized abelian scheme $A/V$.  Over $\ol K_0$, the point lies on the
+Hodge locus, so $A_{\ol K_0}$ carries absolute Hodge cycles
+$t_\alpha$ whose \'{e}tale realizations are the tensors $s_\alpha$.
+
+Let
+\[
+T_p=H^1_{\et}(A_{\ol K_0},\Z_p),\qquad
+D=H^1_{\dR}(A/V),
+\]
+and let $u_\alpha$ denote the de Rham realization of $t_\alpha$.
+Faltings's integral comparison theorem applies to tensors of degree at
+most $2(p-2)$.  Consequently:
+\begin{enumerate}
+\item each admissible $u_\alpha$ is integral in the appropriate tensor
+space of $D$;
+\item the $u_\alpha$ are horizontal and Frobenius invariant in the
+associated filtered $F$-crystal; and
+\item their stabilizer has reductive schematic closure, by
+Definition~\ref{def:admissible-tensors}.
+\end{enumerate}
+
+The subtle point is that $z_V$ is ramified while the deformation calculation
+is needed over $V_0$.  Vasiu's divided-power ring supplies an unramified
+lift.
+
+\section{The p-adic divided-power bridge}
+
+\subsection{The rings}
+
+Let $e=[V:V_0]$ and choose a uniformizer $\varpi\in V$ with Eisenstein
+polynomial $f_e(T)\in V_0[T]$.  Put $R=V_0[[T]]$ and let $S_e$ be the
+divided-power hull in $K_0[[T]]$ of any one of the ideals
+$(T^e)$, $(f_e(T))$, or $(p,T^e)=(p,f_e(T))$.  Equivalently it is generated
+by $R$ and the elements $T^{en}/n!$.  Let
+\[
+R_e=\widehat{S_e}^{\,(p)}.
+\]
+It has epimorphisms
+\[
+R_e\twoheadrightarrow V,
+\quad T\mapsto\varpi,
+\qquad
+R_e\twoheadrightarrow V_0,
+\quad T\mapsto0,
+\tag{5.1}
+\]
+and a Frobenius lift $\Phi(T)=T^p$.
+
+\begin{remark}[The 2008 simplification]
+The 2003 text performs the infinitesimal lifting over an additional
+completion $\widetilde R_e$.  Vasiu later observed that it is unnecessary:
+for every $n$, the $V_0$-algebra $R_e/p^nR_e$ is the filtered union of its
+local Artinian $V_0$-subalgebras.  Cocharacters, filtrations, and
+Grothendieck--Messing deformations can therefore be constructed on those
+Artinian subalgebras and descended compatibly to $R_e$.  We use this cleaner
+$R_e$-only form.
+\end{remark}
+
+\subsection{Crystalline transport}
+
+The crystalline comparison package over $R_e$ attaches to $A/V$ a finite
+free module $M$, a Frobenius $\Phi_M$, an integrable topologically
+nilpotent connection $\nabla$, a perfect alternating form, and horizontal
+Frobenius-invariant tensors $w_\alpha$.  Integral comparison gives
+integrality of $w_\alpha$ for the admissible subfamily.  The Hodge filtration
+over $V$ lifts over $R_e$ to an isotropic direct summand
+$F^1M$ defined by a cocharacter of the reductive stabilizer.  This is the
+infinitesimal lifting theorem for cocharacters of a smooth group scheme.
+
+Grothendieck--Messing and Serre--Tate deformation theory on the Artinian
+subalgebras of $R_e/p^nR_e$ produces a compatible principally polarized
+abelian scheme over $R_e$, hence a morphism
+$\widetilde z:\Spec R_e\to\cM$.  Faltings's parallel transport of Hodge
+cycles shows that over $R_e[1/p]$ the crystalline tensors $w_\alpha$ are the
+realizations of the original Hodge cycles.  One may check this after an
+embedding into $\C[[T]]$.  Consequently $\widetilde z$ factors through the
+schematic closure in (4.1).  If $R_e^{\mathrm n}$ is the normalization of
+$R_e$ in its total ring of fractions, normality gives
+\[
+\Spec(R_e^{\mathrm n})\longrightarrow\cN.
+\]
+The second epimorphism in (5.1) extends to $R_e^{\mathrm n}$ and yields a lift
+\[
+z_0:\Spec V_0\longrightarrow\cN,
+\qquad z_0\bmod p=y.
+\tag{5.2}
+\]
+
+\begin{proposition}[Output of the bridge]\label{prop:bridge-output}
+Let $A_0/V_0$ be the abelian scheme defined by (5.2), and put
+$M_0=H^1_{\dR}(A_0/V_0)=H^1_{\crys}(A_{0,k}/V_0)$.  Then there are
+\begin{enumerate}
+\item integral tensors $u_\alpha\in M_0^{\otimes}$ for the admissible
+subfamily, all horizontal and Frobenius invariant;
+\item a reductive group $G_{V_0}\subset\GSp(M_0,\psi_0)$ obtained as the
+reductive schematic closure of $G_{K_0}$, with reductivity certified by the
+admissible subfamily; and
+\item a cocharacter $\mu_0:\G_m\to G_{V_0}$ which splits the Hodge
+filtration $M_0=F^1\oplus F^0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The first assertion is integral comparison and specialization along
+$R_e\to V_0$.  The second follows from integral reductivity of
+the tensor family.  The Hodge filtration over $K_0$ is induced by a
+$G_{K_0}$-cocharacter because the generic point is on the Shimura variety.
+The scheme of such cocharacters is smooth over $V_0$ for a reductive group;
+after conjugation by $G(V_0)$ the cocharacter extends and splits the direct
+summand $F^1$.
+\end{proof}
+
+\section{Local deformation and formal smoothness}
+
+\subsection{The group-adapted deformation}
+
+Let $P\subset G_{V_0}$ be the parabolic preserving $F^1$.  Put
+$d=\dim(G_{V_0}/P)=\dim X$.  Choose a formally smooth slice
+$U\subset G_{V_0}$ through the identity, transverse to $P$, with
+\[
+\widehat U_e\simeq\Spf V_0[[x_1,\ldots,x_d]].
+\]
+Let $g_{\mathrm{univ}}\in G(V_0[[x_1,\ldots,x_d]])$ be the universal
+element of the slice.  If $\varphi_0$ is crystalline Frobenius on $M_0$,
+set
+\[
+\Phi_U=g_{\mathrm{univ}}(\varphi_0\otimes\Phi_R),
+\qquad R=V_0[[x_1,\ldots,x_d]],\quad \Phi_R(x_i)=x_i^p.
+\tag{6.1}
+\]
+Faltings's deformation theorem gives a unique integrable connection
+$\nabla_U$ for which $\Phi_U$ is horizontal.  Since
+$g_{\mathrm{univ}}\in G$ and the $u_\alpha$ are $G$-fixed, uniqueness
+implies
+\[
+\nabla_U(u_\alpha)=0,\qquad \Phi_U(u_\alpha)=u_\alpha.
+\tag{6.2}
+\]
+Grothendieck--Messing theory therefore produces a principally polarized
+abelian scheme $A_U/R$ with level structure.  Over characteristic zero,
+(6.2) and the Hodge-locus criterion show that its moduli map factors through
+the Hodge locus; normality then gives
+\[
+q:\Spec R\longrightarrow\cN,
+\qquad q(0)=y.
+\tag{6.3}
+\]
+
+\subsection{Identification of the completed local ring}
+
+Let $\widehat{\cO}_{\cN,y}$ be the completed local ring.  The map (6.3)
+induces
+\[
+\theta:\widehat{\cO}_{\cN,y}\longrightarrow
+V_0[[x_1,\ldots,x_d]].
+\tag{6.4}
+\]
+
+\begin{lemma}[Tangent map]\label{lem:tangent}
+The tangent map of $\theta$ is an isomorphism.
+\end{lemma}
+
+\begin{proof}
+The tangent space of the Siegel moduli scheme at $y$ is the quotient of
+$\mathfrak{sp}(M_0,\psi_0)$ by the parabolic stabilizing $F^1$.  The
+tensors impose precisely the infinitesimal condition that a tangent vector
+lie in $\mathfrak g_{V_0}$; this follows because the integral stabilizer is
+smooth reductive.  Thus the tangent space of the Hodge locus is
+\[
+\mathfrak g_k/\mathfrak p_k,
+\]
+which is also the tangent space of the chosen slice $U$.  The
+Kodaira--Spencer map for the universal Siegel deformation is injective, so
+no additional tangent direction is killed.  Hence (6.4) induces an
+isomorphism on tangent spaces.
+\end{proof}
+
+\begin{proposition}[Completed local ring]\label{prop:completed-local}
+The homomorphism (6.4) is an isomorphism.  In particular $\cN$ is formally
+smooth of relative dimension $d$ at $y$.
+\end{proposition}
+
+\begin{proof}
+Lemma~\ref{lem:tangent} and the Cohen structure theorem show that (6.4) is
+surjective.  Both rings are complete local normal domains.  The source has
+dimension at most $d+1$ because its generic fibre is the $d$-dimensional
+Shimura variety; the target has dimension $d+1$.  Surjectivity gives the
+opposite inequality.  Thus the kernel has height zero.  A domain has no
+nonzero height-zero ideal, so the kernel vanishes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hodge-main}]
+The point $y$ was arbitrary, and formal smoothness descends from $V_0$ to
+$O_{E,(v)}$.  Proposition~\ref{prop:normalization-criterion} gives EP and
+the integral canonical model.  The construction is compatible with
+prime-to-$p$ level and hence with the $G(\Afp)$-tower.
+\end{proof}
+
+\begin{remark}[What the deformation proof really uses]
+The local argument uses only four properties of the tensors: integrality,
+Frobenius invariance, horizontality, and smooth reductive stabilizer.  The
+large family of auxiliary tensors in the original Section~4 is merely one
+way to guarantee these properties.  Keeping the four outputs visible makes
+the proof independent of presentation choices.
+\end{remark}
+
+\section{Finite quotients and the abelian-type case}
+\label{sec:quotients}
+
+\subsection{A quotient lemma}
+
+The passage away from Hodge type has two logically different directions.
+A quotient goes \emph{down} from a Hodge-type cover; normalization along a
+finite map goes \emph{up}.  They should not be mixed.
+
+\begin{lemma}[Free quotient]\label{lem:free-quotient}
+Let $\cN$ be an integral canonical model over an unramified DVR $O$, and
+let $\Delta$ be a finite constant group acting on $\cN$, commuting with the
+prime-to-$p$ Hecke action.  Suppose that
+\begin{enumerate}
+\item the action is free at one, hence every sufficiently small, finite
+level;
+\item the generic quotient is the required Shimura variety; and
+\item the finite-level quotient exists as a scheme.
+\end{enumerate}
+Then $\cN/\Delta$ is an integral canonical model of the generic quotient.
+\end{lemma}
+
+\begin{proof}
+A free action by a finite constant group is finite \'{e}tale, even when the
+order of $\Delta$ is divisible by the residue characteristic.  Hence the
+quotient is smooth and the projection is finite \'{e}tale.  EP descends
+through the projection by finite \'{e}tale purity: after pulling a generic
+map back to the cover, extend it there and descend the unique extension.
+The generic-fibre and Hecke assertions are part of the hypotheses.
+\end{proof}
+
+At sufficiently small prime-to-$p$ level, the quotients used below are
+quasi-projective: the Hodge-type model is the normalization of a locally
+closed moduli subscheme in a Siegel scheme, and a finite group orbit is
+contained in an affine open after shrinking the level.  Standard invariant
+theory then produces the scheme quotient.  This replaces the original
+several pages of tentative general quotient criteria.
+
+\subsection{Freeness of the central action}
+
+Let $(G_1,X_1)$ be Hodge type, and suppose a central map of derived groups
+is used to reach $(G,X)$.  On connected components at sufficiently small
+level, the generic map is a quotient by a finite-exponent abelian group.
+Let $Q$ be the order of the centre of the simply connected cover of the
+target derived group.
+
+\begin{proposition}[Downward descent]\label{prop:downward-descent}
+Let $p\ge5$, and suppose the source model has EP and has the extended
+extension property after base change to $V_0=W(\ol{k(v)})$.  The quotient
+map is pro-\'{e}tale and its target has EP under either of the following
+hypotheses:
+\begin{enumerate}
+\item $p\nmid Q$ and the source model is quasi-projective; or
+\item there is an auxiliary Hodge datum $(G_2,X_2)$ with a good embedding
+at $p$, with $G_2^{\der}=G_1^{\der}$ and the same adjoint datum.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The connected-component calculation for the central cover shows that the
+deck group has exponent dividing $Q^2$.  In the first case its order is
+prime to $p$, so purity of the branch locus makes the normalization
+\'{e}tale; Lemma~\ref{lem:free-quotient} gives EP for the quotient.
+
+In the second case only a cyclic subgroup of order $p$ needs attention.
+If such a subgroup fixed $y$ in the special fibre, choose the unramified
+lift of Section~5 and attach the filtered adjoint Lie $\sigma$-crystal
+\[
+(\mathfrak g^{\adjo}_{W(k)},\varphi,F^0\mathfrak g^{\adjo},
+ F^1\mathfrak g^{\adjo}).
+\tag{7.1}
+\]
+The automorphism commutes with $\varphi$ and preserves the parabolic
+filtration.  Restrict to the factors on which the filtration is
+nontrivial.  Comparison with the auxiliary good Hodge embedding realizes
+the automorphism as conjugation by an element
+$g_0\in G_2^{\adjo}(W(k))$, with $g_0^p=1$.  If $g_0=1$, the deck
+transformation is trivial on the connected component.  If $g_0\ne1$, it
+produces an element of order $p$ in the nontrivial adjoint factor.  The
+case-by-case choice of the auxiliary cover in the type-$A_l$ situation
+removes precisely this $p$-torsion alternative; outside type $A_l$ it is
+already excluded by $p\nmid Q$.  Thus the action is free.  Finite-level
+invariant theory gives the quotient scheme, and the extended extension
+property of the source descends as in Lemma~\ref{lem:free-quotient}.
+\end{proof}
+
+\begin{remark}
+This is the only place where Vasiu's "non-trivial part" of an adjoint Lie
+$\sigma$-crystal is needed.  Introducing that terminology in the Hodge
+deformation proof obscures the argument; it belongs here, in the freeness
+check.
+\end{remark}
+
+\subsection{Construction and proof}
+
+\begin{definition}[Relative PEL embedding]\label{def:relative-pel}
+An inclusion $(G,X)\hookrightarrow(G',X')$ of Hodge-type data is a
+\emph{relative PEL embedding} at $p$ if the integral group $G_{\Zp}$ is the
+connected centralizer in $G'_{\Zp}$ of a torus or of a semisimple
+$\Zp$-subalgebra of endomorphisms.  Once the integral model for $(G',X')$ is
+known, the model for $(G,X)$ is the corresponding closed centralizer locus;
+smoothness follows from smoothness of the integral centralizer.  This device
+handles primes at which the direct trace or Killing form is not perfect,
+without changing the normalization--deformation method.
+\end{definition}
+
+\begin{proposition}[Good Hodge cover; \statusinput]
+\label{prop:good-cover}
+Let $(G_0,X_0)$ be an adjoint datum of classical abelian type and let
+$p\ge5$ be a prime at which $G_0$ is unramified.  There exists a
+Hodge-type datum $(G_1,X_1)$ with adjoint datum $(G_0,X_0)$ such that
+\begin{enumerate}
+\item $G_1$ is unramified at $p$ and has an admissible symplectic
+embedding at $p$;
+\item for every Vasiu-abelian datum $(G,X)$ with adjoint datum
+$(G_0,X_0)$, there is a central isogeny $G_1^{\der}\to G^{\der}$; and
+\item the reflex fields and hyperspecial levels are compatible with the
+resulting finite maps.
+\end{enumerate}
+\end{proposition}
+
+This is the integral version of Deligne's construction carried out by
+case analysis in the original Sections~6.5--6.6.  The cases are
+$A_l,B_l,C_l,D_l^{\R}$, and $D_l^{\mathbb H}$.  The role of adjoining a
+CM torus is to make the symplectic representation and its lattice descend
+while retaining an unramified integral model.  Exceptional data do not
+occur in the abelian-type list.
+
+\begin{proof}[Proof of Theorem~\ref{thm:abelian-main}]
+Factor the adjoint datum into simple factors and take the Hodge quasi-product
+of the good covers from Proposition~\ref{prop:good-cover}.  Theorem
+\ref{thm:hodge-main} supplies its integral canonical model $\cN_1$.
+
+At a sufficiently small finite level, the map to $(G,X)$ factors into a
+central quotient followed by a change of central torus.  The latter is
+handled by the zero-dimensional canonical models of tori and formally
+\'{e}tale base change.  Proposition~\ref{prop:downward-descent}, using the
+auxiliary good embedding in the possible type-$A_l$ case, produces a smooth
+quotient with EP and the desired generic fibre.  Passing through all
+sufficiently small prime-to-$p$ levels gives the required pro-\'{e}tale
+tower.  Finite quotients of the quasi-projective levels are
+quasi-projective.
+\end{proof}
+
+\section{Going up and the boundary of the 2003 proof}
+\label{sec:going-up}
+
+\subsection{The exact local statement}
+
+Let $f:(G_1,X_1,H_1,v_1)\to(G,X,H,v)$ be a finite map of Shimura data,
+with target integral canonical model $\cN$.  Let
+\[
+\cN_1=\operatorname{Norm}_{\Sh_{H_1}(G_1,X_1)}
+             (\cN_{O_{E_1,(v_1)}}).
+\tag{8.1}
+\]
+The desired going-up assertion is:
+
+\begin{description}[leftmargin=3em,style=nextline]
+\item[\textup{(GU)}]
+$\cN_1$ is smooth and the map to an open-and-closed subscheme of $\cN$
+is pro-\'{e}tale; consequently $\cN_1$ is an integral canonical model.
+\end{description}
+
+The generic cover in the non-abelian preabelian step has degree a power of
+$2$; hence it is tame for $p\ge5$.  Tameness alone does not imply (GU): the
+normalization of $O[[x_1,\ldots,x_d]]$ in a generic tame cover can still be
+ramified along the special fibre.  One must rule out that vertical
+ramification.
+
+\begin{definition}[Component lifting]
+The normalization (8.1) satisfies \textup{(CL)} if every geometric connected
+component $C$ of the special fibre of its image in $\cN$ contains the
+specialization of a $W(\ol{k(v)})$-valued point whose generic point lifts to
+$\cN_1$.
+\end{definition}
+
+\begin{proposition}[Tame going-up criterion; \statusproved]
+\label{prop:tame-going-up}
+Assume that the generic cover in (8.1) is a solvable Galois cover of degree
+prime to $p$ and that \textup{(CL)} holds.  Then \textup{(GU)} holds.
+\end{proposition}
+
+\begin{proof}
+Work at a finite level and complete at a geometric point of the special
+fibre.  The target completed local ring is
+$R=W(k)[[x_1,\ldots,x_d]]$.  By purity away from the divisor $(p)$, any
+ramification of the normalization lies above $(p)$.  A composition series
+of the solvable Galois group reduces the question to a cyclic cover of
+prime degree $\ell\ne p$.  Since $R[1/p]$ contains the required roots of
+unity after a finite unramified extension, Kummer theory writes the cover
+as
+\[
+z^\ell=u p^a,
+\qquad u\in R^\times,\quad 0\le a<\ell.
+\tag{8.2}
+\]
+If $a\ne0$, every extension of the $p$-adic valuation to the cover is
+ramified; in particular no map from the normalization to $W(k)$ can lie
+over the given $W(k)$-valued point.  Condition (CL) therefore forces
+$a=0$ at one point of every connected component.  A connected component
+of a smooth special fibre over an algebraically closed field is
+irreducible.  If the cover were ramified at its generic point, the closed
+ramification locus would contain the whole component, including the chosen
+point.  Hence there is no vertical ramification.  Purity now makes the
+normalization finite \'{e}tale everywhere.  Induction along the composition
+series and passage to the inverse limit prove that (8.1) is pro-\'{e}tale.
+Smoothness and EP follow from pro-\'{e}tale invariance.
+\end{proof}
+
+\begin{remark}[Why a DVR calculation is insufficient]
+The component-lifting hypothesis is essential global information.  A
+retrospective warning in Vasiu's 2008 survey points out the precise failure of
+a DVR-only argument: a Galois element can act trivially on the residue field
+without acting trivially on the ring of integers modulo $p$.  Proposition
+\ref{prop:tame-going-up} instead works over the full completed local ring and
+uses one lift on every geometric component before invoking purity.
+\end{remark}
+
+\subsection{Where component lifting is known in the original route}
+
+\begin{proposition}[Proper case; \statusinput]
+If a finite-level quotient of $\cN$ is proper over $O_{E,(v)}$, then
+\textup{(CL)} holds.
+\end{proposition}
+
+\begin{proof}
+The compactification argument used in the original Section~6.8 combines
+properness, the extension property, and Hecke transitivity on connected
+components.  A generic point that lifts to the finite cover extends over a
+valuation ring; translating and specializing gives a lift over each
+geometric special component.  This is exactly (CL).  We record this as an
+input because the component-transitivity statement belongs to the global
+Shimura-variety calculation, not to the local Kummer lemma.
+\end{proof}
+
+\begin{proposition}[Large-prime case in the 2003 manuscript; \statusinput]
+For a fixed finite map as above, the compactification and specialization
+argument in the original Section~6.8 gives an integer $N$ such that
+\textup{(CL)}, hence \textup{(GU)}, holds for all $p>N$.
+\end{proposition}
+
+\begin{warning}[The unfilled case]
+For a non-compact preabelian datum not of Vasiu-abelian type, the 2003
+source reduces the problem to certain $D_l^{\mathbb H}$ data and then says
+that (CL) follows from either the density of reductions of special points
+or from smooth toroidal compactifications to be supplied elsewhere.  No
+proof of either input for all those cases appears in the attached source.
+Thus Theorem~6.1.2 and the paper's Theorems~2 and~3 are correctly starred.
+Deleting the stars would be a mathematical error, not streamlining.
+\end{warning}
+
+This is the unique global obstruction left after the local Hodge
+construction.  It is not a defect of the crystalline formal-smoothness
+argument: it is a boundary/component problem for a tame finite cover.
+
+\section{Global models and recognition}
+
+\subsection{Gluing over several primes}
+
+Let $\Sigma$ contain $2$, all primes at which $G$ is ramified, and any
+remaining primes for which the relevant local construction is unavailable.
+For $p\notin\Sigma$, let $H_p\subset G(\Q_p)$ be hyperspecial and let
+$\cN_p$ be the integral canonical model.  Uniqueness on overlaps gives
+canonical identifications
+\[
+(\cN_p)_{\Z[1/pq]}\simeq(\cN_q)_{\Z[1/pq]}.
+\]
+Effective descent for schemes at sufficiently small level glues these to a
+smooth model over the normalization of $\Z[1/\Sigma]$ in $E(G,X)$.
+The inverse limit over the prime-to-$\Sigma$ levels is the unramified
+Shimura scheme attached to the chosen hyperspecial subgroup away from
+$\Sigma$.
+
+\begin{proposition}[Recognition criterion]
+Let $\cX$ be a smooth model of $\Sh_H(G,X)$ over $O_{E,(v)}$.  If
+\begin{enumerate}
+\item $\cX$ has EP;
+\item at sufficiently small level it is of finite type; and
+\item its generic identification is compatible with the Hecke action,
+\end{enumerate}
+then $\cX$ is the integral canonical model.
+\end{proposition}
+
+\begin{proof}
+This is Definition~\ref{def:icm} plus uniqueness,
+Proposition~\ref{prop:uniqueness}.  It is stated separately because in
+applications one often constructs a moduli scheme first and wants to
+recognize it without repeating the normalization argument.
+\end{proof}
+
+\subsection{A representative orthogonal example}
+
+Let $G^{\adjo}=\mathrm{SO}(2,2l-1)$ with $l\ge3$, and use the spin
+representation of $G^{\scover}=\mathrm{Spin}(2,2l-1)$ to obtain a Hodge-type
+datum $(G_1,X_1)$.  The symplectic space has dimension $2^l$ when
+$l\equiv1,2\pmod4$ and $2^{l+1}$ when $l\equiv0,3\pmod4$.  If
+\[
+p\nmid 6(2l-1),
+\]
+the Killing and trace forms on the integral Lie algebra are perfect, so
+$\pi_{\mathfrak g},B,B^*$ are integral.  Theorem
+\ref{thm:hodge-main} constructs the integral model as the normalization of
+the spin Hodge locus in the Siegel scheme.  Its complete local rings are
+$W(k)[[x_1,\ldots,x_{2l-1}]]$.
+
+If $p\ge5$ divides $2l-1$, then it does not divide $2l+1$.  Replace the
+initial spin embedding by the one through
+$G'_1=\mathrm{GSpin}(2,2l+1)$.  Inside its reductive integral model choose a
+rank-one torus whose connected centralizer $G_{1/2}$ contains $G_1$ and has
+$G_{1/2}^{\der}=G_1^{\der}$.  The trace and Killing tensors are perfect for
+$G'_1$, while $G_{1/2}\hookrightarrow G'_1$ is a relative PEL embedding.
+Thus the model for $G_{1/2}$ is a smooth closed locus in the already smooth
+model for $G'_1$, and the required normalization for $G_1$ is an open
+subscheme.  This is the case distinction highlighted in Vasiu's 2008
+commentary; it supplies the same conclusion at the divisor primes without a
+new construction.
+
+This example displays the whole method without the general classification:
+an explicit minuscule representation, three degree-four tensors, a relative
+PEL enlargement only at the bad divisor primes, one normalization, and the
+group-adapted deformation space.
+
+\section{Proof audit and corrections to the July 2003 source}
+
+\subsection{Structural corrections}
+
+The following changes are mathematical rather than stylistic.
+
+\begin{enumerate}
+\item The conclusion "preabelian type for every $p\ge5$" is split into
+the unconditional Hodge/abelian theorem and the conditional going-up
+theorem.  The stars in the source are respected.
+\item The speculative theory of numerous healthiness variants is removed
+from the proof chain.  Only the purity theorem actually used is stated.
+\item "Well positioned", "very well positioned", and their weak/strong
+variants are replaced by the single reduced-base condition in
+Definition~\ref{def:admissible-tensors}.
+\item The construction of a good Hodge cover precedes quotient descent.
+This removes the circular reading order announced in the original
+Section~6.
+\item Downward quotient descent and upward normalization are separated.
+The latter requires the component-lifting condition; it is not a formal
+consequence of normalization.
+\item Following Vasiu's 2008 clarification, the divided-power bridge is run
+over $R_e$ itself.  The auxiliary completion $\widetilde R_e$ from the 2003
+presentation is unnecessary.
+\item The completed-local-ring argument states why a surjection between
+the two normal local domains is injective: equal dimension forces a
+height-zero kernel.
+\item The purity input is Vasiu's corrected 2004 theorem, not the gapped
+section-taking argument inherited from the older Faltings--Chai proof.
+\item The going-up proof uses completed local rings and component lifting;
+it does not infer unramifiedness from the action on the residue field of a
+DVR.
+\end{enumerate}
+
+\subsection{Concrete source corrections}
+
+The attached AMS-TeX file contains many harmless but obstructive errors.
+Among the corrections absorbed here are:
+
+\begin{longtable}{@{}p{0.17\linewidth}p{0.31\linewidth}p{0.42\linewidth}@{}}
+\toprule
+Location & Source text or defect & Correction\\
+\midrule
+\endhead
+Title page & stray character before the MSC line & delete the character\\
+Preamble & \texttt{\string\Stil} defined as $\widetilde R$ & it should
+denote the intended $\widetilde S$ object, or be deleted if unused\\
+Preamble & \texttt{\string\Gtil} defined twice & retain one definition\\
+5.1.2 & reference "5.14" & read "5.1.4"\\
+5.2.1 & $\N\cap\{0\}$ in an index set & read $\N\cup\{0\}$\\
+5.7.1 & undefined lattice command in
+$\psi:L\otimes L\to\Zp$ & use the declared lattice $L$ in both slots\\
+5.8.4 & missing closing parenthesis in the bound for $p$ & close
+$\max(5,2l,\dim(W)/(2lN))$\\
+5.8.6 & "5.8.4 nd 5.8.5" & read "5.8.4 and 5.8.5"\\
+References & "applicactions" & read "applications"\\
+Throughout & misspellings, inconsistent primes, and changing meanings of
+$R$, $O$, $V_0$, and $K_0$ & correct spelling and reintroduce notation at
+the start of each local argument\\
+\bottomrule
+\end{longtable}
+
+The correction list is not meant to preserve page-level numbering.  The
+new proof is organized by dependency, and Appendix~\ref{app:dictionary}
+provides the correspondence with the old numbering.
+
+\subsection{Claims deliberately not retained}
+
+Open questions, expectations, announced sequels, and applications to the
+Langlands--Rapoport conjecture are not used to establish the integral
+model.  They are therefore absent.  In particular, no unpublished density
+claim is allowed to prove (CL), and no compactification announced for a
+future paper is treated as if it were already proved.
+
+\appendix
+
+\section{Dictionary with the original numbering}
+\label{app:dictionary}
+
+\begin{longtable}{@{}p{0.24\linewidth}p{0.24\linewidth}p{0.42\linewidth}@{}}
+\toprule
+This reconstruction & July 2003 source & Content\\
+\midrule
+\endhead
+Section 2 & 2.1--2.11, 3.2 & Shimura notation, hyperspecial level,
+healthiness, EP, and integral canonical models\\
+Proposition~\ref{prop:normalization-criterion} & 3.4.1, 3.4.4 &
+Normalization of the Hodge locus and reduction to formal smoothness\\
+Section 3 & 4.2--4.3 & Projectors, Killing tensors, well-positioned
+families, and reductive closure\\
+Theorem~\ref{thm:hodge-main} & 5.1 & Basic Hodge-type theorem\\
+Section 5 & 5.2--5.3 & Ramified divided-power bridge and unramified lift\\
+Section 6 & 5.4--5.5 & Group-adapted deformation and completed local ring\\
+Section 7 & 6.2, 6.4--6.6 & Hodge covers, central quotients, and abelian
+type\\
+Proposition~\ref{prop:tame-going-up} & 6.1, 6.8.1--6.8.2 & Tame
+normalization and component lifting\\
+Warning in Section 8 & 6.1.2*, 6.8.6 & Remaining non-compact
+$D_l^{\mathbb H}$ input\\
+Section 9 & 6.3--6.4 & Gluing and recognition\\
+\bottomrule
+\end{longtable}
+
+\section{Minimal list of external inputs}
+
+The reconstruction depends on the following results, all part of the route
+available to Vasiu's project before the later alternative construction.
+
+\begin{enumerate}
+\item Deligne: canonical models, Hodge-type embeddings, and the
+classification of adjoint Shimura data of abelian type.
+\item Faltings: integral crystalline comparison for Hodge cycles in the
+degree range $\le2(p-2)$ and the deformation theorem for filtered
+$F$-crystals with connection.
+\item Grothendieck--Messing: deformation theory of $p$-divisible groups and
+polarized abelian schemes.
+\item Faltings--Chai: the Siegel moduli scheme, extension of abelian schemes,
+and the relevant purity/compactification results where explicitly invoked.
+\item SGA~3 and Bruhat--Tits: reductive group schemes, root subgroups, and
+hyperspecial subgroups.
+\item Vasiu's purity theorem for abelian schemes: the corrected extension
+statement used in Section 2.
+\end{enumerate}
+
+None of these inputs supplies a replacement construction for (1.1).
+
+\begin{thebibliography}{99}
+
+\bibitem{BB}
+W.~Baily and A.~Borel,
+\emph{Compactification of arithmetic quotients of bounded symmetric
+domains}, Ann. of Math. \textbf{84} (1966), 442--528.
+
+\bibitem{BT}
+F.~Bruhat and J.~Tits,
+\emph{Groupes r\'{e}ductifs sur un corps local},
+Publ. Math. IH\'{E}S \textbf{60} (1984), 5--184.
+
+\bibitem{Deligne71}
+P.~Deligne,
+\emph{Travaux de Shimura}, S\'{e}minaire Bourbaki, Exp.~389,
+Lecture Notes in Math. \textbf{244}, Springer, 1971, 123--165.
+
+\bibitem{Deligne79}
+P.~Deligne,
+\emph{Vari\'{e}t\'{e}s de Shimura: interpr\'{e}tation modulaire, et
+techniques de construction de mod\`eles canoniques},
+Proc. Sympos. Pure Math. \textbf{33}, Part~2 (1979), 247--289.
+
+\bibitem{Deligne82}
+P.~Deligne,
+\emph{Hodge cycles on abelian varieties}, in: Hodge Cycles, Motives, and
+Shimura Varieties, Lecture Notes in Math. \textbf{900}, Springer, 1982,
+9--100.
+
+\bibitem{Faltings90}
+G.~Faltings,
+\emph{Crystalline cohomology and $p$-adic Galois representations},
+in: Algebraic Analysis, Geometry, and Number Theory, Johns Hopkins Univ.
+Press, 1989, 25--80.
+
+\bibitem{Faltings99}
+G.~Faltings,
+\emph{Integral crystalline cohomology over very ramified valuation rings},
+J. Amer. Math. Soc. \textbf{12} (1999), 117--144.
+
+\bibitem{FC}
+G.~Faltings and C.-L.~Chai,
+\emph{Degeneration of Abelian Varieties}, Ergebnisse der Mathematik,
+Springer, 1990.
+
+\bibitem{Messing}
+W.~Messing,
+\emph{The Crystals Associated to Barsotti--Tate Groups},
+Lecture Notes in Math. \textbf{264}, Springer, 1972.
+
+\bibitem{SGA3}
+M.~Demazure and A.~Grothendieck (eds.),
+\emph{Sch\'{e}mas en groupes}, SGA~3, Lecture Notes in Math.
+\textbf{151--153}, Springer, 1970.
+
+\bibitem{Vasiu99}
+A.~Vasiu,
+\emph{Integral canonical models of Shimura varieties of preabelian type},
+Asian J. Math. \textbf{3} (1999), 401--518; corrected source, July 2003,
+arXiv:math/0307098.
+
+\bibitem{Vasiu04}
+A.~Vasiu,
+\emph{A purity theorem for abelian schemes},
+Michigan Math. J. \textbf{52} (2004), 71--81.
+
+\bibitem{Vasiu08survey}
+A.~Vasiu,
+\emph{Three methods to prove the existence of integral canonical models of
+Shimura varieties of Hodge type}, survey dated November 18, 2008,
+arXiv:0811.2970v2.  Only its account of Method~I is used here.
+
+\end{thebibliography}
+
+\end{document}
