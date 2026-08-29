@@ -76,7 +76,7 @@ theorem weil_restriction_witness_projection_preserves_groups
       (ActualWeilRestrictionCarrier.ofWitness H RH W).sourceGroup = H :=
   ⟨rfl, rfl⟩
 
-theorem represented_equalizer_model_reductivity_constructor_keeps_group
+theorem represented_equalizer_constructor_keeps_group
     {p : ℕ} {hp : p.Prime}
     {D : ActualShimuraDatum.{v}}
     {E : GoodEmbeddingBoundary.{v}} {B : ModelGeometryBoundary.{v} D.toBoundary}
@@ -86,7 +86,7 @@ theorem represented_equalizer_model_reductivity_constructor_keeps_group
     (comparison : AffineGroupHopf.Hom (X.descendedGroup Q)
       I.data.hodgeCover.coverIntegralModel.model)
     (comparison_isIso : comparison.IsIsomorphism) :
-    (TargetMAE3Attachment.ofRepresentedEqualizer_of_modelReductive
+    (TargetMAE3Attachment.ofRepresentedEqualizer
       X Q comparison comparison_isIso).representedIntegralGroup = X.descendedGroup Q := rfl
 
 theorem actual_hodge_method_carrier_exposes_messing_module

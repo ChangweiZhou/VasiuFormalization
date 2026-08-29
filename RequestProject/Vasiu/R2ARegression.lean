@@ -27,7 +27,7 @@ theorem represented_equalizer_effectivity_keeps_actual_group
 /-! The remaining R2A edge is exactly the source-specific comparison from the
 represented equalizer group to the Hodge-carried integral model. Once that
 actual isomorphism is supplied, the attachment exposes both the Target-M
-endpoint and transported reductivity; this regression keeps that handoff
+endpoint and transported flatness; this regression keeps that handoff
 explicit without constructing the comparison from its conclusion. -/
 theorem represented_comparison_handoff_keeps_target_endpoint
     {p : ℕ} {hp : p.Prime}
@@ -40,10 +40,9 @@ theorem represented_comparison_handoff_keeps_target_endpoint
       I.data.hodgeCover.coverIntegralModel.model)
     (comparison_isIso : comparison.IsIsomorphism) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive
-        (TargetMAE3Attachment.ofRepresentedEqualizer_of_modelReductive
-          X Q comparison comparison_isIso).representedIntegralGroup := by
-  let A := TargetMAE3Attachment.ofRepresentedEqualizer_of_modelReductive
+      (TargetMAE3Attachment.ofRepresentedEqualizer
+        X Q comparison comparison_isIso).representedIntegralGroup.IsFlat := by
+  let A := TargetMAE3Attachment.ofRepresentedEqualizer
     X Q comparison comparison_isIso
   exact ⟨(A.conditionalTargetMSpine_with_ae3).1,
     (A.conditionalTargetMSpine_with_ae3).2⟩
@@ -70,7 +69,7 @@ edge into `RequestProject/Vasiu/` at all, so none of its results reached
 `TargetMSpine`.  The fixtures below exercise the edge that closes that gap. -/
 
 /-- The quotient-indexed AE.3 attachment exposes the Target-M endpoint together
-with reductivity of the constructed group, once the source-specific comparison
+with flatness of the constructed group, once the source-specific comparison
 is supplied.  As with the legacy fixture, the comparison is a hypothesis; it is
 not manufactured from its conclusion. -/
 theorem quotient_indexed_comparison_handoff_keeps_target_endpoint
@@ -83,7 +82,7 @@ theorem quotient_indexed_comparison_handoff_keeps_target_endpoint
       I.data.hodgeCover.coverIntegralModel.model)
     (comparison_isIso : comparison.IsIsomorphism) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive X.descendedGroup :=
+      X.descendedGroup.IsFlat :=
   TargetMAE3Attachment.quotientIndexed_handoff_keeps_target_endpoint
     (I := I) X comparison comparison_isIso
 
@@ -109,7 +108,7 @@ theorem quotient_indexed_generic_fibre_handoff_keeps_target_endpoint
             ae3GenericToHodge) =
         X.descendedToIntegralAmbient.baseChange ℚ) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive X.descendedGroup :=
+      X.descendedGroup.IsFlat :=
   TargetMAE3Attachment.quotientIndexed_genericFibre_handoff_keeps_target_endpoint
     (I := I) X hodgeToAmbient hodgeToAmbient_closed ae3GenericToHodge
       ae3GenericToHodge_isIso genericCompatibility

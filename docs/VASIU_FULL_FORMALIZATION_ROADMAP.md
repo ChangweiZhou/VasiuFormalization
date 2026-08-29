@@ -1,8 +1,10 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.2, reconciled 2026-08-28.** This revision incorporates the
+**Revision 5.3, updated 2026-08-29.** This revision incorporates the
 read-only spine audits through `15b7da4` and a fresh production-import-graph
-rescan. Audit documents are evidence, not executable instructions.
+rescan, then records completion of the rational fppf quotient and modular
+integral-carrier containment edges. Audit documents are evidence, not
+executable instructions.
 
 The implementation order is deliberately dependency driven. Finish the
 already advanced adjoint-quotient fppf theorem before beginning a broad
@@ -67,7 +69,9 @@ The modular branch currently provides:
 2. actual p-adic, away-from-p, and finite-adelic level carriers;
 3. compact-open proofs for cover, adjoint, and target in all three locations;
 4. all cover/target/adjoint level compatibilities;
-5. fixed integral `GL2`, `GL2 x G_m`, and represented `PGL2` models;
+5. fixed integral `GL2`, `GL2 x G_m`, and represented `PGL2` models, each
+   carrying an actual coordinate identification, flatness proof, and rational
+   generic-fibre equivalence;
 6. explicit weighted-root-generation proofs for integral `GL2`, integral
    `GL2 x G_m`, integral represented `PGL2`, and rational represented `PGL2`;
 7. scheme-level fppf descent of smoothness;
@@ -80,13 +84,16 @@ The modular branch currently provides:
 
 The rational adjoint fppf input, rational adjoint reductivity source input `R`,
 and all three integral reductivity caller inputs have been removed from the
-modular constructors.
+modular constructors. `IntegralModelAtP` now records the actual flat integral
+group and generic-fibre isomorphism; the modular path contains no
+`modelReductive` field and no production use of the legacy
+`AffineGroupHopf.IsReductive` predicate. The represented `PGL2/Z_(p)` model is
+consumed through `FixedStandardIntegralModelAtP.representedPGL2`.
 
-The exact frontier is now Stage 2: give the already constructed represented
-`PGL2/Z_(p)` model a fixed production certificate and migrate the modular
-Hodge-cover path away from the legacy `IntegralModelAtP.modelReductive` field.
-This must be a local production-path repair, not a repository-wide terminology
-migration.
+The exact frontier is now Stage 3: replace the `HEq`-fitted modular
+good-embedding and reductive-closure predicates by source-faithful semantics
+at the constructed rank-two embedding and lattice. The local carrier repair
+does not prove genuine reductivity and must not be reported as doing so.
 
 ## Confirmed Defects
 
@@ -228,6 +235,8 @@ theorem now consumed internally by the modular constructors.
 
 ## Stage 2 - Production Model And Reductivity Containment
 
+**Status: complete for the modular production-path containment objective.**
+
 Repair the modular carrier before attempting a repository-wide terminology
 migration:
 
@@ -235,14 +244,22 @@ migration:
    `IntegralModelAtP`, the carrier used by the modular transfer constructor;
 2. add the exact represented integral `PGL2` model to that fixed-model API;
 3. record model identifications as actual isomorphisms at the required base;
-4. discharge reductivity by a narrowly indexed SGA 3 theorem for those
-   standard models;
+4. remove false reductivity claims from the carrier and retain genuine
+   reductivity of the actual Zariski closure as a source-faithful Stage 3
+   obligation;
 5. remove the legacy `modelReductive` dependency from
    `CorrectedGoodHodgeCoverSourceData` and the modular
    `CorrectedPreabelianTransferData` path.
 
 Exit: no new M1 source field depends on the weighted-root-generation predicate
 under the name `IsReductive`.
+
+Implemented: `IntegralModelAtP` carries flatness directly;
+`FixedStandardIntegralModelIdentification` records exact integral coordinate
+equivalences; `FixedStandardIntegralModelAtP` packages the generic fibre; and
+the exact represented `PGL2/Z_(p)` object is connected to
+`standardAdjointIntegralModel`. The AE.3 attachment conclusions formerly named
+"reductive" now state the flatness that their proofs actually establish.
 
 ## Stage 3 - Source-Faithful Modular Semantics
 
@@ -374,13 +391,15 @@ proof.
 
 ## Immediate Mathematical Action
 
-Prototype a focused fixed-model certificate for the represented integral
-`PGL2` object already constructed in `StandardModularPGL2IntegralModel`. The
-certificate must retain the actual generic-fibre equivalence and flatness
-proof, provide the exact source-indexed reductivity theorem needed by the
-modular constructor, and avoid depending on the legacy
-`IntegralModelAtP.modelReductive` field. Once the carrier passes in a probe,
-migrate only the modular Hodge-cover path and its exact downstream indices.
+Replace `StandardModularReductiveClosureAtP` and
+`StandardModularGoodEmbeddingAtP`, whose `HEq` clauses only tag the selected
+context. First state the actual modular specialization of Va3 Corollary 5.8.6
+at `ModularCurveGoodLattice.context p hp`: a genuine reductive-Zariski-closure
+theorem for that represented embedding and lattice implies the genuine good-
+embedding conclusion under the rank-two prime bound. Then make
+`correctedGoodHodgeCoverSourceData` consume that source theorem rather than a
+predicate made true by `HEq.rfl`. Do not hide the remaining closure theorem in
+an exact-model tag or identify flatness with reductivity.
 
 ## Development Discipline
 

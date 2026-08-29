@@ -7,7 +7,7 @@ import RequestProject.Conditional.AE3RepresentedEqualizerEffectivity
 The represented AE.3 pilot constructs the descended affine group from its
 coordinate equalizer, but its base ring is intentionally generic.  This small
 adapter pins that ring to the actual `ℤ_(p)` used by Target M.  It does not
-construct the missing comparison or reductivity theorem.
+construct the missing comparison.
 -/
 
 namespace VasiuICM
@@ -60,9 +60,9 @@ variable {p : ℕ} {hp : p.Prime}
   {I : ActualTargetMSpineInput p hp D E B}
 
 /-- Construct the Target-M AE.3 attachment from the represented equalizer's
-actual descended affine group.  The only remaining inputs are the actual
-comparison to the Hodge-carried integral model and reductivity of the
-constructed group. -/
+actual descended affine group.  The remaining inputs are the actual comparison
+to the Hodge-carried integral model and its isomorphism proof.  Flatness then
+transports from the corrected integral-model carrier. -/
 noncomputable def ofRepresentedEqualizer
     (X : IntegralRepresentedAE3Pilot.{v} p hp)
     (Q : X.pilot.EqualizerHopfDescent)
@@ -73,19 +73,6 @@ noncomputable def ofRepresentedEqualizer
   representedIntegralGroup := X.descendedGroup Q
   comparison := comparison
   comparison_isIso := comparison_isIso
-
-/-- The Hodge-carried integral model already carries actual reductivity.  When
-the represented comparison is an actual isomorphism, reductivity transports
-back to the constructed equalizer group, so no second reductivity supplier is
-needed. -/
-noncomputable def ofRepresentedEqualizer_of_modelReductive
-    (X : IntegralRepresentedAE3Pilot.{v} p hp)
-    (Q : X.pilot.EqualizerHopfDescent)
-  (comparison : AffineGroupHopf.Hom (X.descendedGroup Q)
-      I.data.hodgeCover.coverIntegralModel.model)
-    (comparison_isIso : comparison.IsIsomorphism) :
-  TargetMAE3Attachment I :=
-  ofRepresentedEqualizer X Q comparison comparison_isIso
 
 @[simp] theorem ofRepresentedEqualizer_group
     (X : IntegralRepresentedAE3Pilot.{v} p hp)

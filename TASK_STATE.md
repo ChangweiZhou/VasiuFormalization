@@ -1,8 +1,8 @@
 # Persistent Task State
 
-**Updated:** 2026-08-28
+**Updated:** 2026-08-29
 
-**Authoritative roadmap:** Revision 5.2.
+**Authoritative roadmap:** Revision 5.3.
 
 Read `CURRENT_FRONTIER.md` for the short dependency inventory. The archived
 pre-Revision-5 history is in
@@ -65,6 +65,29 @@ The rational adjoint quotient fppf source input is now discharged:
   `M1Production` now consume that theorem internally. No modular constructor
   accepts a caller-supplied `StandardAdjointQuotientFppfTheorem`.
 
+The modular integral-model carrier is now repaired at the production boundary:
+
+- `IntegralModelAtP` records direct coordinate-algebra flatness and an actual
+  rational generic-fibre isomorphism; the legacy `modelReductive` field is
+  removed;
+- `FixedStandardIntegralModelIdentification` identifies an actual integral
+  group with one of the exact fixed standard models by a bialgebra
+  equivalence and transports flatness across that equivalence;
+- `FixedStandardIntegralModelAtP.representedPGL2` packages the already
+  constructed represented `PGL2/Z_(p)` object, its flatness, and its actual
+  rational generic-fibre equivalence;
+- `standardAdjointIntegralModel` consumes that fixed certificate directly;
+- the modular Hodge-cover, transfer, and M1 production path has no occurrence
+  of `IntegralModelAtP.modelReductive` or production use of
+  `AffineGroupHopf.IsReductive`;
+- AE.3 attachment results whose proofs only transported module flatness now
+  conclude `IsFlat` and are named accordingly, rather than claiming
+  reductivity.
+
+This closes Stage 2's containment exit. It does not prove that weighted root
+generation is genuine reductivity, nor does it prove reductivity of the
+modular Zariski closure.
+
 `M1Production.modularHonestM1Witness` now indexes the twelve proved modular
 anti-vacuity clauses against the exact dependent objects in
 `ActualTargetMSpineInput`. It leaves explicit only:
@@ -104,21 +127,22 @@ integral `PGL2`, and M1 assembly root are absent are stale in the current tree.
 ## Exact Current Frontier
 
 The nearest unresolved mathematical defect on the modular production path is
-the legacy reductivity field in the integral-model carrier:
+the fitted good-embedding boundary:
 
 ```lean
-IntegralModelAtP.modelReductive : AffineGroupHopf.IsReductive model
+StandardModularReductiveClosureAtP ctx := HEq ctx modularContext ∧ ...
+StandardModularGoodEmbeddingAtP ctx := HEq ctx modularEmbedding ∧ ...
 ```
 
-The public predicate is only flat weighted-root generation, not a
-source-faithful reductive-group-scheme notion. The represented integral
-`PGL2/Z_(p)` object, its flatness, its generic-fibre equivalence, its quotient
-presentation, and explicit root-generation mathematics are already present.
-What is missing is a fixed production certificate at that exact object that
-can carry a narrowly indexed SGA 3 reductivity theorem and replace the legacy
-field along the modular Hodge-cover path without forcing a global migration.
+These propositions select the constructed contexts but do not state Va3 5.1's
+hypotheses or Va3 5.8.3 reductivity of the actual Zariski closure. The
+constructed lattice already has a proved perfect alternating form, the
+embedding is faithful, its dimension is two, and the prime bound is present.
+What remains is the source-faithful reductive-closure theorem at that exact
+embedding and the actual specialization of Va3 Corollary 5.8.6 deriving good
+embedding from the good lattice.
 
-After that containment edge, the shortest dependency path is:
+After that good-embedding edge, the shortest dependency path is:
 
 ```text
 source-faithful good-embedding criterion
@@ -136,13 +160,13 @@ must then be proved rather than retained as permanent inputs.
 
 ## Exact Next Mathematical Action
 
-Prototype a focused fixed-model certificate for the represented integral
-`PGL2` object in `StandardModularPGL2IntegralModel`. It must preserve the
-actual flatness proof and generic-fibre equivalence, include the exact
-source-indexed reductivity theorem required by the modular path, and avoid the
-legacy `IntegralModelAtP.modelReductive` field. After the complete carrier and
-constructor change passes in a probe, migrate only the modular Hodge-cover
-path and its exact downstream indices.
+Replace the `HEq`-fitted predicates in `ModularCurveLiteralSemantics`. State
+the actual modular instance of Va3 Corollary 5.8.6 at
+`ModularCurveGoodLattice.context p hp`, with its genuine reductive-Zariski-
+closure premise and genuine good-embedding conclusion. Use the already proved
+perfect-form theorem and rank-two bound to derive the conclusion. Then make
+`correctedGoodHodgeCoverSourceData` consume that source theorem. Do not use the
+fixed-model flatness certificate as a substitute for reductivity.
 
 ## Failed Approaches Worth Remembering
 
@@ -172,6 +196,16 @@ path and its exact downstream indices.
 - Weighted root generation is not reductivity. A solvable
   `G_m semidirect (G_a x G_a)` with weights `+1,-1` is the required future
   negative regression for the public rename/correction.
+- `Module.Flat.of_linearEquiv` needed the comparison coordinate equivalence in
+  the reverse orientation when transporting flatness from a represented
+  equalizer model; use `comparison_isIso.coordEquiv.symm.toLinearEquiv`.
+- Initial `R1ARegression` failures after the carrier migration were stale-
+  import failures in `ActualHodgeMethodI`, not theorem failures. Refresh that
+  named dependency before rechecking the regression; do not repeat the larger
+  downstream build.
+- An exact fixed-model certificate is not a proof of genuine reductivity. Its
+  valid mathematical output here is flatness plus a generic-fibre
+  identification.
 - A trivial `GenericShimuraVariety` assignment or constant tower can satisfy
   weak carrier-level properties. Do not use those probes as Target-M progress.
 
@@ -181,18 +215,29 @@ path and its exact downstream indices.
   wiring, full literal-semantics `R` removal, indexed M1 assembly, both
   normalized-chart matrix inverses, both Laurent algebra equivalences, both
   chart faithful-flatness proofs after base change, finite-cover descent, and
-  removal of the fppf input from the M1 signature.
+  removal of the fppf input from the M1 signature; direct-flat
+  `IntegralModelAtP` migration; exact fixed-model `PGL2/Z_(p)` certificate;
+  connection of that certificate to `standardAdjointIntegralModel`.
 - **PRODUCTION SOURCE CHECK PASSES:**
   `GL2AdjointSplitReductive.lean`, `ModularCurveAdjointReductivity.lean`,
   `GL2AdjointFppfCharts.lean`, `GL2AdjointFppfChartV.lean`,
   `GL2AdjointFppfSurjective.lean`, `ModularCurveAdjointDatum.lean`,
-  `ModularCurveLiteralSemantics.lean`, and `M1Production.lean`.
+  `CorrectedHodgeCoverSourceData.lean`, `StandardModularIntegralModels.lean`,
+  `ModularCurveLiteralSemantics.lean`, `TargetMAE3Attachment.lean`,
+  `TargetMAE3RepresentedBridge.lean`, `TargetMAE3QuotientIndexedBridge.lean`,
+  `R1ARegression.lean`, `R2ARegression.lean`, `R7Regression.lean`, and
+  `M1Production.lean`.
 - **MODULE BUILD / `.olean` REFRESH PASSES:**
   `GL2AdjointSplitReductive`, `ModularCurveAdjointReductivity`,
   `StandardModularPGL2SplitReductive`, `GL2AdjointFppfCharts`,
   `GL2AdjointFppfChartV`, `GL2AdjointFppfSurjective`,
-  `ModularCurveAdjointDatum`, `ModularCurveLiteralSemantics`, and
-  `M1Production`.
+  `ModularCurveAdjointDatum`, `CorrectedHodgeCoverSourceData`,
+  `StandardModularIntegralModels`, `ModularCurveLiteralSemantics`,
+  `ActualHodgeMethodI`, `TargetMAE3Attachment`,
+  `TargetMAE3RepresentedBridge`, `TargetMAE3QuotientIndexedBridge`, and
+  `M1Production`. The final fixed-`PGL2` constructor-body edit has a focused
+  production source check; its public type is unchanged from the preceding
+  literal-semantics build.
 - **DOWNSTREAM REGRESSION:** no broad regression or retired global audit was
   run. The focused modular dependencies rebuilt while refreshing the two
   production roots.

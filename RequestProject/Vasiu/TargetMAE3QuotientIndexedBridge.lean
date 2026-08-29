@@ -428,7 +428,7 @@ noncomputable def ofQuotientIndexedSameGenericFibre
   let KAE := X.descendedAmbientKernel
   let KH := HopfIdeal.kerOfSurjective hodgeToAmbient hodgeToAmbient_closed
   have hodgeModel_flat : I.data.hodgeCover.coverIntegralModel.model.IsFlat :=
-    I.data.hodgeCover.coverIntegralModel.modelReductive.isFlat
+    I.data.hodgeCover.coverIntegralModel.modelFlat
   letI : Module.Flat (IntLocalizedAt p hp)
       (X.integralAmbientGroup.Coord ⧸ KAE.toIdeal) :=
     AffineGroupHopf.Hom.quotientKer_flat_of_closedImmersion
@@ -536,18 +536,18 @@ noncomputable def ofQuotientIndexedGenericFibreToHodgeGroup
     (ofQuotientIndexedReduced (I := I) X comparison
         comparison_isIso).representedIntegralGroup = X.descendedGroup := rfl
 
-/-- The Target-M endpoint together with reductivity of the constructed
-quotient-indexed AE.3 group.  This is the visible edge from the source-ordered
-AE.3 chain into `TargetMSpine`. -/
+/-- The Target-M endpoint together with flatness of the constructed
+quotient-indexed AE.3 group.  This is the geometric conclusion transported
+from the corrected integral-model carrier. -/
 theorem quotientIndexed_handoff_keeps_target_endpoint
     (X : IntegralQuotientIndexedAE3Data p hp)
     (comparison : AffineGroupHopf.Hom X.descendedGroup
       I.data.hodgeCover.coverIntegralModel.model)
     (comparison_isIso : comparison.IsIsomorphism) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive X.descendedGroup :=
+      X.descendedGroup.IsFlat :=
   ⟨conditionalActualTargetMSpine I,
-    (ofQuotientIndexedReduced (I := I) X comparison comparison_isIso).representedReductive⟩
+    (ofQuotientIndexedReduced (I := I) X comparison comparison_isIso).representedFlat⟩
 
 /-- **The source-shaped quotient-indexed handoff to Target M.**
 
@@ -572,11 +572,11 @@ theorem quotientIndexed_genericFibre_handoff_keeps_target_endpoint
             ae3GenericToHodge) =
         X.descendedToIntegralAmbient.baseChange ℚ) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive X.descendedGroup :=
+      X.descendedGroup.IsFlat :=
   ⟨conditionalActualTargetMSpine I,
     (ofQuotientIndexedGenericFibreToHodgeGroup (I := I) X hodgeToAmbient
       hodgeToAmbient_closed ae3GenericToHodge ae3GenericToHodge_isIso
-      genericCompatibility).representedReductive⟩
+      genericCompatibility).representedFlat⟩
 
 /-- **R2A handoff from the source's good-lattice action.**
 
@@ -610,7 +610,7 @@ theorem quotientIndexed_hodgeLatticeAction_handoff_keeps_target_endpoint
             ae3GenericToHodge) =
         X.descendedToIntegralAmbient.baseChange ℚ) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive X.descendedGroup :=
+      X.descendedGroup.IsFlat :=
   quotientIndexed_genericFibre_handoff_keeps_target_endpoint
     (I := I) X
     (hodgeModelToIntegralAmbientOfLatticeAction

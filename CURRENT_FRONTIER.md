@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.2, reconciled 2026-08-28.
+**Roadmap:** Revision 5.3, updated 2026-08-29.
 
 ## Target Status
 
@@ -24,6 +24,11 @@ The following are no longer frontier items:
 - all required level-map compatibilities;
 - fppf descent of smoothness through the scheme-level statement;
 - fixed integral `GL2`, `GL2 x G_m`, and represented `PGL2` models;
+- direct flatness and generic-fibre-isomorphism carriers for those models,
+  including `FixedStandardIntegralModelAtP.representedPGL2`;
+- removal of `IntegralModelAtP.modelReductive` and every production use of the
+  legacy `AffineGroupHopf.IsReductive` predicate from the modular Hodge-cover
+  path;
 - explicit weighted-root-generation proofs for integral `GL2`, integral
   `GL2 x G_m`, integral represented `PGL2`, and rational represented `PGL2`;
 - explicit Laurent presentations of both principal charts of `GL2 -> PGL2`,
@@ -39,26 +44,27 @@ The following are no longer frontier items:
 ## Highest-Leverage Edge
 
 The closest remaining mathematical defect on the modular production path is
-the carrier of the integral models:
+the fitted good-embedding boundary:
 
 ```lean
-IntegralModelAtP.modelReductive : AffineGroupHopf.IsReductive model
+StandardModularReductiveClosureAtP ctx :=
+  HEq ctx (ModularCurveGoodLattice.context p hp) ∧ ...
+
+StandardModularGoodEmbeddingAtP ctx :=
+  HEq ctx (ModularCurveGoodLattice.embedding p hp) ∧ ...
 ```
 
-The field uses the legacy weighted-root-generation predicate under the name
-`IsReductive`. The represented integral `PGL2` object, its flatness, generic
-fibre equivalence, quotient presentation, and explicit root-generation
-mathematics are already constructed, but they are not packaged in a fixed
-production certificate that can replace this field on the modular path.
-
-The next proof search should construct that fixed certificate at the exact
-represented `PGL2/Z_(p)` object, include a narrowly indexed SGA 3 reductivity
-source theorem, and migrate only the modular Hodge-cover constructor and its
-dependent indices. A global rename or adapter layer is not this edge.
+These definitions designate the selected context but do not express Va3
+5.8.3 reductivity of its Zariski closure or the hypotheses of Va3 5.1. The
+next proof search should replace them by the actual modular specialization of
+Va3 Corollary 5.8.6: at the constructed rank-two embedding and lattice, a
+source-faithful reductive-closure theorem plus the proved perfectness and
+prime bound yields the source-faithful good-embedding theorem. Flatness of the
+fixed `GL2/Z_(p)` carrier is available, but it is not reductivity.
 
 ## Remaining Dependency Chain
 
-After the production carrier repair, the critical chain is:
+The critical chain is:
 
 1. replace the stipulated modular good-embedding predicate by a
    source-faithful Va3 5.1/5.8 criterion or a narrowly indexed external source
@@ -87,8 +93,8 @@ at the constructed objects.
   ignore its group/datum/level indices.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality
   certificate; `HonestM1Witness` is the relevant gate.
-- The modular good-embedding predicate currently selects the intended context
-  by `HEq` and stipulates the specialized conclusion.
+- The modular good-embedding and reductive-closure predicates currently select
+  the intended contexts by `HEq` and stipulate specialized conditions.
 
 ## Verification Policy
 

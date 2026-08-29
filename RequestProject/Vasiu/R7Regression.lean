@@ -36,7 +36,7 @@ theorem ae3_attachment_keeps_target_m_spine_conclusion
     {I : ActualTargetMSpineInput p hp D E B}
     (A : TargetMAE3Attachment I) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive A.representedIntegralGroup :=
+      A.representedIntegralGroup.IsFlat :=
   A.conditionalTargetMSpine_with_ae3
 
 theorem actual_target_m_spine_input_keeps_hodge_group_consistency

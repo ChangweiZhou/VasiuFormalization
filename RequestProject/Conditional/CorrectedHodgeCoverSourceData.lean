@@ -253,24 +253,28 @@ def GoodEmbeddingBoundary.IsGoodLatticeWithRespectTo (L : GoodEmbeddingBoundary.
 
 /-! ## Integral models and hyperspecial levels, on actual carriers -/
 
-/-- **An integral model at `p` of a represented `ℚ`-group**, in the sense used
-by Vasiu §6.5.1 b) ("`G` is unramified over `ℚ_p`", witnessed by a reductive
-`ℤ_(p)`-model): an actual represented affine group over the actual ring
-`ℤ_(p)`, reductive in the sense of the shared external boundary, together with
-an actual isomorphism of its base change to `ℚ` with the given `ℚ`-group.
+/-- **The represented carrier of an integral model at `p` of a `ℚ`-group**:
+an actual flat affine group over the actual ring `ℤ_(p)`, together with an
+actual isomorphism of its base change to `ℚ` with the given `ℚ`-group.
+
+Vasiu §6.5.1 b) also needs source-faithful reductivity to witness
+unramifiedness. That theorem is kept at the good-lattice/source boundary; it
+is not encoded here through the legacy weighted-root-generation predicate.
 
 This replaces the former caller-chosen `IntegralModel : Type u → ℕ → Type u`
 together with the two predicates `IsIntegralModel` and `IsUnramified`: the model
 is an actual group scheme over an actual ring, the comparison with the generic
 fibre is an actual isomorphism of represented groups (bijectivity of the
-coordinate map), and unramifiedness at `p` is *the existence of this datum*. -/
+coordinate map). -/
 structure IntegralModelAtP (p : ℕ) (hp : p.Prime)
     (G : AffineGroupHopf.{0, v} ℚ) where
   /-- The actual `ℤ_(p)`-group scheme. -/
   model : AffineGroupHopf.{0, v} (IntLocalizedAt p hp)
-  /-- It is reductive over `ℤ_(p)` (the external boundary, on the actual
-  model). -/
-  modelReductive : AffineGroupHopf.IsReductive model
+  /-- The coordinate algebra is flat over `ℤ_(p)`.  This is the geometric
+  property of the model consumed by generic-fibre density and schematic
+  closure; reductivity is deliberately not encoded through the legacy
+  weighted-root-generation predicate. -/
+  modelFlat : model.IsFlat
   /-- The comparison morphism from the actual generic fibre `model ×_{ℤ_(p)} ℚ`
   to `G`. -/
   genericFibreComparison : AffineGroupHopf.Hom (model.baseChange ℚ) G
@@ -282,13 +286,12 @@ namespace IntegralModelAtP
 
 variable {p : ℕ} {hp : p.Prime} {G : AffineGroupHopf.{0, v} ℚ}
 
-/-- The integral model is schematically dense in its rational generic fibre.
-This is derived from reductivity through flatness, rather than included as an
-independent part of the integral-model datum. -/
+/-- The integral model is schematically dense in its rational generic fibre,
+derived from the carried flatness proof. -/
 theorem toGenericFibre_injective (M : IntegralModelAtP p hp G) :
     Function.Injective (M.model.toGenericFibre ℚ) := by
   letI : Module.Flat (IntLocalizedAt p hp) M.model.Coord :=
-    M.modelReductive.isFlat
+    M.modelFlat
   exact GenericFibreLocalization.incl_injective_of_flat ℚ M.model.Coord
 
 /-- **The integral points `𝒢(ℤ_(p))` of the integral model**, an actual group:
@@ -434,10 +437,10 @@ compatibility.
 **External boundary.**  Only: the Shimura-datum vocabulary `S`; the two
 conditions of `GoodEmbeddingBoundary`; the Weil-restriction datum; and the
 SGA 3 base-change theorem applied to the actual reductive integral model.
-Reductivity and fppf surjectivity are actual predicates
-`AffineGroupHopf.IsReductive` and
-`AffineGroupHopf.Hom.IsFppfSurjective`; in particular reductivity of the
-adjoint rational group is derived rather than caller-selected. -/
+Fppf surjectivity is the actual predicate
+`AffineGroupHopf.Hom.IsFppfSurjective`.  Integral-model flatness is carried
+directly and does not pass through the legacy weighted-root-generation
+predicate. -/
 structure CorrectedGoodHodgeCoverSourceData (p : ℕ) (hp : p.Prime)
     (S : ShimuraDatumBoundary.{v})
     (L : GoodEmbeddingBoundary.{v}) where
@@ -514,19 +517,13 @@ structure CorrectedGoodHodgeCoverSourceData (p : ℕ) (hp : p.Prime)
   goodLatticeAtP : L.IsGoodLatticeWithRespectTo goodLatticeContext
   /-- **Vasiu §6.5.1.1 d)**: the embedding is good with respect to `p`. -/
   goodEmbeddingAtP : L.IsGoodEmbeddingWithRespectTo goodLatticeContext.embedding
-  /-- The integral model of the cover at `p`: an actual reductive `ℤ_(p)`-group
+  /-- The integral model of the cover at `p`: an actual flat `ℤ_(p)`-group
   scheme with actual generic fibre `G₁`. -/
   coverIntegralModel : IntegralModelAtP p hp coverGroup
-  /-- **Vasiu §6.5.1 b)**: `G` is unramified over `ℚ_p`, witnessed by an actual
-  reductive `ℤ_(p)`-model of the actual adjoint group. -/
+  /-- **Vasiu §6.5.1 b)**: the actual flat `ℤ_(p)`-model of the adjoint group,
+  with its represented generic-fibre isomorphism.  The source-faithful
+  reductivity theorem belongs to the good-lattice boundary, not this carrier. -/
   adjointIntegralModel : IntegralModelAtP p hp adjointGroup
-  /-- **SGA 3, Exposé XIX, Definition 2.7 (base-change stability),** applied
-  to the actual carried integral model: its actual rational generic fibre is
-  reductive.  This semantically prior source input replaces the former
-  caller-supplied reductivity assertion on `adjointGroup`; that assertion is
-  now derived through `genericFibreComparison_isIso`. -/
-  adjointIntegralModel_genericFibreReductive :
-    AffineGroupHopf.IsReductive (adjointIntegralModel.model.baseChange ℚ)
   /-- The actual local level `G₁(Z_p) <= G₁(Q_p)`. -/
   coverPAdicLevel : PAdicLevel p hp coverGroup
   /-- The actual local level `G(Z_p) <= G(Q_p)`. -/
@@ -574,14 +571,6 @@ noncomputable def coverToAdjointPairMap
   mapsDatum := C.coverToAdjoint_mapsDatum
 
 /-! ### Consequences that are now theorems -/
-
-/-- The actual adjoint group is reductive because it is isomorphic to the
-rational generic fibre of its carried reductive integral model. -/
-theorem adjointReductive (C : CorrectedGoodHodgeCoverSourceData p hp S L) :
-    AffineGroupHopf.IsReductive C.adjointGroup :=
-  AffineGroupHopf.IsReductive.of_isIsomorphism
-    C.adjointIntegralModel.genericFibreComparison_isIso
-    C.adjointIntegralModel_genericFibreReductive
 
 /-- **`F` is unramified at `p`** (Vasiu §6.5.1 b)): a consequence of the actual
 number-field datum, not a caller-selected proposition. -/
@@ -1006,7 +995,9 @@ affine group over the actual ring `ℤ_(5)`, whose actual base change to `ℚ` i
 actually isomorphic to `G`. -/
 noncomputable def integralModel : IntegralModelAtP 5 prime_five G where
   model := AffineGroupHopf.trivial Zp
-  modelReductive := trivial_isReductive Zp
+  modelFlat := by
+    change Module.Flat Zp Zp
+    infer_instance
   genericFibreComparison := comparison
   genericFibreComparison_isIso := comparison_isIso
 
@@ -1087,8 +1078,6 @@ noncomputable def data :
   goodEmbeddingAtP := trivial
   coverIntegralModel := integralModel
   adjointIntegralModel := integralModel
-  adjointIntegralModel_genericFibreReductive :=
-    trivial_baseChange_isReductive Zp ℚ
   coverPAdicLevel := PAdicLevel.top
   adjointPAdicLevel := PAdicLevel.top
   pAdicLevelCompatibility := by

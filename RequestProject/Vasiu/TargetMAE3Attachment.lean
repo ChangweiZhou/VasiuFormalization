@@ -46,10 +46,13 @@ noncomputable def ofExactIntegralModel :
     · intro x
       exact ⟨x, rfl⟩
 
-theorem representedReductive (A : TargetMAE3Attachment I) :
-    AffineGroupHopf.IsReductive A.representedIntegralGroup :=
-  I.data.hodgeCover.coverIntegralModel.modelReductive.transport
-    A.comparison_isIso.coordEquiv
+theorem representedFlat (A : TargetMAE3Attachment I) :
+    A.representedIntegralGroup.IsFlat := by
+  letI : Module.Flat (IntLocalizedAt p hp)
+      I.data.hodgeCover.coverIntegralModel.model.Coord :=
+    I.data.hodgeCover.coverIntegralModel.modelFlat
+  exact Module.Flat.of_linearEquiv
+    A.comparison_isIso.coordEquiv.symm.toLinearEquiv
 
 @[simp] theorem ofExactIntegralModel_representedIntegralGroup
     : (ofExactIntegralModel (I := I)).representedIntegralGroup =
@@ -63,8 +66,8 @@ noncomputable def pointsEquiv (A : TargetMAE3Attachment I)
 
 theorem conditionalTargetMSpine_with_ae3 (A : TargetMAE3Attachment I) :
     TargetMConclusion I.toSpineInput ∧
-      AffineGroupHopf.IsReductive A.representedIntegralGroup :=
-  ⟨conditionalActualTargetMSpine I, A.representedReductive⟩
+      A.representedIntegralGroup.IsFlat :=
+  ⟨conditionalActualTargetMSpine I, A.representedFlat⟩
 
 theorem represented_finiteType (A : TargetMAE3Attachment I) :
     Algebra.FiniteType (IntLocalizedAt p hp) A.representedIntegralGroup.Coord :=

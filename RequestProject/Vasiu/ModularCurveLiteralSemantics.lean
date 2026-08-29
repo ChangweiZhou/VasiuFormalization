@@ -7,9 +7,6 @@ import RequestProject.Vasiu.ModularCurveDerivedGroup
 import RequestProject.Vasiu.ModularCurveGoodLattice
 import RequestProject.Vasiu.ModularCurveShimuraDatum
 import RequestProject.Vasiu.ModularCurveToricTarget
-import RequestProject.Vasiu.GL2SplitReductive
-import RequestProject.Vasiu.GL2TimesGmSplitReductive
-import RequestProject.Vasiu.StandardModularPGL2SplitReductive
 import RequestProject.Vasiu.StandardModularAdjointLevels
 import RequestProject.Vasiu.StandardModularGroupModels
 import RequestProject.Vasiu.StandardModularPGL2IntegralModel
@@ -102,7 +99,6 @@ def IsShimuraPair (G : AffineGroupHopf ℚ) : Datum → Prop
   | .adjoint =>
       G = ModularCurveShimura.adjointGroup ∧
       Nonempty GL2Adjoint.StandardAdjointQuotientFppfTheorem ∧
-      AffineGroupHopf.IsReductive ModularCurveShimura.adjointGroup ∧
       ModularCurveShimura.adjointH =
         AffineGroupHopf.Hom.comp GL2Adjoint.adjointQuotientReal
           ModularCurveShimura.h ∧
@@ -205,7 +201,6 @@ theorem quotient_mapsDatum :
 theorem adjoint_isShimuraPair :
     boundary.IsShimuraPair ModularCurveShimura.adjointGroup .adjoint :=
   ⟨rfl, ⟨GL2Adjoint.standardAdjointQuotientFppfTheorem⟩,
-    GL2Adjoint.pgl2_isReductive_explicit,
     ModularCurveShimura.adjointH_factorization, h_satisfies_literal_axioms⟩
 
 theorem adjoint_isAdjointAbelianType :
@@ -292,31 +287,27 @@ noncomputable local instance rationalGL2Hopf :
     HopfAlgebra ℚ (GeneralLinearCoordinate.Coordinate (Fin 2) ℚ) :=
   GeneralLinearCoordinate.hopfAlgebra (Fin 2) ℚ
 
-/-- **SGA 3, Exposé XXII §1.13 and Exposé XXIII §3.5:** the standard
-split general linear group of rank two is reductive.  This is the narrow
-actual-object source statement retained by the translation-complete route;
-it contains no chosen integral model, Shimura variety, or transfer
-conclusion. -/
-def SGA3StandardGL2Reductivity (p : ℕ) (hp : p.Prime) : Prop :=
-  AffineGroupHopf.IsReductive
-    (GeneralLinearCoordinate.affineGroup (Fin 2) (IntLocalizedAt p hp))
+/-- The exact standard-model certificate used by the modular production path.
+It identifies the integral closure with represented `GL₂/Z_(p)` and cannot be
+manufactured from the legacy weighted-root-generation predicate. -/
+def StandardGL2IntegralModelCertificate (p : ℕ) (hp : p.Prime) : Prop :=
+  Nonempty (StandardModularModelIdentification
+    (GeneralLinearCoordinate.affineGroup (Fin 2) (IntLocalizedAt p hp)))
 
-/-- The split-root datum and big-cell density proof for `GL₂` work over every
-commutative domain, hence in particular over the actual local base
-`ℤ_(p)`.  This discharges the former SGA 3 source input for the cover model. -/
-theorem standardGL2IntegralReductivity (p : ℕ) (hp : p.Prime) :
-    SGA3StandardGL2Reductivity p hp :=
-  GL2SplitReductive.isReductive (R := IntLocalizedAt p hp)
+theorem standardGL2IntegralModelCertificate (p : ℕ) (hp : p.Prime) :
+    StandardGL2IntegralModelCertificate p hp :=
+  ⟨StandardModularModelIdentification.generalLinearTwo
+    (IntLocalizedAt p hp)⟩
 
 /-- The actual standard `GL₂/ℤ_(p)` integral model of the represented
 rational modular group.  Its generic-fibre comparison is the inverse of the
 constructed general-linear base-change equivalence. -/
 noncomputable def standardCoverIntegralModel
-    (p : ℕ) (hp : p.Prime)
-    (hred : SGA3StandardGL2Reductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     IntegralModelAtP p hp ModularCurveShimura.rationalGroup where
   model := GeneralLinearCoordinate.affineGroup (Fin 2) (IntLocalizedAt p hp)
-  modelReductive := hred
+  modelFlat := StandardModularModelIdentification.generalLinearTwo_flat
+    (IntLocalizedAt p hp)
   genericFibreComparison :=
     (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
       (Fin 2) (IntLocalizedAt p hp) ℚ).symm.toBialgHom
@@ -329,35 +320,18 @@ noncomputable def standardCoverIntegralModel
 /-- The actual product `GL₂ × Gₘ` over `ℤ_(p)` whose generic fibre is the
 distinct modular target. -/
 noncomputable def standardTargetIntegralGroup
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf (IntLocalizedAt p hp) :=
   AffineGroupHopf.directProduct
-    (standardCoverIntegralModel p hp coverIntegralReductivity).model
+    (standardCoverIntegralModel p hp).model
     (AffineGroupHopf.multiplicativeGroup (IntLocalizedAt p hp))
-
-/-- The standard target integral group is split reductive.  The rank-three
-torus, the lifted `GL₂` root subgroups, and their generation of the full
-product are constructed in `GL2TimesGmSplitReductive`. -/
-theorem standardTargetIntegralReductivity (p : ℕ) (hp : p.Prime) :
-    AffineGroupHopf.IsReductive
-      (standardTargetIntegralGroup p hp
-        (standardGL2IntegralReductivity p hp)) := by
-  change AffineGroupHopf.IsReductive
-    (AffineGroupHopf.prod
-      (GeneralLinearCoordinate.affineGroup (Fin 2) (IntLocalizedAt p hp))
-      (AffineGroupHopf.multiplicativeGroup (IntLocalizedAt p hp)))
-  exact GL2TimesGmSplitReductive.isReductive
-    (R := IntLocalizedAt p hp)
 
 /-- Base change of the fixed integral product is the represented rational
 target, using the general-linear and Laurent-coordinate comparisons on the two
 factors. -/
 noncomputable def standardTargetGenericFibreEquiv
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp) :
-    ((standardTargetIntegralGroup p hp
-      coverIntegralReductivity).baseChange ℚ).Coord ≃ₐc[ℚ]
+    (p : ℕ) (hp : p.Prime) :
+    ((standardTargetIntegralGroup p hp).baseChange ℚ).Coord ≃ₐc[ℚ]
       (ModularCurveToricTarget.group).Coord :=
   (tensorBaseChangeBialgEquiv (IntLocalizedAt p hp) ℚ
       (GeneralLinearCoordinate.Coordinate (Fin 2) (IntLocalizedAt p hp))
@@ -369,58 +343,42 @@ noncomputable def standardTargetGenericFibreEquiv
 
 /-- The internally constructed integral model of the distinct target. -/
 noncomputable def standardTargetIntegralModel
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp)
-    (targetIntegralReductivity :
-      AffineGroupHopf.IsReductive
-        (standardTargetIntegralGroup p hp coverIntegralReductivity)) :
+    (p : ℕ) (hp : p.Prime) :
     IntegralModelAtP p hp ModularCurveToricTarget.group where
-  model := standardTargetIntegralGroup p hp coverIntegralReductivity
-  modelReductive := targetIntegralReductivity
+  model := standardTargetIntegralGroup p hp
+  modelFlat := FixedStandardIntegralModelAtP.model_flat
+    (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative p hp)
   genericFibreComparison :=
-    (standardTargetGenericFibreEquiv p hp
-      coverIntegralReductivity).symm.toBialgHom
+    (standardTargetGenericFibreEquiv p hp).symm.toBialgHom
   genericFibreComparison_isIso :=
-    (standardTargetGenericFibreEquiv p hp
-      coverIntegralReductivity).symm.bijective
+    (standardTargetGenericFibreEquiv p hp).symm.bijective
 
 /-- The first projection of the fixed product exists integrally. -/
 noncomputable def standardTargetIntegralToCover
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf.Hom
-      (standardTargetIntegralGroup p hp coverIntegralReductivity)
-      (standardCoverIntegralModel p hp coverIntegralReductivity).model :=
+      (standardTargetIntegralGroup p hp)
+      (standardCoverIntegralModel p hp).model :=
   AffineGroupHopf.directProductFst _ _
 
 /-- The integral first projection specializes to the constructed rational
 projection `GL₂ × Gₘ → GL₂`. -/
 theorem standardTargetIntegralToCover_genericFibre
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp)
-    (targetIntegralReductivity :
-      AffineGroupHopf.IsReductive
-        (standardTargetIntegralGroup p hp coverIntegralReductivity)) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf.Hom.comp
-        (standardCoverIntegralModel p hp
-          coverIntegralReductivity).genericFibreComparison
-        ((standardTargetIntegralToCover p hp
-          coverIntegralReductivity).baseChange ℚ) =
+        (standardCoverIntegralModel p hp).genericFibreComparison
+        ((standardTargetIntegralToCover p hp).baseChange ℚ) =
       AffineGroupHopf.Hom.comp ModularCurveToricTarget.toCover
-        (standardTargetIntegralModel p hp coverIntegralReductivity
-          targetIntegralReductivity).genericFibreComparison := by
+        (standardTargetIntegralModel p hp).genericFibreComparison := by
   apply AffineGroupHopf.Hom.ext
   intro x
   have h :
       AlgHomClass.toAlgHom (AffineGroupHopf.Hom.comp
-          (standardCoverIntegralModel p hp
-            coverIntegralReductivity).genericFibreComparison
-          ((standardTargetIntegralToCover p hp
-            coverIntegralReductivity).baseChange ℚ)) =
+          (standardCoverIntegralModel p hp).genericFibreComparison
+          ((standardTargetIntegralToCover p hp).baseChange ℚ)) =
         AlgHomClass.toAlgHom (AffineGroupHopf.Hom.comp
           ModularCurveToricTarget.toCover
-          (standardTargetIntegralModel p hp coverIntegralReductivity
-            targetIntegralReductivity).genericFibreComparison) := by
+          (standardTargetIntegralModel p hp).genericFibreComparison) := by
     apply GeneralLinearCoordinate.algHom_ext_entry (Fin 2) ℚ
     intro i j
     have hentry :
@@ -446,13 +404,11 @@ theorem standardTargetIntegralToCover_genericFibre
       rw [BialgEquiv.apply_symm_apply]
       simp
     change
-      ((standardTargetIntegralToCover p hp
-        coverIntegralReductivity).baseChange ℚ)
+      ((standardTargetIntegralToCover p hp).baseChange ℚ)
           ((GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
             (Fin 2) (IntLocalizedAt p hp) ℚ).symm
               (GeneralLinearCoordinate.entry (Fin 2) ℚ i j)) =
-        (standardTargetGenericFibreEquiv p hp
-          coverIntegralReductivity).symm
+        (standardTargetGenericFibreEquiv p hp).symm
           ((AffineGroupHopf.directProductFst
             ModularCurveShimura.rationalGroup
             (AffineGroupHopf.multiplicativeGroup ℚ))
@@ -465,21 +421,18 @@ theorem standardTargetIntegralToCover_genericFibre
           (GeneralLinearCoordinate.entry (Fin 2)
               (IntLocalizedAt p hp) i j ⊗ₜ[IntLocalizedAt p hp]
             (1 : LaurentPolynomial (IntLocalizedAt p hp))) =
-        (standardTargetGenericFibreEquiv p hp
-          coverIntegralReductivity).symm
+        (standardTargetGenericFibreEquiv p hp).symm
           (GeneralLinearCoordinate.entry (Fin 2) ℚ i j ⊗ₜ[ℚ]
             (1 : LaurentPolynomial ℚ))
-    apply (standardTargetGenericFibreEquiv p hp
-      coverIntegralReductivity).injective
+    apply (standardTargetGenericFibreEquiv p hp).injective
     change
-      standardTargetGenericFibreEquiv p hp coverIntegralReductivity
+      standardTargetGenericFibreEquiv p hp
           ((1 : ℚ) ⊗ₜ[IntLocalizedAt p hp]
             (GeneralLinearCoordinate.entry (Fin 2)
                 (IntLocalizedAt p hp) i j ⊗ₜ[IntLocalizedAt p hp]
               (1 : LaurentPolynomial (IntLocalizedAt p hp)))) =
-        standardTargetGenericFibreEquiv p hp coverIntegralReductivity
-          ((standardTargetGenericFibreEquiv p hp
-            coverIntegralReductivity).symm
+        standardTargetGenericFibreEquiv p hp
+          ((standardTargetGenericFibreEquiv p hp).symm
             (GeneralLinearCoordinate.entry (Fin 2) ℚ i j ⊗ₜ[ℚ]
               (1 : LaurentPolynomial ℚ)))
     rw [BialgEquiv.apply_symm_apply]
@@ -511,116 +464,74 @@ theorem standardTargetIntegralToCover_genericFibre
     rw [hone]
   exact AlgHom.congr_fun h x
 
-/-- The named split-reductivity proposition for the actual fixed integral
-adjoint image constructed in `StandardModularPGL2IntegralModel`. -/
-def SGA3StandardPGL2IntegralReductivity
-    (p : ℕ) (hp : p.Prime) : Prop :=
-  AffineGroupHopf.IsReductive
-    (GL2AdjointIntegralModel.integralPGL2 p hp)
-
-/-- The fixed integral `PGL₂/ℤ_(p)` is split reductive.  Its rank-one torus,
-root subgroups and generation theorem are constructed in
-`StandardModularPGL2SplitReductive`; no source assumption remains here. -/
-theorem standardPGL2IntegralReductivity (p : ℕ) (hp : p.Prime) :
-    SGA3StandardPGL2IntegralReductivity p hp :=
-  StandardModularPGL2SplitReductive.isReductive p hp
-
 /-- The standard modular adjoint integral model on the fixed constructed
 `PGL₂/ℤ_(p)` carrier. -/
 noncomputable def standardAdjointIntegralModel
-    (p : ℕ) (hp : p.Prime)
-    (h : SGA3StandardPGL2IntegralReductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     IntegralModelAtP p hp ModularCurveShimura.adjointGroup where
-  model := GL2AdjointIntegralModel.integralPGL2 p hp
-  modelReductive := h
+  model := (FixedStandardIntegralModelAtP.representedPGL2 p hp).model
+  modelFlat := FixedStandardIntegralModelAtP.model_flat
+    (FixedStandardIntegralModelAtP.representedPGL2 p hp)
   genericFibreComparison :=
-    (GL2AdjointIntegralModel.integralPGL2GenericFibreEquiv p hp).symm.toBialgHom
+    (FixedStandardIntegralModelAtP.representedPGL2 p hp).genericFibreComparison
   genericFibreComparison_isIso :=
-    (GL2AdjointIntegralModel.integralPGL2GenericFibreEquiv p hp).symm.bijective
+    FixedStandardIntegralModelAtP.genericFibreComparison_isIsomorphism
+      (FixedStandardIntegralModelAtP.representedPGL2 p hp)
 
 /-- The constructed integral central-quotient morphism. -/
 noncomputable def standardIntegralAdjointQuotient
-    (p : ℕ) (hp : p.Prime)
-    (coverReductive : SGA3StandardGL2Reductivity p hp)
-    (h : SGA3StandardPGL2IntegralReductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf.Hom
-      (standardCoverIntegralModel p hp coverReductive).model
-      (standardAdjointIntegralModel p hp h).model :=
+      (standardCoverIntegralModel p hp).model
+      (standardAdjointIntegralModel p hp).model :=
   GL2AdjointIntegralModel.integralAdjointQuotient p hp
 
 /-- The integral quotient specializes to the constructed rational adjoint
 quotient under the two generic-fibre comparisons. -/
 theorem standardIntegralAdjointQuotient_genericFibre
-    (p : ℕ) (hp : p.Prime)
-    (coverReductive : SGA3StandardGL2Reductivity p hp)
-    (h : SGA3StandardPGL2IntegralReductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf.Hom.comp
-        (standardAdjointIntegralModel p hp h).genericFibreComparison
-        ((standardIntegralAdjointQuotient p hp coverReductive h).baseChange ℚ) =
+        (standardAdjointIntegralModel p hp).genericFibreComparison
+        ((standardIntegralAdjointQuotient p hp).baseChange ℚ) =
       AffineGroupHopf.Hom.comp GL2Adjoint.adjointQuotient
-        (standardCoverIntegralModel p hp coverReductive).genericFibreComparison := by
+        (standardCoverIntegralModel p hp).genericFibreComparison := by
   exact GL2AdjointIntegralModel.integralAdjointQuotient_genericFibre p hp
-
-/-- Reductivity of the rational generic fibre, transported from the already
-proved rational `PGL₂` theorem along the constructed comparison. -/
-theorem standardAdjointIntegralModel_genericFibreReductive
-    (p : ℕ) (hp : p.Prime)
-    (h : SGA3StandardPGL2IntegralReductivity p hp) :
-    AffineGroupHopf.IsReductive
-      ((standardAdjointIntegralModel p hp h).model.baseChange ℚ) :=
-  GL2Adjoint.pgl2_isReductive_explicit.transport
-    (GL2AdjointIntegralModel.integralPGL2GenericFibreEquiv p hp).symm
 
 /-- The standard integral quotient carries the standard `GL₂` hyperspecial
 level into the standard `PGL₂` hyperspecial level.  This is derived from the
 integral morphism and its generic-fibre square, not retained as source data. -/
 theorem standardLevelCompatibility
-    (p : ℕ) (hp : p.Prime)
-    (coverReductive : SGA3StandardGL2Reductivity p hp)
-    (h : SGA3StandardPGL2IntegralReductivity p hp) :
-    (standardCoverIntegralModel p hp coverReductive).rationalIntegralLevel.map
+    (p : ℕ) (hp : p.Prime) :
+    (standardCoverIntegralModel p hp).rationalIntegralLevel.map
         (AffineGroupHopf.Hom.pointsMap (A := ℚ) GL2Adjoint.adjointQuotient) ≤
-      (standardAdjointIntegralModel p hp h).rationalIntegralLevel :=
+      (standardAdjointIntegralModel p hp).rationalIntegralLevel :=
   IntegralModelAtP.map_rationalIntegralLevel_le
-    (standardCoverIntegralModel p hp coverReductive)
-    (standardAdjointIntegralModel p hp h)
-    (standardIntegralAdjointQuotient p hp coverReductive h)
+    (standardCoverIntegralModel p hp)
+    (standardAdjointIntegralModel p hp)
+    (standardIntegralAdjointQuotient p hp)
     GL2Adjoint.adjointQuotient
-    (standardIntegralAdjointQuotient_genericFibre p hp coverReductive h)
+    (standardIntegralAdjointQuotient_genericFibre p hp)
 
 /-- The composite of the integral product projection with the standard
 integral `GL₂ → PGL₂` quotient. -/
 noncomputable def standardTargetIntegralToAdjoint
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp)
-    (adjointIntegralReductivity :
-      SGA3StandardPGL2IntegralReductivity p hp) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf.Hom
-      (standardTargetIntegralGroup p hp coverIntegralReductivity)
-      (standardAdjointIntegralModel p hp adjointIntegralReductivity).model :=
+      (standardTargetIntegralGroup p hp)
+      (standardAdjointIntegralModel p hp).model :=
   AffineGroupHopf.Hom.comp
-    (standardIntegralAdjointQuotient p hp coverIntegralReductivity
-      adjointIntegralReductivity)
-    (standardTargetIntegralToCover p hp coverIntegralReductivity)
+    (standardIntegralAdjointQuotient p hp)
+    (standardTargetIntegralToCover p hp)
 
 /-- The integral target-to-adjoint morphism specializes to the constructed
 rational composite `GL₂ × Gₘ → GL₂ → PGL₂`. -/
 theorem standardTargetIntegralToAdjoint_genericFibre
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp)
-    (adjointIntegralReductivity :
-      SGA3StandardPGL2IntegralReductivity p hp)
-    (targetIntegralReductivity :
-      AffineGroupHopf.IsReductive
-        (standardTargetIntegralGroup p hp coverIntegralReductivity)) :
+    (p : ℕ) (hp : p.Prime) :
     AffineGroupHopf.Hom.comp
-        (standardAdjointIntegralModel p hp
-          adjointIntegralReductivity).genericFibreComparison
-        ((standardTargetIntegralToAdjoint p hp coverIntegralReductivity
-          adjointIntegralReductivity).baseChange ℚ) =
+        (standardAdjointIntegralModel p hp).genericFibreComparison
+        ((standardTargetIntegralToAdjoint p hp).baseChange ℚ) =
       AffineGroupHopf.Hom.comp ModularCurveToricTarget.toAdjoint
-        (standardTargetIntegralModel p hp coverIntegralReductivity
-          targetIntegralReductivity).genericFibreComparison := by
+        (standardTargetIntegralModel p hp).genericFibreComparison := by
   rw [standardTargetIntegralToAdjoint, AffineGroupHopf.Hom.comp_baseChange]
   rw [← AffineGroupHopf.Hom.comp_assoc]
   rw [standardIntegralAdjointQuotient_genericFibre]
@@ -632,52 +543,32 @@ theorem standardTargetIntegralToAdjoint_genericFibre
 /-- The fixed target hyperspecial level maps into the standard cover level;
 this is derived from the actual integral first projection. -/
 theorem standardTargetToCoverLevelCompatibility
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp)
-    (targetIntegralReductivity :
-      AffineGroupHopf.IsReductive
-        (standardTargetIntegralGroup p hp coverIntegralReductivity)) :
-    (standardTargetIntegralModel p hp coverIntegralReductivity
-        targetIntegralReductivity).rationalIntegralLevel.map
+    (p : ℕ) (hp : p.Prime) :
+    (standardTargetIntegralModel p hp).rationalIntegralLevel.map
         (AffineGroupHopf.Hom.pointsMap (A := ℚ)
           ModularCurveToricTarget.toCover) ≤
-      (standardCoverIntegralModel p hp
-        coverIntegralReductivity).rationalIntegralLevel :=
+      (standardCoverIntegralModel p hp).rationalIntegralLevel :=
   IntegralModelAtP.map_rationalIntegralLevel_le
-    (standardTargetIntegralModel p hp coverIntegralReductivity
-      targetIntegralReductivity)
-    (standardCoverIntegralModel p hp coverIntegralReductivity)
-    (standardTargetIntegralToCover p hp coverIntegralReductivity)
+    (standardTargetIntegralModel p hp)
+    (standardCoverIntegralModel p hp)
+    (standardTargetIntegralToCover p hp)
     ModularCurveToricTarget.toCover
-    (standardTargetIntegralToCover_genericFibre p hp coverIntegralReductivity
-      targetIntegralReductivity)
+    (standardTargetIntegralToCover_genericFibre p hp)
 
 /-- The fixed target hyperspecial level maps into the standard adjoint level;
 this is derived from the actual integral composite. -/
 theorem standardTargetToAdjointLevelCompatibility
-    (p : ℕ) (hp : p.Prime)
-    (coverIntegralReductivity : SGA3StandardGL2Reductivity p hp)
-    (adjointIntegralReductivity :
-      SGA3StandardPGL2IntegralReductivity p hp)
-    (targetIntegralReductivity :
-      AffineGroupHopf.IsReductive
-        (standardTargetIntegralGroup p hp coverIntegralReductivity)) :
-    (standardTargetIntegralModel p hp coverIntegralReductivity
-        targetIntegralReductivity).rationalIntegralLevel.map
+    (p : ℕ) (hp : p.Prime) :
+    (standardTargetIntegralModel p hp).rationalIntegralLevel.map
         (AffineGroupHopf.Hom.pointsMap (A := ℚ)
           ModularCurveToricTarget.toAdjoint) ≤
-      (standardAdjointIntegralModel p hp
-        adjointIntegralReductivity).rationalIntegralLevel :=
+      (standardAdjointIntegralModel p hp).rationalIntegralLevel :=
   IntegralModelAtP.map_rationalIntegralLevel_le
-    (standardTargetIntegralModel p hp coverIntegralReductivity
-      targetIntegralReductivity)
-    (standardAdjointIntegralModel p hp adjointIntegralReductivity)
-    (standardTargetIntegralToAdjoint p hp coverIntegralReductivity
-      adjointIntegralReductivity)
+    (standardTargetIntegralModel p hp)
+    (standardAdjointIntegralModel p hp)
+    (standardTargetIntegralToAdjoint p hp)
     ModularCurveToricTarget.toAdjoint
-    (standardTargetIntegralToAdjoint_genericFibre p hp
-      coverIntegralReductivity adjointIntegralReductivity
-      targetIntegralReductivity)
+    (standardTargetIntegralToAdjoint_genericFibre p hp)
 
 /-- **Va3, Corollary 5.8.6 (good-embedding clause).**  For an injective Hodge
 embedding on a finite-dimensional symplectic space, a good lattice implies
@@ -694,25 +585,24 @@ def VasiuCorollary586 (E : GoodEmbeddingBoundary.{0}) : Prop :=
     E.IsGoodLatticeWithRespectTo ctx →
     E.IsGoodEmbeddingWithRespectTo ctx.embedding
 
-/-- The literal reductive-closure predicate on the modular rank-two context.
-The represented generic group and its integral closure are both the standard
-`GL₂`; the remaining mathematical assertion is exactly reductivity of that
-actual `GL₂/ℤ_(p)` model. -/
+/-- The temporary modular closure predicate records the exact good-lattice
+context and its actual standard `GL₂/Z_(p)` model identification.  It avoids
+the legacy weighted-root-generation predicate; replacing this fitted
+predicate by Va3's full closure theorem remains the Stage 3 task. -/
 def StandardModularReductiveClosureAtP
     {G : Type} [Group G] {p : ℕ} {hp : p.Prime}
     (ctx : GoodLatticeSourceContext p hp G) : Prop :=
   HEq ctx (ModularCurveGoodLattice.context p hp) ∧
-    SGA3StandardGL2Reductivity p hp
+    StandardGL2IntegralModelCertificate p hp
 
 /-- The literal good-embedding predicate on the same fixed modular context.
-In rank two the standard symplectic similitude group is `GL₂`, so Va3's
-numerical bound and reductivity of the represented integral model are the
-complete specialized criterion. -/
+In rank two the standard symplectic similitude group is `GL₂`; this temporary
+predicate records the prime bound and the exact represented integral model. -/
 def StandardModularGoodEmbeddingAtP
     {G : Type} [Group G] {p : ℕ} {hp : p.Prime}
     (ctx : SymplecticEmbeddingContext p hp G) : Prop :=
   HEq ctx (ModularCurveGoodLattice.embedding p hp) ∧
-    5 ≤ p ∧ SGA3StandardGL2Reductivity p hp
+    5 ≤ p ∧ StandardGL2IntegralModelCertificate p hp
 
 /-- The internally fixed good-embedding semantics for the modular candidate.
 Callers no longer choose the meaning of either Vasiu goodness predicate. -/
@@ -720,23 +610,23 @@ def standardModularEmbeddingBoundary : GoodEmbeddingBoundary.{0} where
   IsReductiveZariskiClosureWithRespectTo := StandardModularReductiveClosureAtP
   IsGoodEmbeddingWithRespectTo := StandardModularGoodEmbeddingAtP
 
-/-- Reductivity of the actual standard integral `GL₂` proves the literal
+/-- The exact standard integral `GL₂` identification proves the temporary
 modular closure predicate. -/
 theorem standardModular_reductiveZariskiClosure
     {p : ℕ} {hp : p.Prime}
-    (hred : SGA3StandardGL2Reductivity p hp) :
+    (hmodel : StandardGL2IntegralModelCertificate p hp) :
     standardModularEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo
       (ModularCurveGoodLattice.context p hp) := by
-  exact ⟨HEq.rfl, hred⟩
+  exact ⟨HEq.rfl, hmodel⟩
 
-/-- The prime bound and standard integral reductivity prove the literal
+/-- The prime bound and exact standard integral model prove the temporary
 rank-two modular good-embedding predicate. -/
 theorem standardModular_goodEmbedding
     {p : ℕ} {hp : p.Prime} (five_le_p : 5 ≤ p)
-    (hred : SGA3StandardGL2Reductivity p hp) :
+    (hmodel : StandardGL2IntegralModelCertificate p hp) :
     standardModularEmbeddingBoundary.IsGoodEmbeddingWithRespectTo
       (ModularCurveGoodLattice.embedding p hp) := by
-  exact ⟨HEq.rfl, five_le_p, hred⟩
+  exact ⟨HEq.rfl, five_le_p, hmodel⟩
 
 /-- **Va3, Theorem 6.5.1.1(b) (universal derived-isogeny clause).**
 For every abelian-type realization of the fixed modular adjoint datum, the
@@ -816,17 +706,14 @@ noncomputable def correctedGoodHodgeCoverSourceData
   goodLatticeAtP :=
     ⟨ModularCurveGoodLattice.lattice_inducesPerfectForm p hp,
       standardModular_reductiveZariskiClosure
-        (standardGL2IntegralReductivity p hp)⟩
+        (standardGL2IntegralModelCertificate p hp)⟩
   goodEmbeddingAtP :=
     standardModular_goodEmbedding five_le_p
-      (standardGL2IntegralReductivity p hp)
+      (standardGL2IntegralModelCertificate p hp)
   coverIntegralModel :=
-    standardCoverIntegralModel p hp (standardGL2IntegralReductivity p hp)
+    standardCoverIntegralModel p hp
   adjointIntegralModel :=
-    standardAdjointIntegralModel p hp (standardPGL2IntegralReductivity p hp)
-  adjointIntegralModel_genericFibreReductive :=
-    standardAdjointIntegralModel_genericFibreReductive p hp
-      (standardPGL2IntegralReductivity p hp)
+    standardAdjointIntegralModel p hp
   coverPAdicLevel := fixedCoverPAdicLevel p hp
   adjointPAdicLevel := standardModularAdjointPAdicLevel p hp
   pAdicLevelCompatibility :=
@@ -900,8 +787,7 @@ noncomputable def correctedPreabelianTransferData
     ModularCurveToricTarget.targetCoverDerivedToAdjoint_isCentralIsogeny
       standardDerivedCentralIsogeny
   targetIntegralModel :=
-    standardTargetIntegralModel p hp (standardGL2IntegralReductivity p hp)
-      (standardTargetIntegralReductivity p hp)
+    standardTargetIntegralModel p hp
   targetPAdicLevel := fixedTargetPAdicLevel p hp
   targetAwayFromPLevel := toricTargetAwayFromPLevel p hp
   targetFiniteAdelicLevel := toricTargetFiniteAdelicLevel

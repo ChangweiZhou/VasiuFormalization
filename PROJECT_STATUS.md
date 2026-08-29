@@ -1,6 +1,6 @@
 # Project Status
 
-**Authoritative status, Revision 5.2, 2026-08-28.** Older reports are
+**Authoritative status, Revision 5.3, 2026-08-29.** Older reports are
 historical where they conflict with this file.
 
 ## Targets
@@ -29,6 +29,8 @@ The modular branch now also contains:
 - actual p-adic, away-from-p, and finite-adelic levels for cover, adjoint, and
   target, with all nine compact-open proofs and level compatibilities;
 - fixed integral models for `GL2`, `GL2 x G_m`, and represented `PGL2`;
+- exact fixed-model coordinate identifications, direct flatness proofs, and
+  actual generic-fibre equivalences for those models;
 - explicit split torus/opposite-root generation proofs for integral and
   rational represented `PGL2`;
 - an explicit fppf-surjectivity proof for the represented quotient
@@ -38,15 +40,13 @@ The modular branch now also contains:
   clauses at the exact dependent objects.
 
 The modular constructors no longer accept rational or integral reductivity
-inputs, or a caller-supplied fppf theorem for the explicit map
-`GL2 -> PGL2`. The canonical fppf theorem is constructed and consumed
-internally.
+inputs, a legacy `IntegralModelAtP.modelReductive` field, or a caller-supplied
+fppf theorem for the explicit map `GL2 -> PGL2`. The canonical fppf theorem is
+constructed and consumed internally. The represented adjoint integral model
+is now consumed through the fixed `PGL2/Z_(p)` production certificate.
 
 ## Unresolved Semantics And Mathematics
 
-- The modular integral-model carrier still depends on the legacy
-  `IntegralModelAtP.modelReductive` field, whose type is weighted-root
-  generation rather than source-faithful reductivity.
 - The modular good-embedding predicate is a specialized stipulation, not a
   complete formal translation of Va3 5.1/5.8.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
@@ -70,13 +70,14 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest current edge is a fixed represented `PGL2/Z_(p)` production
-certificate that lets the modular Hodge-cover path stop consuming
-`IntegralModelAtP.modelReductive`. After that local containment repair, work
-moves to source-faithful good-embedding and canonical generic-model semantics,
-then to the actual `Va3Lemma623SourceData` producer. The K-CERT fields are the
-theorem content and may not be hidden behind a new wrapper or classified as
-generic infrastructure.
+The shortest current edge is replacement of the `HEq`-fitted modular
+reductive-closure and good-embedding predicates by the actual rank-two
+specialization of Va3 5.8.3 and Corollary 5.8.6. The fixed-model carrier proves
+flatness but must not be used as a synonym for genuine reductivity. After this
+source-faithful good-embedding edge, work moves to canonical generic-model
+semantics and then to the actual `Va3Lemma623SourceData` producer. The K-CERT
+fields are the theorem content and may not be hidden behind a new wrapper or
+classified as generic infrastructure.
 
 The post-M1 program must separately address the advertised `D_n^H` case. An
 `A1` modular witness validates the machinery but does not settle that case.
