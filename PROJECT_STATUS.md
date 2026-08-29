@@ -31,6 +31,31 @@ The modular branch now also contains:
 - fixed integral models for `GL2`, `GL2 x G_m`, and represented `PGL2`;
 - exact fixed-model coordinate identifications, direct flatness proofs, and
   actual generic-fibre equivalences for those models;
+- the actual scheme-theoretic image and integral schematic closure of the
+  rank-two modular symplectic embedding, with zero defining Hopf ideal and an
+  explicit bialgebra equivalence to fixed `GL2/Z_(p)`;
+- smoothness and connectedness of every field-valued fibre of that exact
+  represented closure, proved from the principal-localization presentation of
+  fixed `GL2/Z_(p)` and transported through the bialgebra equivalence;
+- an explicit bialgebra equivalence from every field-valued fibre of that
+  closure to standard represented `GL2` over the same field;
+- the actual determinant character and represented determinant-one `SL2`
+  subgroup over every fibre field, transported into the exact closure fibre;
+- determinant-one factorizations of both opposite represented roots through
+  that `SL2`, transported at the exact dependent indices into every closure
+  fibre;
+- the represented coroot `t ↦ diag(t,t⁻¹)` through that same `SL2`, with
+  the Weyl/coroot identity proved on all commutative algebra-valued points and
+  transported into the determinant-one subgroup of every exact closure fibre;
+- both weight-`±2` coroot-conjugation identities for the represented opposite
+  roots, proved on all commutative algebra-valued points and transported into
+  that exact determinant-one closure-fibre subgroup;
+- the opposite-root Gauss decomposition on `D(1 + uv)`, proved on actual
+  represented `GL2` and `SL2` points and transported into that exact dependent
+  closure-fibre determinant-one subgroup;
+- arbitrary-point `U⁻ T U⁺` factorization on the unit locus of the upper-left
+  matrix entry, with determinant one derived from the kernel Hopf ideal and
+  the theorem transported to the exact dependent closure-fibre subgroup;
 - explicit split torus/opposite-root generation proofs for integral and
   rational represented `PGL2`;
 - an explicit fppf-surjectivity proof for the represented quotient
@@ -50,9 +75,10 @@ lattice and its explicit reductive-closure source premise.
 
 ## Unresolved Semantics And Mathematics
 
-- The good-embedding conclusion is no longer stipulated, but the source-
-  faithful meaning and proof of reductivity of the actual modular Zariski
-  closure remain external through `GoodEmbeddingBoundary`.
+- The good-embedding conclusion is no longer stipulated. The actual modular
+  Zariski closure is constructed and identified with fixed `GL2/Z_(p)`, but a
+  source-faithful genuine SGA 3 reductivity theorem for that represented
+  object remains external through `GoodEmbeddingBoundary`.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -74,13 +100,24 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest current edge is construction and identification of the actual
-Zariski closure of the standard modular embedding with fixed
-`GL2/Z_(p)`, followed by the genuinely indexed SGA 3 reductivity theorem. The
-fixed-model carrier proves flatness but must not be used as a synonym for that
-theorem. Corollary 5.8.6 is already wired as an implication, so this closure
-result will directly discharge the modular good-embedding premise. Work then
-moves to canonical generic-model semantics and the actual
+The shortest current edge is the genuinely indexed SGA 3 reductivity theorem
+for `StandardModularZariskiClosure.closureData`: the represented closure, its
+identification with fixed `GL2/Z_(p)`, its smoothness, and its connected
+geometric fibres are now proved, and every field-valued fibre is explicitly
+identified with standard represented `GL2` over that field; the represented
+determinant-one subgroup, both opposite-root factorizations, the coroot, the
+Weyl/coroot and both coroot-conjugation relations, and the opposite-root Gauss
+decomposition on `D(1 + uv)`, together with arbitrary-point `U⁻ T U⁺`
+factorization on the upper-left-entry unit locus, are also constructed in the
+exact fibre.
+Flatness, smoothness, connectedness, the fibre identification, this rank-one
+data, and these pointwise relations must not be used individually or jointly as a
+synonym for reductivity. Corollary 5.8.6 is already wired as an implication,
+so the coordinate-localization/open-and-dense big-cell theorem, a complete
+source-faithful rank-one criterion, and genuine reductivity
+theorem for standard `GL2` fibres, transported to this exact object, will
+discharge the modular good-embedding premise. Work then moves to
+canonical generic-model semantics and the actual
 `Va3Lemma623SourceData` producer. The K-CERT fields are theorem content and may
 not be hidden behind a new wrapper or classified as generic infrastructure.
 

@@ -44,6 +44,36 @@ The following are no longer frontier items:
 - elaboration and focused build of `M1Production`;
 - indexing of the twelve proved modular anti-vacuity clauses into
   `M1Production.modularHonestM1Witness`.
+- construction of the generic scheme-theoretic image of the standard modular
+  embedding and its integral extension-contraction closure;
+- proof that both image and closure Hopf ideals are zero, so the represented
+  closure is the whole fixed `GL2/Z_(p)` model, together with the explicit
+  coordinate bialgebra equivalence.
+- proof that this exact closure is smooth and has connected fibres after every
+  field-valued base change, using the localized polynomial presentation of
+  `GL2` and transport through the exact closure equivalence.
+- an explicit bialgebra equivalence from each actual field-valued closure
+  fibre to standard represented `GL2` over that same field.
+- the actual determinant morphism and scheme-theoretic determinant kernel
+  `SL2/K` over every fibre field, transported as a closed subgroup of the
+  exact represented closure fibre.
+- explicit determinant-one factorizations of both standard opposite roots
+  through that represented `SL2/K`, transported again as represented root
+  morphisms into the exact closure-fibre `SL2` at every field-valued fibre.
+- the represented coroot `G_m → SL2/K`, `t ↦ diag(t,t⁻¹)`, its exact
+  algebra-valued point formula, and the Weyl/coroot identity inside the actual
+  represented `SL2`; the coroot and identity are transported to the exact
+  closure-fibre determinant-one subgroup at every dependent field index.
+- both weight-`±2` coroot-conjugation identities for the upper and lower
+  represented roots, proved for every commutative algebra and transported into
+  the exact dependent closure-fibre determinant-one subgroup.
+- the opposite-root Gauss decomposition on the principal unit locus
+  `D(1 + uv)`, proved by direct matrix calculation in represented `GL2` and
+  `SL2` and transported into the exact dependent closure-fibre `SL2`.
+- arbitrary-point `U⁻ T U⁺` factorization on the principal locus where the
+  upper-left matrix entry is a unit, with determinant one derived from the
+  scheme-theoretic kernel and the factorization transported to the exact
+  dependent closure-fibre `SL2`.
 
 ## Highest-Leverage Edge
 
@@ -58,10 +88,22 @@ E.IsReductiveZariskiClosureWithRespectTo
 The fitted definitions no longer exist. `correctedGoodHodgeCoverSourceData`
 now takes the boundary, the universal Corollary 5.8.6 implication, and this
 premise at the exact modular context; `goodEmbeddingAtP` is derived from them.
-What remains is to construct the represented closure of the standard modular
-embedding, identify it with fixed `GL2/Z_(p)`, and state/prove genuine SGA 3
-reductivity there. Flatness of that fixed carrier is available, but it is not
-reductivity.
+`StandardModularZariskiClosure` now constructs the actual represented closure,
+proves that its defining Hopf ideal is zero, and identifies its coordinate
+Hopf algebra with fixed `GL2/Z_(p)`. It also proves smoothness and connected
+geometric fibres at that exact closure, and identifies every such fibre with
+standard represented `GL2` over its field. Its determinant-one `SL2` subgroup,
+both opposite-root factorizations, represented coroot, and Weyl/coroot
+identity, both coroot-conjugation identities, and the opposite-root Gauss
+decomposition on `D(1 + uv)` are now constructed and transported to the exact
+closure fibre. Every arbitrary determinant-one point whose upper-left entry
+is a unit also has the explicit `U⁻ T U⁺` factorization at those exact
+indices. What remains is the coordinate-localization/open-and-dense big-cell
+theorem, a complete source-faithful rank-one criterion and genuine
+reductivity theorem, transport of that conclusion back to the integral
+closure, and an honest connection to the boundary premise. Flatness,
+smoothness, connectedness, fibre identification, and pointwise big-cell
+factorization are not reductivity.
 
 ## Remaining Dependency Chain
 

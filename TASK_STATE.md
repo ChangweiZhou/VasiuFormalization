@@ -107,6 +107,37 @@ The fitted modular good-embedding route has now been removed:
 This is honest source isolation. The source-faithful definition and proof of
 the reductive-closure premise itself remain open.
 
+The represented closure half of the nearest obligation is now constructed in
+`StandardModularZariskiClosure.lean`:
+
+- in symplectic rank two the exact point-level embedding stored in
+  `ModularCurveGoodLattice.context p hp` is proved bijective, so the standard
+  modular group is all of `GSp₂`;
+- the determinant identity is proved over an arbitrary commutative algebra,
+  and represented `GL₂` points are proved bijective with rank-two standard
+  similitudes over every such algebra;
+- lattice coordinates identify the integral alternating form with the
+  standard rank-two form, giving the fixed `GL₂/ℤ_(p)` represented ambient;
+- the generic subgroup is the actual Hopf kernel of the represented
+  generic-fibre embedding, and that kernel is proved zero from the bialgebra
+  isomorphism;
+- extension-contraction along `ℤ_(p) -> ℚ` proves the integral schematic
+  closure ideal is zero;
+- the resulting closed subgroup is literally the whole fixed integral model,
+  and `closureGroupEquiv` gives the explicit coordinate bialgebra equivalence.
+- the exact closure is now proved smooth over `ℤ_(p)` and to have connected
+  fibres after every field-valued base change; these proofs use the principal-
+  localization presentation of `GL₂`, not the closure's flatness theorem.
+- for every field-valued point `ℤ_(p) -> K`, `closureFibreEquiv` identifies
+  the coordinate Hopf algebra of the actual closure fibre with the standard
+  represented `GL₂/K` coordinate Hopf algebra.
+
+This is the actual Zariski-closure construction and identification, not a
+reductivity proof. `closureGroup_isFlat` is recorded separately and may not be
+used to discharge the genuine SGA 3 theorem. The external predicate
+`E.IsReductiveZariskiClosureWithRespectTo ctx` therefore remains in the M1
+signature, and M1 remains open.
+
 `M1Production.modularHonestM1Witness` now indexes the twelve proved modular
 anti-vacuity clauses against the exact dependent objects in
 `ActualTargetMSpineInput`. It leaves explicit only:
@@ -116,6 +147,73 @@ anti-vacuity clauses against the exact dependent objects in
 3. nontriviality of the constructed transfer map.
 
 This is a connection to the endpoint, not an M1 completion claim.
+
+## Mathematical Progress In This Cycle
+
+The live `M1Production` signature still contains the exact caller premise
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and `modularHonestM1Witness` still takes the full
+`Va3Lemma623SourceData`; inspection of that structure confirms that all
+seventeen fields `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict ->
+N -> SFF -> T -> G -> hp2 -> V -> F` remain source inputs. Thus Stage 3 has
+not been advanced by signature alone.
+
+The focused probes `/private/tmp/GaussApiProbe.lean` and
+`/private/tmp/ClosureGaussProbe.lean` pass. For every commutative `K`-algebra
+`A`, `StandardGL2RankOne.lean` now proves by direct matrix calculation the
+opposite-root Gauss decomposition on the principal unit locus:
+
+```text
+xα(u) x-α(v) = x-α(vs⁻¹) αˇ(s) xα(us⁻¹),  s = 1 + uv ∈ Aˣ.
+```
+
+The public theorem `opposite_root_gauss_matrix` takes the honest condition
+`IsUnit (1 + u * v)` and uses its canonical unit. The theorem
+`opposite_root_gauss_points` lifts the calculation to actual represented
+`GL2(A)` points, and `specialLinear_opposite_root_gauss` lifts it into the
+actual scheme-theoretic determinant kernel `specialLinear K` by injectivity
+of its closed-subgroup inclusion. These are pointwise identities for every
+commutative algebra on the stated unit locus, not tags or caller assumptions.
+
+`StandardModularZariskiClosure.lean` transports this relation through
+`closureFibreEquiv p hp K` and then into the exact dependent subgroup
+`closureFibreSpecialLinear p hp K`. The final theorem is
+`closureFibreSpecialLinear_opposite_root_gauss`, at every field-valued fibre
+and every commutative algebra over that field.
+
+The new probe `/private/tmp/BigCellProbe.lean` then passes for an arbitrary
+actual represented `SL2(A)` point, not merely a product of chosen roots.
+`specialLinearMatrix_det` derives determinant one from membership in the
+scheme-theoretic determinant kernel. On the honest principal locus where the
+upper-left matrix entry is a unit,
+`specialLinear_bigCell_factorization` recovers the three parameters from the
+matrix entries and proves
+
+```text
+g = x-α(ca⁻¹) αˇ(a) xα(ba⁻¹).
+```
+
+The passing exact-index probe `/private/tmp/ClosureBigCellProbe.lean`
+transports arbitrary closure-fibre points back through `closureFibreEquiv`,
+proves standard `SL2` membership from the mapped Hopf ideal, derives the
+determinant equation, and proves the corresponding theorem
+`closureFibreSpecialLinear_bigCell_factorization` inside
+`closureFibreSpecialLinear p hp K` for every commutative `K`-algebra `A`.
+This is a functor-of-points factorization over the principal unit locus. A
+coordinate-algebra localization isomorphism, schematic openness/density, and
+the integral reductivity conclusion are not yet claimed.
+
+This is honest rank-one progress at the exact closure-fibre indices, but it is
+not yet reductivity. A complete source-faithful rank-one reductivity criterion,
+its integral conclusion for `closureData p hp |>.closureGroup`, and the
+boundary connection remain open. The live `M1Production` signature is
+unchanged and Stage 3 remains open; no `Va3Lemma623SourceData` field has yet
+been constructed.
 
 ## Audit Findings Still Open
 
@@ -147,19 +245,31 @@ integral `PGL2`, and M1 assembly root are absent are stale in the current tree.
 ## Exact Current Frontier
 
 The nearest unresolved mathematical defect on the modular production path is
-the exact source meaning of the modular closure premise:
+still the exact source meaning of the modular closure premise:
 
 ```lean
 E.IsReductiveZariskiClosureWithRespectTo
   (ModularCurveGoodLattice.context p hp)
 ```
 
-The fitted propositions are gone. The constructed lattice already has a
-proved perfect alternating form, the embedding is faithful, its dimension is
-two, and the prime bound is present. Corollary 5.8.6 now derives good embedding
-from this exact premise. What remains is to construct the represented Zariski
-closure of this embedding, identify it with fixed `GL2/Z_(p)`, and supply the
-genuine SGA 3 reductivity theorem at that actual object.
+The fitted propositions are gone. The constructed lattice has a proved
+perfect alternating form, and `StandardModularZariskiClosure` proves that the
+exact represented closure is the whole fixed `GL2/Z_(p)` model, is smooth,
+has connected geometric fibres, and has every field-valued fibre explicitly
+identified by `closureFibreEquiv` with standard represented `GL₂` over that
+field.  The determinant-one subgroup in each exact fibre is constructed as
+`closureFibreSpecialLinear`, and both opposite represented roots now factor
+through that exact subgroup. The represented coroot, Weyl/coroot identity,
+both weight-`±2` coroot-conjugation identities, and the opposite-root Gauss
+decomposition on `D(1 + uv)` are constructed and proved inside it on all
+commutative algebra-valued points. In addition, every arbitrary point on the
+principal locus where its upper-left standard matrix entry is a unit now has
+an explicit `U⁻ T U⁺` factorization at the exact dependent closure-fibre
+indices. Corollary 5.8.6 derives good embedding once the displayed premise is
+available. What remains is a complete genuine
+reductivity theorem transported back to
+`StandardModularZariskiClosure.closureData p hp |>.closureGroup`, and a
+source-faithful connection of that conclusion to the boundary predicate.
 
 After that closure edge, the shortest dependency path is:
 
@@ -179,13 +289,16 @@ must then be proved rather than retained as permanent inputs.
 
 ## Exact Next Mathematical Action
 
-Construct the actual represented Zariski closure of the standard modular
-`GL2` embedding in rank-two integral similitudes and identify its coordinate
-Hopf algebra with the fixed `GL2/Z_(p)` model. Isolate the genuine SGA 3
-reductivity theorem at that exact closure and use it to discharge
-`reductiveZariskiClosureAtP`. Reuse the existing passing Corollary 5.8.6
-deduction; do not reintroduce a context tag or identify flatness with
-reductivity.
+Upgrade the proved functor-of-points `U⁻ T U⁺` factorization to the actual
+principal-open coordinate theorem for standard represented `SL2`: construct
+the algebra equivalence between the localization of `O(SL2)` at the
+upper-left entry and the coordinate algebra of `G_a × G_m × G_a`, then prove
+the image open and schematically dense. Transport that exact theorem to
+`closureFibreSpecialLinear p hp K`, package the complete source-faithful split
+rank-one criterion, and only then derive the genuine integral reductivity
+conclusion and boundary premise. Do not use the legacy weighted-root-
+generation predicate, `closureGroup_isFlat`, smoothness alone, connectedness
+alone, or the pointwise factorization alone as the conclusion.
 
 ## Failed Approaches Worth Remembering
 
@@ -194,6 +307,23 @@ reductivity.
   dummy parameters produced the passing rational proof.
 - Broad simplification of inverse matrices and large categorical expressions
   is slow and unstable. Explicit matrix entries, `rw`, and `calc` worked.
+- Rewriting `ha.unit_spec` inside a goal that also contains the dependent
+  choice `ha.unit` produces an ill-typed rewrite motive. Derive the two narrow
+  cancellation equations with `congrArg` and use those equations in the
+  matrix-entry `calc` blocks.
+- Generic `rw [map_mul]` tried to treat the plain
+  `affineGroupPointsEquiv` as a `MulHomClass`. First simplify only the actual
+  point-map homomorphisms, then invoke
+  `affineGroupPointsEquiv_map_mul` explicitly.
+- Transported determinant-one membership is best proved by the closed-
+  subgroup `mem_points_iff`: map each element of the standard Hopf ideal into
+  the transported ideal with `Ideal.mem_map_of_mem`, then use the exact
+  closure point's annihilation theorem.
+- In the Gauss matrix proof, rewriting `s = 1 + uv` cannot solve the
+  bottom-right entry because that goal contains only `s⁻¹`. Insert the unit
+  identity `s * s⁻¹ = 1` in a narrow `calc`, then finish by `ring`. The pure
+  matrix theorem does not depend on the field parameter `K`, so call it
+  without a spurious `K` argument.
 - Unfolding a mapped `GL2` unit inverse too early produces nonsingular-matrix
   inverse goals. Establish the inverse equality in the unit group first, then
   take entries with `GeneralLinearGroup.map_inv`.
@@ -232,6 +362,68 @@ reductivity.
   then passed unchanged.
 - A trivial `GenericShimuraVariety` assignment or constant tower can satisfy
   weak carrier-level properties. Do not use those probes as Target-M progress.
+- `BialgEquiv` exposes its algebra map through
+  `toAlgEquiv.toAlgHom`; the direct `toAlgHom` projection does not exist.
+  For point-map bijectivity, evaluate equality after precomposing with the
+  inverse coordinate equivalence and use `AlgEquiv.symm_apply_apply`.
+- After packaging a concrete `GenericFibreSubgroupData`, instance search may
+  not unfold its projected base rings within the default heartbeat limit.
+  State the canonical map with an explicit `change`, and install the local
+  `IsDedekindDomain (input p hp).R` instance by changing it back to
+  `IntLocalizedAt p hp`.
+- Defining the generic closure ideal directly as `⊥` obscures why it is the
+  scheme-theoretic image. Use `HopfIdeal.kerOfSurjective` on the actual
+  represented embedding and prove that Hopf kernel is zero from the
+  bialgebra isomorphism before contracting it.
+- `GeneralLinearCoordinate.Coordinate` is a named localization, so neither
+  `Algebra.Smooth` nor `IsDomain` synthesized directly in the geometry probe.
+  For smoothness, install the polynomial and principal-localization instances
+  explicitly and compose them. For fibre integrality, use
+  `IsLocalization.isDomain_of_le_nonZeroDivisors` with the proved nonzero
+  universal determinant, then invoke irreducibility of the prime spectrum.
+- The closure equivalence targets the named `integralSimilitudeGroup`; install
+  the `Algebra.Smooth` instance at that exact target before using
+  `Algebra.Smooth.of_equiv`.
+- Writing the new fibre theorem directly with
+  `((closureData p hp).closureGroup.baseChange K).Coord` made elaboration ask
+  for `Algebra (input p hp).R K` before the proof could install it. State the
+  definitionally equal tensor-product coordinate algebra explicitly and add a
+  local projected-base algebra instance in the body.
+- Method notation on `(closureGroupEquiv p hp).toBialgHom.baseChange K`
+  selected `LinearMap.baseChange`. Use the qualified
+  `AffineGroupHopf.Hom.baseChange K` so the scalar extension retains the
+  bialgebra homomorphism structure.
+- Rewriting a function equality directly under `Function.Bijective` did not
+  fire. Transport injectivity and surjectivity separately across the explicit
+  equality with the tensor-product algebra equivalence.
+- A return type containing
+  `((closureData p hp).closureGroup.baseChange K).ClosedSubgroup` asks for the
+  projected instance `Algebra (input p hp).R K` before the definition body is
+  entered. Install that instance with a dependent `letI` in the return type;
+  a body-local instance is too late.
+- Importing the stale `StandardModularZariskiClosure.olean` did not expose its
+  newer transitive `StandardGL2RankOne` declarations.  Add the direct import in
+  the probe or refresh the exact named dependency only when the downstream
+  proof genuinely needs it; do not mistake the unknown identifiers for source
+  failures.
+- `AffineGroupHopf.Hom` did not coerce directly to the required `AlgHom` in the
+  determinant-composite statement.  Use `.toSchemeHom`, then explicitly
+  expose the coordinate calculation with `change`; broad `rw` could not see
+  through that wrapper.
+- `rw [← AffineGroupHopf.Hom.pointsMap_comp]` does not unfold named point
+  constructors or transported root definitions automatically. Use an
+  explicit `change` to expose the nested point maps before rewriting.
+- Applying `congrArg` directly to the large dependent closure-fibre point map
+  exhausted the default heartbeat budget. A typed local monoid hom and a
+  three-line `calc` using only `map_mul` transported the Weyl relation cleanly.
+- Importing the previously built closure `.olean` initially hid even the
+  already-committed closure-fibre point declarations. Refresh the focused
+  `StandardModularZariskiClosure` target before a probe that imports those
+  declarations; this is a stale-artifact issue, not a theorem failure.
+- In the exact closure-fibre conjugation probe, the result type required the
+  projected instance `Algebra (input p hp).R K`. Install the local instance by
+  changing it to `Algebra (IntLocalizedAt p hp) K` before naming the local
+  point-map monoid hom.
 
 ## Verification Boundary
 
@@ -244,6 +436,39 @@ reductivity.
   connection of that certificate to `standardAdjointIntegralModel`; full
   source-boundary threading through the good-cover, transfer, and M1 witness
   constructors with Corollary 5.8.6 consumed as an implication.
+  The current cycle also passes
+  `StandardModularZariskiClosureProbe.lean`, including the actual generic image
+  Hopf kernel, contraction, zero-ideal proof, whole-closed-subgroup equality,
+  fixed-model bialgebra equivalence, and bijectivity on algebra-valued points.
+  `/private/tmp/StandardModularClosureGeometryProbe4.lean` passes for the new
+  smoothness and connected-geometric-fibre proofs at the exact closure.
+  `/private/tmp/StandardModularClosureFibreProbe.lean` passes for the new exact
+  field-fibre bialgebra equivalence with standard represented `GL₂/K`.
+  `/private/tmp/StandardGL2RankOneProbe.lean` passes for the arbitrary-field
+  determinant morphism and represented determinant kernel, and
+  `/private/tmp/ClosureFibreSL2Probe.lean` passes for transport of that kernel
+  to the exact modular closure fibre. Earlier passing probes cover both
+  determinant-one root factorizations and their exact closure-fibre transport.
+  This cycle adds passing `/private/tmp/StandardGL2CorootProbe.lean` for the
+  represented coroot, determinant-one factorization, exact point matrices,
+  and the Weyl/coroot identity inside represented `SL2`;
+  `/private/tmp/ClosureFibreCorootProbe.lean` for the exact transported coroot;
+  and `/private/tmp/ClosureFibreRelationProbe.lean` for the Weyl/coroot
+  identity inside the exact closure-fibre determinant-one subgroup. This
+  cycle adds `/private/tmp/StandardGL2ConjugationProbe.lean` for both
+  weight-`±2` conjugation identities at the matrix, represented `GL2`, and
+  represented `SL2` levels, and
+  `/private/tmp/ClosureFibreConjugationProbe.lean` for their transport into
+  the exact dependent closure-fibre determinant-one subgroup. This cycle adds
+  `/private/tmp/GaussApiProbe.lean` for the opposite-root Gauss decomposition
+  at the matrix, represented `GL2`, and represented `SL2` levels, and
+  `/private/tmp/ClosureGaussProbe.lean` for its transport to the exact
+  dependent closure-fibre determinant-one subgroup. The present cycle adds
+  passing `/private/tmp/BigCellProbe.lean` for the determinant equation and
+  arbitrary-point `U⁻ T U⁺` factorization in represented `SL2(A)`, and
+  `/private/tmp/ClosureBigCellProbe.lean` for Hopf-ideal membership,
+  determinant one, and that factorization at the exact dependent modular
+  closure-fibre indices.
 - **PRODUCTION SOURCE CHECK PASSES:**
   `GL2AdjointSplitReductive.lean`, `ModularCurveAdjointReductivity.lean`,
   `GL2AdjointFppfCharts.lean`, `GL2AdjointFppfChartV.lean`,
@@ -252,8 +477,14 @@ reductivity.
   `ModularCurveLiteralSemantics.lean`, `TargetMAE3Attachment.lean`,
   `TargetMAE3RepresentedBridge.lean`, `TargetMAE3QuotientIndexedBridge.lean`,
   `R1ARegression.lean`, `R2ARegression.lean`, `R7Regression.lean`, and
-  `M1Production.lean`. The final source-boundary production checks pass for
-  `ModularCurveLiteralSemantics.lean` and `M1Production.lean`.
+  `M1Production.lean`, `StandardGL2RankOne.lean`, and
+  `StandardModularZariskiClosure.lean`. The final
+  source-boundary production checks pass for `ModularCurveLiteralSemantics.lean`
+  and `M1Production.lean`; the new closure module has its own focused source
+  check, including the smoothness, connected-fibre, exact field-fibre
+  equivalence, represented coroot, Weyl relation, and both transported
+  coroot-conjugation relations, plus the transported opposite-root Gauss
+  relation and arbitrary-point principal-unit-locus big-cell factorization.
 - **MODULE BUILD / `.olean` REFRESH PASSES:**
   `GL2AdjointSplitReductive`, `ModularCurveAdjointReductivity`,
   `StandardModularPGL2SplitReductive`, `GL2AdjointFppfCharts`,
@@ -266,9 +497,22 @@ reductivity.
   `ModularCurveLiteralSemantics` has a fresh focused `.olean`; `M1Production`
   has a production source check against it but was not rebuilt after the final
   source edit because no downstream import requires a fresh root `.olean` yet.
+  This cycle focused-built `StandardGL2RankOne` after adding the standard
+  big-cell theorem because the exact-index closure probe genuinely needed its
+  new declarations. The closure-fibre big-cell additions have a focused
+  source check; `StandardModularZariskiClosure` was not rebuilt because no
+  downstream import requires a fresh `.olean` yet.
 - **DOWNSTREAM REGRESSION:** no broad regression or retired global audit was
   run. The focused modular dependencies rebuilt while refreshing the two
   production roots.
 
 No global semantic report, audit-root build, or repository-wide `lake build`
 was run.
+
+The Gauss-relation checkpoint commit was attempted after focused verification,
+but this execution environment denied creation of `.git/index.lock` because
+the repository metadata is read-only. The six relevant tracked files therefore
+remain as an uncommitted, recoverable checkpoint.
+
+The unrelated untracked `scripts/run_vasiu_target_m.sh` remains preserved and
+untouched.

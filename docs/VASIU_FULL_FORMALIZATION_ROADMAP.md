@@ -90,10 +90,19 @@ group and generic-fibre isomorphism; the modular path contains no
 `AffineGroupHopf.IsReductive` predicate. The represented `PGL2/Z_(p)` model is
 consumed through `FixedStandardIntegralModelAtP.representedPGL2`.
 
-The exact frontier is now Stage 3: replace the `HEq`-fitted modular
-good-embedding and reductive-closure predicates by source-faithful semantics
-at the constructed rank-two embedding and lattice. The local carrier repair
-does not prove genuine reductivity and must not be reported as doing so.
+The exact frontier is now Stage 3: the represented modular closure has been
+constructed and identified with fixed `GL2/Z_(p)`, but its genuine SGA 3
+reductivity and the source-faithful connection to the good-embedding boundary
+remain open. Every field-valued fibre is now explicitly identified with
+standard represented `GL2` over that field, and its actual determinant kernel
+`SL2/K`, opposite roots, coroot, and Weyl/coroot identity are transported into
+the exact closure fibre; both weight-`±2` coroot-conjugation identities are
+also proved there, as is the opposite-root Gauss decomposition on
+`D(1 + uv)`; arbitrary determinant-one points on the upper-left-entry unit
+locus now also have an explicit `U⁻ T U⁺` factorization at the exact closure-
+fibre indices. This rank-one data and the proved flatness,
+smoothness, and connectedness of the closure do not themselves prove
+reductivity and must not be reported as doing so.
 
 ## Confirmed Defects
 
@@ -157,10 +166,13 @@ universal implication form, and the reductive-Zariski-closure premise at the
 exact constructed embedding and lattice. It combines that premise with the
 proved perfect form and rank-two prime bound to derive good embedding.
 
-This is honest source isolation, not full formalization of Va3 5.1 or SGA 3
-reductivity. The next repair must give the external boundary a source-faithful
-meaning at the actual represented closure; it must not reintroduce a tag made
-true by reflexivity.
+`StandardModularZariskiClosure` now supplies the missing represented object:
+the actual generic image ideal, its contracted integral closure, the proof
+that both ideals are zero, and the bialgebra identification of the closure
+with fixed `GL2/Z_(p)`. This still is not full formalization of Va3 5.1 or SGA
+3 reductivity. The next repair must prove genuine reductivity at that exact
+object and give the external boundary a source-faithful meaning; it must not
+reintroduce a tag made true by reflexivity.
 
 ### The Va3 antecedent is the theorem
 
@@ -267,9 +279,17 @@ the exact represented `PGL2/Z_(p)` object is connected to
 
 ## Stage 3 - Source-Faithful Modular Semantics
 
-**Status: in progress.** The `HEq`-fitted modular predicates are removed and
-Corollary 5.8.6 is consumed as a genuine implication. The reductive-closure
-semantics and generic canonical model remain external.
+**Status: in progress.** The `HEq`-fitted modular predicates are removed,
+Corollary 5.8.6 is consumed as a genuine implication, and the represented
+rank-two closure is identified with fixed `GL2/Z_(p)`, and both opposite roots
+factor through the actual determinant-one subgroup in every exact closure
+fibre. The represented coroot and Weyl/coroot identity are also proved there
+at all commutative algebra-valued points, together with both weight-`±2`
+coroot-conjugation identities and the opposite-root Gauss decomposition on
+`D(1 + uv)`, plus arbitrary-point `U⁻ T U⁺` factorization on the upper-left-
+entry unit locus. Genuine reductivity of that exact object, its
+connection to the
+boundary premise, and the generic canonical model remain external.
 
 1. Replace the stipulated good-embedding proposition by an actual
    Shimura-pair embedding, symplectic representation, standard lattice,
@@ -399,13 +419,22 @@ proof.
 
 ## Immediate Mathematical Action
 
-Construct the actual represented Zariski closure of the standard modular
-`GL2` embedding in the integral rank-two similitude group and identify it with
-the fixed `GL2/Z_(p)` model. State the remaining SGA 3 reductivity theorem at
-that exact closure, so the modular `reductiveZariskiClosureAtP` premise is no
-longer a caller-selected semantic proposition. Reuse the now-proved
+Formalize genuine reductivity of standard represented `GL2/K` over every
+field-valued fibre of `Z_(p)`. The determinant kernel `SL2/K`, both opposite
+roots, the coroot `t ↦ diag(t,t⁻¹)`, and the Weyl/coroot identity are now
+proved and transported through
+`StandardModularZariskiClosure.closureFibreSpecialLinear`; both weight-`±2`
+coroot-conjugation identities and the opposite-root Gauss decomposition on
+`D(1 + uv)` are proved there as well, and every arbitrary point on the
+upper-left-entry unit locus has the explicit `U⁻ T U⁺` factorization. Next
+upgrade this pointwise theorem to the coordinate-localization isomorphism and
+schematically open dense big cell, then package a complete source-faithful
+split rank-one reductivity criterion and apply it to the exact represented
+closure, and discharge the modular
+`reductiveZariskiClosureAtP` premise through a source-faithful boundary
+connection. Reuse the now-proved
 `goodEmbeddingAtP_of_reductiveZariskiClosure` implication; do not change its
-conclusion back into an `HEq` tag. Once this exact closure theorem is isolated,
+conclusion back into an `HEq` tag. Once this exact closure theorem is closed,
 move to the group/datum/level-indexed generic Shimura scheme.
 
 ## Development Discipline
