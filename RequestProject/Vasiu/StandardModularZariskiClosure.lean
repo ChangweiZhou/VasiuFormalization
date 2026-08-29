@@ -1086,6 +1086,37 @@ noncomputable def closureFibreBigCellAlgEquiv :
       StandardGL2RankOne.BigCellCoordinate.BC K :=
   bigCellAlgEquiv p hp K
 
+/- The exact transported determinant-one fibre has integral coordinate
+   algebra, by the prime determinant-hypersurface presentation of standard
+   represented `SL₂`. -/
+theorem coord_isDomain : IsDomain (Coord p hp K) := by
+  letI : IsDomain
+      (StandardGL2RankOne.BigCellCoordinate.S K) :=
+    StandardGL2RankOne.BigCellCoordinate.coord_isDomain K
+  exact MulEquiv.isDomain
+    (StandardGL2RankOne.BigCellCoordinate.S K)
+    (specialLinearCoordEquiv p hp K).symm.toRingEquiv.toMulEquiv
+
+/- The principal coordinate remains nonzero after transport to the exact
+   determinant-one subgroup of the modular closure fibre. -/
+theorem upperLeft_ne_zero : upperLeft p hp K ≠ 0 := by
+  intro h
+  have hc := congrArg (specialLinearCoordEquiv p hp K).symm h
+  rw [upperLeft, (specialLinearCoordEquiv p hp K).symm_apply_apply,
+    map_zero] at hc
+  exact StandardGL2RankOne.BigCellCoordinate.upperLeft_ne_zero K hc
+
+/- Algebraic schematic density at the exact dependent modular index:
+   restriction of regular functions to the principal big cell is injective. -/
+theorem localization_algebraMap_injective :
+    Function.Injective
+      (algebraMap (Coord p hp K)
+        (Localization.Away (upperLeft p hp K))) := by
+  letI : IsDomain (Coord p hp K) := coord_isDomain p hp K
+  exact IsLocalization.injective _
+    (powers_le_nonZeroDivisors_of_noZeroDivisors
+      (upperLeft_ne_zero p hp K))
+
 end ClosureFibreBigCellCoordinate
 
 /-! ## Smoothness and connected geometric fibres -/

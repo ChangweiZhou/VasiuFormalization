@@ -353,10 +353,13 @@ represented rank-two closure is identified with fixed `GL2/Z_(p)`. Its
 flatness, smoothness, connected field fibres, represented `SL2`, opposite
 roots, coroot, Weyl/coroot and weight relations, Gauss decomposition, and
 principal big-cell coordinate localization are proved at the exact dependent
-indices.
+indices.  The determinant-kernel ideal is now identified with the prime
+hypersurface `(ad - bc - 1)`, its coordinate algebra is proved a domain, and
+the principal localization map is proved injective both for standard
+represented `SL2/K` and after transport to the exact modular closure fibre.
+Thus the algebraic schematic-density subedge is closed.
 
-Complete the determinant-kernel domain and schematic-density argument, then
-apply a source-faithful split rank-one or SGA 3 criterion. The conclusion must
+Apply a source-faithful split rank-one or SGA 3 criterion. The conclusion must
 be an honest reductive-group-scheme statement for
 `StandardModularZariskiClosure.closureData p hp |>.closureGroup`; it may not be
 the legacy weighted-root-generation predicate or a proposition made true by
@@ -537,35 +540,27 @@ proof.
 
 ## Immediate Mathematical Action
 
-Formalize genuine reductivity of standard represented `GL2/K` over every
-field-valued fibre of `Z_(p)`. The determinant kernel `SL2/K`, both opposite
-roots, the coroot `t ↦ diag(t,t⁻¹)`, and the Weyl/coroot identity are now
-proved and transported through
-`StandardModularZariskiClosure.closureFibreSpecialLinear`; both weight-`±2`
-coroot-conjugation identities and the opposite-root Gauss decomposition on
-`D(1 + uv)` are proved there as well, and every arbitrary point on the
-upper-left-entry unit locus has the explicit `U⁻ T U⁺` factorization. Next
-identify the actual determinant-kernel coordinate algebra with the
-four-variable quotient by `ad - bc - 1`, prove that determinant ideal prime
-or directly prove the coordinate map into the Laurent big-cell algebra
-injective, and use the existing localization equivalence
-`O(SL2)[a⁻¹] ≃ K[l,t,t⁻¹,u]` to prove that the principal open is schematically
-dense. Then package a complete source-faithful split rank-one reductivity
-criterion, apply it to the exact represented closure, and discharge the modular
-`reductiveZariskiClosureAtP` premise through a source-faithful boundary
-connection. Reuse the now-proved
+Formalize a complete source-faithful split rank-one reductivity criterion and
+apply it to the exact represented closure.  All algebraic hypotheses needed
+from the determinant-one fibre are now available at the exact indices:
+opposite roots, coroot and Weyl relations, weight-`±2` conjugation, Gauss
+factorization, the prime determinant-hypersurface presentation, and injective
+restriction to the principal big cell.  The criterion must encode enough root
+datum and open-cell structure to exclude the solvable weighted-root
+counterexample; it may not reuse the legacy `AffineGroupHopf.IsReductive`
+predicate.  Then discharge the modular `reductiveZariskiClosureAtP` premise
+through a source-faithful boundary connection. Reuse the now-proved
 `goodEmbeddingAtP_of_reductiveZariskiClosure` implication; do not change its
 conclusion back into an `HEq` tag. Once this exact closure theorem is closed,
 move to the group/datum/level-indexed generic Shimura scheme.
 
-The density edge has reached the stall threshold for repeated API probes. The
-next closure cycle must implement the determinant quotient/domain prerequisite
-or produce a precise theorem showing that route cannot work; it must not run
-another theorem-name search as the main output. Run the bounded K-CERT
-selected-component-surjectivity spike immediately after this density
-checkpoint, or earlier if two focused implementation attempts at the explicit
-domain theorem make no mathematical progress. The spike informs scope; it does
-not replace Gate 3A as the critical path.
+The next closure cycle must state the exact complete rank-one criterion and
+connect its conclusion to the good-embedding boundary; another determinant,
+localization, or theorem-name probe is no longer the critical path. Run the
+bounded K-CERT selected-component-surjectivity spike only after this
+reductivity checkpoint or after two focused attempts show a precise missing
+SGA 3 prerequisite. The spike informs scope; it does not replace Gate 3A as
+the critical path.
 
 ## Development Discipline
 

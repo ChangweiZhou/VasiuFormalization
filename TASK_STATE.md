@@ -1286,3 +1286,36 @@ Exact next mathematical action: transport the quotient-domain consequence throug
 proved nonzeroness, apply localization injectivity for the principal big cell, and turn
 that injectivity into schematic density of the exact represented `SL₂` fibre.  Then apply
 the source-faithful split rank-one reductivity criterion to the exact closure.
+
+### Manual density closure (2026-08-29)
+
+The determinant-domain and schematic-density subedge is now closed.  The new theorem
+`StandardGL2RankOne.specialLinearCoord_isDomain` transports the prime hypersurface
+quotient domain structure to the actual represented `SL₂` coordinate algebra.
+`BigCellCoordinate.upperLeft_mem_nonZeroDivisors` then proves the principal coordinate is
+a non-zero-divisor, and `BigCellCoordinate.localization_algebraMap_injective` proves that
+restriction to its principal localization is injective.
+
+These results are transported to the exact modular dependent object in
+`StandardModularZariskiClosure.ClosureFibreBigCellCoordinate`: `coord_isDomain`,
+`upperLeft_ne_zero`, and `localization_algebraMap_injective` prove that the coordinate
+algebra of `closureFibreSpecialLinear p hp K` is integral and that its principal big cell
+is schematically dense in the affine algebraic sense.  This is the actual closure fibre,
+not merely a standard-model proxy.
+
+Verification level: PROBE PASSES for `/private/tmp/SL2DomainProbe.lean`,
+`/private/tmp/BigCellInjectivityProbe.lean`, and
+`/private/tmp/ClosureFibreDensityProbe.lean`.  PRODUCTION SOURCE CHECK PASSES for
+`StandardGL2BigCell.lean` and `StandardModularZariskiClosure.lean`.  MODULE BUILD / `.olean`
+REFRESH PASSES for `StandardGL2RankOne` and `StandardGL2BigCell`.  No broad build or
+retired audit was run.
+
+The exact current theorem frontier is now the complete source-faithful split rank-one
+reductivity criterion for the exact represented closure.  The existing
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` is an arbitrary external
+predicate and currently has no theorem relating honest reductivity of the constructed
+closure to its value.  Therefore proving more closure algebra alone cannot remove the
+caller parameter.  The next mathematical action is to state and prove a complete SGA 3
+rank-one criterion, with genuine root/coroot datum and schematically dense big cell, then
+replace or specialize the modular boundary so that this honest conclusion discharges
+`reductiveZariskiClosureAtP` rather than being moved into another source field.

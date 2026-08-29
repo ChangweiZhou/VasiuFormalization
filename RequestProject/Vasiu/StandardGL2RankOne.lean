@@ -638,6 +638,14 @@ noncomputable def specialLinearPresentation :
     (by exact quotientToSpecial_comp_specialToQuotient K)
     (by exact specialToQuotient_comp_quotientToSpecial K)
 
+/- The actual represented `SL₂` coordinate algebra is a domain.  This is
+   transported from the prime determinant hypersurface presentation rather
+   than inferred from pointwise matrix identities. -/
+theorem specialLinearCoord_isDomain : IsDomain (S K) := by
+  letI : (hypersurfaceIdeal K).IsPrime := hypersurfaceIdeal_isPrime K
+  exact MulEquiv.isDomain (P K ⧸ hypersurfaceIdeal K)
+    (specialLinearPresentation K).symm.toRingEquiv.toMulEquiv
+
 theorem mem_specialLinear_points_iff {A : Type} [CommRing A] [Algebra K A]
     (g : (GeneralLinearCoordinate.affineGroup (Fin 2) K).Points A) :
     g ∈ (specialLinear K).points A ↔

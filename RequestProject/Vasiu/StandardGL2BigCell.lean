@@ -69,7 +69,27 @@ theorem upperLeft_not_nilpotent : ¬ IsNilpotent (upperLeft K) := by
   rw [map_pow, he, map_zero] at hc
   simpa using hc
 
+/- The actual represented determinant-one coordinate algebra is the prime
+   determinant hypersurface proved in `StandardGL2RankOne`. -/
+theorem coord_isDomain : IsDomain (S K) :=
+  StandardGL2RankOne.specialLinearCoord_isDomain K
+
+/- Hence the principal coordinate is a non-zero-divisor, not merely a
+   nonzero or nonnilpotent function. -/
+theorem upperLeft_mem_nonZeroDivisors :
+    upperLeft K ∈ nonZeroDivisors (S K) := by
+  letI : IsDomain (S K) := coord_isDomain K
+  exact mem_nonZeroDivisors_of_ne_zero (upperLeft_ne_zero K)
+
 abbrev L := Localization.Away (upperLeft K)
+
+/- Algebraically, this is schematic density of the principal open: functions
+   on represented `SL₂` are determined after restriction to `D(upperLeft)`. -/
+theorem localization_algebraMap_injective :
+    Function.Injective (algebraMap (S K) (L K)) := by
+  letI : IsDomain (S K) := coord_isDomain K
+  exact IsLocalization.injective (L K)
+    (powers_le_nonZeroDivisors_of_noZeroDivisors (upperLeft_ne_zero K))
 
 abbrev BC := MvPolynomial (Fin 2) (LaurentPolynomial K)
 
