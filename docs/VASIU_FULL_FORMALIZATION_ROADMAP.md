@@ -1,8 +1,14 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.1, reconciled 2026-08-28.** This revision incorporates the
-read-only spine audit against `4c8c0d6` plus the newer working-tree
-mathematics. Audit documents are evidence, not executable instructions.
+**Revision 5.2, reconciled 2026-08-28.** This revision incorporates the
+read-only spine audits through `15b7da4` and a fresh production-import-graph
+rescan. Audit documents are evidence, not executable instructions.
+
+The implementation order is deliberately dependency driven. Finish the
+already advanced adjoint-quotient fppf theorem before beginning a broad
+semantic migration; then repair only the modular production carriers needed
+to construct the Va3 source package. Repository-wide renaming, release
+packaging, and independent-library repair follow the mathematical milestone.
 
 ## Objective And Scope
 
@@ -72,6 +78,12 @@ The modular branch currently provides:
 The rational adjoint reductivity source input `R` and all three integral
 reductivity caller inputs have been removed from the modular constructors.
 
+The remaining exact frontier is
+`GL2Adjoint.adjointQuotient.IsFppfSurjective`. Finite presentation is proved.
+A scratch proof also establishes faithful flatness on the lower-left-entry
+chart and after arbitrary base change. The upper-right chart and finite-cover
+descent remain to be proved and promoted.
+
 ## Confirmed Defects
 
 ### Weighted root generation is not reductivity
@@ -93,6 +105,17 @@ Required repair:
 
 The explicit fixed-model proofs remain useful algebra, but they do not by
 themselves repair the public predicate.
+
+This defect must be contained on the M1 production path before a global
+migration. In particular:
+
+1. finish the fppf quotient theorem without changing the reductivity API;
+2. prevent new modular source constructors from depending on the legacy
+   predicate;
+3. identify the exact standard `GL2`, `PGL2`, `G_m`, and product models and
+   import a narrowly stated SGA 3 reductivity theorem at those objects;
+4. rename and migrate the remaining weighted-root-generation API only after
+   the M1 carrier no longer depends on it.
 
 ### Generic Shimura schemes are caller selected
 
@@ -151,6 +174,14 @@ must be tracked individually. In dependency order:
 permanent external imports. In particular, the endpoint currently projects
 its open-immersion clause from `V`; documentation must say so plainly.
 
+The production import graph confirms that `M1Production` reaches substantial
+normalization, overlap-recovery, compact-quotient, and ICM-transport
+mathematics. The defect is therefore not absence of infrastructure: it is the
+absence of a theorem that assembles these results at the exact modular
+indices. A toy inhabitant of `Va3Lemma623SourceData` may be useful only as an
+uncommitted consistency probe; it is not a milestone and must never enter the
+production path.
+
 ## Stage 0 - Production Truthfulness
 
 1. Keep `M1Production.lean` focused-buildable at every mathematical
@@ -172,26 +203,58 @@ dominance, and rational/integral root generation are already constructed.
 Preferred proof shape:
 
 1. isolate finite presentation of the coordinate inclusion;
-2. exhibit `GL2 -> PGL2` as the scalar-`G_m` torsor, locally trivial on an
-   explicit finite affine cover;
-3. derive faithful flatness and package
+2. promote the passing lower-left-entry Laurent-chart equivalence;
+3. obtain the upper-right-entry chart either from the column-swap symmetry or
+   by the analogous explicit normalization;
+4. use the two-chart cover and
+   `Module.FaithfullyFlat.of_faithfullyFlat_cover` to descend faithful
+   flatness;
+5. combine faithful flatness with finite presentation and package
    `StandardAdjointQuotientFppfTheorem`;
-4. remove `T` from the modular constructors.
+6. remove the adjoint fppf theorem input from the modular constructors.
 
-## Stage 2 - Source-Faithful Modular Semantics
+## Stage 2 - Production Model And Reductivity Containment
 
-1. Replace the stipulated good-embedding proposition by the exact Va3
-   criterion or a fully indexed external theorem.
-2. Obtain the generic Shimura scheme from the actual modular group, datum, and
-   finite-adelic level.
-3. Fix the healthy-regular test class on this path.
+Repair the modular carrier before attempting a repository-wide terminology
+migration:
+
+1. make the fixed standard integral models, rather than a caller-selected
+   `IntegralModelAtP`, the carrier used by the modular transfer constructor;
+2. add the exact represented integral `PGL2` model to that fixed-model API;
+3. record model identifications as actual isomorphisms at the required base;
+4. discharge reductivity by a narrowly indexed SGA 3 theorem for those
+   standard models;
+5. remove the legacy `modelReductive` dependency from
+   `CorrectedGoodHodgeCoverSourceData` and the modular
+   `CorrectedPreabelianTransferData` path.
+
+Exit: no new M1 source field depends on the weighted-root-generation predicate
+under the name `IsReductive`.
+
+## Stage 3 - Source-Faithful Modular Semantics
+
+1. Replace the stipulated good-embedding proposition by an actual
+   Shimura-pair embedding, symplectic representation, standard lattice,
+   perfect form, integral closure identification, and the exact Va3 5.1/5.8.6
+   criterion, or by a fully indexed external theorem at those constructed
+   objects.
+2. Obtain the generic Shimura scheme from the actual modular group, datum,
+   reflex field, prime, and finite-adelic level. Its interface must include the
+   generic-fibre comparison, Hecke equivariance, special-pair reciprocity, and
+   uniqueness up to unique isomorphism.
+3. Fix one healthy-regular test class on this path and prove its restriction
+   compatibility instead of allowing each boundary to select a class.
 4. Strengthen Weil restriction to a natural equivalence when the nonidentity
    case becomes a production dependency.
 
 The current CM and point-set tower modules are supporting mathematics, not a
 scheme-level canonical model.
 
-## Stage 3 - Base/Cover Geometry And Tower
+For M1, a narrowly indexed external theorem for the classical modular
+canonical model is acceptable. A general internal construction of Deligne's
+canonical-model theory or Kisin's Hodge-type existence theorem is not required.
+
+## Stage 4 - Base/Cover Geometry And Tower
 
 Construct:
 
@@ -202,14 +265,28 @@ Construct:
    surjective transitions, quotient compatibility, inverse-limit
    identification, and at least one nonisomorphism transition.
 
+Reuse `HeckeICM.EquivariantIntegralCanonicalModelData` and its
+`finiteEtaleTowerBelow` construction together with the stronger
+`FiniteEtaleTower` API. Do not add a compatibility adapter around the weak
+`FiniteLevelTower` if the production field can be migrated directly.
+
 Constant towers remain valid probes but cannot satisfy M1.
 
-## Stage 4 - Va3 Source Certification
+## Stage 5 - Modular Va3 Source Construction
 
-Construct the seventeen fields in the order listed above. The first active
-construction chain is `E -> C -> I -> A -> K -> Q`. Reuse the existing
-normalization, component, descent, and ICM-transport lemmas, but do not add a
-new package unless it removes one source field.
+Create one focused production module, provisionally
+`RequestProject/Vasiu/ModularVa3SourceData.lean`, only after the upstream
+objects are stable. Construct the seventeen fields in the order listed above.
+The first active construction chain is `E -> C -> I -> A -> K -> Q`. Reuse the
+existing normalization, component, descent, compact-quotient, Hecke, and
+ICM-transport lemmas, but do not add a package unless it removes one source
+field.
+
+For the modular reflex field `Q`, the arithmetic Galois cover may legitimately
+be the identity when the exact source field and prime make it so. This counts
+only when all actions, quotients, and component comparisons are proved at the
+actual dependent indices; it is not permission to use an arbitrary constant
+model.
 
 For the six load-bearing source clauses:
 
@@ -224,7 +301,21 @@ For the six load-bearing source clauses:
 Exit: `Va3Lemma623SourceData` has a modular producer and no field is justified
 only by naming the source paragraph.
 
-## Stage 5 - M1 Closure
+## Stage 6 - Global Comparison And Oracle Removal
+
+1. identify the component-induced integral model with the target
+   normalization/closure at the exact compact level;
+2. prove the strict-henselian connected-component comparison of Va3 6.2.3;
+3. derive Va3 Remark 3.2.15 from the actual generic open-and-closed immersion
+   and normalization geometry;
+4. remove conclusion-shaped fields from the public transfer input;
+5. retain `targetMSpine` only as orchestration of already proved source
+   mathematics.
+
+Exit: the public M1 theorem no longer accepts `Va3Lemma623SourceData` or an
+equivalent package containing its own endpoint conclusion.
+
+## Stage 7 - M1 Closure
 
 Use the source producer with `M1Production.modularTransferData`, prove tower
 nonconstancy and transfer nontriviality, construct
@@ -235,7 +326,22 @@ completion does not authorize `.codex-runs/TARGET_M_COMPLETE` unless the user's
 definition of Target M is explicitly limited to M1 and every required
 dependency is verified.
 
-## Stage 6 - Post-M1 `D_n^H`
+## Stage 8 - Release And Reproducibility
+
+After M1 closes:
+
+1. provide a curated production import root that excludes blueprint and
+   quarantined libraries;
+2. add license, release tag, exact toolchain instructions, and focused CI;
+3. generate narrow axiom reports for the public M1 theorem;
+4. archive superseded audit prose and update the module inventory;
+5. run the permitted milestone-level downstream regression.
+
+Release hygiene is required before external dissemination, but it is not a
+prerequisite for proving the current mathematical edge and must not recreate
+the retired global audit/report subsystem.
+
+## Stage 9 - Post-M1 `D_n^H`
 
 Create a separate production root for `D_n^H`, `n >= 4`. It must construct the
 actual datum, Hodge cover, levels, canonical models, and Va3 source package for
