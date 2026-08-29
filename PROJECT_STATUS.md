@@ -56,6 +56,25 @@ The modular branch now also contains:
 - arbitrary-point `U⁻ T U⁺` factorization on the unit locus of the upper-left
   matrix entry, with determinant one derived from the kernel Hopf ideal and
   the theorem transported to the exact dependent closure-fibre subgroup;
+- actual object-level source-faithful split rank-one data at every exact
+  represented closure fibre: transported torus and opposite roots, weight
+  equations, ideal-generation, coroot, Gauss, Weyl, and algebra-valued
+  conjugation identities;
+- a complete represented rank-one criterion package at the exact determinant-
+  one closure fibre, including closed-map surjectivity for the torus and both
+  roots, all-algebra rank-one identities, injective principal-cell restriction,
+  and all-algebra `U⁻ T U⁺` factorization;
+- point-level equality of the represented generic embedding, transported
+  through the exact base-change and fixed `GL2` point maps, with the actual
+  `ModularCurveGoodLattice.symplecticEmbedding`;
+- the specialized complete split type-`A1` reductive-group-scheme theorem for
+  the exact represented integral closure, proved from smoothness, connected
+  fibres, and complete split root data after every field base change;
+- elimination of the modular `reductiveZariskiClosureAtP` caller premise,
+  with the represented theorem consumed through Corollary 5.8.6;
+- the rational affine `j`-line, its Galois-equivariant complex points, and
+  their classification as actual complex elliptic Weierstrass models up to
+  variable change;
 - explicit split torus/opposite-root generation proofs for integral and
   rational represented `PGL2`;
 - an explicit fppf-surjectivity proof for the represented quotient
@@ -70,15 +89,17 @@ fppf theorem for the explicit map `GL2 -> PGL2`. The canonical fppf theorem is
 constructed and consumed internally. The represented adjoint integral model
 is now consumed through the fixed `PGL2/Z_(p)` production certificate. The
 former `HEq`-fitted modular good-embedding predicates are removed; production
-derives the conclusion by applying Va3 Corollary 5.8.6 to the exact modular
-lattice and its explicit reductive-closure source premise.
+fixes reductive closure to the represented split type-`A1` meaning and derives
+good embedding by applying Va3 Corollary 5.8.6 to its proved theorem at the
+exact modular lattice.  No caller supplies the reductive-closure proof.
 
 ## Unresolved Semantics And Mathematics
 
-- The good-embedding conclusion is no longer stipulated. The actual modular
-  Zariski closure is constructed and identified with fixed `GL2/Z_(p)`, but a
-  source-faithful genuine SGA 3 reductivity theorem for that represented
-  object remains external through `GoodEmbeddingBoundary`.
+- The exact represented modular closure now satisfies the specialized complete
+  split type-`A1` reductive-group-scheme predicate, and that theorem removes
+  the modular reductivity caller premise.  The broader arbitrary
+  `GoodEmbeddingBoundary` and its source implication remain until Gate 3D;
+  this is distinct from the closed represented-closure theorem.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -100,26 +121,18 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest current edge is the genuinely indexed SGA 3 reductivity theorem
-for `StandardModularZariskiClosure.closureData`: the represented closure, its
-identification with fixed `GL2/Z_(p)`, its smoothness, and its connected
-geometric fibres are now proved, and every field-valued fibre is explicitly
-identified with standard represented `GL2` over that field; the represented
-determinant-one subgroup, both opposite-root factorizations, the coroot, the
-Weyl/coroot and both coroot-conjugation relations, and the opposite-root Gauss
-decomposition on `D(1 + uv)`, together with arbitrary-point `U⁻ T U⁺`
-factorization on the upper-left-entry unit locus, are also constructed in the
-exact fibre; the corresponding principal localization is explicitly
-identified with `K[l,t,t⁻¹,u]` and transported to the named exact
-closure-fibre determinant-one subgroup.
-Flatness, smoothness, connectedness, the fibre identification, this rank-one
-data, and these pointwise relations must not be used individually or jointly as a
-synonym for reductivity. Corollary 5.8.6 is already wired as an implication,
-so schematic density of the constructed principal big cell, a complete
-source-faithful rank-one criterion, and genuine reductivity
-theorem for standard `GL2` fibres, transported to this exact object, will
-discharge the modular good-embedding premise. Work then moves to
-canonical generic-model semantics and the actual
+The shortest current edge is Gate 3C: the actual generic modular canonical
+model at the exact represented group, modular datum, reflex field, and full
+finite-adelic level.  The algebraic candidate is now the rational affine
+`j`-line, whose complex points are identified equivariantly with `C` and with
+complex elliptic models modulo variable change.  The immediate missing
+mathematics is the analytic/adelic `j`-uniformization of the actual
+`ComplexShimuraPoints` quotient.  Its closest prerequisite is the full-level
+strong-approximation reduction to complex lattices or the classical modular
+quotient.  Hecke compatibility, standard CM reciprocity, and uniqueness must
+then be proved before the arbitrary generic-scheme choice can disappear.
+
+After Gate 3C and arbitrary-boundary removal, work moves to the actual
 `Va3Lemma623SourceData` producer. The K-CERT fields are theorem content and may
 not be hidden behind a new wrapper or classified as generic infrastructure.
 

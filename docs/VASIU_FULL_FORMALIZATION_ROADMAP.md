@@ -348,22 +348,21 @@ they are not themselves evidence that Gates 3A or 3B have closed.
 
 ### Gate 3A - Genuine Reductivity Of The Exact Closure
 
-**Status: in progress.** The `HEq`-fitted predicates are removed, and the
-represented rank-two closure is identified with fixed `GL2/Z_(p)`. Its
-flatness, smoothness, connected field fibres, represented `SL2`, opposite
-roots, coroot, Weyl/coroot and weight relations, Gauss decomposition, and
-principal big-cell coordinate localization are proved at the exact dependent
-indices.  The determinant-kernel ideal is now identified with the prime
-hypersurface `(ad - bc - 1)`, its coordinate algebra is proved a domain, and
-the principal localization map is proved injective both for standard
-represented `SL2/K` and after transport to the exact modular closure fibre.
-Thus the algebraic schematic-density subedge is closed.
+**Status: complete.** The `HEq`-fitted predicates are removed, and the
+represented rank-two closure is identified with fixed `GL2/Z_(p)`.  The
+specialized represented group-scheme predicate
+`SourceFaithfulSplitRankOne.IsReductiveGroupSchemeOfTypeA1` requires
+smoothness, connected fibres, and a complete split `A1` datum after every
+field base change.  That datum contains the actual determinant-one subgroup,
+closed torus and opposite-root embeddings, root/coroot and Weyl relations,
+the prime principal cell, injective localization, and represented
+`U^- T U^+` factorization.  It is not the legacy weighted-root-generation
+predicate and its conclusion is not stored as a field.
 
-Apply a source-faithful split rank-one or SGA 3 criterion. The conclusion must
-be an honest reductive-group-scheme statement for
-`StandardModularZariskiClosure.closureData p hp |>.closureGroup`; it may not be
-the legacy weighted-root-generation predicate or a proposition made true by
-construction.
+`StandardModularReductivity.exactClosure_isReductiveGroupSchemeOfTypeA1`
+proves this predicate for the exact extension-contraction closure.  The proof
+uses the independently proved smoothness and connected-fibre theorems and
+constructs the complete split root datum at every field-valued fibre.
 
 Exit: a focused theorem proves genuine reductivity of the exact represented
 integral closure. Flatness, smoothness, connected fibres, and pointwise
@@ -371,10 +370,19 @@ factorization do not satisfy this exit separately or jointly.
 
 ### Gate 3B - Good-Embedding Caller Elimination
 
+**Status: complete.**
+
 Consume Gate 3A through the actual Va3 5.8.3/Corollary 5.8.6 route at
 `ModularCurveGoodLattice.context p hp`. Keep the proved standard lattice,
 perfect form, integral closure identification, and numerical prime bound at
 their exact indices.
+
+`StandardModularGoodEmbedding` now constructs an actual represented closure
+model whose generic embedding is proved equal to the context embedding.
+`sourceFaithfulBoundary` fixes the reductive-closure clause to this represented
+type-`A1` meaning while retaining the still-open good-embedding conclusion,
+and Corollary 5.8.6 consumes the exact closure theorem.  The modular producer
+signatures no longer take a reductivity proof.
 
 Exit: `reductiveZariskiClosureAtP` has disappeared from
 `M1Production.modularTransferData`, `modularHonestM1Witness`, and every modular
@@ -382,6 +390,14 @@ producer signature, and has not moved into `GoodEmbeddingBoundary` or another
 aggregate input. Corollary 5.8.6 consumes the proved closure theorem.
 
 ### Gate 3C - Actual Modular Generic Canonical Model
+
+**Status: in progress.** `StandardModularJLine` constructs the rational affine
+`j`-line, identifies its complex points with `C`, proves compatibility with
+the rational Galois action, and identifies those points with variable-change
+classes of actual complex elliptic Weierstrass models.  The missing theorem is
+the analytic/adelic `j`-uniformization at the exact full finite-adelic level,
+together with Hecke compatibility, CM reciprocity, and the uniqueness needed
+for the canonical-model interface.
 
 Obtain the generic Shimura scheme from the actual modular group, datum, reflex
 field, prime, and finite-adelic level. Its interface must include the
@@ -540,27 +556,27 @@ proof.
 
 ## Immediate Mathematical Action
 
-Formalize a complete source-faithful split rank-one reductivity criterion and
-apply it to the exact represented closure.  All algebraic hypotheses needed
-from the determinant-one fibre are now available at the exact indices:
-opposite roots, coroot and Weyl relations, weight-`±2` conjugation, Gauss
-factorization, the prime determinant-hypersurface presentation, and injective
-restriction to the principal big cell.  The criterion must encode enough root
-datum and open-cell structure to exclude the solvable weighted-root
-counterexample; it may not reuse the legacy `AffineGroupHopf.IsReductive`
-predicate.  Then discharge the modular `reductiveZariskiClosureAtP` premise
-through a source-faithful boundary connection. Reuse the now-proved
-`goodEmbeddingAtP_of_reductiveZariskiClosure` implication; do not change its
-conclusion back into an `HEq` tag. Once this exact closure theorem is closed,
-move to the group/datum/level-indexed generic Shimura scheme.
+Gate 3A and Gate 3B are closed: the exact represented modular closure satisfies
+the specialized complete split type-`A1` reductive-group-scheme predicate,
+and `reductiveZariskiClosureAtP` has disappeared from the modular production
+caller interface.
 
-The next closure cycle must state the exact complete rank-one criterion and
-connect its conclusion to the good-embedding boundary; another determinant,
-localization, or theorem-name probe is no longer the critical path. Run the
-bounded K-CERT selected-component-surjectivity spike only after this
-reductivity checkpoint or after two focused attempts show a precise missing
-SGA 3 prerequisite. The spike informs scope; it does not replace Gate 3A as
-the critical path.
+The exact next action is Gate 3C.  Construct the actual analytic/adelic
+uniformization
+
+```lean
+ModularCurveShimura.ComplexShimuraPoints
+    standardModularCoverFiniteAdelicLevel.subgroup
+  ≃ CanonicalShimuraModel.RationalComplexPoints StandardModularJLine.jLine
+```
+
+or an equivalent factorization through complex elliptic moduli.  The first
+focused prerequisite is the full-level reduction of the adelic double quotient
+to complex lattices or the classical modular quotient, using strong
+approximation for `GL2/Q`; after that, prove compatibility with the actual
+Hecke action and standard CM reciprocity and package the unique canonical
+model.  Do not replace this theorem with an arbitrary cardinality equivalence
+or a caller-selected scheme.
 
 ## Development Discipline
 

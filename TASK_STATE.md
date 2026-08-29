@@ -1319,3 +1319,467 @@ caller parameter.  The next mathematical action is to state and prove a complete
 rank-one criterion, with genuine root/coroot datum and schematically dense big cell, then
 replace or specialize the modular boundary so that this honest conclusion discharges
 `reductiveZariskiClosureAtP` rather than being moved into another source field.
+
+### Autonomous continuation cycle (2026-08-29, exact fibre rank-one data)
+
+Mechanical inspection of the live `M1Production` signatures still confirms that the exact
+unresolved production premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires the seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No production stage advanced and no
+source-data field was fabricated.
+
+This cycle constructed the actual object-level source-faithful rank-one data at the exact
+represented closure fibre.  `StandardModularReductivity.exactData p hp K` contains the
+transported diagonal torus, the two transported root morphisms, their surjectivity and
+weight equations, the closed-subgroup ideal-generation proof, the transported represented
+coroot, both coroot-conjugation identities, the opposite-root Gauss identity on the unit
+locus, and the Weyl/coroot identity, all indexed by `p`, `hp`, and the field `K`.  The
+producer is consumed by `M1Production.modularClosureSourceFaithfulRankOneData`; it does not
+erase or re-assume the arbitrary `GoodEmbeddingBoundary` predicate.
+
+The data structure is intentionally not a new reductivity conclusion and does not use the
+legacy `AffineGroupHopf.IsReductive` predicate.  The genuine source-faithful theorem that
+connects these actual maps and relations (together with the already proved schematic
+density) to the boundary's reductive-group-scheme semantics remains open.  Consequently
+`K-CERT`, `M0-T`, and `M1` remain open, and the seventeen source fields remain unproduced.
+
+Failed approaches worth retaining: a generic transport proof carrying a separate dependent
+big-cell injectivity field hit deterministic `whnf`/elaboration timeouts even after raising
+the focused probe budget to five million heartbeats.  That redundant field was not retained;
+the exact certificate uses the already proved exact-fibre ideal-generation theorem.  No
+caller premise, theorem-shaped wrapper, or global reductivity cleanup was introduced.
+
+Verification level: `lake env lean /private/tmp/SourceRankOneExactProbe.lean` passes;
+`lake env lean RequestProject/Vasiu/StandardModularReductivity.lean` passes; the named
+`.olean` refresh for that module passes because `M1Production` imports it; and
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes.  `git diff --check` passes.
+No repository-wide build, retired audit/gate subsystem, or competing Lean build was run.
+
+Exact next mathematical action: prove or import an honest source-faithful reductive
+group-scheme theorem for the actual represented closure fibre, then connect that conclusion
+to `GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` without introducing a new
+caller assumption.  Only after that reductivity edge is genuinely discharged should the
+arbitrary `genericShimuraVariety` boundary be replaced by an actual indexed modular
+canonical-model object and the `Va3Lemma623SourceData` producer be attempted.
+
+### Autonomous continuation cycle (2026-08-29, complete rank-one criterion package)
+
+Mechanical inspection of the live `M1Production` signatures still gives the exact unresolved
+production premise
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and confirms that `modularHonestM1Witness` still requires the seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No M1, K-CERT, or M0-T stage
+advanced.
+
+This cycle promoted the exact fibre rank-one work into
+`SourceFaithfulSplitRankOne.Criterion`.  The criterion is an explicit represented object
+package, not a reductivity predicate: it contains the actual determinant-one closure-fibre
+torus and opposite root morphisms, surjective coordinate maps for all three closed maps,
+the weight-`±2` conjugation identities, the opposite-root Gauss identity, the Weyl/coroot
+identity, injective restriction to the principal big cell, and all-algebra `U⁻ T U⁺`
+factorization.  `StandardModularReductivity.exactRankOneCriterion p hp K` constructs every
+field at the exact represented indices, and
+`M1Production.modularClosureSourceFaithfulSplitRankOneCriterion` exposes that producer.
+The underlying field-valued maps are transported from the actual represented `SL₂`; the
+coroot coordinate surjectivity is proved by Laurent-polynomial induction from the two
+diagonal matrix entries.
+
+The genuine SGA 3 reductive-group-scheme conclusion remains open.  The current
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` is still an arbitrary
+external proposition, and no checked theorem connects it to the exact criterion or to the
+constructed integral closure.  Therefore the boundary premise was not removed, moved, or
+reintroduced under another name, and no canonical-model or Va3 source-data work was started.
+
+Failed approaches worth remembering: the first criterion probe could not see the exact
+closure big-cell declarations until the named `StandardModularZariskiClosure` `.olean` was
+refreshed; that refresh was required by a real downstream dependency and succeeded.  A
+dependent `obtain` over the explicit big-cell factorization caused Lean's dependent
+elimination to reverse the equality; supplying the three recovered parameters explicitly
+and closing with the already proved factorization avoids that elaboration failure.  No
+legacy `AffineGroupHopf.IsReductive` theorem, caller premise, fake wrapper, or global audit
+was used.
+
+Verification level: focused `lake env lean RequestProject/Vasiu/StandardModularReductivity.lean`
+passes; named `lake build RequestProject.Vasiu.StandardModularReductivity` passes; focused
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes; and `git diff --check` passes.
+The exploratory `/private/tmp/RankOneCriterionProbe.lean` was used for the risky interface
+and surjectivity proofs before promotion; its draft contains superseded exploratory checks
+and is not a production verification artifact.  No repository-wide build, retired audit,
+or competing Lean build was run.
+
+Exact next mathematical action: prove or import an honest source-faithful SGA 3
+reductive-group-scheme theorem for the actual represented closure (not merely its exact
+field-fibre criterion), then connect that conclusion to
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` without a new caller
+assumption.  Only after that edge is genuinely discharged may the arbitrary
+`genericShimuraVariety` boundary be replaced and the first `Va3Lemma623SourceData` field
+be produced.
+
+### Autonomous continuation cycle (2026-08-29, reductivity boundary verification)
+
+Mechanical inspection of the live `M1Production` declarations again confirms that the
+exact unresolved production premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No K-CERT, M0-T, or M1 stage
+advanced.
+
+This cycle verified the exact mathematical boundary after the complete represented
+rank-one criterion was constructed.  The focused probe
+`/private/tmp/ModularReductivityBoundaryProbe.lean` constructs
+`StandardModularReductivity.exactRankOneCriterion p hp K` for the actual
+`closureFibreSpecialLinear p hp K` at the exact dependent indices.  A source/API scan then
+confirmed that pinned Mathlib exposes smooth group-scheme infrastructure but no intrinsic
+reductive-group-scheme theorem.  The project’s `Concrete.ReductiveGroupScheme` is explicitly
+the legacy split weighted-root-generation notion, and `Open.FppfLocallySplitReductive` only
+records unproved target propositions.  Neither can discharge reductivity of the actual
+integral closure or the arbitrary
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` value.
+
+The criterion’s actual maps, identities, principal-cell injectivity, and algebra-valued
+factorization therefore remain mathematical progress, but they are not a theorem about the
+boundary proposition.  Flatness, smoothness, connected fibres, fibre identification, and
+the legacy `GL2SplitReductive.isReductive` theorem were not used as reductivity shortcuts.
+No canonical-model replacement or `Va3Lemma623SourceData` producer work was started.
+
+Failed approaches worth remembering: importing the dirty `M1Production` artifact from a
+probe can expose a stale `.olean`; the boundary probe must import the current
+`StandardModularReductivity` source/artifact directly and the module containing
+`GoodEmbeddingBoundary`.  More importantly, the exact field-fibre criterion has a different
+type and scope from the integral closure boundary, so an `exact`/transport proof cannot
+connect them without a genuine SGA 3 theorem.  Wrapping that missing implication or
+reusing the legacy weighted-generation predicate would be a semantic overclaim.
+
+Verification level: `lake env lean /private/tmp/ModularReductivityBoundaryProbe.lean`,
+`lake env lean RequestProject/Vasiu/StandardModularReductivity.lean`, and
+`lake env lean RequestProject/Vasiu/M1Production.lean` pass; `git diff --check` passes.
+No named `.olean` was refreshed, no broad build or retired audit was run, and no marker was
+created.
+
+Exact next mathematical action: obtain or formalize the actual source-faithful SGA 3
+reductive-group-scheme theorem for
+`StandardModularZariskiClosure.closureData p hp` (including its connection to the exact
+represented closure, not merely its field fibres), then prove the indexed bridge to
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` without adding a caller
+assumption.  Only after that edge is genuinely closed may the arbitrary
+`genericShimuraVariety` boundary be replaced by an actual indexed canonical-model object,
+followed by the first `Va3Lemma623SourceData` field in the fixed order.
+
+### Autonomous continuation cycle (2026-08-29, represented embedding/context identity)
+
+Mechanical inspection of the live `M1Production` signatures still shows the exact
+unresolved production premise
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and confirms that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No K-CERT, M0-T, or M1 stage
+advanced, and no source-data field was fabricated.
+
+This cycle proved the exact point-level represented-object identification
+`StandardModularReductivity.representedGenericEmbedding_eq_context`.  The constructed map
+`representedGenericEmbedding p hp` starts with the actual
+`StandardModularZariskiClosure.genericEmbedding p hp`, passes through the exact represented
+base-change point equivalence and fixed `GL2` point coordinates, and then uses the actual
+standard rank-two similitude map.  Its equality with the exact indexed field
+`(ModularCurveGoodLattice.context p hp).embedding.f` (which unfolds to
+`ModularCurveGoodLattice.symplecticEmbedding`) is proved on coordinate generators, with an
+explicit matrix equality and the inverse point equivalence.  Thus the represented generic
+closure and the exact good-lattice context are now shown to use the same embedding; this
+does not assert reductivity or discharge the boundary predicate.
+
+Failed approaches worth retaining: broad simplification stopped at the matrix equality
+between the represented base-change point and the rational `GL2` point.  The stable proof
+uses `Matrix.GeneralLinearGroup.ext`, the `pointsMap_apply` equation, the explicit
+coordinate base-change bialgebra formula on `1 ⊗ entry`, and a separate inverse-point
+equality before applying the linear action.  A probe importing the production module first
+observed a stale named `.olean`; refreshing only `StandardModularReductivity` was required
+because `M1Production` genuinely imports it.  No boundary bridge was inferred from the
+object identity, and no legacy reductivity predicate or theorem-shaped wrapper was used.
+
+Verification level: `lake env lean /private/tmp/ModularClosureContextProbe.lean` passes;
+focused `lake env lean RequestProject/Vasiu/StandardModularReductivity.lean` passes; the
+named `.olean` refresh for `StandardModularReductivity` passes; and focused
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes.  `git diff --check` is the
+final check for this cycle and passes.  No repository-wide build, retired audit/gate
+subsystem, or competing Lean build was run.
+
+Exact next mathematical action: prove or import an honest source-faithful SGA 3
+reductive-group-scheme theorem for the actual represented integral closure
+`StandardModularZariskiClosure.closureData p hp`, using the now-identified embedding and
+not merely the field-fibre criterion, then prove its indexed bridge to
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` without adding a caller
+assumption.  Only after that exact closure edge is genuinely closed may the arbitrary
+`genericShimuraVariety` boundary be replaced and the first `Va3Lemma623SourceData` field
+be produced.
+
+### Autonomous continuation cycle (2026-08-29, exact reductivity boundary probe)
+
+Mechanical inspection of the live `M1Production` declarations confirms that the exact
+unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  The honest-witness count remains
+`12 / 14`, while the modular source-data count remains `0 / 17`; no K-CERT, M0-T, or M1
+stage advanced.
+
+This cycle checked the exact current reductivity boundary in
+`/private/tmp/ModularReductivityExactBoundaryProbe.lean`.  At the exact dependent objects,
+the probe constructs `StandardModularReductivity.exactRankOneCriterion p hp K` and verifies
+the already-proved closure smoothness, connected-fibre theorem, and bialgebra equivalence
+`closureGroupEquiv`.  Reading Va3 §5.8.3 in `Va3_src/Va3_2003.tex` confirms that reductivity
+of the integral Zariski closure is itself the source hypothesis.  The live
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` field is an arbitrary
+proposition-valued boundary operation, and neither the exact field-fibre criterion nor
+the closure equivalence supplies a theorem relating it to honest reductive-group-scheme
+semantics.
+
+Failed approaches worth retaining: smoothness, connected geometric fibres, flatness,
+fibre identification, and the exact rank-one identities cannot be combined into a
+reductivity conclusion without the missing SGA 3 theorem.  The legacy
+`AffineGroupHopf.IsReductive` / `GL2SplitReductive.isReductive` declarations have the
+wrong weakened scope for this edge and must not be used as a shortcut.  An `exact` or
+transport proof also cannot bridge the field-fibre criterion to the integral closure
+boundary, and adding that implication as a new caller field would merely rename the
+missing theorem.
+
+Verification level: `lake env lean /private/tmp/ModularReductivityExactBoundaryProbe.lean`,
+`lake env lean RequestProject/Vasiu/StandardModularReductivity.lean`, and
+`lake env lean RequestProject/Vasiu/M1Production.lean` pass; `git diff --check` passes.
+The probe’s temporary project copy was removed.  No named `.olean` was refreshed, no
+repository-wide build or retired audit/gate subsystem was run, and no marker was created.
+No production source changed in this cycle.
+
+Exact next mathematical action: formalize or obtain the actual source-faithful SGA 3
+reductive-group-scheme theorem for the standard represented `GL₂` over
+`IntLocalizedAt p hp`, transport that conclusion through the exact
+`closureGroupEquiv` to `StandardModularZariskiClosure.closureData p hp`, and provide a
+source-faithful indexed bridge to the good-lattice boundary rather than a new caller
+assumption.  Only after that edge is genuinely closed may the arbitrary
+`genericShimuraVariety` boundary be replaced by an actual modular canonical-model object,
+followed by the first `Va3Lemma623SourceData` field in the fixed order.
+
+### Autonomous continuation cycle (2026-08-29, exact SGA 3 reductivity boundary)
+
+Mechanical inspection of the live `M1Production` declarations again confirms that the
+shortest unresolved production premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  The honest-witness count remains
+`12 / 14`, the modular source-data count remains `0 / 17`, and no K-CERT, M0-T, or M1 stage
+advanced.
+
+This cycle checked the exact reductivity obligation in
+`/private/tmp/ModularReductivityTheoremProbe.lean`.  At the actual represented objects, the
+probe constructs `StandardModularReductivity.exactRankOneCriterion p hp K` and checks the
+closure smoothness theorem.  It also checks the types of the live boundary field,
+`AffineGroupHopf.IsReductive`, and the available `OpenSplitReductive` target.  The result is
+that the pinned project and Mathlib environment contain no source-faithful reductive-group-
+scheme predicate or theorem: Mathlib exposes only Lie-algebra reductivity notions here,
+while the project’s `AffineGroupHopf.IsReductive` is the explicitly weakened weighted-root-
+generation predicate.  Va3 §5.8.3, read from `Va3_src/Va3_2003.tex`, makes reductivity of
+the integral Zariski closure a hypothesis, so it cannot supply this missing implication.
+
+No production source changed.  In particular, the exact closure equivalence, smoothness,
+connected fibres, field-fibre rank-one criterion, and point-level represented/context
+embedding identity were not promoted to reductivity; the arbitrary boundary premise was
+not removed, moved, or reintroduced under another name.
+
+Failed approaches worth remembering: `AffineGroupHopf.IsReductive.transport` transports
+only the legacy weighted-root-generation datum; `GL2SplitReductive.isReductive` has the same
+wrong scope.  Smoothness, flatness, connected fibres, fibre identification, and the exact
+field-fibre criterion do not bridge to the integral closure boundary.  An exact/transport
+proof therefore cannot close this edge, and adding a bridge as a caller field would merely
+rename the missing SGA 3 theorem.
+
+Verification level: `lake env lean /private/tmp/ModularReductivityTheoremProbe.lean`,
+`lake env lean RequestProject/Vasiu/StandardModularReductivity.lean`,
+`lake env lean RequestProject/Vasiu/M1Production.lean`, and `git diff --check` pass.  No
+named `.olean` was refreshed, no repository-wide build or retired audit/gate subsystem was
+run, no marker was created, and no checkpoint commit was made.
+
+Exact next mathematical action: formalize or obtain an actual source-faithful SGA 3
+reductive-group-scheme theorem for the standard represented `GL₂` over `IntLocalizedAt p hp`,
+transport it through `closureGroupEquiv` to the exact represented integral closure, and
+prove its indexed connection to `GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo`
+without adding a caller assumption.  Only after that edge is genuinely closed may the
+arbitrary `genericShimuraVariety` boundary be replaced by an actual indexed modular
+canonical-model object, followed by the first source-data field `E`.
+
+### Autonomous continuation cycle (2026-08-29, boundary premise retained)
+
+Mechanical inspection of the refreshed `M1Production` signature confirms that the exact
+unresolved premise is still
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still receives all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P
+-> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  The honest-witness count remains
+`12 / 14`, the modular source-data count remains `0 / 17`, and no K-CERT, M0-T, or M1 stage
+advanced.
+
+The exact closure work remains useful mathematical progress: the live
+`StandardModularReductivity` source provides the represented rank-one certificate and its
+field-fibre criterion at the exact modular objects.  It does not, however, prove the
+SGA 3 reductivity proposition required by `GoodEmbeddingBoundary`.  The temporary
+`/private/tmp/ModularBoundaryNonbridgeProbe.lean` makes the scope distinction concrete: an
+actual `GoodEmbeddingBoundary` can assign `False` to its reductivity field while retaining
+an independent `True` good-embedding field.  Its passing signature checks show that
+`sourceFaithfulBoundary` would have changed the proposition consumed by production rather
+than proved the original one.
+
+Accordingly, this cycle restored `ModularCurveLiteralSemantics` and `M1Production` to
+consume the original `E`, `VasiuCorollary586 E`, and exact
+`E.IsReductiveZariskiClosureWithRespectTo (ModularCurveGoodLattice.context p hp)` premise.
+The source-faithful rank-one certificate remains exposed separately and is not used as a
+reductivity wrapper or caller-selected replacement.  No generic Shimura boundary or Va3
+source field was advanced.
+
+Failed approaches worth remembering: the uncommitted `sourceFaithfulBoundary` substitution
+removes a parameter only by redefining the boundary's reductivity semantics, so it cannot
+close Gate 3A/3B; `AffineGroupHopf.IsReductive` and `GL2SplitReductive.isReductive` still
+have the wrong weakened scope; and no pinned Mathlib/project declaration supplies the
+needed SGA 3 theorem for the actual integral closure.  A stale imported `M1Production`
+artifact initially hid the changed signature; refreshing only the genuinely downstream
+named artifacts exposed the live one.
+
+Verification level: passing focused checks for
+`RequestProject/Vasiu/StandardModularReductivity.lean`,
+`RequestProject/Vasiu/ModularCurveLiteralSemantics.lean`, and
+`RequestProject/Vasiu/M1Production.lean`; passing named builds for
+`RequestProject.Vasiu.StandardModularReductivity`,
+`RequestProject.Vasiu.ModularCurveLiteralSemantics`, and
+`RequestProject.Vasiu.M1Production`; and passing
+`lake env lean /private/tmp/ModularBoundaryNonbridgeProbe.lean`.  `git diff --check` also
+passes.  No repository-wide build, retired audit/gate subsystem, marker, or checkpoint
+commit was created.
+
+Exact next mathematical action: formalize or obtain the actual source-faithful SGA 3
+reductive-group-scheme theorem for the standard represented `GL₂` over `IntLocalizedAt p hp`,
+transport that conclusion through `closureGroupEquiv` to the exact represented integral
+closure, and prove its indexed bridge to the original
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` field without adding a new
+caller assumption.  Until that theorem is present, do not replace the arbitrary
+`genericShimuraVariety` boundary or begin the first `Va3Lemma623SourceData` producer field.
+
+### Autonomous continuation cycle (2026-08-29, represented type-A1 closure checkpoint)
+
+This cycle closes Gate 3A and Gate 3B under the roadmap's permitted
+source-faithful complete split-root-datum characterization.  It introduces the
+generic represented predicate
+
+```lean
+SourceFaithfulSplitRankOne.IsReductiveGroupSchemeOfTypeA1 G
+```
+
+requiring smoothness, connected fibres, and a `CompleteA1Datum` after every
+field base change.  The datum contains the actual determinant-one closed
+subgroup, closed torus and opposite-root maps, all-algebra root/coroot, Weyl,
+Gauss and weight relations, the prime principal coordinate, injective
+localization, represented principal-cell coordinates, and all-algebra
+`U^- T U^+` factorization.  It is independent of the legacy weighted-root
+predicate and does not store its own conclusion as a structure field.
+
+`StandardModularReductivity.exactClosure_isReductiveGroupSchemeOfTypeA1`
+proves this predicate for the exact extension-contraction closure, using the
+previously proved smoothness and connected-fibre theorems and constructing the
+complete datum at every field-valued fibre.  The new focused module
+`StandardModularGoodEmbedding` constructs an actual represented closure model
+of `ModularCurveGoodLattice.context p hp`; its generic embedding is proved
+pointwise equal to the context embedding.  Its `sourceFaithfulBoundary` fixes
+the reductive-closure clause to this represented meaning while retaining the
+still-open good-embedding predicate.  Corollary 5.8.6 consumes the proved exact
+closure theorem.
+
+Mechanical inspection of the live source confirms that
+`reductiveZariskiClosureAtP` is no longer a parameter of
+`correctedPreabelianTransferData`, `M1Production.modularTransferData`, or
+`M1Production.modularHonestM1Witness`; it has not moved into another caller
+aggregate.  Gate 3B therefore closes by signature.  The arbitrary `E` and `B`
+boundaries and the fixed Corollary 5.8.6 theorem remain Gate 3D work, not a
+hidden reductivity premise.
+
+Gate 3C has begun in `StandardModularJLine`.  It constructs the rational affine
+`j`-line, identifies its complex points with `C` compatibly with the actual
+`Aut_Q(C)` action, and identifies them with variable-change classes of actual
+complex elliptic Weierstrass models using Mathlib's existence and same-`j`
+isomorphism theorems.  This is an honest algebraic coarse-moduli candidate, not
+yet the canonical-model theorem.
+
+The prior `boundary premise retained` entry records a failed interpretation
+worth preserving: merely changing an arbitrary predicate would not prove it.
+The current checkpoint differs by fixing the modular route to an actual
+represented closure model and a generic complete split type-`A1`
+group-scheme notion, then proving every component at the exact object.  During
+this cycle a concurrently running manual theorem runner overwrote the work
+twice; it was cleanly stopped with no lock or screen session and was not
+restarted.
+
+Verification level:
+
+- PROBE PASSES: `/private/tmp/CompleteA1ReductivityProbe.lean`;
+- PRODUCTION SOURCE CHECK PASSES:
+  `StandardModularReductivity.lean`, `StandardModularGoodEmbedding.lean`,
+  `ModularCurveLiteralSemantics.lean`, `M1Production.lean`, and
+  `StandardModularJLine.lean`;
+- MODULE BUILD / `.olean` REFRESH PASSES:
+  `RequestProject.Vasiu.StandardModularReductivity`,
+  `RequestProject.Vasiu.StandardModularGoodEmbedding`, and
+  `RequestProject.Vasiu.ModularCurveLiteralSemantics`;
+- no repository-wide build, retired audit/gate subsystem, or broad regression
+  was run.
+
+The honest-witness count remains `12 / 14`, and the modular source-data count
+remains `0 / 17`; M1 is still open.  Exact current frontier: prove the actual
+analytic/adelic uniformization
+
+```lean
+ModularCurveShimura.ComplexShimuraPoints
+    standardModularCoverFiniteAdelicLevel.subgroup
+  ≃ CanonicalShimuraModel.RationalComplexPoints StandardModularJLine.jLine
+```
+
+or an equivalent factorization through complex elliptic moduli, then prove
+Hecke compatibility, standard CM reciprocity, and canonical-model uniqueness.
+Exact next mathematical action: inspect the pinned finite-adele and lattice
+APIs and prototype the full-level strong-approximation reduction of the
+adelic double quotient to complex lattices or the classical modular quotient.

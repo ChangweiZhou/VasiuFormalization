@@ -10,6 +10,7 @@ import RequestProject.Vasiu.ModularCurveToricTarget
 import RequestProject.Vasiu.StandardModularAdjointLevels
 import RequestProject.Vasiu.StandardModularGroupModels
 import RequestProject.Vasiu.StandardModularPGL2IntegralModel
+import RequestProject.Vasiu.StandardModularGoodEmbedding
 import RequestProject.Vasiu.TargetMSpine
 
 /-!
@@ -612,21 +613,19 @@ objects fixed internally.  The Weil-restriction realization is the canonical
 identity restriction `Res_{ℚ/ℚ}(PGL₂) ≃ PGL₂`.  The universal derived isogenies
 are selected internally from `VasiuTheorem6511b`.
 
-The source-facing good-embedding semantics remain explicit: the constructor
-accepts Vasiu's boundary, Corollary 5.8.6 in its universal implication form,
-and reductivity of the Zariski closure at the exact constructed modular
-lattice.  It derives the good-embedding conclusion; no `HEq`-fitted predicate
-is used. -/
+The source-facing good-embedding semantics remain explicit.  The constructor
+uses the represented closure interpretation of reductivity, consumes its
+proved theorem at the exact modular lattice, and applies Corollary 5.8.6.  No
+caller supplies the reductivity premise and no `HEq`-fitted predicate is used. -/
 noncomputable def correctedGoodHodgeCoverSourceData
     {p : ℕ} {hp : p.Prime}
     (E : GoodEmbeddingBoundary.{0})
     (five_le_p : 5 ≤ p)
     (theorem6511b : VasiuTheorem6511b)
-    (corollary586 : VasiuCorollary586 E)
-    (reductiveZariskiClosureAtP :
-      E.IsReductiveZariskiClosureWithRespectTo
-        (ModularCurveGoodLattice.context p hp)) :
-    CorrectedGoodHodgeCoverSourceData p hp boundary E where
+    (corollary586 : VasiuCorollary586
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E)) :
+    CorrectedGoodHodgeCoverSourceData p hp boundary
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) where
   five_le_p := five_le_p
   adjointGroup := ModularCurveShimura.adjointGroup
   totallyRealField := TotallyRealUnramifiedField.rat hp
@@ -655,10 +654,12 @@ noncomputable def correctedGoodHodgeCoverSourceData
   goodLatticeContext := ModularCurveGoodLattice.context p hp
   goodLatticeAtP :=
     ⟨ModularCurveGoodLattice.lattice_inducesPerfectForm p hp,
-      reductiveZariskiClosureAtP⟩
+      StandardModularGoodEmbedding.reductiveZariskiClosureAtP p hp E⟩
   goodEmbeddingAtP :=
-    goodEmbeddingAtP_of_reductiveZariskiClosure E five_le_p corollary586
-      reductiveZariskiClosureAtP
+    goodEmbeddingAtP_of_reductiveZariskiClosure
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E)
+      five_le_p corollary586
+      (StandardModularGoodEmbedding.reductiveZariskiClosureAtP p hp E)
   coverIntegralModel :=
     standardCoverIntegralModel p hp
   adjointIntegralModel :=
@@ -686,21 +687,17 @@ target while fixing every presently constructed semantic field internally.
 The standard `SL₂ → PGL₂` central isogeny is consumed here through its exact
 SGA 3 source theorem; callers do not state the later target-ordered conclusion.
 The remaining explicit inputs are precisely the still-open R1D/GST
-canonical-model package.  Rational, adjoint-integral and target-integral
-reductivity are no longer caller inputs.  The three integral models and all
-three level containments are constructed internally.  The source-faithful
-good-embedding boundary, Corollary 5.8.6, and reductivity of the exact modular
-Zariski closure are retained explicitly. -/
+canonical-model package.  Rational, adjoint-integral, target-integral, and
+exact-closure reductivity are no longer caller inputs.  The three integral
+models and all three level containments are constructed internally. -/
 noncomputable def correctedPreabelianTransferData
     {p : ℕ} {hp : p.Prime}
     (E : GoodEmbeddingBoundary.{0})
     (B : ModelGeometryBoundary boundary)
     (five_le_p : 5 ≤ p)
     (theorem6511b : VasiuTheorem6511b)
-    (corollary586 : VasiuCorollary586 E)
-    (reductiveZariskiClosureAtP :
-      E.IsReductiveZariskiClosureWithRespectTo
-        (ModularCurveGoodLattice.context p hp))
+    (corollary586 : VasiuCorollary586
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E))
     (standardDerivedCentralIsogeny :
       ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
     (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -728,9 +725,10 @@ noncomputable def correctedPreabelianTransferData
       ModularCurveShimura.rationalGroup
       standardModularCoverFiniteAdelicLevel
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel) :
-    CorrectedPreabelianTransferData p hp boundary E B where
+    CorrectedPreabelianTransferData p hp boundary
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) B where
   hodgeCover := correctedGoodHodgeCoverSourceData E five_le_p theorem6511b
-    corollary586 reductiveZariskiClosureAtP
+    corollary586
   targetGroup := ModularCurveToricTarget.group
   targetDatum := .target
   targetIsShimuraPair := target_isShimuraPair

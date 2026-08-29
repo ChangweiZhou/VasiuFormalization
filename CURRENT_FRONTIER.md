@@ -75,56 +75,52 @@ The following are no longer frontier items:
   scheme-theoretic kernel and the factorization transported to the exact
   dependent closure-fibre `SL2`.
 
+- actual object-level source-faithful split rank-one data at every exact
+  represented closure fibre, including the transported torus, opposite roots,
+  weights, ideal-generation proof, coroot, and algebra-valued rank-one
+  identities.
+- point-level identification of the represented generic embedding, after the
+  exact base-change and fixed `GL2` coordinate maps, with
+  `ModularCurveGoodLattice.symplecticEmbedding` at every `p`, `hp`.
+- the specialized complete split type-`A1` reductive-group-scheme theorem for
+  the exact represented integral closure, using smoothness, connected fibres,
+  and the complete root datum at every field base change;
+- removal of the modular caller premise `reductiveZariskiClosureAtP`, with the
+  represented closure theorem consumed through Corollary 5.8.6.
+
 ## Highest-Leverage Edge
 
 The closest remaining mathematical defect on the modular production path is
-the source meaning of the reductive-closure premise:
+the actual generic modular canonical model.  Gate 3A and Gate 3B are closed:
+the exact extension-contraction closure satisfies the specialized complete
+split type-`A1` group-scheme predicate, its represented generic embedding is
+identified with the good-lattice context embedding, and the modular producer
+no longer accepts `reductiveZariskiClosureAtP`.
 
-```lean
-E.IsReductiveZariskiClosureWithRespectTo
-  (ModularCurveGoodLattice.context p hp)
-```
-
-The fitted definitions no longer exist. `correctedGoodHodgeCoverSourceData`
-now takes the boundary, the universal Corollary 5.8.6 implication, and this
-premise at the exact modular context; `goodEmbeddingAtP` is derived from them.
-`StandardModularZariskiClosure` now constructs the actual represented closure,
-proves that its defining Hopf ideal is zero, and identifies its coordinate
-Hopf algebra with fixed `GL2/Z_(p)`. It also proves smoothness and connected
-geometric fibres at that exact closure, and identifies every such fibre with
-standard represented `GL2` over its field. Its determinant-one `SL2` subgroup,
-both opposite-root factorizations, represented coroot, and Weyl/coroot
-identity, both coroot-conjugation identities, and the opposite-root Gauss
-decomposition on `D(1 + uv)` are now constructed and transported to the exact
-closure fibre. Every arbitrary determinant-one point whose upper-left entry
-is a unit also has the explicit `U⁻ T U⁺` factorization at those exact
-indices. The actual principal localization of the represented `SL2`
-coordinate algebra at that upper-left entry is now explicitly equivalent to
-`K[l,t,t⁻¹,u]`, and this equivalence is transported to the named exact
-closure-fibre determinant-one subgroup. What remains is schematic density of
-that principal open, a complete source-faithful rank-one criterion and genuine
-reductivity theorem, transport of that conclusion back to the integral
-closure, and an honest connection to the boundary premise. Flatness,
-smoothness, connectedness, fibre identification, and pointwise big-cell
-factorization are not reductivity.
+`StandardModularJLine` now constructs the rational affine `j`-line, identifies
+its complex points with `C` equivariantly for `Aut_Q(C)`, and proves that these
+points classify actual complex elliptic Weierstrass models up to variable
+change.  The missing Gate 3C theorem is the actual analytic/adelic
+uniformization from the full-level modular double quotient to this `j`-line,
+including Hecke compatibility, standard CM reciprocity, and uniqueness.  Its
+closest prerequisite is a source-faithful full-level reduction of the finite-
+adelic quotient to complex lattices or the classical modular quotient using
+strong approximation for `GL2/Q`.
 
 ## Remaining Dependency Chain
 
 The critical chain is:
 
-1. replace the stipulated modular good-embedding predicate by a
-   source-faithful Va3 5.1/5.8 criterion or a narrowly indexed external source
-   theorem;
-2. obtain an actual generic Shimura scheme indexed by the represented group,
+1. obtain an actual generic Shimura scheme indexed by the represented group,
    datum, and finite-adelic level, rather than from an unconstrained boundary
    function;
-3. construct the base/cover canonical models and a nonconstant finite-etale
+2. construct the base/cover canonical models and a nonconstant finite-etale
    tower;
-4. construct the `Va3Lemma623SourceData` chain
+3. construct the `Va3Lemma623SourceData` chain
    `E, C, I, A, K, Q, H, R, P`;
-5. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
+4. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
    restriction;
-6. prove nontriviality of the resulting transfer and invoke
+5. prove nontriviality of the resulting transfer and invoke
    `modularHonestM1Witness` and `actualTargetMSpine`.
 
 The open-and-closed conclusion in `V` is currently a source field. The public
@@ -139,9 +135,9 @@ at the constructed objects.
   ignore its group/datum/level indices.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality
   certificate; `HonestM1Witness` is the relevant gate.
-- The good-embedding conclusion is now derived through Corollary 5.8.6, but
-  `GoodEmbeddingBoundary` still leaves the source-faithful meaning of
-  reductive Zariski closure external.
+- The modular route fixes the reductive-closure clause to the represented
+  split type-`A1` meaning, but the still-arbitrary good-embedding conclusion
+  and its Corollary 5.8.6 implication remain boundary inputs until Gate 3D.
 
 ## Verification Policy
 

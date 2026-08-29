@@ -3,21 +3,32 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+SCRIPT_PATH="$ROOT_DIR/scripts/run_vasiu_target_m.sh"
 LOCK_DIR="$ROOT_DIR/.codex-runs/vasiu-target-m-runner.lock"
 LOG_FILE="$ROOT_DIR/.codex-runs/vasiu-target-m-runner.log"
+CONSOLE_LOG_FILE="$ROOT_DIR/.codex-runs/vasiu-target-m-runner.console.log"
+SCREEN_NAME="vasiu-target-m"
 DEFAULT_INTERVAL_SECONDS=0
 DEFAULT_FAILURE_RETRY_SECONDS=15
 INTERVAL_SECONDS="${VASIU_RUNNER_INTERVAL_SECONDS:-$DEFAULT_INTERVAL_SECONDS}"
 FAILURE_RETRY_SECONDS="${VASIU_RUNNER_FAILURE_RETRY_SECONDS:-$DEFAULT_FAILURE_RETRY_SECONDS}"
 ONCE=0
+MODE=daemon
 
 usage() {
   cat <<'EOF'
-Usage: scripts/run_vasiu_target_m.sh [--once] [--interval SECONDS]
+Usage: scripts/run_vasiu_target_m.sh [MODE] [--interval SECONDS]
 
-Run one theorem-gated Vasiu Target M continuation cycle, or repeat cycles
-continuously under macOS caffeinate. The runner changes only the current
-project checkout.
+Run theorem-gated Vasiu Target M continuation cycles continuously. With no
+mode, start a detached screen supervisor. The supervisor restarts its
+caffeinated worker after every abnormal exit.
+
+Modes:
+  --daemon       Start the detached supervisor (default).
+  --foreground   Run the supervisor in this terminal.
+  --once         Run exactly one caffeinated continuation cycle.
+  --status       Report supervisor, worker-lock, and screen state.
+  --stop         Stop the detached or foreground supervisor cleanly.
 
 Environment:
   VASIU_RUNNER_INTERVAL_SECONDS  Delay between repeat cycles (default: 0).
@@ -30,6 +41,31 @@ while (($# > 0)); do
   case "$1" in
     --once)
       ONCE=1
+      MODE=once
+      shift
+      ;;
+    --daemon)
+      MODE=daemon
+      shift
+      ;;
+    --foreground)
+      MODE=foreground
+      shift
+      ;;
+    --status)
+      MODE=status
+      shift
+      ;;
+    --stop)
+      MODE=stop
+      shift
+      ;;
+    --supervisor)
+      MODE=supervisor
+      shift
+      ;;
+    --worker)
+      MODE=worker
       shift
       ;;
     --interval)
@@ -59,16 +95,6 @@ done
   exit 2
 }
 
-command -v codex >/dev/null || {
-  echo "codex CLI is required but was not found on PATH" >&2
-  exit 127
-}
-
-command -v caffeinate >/dev/null || {
-  echo "macOS caffeinate is required but was not found on PATH" >&2
-  exit 127
-}
-
 RUNNER_PROMPT='Continue the Vasiu/Moonen formalization for exactly one autonomous continuation cycle in the current project.
 
 Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, TASK_STATE.md, docs/VASIU_FULL_FORMALIZATION_ROADMAP.md, git status, and recent git history before acting. Treat current source and authoritative state files as controlling over old reports. Preserve unrelated user changes.
@@ -85,6 +111,68 @@ At the end of this cycle, update TASK_STATE.md with mathematical progress, the e
 
 log_line() {
   printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')" "$*" | tee -a "$LOG_FILE"
+}
+
+read_lock_pid() {
+  local lock_pid=""
+  if [[ -r "$LOCK_DIR/pid" ]]; then
+    read -r lock_pid < "$LOCK_DIR/pid" || true
+  fi
+  printf '%s' "$lock_pid"
+}
+
+pid_is_alive() {
+  local candidate_pid="$1"
+  [[ "$candidate_pid" =~ ^[0-9]+$ ]] && kill -0 "$candidate_pid" 2>/dev/null
+}
+
+screen_session_is_alive() {
+  command -v screen >/dev/null || return 1
+  screen -ls 2>/dev/null | rg -q "[.]${SCREEN_NAME}([[:space:]]|$)"
+}
+
+remove_stale_lock() {
+  local lock_pid
+  lock_pid="$(read_lock_pid)"
+  if pid_is_alive "$lock_pid"; then
+    return 1
+  fi
+  if [[ -d "$LOCK_DIR" ]]; then
+    log_line "Removing stale runner lock${lock_pid:+ for dead PID $lock_pid}"
+    rm -f "$LOCK_DIR/pid" "$LOCK_DIR/worker_pid" "$LOCK_DIR/mode" \
+      "$LOCK_DIR/started_at"
+    rmdir "$LOCK_DIR" 2>/dev/null || return 1
+  fi
+}
+
+acquire_supervisor_lock() {
+  local lock_pid
+  mkdir -p "$(dirname "$LOCK_DIR")"
+  if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+    lock_pid="$(read_lock_pid)"
+    if pid_is_alive "$lock_pid"; then
+      echo "another Vasiu Target M supervisor is active (PID $lock_pid)" >&2
+      return 1
+    fi
+    remove_stale_lock || {
+      echo "could not remove stale runner lock: $LOCK_DIR" >&2
+      return 1
+    }
+    mkdir "$LOCK_DIR" || return 1
+  fi
+  printf '%s\n' "$$" > "$LOCK_DIR/pid"
+  printf '%s\n' "supervisor-v2" > "$LOCK_DIR/mode"
+  date -u '+%Y-%m-%dT%H:%M:%SZ' > "$LOCK_DIR/started_at"
+}
+
+cleanup_supervisor_lock() {
+  local lock_pid
+  lock_pid="$(read_lock_pid)"
+  if [[ "$lock_pid" == "$$" ]]; then
+    rm -f "$LOCK_DIR/pid" "$LOCK_DIR/worker_pid" "$LOCK_DIR/mode" \
+      "$LOCK_DIR/started_at"
+    rmdir "$LOCK_DIR" 2>/dev/null || true
+  fi
 }
 
 run_cycle() {
@@ -108,86 +196,184 @@ run_cycle() {
   return "$cycle_status"
 }
 
-if [[ "${VASIU_CAFFEINATE_ACTIVE:-0}" != 1 ]]; then
-  export VASIU_CAFFEINATE_ACTIVE=1
-  child_args=(--interval "$INTERVAL_SECONDS")
+run_worker() {
+  if [[ -d "$LOCK_DIR" ]]; then
+    printf '%s\n' "$$" > "$LOCK_DIR/worker_pid"
+    trap 'worker_pid=$(cat "$LOCK_DIR/worker_pid" 2>/dev/null || true); if [[ "$worker_pid" == "$$" ]]; then rm -f "$LOCK_DIR/worker_pid"; fi' EXIT
+  fi
+  log_line "Worker started with PID $$; success interval ${INTERVAL_SECONDS}s; failure retry ${FAILURE_RETRY_SECONDS}s"
   if ((ONCE)); then
-    child_args=(--once "${child_args[@]}")
-  fi
-  # Execute through Bash because macOS background services may reject direct
-  # execution of scripts located under Downloads with status 126.
-  exec caffeinate -dimsu -- /bin/bash "$0" "${child_args[@]}"
-fi
-
-# Acquire the lock only in the caffeinate child. The parent execs into
-# caffeinate before this point; acquiring it earlier makes the child reject
-# its own inherited lock as a second runner.
-mkdir -p "$(dirname "$LOCK_DIR")"
-if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-  lock_pid=""
-  if [[ -r "$LOCK_DIR/pid" ]]; then
-    read -r lock_pid < "$LOCK_DIR/pid" || true
+    run_cycle
+    return $?
   fi
 
-  if [[ "$lock_pid" =~ ^[0-9]+$ ]] && kill -0 "$lock_pid" 2>/dev/null; then
-    echo "another Vasiu Target M shell runner is already active (PID $lock_pid)" >&2
-    exit 1
-  fi
-
-  echo "removing stale Vasiu Target M runner lock${lock_pid:+ for PID $lock_pid}" >&2
-  rm -f "$LOCK_DIR/pid"
-  rmdir "$LOCK_DIR" 2>/dev/null || {
-    echo "could not remove stale runner lock: $LOCK_DIR" >&2
-    exit 1
-  }
-  mkdir "$LOCK_DIR" || {
-    echo "could not acquire runner lock after stale-lock cleanup: $LOCK_DIR" >&2
-    exit 1
-  }
-fi
-
-printf '%s\n' "$$" > "$LOCK_DIR/pid"
-
-cleanup_lock() {
-  local lock_pid=""
-
-  if [[ -r "$LOCK_DIR/pid" ]]; then
-    read -r lock_pid < "$LOCK_DIR/pid" || true
-  fi
-  if [[ "$lock_pid" == "$$" ]]; then
-    rm -f "$LOCK_DIR/pid"
-    rmdir "$LOCK_DIR" 2>/dev/null || true
-  fi
+  while :; do
+    if run_cycle; then
+      if ((INTERVAL_SECONDS > 0)); then
+        log_line "Sleeping $INTERVAL_SECONDS seconds before the next cycle"
+        sleep "$INTERVAL_SECONDS"
+      else
+        log_line "Starting the next cycle immediately"
+      fi
+    else
+      cycle_status=$?
+      log_line "Retrying after failure in $FAILURE_RETRY_SECONDS seconds (exit status $cycle_status)"
+      if ((FAILURE_RETRY_SECONDS > 0)); then
+        sleep "$FAILURE_RETRY_SECONDS"
+      fi
+    fi
+  done
 }
 
-trap cleanup_lock EXIT
-trap 'exit 130' INT
-trap 'exit 143' TERM
-trap 'exit 129' HUP
+supervisor_child_pid=""
 
-log_line "Runner started with PID $$; success interval ${INTERVAL_SECONDS}s; failure retry ${FAILURE_RETRY_SECONDS}s"
-
-if ((ONCE)); then
-  if run_cycle; then
-    exit 0
-  else
-    exit $?
+stop_supervisor() {
+  local exit_status="$1"
+  if pid_is_alive "$supervisor_child_pid"; then
+    kill -TERM "$supervisor_child_pid" 2>/dev/null || true
+    wait "$supervisor_child_pid" 2>/dev/null || true
   fi
-fi
+  cleanup_supervisor_lock
+  exit "$exit_status"
+}
 
-while :; do
-  if run_cycle; then
-    if ((INTERVAL_SECONDS > 0)); then
-      log_line "Sleeping $INTERVAL_SECONDS seconds before the next cycle"
-      sleep "$INTERVAL_SECONDS"
+run_supervisor() {
+  local worker_status
+  acquire_supervisor_lock
+  trap cleanup_supervisor_lock EXIT
+  trap 'stop_supervisor 130' INT
+  trap 'stop_supervisor 143' TERM
+  trap 'stop_supervisor 129' HUP
+  log_line "Supervisor started with PID $$; detached restart protection active"
+
+  while :; do
+    log_line "Launching caffeinated worker"
+    caffeinate -dimsu -- /bin/bash "$SCRIPT_PATH" --worker \
+      --interval "$INTERVAL_SECONDS" &
+    supervisor_child_pid=$!
+    if wait "$supervisor_child_pid"; then
+      worker_status=0
     else
-      log_line "Starting the next cycle immediately"
+      worker_status=$?
     fi
-  else
-    cycle_status=$?
-    log_line "Retrying after failure in $FAILURE_RETRY_SECONDS seconds (exit status $cycle_status)"
+    supervisor_child_pid=""
+    log_line "Worker exited with status $worker_status; supervisor will restart it in ${FAILURE_RETRY_SECONDS}s"
     if ((FAILURE_RETRY_SECONDS > 0)); then
       sleep "$FAILURE_RETRY_SECONDS"
     fi
+  done
+}
+
+report_status() {
+  local lock_pid lock_mode worker_pid worker_state screen_state
+  lock_pid="$(read_lock_pid)"
+  lock_mode="$(cat "$LOCK_DIR/mode" 2>/dev/null || true)"
+  worker_pid="$(cat "$LOCK_DIR/worker_pid" 2>/dev/null || true)"
+  if pid_is_alive "$worker_pid"; then
+    worker_state="alive:$worker_pid"
+  elif [[ -n "$worker_pid" ]]; then
+    worker_state="dead:$worker_pid"
+  else
+    worker_state=absent
   fi
-done
+  if screen_session_is_alive; then
+    screen_state=alive
+  else
+    screen_state=absent
+  fi
+  if pid_is_alive "$lock_pid"; then
+    printf 'runner=active supervisor_pid=%s worker=%s mode=%s screen=%s\n' \
+      "$lock_pid" "$worker_state" "${lock_mode:-legacy}" "$screen_state"
+    return 0
+  fi
+  if [[ -d "$LOCK_DIR" ]]; then
+    printf 'runner=stopped stale_lock_pid=%s screen=%s\n' "${lock_pid:-unknown}" "$screen_state"
+    return 1
+  fi
+  printf 'runner=stopped lock=absent screen=%s\n' "$screen_state"
+  return 1
+}
+
+stop_runner() {
+  local lock_pid lock_mode
+  lock_pid="$(read_lock_pid)"
+  lock_mode="$(cat "$LOCK_DIR/mode" 2>/dev/null || true)"
+  if screen_session_is_alive; then
+    screen -S "$SCREEN_NAME" -X quit
+  elif pid_is_alive "$lock_pid" && [[ "$lock_mode" == supervisor-v2 ]]; then
+    kill -TERM "$lock_pid"
+  elif pid_is_alive "$lock_pid"; then
+    echo "refusing to terminate unverified legacy PID $lock_pid" >&2
+    return 1
+  fi
+  sleep 1
+  if ! pid_is_alive "$lock_pid"; then
+    remove_stale_lock || true
+  fi
+  log_line "Runner stopped"
+}
+
+case "$MODE" in
+  status)
+    report_status
+    ;;
+  stop)
+    stop_runner
+    ;;
+esac
+
+command -v codex >/dev/null || {
+  echo "codex CLI is required but was not found on PATH" >&2
+  exit 127
+}
+command -v caffeinate >/dev/null || {
+  echo "macOS caffeinate is required but was not found on PATH" >&2
+  exit 127
+}
+
+case "$MODE" in
+  daemon)
+    command -v screen >/dev/null || {
+      echo "screen is required for detached supervision" >&2
+      exit 127
+    }
+    if report_status >/dev/null 2>&1; then
+      echo "Vasiu Target M runner is already active"
+      exit 0
+    fi
+    remove_stale_lock || true
+    screen -dmS "$SCREEN_NAME" /bin/bash -lc 'exec "$@"' \
+      vasiu-target-m-supervisor /bin/bash "$SCRIPT_PATH" --supervisor \
+      --interval "$INTERVAL_SECONDS"
+    sleep 1
+    if ! report_status; then
+      log_line "screen supervisor did not stay active; falling back to nohup"
+      nohup /bin/bash "$SCRIPT_PATH" --supervisor --interval "$INTERVAL_SECONDS" \
+        >> "$CONSOLE_LOG_FILE" 2>&1 < /dev/null &
+      sleep 1
+      report_status || {
+        echo "detached supervisor failed to stay active; inspect $LOG_FILE" >&2
+        exit 1
+      }
+    fi
+    echo "log: $LOG_FILE"
+    ;;
+  foreground)
+    exec /bin/bash "$SCRIPT_PATH" --supervisor --interval "$INTERVAL_SECONDS"
+    ;;
+  once)
+    if report_status >/dev/null 2>&1; then
+      echo "refusing to start a competing one-shot cycle while the supervisor is active" >&2
+      exit 1
+    fi
+    remove_stale_lock || true
+    exec caffeinate -dimsu -- /bin/bash "$SCRIPT_PATH" --worker --once \
+      --interval "$INTERVAL_SECONDS"
+    ;;
+  supervisor)
+    run_supervisor
+    ;;
+  worker)
+    run_worker
+    ;;
+esac

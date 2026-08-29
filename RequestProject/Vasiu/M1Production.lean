@@ -18,6 +18,7 @@ import RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness
 import RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness
 import RequestProject.Vasiu.StandardModularM1Nondegeneracy
 import RequestProject.Vasiu.GL2AdjointFppfSurjective
+import RequestProject.Vasiu.StandardModularGoodEmbedding
 
 /-!
 # M1 production root
@@ -38,6 +39,42 @@ namespace M1Production
 
 /-- The represented rational group of the current modular witness. -/
 noncomputable abbrev modularGroup := ModularCurveShimura.rationalGroup
+
+/-! The exact field-valued represented closure now has an object-level
+source-faithful rank-one certificate.  This is a concrete producer for the
+mathematical obligation; the arbitrary boundary predicate below remains a
+separate, unresolved source interface. -/
+noncomputable def modularClosureSourceFaithfulRankOneData
+    (p : ℕ) (hp : p.Prime)
+    (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
+    letI : Algebra (StandardModularZariskiClosure.input p hp).R K := by
+      change Algebra (IntLocalizedAt p hp) K
+      infer_instance
+    SourceFaithfulSplitRankOne.Data
+      ((StandardModularZariskiClosure.closureData p hp).closureGroup.baseChange K) :=
+  by
+    letI : Algebra (StandardModularZariskiClosure.input p hp).R K := by
+      change Algebra (IntLocalizedAt p hp) K
+      infer_instance
+    exact StandardModularReductivity.exactData p hp K
+
+/-! The complete source-faithful rank-one criterion is exposed at the same
+exact represented determinant-one fibre.  This is a concrete producer for the
+remaining Gate 3A mathematics; it is intentionally not coerced into the
+boundary's reductivity premise. -/
+noncomputable def modularClosureSourceFaithfulSplitRankOneCriterion
+    (p : ℕ) (hp : p.Prime)
+    (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
+    letI : Algebra (StandardModularZariskiClosure.input p hp).R K := by
+      change Algebra (IntLocalizedAt p hp) K
+      infer_instance
+    SourceFaithfulSplitRankOne.Criterion
+      (StandardModularZariskiClosure.closureFibreSpecialLinear p hp K).toAffineGroup :=
+  by
+    letI : Algebra (StandardModularZariskiClosure.input p hp).R K := by
+      change Algebra (IntLocalizedAt p hp) K
+      infer_instance
+    exact StandardModularReductivity.exactRankOneCriterion p hp K
 
 /-- The M1 cover group is the literal standard represented `GL_2`, certified
 by an actual coordinate Hopf-algebra isomorphism rather than by the defective
@@ -321,10 +358,8 @@ variable (E : GoodEmbeddingBoundary.{0})
 variable (B : ModelGeometryBoundary boundary)
 variable (five_le_p : 5 ≤ p)
 variable (theorem6511b : VasiuTheorem6511b)
-variable (corollary586 : VasiuCorollary586 E)
-variable (reductiveZariskiClosureAtP :
-  E.IsReductiveZariskiClosureWithRespectTo
-    (ModularCurveGoodLattice.context p hp))
+variable (corollary586 : VasiuCorollary586
+  (StandardModularGoodEmbedding.sourceFaithfulBoundary E))
 variable (standardDerivedCentralIsogeny :
   ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
 variable (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -357,9 +392,10 @@ variable (coverModel_isICM : B.IsIntegralCanonicalModel
 model, and adelic-level fields fixed.  Its arguments are exactly the remaining
 model-geometry and source-theorem inputs. -/
 noncomputable def modularTransferData :
-    CorrectedPreabelianTransferData p hp boundary E B :=
+    CorrectedPreabelianTransferData p hp boundary
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) B :=
   correctedPreabelianTransferData E B five_le_p theorem6511b corollary586
-    reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+    standardDerivedCentralIsogeny baseModel
     baseModel_isICM baseTower coverModel coverGenericToBaseModel
     coverNormalization coverNormalization_over
     coverNormalization_isNormalization coverModel_proEtale coverModel_isICM
@@ -372,28 +408,28 @@ noncomputable def modularHonestM1Witness
     (sourceData :
       Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData
         (modularTransferData E B five_le_p theorem6511b corollary586
-          reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+          standardDerivedCentralIsogeny baseModel
           baseModel_isICM baseTower coverModel coverGenericToBaseModel
           coverNormalization coverNormalization_over
-          coverNormalization_isNormalization coverModel_proEtale
-          coverModel_isICM))
+          coverNormalization_isNormalization
+          coverModel_proEtale coverModel_isICM))
     (tower_nonconstant :
       (modularTransferData E B five_le_p theorem6511b corollary586
-        reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+        standardDerivedCentralIsogeny baseModel
         baseModel_isICM baseTower coverModel coverGenericToBaseModel
         coverNormalization coverNormalization_over
-        coverNormalization_isNormalization coverModel_proEtale
-        coverModel_isICM).baseTower.IsNonconstant)
+        coverNormalization_isNormalization
+        coverModel_proEtale coverModel_isICM).baseTower.IsNonconstant)
     (transfer_nontrivial : sourceData.HasNontrivialTransfer) :
     HonestM1Witness p hp
       (ActualShimuraDatum.ofCorrected
         (modularTransferData E B five_le_p theorem6511b corollary586
-          reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+          standardDerivedCentralIsogeny baseModel
           baseModel_isICM baseTower coverModel coverGenericToBaseModel
           coverNormalization coverNormalization_over
-          coverNormalization_isNormalization coverModel_proEtale
-          coverModel_isICM).hodgeCover)
-      E B where
+          coverNormalization_isNormalization
+          coverModel_proEtale coverModel_isICM).hodgeCover)
+      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) B where
   input := ActualTargetMSpineInput.ofCorrected _ sourceData
   positiveDimension := modularPositiveDimension p hp
   nonemptyRootSystem := modularNonemptyRootSystem
