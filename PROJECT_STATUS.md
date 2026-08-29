@@ -43,12 +43,16 @@ The modular constructors no longer accept rational or integral reductivity
 inputs, a legacy `IntegralModelAtP.modelReductive` field, or a caller-supplied
 fppf theorem for the explicit map `GL2 -> PGL2`. The canonical fppf theorem is
 constructed and consumed internally. The represented adjoint integral model
-is now consumed through the fixed `PGL2/Z_(p)` production certificate.
+is now consumed through the fixed `PGL2/Z_(p)` production certificate. The
+former `HEq`-fitted modular good-embedding predicates are removed; production
+derives the conclusion by applying Va3 Corollary 5.8.6 to the exact modular
+lattice and its explicit reductive-closure source premise.
 
 ## Unresolved Semantics And Mathematics
 
-- The modular good-embedding predicate is a specialized stipulation, not a
-  complete formal translation of Va3 5.1/5.8.
+- The good-embedding conclusion is no longer stipulated, but the source-
+  faithful meaning and proof of reductivity of the actual modular Zariski
+  closure remain external through `GoodEmbeddingBoundary`.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -70,14 +74,15 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest current edge is replacement of the `HEq`-fitted modular
-reductive-closure and good-embedding predicates by the actual rank-two
-specialization of Va3 5.8.3 and Corollary 5.8.6. The fixed-model carrier proves
-flatness but must not be used as a synonym for genuine reductivity. After this
-source-faithful good-embedding edge, work moves to canonical generic-model
-semantics and then to the actual `Va3Lemma623SourceData` producer. The K-CERT
-fields are the theorem content and may not be hidden behind a new wrapper or
-classified as generic infrastructure.
+The shortest current edge is construction and identification of the actual
+Zariski closure of the standard modular embedding with fixed
+`GL2/Z_(p)`, followed by the genuinely indexed SGA 3 reductivity theorem. The
+fixed-model carrier proves flatness but must not be used as a synonym for that
+theorem. Corollary 5.8.6 is already wired as an implication, so this closure
+result will directly discharge the modular good-embedding premise. Work then
+moves to canonical generic-model semantics and the actual
+`Va3Lemma623SourceData` producer. The K-CERT fields are theorem content and may
+not be hidden behind a new wrapper or classified as generic infrastructure.
 
 The post-M1 program must separately address the advertised `D_n^H` case. An
 `A1` modular witness validates the machinery but does not settle that case.

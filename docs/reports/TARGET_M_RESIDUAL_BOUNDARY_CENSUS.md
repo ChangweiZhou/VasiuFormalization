@@ -1,6 +1,6 @@
 # Target-M Residual-Boundary Census
 
-**Updated:** 2026-08-28
+**Updated:** 2026-08-29
 
 This is the current source-boundary ledger for
 `RequestProject/Vasiu/TargetMSpine.lean`. It supersedes the earlier R0 census.
@@ -12,7 +12,10 @@ This is the current source-boundary ledger for
 | Fppf descent of smoothness | Closed through `SmoothFppfDescent.smooth_of_pullback_snd_of_fppf`; consumed by the transfer path |
 | Cover/target/adjoint levels | All nine p-adic, away-from-p, and finite-adelic levels are actual compact-open subgroups |
 | Integral fixed models | Constructed for `GL2`, `GL2 x G_m`, and represented `PGL2` |
+| Integral model carrier | Direct flatness and generic-fibre isomorphisms; no modular `modelReductive` dependency |
 | Integral/rational represented `PGL2` root generation | Constructed explicitly; no modular reductivity parameter remains |
+| Rational adjoint fppf quotient | Closed by the two Laurent charts and finite-cover faithful-flatness descent; consumed internally |
+| Corollary 5.8.6 wiring | The fitted `HEq` predicates are deleted; good embedding is derived from the exact closure premise, perfectness, and prime bound |
 | M1 clause indexing | Twelve modular clauses are filled by `M1Production.modularHonestM1Witness` |
 
 These items must not be listed as active residuals.
@@ -21,8 +24,8 @@ These items must not be listed as active residuals.
 
 | Boundary | Current carrier | Exact issue | Classification |
 | --- | --- | --- | --- |
-| Rational adjoint fppf quotient | `GL2Adjoint.StandardAdjointQuotientFppfTheorem` | Prove faithful flatness and finite presentation of the explicit `GL2 -> PGL2` coordinate map | standard source mathematics, open |
-| Good embedding | `GoodEmbeddingBoundary`; `StandardModularGoodEmbeddingAtP` | The modular predicate selects the intended context by `HEq` and stipulates the specialized conclusion; it is not the full Va3 5.1 definition | semantic/source gap |
+| Reductive modular closure | `GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` at `ModularCurveGoodLattice.context` | Construct the represented closure, identify it with fixed `GL2/Z_(p)`, and supply genuine SGA 3 reductivity | semantic/source gap |
+| Good embedding | `VasiuCorollary586`; `goodEmbeddingAtP_of_reductiveZariskiClosure` | The implication is now consumed honestly; its source semantics remain external until the closure predicate is formalized | narrow external theorem plus closure gap |
 | Generic Shimura variety | `ModelGeometryBoundary.genericShimuraVariety` | The result type does not tie the supplied scheme to the group, datum, or finite-adelic level | semantic gap |
 | Canonical model | `ModelGeometryBoundary.IsIntegralCanonicalModel` plus source fields | No actual modular scheme-level canonical model is constructed | narrow external theorem/interface needed for M1 |
 | Base/cover geometry | arguments of `correctedPreabelianTransferData` | Base ICM, cover normalization, pro-etale map, cover ICM, and nonconstant tower remain inputs | construction gap |

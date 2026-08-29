@@ -287,18 +287,6 @@ noncomputable local instance rationalGL2Hopf :
     HopfAlgebra ℚ (GeneralLinearCoordinate.Coordinate (Fin 2) ℚ) :=
   GeneralLinearCoordinate.hopfAlgebra (Fin 2) ℚ
 
-/-- The exact standard-model certificate used by the modular production path.
-It identifies the integral closure with represented `GL₂/Z_(p)` and cannot be
-manufactured from the legacy weighted-root-generation predicate. -/
-def StandardGL2IntegralModelCertificate (p : ℕ) (hp : p.Prime) : Prop :=
-  Nonempty (StandardModularModelIdentification
-    (GeneralLinearCoordinate.affineGroup (Fin 2) (IntLocalizedAt p hp)))
-
-theorem standardGL2IntegralModelCertificate (p : ℕ) (hp : p.Prime) :
-    StandardGL2IntegralModelCertificate p hp :=
-  ⟨StandardModularModelIdentification.generalLinearTwo
-    (IntLocalizedAt p hp)⟩
-
 /-- The actual standard `GL₂/ℤ_(p)` integral model of the represented
 rational modular group.  Its generic-fibre comparison is the inverse of the
 constructed general-linear base-change equivalence. -/
@@ -585,49 +573,6 @@ def VasiuCorollary586 (E : GoodEmbeddingBoundary.{0}) : Prop :=
     E.IsGoodLatticeWithRespectTo ctx →
     E.IsGoodEmbeddingWithRespectTo ctx.embedding
 
-/-- The temporary modular closure predicate records the exact good-lattice
-context and its actual standard `GL₂/Z_(p)` model identification.  It avoids
-the legacy weighted-root-generation predicate; replacing this fitted
-predicate by Va3's full closure theorem remains the Stage 3 task. -/
-def StandardModularReductiveClosureAtP
-    {G : Type} [Group G] {p : ℕ} {hp : p.Prime}
-    (ctx : GoodLatticeSourceContext p hp G) : Prop :=
-  HEq ctx (ModularCurveGoodLattice.context p hp) ∧
-    StandardGL2IntegralModelCertificate p hp
-
-/-- The literal good-embedding predicate on the same fixed modular context.
-In rank two the standard symplectic similitude group is `GL₂`; this temporary
-predicate records the prime bound and the exact represented integral model. -/
-def StandardModularGoodEmbeddingAtP
-    {G : Type} [Group G] {p : ℕ} {hp : p.Prime}
-    (ctx : SymplecticEmbeddingContext p hp G) : Prop :=
-  HEq ctx (ModularCurveGoodLattice.embedding p hp) ∧
-    5 ≤ p ∧ StandardGL2IntegralModelCertificate p hp
-
-/-- The internally fixed good-embedding semantics for the modular candidate.
-Callers no longer choose the meaning of either Vasiu goodness predicate. -/
-def standardModularEmbeddingBoundary : GoodEmbeddingBoundary.{0} where
-  IsReductiveZariskiClosureWithRespectTo := StandardModularReductiveClosureAtP
-  IsGoodEmbeddingWithRespectTo := StandardModularGoodEmbeddingAtP
-
-/-- The exact standard integral `GL₂` identification proves the temporary
-modular closure predicate. -/
-theorem standardModular_reductiveZariskiClosure
-    {p : ℕ} {hp : p.Prime}
-    (hmodel : StandardGL2IntegralModelCertificate p hp) :
-    standardModularEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo
-      (ModularCurveGoodLattice.context p hp) := by
-  exact ⟨HEq.rfl, hmodel⟩
-
-/-- The prime bound and exact standard integral model prove the temporary
-rank-two modular good-embedding predicate. -/
-theorem standardModular_goodEmbedding
-    {p : ℕ} {hp : p.Prime} (five_le_p : 5 ≤ p)
-    (hmodel : StandardGL2IntegralModelCertificate p hp) :
-    standardModularEmbeddingBoundary.IsGoodEmbeddingWithRespectTo
-      (ModularCurveGoodLattice.embedding p hp) := by
-  exact ⟨HEq.rfl, five_le_p, hmodel⟩
-
 /-- **Va3, Theorem 6.5.1.1(b) (universal derived-isogeny clause).**
 For every abelian-type realization of the fixed modular adjoint datum, the
 derived group of Vasiu's constructed Hodge cover admits an isogeny to the
@@ -663,20 +608,25 @@ theorem goodEmbeddingAtP_of_reductiveZariskiClosure
       reductiveZariskiClosureAtP⟩
 
 /-- Construct the good-Hodge-cover source carrier with all modular Shimura
-semantics fixed internally.  The Weil-restriction realization is the canonical
+objects fixed internally.  The Weil-restriction realization is the canonical
 identity restriction `Res_{ℚ/ℚ}(PGL₂) ≃ PGL₂`.  The universal derived isogenies
-are selected internally from the exact proposition-valued source theorem
-`VasiuTheorem6511b`; the good-embedding semantics are the fixed literal
-rank-two predicates above.  Callers do not choose that family, the cover or
-adjoint data, their groups, their Shimura predicates, their integral models,
-the quotient map, its centre, reflex compatibility, or either goodness
-predicate. -/
+are selected internally from `VasiuTheorem6511b`.
+
+The source-facing good-embedding semantics remain explicit: the constructor
+accepts Vasiu's boundary, Corollary 5.8.6 in its universal implication form,
+and reductivity of the Zariski closure at the exact constructed modular
+lattice.  It derives the good-embedding conclusion; no `HEq`-fitted predicate
+is used. -/
 noncomputable def correctedGoodHodgeCoverSourceData
     {p : ℕ} {hp : p.Prime}
+    (E : GoodEmbeddingBoundary.{0})
     (five_le_p : 5 ≤ p)
-    (theorem6511b : VasiuTheorem6511b) :
-    CorrectedGoodHodgeCoverSourceData p hp boundary
-      standardModularEmbeddingBoundary where
+    (theorem6511b : VasiuTheorem6511b)
+    (corollary586 : VasiuCorollary586 E)
+    (reductiveZariskiClosureAtP :
+      E.IsReductiveZariskiClosureWithRespectTo
+        (ModularCurveGoodLattice.context p hp)) :
+    CorrectedGoodHodgeCoverSourceData p hp boundary E where
   five_le_p := five_le_p
   adjointGroup := ModularCurveShimura.adjointGroup
   totallyRealField := TotallyRealUnramifiedField.rat hp
@@ -705,11 +655,10 @@ noncomputable def correctedGoodHodgeCoverSourceData
   goodLatticeContext := ModularCurveGoodLattice.context p hp
   goodLatticeAtP :=
     ⟨ModularCurveGoodLattice.lattice_inducesPerfectForm p hp,
-      standardModular_reductiveZariskiClosure
-        (standardGL2IntegralModelCertificate p hp)⟩
+      reductiveZariskiClosureAtP⟩
   goodEmbeddingAtP :=
-    standardModular_goodEmbedding five_le_p
-      (standardGL2IntegralModelCertificate p hp)
+    goodEmbeddingAtP_of_reductiveZariskiClosure E five_le_p corollary586
+      reductiveZariskiClosureAtP
   coverIntegralModel :=
     standardCoverIntegralModel p hp
   adjointIntegralModel :=
@@ -739,12 +688,19 @@ SGA 3 source theorem; callers do not state the later target-ordered conclusion.
 The remaining explicit inputs are precisely the still-open R1D/GST
 canonical-model package.  Rational, adjoint-integral and target-integral
 reductivity are no longer caller inputs.  The three integral models and all
-three level containments are constructed internally. -/
+three level containments are constructed internally.  The source-faithful
+good-embedding boundary, Corollary 5.8.6, and reductivity of the exact modular
+Zariski closure are retained explicitly. -/
 noncomputable def correctedPreabelianTransferData
     {p : ℕ} {hp : p.Prime}
+    (E : GoodEmbeddingBoundary.{0})
     (B : ModelGeometryBoundary boundary)
     (five_le_p : 5 ≤ p)
     (theorem6511b : VasiuTheorem6511b)
+    (corollary586 : VasiuCorollary586 E)
+    (reductiveZariskiClosureAtP :
+      E.IsReductiveZariskiClosureWithRespectTo
+        (ModularCurveGoodLattice.context p hp))
     (standardDerivedCentralIsogeny :
       ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
     (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -772,9 +728,9 @@ noncomputable def correctedPreabelianTransferData
       ModularCurveShimura.rationalGroup
       standardModularCoverFiniteAdelicLevel
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel) :
-    CorrectedPreabelianTransferData p hp boundary
-      standardModularEmbeddingBoundary B where
-  hodgeCover := correctedGoodHodgeCoverSourceData five_le_p theorem6511b
+    CorrectedPreabelianTransferData p hp boundary E B where
+  hodgeCover := correctedGoodHodgeCoverSourceData E five_le_p theorem6511b
+    corollary586 reductiveZariskiClosureAtP
   targetGroup := ModularCurveToricTarget.group
   targetDatum := .target
   targetIsShimuraPair := target_isShimuraPair

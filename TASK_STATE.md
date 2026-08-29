@@ -88,6 +88,25 @@ This closes Stage 2's containment exit. It does not prove that weighted root
 generation is genuine reductivity, nor does it prove reductivity of the
 modular Zariski closure.
 
+The fitted modular good-embedding route has now been removed:
+
+- `StandardModularReductiveClosureAtP`,
+  `StandardModularGoodEmbeddingAtP`, and
+  `standardModularEmbeddingBoundary` no longer exist;
+- `correctedGoodHodgeCoverSourceData` takes a source
+  `GoodEmbeddingBoundary`, the universal Va3 Corollary 5.8.6 implication, and
+  reductivity of the Zariski closure at the exact
+  `ModularCurveGoodLattice.context p hp`;
+- `goodEmbeddingAtP_of_reductiveZariskiClosure` combines that exact closure
+  premise with the proved perfect alternating form and the rank-two numerical
+  bound, so the good-embedding conclusion is derived rather than stipulated;
+- the same exact source indices are threaded through
+  `correctedPreabelianTransferData`, `M1Production.modularTransferData`, and
+  `modularHonestM1Witness`.
+
+This is honest source isolation. The source-faithful definition and proof of
+the reductive-closure premise itself remain open.
+
 `M1Production.modularHonestM1Witness` now indexes the twelve proved modular
 anti-vacuity clauses against the exact dependent objects in
 `ActualTargetMSpineInput`. It leaves explicit only:
@@ -108,9 +127,10 @@ The hostile audit's remaining substantive findings are confirmed:
 2. `ModelGeometryBoundary.genericShimuraVariety` still receives a scheme from
    the caller. Its result type does not intrinsically relate the scheme to the
    group, datum, or finite-adelic level.
-3. `StandardModularGoodEmbeddingAtP` is a specialized stipulated predicate,
-   not a formal translation of all hypotheses of Va3 5.1. The `HEq` clause
-   selects the intended embedding but does not prove Vasiu's definition.
+3. The former specialized `HEq` good-embedding predicate has been removed and
+   Corollary 5.8.6 is now actually applied. The meaning and proof of genuine
+   reductivity of the represented modular Zariski closure remain external in
+   `GoodEmbeddingBoundary`.
 4. `AffineGroupHopf.IsReductive` remains a misleading name for flat weighted
    root generation without coroot or rank-one relations. The fixed modular
    proofs are mathematically useful, but they do not repair the public notion.
@@ -127,22 +147,21 @@ integral `PGL2`, and M1 assembly root are absent are stale in the current tree.
 ## Exact Current Frontier
 
 The nearest unresolved mathematical defect on the modular production path is
-the fitted good-embedding boundary:
+the exact source meaning of the modular closure premise:
 
 ```lean
-StandardModularReductiveClosureAtP ctx := HEq ctx modularContext ∧ ...
-StandardModularGoodEmbeddingAtP ctx := HEq ctx modularEmbedding ∧ ...
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
 ```
 
-These propositions select the constructed contexts but do not state Va3 5.1's
-hypotheses or Va3 5.8.3 reductivity of the actual Zariski closure. The
-constructed lattice already has a proved perfect alternating form, the
-embedding is faithful, its dimension is two, and the prime bound is present.
-What remains is the source-faithful reductive-closure theorem at that exact
-embedding and the actual specialization of Va3 Corollary 5.8.6 deriving good
-embedding from the good lattice.
+The fitted propositions are gone. The constructed lattice already has a
+proved perfect alternating form, the embedding is faithful, its dimension is
+two, and the prime bound is present. Corollary 5.8.6 now derives good embedding
+from this exact premise. What remains is to construct the represented Zariski
+closure of this embedding, identify it with fixed `GL2/Z_(p)`, and supply the
+genuine SGA 3 reductivity theorem at that actual object.
 
-After that good-embedding edge, the shortest dependency path is:
+After that closure edge, the shortest dependency path is:
 
 ```text
 source-faithful good-embedding criterion
@@ -160,13 +179,13 @@ must then be proved rather than retained as permanent inputs.
 
 ## Exact Next Mathematical Action
 
-Replace the `HEq`-fitted predicates in `ModularCurveLiteralSemantics`. State
-the actual modular instance of Va3 Corollary 5.8.6 at
-`ModularCurveGoodLattice.context p hp`, with its genuine reductive-Zariski-
-closure premise and genuine good-embedding conclusion. Use the already proved
-perfect-form theorem and rank-two bound to derive the conclusion. Then make
-`correctedGoodHodgeCoverSourceData` consume that source theorem. Do not use the
-fixed-model flatness certificate as a substitute for reductivity.
+Construct the actual represented Zariski closure of the standard modular
+`GL2` embedding in rank-two integral similitudes and identify its coordinate
+Hopf algebra with the fixed `GL2/Z_(p)` model. Isolate the genuine SGA 3
+reductivity theorem at that exact closure and use it to discharge
+`reductiveZariskiClosureAtP`. Reuse the existing passing Corollary 5.8.6
+deduction; do not reintroduce a context tag or identify flatness with
+reductivity.
 
 ## Failed Approaches Worth Remembering
 
@@ -206,6 +225,11 @@ fixed-model flatness certificate as a substitute for reductivity.
 - An exact fixed-model certificate is not a proof of genuine reductivity. Its
   valid mathematical output here is flatness plus a generic-fibre
   identification.
+- Importing a stale `M1Production` `.olean` after the fixed-model API changed
+  produced misleading "incorrect number of universe levels" errors at compact-
+  open theorems. Focused refreshes of `ModularCurveLiteralSemantics` and then
+  `M1Production` restored a coherent import graph; the source-faithful M1 probe
+  then passed unchanged.
 - A trivial `GenericShimuraVariety` assignment or constant tower can satisfy
   weak carrier-level properties. Do not use those probes as Target-M progress.
 
@@ -217,7 +241,9 @@ fixed-model flatness certificate as a substitute for reductivity.
   chart faithful-flatness proofs after base change, finite-cover descent, and
   removal of the fppf input from the M1 signature; direct-flat
   `IntegralModelAtP` migration; exact fixed-model `PGL2/Z_(p)` certificate;
-  connection of that certificate to `standardAdjointIntegralModel`.
+  connection of that certificate to `standardAdjointIntegralModel`; full
+  source-boundary threading through the good-cover, transfer, and M1 witness
+  constructors with Corollary 5.8.6 consumed as an implication.
 - **PRODUCTION SOURCE CHECK PASSES:**
   `GL2AdjointSplitReductive.lean`, `ModularCurveAdjointReductivity.lean`,
   `GL2AdjointFppfCharts.lean`, `GL2AdjointFppfChartV.lean`,
@@ -226,7 +252,8 @@ fixed-model flatness certificate as a substitute for reductivity.
   `ModularCurveLiteralSemantics.lean`, `TargetMAE3Attachment.lean`,
   `TargetMAE3RepresentedBridge.lean`, `TargetMAE3QuotientIndexedBridge.lean`,
   `R1ARegression.lean`, `R2ARegression.lean`, `R7Regression.lean`, and
-  `M1Production.lean`.
+  `M1Production.lean`. The final source-boundary production checks pass for
+  `ModularCurveLiteralSemantics.lean` and `M1Production.lean`.
 - **MODULE BUILD / `.olean` REFRESH PASSES:**
   `GL2AdjointSplitReductive`, `ModularCurveAdjointReductivity`,
   `StandardModularPGL2SplitReductive`, `GL2AdjointFppfCharts`,
@@ -235,9 +262,10 @@ fixed-model flatness certificate as a substitute for reductivity.
   `StandardModularIntegralModels`, `ModularCurveLiteralSemantics`,
   `ActualHodgeMethodI`, `TargetMAE3Attachment`,
   `TargetMAE3RepresentedBridge`, `TargetMAE3QuotientIndexedBridge`, and
-  `M1Production`. The final fixed-`PGL2` constructor-body edit has a focused
-  production source check; its public type is unchanged from the preceding
-  literal-semantics build.
+  `M1Production`. After the source-boundary change,
+  `ModularCurveLiteralSemantics` has a fresh focused `.olean`; `M1Production`
+  has a production source check against it but was not rebuilt after the final
+  source edit because no downstream import requires a fresh root `.olean` yet.
 - **DOWNSTREAM REGRESSION:** no broad regression or retired global audit was
   run. The focused modular dependencies rebuilt while refreshing the two
   production roots.

@@ -317,9 +317,14 @@ open CategoryTheory AlgebraicGeometry
 open ModularCurveLiteralSemantics
 
 variable {p : ℕ} {hp : p.Prime}
+variable (E : GoodEmbeddingBoundary.{0})
 variable (B : ModelGeometryBoundary boundary)
 variable (five_le_p : 5 ≤ p)
 variable (theorem6511b : VasiuTheorem6511b)
+variable (corollary586 : VasiuCorollary586 E)
+variable (reductiveZariskiClosureAtP :
+  E.IsReductiveZariskiClosureWithRespectTo
+    (ModularCurveGoodLattice.context p hp))
 variable (standardDerivedCentralIsogeny :
   ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
 variable (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -352,14 +357,12 @@ variable (coverModel_isICM : B.IsIntegralCanonicalModel
 model, and adelic-level fields fixed.  Its arguments are exactly the remaining
 model-geometry and source-theorem inputs. -/
 noncomputable def modularTransferData :
-    CorrectedPreabelianTransferData p hp boundary
-      standardModularEmbeddingBoundary B :=
-  correctedPreabelianTransferData B five_le_p
-    theorem6511b
-    standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
-    coverModel coverGenericToBaseModel coverNormalization
-    coverNormalization_over coverNormalization_isNormalization
-    coverModel_proEtale coverModel_isICM
+    CorrectedPreabelianTransferData p hp boundary E B :=
+  correctedPreabelianTransferData E B five_le_p theorem6511b corollary586
+    reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+    baseModel_isICM baseTower coverModel coverGenericToBaseModel
+    coverNormalization coverNormalization_over
+    coverNormalization_isNormalization coverModel_proEtale coverModel_isICM
 
 /-- Assemble the twelve proved modular M1 clauses at the exact objects sent
 down the Target-M spine.  The only anti-vacuity inputs left are a nonconstant
@@ -368,26 +371,29 @@ source package remains explicit and is not repackaged as a conclusion. -/
 noncomputable def modularHonestM1Witness
     (sourceData :
       Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData
-        (modularTransferData B five_le_p theorem6511b
-          standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
-          coverModel coverGenericToBaseModel coverNormalization
-          coverNormalization_over coverNormalization_isNormalization
-          coverModel_proEtale coverModel_isICM))
+        (modularTransferData E B five_le_p theorem6511b corollary586
+          reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+          baseModel_isICM baseTower coverModel coverGenericToBaseModel
+          coverNormalization coverNormalization_over
+          coverNormalization_isNormalization coverModel_proEtale
+          coverModel_isICM))
     (tower_nonconstant :
-      (modularTransferData B five_le_p theorem6511b
-        standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
-        coverModel coverGenericToBaseModel coverNormalization
-        coverNormalization_over coverNormalization_isNormalization
-        coverModel_proEtale coverModel_isICM).baseTower.IsNonconstant)
+      (modularTransferData E B five_le_p theorem6511b corollary586
+        reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel coverGenericToBaseModel
+        coverNormalization coverNormalization_over
+        coverNormalization_isNormalization coverModel_proEtale
+        coverModel_isICM).baseTower.IsNonconstant)
     (transfer_nontrivial : sourceData.HasNontrivialTransfer) :
     HonestM1Witness p hp
       (ActualShimuraDatum.ofCorrected
-        (modularTransferData B five_le_p theorem6511b
-          standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
-          coverModel coverGenericToBaseModel coverNormalization
-          coverNormalization_over coverNormalization_isNormalization
-          coverModel_proEtale coverModel_isICM).hodgeCover)
-      standardModularEmbeddingBoundary B where
+        (modularTransferData E B five_le_p theorem6511b corollary586
+          reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
+          baseModel_isICM baseTower coverModel coverGenericToBaseModel
+          coverNormalization coverNormalization_over
+          coverNormalization_isNormalization coverModel_proEtale
+          coverModel_isICM).hodgeCover)
+      E B where
   input := ActualTargetMSpineInput.ofCorrected _ sourceData
   positiveDimension := modularPositiveDimension p hp
   nonemptyRootSystem := modularNonemptyRootSystem

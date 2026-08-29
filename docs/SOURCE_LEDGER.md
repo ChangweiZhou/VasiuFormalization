@@ -2821,3 +2821,34 @@ Final classifications:
   pass for the rational/integral `PGL2` proofs, literal-semantics assumption
   removal, and M1 assembly. No global audit/report or repository-wide build was
   run.
+
+## Revision 5.3 flat model carrier and Corollary 5.8.6 wiring (2026-08-29)
+
+- **Carrier correction.** `IntegralModelAtP` now records direct flatness and
+  an actual generic-fibre isomorphism. It no longer claims reductivity through
+  the legacy weighted-root-generation predicate. The represented
+  `PGL2/Z_(p)` model is part of `FixedStandardIntegralModelAtP` and is consumed
+  directly by the modular adjoint constructor.
+- **Exact source clause.** Va3 Corollary 5.8.6 (source lines 4505--4511) is
+  retained as the universal implication `VasiuCorollary586`: under
+  `p >= max(5, dim(W)/2)`, a good lattice implies a good embedding.
+- **Derived modular conclusion.** On the constructed rank-two context,
+  `goodEmbeddingAtP_of_reductiveZariskiClosure` proves the numerical bound
+  from `5 <= p`, combines the explicit perfect-form theorem with reductivity
+  of the exact Zariski closure, and applies Corollary 5.8.6.
+- **Fitted predicates retired.** The `HEq`-based
+  `StandardModularReductiveClosureAtP`,
+  `StandardModularGoodEmbeddingAtP`, and
+  `standardModularEmbeddingBoundary` declarations are deleted. Production now
+  exposes the source `GoodEmbeddingBoundary`, the corollary, and the exact
+  modular closure premise instead of proving the desired conclusion by
+  reflexivity.
+- **Remaining source boundary.** This change does not formalize genuine SGA 3
+  reductivity. Construction and identification of the represented modular
+  Zariski closure, and source-faithful reductivity of that actual object,
+  remain open. Flatness of fixed `GL2/Z_(p)` is not used as a substitute.
+- **Verification.** The complete good-cover, transfer, and M1 constructor
+  changes pass in one scratch probe. Focused production source checks pass for
+  `ModularCurveLiteralSemantics.lean` and `M1Production.lean`; the literal
+  module has a fresh focused `.olean`. No global audit/report or repository-
+  wide build was run.

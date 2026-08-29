@@ -147,16 +147,20 @@ Constructing Deligne's general canonical-model theory is out of scope for M1.
 The interface and its modular specialization are required; a general internal
 construction is a later project.
 
-### Good embedding is currently stipulated
+### Good-embedding source semantics remain external
 
-`StandardModularGoodEmbeddingAtP` selects the intended context by `HEq` and
-conjoins the desired numerical/reductivity conditions. This is not a formal
-translation of all hypotheses of Va3 5.1, which define a good embedding.
+The former `StandardModularGoodEmbeddingAtP` and
+`StandardModularReductiveClosureAtP` predicates selected the intended context
+by `HEq` and were true by construction. They have been removed. The modular
+constructor now takes a `GoodEmbeddingBoundary`, Va3 Corollary 5.8.6 in its
+universal implication form, and the reductive-Zariski-closure premise at the
+exact constructed embedding and lattice. It combines that premise with the
+proved perfect form and rank-two prime bound to derive good embedding.
 
-The modular path must either formalize those hypotheses or retain a narrow
-external theorem at the fully constructed embedding and lattice. It must not
-derive `VasiuCorollary586` merely by unfolding a definition chosen to match
-its conclusion.
+This is honest source isolation, not full formalization of Va3 5.1 or SGA 3
+reductivity. The next repair must give the external boundary a source-faithful
+meaning at the actual represented closure; it must not reintroduce a tag made
+true by reflexivity.
 
 ### The Va3 antecedent is the theorem
 
@@ -262,6 +266,10 @@ the exact represented `PGL2/Z_(p)` object is connected to
 "reductive" now state the flatness that their proofs actually establish.
 
 ## Stage 3 - Source-Faithful Modular Semantics
+
+**Status: in progress.** The `HEq`-fitted modular predicates are removed and
+Corollary 5.8.6 is consumed as a genuine implication. The reductive-closure
+semantics and generic canonical model remain external.
 
 1. Replace the stipulated good-embedding proposition by an actual
    Shimura-pair embedding, symplectic representation, standard lattice,
@@ -391,15 +399,14 @@ proof.
 
 ## Immediate Mathematical Action
 
-Replace `StandardModularReductiveClosureAtP` and
-`StandardModularGoodEmbeddingAtP`, whose `HEq` clauses only tag the selected
-context. First state the actual modular specialization of Va3 Corollary 5.8.6
-at `ModularCurveGoodLattice.context p hp`: a genuine reductive-Zariski-closure
-theorem for that represented embedding and lattice implies the genuine good-
-embedding conclusion under the rank-two prime bound. Then make
-`correctedGoodHodgeCoverSourceData` consume that source theorem rather than a
-predicate made true by `HEq.rfl`. Do not hide the remaining closure theorem in
-an exact-model tag or identify flatness with reductivity.
+Construct the actual represented Zariski closure of the standard modular
+`GL2` embedding in the integral rank-two similitude group and identify it with
+the fixed `GL2/Z_(p)` model. State the remaining SGA 3 reductivity theorem at
+that exact closure, so the modular `reductiveZariskiClosureAtP` premise is no
+longer a caller-selected semantic proposition. Reuse the now-proved
+`goodEmbeddingAtP_of_reductiveZariskiClosure` implication; do not change its
+conclusion back into an `HEq` tag. Once this exact closure theorem is isolated,
+move to the group/datum/level-indexed generic Shimura scheme.
 
 ## Development Discipline
 

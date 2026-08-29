@@ -29,6 +29,10 @@ The following are no longer frontier items:
 - removal of `IntegralModelAtP.modelReductive` and every production use of the
   legacy `AffineGroupHopf.IsReductive` predicate from the modular Hodge-cover
   path;
+- removal of the `HEq`-fitted modular reductive-closure and good-embedding
+  predicates; the production constructor now applies Va3 Corollary 5.8.6 to
+  the exact constructed context and derives good embedding from perfectness,
+  the prime bound, and an explicit source closure premise;
 - explicit weighted-root-generation proofs for integral `GL2`, integral
   `GL2 x G_m`, integral represented `PGL2`, and rational represented `PGL2`;
 - explicit Laurent presentations of both principal charts of `GL2 -> PGL2`,
@@ -44,23 +48,20 @@ The following are no longer frontier items:
 ## Highest-Leverage Edge
 
 The closest remaining mathematical defect on the modular production path is
-the fitted good-embedding boundary:
+the source meaning of the reductive-closure premise:
 
 ```lean
-StandardModularReductiveClosureAtP ctx :=
-  HEq ctx (ModularCurveGoodLattice.context p hp) ∧ ...
-
-StandardModularGoodEmbeddingAtP ctx :=
-  HEq ctx (ModularCurveGoodLattice.embedding p hp) ∧ ...
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
 ```
 
-These definitions designate the selected context but do not express Va3
-5.8.3 reductivity of its Zariski closure or the hypotheses of Va3 5.1. The
-next proof search should replace them by the actual modular specialization of
-Va3 Corollary 5.8.6: at the constructed rank-two embedding and lattice, a
-source-faithful reductive-closure theorem plus the proved perfectness and
-prime bound yields the source-faithful good-embedding theorem. Flatness of the
-fixed `GL2/Z_(p)` carrier is available, but it is not reductivity.
+The fitted definitions no longer exist. `correctedGoodHodgeCoverSourceData`
+now takes the boundary, the universal Corollary 5.8.6 implication, and this
+premise at the exact modular context; `goodEmbeddingAtP` is derived from them.
+What remains is to construct the represented closure of the standard modular
+embedding, identify it with fixed `GL2/Z_(p)`, and state/prove genuine SGA 3
+reductivity there. Flatness of that fixed carrier is available, but it is not
+reductivity.
 
 ## Remaining Dependency Chain
 
@@ -93,8 +94,9 @@ at the constructed objects.
   ignore its group/datum/level indices.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality
   certificate; `HonestM1Witness` is the relevant gate.
-- The modular good-embedding and reductive-closure predicates currently select
-  the intended contexts by `HEq` and stipulate specialized conditions.
+- The good-embedding conclusion is now derived through Corollary 5.8.6, but
+  `GoodEmbeddingBoundary` still leaves the source-faithful meaning of
+  reductive Zariski closure external.
 
 ## Verification Policy
 
