@@ -71,18 +71,22 @@ The modular branch currently provides:
 6. explicit weighted-root-generation proofs for integral `GL2`, integral
    `GL2 x G_m`, integral represented `PGL2`, and rational represented `PGL2`;
 7. scheme-level fppf descent of smoothness;
-8. a focused-built `M1Production` root;
-9. `modularHonestM1Witness`, which fills twelve modular anti-vacuity clauses
+8. an explicit two-chart Laurent presentation of the represented quotient
+   `GL2 -> PGL2`, finite-cover descent of faithful flatness, and the resulting
+   `StandardAdjointQuotientFppfTheorem`;
+9. a focused-built `M1Production` root;
+10. `modularHonestM1Witness`, which fills twelve modular anti-vacuity clauses
    at the exact objects in `ActualTargetMSpineInput`.
 
-The rational adjoint reductivity source input `R` and all three integral
-reductivity caller inputs have been removed from the modular constructors.
+The rational adjoint fppf input, rational adjoint reductivity source input `R`,
+and all three integral reductivity caller inputs have been removed from the
+modular constructors.
 
-The remaining exact frontier is
-`GL2Adjoint.adjointQuotient.IsFppfSurjective`. Finite presentation is proved.
-A scratch proof also establishes faithful flatness on the lower-left-entry
-chart and after arbitrary base change. The upper-right chart and finite-cover
-descent remain to be proved and promoted.
+The exact frontier is now Stage 2: give the already constructed represented
+`PGL2/Z_(p)` model a fixed production certificate and migrate the modular
+Hodge-cover path away from the legacy `IntegralModelAtP.modelReductive` field.
+This must be a local production-path repair, not a repository-wide terminology
+migration.
 
 ## Confirmed Defects
 
@@ -196,6 +200,8 @@ Current status: the root builds, and the twelve proved clauses are indexed.
 
 ## Stage 1 - Rational Adjoint Quotient
 
+**Status: complete.**
+
 Prove `GL2Adjoint.adjointQuotient.IsFppfSurjective` by showing its coordinate
 map is faithfully flat and finitely presented. The quotient, central kernel,
 dominance, and rational/integral root generation are already constructed.
@@ -212,6 +218,13 @@ Preferred proof shape:
 5. combine faithful flatness with finite presentation and package
    `StandardAdjointQuotientFppfTheorem`;
 6. remove the adjoint fppf theorem input from the modular constructors.
+
+Implemented in `GL2AdjointFppfCharts`, `GL2AdjointFppfChartV`, and
+`GL2AdjointFppfSurjective`. Both principal charts are Laurent extensions,
+their arbitrary base changes are faithfully flat, and
+`Module.FaithfullyFlat.of_faithfullyFlat_cover` gives global faithful
+flatness. Together with finite presentation this constructs the canonical
+theorem now consumed internally by the modular constructors.
 
 ## Stage 2 - Production Model And Reductivity Containment
 
@@ -361,10 +374,13 @@ proof.
 
 ## Immediate Mathematical Action
 
-Prototype the two obligations of
-`GL2Adjoint.adjointQuotient.IsFppfSurjective` in `/private/tmp`. Inspect the
-existing invariant-coordinate presentation before adding any production API.
-Merge only after the entire theorem passes in the probe.
+Prototype a focused fixed-model certificate for the represented integral
+`PGL2` object already constructed in `StandardModularPGL2IntegralModel`. The
+certificate must retain the actual generic-fibre equivalence and flatness
+proof, provide the exact source-indexed reductivity theorem needed by the
+modular constructor, and avoid depending on the legacy
+`IntegralModelAtP.modelReductive` field. Once the carrier passes in a probe,
+migrate only the modular Hodge-cover path and its exact downstream indices.
 
 ## Development Discipline
 

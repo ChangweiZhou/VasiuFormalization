@@ -17,6 +17,7 @@ import RequestProject.Vasiu.StandardModularToricTargetFiniteAdeleCompactness
 import RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness
 import RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness
 import RequestProject.Vasiu.StandardModularM1Nondegeneracy
+import RequestProject.Vasiu.GL2AdjointFppfSurjective
 
 /-!
 # M1 production root
@@ -318,7 +319,6 @@ open ModularCurveLiteralSemantics
 variable {p : ℕ} {hp : p.Prime}
 variable (B : ModelGeometryBoundary boundary)
 variable (five_le_p : 5 ≤ p)
-variable (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem)
 variable (theorem6511b : VasiuTheorem6511b)
 variable (standardDerivedCentralIsogeny :
   ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
@@ -354,7 +354,8 @@ model-geometry and source-theorem inputs. -/
 noncomputable def modularTransferData :
     CorrectedPreabelianTransferData p hp boundary
       standardModularEmbeddingBoundary B :=
-  correctedPreabelianTransferData B five_le_p T theorem6511b
+  correctedPreabelianTransferData B five_le_p
+    theorem6511b
     standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
     coverModel coverGenericToBaseModel coverNormalization
     coverNormalization_over coverNormalization_isNormalization
@@ -367,13 +368,13 @@ source package remains explicit and is not repackaged as a conclusion. -/
 noncomputable def modularHonestM1Witness
     (sourceData :
       Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData
-        (modularTransferData B five_le_p T theorem6511b
+        (modularTransferData B five_le_p theorem6511b
           standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
           coverModel coverGenericToBaseModel coverNormalization
           coverNormalization_over coverNormalization_isNormalization
           coverModel_proEtale coverModel_isICM))
     (tower_nonconstant :
-      (modularTransferData B five_le_p T theorem6511b
+      (modularTransferData B five_le_p theorem6511b
         standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
         coverModel coverGenericToBaseModel coverNormalization
         coverNormalization_over coverNormalization_isNormalization
@@ -381,7 +382,7 @@ noncomputable def modularHonestM1Witness
     (transfer_nontrivial : sourceData.HasNontrivialTransfer) :
     HonestM1Witness p hp
       (ActualShimuraDatum.ofCorrected
-        (modularTransferData B five_le_p T theorem6511b
+        (modularTransferData B five_le_p theorem6511b
           standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
           coverModel coverGenericToBaseModel coverNormalization
           coverNormalization_over coverNormalization_isNormalization

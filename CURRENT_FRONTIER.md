@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.1, reconciled 2026-08-28.
+**Roadmap:** Revision 5.2, reconciled 2026-08-28.
 
 ## Target Status
 
@@ -26,6 +26,11 @@ The following are no longer frontier items:
 - fixed integral `GL2`, `GL2 x G_m`, and represented `PGL2` models;
 - explicit weighted-root-generation proofs for integral `GL2`, integral
   `GL2 x G_m`, integral represented `PGL2`, and rational represented `PGL2`;
+- explicit Laurent presentations of both principal charts of `GL2 -> PGL2`,
+  finite-cover descent of faithful flatness, and the canonical represented
+  adjoint-quotient fppf theorem;
+- removal of the caller-supplied adjoint fppf theorem from the modular
+  constructors and M1 root;
 - the caller-supplied rational adjoint reductivity input `R`;
 - elaboration and focused build of `M1Production`;
 - indexing of the twelve proved modular anti-vacuity clauses into
@@ -33,24 +38,27 @@ The following are no longer frontier items:
 
 ## Highest-Leverage Edge
 
-The closest remaining mathematical input to the modular constructor is:
+The closest remaining mathematical defect on the modular production path is
+the carrier of the integral models:
 
 ```lean
-GL2Adjoint.StandardAdjointQuotientFppfTheorem
+IntegralModelAtP.modelReductive : AffineGroupHopf.IsReductive model
 ```
 
-It asks for faithful flatness and finite presentation of the explicit
-coordinate map of `GL2 -> PGL2`. The quotient, its kernel, its centrality, its
-injective coordinate pullback, and rational/integral root generation are all
-already constructed.
+The field uses the legacy weighted-root-generation predicate under the name
+`IsReductive`. The represented integral `PGL2` object, its flatness, generic
+fibre equivalence, quotient presentation, and explicit root-generation
+mathematics are already constructed, but they are not packaged in a fixed
+production certificate that can replace this field on the modular path.
 
-The next proof search should split the fppf obligation into finite presentation
-and faithful flatness, and use the scalar-torus quotient geometry rather than
-another abstract source token.
+The next proof search should construct that fixed certificate at the exact
+represented `PGL2/Z_(p)` object, include a narrowly indexed SGA 3 reductivity
+source theorem, and migrate only the modular Hodge-cover constructor and its
+dependent indices. A global rename or adapter layer is not this edge.
 
 ## Remaining Dependency Chain
 
-After the fppf quotient theorem, the critical chain is:
+After the production carrier repair, the critical chain is:
 
 1. replace the stipulated modular good-embedding predicate by a
    source-faithful Va3 5.1/5.8 criterion or a narrowly indexed external source

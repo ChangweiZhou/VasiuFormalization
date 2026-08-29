@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.ModularCurveAdjointReductivity
 import RequestProject.Vasiu.ModularCurveHodgeCocharacter
+import RequestProject.Vasiu.GL2AdjointFppfSurjective
 
 /-!
 # The actual modular-curve adjoint datum
@@ -36,19 +37,19 @@ theorem adjointGroup_quotientPresentation :
 /-- Application of the standard `GL₂/Gₘ` quotient theorem to the constructed
 morphism. -/
 theorem adjointGroup_isCentralQuotient
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem) :
-    AffineGroupHopf.Hom.IsCentralQuotient
+    : AffineGroupHopf.Hom.IsCentralQuotient
       GL2Adjoint.centre GL2Adjoint.adjointQuotient :=
-  GL2Adjoint.adjointCentralQuotient T
+  GL2Adjoint.adjointCentralQuotient
+    GL2Adjoint.standardAdjointQuotientFppfTheorem
 
 /-- The reductivity clause required by the public good-Hodge-cover source
 data, derived from the actual `GL₂` root datum and central quotient via the
 exact SGA 3 central-quotient theorem. -/
 theorem adjointGroup_isReductive
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem)
     (R : GL2Adjoint.SGA3AdjointQuotientReductivity) :
     AffineGroupHopf.IsReductive adjointGroup :=
-  GL2Adjoint.pgl2_isReductive T R
+  GL2Adjoint.pgl2_isReductive
+    GL2Adjoint.standardAdjointQuotientFppfTheorem R
 
 /-- The reflex field constructed from the absolute-Galois stabilizer of the
 actual Hodge-cocharacter conjugacy class.  The identification of the

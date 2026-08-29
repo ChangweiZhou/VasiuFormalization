@@ -2,7 +2,7 @@
 
 **Updated:** 2026-08-28
 
-**Authoritative roadmap:** Revision 5.1.
+**Authoritative roadmap:** Revision 5.2.
 
 Read `CURRENT_FRONTIER.md` for the short dependency inventory. The archived
 pre-Revision-5 history is in
@@ -48,21 +48,22 @@ The fixed modular reductivity path also advanced beyond the audit baseline:
   `SGA3AdjointQuotientReductivity` input `R` has been removed from every modular
 constructor.
 
-The rational adjoint quotient fppf proof has also advanced materially in
-`RequestProject/Vasiu/GL2AdjointFppf.lean` and the focused probe
-`/private/tmp/AdjointUChartLocalizationProbe.lean`:
+The rational adjoint quotient fppf source input is now discharged:
 
-- `adjointQuotient_finitePresentation` proves the finite-presentation half;
-- the invariant functions `chartU` and `chartV` satisfy
-  `chartU - chartV = 1`, hence define a two-principal-open cover;
-- the required adjoint-coordinate formulas recover a normalized `GL2` matrix
-  and its explicit inverse on the `chartU` localization;
-- the probe constructs mutually inverse `AU`-algebra maps
-  `BU <-> LaurentPolynomial AU`, proves the reconstructed adjoint point is the
-  localized represented `PGL2` point through the actual quotient projection,
-  and derives `Module.FaithfullyFlat AU BU`;
-- the `U`-chart Laurent equivalence is a passing probe and has not yet been
-  promoted into the production module.
+- `GL2AdjointFppfCharts.lean` promotes the lower-left-entry chart to an
+  explicit Laurent algebra equivalence and proves faithful flatness both on
+  the chart and after arbitrary base change;
+- `GL2AdjointFppfChartV.lean` performs the complementary upper-right-entry
+  normalization, constructs its Laurent equivalence, and proves the same two
+  faithful-flatness statements;
+- `chartU - chartV = 1` makes these principal opens a cover;
+- `GL2AdjointFppfSurjective.lean` applies
+  `Module.FaithfullyFlat.of_faithfullyFlat_cover`, combines the result with
+  `adjointQuotient_finitePresentation`, and constructs
+  `standardAdjointQuotientFppfTheorem`;
+- `ModularCurveAdjointDatum`, `ModularCurveLiteralSemantics`, and
+  `M1Production` now consume that theorem internally. No modular constructor
+  accepts a caller-supplied `StandardAdjointQuotientFppfTheorem`.
 
 `M1Production.modularHonestM1Witness` now indexes the twelve proved modular
 anti-vacuity clauses against the exact dependent objects in
@@ -102,22 +103,22 @@ integral `PGL2`, and M1 assembly root are absent are stale in the current tree.
 
 ## Exact Current Frontier
 
-The nearest unresolved theorem still accepted by the modular constructor is
-`GL2Adjoint.StandardAdjointQuotientFppfTheorem`:
+The nearest unresolved mathematical defect on the modular production path is
+the legacy reductivity field in the integral-model carrier:
 
 ```lean
-GL2Adjoint.adjointQuotient.IsFppfSurjective
+IntegralModelAtP.modelReductive : AffineGroupHopf.IsReductive model
 ```
 
-The finite-presentation half is proved. The exact frontier is the
-faithful-flatness half of the explicit coordinate inclusion. One member of the
-two-chart descent cover is now proved to be a Laurent extension in a passing
-probe; the complementary `chartV` localization and the final finite-cover
-descent remain. Rational and integral reductivity of the represented quotient
-are already proved, so this is the sole unresolved rational adjoint-group
-source input.
+The public predicate is only flat weighted-root generation, not a
+source-faithful reductive-group-scheme notion. The represented integral
+`PGL2/Z_(p)` object, its flatness, its generic-fibre equivalence, its quotient
+presentation, and explicit root-generation mathematics are already present.
+What is missing is a fixed production certificate at that exact object that
+can carry a narrowly indexed SGA 3 reductivity theorem and replace the legacy
+field along the modular Hodge-cover path without forcing a global migration.
 
-After that edge, the shortest dependency path is:
+After that containment edge, the shortest dependency path is:
 
 ```text
 source-faithful good-embedding criterion
@@ -135,15 +136,13 @@ must then be proved rather than retained as permanent inputs.
 
 ## Exact Next Mathematical Action
 
-Promote the passing `chartU` Laurent-equivalence block from
-`/private/tmp/AdjointUChartLocalizationProbe.lean` into the focused production
-module. Then prove the complementary `chartV` localization is a Laurent
-extension, preferably by the column-swap symmetry or by the analogous explicit
-normalization at the upper-right matrix entry. Use
-`chartU_sub_chartV` and `Module.FaithfullyFlat.of_faithfullyFlat_cover` to
-descend faithful flatness to `adjointQuotient.coordRingHom`, combine it with
-`adjointQuotient_finitePresentation`, and construct
-`StandardAdjointQuotientFppfTheorem`.
+Prototype a focused fixed-model certificate for the represented integral
+`PGL2` object in `StandardModularPGL2IntegralModel`. It must preserve the
+actual flatness proof and generic-fibre equivalence, include the exact
+source-indexed reductivity theorem required by the modular path, and avoid the
+legacy `IntegralModelAtP.modelReductive` field. After the complete carrier and
+constructor change passes in a probe, migrate only the modular Hodge-cover
+path and its exact downstream indices.
 
 ## Failed Approaches Worth Remembering
 
@@ -158,11 +157,13 @@ descend faithful flatness to `adjointQuotient.coordRingHom`, combine it with
 - `LaurentPolynomial AU` does not synthesize faithful flatness automatically
   under the chart algebra structure. Use
   `Module.FaithfullyFlat.finsupp (R := AU) Int` explicitly.
-- The tensor-product/base-change transfer from
-  `AU tensor[A] B` to `BU` was the interrupted final probe step. The Laurent
-  equivalence itself passes; resume by packaging the canonical localization
-  equivalence as an `AU`-linear equivalence rather than reopening matrix proof
-  search.
+- The tensor-product/base-change wrapper did not initially synthesize the
+  right tensor algebra. Installing the explicit
+  `Algebra.TensorProduct.rightAlgebra` instance and proving the left algebra
+  map agrees with the chart map closed the goal.
+- On the `chartV` normalization, forcing the inverse coordinate to retain an
+  unsimplified negative sign produced a sign mismatch. Normalize to the
+  positive unit-cancellation identity before assembling the inverse matrix.
 - Base-changing the split-root datum does not automatically transport its
   closed-subgroup generation clause with the current API.
 - The full product of finite local integer rings did not synthesize
@@ -177,17 +178,20 @@ descend faithful flatness to `adjointQuotient.coordRingHom`, combine it with
 ## Verification Boundary
 
 - **PROBE PASSES:** rational `PGL2` split-root proof, rational reductivity
-  wiring, full literal-semantics `R` removal, indexed M1 assembly, both inverse
-  normalized-matrix identities, the complete `chartU` Laurent algebra
-  equivalence, quotient-coefficient compatibility, and faithful flatness of
-  `BU` over `AU`.
+  wiring, full literal-semantics `R` removal, indexed M1 assembly, both
+  normalized-chart matrix inverses, both Laurent algebra equivalences, both
+  chart faithful-flatness proofs after base change, finite-cover descent, and
+  removal of the fppf input from the M1 signature.
 - **PRODUCTION SOURCE CHECK PASSES:**
   `GL2AdjointSplitReductive.lean`, `ModularCurveAdjointReductivity.lean`,
-  `ModularCurveLiteralSemantics.lean`, `M1Production.lean`, and the current
-  finite-presentation/adjoint-formula portion of `GL2AdjointFppf.lean`.
+  `GL2AdjointFppfCharts.lean`, `GL2AdjointFppfChartV.lean`,
+  `GL2AdjointFppfSurjective.lean`, `ModularCurveAdjointDatum.lean`,
+  `ModularCurveLiteralSemantics.lean`, and `M1Production.lean`.
 - **MODULE BUILD / `.olean` REFRESH PASSES:**
   `GL2AdjointSplitReductive`, `ModularCurveAdjointReductivity`,
-  `ModularCurveLiteralSemantics`, `StandardModularPGL2SplitReductive`, and
+  `StandardModularPGL2SplitReductive`, `GL2AdjointFppfCharts`,
+  `GL2AdjointFppfChartV`, `GL2AdjointFppfSurjective`,
+  `ModularCurveAdjointDatum`, `ModularCurveLiteralSemantics`, and
   `M1Production`.
 - **DOWNSTREAM REGRESSION:** no broad regression or retired global audit was
   run. The focused modular dependencies rebuilt while refreshing the two

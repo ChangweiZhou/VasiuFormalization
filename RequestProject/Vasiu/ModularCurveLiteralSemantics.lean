@@ -83,8 +83,8 @@ theorem trivialH_fails_literal_axioms :
       simpa [SatisfiesSV2, ModularCurveShimura.representedHodgeMatrix_trivialH]
         using h.2.1)
 
-/-- The concrete modular Shimura-pair predicate.  The adjoint clause is
-indexed by the exact fppf quotient input and by the constructed factorization
+/-- The concrete modular Shimura-pair predicate.  The adjoint clause records
+the internally proved fppf quotient theorem and the constructed factorization
 of the actual Hodge morphism through `GL₂ → PGL₂`; reductivity is proved
 directly from the represented split root datum. -/
 def IsShimuraPair (G : AffineGroupHopf ℚ) : Datum → Prop
@@ -202,17 +202,17 @@ theorem quotient_mapsDatum :
     boundary.MapsDatum GL2Adjoint.adjointQuotient .cover .adjoint :=
   ⟨HEq.rfl, ModularCurveShimura.adjointH_factorization⟩
 
-theorem adjoint_isShimuraPair
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem) :
+theorem adjoint_isShimuraPair :
     boundary.IsShimuraPair ModularCurveShimura.adjointGroup .adjoint :=
-  ⟨rfl, ⟨T⟩, GL2Adjoint.pgl2_isReductive_explicit,
+  ⟨rfl, ⟨GL2Adjoint.standardAdjointQuotientFppfTheorem⟩,
+    GL2Adjoint.pgl2_isReductive_explicit,
     ModularCurveShimura.adjointH_factorization, h_satisfies_literal_axioms⟩
 
-theorem adjoint_isAdjointAbelianType
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem) :
+theorem adjoint_isAdjointAbelianType :
     boundary.IsAdjointAbelianType ModularCurveShimura.adjointGroup .adjoint :=
-  ⟨adjoint_isShimuraPair T, rfl, ⟨T⟩,
-    ModularCurveShimura.adjointGroup_isCentralQuotient T⟩
+  ⟨adjoint_isShimuraPair, rfl,
+    ⟨GL2Adjoint.standardAdjointQuotientFppfTheorem⟩,
+    ModularCurveShimura.adjointGroup_isCentralQuotient⟩
 
 /-- The distinct toric target has literal modular Shimura semantics. Its
 represented group is structurally identified with the fixed standard
@@ -238,14 +238,12 @@ theorem targetToAdjoint_mapsDatum :
 construction uses the literal SV predicates, represented `PGL₂`, constructed
 quotient, and computed reflex-field operation above.  It does not require a
 good Hodge cover or the later universal derived-isogeny family. -/
-noncomputable def actualAdjointDatum
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem) :
-    ActualShimuraDatum where
+noncomputable def actualAdjointDatum : ActualShimuraDatum where
   boundary := boundary
   group := ModularCurveShimura.adjointGroup
   datum := .adjoint
-  isShimuraPair := adjoint_isShimuraPair T
-  isAdjointAbelianType := adjoint_isAdjointAbelianType T
+  isShimuraPair := adjoint_isShimuraPair
+  isAdjointAbelianType := adjoint_isAdjointAbelianType
 
 theorem reflexField_eq_rat (X : Datum) :
     boundary.reflexField X = ReflexNumberField.rat :=
@@ -276,14 +274,12 @@ noncomputable def basePrime (p : ℕ) (hp : p.Prime) :
 Shimura semantics are the fixed construction above; callers choose only the
 still-open good-embedding boundary. -/
 noncomputable def targetMResidualBoundary
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem)
     (E : GoodEmbeddingBoundary) : TargetMResidualBoundary :=
-  TargetMResidualBoundary.ofActual (actualAdjointDatum T) E
+  TargetMResidualBoundary.ofActual actualAdjointDatum E
 
 @[simp] theorem targetMResidualBoundary_shimuraDatum
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem)
     (E : GoodEmbeddingBoundary) :
-    (targetMResidualBoundary T E).shimuraDatum = boundary := rfl
+    (targetMResidualBoundary E).shimuraDatum = boundary := rfl
 
 /-! ## Direct modular good-Hodge-cover supplier -/
 
@@ -788,7 +784,6 @@ predicate. -/
 noncomputable def correctedGoodHodgeCoverSourceData
     {p : ℕ} {hp : p.Prime}
     (five_le_p : 5 ≤ p)
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem)
     (theorem6511b : VasiuTheorem6511b) :
     CorrectedGoodHodgeCoverSourceData p hp boundary
       standardModularEmbeddingBoundary where
@@ -800,15 +795,17 @@ noncomputable def correctedGoodHodgeCoverSourceData
     IsWeilRestrictionOf.identity ModularCurveShimura.adjointGroup
   coverGroup := ModularCurveShimura.rationalGroup
   coverDatum := .cover
-  adjointIsShimuraPair := adjoint_isShimuraPair T
-  adjointIsAdjointAbelianType := adjoint_isAdjointAbelianType T
+  adjointIsShimuraPair := adjoint_isShimuraPair
+  adjointIsAdjointAbelianType := adjoint_isAdjointAbelianType
   coverIsShimuraPair := cover_isShimuraPair
   coverIsHodgeType := cover_isHodgeType
   coverToAdjoint := GL2Adjoint.adjointQuotient
   coverToAdjoint_mapsDatum := quotient_mapsDatum
   coverCentre := GL2Adjoint.centre
   coverCentre_isCentral := GL2Adjoint.centre_isCentral
-  coverToAdjoint_isCentralQuotient := GL2Adjoint.adjointCentralQuotient T
+  coverToAdjoint_isCentralQuotient :=
+    GL2Adjoint.adjointCentralQuotient
+      GL2Adjoint.standardAdjointQuotientFppfTheorem
   coverDerived := ModularCurveDerived.specialLinear
   derivedIsogeny := fun A =>
     ⟨Classical.choose (theorem6511b A), Classical.choose_spec (theorem6511b A)⟩
@@ -860,7 +857,6 @@ noncomputable def correctedPreabelianTransferData
     {p : ℕ} {hp : p.Prime}
     (B : ModelGeometryBoundary boundary)
     (five_le_p : 5 ≤ p)
-    (T : GL2Adjoint.StandardAdjointQuotientFppfTheorem)
     (theorem6511b : VasiuTheorem6511b)
     (standardDerivedCentralIsogeny :
       ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
@@ -891,7 +887,7 @@ noncomputable def correctedPreabelianTransferData
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel) :
     CorrectedPreabelianTransferData p hp boundary
       standardModularEmbeddingBoundary B where
-  hodgeCover := correctedGoodHodgeCoverSourceData five_le_p T theorem6511b
+  hodgeCover := correctedGoodHodgeCoverSourceData five_le_p theorem6511b
   targetGroup := ModularCurveToricTarget.group
   targetDatum := .target
   targetIsShimuraPair := target_isShimuraPair
