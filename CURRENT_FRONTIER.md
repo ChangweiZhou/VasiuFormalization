@@ -98,8 +98,11 @@ identity, both coroot-conjugation identities, and the opposite-root Gauss
 decomposition on `D(1 + uv)` are now constructed and transported to the exact
 closure fibre. Every arbitrary determinant-one point whose upper-left entry
 is a unit also has the explicit `U⁻ T U⁺` factorization at those exact
-indices. What remains is the coordinate-localization/open-and-dense big-cell
-theorem, a complete source-faithful rank-one criterion and genuine
+indices. The actual principal localization of the represented `SL2`
+coordinate algebra at that upper-left entry is now explicitly equivalent to
+`K[l,t,t⁻¹,u]`, and this equivalence is transported to the named exact
+closure-fibre determinant-one subgroup. What remains is schematic density of
+that principal open, a complete source-faithful rank-one criterion and genuine
 reductivity theorem, transport of that conclusion back to the integral
 closure, and an honest connection to the boundary premise. Flatness,
 smoothness, connectedness, fibre identification, and pointwise big-cell

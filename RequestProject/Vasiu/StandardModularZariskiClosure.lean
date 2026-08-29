@@ -1006,6 +1006,7 @@ end ClosureFibreRoots
 namespace ClosureFibreBigCellCoordinate
 
 set_option maxHeartbeats 1000000
+set_option synthInstance.maxHeartbeats 200000
 
 variable (p : ℕ) (hp : p.Prime)
 variable (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K]
@@ -1014,23 +1015,31 @@ noncomputable local instance : Algebra (input p hp).R K := by
   change Algebra (IntLocalizedAt p hp) K
   infer_instance
 
-/-- The coordinate equivalence between standard represented `SL₂/K` and the
-actual determinant-one subgroup in the exact modular closure fibre. -/
+/-- The coordinate algebra of the exact determinant-one subgroup, written
+directly as the quotient by the determinant-kernel Hopf ideal transported
+through the actual closure-fibre equivalence. -/
+abbrev Coord :=
+  ((closureData p hp).closureGroup.baseChange K).Coord ⧸
+    Ideal.map
+      (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+      (StandardGL2RankOne.specialLinear K).ideal.toIdeal
+
+/-- The quotient-coordinate equivalence defining the exact transported
+determinant-one subgroup, stated directly on its mapped Hopf ideal. -/
 noncomputable def specialLinearCoordEquiv :
     (StandardGL2RankOne.specialLinear K).toAffineGroup.Coord ≃ₐ[K]
-      (closureFibreSpecialLinear p hp K).toAffineGroup.Coord := by
-  change (StandardGL2RankOne.specialLinear K).toAffineGroup.Coord ≃ₐ[K]
-    (AffineGroupHopf.ClosedSubgroup.transport
-      (closureFibreEquiv p hp K).symm
-      (StandardGL2RankOne.specialLinear K)).toAffineGroup.Coord
-  exact AffineGroupHopf.ClosedSubgroup.transportQuotientEquiv
-    (closureFibreEquiv p hp K).symm
-    (StandardGL2RankOne.specialLinear K)
+      Coord p hp K := by
+  apply Ideal.quotientEquivAlg
+    (StandardGL2RankOne.specialLinear K).ideal.toIdeal
+    (Ideal.map
+      (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+      (StandardGL2RankOne.specialLinear K).ideal.toIdeal)
+    (closureFibreEquiv p hp K).symm.toAlgEquiv
+  rfl
 
 /-- The upper-left coordinate on the exact transported determinant-one
 subgroup. -/
-noncomputable def upperLeft :
-    (closureFibreSpecialLinear p hp K).toAffineGroup.Coord :=
+noncomputable def upperLeft : Coord p hp K :=
   specialLinearCoordEquiv p hp K
     (StandardGL2RankOne.BigCellCoordinate.upperLeft K)
 
@@ -1040,11 +1049,13 @@ noncomputable def localizationEquiv :
     Localization.Away (StandardGL2RankOne.BigCellCoordinate.upperLeft K) ≃ₐ[K]
       Localization.Away (upperLeft p hp K) := by
   apply IsLocalization.algEquivOfAlgEquiv
+    (M := Submonoid.powers
+      (StandardGL2RankOne.BigCellCoordinate.upperLeft K))
+    (T := Submonoid.powers (upperLeft p hp K))
     (Localization.Away (StandardGL2RankOne.BigCellCoordinate.upperLeft K))
     (Localization.Away (upperLeft p hp K))
     (specialLinearCoordEquiv p hp K)
-  rw [Submonoid.map_powers]
-  rfl
+  rw [Submonoid.map_powers, upperLeft]
 
 /-- The principal big-cell coordinate theorem at the exact dependent modular
 closure-fibre index:
@@ -1054,6 +1065,26 @@ noncomputable def bigCellAlgEquiv :
       StandardGL2RankOne.BigCellCoordinate.BC K :=
   (localizationEquiv p hp K).symm.trans
     (StandardGL2RankOne.BigCellCoordinate.bigCellAlgEquiv K)
+
+/-- The mapped-ideal quotient above is definitionally the coordinate algebra
+of the named determinant-one subgroup at the exact closure-fibre index. -/
+theorem coord_eq_closureFibreSpecialLinear :
+    Coord p hp K =
+      (closureFibreSpecialLinear p hp K).toAffineGroup.Coord := by
+  rfl
+
+/-- The upper-left coordinate in the coordinate algebra of the named exact
+closure-fibre determinant-one subgroup. -/
+noncomputable def closureFibreUpperLeft :
+    (closureFibreSpecialLinear p hp K).toAffineGroup.Coord :=
+  upperLeft p hp K
+
+/-- The principal big-cell coordinate theorem with the named exact dependent
+closure-fibre subgroup in its type. -/
+noncomputable def closureFibreBigCellAlgEquiv :
+    Localization.Away (closureFibreUpperLeft p hp K) ≃ₐ[K]
+      StandardGL2RankOne.BigCellCoordinate.BC K :=
+  bigCellAlgEquiv p hp K
 
 end ClosureFibreBigCellCoordinate
 

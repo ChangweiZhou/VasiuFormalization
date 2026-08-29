@@ -4,8 +4,11 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOCK_DIR="$ROOT_DIR/.codex-runs/vasiu-target-m-runner.lock"
+LOG_FILE="$ROOT_DIR/.codex-runs/vasiu-target-m-runner.log"
 DEFAULT_INTERVAL_SECONDS=0
+DEFAULT_FAILURE_RETRY_SECONDS=15
 INTERVAL_SECONDS="${VASIU_RUNNER_INTERVAL_SECONDS:-$DEFAULT_INTERVAL_SECONDS}"
+FAILURE_RETRY_SECONDS="${VASIU_RUNNER_FAILURE_RETRY_SECONDS:-$DEFAULT_FAILURE_RETRY_SECONDS}"
 ONCE=0
 
 usage() {
@@ -18,6 +21,8 @@ project checkout.
 
 Environment:
   VASIU_RUNNER_INTERVAL_SECONDS  Delay between repeat cycles (default: 0).
+  VASIU_RUNNER_FAILURE_RETRY_SECONDS
+                                 Delay after a failed cycle (default: 15).
 EOF
 }
 
@@ -49,6 +54,11 @@ done
   exit 2
 }
 
+[[ "$FAILURE_RETRY_SECONDS" =~ ^[0-9]+$ ]] || {
+  echo "failure retry interval must be a non-negative integer number of seconds" >&2
+  exit 2
+}
+
 command -v codex >/dev/null || {
   echo "codex CLI is required but was not found on PATH" >&2
   exit 127
@@ -73,13 +83,29 @@ If the current closure edge is closed, replace the arbitrary genericShimuraVarie
 
 At the end of this cycle, update TASK_STATE.md with mathematical progress, the exact theorem/frontier, failed approaches worth remembering, verification level, and the exact next mathematical action. Update other authoritative files only for real mathematical changes. Commit only at a genuine mathematical checkpoint. Do not create .codex-runs/TARGET_M_COMPLETE unless Target M and its required dependency chain are actually complete and verified. Create .codex-runs/NEEDS_USER only when information or action genuinely available only from the user is required. Otherwise create neither marker. Do not ask whether to continue; leave recoverable progress at the ordinary stopping point.'
 
+log_line() {
+  printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')" "$*" | tee -a "$LOG_FILE"
+}
+
 run_cycle() {
-  printf '\n[%s] Starting one Vasiu Target M continuation cycle\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')"
-  (
+  local cycle_status
+
+  log_line "Starting one Vasiu Target M continuation cycle"
+  if (
     cd "$ROOT_DIR"
     codex exec -C "$ROOT_DIR" -s workspace-write "$RUNNER_PROMPT"
-  )
-  printf '[%s] Cycle finished\n' "$(date '+%Y-%m-%d %H:%M:%S %Z')"
+  ) 2>&1 | tee -a "$LOG_FILE"; then
+    cycle_status=0
+  else
+    cycle_status=${PIPESTATUS[0]}
+  fi
+
+  if ((cycle_status == 0)); then
+    log_line "Cycle finished successfully"
+  else
+    log_line "Cycle failed with exit status $cycle_status"
+  fi
+  return "$cycle_status"
 }
 
 if [[ "${VASIU_CAFFEINATE_ACTIVE:-0}" != 1 ]]; then
@@ -88,7 +114,9 @@ if [[ "${VASIU_CAFFEINATE_ACTIVE:-0}" != 1 ]]; then
   if ((ONCE)); then
     child_args=(--once "${child_args[@]}")
   fi
-  exec caffeinate -dimsu -- "$0" "${child_args[@]}"
+  # Execute through Bash because macOS background services may reject direct
+  # execution of scripts located under Downloads with status 126.
+  exec caffeinate -dimsu -- /bin/bash "$0" "${child_args[@]}"
 fi
 
 # Acquire the lock only in the caffeinate child. The parent execs into
@@ -96,26 +124,70 @@ fi
 # its own inherited lock as a second runner.
 mkdir -p "$(dirname "$LOCK_DIR")"
 if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-  echo "another Vasiu Target M shell runner is already active: $LOCK_DIR" >&2
-  exit 1
+  lock_pid=""
+  if [[ -r "$LOCK_DIR/pid" ]]; then
+    read -r lock_pid < "$LOCK_DIR/pid" || true
+  fi
+
+  if [[ "$lock_pid" =~ ^[0-9]+$ ]] && kill -0 "$lock_pid" 2>/dev/null; then
+    echo "another Vasiu Target M shell runner is already active (PID $lock_pid)" >&2
+    exit 1
+  fi
+
+  echo "removing stale Vasiu Target M runner lock${lock_pid:+ for PID $lock_pid}" >&2
+  rm -f "$LOCK_DIR/pid"
+  rmdir "$LOCK_DIR" 2>/dev/null || {
+    echo "could not remove stale runner lock: $LOCK_DIR" >&2
+    exit 1
+  }
+  mkdir "$LOCK_DIR" || {
+    echo "could not acquire runner lock after stale-lock cleanup: $LOCK_DIR" >&2
+    exit 1
+  }
 fi
-trap 'rm -rf "$LOCK_DIR"' EXIT INT TERM
 
 printf '%s\n' "$$" > "$LOCK_DIR/pid"
 
+cleanup_lock() {
+  local lock_pid=""
+
+  if [[ -r "$LOCK_DIR/pid" ]]; then
+    read -r lock_pid < "$LOCK_DIR/pid" || true
+  fi
+  if [[ "$lock_pid" == "$$" ]]; then
+    rm -f "$LOCK_DIR/pid"
+    rmdir "$LOCK_DIR" 2>/dev/null || true
+  fi
+}
+
+trap cleanup_lock EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+trap 'exit 129' HUP
+
+log_line "Runner started with PID $$; success interval ${INTERVAL_SECONDS}s; failure retry ${FAILURE_RETRY_SECONDS}s"
+
 if ((ONCE)); then
-  run_cycle
-  exit 0
+  if run_cycle; then
+    exit 0
+  else
+    exit $?
+  fi
 fi
 
 while :; do
-  run_cycle
-  if ((INTERVAL_SECONDS > 0)); then
-    printf '[%s] Sleeping %s seconds before the next cycle\n' \
-      "$(date '+%Y-%m-%d %H:%M:%S %Z')" "$INTERVAL_SECONDS"
-    sleep "$INTERVAL_SECONDS"
+  if run_cycle; then
+    if ((INTERVAL_SECONDS > 0)); then
+      log_line "Sleeping $INTERVAL_SECONDS seconds before the next cycle"
+      sleep "$INTERVAL_SECONDS"
+    else
+      log_line "Starting the next cycle immediately"
+    fi
   else
-    printf '[%s] Starting the next cycle immediately\n' \
-      "$(date '+%Y-%m-%d %H:%M:%S %Z')"
+    cycle_status=$?
+    log_line "Retrying after failure in $FAILURE_RETRY_SECONDS seconds (exit status $cycle_status)"
+    if ((FAILURE_RETRY_SECONDS > 0)); then
+      sleep "$FAILURE_RETRY_SECONDS"
+    fi
   fi
 done

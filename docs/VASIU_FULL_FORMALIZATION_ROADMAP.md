@@ -1,16 +1,15 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.3, updated 2026-08-29.** This revision incorporates the
-read-only spine audits through `15b7da4` and a fresh production-import-graph
-rescan, then records completion of the rational fppf quotient and modular
-integral-carrier containment edges. Audit documents are evidence, not
-executable instructions.
+**Revision 5.4, updated 2026-08-29.** This revision incorporates the read-only
+re-scan at `dceb86d`, separates the live mathematical path from K-CERT risk
+discovery, and replaces broad stage descriptions with signature-gated exits.
+Audit documents are evidence, not executable instructions.
 
-The implementation order is deliberately dependency driven. Finish the
-already advanced adjoint-quotient fppf theorem before beginning a broad
-semantic migration; then repair only the modular production carriers needed
-to construct the Va3 source package. Repository-wide renaming, release
-packaging, and independent-library repair follow the mathematical milestone.
+The implementation order is dependency driven. The critical path removes
+live modular production assumptions in order; a bounded risk-discovery lane
+tests the genuinely uncertain Va3 component geometry without counting a toy
+result as theorem progress. Repository-wide renaming, release packaging, and
+independent-library repair follow the mathematical milestone.
 
 ## Objective And Scope
 
@@ -32,6 +31,10 @@ M2-DH is not started. The current architecture still takes the base Hodge-type
 ICM as input and therefore does not formalize Kisin's Hodge-type existence
 theorem.
 
+`M1` is never permission to create `.codex-runs/TARGET_M_COMPLETE`. That
+marker is reserved for `M2-DH`, including its required dependency chain and
+focused verification. M1 completion is recorded as its own project milestone.
+
 ## Target Taxonomy
 
 | target | meaning | state |
@@ -42,10 +45,27 @@ theorem.
 | **M1** | First honest nondegenerate modular `A1` invocation | open |
 | **M2-DH** | Certified `D_n^H`, `n >= 4`, application | not started |
 
+Two progress counts must always be displayed together:
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
+
+The first ratio is not a completion percentage. One remaining witness input
+contains the whole seventeen-field source theorem, so reporting `12 / 14`
+without `0 / 17` is materially misleading.
+
 ## Completion Discipline
 
 A theorem counts only when `M1Production.lean` uses it to remove a named input
 or fill a field of the final witness at the exact dependent indices.
+
+Every active gate has a signature exit. A gate is open while its named premise
+remains a caller parameter, is moved into another aggregate structure, or can
+still be changed by an arbitrary boundary choice. Helper theorems and source
+mathematics are necessary progress, but they do not close the gate until the
+production signature consumes them.
 
 The following do not count as M1 progress:
 
@@ -59,6 +79,46 @@ The following do not count as M1 progress:
 The retired global audit/report subsystem remains retired. Current status is
 maintained in `TASK_STATE.md`, `CURRENT_FRONTIER.md`, this roadmap, and the
 source ledger. Focused builds are evidence for the named module only.
+
+## External Theorem Policy
+
+M1 may use a narrowly stated classical source theorem without formalizing its
+published proof only when that theorem already exists in a trusted imported
+library or is proved in project code, and its conclusion is indexed by the
+actual modular group, datum, reflex field, level, prime, and represented
+scheme. An arbitrary scheme-valued function, caller-selected proposition, or
+structure parameter whose field is the desired conclusion does not discharge
+the theorem.
+
+For the modular canonical model, an acceptable imported theorem must produce
+the actual model together with generic-fibre or complex-quotient
+identification, Hecke equivariance, special-pair reciprocity, and uniqueness
+up to unique isomorphism. The modular production caller may consume that fixed
+theorem; it may not choose the model or its characterizing predicate.
+
+## Parallel K-CERT Risk Discovery
+
+K-CERT contains the largest uncertainty, so one bounded feasibility spike is
+required before committing to its full implementation. This lane measures
+risk and never advances a production gate by itself.
+
+The spike must exercise a characteristic load-bearing pattern, not merely a
+generic `Scheme.pullback` toy. The repository already proves actual fppf
+pullback and smoothness descent, so repeating that pattern would not measure
+the hard part of `SFF`. The preferred first spike is the selected-component
+surjectivity pattern underlying
+`Va3SelectedSourceComponentFaithfulFlatness`: state the exact hypotheses on a
+smooth source model, represented connected components, component cover, and
+Hecke transitivity that force the chosen component to meet the special fibre,
+then prove the resulting structure morphism surjective or identify the exact
+missing source theorem. A representative affine Mumford quotient matching
+the fields of `Q` is the fallback spike.
+
+The spike is limited to two focused probe cycles. Its output is a passing
+lemma, or a precise missing theorem/API statement with elaboration evidence.
+It must not create `Va3Lemma623SourceData`, add a source assumption, or be
+reported as one of the seventeen fields. Exact modular `SFF` remains
+dependency-blocked until `E`, `C`, and `I` exist.
 
 ## Current Verified Surface
 
@@ -80,7 +140,9 @@ The modular branch currently provides:
    `StandardAdjointQuotientFppfTheorem`;
 9. a focused-built `M1Production` root;
 10. `modularHonestM1Witness`, which fills twelve modular anti-vacuity clauses
-   at the exact objects in `ActualTargetMSpineInput`.
+    at the exact objects in `ActualTargetMSpineInput`, while its remaining
+    source input still contains all seventeen unproved
+    `Va3Lemma623SourceData` fields.
 
 The rational adjoint fppf input, rational adjoint reductivity source input `R`,
 and all three integral reductivity caller inputs have been removed from the
@@ -219,7 +281,9 @@ production path.
 4. Never claim that a source-data conclusion has been derived while it remains
    a field.
 
-Current status: the root builds, and the twelve proved clauses are indexed.
+Current status: the root builds, twelve of fourteen anti-vacuity clauses are
+indexed, and zero of seventeen modular source fields are proved. These counts
+must remain adjacent in status reporting.
 
 ## Stage 1 - Rational Adjoint Quotient
 
@@ -279,38 +343,71 @@ the exact represented `PGL2/Z_(p)` object is connected to
 
 ## Stage 3 - Source-Faithful Modular Semantics
 
-**Status: in progress.** The `HEq`-fitted modular predicates are removed,
-Corollary 5.8.6 is consumed as a genuine implication, and the represented
-rank-two closure is identified with fixed `GL2/Z_(p)`, and both opposite roots
-factor through the actual determinant-one subgroup in every exact closure
-fibre. The represented coroot and Weyl/coroot identity are also proved there
-at all commutative algebra-valued points, together with both weight-`±2`
-coroot-conjugation identities and the opposite-root Gauss decomposition on
-`D(1 + uv)`, plus arbitrary-point `U⁻ T U⁺` factorization on the upper-left-
-entry unit locus. Genuine reductivity of that exact object, its
-connection to the
-boundary premise, and the generic canonical model remain external.
+Stage 3 is split into four gates. Rank-one lemmas are progress toward Gate 3A;
+they are not themselves evidence that Gates 3A or 3B have closed.
 
-1. Replace the stipulated good-embedding proposition by an actual
-   Shimura-pair embedding, symplectic representation, standard lattice,
-   perfect form, integral closure identification, and the exact Va3 5.1/5.8.6
-   criterion, or by a fully indexed external theorem at those constructed
-   objects.
-2. Obtain the generic Shimura scheme from the actual modular group, datum,
-   reflex field, prime, and finite-adelic level. Its interface must include the
-   generic-fibre comparison, Hecke equivariance, special-pair reciprocity, and
-   uniqueness up to unique isomorphism.
-3. Fix one healthy-regular test class on this path and prove its restriction
-   compatibility instead of allowing each boundary to select a class.
-4. Strengthen Weil restriction to a natural equivalence when the nonidentity
-   case becomes a production dependency.
+### Gate 3A - Genuine Reductivity Of The Exact Closure
 
-The current CM and point-set tower modules are supporting mathematics, not a
-scheme-level canonical model.
+**Status: in progress.** The `HEq`-fitted predicates are removed, and the
+represented rank-two closure is identified with fixed `GL2/Z_(p)`. Its
+flatness, smoothness, connected field fibres, represented `SL2`, opposite
+roots, coroot, Weyl/coroot and weight relations, Gauss decomposition, and
+principal big-cell coordinate localization are proved at the exact dependent
+indices.
 
-For M1, a narrowly indexed external theorem for the classical modular
-canonical model is acceptable. A general internal construction of Deligne's
-canonical-model theory or Kisin's Hodge-type existence theorem is not required.
+Complete the determinant-kernel domain and schematic-density argument, then
+apply a source-faithful split rank-one or SGA 3 criterion. The conclusion must
+be an honest reductive-group-scheme statement for
+`StandardModularZariskiClosure.closureData p hp |>.closureGroup`; it may not be
+the legacy weighted-root-generation predicate or a proposition made true by
+construction.
+
+Exit: a focused theorem proves genuine reductivity of the exact represented
+integral closure. Flatness, smoothness, connected fibres, and pointwise
+factorization do not satisfy this exit separately or jointly.
+
+### Gate 3B - Good-Embedding Caller Elimination
+
+Consume Gate 3A through the actual Va3 5.8.3/Corollary 5.8.6 route at
+`ModularCurveGoodLattice.context p hp`. Keep the proved standard lattice,
+perfect form, integral closure identification, and numerical prime bound at
+their exact indices.
+
+Exit: `reductiveZariskiClosureAtP` has disappeared from
+`M1Production.modularTransferData`, `modularHonestM1Witness`, and every modular
+producer signature, and has not moved into `GoodEmbeddingBoundary` or another
+aggregate input. Corollary 5.8.6 consumes the proved closure theorem.
+
+### Gate 3C - Actual Modular Generic Canonical Model
+
+Obtain the generic Shimura scheme from the actual modular group, datum, reflex
+field, prime, and finite-adelic level. Its interface must include the
+generic-fibre or complex-quotient comparison, Hecke equivariance, special-pair
+reciprocity, and uniqueness up to unique isomorphism. The current CM and
+point-set tower modules are supporting mathematics, not this scheme-level
+canonical model.
+
+For M1, the fixed theorem may be a narrowly indexed trusted classical modular
+canonical-model theorem under the external theorem policy above. A general
+internal construction of Deligne's canonical-model theory is not required.
+
+Exit: changing `ModelGeometryBoundary.genericShimuraVariety` cannot change the
+generic scheme used by the modular M1 path.
+
+### Gate 3D - Arbitrary Boundary Removal
+
+Fix the modular healthy-regular test class and its restriction compatibility.
+Replace caller-selected `GoodEmbeddingBoundary` and `ModelGeometryBoundary`
+values on the modular path with the exact theorems and objects from Gates
+3A-3C. Likewise consume fixed formal statements of Va3 Theorem 6.5.1.1(b),
+Corollary 5.8.6, and the standard `SL2 -> PGL2` central isogeny rather than
+leaving them as arbitrary production parameters. Strengthen Weil restriction
+to a natural equivalence only when the nonidentity case becomes a dependency.
+
+Exit: the modular production signature has no arbitrary `E` or `B` boundary
+argument and no caller-selected replacement carrying the same choices. Any
+remaining source theorem is fixed, fully indexed, and satisfies the external
+theorem policy.
 
 ## Stage 4 - Base/Cover Geometry And Tower
 
@@ -330,15 +427,30 @@ Reuse `HeckeICM.EquivariantIntegralCanonicalModelData` and its
 
 Constant towers remain valid probes but cannot satisfy M1.
 
+Exit: the base model, cover model, normalization, pro-etale cover, ICM proofs,
+and tower are produced internally from the fixed modular data. The corresponding
+`baseModel`, `baseTower`, `coverModel`, normalization, pro-etale, and ICM
+arguments have disappeared from the modular production caller. At least one
+tower transition is proved nonisomorphic.
+
 ## Stage 5 - Modular Va3 Source Construction
 
 Create one focused production module, provisionally
 `RequestProject/Vasiu/ModularVa3SourceData.lean`, only after the upstream
-objects are stable. Construct the seventeen fields in the order listed above.
-The first active construction chain is `E -> C -> I -> A -> K -> Q`. Reuse the
-existing normalization, component, descent, compact-quotient, Hecke, and
-ICM-transport lemmas, but do not add a package unless it removes one source
-field.
+objects are stable. Do not construct the aggregate source package first.
+Proceed through the actual dependency graph:
+
+1. construct `E -> C -> I -> A -> K`;
+2. construct the effective descent and quotient chain `Q -> H -> R -> P`;
+3. prove `hrestrict`, `N`, `SFF`, `T`, `G`, and `F` at those exact indices;
+4. derive `hp2` immediately from `5 <= p`;
+5. leave `V` to Stage 6, where its global comparison prerequisites are proved.
+
+Wire each declaration into the focused producer as soon as its exact field is
+available, but do not form `Va3Lemma623SourceData` until Stage 6 supplies `V`.
+Reuse the existing normalization, component, descent, compact-quotient, Hecke,
+and ICM-transport lemmas; a wrapper carrying an unchanged source clause is not
+progress.
 
 For the modular reflex field `Q`, the arithmetic Galois cover may legitimately
 be the identity when the exact source field and prime make it so. This counts
@@ -346,18 +458,19 @@ only when all actions, quotients, and component comparisons are proved at the
 actual dependent indices; it is not permission to use an arbitrary constant
 model.
 
-For the six load-bearing source clauses:
+For the load-bearing source clauses:
 
 - derive `SFF` from the selected component and finite-etale/Galois geometry;
 - prove pro-etale EP descent `T` from the actual inverse-limit tower;
 - prove `G` from the compact-level Shimura map;
-- prove `V` as Va3 Remark 3.2.15, not as an endpoint assumption;
 - derive `F` from finiteness of every tower level;
 - make effective descent `Q` consume Mumford's affine-orbit quotient theorem
   at the actual component.
 
-Exit: `Va3Lemma623SourceData` has a modular producer and no field is justified
-only by naming the source paragraph.
+Exit: exact modular declarations exist and are wired for every field except
+`V`; none is justified only by naming a source paragraph. The status ledger
+records each field independently rather than treating the aggregate as one
+binary task.
 
 ## Stage 6 - Global Comparison And Oracle Removal
 
@@ -366,23 +479,28 @@ only by naming the source paragraph.
 2. prove the strict-henselian connected-component comparison of Va3 6.2.3;
 3. derive Va3 Remark 3.2.15 from the actual generic open-and-closed immersion
    and normalization geometry;
-4. remove conclusion-shaped fields from the public transfer input;
-5. retain `targetMSpine` only as orchestration of already proved source
+4. use that theorem as `V`, package the seventeen already proved declarations
+   into the modular `Va3Lemma623SourceData` producer, and wire the producer
+   directly into M1;
+5. remove conclusion-shaped fields and the caller-supplied source package from
+   the public transfer input;
+6. retain `targetMSpine` only as orchestration of already proved source
    mathematics.
 
 Exit: the public M1 theorem no longer accepts `Va3Lemma623SourceData` or an
-equivalent package containing its own endpoint conclusion.
+equivalent package containing its own endpoint conclusion. The internal
+producer has all seventeen fields proved at the exact modular indices.
 
 ## Stage 7 - M1 Closure
 
-Use the source producer with `M1Production.modularTransferData`, prove tower
-nonconstancy and transfer nontriviality, construct
-`modularHonestM1Witness`, and invoke `actualTargetMSpine`.
+Use the internal source producer with `M1Production.modularTransferData`, prove
+tower nonconstancy and transfer nontriviality, construct
+`modularHonestM1Witness`, and invoke `actualTargetMSpine` without asking the
+caller for the source package.
 
 Only after focused downstream verification may M1 be marked complete. M1
-completion does not authorize `.codex-runs/TARGET_M_COMPLETE` unless the user's
-definition of Target M is explicitly limited to M1 and every required
-dependency is verified.
+completion never authorizes `.codex-runs/TARGET_M_COMPLETE`; that marker is
+reserved for verified completion of M2-DH.
 
 ## Stage 8 - Release And Reproducibility
 
@@ -427,15 +545,27 @@ proved and transported through
 coroot-conjugation identities and the opposite-root Gauss decomposition on
 `D(1 + uv)` are proved there as well, and every arbitrary point on the
 upper-left-entry unit locus has the explicit `U⁻ T U⁺` factorization. Next
-upgrade this pointwise theorem to the coordinate-localization isomorphism and
-schematically open dense big cell, then package a complete source-faithful
-split rank-one reductivity criterion and apply it to the exact represented
-closure, and discharge the modular
+identify the actual determinant-kernel coordinate algebra with the
+four-variable quotient by `ad - bc - 1`, prove that determinant ideal prime
+or directly prove the coordinate map into the Laurent big-cell algebra
+injective, and use the existing localization equivalence
+`O(SL2)[a⁻¹] ≃ K[l,t,t⁻¹,u]` to prove that the principal open is schematically
+dense. Then package a complete source-faithful split rank-one reductivity
+criterion, apply it to the exact represented closure, and discharge the modular
 `reductiveZariskiClosureAtP` premise through a source-faithful boundary
 connection. Reuse the now-proved
 `goodEmbeddingAtP_of_reductiveZariskiClosure` implication; do not change its
 conclusion back into an `HEq` tag. Once this exact closure theorem is closed,
 move to the group/datum/level-indexed generic Shimura scheme.
+
+The density edge has reached the stall threshold for repeated API probes. The
+next closure cycle must implement the determinant quotient/domain prerequisite
+or produce a precise theorem showing that route cannot work; it must not run
+another theorem-name search as the main output. Run the bounded K-CERT
+selected-component-surjectivity spike immediately after this density
+checkpoint, or earlier if two focused implementation attempts at the explicit
+domain theorem make no mathematical progress. The spike informs scope; it does
+not replace Gate 3A as the critical path.
 
 ## Development Discipline
 
@@ -447,3 +577,9 @@ move to the group/datum/level-indexed generic Shimura scheme.
 - Prefer explicit rewriting to broad automation on large categorical terms.
 - Update `TASK_STATE.md` with progress, the exact frontier, failed approaches,
   and the exact next action before each continuation cycle ends.
+- After two consecutive cycles without a new passing theorem at the same
+  frontier, stop repeating API probes. Implement the explicit missing
+  prerequisite in a focused module, or run the bounded risk-discovery spike if
+  the prerequisite's scope is still unknown.
+- Consolidate repeated no-progress observations into one current
+  `TASK_STATE.md` entry; do not append near-identical cycle reports.

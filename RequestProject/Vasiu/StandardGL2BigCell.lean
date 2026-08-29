@@ -31,6 +31,44 @@ abbrev S := (specialLinear K).toAffineGroup.Coord
 noncomputable def upperLeft : S K :=
   (specialLinear K).inclusion (GeneralLinearCoordinate.entry (Fin 2) K 0 0)
 
+/- The principal coordinate is genuinely nonzero in the actual represented
+  determinant kernel: its value at the identity point is one.  This is only
+  a necessary input for the later determinant-hypersurface domain argument;
+  it is not a non-zero-divisor or density statement. -/
+theorem upperLeft_ne_zero : upperLeft K ≠ 0 := by
+  intro h
+  have hc := congrArg (fun x =>
+      (Bialgebra.counitAlgHom K ((specialLinear K).toAffineGroup.Coord)) x) h
+  dsimp [upperLeft] at hc
+  rw [map_zero] at hc
+  change (GeneralLinearCoordinate.counitAlgHom (Fin 2) K)
+      (GeneralLinearCoordinate.entry (Fin 2) K 0 0) = 0 at hc
+  rw [GeneralLinearCoordinate.counitAlgHom_entry] at hc
+  exact one_ne_zero hc
+
+/- The same identity-point evaluation rules out nilpotence.  This remains
+  weaker than the non-zero-divisor statement needed for localization
+  injectivity and schematic density. -/
+theorem upperLeft_not_nilpotent : ¬ IsNilpotent (upperLeft K) := by
+  intro hnil
+  obtain ⟨n, hn⟩ := hnil
+  let e : (specialLinear K).toAffineGroup.Points K := 1
+  have he : e.toAlgHom (upperLeft K) = 1 := by
+    dsimp [e, upperLeft]
+    change (1 : (specialLinear K).toAffineGroup.Points K)
+        ((specialLinear K).ideal.mkAlgHom
+          (GeneralLinearCoordinate.entry (Fin 2) K 0 0)) = 1
+    rw [AffineGroupHopf.Points.one_apply]
+    simp [HopfIdeal.counit_mk, GeneralLinearCoordinate.counitAlgHom_entry]
+    change (GeneralLinearCoordinate.counitAlgHom (Fin 2) K)
+        (GeneralLinearCoordinate.entry (Fin 2) K 0 0) = 1
+    rw [GeneralLinearCoordinate.counitAlgHom_entry]
+    simp
+  have hc := congrArg (fun x => (AffineGroupHopf.Points.toAlgHom e) x) hn
+  change e.toAlgHom (upperLeft K ^ n) = e.toAlgHom 0 at hc
+  rw [map_pow, he, map_zero] at hc
+  simpa using hc
+
 abbrev L := Localization.Away (upperLeft K)
 
 abbrev BC := MvPolynomial (Fin 2) (LaurentPolynomial K)

@@ -235,6 +235,409 @@ noncomputable def specialLinear :
     (GeneralLinearCoordinate.affineGroup (Fin 2) K).ClosedSubgroup :=
   AffineGroupHopf.Hom.kernel (determinant K)
 
+/- The determinant element of the actual represented `GL₂` coordinate algebra,
+written in its four matrix-entry generators.  Keeping this equality explicit
+is useful when the determinant-kernel coordinate algebra is presented as the
+four-variable hypersurface in the principal-density argument. -/
+theorem determinantElement_eq_entry_formula :
+    determinantElement K =
+      GeneralLinearCoordinate.entry (Fin 2) K 0 0 *
+          GeneralLinearCoordinate.entry (Fin 2) K 1 1 -
+        GeneralLinearCoordinate.entry (Fin 2) K 0 1 *
+          GeneralLinearCoordinate.entry (Fin 2) K 1 0 := by
+  unfold determinantElement GeneralLinearCoordinate.universalDeterminant
+    GeneralLinearCoordinate.universalMatrix
+  rw [Matrix.det_fin_two]
+  simp [GeneralLinearCoordinate.entry, Matrix.mvPolynomialX]
+
+/- The determinant-one equation is an actual relation in the represented
+coordinate algebra, not merely a pointwise property.  This is the first
+relation needed for the four-variable hypersurface presentation of the
+determinant kernel used by the principal-density argument. -/
+theorem determinantElement_sub_one_mem_specialLinearIdeal :
+    determinantElement K - 1 ∈ (specialLinear K).ideal.toIdeal := by
+  rw [specialLinear, AffineGroupHopf.Hom.kernel_ideal,
+    AffineGroupHopf.Hom.kernelIdeal_toIdeal]
+  have hx : LaurentPolynomial.T 1 - 1 ∈ HopfIdeal.augmentationIdeal K
+      (LaurentPolynomial K) := by
+    rw [HopfIdeal.mem_augmentationIdeal]
+    simp
+  have hm := Ideal.mem_map_of_mem (determinant K) hx
+  rw [map_sub] at hm
+  change determinant K (LaurentPolynomial.T 1) - determinant K 1 ∈
+      Ideal.map (determinant K)
+        (HopfIdeal.augmentationIdeal K (LaurentPolynomial K)) at hm
+  change determinantAlgHom K (LaurentPolynomial.T 1) -
+      determinantAlgHom K 1 ∈ _ at hm
+  rw [determinantAlgHom_T, zpow_one, determinantUnit_val, map_one] at hm
+  exact hm
+
+/- The same genuine kernel relation in the four matrix-entry coordinates. -/
+theorem determinant_entry_formula_sub_one_mem_specialLinearIdeal :
+    (GeneralLinearCoordinate.entry (Fin 2) K 0 0 *
+          GeneralLinearCoordinate.entry (Fin 2) K 1 1 -
+        GeneralLinearCoordinate.entry (Fin 2) K 0 1 *
+          GeneralLinearCoordinate.entry (Fin 2) K 1 0) - 1 ∈
+      (specialLinear K).ideal.toIdeal := by
+  rw [← determinantElement_eq_entry_formula K]
+  exact determinantElement_sub_one_mem_specialLinearIdeal K
+
+/- The same relation after passing to the actual represented `SL₂`
+coordinate algebra.  This is the quotient relation used by the later
+four-variable hypersurface presentation; it is not an additional pointwise
+or caller-supplied determinant-one assumption. -/
+theorem determinant_entry_formula_sub_one_specialLinearCoord :
+    (specialLinear K).ideal.mkAlgHom
+        (((GeneralLinearCoordinate.entry (Fin 2) K 0 0 *
+          GeneralLinearCoordinate.entry (Fin 2) K 1 1 -
+        GeneralLinearCoordinate.entry (Fin 2) K 0 1 *
+          GeneralLinearCoordinate.entry (Fin 2) K 1 0) -
+          (1 : GeneralLinearCoordinate.Coordinate (Fin 2) K))) = 0 := by
+  exact (specialLinear K).ideal.mkAlgHom_eq_zero
+    (determinant_entry_formula_sub_one_mem_specialLinearIdeal K)
+
+/- The represented determinant kernel has exactly the determinant-one ideal.
+   The reverse inclusion is proved by testing the quotient against the
+   determinant character: once the determinant is one in a quotient, the
+   character agrees with the counit on every Laurent monomial, so the kernel
+   ideal is contained in the principal determinant-one ideal. -/
+noncomputable def determinantSpanIdeal : Ideal (C K) :=
+  Ideal.span {determinantElement K - 1}
+
+theorem determinantSpanIdeal_le_specialLinearIdeal :
+    determinantSpanIdeal K ≤ (specialLinear K).ideal.toIdeal := by
+  rw [determinantSpanIdeal, Ideal.span_le]
+  rintro x rfl
+  exact determinantElement_sub_one_mem_specialLinearIdeal K
+
+theorem determinantQuotient_algHom_T
+    (I : Ideal (C K))
+    (hdet : determinantElement K - 1 ∈ I) (n : ℤ) :
+    (Ideal.Quotient.mkₐ K I).comp (determinantAlgHom K)
+        (LaurentPolynomial.T n) =
+      algebraMap K (C K ⧸ I)
+        (Coalgebra.counit (R := K) (A := LaurentPolynomial K)
+          (LaurentPolynomial.T n : LaurentPolynomial K)) := by
+  let q : C K →ₐ[K] C K ⧸ I := Ideal.Quotient.mkₐ K I
+  have hu : Units.map q.toMonoidHom (determinantUnit K) = 1 := by
+    apply Units.ext
+    change q (determinantUnit K : C K) = 1
+    rw [determinantUnit_val]
+    apply (Ideal.Quotient.mk_eq_mk_iff_sub_mem _ _).2
+    simpa [sub_eq_add_neg, add_comm] using hdet
+  change q (determinantAlgHom K (LaurentPolynomial.T n)) = _
+  rw [determinantAlgHom_T]
+  change q (((determinantUnit K ^ n : (C K)ˣ) : C K)) = _
+  calc
+    q (((determinantUnit K ^ n : (C K)ˣ) : C K)) =
+        ((Units.map q.toMonoidHom (determinantUnit K ^ n) :
+          (C K ⧸ I)ˣ) : C K ⧸ I) := rfl
+    _ = ((Units.map q.toMonoidHom (determinantUnit K) ^ n :
+          (C K ⧸ I)ˣ) : C K ⧸ I) := by rw [map_zpow]
+    _ = 1 := by rw [hu, one_zpow]; rfl
+    _ = algebraMap K (C K ⧸ I)
+        (Coalgebra.counit (R := K) (A := LaurentPolynomial K)
+          (LaurentPolynomial.T n : LaurentPolynomial K)) := by
+      rw [LaurentPolynomial.counit_T]
+      simp
+
+theorem determinantQuotient_algHom_eq_counit
+    (I : Ideal (C K)) (hdet : determinantElement K - 1 ∈ I) :
+    (Ideal.Quotient.mkₐ K I).comp (determinantAlgHom K) =
+      (Algebra.ofId K (C K ⧸ I)).comp
+        (Bialgebra.counitAlgHom K (LaurentPolynomial K)) := by
+  apply AddMonoidAlgebra.algHom_ext
+  intro n
+  rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
+  exact determinantQuotient_algHom_T K I hdet n
+
+theorem specialLinearIdeal_le_determinantSpanIdeal :
+    (specialLinear K).ideal.toIdeal ≤ determinantSpanIdeal K := by
+  rw [specialLinear, AffineGroupHopf.Hom.kernel_ideal,
+    AffineGroupHopf.Hom.kernelIdeal_toIdeal]
+  refine Ideal.map_le_iff_le_comap.mpr ?_
+  intro x hx
+  let I : Ideal (C K) := determinantSpanIdeal K
+  have hcomp := determinantQuotient_algHom_eq_counit K I
+    (Ideal.mem_span_singleton_self (determinantElement K - 1))
+  have hx0 : Coalgebra.counit (R := K) x = 0 :=
+    HopfIdeal.mem_augmentationIdeal.mp hx
+  have hz := AlgHom.congr_fun hcomp x
+  change (Ideal.Quotient.mkₐ K I) (determinantAlgHom K x) =
+    algebraMap K (C K ⧸ I) (Coalgebra.counit (R := K) x) at hz
+  rw [hx0, map_zero] at hz
+  change determinantAlgHom K x ∈ I
+  exact Ideal.Quotient.eq_zero_iff_mem.mp hz
+
+theorem specialLinearIdeal_eq_determinantSpanIdeal :
+    (specialLinear K).ideal.toIdeal = determinantSpanIdeal K := by
+  exact le_antisymm (specialLinearIdeal_le_determinantSpanIdeal K)
+    (determinantSpanIdeal_le_specialLinearIdeal K)
+
+/- The four-entry polynomial presentation of the actual represented
+   determinant-one subgroup.  The order puts the bottom-right entry first,
+   so the determinant relation becomes a primitive linear polynomial in one
+   variable over a multivariate polynomial domain. -/
+abbrev P := GeneralLinearCoordinate.MatrixPolynomial (Fin 2) K
+noncomputable abbrev D := GeneralLinearCoordinate.universalDeterminant (Fin 2) K
+abbrev S := (GeneralLinearCoordinate.affineGroup (Fin 2) K).Coord ⧸
+  (specialLinear K).ideal.toIdeal
+
+noncomputable def hypersurfaceIdeal : Ideal (P K) :=
+  Ideal.span {D K - 1}
+
+theorem detP_eq_entry_formula : D K - 1 =
+    MvPolynomial.X (0, 0) * MvPolynomial.X (1, 1) -
+        MvPolynomial.X (0, 1) * MvPolynomial.X (1, 0) - 1 := by
+  unfold D GeneralLinearCoordinate.universalDeterminant
+    GeneralLinearCoordinate.universalMatrix
+  rw [Matrix.det_fin_two]
+  rfl
+
+noncomputable def toPolynomialPresentation : P K ≃ₐ[K]
+    Polynomial (MvPolynomial (Fin 3) K) := by
+  let eidx : (Fin 2 × Fin 2) ≃ Fin 4 := {
+    toFun := fun ij => if ij = (1, 1) then 0 else if ij = (0, 0) then 1
+      else if ij = (0, 1) then 2 else 3
+    invFun := fun i => if i = 0 then (1, 1) else if i = 1 then (0, 0)
+      else if i = 2 then (0, 1) else (1, 0)
+    left_inv := by intro ij; fin_cases ij <;> simp
+    right_inv := by intro i; fin_cases i <;> simp }
+  exact (MvPolynomial.renameEquiv K eidx).trans (MvPolynomial.finSuccEquiv K 3)
+
+theorem toPolynomialPresentation_entry (ij : Fin 2 × Fin 2) :
+    toPolynomialPresentation K (MvPolynomial.X ij) =
+      (match ij with
+      | (0, 0) => Polynomial.C (MvPolynomial.X 0 : MvPolynomial (Fin 3) K)
+      | (0, 1) => Polynomial.C (MvPolynomial.X 1 : MvPolynomial (Fin 3) K)
+      | (1, 0) => Polynomial.C (MvPolynomial.X 2 : MvPolynomial (Fin 3) K)
+      | (1, 1) => Polynomial.X) := by
+  fin_cases ij
+  · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
+      MvPolynomial.eval₂_X]
+    simp only [Function.comp_apply]
+    rw [MvPolynomial.eval₂Hom_X']
+    exact Fin.cases_succ (0 : Fin 3)
+  · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
+      MvPolynomial.eval₂_X]
+    simp only [Function.comp_apply]
+    rw [MvPolynomial.eval₂Hom_X']
+    exact Fin.cases_succ (1 : Fin 3)
+  · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
+      MvPolynomial.eval₂_X]
+    simp only [Function.comp_apply]
+    rw [MvPolynomial.eval₂Hom_X']
+    exact Fin.cases_succ (2 : Fin 3)
+  · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
+      MvPolynomial.eval₂_X]
+    simp only [Function.comp_apply]
+    rw [MvPolynomial.eval₂Hom_X']
+    exact Fin.cases_zero
+
+noncomputable def polynomialDetRel : Polynomial (MvPolynomial (Fin 3) K) :=
+  Polynomial.C (MvPolynomial.X 0) * Polynomial.X +
+    Polynomial.C (-(MvPolynomial.X 1 * MvPolynomial.X 2 + 1))
+
+theorem toPolynomialPresentation_detRel :
+    toPolynomialPresentation K (D K - 1) = polynomialDetRel K := by
+  rw [detP_eq_entry_formula, polynomialDetRel, map_sub, map_sub, map_mul,
+    map_mul, map_one, toPolynomialPresentation_entry,
+    toPolynomialPresentation_entry, toPolynomialPresentation_entry,
+    toPolynomialPresentation_entry]
+  simp only [map_neg, map_add, Polynomial.C_neg, Polynomial.C_add,
+    Polynomial.C_mul, Polynomial.C_1]
+  ring
+
+theorem x0_not_dvd_q : ¬ (MvPolynomial.X 0 : MvPolynomial (Fin 3) K) ∣
+    MvPolynomial.X 1 * MvPolynomial.X 2 + 1 := by
+  let killFirst : MvPolynomial (Fin 3) K →+* MvPolynomial (Fin 2) K :=
+    MvPolynomial.eval₂Hom (algebraMap K (MvPolynomial (Fin 2) K))
+      (Fin.cases 0 (fun i => MvPolynomial.X i))
+  have hx0 : killFirst (MvPolynomial.X 0) = 0 := by
+    change MvPolynomial.eval₂Hom (algebraMap K (MvPolynomial (Fin 2) K))
+      (Fin.cases 0 (fun i => MvPolynomial.X i)) (MvPolynomial.X 0) = 0
+    rw [MvPolynomial.eval₂Hom_X']
+    rfl
+  have hx1 : killFirst (MvPolynomial.X 1) = MvPolynomial.X 0 := by
+    change MvPolynomial.eval₂Hom (algebraMap K (MvPolynomial (Fin 2) K))
+      (Fin.cases 0 (fun i => MvPolynomial.X i)) (MvPolynomial.X 1) = MvPolynomial.X 0
+    rw [MvPolynomial.eval₂Hom_X']
+    rfl
+  have hx2 : killFirst (MvPolynomial.X 2) = MvPolynomial.X 1 := by
+    change MvPolynomial.eval₂Hom (algebraMap K (MvPolynomial (Fin 2) K))
+      (Fin.cases 0 (fun i => MvPolynomial.X i)) (MvPolynomial.X 2) = MvPolynomial.X 1
+    rw [MvPolynomial.eval₂Hom_X']
+    rfl
+  intro h
+  obtain ⟨r, hr⟩ := h
+  have hmap := congrArg killFirst hr
+  have hq : killFirst (MvPolynomial.X 1 * MvPolynomial.X 2 + 1) ≠ 0 := by
+    intro hzero
+    rw [map_add, map_mul, hx1, hx2, map_one] at hzero
+    have hzero' := congrArg
+      (MvPolynomial.eval₂Hom (algebraMap K K) (fun _ : Fin 2 => (0 : K))) hzero
+    simpa using hzero'
+  apply hq
+  calc
+    killFirst (MvPolynomial.X 1 * MvPolynomial.X 2 + 1) =
+        killFirst (MvPolynomial.X 0 * r) := hmap
+    _ = killFirst (MvPolynomial.X 0) * killFirst r := map_mul _ _ _
+    _ = 0 := by rw [hx0, zero_mul]
+
+theorem polynomialDetRel_prime : Prime (polynomialDetRel K) := by
+  apply Irreducible.prime
+  apply Polynomial.irreducible_C_mul_X_add_C
+  · exact MvPolynomial.X_ne_zero _
+  · exact ((MvPolynomial.X_prime (i := (0 : Fin 3))).irreducible
+      |>.isRelPrime_iff_not_dvd.mpr (x0_not_dvd_q K)).neg_right
+
+set_option maxHeartbeats 1000000 in
+theorem hypersurfaceIdeal_isPrime : (hypersurfaceIdeal K).IsPrime := by
+  have hpoly : polynomialDetRel K ≠ 0 := (polynomialDetRel_prime K).ne_zero
+  letI : (Ideal.span {polynomialDetRel K} :
+      Ideal (Polynomial (MvPolynomial (Fin 3) K))).IsPrime :=
+    (Ideal.span_singleton_prime hpoly).mpr (polynomialDetRel_prime K)
+  have hmap : Ideal.map (toPolynomialPresentation K) (hypersurfaceIdeal K) =
+      Ideal.span {polynomialDetRel K} := by
+    rw [hypersurfaceIdeal, Ideal.map_span, Set.image_singleton,
+      toPolynomialPresentation_detRel]
+  have hcomap : Ideal.comap (toPolynomialPresentation K)
+      (Ideal.span {polynomialDetRel K}) = hypersurfaceIdeal K := by
+    rw [← hmap, Ideal.comap_map_of_surjective (toPolynomialPresentation K)
+      (toPolynomialPresentation K).surjective,
+      Ideal.comap_bot_of_injective (toPolynomialPresentation K)
+        (toPolynomialPresentation K).injective, sup_bot_eq]
+  rw [← hcomap]
+  exact Ideal.comap_isPrime (toPolynomialPresentation K)
+    (Ideal.span {polynomialDetRel K})
+
+noncomputable def polynomialToSpecial : P K →ₐ[K] S K :=
+  (specialLinear K).ideal.mkAlgHom.comp
+    (IsScalarTower.toAlgHom K (P K) (C K))
+
+theorem polynomialToSpecial_det_sub_one :
+    polynomialToSpecial K (D K - 1) = 0 := by
+  change (specialLinear K).ideal.mkAlgHom
+      ((IsScalarTower.toAlgHom K (P K) (C K)) (D K - 1)) = 0
+  simpa only [map_sub, map_one] using
+    (specialLinear K).ideal.mkAlgHom_eq_zero
+      (determinantElement_sub_one_mem_specialLinearIdeal K)
+
+noncomputable def quotientToSpecial :
+    P K ⧸ hypersurfaceIdeal K →ₐ[K] S K :=
+  Ideal.Quotient.liftₐ (hypersurfaceIdeal K) (polynomialToSpecial K) (by
+    have hker : hypersurfaceIdeal K ≤
+        Ideal.comap (polynomialToSpecial K) (⊥ : Ideal (S K)) := by
+      rw [hypersurfaceIdeal, Ideal.span_le]
+      rintro x rfl
+      change polynomialToSpecial K (D K - 1) = 0
+      exact polynomialToSpecial_det_sub_one K
+    intro a ha
+    exact hker ha)
+
+noncomputable def polynomialToQuotient :
+    P K →ₐ[K] (P K ⧸ hypersurfaceIdeal K) :=
+  Ideal.Quotient.mkₐ K (hypersurfaceIdeal K)
+
+theorem polynomialToQuotient_det :
+    polynomialToQuotient K (D K) = 1 := by
+  apply (Ideal.Quotient.mk_eq_mk_iff_sub_mem _ _).2
+  exact Ideal.mem_span_singleton_self (D K - 1)
+
+noncomputable def coordinateToQuotient :
+    C K →ₐ[K] (P K ⧸ hypersurfaceIdeal K) :=
+  IsLocalization.liftAlgHom (M := Submonoid.powers (D K))
+    (f := polynomialToQuotient K) (by
+      rintro ⟨_, n, rfl⟩
+      rw [map_pow, polynomialToQuotient_det]
+      exact (isUnit_one : IsUnit (1 : P K ⧸ hypersurfaceIdeal K)).pow n)
+
+@[simp] theorem coordinateToQuotient_algebraMap (p : P K) :
+    coordinateToQuotient K (algebraMap (P K) (C K) p) =
+      polynomialToQuotient K p := by
+  exact IsLocalization.lift_eq _ p
+
+theorem coordinateToQuotient_det_sub_one :
+    coordinateToQuotient K (determinantElement K - 1) = 0 := by
+  rw [map_sub]
+  have hdet : coordinateToQuotient K (determinantElement K) = 1 := by
+    change coordinateToQuotient K
+        (algebraMap (P K) (C K) (D K)) = 1
+    rw [coordinateToQuotient_algebraMap, polynomialToQuotient_det]
+  rw [hdet, map_one, sub_self]
+
+noncomputable def specialToQuotient :
+    S K →ₐ[K] (P K ⧸ hypersurfaceIdeal K) :=
+  Ideal.Quotient.liftₐ ((specialLinear K).ideal.toIdeal)
+    (coordinateToQuotient K) (by
+      have hker : determinantSpanIdeal K ≤
+          Ideal.comap (coordinateToQuotient K)
+            (⊥ : Ideal (P K ⧸ hypersurfaceIdeal K)) := by
+        rw [determinantSpanIdeal, Ideal.span_le]
+        rintro x rfl
+        change coordinateToQuotient K (determinantElement K - 1) = 0
+        exact coordinateToQuotient_det_sub_one K
+      rw [specialLinearIdeal_eq_determinantSpanIdeal]
+      intro a ha
+      exact hker ha)
+
+@[simp] theorem quotientToSpecial_mk (p : P K) :
+    quotientToSpecial K (Ideal.Quotient.mkₐ K (hypersurfaceIdeal K) p) =
+      polynomialToSpecial K p := by
+  exact Ideal.Quotient.lift_mk _ _ _
+
+@[simp] theorem specialToQuotient_mk (x : C K) :
+    specialToQuotient K
+        ((specialLinear K).ideal.mkAlgHom x) =
+      coordinateToQuotient K x := by
+  exact Ideal.Quotient.lift_mk _ _ _
+
+theorem quotientToSpecial_comp_specialToQuotient :
+    (quotientToSpecial K).comp (specialToQuotient K) =
+      AlgHom.id K (S K) := by
+  apply Ideal.Quotient.algHom_ext K
+  apply AlgHom.ext
+  intro x
+  apply GeneralLinearCoordinate.coordinate_ext_apply (Fin 2) K
+  intro p
+  change quotientToSpecial K
+      (specialToQuotient K
+        ((specialLinear K).ideal.mkAlgHom
+          (algebraMap (P K) (C K) p))) =
+    (specialLinear K).ideal.mkAlgHom (algebraMap (P K) (C K) p)
+  rw [specialToQuotient_mk, coordinateToQuotient_algebraMap]
+  change quotientToSpecial K
+      (Ideal.Quotient.mkₐ K (hypersurfaceIdeal K) p) = _
+  rw [quotientToSpecial_mk]
+  rfl
+
+theorem specialToQuotient_comp_quotientToSpecial :
+    (specialToQuotient K).comp (quotientToSpecial K) =
+      AlgHom.id K (P K ⧸ hypersurfaceIdeal K) := by
+  apply Ideal.Quotient.algHom_ext K
+  apply MvPolynomial.algHom_ext
+  intro ij
+  simp only [AlgHom.coe_comp, Function.comp_apply, quotientToSpecial_mk,
+    polynomialToSpecial, specialToQuotient_mk]
+  change coordinateToQuotient K
+      (algebraMap (P K) (C K) (MvPolynomial.X ij)) = _
+  rw [coordinateToQuotient_algebraMap]
+  rfl
+
+noncomputable def specialLinearPresentation :
+    (P K ⧸ hypersurfaceIdeal K) ≃ₐ[K] S K :=
+  AlgEquiv.ofAlgHom (quotientToSpecial K) (specialToQuotient K)
+    (by exact quotientToSpecial_comp_specialToQuotient K)
+    (by exact specialToQuotient_comp_quotientToSpecial K)
+
 theorem mem_specialLinear_points_iff {A : Type} [CommRing A] [Algebra K A]
     (g : (GeneralLinearCoordinate.affineGroup (Fin 2) K).Points A) :
     g ∈ (specialLinear K).points A ↔

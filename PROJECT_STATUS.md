@@ -109,11 +109,13 @@ determinant-one subgroup, both opposite-root factorizations, the coroot, the
 Weyl/coroot and both coroot-conjugation relations, and the opposite-root Gauss
 decomposition on `D(1 + uv)`, together with arbitrary-point `U⁻ T U⁺`
 factorization on the upper-left-entry unit locus, are also constructed in the
-exact fibre.
+exact fibre; the corresponding principal localization is explicitly
+identified with `K[l,t,t⁻¹,u]` and transported to the named exact
+closure-fibre determinant-one subgroup.
 Flatness, smoothness, connectedness, the fibre identification, this rank-one
 data, and these pointwise relations must not be used individually or jointly as a
 synonym for reductivity. Corollary 5.8.6 is already wired as an implication,
-so the coordinate-localization/open-and-dense big-cell theorem, a complete
+so schematic density of the constructed principal big cell, a complete
 source-faithful rank-one criterion, and genuine reductivity
 theorem for standard `GL2` fibres, transported to this exact object, will
 discharge the modular good-embedding premise. Work then moves to

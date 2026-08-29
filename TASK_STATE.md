@@ -23,6 +23,393 @@ itself formalize Vasiu's `D_n^H`, `n >= 4`, result.
 
 ## Mathematical Progress In The Current Worktree
 
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` signatures confirms that
+the exact unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires the complete
+`Va3Lemma623SourceData` package, with its seventeen fields in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T ->
+G -> hp2 -> V -> F`.  No stage advanced and no source-data field was
+fabricated.
+
+This cycle isolated the next exact algebraic obligation after the actual
+represented `SL₂` big-cell equivalence.  The available localization theorem
+requires
+`Submonoid.powers (upperLeft K) ≤ nonZeroDivisors (specialLinear K).Coord`.
+The live coordinate algebra is the localization of the four-variable
+polynomial algebra followed by the determinant-kernel quotient, but it has no
+available `IsDomain` instance.  `Ideal.Quotient.isDomain` requires an
+independent prime determinant-kernel ideal, and `RingHom.ker_isPrime` requires
+an already injective map into a domain.  Thus the existing localized
+equivalence cannot honestly prove its own injectivity, and no shortcut theorem
+was found in the pinned API.  No production source changed and no
+reductivity premise was introduced.
+
+Verification level: focused
+`lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean` passes; direct
+API checks confirm the circularity boundary above.  The exact next
+mathematical action is to construct the actual quotient presentation
+`K[a,b,c,d]/(ad - bc - 1)`, prove its determinant ideal prime (or prove the
+explicit Laurent-map injectivity directly), then apply
+`IsLocalization.injective` and transport schematic density to
+`closureFibreSpecialLinear p hp K`.
+
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` declarations again confirms
+that the exact unresolved production premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still receives the complete
+`Va3Lemma623SourceData` package, whose seventeen fields remain exposed in the
+fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N ->
+SFF -> T -> G -> hp2 -> V -> F`.  No stage advanced and no source-data field
+was fabricated.
+
+This cycle continued the shortest unresolved mathematical dependency:
+schematic density of the represented `SL₂` principal big cell.  The focused
+`/private/tmp/SL2DensityProbe.lean`, `/private/tmp/SL2DomainRouteProbe.lean`,
+and `/private/tmp/SL2PrimeProbe.lean` checks against the live artifact confirm
+that `IsLocalization.injective` requires
+`Submonoid.powers (upperLeft K) ≤ nonZeroDivisors (specialLinear K).Coord`,
+whereas `RingHom.ker_isPrime` can only establish primality after an injective
+map into a domain.  `Ideal.Quotient.isDomain` likewise requires an independent
+prime determinant-kernel ideal.  The existing localization equivalence to
+`K[l,t,t⁻¹,u]` therefore cannot supply density without circularity.  Guessed
+quotient-equivalence and determinant-primality helpers are absent from the
+current environment.  No production source changed and no reductivity premise
+was introduced.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes, and the probes successfully check the available theorem signatures;
+their only failures are intentionally tested nonexistent helper names.  No
+new density theorem was proved.
+
+The exact next mathematical action is to identify the actual determinant-kernel
+coordinate algebra with `K[a,b,c,d]/(ad - bc - 1)`, prove that presentation's
+determinant ideal prime (or directly prove the explicit map into the Laurent
+big-cell algebra injective), then apply `IsLocalization.injective` and
+transport the principal-open density statement to
+`closureFibreSpecialLinear p hp K`.  Only after that edge is closed should a
+source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29, final)
+
+Mechanical inspection of the live `M1Production` signatures again confirms that the exact
+unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R
+-> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`. No production stage advanced
+and no source-data field was fabricated.
+
+This cycle made one exact algebraic advance toward the shortest unresolved dependency,
+schematic density of the represented `SL₂` principal big cell. The new theorem
+`StandardGL2RankOne.determinant_entry_formula_sub_one_mem_specialLinearIdeal` rewrites
+the genuine determinant-kernel relation in the four matrix-entry generators: `a*d - b*c
+- 1` belongs to the actual represented kernel ideal. It is derived from the universal
+determinant identity and the previously proved membership of `determinantElement - 1`; it
+is not a caller-supplied equation or a point-level wrapper.
+
+The four-variable quotient presentation, prime-ideal/domain argument, non-zero-divisor
+or injectivity proof, and schematic density theorem remain open. Failed approaches worth
+retaining are unchanged: `Ideal.Quotient.isDomain` needs an independently proved prime
+determinant-kernel ideal, `RingHom.ker_isPrime` needs an already injective map into a
+domain, and the existing localization equivalence starts after inverting the upper-left
+coordinate, so it cannot establish that injectivity without circularity. No reductivity
+premise or source-data field was introduced.
+
+Verification level: focused `lake env lean` checks pass for
+`RequestProject/Vasiu/StandardGL2RankOne.lean`,
+`RequestProject/Vasiu/StandardGL2BigCell.lean`, and
+`RequestProject/Vasiu/M1Production.lean`; `git diff --check` passes. No named `.olean`
+was refreshed, no broad build or retired audit was run, and no checkpoint commit was made.
+
+The exact next mathematical action is to use this entry-coordinate relation to construct
+the actual four-variable quotient presentation of the determinant-kernel coordinate
+algebra, then prove its determinant ideal prime (or prove direct injectivity into the
+Laurent big-cell algebra), apply `IsLocalization.injective`, and transport principal-open
+density to `closureFibreSpecialLinear p hp K`. Only after that edge is closed should the
+source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` signatures confirms that
+the exact unresolved premise is still
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires the complete
+`Va3Lemma623SourceData` package, with its seventeen fields in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T ->
+G -> hp2 -> V -> F`.  No production stage advanced and no source-data field
+was fabricated.
+
+This cycle pursued the shortest unresolved mathematical edge, schematic
+density of the represented `SL₂` principal big cell.  The focused
+`/private/tmp/SL2PrimeProbe.lean` check confirms that the usable API still
+requires an independently proved prime determinant-kernel ideal for
+`Ideal.Quotient.isDomain`, or an independently proved injective map before
+`RingHom.ker_isPrime` can be used.  The existing localization equivalence
+`O(SL₂)[a⁻¹] ≃ K[l,t,t⁻¹,u]` starts after localization and therefore cannot
+prove the required injectivity without circularity.  No production source
+changed and no reductivity premise was introduced.
+
+Verification: `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes.  The exploratory probe reaches the expected API boundary and reports
+only intentionally tested nonexistent shortcut identifiers; it does not
+constitute a density theorem.
+
+The exact next mathematical action remains to identify the actual
+determinant-kernel coordinate algebra with the quotient of the four-variable
+polynomial algebra by `ad - bc - 1`, prove that presentation’s ideal prime (or
+directly prove injectivity into the Laurent big-cell algebra), then apply
+`IsLocalization.injective` and transport principal-open density to
+`closureFibreSpecialLinear p hp K`.  Only after that edge is closed may the
+source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` signatures again confirms
+that the exact unresolved production premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen fields of
+`Va3Lemma623SourceData` in the fixed order `E -> C -> I -> A -> K -> Q -> H
+-> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No stage
+advanced.
+
+The shortest unresolved mathematical dependency remains schematic density of
+the represented `SL₂` principal big cell.  The focused probe
+`/private/tmp/SL2PrimeProbe.lean` completed against the current
+`StandardGL2BigCell` artifact and pinned the usable API: `Ideal.Quotient.isDomain`
+requires an independently proved prime determinant-kernel ideal, whereas
+`IsLocalization.injective` requires
+`Submonoid.powers upperLeft ≤ nonZeroDivisors Coord`.  The existing
+`O(SL₂)[upperLeft⁻¹] ≃ K[l,t,t⁻¹,u]` equivalence begins after localization and
+therefore cannot prove that injectivity without circularity.  Candidate
+shortcut identifiers for a represented `SL₂` domain/prime theorem are not
+present in the live environment.  No production source changed and no
+reductivity premise was introduced.
+
+Verification level: `lake env lean /private/tmp/SL2PrimeProbe.lean` passes its
+actual API checks; it reports only the intentionally tested nonexistent
+shortcut names.  The focused source check
+`lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean` remains passing.
+
+The exact next mathematical action is to identify the actual determinant-kernel
+coordinate algebra with the four-variable quotient by `ad - bc - 1`, prove
+that ideal prime (or prove the equivalent injectivity into the Laurent
+big-cell algebra), then apply `IsLocalization.injective` and transport the
+principal-open density statement to `closureFibreSpecialLinear p hp K`.
+This density step remains distinct from reductivity.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` declarations confirms that
+the exact unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires the complete
+`Va3Lemma623SourceData` package, with all seventeen fields exposed in the
+fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N ->
+SFF -> T -> G -> hp2 -> V -> F`.  No stage advanced.
+
+The shortest unresolved mathematical dependency remains schematic density of
+the represented `SL₂` principal big cell.  A focused
+`/private/tmp/SL2PrimeProbe.lean` checked the live API around the actual
+determinant-kernel coordinate algebra.  `Ideal.Quotient.isDomain` requires an
+independently proved prime determinant-kernel ideal, while
+`RingHom.ker_isPrime` requires an already injective map into a domain.  The
+existing equivalence
+`O(SL₂)[a⁻¹] ≃ K[l,t,t⁻¹,u]` starts only after inverting `a`, so it cannot
+honestly prove injectivity of the localization map or density without a
+separate coordinate-algebra argument.  No production source was changed and
+no reductivity premise was introduced.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes; the exploratory probe passes its available API checks and reports
+only intentionally tested nonexistent shortcut theorem names.  The exact
+next mathematical action is to prove, from the four-variable determinant
+equation presentation of the actual kernel coordinate algebra, either that
+the determinant-kernel ideal is prime (then derive `IsDomain` and the
+upper-left non-zero-divisor) or directly that the explicit map into the
+Laurent big-cell algebra is injective.  Then apply `IsLocalization.injective`
+and transport the principal-open density statement to
+`closureFibreSpecialLinear p hp K`.  This remains a prerequisite for a
+source-faithful rank-one criterion and is not itself reductivity.
+
+### Autonomous continuation cycle (2026-08-29, final)
+
+Mechanical inspection of `M1Production` confirms that the exact unresolved
+production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires the complete
+`Va3Lemma623SourceData` package, with all seventeen fields exposed in the
+fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N ->
+SFF -> T -> G -> hp2 -> V -> F`.  No stage advanced and no production source
+was changed.
+
+The shortest unresolved mathematical dependency remains schematic density of
+the represented `SL₂` principal big cell.  A focused `/private/tmp/SL2DomainProbe.lean`
+against the live `StandardGL2BigCell` artifact verified the relevant API:
+`Ideal.Quotient.isDomain` requires a separately proved prime determinant-kernel
+ideal, while `RingHom.ker_isPrime` requires an already injective map into a
+domain.  The existing localization equivalence to
+`K[l,t,t⁻¹,u]` starts only after inverting the upper-left coordinate, so it
+cannot itself establish the required injectivity without circularity.  The
+focused source check `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes; the exploratory probe's only errors are absent guessed theorem names,
+and its placeholder example remains unused.
+
+Verification level: the current big-cell source is focused-checked, but no
+new density theorem is proved.  The exact next mathematical action is to
+identify the actual determinant-kernel coordinate algebra with the quotient of
+the four-variable polynomial algebra by `ad - bc - 1`, prove that ideal prime
+(or directly prove injectivity of the explicit map into the Laurent big-cell
+algebra), then apply `IsLocalization.injective` and transport density to
+`closureFibreSpecialLinear p hp K`.  Do not infer reductivity from this edge.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection again leaves the exact M1 production premise
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+in place, and `modularHonestM1Witness` still requires the complete
+`Va3Lemma623SourceData` package with all seventeen fields in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T ->
+G -> hp2 -> V -> F`.  No stage was advanced.
+
+The focused mathematical attempt continued the exact next edge: proving the
+upper-left coordinate is a non-zero-divisor in the actual represented
+`SL₂/K` coordinate algebra.  The quotient-domain route was checked against
+the live Lean API.  `Ideal.Quotient.isDomain` requires an independently proved
+prime determinant-kernel ideal, while `RingHom.ker_isPrime` can only be used
+after constructing an injective map from the determinant-kernel quotient into
+the Laurent big-cell algebra.  The existing big-cell equivalence begins only
+after localizing at upper-left, so using it to establish that injectivity would
+be circular.  No production source was changed and no reductivity premise was
+introduced.
+
+Verification level: `/private/tmp/SL2DomainProbe.lean` imported the current
+`StandardGL2BigCell` artifact and completed the API checks in a focused
+`lake env lean` run; the only failures were intentionally exploratory unknown
+guesses and the placeholder example was not used as a theorem.  The exact
+next mathematical action is to prove, from the determinant-kernel coordinate
+presentation, either (a) primality of the ideal generated by `ad - bc - 1`
+in the polynomial presentation and transport it through the localization and
+quotient identifications, or (b) the equivalent injectivity of the explicit
+map from the actual `SL₂` coordinate algebra to the Laurent big-cell algebra;
+then apply `IsLocalization.injective` and transport the result to the exact
+modular closure-fibre subgroup.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical signature inspection confirms that the live production root still
+requires the exact premise
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still receives the full
+`Va3Lemma623SourceData`.  Its seventeen fields remain exposed in the fixed
+order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF
+-> T -> G -> hp2 -> V -> F`; no stage was advanced.
+
+The exact mathematical attempt was to close the next schematic-density edge
+after the modular `SL₂` big-cell coordinate equivalence.  A focused probe
+confirmed that the available theorem
+`IsLocalization.injective` requires the actual result
+`Submonoid.powers upperLeft ≤ nonZeroDivisors (specialLinear K).Coord`.
+The existing localization equivalence to
+`K[l,t,t⁻¹,u]` does not prove this, so it cannot honestly be used as a
+substitute for density.  Guessed helper names for a represented `SL₂`
+domain theorem and an `Away` injectivity theorem are absent from the current
+environment.  No production source was changed and no reductivity claim was
+introduced.
+
+Verification level: `/private/tmp/SL2DensityProbe.lean` imported the current
+`StandardGL2BigCell` `.olean` and completed its API checks in a focused
+`lake env lean` run; the probe reported only the two nonexistent guessed
+identifiers.  The exact next mathematical action is to prove, from the
+actual determinant-kernel coordinate algebra (not from the big-cell
+equivalence alone), that `upperLeft` is a non-zero-divisor, then apply
+`IsLocalization.injective` and transport that density statement to the exact
+modular closure-fibre subgroup.
+
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` declarations confirms that
+the exact unresolved premise is still
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `Va3Lemma623SourceData` still exposes all seventeen fields in the
+fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N ->
+SFF -> T -> G -> hp2 -> V -> F`.  No stage was advanced.
+
+The next mathematical subgoal remains schematic density of the represented
+`SL₂` principal big cell: prove that the upper-left coordinate is a
+non-zero-divisor in the actual coordinate algebra, hence that its localization
+map is injective, and transport the resulting principal-open statement to
+`closureFibreSpecialLinear p hp K`.  This is required before packaging a
+source-faithful split rank-one criterion; the existing big-cell algebra
+equivalence only identifies the localization and does not itself prove that
+the localization map is injective.
+
+Failed verification approaches worth retaining: a fresh probe importing
+`RequestProject.Vasiu.StandardGL2BigCell` and a lighter probe importing
+`RequestProject.Vasiu.StandardGL2RankOne` both timed out before elaboration
+(25-second bounded runs), despite the corresponding named `.olean` files being
+present.  A direct bounded `lake env lean RequestProject/Vasiu/M1Production.lean`
+run behaved the same way.  No source theorem was added, and no unverified
+claim about reductivity was introduced.  Verification level for this cycle is
+therefore source/signature inspection plus bounded probe attempts, not a
+passing Lean proof.  The exact next action is to retry a narrowly isolated
+probe for the `SL₂` coordinate domain/non-zero-divisor lemma, then implement
+only that lemma in the focused big-cell module once the environment responds.
+
 The stale adelic and smoothness blockers identified by the 2026-08-28 audit
 are closed:
 
@@ -204,9 +591,30 @@ proves standard `SL2` membership from the mapped Hopf ideal, derives the
 determinant equation, and proves the corresponding theorem
 `closureFibreSpecialLinear_bigCell_factorization` inside
 `closureFibreSpecialLinear p hp K` for every commutative `K`-algebra `A`.
-This is a functor-of-points factorization over the principal unit locus. A
-coordinate-algebra localization isomorphism, schematic openness/density, and
-the integral reductivity conclusion are not yet claimed.
+This is a functor-of-points factorization over the principal unit locus.
+
+`StandardGL2BigCell.lean` now upgrades that statement to coordinates.  With
+`a` the actual upper-left function in the quotient coordinate algebra of the
+represented determinant kernel, it constructs both algebra maps and proves
+them inverse:
+
+```text
+O(SL2)[a⁻¹] ≃ₐ[K] K[l, t, t⁻¹, u].
+```
+
+The forward map is induced by the actual represented product `U⁻ T U⁺`; the
+inverse sends `l` to `c/a`, `t` to `a`, and `u` to `b/a`.  Its bottom-right
+inverse identity is derived from `specialLinearMatrix_det` on the actual
+universal represented `SL2` point.
+
+`StandardModularZariskiClosure.lean` transports this theorem through
+`closureFibreEquiv p hp K`.  To keep elaboration finite, it states the target
+first as the quotient by the explicitly mapped determinant-kernel Hopf ideal,
+proves this quotient definitionally equal to
+`(closureFibreSpecialLinear p hp K).toAffineGroup.Coord`, and exposes
+`closureFibreBigCellAlgEquiv` with that named exact dependent subgroup in its
+type.  Schematic density of the principal open and the integral reductivity
+conclusion are not yet claimed.
 
 This is honest rank-one progress at the exact closure-fibre indices, but it is
 not yet reductivity. A complete source-faithful rank-one reductivity criterion,
@@ -265,8 +673,10 @@ decomposition on `D(1 + uv)` are constructed and proved inside it on all
 commutative algebra-valued points. In addition, every arbitrary point on the
 principal locus where its upper-left standard matrix entry is a unit now has
 an explicit `U⁻ T U⁺` factorization at the exact dependent closure-fibre
-indices. Corollary 5.8.6 derives good embedding once the displayed premise is
-available. What remains is a complete genuine
+indices, and the corresponding principal localization is now explicitly
+equivalent to `K[l,t,t⁻¹,u]` at those same indices. Corollary 5.8.6 derives
+good embedding once the displayed premise is available. What remains is
+schematic density of this principal open, a complete genuine
 reductivity theorem transported back to
 `StandardModularZariskiClosure.closureData p hp |>.closureGroup`, and a
 source-faithful connection of that conclusion to the boundary predicate.
@@ -289,13 +699,13 @@ must then be proved rather than retained as permanent inputs.
 
 ## Exact Next Mathematical Action
 
-Upgrade the proved functor-of-points `U⁻ T U⁺` factorization to the actual
-principal-open coordinate theorem for standard represented `SL2`: construct
-the algebra equivalence between the localization of `O(SL2)` at the
-upper-left entry and the coordinate algebra of `G_a × G_m × G_a`, then prove
-the image open and schematically dense. Transport that exact theorem to
-`closureFibreSpecialLinear p hp K`, package the complete source-faithful split
-rank-one criterion, and only then derive the genuine integral reductivity
+Prove schematic density of the now-constructed principal big cell.  Concretely,
+prove injectivity of the localization map from the actual represented `SL2`
+coordinate algebra at its upper-left entry (equivalently, prove that entry is
+a non-zero-divisor), identify the induced `Spec` map as the standard principal
+open immersion, and transport both statements to
+`closureFibreSpecialLinear p hp K`. Then package the complete source-faithful
+split rank-one criterion and only then derive the genuine integral reductivity
 conclusion and boundary premise. Do not use the legacy weighted-root-
 generation predicate, `closureGroup_isFlat`, smoothness alone, connectedness
 alone, or the pointwise factorization alone as the conclusion.
@@ -424,6 +834,13 @@ alone, or the pointwise factorization alone as the conclusion.
   projected instance `Algebra (input p hp).R K`. Install the local instance by
   changing it to `Algebra (IntLocalizedAt p hp) K` before naming the local
   point-map monoid hom.
+- Asking Lean to infer `transportQuotientEquiv` directly against the deeply
+  dependent named closure-fibre subgroup exhausted even four million
+  heartbeats.  State the target quotient by the explicit mapped Hopf ideal,
+  apply `Ideal.quotientEquivAlg`, then prove the quotient coordinate type is
+  definitionally the named subgroup coordinate algebra.  Supplying the two
+  localization submonoids explicitly also avoids a stuck
+  `IsLocalization` metavariable.
 
 ## Verification Boundary
 
@@ -468,7 +885,11 @@ alone, or the pointwise factorization alone as the conclusion.
   arbitrary-point `U⁻ T U⁺` factorization in represented `SL2(A)`, and
   `/private/tmp/ClosureBigCellProbe.lean` for Hopf-ideal membership,
   determinant one, and that factorization at the exact dependent modular
-  closure-fibre indices.
+  closure-fibre indices. `/private/tmp/BigCellCoordinateProbe.lean` passes for
+  the mutually inverse standard principal-localization maps, including the
+  determinant-derived bottom-right coordinate. The exact-index quotient and
+  named-coordinate checks also pass in `/private/tmp/ClosureCoordEqProbe.lean`
+  and `/private/tmp/ClosureNamedBigCellProbe.lean`.
 - **PRODUCTION SOURCE CHECK PASSES:**
   `GL2AdjointSplitReductive.lean`, `ModularCurveAdjointReductivity.lean`,
   `GL2AdjointFppfCharts.lean`, `GL2AdjointFppfChartV.lean`,
@@ -477,14 +898,16 @@ alone, or the pointwise factorization alone as the conclusion.
   `ModularCurveLiteralSemantics.lean`, `TargetMAE3Attachment.lean`,
   `TargetMAE3RepresentedBridge.lean`, `TargetMAE3QuotientIndexedBridge.lean`,
   `R1ARegression.lean`, `R2ARegression.lean`, `R7Regression.lean`, and
-  `M1Production.lean`, `StandardGL2RankOne.lean`, and
-  `StandardModularZariskiClosure.lean`. The final
+  `M1Production.lean`, `StandardGL2RankOne.lean`,
+  `StandardGL2BigCell.lean`, and `StandardModularZariskiClosure.lean`. The final
   source-boundary production checks pass for `ModularCurveLiteralSemantics.lean`
   and `M1Production.lean`; the new closure module has its own focused source
   check, including the smoothness, connected-fibre, exact field-fibre
   equivalence, represented coroot, Weyl relation, and both transported
   coroot-conjugation relations, plus the transported opposite-root Gauss
-  relation and arbitrary-point principal-unit-locus big-cell factorization.
+  relation and arbitrary-point principal-unit-locus big-cell factorization,
+  plus the exact principal-localization equivalence
+  `closureFibreBigCellAlgEquiv`.
 - **MODULE BUILD / `.olean` REFRESH PASSES:**
   `GL2AdjointSplitReductive`, `ModularCurveAdjointReductivity`,
   `StandardModularPGL2SplitReductive`, `GL2AdjointFppfCharts`,
@@ -497,11 +920,11 @@ alone, or the pointwise factorization alone as the conclusion.
   `ModularCurveLiteralSemantics` has a fresh focused `.olean`; `M1Production`
   has a production source check against it but was not rebuilt after the final
   source edit because no downstream import requires a fresh root `.olean` yet.
-  This cycle focused-built `StandardGL2RankOne` after adding the standard
-  big-cell theorem because the exact-index closure probe genuinely needed its
-  new declarations. The closure-fibre big-cell additions have a focused
-  source check; `StandardModularZariskiClosure` was not rebuilt because no
-  downstream import requires a fresh `.olean` yet.
+  This cycle focused-built `StandardGL2RankOne` and `StandardGL2BigCell`, then
+  refreshed `StandardModularZariskiClosure` because the exact-index
+  localization theorem genuinely required the new declarations. The final
+  closure source, including `closureFibreBigCellAlgEquiv`, passes a focused
+  `lake env lean` check.
 - **DOWNSTREAM REGRESSION:** no broad regression or retired global audit was
   run. The focused modular dependencies rebuilt while refreshing the two
   production roots.
@@ -509,10 +932,357 @@ alone, or the pointwise factorization alone as the conclusion.
 No global semantic report, audit-root build, or repository-wide `lake build`
 was run.
 
-The Gauss-relation checkpoint commit was attempted after focused verification,
-but this execution environment denied creation of `.git/index.lock` because
-the repository metadata is read-only. The six relevant tracked files therefore
-remain as an uncommitted, recoverable checkpoint.
+Checkpoint commit `a15081e` now records the rank-one pointwise and standard
+coordinate big-cell work together with the synchronized state files.  The
+present exact-index quotient elaboration repair remains a focused follow-up
+until its final checkpoint decision at the end of this cycle.
 
-The unrelated untracked `scripts/run_vasiu_target_m.sh` remains preserved and
-untouched.
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` declarations again confirms
+that the exact unresolved premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q
+-> H -> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.
+No stage advanced and no source-data field was fabricated.
+
+This cycle continued the shortest unresolved mathematical dependency after
+the exact represented `SL₂` big-cell equivalence: prove that the
+upper-left coordinate is a non-zero-divisor, so that the principal
+localization map is injective and the big cell is schematically dense.  A
+fresh `/private/tmp/SL2DomainRouteProbe.lean` imported the current
+`StandardGL2BigCell` artifact and checked the live API.  The quotient-domain
+route still requires an independently proved prime determinant-kernel ideal;
+`RingHom.ker_isPrime` still requires an injective map into a domain; and
+`IsLocalization.injective` still requires the non-zero-divisor result itself.
+The existing localization equivalence to
+`K[l,t,t⁻¹,u]` begins after inversion and therefore cannot supply this result
+without circularity.  Guessed quotient-equivalence and determinant-primality
+helpers are absent from the environment.  No production source changed and
+no reductivity premise was introduced.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes.  The exploratory probe confirms the available theorem signatures and
+reports only intentionally tested nonexistent shortcut identifiers; it does
+not claim a density theorem.
+
+Exact next mathematical action: identify the actual determinant-kernel
+coordinate algebra with the four-variable presentation
+`K[a,b,c,d]/(ad - bc - 1)`, prove that presentation’s determinant ideal is
+prime (or directly prove its map into the Laurent big-cell algebra is
+injective), then apply `IsLocalization.injective` and transport density to
+`closureFibreSpecialLinear p hp K`.  Only after that edge is closed should
+the source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` declarations confirms that
+the exact unresolved production premise is still
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still exposes all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q
+-> H -> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.
+No production stage advanced and no source-data field was fabricated.
+
+This cycle continued the shortest honest dependency: the represented `SL₂`
+principal big-cell density edge.  The live source contains the genuine
+preliminary lemma `StandardGL2RankOne.BigCellCoordinate.upperLeft_ne_zero`,
+obtained by evaluating the actual determinant-kernel coordinate at its
+identity point.  Focused checks of `StandardGL2BigCell.lean` and
+`M1Production.lean` both pass.  The lemma establishes nonzeroness only; it
+does not establish regularity, a domain, or schematic density.
+
+Failed approaches worth retaining: `Ideal.Quotient.isDomain` still requires
+an independently proved prime determinant-kernel ideal; `RingHom.ker_isPrime`
+still requires an injective map into a domain; and the existing localization
+equivalence to `K[l,t,t⁻¹,u]` begins after inverting the upper-left coordinate,
+so it cannot prove that injectivity without circularity.  No source-faithful
+reductivity theorem or caller premise was introduced.
+
+Verification level: focused `lake env lean` checks pass for
+`RequestProject/Vasiu/StandardGL2BigCell.lean` and
+`RequestProject/Vasiu/M1Production.lean`.  No named `.olean` was refreshed,
+because no downstream import required one.  No broad build or retired global
+audit was run.
+
+The exact next mathematical action remains to identify the actual
+determinant-kernel coordinate algebra with
+`K[a,b,c,d]/(ad - bc - 1)`, prove that determinant ideal prime (or directly
+prove injectivity of its explicit map into the Laurent big-cell algebra), then
+apply `IsLocalization.injective` and transport density to
+`closureFibreSpecialLinear p hp K`.  Only after that edge is closed should
+the source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` signatures confirms that the
+exact unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q
+-> H -> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No
+stage advanced and no source-data field was fabricated.
+
+The shortest unresolved mathematical dependency remains schematic density of
+the represented `SL₂` principal big cell.  The actual big-cell module now
+proves the necessary preliminary fact
+`StandardGL2RankOne.BigCellCoordinate.upperLeft_ne_zero`: the upper-left
+coordinate of the actual determinant-kernel coordinate algebra evaluates to
+one under the subgroup counit.  This is a genuine nonzero statement, but is
+deliberately not treated as the required non-zero-divisor or density result.
+
+Failed approaches worth retaining: `Ideal.Quotient.isDomain` still requires
+an independently proved prime determinant-kernel ideal, `RingHom.ker_isPrime`
+still requires an already injective map into a domain, and the existing
+localization equivalence starts only after inverting upper-left.  Thus the
+equivalence cannot itself prove injectivity without circularity; no shortcut
+domain/primality theorem was found in the live API.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes after the focused lemma addition.  No named `.olean` was refreshed,
+because no downstream import genuinely required it.  No production stage
+advanced and no reductivity premise was introduced.
+
+The exact next mathematical action is to identify the actual determinant-kernel
+coordinate algebra with `K[a,b,c,d]/(ad - bc - 1)`, prove that presentation’s
+determinant ideal prime (or directly prove the explicit map into the Laurent
+big-cell algebra injective), then apply `IsLocalization.injective` and
+transport principal-open density to `closureFibreSpecialLinear p hp K`.
+Only after that edge is closed should the source-faithful rank-one reductivity
+theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29, final)
+
+Mechanical inspection again confirms that the exact unresolved production
+premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q
+-> H -> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No
+stage advanced.
+
+The shortest edge received one honest preliminary lemma:
+`StandardGL2RankOne.BigCellCoordinate.upperLeft_ne_zero`, proved by evaluating
+the actual represented determinant-kernel coordinate at the identity point.
+This establishes only nonzeroness, not regularity or schematic density.
+
+Failed approach worth retaining: a proposed nilradical strengthening could not
+be discharged because the current API does not reduce the subgroup counit
+through its inclusion; moreover, nonzero alone would not imply
+non-nilpotence without reducedness.  No reductivity premise or source-data
+field was introduced.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+passes.  No named `.olean` was refreshed because no downstream import required
+one; no broad build or retired audit was run.
+
+The exact next mathematical action remains the four-variable presentation of
+the determinant-kernel coordinate algebra `K[a,b,c,d]/(ad - bc - 1)`, followed
+by a prime-ideal proof (or direct injectivity into the Laurent big-cell
+algebra), then `IsLocalization.injective` and transport of density to
+`closureFibreSpecialLinear p hp K`.  Only after that edge is closed should the
+source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` signatures confirms that the
+exact unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires the complete
+`Va3Lemma623SourceData` package, with all seventeen fields in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T ->
+G -> hp2 -> V -> F`.  No stage advanced and no source-data field was
+fabricated.
+
+This cycle continued the shortest honest dependency: schematic density of the
+represented `SL₂` principal big cell.  The focused probe
+`/private/tmp/SL2DomainProbe.lean` confirms that the actual determinant-kernel
+coordinate algebra has no available `IsDomain` instance.  The live API still
+requires an independently proved prime determinant-kernel ideal for
+`Ideal.Quotient.isDomain`, while `IsLocalization.injective` requires
+`Submonoid.powers upperLeft ≤ nonZeroDivisors Coord`.  The existing equivalence
+after inverting `upperLeft` cannot prove that injectivity without circularity.
+The tested quotient/domain shortcut identifiers are absent from the pinned
+environment.  No production source changed and no reductivity premise was
+introduced.
+
+Verification level: focused `lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`
+and `lake env lean RequestProject/Vasiu/M1Production.lean` both pass.  The
+exploratory probe reaches the exact API boundary and reports only the
+intentionally tested nonexistent shortcut names and the expected missing
+domain instance.  No named `.olean` was refreshed, because no downstream
+import required one; no broad build or retired global audit was run.
+
+The exact next mathematical action remains to identify the actual
+determinant-kernel coordinate algebra with
+`K[a,b,c,d]/(ad - bc - 1)`, prove that presentation's determinant ideal prime
+(or directly prove injectivity of its explicit map into the Laurent big-cell
+algebra), then apply `IsLocalization.injective` and transport density to
+`closureFibreSpecialLinear p hp K`.  Only after that edge is closed should the
+source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` signatures confirms that the exact unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+`modularHonestM1Witness` still requires all seventeen `Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`. No production stage advanced and no source-data field was fabricated.
+
+The shortest unresolved mathematical dependency remains schematic density of the represented `SL₂` principal big cell. The source now proves `StandardGL2RankOne.BigCellCoordinate.upperLeft_not_nilpotent`: evaluation at the identity point sends the represented upper-left coordinate to `1`, so no power vanishes. This strengthens `upperLeft_ne_zero`, but is not the required non-zero-divisor or density theorem.
+
+Failed approaches retained: `Ideal.Quotient.isDomain` still requires an independently proved prime determinant-kernel ideal; `RingHom.ker_isPrime` requires an already injective map into a domain; and the localization equivalence to `K[l,t,t⁻¹,u]` starts after inverting upper-left, so it cannot establish injectivity without circularity.
+
+Verification: `/private/tmp/SL2NilpotentProbe.lean`, `RequestProject/Vasiu/StandardGL2BigCell.lean`, and `RequestProject/Vasiu/M1Production.lean` pass; `git diff --check` passes. No named `.olean`, broad build, retired audit, or checkpoint commit was made.
+
+Exact next mathematical action: identify the determinant-kernel coordinate algebra with `K[a,b,c,d]/(ad - bc - 1)`, prove that determinant ideal prime (or directly prove injectivity into the Laurent big-cell algebra), then apply `IsLocalization.injective` and transport density to `closureFibreSpecialLinear p hp K`. Only then attempt the source-faithful rank-one reductivity theorem.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` signatures again confirms that the exact
+unresolved production premise is
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P ->
+hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`. No production stage advanced and no
+source-data field was fabricated.
+
+This cycle made one exact algebraic advance toward the shortest unresolved dependency,
+schematic density of the represented `SL₂` principal big cell. The new theorem
+`StandardGL2RankOne.determinantElement_sub_one_mem_specialLinearIdeal` proves that the
+actual determinant relation `determinantElement K - 1` belongs to the actual represented
+determinant-kernel Hopf ideal. Its proof maps the augmentation relation `T 1 - 1` through
+the represented determinant and reduces the result using the genuine determinant-unit
+formula. This is a relation in the coordinate algebra, not a pointwise or caller-supplied
+assumption.
+
+The determinant-kernel coordinate algebra has not yet been identified with the
+four-variable quotient `K[a,b,c,d]/(ad - bc - 1)`, and no prime ideal, domain,
+non-zero-divisor, injectivity, or density theorem was claimed. The prior failed routes
+remain relevant: `Ideal.Quotient.isDomain` needs an independently proved prime ideal,
+`RingHom.ker_isPrime` needs an injective map into a domain, and the existing localization
+equivalence starts after inverting the upper-left coordinate, so it cannot prove that
+injectivity without circularity.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardGL2RankOne.lean`,
+`lake env lean RequestProject/Vasiu/StandardGL2BigCell.lean`, and
+`lake env lean RequestProject/Vasiu/M1Production.lean` all pass. Only focused checks were
+run; no named `.olean` was refreshed, no broad build or retired audit was run, and no
+checkpoint commit was made.
+
+Exact next mathematical action: use the newly exposed determinant relation to construct
+the actual four-variable quotient presentation of the determinant-kernel coordinate
+algebra, then prove its determinant ideal prime (or prove direct injectivity into the
+Laurent big-cell algebra), apply `IsLocalization.injective`, and transport principal-open
+density to `closureFibreSpecialLinear p hp K`. Only after that edge is closed should the
+source-faithful rank-one reductivity theorem be attempted.
+
+### Autonomous continuation cycle (2026-08-29)
+
+Mechanical inspection of the live `M1Production` declarations confirms that the exact
+unresolved production premise remains
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and that `modularHonestM1Witness` still requires all seventeen
+`Va3Lemma623SourceData` fields in the fixed order `E -> C -> I -> A -> K -> Q -> H
+-> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F`.  No production stage
+advanced and no source-data field was fabricated.
+
+This cycle made one exact quotient-level algebraic advance toward schematic density of
+the represented `SL₂` principal big cell.  The new theorem
+`StandardGL2RankOne.determinant_entry_formula_sub_one_specialLinearCoord` transports the
+genuine determinant-kernel relation into the actual represented `SL₂` coordinate algebra:
+the four matrix-entry expression `a*d - b*c - 1` maps to zero under the closed-subgroup
+quotient map.  It is derived directly from the previously proved ideal-membership
+theorem via the actual `HopfIdeal.mkAlgHom_eq_zero`; it is not a pointwise wrapper or a
+caller-supplied equation.
+
+The four-variable quotient presentation, equality of its defining ideal with the full
+determinant-kernel ideal, prime/domain or direct Laurent-big-cell injectivity, and
+schematic density remain open.  Failed approaches worth retaining are unchanged:
+`Ideal.Quotient.isDomain` needs an independently proved prime ideal,
+`RingHom.ker_isPrime` needs an injective map into a domain, and the existing localization
+equivalence starts after inverting upper-left, so it cannot prove that injectivity without
+circularity.  No reductivity premise or source-data field was introduced.
+
+Verification level: focused `lake env lean` checks pass for
+`RequestProject/Vasiu/StandardGL2RankOne.lean`,
+`RequestProject/Vasiu/StandardGL2BigCell.lean`, and
+`RequestProject/Vasiu/M1Production.lean`; `git diff --check` passes.  No named `.olean`
+was refreshed, no broad build or retired audit was run, and no checkpoint commit was made.
+
+The exact next mathematical action is to use this quotient-level relation to construct
+the actual four-variable quotient presentation of the determinant-kernel coordinate
+algebra, prove that presentation's determinant ideal prime (or prove direct injectivity
+into the Laurent big-cell algebra), then apply `IsLocalization.injective` and transport
+principal-open density to `closureFibreSpecialLinear p hp K`.  Only after that edge is
+closed should the source-faithful rank-one reductivity theorem be attempted.
+
+### Manual checkpoint continuation (2026-08-29)
+
+The determinant-kernel presentation prerequisite is now closed.  The source proves that
+the actual represented `SL₂` Hopf ideal is exactly the principal ideal generated by
+`determinantElement K - 1`.  After identifying the four matrix variables with a
+univariate polynomial ring over `K[x₀,x₁,x₂]`, it proves the transformed determinant
+relation prime, transports primality back to the determinant hypersurface ideal, and
+constructs the explicit algebra equivalence
+
+```lean
+specialLinearPresentation K :
+  P K ⧸ hypersurfaceIdeal K ≃ₐ[K] S K
+```
+
+Both inverse identities are proved from the actual quotient and localization universal
+properties.  No caller premise, fabricated reductivity predicate, or conclusion-bearing
+wrapper was introduced.  The production premise
+`E.IsReductiveZariskiClosureWithRespectTo (ModularCurveGoodLattice.context p hp)` and all
+seventeen `Va3Lemma623SourceData` inputs remain, so Gate 3A and M1 remain open.
+
+Verification level: `/private/tmp/StandardGL2RankOneCheckpointProbe.lean` and the focused
+production source check
+`lake env lean RequestProject/Vasiu/StandardGL2RankOne.lean` both pass.  No broad build,
+named `.olean` refresh, or retired audit has been run.
+
+Exact next mathematical action: transport the quotient-domain consequence through
+`specialLinearPresentation`, deduce that `upperLeft K` is a non-zero-divisor from its
+proved nonzeroness, apply localization injectivity for the principal big cell, and turn
+that injectivity into schematic density of the exact represented `SL₂` fibre.  Then apply
+the source-faithful split rank-one reductivity criterion to the exact closure.
