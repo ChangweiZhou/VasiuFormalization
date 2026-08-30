@@ -1,6 +1,6 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.4, updated 2026-08-29.** This revision incorporates the read-only
+**Revision 5.4, updated 2026-08-30.** This revision incorporates the read-only
 re-scan at `dceb86d`, separates the live mathematical path from K-CERT risk
 discovery, and replaces broad stage descriptions with signature-gated exits.
 Audit documents are evidence, not executable instructions.
@@ -143,6 +143,16 @@ The modular branch currently provides:
     at the exact objects in `ActualTargetMSpineInput`, while its remaining
     source input still contains all seventeen unproved
     `Va3Lemma623SourceData` fields.
+11. an actual represented period coordinate, integral period lattice, and
+    homothety quotient, with integral-action invariance; the homothety class
+    is now descended through the exact rational Hodge quotient and transported
+    to the represented full-level complex quotient by
+    `StandardModularPeriodLatticeQuotient`; the period coordinate is now an
+    exact equivalence with the non-real complex numbers, via an explicit
+    represented conjugating matrix and exact reconstruction of all four
+    matrix entries; and the exact algebraic implication that a vanishing
+    lattice discriminant collapses the simple half-period branch values is
+    consumed by `M1Production`.
 
 The rational adjoint fppf input, rational adjoint reductivity source input `R`,
 and all three integral reductivity caller inputs have been removed from the
@@ -406,6 +416,27 @@ reciprocity, and uniqueness up to unique isomorphism. The current CM and
 point-set tower modules are supporting mathematics, not this scheme-level
 canonical model.
 
+The normalized full-level quotient now has its exact stabilizer theorem:
+`StandardModularRationalHodgeStabilizer` identifies its rational relation with
+the action of the actual represented `GL₂(ℤ)` points.  The remaining analytic
+step now has an actual `PeriodPair` with periods `1` and the non-real period,
+its integral period lattice, and a denominator-scaled change-of-lattice
+equivalence under every represented integral matrix, consumed by
+`M1Production`.  The represented Hodge domain is now exactly equivalent to
+the subtype of non-real complex numbers by
+`M1Production.modularHodgePeriodEquiv`.  The first actual short Weierstrass
+equation attached to the represented period pair is now constructed in
+`StandardModularPeriodWeierstrass`; its discriminant is exactly
+`g₂ ^ 3 - 27 * g₃ ^ 2`, and its `℘`-parametrization is proved on-curve away
+from the lattice.  The off-lattice repeated-root obstruction is now proved for
+all three represented half-period values at the exact period pair.  In
+addition, if the displayed discriminant vanishes, the exact algebraic theorem
+`weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` forces the first branch
+value to equal the second and third.  The global converse branch-value
+separation/nonvanishing theorem remains open, followed by comparison of the actual
+period-lattice homothety quotient with complex elliptic Weierstrass moduli,
+before descending the classical `j`-coordinate and its inverse.
+
 For M1, the fixed theorem may be a narrowly indexed trusted classical modular
 canonical-model theorem under the external theorem policy above. A general
 internal construction of Deligne's canonical-model theory is not required.
@@ -570,13 +601,31 @@ ModularCurveShimura.ComplexShimuraPoints
   ≃ CanonicalShimuraModel.RationalComplexPoints StandardModularJLine.jLine
 ```
 
-or an equivalent factorization through complex elliptic moduli.  The first
-focused prerequisite is the full-level reduction of the adelic double quotient
-to complex lattices or the classical modular quotient, using strong
-approximation for `GL2/Q`; after that, prove compatibility with the actual
-Hecke action and standard CM reciprocity and package the unique canonical
-model.  Do not replace this theorem with an arbitrary cardinality equivalence
-or a caller-selected scheme.
+or an equivalent factorization through complex elliptic moduli.  The full-level
+strong-approximation reduction and the resulting identity-coordinate quotient
+representative are now proved for the represented level.  The next focused
+obligation is the actual comparison of that rational Hodge quotient with
+complex elliptic moduli.  The represented Hodge domain now has the exact
+non-real period coordinate `τ = (i - a) / c`; its rational Möbius covariance
+is now proved for the actual represented rational conjugation action.  The
+normalized rational relation is now reduced to the actual `GL₂(ℤ)` action,
+and the actual period-lattice object and its denominator-scaled
+change-of-lattice equality are proved.  The actual homothety quotient of these
+represented period lattices and its exact integral-action invariance are now
+proved, and its class is descended through the exact rational Hodge quotient
+and transported to the represented full-level complex quotient.  The
+  represented Hodge domain is also exactly equivalent to the non-real complex
+  period coordinate by `M1Production.modularHodgePeriodEquiv`.  The comparison of
+  that lattice quotient with complex elliptic Weierstrass moduli (after proving
+  the nonzero discriminant of the actual represented period equation),
+  classical `j`-descent, and inverse comparison remain to be proved.  The
+  immediate discriminant sub-lemma is pairwise separation of the actual three
+  half-period branch values; do not promote a collision implication to
+  nonvanishing.
+After that, prove compatibility with the actual Hecke action and standard CM
+reciprocity and package the unique canonical model.  Do
+not replace this theorem with an arbitrary cardinality equivalence or a
+caller-selected scheme.
 
 ## Development Discipline
 

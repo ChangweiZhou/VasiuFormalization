@@ -1,6 +1,6 @@
 # Project Status
 
-**Authoritative status, Revision 5.3, 2026-08-29.** Older reports are
+**Authoritative status, Revision 5.4, 2026-08-30.** Older reports are
 historical where they conflict with this file.
 
 ## Targets
@@ -80,6 +80,68 @@ The modular branch now also contains:
 - an explicit fppf-surjectivity proof for the represented quotient
   `GL2 -> PGL2`, obtained from two Laurent charts and finite-cover descent;
 - scheme-level fppf descent of smoothness;
+- actual full-level `GL₂(ℚ) GL₂(Ẑ)` reduction: for every represented
+  `g : GL₂(A_f)`, an actual rational basis-change `q` and an actual integral
+  adelic factor `k` satisfy `rationalMatrixToFiniteAdeles q * k = g`;
+- represented point-level form of that reduction via
+  `exists_rationalGL2_mul_standardLevel`, with `k` proved to lie in the exact
+  `standardModularCoverFiniteAdelicLevel.subgroup`;
+- quotient-level consequence of that reduction: every actual full-level
+  `ComplexShimuraPoints` class has an actual `HodgeDomain` representative at
+  finite-adelic coordinate `1`, proved by
+  `StandardModularFullLevelComplexReduction.fullLevel_identity_representative`;
+- exact quotient-level equivalence between the represented full-level complex
+  quotient and the level-restricted rational Hodge quotient, proved by
+  `StandardModularFullLevelComplexReduction.fullLevelRationalHodgeEquiv` and
+  consumed by `M1Production.modularFullLevelRationalHodgeEquiv`;
+- the actual represented Hodge period coordinate, with nonzero lower-left
+  denominator, exact eigenvector equation, and nonzero imaginary part, proved
+  in `StandardModularHodgePeriod` and consumed by
+  `M1Production.modularHodgePeriod`;
+- the exact point-level equivalence
+  `M1Production.modularHodgePeriodEquiv` between the represented Hodge domain
+  and the subtype of non-real complex numbers, proved by an explicit
+  represented conjugating matrix and exact matrix-entry reconstruction in
+  `StandardModularPeriodCoordinate`;
+- rational Möbius covariance of that period under the actual represented
+  `rationalToRealGL2` conjugation action, proved in
+  `StandardModularHodgePeriod.period_rational_conjugation` and consumed by
+  `M1Production.modularHodgePeriod_rationalConjugation`;
+- exact identification of the normalized rational Hodge relation with the
+  action of actual integral matrix points, proved in
+  `StandardModularRationalHodgeStabilizer.rationalHodgeRel_iff_exists_integralMatrixPoint`
+  and consumed by `M1Production.modularRationalHodgeRel_iff_exists_integralMatrixPoint`;
+- construction of the actual non-real `PeriodPair` and integral period lattice
+  at each represented Hodge point, with the explicit denominator-scaled
+  lattice equivalence under every represented integral matrix, proved in
+  `StandardModularEllipticLattice.scaled_periodLattice_mem` and
+  `scaled_periodLattice_mem_iff` and
+  `scaled_periodLattice_preimage_eq`, and consumed by
+  `M1Production.modularHodgePeriodLattice_scaled_mem` and
+  `modularHodgePeriodLattice_scaled_mem_iff` and
+  `modularHodgePeriodLattice_scaled_preimage_eq`;
+- construction of the actual homothety quotient of represented complex period
+  lattices, its setoid laws, and exact invariance of the attached modular
+  period-lattice class under every represented `GL₂(ℤ)` point, proved in
+  `StandardModularEllipticLatticeModuli` and consumed by `M1Production`;
+- descent of that actual period-lattice class through the exact normalized
+  rational Hodge quotient and transport to the represented full-level complex
+  quotient, proved in `StandardModularPeriodLatticeQuotient` and consumed by
+  `M1Production`;
+- the actual short Weierstrass equation attached to each represented period
+  pair, the exact discriminant identity
+  `Δ = g₂ ^ 3 - 27 * g₃ ^ 2`, and the represented `℘`-point equation away from
+  the lattice, proved in `StandardModularPeriodWeierstrass` and consumed by
+  `M1Production`;
+- the exact ellipticity boundary for that represented equation:
+  `M1Production` proves that its `WeierstrassCurve.IsElliptic` predicate is
+  equivalent to nonvanishing of the displayed lattice discriminant; the
+  classical nonvanishing theorem itself remains open.  The local analytic
+  obstruction to an off-lattice repeated cubic root is proved, and all three
+  represented half-period values are proved simple at the exact period pair;
+  the exact algebraic consequence of a vanishing discriminant is also proved:
+  any two of those simple branch values coincide, consumed by
+  `M1Production.modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero`;
 - a compiled M1 root whose `modularHonestM1Witness` fills twelve anti-vacuity
   clauses at the exact dependent objects.
 
@@ -104,6 +166,28 @@ exact modular lattice.  No caller supplies the reductive-closure proof.
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
   tower is constructed.
+- The represented period equation is not yet known to have nonzero
+  discriminant.  Therefore it has not yet produced an actual
+  `ComplexEllipticModel` or a descended `j` map.
+- No analytic identification has yet been proved between the resulting
+  level-restricted rational Hodge quotient and the actual complex points of
+  the `j`-line; `fullLevelRationalHodgeEquiv` only identifies that quotient
+with the represented full-level double quotient.  The new period coordinate
+is now an exact point-level equivalence; its rational Möbius covariance is now
+proved, but the
+resulting `j`-invariant has not yet been descended through the quotient.  The
+exact normalized relation is now reduced to the represented `GL₂(ℤ)` action.
+An actual `PeriodPair` and integral lattice, together with the
+denominator-scaled change-of-lattice equivalence and its homothety class, are
+proved; the comparison of that lattice quotient with algebraic Weierstrass
+ moduli and the descended `j`-invariant remain unproved.  The represented
+ short Weierstrass equation and its exact discriminant formula are now also
+ proved, but nonvanishing of that discriminant remains open.  The period-lattice
+class itself is now descended through the exact rational Hodge quotient and
+transported to the represented full-level quotient.  If the discriminant
+vanishes, the exact represented first half-period branch value is now proved
+to equal the second and third; the missing theorem is the converse branch-value
+separation.
 - The seventeen fields of `Va3Lemma623SourceData` have no modular producer.
   In particular, effective Galois component descent, selected-component
   faithful flatness, pro-etale EP descent, the compact-level generic map,
@@ -127,10 +211,54 @@ finite-adelic level.  The algebraic candidate is now the rational affine
 `j`-line, whose complex points are identified equivariantly with `C` and with
 complex elliptic models modulo variable change.  The immediate missing
 mathematics is the analytic/adelic `j`-uniformization of the actual
-`ComplexShimuraPoints` quotient.  Its closest prerequisite is the full-level
-strong-approximation reduction to complex lattices or the classical modular
-quotient.  Hecke compatibility, standard CM reciprocity, and uniqueness must
-then be proved before the arbitrary generic-scheme choice can disappear.
+`ComplexShimuraPoints` quotient.  Its full-level strong-approximation and
+identity-coordinate quotient reductions are now proved for the represented
+full level.  The next edge is the actual comparison of that rational Hodge
+quotient with the `j`-line.  The first point-level period coordinate and its
+actual integral period-lattice object are now available, and its rational
+Möbius covariance is proved at the actual
+ represented points; `modularHodgePeriodEquiv` now proves that this coordinate
+ is exact on the represented Hodge domain.  Classical `j`-descent and the
+ inverse comparison remain to be proved.  The actual period-lattice homothety
+quotient is now constructed and its exact integral-action invariance is proved,
+and its class is descended
+ through the exact rational Hodge quotient; the remaining comparison with
+ Weierstrass moduli, Hecke compatibility, standard CM reciprocity, and
+ uniqueness must then be proved before the arbitrary generic-scheme choice can
+ disappear.  The current discriminant sub-obligation is sharpened by
+ `modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero`: vanishing forces
+ collision of the exact half-period branch values, so the next proof must
+ establish their pairwise separation from the rank-two period lattice.
+
+The first full-level lattice sub-obligation is now proved: the actual
+`rationalAdelicLattice g` has an extended rational basis, an actual
+`q : GL₂(ℚ)`, and integral entries for the genuine adelic product `g⁻¹q`.
+The focused saturation module now transports a non-unit local determinant's
+residue-kernel vector through the exact completion map, proves the divided
+vector integral at all finite places, and contradicts the fixed integral basis.
+Consequently `rationalAdelicLatticeLeftFactorAt_det_isUnit` proves unit
+determinant for the actual local factor at every represented prime.  This does
+not merely prove local determinant data: the saturation module now constructs
+the actual inverse entries in each exact completion and assembles the global
+integral factor.
+
+The prime-local factor is now defined through the canonical inverse of
+`PadicInt.adicCompletionIntegersEquiv ℤ P`, and
+`rationalAdelicLatticeLeftFactorAt_toAdic` identifies that actual local object
+with the corresponding entry of `g⁻¹q` in the height-one completion.  The
+field-level lemma `matrix_mulVec_div_by_of_mulVec_eq_mul` proves the exact
+coordinatewise division cancellation needed after the residue relation is
+transported.  The new theorems
+`rationalPrimeInverse_mem_adicCompletionIntegers_of_ne` and
+`integralMatrix_mulVec_div_prime_mem_at_ne` now prove the complementary
+away-from-prime integrality for the divided residue vector; the distinguished-
+prime transport and integral-basis contradiction now complete the
+unit-determinant obstruction.  The new actual factor
+`rationalAdelicLatticeIntegralFactor` satisfies both finite-adelic matrix
+integrality conditions, and
+`rationalAdelicLatticeLeftFactor_factorization` proves the exact global
+factorization.  This closes the strong-approximation prerequisite but remains
+a prerequisite interface, not a canonical-model or M1 theorem.
 
 After Gate 3C and arbitrary-boundary removal, work moves to the actual
 `Va3Lemma623SourceData` producer. The K-CERT fields are theorem content and may

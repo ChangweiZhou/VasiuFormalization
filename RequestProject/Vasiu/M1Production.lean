@@ -19,6 +19,14 @@ import RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness
 import RequestProject.Vasiu.StandardModularM1Nondegeneracy
 import RequestProject.Vasiu.GL2AdjointFppfSurjective
 import RequestProject.Vasiu.StandardModularGoodEmbedding
+import RequestProject.Vasiu.StandardModularFullLevelComplexReduction
+import RequestProject.Vasiu.StandardModularRationalHodgeStabilizer
+import RequestProject.Vasiu.StandardModularHodgePeriod
+import RequestProject.Vasiu.StandardModularPeriodCoordinate
+import RequestProject.Vasiu.StandardModularEllipticLattice
+import RequestProject.Vasiu.StandardModularEllipticLatticeModuli
+import RequestProject.Vasiu.StandardModularPeriodLatticeQuotient
+import RequestProject.Vasiu.StandardModularPeriodWeierstrass
 
 /-!
 # M1 production root
@@ -330,6 +338,292 @@ noncomputable def standardCMPoint : modularPointSetTower :=
 theorem standardCMPoint_isSpecial :
     ModularCurveShimura.IsSpecialTowerPoint standardCMPoint :=
   ModularCurveShimura.standardSpecialTowerPoint_isSpecial
+
+/-- The exact full-level cover quotient admits an actual Hodge-domain
+representative at finite-adelic coordinate `1`.  This is the quotient-level
+strong-approximation input for the still-open analytic modular uniformization;
+it is not itself a canonical-model theorem. -/
+noncomputable def modularFullLevelIdentityRepresentative
+    (x : ModularCurveShimura.ComplexShimuraPoints
+      StandardModularFullLevelComplexReduction.fullLevel) :
+    ModularCurveShimura.HodgeDomain :=
+  StandardModularFullLevelComplexReduction.identityRepresentative x
+
+theorem modularFullLevelIdentityRepresentative_spec
+    (x : ModularCurveShimura.ComplexShimuraPoints
+      StandardModularFullLevelComplexReduction.fullLevel) :
+    x = Quotient.mk (ModularCurveShimura.complexUniformizationSetoid
+      StandardModularFullLevelComplexReduction.fullLevel)
+      (modularFullLevelIdentityRepresentative x, 1) :=
+  StandardModularFullLevelComplexReduction.identityRepresentative_spec x
+
+/-- The full-level reduction is consumed here as an actual equivalence with
+the represented rational Hodge quotient.  The analytic comparison with the
+modular `j`-line remains a separate Gate 3C obligation. -/
+noncomputable def modularFullLevelRationalHodgeEquiv :
+    StandardModularFullLevelComplexReduction.RationalHodgeQuotient ≃
+      ModularCurveShimura.ComplexShimuraPoints
+        StandardModularFullLevelComplexReduction.fullLevel :=
+  StandardModularFullLevelComplexReduction.fullLevelRationalHodgeEquiv
+
+/-- The actual period coordinate of a represented modular Hodge point.  This
+is the point-level input for the still-open comparison of the normalized
+rational Hodge quotient with the complex `j`-line. -/
+noncomputable def modularHodgePeriod
+    (J : ModularCurveShimura.HodgeDomain) : ℂ :=
+  StandardModularHodgePeriod.period J
+
+theorem modularHodgePeriod_im_ne_zero
+    (J : ModularCurveShimura.HodgeDomain) :
+    (modularHodgePeriod J).im ≠ 0 :=
+  StandardModularHodgePeriod.period_im_ne_zero J
+
+/-- The represented modular Hodge domain is exactly the non-real period
+coordinate space.  This is the point-level comparison input for the pending
+period-lattice/elliptic-moduli identification. -/
+noncomputable def modularHodgePeriodEquiv :
+    ModularCurveShimura.HodgeDomain ≃
+      StandardModularPeriodCoordinate.NonRealComplex where
+  toFun J := ⟨modularHodgePeriod J, modularHodgePeriod_im_ne_zero J⟩
+  invFun := StandardModularPeriodCoordinate.hodgePointOfPeriod
+  left_inv J := by
+    apply Subtype.ext
+    apply Matrix.GeneralLinearGroup.ext
+    intro i j
+    have hmatrix := StandardModularPeriodCoordinate.coordinateMatrix_period J
+    simpa [modularHodgePeriod, StandardModularPeriodCoordinate.hodgePointOfPeriod,
+      StandardModularPeriodCoordinate.coordinateGL] using
+      congrArg (fun M : StandardModularPeriodCoordinate.HodgeMatrix => M i j)
+        hmatrix
+  right_inv τ := by
+    apply Subtype.ext
+    simpa [modularHodgePeriod] using
+      StandardModularPeriodCoordinate.period_hodgePointOfPeriod τ
+
+theorem modularHodgePeriod_rationalConjugation
+    (q : ModularCurveShimura.RationalGL2)
+    (J : ModularCurveShimura.HodgeDomain) :
+    modularHodgePeriod
+        (StandardModularHodgePeriod.rationalConjugateHodgePoint q J) =
+      (((ModularCurveShimura.rationalToRealGL2 q :
+          StandardModularHodgePeriod.HodgeMatrix) 0 0 : ℂ) *
+          modularHodgePeriod J -
+        ((ModularCurveShimura.rationalToRealGL2 q :
+          StandardModularHodgePeriod.HodgeMatrix) 0 1 : ℂ)) /
+        (((ModularCurveShimura.rationalToRealGL2 q :
+          StandardModularHodgePeriod.HodgeMatrix) 1 1 : ℂ) -
+          ((ModularCurveShimura.rationalToRealGL2 q :
+            StandardModularHodgePeriod.HodgeMatrix) 1 0 : ℂ) *
+            modularHodgePeriod J) := by
+  simpa [modularHodgePeriod] using
+    StandardModularHodgePeriod.period_rational_conjugation q J
+
+/-- The normalized full-level rational Hodge relation is generated by the
+actual represented integral matrix group.  This is the exact stabilizer
+input for the pending descent of the classical modular `j`-invariant. -/
+theorem modularRationalHodgeRel_iff_exists_integralMatrixPoint
+    (x y : ModularCurveShimura.HodgeDomain) :
+    StandardModularFullLevelComplexReduction.rationalHodgeRel x y ↔
+      ∃ z : StandardModularFullLevelReduction.IntegralMatrixGL2,
+        y.1 = ModularCurveShimura.rationalToRealGL2
+            (StandardModularRationalHodgeStabilizer.integralMatrixPoint z) * x.1 *
+          (ModularCurveShimura.rationalToRealGL2
+            (StandardModularRationalHodgeStabilizer.integralMatrixPoint z))⁻¹ :=
+  StandardModularRationalHodgeStabilizer.rationalHodgeRel_iff_exists_integralMatrixPoint
+    x y
+
+/-! The non-real period now produces an actual complex period pair and its
+integral lattice.  The scaled lattice inclusion is the first honest
+elliptic-moduli comparison datum; it is stronger than merely recording the
+fractional-linear period formula and remains indexed by the represented
+integral matrix. -/
+noncomputable def modularHodgePeriodPair
+    (J : ModularCurveShimura.HodgeDomain) : PeriodPair :=
+  StandardModularEllipticLattice.periodPair J
+
+noncomputable def modularHodgePeriodLattice
+    (J : ModularCurveShimura.HodgeDomain) : Submodule ℤ ℂ :=
+  StandardModularEllipticLattice.periodLattice J
+
+theorem modularHodgePeriodLattice_mem_iff
+    (J : ModularCurveShimura.HodgeDomain) (z : ℂ) :
+    z ∈ modularHodgePeriodLattice J ↔
+      ∃ m n : ℤ, m * (1 : ℂ) + n * modularHodgePeriod J = z := by
+  simpa [modularHodgePeriodLattice, modularHodgePeriod] using
+    (StandardModularEllipticLattice.periodLattice_mem_iff J z)
+
+theorem modularHodgePeriodLattice_scaled_mem
+    (z : StandardModularFullLevelReduction.IntegralMatrixGL2)
+    (J : ModularCurveShimura.HodgeDomain) {w : ℂ}
+    (hw : w ∈ modularHodgePeriodLattice
+      (StandardModularHodgePeriod.rationalConjugateHodgePoint
+        (StandardModularRationalHodgeStabilizer.integralMatrixPoint z) J)) :
+    ((z 1 1 : ℤ) : ℂ) * w - ((z 1 0 : ℤ) : ℂ) * modularHodgePeriod J * w ∈
+      modularHodgePeriodLattice J := by
+  simpa [modularHodgePeriodLattice, modularHodgePeriod] using
+    (StandardModularEllipticLattice.scaled_periodLattice_mem z J
+      (w := w) (by simpa [modularHodgePeriodLattice] using hw))
+
+theorem modularHodgePeriodLattice_scaled_mem_iff
+    (z : StandardModularFullLevelReduction.IntegralMatrixGL2)
+    (J : ModularCurveShimura.HodgeDomain) {w : ℂ} :
+    w ∈ modularHodgePeriodLattice
+        (StandardModularHodgePeriod.rationalConjugateHodgePoint
+          (StandardModularRationalHodgeStabilizer.integralMatrixPoint z) J) ↔
+      (((z 1 1 : ℤ) : ℂ) - ((z 1 0 : ℤ) : ℂ) * modularHodgePeriod J) * w ∈
+        modularHodgePeriodLattice J := by
+  simpa [modularHodgePeriodLattice, modularHodgePeriod] using
+    (StandardModularEllipticLattice.scaled_periodLattice_mem_iff z J
+      (w := w))
+
+theorem modularHodgePeriodLattice_scaled_preimage_eq
+    (z : StandardModularFullLevelReduction.IntegralMatrixGL2)
+    (J : ModularCurveShimura.HodgeDomain) :
+    {w : ℂ |
+        (((z 1 1 : ℤ) : ℂ) - ((z 1 0 : ℤ) : ℂ) * modularHodgePeriod J) * w ∈
+          modularHodgePeriodLattice J} =
+      (modularHodgePeriodLattice
+        (StandardModularHodgePeriod.rationalConjugateHodgePoint
+          (StandardModularRationalHodgeStabilizer.integralMatrixPoint z) J) :
+        Set ℂ) := by
+  simpa [modularHodgePeriodLattice, modularHodgePeriod] using
+    (StandardModularEllipticLattice.scaled_periodLattice_preimage_eq z J)
+
+/-! The represented period lattice now has an actual homothety moduli class.
+The comparison with the algebraic Weierstrass moduli in the `j`-line remains
+the next Gate 3C theorem. -/
+noncomputable def modularHodgePeriodLatticeModuliClass
+    (J : ModularCurveShimura.HodgeDomain) :
+    StandardModularEllipticLatticeModuli.PeriodLatticeModuli :=
+  StandardModularEllipticLatticeModuli.periodLatticeModuliClass J
+
+theorem modularHodgePeriodLatticeModuliClass_integral_invariant
+    (z : StandardModularFullLevelReduction.IntegralMatrixGL2)
+    (J : ModularCurveShimura.HodgeDomain) :
+    modularHodgePeriodLatticeModuliClass
+        (StandardModularHodgePeriod.rationalConjugateHodgePoint
+          (StandardModularRationalHodgeStabilizer.integralMatrixPoint z) J) =
+      modularHodgePeriodLatticeModuliClass J := by
+  simpa [modularHodgePeriodLatticeModuliClass] using
+    (StandardModularEllipticLatticeModuli.periodLatticeModuliClass_integral_invariant
+      z J)
+
+/-! The exact integral invariance now descends through the represented
+rational Hodge quotient and then across the full-level quotient equivalence.
+This is the quotient-level period object used by the pending comparison with
+the complex elliptic Weierstrass moduli. -/
+noncomputable def modularRationalHodgePeriodLatticeModuliClass
+    (x : StandardModularFullLevelComplexReduction.RationalHodgeQuotient) :
+    StandardModularEllipticLatticeModuli.PeriodLatticeModuli :=
+  StandardModularPeriodLatticeQuotient.rationalHodgePeriodLatticeModuliClass x
+
+@[simp]
+theorem modularRationalHodgePeriodLatticeModuliClass_mk
+    (J : ModularCurveShimura.HodgeDomain) :
+    modularRationalHodgePeriodLatticeModuliClass
+      (Quotient.mk StandardModularFullLevelComplexReduction.rationalHodgeSetoid J) =
+        modularHodgePeriodLatticeModuliClass J := by
+  rfl
+
+noncomputable def modularFullLevelPeriodLatticeModuliClass
+    (x : ModularCurveShimura.ComplexShimuraPoints
+      StandardModularFullLevelComplexReduction.fullLevel) :
+    StandardModularEllipticLatticeModuli.PeriodLatticeModuli :=
+  StandardModularPeriodLatticeQuotient.fullLevelPeriodLatticeModuliClass x
+
+theorem modularFullLevelPeriodLatticeModuliClass_identityRepresentative
+    (x : ModularCurveShimura.ComplexShimuraPoints
+      StandardModularFullLevelComplexReduction.fullLevel) :
+    modularFullLevelPeriodLatticeModuliClass x =
+      modularHodgePeriodLatticeModuliClass
+        (modularFullLevelIdentityRepresentative x) := by
+  rfl
+
+/-! The represented period lattice now supplies an actual short Weierstrass
+equation and actual `℘`-points on it.  The nonzero discriminant theorem needed
+to enter the elliptic-model moduli quotient remains the next analytic edge. -/
+noncomputable def modularPeriodWeierstrassModel
+    (J : ModularCurveShimura.HodgeDomain) : WeierstrassCurve ℂ :=
+  StandardModularPeriodWeierstrass.model J
+
+theorem modularPeriodWeierstrassModel_delta
+    (J : ModularCurveShimura.HodgeDomain) :
+    (modularPeriodWeierstrassModel J).Δ =
+      (modularHodgePeriodPair J).g₂ ^ 3 - 27 * (modularHodgePeriodPair J).g₃ ^ 2 := by
+  simpa [modularPeriodWeierstrassModel, modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.model_delta J
+
+theorem modularPeriodWeierstrassModel_isElliptic_iff_delta_ne_zero
+    (J : ModularCurveShimura.HodgeDomain) :
+    (modularPeriodWeierstrassModel J).IsElliptic ↔
+      (modularHodgePeriodPair J).g₂ ^ 3 -
+          27 * (modularHodgePeriodPair J).g₃ ^ 2 ≠ 0 := by
+  simpa [modularPeriodWeierstrassModel, modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.model_isElliptic_iff_delta_ne_zero J
+
+/-- The represented first half-period gives one concrete simple root of the
+associated cubic.  This is a local input toward, but not yet the full proof
+of, nonvanishing of the lattice discriminant. -/
+theorem modularPeriodPair_halfPeriod_cubic_root_simple
+    (J : ModularCurveShimura.HodgeDomain) :
+    12 * (PeriodPair.weierstrassP (modularHodgePeriodPair J)
+      ((modularHodgePeriodPair J).ω₁ / 2)) ^ 2 -
+        (modularHodgePeriodPair J).g₂ ≠ 0 := by
+  simpa [modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.weierstrassP_halfPeriod_cubic_root_simple
+      (StandardModularEllipticLattice.periodPair J)
+
+theorem modularPeriodPair_halfPeriod_cubic_roots_simple
+    (J : ModularCurveShimura.HodgeDomain) :
+    (12 * (PeriodPair.weierstrassP (modularHodgePeriodPair J)
+      ((modularHodgePeriodPair J).ω₁ / 2)) ^ 2 -
+        (modularHodgePeriodPair J).g₂ ≠ 0) ∧
+      (12 * (PeriodPair.weierstrassP (modularHodgePeriodPair J)
+        ((modularHodgePeriodPair J).ω₂ / 2)) ^ 2 -
+          (modularHodgePeriodPair J).g₂ ≠ 0) ∧
+      (12 * (PeriodPair.weierstrassP (modularHodgePeriodPair J)
+        (((modularHodgePeriodPair J).ω₁ + (modularHodgePeriodPair J).ω₂) / 2)) ^ 2 -
+          (modularHodgePeriodPair J).g₂ ≠ 0) := by
+  simpa [modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.weierstrassP_halfPeriod_cubic_roots_simple
+      (StandardModularEllipticLattice.periodPair J)
+
+/-! The exact represented consequence of a vanishing period discriminant is
+now exposed at the production indices.  It reduces the remaining
+nonvanishing theorem to genuine pairwise separation of the three represented
+half-period branch values. -/
+theorem modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero
+    (J : ModularCurveShimura.HodgeDomain)
+    (hΔ : (modularHodgePeriodPair J).g₂ ^ 3 -
+        27 * (modularHodgePeriodPair J).g₃ ^ 2 = 0) :
+    PeriodPair.weierstrassP (modularHodgePeriodPair J)
+        ((modularHodgePeriodPair J).ω₁ / 2) =
+        PeriodPair.weierstrassP (modularHodgePeriodPair J)
+          ((modularHodgePeriodPair J).ω₂ / 2) ∧
+      PeriodPair.weierstrassP (modularHodgePeriodPair J)
+          ((modularHodgePeriodPair J).ω₁ / 2) =
+        PeriodPair.weierstrassP (modularHodgePeriodPair J)
+          (((modularHodgePeriodPair J).ω₁ +
+            (modularHodgePeriodPair J).ω₂) / 2) := by
+  simpa [modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.weierstrassP_halfPeriod_values_eq_of_delta_eq_zero
+      (StandardModularEllipticLattice.periodPair J) hΔ
+
+noncomputable def modularPeriodWeierstrassPoint
+    (J : ModularCurveShimura.HodgeDomain) (z : ℂ) : ℂ × ℂ :=
+  StandardModularPeriodWeierstrass.point J z
+
+theorem modularPeriodWeierstrassPoint_on_model
+    (J : ModularCurveShimura.HodgeDomain) (z : ℂ)
+    (hz : z ∉ (modularHodgePeriodPair J).lattice) :
+    (modularPeriodWeierstrassPoint J z).2 ^ 2 =
+      (modularPeriodWeierstrassPoint J z).1 ^ 3 +
+        (modularPeriodWeierstrassModel J).a₄ *
+          (modularPeriodWeierstrassPoint J z).1 +
+        (modularPeriodWeierstrassModel J).a₆ := by
+  simpa [modularPeriodWeierstrassPoint, modularPeriodWeierstrassModel,
+    modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.point_on_model J z hz
 
 /-- The standard modular symplectic space has positive dimension. -/
 theorem modularPositiveDimension (p : ℕ) (hp : p.Prime) :

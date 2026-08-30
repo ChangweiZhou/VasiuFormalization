@@ -1,12 +1,802 @@
 # Persistent Task State
 
-**Updated:** 2026-08-29
+**Updated:** 2026-08-30
 
-**Authoritative roadmap:** Revision 5.3.
+**Authoritative roadmap:** Revision 5.4.
 
 Read `CURRENT_FRONTIER.md` for the short dependency inventory. The archived
 pre-Revision-5 history is in
 `docs/archive/TASK_STATE_PRE_REV5_2026-08-27.md`.
+
+## Autonomous continuation cycle (2026-08-30, local discriminant obstruction)
+
+Mechanical stage determination is unchanged.  The live declarations still
+show no `reductiveZariskiClosureAtP` premise in
+`M1Production.modularTransferData` or `M1Production.modularHonestM1Witness`;
+`HonestM1Witness` still has 12 / 14 anti-vacuity clauses supplied by the
+modular producer, and the modular `Va3Lemma623SourceData` count is still 0 /
+17.  Gate 3C remains open.  The represented closure/reductivity edge is
+closed, but the actual modular canonical-model boundary cannot yet be
+replaced because the represented Weierstrass equation still lacks a proved
+nonzero discriminant.
+
+The shortest unresolved obligation remains
+
+```lean
+∀ L : PeriodPair, L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0
+```
+
+This cycle proved the genuine local analytic sub-obligation in
+`StandardModularPeriodWeierstrass`: an off-lattice value of `℘` cannot be a
+repeated root of `4 X^3 - g₂ X - g₃`, by comparing analytic orders of the
+Weierstrass differential equation with the pole order at the lattice.  It
+also proved `weierstrassP_halfPeriod_cubic_root_simple`, showing that the
+first actual half-period value has nonzero cubic derivative, and consumed
+that theorem at the exact represented object in
+`M1Production.modularPeriodPair_halfPeriod_cubic_root_simple`.  No global
+discriminant theorem, elliptic-model object, canonical-model object, tower
+field, transfer, or Va3 source field was asserted.
+
+Failed approaches worth remembering: one simple half-period branch value is
+not enough to prove that all three cubic roots are distinct; the existing
+periodicity, differential equation, and pole-order API still lacks the global
+branch-value separation or torus-to-cubic nonsingularity theorem.  An
+ellipticity wrapper, `WeierstrassCurve.ofJ`, or a new caller nonvanishing
+premise would not discharge that missing theorem.
+
+Verification level: `/private/tmp/DiscriminantOrderProbe.lean` passes;
+focused `lake env lean
+RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean`, the named
+`lake build RequestProject.Vasiu.StandardModularPeriodWeierstrass` refresh, and
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` pass.  No
+repository-wide build, retired audit/gate subsystem, completion marker,
+user-needed marker, or checkpoint commit was created.
+
+Exact next mathematical action: formalize or supply the classical rank-two
+Weierstrass lattice branch-value separation/nonvanishing theorem for the
+actual represented `PeriodPair`; then construct and descend the actual
+`ComplexEllipticModel`/`j` comparison, and only after that replace
+`genericShimuraVariety` with the indexed modular canonical-model object.
+
+## Autonomous continuation cycle (2026-08-30, discriminant theorem boundary recheck)
+
+Mechanical stage determination is unchanged.  The live declarations still
+show no `reductiveZariskiClosureAtP` premise in
+`M1Production.modularTransferData` or `M1Production.modularHonestM1Witness`;
+`HonestM1Witness` still has 12 / 14 anti-vacuity clauses supplied by the
+modular producer, and the modular
+`Va3Lemma623SourceData` count is still 0 / 17.  Gate 3C remains open.  No
+canonical-model object, tower field, transfer, or Va3 source field was
+fabricated.
+
+The exact shortest unresolved dependency remains the classical theorem
+
+```lean
+∀ L : PeriodPair, L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0
+```
+
+at the actual represented period pair.  This is required by
+`StandardModularPeriodWeierstrass.model_isElliptic_iff_delta_ne_zero` before
+`modularPeriodWeierstrassModel` can enter
+`StandardModularJLine.ComplexEllipticModel`, and therefore before the
+period-lattice quotient can be compared with the actual `j`-line and the
+arbitrary `genericShimuraVariety` boundary can be replaced by an indexed
+canonical-model object.
+
+This cycle rechecked the exact imported surface in
+`/private/tmp/PeriodDiscriminantBoundaryProbe.lean` and
+`/private/tmp/PeriodPairDiscriminantProbe.lean`.  The available mathematics
+gives the actual period lattice, periodicity of `℘` and `℘'`, meromorphic pole
+order, the differential equation
+`℘'² = 4℘³ - g₂℘ - g₃`, a half-period root, and the cubic identity
+`discr(4X³ - g₂X - g₃) = 16 * (g₂³ - 27*g₃²)`.  It does not give the needed
+root separation or nonsingularity of the torus-to-cubic uniformization.
+This is a genuine external classical complex-analysis boundary, not a Lean
+indexing or caller-premise defect, so no production declaration was added.
+
+Failed approaches worth remembering: the differential equation, periodicity,
+one half-period root, and the pole-order theorem do not imply distinct cubic
+roots; `WeierstrassCurve.ofJ`, an ellipticity wrapper, or a new caller
+nonvanishing premise would discard the missing lattice theorem and is not
+source-faithful.
+
+Verification level: both discriminant probes pass; focused
+`lake env lean RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` and
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` pass; and
+`git diff --check` passes.  No named `.olean` was refreshed because no
+downstream source changed.  No repository-wide build, retired audit/gate
+subsystem, completion marker, user-needed marker, or checkpoint commit was
+created.
+
+Exact next mathematical action: supply or formalize the classical rank-two
+Weierstrass lattice nonvanishing/branch-value separation theorem at the
+actual represented `PeriodPair`; then construct the actual complex elliptic
+model, descend its `j` map and inverse through the exact rational Hodge
+quotient, and only then replace `genericShimuraVariety` with the indexed
+modular canonical-model object.
+
+## Autonomous continuation cycle (2026-08-30, discriminant boundary closeout)
+
+Mechanical stage determination is unchanged: the live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has 12 / 14 anti-vacuity clauses supplied by the modular
+producer; and `Va3Lemma623SourceData` has 0 / 17 modular fields.  Gate 3C
+remains open.  The exact represented closure/reductivity edge is closed, so
+the next production boundary is the actual modular canonical model, but the
+period comparison below is its shortest unresolved prerequisite.
+
+This cycle rechecked that prerequisite at the represented production boundary
+and in `/private/tmp/PeriodDiscriminantBoundaryProbe.lean`.  The actual
+period-pair equation already has the checked reduction
+
+```text
+IsElliptic(model J) ↔ g₂(J)^3 - 27 * g₃(J)^2 ≠ 0,
+```
+
+while the probe establishes an actual half-period root of
+`4 X^3 - g₂ X - g₃` and the exact cubic-discriminant identity
+`discr = 16 * (g₂^3 - 27 * g₃^2)`.  Local source/API inspection found no
+trusted theorem proving the required nonvanishing for a rank-two `PeriodPair`.
+The exact missing theorem is
+`∀ L : PeriodPair, L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0`, equivalently distinctness
+of the three branch values of the Weierstrass `℘`-uniformization.  Its source
+is the classical rank-two lattice Weierstrass uniformization/nonsingularity
+theorem; the pinned library supplies only the `℘` differential equation,
+periodicity, pole order, and cubic discriminant algebra.  Proving it here
+would require the missing divisor/branch-value or torus-to-cubic complex
+analysis cone.
+
+No production declaration, caller premise, ellipticity wrapper, `ofJ` model,
+canonical-model replacement, tower field, Va3 source field, completion
+marker, or user-needed marker was created.  This is the second consecutive
+cycle at this frontier without a new theorem, so further API probing is
+stopped at this precise external mathematical boundary.
+
+Verification level: `lake env lean
+/private/tmp/PeriodDiscriminantBoundaryProbe.lean`, focused `lake env lean
+RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean`, focused `lake env
+lean RequestProject/Vasiu/M1Production.lean`, and
+`lake env lean /private/tmp/PeriodPairDiscriminantProbe.lean` all pass;
+`git diff --check` passes.  No named `.olean` was refreshed because no
+downstream source changed, and no broad build or retired audit subsystem ran.
+
+Exact next mathematical action: supply the classical rank-two lattice
+nonvanishing theorem above (preferably by formalizing branch-value separation
+from the existing `PeriodPair` pole/period data), then construct the actual
+`ComplexEllipticModel`, descend its classical `j` map and inverse through the
+exact rational Hodge quotient, and only then replace the arbitrary
+`genericShimuraVariety` boundary with an indexed modular canonical-model
+object.
+
+## Autonomous continuation cycle (2026-08-30, classical lattice discriminant boundary)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` still has `12 / 14` anti-vacuity clauses supplied by the
+modular producer, and `Va3Lemma623SourceData` still has `0 / 17` modular
+fields.  Gate 3C remains open.  No canonical-model boundary, tower field,
+transfer, or Va3 source field was treated as proved.
+
+This cycle tested the exact remaining algebraic entry condition for the actual
+represented period-pair equation in
+`/private/tmp/PeriodDiscriminantBoundaryProbe.lean`.  The probe proves two
+honest prerequisites for an arbitrary nondegenerate `PeriodPair`: its cubic
+
+```text
+4 X^3 - g₂ X - g₃
+```
+
+has an actual root supplied by the value of `℘` at `ω₁ / 2`, and its cubic
+discriminant is exactly
+`16 * (g₂ ^ 3 - 27 * g₃ ^ 2)`.  The imported theorem
+`Cubic.discr_ne_zero_iff_roots_nodup` reduces the desired nonvanishing to
+distinctness of the cubic's three roots, but the current Weierstrass API has
+no theorem proving that distinctness (or the equivalent nonsingularity of the
+elliptic function uniformization).  Thus no production declaration was added
+and no elliptic-model wrapper was introduced.
+
+Failed approaches worth remembering: the differential equation
+`PeriodPair.derivWeierstrassP_sq`, periodicity, pole order, and one half-period
+root do not by themselves prove root distinctness.  Using
+`WeierstrassCurve.ofJ`, inferring ellipticity from the differential equation,
+or adding the missing nonvanishing as a caller premise would discard the
+classical lattice theorem and violate the source-faithful boundary.
+
+Verification level: `/private/tmp/PeriodDiscriminantBoundaryProbe.lean`
+passes; focused `lake env lean`
+`RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` and
+`RequestProject/Vasiu/M1Production.lean` pass; and `git diff --check` passes.
+No named `.olean` was refreshed because no downstream source changed.  No
+repository-wide build, retired audit subsystem, completion marker, user-needed
+marker, or checkpoint commit was created.
+
+The exact next mathematical action is to prove, at the actual represented
+period pair (preferably first for an arbitrary rank-two `PeriodPair`),
+
+```lean
+g₂ ^ 3 - 27 * g₃ ^ 2 ≠ 0
+```
+
+from a classical lattice nonvanishing theorem: equivalently, formalize the
+branch-value separation/elliptic-function uniformization step that is absent
+from the pinned library.  Only after that theorem is checked may the actual
+equation enter `StandardModularJLine.ComplexEllipticModel`, followed by the
+classical `j` comparison and the indexed modular canonical-model object.
+
+## Autonomous continuation cycle (2026-08-30, exact ellipticity boundary)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` still has `12 / 14` anti-vacuity clauses supplied by the
+modular producer, and `Va3Lemma623SourceData` still has `0 / 17` modular
+fields.  Gate 3C remains open.  No canonical-model boundary, tower field,
+transfer, or Va3 source field was treated as proved.
+
+This cycle isolated the exact algebraic entry condition for the actual
+represented period-pair equation.  The theorem
+`StandardModularPeriodWeierstrass.model_isElliptic_iff_delta_ne_zero` proves
+for every represented Hodge point `J` that
+
+```text
+(model J).IsElliptic ↔ (periodPair J).g₂ ^ 3 - 27 * (periodPair J).g₃ ^ 2 ≠ 0.
+```
+
+`M1Production.modularPeriodWeierstrassModel_isElliptic_iff_delta_ne_zero`
+consumes this theorem at the exact production indices.  This is an honest
+reduction to the lattice discriminant and makes the remaining boundary
+explicit; it does not prove that the discriminant is nonzero and therefore
+does not create a `ComplexEllipticModel`, a descended `j` map, or a canonical
+model.
+
+Failed approach worth retaining: the pinned Weierstrass library supplies the
+actual `PeriodPair` lattice, pole order, and `℘` differential equation, and
+the algebraic curve API supplies `WeierstrassCurve.isElliptic_iff`, but it
+does not supply the classical nonvanishing theorem for the Eisenstein-lattice
+expression.  Inferring ellipticity from the differential equation alone, or
+replacing the actual equation with `WeierstrassCurve.ofJ`, would discard that
+missing analytic theorem and was rejected.  A proof from the current API
+would require the classical rank-two Weierstrass discriminant theorem (for
+example, the non-singularity of the elliptic function uniformization), not a
+new caller-selected assumption or wrapper.
+
+Verification level: `/private/tmp/PeriodPairDiscriminantProbe.lean` passes;
+focused `lake env lean
+RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` passes; the
+downstream-required named build
+`lake build RequestProject.Vasiu.StandardModularPeriodWeierstrass` passes;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No repository-wide build, retired audit
+subsystem, completion marker, user-needed marker, or checkpoint commit was
+created.
+
+The exact next mathematical action is to prove, at the actual represented
+period pair (or first for an arbitrary rank-two `PeriodPair`),
+`g₂ ^ 3 - 27 * g₃ ^ 2 ≠ 0` from the classical Weierstrass lattice
+nonvanishing theorem.  Only after that theorem is checked may the actual
+equation enter `StandardModularJLine.ComplexEllipticModel`, after which the
+classical `j` map and its inverse can be descended through the exact rational
+Hodge quotient.
+
+## Autonomous continuation cycle (2026-08-30, represented period Weierstrass equation)
+
+Mechanical stage determination remains unchanged.  Inspection of the live
+`M1Production` signatures confirms that `reductiveZariskiClosureAtP` is absent
+from the modular callers; `HonestM1Witness` still has `12 / 14` anti-vacuity
+clauses supplied by the modular producer, and the modular
+`Va3Lemma623SourceData` count remains `0 / 17`.  Gate 3C remains open.  No
+canonical-model boundary, nonconstant tower, transfer, or Va3 source field
+was treated as proved.
+
+This cycle advances the first honest algebraic object in the remaining
+period-lattice comparison.  The new focused module
+`RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` defines, for each
+actual represented `J : ModularCurveShimura.HodgeDomain`, the short
+Weierstrass equation
+
+```text
+y² = x³ - (g₂ / 4)x - (g₃ / 4)
+```
+
+from the actual `PeriodPair` invariants.  The theorem
+`StandardModularPeriodWeierstrass.model_delta` proves its exact discriminant
+identity `Δ = g₂ ^ 3 - 27 * g₃ ^ 2`, and
+`StandardModularPeriodWeierstrass.point_on_model` proves that the actual
+represented `℘`-point `(℘(z), ℘'(z)/2)` lies on this equation whenever `z` is
+outside the actual period lattice.  `M1Production` consumes these results
+through `modularPeriodWeierstrassModel_delta` and
+`modularPeriodWeierstrassPoint_on_model` at the exact represented Hodge point.
+
+This is a genuine equation and point construction, not an ellipticity wrapper:
+the nonvanishing of the displayed discriminant is still unproved, so no
+`ComplexEllipticModel`, `j` map, canonical model, or M1 invocation was added.
+
+Failed approach worth retaining: the pinned Weierstrass library exposes the
+`℘` differential equation but no theorem that the lattice expression
+`g₂ ^ 3 - 27 * g₃ ^ 2` is nonzero for an arbitrary `PeriodPair`.  Defining an
+elliptic model with `WeierstrassCurve.ofJ`, or treating the differential
+equation as an ellipticity proof, would discard the missing analytic theorem
+and was rejected.  The promoted code therefore stops at the exact
+discriminant formula and on-curve calculation.
+
+Verification level: `/private/tmp/PeriodWeierstrassProbe.lean` passes; focused
+`lake env lean RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean`
+passes; the downstream-required named build
+`lake build RequestProject.Vasiu.StandardModularPeriodWeierstrass` passes;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No repository-wide build, retired audit subsystem,
+completion marker, user-needed marker, or checkpoint commit was created.
+
+Exact next mathematical action: prove the nonzero-discriminant theorem for
+the actual represented period pair and its Weierstrass `℘` parametrization,
+or identify the precise trusted classical theorem that supplies it.  Only
+after that may the model enter `StandardModularJLine.ComplexEllipticModel`,
+allowing the descended `j` map and its inverse to be proved before replacing
+the arbitrary `genericShimuraVariety` boundary.
+
+## Autonomous continuation cycle (2026-08-30, descended period-lattice quotient)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No analytic uniformization, canonical-model replacement,
+nonconstant tower, or Va3 source field was treated as proved.
+
+This cycle descended the actual represented period-lattice homothety class
+through the exact normalized rational Hodge quotient in
+`RequestProject/Vasiu/StandardModularPeriodLatticeQuotient.lean`.  The
+definition `rationalHodgePeriodLatticeModuliClass` is an honest
+`Quotient.lift`: well-definedness uses the exact theorem
+`rationalHodgeRel_iff_exists_integralMatrixPoint` to obtain the represented
+integral matrix and then consumes
+`periodLatticeModuliClass_integral_invariant` at the exact transformed Hodge
+point.  The definition
+`fullLevelPeriodLatticeModuliClass` transports this descended class to the
+actual represented full-level `ComplexShimuraPoints` quotient through the
+proved identity-coordinate reduction.
+
+The producer consumes these objects through
+`M1Production.modularRationalHodgePeriodLatticeModuliClass`,
+`modularRationalHodgePeriodLatticeModuliClass_mk`,
+`modularFullLevelPeriodLatticeModuliClass`, and
+`modularFullLevelPeriodLatticeModuliClass_identityRepresentative`.  This is
+the exact quotient-level descent prerequisite for the pending comparison with
+complex elliptic Weierstrass moduli; it is not yet a `j` map or a canonical
+model.
+
+Failed approach worth retaining: the available Weierstrass and lattice APIs
+do not provide a trusted theorem identifying an arbitrary actual period
+lattice with an elliptic Weierstrass model.  Defining a model by
+`WeierstrassCurve.ofJ` from the period, or treating the Weierstrass
+`g₂`/`g₃` relation as an ellipticity proof without proving nonzero
+discriminant, would be a theorem-shaped placeholder rather than the missing
+analytic uniformization, so neither was introduced.
+
+Verification level: `/private/tmp/StandardModularPeriodLatticeQuotientProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularPeriodLatticeQuotient.lean` passes; the
+downstream-required named build
+`lake build RequestProject.Vasiu.StandardModularPeriodLatticeQuotient` passes;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No repository-wide build, retired audit subsystem,
+completion marker, user-needed marker, or checkpoint commit was created.
+
+The exact next mathematical action is to prove the classical comparison from
+the actual period-lattice homothety quotient to the actual complex elliptic
+Weierstrass moduli—starting with the nonzero-discriminant theorem for the
+Weierstrass model constructed from the actual `PeriodPair` and its
+Weierstrass `℘` function—and then descend its `j` map and inverse through the
+exact rational Hodge quotient.  Only after that comparison may the indexed
+modular canonical-model object replace `genericShimuraVariety`.
+
+## Autonomous continuation cycle (2026-08-30, represented period-lattice moduli)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No arbitrary canonical-model boundary was replaced, and no
+tower field or Va3 source field was treated as proved.
+
+This cycle constructed the actual complex period-lattice moduli quotient in
+`RequestProject/Vasiu/StandardModularEllipticLatticeModuli.lean`.  Its points
+are `PeriodPair`s modulo the honest relation
+
+```text
+w ∈ K.lattice  ↔  s · w ∈ L.lattice
+```
+
+for a nonzero `s : ℂ`; reflexivity, symmetry, and transitivity are proved
+explicitly.  For every exact represented
+`z : StandardModularFullLevelReduction.IntegralMatrixGL2` and Hodge point `J`,
+the theorem
+`StandardModularEllipticLatticeModuli.periodLatticeModuliClass_integral_invariant`
+proves equality of the attached classes at `J` and at the represented
+integral conjugate of `J`.  The homothety scalar is the exact denominator
+`z₁₁ - z₁₀ · period J`; its nonvanishing is proved from the transformed
+period's nonzero imaginary part and the exact rational Möbius formula.  The
+result is consumed by
+`M1Production.modularHodgePeriodLatticeModuliClass_integral_invariant`.
+
+This is an actual lattice-moduli object, not the algebraic Weierstrass moduli
+of `StandardModularJLine`; the missing comparison between those two moduli
+descriptions remains the next mathematical edge.  In particular, no
+`ofJ`-based placeholder or theorem-shaped lattice-to-Weierstrass assumption
+was introduced.
+
+Failed approaches worth retaining: applying `Quotient.sound` directly with
+the scaled-lattice inclusion has the relation in the opposite orientation;
+the proved homothety relation must be used symmetrically, with the inverse
+scalar supplied by the setoid proof.  Also, passing an `IntegralRealMatrixGL2`
+to the rational point constructor is a type error: the exact theorem must stay
+indexed by the represented integral `GL₂(ℤ)` object and use its canonical
+rational point.  Treating `ofJ (period J)` as the lattice's algebraic model
+would not prove integral-action invariance and was rejected.
+
+Verification level: `/private/tmp/StandardModularEllipticLatticeModuliProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularEllipticLatticeModuli.lean` passes; the
+downstream-required named build
+`lake build RequestProject.Vasiu.StandardModularEllipticLatticeModuli` passes;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No repository-wide build, retired audit subsystem,
+completion marker, or user-needed marker was run or created.  This is not yet
+a Gate 3C closure or a checkpoint commit.
+
+The exact next mathematical action is to prove the classical comparison from
+the actual period-lattice homothety quotient to the actual complex elliptic
+Weierstrass moduli (or prove the precise missing lattice-uniformization
+theorem), then descend the classical `j` map and its inverse through the exact
+rational Hodge relation.  Only after that comparison may an indexed modular
+canonical-model object replace `genericShimuraVariety`.
+
+## Autonomous continuation cycle (2026-08-30, exact period-lattice equality)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No canonical-model boundary, nonconstant tower, or Va3 source
+field was treated as proved.
+
+This cycle proved the converse of the represented elliptic period-lattice
+inclusion in `RequestProject/Vasiu/StandardModularEllipticLattice.lean`.
+The theorem
+`StandardModularEllipticLattice.scaled_periodLattice_mem_iff` now identifies,
+at the exact represented `z : GL₂(ℤ)`, Hodge point `J`, and period `w`,
+
+```text
+w ∈ L(z · J)  ↔  (z₁₁ - z₁₀ · period J) · w ∈ L(J).
+```
+
+The reverse implication uses the actual inverse integral matrix `z⁻¹`, the
+exact inverse-point composition in the represented Hodge domain, the two
+inverse-entry equations from `z.inv_val`, and a private complex denominator
+cancellation lemma.  `M1Production.modularHodgePeriodLattice_scaled_mem_iff`
+and `modularHodgePeriodLattice_scaled_preimage_eq` consume the equivalence and
+the explicit set-level equality at the production boundary immediately.  This
+closes the lattice-equality prerequisite only; it is not a descended
+elliptic moduli class, a classical `j` map, a canonical model, or an M1
+invocation.
+
+Failed approaches worth retaining: matrix/group coercions make the inverse
+conjugation equality unstable unless the represented group identity is
+proved first; direct `field_simp` in the dependent theorem also mixes
+integer, real, and complex casts.  The stable proof isolates the group
+conjugation identity and the generic complex denominator cancellation, then
+applies them after the exact period formula.  The target expression must keep
+the numerator division parenthesized as `e * ((a * τ - b) / (d - c * τ))`.
+
+Verification level: `/private/tmp/StandardModularEllipticLatticeConverseProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularEllipticLattice.lean` passes; the named
+downstream-required build
+`lake build RequestProject.Vasiu.StandardModularEllipticLattice` passes;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes after the state/documentation edits.  No
+repository-wide build, retired audit subsystem, completion marker, or
+checkpoint commit was run or created.
+
+The exact next mathematical action is to construct the actual complex
+elliptic-lattice moduli class attached to each represented period, prove its
+invariance under the exact integral action using the new lattice equality,
+and then descend the classical `j` map and its inverse through the exact
+rational Hodge relation.  Only after that comparison may the indexed modular
+canonical-model object replace `genericShimuraVariety`.
+
+## Autonomous continuation cycle (2026-08-30, represented elliptic period lattice)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No canonical-model boundary, tower field, or Va3 source field
+was treated as proved.
+
+This cycle constructed the first actual elliptic object attached to the
+represented non-real period.  The new focused module
+`RequestProject/Vasiu/StandardModularEllipticLattice.lean` defines an actual
+`PeriodPair` with periods `1` and `period J`, its integral period lattice, and
+the exact lattice-membership formula.  It also proves
+`scaled_periodLattice_mem`: for every represented
+`z : StandardModularFullLevelReduction.IntegralMatrixGL2`, every element of
+the lattice at the transformed Hodge point becomes an element of the
+original lattice after multiplication by the represented denominator
+`z 1 1 - z 1 0 * period J`.  The denominator is shown nonzero from the
+already-proved non-realness of the transformed period, and the coefficients
+of the resulting lattice element are constructed explicitly.
+
+The producer now consumes this mathematics through
+`M1Production.modularHodgePeriodPair`,
+`M1Production.modularHodgePeriodLattice`,
+`M1Production.modularHodgePeriodLattice_mem_iff`, and
+`M1Production.modularHodgePeriodLattice_scaled_mem` at the exact represented
+Hodge and integral-matrix indices.  This is a genuine Gate 3C prerequisite,
+not a `j`-invariant, canonical-model, tower, or Va3 source-field theorem.
+
+Failed approaches worth retaining: rewriting the lattice witness with
+`rw [hw', ...]` in the forward direction does not rewrite the target's
+occurrence of `w`; the witness must be substituted with `rw [← hw', ...]`.
+After factorization, `field_simp` also needs the denominator in both factor
+orders (`d - c * period J` and `d - period J * c`); a direct final `ring`
+without that factorization leaves unresolved inverses.  The stable proof is
+to factor the target by the denominator, clear both exact nonzero forms,
+push the integer casts, and then finish by ring arithmetic.
+
+Verification level: `/private/tmp/StandardModularEllipticLatticeProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularEllipticLattice.lean` passes; the named
+downstream-required `.olean` build of that module passes; focused
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes; and no
+repository-wide build or retired audit subsystem was run.  No completion or
+user-needed marker was created and no checkpoint commit was made.
+
+The exact next mathematical action is to prove the converse inclusion (and
+hence equality) for this integral change of period lattice using the actual
+inverse integral matrix, then use that equality to construct the elliptic
+moduli class and prove its invariance before descending the classical `j`
+map and its inverse through the exact rational Hodge relation.
+
+## Autonomous continuation cycle (2026-08-30, exact integral stabilizer)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No canonical-model boundary, tower field, or Va3 source field
+was treated as proved.
+
+This cycle proved the exact finite-level stabilizer prerequisite for the
+pending modular `j`-descent.  The new focused module
+`RequestProject/Vasiu/StandardModularRationalHodgeStabilizer.lean` defines the
+actual represented rational point induced by each
+`z : StandardModularFullLevelReduction.IntegralMatrixGL2` and proves
+`rationalPoint_mem_fullLevel_iff_exists_integralMatrixPoint`.  Its theorem
+`rationalHodgeRel_iff_exists_integralMatrixPoint` identifies the exact
+normalized Hodge relation with conjugation by those actual integral matrix
+points.  The result is consumed at the production boundary by
+`M1Production.modularRationalHodgeRel_iff_exists_integralMatrixPoint`.
+
+The rejected approach worth retaining is to descend the classical `j`
+invariant against unrestricted rational conjugacy.  The normalized quotient
+relation has the finite-level membership condition, and the proved
+intersection theorem is required to reduce it to the actual `GL₂(ℤ)` action.
+This cycle did not assert the still-missing elliptic-lattice construction,
+`j`-invariance, inverse comparison, Hecke compatibility, CM reciprocity, or
+canonical-model uniqueness.
+
+Verification level: `/private/tmp/ModularRationalHodgeStabilizerProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularRationalHodgeStabilizer.lean` passes; the
+named downstream-required build of that module passes; focused `lake env lean
+RequestProject/Vasiu/M1Production.lean` passes; and `git diff --check`
+passes.  No repository-wide build, retired audit subsystem, completion
+marker, or checkpoint commit was run or created.
+
+The exact next mathematical action is to construct the actual complex
+elliptic-moduli class attached to the non-real period of each represented
+Hodge point, prove its invariance under the integral matrix action from
+`rationalHodgeRel_iff_exists_integralMatrixPoint`, and then descend the
+resulting classical `j` map and its inverse at the exact full level.
+
+## Autonomous continuation cycle (2026-08-30, represented rational Möbius covariance)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No canonical-model boundary, tower field, or Va3 source field
+was treated as proved.
+
+This cycle proved and consumed the next exact Gate 3C prerequisite.  The
+actual represented point
+`StandardModularHodgePeriod.rationalConjugateHodgePoint q J` now satisfies
+`period_rational_conjugation`, and
+`M1Production.modularHodgePeriod_rationalConjugation` consumes it at the
+production boundary.  For the actual matrix entries of
+`rationalToRealGL2 q`, the formula is
+
+```text
+τ(qJ) = (q₀₀ τ(J) - q₀₁) / (q₁₁ - q₁₀ τ(J)).
+```
+
+The proof uses the exact adjugate formula for a real `2 × 2` inverse, the
+nonzero lower-left coefficient of every represented Hodge point, the
+transformed lower-left coefficient, and both eigenvector equations.  The
+second equation is derived honestly from the represented identity `J² = -1`:
+the `(1,0)` entry gives the trace relation, and the `(0,0)` entry closes the
+remaining determinant calculation.  Thus this is point-level covariance for
+the actual rational action, not a caller-selected transformation law or a
+descended modular invariant.
+
+Failed approaches worth retaining: direct expansion of the conjugated period
+left casts of real divisions and inverses in forms that `field_simp` could not
+cancel; rewriting the second eigenvector equation without first extracting
+the trace relation also left an irreducible `Complex.I ^ 2` goal.  The stable
+route is to use the adjugate-scaled matrix entries, clear the outer divisions
+with `div_eq_iff`/`eq_div_iff`, push real casts explicitly, and derive the
+second eigenvector equation before applying the generic field identity.
+
+Verification level: `/private/tmp/ModularMobiusProbe29.lean` and
+`/private/tmp/ModularMobiusProbe40.lean` pass; focused
+`lake env lean RequestProject/Vasiu/StandardModularHodgePeriod.lean` passes;
+the downstream-required named build
+`lake build RequestProject.Vasiu.StandardModularHodgePeriod` passes; focused
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No repository-wide build, retired audit
+subsystem, completion marker, or checkpoint commit was created.
+
+The exact next mathematical action is to construct the actual `j`-invariant
+map on `StandardModularFullLevelComplexReduction.RationalHodgeQuotient`, use
+the proved Möbius covariance to descend it through the exact rational setoid,
+and prove its inverse against
+`StandardModularJLine.complexPointsEquivModuli`.  Only after that comparison
+may the exact indexed canonical-model object replace
+`genericShimuraVariety`.
+
+## Autonomous continuation cycle (2026-08-30, represented Hodge period)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` has `12 / 14` anti-vacuity clauses supplied by the modular
+producer, and `Va3Lemma623SourceData` has `0 / 17` modular fields.  Gate 3C
+remains open.  No canonical-model boundary, tower field, or Va3 source field
+was treated as proved.
+
+This cycle proved the first exact point-level analytic prerequisite in
+`RequestProject/Vasiu/StandardModularHodgePeriod.lean`.  For every actual
+`J : ModularCurveShimura.HodgeDomain`,
+`StandardModularHodgePeriod.hodgeMatrix_sq` proves the represented matrix
+identity `J² = -1`, and `hodgeMatrix_lowerLeft_ne_zero` proves its lower-left
+coefficient is nonzero.  The actual period
+`period J = (Complex.I - J 0 0) / J 1 0` is therefore defined, satisfies
+`period_mul_lowerLeft_add_diag`, and has nonzero imaginary part by
+`period_im_ne_zero`.  `M1Production.modularHodgePeriod` and
+`modularHodgePeriod_im_ne_zero` consume these facts at the represented Hodge
+points.  This is an input to the eventual elliptic-period comparison; it is
+not yet a descended modular invariant, a `j`-uniformization, or a canonical
+model.
+
+Failed approach worth retaining: direct rewriting of the conjugated matrix
+square was unstable when coercions of `GL₂` products and inverses were left
+implicit.  An explicit matrix `calc` with `coe_mul`, `coe_inv`, and the exact
+inverse cancellation made the proof checkable.  For the imaginary-part
+calculation, broad simplification reduces the goal to the real lower-left
+coefficient; applying `div_ne_zero` before that simplification does not match
+the actual goal.
+
+Verification level: `/private/tmp/StandardModularHodgePeriodProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularHodgePeriod.lean` passes; the downstream-
+required named build `lake build RequestProject.Vasiu.StandardModularHodgePeriod`
+passes; focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes;
+and `git diff --check` passes.  No repository-wide build, retired audit
+subsystem, or completion marker was run or created.
+
+The exact next mathematical action is to prove the rational Möbius covariance
+of `modularHodgePeriod` under the actual `rationalToRealGL2` action, then use
+the classical modular `j`-invariant to descend an actual map from
+`RationalHodgeQuotient` to `StandardModularJLine.complexPointsEquivModuli`
+and prove its inverse.  Only after that comparison may the exact indexed
+canonical-model object replace `genericShimuraVariety`.
+
+## Autonomous continuation cycle (2026-08-30, exact full-level quotient equivalence)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no represented modular reductivity caller premise, the
+`HonestM1Witness` anti-vacuity count is `12 / 14`, and the modular
+`Va3Lemma623SourceData` count is `0 / 17`.  Gate 3C remains active; no
+canonical-model boundary or source-data field was treated as proved.
+
+This cycle corrected and completed the quotient-level reduction in
+`RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean`.
+`rationalHodgeRel` now includes the necessary exact condition
+`rationalToFiniteAdeles q ∈ fullLevel`; arbitrary rational conjugacy was too
+coarse for equivalence of two identity-coordinate representatives.  The
+resulting setoid supports the actual quotient
+`RationalHodgeQuotient`, and
+`fullLevelRationalHodgeEquiv` proves an equivalence between that quotient and
+the represented `ComplexShimuraPoints fullLevel`.  Its inverse uses the
+chosen actual representative from
+`fullLevel_identity_representative`, and both inverse laws are proved from
+the full double-quotient relation.  The production declaration
+`M1Production.modularFullLevelRationalHodgeEquiv` consumes this exact
+equivalence.
+
+The failed approach worth retaining is the initial unrestricted rational
+relation: it omitted the finite-level membership condition and therefore
+could not faithfully model normalized representatives.  It was replaced by
+the level-restricted relation before any production theorem depended on it.
+The earlier attempt to make `StandardModularJLine.jLine` directly satisfy
+`GenericShimuraVariety` also remains rejected because its dependent
+reflex-field/fraction-field and induced-`Algebra` obligations do not prove a
+canonical model.
+
+Verification level: the `/private/tmp/FullLevelRationalHodgeQuotientProbe.lean`
+proof exploration passed; focused `lake env lean`
+`RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean` passed;
+the named downstream-required `.olean` for that module was refreshed;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passed; and
+`git diff --check` passed.  No repository-wide build, retired audit
+subsystem, or completion marker was run or created.
+
+The exact next mathematical action is to construct the actual analytic
+modular invariant map from `RationalHodgeQuotient` to
+`StandardModularJLine.complexPointsEquivModuli` and prove its inverse.  Only
+after that analytic comparison should the actual group/datum/reflex-field/
+exact-level canonical-model object replace the arbitrary generic-scheme
+boundary; then prove the nonconstant tower, Hecke compatibility, CM
+reciprocity, and uniqueness.
+
+## Autonomous continuation cycle (2026-08-30, full-level quotient reduction)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no represented modular reductivity caller premise, the
+`HonestM1Witness` anti-vacuity count is `12 / 14`, and the modular
+`Va3Lemma623SourceData` count is `0 / 17`.  Gate 3C remains active; no
+canonical-model boundary or source-data field was treated as proved.
+
+This cycle proved and consumed the quotient-level consequence of the actual
+full-level factorization.  In
+`RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean`,
+`rationalHodgeRel` and its actual setoid package the rational conjugacy left
+after the finite-adelic coordinate is normalized.  The theorem
+`fullLevel_identity_representative` uses the represented
+`exists_rationalGL2_mul_standardLevel` factorization to construct an actual
+`J : HodgeDomain` and proves that every actual
+`ComplexShimuraPoints fullLevel` class is represented by `(J, 1)`.  The
+production declarations
+`M1Production.modularFullLevelIdentityRepresentative` and
+`M1Production.modularFullLevelIdentityRepresentative_spec` consume this exact
+object-level result.
+
+This is a genuine quotient reduction, not a canonical-model theorem: the
+arbitrary `ModelGeometryBoundary.genericShimuraVariety` remains in the
+production interface, and the analytic/adelic map from the rational Hodge
+quotient to `StandardModularJLine.jLine`, together with Hecke compatibility,
+CM reciprocity, and uniqueness, is still missing.  An exploratory attempt to
+package `jLine` immediately as a `GenericShimuraVariety` exposed dependent
+`reflexField_eq_rat`/fraction-field and induced-`Algebra` obligations; it was
+not turned into a fake wrapper or caller assumption.
+
+Verification level: focused `lake env lean`
+`RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean`, the
+named downstream-required build of that module, focused
+`lake env lean RequestProject/Vasiu/M1Production.lean`, the named downstream-
+required `M1Production` build, and both
+`/private/tmp/FullLevelComplexReductionProbe.lean` and
+`/private/tmp/FullLevelComplexReductionUseProbe.lean` pass.  The focused
+`StandardModularJLine` build used by the exploratory probe also passes, and
+`git diff --check` passes.  No repository-wide build, retired audit subsystem,
+or completion marker was run or created.  This is not yet a commit checkpoint.
+
+The exact next mathematical action is to prove the actual analytic modular
+invariant map on the identity-coordinate quotient and its inverse against
+`StandardModularJLine.complexPointsEquivModuli` (or an equivalent complex
+elliptic-moduli comparison).  Only after that comparison is proved should the
+actual group/datum/reflex-field/exact-level canonical-model object replace
+the arbitrary generic-scheme boundary; then prove the nonconstant tower,
+Hecke compatibility, CM reciprocity, and uniqueness.
 
 ## Target Status
 
@@ -22,6 +812,259 @@ M1 is the first nondegenerate modular `A1` invocation test. It does not by
 itself formalize Vasiu's `D_n^H`, `n >= 4`, result.
 
 ## Mathematical Progress In The Current Worktree
+
+### Autonomous continuation cycle (2026-08-30, represented full-level factorization)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no represented modular reductivity caller premise, the
+`HonestM1Witness` anti-vacuity count is `12 / 14`, and the modular
+`Va3Lemma623SourceData` count is `0 / 17`.  Gate 3C remains active; no
+canonical-model boundary or source-data field was treated as proved.
+
+This cycle promoted the full-level matrix reduction to the actual represented
+point space in
+`RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`.  The theorem
+`exists_rationalGL2_mul_standardLevel` constructs, for every represented
+`g : GL₂(A_f)`, an actual `q : GL₂(ℚ)` and an actual `k` in
+`standardModularCoverFiniteAdelicLevel.subgroup`, with the exact equality
+`rationalToFiniteAdeles q * k = g`.  Its proof transports the already-proved
+matrix factorization through the canonical affine-group coordinate
+equivalence and proves the exact subgroup membership; it is not a matrix-only
+or conclusion-bearing wrapper.
+
+The source was also repaired into independently elaborable pieces: named
+completion/evaluation maps, an entrywise matrix-map compatibility lemma, the
+generic inverse-map lemma, and explicit `HeightOneSpectrum` index transport.
+The failed approach worth retaining is that the monolithic dependent
+inverse-entry proof exceeded the ordinary kernel heartbeat, while a direct
+`change` exposed an unstable coercion shape; splitting the exact maps and
+entrywise equalities resolved both issues.  A naive `simpa [P]` also did not
+transport the inverse height-one index; explicit
+`symm_apply_apply` was required.
+
+Verification level: focused `lake env lean
+RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`, the named
+downstream-required build
+`lake build RequestProject.Vasiu.StandardModularFullLevelSaturation`,
+`/private/tmp/RepresentedStrongApproxUseProbe.lean`, and focused
+`RequestProject/Vasiu/M1Production.lean` all pass.  `git diff --check` passes.
+No repository-wide build, global audit subsystem, or completion marker was
+run or created.
+
+The exact next mathematical action is to construct the actual modular
+canonical-model object indexed by the represented group, datum, reflex field,
+and exact level, then prove its complex uniformization (including the
+nonconstant tower, Hecke compatibility, CM reciprocity, and uniqueness).
+
+### Autonomous continuation cycle (2026-08-30, actual integral adelic factor)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no represented modular reductivity caller premise, the
+`HonestM1Witness` anti-vacuity count is `12 / 14`, and the modular
+`Va3Lemma623SourceData` count is `0 / 17`.  Gate 3C remains the active
+mathematical gate; no canonical-model boundary or source-data field was
+treated as proved.
+
+This cycle completed the remaining full-level lattice-to-factor step in
+`RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`.  From the
+actual represented `g : GL₂(A_f)`, the source now constructs the genuine
+`GL₂(A_f)` element `rationalAdelicLatticeLeftFactorGL2 g` whose matrix is the
+actual `g⁻¹q`, where `q` is the rational basis-change matrix of the actual
+lattice.  The local theorem
+`rationalAdelicLatticeLeftFactorAt_det_isUnit` is used at each exact prime
+index, and the explicit completion-equivalence argument proves every entry
+of the inverse is in the corresponding `adicCompletionIntegers` ring.
+
+The definition `rationalAdelicLatticeIntegralFactor` is the actual inverse of
+that represented element.  The theorem
+`rationalAdelicLatticeIntegralFactor_integral` proves both its matrix entries
+and inverse-matrix entries lie in the finite-adelic integral set.  The exact
+factorization theorem
+`rationalAdelicLatticeLeftFactor_factorization` proves
+`rationalMatrixToFiniteAdeles q * k = g` for this actual integral `k`, and
+`exists_rationalMatrix_mul_integral` packages the full-level reduction for
+every represented `g`.  This closes the full-level strong-approximation
+prerequisite; it does not construct a canonical model or advance M1.
+
+Failed approach worth retaining: the first proof attempted to normalize the
+actual restricted-product group inverse and its matrix value in one large
+dependent theorem.  Kernel elaboration exceeded the ordinary heartbeat limit
+and a direct `change` exposed an unstable coercion shape.  Splitting the
+argument into determinant-unit construction, a generic matrix-map inverse
+lemma, exact local completion compatibility, and a separate group
+factorization gives the checked result.  Do not replace the actual `mk''`
+representative or its inverse by a matrix-only wrapper.
+
+Verification level: focused `lake env lean
+RequestProject/Vasiu/StandardModularFullLevelSaturation.lean` passes, as does
+`git diff --check`.  No downstream module imports this new theorem, so no
+named `.olean` was refreshed; no repository-wide build or retired audit
+subsystem was run.  The temporary exploratory copies remain under
+`/private/tmp` only.
+
+The exact next mathematical action is to replace the arbitrary
+`genericShimuraVariety` boundary with an actual modular canonical-model
+object indexed by the represented modular group, datum, reflex field, and
+exact full finite-adelic level, then prove the resulting complex uniformization
+and nonconstant tower interfaces.
+
+### Autonomous continuation cycle (2026-08-30, local saturation contradiction)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no represented modular reductivity caller premise, the
+`HonestM1Witness` anti-vacuity count is `12 / 14`, and the modular
+`Va3Lemma623SourceData` count is `0 / 17`.  Gate 3C remains open; no stage was
+advanced and no canonical-model or source-data boundary was treated as a
+proof.
+
+This cycle completed the exact local saturation contradiction in
+`RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`.  The private
+theorem `integralMatrix_mulVec_div_prime_mem_at_of_residueKernel` transports
+the residue-kernel relation for the actual
+`rationalAdelicLatticeLeftFactorAt P g` through the canonical completion
+equivalence and applies the explicit field division lemma
+`matrix_mulVec_div_by_of_mulVec_eq_mul`.  The public theorem
+`rationalAdelicLatticeLeftFactor_mulVec_div_prime_mem` combines this
+distinguished-prime calculation with the away-from-prime integrality theorem.
+The actual divided vector is then placed in `rationalAdelicLattice g` using
+the genuine basis-change matrix and the exact finite-adelic product
+`g⁻¹q`.  The equality of the lattice with the span of its fixed integral basis
+and `Module.Basis.mem_span_iff_repr_mem` force the divided vector's rational
+coordinates to be integral, contradicting its nonzero residue coordinate.
+
+Therefore the actual theorem
+`rationalAdelicLatticeLeftFactorAt_det_isUnit` proves unit determinant at every
+represented prime.  This is honest progress on the full-level strong-
+approximation prerequisite, but it does not yet prove integral entries for the
+inverse or package `g = qk` with `k : GL₂(ℤ-hat)`.
+
+Failed approach worth retaining: the first monolithic distinguished-prime
+probe normalized restricted-product matrix expressions past the ordinary
+heartbeat limit.  Splitting the proof into the completion transport, explicit
+division cancellation, away-from-prime calculation, actual lattice placement,
+and basis contradiction produced the checked result.  Do not infer inverse
+integrality merely from the new determinant-unit theorem without constructing
+the exact local inverse.
+
+Verification level: `lake env lean
+RequestProject/Vasiu/StandardModularFullLevelSaturation.lean` passes; the
+downstream-dependent named build
+`lake build RequestProject.Vasiu.StandardModularFullLevelSaturation` passes;
+and `/private/tmp/StrongApproxContradictionProbe.lean` passes against the
+refreshed named artifact (with only an unused-lemma warning).
+`git diff --check` passes.  No repository-wide build, retired audit subsystem,
+completion marker, or checkpoint commit was created.
+
+The exact next mathematical action is to use the unit determinant of the
+actual local factor to construct its inverse with entries in the exact
+`adicCompletionIntegers` ring, prove those entries agree with the local
+components of `q⁻¹g`, and then assemble the genuine integral adelic factor
+`k` and the factorization `g = qk`.
+
+### Autonomous continuation cycle (2026-08-30, divided residue vector away from the prime)
+
+Mechanical inspection of the live `M1Production` signatures confirms that
+the exact represented modular reductivity premise has genuinely disappeared
+from `modularTransferData` and `modularHonestM1Witness`.  The witness still
+requires the complete `Va3Lemma623SourceData` package in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T -> G
+-> hp2 -> V -> F`; the counts remain:
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
+
+Since Gate 3A/3B are closed, this cycle continued Gate 3C's actual
+full-level strong-approximation prerequisite.  In
+`RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`, the new
+theorem `rationalPrimeInverse_mem_adicCompletionIntegers_of_ne` proves that
+the inverse of a represented rational prime is in the integer subring at
+every other height-one completion.  Its proof uses the actual
+`HeightOneSpectrum`/`Nat.Primes` correspondence and the rational
+`p`-adic-valuation denominator criterion.  The new theorem
+`integralMatrix_mulVec_div_prime_mem_at_ne` then proves, for an arbitrary
+finite-adelic matrix with integral entries, that its product with the actual
+divided natural residue vector is integral at every place away from the
+distinguished prime.  These are genuine completion calculations for the
+matrix/lattice argument, not caller assumptions or wrappers.
+
+The distinguished-prime transport remains open: the local residue-kernel
+vector from `rationalAdelicLatticeLeftFactorAt_nonunit_det_residueKernel` must
+still be transported through the completion equivalence to the evaluated
+finite-adelic product.  Only then can `q · (n/p)` be shown to lie in the actual
+rational lattice and contradicted against its chosen integral basis, yielding
+integrality of the inverse factor.
+
+Failed approach worth retaining: the first monolithic
+`/private/tmp/AtPrimeTransportProbe.lean` normalized restricted-product
+matrix expressions past the ordinary heartbeat limit and was aborted.  The
+away-from-prime calculation was split into explicit valuation and matrix
+completion lemmas instead.  No production reductivity premise, source-data
+field, or generic canonical-model boundary was introduced.
+
+Verification level: `lake env lean RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`,
+`/private/tmp/PrimeInverseProbe.lean`, and
+`/private/tmp/MatrixAwayProbe.lean` pass.  The monolithic distinguished-prime
+probe is exploratory only and is not counted as verification.  No named
+`.olean` was refreshed because no downstream import requires it; no broad
+build or retired audit subsystem was run, and no checkpoint commit was made.
+
+The exact next mathematical action is to prove the distinguished-prime
+evaluation compatibility in small explicit lemmas, apply the local division
+cancellation to obtain integrality of the divided vector at that prime, and
+then use the integral basis representation to rule out the nonunit local
+determinant.
+
+### Autonomous continuation cycle (2026-08-29, current)
+
+Mechanical inspection of the live `M1Production` signatures confirms that the
+modular reductive-closure caller premise has genuinely disappeared from
+`modularTransferData` and `modularHonestM1Witness`.  The latter still requires
+the complete `Va3Lemma623SourceData` package, with all seventeen fields in the
+fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N ->
+SFF -> T -> G -> hp2 -> V -> F`.  The current counts remain:
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
+
+The exact shortest frontier is Gate 3C: strong approximation for the actual
+represented full modular level, as the first prerequisite for the indexed
+complex uniformization.  This cycle proved the concrete lattice step in the
+new focused production module
+`RequestProject/Vasiu/StandardModularFullLevelLattice.lean`.  For an actual
+`g : FiniteAdeleMatrixGL2`, it defines
+`rationalAdelicLattice g` as the `Z`-submodule of `Q^2` whose represented
+finite-adelic image under `g⁻¹` is integral.  The theorems
+`scaledInteger_le_rationalAdelicLattice` and
+`rationalAdelicLattice_le_scaledInteger` use the two explicit common
+denominators from `exists_two_sided_matrix_denominators`, the actual matrix
+inverse identities, and integral matrix-vector multiplication.  Consequently
+`rationalAdelicLattice_isLattice` proves honest `Submodule.IsLattice Q` data
+for the represented object; no arbitrary factorization or caller-selected
+scheme is involved.
+
+This is a prerequisite advance only.  The rational basis/completion argument
+that upgrades the lattice to an actual factorization
+`GL2(A_f) = GL2(Q) GL2(Z-hat)` remains open, so Gate 3C, the canonical-model
+object, M1, and all seventeen source fields remain open.  Failed approaches
+worth retaining: a basis of the rational intersection alone does not yet
+prove that the resulting integral adelic matrix is a unit; that requires the
+remaining completion/unit argument.  The factorization must not be replaced
+by an arbitrary quotient equivalence or generic Shimura boundary.
+
+Verification level: focused `lake env lean` checks pass for the new module and
+the downstream `/private/tmp/LatticeFinalProbe.lean`; the named module `.olean`
+was refreshed only because that downstream import required it.  `git diff
+--check` passes.  No repository-wide build, retired audit, source-data wrapper,
+or completion marker was created.
+
+The exact next mathematical action is to choose a `Z`-basis of
+`rationalAdelicLattice g`, extend it to a `Q`-basis, and prove the completion
+lemma showing that the resulting integral matrix `g⁻¹ q` has integral inverse;
+then package the actual `q` and `k` as the strong-approximation factorization.
 
 ### Autonomous continuation cycle (2026-08-29)
 
@@ -1855,3 +2898,325 @@ the resulting change-of-basis matrix and its inverse are integral at every
 finite place.  This should produce `g = qk`, reduce the full-level adelic
 double quotient, and unblock the classical modular canonical-model
 identification.
+
+### Autonomous continuation cycle (2026-08-29, rational lattice basis checkpoint)
+
+Mechanical inspection of the live `M1Production` declarations confirms that
+the modular reductive-closure premise has genuinely disappeared from
+`modularTransferData` and `modularHonestM1Witness`.  The latter still requires
+the complete `Va3Lemma623SourceData` package, with all seventeen fields in the
+fixed order `E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N ->
+SFF -> T -> G -> hp2 -> V -> F`.  The counts remain:
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
+
+This cycle advances the exact full-level factorization prerequisite in
+`RequestProject/Vasiu/StandardModularFullLevelLattice.lean`.  From the actual
+represented lattice `rationalAdelicLattice g`, the new declarations construct
+an honest `Fin 2`-indexed `ℤ`-basis, extend it to a `ℚ`-basis of `ℚ²`, and form
+the actual rational matrix
+`rationalAdelicLatticeBasisChange g : GL₂(ℚ)` whose columns are that basis.
+The theorem
+`rationalAdelicLatticeLeftFactor_entry_integral` proves, entry by entry, that
+the genuine product `g⁻¹ * q` has integral finite-adelic entries.  This uses
+the defining membership of the chosen columns in `rationalAdelicLattice g`;
+it is not an arbitrary factorization or a caller-supplied completion fact.
+
+The inverse-integrality half remains open.  A basis of the rational lattice
+alone does not prove that `q⁻¹ * g` has integral finite-adelic entries.  The
+missing completion statement is the local equality between the completion of
+`rationalAdelicLattice g` and the actual local lattice `g_v ℤ_v²` (equivalently,
+the required saturation/completion lemma for the restricted product).  Scalar
+weak approximation and the two-sided denominator bounds do not replace this
+step.
+
+Verification level: `/private/tmp/LatticeBasisProbe.lean` passes against the
+live imported artifacts; the focused source check
+`lake env lean RequestProject/Vasiu/StandardModularFullLevelLattice.lean`
+passes, and `git diff --check` passes.  No named `.olean` was refreshed because
+no downstream import requires this module, and no broad build or retired audit
+subsystem was run.
+
+The exact next mathematical action is to prove the local completion/saturation
+lemma for the actual represented lattice, then derive integral entries for the
+inverse of the constructed adelic left factor and package the resulting
+`g = qk` factorization.  Only after that quotient reduction may the analytic
+`j`-uniformization and actual modular canonical-model object be addressed.
+
+### Autonomous continuation cycle (2026-08-29, prime-local saturation obstruction)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no modular reductive-closure caller premise, and
+`modularHonestM1Witness` still consumes the complete
+`Va3Lemma623SourceData` package in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T -> G
+-> hp2 -> V -> F`.  The honest-witness anti-vacuity count remains `12 / 14`,
+the modular source-data count remains `0 / 17`, and no M1 stage has advanced.
+
+This cycle proves the exact prime-local algebraic obstruction needed by the
+remaining full-level lattice argument.  In
+`RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`,
+`rationalAdelicLatticeLeftFactorAt P g` is an actual matrix over `ℤ_[P.1]`:
+each entry is obtained from the genuine finite-adelic product
+`rationalAdelicLatticeLeftFactor g = g⁻¹q` using the canonical height-one
+completion equivalence at the prime represented by `P`.  The theorem
+`padic_matrix_nonunit_det_residue_kernel` proves that a non-unit determinant
+of any such local matrix produces a nonzero vector modulo `P.1` whose natural
+number lift is sent into the ideal generated by `P.1`.  The exact represented
+application is
+`rationalAdelicLatticeLeftFactorAt_nonunit_det_residueKernel`.
+
+This is honest local mathematics, not a replacement caller assumption: the
+local carrier is constructed from the already-proved integral entries of the
+actual `g⁻¹q`, and the residue kernel is derived from the determinant in
+`ZMod P.1`.  It does not yet rule out the non-unit determinant globally.  In
+particular, the previously proved rational basis and one-sided integral
+factorization still do not imply inverse integrality; scalar weak
+approximation, denominator bounds, or a bare basis argument cannot be used as
+a substitute for the local completion/saturation equality.
+
+Verification level:
+
+- PRODUCTION SOURCE CHECK PASSES:
+  `lake env lean RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`;
+- NAMED `.olean` REFRESH PASSES:
+  `lake build RequestProject.Vasiu.StandardModularFullLevelSaturation`;
+- DOWNSTREAM PROBE PASSES:
+  `/private/tmp/StrongApproxProductionProbe.lean`, importing the refreshed
+  module and applying the theorem to the actual represented local factor;
+- `git diff --check` PASSES after the state/documentation edits;
+  no repository-wide build, retired audit/gate subsystem, or broad regression
+  was run.
+
+The exact next mathematical action is to globalize the residue-kernel
+obstruction: prove that a non-unit determinant of an actual prime-local
+component would produce a rational lattice vector violating the chosen
+`ℤ`-basis (equivalently, prove that the completion of
+`rationalAdelicLattice g` is `g_v ℤ_v²`).  Then derive integral entries for
+`q⁻¹g`, package `g = qk` with `k : GL₂(Ẑ)`, and only afterward return to the
+analytic/adelic modular canonical-model edge.
+
+### Autonomous continuation cycle (2026-08-30, exact local completion interface)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no modular reductive-closure caller premise, the
+`HonestM1Witness` anti-vacuity count remains `12 / 14`, and
+`Va3Lemma623SourceData` remains `0 / 17` at the modular indices.  Gate 3C is
+still open; no stage advanced and no source-data field was fabricated.
+
+This cycle made the next exact full-level saturation interface explicit in
+`RequestProject/Vasiu/StandardModularFullLevelSaturation.lean`.  The actual
+prime-local matrix `rationalAdelicLatticeLeftFactorAt P g` now uses the
+canonical inverse of `PadicInt.adicCompletionIntegersEquiv ℤ P` on the
+integral entry of the genuine represented product `g⁻¹q`.  The theorem
+`rationalAdelicLatticeLeftFactorAt_toAdic` proves, at the exact represented
+prime and matrix indices, that its completion is the corresponding entry of
+`rationalAdelicLatticeLeftFactor g`.  The new field-level lemma
+`matrix_mulVec_div_by_of_mulVec_eq_mul` proves the honest cancellation step:
+if a matrix sends a vector to `p • c` with `p ≠ 0`, it sends the coordinatewise
+divided vector to `c`.  This is the algebraic step required after transporting
+the residue-kernel relation; it is not a flatness or reductivity assumption.
+
+Verification level: the focused production source check passes, the named
+`RequestProject.Vasiu.StandardModularFullLevelSaturation` build passes after
+its downstream `.olean` was refreshed, and `/private/tmp/AtValueProbe.lean`
+passes against that refreshed artifact.  The attempted monolithic probes for
+the full represented local map-to-integrality theorem reach no tactic error
+but exceed the ordinary kernel-heartbeat limit; they were not promoted and
+remain only as temporary probes.  No sorry, axiom, wrapper, broad build, or
+retired audit subsystem was added.
+
+The exact next mathematical action is to prove the missing global transport:
+use the actual rational lattice basis to turn a prime-local residue-kernel
+vector into a rational lattice vector, then use the fixed `ℤ`-basis to derive
+the contradiction and hence unit determinant/integral inverse at every prime.
+Only after that may the actual factorization `g = qk` and the analytic
+uniformization be advanced.
+
+### Autonomous continuation cycle (2026-08-30, represented period-coordinate checkpoint)
+
+Mechanical inspection of the live `M1Production` declarations confirms that
+the represented modular closure/reductivity premise remains absent from
+`modularTransferData` and `modularHonestM1Witness`.  The latter still requires
+the complete `Va3Lemma623SourceData` package in the fixed order
+`E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T -> G
+-> hp2 -> V -> F`.  The honest-witness anti-vacuity count remains `12 / 14`,
+the modular source-data count remains `0 / 17`, and Gate 3C is still open.
+
+This cycle closes the exact point-level period-coordinate equivalence in
+`RequestProject/Vasiu/StandardModularPeriodCoordinate.lean`.  For a complex
+number `τ` with nonzero imaginary part, the module constructs the represented
+real matrix
+
+```text
+[ -Re(τ)/Im(τ), -(Re(τ)^2 + Im(τ)^2)/Im(τ) ]
+[  1/Im(τ),       Re(τ)/Im(τ)                   ]
+```
+
+proves its determinant is nonzero, and proves by an explicit conjugating
+matrix that it belongs to the actual `GL₂(ℝ)` orbit of
+`hImaginaryMatrix`.  Conversely, `J² = -1` and the exact eigenvector equation
+for the existing period `(i-a)/c` recover all four entries of the represented
+matrix.  Thus `period_hodgePointOfPeriod` and `coordinateMatrix_period` prove
+the two inverse directions without an abstract upper-half-plane assumption.
+
+`M1Production` now consumes this result as the actual equivalence
+`modularHodgePeriodEquiv` between `ModularCurveShimura.HodgeDomain` and the
+subtype of non-real complex numbers.  This advances the point-level analytic
+comparison, but it does not assert a canonical model, `j`-uniformization, or
+any of the seventeen Va3 source fields.
+
+Failed approach worth remembering: the direct next construction of a
+Weierstrass curve from the analytic `PeriodPair` invariants `g₂` and `g₃`
+can be written, but `IsElliptic` still requires the nonvanishing lattice
+discriminant.  The pinned Mathlib APIs expose the invariants and the
+Weierstrass discriminant but no theorem proving that nonvanishing for an
+arbitrary nondegenerate period pair.  Do not turn that missing analytic
+theorem into a caller assumption or instantiate an elliptic-model wrapper
+without proving it.
+
+Verification level: `/private/tmp/PeriodCoordinateEquivProbe.lean` passes
+against the current imported artifacts; the focused source check
+`lake env lean RequestProject/Vasiu/StandardModularPeriodCoordinate.lean`
+passes; the named `.olean` refresh for that module passes because
+`M1Production` imports it; and
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes against the
+refreshed artifact.  `git diff --check` passes.  No repository-wide build,
+retired audit subsystem, or broad regression was run.
+
+The exact next mathematical action is to prove the missing comparison from
+the descended represented period-lattice homothety quotient to actual complex
+elliptic Weierstrass moduli: first supply the nonvanishing lattice
+discriminant/analytic elliptic-curve theorem at these exact period pairs, then
+prove its `j` map and inverse on the rational Hodge quotient.  Only after
+that comparison may the indexed modular canonical-model object replace the
+arbitrary `genericShimuraVariety` boundary; no Va3 field should be produced
+before that edge is closed.
+
+### Autonomous continuation cycle (2026-08-30, all represented half-period branch values)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` remains at `12 / 14` anti-vacuity clauses, and the modular
+`Va3Lemma623SourceData` count remains `0 / 17`.  Gate 3C is still open, so no
+canonical-model object, tower field, transfer, or Va3 source field was
+asserted.
+
+This cycle promoted a genuine local refinement of the remaining ellipticity
+argument.  `StandardModularPeriodWeierstrass.weierstrassP_halfPeriod_cubic_root_simple_of`
+now proves, for any actual `PeriodPair` point `h` with `h + h` in the period
+lattice and `h` off the lattice, that the cubic derivative at the value
+`℘(h)` is nonzero.  The proof derives the half-period vanishing of `℘'` from
+the actual oddness and periodicity identities, obtains the cubic root from the
+actual differential equation, and applies the proved off-lattice repeated-root
+obstruction.  Its concrete instances prove simplicity at `ω₁ / 2`, `ω₂ / 2`,
+and `(ω₁ + ω₂) / 2`; the exact conjunction is consumed by
+`M1Production.modularPeriodPair_halfPeriod_cubic_roots_simple` at the actual
+represented modular `PeriodPair`.
+
+This does not close the discriminant edge.  The exact unresolved theorem is
+still
+
+```lean
+∀ L : PeriodPair, L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0
+```
+
+The new result rules out a repeated cubic root at each of the three
+represented half-period values, but it does not prove that those three values
+are pairwise distinct.  The missing theorem is therefore now isolated as
+branch-value separation (equivalently, the classical nonvanishing theorem for
+a rank-two Weierstrass lattice).  A local simple-root proof, the differential
+equation, periodicity, and pole order do not imply that separation without the
+degree-two elliptic-function/uniformization or an equivalent classical lattice
+argument.
+
+Failed approaches worth remembering: treating three half-period *points* as
+three distinct cubic roots confuses domain points with their `℘`-values;
+simple roots may still have multiple preimages.  No theorem in the pinned
+Weierstrass API supplies the needed fiber/degree statement.  Adding a
+nonvanishing premise, using `WeierstrassCurve.ofJ`, or entering
+`ComplexEllipticModel` before this theorem would remain an assumption or a
+wrapper around the missing mathematics.
+
+Verification level: `/private/tmp/AllHalfPeriodProbe.lean` passes; focused
+`lake env lean RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean`,
+the downstream-required named build
+`lake build RequestProject.Vasiu.StandardModularPeriodWeierstrass`, and
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` all pass;
+`git diff --check` passes.  No repository-wide build, retired audit subsystem,
+completion marker, user-needed marker, or checkpoint commit was created.
+
+Exact next mathematical action: prove pairwise separation of the three actual
+half-period branch values, or formalize the equivalent classical rank-two
+Weierstrass lattice nonvanishing theorem, then construct and descend the
+actual `ComplexEllipticModel` and its `j` comparison.  Only after that may the
+indexed modular canonical-model object replace the arbitrary
+`genericShimuraVariety` boundary.
+
+### Autonomous continuation cycle (2026-08-30, simple branch collision reduction)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` remains at `12 / 14` anti-vacuity clauses, and the modular
+`Va3Lemma623SourceData` count remains `0 / 17`.  Gate 3C is still open, so no
+canonical-model object, tower field, transfer, or Va3 source field was
+asserted.
+
+Target mathematical claim: prove nonvanishing of the discriminant of the
+actual represented period-pair Weierstrass equation, then compare its actual
+period-lattice homothety class with complex elliptic moduli.  The source
+mathematics currently available is the exact differential equation for the
+represented `℘`-function, its three half-period points, and the already-proved
+off-lattice repeated-root obstruction.
+
+This cycle promoted a genuine algebraic reduction in
+`RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean`:
+
+- `simple_cubic_roots_eq_of_discriminant_eq_zero` proves directly that two
+  simple roots of `4 x^3 - g₂ x - g₃` must be equal when
+  `g₂^3 - 27*g₃^2 = 0`;
+- `weierstrassP_halfPeriod_cubic_root_of` and its three exact instances expose
+  the cubic-root equations at `ω₁/2`, `ω₂/2`, and `(ω₁+ω₂)/2`;
+- `weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` combines those roots
+  with the exact simple-root theorems and proves that a vanishing displayed
+  lattice discriminant forces the first represented branch value to equal the
+  second and third.
+
+The production root consumes this at the exact represented object through
+`M1Production.modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero`.  This
+is not a discriminant assumption, an elliptic-model wrapper, or a canonical
+model: it sharpens the missing theorem to the converse pairwise separation of
+the three actual half-period branch values.
+
+Failed approaches worth remembering: half-period points are not automatically
+distinct after applying `℘`; local simplicity does not imply separation of
+their values.  The pinned Weierstrass API still has no theorem identifying
+`℘` fibres modulo sign and the period lattice, so `WeierstrassCurve.ofJ` or a
+caller-supplied nonvanishing premise would remain a wrapper around the missing
+classical lattice theorem.  The arbitrary
+`ModelGeometryBoundary.genericShimuraVariety` also remains untouched until
+the actual analytic comparison is proved.
+
+Verification level:
+
+- PROBE PASSES: `/private/tmp/PeriodDiscriminantProbe.lean`;
+- DOWNSTREAM PROBE PASSES: `/private/tmp/PeriodDiscriminantM1Probe.lean`;
+- focused source checks pass for
+  `RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` and
+  `RequestProject/Vasiu/M1Production.lean`;
+- named downstream-required builds pass for
+  `RequestProject.Vasiu.StandardModularPeriodWeierstrass` and
+  `RequestProject.Vasiu.M1Production`;
+- `git diff --check` passes; no repository-wide build, retired audit/gate
+  subsystem, completion marker, user-needed marker, or checkpoint commit was
+  created.
+
+Exact next mathematical action: prove pairwise separation of the three actual
+half-period branch values—or formalize the equivalent classical rank-two
+Weierstrass lattice nonvanishing theorem—then construct the actual
+`ComplexEllipticModel`, descend its `j` map through the exact rational Hodge
+quotient, and only then replace the arbitrary generic-scheme boundary.  Do not
+produce a Va3 field before that Gate 3C edge is closed.
