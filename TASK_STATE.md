@@ -1783,3 +1783,75 @@ Hecke compatibility, standard CM reciprocity, and canonical-model uniqueness.
 Exact next mathematical action: inspect the pinned finite-adele and lattice
 APIs and prototype the full-level strong-approximation reduction of the
 adelic double quotient to complex lattices or the classical modular quotient.
+
+### Autonomous continuation cycle (2026-08-29, finite-adele weak-approximation checkpoint)
+
+This cycle creates the focused module
+`RequestProject/Vasiu/StandardModularFullLevelReduction.lean` and advances the
+full-level reduction needed by Gate 3C.  It first proves the exact scalar
+intersection statement
+
+```lean
+theorem rational_mem_finiteAdeleIntegralSet_iff_isInt (q : ℚ) :
+  algebraMap ℚ RationalFiniteAdeleRing q ∈ rationalFiniteAdeleIntegralSet ↔
+    q.isInt
+```
+
+and lifts it to the represented `GL₂` stabilizer: a rational `GL₂` point
+maps into the standard integral finite-adelic level exactly when it comes from
+an integral invertible matrix.  The proof reconstructs the integral matrix
+from the rational matrix and its inverse rather than assuming an intersection
+or discreteness result.
+
+The module then constructs explicit common denominators in the restricted
+product.  For every finite adele it records the finite support of
+nonintegrality, chooses local clearing factors, proves their product is
+nonzero, and proves that multiplication by it is integral.  This is extended
+entrywise to two-sided denominator bounds for finite-adelic matrices.
+
+Finally, it proves scalar weak approximation directly.  A local open
+neighborhood in a `p`-adic integer ring contains a residue class modulo a
+power of the maximal ideal; the Chinese remainder theorem simultaneously
+realizes finitely many such residue conditions by an integer.  After scaling
+by the explicit common denominator, this yields the exact theorem
+
+```lean
+theorem denseRange_rationalFiniteAdele_algebraMap :
+  DenseRange (algebraMap ℚ RationalFiniteAdeleRing)
+```
+
+This is genuine progress toward, but not yet a proof of, the required group
+strong approximation.  In particular, finite adeles are an explicit
+nonexample for `IsOpenUnits`, so density of rational matrices cannot simply be
+restricted to `GL₂`.  A broad commutativity simplification on a large
+restricted-product expression also ran for more than three minutes; replacing
+it with the exact associative-commutative identity via `ac_rfl` made the proof
+stable.  Both failed approaches should be retained.
+
+Verification level:
+
+- PROBE PASSES: `/private/tmp/FiniteAdeleDenominatorProbe.lean` and
+  `/private/tmp/FiniteAdeleDensityApiProbe.lean`;
+- PRODUCTION SOURCE CHECK PASSES:
+  `RequestProject/Vasiu/StandardModularFullLevelReduction.lean`;
+- MODULE BUILD / `.olean` REFRESH PASSES:
+  `RequestProject.Vasiu.StandardModularFullLevelReduction`;
+- no repository-wide build, retired audit/gate subsystem, or broad regression
+  was run.
+
+The honest-witness count remains `12 / 14`, and the modular source-data count
+remains `0 / 17`; M1 is still open.  Exact current frontier: prove
+
+```lean
+GL₂(A_f) = GL₂(ℚ) GL₂(Ẑ)
+```
+
+for the represented finite-adele and standard integral-level objects.  Exact
+next mathematical action: for `g : GL₂(A_f)`, define the rational lattice
+`L_g = {x ∈ ℚ² | g⁻¹ x ∈ Ẑ²}`; use the proved two-sided
+denominator bounds to show that it is a full free rank-two `ℤ`-lattice;
+choose a basis and use scalar weak approximation plus saturation to prove that
+the resulting change-of-basis matrix and its inverse are integral at every
+finite place.  This should produce `g = qk`, reduce the full-level adelic
+double quotient, and unblock the classical modular canonical-model
+identification.
