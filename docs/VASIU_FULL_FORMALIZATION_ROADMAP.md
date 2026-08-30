@@ -1,9 +1,10 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.4, updated 2026-08-30.** This revision incorporates the read-only
-re-scan at `dceb86d`, separates the live mathematical path from K-CERT risk
-discovery, and replaces broad stage descriptions with signature-gated exits.
-Audit documents are evidence, not executable instructions.
+**Revision 5.5, updated 2026-08-30.** This revision incorporates the hostile
+source-semantics audit of the live tree.  It removes the malformed universal
+derived-isogeny premise, reopens reductivity and hyperspeciality, strengthens
+the canonical-model exit, and chooses a neat production level for the later
+finite-etale tower. Audit documents are evidence, not executable instructions.
 
 The implementation order is dependency driven. The critical path removes
 live modular production assumptions in order; a bounded risk-discovery lane
@@ -152,7 +153,8 @@ The modular branch currently provides:
     represented conjugating matrix and exact reconstruction of all four
     matrix entries; and the exact algebraic implication that a vanishing
     lattice discriminant collapses the simple half-period branch values is
-    consumed by `M1Production`.
+    consumed by `M1Production`; the three represented nonzero half-period
+    classes are also proved pairwise distinct modulo the exact lattice.
 
 The rational adjoint fppf input, rational adjoint reductivity source input `R`,
 and all three integral reductivity caller inputs have been removed from the
@@ -177,6 +179,28 @@ smoothness, and connectedness of the closure do not themselves prove
 reductivity and must not be reported as doing so.
 
 ## Confirmed Defects
+
+### The universal derived-isogeny carrier was malformed
+
+The former `AbelianTypeRealization.derived` field was an arbitrary closed
+subgroup, not the derived subgroup of the represented group.  Requiring a
+central isogeny from modular `SL2` to every such choice could make the M1
+antecedent uninhabitable.  The modular path does not consume this universal
+statement: it constructs the exact target-derived image and exact maps it
+needs.  The malformed carrier, theorem parameter, and production argument are
+therefore removed.  A future formalization of Va3 6.5.1.1(b) must first
+construct the actual derived subgroup or characterize it universally.
+
+### Flat integral models are not unramified certificates
+
+`IntegralModelAtP` supplies an actual flat represented model and an actual
+generic-fibre isomorphism.  It does not imply smoothness, connected reductive
+geometric fibres, unramifiedness of the rational group at `p`, or
+hyperspeciality of a named subgroup of `G(Q_p)`.  The fixed `GL2`, represented
+`PGL2`, and `GL2 x G_m` objects are valuable exact carriers, but all three
+still need genuine narrowly indexed unramified-model and hyperspecial-level
+theorems.  Rational `Z_(p)`-integral point subgroups must not be called
+hyperspecial `Z_p`-levels.
 
 ### Weighted root generation is not reductivity
 
@@ -353,61 +377,102 @@ the exact represented `PGL2/Z_(p)` object is connected to
 
 ## Stage 3 - Source-Faithful Modular Semantics
 
-Stage 3 is split into four gates. Rank-one lemmas are progress toward Gate 3A;
-they are not themselves evidence that Gates 3A or 3B have closed.
+Stage 3 is split into six gates.  The exact closure construction and complete
+rank-one presentation are real prerequisites, but they do not independently
+prove reductivity, unramifiedness, hyperspeciality, or good embedding.
 
-### Gate 3A - Genuine Reductivity Of The Exact Closure
+### Gate 3A - Complete Split `A1` Presentation
 
-**Status: complete.** The `HEq`-fitted predicates are removed, and the
-represented rank-two closure is identified with fixed `GL2/Z_(p)`.  The
-specialized represented group-scheme predicate
-`SourceFaithfulSplitRankOne.IsReductiveGroupSchemeOfTypeA1` requires
+**Status: complete as a presentation theorem, not as reductivity.**  The exact
+extension-contraction closure is identified with fixed `GL2/Z_(p)`.  The
+predicate `SourceFaithfulSplitRankOne.HasCompleteSplitA1Presentation` records
 smoothness, connected fibres, and a complete split `A1` datum after every
-field base change.  That datum contains the actual determinant-one subgroup,
-closed torus and opposite-root embeddings, root/coroot and Weyl relations,
-the prime principal cell, injective localization, and represented
-`U^- T U^+` factorization.  It is not the legacy weighted-root-generation
-predicate and its conclusion is not stored as a field.
+field base change.  Its determinant-one subgroup, torus, opposite roots,
+root/coroot and Weyl relations, principal cell, localization theorem, and
+`U^- T U^+` factorization are all constructed at the represented object.
 
-`StandardModularReductivity.exactClosure_isReductiveGroupSchemeOfTypeA1`
-proves this predicate for the exact extension-contraction closure.  The proof
-uses the independently proved smoothness and connected-fibre theorems and
-constructs the complete split root datum at every field-valued fibre.
+`StandardModularReductivity.exactClosure_hasCompleteSplitA1Presentation`
+proves precisely this predicate.  The former reductivity name has been
+removed because no independent SGA 3 bridge theorem is yet formalized.
 
-Exit: a focused theorem proves genuine reductivity of the exact represented
-integral closure. Flatness, smoothness, connected fibres, and pointwise
-factorization do not satisfy this exit separately or jointly.
+Exit: the explicit presentation theorem passes at the exact closure.  This
+gate is a prerequisite and does not remove a reductivity source premise.
 
-### Gate 3B - Good-Embedding Caller Elimination
+### Gate 3B - Genuine Reductivity, Unramifiedness, And Hyperspeciality
 
-**Status: complete.**
+**Status: open; highest-leverage edge.**
 
-Consume Gate 3A through the actual Va3 5.8.3/Corollary 5.8.6 route at
-`ModularCurveGoodLattice.context p hp`. Keep the proved standard lattice,
-perfect form, integral closure identification, and numerical prime bound at
-their exact indices.
+Prove a genuine, narrowly indexed theorem for each exact standard integral
+model used by production:
 
-`StandardModularGoodEmbedding` now constructs an actual represented closure
-model whose generic embedding is proved equal to the context embedding.
-`sourceFaithfulBoundary` fixes the reductive-closure clause to this represented
-type-`A1` meaning while retaining the still-open good-embedding conclusion,
-and Corollary 5.8.6 consumes the exact closure theorem.  The modular producer
-signatures no longer take a reductivity proof.
+1. `GL2/Z_(p)` for the cover and represented closure;
+2. represented `PGL2/Z_(p)` for the adjoint;
+3. `(GL2 x G_m)/Z_(p)` for the target.
 
-Exit: `reductiveZariskiClosureAtP` has disappeared from
-`M1Production.modularTransferData`, `modularHonestM1Witness`, and every modular
-producer signature, and has not moved into `GoodEmbeddingBoundary` or another
-aggregate input. Corollary 5.8.6 consumes the proved closure theorem.
+Each theorem must provide smoothness and connected reductive geometric fibres,
+the existing generic-fibre identification, unramifiedness at `p`, and equality
+of the named subgroup of `G(Q_p)` with the integral points of the corresponding
+`Z_p`-model.  The final clause is what certifies hyperspeciality.  Flatness,
+the legacy weighted-root predicate, or the complete `A1` presentation without
+an honest reductivity bridge does not close this gate.
 
-### Gate 3C - Actual Modular Generic Canonical Model
+The first proof target is the exact bridge from
+`HasCompleteSplitA1Presentation` on the represented `GL2` closure to an
+independently stated reductive-group-scheme theorem.  Reuse that result for
+the cover, then establish the represented `PGL2` quotient and product cases.
 
-**Status: in progress.** `StandardModularJLine` constructs the rational affine
+Exit: production consumes genuine unramified-model and hyperspecial-level
+certificates for all three groups, and no field or comment infers them merely
+from `IntegralModelAtP`.
+
+### Gate 3C - Fixed Good-Embedding Semantics
+
+**Status: open.**
+
+Replace the arbitrary modular `GoodEmbeddingBoundary` by the fixed actual
+closure and embedding propositions.  State Va3 Corollary 5.8.6 at those exact
+propositions and at `ModularCurveGoodLattice.context p hp`; then consume the
+Gate 3B reductivity theorem together with the proved perfect lattice and prime
+bound.
+
+In the same exact-object layer, replace `ModularCurveLiteralSemantics.MapsDatum`
+uses of `HEq` as identity tags by typed compatibility with the actual Hodge
+morphisms for the cover, adjoint, and target maps.  An `HEq` witness naming the
+intended morphism is not Shimura-datum functoriality.
+
+Exit: `reductiveZariskiClosureAtP`, arbitrary `E`, and caller-supplied
+`corollary586` have all disappeared from `M1Production`, without moving into a
+new aggregate input.  Until then, the former Gate 3B is only a historical
+production-signature experiment and is not source-semantically closed.
+
+### Gate 3D - Canonical-Model Interface Hardening
+
+**Status: open.**
+
+Before promoting the `j`-line, replace the bare set equivalence in
+`ComplexUniformization` by an exact modular interface indexed by `(G,X,K,E)`.
+It must carry the actual rational scheme, algebraic complex uniformization,
+Galois equivariance, Hecke correspondences across varying levels,
+reciprocity for every relevant special pair, uniqueness up to unique
+isomorphism, and one fixed source-faithful healthy-regular test class.  A
+single `Q(i)` CM point is supporting evidence, not the reciprocity exit.
+
+The interface must cover the cover, adjoint, and toric-target data and their
+finite maps.  `ModelGeometryBoundary.genericShimuraVariety` may not choose a
+different test class or ignore the supplied group, datum, and level.
+
+Exit: the exact external theorem boundary is strong enough to rule out an
+arbitrary same-cardinality scheme or a weakened smooth-only test class.
+
+### Gate 3E - Actual Modular Generic Canonical Models
+
+**Status: supporting full-level mathematics in progress; production model not
+started.** `StandardModularJLine` constructs the rational affine
 `j`-line, identifies its complex points with `C`, proves compatibility with
 the rational Galois action, and identifies those points with variable-change
-classes of actual complex elliptic Weierstrass models.  The missing theorem is
-the analytic/adelic `j`-uniformization at the exact full finite-adelic level,
-together with Hecke compatibility, CM reciprocity, and the uniqueness needed
-for the canonical-model interface.
+classes of actual complex elliptic Weierstrass models.  The full-level
+analytic/adelic `j`-uniformization remains useful as a coarse canonical-model
+test, but it is not the bottom object of the production finite-etale tower.
 
 Obtain the generic Shimura scheme from the actual modular group, datum, reflex
 field, prime, and finite-adelic level. Its interface must include the
@@ -433,26 +498,39 @@ all three represented half-period values at the exact period pair.  In
 addition, if the displayed discriminant vanishes, the exact algebraic theorem
 `weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` forces the first branch
 value to equal the second and third.  The global converse branch-value
-separation/nonvanishing theorem remains open, followed by comparison of the actual
+separation/nonvanishing theorem remains open; distinctness of the underlying
+two-torsion classes has now been proved but does not supply that fiber theorem.
+This is followed by comparison of the actual
 period-lattice homothety quotient with complex elliptic Weierstrass moduli,
 before descending the classical `j`-coordinate and its inverse.
 
+For production choose a principal neat level `N >= 3` (or an equivalently
+proved neat compact open), construct the cover, adjoint, and toric-target
+generic models at that level, and prove their finite maps.  This avoids the
+ramification of fine-level maps to the coarse full-level `j`-line at the
+elliptic points `j = 0, 1728`.  A stack-based full-level route is out of scope
+unless the roadmap is explicitly revised again.
+
 For M1, the fixed theorem may be a narrowly indexed trusted classical modular
 canonical-model theorem under the external theorem policy above. A general
-internal construction of Deligne's canonical-model theory is not required.
+internal construction of Deligne's canonical-model theory is not required,
+but reciprocity must range over every relevant special pair, not only the
+standard `Q(i)` point.
 
 Exit: changing `ModelGeometryBoundary.genericShimuraVariety` cannot change the
 generic scheme used by the modular M1 path.
 
-### Gate 3D - Arbitrary Boundary Removal
+### Gate 3F - Arbitrary Boundary Removal
 
 Fix the modular healthy-regular test class and its restriction compatibility.
 Replace caller-selected `GoodEmbeddingBoundary` and `ModelGeometryBoundary`
 values on the modular path with the exact theorems and objects from Gates
-3A-3C. Likewise consume fixed formal statements of Va3 Theorem 6.5.1.1(b),
-Corollary 5.8.6, and the standard `SL2 -> PGL2` central isogeny rather than
-leaving them as arbitrary production parameters. Strengthen Weil restriction
-to a natural equivalence only when the nonidentity case becomes a dependency.
+3A-3E. Consume Corollary 5.8.6 and the standard `SL2 -> PGL2` central isogeny
+at their exact objects rather than leaving them as arbitrary production
+parameters.  Va3 Theorem 6.5.1.1(b) is not a modular production input and must
+not be reintroduced until actual derived subgroups are constructed.
+Strengthen Weil restriction only when the nonidentity case becomes a
+dependency.
 
 Exit: the modular production signature has no arbitrary `E` or `B` boundary
 argument and no caller-selected replacement carrying the same choices. Any
@@ -463,7 +541,8 @@ theorem policy.
 
 Construct:
 
-1. the base integral canonical model;
+1. the base integral canonical model at a fixed neat principal level
+   `N >= 3`;
 2. the cover normalization and pro-etale map;
 3. the cover ICM proof;
 4. a finite-level tower with actual compact-open indices, finite-etale
@@ -474,6 +553,12 @@ Reuse `HeckeICM.EquivariantIntegralCanonicalModelData` and its
 `finiteEtaleTowerBelow` construction together with the stronger
 `FiniteEtaleTower` API. Do not add a compatibility adapter around the weak
 `FiniteLevelTower` if the production field can be migrated directly.
+
+The coarse full-level `j`-line is auxiliary.  Fine-level maps to it are not
+finite etale at the elliptic orbifold points, so it cannot serve as the bottom
+scheme of this production tower.  Production must migrate away from the weak
+`FiniteLevelTower` carrier, whose index type and transition maps are not tied
+to actual compact-open inclusions.
 
 Constant towers remain valid probes but cannot satisfy M1.
 
@@ -587,45 +672,27 @@ proof.
 
 ## Immediate Mathematical Action
 
-Gate 3A and Gate 3B are closed: the exact represented modular closure satisfies
-the specialized complete split type-`A1` reductive-group-scheme predicate,
-and `reductiveZariskiClosureAtP` has disappeared from the modular production
-caller interface.
-
-The exact next action is Gate 3C.  Construct the actual analytic/adelic
-uniformization
+Gate 3A is closed only as an explicit presentation theorem.  The live
+production signature again exposes
 
 ```lean
-ModularCurveShimura.ComplexShimuraPoints
-    standardModularCoverFiniteAdelicLevel.subgroup
-  ≃ CanonicalShimuraModel.RationalComplexPoints StandardModularJLine.jLine
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
 ```
 
-or an equivalent factorization through complex elliptic moduli.  The full-level
-strong-approximation reduction and the resulting identity-coordinate quotient
-representative are now proved for the represented level.  The next focused
-obligation is the actual comparison of that rational Hodge quotient with
-complex elliptic moduli.  The represented Hodge domain now has the exact
-non-real period coordinate `τ = (i - a) / c`; its rational Möbius covariance
-is now proved for the actual represented rational conjugation action.  The
-normalized rational relation is now reduced to the actual `GL₂(ℤ)` action,
-and the actual period-lattice object and its denominator-scaled
-change-of-lattice equality are proved.  The actual homothety quotient of these
-represented period lattices and its exact integral-action invariance are now
-proved, and its class is descended through the exact rational Hodge quotient
-and transported to the represented full-level complex quotient.  The
-  represented Hodge domain is also exactly equivalent to the non-real complex
-  period coordinate by `M1Production.modularHodgePeriodEquiv`.  The comparison of
-  that lattice quotient with complex elliptic Weierstrass moduli (after proving
-  the nonzero discriminant of the actual represented period equation),
-  classical `j`-descent, and inverse comparison remain to be proved.  The
-  immediate discriminant sub-lemma is pairwise separation of the actual three
-  half-period branch values; do not promote a collision implication to
-  nonvanishing.
-After that, prove compatibility with the actual Hecke action and standard CM
-reciprocity and package the unique canonical model.  Do
-not replace this theorem with an arbitrary cardinality equivalence or a
-caller-selected scheme.
+because no theorem currently connects
+`HasCompleteSplitA1Presentation` to an independent reductive-group-scheme
+notion.  The exact next action is Gate 3B: formulate and prove that bridge at
+the represented `GL2/Z_(p)` closure without using the legacy weighted-root
+predicate.  Then prove genuine unramified-model and hyperspecial-level
+certificates for represented `PGL2` and `GL2 x G_m` as well.
+
+The malformed universal Va3 6.5.1.1(b) input is already removed and must not
+be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis
+is paused as the main frontier until Gates 3B-3D are source-faithful.  The
+existing full-level period, Weierstrass, and `j`-line results remain useful
+auxiliary mathematics; the production tower will start at a neat level
+`N >= 3`, and canonical reciprocity must cover every relevant special pair.
 
 ## Development Discipline
 

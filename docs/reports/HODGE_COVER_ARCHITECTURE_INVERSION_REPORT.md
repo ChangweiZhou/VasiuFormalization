@@ -1,7 +1,12 @@
-> **Historical architecture report.** Its `IntegralModelAtP.hyperspecialLevel`
-> is a subgroup of rational points, not `G(Z_p) <= G(Q_p)`, and its reductivity
-> field uses the defective legacy predicate. The corrected M1 path is recorded
-> in `CURRENT_FRONTIER.md`.
+> **Historical architecture report, superseded by Revision 5.5.** The
+> `AbelianTypeRealization` and universal `derivedIsogeny` design described
+> below was invalid because the selected closed subgroup was not constrained
+> to be the actual derived subgroup; both have been removed from the modular
+> path. `IntegralModelAtP` now carries flatness and a generic-fibre isomorphism
+> only. It does not certify unramifiedness or hyperspeciality. The live carrier
+> and exact frontier are recorded in `CorrectedHodgeCoverSourceData.lean` and
+> `CURRENT_FRONTIER.md`; the tables and theorem signature below are retained
+> only as historical evidence.
 
 # Good-Hodge-cover architecture inversion (Job B)
 

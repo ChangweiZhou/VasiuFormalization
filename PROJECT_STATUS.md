@@ -1,6 +1,6 @@
 # Project Status
 
-**Authoritative status, Revision 5.4, 2026-08-30.** Older reports are
+**Authoritative status, Revision 5.5, 2026-08-30.** Older reports are
 historical where they conflict with this file.
 
 ## Targets
@@ -67,11 +67,12 @@ The modular branch now also contains:
 - point-level equality of the represented generic embedding, transported
   through the exact base-change and fixed `GL2` point maps, with the actual
   `ModularCurveGoodLattice.symplecticEmbedding`;
-- the specialized complete split type-`A1` reductive-group-scheme theorem for
-  the exact represented integral closure, proved from smoothness, connected
-  fibres, and complete split root data after every field base change;
-- elimination of the modular `reductiveZariskiClosureAtP` caller premise,
-  with the represented theorem consumed through Corollary 5.8.6;
+- the complete split type-`A1` presentation theorem for the exact represented
+  integral closure, proved from smoothness, connected fibres, and complete
+  split root data after every field base change; this is deliberately not
+  claimed to be an independent SGA 3 reductivity theorem;
+- removal of the malformed universal Va3 6.5.1.1(b) premise whose
+  caller-selected closed subgroup was not the actual derived subgroup;
 - the rational affine `j`-line, its Galois-equivariant complex points, and
   their classification as actual complex elliptic Weierstrass models up to
   variable change;
@@ -142,26 +143,34 @@ The modular branch now also contains:
   the exact algebraic consequence of a vanishing discriminant is also proved:
   any two of those simple branch values coincide, consumed by
   `M1Production.modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero`;
+- the exact contrapositive interface from first/second half-period branch
+  separation to discriminant nonvanishing, proved in
+  `StandardModularPeriodWeierstrass` and consumed at the represented modular
+  indices by `M1Production`;
+- the three represented nonzero half-period points are proved pairwise
+  distinct modulo the actual period lattice, consumed at the exact indices by
+  `M1Production.modularPeriodPair_halfPeriod_points_pairwise_distinct_mod_lattice`;
 - a compiled M1 root whose `modularHonestM1Witness` fills twelve anti-vacuity
   clauses at the exact dependent objects.
 
-The modular constructors no longer accept rational or integral reductivity
-inputs, a legacy `IntegralModelAtP.modelReductive` field, or a caller-supplied
-fppf theorem for the explicit map `GL2 -> PGL2`. The canonical fppf theorem is
-constructed and consumed internally. The represented adjoint integral model
-is now consumed through the fixed `PGL2/Z_(p)` production certificate. The
-former `HEq`-fitted modular good-embedding predicates are removed; production
-fixes reductive closure to the represented split type-`A1` meaning and derives
-good embedding by applying Va3 Corollary 5.8.6 to its proved theorem at the
-exact modular lattice.  No caller supplies the reductive-closure proof.
+The modular constructors no longer use the legacy
+`IntegralModelAtP.modelReductive` field or a caller-supplied fppf theorem for
+the explicit map `GL2 -> PGL2`; the canonical fppf theorem is constructed and
+consumed internally.  The represented adjoint integral model is consumed
+through the fixed `PGL2/Z_(p)` carrier.  After the hostile source-semantics
+audit, the genuine `reductiveZariskiClosureAtP` proposition is again visible
+in the modular production signature: the complete split `A1` presentation is
+not silently redefined to mean SGA 3 reductivity.
 
 ## Unresolved Semantics And Mathematics
 
-- The exact represented modular closure now satisfies the specialized complete
-  split type-`A1` reductive-group-scheme predicate, and that theorem removes
-  the modular reductivity caller premise.  The broader arbitrary
-  `GoodEmbeddingBoundary` and its source implication remain until Gate 3D;
-  this is distinct from the closed represented-closure theorem.
+- The exact represented modular closure satisfies
+  `HasCompleteSplitA1Presentation`.  A theorem connecting that presentation to
+  genuine reductivity is missing, so `reductiveZariskiClosureAtP`, arbitrary
+  `GoodEmbeddingBoundary`, and caller-supplied Corollary 5.8.6 remain live.
+- The fixed `GL2`, represented `PGL2`, and `GL2 x G_m` integral models are flat
+  with the correct generic fibres, but genuine unramifiedness and equality of
+  the named `Q_p` subgroups with hyperspecial integral points are unproved.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -187,7 +196,9 @@ class itself is now descended through the exact rational Hodge quotient and
 transported to the represented full-level quotient.  If the discriminant
 vanishes, the exact represented first half-period branch value is now proved
 to equal the second and third; the missing theorem is the converse branch-value
-separation.
+separation.  The underlying three nonzero two-torsion classes are now proved
+pairwise distinct modulo the exact represented lattice, but the missing global
+fiber/degree theorem is still required to separate their `℘`-values.
 - The seventeen fields of `Va3Lemma623SourceData` have no modular producer.
   In particular, effective Galois component descent, selected-component
   faithful flatness, pro-etale EP descent, the compact-level generic map,
@@ -205,30 +216,20 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest current edge is Gate 3C: the actual generic modular canonical
-model at the exact represented group, modular datum, reflex field, and full
-finite-adelic level.  The algebraic candidate is now the rational affine
-`j`-line, whose complex points are identified equivariantly with `C` and with
-complex elliptic models modulo variable change.  The immediate missing
-mathematics is the analytic/adelic `j`-uniformization of the actual
-`ComplexShimuraPoints` quotient.  Its full-level strong-approximation and
-identity-coordinate quotient reductions are now proved for the represented
-full level.  The next edge is the actual comparison of that rational Hodge
-quotient with the `j`-line.  The first point-level period coordinate and its
-actual integral period-lattice object are now available, and its rational
-Möbius covariance is proved at the actual
- represented points; `modularHodgePeriodEquiv` now proves that this coordinate
- is exact on the represented Hodge domain.  Classical `j`-descent and the
- inverse comparison remain to be proved.  The actual period-lattice homothety
-quotient is now constructed and its exact integral-action invariance is proved,
-and its class is descended
- through the exact rational Hodge quotient; the remaining comparison with
- Weierstrass moduli, Hecke compatibility, standard CM reciprocity, and
- uniqueness must then be proved before the arbitrary generic-scheme choice can
- disappear.  The current discriminant sub-obligation is sharpened by
- `modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero`: vanishing forces
- collision of the exact half-period branch values, so the next proof must
- establish their pairwise separation from the rank-two period lattice.
+The shortest live edge is Gate 3B: connect the exact
+`HasCompleteSplitA1Presentation` theorem to a genuine reductive-group-scheme
+theorem at the represented `GL2/Z_(p)` closure.  Then certify the fixed
+represented `PGL2` and `GL2 x G_m` models as genuinely unramified and identify
+their named `Q_p` levels as hyperspecial model integral points.  This is now
+visible in the production signature through `reductiveZariskiClosureAtP`.
+
+After that, fix the actual good-embedding predicate and consume Corollary
+5.8.6 without arbitrary `E`; strengthen the canonical-model interface; and
+construct the three modular canonical models at a neat principal level
+`N >= 3`.  The full-level `j`-line and period/Weierstrass development remain
+useful auxiliary mathematics, but their coarse level is not the base of the
+finite-etale production tower.  Reciprocity at the standard `Q(i)` point is
+not a replacement for reciprocity at all relevant special pairs.
 
 The first full-level lattice sub-obligation is now proved: the actual
 `rationalAdelicLattice g` has an extended rational basis, an actual
@@ -260,7 +261,7 @@ integrality conditions, and
 factorization.  This closes the strong-approximation prerequisite but remains
 a prerequisite interface, not a canonical-model or M1 theorem.
 
-After Gate 3C and arbitrary-boundary removal, work moves to the actual
+After Gates 3B-3F and arbitrary-boundary removal, work moves to the actual
 `Va3Lemma623SourceData` producer. The K-CERT fields are theorem content and may
 not be hidden behind a new wrapper or classified as generic infrastructure.
 

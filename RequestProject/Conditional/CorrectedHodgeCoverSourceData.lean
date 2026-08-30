@@ -52,15 +52,14 @@ mathematical carriers:
 
 | source object | carrier used here |
 |---|---|
-| the `ℚ`-groups `G`, `G₁`, and the abelian realizations | actual `VasiuICM.AffineGroupHopf ℚ` |
+| the `ℚ`-groups `G` and `G₁` | actual `VasiuICM.AffineGroupHopf ℚ` |
 | `G₁ → G^ad = G` | an actual `AffineGroupHopf.Hom`, with actual central kernel |
-| the derived groups `G₁^der`, `G̃₁^der` | actual `AffineGroupHopf.ClosedSubgroup`s |
-| "there is an isogeny `G₁^der → G̃₁^der`" | an actual morphism which is an actual central isogeny in the shared sense `VasiuICM.AffineGroupHopf.Hom.IsCentralIsogeny` (Job A's carrier) |
+| the fixed cover subgroup used as `G₁^der` | an actual `AffineGroupHopf.ClosedSubgroup` |
 | `F` totally real, unramified at `p` | the actual `VasiuICM.TotallyRealUnramifiedField p` |
 | `G^s` absolutely simple adjoint over `F` | an actual `AffineGroupHopf F` |
 | `G = Res_{F/ℚ} G^s` | the single typed Weil-restriction boundary `IsWeilRestrictionOf`, whose content is the actual adjunction on points |
-| the integral model of `G₁` at `p` | an actual `AffineGroupHopf ℤ_(p)` with an actual isomorphism from its base change to `ℚ` |
-| the hyperspecial level at `p` | the actual `Subgroup (G₁(ℚ))` of `ℤ_(p)`-integral points |
+| an integral model of `G₁` at `p` | an actual flat `AffineGroupHopf ℤ_(p)` with an actual isomorphism from its base change to `ℚ` |
+| the named level at `p` | an actual subgroup of `G₁(ℚ_p)` |
 | level compatibility | an actual containment of actual subgroups |
 | `E(G,X)`, `E(cover)`, the compositum | the actual `VasiuICM.ReflexNumberField` and `ReflexNumberField.composite` |
 | the good lattice and good embedding at `p` | the already corrected `VasiuICM.GoodLatticeSourceContext`, now indexed by the actual group `G₁(ℚ)` of rational points of the actual represented group |
@@ -75,6 +74,11 @@ What remains genuinely external is quarantined in exactly two places:
   (Vasiu §5.8.1), both indexed by actual contexts;
 
 plus the single Weil-restriction construction boundary `IsWeilRestrictionOf`.
+
+Clause 6.5.1.1(b) is not represented by this carrier.  Its former
+formalization quantified over a caller-selected closed subgroup and therefore
+did not state the source theorem.  The modular transfer instead constructs the
+exact derived maps that it actually consumes.
 
 See `HODGE_COVER_ARCHITECTURE_INVERSION_REPORT.md`.
 -/
@@ -194,8 +198,6 @@ structure ShimuraDatumBoundary where
   IsAdjointAbelianType : AffineGroupHopf.{0, v} ℚ → Datum → Prop
   /-- "`(G,X)` is of Hodge type" (Vasiu §2.5). -/
   IsHodgeType : AffineGroupHopf.{0, v} ℚ → Datum → Prop
-  /-- "`(G,X)` is of abelian type" (Vasiu §2.5), as in 6.5.1.1 b). -/
-  IsAbelianType : AffineGroupHopf.{0, v} ℚ → Datum → Prop
   /-- **Vasiu §2.4:** an actual represented group morphism `f : G₁ → G₂`
   takes the datum `X₁` into `X₂`.  This is the datum-side relation which turns
   a group morphism into a map of Shimura pairs; it is deliberately part of the
@@ -251,15 +253,16 @@ def GoodEmbeddingBoundary.IsGoodLatticeWithRespectTo (L : GoodEmbeddingBoundary.
     (ctx : GoodLatticeSourceContext p hp G) : Prop :=
   ctx.InducesPerfectFormOnLattice ∧ L.IsReductiveZariskiClosureWithRespectTo ctx
 
-/-! ## Integral models and hyperspecial levels, on actual carriers -/
+/-! ## Integral models and named local levels, on actual carriers -/
 
 /-- **The represented carrier of an integral model at `p` of a `ℚ`-group**:
 an actual flat affine group over the actual ring `ℤ_(p)`, together with an
 actual isomorphism of its base change to `ℚ` with the given `ℚ`-group.
 
-Vasiu §6.5.1 b) also needs source-faithful reductivity to witness
-unramifiedness. That theorem is kept at the good-lattice/source boundary; it
-is not encoded here through the legacy weighted-root-generation predicate.
+Vasiu §6.5.1 also needs reductivity of the appropriate integral model to
+witness unramifiedness.  That theorem is not supplied by this carrier and is
+not inferred from flatness.  It remains an explicit production dependency;
+the legacy weighted-root-generation predicate is not a substitute.
 
 This replaces the former caller-chosen `IntegralModel : Type u → ℕ → Type u`
 together with the two predicates `IsIntegralModel` and `IsUnramified`: the model
@@ -400,24 +403,6 @@ theorem map_rationalIntegralLevel_le
 
 end IntegralModelAtP
 
-/-! ## Abelian-type realizations (Vasiu §6.5.1.1 b)) -/
-
-/-- **An abelian-type realization of the fixed adjoint datum** (the object
-quantified over in Vasiu 6.5.1.1 b)): an actual represented `ℚ`-group together
-with a datum of abelian type whose adjoint datum is the given one, and the
-actual closed subgroup playing the role of its derived group. -/
-structure AbelianTypeRealization (S : ShimuraDatumBoundary.{v}) (X : S.Datum) where
-  /-- The actual represented `ℚ`-group `G̃₁`. -/
-  group : AffineGroupHopf.{0, v} ℚ
-  /-- Its Shimura datum `X̃₁`. -/
-  datum : S.Datum
-  /-- `(G̃₁,X̃₁)` is of abelian type. -/
-  isAbelianType : S.IsAbelianType group datum
-  /-- Its adjoint datum is the fixed one: `(G̃₁^ad, X̃₁^ad) = (G,X)`. -/
-  adjointDatum_eq : S.adjointDatum datum = X
-  /-- The derived group `G̃₁^der`, an actual closed subgroup. -/
-  derived : group.ClosedSubgroup
-
 /-! ## The corrected source data of Theorem 6.5.1.1 -/
 
 /-- **The corrected good-Hodge-cover source data.**
@@ -430,13 +415,14 @@ derived groups); the totally real field `F` and the represented `F`-group
 `G^s`; the reflex fields and the compositum identity of 6.5.1.1 c); the good
 lattice context of §5.8.3 with its actual symplectic space, actual lattice and
 actual injective map, now indexed by the actual group `G₁(ℚ)` of rational
-points; the integral models at `p` and the hyperspecial levels as actual
-subgroups of actual point groups, with an actual containment expressing level
+points; flat integral models at `p` and named local levels as actual subgroups
+of actual point groups, with an actual containment expressing level
 compatibility.
 
-**External boundary.**  Only: the Shimura-datum vocabulary `S`; the two
-conditions of `GoodEmbeddingBoundary`; the Weil-restriction datum; and the
-SGA 3 base-change theorem applied to the actual reductive integral model.
+**External boundary.**  The Shimura-datum vocabulary `S`; the two conditions
+of `GoodEmbeddingBoundary`; and the Weil-restriction datum.  Genuine
+unramifiedness and hyperspeciality are not conclusions of this structure and
+must be supplied by a later source theorem at the fixed modular models.
 Fppf surjectivity is the actual predicate
 `AffineGroupHopf.Hom.IsFppfSurjective`.  Integral-model flatness is carried
 directly and does not pass through the legacy weighted-root-generation
@@ -492,15 +478,10 @@ structure CorrectedGoodHodgeCoverSourceData (p : ℕ) (hp : p.Prime)
   fppf surjectivity.  No quotient group scheme is faked: `G` is supplied as an
   actual represented group and constrained by actual conditions. -/
   coverToAdjoint_isCentralQuotient : AffineGroupHopf.Hom.IsCentralQuotient coverCentre coverToAdjoint
-  /-- The derived group `G₁^der`, an actual closed subgroup. -/
+  /-- The derived group `G₁^der`, an actual closed subgroup on the fixed
+  cover path. No claim about arbitrary abelian-type realizations is packaged
+  here. -/
   coverDerived : coverGroup.ClosedSubgroup
-  /-- **Vasiu §6.5.1.1 b)**: for *every* abelian-type realization of the same
-  adjoint datum there is an isogeny `G₁^der → G̃₁^der`.  Both the map and the
-  isogeny property are actual: an actual morphism of actual represented groups
-  which is a central isogeny in the shared sense of Job A. -/
-  derivedIsogeny : ∀ R : AbelianTypeRealization S (S.adjointDatum coverDatum),
-    { φ : AffineGroupHopf.Hom coverDerived.toAffineGroup R.derived.toAffineGroup //
-      AffineGroupHopf.Hom.IsCentralIsogeny φ }
   /-- **Vasiu §6.5.1.1 c)**: `E(G₁,X₁) = E(G,X) · E(Res_{K/ℚ} 𝔾_m, h_T)`, an
   actual equality of actual subfields of the fixed algebraic closure of `ℚ`,
   with the actual field compositum. -/
@@ -520,9 +501,9 @@ structure CorrectedGoodHodgeCoverSourceData (p : ℕ) (hp : p.Prime)
   /-- The integral model of the cover at `p`: an actual flat `ℤ_(p)`-group
   scheme with actual generic fibre `G₁`. -/
   coverIntegralModel : IntegralModelAtP p hp coverGroup
-  /-- **Vasiu §6.5.1 b)**: the actual flat `ℤ_(p)`-model of the adjoint group,
-  with its represented generic-fibre isomorphism.  The source-faithful
-  reductivity theorem belongs to the good-lattice boundary, not this carrier. -/
+  /-- The actual flat `ℤ_(p)`-model of the adjoint group, with its represented
+  generic-fibre isomorphism.  This field alone does not prove that the adjoint
+  group is unramified or that any named local level is hyperspecial. -/
   adjointIntegralModel : IntegralModelAtP p hp adjointGroup
   /-- The actual local level `G₁(Z_p) <= G₁(Q_p)`. -/
   coverPAdicLevel : PAdicLevel p hp coverGroup
@@ -714,15 +695,6 @@ noncomputable def weilRestrictionRationalPointsEquiv
       C.simpleAdjointGroupOverF.Points (C.totallyRealField.carrier ⊗[ℚ] ℚ) :=
   C.isWeilRestriction.pointsEquiv ℚ
 
-/-- **The derived isogeny of 6.5.1.1 b) has actual central kernel.**  In the old
-signature `IsIsogeny f` was a caller-chosen predicate implying nothing about
-`f`; here it implies an actual scheme-theoretic statement. -/
-theorem derivedIsogeny_kernel_isCentral
-    (C : CorrectedGoodHodgeCoverSourceData p hp S L)
-    (R : AbelianTypeRealization S C.adjointDatum) :
-    (AffineGroupHopf.Hom.kernel (C.derivedIsogeny R).1).IsCentral :=
-  (C.derivedIsogeny R).2.1.central
-
 /-! ### The source-facing endpoint -/
 
 /-- **Vasiu Theorem 6.5.1.1 on the corrected carrier.**
@@ -733,31 +705,27 @@ represented groups and actual fields involved:
 * a) the adjoint identification `X₁^ad = X`, together with the actual statement
   that the kernel of the actual morphism `G₁ → G` is the actual central closed
   subgroup `Z(G₁)`;
-* b) for every abelian-type realization of `X`, an actual morphism
-  `G₁^der → G̃₁^der` of represented groups which is an actual central isogeny;
 * c) the two containments `E(G,X) ⊆ E(G₁,X₁)` and `E(toric) ⊆ E(G₁,X₁)` of
   actual number fields, *proved* from the compositum identity;
 * d) the perfectness half of §5.8.3 for the actual lattice, *proved*, and the
   external half of §5.8.1 for the actual embedding.
 
-Classification: TYPE_FAITHFUL_BLUEPRINT.  The groups, morphisms, subgroups,
-kernels, fields, lattices, forms, integral models and levels are actual; the
-Shimura-datum vocabulary, reductivity, fppf surjectivity, integral Zariski
-reductivity, goodness of the embedding, and the Weil restriction remain
-explicitly typed external boundaries, each indexed by the actual objects it
-speaks about. -/
-theorem vasiu_theorem_6_5_1_1 (C : CorrectedGoodHodgeCoverSourceData p hp S L) :
+Clause 6.5.1.1(b) is intentionally absent: this repository has no construction
+of the actual derived subgroup of an arbitrary represented group. The former
+carrier let the realization choose any closed subgroup and therefore did not
+state Vasiu's theorem. Exact derived maps needed by the modular transfer are
+constructed later at their actual target objects.
+
+Classification: TYPE_FAITHFUL_BLUEPRINT for clauses (a), (c), and (d). -/
+theorem vasiu_theorem_6_5_1_1_acd
+    (C : CorrectedGoodHodgeCoverSourceData p hp S L) :
     (S.adjointDatum C.coverDatum = C.adjointDatum ∧
       AffineGroupHopf.Hom.kernel C.coverToAdjoint = C.coverCentre) ∧
-    (∀ R : AbelianTypeRealization S C.adjointDatum,
-      ∃ φ : AffineGroupHopf.Hom C.coverDerived.toAffineGroup R.derived.toAffineGroup,
-        AffineGroupHopf.Hom.IsCentralIsogeny φ) ∧
     ((S.reflexField C.adjointDatum).field ≤ (S.reflexField C.coverDatum).field ∧
       (S.toricReflexField C.coverDatum).field ≤ (S.reflexField C.coverDatum).field) ∧
     (C.goodLatticeContext.InducesPerfectFormOnLattice ∧
       L.IsGoodEmbeddingWithRespectTo C.goodLatticeContext.embedding) :=
   ⟨⟨C.coverAdjointDatum_eq, C.kernel_coverToAdjoint⟩,
-    fun R => ⟨(C.derivedIsogeny R).1, (C.derivedIsogeny R).2⟩,
     ⟨C.reflexField_base_le, C.toricReflexField_le⟩,
     ⟨C.inducesPerfectFormOnLattice, C.goodEmbeddingAtP⟩⟩
 
@@ -825,14 +793,13 @@ def subsingletonMulEquiv {M N : Type*} [Group M] [Group N] [Subsingleton M]
   right_inv _ := Subsingleton.elim _ _
   map_mul' _ _ := Subsingleton.elim _ _
 
-/-- **Morphisms out of a group whose coordinate algebra is a quotient of a
-field have finite flat central kernel.**  Everything is actual: centrality is
-the functor-of-points condition, finiteness and flatness are those of the
-actual coordinate algebra of the actual kernel. -/
+/-- A represented morphism whose source coordinate algebra is generated by
+the base field has finite flat central kernel.  This is used by the separate
+represented satisfiability model for the exact derived-map boundary. -/
 theorem hasCentralFiniteFlatKernel_of_algebraMap_surjective {k : Type} [Field k]
-    {G' H' : AffineGroupHopf.{0, 0} k} (φ : AffineGroupHopf.Hom G' H')
+    {G' H' : AffineGroupHopf.{0, 0} k} (phi : AffineGroupHopf.Hom G' H')
     (h : Function.Surjective (algebraMap k G'.Coord)) :
-    φ.HasCentralFiniteFlatKernel where
+    phi.HasCentralFiniteFlatKernel where
   central :=
     AffineGroupHopf.ClosedSubgroup.isCentral_of_subsingleton_points _
       fun A => AffineGroupHopf.ClosedSubgroup.subsingleton_points_of_algebraMap_surjective h A
@@ -840,40 +807,6 @@ theorem hasCentralFiniteFlatKernel_of_algebraMap_surjective {k : Type} [Field k]
     Module.Finite.of_surjective (Algebra.linearMap k _)
       (AffineGroupHopf.ClosedSubgroup.algebraMap_toAffineGroup_surjective _ h)
   flat := inferInstance
-
-/-- If the structure map `k → A` is surjective and `f : A → k` is a retraction of
-it, then `f` is bijective.  This is the model's replacement for the former
-caller-chosen fppf predicate: in the trivial model every coordinate algebra in
-sight is `k` itself, so the counit really is an isomorphism. -/
-theorem bijective_of_algebraMap_surjective {k A : Type} [Field k] [CommRing A] [Algebra k A]
-    (f : A → k) (hf : ∀ r : k, f (algebraMap k A r) = r)
-    (h : Function.Surjective (algebraMap k A)) : Function.Bijective f := by
-  refine Function.bijective_iff_has_inverse.2 ⟨algebraMap k A, ?_, hf⟩
-  intro a
-  obtain ⟨r, rfl⟩ := h a
-  rw [hf]
-
-/-- **The morphism `H' → G'` that factors through `Spec k` is an fppf
-epimorphism whenever both coordinate algebras are quotients of `k`.**  Its
-coordinate map is `counit` followed by `algebraMap`, and both are bijective. -/
-theorem isFppfSurjective_unit_comp_counit {k : Type} [Field k]
-    {G' H' : AffineGroupHopf.{0, 0} k}
-    (hG : Function.Surjective (algebraMap k G'.Coord))
-    (hH : Function.Surjective (algebraMap k H'.Coord)) :
-    AffineGroupHopf.Hom.IsFppfSurjective
-      (BialgHom.comp (Bialgebra.unitBialgHom k G'.Coord)
-        (Bialgebra.counitBialgHom k H'.Coord) : AffineGroupHopf.Hom G' H') := by
-  refine AffineGroupHopf.Hom.IsFppfSurjective.of_coord_bijective ?_
-  have hc : Function.Bijective
-      ((Bialgebra.counitBialgHom k H'.Coord : H'.Coord → k)) :=
-    bijective_of_algebraMap_surjective _ (fun r => (Bialgebra.counitAlgHom k H'.Coord).commutes r)
-      hH
-  have hu : Function.Bijective ((Bialgebra.unitBialgHom k G'.Coord : k → G'.Coord)) := by
-    refine ⟨?_, hG⟩
-    intro a b hab
-    have := congrArg (Bialgebra.counitAlgHom k G'.Coord) hab
-    simpa using this
-  exact hu.comp hc
 
 /-! ### The actual symplectic datum of the model -/
 
@@ -949,12 +882,6 @@ noncomputable def shimuraBoundary : ShimuraDatumBoundary.{0} where
   IsShimuraPair := fun _ _ => True
   IsAdjointAbelianType := fun _ _ => True
   IsHodgeType := fun _ _ => True
-  -- Not `fun _ _ => True`: the model interprets "of abelian type" restrictively,
-  -- as "the coordinate algebra is a quotient of `ℚ`".  This is what makes the
-  -- realizations of the model actually admit the central isogeny of
-  -- §6.5.1.1 b), now that fppf surjectivity is an actual condition on the
-  -- coordinate map rather than a caller-chosen predicate.
-  IsAbelianType := fun G' _ => Function.Surjective (algebraMap ℚ G'.Coord)
   MapsDatum := fun _ _ _ => True
   adjointDatum := id
   reflexField := fun _ => ReflexNumberField.rat
@@ -1059,19 +986,6 @@ noncomputable def data :
   coverToAdjoint_isCentralQuotient :=
     ⟨⟨rfl, fun _ _ h => h⟩, AffineGroupHopf.Hom.IsFppfSurjective.id G⟩
   coverDerived := AffineGroupHopf.ClosedSubgroup.whole G
-  derivedIsogeny := fun R =>
-    ⟨BialgHom.comp
-        (Bialgebra.unitBialgHom ℚ
-          (AffineGroupHopf.ClosedSubgroup.whole G).toAffineGroup.Coord)
-        (Bialgebra.counitBialgHom ℚ R.derived.toAffineGroup.Coord),
-      ⟨hasCentralFiniteFlatKernel_of_algebraMap_surjective _
-        (AffineGroupHopf.ClosedSubgroup.algebraMap_toAffineGroup_surjective _
-          algebraMap_G_surjective),
-        isFppfSurjective_unit_comp_counit
-          (AffineGroupHopf.ClosedSubgroup.algebraMap_toAffineGroup_surjective _
-            algebraMap_G_surjective)
-          (AffineGroupHopf.ClosedSubgroup.algebraMap_toAffineGroup_surjective _
-            R.isAbelianType)⟩⟩
   reflexFieldCompatibility := (ReflexNumberField.composite_idem _).symm
   goodLatticeContext := goodContext
   goodLatticeAtP := ⟨goodContext_inducesPerfectFormOnLattice, trivial⟩
@@ -1091,9 +1005,7 @@ noncomputable def data :
   finiteAdelicLevelCompatibility := by
     simp [FiniteAdelicLevel.MapsTo, FiniteAdelicLevel.top]
 
-/-- **The corrected carrier is inhabited by actual objects, and the endpoint
-applies to it.**  Anti-vacuity: `vasiu_theorem_6_5_1_1` is not a statement about
-an empty type. -/
+/-- **The corrected carrier is inhabited by actual objects.** -/
 theorem endpoint_holds :
     ∃ C : CorrectedGoodHodgeCoverSourceData 5 prime_five shimuraBoundary embeddingBoundary,
       (shimuraBoundary.reflexField C.adjointDatum).field ≤
@@ -1146,10 +1058,16 @@ error: Unknown constant `VasiuICM.CorrectedGoodHodgeCoverSourceData.IsUnramified
 #guard_msgs in
 #check @VasiuICM.CorrectedGoodHodgeCoverSourceData.IsUnramified
 
+/--
+error: Unknown identifier `VasiuICM.AbelianTypeRealization`
+-/
+#guard_msgs in
+#check @VasiuICM.AbelianTypeRealization
+
 end InversionRegression
 
 end VasiuICM
 
-#print axioms VasiuICM.CorrectedGoodHodgeCoverSourceData.vasiu_theorem_6_5_1_1
+#print axioms VasiuICM.CorrectedGoodHodgeCoverSourceData.vasiu_theorem_6_5_1_1_acd
 #print axioms VasiuICM.CorrectedGoodHodgeCoverSourceData.actual_content
 #print axioms VasiuICM.RepresentedHodgeCoverModel.endpoint_holds

@@ -6,6 +6,20 @@
 > "closed" or "final" below as "blueprint" unless `PROJECT_STATUS.md` says
 > otherwise.  Target M (actual Shimura-theoretic instantiation) is open.
 
+> **REVISION 5.5 CORRECTION (2026-08-30).**  Historical entries below that
+> claim `VasiuTheorem6511b`, `AbelianTypeRealization`,
+> `sourceFaithfulBoundary`, or a proved specialized reductivity theorem are
+> superseded.  The universal derived-isogeny carrier was malformed because its
+> `derived` subgroup was caller selected; it has been removed from the modular
+> path.  The exact closure currently has only
+> `HasCompleteSplitA1Presentation`.  Genuine reductivity,
+> unramifiedness of the three fixed modular groups, and hyperspeciality of the
+> named `Q_p` levels are open source dependencies.  `IntegralModelAtP` proves
+> flatness plus the generic-fibre isomorphism only.  The full-level `j`-line is
+> auxiliary; the production finite-etale tower is planned at a neat level
+> `N >= 3`, and canonical reciprocity must quantify over all relevant special
+> pairs.
+
 # Source ledger — iteration 16 update
 
 Direct source `sources/GST_src/ST.tex` audited for the completed local base (see

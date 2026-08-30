@@ -50,8 +50,8 @@ noncomputable abbrev modularGroup := ModularCurveShimura.rationalGroup
 
 /-! The exact field-valued represented closure now has an object-level
 source-faithful rank-one certificate.  This is a concrete producer for the
-mathematical obligation; the arbitrary boundary predicate below remains a
-separate, unresolved source interface. -/
+split-presentation obligation; the independent reductivity theorem below
+remains a separate, unresolved source interface. -/
 noncomputable def modularClosureSourceFaithfulRankOneData
     (p : ℕ) (hp : p.Prime)
     (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
@@ -67,9 +67,9 @@ noncomputable def modularClosureSourceFaithfulRankOneData
     exact StandardModularReductivity.exactData p hp K
 
 /-! The complete source-faithful rank-one criterion is exposed at the same
-exact represented determinant-one fibre.  This is a concrete producer for the
-remaining Gate 3A mathematics; it is intentionally not coerced into the
-boundary's reductivity premise. -/
+exact represented determinant-one fibre.  This closes the presentation work
+of Gate 3A; it is intentionally not coerced into Gate 3B's reductivity
+premise. -/
 noncomputable def modularClosureSourceFaithfulSplitRankOneCriterion
     (p : ℕ) (hp : p.Prime)
     (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
@@ -609,6 +609,41 @@ theorem modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero
     StandardModularPeriodWeierstrass.weierstrassP_halfPeriod_values_eq_of_delta_eq_zero
       (StandardModularEllipticLattice.periodPair J) hΔ
 
+/-- The exact represented contrapositive: separation of the first two
+half-period values proves the displayed lattice discriminant is nonzero.  The
+separation theorem itself remains the open analytic Gate 3C dependency. -/
+theorem modularPeriodPair_delta_ne_zero_of_halfPeriod_value_ne
+    (J : ModularCurveShimura.HodgeDomain)
+    (hsep : PeriodPair.weierstrassP (modularHodgePeriodPair J)
+        ((modularHodgePeriodPair J).ω₁ / 2) ≠
+      PeriodPair.weierstrassP (modularHodgePeriodPair J)
+        ((modularHodgePeriodPair J).ω₂ / 2)) :
+    (modularHodgePeriodPair J).g₂ ^ 3 -
+        27 * (modularHodgePeriodPair J).g₃ ^ 2 ≠ 0 := by
+  simpa [modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.weierstrassP_delta_ne_zero_of_halfPeriod_value_ne
+      (StandardModularEllipticLattice.periodPair J) hsep
+
+/-- The exact represented half-period points are pairwise distinct modulo the
+period lattice.  This closes the elementary two-torsion indexing sub-obligation
+but does not yet provide the missing separation of their `℘`-values. -/
+theorem modularPeriodPair_halfPeriod_points_pairwise_distinct_mod_lattice
+    (J : ModularCurveShimura.HodgeDomain) :
+    (¬ ∃ l : (modularHodgePeriodPair J).lattice,
+      (modularHodgePeriodPair J).ω₁ / 2 =
+        (modularHodgePeriodPair J).ω₂ / 2 + l) ∧
+    (¬ ∃ l : (modularHodgePeriodPair J).lattice,
+      (modularHodgePeriodPair J).ω₁ / 2 =
+        ((modularHodgePeriodPair J).ω₁ +
+          (modularHodgePeriodPair J).ω₂) / 2 + l) ∧
+    (¬ ∃ l : (modularHodgePeriodPair J).lattice,
+      (modularHodgePeriodPair J).ω₂ / 2 =
+        ((modularHodgePeriodPair J).ω₁ +
+          (modularHodgePeriodPair J).ω₂) / 2 + l) := by
+  simpa [modularHodgePeriodPair] using
+    StandardModularPeriodWeierstrass.half_period_points_pairwise_distinct_mod_lattice
+      (StandardModularEllipticLattice.periodPair J)
+
 noncomputable def modularPeriodWeierstrassPoint
     (J : ModularCurveShimura.HodgeDomain) (z : ℂ) : ℂ × ℂ :=
   StandardModularPeriodWeierstrass.point J z
@@ -651,9 +686,10 @@ variable {p : ℕ} {hp : p.Prime}
 variable (E : GoodEmbeddingBoundary.{0})
 variable (B : ModelGeometryBoundary boundary)
 variable (five_le_p : 5 ≤ p)
-variable (theorem6511b : VasiuTheorem6511b)
-variable (corollary586 : VasiuCorollary586
-  (StandardModularGoodEmbedding.sourceFaithfulBoundary E))
+variable (corollary586 : VasiuCorollary586 E)
+variable (reductiveZariskiClosureAtP :
+  E.IsReductiveZariskiClosureWithRespectTo
+    (ModularCurveGoodLattice.context p hp))
 variable (standardDerivedCentralIsogeny :
   ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
 variable (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -686,10 +722,9 @@ variable (coverModel_isICM : B.IsIntegralCanonicalModel
 model, and adelic-level fields fixed.  Its arguments are exactly the remaining
 model-geometry and source-theorem inputs. -/
 noncomputable def modularTransferData :
-    CorrectedPreabelianTransferData p hp boundary
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) B :=
-  correctedPreabelianTransferData E B five_le_p theorem6511b corollary586
-    standardDerivedCentralIsogeny baseModel
+    CorrectedPreabelianTransferData p hp boundary E B :=
+  correctedPreabelianTransferData E B five_le_p corollary586
+    reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
     baseModel_isICM baseTower coverModel coverGenericToBaseModel
     coverNormalization coverNormalization_over
     coverNormalization_isNormalization coverModel_proEtale coverModel_isICM
@@ -701,15 +736,15 @@ source package remains explicit and is not repackaged as a conclusion. -/
 noncomputable def modularHonestM1Witness
     (sourceData :
       Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData
-        (modularTransferData E B five_le_p theorem6511b corollary586
-          standardDerivedCentralIsogeny baseModel
+        (modularTransferData E B five_le_p corollary586
+          reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
           baseModel_isICM baseTower coverModel coverGenericToBaseModel
           coverNormalization coverNormalization_over
           coverNormalization_isNormalization
           coverModel_proEtale coverModel_isICM))
     (tower_nonconstant :
-      (modularTransferData E B five_le_p theorem6511b corollary586
-        standardDerivedCentralIsogeny baseModel
+      (modularTransferData E B five_le_p corollary586
+        reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
         baseModel_isICM baseTower coverModel coverGenericToBaseModel
         coverNormalization coverNormalization_over
         coverNormalization_isNormalization
@@ -717,13 +752,13 @@ noncomputable def modularHonestM1Witness
     (transfer_nontrivial : sourceData.HasNontrivialTransfer) :
     HonestM1Witness p hp
       (ActualShimuraDatum.ofCorrected
-        (modularTransferData E B five_le_p theorem6511b corollary586
-          standardDerivedCentralIsogeny baseModel
+        (modularTransferData E B five_le_p corollary586
+          reductiveZariskiClosureAtP standardDerivedCentralIsogeny baseModel
           baseModel_isICM baseTower coverModel coverGenericToBaseModel
           coverNormalization coverNormalization_over
           coverNormalization_isNormalization
           coverModel_proEtale coverModel_isICM).hodgeCover)
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) B where
+      E B where
   input := ActualTargetMSpineInput.ofCorrected _ sourceData
   positiveDimension := modularPositiveDimension p hp
   nonemptyRootSystem := modularNonemptyRootSystem

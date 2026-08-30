@@ -482,6 +482,60 @@ theorem weierstrassP_halfPeriod_values_eq_of_delta_eq_zero (L : PeriodPair)
       (weierstrassP_halfPeriod_cubic_root_simple L)
       (weierstrassP_third_halfPeriod_cubic_root_simple L) hΔ
 
+/-! The exact contrapositive interface for the remaining analytic theorem is
+now exposed at the arbitrary represented period-pair level.  It is an honest
+consequence of the collision theorem above; it does not assert the missing
+branch-value separation. -/
+theorem weierstrassP_delta_ne_zero_of_halfPeriod_value_ne (L : PeriodPair)
+    (hsep : PeriodPair.weierstrassP L (L.ω₁ / 2) ≠
+      PeriodPair.weierstrassP L (L.ω₂ / 2)) :
+    L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0 := by
+  intro hΔ
+  exact hsep
+    (weierstrassP_halfPeriod_values_eq_of_delta_eq_zero L hΔ).1
+
+private theorem half_period_difference_not_mem_lattice
+    (L : PeriodPair) :
+    L.ω₁ / 2 - L.ω₂ / 2 ∉ L.lattice := by
+  intro h
+  have h' : (1 / 2 : ℚ) * L.ω₁ + (-1 / 2 : ℚ) * L.ω₂ ∈ L.lattice := by
+    convert h using 1 <;> norm_num [div_eq_mul_inv] <;> ring
+  have hd := (L.mul_ω₁_add_mul_ω₂_mem_lattice (α := 1 / 2) (β := -1 / 2)).mp h'
+  norm_num at hd
+
+/-- The three nonzero two-torsion classes represented by the pair of periods
+are pairwise distinct in `ℂ / L.lattice`.  This is the exact algebraic
+prerequisite for turning the missing global `℘` fibre theorem into branch-value
+separation; it does not itself assert separation of their `℘`-values. -/
+theorem half_period_points_pairwise_distinct_mod_lattice
+    (L : PeriodPair) :
+    (¬ ∃ l : L.lattice, L.ω₁ / 2 = L.ω₂ / 2 + l) ∧
+    (¬ ∃ l : L.lattice,
+      L.ω₁ / 2 = (L.ω₁ + L.ω₂) / 2 + l) ∧
+    (¬ ∃ l : L.lattice,
+      L.ω₂ / 2 = (L.ω₁ + L.ω₂) / 2 + l) := by
+  have h12 : ¬ ∃ l : L.lattice, L.ω₁ / 2 = L.ω₂ / 2 + l := by
+    rintro ⟨l, h⟩
+    apply half_period_difference_not_mem_lattice L
+    have heq : L.ω₁ / 2 - L.ω₂ / 2 = (l : ℂ) := by
+      rw [h]
+      ring
+    rw [heq]
+    exact l.property
+  refine ⟨h12, ?_, ?_⟩
+  · rintro ⟨l, h⟩
+    apply L.ω₂_div_two_notMem_lattice
+    have heq : L.ω₂ / 2 = -(l : ℂ) := by
+      linear_combination -h
+    rw [heq]
+    exact neg_mem l.property
+  · rintro ⟨l, h⟩
+    apply L.ω₁_div_two_notMem_lattice
+    have heq : L.ω₁ / 2 = -(l : ℂ) := by
+      linear_combination -h
+    rw [heq]
+    exact neg_mem l.property
+
 /-- The actual point of the represented short Weierstrass equation supplied
 by the Weierstrass `℘`-function away from the period lattice. -/
 noncomputable def point (J : HodgeDomain) (z : ℂ) : ℂ × ℂ :=

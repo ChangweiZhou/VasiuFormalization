@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.4, updated 2026-08-30.
+**Roadmap:** Revision 5.5, updated 2026-08-30.
 
 ## Target Status
 
@@ -133,6 +133,14 @@ The following are no longer frontier items:
   algebraically, vanishing of that discriminant now forces any two of those
   simple branch values to coincide, by
   `weierstrassP_halfPeriod_values_eq_of_delta_eq_zero`;
+- the exact contrapositive interface that separation of the first two
+  represented half-period values implies discriminant nonvanishing, exposed
+  by `weierstrassP_delta_ne_zero_of_halfPeriod_value_ne` and consumed at the
+  modular indices by
+  `M1Production.modularPeriodPair_delta_ne_zero_of_halfPeriod_value_ne`;
+- the three represented nonzero half-period points are now proved pairwise
+  distinct modulo the exact period lattice by
+  `M1Production.modularPeriodPair_halfPeriod_points_pairwise_distinct_mod_lattice`;
 
 - actual object-level source-faithful split rank-one data at every exact
   represented closure fibre, including the transported torus, opposite roots,
@@ -141,27 +149,40 @@ The following are no longer frontier items:
 - point-level identification of the represented generic embedding, after the
   exact base-change and fixed `GL2` coordinate maps, with
   `ModularCurveGoodLattice.symplecticEmbedding` at every `p`, `hp`.
-- the specialized complete split type-`A1` reductive-group-scheme theorem for
-  the exact represented integral closure, using smoothness, connected fibres,
-  and the complete root datum at every field base change;
-- removal of the modular caller premise `reductiveZariskiClosureAtP`, with the
-  represented closure theorem consumed through Corollary 5.8.6.
+- the complete split type-`A1` presentation theorem for the exact represented
+  integral closure, using smoothness, connected fibres, and the complete root
+  datum at every field base change; no independent reductivity conclusion is
+  claimed;
+- removal of the malformed universal Va3 6.5.1.1(b) premise based on a
+  caller-selected, potentially non-derived closed subgroup.
 
 ## Highest-Leverage Edge
 
-The closest remaining mathematical defect on the modular production path is
-the actual generic modular canonical model.  Gate 3A and Gate 3B are closed:
-the exact extension-contraction closure satisfies the specialized complete
-split type-`A1` group-scheme predicate, its represented generic embedding is
-identified with the good-lattice context embedding, and the modular producer
-no longer accepts `reductiveZariskiClosureAtP`.
+Gate 3A is closed only as an explicit presentation theorem.  The highest-
+leverage live edge is Gate 3B: prove a genuine reductivity bridge for
+`HasCompleteSplitA1Presentation` at the exact represented `GL2/Z_(p)` closure,
+then certify unramifiedness and hyperspeciality for the fixed cover, adjoint,
+and target models.  The production signature again exposes the exact
+`reductiveZariskiClosureAtP` premise instead of silently changing its meaning.
+
+After that, fix the good-embedding semantics and Corollary 5.8.6 at the exact
+modular context, harden the canonical-model interface, and construct the
+cover/adjoint/target canonical models at a neat principal level `N >= 3`.
+Only then does the Va3 `0 / 17` source-field chain become the frontier.
+
+## Parked Canonical-Model Mathematics
+
+The following full-level work remains valid supporting mathematics, but is no
+longer the first production dependency.  The coarse `j`-line will not be the
+bottom scheme of the later finite-etale production tower.
 
 `StandardModularJLine` now constructs the rational affine `j`-line, identifies
 its complex points with `C` equivariantly for `Aut_Q(C)`, and proves that these
 points classify actual complex elliptic Weierstrass models up to variable
-change.  The missing Gate 3C theorem is the actual analytic/adelic
+change.  The missing auxiliary full-level theorem is the actual analytic/adelic
 uniformization from the full-level modular double quotient to this `j`-line,
-including Hecke compatibility, standard CM reciprocity, and uniqueness.  The
+including Hecke compatibility and uniqueness.  Canonical reciprocity must
+eventually cover every relevant special pair, not only the standard CM point. The
 full-level lattice reduction and its identity-coordinate quotient consequence
 are now proved, including the exact equivalence
 `fullLevelRationalHodgeEquiv` with the level-restricted rational Hodge
@@ -192,7 +213,11 @@ nonvanishing theorem).  The new algebraic theorem
 `weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` proves the exact
 contrapositive target shape: if the discriminant vanished, the first branch
 value would equal the second and third.  Local simplicity alone does not prove
-that separation.
+that separation, and distinctness of the underlying two-torsion classes does
+not prove it either.  The exact algebraic converse interface is now exposed:
+separation of the first two actual half-period values implies that the
+displayed discriminant is nonzero, but the separation theorem itself remains
+the missing global fiber/degree result.
 
 The full-level reduction is now complete across
 `StandardModularFullLevelLattice` and `StandardModularFullLevelSaturation`:
@@ -234,22 +259,22 @@ global factorization are now all proved at the exact represented objects.
 
 The critical chain is:
 
-1. prove nonvanishing of the discriminant of the actual represented
-   period-pair Weierstrass equation, then compare the descended actual
-   homothety quotient of represented period lattices with the complex
-   elliptic Weierstrass moduli; construct and descend the classical
-   `j`-invariant map from the exact rational Hodge quotient to the `j`-line
-   and prove its inverse;
-2. obtain an actual generic Shimura scheme indexed by the represented group,
-   datum, and finite-adelic level, rather than from an unconstrained boundary
-   function;
-3. construct the base/cover canonical models and a nonconstant finite-etale
-   tower;
-4. construct the `Va3Lemma623SourceData` chain
+1. prove genuine reductivity of the exact represented `GL2` closure from the
+   complete split `A1` presentation, and prove unramified/hyperspecial
+   certificates for `GL2`, represented `PGL2`, and `GL2 x G_m`;
+2. fix good-embedding semantics and consume Corollary 5.8.6 without arbitrary
+   `E`, `corollary586`, or a moved reductivity assumption;
+3. strengthen the exact modular canonical-model interface, including one
+   fixed healthy-regular test class and reciprocity for all special pairs;
+4. construct cover, adjoint, and target canonical models and their maps at a
+   neat principal level `N >= 3`;
+5. construct the base/cover integral models and a nonconstant strong
+   finite-etale tower tied to actual compact-open inclusions;
+6. construct the `Va3Lemma623SourceData` chain
    `E, C, I, A, K, Q, H, R, P`;
-5. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
+7. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
    restriction;
-6. prove nontriviality of the resulting transfer and invoke
+8. prove nontriviality of the resulting transfer and invoke
    `modularHonestM1Witness` and `actualTargetMSpine`.
 
 The open-and-closed conclusion in `V` is currently a source field. The public
@@ -262,11 +287,15 @@ at the constructed objects.
   weighted root generation without coroot or rank-one relations.
 - `ModelGeometryBoundary.genericShimuraVariety` remains caller supplied and can
   ignore its group/datum/level indices.
+- `ComplexUniformization` is only a bare set equivalence; it lacks Galois and
+  Hecke equivariance, all-special-pair reciprocity, algebraicity, and
+  uniqueness.
+- The weak `FiniteLevelTower` is not indexed by actual compact-open
+  inclusions; the production route must use the stronger finite-etale tower.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality
   certificate; `HonestM1Witness` is the relevant gate.
-- The modular route fixes the reductive-closure clause to the represented
-  split type-`A1` meaning, but the still-arbitrary good-embedding conclusion
-  and its Corollary 5.8.6 implication remain boundary inputs until Gate 3D.
+- Genuine modular reductivity, the arbitrary good-embedding conclusion, and
+  its Corollary 5.8.6 implication remain boundary inputs until Gates 3B-3C.
 
 ## Verification Policy
 

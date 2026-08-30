@@ -167,13 +167,16 @@ structure CompleteA1Datum (G : AffineGroupHopf K) where
     Localization.Away rankOne.principalCoordinate ≃ₐ[K]
       MvPolynomial (Fin 2) (LaurentPolynomial K)
 
-/-- A represented affine group scheme is reductive of split type `A1` when it
-is smooth with connected geometric fibres and every field-valued fibre carries
-the complete split `A1` root datum above.  This is the specialized rank-one
-group-scheme notion used on the modular path: unlike the legacy weighted-root
-predicate, it includes the determinant-one derived subgroup, both root
-embeddings, the coroot relations, and the represented principal cell. -/
-def IsReductiveGroupSchemeOfTypeA1
+/-- A represented affine group scheme has the complete split type-`A1`
+presentation used by the modular development when it is smooth, has connected
+geometric fibres, and every field-valued fibre carries the explicit datum
+above.
+
+This is deliberately not named a reductivity predicate.  The construction is
+substantially stronger than the legacy weighted-root condition, but the
+project has not yet connected it to an independently established definition
+or theorem for reductive group schemes. -/
+def HasCompleteSplitA1Presentation
     {R : Type} [CommRing R] (G : AffineGroupHopf R) : Prop :=
   G.IsSmooth ∧ G.HasConnectedFibres ∧
     ∀ (K : Type) [Field K] [Algebra R K],
@@ -455,9 +458,9 @@ theorem generated :
   exact e.injective (by simpa using ha0)
 
 /-! This is a concrete certificate for the actual represented object.  The
-remaining production step is to connect this certificate to the
-source-faithful reductive-group-scheme theorem used by the boundary, rather
-than treating the certificate itself as that conclusion. -/
+remaining production step is to prove the independent SGA 3 reductivity
+bridge required by the boundary, rather than treating the certificate itself
+as that conclusion. -/
 noncomputable def exactData :
     Data ((closureData p hp).closureGroup.baseChange K) where
   flat := by
@@ -581,11 +584,13 @@ noncomputable def exactCompleteA1Datum :
   principalCellCoordinates :=
     ClosureFibreBigCellCoordinate.closureFibreBigCellAlgEquiv p hp K
 
-/-- The actual represented modular closure is a reductive group scheme of
-split type `A1`: it is smooth, has connected geometric fibres, and its exact
-base change to every field carries the complete root datum constructed above. -/
-theorem exactClosure_isReductiveGroupSchemeOfTypeA1 (p : ℕ) (hp : p.Prime) :
-    IsReductiveGroupSchemeOfTypeA1
+/-- The actual represented modular closure is smooth, has connected geometric
+fibres, and its exact base change to every field carries the complete split
+type-`A1` presentation constructed above.  No reductivity conclusion is
+claimed until this criterion is connected to a genuine reductive-group-scheme
+theorem. -/
+theorem exactClosure_hasCompleteSplitA1Presentation (p : ℕ) (hp : p.Prime) :
+    HasCompleteSplitA1Presentation
       (StandardModularZariskiClosure.closureData p hp).closureGroup := by
   refine ⟨closureGroup_isSmooth p hp, closureGroup_hasConnectedFibres p hp, ?_⟩
   intro K _ _

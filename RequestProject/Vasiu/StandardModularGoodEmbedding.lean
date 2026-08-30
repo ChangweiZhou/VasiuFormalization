@@ -2,7 +2,7 @@ import RequestProject.Vasiu.StandardModularReductivity
 import RequestProject.Conditional.CorrectedHodgeCoverSourceData
 
 /-!
-# The represented reductive closure in the modular good-lattice boundary
+# The represented modular closure in the good-lattice boundary
 
 This module connects the exact represented closure theorem to Vasiu's
 good-lattice semantics without identifying an arbitrary context by a tag.  A
@@ -12,8 +12,9 @@ comparison with the embedding stored in the good-lattice context.  Its
 schematic closure is then constructed by extension-contraction.
 
 For the standard modular context all these objects are the ones constructed in
-`StandardModularZariskiClosure`; complete split type-`A1` reductivity of that
-closure is the theorem from `StandardModularReductivity`.
+`StandardModularZariskiClosure`; the complete split type-`A1` presentation of
+that closure is the theorem from `StandardModularReductivity`.  This module
+does not identify that presentation with genuine reductivity.
 -/
 
 namespace VasiuICM
@@ -71,14 +72,14 @@ noncomputable def closureData (C : RepresentedClosureModel ctx) :
 
 end RepresentedClosureModel
 
-/-- The represented, source-faithful meaning of reductive Zariski closure for
-the split modular type-`A1` route.  This quantifies over an actual realization
-of the context embedding and applies the complete root-datum group-scheme
-predicate to its extension-contraction closure. -/
-def HasReductiveRepresentedClosureOfTypeA1 {p : ℕ} {hp : p.Prime}
+/-- The represented closure attached to the context has the complete split
+type-`A1` presentation.  This quantifies over an actual realization of the
+context embedding and applies the explicit presentation predicate to its
+extension-contraction closure. -/
+def HasCompleteSplitA1RepresentedClosure {p : ℕ} {hp : p.Prime}
     {G : Type} [Group G] (ctx : GoodLatticeSourceContext p hp G) : Prop :=
   ∃ C : RepresentedClosureModel ctx,
-    IsReductiveGroupSchemeOfTypeA1 C.closureData.closureGroup
+    HasCompleteSplitA1Presentation C.closureData.closureGroup
 
 end GoodLatticeSourceContext
 
@@ -119,31 +120,22 @@ theorem representedClosureModel_input_eq (p : ℕ) (hp : p.Prime) :
       StandardModularZariskiClosure.input p hp := by
   rfl
 
-/-- The standard modular context has the actual represented reductive closure
-of split type `A1`. -/
-theorem hasReductiveRepresentedClosureOfTypeA1 (p : ℕ) (hp : p.Prime) :
-    (ModularCurveGoodLattice.context p hp).HasReductiveRepresentedClosureOfTypeA1 := by
+/-- The represented closure of the standard modular context has the complete
+split type-`A1` presentation. -/
+theorem hasCompleteSplitA1RepresentedClosure (p : ℕ) (hp : p.Prime) :
+    (ModularCurveGoodLattice.context p hp).HasCompleteSplitA1RepresentedClosure := by
   refine ⟨representedClosureModel p hp, ?_⟩
-  change IsReductiveGroupSchemeOfTypeA1
+  change HasCompleteSplitA1Presentation
     (StandardModularZariskiClosure.closureData p hp).closureGroup
-  exact StandardModularReductivity.exactClosure_isReductiveGroupSchemeOfTypeA1 p hp
+  exact StandardModularReductivity.exactClosure_hasCompleteSplitA1Presentation p hp
 
-/-- Give the reductive-closure clause its represented mathematical meaning
-while retaining the still-open source good-embedding predicate.  The latter
-arbitrary boundary is removed only at Gate 3D. -/
-def sourceFaithfulBoundary (E : GoodEmbeddingBoundary.{0}) :
-    GoodEmbeddingBoundary.{0} where
-  IsReductiveZariskiClosureWithRespectTo := fun ctx =>
-    ctx.HasReductiveRepresentedClosureOfTypeA1
-  IsGoodEmbeddingWithRespectTo := E.IsGoodEmbeddingWithRespectTo
-
-/-- Reductivity of the exact modular closure is now proved at the represented
-boundary, rather than supplied by a modular constructor caller. -/
-theorem reductiveZariskiClosureAtP (p : ℕ) (hp : p.Prime)
-    (E : GoodEmbeddingBoundary.{0}) :
-    (sourceFaithfulBoundary E).IsReductiveZariskiClosureWithRespectTo
-      (ModularCurveGoodLattice.context p hp) :=
-  hasReductiveRepresentedClosureOfTypeA1 p hp
+/-!
+The source-facing proposition
+`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` is not
+discharged here.  Doing so requires a theorem connecting the explicit
+presentation above to a genuine reductive-group-scheme notion at this exact
+represented closure.
+-/
 
 end StandardModularGoodEmbedding
 end VasiuICM

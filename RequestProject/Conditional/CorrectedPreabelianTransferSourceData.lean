@@ -92,9 +92,10 @@ built:
   transition morphisms are actually `AlgebraicGeometry.Etale`;
 * the normalization *operation* is Mathlib's actual `integralClosure`, together
   with proved integrality and idempotence;
-* the hyperspecial levels are the actual subgroups of actual point groups
-  produced by `VasiuICM.IntegralModelAtP` (Job B), and the compatibility
-  `H_{2p} ↦ H_p` is an actual containment of actual subgroups;
+* the named local levels are actual subgroups of actual `p`-adic point groups,
+  and the compatibility `H_{2p} ↦ H_p` is an actual containment; the stronger
+  assertion that these subgroups are hyperspecial is still an unresolved
+  source theorem and is not inferred from `IntegralModelAtP`;
 * the groups `G`, `G₁`, `G₂` and the isogeny `G₂^der → G^der` are actual
   represented affine groups and an actual morphism, and the isogeny property is
   the shared `AffineGroupHopf.Hom.IsCentralIsogeny` of the derived-centre
@@ -1167,15 +1168,17 @@ Its fields are partitioned exactly as Objective C6 requires.
 
 **Constructed / actual.**  The corrected good-Hodge-cover datum of Job B (which
 carries the actual groups `G`, `G₁`, the actual morphism `G₁ → G`, the actual
-centre, the actual reflex fields, the actual good lattice, the actual integral
-models at `p` and the actual hyperspecial levels); the actual target group
+centre, the actual reflex fields, the actual good lattice, the actual flat
+integral models at `p` and the named local levels); the actual target group
 `G₂`, the actual morphism `G₂ → G`, the actual derived closed subgroups and the
 actual isogeny `G₂^der → G^der`; the actual isomorphism `G₁^der ≅ G₂^der`; the
 actual equality `E(G₁,X₁) = E(G,X)` and the actual inclusion
 `E(G,X) ≤ E(G₂,X₂)`; the actual primes `v`, `v₂` with the actual divisibility;
 the actual models `M`, `M₁` as actual schemes over the actual `Spec O_(v)`; the
 actual finite-level tower with actually étale transitions; the actual level
-compatibility as an actual containment of actual subgroups.
+compatibility as an actual containment of actual subgroups.  Genuine
+reductivity of the three integral models and hyperspeciality of the named
+local levels remain separate source obligations.
 
 **External boundary.**  The chosen generic Shimura varieties, the Shimura
 vocabulary `S`, and the good-embedding boundary
@@ -1223,8 +1226,8 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
           intro a ha
           change a = 0 at ha
           rw [ha, map_zero]))
-  /-- **`G_{2,Q_p}` is unramified over `Q_p`**, witnessed by an actual
-  reductive `Z_(p)`-model of the actual group `G₂`. -/
+  /-- An actual flat `Z_(p)`-model of `G₂` with the correct generic fibre.
+  This field does not by itself prove that `G_{2,Q_p}` is unramified. -/
   targetIntegralModel : IntegralModelAtP.{v} p hp targetGroup
   /-- The actual local level `H_{2p} <= G₂(Q_p)`. -/
   targetPAdicLevel : PAdicLevel p hp targetGroup

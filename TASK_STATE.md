@@ -2,7 +2,271 @@
 
 **Updated:** 2026-08-30
 
-**Authoritative roadmap:** Revision 5.4.
+**Authoritative roadmap:** Revision 5.5.
+
+## Hostile-audit correction cycle (2026-08-30)
+
+The hostile report exposed two genuine source-semantics defects and several
+roadmap ordering errors.  The live production surface has been corrected
+rather than preserving the former gate labels.
+
+Mathematical/API progress:
+
+- removed `AbelianTypeRealization`, its caller-selected `derived` closed
+  subgroup, `VasiuTheorem6511b`, and the universal `derivedIsogeny` field from
+  the modular path.  Va3 6.5.1.1(b) is no longer represented by an
+  uninhabitable or false carrier.  The modular transfer continues to use the
+  exact constructed `SL2` image and exact target-derived maps it needs;
+- renamed `IsReductiveGroupSchemeOfTypeA1` to the honest
+  `HasCompleteSplitA1Presentation`, and renamed its exact closure theorem and
+  represented-context consequence accordingly.  The theorem still proves
+  smoothness, connected fibres, and the full split rank-one presentation at
+  every field fibre; it no longer claims an unproved equivalence with SGA 3
+  reductivity;
+- removed `StandardModularGoodEmbedding.sourceFaithfulBoundary`, which had
+  changed the meaning of the source reductivity predicate.  The live
+  `M1Production.modularTransferData` and `modularHonestM1Witness` signatures
+  again expose the exact premise
+
+  ```lean
+  E.IsReductiveZariskiClosureWithRespectTo
+    (ModularCurveGoodLattice.context p hp)
+  ```
+
+  together with `VasiuCorollary586 E`;
+- corrected `IntegralModelAtP` and transfer documentation: flatness plus a
+  generic-fibre isomorphism does not prove unramifiedness or hyperspeciality.
+  The fixed cover, adjoint, and target models remain constructed, but their
+  genuine reductive/unramified certificates and equality with model integral
+  `Q_p` levels are open;
+- revised the production design to harden the canonical-model interface before
+  promotion, require Galois and Hecke equivariance, reciprocity for all
+  relevant special pairs, uniqueness, and one fixed healthy-regular test
+  class.  The full-level `j`-line is now auxiliary; the production
+  finite-etale tower will use a neat principal level `N >= 3` and the stronger
+  compact-open-indexed tower carrier;
+- synchronized `PROJECT_STATUS.md`, `CURRENT_FRONTIER.md`, the Revision 5.5
+  roadmap, source ledger, residual-boundary census, historical Hodge-cover
+  report warning, and the stopped autorunner prompt with this dependency
+  order.  `HonestM1Witness` remains `12 / 14`; exact modular
+  `Va3Lemma623SourceData` remains `0 / 17`.
+
+Exact current theorem/frontier: Gate 3A is complete only as
+`StandardModularReductivity.exactClosure_hasCompleteSplitA1Presentation`.
+Gate 3B is open.  The next theorem must connect this exact represented
+presentation to a genuine reductive-group-scheme result, then certify
+unramifiedness and hyperspeciality for fixed `GL2`, represented `PGL2`, and
+`GL2 x G_m`.  Canonical-model and Weierstrass work is parked behind these
+source-semantic repairs.
+
+Failed approaches worth retaining: an arbitrary closed subgroup cannot stand
+for a derived subgroup; flatness is not reductivity; smoothness, connected
+fibres, and an explicit root presentation may be strong evidence but cannot
+be relabeled as SGA 3 reductivity without a bridge theorem; changing
+`GoodEmbeddingBoundary` to make the desired criterion true merely changes the
+source proposition.  During certification, the first downstream build failed
+because the independent helper
+`hasCentralFiniteFlatKernel_of_algebraMap_surjective` had been removed with
+the malformed universal carrier; the helper was restored because the separate
+represented transfer model legitimately consumes it.  A first signature
+probe also imported a stale `M1Production.olean`; the named module was
+refreshed and the repeated probe then displayed the corrected signature.
+
+Verification level:
+
+- PROBE PASSES:
+  `/private/tmp/HostileAuditSignatureCorrectionProbe.lean` confirms the new
+  presentation theorems, absence of `VasiuTheorem6511b`, and presence of the
+  exact reductivity premise;
+- FOCUSED AXIOM REPORT PASSES:
+  `/private/tmp/HostileAuditAxiomsProbe.lean` reports only `propext`,
+  `Classical.choice`, and `Quot.sound` for both
+  `M1Production.modularHonestM1Witness` and
+  `StandardModularReductivity.exactClosure_hasCompleteSplitA1Presentation`;
+- PRODUCTION SOURCE CHECK PASSES:
+  `CorrectedHodgeCoverSourceData.lean`,
+  `StandardModularReductivity.lean`,
+  `StandardModularGoodEmbedding.lean`,
+  `ModularCurveLiteralSemantics.lean`, and `M1Production.lean`;
+- MODULE BUILD / OLEAN REFRESH PASSES for
+  `CorrectedHodgeCoverSourceData`, `StandardModularReductivity`,
+  `StandardModularGoodEmbedding`, `ModularCurveLiteralSemantics`, and
+  `M1Production`.  The required literal-semantics refresh rebuilt the large
+  preabelian dependency once and passed;
+- no repository-wide build, retired audit/gate subsystem, R6/R7 regression,
+  completion marker, user-needed marker, commit, push, or runner restart was
+  performed.
+
+Exact next mathematical action: formulate the narrow honest SGA 3 theorem at
+the actual represented `GL2/Z_(p)` model and prove that the already constructed
+complete split `A1` presentation satisfies its hypotheses.  Consume that
+theorem at `ModularCurveGoodLattice.context p hp`; then extend the certificate
+to represented `PGL2` and `GL2 x G_m` and identify their fixed `Q_p` levels as
+hyperspecial model integral points.  Do not return to canonical-model or Va3
+field construction before this Gate 3B exit is source-faithful.
+
+## Autonomous continuation cycle (2026-08-30, exact Weierstrass fiber boundary)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` still has `12 / 14` anti-vacuity clauses supplied by the
+modular producer, while `Va3Lemma623SourceData` remains `0 / 17` at the exact
+modular indices.  Gate 3A and Gate 3B are closed, Gate 3C remains open, and
+`ModelGeometryBoundary.genericShimuraVariety` is still arbitrary.  No
+canonical-model object, tower field, transfer, or Va3 source field was
+introduced.
+
+Target mathematical claim: prove nonvanishing of the displayed discriminant
+for the actual represented period pair, so that the short Weierstrass equation
+can enter `StandardModularJLine.ComplexEllipticModel` and its `j`-class can be
+compared with the exact modular quotient.  The nearest missing theorem is the
+classical rank-two Weierstrass fiber statement
+
+```lean
+∀ {L : PeriodPair} {z w : ℂ},
+  z ∉ L.lattice → w ∉ L.lattice →
+  (¬ ∃ l : L.lattice, z = w + l) →
+  PeriodPair.weierstrassP L z ≠ PeriodPair.weierstrassP L w
+```
+
+This cycle formalized that exact hypothesis in
+`/private/tmp/PeriodFiberSeparationBoundaryProbe.lean` and proved, at an
+arbitrary `PeriodPair` and at the represented modular `J`, that it implies the
+needed discriminant nonvanishing.  The proof consumes the already-proved
+half-period collision implication and the exact pairwise separation of the
+three half-period classes modulo the actual lattice.  The pinned Mathlib
+surface still has no fiber/degree theorem for `℘`, no degree-two torus-to-cubic
+uniformization, and no branch-value separation result, so this is a genuine
+classical complex-analysis boundary rather than a production-indexing gap.
+
+Failed approaches worth remembering: periodicity, evenness, pole order, the
+differential equation, simple cubic roots, and distinct two-torsion classes do
+not by themselves separate distinct `℘` fibers.  `WeierstrassCurve.ofJ`, a
+caller-supplied nonvanishing/fiber premise, or a conclusion-bearing wrapper
+would replace the missing theorem and remains prohibited.  The first probe
+attempt also referenced the newly added exact `M1Production` theorem through
+an intentionally stale imported `.olean`; the corrected probe uses the
+already-built standard theorem directly, while the focused source check
+validates the current `M1Production.lean`.
+
+Verification level: `/private/tmp/PeriodFiberSeparationBoundaryProbe.lean`
+passes; focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes;
+and `git diff --check` passes.  No named `.olean` was refreshed because no
+downstream source changed.  No repository-wide build, retired audit subsystem,
+completion marker, user-needed marker, or checkpoint commit was created.
+
+Exact next mathematical action: supply or formalize the classical rank-two
+Weierstrass fiber/branch-value separation theorem at the actual represented
+period pair, apply the existing exact discriminant interface, then construct
+and descend the actual elliptic `j` comparison.  Only after that Gate 3C edge
+is closed may the arbitrary `genericShimuraVariety` be replaced by an indexed
+modular canonical-model object, followed by field-by-field Va3 construction.
+
+## Autonomous continuation cycle (2026-08-30, exact two-torsion class checkpoint)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures still have no `reductiveZariskiClosureAtP` premise; the modular
+producer still supplies `12 / 14` `HonestM1Witness` anti-vacuity clauses,
+while `Va3Lemma623SourceData` remains `0 / 17` at the exact modular indices.
+Gate 3C remains open.  The represented closure/reductivity edge is closed,
+and the arbitrary `ModelGeometryBoundary.genericShimuraVariety` boundary is
+still untouched.
+
+Target mathematical claim: prove nonvanishing of the discriminant of the
+actual represented period-pair equation, starting from pairwise separation of
+the three nonzero two-torsion branch values.  The current source mathematics
+already proves that a vanishing discriminant forces those actual `℘`-values to
+collide.  This cycle proved the nearest honest algebraic prerequisite: the
+three represented half-period points are pairwise distinct modulo the actual
+period lattice.
+
+The theorem
+`StandardModularPeriodWeierstrass.half_period_points_pairwise_distinct_mod_lattice`
+derives each non-equivalence directly from the exact rational coefficient
+criterion for `PeriodPair.lattice`; the exact represented production theorem
+`M1Production.modularPeriodPair_halfPeriod_points_pairwise_distinct_mod_lattice`
+consumes it at `modularHodgePeriodPair J`.  No value-separation premise,
+ellipticity wrapper, caller nonvanishing assumption, canonical-model object,
+tower field, or Va3 source field was introduced.
+
+Failed approaches worth remembering: distinct half-period classes do not by
+themselves imply distinct `℘`-values.  Local simplicity of the three cubic
+roots, the differential equation, periodicity, pole order, and the new
+two-torsion class separation still do not supply the missing global fiber/degree
+theorem for the rank-two Weierstrass uniformization.
+
+Verification level: `/private/tmp/PeriodHalfPointSeparationProbe.lean`
+passes; focused `lake env lean
+RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` passes; the named
+`lake build RequestProject.Vasiu.StandardModularPeriodWeierstrass` refresh
+passes because `M1Production` imports the changed module; focused
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes.  No
+repository-wide build, retired audit subsystem, completion marker, or
+user-needed marker was created.  The unrelated runner changes were preserved.
+
+Exact next mathematical action: supply or formalize the classical rank-two
+Weierstrass theorem that distinct nonzero two-torsion classes have distinct
+`℘`-values (equivalently, the nonzero lattice discriminant); then construct
+the actual `ComplexEllipticModel`, descend its `j` comparison through the
+exact rational Hodge quotient, and only then replace `genericShimuraVariety`
+with an indexed modular canonical-model object.
+
+## Autonomous continuation cycle (2026-08-30, exact branch-separation boundary)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+declarations still contain no `reductiveZariskiClosureAtP` premise; the
+modular producer still supplies `12 / 14` `HonestM1Witness` anti-vacuity
+clauses, while `Va3Lemma623SourceData` remains `0 / 17` at the exact modular
+indices.  Gate 3C remains open.  The represented closure/reductivity edge is
+closed, but `ModelGeometryBoundary.genericShimuraVariety` is still arbitrary
+and no source-faithful modular canonical-model theorem is available.
+
+Target mathematical claim: prove, for the actual represented period pair,
+
+```lean
+(modularHodgePeriodPair J).g₂ ^ 3 -
+  27 * (modularHodgePeriodPair J).g₃ ^ 2 ≠ 0
+```
+
+before constructing its `ComplexEllipticModel`, descending the `j` map, and
+replacing the arbitrary generic-scheme boundary with the indexed modular
+canonical model.  The current source mathematics proves the exact opposite
+reduction: `M1Production.modularPeriodPair_halfPeriod_values_eq_of_delta_eq_zero`
+shows that a zero discriminant forces the first represented half-period value
+to equal the second (and third).  A passing probe,
+`/private/tmp/PeriodBranchSeparationCycleProbe.lean`, confirms the exact
+contrapositive at both an arbitrary `PeriodPair` and the represented modular
+`J`: pairwise branch-value separation is sufficient for the required
+nonvanishing.
+
+The focused API inspection found no imported theorem giving the missing
+fiber/degree statement for `℘`, pairwise separation of its three half-period
+values, or nonsingularity of the torus-to-cubic uniformization.  Consequently
+this cycle made no production declaration: constructing a canonical-model
+wrapper, using `WeierstrassCurve.ofJ`, or adding nonvanishing as a caller
+premise would replace the missing classical theorem rather than prove it.
+
+Failed approaches worth remembering: three distinct half-period points do not
+by themselves give three distinct `℘`-values; local simplicity of all three
+roots does not imply branch-value separation.  The differential equation,
+periodicity, pole order, and cubic discriminant identity in the pinned library
+still do not supply the global rank-two lattice theorem.
+
+Verification level: `lake env lean /private/tmp/PeriodBranchSeparationCycleProbe.lean`
+passes, including the exact-index contrapositive; focused
+`lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No source module, named `.olean`, repository-wide
+build, retired audit subsystem, completion marker, user-needed marker, or
+checkpoint commit was created.  The unrelated user changes in
+`scripts/run_vasiu_target_m.sh` and `scripts/test_vasiu_target_m_runner.sh`
+were preserved.
+
+Exact next mathematical action: supply or formalize the classical rank-two
+Weierstrass lattice branch-value separation theorem for the actual represented
+period pair (equivalently, its nonzero lattice discriminant); then construct
+the actual elliptic model and descend its `j` comparison before replacing
+`genericShimuraVariety`.  Only after that edge is closed may the
+`Va3Lemma623SourceData` fields be constructed.
 
 Read `CURRENT_FRONTIER.md` for the short dependency inventory. The archived
 pre-Revision-5 history is in
@@ -3220,3 +3484,328 @@ Weierstrass lattice nonvanishing theorem—then construct the actual
 `ComplexEllipticModel`, descend its `j` map through the exact rational Hodge
 quotient, and only then replace the arbitrary generic-scheme boundary.  Do not
 produce a Va3 field before that Gate 3C edge is closed.
+
+### Autonomous continuation cycle (2026-08-30, exact branch-separation dependency)
+
+Mechanical stage determination is unchanged.  The live modular production
+signatures still contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` supplies 12 / 14 anti-vacuity clauses at the modular
+indices, while `Va3Lemma623SourceData` has 0 / 17 modular fields.  Gate 3A and
+Gate 3B remain closed, Gate 3C remains open, and no canonical-model object,
+tower field, transfer, or Va3 source field was fabricated.
+
+This cycle checked the exact remaining analytic dependency in
+`/private/tmp/PeriodBranchSeparationBoundaryProbe.lean`.  The probe combines
+the actual represented theorems
+`weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` and
+`half_period_points_pairwise_distinct_mod_lattice`: a theorem that distinct
+non-lattice points have distinct `℘`-values would immediately prove, at every
+actual `PeriodPair`,
+
+```lean
+L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0
+```
+
+The imported Mathlib surface was rechecked directly.  It provides the actual
+rank-two lattice, `℘` periodicity and evenness, meromorphic pole order,
+analytic-order calculations, the differential equation, and the cubic
+discriminant algebra.  It provides no theorem identifying the fibers of `℘`
+modulo sign and the period lattice, nor an equivalent torus-to-cubic
+uniformization or branch-value separation theorem.  The missing input is
+therefore a genuine classical complex-analysis theorem, not an indexing
+defect or a missing production wrapper.
+
+Failed approaches worth remembering: the three half-period points being
+distinct modulo the lattice does not make their `℘`-values distinct; local
+simplicity of each cubic root does not separate different fibers.  Adding
+the nonvanishing as a production caller premise, using `ofJ`, or storing the
+branch theorem in a conclusion-shaped wrapper would discard the missing
+mathematics and remains prohibited.
+
+Verification level: `/private/tmp/PeriodBranchSeparationBoundaryProbe.lean`
+passes; the named downstream-required build
+`lake build RequestProject.Vasiu.StandardModularPeriodWeierstrass` passes;
+focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes; and
+`git diff --check` passes.  No repository-wide build, retired audit/gate
+subsystem, completion marker, user-needed marker, or checkpoint commit was
+created.
+
+Exact next mathematical action: supply or formalize the classical theorem
+
+```lean
+∀ {L : PeriodPair} {z w : ℂ},
+  z ∉ L.lattice → w ∉ L.lattice →
+  (¬ ∃ l : L.lattice, z = w + l) →
+  PeriodPair.weierstrassP L z ≠ PeriodPair.weierstrassP L w
+```
+
+at least for the three actual half-periods; then prove the represented
+discriminant nonvanishing, construct the actual `ComplexEllipticModel`, and
+continue the `j` comparison before replacing `genericShimuraVariety` with an
+indexed modular canonical-model object.  Do not produce a Va3 field before
+that Gate 3C edge is closed.
+
+### Autonomous continuation cycle (2026-08-30, exact represented branch boundary)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` supplies 12 / 14 anti-vacuity clauses at the modular
+indices, while `Va3Lemma623SourceData` has 0 / 17 modular fields.  Gate 3A and
+Gate 3B are closed, Gate 3C remains open, and no canonical-model object,
+tower field, transfer, or Va3 source field was introduced.
+
+Target mathematical claim: prove, for every actual represented modular Hodge
+point `J`,
+
+```lean
+(modularHodgePeriodPair J).g₂ ^ 3 -
+    27 * (modularHodgePeriodPair J).g₃ ^ 2 ≠ 0
+```
+
+so that `StandardModularPeriodWeierstrass.model J` can become an actual
+`StandardModularJLine.ComplexEllipticModel`.  The source mathematics already
+proves that a zero discriminant forces the first two (and third) actual
+half-period `℘`-values to coincide, while the three underlying half-period
+classes are distinct modulo the exact lattice.
+
+This cycle checked the exact dependent-index boundary in
+`/private/tmp/WeierstrassBranchBoundaryCycleProbe.lean`.  It proves the honest
+consequence
+
+```lean
+PeriodPair.weierstrassP (modularHodgePeriodPair J)
+    ((modularHodgePeriodPair J).ω₁ / 2) ≠
+  PeriodPair.weierstrassP (modularHodgePeriodPair J)
+    ((modularHodgePeriodPair J).ω₂ / 2) →
+  (modularHodgePeriodPair J).g₂ ^ 3 -
+    27 * (modularHodgePeriodPair J).g₃ ^ 2 ≠ 0
+```
+
+and confirms that `ComplexEllipticModel` and `moduliJInvariant` are available
+only after that missing nonvanishing proof supplies the subtype witness.  The
+pinned Mathlib/source surface still has no theorem identifying the fibers of
+`℘` modulo sign and the period lattice, no degree-two torus uniformization,
+and no branch-value separation theorem.  This is therefore a genuine
+classical complex-analysis boundary, not an indexing defect or a missing
+production adapter.
+
+Failed approaches worth remembering: distinct half-period points modulo the
+lattice do not imply distinct `℘`-values, and simple cubic roots do not
+separate different fibers.  `WeierstrassCurve.ofJ`, an ellipticity wrapper, a
+caller-supplied nonvanishing premise, or an arbitrary canonical-model wrapper
+would replace the missing theorem rather than prove it.  The actual indexed
+canonical-model object must still include its scheme, complex-quotient
+identification, Hecke equivariance, CM reciprocity, and uniqueness; the
+rational `j`-line alone is not that object.
+
+Verification level: `/private/tmp/WeierstrassBranchBoundaryCycleProbe.lean`
+passes; focused `lake env lean RequestProject/Vasiu/M1Production.lean` passes;
+and `git diff --check` passes.  No named `.olean` was refreshed because no
+downstream source changed.  No repository-wide build, retired audit/gate
+subsystem, completion marker, user-needed marker, or checkpoint commit was
+created.
+
+Exact next mathematical action: formalize or supply the classical rank-two
+Weierstrass fiber/branch-value separation theorem at the actual represented
+period pair, use it to prove the displayed discriminant nonvanishing, then
+construct and descend the actual elliptic `j` comparison.  Only after that
+Gate 3C edge is closed may `genericShimuraVariety` be replaced by the indexed
+modular canonical-model object, and no Va3 field should be produced before
+then.
+
+### Autonomous continuation cycle (2026-08-30, exact Weierstrass fiber boundary)
+
+Mechanical stage determination remains unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` caller premise;
+`HonestM1Witness` supplies 12 / 14 anti-vacuity clauses at the modular
+indices, while `Va3Lemma623SourceData` remains 0 / 17 at the exact modular
+indices.  Gate 3A and Gate 3B are closed, Gate 3C remains open, and the
+arbitrary `ModelGeometryBoundary.genericShimuraVariety` boundary is still
+untouched.
+
+Target mathematical claim: prove nonvanishing of the discriminant of the
+actual represented period-pair equation.  This cycle checked the exact
+dependent-index reduction: a fiber theorem for the actual represented
+`PeriodPair` would supply separation of its first two half-period `℘`-values,
+and
+`StandardModularPeriodWeierstrass.weierstrassP_delta_ne_zero_of_halfPeriod_value_ne`
+would then prove
+
+```lean
+L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0
+```
+
+at the exact represented modular index.  The probe also verified that this
+same discriminant witness is precisely what constructs
+`StandardModularJLine.ComplexEllipticModel` from
+`modularPeriodWeierstrassModel J`.  These are honest conditional consequences
+of the proved theorem that zero discriminant forces branch collision; they do
+not assert branch separation and do not add an unresolved production input.
+
+The bounded feasibility check still finds no trusted theorem in the pinned
+Mathlib/source surface identifying the fibers of `℘` modulo sign and the
+period lattice, nor a degree-two torus uniformization or branch-value
+separation theorem.  Thus the exact remaining boundary is classical
+complex-analysis mathematics, not a production indexing defect.  No
+canonical-model object, tower field, transfer, Va3 source field, caller
+nonvanishing premise, or conclusion-bearing wrapper was introduced.
+
+Failed approaches worth remembering: distinct half-period classes modulo the
+lattice do not imply distinct `℘`-values; the contrapositive theorem only
+reduces the target to that separation.  A first probe attempted to consume the
+new modular bridge through a stale imported `M1Production` `.olean`; the
+corrected probe invokes the underlying exact `PeriodPair` theorem and passes.
+`WeierstrassCurve.ofJ`, an ellipticity wrapper, or an arbitrary
+indexed-looking canonical-model wrapper would replace the missing theorem
+rather than prove it.  The canonical-model object still needs its scheme,
+complex-quotient identification, Hecke equivariance, CM reciprocity, and
+uniqueness.
+
+Verification level: `/private/tmp/PeriodWeierstrassFiberCycleProbe.lean`
+passes after being mirrored under `.codex-runs/probes`; focused `lake env lean`
+checks pass for
+`RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean` and
+`RequestProject/Vasiu/M1Production.lean`; the Weierstrass check emits only
+existing linter warnings.  No named `.olean` was refreshed, and
+`git diff --check` passes.  No repository-wide build, retired audit/gate
+subsystem, completion marker, user-needed marker, or checkpoint commit was
+created; unrelated runner changes were preserved.
+
+Exact next mathematical action: formalize the classical rank-two Weierstrass
+fiber/branch-value separation theorem at the actual represented `PeriodPair`,
+at least in the form
+
+```lean
+∀ {z w : ℂ}, z ∉ L.lattice → w ∉ L.lattice →
+  (¬ ∃ l : L.lattice, z = w + l) →
+  PeriodPair.weierstrassP L z ≠ PeriodPair.weierstrassP L w
+```
+
+or use it only if it becomes available as a trusted indexed import.  Then
+apply the exact discriminant interface, construct and descend the actual
+elliptic `j` comparison, and only after that replace `genericShimuraVariety`
+with the indexed modular canonical-model object.  Do not produce a Va3 field
+before Gate 3C is closed.
+
+### Autonomous continuation cycle (2026-08-30, exact fibre-separation probe)
+
+Mechanical stage determination remains unchanged.  The live modular
+`M1Production` signatures contain no `reductiveZariskiClosureAtP` caller
+premise; `HonestM1Witness` supplies 12 / 14 anti-vacuity clauses at the
+modular indices, while `Va3Lemma623SourceData` remains 0 / 17.  The represented
+closure/reductivity edge is therefore closed, Gate 3C remains open, and the
+arbitrary `ModelGeometryBoundary.genericShimuraVariety` boundary is still not
+replaceable by a source-faithful canonical-model object.
+
+Target mathematical claim: prove nonvanishing of the actual represented
+period-pair discriminant
+
+```lean
+(modularHodgePeriodPair J).g₂ ^ 3 -
+    27 * (modularHodgePeriodPair J).g₃ ^ 2 ≠ 0
+```
+
+This cycle added no production theorem.  The bounded exact-index probe
+`.codex-runs/probes/PeriodWeierstrassFiberBoundaryCycleProbe.lean` records the
+shortest honest consequence of the missing classical input: if the actual
+Weierstrass fibre theorem
+
+```lean
+∀ {z w : ℂ}, z ∉ L.lattice → w ∉ L.lattice →
+  (¬ ∃ l : L.lattice, z = w + l) →
+  PeriodPair.weierstrassP L z ≠ PeriodPair.weierstrassP L w
+```
+
+is supplied, then the exact half-period nonmembership and pairwise
+noncongruence theorems imply branch-value separation, and the existing
+`weierstrassP_delta_ne_zero_of_halfPeriod_value_ne` / modular bridge proves
+the displayed discriminant nonvanishing at the represented `J`.  The probe
+was mirrored to `/private/tmp/PeriodWeierstrassFiberBoundaryCycleProbe.lean`.
+
+The pinned Mathlib Weierstrass surface still exposes periodicity, evenness,
+analytic orders, and the differential equation, but no theorem identifying
+the fibres of `℘` modulo sign and the period lattice, no degree-two
+uniformization, and no branch-value separation theorem.  Distinct underlying
+half-period classes and simple cubic roots do not imply distinct `℘`-values.
+Consequently no canonical-model object, elliptic-model witness, caller
+nonvanishing premise, Va3 field, tower field, or conclusion-bearing wrapper
+was introduced.
+
+Verification level: the exact probe was created by the required mirror/copy
+workflow and focused Lean invocations were started, but the runner produced
+no diagnostics within the two 30-second focused waits; the sandbox also
+rejected `ps -axo` with `operation not permitted`, so completion of that
+invocation could not be confirmed in this cycle.  No repository-wide build,
+retired audit subsystem, named `.olean` refresh, completion marker, user-needed
+marker, network access, or checkpoint commit was used.  `scripts/run_vasiu_target_m.sh`,
+`scripts/test_vasiu_target_m_runner.sh`, and all unrelated user changes remain
+untouched.
+
+Exact next mathematical action: formalize or obtain as a trusted, actual
+`PeriodPair`-indexed theorem the rank-two Weierstrass fibre/branch-value
+separation result; apply it at the exact modular period pair, construct the
+actual elliptic model and descended `j` comparison, and only then replace
+`genericShimuraVariety` with the indexed modular canonical-model object.  Do
+not construct a `Va3Lemma623SourceData` field before that Gate 3C edge is
+closed.
+
+### Autonomous continuation cycle (2026-08-30, translated-domain ODE feasibility)
+
+Mechanical stage determination is unchanged.  The live `M1Production`
+signatures contain no `reductiveZariskiClosureAtP` premise; the modular
+producer still supplies `12 / 14` `HonestM1Witness` anti-vacuity clauses, while
+the exact modular `Va3Lemma623SourceData` count remains `0 / 17`.  Gate 3A and
+Gate 3B are closed, Gate 3C remains open, and the arbitrary
+`ModelGeometryBoundary.genericShimuraVariety` boundary is still untouched.
+
+The target mathematical claim remains nonvanishing of the actual represented
+rank-two Weierstrass discriminant, reduced by the existing collision theorem
+to separation of the first two half-period `℘`-values.  This cycle explored the
+nearest honest analytic route in the mirrored probe
+`.codex-runs/probes/PeriodWeierstrassTranslateDomainCycleProbe.lean`.
+It proved the supporting statement
+
+```lean
+IsConnected
+  ({z : ℂ | ¬ ∃ l : L.lattice, z = a + l} ∩
+    {z : ℂ | ¬ ∃ l : L.lattice, z = b + l})
+```
+
+for every actual `PeriodPair L` and `a b : ℂ`, by countability of the two
+translated lattice pole sets and the real two-dimensional complement theorem.
+This is the correct common domain for an identity-theorem comparison of two
+translated `℘` functions; it does not assert that the functions agree or that
+their fibres are classified.
+
+The probe also confirmed that the pinned library exposes general real-time
+`ODE_solution_unique_univ`, `AnalyticOnNhd.eqOn_of_preconnected_of_frequently_eq`,
+and the exact `PeriodPair.derivWeierstrassP_sq` relation.  The route cannot yet
+be completed: `ODE_solution_unique_univ` is only a real-trajectory theorem,
+and the missing complex-analytic uniqueness step still requires a proved
+second-order translated Weierstrass equation plus continuation from local
+initial data.  Connectedness of the pole complement alone does not supply the
+rank-two fibre/branch-value theorem.
+
+No production declaration, caller premise, canonical-model object, elliptic
+model witness, tower field, transfer field, or Va3 source field was added.
+Failed approaches worth remembering: a conditional fibre theorem remains only
+a probe hypothesis; distinct half-period classes, local cubic-root
+simplicity, and the connected translated domain do not imply distinct
+`℘`-values; importing real ODE uniqueness without proving its complex
+translated application would be an adapter, not the missing mathematics.
+
+Verification level: the mirrored probe was copied to
+`/private/tmp/PeriodWeierstrassTranslateDomainCycleProbe.lean` and passes with
+`lake env lean`, including the exact connected-domain theorem and library
+checks.  No named `.olean`, repository-wide build, retired audit subsystem,
+completion marker, user-needed marker, network access, or checkpoint commit
+was used.  Existing unrelated runner changes remain preserved.
+
+Exact next mathematical action: formalize the complex translated-`℘` ODE
+uniqueness and analytic-continuation argument far enough to prove the actual
+rank-two fibre theorem, or identify a trusted imported theorem with that
+conclusion.  Then apply it at the exact represented period pair, prove the
+displayed discriminant nonvanishing, construct and descend the actual
+elliptic `j` comparison, and only then replace `genericShimuraVariety` with an
+indexed modular canonical-model object.  Do not construct a Va3 field before
+that Gate 3C edge is closed.

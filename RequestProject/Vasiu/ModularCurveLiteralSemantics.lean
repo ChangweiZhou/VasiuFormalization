@@ -83,8 +83,8 @@ theorem trivialH_fails_literal_axioms :
 
 /-- The concrete modular Shimura-pair predicate.  The adjoint clause records
 the internally proved fppf quotient theorem and the constructed factorization
-of the actual Hodge morphism through `GL₂ → PGL₂`; reductivity is proved
-directly from the represented split root datum. -/
+of the actual Hodge morphism through `GL₂ → PGL₂`.  No integral reductivity
+claim is part of this predicate. -/
 def IsShimuraPair (G : AffineGroupHopf ℚ) : Datum → Prop
   | .cover =>
       G = ModularCurveShimura.rationalGroup ∧
@@ -131,9 +131,6 @@ def IsAdjointAbelianType (G : AffineGroupHopf ℚ) (X : Datum) : Prop :=
       AffineGroupHopf.Hom.IsCentralQuotient
         GL2Adjoint.centre GL2Adjoint.adjointQuotient
 
-def IsAbelianType (G : AffineGroupHopf ℚ) (X : Datum) : Prop :=
-  IsHodgeType G X ∨ IsAdjointAbelianType G X
-
 /-- Datum maps are fixed by the constructed identity and quotient morphisms.
 The nonidentity case additionally requires the proved Hodge-factorization
 equation. -/
@@ -179,7 +176,6 @@ noncomputable def boundary : ShimuraDatumBoundary where
   IsShimuraPair := IsShimuraPair
   IsAdjointAbelianType := IsAdjointAbelianType
   IsHodgeType := IsHodgeType
-  IsAbelianType := IsAbelianType
   MapsDatum := @MapsDatum
   adjointDatum := adjointDatum
   reflexField := reflexField
@@ -486,9 +482,10 @@ theorem standardIntegralAdjointQuotient_genericFibre
         (standardCoverIntegralModel p hp).genericFibreComparison := by
   exact GL2AdjointIntegralModel.integralAdjointQuotient_genericFibre p hp
 
-/-- The standard integral quotient carries the standard `GL₂` hyperspecial
-level into the standard `PGL₂` hyperspecial level.  This is derived from the
-integral morphism and its generic-fibre square, not retained as source data. -/
+/-- The standard integral quotient carries the rational `Z_(p)`-integral
+level of `GL₂` into the corresponding `PGL₂` level.  This is derived from the
+integral morphism and its generic-fibre square; these rational subgroups are
+not the still-open hyperspecial subgroups in `Q_p`-points. -/
 theorem standardLevelCompatibility
     (p : ℕ) (hp : p.Prime) :
     (standardCoverIntegralModel p hp).rationalIntegralLevel.map
@@ -529,8 +526,8 @@ theorem standardTargetIntegralToAdjoint_genericFibre
   rw [← AffineGroupHopf.Hom.comp_assoc]
   rfl
 
-/-- The fixed target hyperspecial level maps into the standard cover level;
-this is derived from the actual integral first projection. -/
+/-- The fixed target rational integral level maps into the standard cover
+rational integral level; this is derived from the actual first projection. -/
 theorem standardTargetToCoverLevelCompatibility
     (p : ℕ) (hp : p.Prime) :
     (standardTargetIntegralModel p hp).rationalIntegralLevel.map
@@ -544,8 +541,8 @@ theorem standardTargetToCoverLevelCompatibility
     ModularCurveToricTarget.toCover
     (standardTargetIntegralToCover_genericFibre p hp)
 
-/-- The fixed target hyperspecial level maps into the standard adjoint level;
-this is derived from the actual integral composite. -/
+/-- The fixed target rational integral level maps into the standard adjoint
+rational integral level; this is derived from the actual integral composite. -/
 theorem standardTargetToAdjointLevelCompatibility
     (p : ℕ) (hp : p.Prime) :
     (standardTargetIntegralModel p hp).rationalIntegralLevel.map
@@ -574,22 +571,6 @@ def VasiuCorollary586 (E : GoodEmbeddingBoundary.{0}) : Prop :=
     E.IsGoodLatticeWithRespectTo ctx →
     E.IsGoodEmbeddingWithRespectTo ctx.embedding
 
-/-- **Va3, Theorem 6.5.1.1(b) (universal derived-isogeny clause).**
-For every abelian-type realization of the fixed modular adjoint datum, the
-derived group of Vasiu's constructed Hodge cover admits an isogeny to the
-derived group of that realization.
-
-This is the exact proposition-valued classical source input at the already
-constructed objects.  It asserts existence, rather than asking the caller to
-choose the isogeny family consumed by `CorrectedGoodHodgeCoverSourceData`.
-Citation: Vasiu, *Integral canonical models of Shimura varieties of
-preabelian type*, arXiv:math/0307098, Theorem 6.5.1.1(b). -/
-def VasiuTheorem6511b : Prop :=
-  ∀ A : AbelianTypeRealization boundary (.adjoint),
-    ∃ phi : AffineGroupHopf.Hom
-        ModularCurveDerived.specialLinear.toAffineGroup A.derived.toAffineGroup,
-      AffineGroupHopf.Hom.IsCentralIsogeny phi
-
 /-- On the actual rank-two modular context, Va3 Corollary 5.8.6 derives the
 good-embedding assertion from the remaining reductivity clause of the good
 lattice.  The numerical hypothesis is exactly the already carried `p ≥ 5`. -/
@@ -609,23 +590,29 @@ theorem goodEmbeddingAtP_of_reductiveZariskiClosure
       reductiveZariskiClosureAtP⟩
 
 /-- Construct the good-Hodge-cover source carrier with all modular Shimura
-objects fixed internally.  The Weil-restriction realization is the canonical
-identity restriction `Res_{ℚ/ℚ}(PGL₂) ≃ PGL₂`.  The universal derived isogenies
-are selected internally from `VasiuTheorem6511b`.
+objects fixed internally. The Weil-restriction realization is the canonical
+identity restriction `Res_{ℚ/ℚ}(PGL₂) ≃ PGL₂`.
 
-The source-facing good-embedding semantics remain explicit.  The constructor
-uses the represented closure interpretation of reductivity, consumes its
-proved theorem at the exact modular lattice, and applies Corollary 5.8.6.  No
-caller supplies the reductivity premise and no `HEq`-fitted predicate is used. -/
+Va3 Theorem 6.5.1.1(b)'s universal comparison with every abelian-type
+realization is not an input here. The project does not yet construct the
+derived subgroup of an arbitrary represented group, and that universal clause
+is not consumed by the modular transfer. The exact target-derived maps needed
+below are constructed directly in `CorrectedPreabelianTransferData`.
+
+The source-facing good-embedding semantics remain explicit.  The complete
+split `A1` presentation of the represented closure is proved separately, but
+it is not treated as reductivity until an honest bridge theorem is available.
+Consequently both the exact reductivity proposition and Corollary 5.8.6 remain
+visible inputs here. -/
 noncomputable def correctedGoodHodgeCoverSourceData
     {p : ℕ} {hp : p.Prime}
     (E : GoodEmbeddingBoundary.{0})
     (five_le_p : 5 ≤ p)
-    (theorem6511b : VasiuTheorem6511b)
-    (corollary586 : VasiuCorollary586
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E)) :
-    CorrectedGoodHodgeCoverSourceData p hp boundary
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) where
+    (corollary586 : VasiuCorollary586 E)
+    (reductiveZariskiClosureAtP :
+      E.IsReductiveZariskiClosureWithRespectTo
+        (ModularCurveGoodLattice.context p hp)) :
+    CorrectedGoodHodgeCoverSourceData p hp boundary E where
   five_le_p := five_le_p
   adjointGroup := ModularCurveShimura.adjointGroup
   totallyRealField := TotallyRealUnramifiedField.rat hp
@@ -646,20 +633,16 @@ noncomputable def correctedGoodHodgeCoverSourceData
     GL2Adjoint.adjointCentralQuotient
       GL2Adjoint.standardAdjointQuotientFppfTheorem
   coverDerived := ModularCurveDerived.specialLinear
-  derivedIsogeny := fun A =>
-    ⟨Classical.choose (theorem6511b A), Classical.choose_spec (theorem6511b A)⟩
   reflexFieldCompatibility := by
     rw [reflexField_eq_rat, reflexField_eq_rat]
     exact (ReflexNumberField.composite_idem ReflexNumberField.rat).symm
   goodLatticeContext := ModularCurveGoodLattice.context p hp
   goodLatticeAtP :=
     ⟨ModularCurveGoodLattice.lattice_inducesPerfectForm p hp,
-      StandardModularGoodEmbedding.reductiveZariskiClosureAtP p hp E⟩
+      reductiveZariskiClosureAtP⟩
   goodEmbeddingAtP :=
     goodEmbeddingAtP_of_reductiveZariskiClosure
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E)
-      five_le_p corollary586
-      (StandardModularGoodEmbedding.reductiveZariskiClosureAtP p hp E)
+      E five_le_p corollary586 reductiveZariskiClosureAtP
   coverIntegralModel :=
     standardCoverIntegralModel p hp
   adjointIntegralModel :=
@@ -686,18 +669,19 @@ target while fixing every presently constructed semantic field internally.
 
 The standard `SL₂ → PGL₂` central isogeny is consumed here through its exact
 SGA 3 source theorem; callers do not state the later target-ordered conclusion.
-The remaining explicit inputs are precisely the still-open R1D/GST
-canonical-model package.  Rational, adjoint-integral, target-integral, and
-exact-closure reductivity are no longer caller inputs.  The three integral
-models and all three level containments are constructed internally. -/
+The remaining explicit inputs include the still-open genuine reductivity
+bridge and the R1D/GST canonical-model package.  Rational, adjoint-integral,
+and target-integral models and all three level containments are constructed
+internally. -/
 noncomputable def correctedPreabelianTransferData
     {p : ℕ} {hp : p.Prime}
     (E : GoodEmbeddingBoundary.{0})
     (B : ModelGeometryBoundary boundary)
     (five_le_p : 5 ≤ p)
-    (theorem6511b : VasiuTheorem6511b)
-    (corollary586 : VasiuCorollary586
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E))
+    (corollary586 : VasiuCorollary586 E)
+    (reductiveZariskiClosureAtP :
+      E.IsReductiveZariskiClosureWithRespectTo
+        (ModularCurveGoodLattice.context p hp))
     (standardDerivedCentralIsogeny :
       ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
     (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -725,10 +709,9 @@ noncomputable def correctedPreabelianTransferData
       ModularCurveShimura.rationalGroup
       standardModularCoverFiniteAdelicLevel
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel) :
-    CorrectedPreabelianTransferData p hp boundary
-      (StandardModularGoodEmbedding.sourceFaithfulBoundary E) B where
-  hodgeCover := correctedGoodHodgeCoverSourceData E five_le_p theorem6511b
-    corollary586
+    CorrectedPreabelianTransferData p hp boundary E B where
+  hodgeCover := correctedGoodHodgeCoverSourceData E five_le_p corollary586
+    reductiveZariskiClosureAtP
   targetGroup := ModularCurveToricTarget.group
   targetDatum := .target
   targetIsShimuraPair := target_isShimuraPair
