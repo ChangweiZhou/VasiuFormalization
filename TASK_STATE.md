@@ -1,14 +1,23 @@
 # Persistent Task State
 
-**Updated:** 2026-08-30
+**Updated:** 2026-08-31
 
 **Authoritative roadmap:** Revision 5.5.
 
-## Current checkpoint (2026-08-30, Weyl-translated second Bruhat chart)
+## Current checkpoint (2026-08-31, PGL2 connected fibres proved; legacy reductivity overclaim removed)
 
 The hostile report exposed two genuine source-semantics defects and several
 roadmap ordering errors.  The live production surface has been corrected
 rather than preserving the former gate labels.
+
+Controlling correction: the uncommitted legacy-predicate theorems
+`StandardModularReductivity.exactClosure_isReductive` and
+`StandardModularIntegralPGL2Reductivity.integralPGL2_isReductive`, their
+`SplitReductiveDatum` packaging, and both `M1Production` consumers have now
+been removed.  The completed integral PGL2 fppf theorem, quotient-coordinate
+injectivity, and honest closed-subgroup generation lemma are preserved.  No
+legacy weighted-root-generation declaration is now presented as genuine SGA
+3 reductivity or Gate 3B evidence.
 
 Mathematical/API progress:
 
@@ -159,32 +168,82 @@ Mathematical/API progress:
   its pullback formula at the exact `IntLocalizedAt p hp` production indices.
   This closes the second-chart prerequisite, not the genuine reductivity
   gate.
+- constructed the first invariant principal chart of the exact integral
+  represented quotient `GL2 -> PGL2` in the focused module
+  `StandardModularPGL2FppfChartU`.  Over `IntLocalizedAt p hp` for `5 <= p`,
+  the proof establishes the required universal adjoint-entry identities,
+  reconstructs an explicit normalized `GL2` matrix and its inverse over the
+  localization at `integralChartU`, restores the scalar Laurent coordinate,
+  and proves the exact algebra equivalence `integralChartUAlgEquiv`.  The
+  resulting theorems `integralChartU_faithfullyFlat` and
+  `integralChartU_baseChange_faithfullyFlat` give faithful flatness both on
+  the chart and after the actual quotient-map base change.  This is genuine
+  integral fppf progress; together with the second chart below, only global
+  finite-cover descent, `IsFppfSurjective`, and reductivity remain open.
+- completed the second invariant principal chart in the focused module
+  `StandardModularPGL2FppfChartV`.  The normalized matrix is packaged as the
+  actual point `integralNormalizedVUnit` of `GL₂` over
+  `Localization.Away (integralChartV p hp five_le_p)`, and its group inverse
+  is proved to be the displayed `integralNormalizedVInv`.  Multiplication by
+  the Laurent scalar reconstructs the universal `GL₂` matrix.  The signed
+  calculation for `integralChartV = -(b * gamma)` proves that the reconstructed
+  point sends the localized chart element back to its coefficient, while the
+  adjoint representation proves that every invariant coefficient is fixed.
+  The resulting two composites give the exact algebra equivalence
+  `integralChartVAlgEquiv`; `integralChartV_faithfullyFlat` and
+  `integralChartV_baseChange_faithfullyFlat` prove faithful flatness on the
+  chart and after the actual quotient-map tensor base change.  Production now
+  consumes the equivalence as `modularAdjointIntegralChartVAlgEquiv`.  This
+  completes both required principal-chart Laurent equivalences without yet
+  claiming global faithful flatness, fppf surjectivity, or reductivity.
+- completed finite-cover faithful-flat descent for the actual represented
+  integral quotient in the focused module
+  `StandardModularPGL2FppfSurjective`.  The proved unit-ideal relation for
+  `integralChartU` and `integralChartV` supplies the two-member principal
+  cover to `Module.FaithfullyFlat.of_faithfullyFlat_cover`; the two existing
+  arbitrary-base-change chart theorems supply faithful flatness on each
+  member.  Thus `integralAdjointQuotient_faithfullyFlat` proves faithful
+  flatness of the exact coordinate map, and combining it with
+  `integralAdjointQuotient_finitePresentation` gives the honest theorem
+  `integralAdjointQuotient_isFppfSurjective`.  Production consumes this at
+  the exact index as
+  `M1Production.modularAdjointIntegralQuotient_isFppfSurjective`.  This
+  completes the required integral PGL2 fppf-quotient mathematics and feeds
+  the next genuine-reductivity step of Gate 3B; it does not itself assert
+  reductivity or remove the live caller premise.
+- the stopped runner also transported
+  `GL2SplitReductive.splitReductiveDatum` to the fixed closure and began
+  transporting root-generation to represented `PGL₂`.  These checked terms
+  inhabit only the legacy weighted-root-generation predicate.  Their
+  supporting transport and subgroup-generation lemmas may be retained under
+  honest names, but the declarations and production docstrings calling them
+  genuine reductivity are invalid and remain queued for removal.  No genuine
+  Gate 3B reductivity obligation was closed; the live
+  `reductiveZariskiClosureAtP` caller premise remains unchanged.
 
 Exact current theorem/frontier: Gate 3A is complete only as
 `StandardModularReductivity.exactClosure_hasCompleteSplitA1Presentation`.
-The torus, opposite-root, and coroot scalar-extension compatibilities, the
-actual coroot factorization through the ambient diagonal torus, and the smooth
-fixed `GL₂ × G_m` target model are now available at the exact represented
-indices.  The reduced integral root datum is now packaged and linked to the
-represented positive coroot, both actual opposite-root conjugation actions,
-and the action of the actual root-built Weyl point on every character and
-cocharacter.  The exact integral principal-open big-cell equivalence is also
-proved and consumed, and the upper-left/lower-left principal opens are now
-proved to cover the integral model.  The lower-left chart is now identified
-with the actual root-built Weyl translate of the checked big cell, and its
-localization equivalence is consumed in production.  Gate 3B nevertheless
-remains open: the independently sourced theorem connecting this two-chart
-Bruhat atlas and root-datum presentation to genuine reductivity has not been
-proved, and the live `reductiveZariskiClosureAtP` premise remains in both
-modular production signatures.
-After that bridge, unramifiedness and hyperspeciality remain to be certified
-for fixed `GL2`, represented `PGL2`, and `GL2 x G_m`.  Canonical-model and
-Weierstrass work is parked behind these source-semantic repairs.
+The exact integral `PGL₂` quotient is now honestly fppf-surjective.  Genuine
+reductivity remains unproved for the fixed represented `GL₂` closure,
+represented integral `PGL₂`, and fixed `GL₂ × G_m` target.  Before resuming
+that mathematics, remove the uncommitted legacy-predicate consumers and
+overclaiming docstrings from `StandardModularReductivity`,
+`StandardModularIntegralPGL2Reductivity`, and `M1Production`, retaining the
+honest fppf/injectivity/generation lemmas.  Then state or import an independent
+reductive-group-scheme theorem at the exact fixed objects.  Only after all
+three genuine results are consumed may the internal unramified/hyperspecial
+certificates be constructed.  The exact caller premise
+`reductiveZariskiClosureAtP` remains in both modular production signatures;
+canonical-model and Weierstrass work remains parked.
 
 Failed approaches worth retaining: an arbitrary closed subgroup cannot stand
 for a derived subgroup; flatness is not reductivity; smoothness, connected
-fibres, and an explicit root presentation may be strong evidence but cannot
-be relabeled as SGA 3 reductivity without a bridge theorem; changing
+fibres, and an explicit root presentation alone cannot be relabeled as SGA 3
+reductivity.  Transporting `GL2SplitReductive.splitReductiveDatum` along the
+exact Hopf-algebra equivalence transports only the same legacy predicate; it
+does not create an independent SGA 3 reductivity theorem.  Likewise, fppf
+descent of closed-subgroup root generation is useful supporting mathematics
+but is not genuine reductivity.  Changing
 `GoodEmbeddingBoundary` to make the desired criterion true merely changes the
 source proposition.  During certification, the first downstream build failed
 because the independent helper
@@ -193,8 +252,8 @@ the malformed universal carrier; the helper was restored because the separate
 represented transfer model legitimately consumes it.  A first signature
 probe also imported a stale `M1Production.olean`; the named module was
 refreshed and the repeated probe then displayed the corrected signature.
-The direct SGA 3 bridge is still unavailable in the pinned library; an early
-proof attempt using broad rewriting also hit typeclass-heartbeat limits, so the
+An early presentation proof attempt using broad rewriting also hit
+typeclass-heartbeat limits, so the
 checked torus proof uses explicit generator transport and narrow `calc` steps.
 The first target-smoothness attempt incorrectly expected an automatic
 `Algebra.Smooth` instance for `LaurentPolynomial`; the passing proof instead
@@ -224,15 +283,42 @@ identities is stable.  Finally, a diagonal matrix proxy would not prove the
   `Algebra.TensorProduct.lift` to build its actual points and then maps them
   through `GL2SplitReductive.diagonalTorus`.  The new unit-ideal theorem only
   proves that `D(a)` and `D(c)` cover `GL₂`; it must not be relabeled as a
-  second big-cell equivalence or as reductivity before the actual Weyl
-  translate and the independent SGA 3 bridge are proved.  For the now-proved
+  second big-cell equivalence or as reductivity.  The now-proved closure
+  reductivity instead comes from transporting the actual standard `GL₂`
+  datum along the exact Hopf-algebra equivalence.  For the now-proved
   translate, the first tensor-lift attempt tried to combine an `R`-valued
   point directly with the universal `C R`-valued point; the stable map first
   composes point evaluation with `algebraMap R (C R)`.  Simplifying inverse
   point evaluation too early exposes the antipode and obscures the four entry
   values; first prove the inverse Weyl matrix formula, then rewrite the two
   finite-sum terms explicitly.  The completed two-chart atlas still does not
-  by itself imply SGA 3 reductivity.
+  by itself imply SGA 3 reductivity.  For the adjoint quotient, the first
+  chart required explicit half-adjoint identities using that `2` is a unit in
+  `IntLocalizedAt p hp`; broad simplification was avoided in favor of the
+  seven universal entry identities and narrow localization calculations.
+  Transport by the actual Weyl/right-translation symmetry would require an
+  additional quotient-side Hopf-algebra naturality package.  The shorter live
+  path is therefore to specialize the already checked rational V-chart
+  normalization directly.  Its first four signed coordinate identities now
+  pass integrally.  In the normalized-matrix proof, simplification had already
+  transported the `(2,0)` adjoint entry before an explicit rewrite was attempted,
+  so that rewrite could not match; the passing proof keeps the simplified
+  algebra-map expression and changes it directly to the typed total algebra
+  homomorphism.  The first production consumer for the completed V-chart
+  equivalence failed because the induced `Algebra AV BV` instance was local to
+  the source proof; exposing that same instance locally from the actual
+  `integralChartVMap` resolves the exact type without adding a premise.
+- proved `GL2AdjointIntegralModel.integralPGL2_baseChange_isConnected` and
+  `integralPGL2_hasConnectedFibres` in the focused
+  `StandardModularPGL2ConnectedFibres` module.  The proof base-changes the
+  actual completed fppf quotient, obtains surjectivity on prime spectra from
+  faithful flatness, transports connectedness across the exact represented
+  `GL₂` base-change equivalence, and descends connectedness to the actual
+  represented `PGL₂` fibre.  Production consumes the exact result as
+  `M1Production.modularAdjointIntegral_hasConnectedFibres`.  This is the
+  nearest genuine-reductivity prerequisite completed in this cycle; it does
+  not prove smoothness, triviality of the PGL2 unipotent radical,
+  unramifiedness, or hyperspeciality, so Gate 3B remains open.
 
 Verification level:
 
@@ -350,18 +436,104 @@ Verification level:
   The mirrored axiom probe reports only `propext`, `Classical.choice`, and
   `Quot.sound` for the Weyl-coordinate theorem, the all-algebra point theorem,
   the second-chart equivalence, and its algebra-map formula;
+- PROBE PASSES:
+  `/private/tmp/IntegralPGL2ChartUProbe.lean` checks the complete first
+  integral adjoint chart through arbitrary-base-change faithful flatness;
+- PRODUCTION SOURCE CHECK PASSES:
+  `lake env lean RequestProject/Vasiu/StandardModularPGL2FppfChartU.lean`.
+  A focused named `.olean` refresh subsequently passed because the V-chart
+  prerequisite module genuinely imports the U-chart declarations;
+- PROBE / FOCUSED SOURCE / NAMED BUILD / AXIOM REPORT PASSES:
+  the required mirror
+  `.codex-runs/probes/IntegralPGL2ChartVProbe.lean` was copied to
+  `/private/tmp/IntegralPGL2ChartVProbe.lean` and checks the two off-diagonal
+  and two signed half-adjoint integral coordinate identities.  Focused
+  `lake env lean RequestProject/Vasiu/StandardModularPGL2FppfChartV.lean` and
+  `lake build RequestProject.Vasiu.StandardModularPGL2FppfChartV` pass.  The
+  mirrored
+  `/private/tmp/IntegralPGL2ChartVPrerequisitesAxiomsProbe.lean` reports only
+  `propext`, `Classical.choice`, and `Quot.sound` for all four production
+  theorems;
+- PROBE / FOCUSED AXIOM REPORT / FOCUSED SOURCE / NAMED BUILD / PRODUCTION
+  SOURCE PASSES:
+  the required mirror
+  `.codex-runs/probes/IntegralPGL2NormalizedVProbe.lean` was copied to
+  `/private/tmp/IntegralPGL2NormalizedVProbe.lean` and checks the actual
+  localized V-chart map and units, `integralNormalizedV`,
+  `integralNormalizedVInv`, their exact mapped entry formulas, and both matrix
+  inverse laws.  The mirrored
+  `/private/tmp/IntegralPGL2NormalizedVAxiomsProbe.lean` reports only
+  `propext`, `Classical.choice`, and `Quot.sound` for both inverse theorems.
+  Focused
+  `lake env lean RequestProject/Vasiu/StandardModularPGL2FppfChartV.lean`, the
+  downstream-required named build
+  `lake build RequestProject.Vasiu.StandardModularPGL2FppfChartV`, and focused
+  `lake env lean RequestProject/Vasiu/M1Production.lean` all pass with the two
+  exact production consumers;
+- PROBE / FOCUSED AXIOM REPORT / FOCUSED SOURCE / NAMED BUILD / PRODUCTION
+  SOURCE PASSES:
+  the required mirror
+  `.codex-runs/probes/IntegralPGL2ChartVLaurentProbe.lean` was copied to
+  `/private/tmp/IntegralPGL2ChartVLaurentProbe.lean` and checks the actual
+  normalized `GL₂` point, Laurent scalar reconstruction, localized chart
+  identity, both algebra-map composites, `integralChartVAlgEquiv`, chart
+  faithful flatness, and
+  `integralChartV_baseChange_faithfullyFlat`.  The mirrored
+  `/private/tmp/IntegralPGL2ChartVLaurentAxiomsProbe.lean` reports only
+  `propext`, `Classical.choice`, and `Quot.sound` for the equivalence and both
+  faithful-flatness theorems.  Focused source checking, the downstream-required
+  named build of `StandardModularPGL2FppfChartV`, and focused
+  `lake env lean RequestProject/Vasiu/M1Production.lean` all pass after wiring
+  `modularAdjointIntegralChartVAlgEquiv`;
+- PROBE / FOCUSED AXIOM REPORT / FOCUSED SOURCE / NAMED BUILD / PRODUCTION
+  SOURCE PASSES:
+  the required mirror
+  `.codex-runs/probes/StandardModularPGL2FppfSurjectiveProbe.lean` was copied
+  to `/private/tmp/StandardModularPGL2FppfSurjectiveProbe.lean` and checks
+  finite-cover descent of faithful flatness and the resulting exact integral
+  `IsFppfSurjective` theorem.  Its axiom report contains only `propext`,
+  `Classical.choice`, and `Quot.sound`.  Focused
+  `lake env lean RequestProject/Vasiu/StandardModularPGL2FppfSurjective.lean`,
+  the downstream-required named build
+  `lake build RequestProject.Vasiu.StandardModularPGL2FppfSurjective`, and
+  focused `lake env lean RequestProject/Vasiu/M1Production.lean` all pass
+  after wiring
+  `modularAdjointIntegralQuotient_isFppfSurjective`.  A first probe used local
+  notation containing projected `.Coord` syntax, which failed quotation
+  prechecking; spelling the exact coordinate types as `IntegralAdjointCoord`
+  and `GeneralLinearCoordinate.Coordinate` is the stable formulation;
+- LEGACY-PREDICATE SUPPORT RETAINED, NOT GATE EVIDENCE:
+  `.codex-runs/probes/StandardModularClosureReductivityProbe.lean` checks
+  transport of `GL2SplitReductive.splitReductiveDatum` to the fixed closure,
+  and `StandardModularIntegralPGL2ReductivityProbe.lean` checks fppf-based
+  closed-subgroup generation for represented `PGL₂`.  These results are
+  mathematically valid only as weighted-root-generation support.  Their
+  attempted `AffineGroupHopf.IsReductive` packaging and M1 production
+  consumers have been removed;
+- PROBE / FOCUSED AXIOM REPORT / FOCUSED SOURCE / NAMED BUILD / PRODUCTION
+  SOURCE PASSES:
+  `.codex-runs/probes/StandardModularPGL2ConnectedFibresProbe.lean` was copied
+  to `/private/tmp/StandardModularPGL2ConnectedFibresProbe.lean` and checks the
+  exact base-changed connectedness theorem.  The mirrored axiom probe reports
+  only `propext`, `Classical.choice`, and `Quot.sound` for both new theorems.
+  Focused source checking and the downstream-required named build of
+  `StandardModularPGL2ConnectedFibres` pass, as do focused checks of
+  `StandardModularReductivity`, the repaired PGL2 generation module, and
+  `M1Production`;
 - no repository-wide build, retired audit/gate subsystem, R6/R7 regression,
   completion marker, user-needed marker, commit, push, or runner restart was
   performed.
 
-Exact next mathematical action: combine the now-checked two-chart Bruhat
-atlas with the reduced root datum, its exact represented root/Weyl actions,
-and the complete split presentation in a narrow
-independently sourced SGA 3 reductivity theorem, and consume the result at
-`ModularCurveGoodLattice.context p hp`.  Only afterward extend the certificate
-to represented `PGL2` and `GL2 x G_m` and identify their fixed `Q_p` levels as
-hyperspecial model integral points.  Do not return to canonical-model or Va3
-field construction before this Gate 3B exit is source-faithful.
+Exact next mathematical action: prove smoothness of the actual represented
+integral `PGL₂/ℤ_(p)` model, preferably by formalizing fppf descent of
+smoothness along the now-completed `GL₂ → PGL₂` quotient.  Then prove
+triviality of the smooth connected normal unipotent radical at those exact
+PGL2 fibres, combining it with `integralPGL2_hasConnectedFibres` to obtain the
+honest PGL2 reductive-geometric-fibre theorem.  Keep the existing honest GL2
+closure and `GL₂ × G_m` geometric-reductivity results separate from the forbidden
+legacy predicate, and only afterward construct the three internal
+unramified/hyperspecial certificates.  Do not return to canonical-model or
+Va3 field construction before that source-faithful Gate 3B exit.
 
 ## Autonomous continuation cycle (2026-08-30, exact Weierstrass fiber boundary)
 
@@ -4268,3 +4440,92 @@ probe, construct the normalized `U` chart and its inverse at the actual
 `ℤ_(p)` quotient, prove its Laurent-extension equivalence and faithful
 flatness, repeat for the Weyl-translated `V` chart, and descend faithful
 flatness across the proved two-chart cover.
+
+## Gate 3B closure checkpoint (2026-08-31)
+
+This entry supersedes the stale Gate 3B frontier in the immediately preceding
+historical checkpoint.  Gate 3B is now mathematically closed at the exact
+production objects.  M1 itself is not closed: the live counts remain
+`HonestM1Witness 12 / 14` and exact modular `Va3Lemma623SourceData 0 / 17`.
+
+Mathematical progress:
+
+- `StandardModularPGL2GeometricReductivity` proves honest connected reductive
+  geometric fibres for the exact represented integral `PGL2`.  The proof uses
+  the actual fppf quotient on algebraically closed points, explicit upper and
+  lower root commutators in `GL2`, a faithful adjoint representation, and a
+  reduced finite-type coordinate-algebra/Nullstellensatz argument to identify
+  the smooth connected normal unipotent subgroup ideal with the augmentation
+  ideal.  It does not use the legacy weighted-root predicate.
+- `StandardModularPGL2Hyperspecial` proves the nontrivial equality
+
+  ```lean
+  (standardModularAdjointPAdicLevel p hp).subgroup =
+    (FixedStandardIntegralModelAtP.representedPGL2 p hp).padicIntegralLevel p
+  ```
+
+  An integral adjoint matrix is lifted to `GL3(Z_p)`, shown to annihilate the
+  exact integral schematic-image ideal by injectivity `Z_p -> Q_p`, factored
+  through the integral `PGL2` quotient, and identified with the original
+  rational point using the closed adjoint immersion.  Both inclusions are
+  proved; the equality is not definitional or caller supplied.
+- `StandardModularUnramifiedHyperspecial` constructs the exact unramified
+  certificates from smooth affine integral models, honest connected reductive
+  geometric fibres, and actual generic-fibre isomorphisms for the modular
+  `GL2` closure, represented `PGL2`, and `GL2 x G_m`.  It then proves that each
+  named `Q_p` subgroup is the corresponding model's `Z_p`-point subgroup.
+- `M1Production.modularCoverPAdicLevel_isHyperspecial`,
+  `modularAdjointPAdicLevel_isHyperspecial`, and
+  `modularTargetPAdicLevel_isHyperspecial` consume these exact internally
+  proved outputs.  No new caller field or aggregate input was introduced.
+
+Exact current theorem/frontier: Gate 3C.  The exact group-scheme mathematics
+is available, but `M1Production.modularTransferData` and
+`M1Production.modularHonestM1Witness` still take
+
+```lean
+E.IsReductiveZariskiClosureWithRespectTo
+  (ModularCurveGoodLattice.context p hp)
+```
+
+and caller-supplied `corollary586` through the arbitrary
+`GoodEmbeddingBoundary`.  The next theorem must translate the proved exact
+closure result to a fixed actual good-embedding proposition and state the
+Corollary 5.8.6 implication at that exact object; it must then remove `E`,
+`reductiveZariskiClosureAtP`, and `corollary586` from the modular constructor
+signatures without moving them into another source structure.
+
+Failed approaches worth retaining: directly duplicating the full `GL2`
+closed-subgroup transport proof at the fixed model exhausted the focused
+heartbeat budget and was mathematically redundant; the actual closure is
+already proved equal to the whole fixed `GL2` model through a coordinate Hopf
+equivalence, so its exact geometric theorem is the correct cover certificate.
+The first `M1Production` integration attempt also showed that opaque
+noncomputable certificate definitions should not be unfolded by broad
+`simpa`; the passing production proof consumes the constituent theorems and
+literal level equalities directly.  Flatness alone, compact openness alone,
+the legacy `AffineGroupHopf.IsReductive`, and a caller-selected proposition
+remain invalid substitutes.
+
+Verification level:
+
+- PROBE PASSES: complete PGL2 hyperspecial equality and all three exact
+  unramified/hyperspecial certificates.
+- PRODUCTION SOURCE CHECK PASSES:
+  `StandardModularPGL2GeometricReductivity`,
+  `StandardModularPGL2Hyperspecial`,
+  `StandardModularUnramifiedHyperspecial`, and `M1Production`.
+- MODULE BUILD / OLEAN REFRESH PASSES:
+  `StandardModularPGL2GeometricReductivity`,
+  `StandardModularPGL2Hyperspecial`,
+  `StandardModularTargetGeometricReductivity`,
+  `StandardModularUnramifiedHyperspecial`, and `M1Production`.
+- No repository-wide build, retired audit gate/report, completion marker, or
+  user-needed marker was used.
+
+Exact next mathematical action: inspect the exact propositions currently
+hidden behind `GoodEmbeddingBoundary` and the Corollary 5.8.6 constructor in
+`ModularCurveLiteralSemantics`; define the fixed actual proposition from
+`StandardModularClosureGeometricReductivity.exactClosure_hasReductiveGeometricFibres`
+and the proved perfect lattice, then prototype removal of the three Gate 3C
+caller parameters in a small probe before editing `M1Production`.

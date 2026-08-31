@@ -400,7 +400,7 @@ gate is a prerequisite and does not remove a reductivity source premise.
 
 ### Gate 3B - Genuine Reductivity, Unramifiedness, And Hyperspeciality
 
-**Status: open; highest-leverage edge.**
+**Status: closed.**
 
 Prove a genuine, narrowly indexed theorem for each exact standard integral
 model used by production:
@@ -416,21 +416,17 @@ of the named subgroup of `G(Q_p)` with the integral points of the corresponding
 the legacy weighted-root predicate, or the complete `A1` presentation without
 an honest reductivity bridge does not close this gate.
 
-The reduced type-`A1` Mathlib `RootDatum` on the actual character and
-cocharacter lattices is now constructed, proved reduced, and linked to the
-represented positive coroot at the exact production indices.  The integral
-principal-open big-cell equivalence induced by the actual represented
-`GL₂` big-cell pullback is also proved, including both localization/tensor
-composites, and consumed at `IntLocalizedAt p hp`.  The upper-left and
-lower-left universal coordinates are now also proved to generate the unit
-ideal, so their principal opens cover the exact integral model.  The
-lower-left chart is now identified with the translate of the checked big cell
-by the actual root-built Weyl point, including the induced localization
-equivalence and transported big-cell algebra equivalence.  The exact bridge
-must now combine that two-chart Bruhat atlas, the reduced root datum, and
-`HasCompleteSplitA1Presentation` on the represented `GL2` closure to an
-independently stated reductive-group-scheme theorem.  Reuse that result for
-the cover, then establish the represented `PGL2` quotient and product cases.
+The exact integral represented `GL2 -> PGL2` quotient is now fppf-surjective,
+its represented `PGL2` model is smooth with connected reductive geometric
+fibres, and the corresponding exact theorems are proved for the modular
+`GL2` closure and `GL2 x G_m` target.  The unramified certificates combine
+these smooth affine models, their honest geometric-fibre reductivity, and
+their actual generic-fibre isomorphisms.  The cover and target named levels
+are definitionally their model integral points.  For the independently
+defined adjoint matrix-integrality subgroup,
+`StandardModularPGL2Hyperspecial.standardModularAdjointPAdicLevel_is_exact_integral_points`
+proves the nontrivial equality with the exact represented `PGL2(Z_p)` level by
+closed-subgroup factorization through the integral schematic-image ideal.
 
 Exit: production consumes genuine unramified-model and hyperspecial-level
 certificates for all three groups, and no field or comment infers them merely
@@ -438,7 +434,7 @@ from `IntegralModelAtP`.
 
 ### Gate 3C - Fixed Good-Embedding Semantics
 
-**Status: open.**
+**Status: open; highest-leverage edge.**
 
 Replace the arbitrary modular `GoodEmbeddingBoundary` by the fixed actual
 closure and embedding propositions.  State Va3 Corollary 5.8.6 at those exact
@@ -453,8 +449,8 @@ intended morphism is not Shimura-datum functoriality.
 
 Exit: `reductiveZariskiClosureAtP`, arbitrary `E`, and caller-supplied
 `corollary586` have all disappeared from `M1Production`, without moving into a
-new aggregate input.  Until then, the former Gate 3B is only a historical
-production-signature experiment and is not source-semantically closed.
+new aggregate input.  Gate 3B remains closed independently of this boundary
+translation; Gate 3C is what removes the still-live caller parameters.
 
 ### Gate 3D - Canonical-Model Interface Hardening
 
@@ -683,31 +679,25 @@ proof.
 
 ## Immediate Mathematical Action
 
-Gate 3A is closed only as an explicit presentation theorem.  The live
-production signature again exposes
+Gate 3B is closed at the exact cover, adjoint, and target models.  The live
+production signature still exposes
 
 ```lean
 E.IsReductiveZariskiClosureWithRespectTo
   (ModularCurveGoodLattice.context p hp)
 ```
 
-because no theorem currently connects
-`HasCompleteSplitA1Presentation` to an independent reductive-group-scheme
-notion.  The reduced lattice root datum and its represented positive-coroot
-compatibility and the integral principal-open big-cell equivalence are now
-checked, `D(a) ∪ D(c)` is proved to cover the actual integral `GL₂`, and
-the actual root-built Weyl translation now transports the checked `D(a)`
-big-cell equivalence to `D(c)`.  The exact next action is Gate 3B: use this
-two-chart Bruhat atlas with the root datum and complete split presentation to
-formulate and prove the bridge at the represented `GL2/Z_(p)` closure without
-using the
-legacy weighted-root predicate.  Afterward prove genuine unramified-model and
-hyperspecial-level certificates for represented `PGL2` and `GL2 x G_m` as
-well.
+because the arbitrary `GoodEmbeddingBoundary` proposition has not yet been
+replaced by the proved exact closure theorem.  The exact next action is Gate
+3C: define the fixed actual good-embedding proposition at
+`ModularCurveGoodLattice.context p hp`, state Corollary 5.8.6 at that object,
+and eliminate `E`, `reductiveZariskiClosureAtP`, and caller-supplied
+`corollary586` from the modular production constructors without moving them
+into another input structure.
 
 The malformed universal Va3 6.5.1.1(b) input is already removed and must not
 be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis
-is paused as the main frontier until Gates 3B-3D are source-faithful.  The
+is paused as the main frontier until Gates 3C-3D are source-faithful.  The
 existing full-level period, Weierstrass, and `j`-line results remain useful
 auxiliary mathematics; the production tower will start at a neat level
 `N >= 3`, and canonical reciprocity must cover every relevant special pair.

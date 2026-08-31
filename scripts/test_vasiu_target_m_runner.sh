@@ -4,6 +4,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 RUNNER="$ROOT_DIR/scripts/run_vasiu_target_m.sh"
+LAKE_GUARD="$ROOT_DIR/scripts/vasiu_runner_lake_guard.sh"
 TEST_ROOT="$(mktemp -d "${TMPDIR:-/tmp}/vasiu-runner-test.XXXXXX")"
 FAKE_CODEX="$TEST_ROOT/fake-codex"
 DAEMON_SCREEN_NAME="vasiu-target-m-daemon-test-$$"
@@ -35,7 +36,11 @@ fi
 
 prompt_seen=0
 probe_workflow_seen=0
+semantic_gate_contract_seen=0
+legacy_reductivity_ban_seen=0
+performance_contract_seen=0
 prompt_argument=''
+output_last_message_file=''
 workspace_write_seen=0
 private_tmp_seen=0
 approval_never_seen=0
@@ -45,7 +50,13 @@ ephemeral_seen=0
 expect_sandbox_value=0
 expect_add_dir_value=0
 expect_model_value=0
+expect_output_last_message_value=0
 for argument in "$@"; do
+  if ((expect_output_last_message_value == 1)); then
+    output_last_message_file="$argument"
+    expect_output_last_message_value=0
+    continue
+  fi
   if ((expect_sandbox_value == 1)); then
     [[ "$argument" == workspace-write ]] && workspace_write_seen=1
     expect_sandbox_value=0
@@ -71,6 +82,9 @@ for argument in "$@"; do
     --ephemeral)
       ephemeral_seen=1
       ;;
+    --output-last-message|-o)
+      expect_output_last_message_value=1
+      ;;
     'approval_policy="never"')
       approval_never_seen=1
       ;;
@@ -84,6 +98,28 @@ for argument in "$@"; do
             "$argument" == *'.codex-runs/probes'* ]]; then
         probe_workflow_seen=1
       fi
+      if [[ "$argument" == *'an omitted semantic requirement cannot be detected from a production signature alone'* &&
+            "$argument" == *'exact integral PGL2 fppf quotient mathematics'* &&
+            "$argument" == *'unramifiedness at p'* &&
+            "$argument" == *'These certificates are modular-path outputs'* &&
+            "$argument" == *'source delta is only a supervisor liveness signal'* ]]; then
+        semantic_gate_contract_seen=1
+      fi
+      if [[ "$argument" == *'AffineGroupHopf.IsReductive'* &&
+            "$argument" == *'AffineGroupHopf.SplitReductiveDatum'* &&
+            "$argument" == *'GL2SplitReductive.isReductive'* &&
+            "$argument" == *'categorically forbidden as evidence for genuine reductivity'* &&
+            "$argument" == *'never wire it into M1Production as a reductivity certificate'* &&
+            "$argument" == *'preserving the valid PGL2 fppf, injectivity, and closed-subgroup generation lemmas'* ]]; then
+        legacy_reductivity_ban_seen=1
+      fi
+      if [[ "$argument" == *'no more than six shell discovery commands total'* &&
+            "$argument" == *'cap every search or file read at 80 output lines'* &&
+            "$argument" == *'Keep exactly one Lean or Lake command in flight'* &&
+            "$argument" == *'never rerun an unchanged passing target'* &&
+            "$argument" == *'do not read more than 80 TASK_STATE lines total'* ]]; then
+        performance_contract_seen=1
+      fi
       ;;
   esac
 done
@@ -94,6 +130,18 @@ if ((workspace_write_seen == 0 || private_tmp_seen == 0 || approval_never_seen =
 fi
 if ((prompt_seen == 1 && probe_workflow_seen == 0)); then
   printf 'error: unattended runner probe-edit workflow is incomplete\n' >&2
+  exit 2
+fi
+if ((prompt_seen == 1 && semantic_gate_contract_seen == 0)); then
+  printf 'error: unattended runner semantic gate contract is incomplete\n' >&2
+  exit 2
+fi
+if ((prompt_seen == 1 && legacy_reductivity_ban_seen == 0)); then
+  printf 'error: unattended runner legacy reductivity ban is incomplete\n' >&2
+  exit 2
+fi
+if ((prompt_seen == 1 && performance_contract_seen == 0)); then
+  printf 'error: unattended runner performance contract is incomplete\n' >&2
   exit 2
 fi
 if ((prompt_seen == 0)); then
@@ -110,6 +158,13 @@ if ((prompt_seen == 0)); then
 fi
 if [[ -n "${VASIU_FAKE_PROMPT_LOG:-}" ]]; then
   printf '%s\n---\n' "$prompt_argument" >> "$VASIU_FAKE_PROMPT_LOG"
+fi
+if [[ -n "$output_last_message_file" ]]; then
+  printf '%s\n' \
+    'fixture successful cycle summary' \
+    'Exact current theorem/frontier: fixture frontier' \
+    'Exact next mathematical action: fixture next action' \
+    > "$output_last_message_file"
 fi
 
 case "${VASIU_FAKE_MODE:-success}" in
@@ -159,6 +214,17 @@ case "${VASIU_FAKE_MODE:-success}" in
     printf '{"type":"item.completed","item":{"type":"command_execution","aggregated_output":"'
     awk 'BEGIN { for (i = 0; i < 12000; i++) printf "x" }'
     printf '","exit_code":0,"status":"completed"}}\n'
+    printf '{"type":"turn.completed"}\n'
+    exit 0
+    ;;
+  many-large-events)
+    awk 'BEGIN {
+      for (event = 1; event <= 40; event++) {
+        printf "{\"type\":\"item.completed\",\"item\":{\"id\":\"burst_%d\",\"type\":\"command_execution\",\"aggregated_output\":\"", event
+        for (i = 0; i < 3000; i++) printf "x"
+        printf "\",\"exit_code\":0,\"status\":\"completed\"}}\n"
+      }
+    }'
     printf '{"type":"turn.completed"}\n'
     exit 0
     ;;
@@ -246,10 +312,25 @@ run_bounded_context_case() {
     printf '# Persistent Task State\n\n'
     printf '**Updated:** fixture\n\n'
     printf '**Authoritative roadmap:** fixture\n\n'
-    printf '## Current checkpoint (fixture)\n'
-    for line_number in $(seq 1 80); do
-      printf 'checkpoint-%s\n' "$line_number"
+    printf '## Current checkpoint (fixture)\n\n'
+    printf 'Controlling correction: fixture correction\n\n'
+    printf 'Mathematical/API progress:\n'
+    for line_number in $(seq 1 140); do
+      printf 'old-progress-%s\n' "$line_number"
     done
+    printf 'latest-progress-must-survive\n\n'
+    printf 'Exact current theorem/frontier: exact-frontier-must-survive\n\n'
+    printf 'Failed approaches worth retaining:\n'
+    for line_number in $(seq 1 100); do
+      printf 'old-failure-%s\n' "$line_number"
+    done
+    printf 'recent-failure-must-survive\n\n'
+    printf 'Verification level:\n'
+    for line_number in $(seq 1 100); do
+      printf 'old-verification-%s\n' "$line_number"
+    done
+    printf 'latest-verification-must-survive\n\n'
+    printf 'Exact next mathematical action: exact-next-action-must-survive\n'
     printf '## Historical cycle\nold-history-must-not-load\n'
   } > "$task_state_file"
 
@@ -259,7 +340,7 @@ run_bounded_context_case() {
   VASIU_RUNNER_STATE_DIR="$state_dir" \
   VASIU_RUNNER_TASK_STATE_FILE="$task_state_file" \
   VASIU_RUNNER_CONTEXT_FILE="$context_file" \
-  VASIU_RUNNER_CONTEXT_MAX_LINES=20 \
+  VASIU_RUNNER_CONTEXT_MAX_LINES=96 \
   VASIU_RUNNER_IDLE_TIMEOUT_SECONDS=3 \
   VASIU_RUNNER_HARD_TIMEOUT_SECONDS=15 \
   VASIU_RUNNER_WATCHDOG_POLL_SECONDS=1 \
@@ -267,10 +348,16 @@ run_bounded_context_case() {
     /bin/bash "$RUNNER" --once > "$output_file" 2>&1
 
   grep -q 'Runner omitted' "$context_file"
-  grep -q '^checkpoint-80$' "$context_file"
-  if grep -q '^checkpoint-1$' "$context_file" || \
+  grep -q 'latest-progress-must-survive' "$context_file"
+  grep -q 'exact-frontier-must-survive' "$context_file"
+  grep -q 'recent-failure-must-survive' "$context_file"
+  grep -q 'latest-verification-must-survive' "$context_file"
+  grep -q 'exact-next-action-must-survive' "$context_file"
+  if grep -q '^old-progress-1$' "$context_file" || \
+      grep -q '^old-failure-1$' "$context_file" || \
+      grep -q '^old-verification-1$' "$context_file" || \
       grep -q 'old-history-must-not-load' "$context_file"; then
-    printf 'FAIL bounded-context: historical checkpoint content leaked into handoff\n' >&2
+    printf 'FAIL bounded-context: stale checkpoint content leaked into handoff\n' >&2
     return 1
   fi
   grep -Fq "$context_file" "$prompt_log"
@@ -281,7 +368,7 @@ run_event_truncation_case() {
   local state_dir="$TEST_ROOT/state-event-truncation"
   local output_file="$TEST_ROOT/event-truncation.output"
   local log_file="$state_dir/vasiu-target-m-runner.log"
-  local log_bytes
+  local log_bytes compact_event
 
   mkdir -p "$state_dir"
   VASIU_CODEX_BIN="$FAKE_CODEX" \
@@ -296,12 +383,165 @@ run_event_truncation_case() {
 
   grep -q 'runner event truncated; original=' "$log_file"
   grep -q '"exit_code":0,"status":"completed"' "$log_file"
+  compact_event="$(grep 'runner event truncated; original=' "$log_file" | head -n 1)"
+  printf '%s\n' "$compact_event" | jq -e . >/dev/null
+  if ((${#compact_event} > 1024)); then
+    printf 'FAIL event-truncation: compact JSON event exceeds its byte cap\n' >&2
+    return 1
+  fi
   log_bytes="$(wc -c < "$log_file" | tr -d '[:space:]')"
   if ((log_bytes >= 5000)); then
     printf 'FAIL event-truncation: compact log is still %s bytes\n' "$log_bytes" >&2
     return 1
   fi
   printf 'PASS oversized-JSON-events-are-compacted\n'
+}
+
+run_single_cycle_rotation_case() {
+  local state_dir="$TEST_ROOT/state-single-cycle-rotation"
+  local output_file="$TEST_ROOT/single-cycle-rotation.output"
+  local log_file="$state_dir/vasiu-target-m-runner.log"
+  local active_bytes rotated_bytes
+
+  mkdir -p "$state_dir"
+  VASIU_CODEX_BIN="$FAKE_CODEX" \
+  VASIU_FAKE_MODE=many-large-events \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_EVENT_MAX_CHARS=1024 \
+  VASIU_RUNNER_LOG_MAX_BYTES=4096 \
+  VASIU_RUNNER_IDLE_TIMEOUT_SECONDS=10 \
+  VASIU_RUNNER_HARD_TIMEOUT_SECONDS=30 \
+  VASIU_RUNNER_WATCHDOG_POLL_SECONDS=1 \
+  VASIU_RUNNER_TERMINATION_GRACE_SECONDS=1 \
+    /bin/bash "$RUNNER" --worker-once > "$output_file" 2>&1
+
+  [[ -s "$log_file.1" ]] || {
+    printf 'FAIL single-cycle-rotation: verbose cycle did not rotate\n' >&2
+    return 1
+  }
+  active_bytes="$(wc -c < "$log_file" | tr -d '[:space:]')"
+  rotated_bytes="$(wc -c < "$log_file.1" | tr -d '[:space:]')"
+  if ((active_bytes > 5200 || rotated_bytes > 5200)); then
+    printf 'FAIL single-cycle-rotation: logs exceeded bounded overshoot (%s/%s)\n' \
+      "$active_bytes" "$rotated_bytes" >&2
+    return 1
+  fi
+  grep 'runner event truncated; original=' "$log_file.1" | head -n 1 | \
+    jq -e . >/dev/null
+  printf 'PASS verbose-single-cycle-log-rotation-is-bounded\n'
+}
+
+run_last_message_handoff_case() {
+  local state_dir="$TEST_ROOT/state-last-message"
+  local output_file="$TEST_ROOT/last-message.output"
+  local last_message_file="$state_dir/vasiu-target-m-last-successful-message.md"
+  local context_file="$state_dir/vasiu-target-m-current-context.md"
+
+  mkdir -p "$state_dir"
+  VASIU_CODEX_BIN="$FAKE_CODEX" \
+  VASIU_FAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_IDLE_TIMEOUT_SECONDS=3 \
+  VASIU_RUNNER_HARD_TIMEOUT_SECONDS=15 \
+  VASIU_RUNNER_WATCHDOG_POLL_SECONDS=1 \
+  VASIU_RUNNER_TERMINATION_GRACE_SECONDS=1 \
+    /bin/bash "$RUNNER" --once > "$output_file" 2>&1
+  grep -q 'fixture successful cycle summary' "$last_message_file"
+
+  VASIU_CODEX_BIN="$FAKE_CODEX" \
+  VASIU_FAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_IDLE_TIMEOUT_SECONDS=3 \
+  VASIU_RUNNER_HARD_TIMEOUT_SECONDS=15 \
+  VASIU_RUNNER_WATCHDOG_POLL_SECONDS=1 \
+  VASIU_RUNNER_TERMINATION_GRACE_SECONDS=1 \
+    /bin/bash "$RUNNER" --once >> "$output_file" 2>&1
+  grep -q 'Previous successful cycle summary' "$context_file"
+  grep -q 'fixture successful cycle summary' "$context_file"
+  printf 'PASS successful-final-message-feeds-next-ephemeral-cycle\n'
+}
+
+run_lake_guard_case() {
+  local guard_root="$TEST_ROOT/lake-guard-project"
+  local guard_state="$TEST_ROOT/lake-guard-state"
+  local fake_lake="$TEST_ROOT/fake-lake-real"
+  local target_file="$guard_root/RequestProject/GuardProbe.lean"
+  local counter_file="$TEST_ROOT/fake-lake.count"
+  local first_output="$TEST_ROOT/lake-guard-first.output"
+  local second_output="$TEST_ROOT/lake-guard-second.output"
+  local third_output="$TEST_ROOT/lake-guard-third.output"
+  local fourth_output="$TEST_ROOT/lake-guard-fourth.output"
+  local fifth_output="$TEST_ROOT/lake-guard-fifth.output"
+  local first_pid second_pid invocation_count
+
+  mkdir -p "$guard_root/RequestProject" "$guard_state"
+  printf 'theorem guardSeed : True := True.intro\n' > "$target_file"
+  cat > "$fake_lake" <<'EOF'
+#!/usr/bin/env bash
+set -eu
+printf 'invocation\n' >> "$VASIU_FAKE_LAKE_COUNTER"
+sleep "${VASIU_FAKE_LAKE_DELAY:-0}"
+printf 'fake lake success\n'
+EOF
+  chmod +x "$fake_lake"
+
+  env VASIU_REAL_LAKE_BIN="$fake_lake" \
+    VASIU_LAKE_GUARD_STATE_DIR="$guard_state" \
+    VASIU_LAKE_GUARD_PROJECT_ROOT="$guard_root" \
+    VASIU_FAKE_LAKE_COUNTER="$counter_file" \
+    VASIU_FAKE_LAKE_DELAY=1 \
+      "$LAKE_GUARD" env lean "$target_file" > "$first_output" 2>&1 &
+  first_pid=$!
+  env VASIU_REAL_LAKE_BIN="$fake_lake" \
+    VASIU_LAKE_GUARD_STATE_DIR="$guard_state" \
+    VASIU_LAKE_GUARD_PROJECT_ROOT="$guard_root" \
+    VASIU_FAKE_LAKE_COUNTER="$counter_file" \
+    VASIU_FAKE_LAKE_DELAY=1 \
+      "$LAKE_GUARD" env lean "$target_file" > "$second_output" 2>&1 &
+  second_pid=$!
+  wait "$first_pid"
+  wait "$second_pid"
+
+  invocation_count="$(wc -l < "$counter_file" | tr -d '[:space:]')"
+  if [[ "$invocation_count" != 1 ]]; then
+    printf 'FAIL lake-guard: duplicate command executed %s times\n' \
+      "$invocation_count" >&2
+    return 1
+  fi
+  grep -q 'reused unchanged successful command' \
+    "$first_output" "$second_output"
+
+  printf '\n-- changed probe\n' >> "$target_file"
+  env VASIU_REAL_LAKE_BIN="$fake_lake" \
+    VASIU_LAKE_GUARD_STATE_DIR="$guard_state" \
+    VASIU_LAKE_GUARD_PROJECT_ROOT="$guard_root" \
+    VASIU_FAKE_LAKE_COUNTER="$counter_file" \
+      "$LAKE_GUARD" env lean "$target_file" > "$third_output" 2>&1
+  invocation_count="$(wc -l < "$counter_file" | tr -d '[:space:]')"
+  if [[ "$invocation_count" != 2 ]]; then
+    printf 'FAIL lake-guard: changed input did not invalidate cache\n' >&2
+    return 1
+  fi
+
+  env VASIU_REAL_LAKE_BIN="$fake_lake" \
+    VASIU_LAKE_GUARD_STATE_DIR="$guard_state" \
+    VASIU_LAKE_GUARD_PROJECT_ROOT="$guard_root" \
+    VASIU_FAKE_LAKE_COUNTER="$counter_file" \
+      "$LAKE_GUARD" build RequestProject.GuardTarget \
+      > "$fourth_output" 2>&1
+  env VASIU_REAL_LAKE_BIN="$fake_lake" \
+    VASIU_LAKE_GUARD_STATE_DIR="$guard_state" \
+    VASIU_LAKE_GUARD_PROJECT_ROOT="$guard_root" \
+    VASIU_FAKE_LAKE_COUNTER="$counter_file" \
+      "$LAKE_GUARD" build RequestProject.GuardTarget \
+      > "$fifth_output" 2>&1
+  invocation_count="$(wc -l < "$counter_file" | tr -d '[:space:]')"
+  if [[ "$invocation_count" != 3 ]]; then
+    printf 'FAIL lake-guard: non-file build target was not cached safely\n' >&2
+    return 1
+  fi
+  grep -q 'reused unchanged successful command' "$fifth_output"
+  printf 'PASS Lake-commands-serialize-and-identical-success-is-reused\n'
 }
 
 run_preflight_failure_case() {
@@ -396,7 +636,7 @@ run_mathematical_stall_case() {
     return 1
   fi
   grep -q 'without a RequestProject Lean source delta (1/2)' "$output_file"
-  grep -q 'Mathematical stall: 2/2' "$output_file"
+  grep -q 'Source-neutral stall: 2/2' "$output_file"
   grep -q 'supervisor is stopping' "$output_file"
   grep -q 'MANDATORY STALL-RECOVERY MODE' "$prompt_log"
   grep -q 'Current Lean source outranks every status file' "$prompt_log"
@@ -462,9 +702,9 @@ run_progress_reset_case() {
     sed -n '1,200p' "$output_file" >&2
     return 1
   fi
-  grep -q 'RequestProject Lean source delta; mathematical no-progress streak reset' \
+  grep -q 'RequestProject Lean source delta; source-activity streak reset' \
     "$output_file"
-  if grep -q 'Mathematical stall:' "$output_file"; then
+  if grep -q 'Source-neutral stall:' "$output_file"; then
     printf 'FAIL progress-reset: a source delta was counted as a stall\n' >&2
     return 1
   fi
@@ -702,6 +942,9 @@ assert_pid_stopped silent-child "$TEST_ROOT/silent-child.pid"
 run_public_once_case
 run_bounded_context_case
 run_event_truncation_case
+run_single_cycle_rotation_case
+run_last_message_handoff_case
+run_lake_guard_case
 run_preflight_failure_case
 run_nonretryable_supervisor_case
 run_mathematical_stall_case

@@ -200,22 +200,16 @@ The following are no longer frontier items:
 
 ## Highest-Leverage Edge
 
-Gate 3A is closed only as an explicit presentation theorem.  Target
-smoothness and the integral coroot/ambient-torus compatibility are now closed,
-and the reduced lattice root datum, integral principal-open big cell, and
-two-open cover are now checked, but the highest-leverage live edge remains
-Gate 3B.  The second big-cell chart is now identified with the translate of
-`D(a)` by the actual root-built Weyl point, and the existing big-cell
-equivalence has been transported.  The genuine reductivity bridge must now
-combine that two-chart Bruhat atlas, the reduced root datum, and
-`HasCompleteSplitA1Presentation` at the exact represented `GL2/Z_(p)`
-closure.  Then certify unramifiedness and
-hyperspeciality for the fixed cover, adjoint, and target models.  The
-production signature still exposes the exact `reductiveZariskiClosureAtP`
-premise instead of silently changing its meaning.
+Gate 3B is closed: the exact cover, represented adjoint, and target have
+internally proved smooth reductive integral models and hyperspecial named
+levels, including the nontrivial equality between the adjoint matrix-integral
+subgroup and represented `PGL2(Z_p)`.  The highest-leverage live edge is Gate
+3C.  Replace the arbitrary good-embedding boundary with the proved exact
+closure mathematics, state Corollary 5.8.6 at the actual modular context, and
+remove `E`, `reductiveZariskiClosureAtP`, and `corollary586` from the production
+signature without moving them into another input.
 
-After that, fix the good-embedding semantics and Corollary 5.8.6 at the exact
-modular context, harden the canonical-model interface, and construct the
+After that, harden the canonical-model interface and construct the
 cover/adjoint/target canonical models at a neat principal level `N >= 3`.
 Only then does the Va3 `0 / 17` source-field chain become the frontier.
 
@@ -308,22 +302,19 @@ global factorization are now all proved at the exact represented objects.
 
 The critical chain is:
 
-1. prove genuine reductivity of the exact represented `GL2` closure from the
-   complete split `A1` presentation, and prove unramified/hyperspecial
-   certificates for `GL2`, represented `PGL2`, and `GL2 x G_m`;
-2. fix good-embedding semantics and consume Corollary 5.8.6 without arbitrary
+1. fix good-embedding semantics and consume Corollary 5.8.6 without arbitrary
    `E`, `corollary586`, or a moved reductivity assumption;
-3. strengthen the exact modular canonical-model interface, including one
+2. strengthen the exact modular canonical-model interface, including one
    fixed healthy-regular test class and reciprocity for all special pairs;
-4. construct cover, adjoint, and target canonical models and their maps at a
+3. construct cover, adjoint, and target canonical models and their maps at a
    neat principal level `N >= 3`;
-5. construct the base/cover integral models and a nonconstant strong
+4. construct the base/cover integral models and a nonconstant strong
    finite-etale tower tied to actual compact-open inclusions;
-6. construct the `Va3Lemma623SourceData` chain
+5. construct the `Va3Lemma623SourceData` chain
    `E, C, I, A, K, Q, H, R, P`;
-7. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
+6. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
    restriction;
-8. prove nontriviality of the resulting transfer and invoke
+7. prove nontriviality of the resulting transfer and invoke
    `modularHonestM1Witness` and `actualTargetMSpine`.
 
 The open-and-closed conclusion in `V` is currently a source field. The public
@@ -343,8 +334,9 @@ at the constructed objects.
   inclusions; the production route must use the stronger finite-etale tower.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality
   certificate; `HonestM1Witness` is the relevant gate.
-- Genuine modular reductivity, the arbitrary good-embedding conclusion, and
-  its Corollary 5.8.6 implication remain boundary inputs until Gates 3B-3C.
+- The arbitrary good-embedding conclusion and its Corollary 5.8.6 implication
+  remain boundary inputs until Gate 3C, despite the exact Gate 3B group-scheme
+  theorem now being proved.
 
 ## Verification Policy
 

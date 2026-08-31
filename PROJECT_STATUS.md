@@ -194,13 +194,12 @@ not silently redefined to mean SGA 3 reductivity.
 - The exact represented modular closure satisfies
   `HasCompleteSplitA1Presentation`, and its integral principal-open big-cell
   equivalence, actual Weyl-translated second chart, two-open cover, and reduced
-  root datum are proved.  A theorem connecting the resulting two-chart
-  Bruhat atlas and root presentation to genuine reductivity is missing, so
-  `reductiveZariskiClosureAtP`, arbitrary `GoodEmbeddingBoundary`, and
+  root datum are proved.  Genuine geometric reductivity, unramified models,
+  and hyperspecial named levels are now also proved for the exact `GL2`,
+  represented `PGL2`, and `GL2 x G_m` objects.  The remaining issue is the
+  Gate 3C translation from that exact mathematics to the arbitrary
+  `GoodEmbeddingBoundary`: `reductiveZariskiClosureAtP`, arbitrary `E`, and
   caller-supplied Corollary 5.8.6 remain live.
-- The fixed `GL2`, represented `PGL2`, and `GL2 x G_m` integral models are flat
-  with the correct generic fibres, but genuine unramifiedness and equality of
-  the named `Q_p` subgroups with hyperspecial integral points are unproved.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -246,21 +245,14 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest live edge is Gate 3B.  The reduced type-`A1` Mathlib `RootDatum`
-and its positive-coroot identification and the integral principal-open big
-cell are now checked and consumed, and the upper-left/lower-left principal
-opens are proved to cover the model.  The lower-left chart is now the proved
-translate of the existing big cell by the actual root-built Weyl point.
-Next connect that two-chart Bruhat atlas, the root datum, and complete split
-presentation to a genuine reductive-group-scheme theorem at the represented
-`GL2/Z_(p)` closure.  Afterward certify the fixed represented `PGL2` and
-`GL2 x G_m` models as genuinely unramified and identify their named `Q_p`
-levels as hyperspecial model integral points.  This remains visible in the
-production signature through `reductiveZariskiClosureAtP`; target smoothness
-and the root-datum package do not discharge that premise.
+Gate 3B is closed.  The shortest live edge is Gate 3C: replace the arbitrary
+good-embedding boundary by the actual represented closure and embedding
+propositions, state Corollary 5.8.6 at those exact indices, and remove
+`E`, `reductiveZariskiClosureAtP`, and caller-supplied `corollary586` from the
+modular production constructors.  The proved Gate 3B certificates must be
+consumed directly and must not be moved into a new caller field.
 
-After that, fix the actual good-embedding predicate and consume Corollary
-5.8.6 without arbitrary `E`; strengthen the canonical-model interface; and
+After that, strengthen the canonical-model interface and
 construct the three modular canonical models at a neat principal level
 `N >= 3`.  The full-level `j`-line and period/Weierstrass development remain
 useful auxiliary mathematics, but their coarse level is not the base of the
@@ -297,7 +289,7 @@ integrality conditions, and
 factorization.  This closes the strong-approximation prerequisite but remains
 a prerequisite interface, not a canonical-model or M1 theorem.
 
-After Gates 3B-3F and arbitrary-boundary removal, work moves to the actual
+After Gates 3C-3F and arbitrary-boundary removal, work moves to the actual
 `Va3Lemma623SourceData` producer. The K-CERT fields are theorem content and may
 not be hidden behind a new wrapper or classified as generic infrastructure.
 

@@ -26,6 +26,11 @@ import RequestProject.Vasiu.StandardModularIntegralA1WeylAction
 import RequestProject.Vasiu.StandardModularIntegralGL2BigCell
 import RequestProject.Vasiu.StandardModularIntegralGL2BruhatCover
 import RequestProject.Vasiu.StandardModularIntegralGL2BruhatSecondChart
+import RequestProject.Vasiu.StandardModularPGL2FppfSurjective
+import RequestProject.Vasiu.StandardModularPGL2ConnectedFibres
+import RequestProject.Vasiu.StandardModularPGL2Smoothness
+import RequestProject.Vasiu.StandardModularPGL2GeometricReductivity
+import RequestProject.Vasiu.StandardModularUnramifiedHyperspecial
 import RequestProject.Vasiu.StandardModularToricTargetGeometry
 import RequestProject.Vasiu.StandardModularFullLevelComplexReduction
 import RequestProject.Vasiu.StandardModularRationalHodgeStabilizer
@@ -232,6 +237,85 @@ translation. -/
   exact
     StandardModularIntegralGL2BruhatSecondChart.secondBigCellAlgEquiv_algebraMap
       (IntLocalizedAt p hp) x
+
+/-! The complementary principal chart of the actual represented integral
+`GL₂ → PGL₂` quotient has an explicit normalized matrix and displayed
+inverse. -/
+theorem modularAdjointIntegralNormalizedV_mul_inverse
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    GL2AdjointIntegralModel.integralNormalizedV p hp five_le_p *
+      GL2AdjointIntegralModel.integralNormalizedVInv p hp five_le_p = 1 := by
+  exact
+    GL2AdjointIntegralModel.integralNormalizedV_mul_integralNormalizedVInv
+      p hp five_le_p
+
+theorem modularAdjointIntegralNormalizedV_inverse_mul
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    GL2AdjointIntegralModel.integralNormalizedVInv p hp five_le_p *
+      GL2AdjointIntegralModel.integralNormalizedV p hp five_le_p = 1 := by
+  exact
+    GL2AdjointIntegralModel.integralNormalizedVInv_mul_integralNormalizedV
+      p hp five_le_p
+
+/-- The complementary principal chart of the exact represented integral
+`GL₂ → PGL₂` quotient is a Laurent extension.  This is the second of the two
+chart equivalences required before finite-cover faithful-flat descent. -/
+noncomputable local instance modularAdjointIntegralChartVAlgebra
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    Algebra
+      (Localization.Away
+        (GL2AdjointIntegralModel.integralChartV p hp five_le_p))
+      (Localization.Away
+        (GL2AdjointIntegralModel.integralAdjointQuotientAlgHom p hp
+          (GL2AdjointIntegralModel.integralChartV p hp five_le_p))) :=
+  (GL2AdjointIntegralModel.integralChartVMap p hp five_le_p).toRingHom.toAlgebra
+
+noncomputable def modularAdjointIntegralChartVAlgEquiv
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    LaurentPolynomial
+        (Localization.Away
+          (GL2AdjointIntegralModel.integralChartV p hp five_le_p)) ≃ₐ[
+      Localization.Away
+        (GL2AdjointIntegralModel.integralChartV p hp five_le_p)]
+      Localization.Away
+        (GL2AdjointIntegralModel.integralAdjointQuotientAlgHom p hp
+          (GL2AdjointIntegralModel.integralChartV p hp five_le_p)) :=
+  GL2AdjointIntegralModel.integralChartVAlgEquiv p hp five_le_p
+
+/-- The fixed represented integral quotient `GL₂ → PGL₂` is
+fppf-surjective at the exact production index. -/
+theorem modularAdjointIntegralQuotient_isFppfSurjective
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (GL2AdjointIntegralModel.integralAdjointQuotient p hp).IsFppfSurjective := by
+  exact GL2AdjointIntegralModel.integralAdjointQuotient_isFppfSurjective
+    p hp five_le_p
+
+/-- Every field-valued fibre of the exact represented integral adjoint model
+is connected.  This is descended from connected `GL₂` along the actual
+base-changed fppf quotient and is an honest geometric prerequisite for the
+still-open reductivity theorem. -/
+theorem modularAdjointIntegral_hasConnectedFibres
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (GL2AdjointIntegralModel.integralPGL2 p hp).HasConnectedFibres := by
+  exact GL2AdjointIntegralModel.integralPGL2_hasConnectedFibres
+    p hp five_le_p
+
+/-- The exact represented integral adjoint model is smooth over `Z_(p)`,
+proved from its two invariant principal charts. -/
+theorem modularAdjointIntegral_isSmooth
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (GL2AdjointIntegralModel.integralPGL2 p hp).IsSmooth := by
+  exact GL2AdjointIntegralModel.integralPGL2_isSmooth p hp five_le_p
+
+/-- The exact represented integral adjoint model has honest reductive
+geometric fibres in its faithful adjoint representation. -/
+theorem modularAdjointIntegral_hasReductiveGeometricFibres
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    StandardModularPGL2GeometricReductivity.ExactPGL2HasReductiveGeometricFibres
+      p hp := by
+  exact
+    StandardModularPGL2GeometricReductivity.integralPGL2_hasReductiveGeometricFibres
+      p hp five_le_p
 
 /-- The exact production coroot cocharacter `t ↦ (t,t⁻¹)` inside the
 represented rank-two diagonal torus over `Z_(p)`. -/
@@ -642,6 +726,46 @@ theorem modularCoverPAdicLevel_mapsTo_adjoint
       GL2Adjoint.adjointQuotient := by
   simpa [modularCoverPAdicLevel, modularAdjointPAdicLevel] using
     standardModularCoverPAdicLevel_mapsTo_adjoint p (Fact.out)
+
+/-- The exact cover/closure model supplies a genuine unramified model at
+`p`, and the named cover subgroup is literally its `Z_p`-points. -/
+theorem modularCoverPAdicLevel_isHyperspecial
+    (p : ℕ) [Fact p.Prime] :
+    StandardModularUnramifiedHyperspecial.ExactCoverIsUnramifiedAtP
+        p (Fact.out) ∧
+      (modularCoverPAdicLevel p).subgroup =
+        (modularCoverIntegralModel p (Fact.out)).padicIntegralLevel p := by
+  refine ⟨StandardModularUnramifiedHyperspecial.exactCover_isUnramifiedAtP
+    p (Fact.out), ?_⟩
+  rfl
+
+/-- The represented adjoint group has the exact smooth reductive integral
+`PGL₂` model, and its independently defined integral-adjoint subgroup is
+proved equal to that model's `Z_p`-points. -/
+theorem modularAdjointPAdicLevel_isHyperspecial
+    (p : ℕ) [Fact p.Prime] (five_le_p : 5 ≤ p) :
+    StandardModularUnramifiedHyperspecial.ExactAdjointIsUnramifiedAtP
+        p (Fact.out) ∧
+      (modularAdjointPAdicLevel p).subgroup =
+        (FixedStandardIntegralModelAtP.representedPGL2
+          p (Fact.out)).padicIntegralLevel p := by
+  refine ⟨StandardModularUnramifiedHyperspecial.exactAdjoint_isUnramifiedAtP
+    p (Fact.out) five_le_p, ?_⟩
+  simpa [modularAdjointPAdicLevel] using
+    StandardModularPGL2Hyperspecial.standardModularAdjointPAdicLevel_is_exact_integral_points
+      p
+
+/-- The exact `GL₂ × Gₘ` target supplies a genuine unramified model at `p`,
+and the named target subgroup is literally its `Z_p`-points. -/
+theorem modularTargetPAdicLevel_isHyperspecial
+    (p : ℕ) [Fact p.Prime] :
+    StandardModularUnramifiedHyperspecial.ExactTargetIsUnramifiedAtP
+        p (Fact.out) ∧
+      (modularTargetPAdicLevel p).subgroup =
+        (modularTargetIntegralModel p (Fact.out)).padicIntegralLevel p := by
+  refine ⟨StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP
+    p (Fact.out), ?_⟩
+  rfl
 
 /-- The actual finite adele ring of the modular reflex field `Q`. -/
 noncomputable abbrev modularFiniteAdeleRing := RationalFiniteAdeleRing
