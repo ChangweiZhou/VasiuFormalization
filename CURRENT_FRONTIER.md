@@ -52,6 +52,48 @@ The following are no longer frontier items:
 - proof that this exact closure is smooth and has connected fibres after every
   field-valued base change, using the localized polynomial presentation of
   `GL2` and transport through the exact closure equivalence.
+- the actual integral source-facing rank-one presentation of standard
+  `GL₂/ℤ_(p)`, including its torus, opposite roots, coordinate-ring
+  closedness, weights, principal-cell generation, and coroot identities, in
+  `StandardModularIntegralA1Presentation`, together with exact
+  scalar-extension compatibilities for the torus, both opposite roots, and
+  the coroot; this is a Gate 3B prerequisite and not a reductivity
+  certificate.
+- the actual integral coroot cocharacter `t ↦ (t,t⁻¹)` inside that represented
+  rank-two torus, with coordinate formula `(a,b) ↦ T^(a-b)`, surjective
+  coordinate map, and literal factorization through the ambient diagonal
+  `GL₂` torus.  `M1Production` consumes all three statements at the exact
+  `IntLocalizedAt p hp` presentation.
+- the reduced Mathlib type-`A1` `RootDatum` on the actual character and
+  cocharacter lattices `Fin 2 → ℤ`, with perfect dot pairing, roots and
+  coroots `±(e₀-e₁)`, reflection stability, and reducedness.  The positive
+  coroot evaluation is identified with the represented cocharacter formula
+  and consumed by `M1Production`; the genuine reductivity bridge remains
+  open.
+- the integral principal-open big-cell equivalence for the actual represented
+  `GL₂` coordinate algebra, induced by
+  `GL2SplitReductive.bigCellPullback` and proved by explicit inverse formulas
+  on `U⁻ × T² × U⁺`.  Both localization/tensor composites are checked in
+  `StandardModularIntegralGL2BigCell`, and `M1Production` consumes the exact
+  `IntLocalizedAt p hp` specialization.  This is a Gate 3B prerequisite, not
+  a reductivity certificate.
+- the two-principal-open cover of that same integral model: the upper-left
+  and lower-left universal coordinates generate the unit ideal because
+  `det = a*d - b*c` and the represented determinant is a unit.
+  `StandardModularIntegralGL2BruhatCover.upperLeft_lowerLeft_span_eq_top`
+  proves `D(a) ∪ D(c) = GL₂`, and `M1Production` consumes the exact
+  `IntLocalizedAt p hp` specialization.
+- the actual Weyl-translated second Bruhat chart:
+  `StandardModularIntegralGL2BruhatSecondChart.weylLeftTranslationEquiv`
+  is pullback by left multiplication with the represented root-built Weyl
+  point, sends `a` exactly to `c`, and induces
+  `secondBigCellAlgEquiv : O(GL₂)[c⁻¹] ≃ O(U⁻ × T² × U⁺)`.
+  Its algebra-map formula and exact `IntLocalizedAt p hp` specialization are
+  consumed by `M1Production`.
+- smoothness of the exact fixed `GL₂ × G_m` target integral model, proved on
+  its Laurent-polynomial tensor-product coordinate algebra in
+  `StandardModularToricTargetGeometry` and consumed by
+  `M1Production.modularTargetIntegralModel_isSmooth`.
 - an explicit bialgebra equivalence from each actual field-valued closure
   fibre to standard represented `GL2` over that same field.
 - the actual determinant morphism and scheme-theoretic determinant kernel
@@ -158,12 +200,19 @@ The following are no longer frontier items:
 
 ## Highest-Leverage Edge
 
-Gate 3A is closed only as an explicit presentation theorem.  The highest-
-leverage live edge is Gate 3B: prove a genuine reductivity bridge for
-`HasCompleteSplitA1Presentation` at the exact represented `GL2/Z_(p)` closure,
-then certify unramifiedness and hyperspeciality for the fixed cover, adjoint,
-and target models.  The production signature again exposes the exact
-`reductiveZariskiClosureAtP` premise instead of silently changing its meaning.
+Gate 3A is closed only as an explicit presentation theorem.  Target
+smoothness and the integral coroot/ambient-torus compatibility are now closed,
+and the reduced lattice root datum, integral principal-open big cell, and
+two-open cover are now checked, but the highest-leverage live edge remains
+Gate 3B.  The second big-cell chart is now identified with the translate of
+`D(a)` by the actual root-built Weyl point, and the existing big-cell
+equivalence has been transported.  The genuine reductivity bridge must now
+combine that two-chart Bruhat atlas, the reduced root datum, and
+`HasCompleteSplitA1Presentation` at the exact represented `GL2/Z_(p)`
+closure.  Then certify unramifiedness and
+hyperspeciality for the fixed cover, adjoint, and target models.  The
+production signature still exposes the exact `reductiveZariskiClosureAtP`
+premise instead of silently changing its meaning.
 
 After that, fix the good-embedding semantics and Corollary 5.8.6 at the exact
 modular context, harden the canonical-model interface, and construct the

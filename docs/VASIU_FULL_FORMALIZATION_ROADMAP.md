@@ -416,7 +416,18 @@ of the named subgroup of `G(Q_p)` with the integral points of the corresponding
 the legacy weighted-root predicate, or the complete `A1` presentation without
 an honest reductivity bridge does not close this gate.
 
-The first proof target is the exact bridge from
+The reduced type-`A1` Mathlib `RootDatum` on the actual character and
+cocharacter lattices is now constructed, proved reduced, and linked to the
+represented positive coroot at the exact production indices.  The integral
+principal-open big-cell equivalence induced by the actual represented
+`GL₂` big-cell pullback is also proved, including both localization/tensor
+composites, and consumed at `IntLocalizedAt p hp`.  The upper-left and
+lower-left universal coordinates are now also proved to generate the unit
+ideal, so their principal opens cover the exact integral model.  The
+lower-left chart is now identified with the translate of the checked big cell
+by the actual root-built Weyl point, including the induced localization
+equivalence and transported big-cell algebra equivalence.  The exact bridge
+must now combine that two-chart Bruhat atlas, the reduced root datum, and
 `HasCompleteSplitA1Presentation` on the represented `GL2` closure to an
 independently stated reductive-group-scheme theorem.  Reuse that result for
 the cover, then establish the represented `PGL2` quotient and product cases.
@@ -682,10 +693,17 @@ E.IsReductiveZariskiClosureWithRespectTo
 
 because no theorem currently connects
 `HasCompleteSplitA1Presentation` to an independent reductive-group-scheme
-notion.  The exact next action is Gate 3B: formulate and prove that bridge at
-the represented `GL2/Z_(p)` closure without using the legacy weighted-root
-predicate.  Then prove genuine unramified-model and hyperspecial-level
-certificates for represented `PGL2` and `GL2 x G_m` as well.
+notion.  The reduced lattice root datum and its represented positive-coroot
+compatibility and the integral principal-open big-cell equivalence are now
+checked, `D(a) ∪ D(c)` is proved to cover the actual integral `GL₂`, and
+the actual root-built Weyl translation now transports the checked `D(a)`
+big-cell equivalence to `D(c)`.  The exact next action is Gate 3B: use this
+two-chart Bruhat atlas with the root datum and complete split presentation to
+formulate and prove the bridge at the represented `GL2/Z_(p)` closure without
+using the
+legacy weighted-root predicate.  Afterward prove genuine unramified-model and
+hyperspecial-level certificates for represented `PGL2` and `GL2 x G_m` as
+well.
 
 The malformed universal Va3 6.5.1.1(b) input is already removed and must not
 be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis

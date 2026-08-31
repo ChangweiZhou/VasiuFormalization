@@ -15,8 +15,16 @@ DEFAULT_IDLE_TIMEOUT_SECONDS=540
 DEFAULT_HARD_TIMEOUT_SECONDS=14400
 DEFAULT_WATCHDOG_POLL_SECONDS=5
 DEFAULT_TERMINATION_GRACE_SECONDS=10
-DEFAULT_LOG_MAX_BYTES=52428800
+DEFAULT_LOG_MAX_BYTES=10485760
+DEFAULT_EVENT_MAX_CHARS=8192
+DEFAULT_CONTEXT_MAX_LINES=240
+DEFAULT_MAX_NO_PROGRESS_CYCLES=3
+DEFAULT_RUNNER_MODEL=gpt-5.6-sol
+DEFAULT_RUNNER_REASONING_EFFORT=high
+PREFLIGHT_CONTRACT_VERSION=1
+NO_PROGRESS_STATUS=75
 CONFIG_ERROR_STATUS=78
+MATHEMATICAL_STALL_STATUS=79
 INTERVAL_SECONDS="${VASIU_RUNNER_INTERVAL_SECONDS:-$DEFAULT_INTERVAL_SECONDS}"
 FAILURE_RETRY_SECONDS="${VASIU_RUNNER_FAILURE_RETRY_SECONDS:-$DEFAULT_FAILURE_RETRY_SECONDS}"
 IDLE_TIMEOUT_SECONDS="${VASIU_RUNNER_IDLE_TIMEOUT_SECONDS:-$DEFAULT_IDLE_TIMEOUT_SECONDS}"
@@ -24,6 +32,14 @@ HARD_TIMEOUT_SECONDS="${VASIU_RUNNER_HARD_TIMEOUT_SECONDS:-$DEFAULT_HARD_TIMEOUT
 WATCHDOG_POLL_SECONDS="${VASIU_RUNNER_WATCHDOG_POLL_SECONDS:-$DEFAULT_WATCHDOG_POLL_SECONDS}"
 TERMINATION_GRACE_SECONDS="${VASIU_RUNNER_TERMINATION_GRACE_SECONDS:-$DEFAULT_TERMINATION_GRACE_SECONDS}"
 LOG_MAX_BYTES="${VASIU_RUNNER_LOG_MAX_BYTES:-$DEFAULT_LOG_MAX_BYTES}"
+EVENT_MAX_CHARS="${VASIU_RUNNER_EVENT_MAX_CHARS:-$DEFAULT_EVENT_MAX_CHARS}"
+CONTEXT_MAX_LINES="${VASIU_RUNNER_CONTEXT_MAX_LINES:-$DEFAULT_CONTEXT_MAX_LINES}"
+MAX_NO_PROGRESS_CYCLES="${VASIU_RUNNER_MAX_NO_PROGRESS_CYCLES:-$DEFAULT_MAX_NO_PROGRESS_CYCLES}"
+PROGRESS_ROOT="${VASIU_RUNNER_PROGRESS_ROOT:-$ROOT_DIR/RequestProject}"
+TASK_STATE_FILE="${VASIU_RUNNER_TASK_STATE_FILE:-$ROOT_DIR/TASK_STATE.md}"
+CONTEXT_FILE="${VASIU_RUNNER_CONTEXT_FILE:-$STATE_DIR/vasiu-target-m-current-context.md}"
+RUNNER_MODEL="${VASIU_RUNNER_MODEL:-$DEFAULT_RUNNER_MODEL}"
+RUNNER_REASONING_EFFORT="${VASIU_RUNNER_REASONING_EFFORT:-$DEFAULT_RUNNER_REASONING_EFFORT}"
 CODEX_BIN="${VASIU_CODEX_BIN:-}"
 ONCE=0
 MODE=daemon
@@ -36,10 +52,14 @@ usage() {
   cat <<'EOF'
 Usage: scripts/run_vasiu_target_m.sh [MODE] [--interval SECONDS]
 
-Run theorem-gated Vasiu Target M continuation cycles continuously. With no
-mode, start a detached screen supervisor. The supervisor restarts its
-caffeinated worker after every abnormal exit. A silent Codex cycle is stopped
-after 9 minutes, leaving time to force cleanup and retry within 10 minutes.
+Run theorem-gated Vasiu Target M continuation cycles while they make measurable
+mathematical progress. With no mode, start a detached screen supervisor. The
+supervisor restarts its caffeinated worker after recoverable failures. A silent
+Codex cycle is stopped after 9 minutes, leaving time to force cleanup and retry
+within 10 minutes. Repeated source-neutral cycles stop as a mathematical stall
+instead of looping indefinitely. Each cycle uses an ephemeral Codex session, a
+bounded current-state handoff, and compact event logging so old history and
+large Lean output do not accumulate into later cycles.
 
 Modes:
   --daemon       Start the detached supervisor (default).
@@ -62,7 +82,23 @@ Environment:
   VASIU_RUNNER_TERMINATION_GRACE_SECONDS
                                  TERM-to-KILL grace period (default: 10).
   VASIU_RUNNER_LOG_MAX_BYTES      Rotate the event log at this size
-                                 (default: 52428800; 0 disables rotation).
+                                 (default: 10485760; 0 disables rotation).
+  VASIU_RUNNER_EVENT_MAX_CHARS    Maximum characters retained per JSON event
+                                 (default: 8192; 0 disables truncation).
+  VASIU_RUNNER_CONTEXT_MAX_LINES  Maximum lines retained from the leading
+                                 TASK_STATE current checkpoint (default: 240).
+  VASIU_RUNNER_TASK_STATE_FILE    TASK_STATE source for the bounded handoff.
+  VASIU_RUNNER_CONTEXT_FILE       Generated handoff path (default: runner
+                                 state directory/current-context file).
+  VASIU_RUNNER_MAX_NO_PROGRESS_CYCLES
+                                 Stop after this many consecutive successful
+                                 cycles without a RequestProject Lean change
+                                 (default: 3).
+  VASIU_RUNNER_PROGRESS_ROOT      Lean source root used by the mathematical
+                                 progress guard (default: RequestProject).
+  VASIU_RUNNER_MODEL              Codex model for continuation cycles
+                                 (default: gpt-5.6-sol).
+  VASIU_RUNNER_REASONING_EFFORT   Codex reasoning effort (default: high).
   VASIU_RUNNER_SCREEN_NAME        Detached screen session name override.
   VASIU_CODEX_BIN                 Codex executable override for testing.
 EOF
@@ -162,25 +198,57 @@ done
   exit 2
 }
 
+[[ "$EVENT_MAX_CHARS" =~ ^[0-9]+$ ]] && \
+    ((EVENT_MAX_CHARS == 0 || EVENT_MAX_CHARS >= 256)) || {
+  echo "event size limit must be 0 or an integer of at least 256 characters" >&2
+  exit 2
+}
+
+[[ "$CONTEXT_MAX_LINES" =~ ^[0-9]+$ ]] && ((CONTEXT_MAX_LINES >= 16)) || {
+  echo "context line limit must be an integer of at least 16 lines" >&2
+  exit 2
+}
+
+[[ "$MAX_NO_PROGRESS_CYCLES" =~ ^[1-9][0-9]*$ ]] || {
+  echo "maximum no-progress cycles must be a positive integer" >&2
+  exit 2
+}
+
+[[ -n "$RUNNER_MODEL" ]] || {
+  echo "runner model must not be empty" >&2
+  exit 2
+}
+
+case "$RUNNER_REASONING_EFFORT" in
+  none|minimal|low|medium|high|xhigh|max|ultra) ;;
+  *)
+    echo "unsupported runner reasoning effort: $RUNNER_REASONING_EFFORT" >&2
+    exit 2
+    ;;
+esac
+
 RUNNER_PROMPT='Continue the Vasiu/Moonen formalization for exactly one autonomous continuation cycle in the current project.
 
-Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, TASK_STATE.md, docs/VASIU_FULL_FORMALIZATION_ROADMAP.md, git status, and recent git history before acting. Treat current source and authoritative state files as controlling over old reports. Preserve unrelated user changes.
+Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, and the bounded runner handoff whose absolute path appears at the end of this prompt. The handoff contains the leading current TASK_STATE checkpoint, a bounded dirty-file summary, and recent commit subjects. Do not read TASK_STATE.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, or the full roadmap wholesale on every cycle. Consult only a specifically relevant subsection when the live source leaves an actual ambiguity. Inspect the exact live production signatures before trusting status prose, and preserve unrelated user changes.
 
-Work on the shortest unresolved mathematical dependency toward Target M. Determine the current stage mechanically from the modular M1Production signatures and source fields. Start with the exact represented modular Zariski-closure/reductivity obligation unless its caller premise has genuinely disappeared. Construct actual represented objects and prove honest mathematics at exact dependent indices. Do not advance a stage because a helper theorem, wrapper, renamed assumption, or roadmap entry exists.
+Work on the shortest unresolved mathematical dependency toward Target M. Determine the current stage mechanically from the live modular M1Production signatures and source fields. Current Lean source outranks every status file; the top current checkpoint in TASK_STATE.md outranks older historical cycle entries. If a named caller premise is still in the production signature, its gate remains open. If it has disappeared, do not reopen that gate because older prose or this runner once named it. Construct actual represented objects and prove honest mathematics at exact dependent indices. Do not advance a stage because a helper theorem, wrapper, renamed assumption, or roadmap entry exists.
+
+Do not spend a cycle merely rediscovering a missing API, repeating a source search, reconstructing an already recorded obstruction, or adding another obstruction-only probe. One bounded discovery pass is enough at an unchanged frontier. A probe-only or TASK_STATE-only cycle is discovery, not mathematical progress. On the next cycle, implement the first honest reusable prerequisite in a focused RequestProject module and check it, even when the complete source theorem is large. If the direct frontier genuinely cannot yet be formalized, pivot to its closest unresolved prerequisite on the same dependency path and implement that theorem; do not skip the gate or relabel a weaker result.
 
 Use /private/tmp/*Probe.lean for risky proof exploration first, importing current .olean files. Never target /private/tmp with apply_patch. Create and edit the probe mirror under .codex-runs/probes with apply_patch, copy it to /private/tmp, and run Lean on the temporary copy. The runner also authorizes /private/tmp as an additional writable root for temporary shell operations. Use focused lake env lean checks. Refresh a named .olean only when a downstream import genuinely needs it. Do not run a repository-wide lake build, retired global audit/gate subsystem, or competing Lean builds. Prefer explicit rw, calc, and narrow compatibility lemmas over broad automation.
 
-Keep command output narrow enough for a long autonomous run. Scope repository and Mathlib searches to the relevant files and patterns, cap diagnostic output, and never dump large generated files, build logs, or runner logs into the model context. In zsh, never assign to the reserved variable status; use cmd_status. For process inspection use ps -axo rather than pgrep, which is unavailable in the macOS runner sandbox.
+Keep command output narrow enough for a long autonomous run. Scope repository and Mathlib searches to the relevant files and patterns, cap diagnostic output, and never dump large generated files, build logs, or runner logs into the model context. For any Lean or Lake command that may emit more than 80 lines, redirect its complete output to a file under .codex-runs or /private/tmp, then report only the exit status and final 80 lines. In zsh, never assign to the reserved variable status; use cmd_status. For process inspection use ps -axo rather than pgrep, which is unavailable in the macOS runner sandbox.
 
-Do not add sorry, admit, axioms, unsafe shortcuts, HEq context tags, theorem-shaped fake predicates, conclusion-bearing wrappers, unrelated adapters, generic refactors, global IsReductive cleanup, premature Crystalline/R3 work, or D_n^H work before the M1 exit. Flatness is not reductivity. A trusted imported theorem is usable only if it already has an honest reductive-group-scheme conclusion for the actual represented object; never turn a missing theorem into a new caller assumption.
+Do not add sorry, admit, axioms, unsafe shortcuts, HEq context tags, theorem-shaped fake predicates, conclusion-bearing wrappers, unrelated adapters, generic refactors, global IsReductive cleanup, premature Crystalline/R3 work, or D_n^H work before the M1 exit. Flatness is not reductivity. A trusted imported theorem is usable only when its conclusion honestly matches the actual represented object; never turn a missing theorem into a new caller assumption. Follow the dependency and exit conditions in the live roadmap, and wire every exact theorem into its production consumer as soon as it passes. Use a neat principal level N >= 3 for the production finite-etale tower; the coarse full-level j-line remains auxiliary. Construct Va3Lemma623SourceData only after its preceding gates close, in the fixed field order specified by the roadmap, then continue toward a nonconstant tower, nontrivial transfer, modularHonestM1Witness, and actualTargetMSpine.
 
-The exact closure currently has HasCompleteSplitA1Presentation, not an independently certified reductivity theorem. First prove the honest reductivity bridge at the represented GL2/Z_(p) closure, then genuine unramified-model and hyperspecial-level certificates for fixed GL2, represented PGL2, and GL2 x G_m. Next fix good-embedding semantics and Corollary 5.8.6 at the exact modular context, removing arbitrary E and corollary586. Do not reintroduce the malformed universal Vasiu 6.5.1.1(b) carrier: its former derived subgroup was caller selected, and the modular transfer already constructs the exact derived maps it consumes. After those edges, strengthen the canonical-model interface to require algebraic uniformization, Galois and Hecke equivariance, reciprocity for all relevant special pairs, uniqueness, and one fixed healthy-regular test class. Use a neat principal level N >= 3 for the production finite-etale tower; the coarse full-level j-line is auxiliary. Only after these edges are closed, construct Va3Lemma623SourceData field by field in the fixed order E -> C -> I -> A -> K -> Q -> H -> R -> P -> hrestrict -> N -> SFF -> T -> G -> hp2 -> V -> F. Wire each proved field into its producer immediately, then continue toward a nonconstant tower, nontrivial transfer, modularHonestM1Witness, and actualTargetMSpine.
-
-At the end of this cycle, update TASK_STATE.md with mathematical progress, the exact theorem/frontier, failed approaches worth remembering, verification level, and the exact next mathematical action. Update other authoritative files only for real mathematical changes. During unattended cycles, do not attempt git commits, pushes, network access, Vasiu2 synchronization, or writes outside the project other than /private/tmp proof probes. Leave genuine checkpoints documented and ready for manual synchronization. Do not create .codex-runs/TARGET_M_COMPLETE unless Target M and its required dependency chain are actually complete and verified. Create .codex-runs/NEEDS_USER only when information or action genuinely available only from the user is required. Otherwise create neither marker. Do not ask whether to continue; leave recoverable progress at the ordinary stopping point.'
+At the end of this cycle, update the leading current checkpoint in TASK_STATE.md with mathematical progress, the exact theorem/frontier, failed approaches worth remembering, verification level, and the exact next mathematical action. Consolidate that checkpoint; never append a near-identical no-progress report. Update other authoritative files only for real mathematical changes. During unattended cycles, do not attempt git commits, pushes, network access, Vasiu2 synchronization, or writes outside the project other than /private/tmp proof probes. Leave genuine checkpoints documented and ready for manual synchronization. Do not create .codex-runs/TARGET_M_COMPLETE unless Target M and its required dependency chain are actually complete and verified. Create .codex-runs/NEEDS_USER only when information or action genuinely available only from the user is required. Otherwise create neither marker. Do not ask whether to continue; leave recoverable progress at the ordinary stopping point.'
 
 CODEX_EXEC_ARGS=(
   --json
   --color never
+  --ephemeral
+  --model "$RUNNER_MODEL"
+  -c "model_reasoning_effort=\"$RUNNER_REASONING_EFFORT\""
   -C "$ROOT_DIR"
   --add-dir /private/tmp
   --sandbox workspace-write
@@ -245,6 +313,8 @@ record_codex_metadata() {
   codex_version="$("$CODEX_BIN" --version 2>/dev/null | tail -n 1 || true)"
   printf '%s\n' "$CODEX_BIN" > "$LOCK_DIR/codex_path"
   printf '%s\n' "${codex_version:-unknown}" > "$LOCK_DIR/codex_version"
+  printf '%s\n' "$RUNNER_MODEL" > "$LOCK_DIR/model"
+  printf '%s\n' "$RUNNER_REASONING_EFFORT" > "$LOCK_DIR/reasoning_effort"
 }
 
 read_lock_pid() {
@@ -306,7 +376,9 @@ remove_stale_lock() {
       "$LOCK_DIR/worker_group_pid" "$LOCK_DIR/cycle_pid" \
       "$LOCK_DIR/mode" "$LOCK_DIR/started_at" "$LOCK_DIR/started_epoch" \
       "$LOCK_DIR/cycle_started_epoch" "$LOCK_DIR/last_activity_epoch" \
-      "$LOCK_DIR/codex_path" "$LOCK_DIR/codex_version"
+      "$LOCK_DIR/codex_path" "$LOCK_DIR/codex_version" \
+      "$LOCK_DIR/model" "$LOCK_DIR/reasoning_effort" \
+      "$LOCK_DIR/no_progress_streak" "$LOCK_DIR/last_cycle_outcome"
     rmdir "$LOCK_DIR" 2>/dev/null || return 1
   fi
 }
@@ -327,9 +399,11 @@ acquire_supervisor_lock() {
     mkdir "$LOCK_DIR" || return 1
   fi
   printf '%s\n' "$$" > "$LOCK_DIR/pid"
-  printf '%s\n' "supervisor-v3" > "$LOCK_DIR/mode"
+  printf '%s\n' "supervisor-v5" > "$LOCK_DIR/mode"
   date -u '+%Y-%m-%dT%H:%M:%SZ' > "$LOCK_DIR/started_at"
   date +%s > "$LOCK_DIR/started_epoch"
+  printf '0\n' > "$LOCK_DIR/no_progress_streak"
+  printf 'starting\n' > "$LOCK_DIR/last_cycle_outcome"
 }
 
 cleanup_supervisor_lock() {
@@ -340,9 +414,30 @@ cleanup_supervisor_lock() {
       "$LOCK_DIR/worker_group_pid" "$LOCK_DIR/cycle_pid" \
       "$LOCK_DIR/mode" "$LOCK_DIR/started_at" "$LOCK_DIR/started_epoch" \
       "$LOCK_DIR/cycle_started_epoch" "$LOCK_DIR/last_activity_epoch" \
-      "$LOCK_DIR/codex_path" "$LOCK_DIR/codex_version"
+      "$LOCK_DIR/codex_path" "$LOCK_DIR/codex_version" \
+      "$LOCK_DIR/model" "$LOCK_DIR/reasoning_effort" \
+      "$LOCK_DIR/no_progress_streak" "$LOCK_DIR/last_cycle_outcome"
     rmdir "$LOCK_DIR" 2>/dev/null || true
   fi
+}
+
+compact_cycle_event() {
+  local event_line="$1"
+  local event_chars marker tail_chars head_chars tail_offset display_line
+
+  event_chars="${#event_line}"
+  if ((EVENT_MAX_CHARS == 0 || event_chars <= EVENT_MAX_CHARS)); then
+    display_line="$event_line"
+  else
+    marker=" ... [runner event truncated; original=${event_chars} chars] ... "
+    tail_chars=$((EVENT_MAX_CHARS / 8))
+    ((tail_chars <= 512)) || tail_chars=512
+    head_chars=$((EVENT_MAX_CHARS - ${#marker} - tail_chars))
+    tail_offset=$((event_chars - tail_chars))
+    display_line="${event_line:0:head_chars}${marker}${event_line:tail_offset:tail_chars}"
+  fi
+  printf '%s\n' "$display_line" || true
+  printf '%s\n' "$display_line" >> "$LOG_FILE" || true
 }
 
 stream_cycle_output() {
@@ -357,8 +452,7 @@ stream_cycle_output() {
     if [[ -n "$telemetry_activity_file" && -d "$LOCK_DIR" ]]; then
       printf '%s\n' "$now" > "$telemetry_activity_file"
     fi
-    printf '%s\n' "$line" || true
-    printf '%s\n' "$line" >> "$LOG_FILE" || true
+    compact_cycle_event "$line"
   done < "$fifo_path"
 }
 
@@ -374,6 +468,86 @@ read_epoch_file() {
   else
     printf '0'
   fi
+}
+
+mathematical_source_fingerprint() {
+  if [[ ! -d "$PROGRESS_ROOT" ]]; then
+    printf 'missing:%s' "$PROGRESS_ROOT"
+    return 0
+  fi
+  find "$PROGRESS_ROOT" -type f -name '*.lean' \
+      -exec shasum -a 256 {} + | LC_ALL=C sort | shasum -a 256 | awk '{print $1}'
+}
+
+progress_guard_enabled() {
+  [[ -d "$LOCK_DIR" ]] && ((ONCE == 0))
+}
+
+write_cycle_context() {
+  local context_dir context_tmp checkpoint_tmp checkpoint_lines
+  local retained_tail_lines
+
+  context_dir="$(dirname "$CONTEXT_FILE")"
+  context_tmp="$CONTEXT_FILE.tmp.$$"
+  checkpoint_tmp="$active_cycle_dir/current-checkpoint.md"
+  mkdir -p "$context_dir"
+
+  if [[ -r "$TASK_STATE_FILE" ]]; then
+    awk '
+      NR <= 5 { print; next }
+      /^## Current checkpoint([[:space:]]|$)/ && !capture { capture = 1 }
+      capture {
+        if (printed && /^## /) exit
+        print
+        printed = 1
+      }
+    ' "$TASK_STATE_FILE" > "$checkpoint_tmp"
+    checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')"
+    if [[ ! "$checkpoint_lines" =~ ^[0-9]+$ ]] || ((checkpoint_lines <= 5)); then
+      sed -n "1,${CONTEXT_MAX_LINES}p" "$TASK_STATE_FILE" > "$checkpoint_tmp"
+      checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')"
+    fi
+  else
+    printf 'TASK_STATE source is unavailable: %s\n' "$TASK_STATE_FILE" > "$checkpoint_tmp"
+    checkpoint_lines=1
+  fi
+
+  {
+    printf '# Bounded Vasiu runner handoff\n\n'
+    printf 'Generated: %s\n\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+    printf 'This is the current-cycle bootstrap. Read older TASK_STATE history or a large status/roadmap file only for a specifically named unresolved question. Live Lean source remains authoritative.\n\n'
+    printf '## Leading current TASK_STATE checkpoint\n\n'
+    if ((checkpoint_lines > CONTEXT_MAX_LINES)); then
+      retained_tail_lines=$((CONTEXT_MAX_LINES - 7))
+      sed -n '1,6p' "$checkpoint_tmp"
+      printf '\n[Runner omitted %s older checkpoint lines; retaining the newest %s lines.]\n\n' \
+        "$((checkpoint_lines - CONTEXT_MAX_LINES))" "$retained_tail_lines"
+      tail -n "$retained_tail_lines" "$checkpoint_tmp"
+    else
+      cat "$checkpoint_tmp"
+    fi
+    printf '\n## Bounded working-tree summary\n\n```text\n'
+    git -C "$ROOT_DIR" status --short | sed -n '1,120p' || true
+    printf '```\n\n## Recent commit subjects\n\n```text\n'
+    git -C "$ROOT_DIR" log -8 --oneline --decorate 2>/dev/null || true
+    printf '```\n'
+  } > "$context_tmp"
+  mv -f "$context_tmp" "$CONTEXT_FILE"
+  rm -f "$checkpoint_tmp"
+}
+
+build_cycle_prompt() {
+  local no_progress_streak
+
+  no_progress_streak="$(read_epoch_file "$LOCK_DIR/no_progress_streak")"
+  printf '%s\n\n' "$RUNNER_PROMPT"
+  printf 'BOUNDED RUNNER HANDOFF FOR THIS CYCLE: read `%s` before acting. Do not replace this bounded bootstrap with a wholesale read of the historical state files.\n' \
+    "$CONTEXT_FILE"
+  if ((no_progress_streak == 0)); then
+    return 0
+  fi
+  printf '\n'
+  printf '%s\n' "MANDATORY STALL-RECOVERY MODE: the previous ${no_progress_streak} successful Codex cycle(s) changed no Lean source under RequestProject. Do not repeat source/API searches, obstruction probes, false-boundary examples, signature recounts, or another TASK_STATE-only report. Use the already-recorded findings. This cycle must implement the first honest focused prerequisite in RequestProject, merge a passing probe theorem, and run its focused Lean check. A RequestProject source-neutral result will increase the enforced stall count; at ${MAX_NO_PROGRESS_CYCLES} consecutive source-neutral cycles the supervisor stops instead of looping."
 }
 
 runner_telemetry_is_recent() {
@@ -466,6 +640,8 @@ run_cycle() {
   local cycle_started now last_activity idle_seconds elapsed_seconds
   local sleep_seconds idle_remaining hard_remaining
   local fifo_path activity_file telemetry_activity_file
+  local effective_prompt source_fingerprint_before source_fingerprint_after
+  local no_progress_streak progress_guard=0
 
   rotate_file_if_needed "$LOG_FILE"
   mkdir -p "$STATE_DIR"
@@ -483,6 +659,12 @@ run_cycle() {
     printf '%s\n' "$cycle_started" > "$LOCK_DIR/cycle_started_epoch"
     printf '%s\n' "$cycle_started" > "$telemetry_activity_file"
   fi
+  write_cycle_context
+  effective_prompt="$(build_cycle_prompt)"
+  if progress_guard_enabled; then
+    progress_guard=1
+    source_fingerprint_before="$(mathematical_source_fingerprint)"
+  fi
 
   log_line "Starting one Vasiu Target M continuation cycle"
   stream_cycle_output "$fifo_path" "$activity_file" "$telemetry_activity_file" &
@@ -490,7 +672,7 @@ run_cycle() {
   set -m
   (
     cd "$ROOT_DIR" || exit 127
-    exec "$CODEX_BIN" exec "${CODEX_EXEC_ARGS[@]}" "$RUNNER_PROMPT"
+    exec "$CODEX_BIN" exec "${CODEX_EXEC_ARGS[@]}" "$effective_prompt"
   ) > "$fifo_path" 2>&1 &
   active_cycle_pid=$!
   cycle_group_id="$active_cycle_pid"
@@ -549,20 +731,43 @@ run_cycle() {
   cleanup_cycle_files
   active_cycle_dir=""
 
-  if ((cycle_status == 0)); then
-    log_line "Cycle finished successfully"
+  if ((cycle_status == 0 && progress_guard == 1)); then
+    source_fingerprint_after="$(mathematical_source_fingerprint)"
+    if [[ "$source_fingerprint_after" != "$source_fingerprint_before" ]]; then
+      printf '0\n' > "$LOCK_DIR/no_progress_streak"
+      printf 'mathematical-progress\n' > "$LOCK_DIR/last_cycle_outcome"
+      log_line "Cycle finished with a RequestProject Lean source delta; mathematical no-progress streak reset"
+    else
+      no_progress_streak="$(read_epoch_file "$LOCK_DIR/no_progress_streak")"
+      no_progress_streak=$((no_progress_streak + 1))
+      printf '%s\n' "$no_progress_streak" > "$LOCK_DIR/no_progress_streak"
+      if ((no_progress_streak >= MAX_NO_PROGRESS_CYCLES)); then
+        printf 'mathematical-stall\n' > "$LOCK_DIR/last_cycle_outcome"
+        log_line "Mathematical stall: ${no_progress_streak}/${MAX_NO_PROGRESS_CYCLES} consecutive successful cycles changed no RequestProject Lean source"
+        cycle_status="$MATHEMATICAL_STALL_STATUS"
+      else
+        printf 'no-mathematical-progress\n' > "$LOCK_DIR/last_cycle_outcome"
+        log_line "Cycle completed without a RequestProject Lean source delta (${no_progress_streak}/${MAX_NO_PROGRESS_CYCLES}); mandatory recovery mode is next"
+        cycle_status="$NO_PROGRESS_STATUS"
+      fi
+    fi
+  elif ((cycle_status == 0)); then
+    log_line "One-shot cycle finished successfully; persistent mathematical progress guard was not active"
   elif ((cycle_status == 124)); then
+    [[ -d "$LOCK_DIR" ]] && printf 'idle-timeout\n' > "$LOCK_DIR/last_cycle_outcome"
     log_line "Cycle stopped after ${IDLE_TIMEOUT_SECONDS}s without a Codex event"
   elif ((cycle_status == 125)); then
+    [[ -d "$LOCK_DIR" ]] && printf 'hard-timeout\n' > "$LOCK_DIR/last_cycle_outcome"
     log_line "Cycle stopped at the ${HARD_TIMEOUT_SECONDS}s hard runtime limit"
   else
+    [[ -d "$LOCK_DIR" ]] && printf 'command-failure\n' > "$LOCK_DIR/last_cycle_outcome"
     log_line "Cycle failed with exit status $cycle_status"
   fi
   return "$cycle_status"
 }
 
 run_worker() {
-  local cycle_status
+  local cycle_status cycle_outcome
 
   if [[ -d "$LOCK_DIR" ]]; then
     printf '%s\n' "$$" > "$LOCK_DIR/worker_pid"
@@ -587,13 +792,22 @@ run_worker() {
     fi
   else
     cycle_status=$?
-    if ((cycle_status == 2)); then
+    cycle_outcome="$(cat "$LOCK_DIR/last_cycle_outcome" 2>/dev/null || true)"
+    if ((cycle_status == NO_PROGRESS_STATUS)) && \
+        [[ "$cycle_outcome" == no-mathematical-progress ]]; then
+      log_line "Reloading immediately with mandatory mathematical stall recovery"
+    elif ((cycle_status == MATHEMATICAL_STALL_STATUS)) && \
+        [[ "$cycle_outcome" == mathematical-stall ]]; then
+      log_line "Mathematical stall threshold reached; worker is stopping instead of repeating the same frontier"
+      return "$MATHEMATICAL_STALL_STATUS"
+    elif ((cycle_status == 2)); then
       log_line "Non-retryable Codex CLI usage error; worker is stopping"
       return "$CONFIG_ERROR_STATUS"
-    fi
-    log_line "Retrying after failure in $FAILURE_RETRY_SECONDS seconds (exit status $cycle_status)"
-    if ((FAILURE_RETRY_SECONDS > 0)); then
-      sleep "$FAILURE_RETRY_SECONDS"
+    else
+      log_line "Retrying after failure in $FAILURE_RETRY_SECONDS seconds (exit status $cycle_status)"
+      if ((FAILURE_RETRY_SECONDS > 0)); then
+        sleep "$FAILURE_RETRY_SECONDS"
+      fi
     fi
   fi
 
@@ -641,6 +855,10 @@ run_supervisor() {
       log_line "Worker reported a non-retryable runner configuration error; supervisor is stopping"
       return "$CONFIG_ERROR_STATUS"
     fi
+    if ((worker_status == MATHEMATICAL_STALL_STATUS)); then
+      log_line "Worker reported a repeated mathematical stall; supervisor is stopping"
+      return "$MATHEMATICAL_STALL_STATUS"
+    fi
     log_line "Worker exited with status $worker_status; supervisor will restart it in ${FAILURE_RETRY_SECONDS}s"
     if ((FAILURE_RETRY_SECONDS > 0)); then
       sleep "$FAILURE_RETRY_SECONDS"
@@ -651,12 +869,20 @@ run_supervisor() {
 report_status() {
   local lock_pid lock_mode worker_pid worker_state screen_state
   local cycle_pid cycle_state last_activity idle_seconds idle_state now
-  local codex_version telemetry_recent=0
+  local codex_version runner_model runner_reasoning_effort
+  local no_progress_streak last_cycle_outcome telemetry_recent=0
   lock_pid="$(read_lock_pid)"
   lock_mode="$(cat "$LOCK_DIR/mode" 2>/dev/null || true)"
   worker_pid="$(cat "$LOCK_DIR/worker_pid" 2>/dev/null || true)"
   cycle_pid="$(cat "$LOCK_DIR/cycle_pid" 2>/dev/null || true)"
   codex_version="$(cat "$LOCK_DIR/codex_version" 2>/dev/null || true)"
+  runner_model="$(cat "$LOCK_DIR/model" 2>/dev/null || true)"
+  runner_reasoning_effort="$(cat "$LOCK_DIR/reasoning_effort" 2>/dev/null || true)"
+  [[ -n "$runner_model" ]] || runner_model="pending:$RUNNER_MODEL"
+  [[ -n "$runner_reasoning_effort" ]] || \
+    runner_reasoning_effort="pending:$RUNNER_REASONING_EFFORT"
+  no_progress_streak="$(read_epoch_file "$LOCK_DIR/no_progress_streak")"
+  last_cycle_outcome="$(cat "$LOCK_DIR/last_cycle_outcome" 2>/dev/null || true)"
   if runner_telemetry_is_recent; then
     telemetry_recent=1
   fi
@@ -700,15 +926,23 @@ report_status() {
     screen_state=absent
   fi
   if pid_is_alive "$lock_pid"; then
-    printf 'runner=active supervisor_pid=%s worker=%s cycle=%s idle=%s mode=%s screen=%s codex=%s\n' \
+    printf 'runner=active supervisor_pid=%s worker=%s cycle=%s idle=%s no_progress=%s/%s outcome=%s model=%s effort=%s session=ephemeral event_cap=%s context_lines=%s mode=%s screen=%s codex=%s\n' \
       "$lock_pid" "$worker_state" "$cycle_state" "$idle_state" \
-      "${lock_mode:-legacy}" "$screen_state" "${codex_version:-unknown}"
+      "$no_progress_streak" "$MAX_NO_PROGRESS_CYCLES" \
+      "${last_cycle_outcome:-unknown}" "$runner_model" \
+      "$runner_reasoning_effort" "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" \
+      "${lock_mode:-legacy}" \
+      "$screen_state" "${codex_version:-unknown}"
     return 0
   fi
   if ((telemetry_recent)); then
-    printf 'runner=active-telemetry supervisor_pid=%s worker=%s cycle=%s idle=%s mode=%s screen=%s codex=%s\n' \
+    printf 'runner=active-telemetry supervisor_pid=%s worker=%s cycle=%s idle=%s no_progress=%s/%s outcome=%s model=%s effort=%s session=ephemeral event_cap=%s context_lines=%s mode=%s screen=%s codex=%s\n' \
       "${lock_pid:-unknown}" "$worker_state" "$cycle_state" "$idle_state" \
-      "${lock_mode:-legacy}" "$screen_state" "${codex_version:-unknown}"
+      "$no_progress_streak" "$MAX_NO_PROGRESS_CYCLES" \
+      "${last_cycle_outcome:-unknown}" "$runner_model" \
+      "$runner_reasoning_effort" "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" \
+      "${lock_mode:-legacy}" \
+      "$screen_state" "${codex_version:-unknown}"
     return 0
   fi
   if [[ -d "$LOCK_DIR" ]]; then
@@ -733,7 +967,8 @@ stop_runner() {
       kill -TERM "$lock_pid" 2>/dev/null || true
     fi
   elif pid_is_alive "$lock_pid" && \
-      [[ "$lock_mode" == supervisor-v2 || "$lock_mode" == supervisor-v3 ]]; then
+      [[ "$lock_mode" == supervisor-v2 || "$lock_mode" == supervisor-v3 ||
+        "$lock_mode" == supervisor-v4 || "$lock_mode" == supervisor-v5 ]]; then
     kill -TERM "$lock_pid" 2>/dev/null || true
   elif ((telemetry_recent)); then
     echo "runner telemetry is active, but this environment cannot signal its supervisor; run --stop from the terminal that launched it" >&2
@@ -749,7 +984,8 @@ stop_runner() {
     sleep 1
   done
   if pid_is_alive "$lock_pid" && \
-      [[ "$lock_mode" == supervisor-v2 || "$lock_mode" == supervisor-v3 ]]; then
+      [[ "$lock_mode" == supervisor-v2 || "$lock_mode" == supervisor-v3 ||
+        "$lock_mode" == supervisor-v4 || "$lock_mode" == supervisor-v5 ]]; then
     terminate_process_group "$worker_group_pid" || true
     kill -KILL "$lock_pid" 2>/dev/null || true
   fi
@@ -775,11 +1011,18 @@ command -v caffeinate >/dev/null || {
   echo "macOS caffeinate is required but was not found on PATH" >&2
   exit 127
 }
-validate_codex_exec_contract
+if [[ "$MODE" == check ||
+      "${VASIU_RUNNER_PREFLIGHT_CONTRACT:-}" != "$PREFLIGHT_CONTRACT_VERSION" ]]; then
+  validate_codex_exec_contract
+  export VASIU_RUNNER_PREFLIGHT_CONTRACT="$PREFLIGHT_CONTRACT_VERSION"
+fi
 
 if [[ "$MODE" == check ]]; then
-  printf 'runner preflight=passed codex=%s sandbox=workspace-write scratch=/private/tmp approval=never json=enabled\n' \
-    "$("$CODEX_BIN" --version 2>/dev/null | tail -n 1)"
+  printf 'runner preflight=passed codex=%s model=%s effort=%s session=ephemeral sandbox=workspace-write scratch=/private/tmp approval=never json=enabled event_cap=%s context_lines=%s progress_guard=RequestProject-Lean max_no_progress=%s\n' \
+    "$("$CODEX_BIN" --version 2>/dev/null | tail -n 1)" \
+    "$RUNNER_MODEL" "$RUNNER_REASONING_EFFORT" \
+    "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" \
+    "$MAX_NO_PROGRESS_CYCLES"
   exit 0
 fi
 

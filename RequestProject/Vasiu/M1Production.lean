@@ -19,6 +19,14 @@ import RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness
 import RequestProject.Vasiu.StandardModularM1Nondegeneracy
 import RequestProject.Vasiu.GL2AdjointFppfSurjective
 import RequestProject.Vasiu.StandardModularGoodEmbedding
+import RequestProject.Vasiu.StandardModularIntegralA1
+import RequestProject.Vasiu.StandardModularIntegralA1Presentation
+import RequestProject.Vasiu.StandardModularIntegralA1RootDatum
+import RequestProject.Vasiu.StandardModularIntegralA1WeylAction
+import RequestProject.Vasiu.StandardModularIntegralGL2BigCell
+import RequestProject.Vasiu.StandardModularIntegralGL2BruhatCover
+import RequestProject.Vasiu.StandardModularIntegralGL2BruhatSecondChart
+import RequestProject.Vasiu.StandardModularToricTargetGeometry
 import RequestProject.Vasiu.StandardModularFullLevelComplexReduction
 import RequestProject.Vasiu.StandardModularRationalHodgeStabilizer
 import RequestProject.Vasiu.StandardModularHodgePeriod
@@ -47,6 +55,19 @@ namespace M1Production
 
 /-- The represented rational group of the current modular witness. -/
 noncomputable abbrev modularGroup := ModularCurveShimura.rationalGroup
+
+/-! The represented base-change compatibility theorems below use the actual
+Hopf structures on the integral and field-valued `GL₂` coordinate algebras.
+These local instances expose those structures to this production module; they
+do not add a premise or alter any source-facing carrier. -/
+noncomputable local instance modularIntegralGL2Hopf (p : ℕ) (hp : p.Prime) :
+    HopfAlgebra (IntLocalizedAt p hp)
+      (GeneralLinearCoordinate.Coordinate (Fin 2) (IntLocalizedAt p hp)) :=
+  GeneralLinearCoordinate.hopfAlgebra (Fin 2) (IntLocalizedAt p hp)
+
+noncomputable local instance modularFieldGL2Hopf (K : Type) [Field K] :
+    HopfAlgebra K (GeneralLinearCoordinate.Coordinate (Fin 2) K) :=
+  GeneralLinearCoordinate.hopfAlgebra (Fin 2) K
 
 /-! The exact field-valued represented closure now has an object-level
 source-faithful rank-one certificate.  This is a concrete producer for the
@@ -92,6 +113,458 @@ noncomputable def modularGroupStandardModel :
     StandardModularModelIdentification modularGroup :=
   StandardModularModelIdentification.generalLinearTwo ℚ
 
+/-- The exact integral `GL₂/ℤ_(p)` model identified with the represented
+modular closure carries an honest rank-one root/coroot datum.  The datum is
+used only as a prerequisite for the still-missing SGA 3 reductivity bridge;
+this declaration does not coerce it into the legacy reductivity predicate. -/
+noncomputable def modularCoverIntegralA1Datum (p : ℕ) (hp : p.Prime) :
+    StandardModularIntegralA1.Datum (IntLocalizedAt p hp) :=
+  StandardModularIntegralA1.standardDatum (IntLocalizedAt p hp)
+
+/-! The same exact model also carries the ambient torus, opposite roots,
+closedness, weights, and generation statements needed by the integral
+source-facing presentation.  This is consumed as a prerequisite only; the
+live reductivity premise below is intentionally unchanged. -/
+noncomputable def modularCoverIntegralA1Presentation (p : ℕ) (hp : p.Prime) :
+    StandardModularIntegralA1Presentation.Presentation (IntLocalizedAt p hp) :=
+  StandardModularIntegralA1Presentation.standard (IntLocalizedAt p hp)
+
+theorem modularCoverIntegralA1Presentation_rankOne (p : ℕ) (hp : p.Prime) :
+    (modularCoverIntegralA1Presentation p hp).rankOne =
+      modularCoverIntegralA1Datum p hp := by
+  rfl
+
+/-- The exact integral big cell of the production `GL₂/ℤ_(p)` model.  Its
+coordinate algebra is the principal open at the upper-left matrix entry, and
+the equivalence is induced by the represented multiplication morphism
+`U⁻ × T² × U⁺ → GL₂`.  This closes the big-cell prerequisite without claiming
+the still-missing independent reductivity bridge. -/
+noncomputable def modularCoverIntegralA1BigCellAlgEquiv
+    (p : ℕ) (hp : p.Prime) :
+    StandardModularIntegralGL2BigCell.L (IntLocalizedAt p hp) ≃ₐ[
+      IntLocalizedAt p hp]
+      StandardModularIntegralGL2BigCell.BC (IntLocalizedAt p hp) :=
+  StandardModularIntegralGL2BigCell.bigCellAlgEquiv (IntLocalizedAt p hp)
+
+/-- On the unlocalized coordinate algebra, the production big-cell
+equivalence is literally the existing represented big-cell pullback. -/
+@[simp] theorem modularCoverIntegralA1BigCellAlgEquiv_algebraMap
+    (p : ℕ) (hp : p.Prime)
+    (x : GeneralLinearCoordinate.Coordinate
+      (Fin 2) (IntLocalizedAt p hp)) :
+    modularCoverIntegralA1BigCellAlgEquiv p hp
+        (algebraMap
+          (GeneralLinearCoordinate.Coordinate (Fin 2) (IntLocalizedAt p hp))
+          (Localization.Away
+            (GeneralLinearCoordinate.entry (Fin 2) (IntLocalizedAt p hp) 0 0)) x) =
+      GL2SplitReductive.bigCellPullback (R := IntLocalizedAt p hp) x := by
+  exact StandardModularIntegralGL2BigCell.bigCellAlgEquiv_algebraMap
+    (IntLocalizedAt p hp) x
+
+/-- The principal opens at the upper-left and lower-left matrix coordinates
+cover the exact production `GL₂/Z_(p)` model.  This is the global
+Bruhat-cover input complementing the first big-cell equivalence; it does not
+itself assert reductivity. -/
+theorem modularCoverIntegralA1BruhatCover_span_eq_top
+    (p : ℕ) (hp : p.Prime) :
+    Ideal.span
+        ({StandardModularIntegralGL2BigCell.upperLeft
+            (IntLocalizedAt p hp),
+          GeneralLinearCoordinate.entry (Fin 2) (IntLocalizedAt p hp) 1 0} :
+          Set (GeneralLinearCoordinate.Coordinate
+            (Fin 2) (IntLocalizedAt p hp))) = ⊤ := by
+  exact
+    StandardModularIntegralGL2BruhatCover.upperLeft_lowerLeft_span_eq_top
+      (IntLocalizedAt p hp)
+
+/-- The actual root-built Weyl translation on the production integral
+`GL₂/Z_(p)` coordinate algebra.  It identifies the upper-left coordinate
+of the checked first big cell with the lower-left coordinate defining the
+second Bruhat chart. -/
+noncomputable def modularCoverIntegralA1WeylLeftTranslationEquiv
+    (p : ℕ) (hp : p.Prime) :
+    GeneralLinearCoordinate.Coordinate (Fin 2) (IntLocalizedAt p hp) ≃ₐ[
+      IntLocalizedAt p hp]
+      GeneralLinearCoordinate.Coordinate (Fin 2) (IntLocalizedAt p hp) :=
+  StandardModularIntegralGL2BruhatSecondChart.weylLeftTranslationEquiv
+    (IntLocalizedAt p hp)
+
+/-- At the exact production base, the Weyl translation sends `a` exactly to
+`c`. -/
+theorem modularCoverIntegralA1WeylLeftTranslationEquiv_upperLeft
+    (p : ℕ) (hp : p.Prime) :
+    modularCoverIntegralA1WeylLeftTranslationEquiv p hp
+        (StandardModularIntegralGL2BigCell.upperLeft
+          (IntLocalizedAt p hp)) =
+      GeneralLinearCoordinate.entry (Fin 2) (IntLocalizedAt p hp) 1 0 := by
+  exact
+    StandardModularIntegralGL2BruhatSecondChart.weylLeftTranslationEquiv_upperLeft
+      (IntLocalizedAt p hp)
+
+/-- The second integral big-cell chart at the exact production model.  This
+is the existing `D(a)` chart transported to `D(c)` by the actual root-built
+Weyl translation. -/
+noncomputable def modularCoverIntegralA1SecondBigCellAlgEquiv
+    (p : ℕ) (hp : p.Prime) :
+    Localization.Away
+        (GeneralLinearCoordinate.entry (Fin 2) (IntLocalizedAt p hp) 1 0) ≃ₐ[
+      IntLocalizedAt p hp]
+      StandardModularIntegralGL2BigCell.BC (IntLocalizedAt p hp) :=
+  StandardModularIntegralGL2BruhatSecondChart.secondBigCellAlgEquiv
+    (IntLocalizedAt p hp)
+
+/-- On the exact production coordinate algebra, the second chart pullback is
+the checked first big-cell pullback precomposed with inverse actual Weyl
+translation. -/
+@[simp] theorem modularCoverIntegralA1SecondBigCellAlgEquiv_algebraMap
+    (p : ℕ) (hp : p.Prime)
+    (x : GeneralLinearCoordinate.Coordinate
+      (Fin 2) (IntLocalizedAt p hp)) :
+    modularCoverIntegralA1SecondBigCellAlgEquiv p hp
+        (algebraMap
+          (GeneralLinearCoordinate.Coordinate
+            (Fin 2) (IntLocalizedAt p hp))
+          (Localization.Away
+            (GeneralLinearCoordinate.entry
+              (Fin 2) (IntLocalizedAt p hp) 1 0)) x) =
+      GL2SplitReductive.bigCellPullback (R := IntLocalizedAt p hp)
+        ((modularCoverIntegralA1WeylLeftTranslationEquiv p hp).symm x) := by
+  exact
+    StandardModularIntegralGL2BruhatSecondChart.secondBigCellAlgEquiv_algebraMap
+      (IntLocalizedAt p hp) x
+
+/-- The exact production coroot cocharacter `t ↦ (t,t⁻¹)` inside the
+represented rank-two diagonal torus over `Z_(p)`. -/
+noncomputable def modularCoverIntegralA1CorootCocharacter
+    (p : ℕ) (hp : p.Prime) :
+    AffineGroupHopf.Hom
+      (AffineGroupHopf.multiplicativeGroup (IntLocalizedAt p hp))
+      (splitTorus (IntLocalizedAt p hp) 2) :=
+  StandardModularIntegralA1RootDatum.standardCorootCocharacter
+    (IntLocalizedAt p hp)
+
+/-- At the exact production index, the coroot cocharacter is a represented
+closed immersion. -/
+theorem modularCoverIntegralA1CorootCocharacter_surjective
+    (p : ℕ) (hp : p.Prime) :
+    Function.Surjective
+      (modularCoverIntegralA1CorootCocharacter p hp) := by
+  exact
+    StandardModularIntegralA1RootDatum.standardCorootCocharacter_surjective
+      (IntLocalizedAt p hp)
+
+/-- The exact character-lattice formula for the production coroot. -/
+theorem modularCoverIntegralA1CorootCocharacter_torusCharacter
+    (p : ℕ) (hp : p.Prime) (α : Fin 2 → ℤ) :
+    modularCoverIntegralA1CorootCocharacter p hp
+        (torusCharacter (IntLocalizedAt p hp) 2 α) =
+      LaurentPolynomial.T (α 0 - α 1) := by
+  exact
+    StandardModularIntegralA1RootDatum.standardCorootCocharacter_torusCharacter
+      (IntLocalizedAt p hp) α
+
+/-- The reduced type-`A₁` root datum on the exact character and
+cocharacter lattices used by the production diagonal torus. -/
+noncomputable def modularCoverIntegralA1RootDatum
+    (_p : ℕ) (_hp : _p.Prime) :
+    RootDatum (Fin 2)
+      StandardModularIntegralA1RootDatum.CharacterLattice
+      StandardModularIntegralA1RootDatum.CocharacterLattice :=
+  StandardModularIntegralA1RootDatum.standardRootDatum
+
+/-- The exact production root datum is reduced. -/
+theorem modularCoverIntegralA1RootDatum_isReduced
+    (p : ℕ) (hp : p.Prime) :
+    (modularCoverIntegralA1RootDatum p hp).IsReduced := by
+  change StandardModularIntegralA1RootDatum.standardRootDatum.IsReduced
+  infer_instance
+
+/-- The positive root and positive coroot in the exact production datum pair
+to `2`. -/
+theorem modularCoverIntegralA1RootDatum_positive_pairing
+    (p : ℕ) (hp : p.Prime) :
+    (modularCoverIntegralA1RootDatum p hp).toLinearMap
+        ((modularCoverIntegralA1RootDatum p hp).root 0)
+      ((modularCoverIntegralA1RootDatum p hp).coroot 0) = 2 := by
+  exact StandardModularIntegralA1RootDatum.positiveRoot_coroot_pairing
+
+/-- On the entire production character lattice, the positive-root reflection
+is the coordinate transposition realized by the standard Weyl element. -/
+theorem modularCoverIntegralA1RootDatum_reflection_zero_apply
+    (p : ℕ) (hp : p.Prime)
+    (x : StandardModularIntegralA1RootDatum.CharacterLattice) :
+    (modularCoverIntegralA1RootDatum p hp).reflection 0 x =
+      StandardModularIntegralA1WeylAction.swapCoordinates x := by
+  exact
+    StandardModularIntegralA1WeylAction.standardRootDatum_reflection_zero_apply x
+
+/-- On the entire production cocharacter lattice, the positive-root
+coreflection is the same coordinate transposition. -/
+theorem modularCoverIntegralA1RootDatum_coreflection_zero_apply
+    (p : ℕ) (hp : p.Prime)
+    (x : StandardModularIntegralA1RootDatum.CocharacterLattice) :
+    (modularCoverIntegralA1RootDatum p hp).coreflection 0 x =
+      StandardModularIntegralA1WeylAction.swapCoordinates x := by
+  exact
+    StandardModularIntegralA1WeylAction.standardRootDatum_coreflection_zero_apply x
+
+/-- The contravariant character formula for the Weyl action on actual points
+of the represented production diagonal torus. -/
+theorem modularCoverIntegralA1Weyl_reflects_torusCharacter
+    (p : ℕ) (hp : p.Prime)
+    {A : Type} [CommRing A] [Algebra (IntLocalizedAt p hp) A]
+    (a b : Aˣ)
+    (x : StandardModularIntegralA1RootDatum.CharacterLattice) :
+    StandardModularIntegralA1WeylAction.rankTwoTorusPoint
+        (IntLocalizedAt p hp) b a
+        (torusCharacter (IntLocalizedAt p hp) 2 x) =
+      StandardModularIntegralA1WeylAction.rankTwoTorusPoint
+        (IntLocalizedAt p hp) a b
+        (torusCharacter (IntLocalizedAt p hp) 2
+          ((modularCoverIntegralA1RootDatum p hp).reflection 0 x)) := by
+  exact
+    StandardModularIntegralA1WeylAction.rankTwoTorusPoint_reflection_torusCharacter
+      (IntLocalizedAt p hp) a b x
+
+/-- At the exact production base, conjugation by the actual represented
+root-built Weyl point realizes the Mathlib root-datum coreflection on every
+cocharacter of the diagonal torus. -/
+theorem modularCoverIntegralA1RootBuiltWeyl_conjugates_diagonalCocharacter
+    (p : ℕ) (hp : p.Prime)
+    {A : Type} [CommRing A] [Algebra (IntLocalizedAt p hp) A]
+    (x : StandardModularIntegralA1RootDatum.CocharacterLattice) (t : Aˣ) :
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPoint
+          (IntLocalizedAt p hp) (A := A) *
+        StandardModularIntegralA1WeylAction.diagonalCocharacterPoint
+          (IntLocalizedAt p hp) x t *
+        (StandardModularIntegralA1WeylAction.rootBuiltWeylPoint
+          (IntLocalizedAt p hp) (A := A))⁻¹ =
+      StandardModularIntegralA1WeylAction.diagonalCocharacterPoint
+        (IntLocalizedAt p hp)
+        ((modularCoverIntegralA1RootDatum p hp).coreflection 0 x) t := by
+  exact
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPoint_conjugates_diagonalCocharacter
+      (IntLocalizedAt p hp) x t
+
+/-- At the exact production base, conjugation by the actual root-built Weyl
+point sends every point of the represented positive root subgroup to the
+corresponding point of the negative root subgroup. -/
+theorem modularCoverIntegralA1RootBuiltWeyl_conjugates_upperRoot
+    (p : ℕ) (hp : p.Prime)
+    {A : Type} [CommRing A] [Algebra (IntLocalizedAt p hp) A]
+    (x : A) :
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPoint
+          (IntLocalizedAt p hp) (A := A) *
+        StandardModularIntegralA1.upperImagePoint
+          (IntLocalizedAt p hp) x *
+        (StandardModularIntegralA1WeylAction.rootBuiltWeylPoint
+          (IntLocalizedAt p hp) (A := A))⁻¹ =
+      StandardModularIntegralA1.lowerImagePoint
+        (IntLocalizedAt p hp) (-x) := by
+  exact
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPoint_conjugates_upperRoot
+      (IntLocalizedAt p hp) x
+
+/-- At the exact production base, conjugation by the actual root-built Weyl
+point sends every point of the represented negative root subgroup to the
+corresponding point of the positive root subgroup. -/
+theorem modularCoverIntegralA1RootBuiltWeyl_conjugates_lowerRoot
+    (p : ℕ) (hp : p.Prime)
+    {A : Type} [CommRing A] [Algebra (IntLocalizedAt p hp) A]
+    (x : A) :
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPoint
+          (IntLocalizedAt p hp) (A := A) *
+        StandardModularIntegralA1.lowerImagePoint
+          (IntLocalizedAt p hp) x *
+        (StandardModularIntegralA1WeylAction.rootBuiltWeylPoint
+          (IntLocalizedAt p hp) (A := A))⁻¹ =
+      StandardModularIntegralA1.upperImagePoint
+        (IntLocalizedAt p hp) (-x) := by
+  exact
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPoint_conjugates_lowerRoot
+      (IntLocalizedAt p hp) x
+
+/-- The positive root in the exact production root datum is the actual
+character through which the diagonal torus acts on the represented upper
+root subgroup. -/
+theorem modularCoverIntegralA1RootDatum_root_zero_eq_upperWeight
+    (p : ℕ) (hp : p.Prime) :
+    (modularCoverIntegralA1RootDatum p hp).root 0 =
+      GL2SplitReductive.upperWeight := by
+  simpa [modularCoverIntegralA1RootDatum] using
+    StandardModularIntegralA1RootDatum.standardRootDatum_root_zero_eq_upperWeight
+
+/-- The negative root in the exact production root datum is the actual
+character through which the diagonal torus acts on the represented lower
+root subgroup. -/
+theorem modularCoverIntegralA1RootDatum_root_one_eq_lowerWeight
+    (p : ℕ) (hp : p.Prime) :
+    (modularCoverIntegralA1RootDatum p hp).root 1 =
+      GL2SplitReductive.lowerWeight := by
+  simpa [modularCoverIntegralA1RootDatum] using
+    StandardModularIntegralA1RootDatum.standardRootDatum_root_one_eq_lowerWeight
+
+/-- At the exact production index, the upper represented root subgroup has
+the positive weight supplied by the reduced lattice root datum. -/
+theorem modularCoverIntegralA1Presentation_upperRoot_weight_rootDatum
+    (p : ℕ) (hp : p.Prime) :
+    AffineGroupHopf.torusConjugationMap
+        (modularCoverIntegralA1Presentation p hp).torus
+        (modularCoverIntegralA1Presentation p hp).upperRoot =
+      AffineGroupHopf.rootWeightMap
+        ((modularCoverIntegralA1RootDatum p hp).root 0)
+        (modularCoverIntegralA1Presentation p hp).upperRoot := by
+  simpa [modularCoverIntegralA1RootDatum] using
+    (StandardModularIntegralA1RootDatum.presentation_upperRoot_weight_rootDatum
+      (IntLocalizedAt p hp)
+      (modularCoverIntegralA1Presentation p hp))
+
+/-- At the exact production index, the lower represented root subgroup has
+the negative weight supplied by the reduced lattice root datum. -/
+theorem modularCoverIntegralA1Presentation_lowerRoot_weight_rootDatum
+    (p : ℕ) (hp : p.Prime) :
+    AffineGroupHopf.torusConjugationMap
+        (modularCoverIntegralA1Presentation p hp).torus
+        (modularCoverIntegralA1Presentation p hp).lowerRoot =
+      AffineGroupHopf.rootWeightMap
+        ((modularCoverIntegralA1RootDatum p hp).root 1)
+        (modularCoverIntegralA1Presentation p hp).lowerRoot := by
+  simpa [modularCoverIntegralA1RootDatum] using
+    (StandardModularIntegralA1RootDatum.presentation_lowerRoot_weight_rootDatum
+      (IntLocalizedAt p hp)
+      (modularCoverIntegralA1Presentation p hp))
+
+/-- At the exact production index, evaluation on the represented positive
+coroot agrees with the perfect pairing in the reduced lattice root datum. -/
+theorem modularCoverIntegralA1CorootCocharacter_torusCharacter_eq_pairing
+    (p : ℕ) (hp : p.Prime)
+    (α : StandardModularIntegralA1RootDatum.CharacterLattice) :
+    modularCoverIntegralA1CorootCocharacter p hp
+        (torusCharacter (IntLocalizedAt p hp) 2 α) =
+      LaurentPolynomial.T
+        ((modularCoverIntegralA1RootDatum p hp).toLinearMap α
+          ((modularCoverIntegralA1RootDatum p hp).coroot 0)) := by
+  exact
+    StandardModularIntegralA1RootDatum.standardCorootCocharacter_torusCharacter_eq_pairing
+      (IntLocalizedAt p hp) α
+
+/-- The rank-one coroot stored in the actual production presentation is the
+literal composite of the production cocharacter with that presentation's
+ambient diagonal torus. -/
+theorem modularCoverIntegralA1Presentation_coroot_factors_through_torus
+    (p : ℕ) (hp : p.Prime) :
+    AffineGroupHopf.Hom.comp
+        (modularCoverIntegralA1Presentation p hp).torus
+        (modularCoverIntegralA1CorootCocharacter p hp) =
+      (modularCoverIntegralA1Presentation p hp).rankOne.coroot := by
+  change AffineGroupHopf.Hom.comp
+      (GL2SplitReductive.diagonalTorus (R := IntLocalizedAt p hp))
+      (StandardModularIntegralA1RootDatum.standardCorootCocharacter
+        (IntLocalizedAt p hp)) =
+    StandardModularIntegralA1.coroot (IntLocalizedAt p hp)
+  exact
+    StandardModularIntegralA1RootDatum.diagonalTorus_comp_standardCorootCocharacter
+      (IntLocalizedAt p hp)
+
+/-- The production integral datum has the same coroot after passage to any
+field coefficient algebra, at the exact `p`-local indices used by M1. -/
+theorem modularCoverIntegralA1Datum_coroot_baseChange
+    (p : ℕ) (hp : p.Prime)
+    (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
+    AffineGroupHopf.Hom.comp
+        (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+          (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+        (AffineGroupHopf.Hom.comp
+          (AffineGroupHopf.Hom.baseChange K
+            (modularCoverIntegralA1Datum p hp).coroot)
+          (multiplicativeGroupBaseChangeEquiv
+            (IntLocalizedAt p hp) K).toBialgHom) =
+      StandardModularIntegralA1.coroot K := by
+  change AffineGroupHopf.Hom.comp
+      (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+        (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+      (AffineGroupHopf.Hom.comp
+        (AffineGroupHopf.Hom.baseChange K
+          (StandardModularIntegralA1.coroot (IntLocalizedAt p hp)))
+        (multiplicativeGroupBaseChangeEquiv
+          (IntLocalizedAt p hp) K).toBialgHom) =
+    StandardModularIntegralA1.coroot K
+  exact StandardModularIntegralA1.coroot_baseChange_to_standard
+    (R := IntLocalizedAt p hp) K
+
+theorem modularCoverIntegralA1Presentation_upperRoot_baseChange
+    (p : ℕ) (hp : p.Prime)
+    (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
+    AffineGroupHopf.Hom.comp
+        (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+          (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+        (AffineGroupHopf.Hom.comp
+          (AffineGroupHopf.Hom.baseChange K
+            (modularCoverIntegralA1Presentation p hp).upperRoot)
+          (additiveGroupBaseChangeEquiv
+            (IntLocalizedAt p hp) K).toBialgHom) =
+      GL2SplitReductive.upperRoot (R := K) := by
+  change AffineGroupHopf.Hom.comp
+      (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+        (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+      (AffineGroupHopf.Hom.comp
+        (AffineGroupHopf.Hom.baseChange K
+          (GL2SplitReductive.upperRoot
+            (R := IntLocalizedAt p hp)))
+        (additiveGroupBaseChangeEquiv
+          (IntLocalizedAt p hp) K).toBialgHom) =
+    GL2SplitReductive.upperRoot (R := K)
+  exact StandardModularIntegralA1Presentation.upperRoot_baseChange_to_standard
+    (R := IntLocalizedAt p hp) K
+
+theorem modularCoverIntegralA1Presentation_lowerRoot_baseChange
+    (p : ℕ) (hp : p.Prime)
+    (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
+    AffineGroupHopf.Hom.comp
+        (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+          (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+        (AffineGroupHopf.Hom.comp
+          (AffineGroupHopf.Hom.baseChange K
+            (modularCoverIntegralA1Presentation p hp).lowerRoot)
+          (additiveGroupBaseChangeEquiv
+            (IntLocalizedAt p hp) K).toBialgHom) =
+      GL2SplitReductive.lowerRoot (R := K) := by
+  change AffineGroupHopf.Hom.comp
+      (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+        (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+      (AffineGroupHopf.Hom.comp
+        (AffineGroupHopf.Hom.baseChange K
+          (GL2SplitReductive.lowerRoot
+            (R := IntLocalizedAt p hp)))
+        (additiveGroupBaseChangeEquiv
+          (IntLocalizedAt p hp) K).toBialgHom) =
+    GL2SplitReductive.lowerRoot (R := K)
+  exact StandardModularIntegralA1Presentation.lowerRoot_baseChange_to_standard
+    (R := IntLocalizedAt p hp) K
+
+theorem modularCoverIntegralA1Presentation_torus_baseChange
+    (p : ℕ) (hp : p.Prime)
+    (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] :
+    AffineGroupHopf.Hom.comp
+        (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+          (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+        (AffineGroupHopf.Hom.comp
+          (AffineGroupHopf.Hom.baseChange K
+            (modularCoverIntegralA1Presentation p hp).torus)
+          (splitTorusBaseChangeEquiv (IntLocalizedAt p hp) K 2).toBialgHom) =
+      GL2SplitReductive.diagonalTorus (R := K) := by
+  change AffineGroupHopf.Hom.comp
+      (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+        (Fin 2) (IntLocalizedAt p hp) K).symm.toBialgHom
+      (AffineGroupHopf.Hom.comp
+        (AffineGroupHopf.Hom.baseChange K
+          (GL2SplitReductive.diagonalTorus
+            (R := IntLocalizedAt p hp)))
+        (splitTorusBaseChangeEquiv (IntLocalizedAt p hp) K 2).toBialgHom) =
+    GL2SplitReductive.diagonalTorus (R := K)
+  exact StandardModularIntegralA1Presentation.diagonalTorus_baseChange_to_standard
+    (R := IntLocalizedAt p hp) K
+
 /-- The standard modular cover model over `Z_(p)`, constructed without the
 legacy reductivity predicate. -/
 noncomputable def modularCoverIntegralModel (p : ℕ) (hp : p.Prime) :
@@ -103,6 +576,16 @@ constructed without the legacy reductivity predicate. -/
 noncomputable def modularTargetIntegralModel (p : ℕ) (hp : p.Prime) :
     FixedStandardIntegralModelAtP p hp ModularCurveToricTarget.group :=
   FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative p hp
+
+/- The exact target model used by production is smooth on its represented
+   coordinate algebra.  This is the geometric prerequisite supplied by the
+   fixed `GL₂ × Gₘ` construction; it does not close the separate reductivity,
+   unramifiedness, or hyperspecial gates. -/
+theorem modularTargetIntegralModel_isSmooth
+    (p : ℕ) (hp : p.Prime) :
+    (modularTargetIntegralModel p hp).model.IsSmooth := by
+  simpa [modularTargetIntegralModel] using
+    standardToricTargetModel_isSmooth p hp
 
 /-- The actual cover level `GL_2(Z_p) <= GL_2(Q_p)`. -/
 noncomputable def modularCoverPAdicLevel (p : ℕ) [Fact p.Prime] :

@@ -31,6 +31,9 @@ The modular branch now also contains:
 - fixed integral models for `GL2`, `GL2 x G_m`, and represented `PGL2`;
 - exact fixed-model coordinate identifications, direct flatness proofs, and
   actual generic-fibre equivalences for those models;
+- smoothness of the exact fixed `GL2 x G_m` target model, proved from the
+  Laurent-polynomial localization presentation and the represented direct
+  product, and consumed by `M1Production`;
 - the actual scheme-theoretic image and integral schematic closure of the
   rank-two modular symplectic embedding, with zero defining Hopf ideal and an
   explicit bialgebra equivalence to fixed `GL2/Z_(p)`;
@@ -71,6 +74,30 @@ The modular branch now also contains:
   integral closure, proved from smoothness, connected fibres, and complete
   split root data after every field base change; this is deliberately not
   claimed to be an independent SGA 3 reductivity theorem;
+- the actual integral cocharacter `t ↦ (t,t⁻¹)` into the represented diagonal
+  torus, with character formula `(a,b) ↦ T^(a-b)`, surjective coordinate map,
+  and literal composite equal to the existing integral `GL₂` coroot; these
+  facts are consumed at the exact `IntLocalizedAt p hp` production indices
+  and do not claim reductivity;
+- the reduced Mathlib type-`A1` root datum on the actual character and
+  cocharacter lattices `Fin 2 → ℤ`, with perfect dot pairing, roots and
+  coroots `±(e₀-e₁)`, pairing `2`, reflection stability, and reducedness;
+  its positive-coroot pairing is identified with the represented character
+  evaluation and consumed at the exact production indices;
+- the integral principal-open big-cell equivalence for the actual represented
+  `GL₂` coordinate algebra, with forward map induced by the existing
+  represented big-cell pullback and an explicit inverse on the lower, torus,
+  and upper factors; both composites are proved and the exact
+  `IntLocalizedAt p hp` specialization is consumed by `M1Production`;
+- the exact two-principal-open cover of that integral model: its upper-left
+  and lower-left universal coordinates generate the unit ideal by the
+  determinant identity, so `D(a) ∪ D(c)` covers represented `GL₂`;
+  `M1Production` consumes this at the exact `IntLocalizedAt p hp` indices;
+- the actual root-built Weyl left translation on represented integral `GL₂`,
+  proved on all four universal coordinates and on every algebra-valued point;
+  it sends `a` exactly to `c`, induces the localization equivalence
+  `D(a) ≃ D(c)`, and transports the checked big-cell equivalence to the
+  second chart, consumed by `M1Production` at `IntLocalizedAt p hp`;
 - removal of the malformed universal Va3 6.5.1.1(b) premise whose
   caller-selected closed subgroup was not the actual derived subgroup;
 - the rational affine `j`-line, its Galois-equivariant complex points, and
@@ -165,9 +192,12 @@ not silently redefined to mean SGA 3 reductivity.
 ## Unresolved Semantics And Mathematics
 
 - The exact represented modular closure satisfies
-  `HasCompleteSplitA1Presentation`.  A theorem connecting that presentation to
-  genuine reductivity is missing, so `reductiveZariskiClosureAtP`, arbitrary
-  `GoodEmbeddingBoundary`, and caller-supplied Corollary 5.8.6 remain live.
+  `HasCompleteSplitA1Presentation`, and its integral principal-open big-cell
+  equivalence, actual Weyl-translated second chart, two-open cover, and reduced
+  root datum are proved.  A theorem connecting the resulting two-chart
+  Bruhat atlas and root presentation to genuine reductivity is missing, so
+  `reductiveZariskiClosureAtP`, arbitrary `GoodEmbeddingBoundary`, and
+  caller-supplied Corollary 5.8.6 remain live.
 - The fixed `GL2`, represented `PGL2`, and `GL2 x G_m` integral models are flat
   with the correct generic fibres, but genuine unramifiedness and equality of
   the named `Q_p` subgroups with hyperspecial integral points are unproved.
@@ -216,12 +246,18 @@ as conditional on that source step.
 
 ## Active Decision
 
-The shortest live edge is Gate 3B: connect the exact
-`HasCompleteSplitA1Presentation` theorem to a genuine reductive-group-scheme
-theorem at the represented `GL2/Z_(p)` closure.  Then certify the fixed
-represented `PGL2` and `GL2 x G_m` models as genuinely unramified and identify
-their named `Q_p` levels as hyperspecial model integral points.  This is now
-visible in the production signature through `reductiveZariskiClosureAtP`.
+The shortest live edge is Gate 3B.  The reduced type-`A1` Mathlib `RootDatum`
+and its positive-coroot identification and the integral principal-open big
+cell are now checked and consumed, and the upper-left/lower-left principal
+opens are proved to cover the model.  The lower-left chart is now the proved
+translate of the existing big cell by the actual root-built Weyl point.
+Next connect that two-chart Bruhat atlas, the root datum, and complete split
+presentation to a genuine reductive-group-scheme theorem at the represented
+`GL2/Z_(p)` closure.  Afterward certify the fixed represented `PGL2` and
+`GL2 x G_m` models as genuinely unramified and identify their named `Q_p`
+levels as hyperspecial model integral points.  This remains visible in the
+production signature through `reductiveZariskiClosureAtP`; target smoothness
+and the root-datum package do not discharge that premise.
 
 After that, fix the actual good-embedding predicate and consume Corollary
 5.8.6 without arbitrary `E`; strengthen the canonical-model interface; and
