@@ -4601,3 +4601,57 @@ objects; state the smallest fixed Gate 3D canonical-model interface at the
 actual cover, adjoint, and target indices, beginning with the algebraic complex
 uniformization and uniqueness fields needed to rule out an arbitrary constant
 scheme.
+
+## Gate 3D intrinsic Hecke checkpoint (2026-08-31)
+
+Mathematical progress:
+
+- constructed `rightConjugateLevel K r` as the actual subgroup
+  `r⁻¹ K r` of represented `GL₂(A_f)`;
+- proved that every inclusion `K <= L` descends to the canonical map between
+  the actual modular double quotients;
+- descended right translation by every `r : GL₂(A_f)` to fixed levels and
+  constructed the genuine equivalence
+  `ComplexShimuraPoints K ≃ ComplexShimuraPoints (rightConjugateLevel K r)`;
+- proved that the fixed-level equivalence is induced by the already
+  constructed right action on the full Shimura tower;
+- proved that level projection and right translation preserve and reflect
+  `IsSpecialPoint`, and that the full-tower right action preserves and reflects
+  `IsSpecialTowerPoint`.
+
+Exact current theorem/frontier: Gate 3D remains open.  Its quotient-side Hecke
+operation is now represented and proved, but no algebraic Hecke morphism on a
+rational canonical model has been constructed.  The shortest missing
+mathematical prerequisite for the all-special-pair clause is: from every
+`J : HodgeDomain` with `IsSpecialHodgePoint J`, construct the corresponding
+rational two-dimensional CM torus, its inclusion in represented `GL₂`, the
+factorization of the Hodge morphism, and its Va3 section 2.7 reciprocity map.
+The present `ModularCurveCMSpecialPair` and `ModularCurveCMReciprocity` do this
+only for the distinguished `Q(i)` point.
+
+Failed approaches worth retaining: defining the conjugated subgroup by an
+explicit carrier and proving closure with broad group normalization made the
+otherwise small probe elaborate for several minutes.  Defining it as
+`Subgroup.map (MulAut.conj r⁻¹).toMonoidHom K` makes subgroup closure
+structural and leaves only short explicit cancellation proofs.  A bare
+Galois action transported through `ComplexUniformization.equiv` would be
+circular and is not a canonical-model theorem.
+
+Verification level:
+
+- PROBE PASSES: `/private/tmp/ModularHeckeProbe.lean` and
+  `/private/tmp/ModularHeckeSpecialProbe.lean`;
+- PRODUCTION SOURCE CHECK PASSES:
+  `RequestProject/Vasiu/ModularCurveHeckeCorrespondence.lean` and
+  `RequestProject/Vasiu/ModularCurveHeckeSpecialPoints.lean`;
+- MODULE BUILD / OLEAN REFRESH PASSES for
+  `RequestProject.Vasiu.ModularCurveHeckeCorrespondence`;
+- no downstream M1 rebuild, repository-wide build, retired audit, completion
+  marker, or user-needed marker was used.
+
+Exact next mathematical action: generalize the standard CM special-pair
+construction from `rationalImaginaryPoint` to an arbitrary witness of
+`IsSpecialHodgePoint J`.  Begin in a probe by defining the rational centralizer
+closed subgroup of the noncentral commuting matrix and prove that its real
+base change contains the Hodge morphism; do not add an all-special-pair source
+field until that actual torus construction exists.

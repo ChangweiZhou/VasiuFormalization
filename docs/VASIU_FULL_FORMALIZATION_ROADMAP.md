@@ -482,6 +482,15 @@ different test class or ignore the supplied group, datum, and level.
 Exit: the exact external theorem boundary is strong enough to rule out an
 arbitrary same-cardinality scheme or a weakened smooth-only test class.
 
+Current prerequisite evidence: `ModularCurveHeckeCorrespondence` constructs
+the actual level projections and the finite-adelic right-translation
+equivalence `Sh_K(C) ≃ Sh_{r⁻¹Kr}(C)`, with compatibility with the full
+Shimura tower.  `ModularCurveHeckeSpecialPoints` proves that level projection
+and right translation preserve and reflect the represented special locus.
+These are the intrinsic quotient-side Hecke operations required by the
+interface; they do not yet supply algebraic Hecke correspondences on a
+rational scheme or reciprocity for every special pair.
+
 ### Gate 3E - Actual Modular Generic Canonical Models
 
 **Status: supporting full-level mathematics in progress; production model not

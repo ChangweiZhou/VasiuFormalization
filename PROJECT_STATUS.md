@@ -253,6 +253,16 @@ useful auxiliary mathematics, but their coarse level is not the base of the
 finite-etale production tower.  Reciprocity at the standard `Q(i)` point is
 not a replacement for reciprocity at all relevant special pairs.
 
+The first intrinsic Hecke prerequisite for Gate 3D is now proved.
+`ModularCurveHeckeCorrespondence` descends level inclusions and finite-adelic
+right translation to the actual modular double quotient and packages right
+translation as an equivalence with the conjugate level.  Its fixed-level map
+is proved to be the projection of the existing full-tower action.
+`ModularCurveHeckeSpecialPoints` proves that these operations preserve and
+reflect the represented special-point condition.  No scheme-level Hecke map,
+canonical model, or reciprocity theorem is inferred from these point-level
+facts.
+
 The first full-level lattice sub-obligation is now proved: the actual
 `rationalAdelicLattice g` has an extended rational basis, an actual
 `q : GL₂(ℚ)`, and integral entries for the genuine adelic product `g⁻¹q`.

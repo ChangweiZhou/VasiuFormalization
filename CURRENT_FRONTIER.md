@@ -312,6 +312,17 @@ The critical chain is:
 6. prove nontriviality of the resulting transfer and invoke
    `modularHonestM1Witness` and `actualTargetMSpine`.
 
+The quotient-side Hecke part of item 1 has begun on actual objects:
+`rightTranslateLevelEquiv` identifies the level-`K` quotient with the quotient
+at `r⁻¹ K r`, `rightTranslateLevel_towerToLevel` proves that this is induced
+from the full-tower action, and the three special-locus theorems prove Hecke
+stability of the actual rank-two CM criterion.  The highest-leverage missing
+prerequisite is no longer the quotient action itself.  It is the construction,
+for every represented special Hodge point, of its rational CM torus and
+special-pair reciprocity datum.  The current `Q(i)` construction supplies only
+one point and therefore cannot discharge the all-special-pair canonical-model
+condition.
+
 The open-and-closed conclusion in `V` is currently a source field. The public
 endpoint must remain explicitly conditional until Va3 Remark 3.2.15 is proved
 at the constructed objects.
