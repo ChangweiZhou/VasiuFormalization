@@ -36,8 +36,8 @@ fi
 
 prompt_seen=0
 probe_workflow_seen=0
-semantic_gate_contract_seen=0
-legacy_reductivity_ban_seen=0
+roadmap_contract_seen=0
+stale_gate_policy_seen=0
 performance_contract_seen=0
 prompt_argument=''
 output_last_message_file=''
@@ -98,20 +98,20 @@ for argument in "$@"; do
             "$argument" == *'.codex-runs/probes'* ]]; then
         probe_workflow_seen=1
       fi
-      if [[ "$argument" == *'an omitted semantic requirement cannot be detected from a production signature alone'* &&
-            "$argument" == *'exact integral PGL2 fppf quotient mathematics'* &&
-            "$argument" == *'unramifiedness at p'* &&
-            "$argument" == *'These certificates are modular-path outputs'* &&
+      if [[ "$argument" == *'The roadmap Immediate Mathematical Action in the handoff is the only stage-specific supervisor policy'* &&
+            "$argument" == *'TASK_STATE supplies continuity but never overrides roadmap order'* &&
+            "$argument" == *'The next cycle will load that new action automatically'* &&
+            "$argument" == *'Never edit this runner to advance a gate or stage'* &&
             "$argument" == *'source delta is only a supervisor liveness signal'* ]]; then
-        semantic_gate_contract_seen=1
+        roadmap_contract_seen=1
       fi
-      if [[ "$argument" == *'AffineGroupHopf.IsReductive'* &&
-            "$argument" == *'AffineGroupHopf.SplitReductiveDatum'* &&
-            "$argument" == *'GL2SplitReductive.isReductive'* &&
-            "$argument" == *'categorically forbidden as evidence for genuine reductivity'* &&
-            "$argument" == *'never wire it into M1Production as a reductivity certificate'* &&
-            "$argument" == *'preserving the valid PGL2 fppf, injectivity, and closed-subgroup generation lemmas'* ]]; then
-        legacy_reductivity_ban_seen=1
+      if [[ "$argument" == *'While Gate 3B is open'* ||
+            "$argument" == *'exact integral PGL2 fppf quotient mathematics'* ||
+            "$argument" == *'AffineGroupHopf.IsReductive'* ||
+            "$argument" == *'GL2SplitReductive.isReductive'* ||
+            "$argument" =~ Gate[[:space:]][0-9]+[A-Z]?[[:space:]]- ||
+            "$argument" =~ Stage[[:space:]][0-9]+[[:space:]]- ]]; then
+        stale_gate_policy_seen=1
       fi
       if [[ "$argument" == *'no more than six shell discovery commands total'* &&
             "$argument" == *'cap every search or file read at 80 output lines'* &&
@@ -132,12 +132,12 @@ if ((prompt_seen == 1 && probe_workflow_seen == 0)); then
   printf 'error: unattended runner probe-edit workflow is incomplete\n' >&2
   exit 2
 fi
-if ((prompt_seen == 1 && semantic_gate_contract_seen == 0)); then
-  printf 'error: unattended runner semantic gate contract is incomplete\n' >&2
+if ((prompt_seen == 1 && roadmap_contract_seen == 0)); then
+  printf 'error: unattended runner roadmap-selection contract is incomplete\n' >&2
   exit 2
 fi
-if ((prompt_seen == 1 && legacy_reductivity_ban_seen == 0)); then
-  printf 'error: unattended runner legacy reductivity ban is incomplete\n' >&2
+if ((prompt_seen == 1 && stale_gate_policy_seen == 1)); then
+  printf 'error: unattended runner still contains gate-specific policy\n' >&2
   exit 2
 fi
 if ((prompt_seen == 1 && performance_contract_seen == 0)); then
@@ -302,12 +302,21 @@ run_public_once_case() {
 run_bounded_context_case() {
   local state_dir="$TEST_ROOT/state-bounded-context"
   local task_state_file="$TEST_ROOT/bounded-TASK_STATE.md"
+  local roadmap_file="$TEST_ROOT/bounded-roadmap.md"
   local context_file="$state_dir/current-context.md"
   local prompt_log="$TEST_ROOT/bounded-context.prompt"
   local output_file="$TEST_ROOT/bounded-context.output"
   local line_number
 
   mkdir -p "$state_dir"
+  cat > "$roadmap_file" <<'EOF'
+# Stable bounded-context roadmap fixture
+
+## Immediate Mathematical Action
+
+fixture-active-roadmap-marker
+
+EOF
   {
     printf '# Persistent Task State\n\n'
     printf '**Updated:** fixture\n\n'
@@ -318,20 +327,39 @@ run_bounded_context_case() {
     for line_number in $(seq 1 140); do
       printf 'old-progress-%s\n' "$line_number"
     done
-    printf 'latest-progress-must-survive\n\n'
-    printf 'Exact current theorem/frontier: exact-frontier-must-survive\n\n'
+    printf 'stale-leading-progress-must-not-load\n\n'
+    printf 'Exact current theorem/frontier: stale-leading-frontier-must-not-load\n\n'
     printf 'Failed approaches worth retaining:\n'
     for line_number in $(seq 1 100); do
       printf 'old-failure-%s\n' "$line_number"
     done
-    printf 'recent-failure-must-survive\n\n'
+    printf 'stale-leading-failure-must-not-load\n\n'
     printf 'Verification level:\n'
     for line_number in $(seq 1 100); do
       printf 'old-verification-%s\n' "$line_number"
     done
+    printf 'stale-leading-verification-must-not-load\n\n'
+    printf 'Exact next mathematical action: stale-leading-action-must-not-load\n'
+    printf '## Historical cycle\nold-history-must-not-load\n'
+    printf '## Newest complete checkpoint\n\n'
+    printf 'Controlling correction: newest checkpoint wins\n\n'
+    printf 'Mathematical/API progress:\n'
+    for line_number in $(seq 1 140); do
+      printf 'new-progress-%s\n' "$line_number"
+    done
+    printf 'latest-progress-must-survive\n\n'
+    printf 'Exact current theorem/frontier: exact-frontier-must-survive\n\n'
+    printf 'Failed approaches worth retaining:\n'
+    for line_number in $(seq 1 100); do
+      printf 'new-failure-%s\n' "$line_number"
+    done
+    printf 'recent-failure-must-survive\n\n'
+    printf 'Verification level:\n'
+    for line_number in $(seq 1 100); do
+      printf 'new-verification-%s\n' "$line_number"
+    done
     printf 'latest-verification-must-survive\n\n'
     printf 'Exact next mathematical action: exact-next-action-must-survive\n'
-    printf '## Historical cycle\nold-history-must-not-load\n'
   } > "$task_state_file"
 
   VASIU_CODEX_BIN="$FAKE_CODEX" \
@@ -339,6 +367,7 @@ run_bounded_context_case() {
   VASIU_FAKE_PROMPT_LOG="$prompt_log" \
   VASIU_RUNNER_STATE_DIR="$state_dir" \
   VASIU_RUNNER_TASK_STATE_FILE="$task_state_file" \
+  VASIU_RUNNER_ROADMAP_FILE="$roadmap_file" \
   VASIU_RUNNER_CONTEXT_FILE="$context_file" \
   VASIU_RUNNER_CONTEXT_MAX_LINES=96 \
   VASIU_RUNNER_IDLE_TIMEOUT_SECONDS=3 \
@@ -353,15 +382,45 @@ run_bounded_context_case() {
   grep -q 'recent-failure-must-survive' "$context_file"
   grep -q 'latest-verification-must-survive' "$context_file"
   grep -q 'exact-next-action-must-survive' "$context_file"
+  grep -q 'fixture-active-roadmap-marker' "$context_file"
   if grep -q '^old-progress-1$' "$context_file" || \
       grep -q '^old-failure-1$' "$context_file" || \
       grep -q '^old-verification-1$' "$context_file" || \
-      grep -q 'old-history-must-not-load' "$context_file"; then
+      grep -q 'old-history-must-not-load' "$context_file" || \
+      grep -q 'stale-leading-frontier-must-not-load' "$context_file" || \
+      grep -q 'stale-leading-action-must-not-load' "$context_file"; then
     printf 'FAIL bounded-context: stale checkpoint content leaked into handoff\n' >&2
     return 1
   fi
   grep -Fq "$context_file" "$prompt_log"
   printf 'PASS bounded-current-state-handoff\n'
+}
+
+run_roadmap_reload_case() {
+  local state_dir="$TEST_ROOT/state-roadmap-reload"
+  local roadmap_file="$TEST_ROOT/reload-roadmap.md"
+  local context_file="$state_dir/current-context.md"
+  local output_file="$TEST_ROOT/reload.output"
+
+  mkdir -p "$state_dir"
+  printf '# Roadmap\n\n## Immediate Mathematical Action\n\nroadmap-beta-marker\n' > "$roadmap_file"
+  VASIU_CODEX_BIN="$FAKE_CODEX" VASIU_FAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" VASIU_RUNNER_ROADMAP_FILE="$roadmap_file" \
+  VASIU_RUNNER_CONTEXT_FILE="$context_file" \
+    /bin/bash "$RUNNER" --once > "$output_file" 2>&1
+  grep -q 'roadmap-beta-marker' "$context_file"
+
+  printf '# Roadmap\n\n## Immediate Mathematical Action\n\nroadmap-gamma-marker\n' > "$roadmap_file"
+  VASIU_CODEX_BIN="$FAKE_CODEX" VASIU_FAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" VASIU_RUNNER_ROADMAP_FILE="$roadmap_file" \
+  VASIU_RUNNER_CONTEXT_FILE="$context_file" \
+    /bin/bash "$RUNNER" --once >> "$output_file" 2>&1
+  grep -q 'roadmap-gamma-marker' "$context_file"
+  if grep -q 'roadmap-beta-marker' "$context_file"; then
+    printf 'FAIL roadmap-reload: stale action remained in handoff\n' >&2
+    return 1
+  fi
+  printf 'PASS roadmap-action-reloads-each-cycle\n'
 }
 
 run_event_truncation_case() {
@@ -639,7 +698,8 @@ run_mathematical_stall_case() {
   grep -q 'Source-neutral stall: 2/2' "$output_file"
   grep -q 'supervisor is stopping' "$output_file"
   grep -q 'MANDATORY STALL-RECOVERY MODE' "$prompt_log"
-  grep -q 'Current Lean source outranks every status file' "$prompt_log"
+  grep -q 'TASK_STATE supplies continuity but never overrides roadmap order' \
+    "$prompt_log"
   grep -q 'BOUNDED RUNNER HANDOFF FOR THIS CYCLE' "$prompt_log"
   if grep -q 'Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, PROJECT_STATUS.md' \
       "$prompt_log"; then
@@ -939,8 +999,11 @@ run_case silent 124 2
 grep -q 'Watchdog: no Codex event' "$TEST_ROOT/silent.output"
 assert_pid_stopped silent-parent "$TEST_ROOT/silent-parent.pid"
 assert_pid_stopped silent-child "$TEST_ROOT/silent-child.pid"
+grep -q 'AffineGroupHopf.IsReductive' "$ROOT_DIR/MATH_FIRST_DIRECTIVE.md"
+grep -q 'legacy weighted-root-generation APIs' "$ROOT_DIR/MATH_FIRST_DIRECTIVE.md"
 run_public_once_case
 run_bounded_context_case
+run_roadmap_reload_case
 run_event_truncation_case
 run_single_cycle_rotation_case
 run_last_message_handoff_case

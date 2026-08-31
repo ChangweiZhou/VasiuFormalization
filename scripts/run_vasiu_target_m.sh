@@ -18,12 +18,13 @@ DEFAULT_TERMINATION_GRACE_SECONDS=10
 DEFAULT_LOG_MAX_BYTES=10485760
 DEFAULT_EVENT_MAX_CHARS=8192
 DEFAULT_CONTEXT_MAX_LINES=120
+DEFAULT_ROADMAP_MAX_LINES=96
 DEFAULT_LAST_MESSAGE_MAX_LINES=60
 DEFAULT_ECHO_EVENTS=0
 DEFAULT_MAX_NO_PROGRESS_CYCLES=3
 DEFAULT_RUNNER_MODEL=gpt-5.6-sol
 DEFAULT_RUNNER_REASONING_EFFORT=high
-PREFLIGHT_CONTRACT_VERSION=2
+PREFLIGHT_CONTRACT_VERSION=3
 NO_PROGRESS_STATUS=75
 CONFIG_ERROR_STATUS=78
 MATHEMATICAL_STALL_STATUS=79
@@ -36,11 +37,13 @@ TERMINATION_GRACE_SECONDS="${VASIU_RUNNER_TERMINATION_GRACE_SECONDS:-$DEFAULT_TE
 LOG_MAX_BYTES="${VASIU_RUNNER_LOG_MAX_BYTES:-$DEFAULT_LOG_MAX_BYTES}"
 EVENT_MAX_CHARS="${VASIU_RUNNER_EVENT_MAX_CHARS:-$DEFAULT_EVENT_MAX_CHARS}"
 CONTEXT_MAX_LINES="${VASIU_RUNNER_CONTEXT_MAX_LINES:-$DEFAULT_CONTEXT_MAX_LINES}"
+ROADMAP_MAX_LINES="${VASIU_RUNNER_ROADMAP_MAX_LINES:-$DEFAULT_ROADMAP_MAX_LINES}"
 LAST_MESSAGE_MAX_LINES="${VASIU_RUNNER_LAST_MESSAGE_MAX_LINES:-$DEFAULT_LAST_MESSAGE_MAX_LINES}"
 ECHO_EVENTS="${VASIU_RUNNER_ECHO_EVENTS:-$DEFAULT_ECHO_EVENTS}"
 MAX_NO_PROGRESS_CYCLES="${VASIU_RUNNER_MAX_NO_PROGRESS_CYCLES:-$DEFAULT_MAX_NO_PROGRESS_CYCLES}"
 PROGRESS_ROOT="${VASIU_RUNNER_PROGRESS_ROOT:-$ROOT_DIR/RequestProject}"
 TASK_STATE_FILE="${VASIU_RUNNER_TASK_STATE_FILE:-$ROOT_DIR/TASK_STATE.md}"
+ROADMAP_FILE="${VASIU_RUNNER_ROADMAP_FILE:-$ROOT_DIR/docs/VASIU_FULL_FORMALIZATION_ROADMAP.md}"
 CONTEXT_FILE="${VASIU_RUNNER_CONTEXT_FILE:-$STATE_DIR/vasiu-target-m-current-context.md}"
 LAST_MESSAGE_FILE="${VASIU_RUNNER_LAST_MESSAGE_FILE:-$STATE_DIR/vasiu-target-m-last-successful-message.md}"
 LAKE_GUARD_SCRIPT="$ROOT_DIR/scripts/vasiu_runner_lake_guard.sh"
@@ -97,12 +100,16 @@ Environment:
   VASIU_RUNNER_CONTEXT_MAX_LINES  Maximum lines retained from named sections
                                  of the leading TASK_STATE checkpoint
                                  (default: 120).
+  VASIU_RUNNER_ROADMAP_MAX_LINES  Maximum permitted length of the complete
+                                 active roadmap section (default: 96).
   VASIU_RUNNER_LAST_MESSAGE_MAX_LINES
                                  Maximum lines retained from the previous
                                  successful cycle summary (default: 60).
   VASIU_RUNNER_ECHO_EVENTS        Echo compact JSON events to the console as
                                  well as the event log (default: 0).
   VASIU_RUNNER_TASK_STATE_FILE    TASK_STATE source for the bounded handoff.
+  VASIU_RUNNER_ROADMAP_FILE       Authoritative roadmap containing the marked
+                                 Immediate Mathematical Action section.
   VASIU_RUNNER_CONTEXT_FILE       Generated handoff path (default: runner
                                  state directory/current-context file).
   VASIU_RUNNER_LAST_MESSAGE_FILE  Last successful cycle summary used for
@@ -226,6 +233,11 @@ done
   exit 2
 }
 
+[[ "$ROADMAP_MAX_LINES" =~ ^[0-9]+$ ]] && ((ROADMAP_MAX_LINES >= 16)) || {
+  echo "roadmap line limit must be an integer of at least 16 lines" >&2
+  exit 2
+}
+
 [[ "$LAST_MESSAGE_MAX_LINES" =~ ^[0-9]+$ ]] && \
     ((LAST_MESSAGE_MAX_LINES >= 8)) || {
   echo "last-message line limit must be an integer of at least 8 lines" >&2
@@ -257,15 +269,13 @@ esac
 
 RUNNER_PROMPT='Continue the Vasiu/Moonen formalization for exactly one autonomous continuation cycle in the current project.
 
-Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, and the bounded runner handoff whose absolute path appears at the end of this prompt exactly once. The handoff contains the previous successful cycle summary when available, named sections from the leading current TASK_STATE checkpoint, a bounded dirty-file summary, and recent commit subjects. Do not reopen TASK_STATE.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, the handoff, or the full roadmap during discovery. Consult at most one specifically relevant subsection only when the live source leaves an actual ambiguity. At final checkpointing, patch only the named leading TASK_STATE fields from the handoff; never print or reread the whole checkpoint. Inspect the exact live production signatures before trusting status prose, and preserve unrelated user changes.
+Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, and the bounded runner handoff whose absolute path appears at the end of this prompt exactly once. The handoff contains a roadmap execution brief selected fresh for this cycle, the previous successful cycle summary when available, named sections from the newest complete TASK_STATE checkpoint, a bounded dirty-file summary, and recent commit subjects. Do not reopen TASK_STATE.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, the handoff, or the full roadmap during discovery. Consult at most one specifically relevant source subsection only when the live code leaves an actual ambiguity. At final checkpointing, patch only the named newest TASK_STATE fields from the handoff; never print or reread the whole checkpoint. Inspect exact live production signatures before trusting status prose, and preserve unrelated user changes.
 
-Work on the shortest unresolved mathematical dependency toward Target M. Determine the current stage from the live modular M1Production signatures and source fields together with the non-negotiable semantic gates below. Current Lean source outranks every status file; the top current checkpoint in TASK_STATE.md outranks older historical cycle entries. If a named caller premise is still in the production signature, its gate remains open. If it has disappeared, do not reopen that gate because older prose or this runner once named it. Conversely, an omitted semantic requirement cannot be detected from a production signature alone and is not complete merely because no current structure records it. Construct actual represented objects and prove honest mathematics at exact dependent indices. Do not advance a stage because a helper theorem, wrapper, renamed assumption, or roadmap entry exists.
+The roadmap Immediate Mathematical Action in the handoff is the only stage-specific supervisor policy. Follow it before later roadmap work. Live Lean source remains authoritative: if source, roadmap action, and checkpoint disagree, correct the roadmap and checkpoint from exact source evidence before proceeding. TASK_STATE supplies continuity but never overrides roadmap order. Construct actual represented objects and prove honest mathematics at exact dependent indices; a helper theorem, wrapper, renamed assumption, or prose claim does not close a gate until its stated exit holds at the production consumer.
 
-While Gate 3B is open, use this binding internal order. First finish any incomplete exact integral PGL2 fppf quotient mathematics: both invariant principal-chart Laurent equivalences, faithful flatness after arbitrary base change, finite-cover descent, finite presentation, and the resulting IsFppfSurjective theorem for the actual represented GL2 -> PGL2 map. Then prove genuine reductivity for the fixed GL2 closure, represented PGL2, and GL2 x G_m models. Next construct internally, for each of those three fixed models, an indexed certificate containing genuine reductivity, smoothness, connected reductive geometric fibres, the existing generic-fibre identification, unramifiedness at p, and equality of the named Q_p subgroup with the integral points of the corresponding Z_p-model. That level equality is required for hyperspeciality. These certificates are modular-path outputs: never add them as caller parameters, Va3Lemma623SourceData fields, or fields of another aggregate input. Gate 3B closes only when production consumes the internally proved certificates for all three fixed models. Only then may Gate 3C remove the arbitrary good-embedding boundary, reductiveZariskiClosureAtP, E, and caller-supplied corollary586. Canonical-model work begins only after Gates 3B and 3C close, and Va3 source-field production begins only after every preceding gate in the live roadmap closes.
+When the current gate exit is proved and consumed, synchronize the roadmap status and Immediate Mathematical Action. The next cycle will load that new action automatically. Never edit this runner to advance a gate or stage.
 
-The declarations AffineGroupHopf.IsReductive, AffineGroupHopf.SplitReductiveDatum, and GL2SplitReductive.isReductive are legacy weighted-root-generation APIs. They are categorically forbidden as evidence for genuine reductivity, unramifiedness, hyperspeciality, or Gate 3B closure. Transporting one of these declarations along an algebra or Hopf-algebra equivalence preserves only the same weak predicate and does not strengthen it. A theorem concluding any of these legacy declarations may be retained only as honestly named supporting root-generation mathematics; never describe it as genuine reductivity, never wire it into M1Production as a reductivity certificate, and never use it to discharge reductiveZariskiClosureAtP. If the dirty working tree contains uncommitted production claims that violate this rule, the next cycle must remove those claims and misleading docstrings first while preserving the valid PGL2 fppf, injectivity, and closed-subgroup generation lemmas. That semantic repair is mandatory and is not a Gate 3B completion event.
-
-Do not spend a cycle merely rediscovering a missing API, repeating a source search, reconstructing an already recorded obstruction, or adding another obstruction-only probe. One bounded discovery pass is enough at an unchanged frontier. A probe-only or TASK_STATE-only cycle is discovery, not mathematical progress. On the next cycle, implement the first honest reusable prerequisite in a focused RequestProject module and check it, even when the complete source theorem is large. If the direct frontier genuinely cannot yet be formalized, pivot to its closest unresolved prerequisite on the same dependency path and implement that theorem; do not skip the gate or relabel a weaker result. Before reporting a successful mathematical checkpoint, name either the exact production caller premise that disappeared or the exact nearest-prerequisite theorem that now passes a focused Lean check and state how it feeds the current gate. A RequestProject Lean source delta is only a supervisor liveness signal, not evidence that a roadmap gate closed.
+Do not spend a cycle merely rediscovering a missing API, repeating a source search, reconstructing an already recorded obstruction, or adding another obstruction-only probe. One bounded discovery pass is enough at an unchanged frontier. A probe-only or TASK_STATE-only cycle is discovery, not mathematical progress. On the next cycle, implement the first honest reusable prerequisite in a focused RequestProject module and check it, even when the complete source theorem is large. If the direct frontier genuinely cannot yet be formalized, pivot to its closest unresolved prerequisite on the same dependency path and implement that theorem; do not skip the active item or relabel a weaker result. Before reporting a successful mathematical checkpoint, name either the exact production caller premise that disappeared or the exact nearest-prerequisite theorem that now passes a focused Lean check and state how it feeds the active roadmap item. A RequestProject Lean source delta is only a supervisor liveness signal, not evidence that a roadmap item closed.
 
 Use /private/tmp/*Probe.lean for risky proof exploration first, importing current .olean files. Never target /private/tmp with apply_patch. Create and edit the probe mirror under .codex-runs/probes with apply_patch, copy it to /private/tmp, and run Lean on the temporary copy. The runner also authorizes /private/tmp as an additional writable root for temporary shell operations. Use focused lake env lean checks. The runner serializes Lake invocations and reuses an identical successful check only while all RequestProject Lean sources and the checked file are unchanged. Keep exactly one Lean or Lake command in flight: wait for its tool result, never launch a competing poll, sleep, process inspection, or duplicate check, and never rerun an unchanged passing target. Refresh a named .olean only after a focused downstream Lean check actually fails because that import is missing or stale, and run at most one named lake build in the cycle. Do not run a repository-wide lake build or the retired global audit/gate subsystem. Prefer explicit rw, calc, and narrow compatibility lemmas over broad automation.
 
@@ -273,9 +283,9 @@ Keep command output narrow enough for a long autonomous run. Scope repository an
 
 Treat the following as a hard per-cycle performance budget. Before the first production edit, use no more than six shell discovery commands total; batch related rg and sed queries, and cap every search or file read at 80 output lines. After six discovery commands, stop searching and implement the nearest honest prerequisite using the evidence already collected. Do not use top, poll logs while a synchronous tool call is pending, or issue sleep-only commands. A cycle should contain one focused proof/edit/check loop and then checkpoint; do not widen it into a second independent theorem. If the exact frontier is genuinely blocked after that bounded pass, record the concrete blocker and finish instead of accumulating more tool history.
 
-Do not add sorry, admit, axioms, unsafe shortcuts, HEq context tags, theorem-shaped fake predicates, conclusion-bearing wrappers, unrelated adapters, generic refactors, global IsReductive cleanup, premature Crystalline/R3 work, or D_n^H work before the M1 exit. Flatness is not reductivity. A trusted imported theorem is usable only when its conclusion honestly matches the actual represented object; never turn a missing theorem into a new caller assumption. Follow the dependency and exit conditions in the live roadmap, and wire every exact theorem into its production consumer as soon as it passes. Use a neat principal level N >= 3 for the production finite-etale tower; the coarse full-level j-line remains auxiliary. Construct Va3Lemma623SourceData only after its preceding gates close, in the fixed field order specified by the roadmap, then continue toward a nonconstant tower, nontrivial transfer, modularHonestM1Witness, and actualTargetMSpine.
+Do not add sorry, admit, axioms, unsafe shortcuts, identity-only context tags, theorem-shaped fake predicates, conclusion-bearing wrappers, unrelated adapters, or generic refactors. A trusted imported theorem is usable only when its conclusion honestly matches the actual represented object; never turn a missing theorem into a new caller assumption. Follow the active roadmap dependency and exit condition, and wire every exact theorem into its production consumer as soon as it passes.
 
-At the end of this cycle, update the leading current checkpoint in TASK_STATE.md with mathematical progress, the exact theorem/frontier, failed approaches worth remembering, verification level, and the exact next mathematical action. Use narrow marker searches and targeted patches; do not read more than 80 TASK_STATE lines total during checkpointing. Consolidate that checkpoint; never append a near-identical no-progress report. End your final message with a compact next-cycle handoff containing those same five fields, because the runner saves that final message directly for the next ephemeral cycle. Update other authoritative files only for real mathematical changes. During unattended cycles, do not attempt git commits, pushes, network access, Vasiu2 synchronization, or writes outside the project other than /private/tmp proof probes. Leave genuine checkpoints documented and ready for manual synchronization. Do not create .codex-runs/TARGET_M_COMPLETE unless Target M and its required dependency chain are actually complete and verified. Create .codex-runs/NEEDS_USER only when information or action genuinely available only from the user is required. Otherwise create neither marker. Do not ask whether to continue; leave recoverable progress at the ordinary stopping point.'
+At the end of this cycle, update the newest checkpoint in TASK_STATE.md with mathematical progress, the exact theorem/frontier, failed approaches worth remembering, verification level, and the exact next mathematical action. Use narrow marker searches and targeted patches; do not read more than 80 TASK_STATE lines total during checkpointing. Consolidate that checkpoint; never append a near-identical no-progress report. End your final message with a compact next-cycle handoff containing those same five fields, because the runner saves that final message directly for the next ephemeral cycle. Update other authoritative files only for real mathematical changes or a verified roadmap transition. During unattended cycles, do not attempt git commits, pushes, network access, Vasiu2 synchronization, or writes outside the project other than /private/tmp proof probes. Leave genuine checkpoints documented and ready for manual synchronization. Do not create .codex-runs/TARGET_M_COMPLETE unless Target M and its required dependency chain are actually complete and verified. Create .codex-runs/NEEDS_USER only when information or action genuinely available only from the user is required. Otherwise create neither marker. Do not ask whether to continue; leave recoverable progress at the ordinary stopping point.'
 
 CODEX_EXEC_ARGS=(
   --json
@@ -624,36 +634,124 @@ emit_bounded_section() {
   fi
 }
 
+build_roadmap_action() {
+  local output_file="$1"
+  local output_tmp="$output_file.tmp.$$"
+  local heading_count action_lines
+
+  [[ -r "$ROADMAP_FILE" ]] || {
+    printf 'runner roadmap is unavailable: %s\n' "$ROADMAP_FILE" >&2
+    return 1
+  }
+  heading_count="$(awk '$0 == "## Immediate Mathematical Action" { n++ }
+    END { print n + 0 }' "$ROADMAP_FILE")" || return 1
+  [[ "$heading_count" == 1 ]] || {
+    printf 'runner roadmap must contain exactly one Immediate Mathematical Action section: %s\n' \
+      "$ROADMAP_FILE" >&2
+    return 1
+  }
+  awk '
+    $0 == "## Immediate Mathematical Action" { capture = 1 }
+    capture {
+      if (printed && /^## /) exit
+      print
+      printed = 1
+    }
+  ' "$ROADMAP_FILE" > "$output_tmp" || return 1
+  action_lines="$(wc -l < "$output_tmp" | tr -d '[:space:]')" || return 1
+  if [[ ! "$action_lines" =~ ^[0-9]+$ ]] || ((action_lines < 2)); then
+    printf 'runner roadmap Immediate Mathematical Action is empty: %s\n' \
+      "$ROADMAP_FILE" >&2
+    rm -f "$output_tmp"
+    return 1
+  fi
+  if ((action_lines > ROADMAP_MAX_LINES)); then
+    printf 'runner roadmap Immediate Mathematical Action exceeds %s lines: %s\n' \
+      "$ROADMAP_MAX_LINES" "$ROADMAP_FILE" >&2
+    rm -f "$output_tmp"
+    return 1
+  fi
+  mv -f "$output_tmp" "$output_file"
+}
+
+validate_roadmap_action() {
+  local validation_file
+
+  validation_file="$(mktemp "${TMPDIR:-/private/tmp}/vasiu-runner-roadmap.XXXXXX")" || \
+    return 1
+  if build_roadmap_action "$validation_file"; then
+    rm -f "$validation_file"
+    return 0
+  fi
+  rm -f "$validation_file" "$validation_file.tmp.$$"
+  return 1
+}
+
 write_cycle_context() {
   local context_dir context_tmp checkpoint_tmp checkpoint_lines
   local section_prefix bounded_checkpoint_tmp retained_tail_lines
   local header_budget progress_budget frontier_budget failed_budget
-  local verification_budget next_budget last_message_lines
+  local verification_budget next_budget last_message_lines roadmap_brief_tmp
 
-  context_dir="$(dirname "$CONTEXT_FILE")"
+  context_dir="$(dirname "$CONTEXT_FILE")" || return 1
   context_tmp="$CONTEXT_FILE.tmp.$$"
   checkpoint_tmp="$active_cycle_dir/current-checkpoint.md"
   section_prefix="$active_cycle_dir/checkpoint-section"
   bounded_checkpoint_tmp="$active_cycle_dir/bounded-current-checkpoint.md"
-  mkdir -p "$context_dir"
+  roadmap_brief_tmp="$active_cycle_dir/roadmap-brief.md"
+  mkdir -p "$context_dir" || return 1
+
+  build_roadmap_action "$roadmap_brief_tmp" || return 1
 
   if [[ -r "$TASK_STATE_FILE" ]]; then
     awk '
-      NR <= 5 { print; next }
-      /^## Current checkpoint([[:space:]]|$)/ && !capture { capture = 1 }
-      capture {
-        if (printed && /^## /) exit
-        print
-        printed = 1
+      function clear_current(i) {
+        for (i in current) delete current[i]
       }
-    ' "$TASK_STATE_FILE" > "$checkpoint_tmp"
-    checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')"
+      function clear_best(i) {
+        for (i in best) delete best[i]
+      }
+      function finish_section(i) {
+        if (current_lines > 0 && has_frontier && has_next) {
+          clear_best()
+          best_lines = current_lines
+          for (i = 1; i <= current_lines; i++) best[i] = current[i]
+        }
+      }
+      NR <= 5 { header[NR] = $0 }
+      /^## / {
+        finish_section()
+        clear_current()
+        current_lines = 0
+        has_frontier = 0
+        has_next = 0
+        capture = 1
+      }
+      capture {
+        current[++current_lines] = $0
+        if ($0 ~ /^Exact current theorem\/frontier:/) has_frontier = 1
+        if ($0 ~ /^Exact next mathematical action:/) has_next = 1
+      }
+      END {
+        finish_section()
+        for (i = 1; i <= 5; i++) if (i in header) print header[i]
+        if (best_lines > 0) {
+          print ""
+          for (i = 1; i <= best_lines; i++) print best[i]
+        }
+      }
+    ' "$TASK_STATE_FILE" > "$checkpoint_tmp" || return 1
+    checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')" || \
+      return 1
     if [[ ! "$checkpoint_lines" =~ ^[0-9]+$ ]] || ((checkpoint_lines <= 5)); then
-      sed -n "1,${CONTEXT_MAX_LINES}p" "$TASK_STATE_FILE" > "$checkpoint_tmp"
-      checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')"
+      sed -n "1,${CONTEXT_MAX_LINES}p" "$TASK_STATE_FILE" > "$checkpoint_tmp" || \
+        return 1
+      checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')" || \
+        return 1
     fi
   else
-    printf 'TASK_STATE source is unavailable: %s\n' "$TASK_STATE_FILE" > "$checkpoint_tmp"
+    printf 'TASK_STATE source is unavailable: %s\n' "$TASK_STATE_FILE" \
+      > "$checkpoint_tmp" || return 1
     checkpoint_lines=1
   fi
 
@@ -667,7 +765,7 @@ write_cycle_context() {
         /^Verification level:/ { section = "verification" }
         /^Exact next mathematical action:/ { section = "next" }
         { print >> (prefix "." section) }
-      ' "$checkpoint_tmp"
+      ' "$checkpoint_tmp" || return 1
 
       if [[ -s "$section_prefix.frontier" && -s "$section_prefix.next" ]]; then
         header_budget=$((CONTEXT_MAX_LINES / 5))
@@ -689,7 +787,7 @@ write_cycle_context() {
             "$verification_budget" tail
           printf '\n'
           emit_bounded_section "$section_prefix.next" "$next_budget" head
-        } > "$bounded_checkpoint_tmp"
+        } > "$bounded_checkpoint_tmp" || return 1
       else
         retained_tail_lines=$((CONTEXT_MAX_LINES - 7))
         {
@@ -697,7 +795,7 @@ write_cycle_context() {
           printf '\n[Runner omitted %s older checkpoint lines; retaining the newest %s lines.]\n\n' \
             "$((checkpoint_lines - CONTEXT_MAX_LINES))" "$retained_tail_lines"
           tail -n "$retained_tail_lines" "$checkpoint_tmp"
-        } > "$bounded_checkpoint_tmp"
+        } > "$bounded_checkpoint_tmp" || return 1
       fi
     else
       retained_tail_lines=$((CONTEXT_MAX_LINES - 7))
@@ -706,16 +804,21 @@ write_cycle_context() {
         printf '\n[Runner omitted %s older checkpoint lines; retaining the newest %s lines.]\n\n' \
           "$((checkpoint_lines - CONTEXT_MAX_LINES))" "$retained_tail_lines"
         tail -n "$retained_tail_lines" "$checkpoint_tmp"
-      } > "$bounded_checkpoint_tmp"
+      } > "$bounded_checkpoint_tmp" || return 1
     fi
   else
-    cp "$checkpoint_tmp" "$bounded_checkpoint_tmp"
+    cp "$checkpoint_tmp" "$bounded_checkpoint_tmp" || return 1
   fi
+
+  [[ -r "$roadmap_brief_tmp" && -r "$bounded_checkpoint_tmp" ]] || return 1
 
   {
     printf '# Bounded Vasiu runner handoff\n\n'
     printf 'Generated: %s\n\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
     printf 'This is the single current-cycle bootstrap. Do not reopen it or read historical state wholesale. Live Lean source remains authoritative.\n\n'
+    printf '## Roadmap immediate action\n\n'
+    cat "$roadmap_brief_tmp"
+    printf '\n'
     if [[ -r "$LAST_MESSAGE_FILE" && -s "$LAST_MESSAGE_FILE" ]]; then
       printf '## Previous successful cycle summary\n\n'
       last_message_lines="$(wc -l < "$LAST_MESSAGE_FILE" | tr -d '[:space:]')"
@@ -730,19 +833,19 @@ write_cycle_context() {
       fi
       printf '\n'
     fi
-    printf '## Leading current TASK_STATE checkpoint\n\n'
+    printf '## Newest complete TASK_STATE checkpoint\n\n'
     cat "$bounded_checkpoint_tmp"
     printf '\n## Bounded working-tree summary\n\n```text\n'
     git -C "$ROOT_DIR" status --short | sed -n '1,120p' || true
     printf '```\n\n## Recent commit subjects\n\n```text\n'
     git -C "$ROOT_DIR" log -8 --oneline --decorate 2>/dev/null || true
     printf '```\n'
-  } > "$context_tmp"
-  mv -f "$context_tmp" "$CONTEXT_FILE"
-  rm -f "$checkpoint_tmp" "$bounded_checkpoint_tmp" \
+  } > "$context_tmp" || return 1
+  mv -f "$context_tmp" "$CONTEXT_FILE" || return 1
+  rm -f "$checkpoint_tmp" "$bounded_checkpoint_tmp" "$roadmap_brief_tmp" \
     "$section_prefix.header" "$section_prefix.progress" \
     "$section_prefix.frontier" "$section_prefix.failed" \
-    "$section_prefix.verification" "$section_prefix.next"
+    "$section_prefix.verification" "$section_prefix.next" || return 1
 }
 
 build_cycle_prompt() {
@@ -780,9 +883,23 @@ cleanup_cycle_files() {
   if [[ -n "$active_cycle_dir" && -d "$active_cycle_dir" ]]; then
     rm -f "$active_cycle_dir/events.fifo" \
       "$active_cycle_dir/activity_sequence" \
-      "$active_cycle_dir/last-message.md"
+      "$active_cycle_dir/last-message.md" \
+      "$active_cycle_dir/current-checkpoint.md" \
+      "$active_cycle_dir/bounded-current-checkpoint.md" \
+      "$active_cycle_dir/roadmap-brief.md" \
+      "$active_cycle_dir/roadmap-brief.md.tmp.$$" \
+      "$active_cycle_dir/roadmap-brief.md.plan.$$" \
+      "$active_cycle_dir/roadmap-brief.md.titles.$$" \
+      "$active_cycle_dir/roadmap-brief.md.section.$$" \
+      "$active_cycle_dir/checkpoint-section.header" \
+      "$active_cycle_dir/checkpoint-section.progress" \
+      "$active_cycle_dir/checkpoint-section.frontier" \
+      "$active_cycle_dir/checkpoint-section.failed" \
+      "$active_cycle_dir/checkpoint-section.verification" \
+      "$active_cycle_dir/checkpoint-section.next"
     rmdir "$active_cycle_dir" 2>/dev/null || true
   fi
+  rm -f "$CONTEXT_FILE.tmp.$$"
   if [[ -d "$LOCK_DIR" ]]; then
     rm -f "$LOCK_DIR/cycle_pid" "$LOCK_DIR/cycle_started_epoch"
   fi
@@ -872,7 +989,12 @@ run_cycle() {
     printf '%s\n' "$cycle_started" > "$LOCK_DIR/cycle_started_epoch"
     printf '%s\n' "$cycle_started" > "$telemetry_activity_file"
   fi
-  write_cycle_context
+  if ! write_cycle_context; then
+    log_line "Runner configuration error: roadmap execution plan is invalid"
+    cleanup_cycle_files
+    active_cycle_dir=""
+    return "$CONFIG_ERROR_STATUS"
+  fi
   effective_prompt="$(build_cycle_prompt)"
   if progress_guard_enabled; then
     progress_guard=1
@@ -1236,6 +1358,9 @@ case "$MODE" in
     ;;
 esac
 
+if ! validate_roadmap_action; then
+  exit "$CONFIG_ERROR_STATUS"
+fi
 resolve_codex_bin
 command -v caffeinate >/dev/null || {
   echo "macOS caffeinate is required but was not found on PATH" >&2
@@ -1248,10 +1373,10 @@ if [[ "$MODE" == check ||
 fi
 
 if [[ "$MODE" == check ]]; then
-  printf 'runner preflight=passed codex=%s model=%s effort=%s session=ephemeral sandbox=workspace-write scratch=/private/tmp approval=never json=enabled event_cap=%s context_lines=%s progress_guard=RequestProject-Lean max_no_progress=%s\n' \
+  printf 'runner preflight=passed codex=%s model=%s effort=%s session=ephemeral sandbox=workspace-write scratch=/private/tmp approval=never json=enabled event_cap=%s context_lines=%s roadmap=validated roadmap_lines=%s progress_guard=RequestProject-Lean max_no_progress=%s\n' \
     "$("$CODEX_BIN" --version 2>/dev/null | tail -n 1)" \
     "$RUNNER_MODEL" "$RUNNER_REASONING_EFFORT" \
-    "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" \
+    "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" "$ROADMAP_MAX_LINES" \
     "$MAX_NO_PROGRESS_CYCLES"
   exit 0
 fi

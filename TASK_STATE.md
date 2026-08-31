@@ -4655,3 +4655,79 @@ construction from `rationalImaginaryPoint` to an arbitrary witness of
 closed subgroup of the noncentral commuting matrix and prove that its real
 base change contains the Hodge morphism; do not add an all-special-pair source
 field until that actual torus construction exists.
+
+## Gate 3D arbitrary-special centralizer checkpoint (2026-08-31)
+
+Mathematical progress:
+
+- for every rational automorphism `q` commuting with a represented modular
+  Hodge complex structure and noncentral in `GL₂(ℚ)`, proved that its
+  characteristic discriminant is strictly negative;
+- defined its monic characteristic quadratic and proved it irreducible over
+  `ℚ`, using the negative discriminant to exclude every rational root;
+- selected the witness supplied by `IsSpecialHodgePoint J`, constructed the
+  actual field `AdjoinRoot` of its characteristic polynomial, installed its
+  field and `ℚ`-algebra structures from the proved irreducibility theorem,
+  and proved that its `ℚ`-finrank is exactly two;
+- defined the four represented equations given by the entries of `XQ - QX`
+  in `ℚ[GL₂]` and proved that their generated ideal is stable under
+  comultiplication, counit, and antipode.  This constructs an actual Hopf-ideal
+  closed subgroup, rather than a pointwise predicate or supplied source
+  field;
+- proved the functor-of-points characterization over every commutative
+  `ℚ`-algebra: a represented invertible matrix belongs to this subgroup if
+  and only if it commutes with the scalar extension of `Q`;
+- specialized the construction to the selected witness at every
+  `J : HodgeDomain` with `IsSpecialHodgePoint J`, constructed its fixed
+  rational closed immersion into represented `GL₂`, and proved that the
+  selected noncentral witness is an actual rational point of the subgroup.
+
+Exact current theorem/frontier: Gate 3D remains open, but its arbitrary-special
+rational subgroup is now constructed.  The new exact objects are
+`ModularCurveShimura.SpecialQuadraticField J hJ` and
+`ModularCurveSpecialCentralizer.closedSubgroup J hJ`; the latter has the
+universal point characterization
+`RationalMatrixCentralizer.mem_closedSubgroup_points_iff_commutes`.  The next
+missing theorem is an arbitrary-point Hodge morphism `h_J` representing the
+chosen `J`, followed by a proof that `h_J` kills the real-base-change ideal of
+this centralizer and therefore factors through it.  The project currently
+exposes only the distinguished morphism `ModularCurveShimura.h`; membership of
+`J` in `HodgeConjugacyClass` supplies the real conjugating matrix needed to
+construct `h_J`.
+
+Failed approaches worth retaining: directly expanding the centralizer
+comultiplication formula with generic `simp` and `ring` timed out even after an
+exploratory heartbeat increase.  The successful proof isolates coordinate
+times scalar and scalar times coordinate comultiplication lemmas, uses the
+balanced-tensor scalar identity explicitly, and finishes by additive
+normalization.  Inversion is most efficiently proved by the matrix identity
+`NQ - QN = -N (MQ - QM) N` with `N = M⁻¹`; cofactor expansion is unnecessary.
+The functor-of-points calculation also requires an explicit scalar-compatibility
+lemma because the coordinate-algebra abbreviation does not rewrite through
+`AlgHom.commutes` automatically.
+
+Verification level:
+
+- PROBE PASSES:
+  `.codex-runs/probes/CMDiscriminantProbe.lean`,
+  `.codex-runs/probes/SpecialQuadraticFieldProbe.lean`, and the complete
+  `.codex-runs/probes/SpecialCentralizerProbe.lean`;
+- PRODUCTION SOURCE CHECK PASSES:
+  `ModularCurveSpecialPointDiscriminant`,
+  `ModularCurveSpecialPointQuadraticField`, and
+  `ModularCurveSpecialPointCentralizer`;
+- MODULE BUILD / OLEAN REFRESH PASSES for
+  `ModularCurveSpecialPointDiscriminant` and
+  `ModularCurveSpecialPointQuadraticField`; the centralizer module was not
+  built because no downstream import yet requires its `.olean`;
+- no downstream M1 rebuild, repository-wide build, retired audit subsystem,
+  completion marker, or user-needed marker was used.
+
+Exact next mathematical action: in a small probe, choose the real conjugating
+matrix supplied by `J.2 : J.1 ∈ HodgeConjugacyClass`, construct the induced
+inner automorphism of represented `GL₂/ℝ`, and define the conjugated Deligne
+morphism `h_J`.  Prove its imaginary point is exactly `J.1`, then show the
+commutation theorem `specialWitness_commutes J hJ` makes `h_J` vanish on the
+base-changed centralizer ideal and obtain the actual factor map.  Only after
+this factorization should the centralizer be identified with the quadratic
+Weil-restriction torus and the all-special-pair reciprocity map constructed.

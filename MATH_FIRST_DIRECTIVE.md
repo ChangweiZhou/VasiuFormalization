@@ -31,6 +31,15 @@ introduce `Frac(R)`. Keep `R₀[1/π]`, `Frac(R₀)`, and `R[1/π]` distinct. Th
 component and overlap bases are `R/Iᵢ`, `(R/Iᵢ)[1/π]`, and
 `R/(Iᵢ + Iⱼ)`; the relevant nilradical is the nilradical of the overlap ring.
 
+The declarations `AffineGroupHopf.IsReductive`,
+`AffineGroupHopf.SplitReductiveDatum`, and
+`GL2SplitReductive.isReductive` are legacy weighted-root-generation APIs, not
+genuine reductivity, unramifiedness, or hyperspeciality certificates.
+Transporting them through an equivalence does not strengthen them. Preserve
+honestly named supporting root-generation results, but never use these
+declarations as a production reductivity premise or relabel them as stronger
+mathematics.
+
 ## Priority order
 
 Always prefer work in this order:
@@ -43,6 +52,13 @@ Always prefer work in this order:
 6. Run the smallest targeted Lean compilation needed to validate the proof.
 
 Only after the above may you perform infrastructure maintenance.
+
+## Roadmap discipline
+
+The runner injects the roadmap's current `Immediate Mathematical Action` into
+each unattended cycle. Follow it unless live Lean source proves the roadmap is
+stale. At a genuine gate exit, synchronize that roadmap section and
+`TASK_STATE.md`; the next cycle will pick up the new action automatically.
 
 ## Infrastructure freeze
 
