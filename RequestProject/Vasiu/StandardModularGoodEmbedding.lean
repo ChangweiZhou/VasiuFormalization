@@ -1,4 +1,5 @@
 import RequestProject.Vasiu.StandardModularReductivity
+import RequestProject.Vasiu.StandardModularClosureGeometricReductivity
 import RequestProject.Conditional.CorrectedHodgeCoverSourceData
 
 /-!
@@ -21,6 +22,7 @@ namespace VasiuICM
 
 open StandardModularZariskiClosure
 open SourceFaithfulSplitRankOne
+open StandardModularGL2GeometricReductivity
 
 namespace GoodLatticeSourceContext
 
@@ -70,6 +72,26 @@ noncomputable def closureData (C : RepresentedClosureModel ctx) :
     infer_instance
   exact C.input.flatClosureGroupDataOfDedekind
 
+/-- Honest reductive geometric fibres for a represented rank-two closure.
+The coordinate equivalence supplies the faithful representation in which the
+unipotent radical is tested. -/
+noncomputable def HasReductiveGL2GeometricFibres
+    (C : RepresentedClosureModel ctx) : Prop :=
+  ∀ (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K] [IsAlgClosed K],
+    letI : Algebra C.input.R K := by
+      change Algebra (IntLocalizedAt p hp) K
+      infer_instance
+    let H := C.closureData.closureGroup.baseChange K
+    ∃ e : H.Coord ≃ₐc[K]
+        (StandardModularGL2GeometricReductivity.StandardGL2 K).Coord,
+      H.IsSmooth ∧ H.IsConnected ∧
+        ∀ U : H.ClosedSubgroup,
+          U.toAffineGroup.IsSmooth →
+          U.toAffineGroup.IsConnected →
+          IsFunctoriallyNormal U →
+          StandardModularClosureGeometricReductivity.IsNaturallyUnipotentVia e U →
+          U = AffineGroupHopf.ClosedSubgroup.trivialSubgroup H
+
 end RepresentedClosureModel
 
 /-- The represented closure attached to the context has the complete split
@@ -80,6 +102,13 @@ def HasCompleteSplitA1RepresentedClosure {p : ℕ} {hp : p.Prime}
     {G : Type} [Group G] (ctx : GoodLatticeSourceContext p hp G) : Prop :=
   ∃ C : RepresentedClosureModel ctx,
     HasCompleteSplitA1Presentation C.closureData.closureGroup
+
+/-- The context has an actual represented rank-two closure with honest
+reductive geometric fibres. -/
+noncomputable def HasReductiveGL2RepresentedClosure
+    {p : ℕ} {hp : p.Prime} {G : Type} [Group G]
+    (ctx : GoodLatticeSourceContext p hp G) : Prop :=
+  ∃ C : RepresentedClosureModel ctx, C.HasReductiveGL2GeometricFibres
 
 end GoodLatticeSourceContext
 
@@ -129,13 +158,39 @@ theorem hasCompleteSplitA1RepresentedClosure (p : ℕ) (hp : p.Prime) :
     (StandardModularZariskiClosure.closureData p hp).closureGroup
   exact StandardModularReductivity.exactClosure_hasCompleteSplitA1Presentation p hp
 
-/-!
-The source-facing proposition
-`GoodEmbeddingBoundary.IsReductiveZariskiClosureWithRespectTo` is not
-discharged here.  Doing so requires a theorem connecting the explicit
-presentation above to a genuine reductive-group-scheme notion at this exact
-represented closure.
--/
+/-- Fixed source semantics for the rank-two modular route.  Reductivity means
+that an actual represented closure has smooth connected geometric fibres and
+trivial smooth connected normal unipotent radical.  Goodness of the embedding
+means that the represented source is the full rank-two similitude group on
+rational points, as is the case for `GL₂ = GSp₂`. -/
+noncomputable def rankTwoBoundary : GoodEmbeddingBoundary.{0} where
+  IsReductiveZariskiClosureWithRespectTo := fun ctx =>
+    GoodLatticeSourceContext.HasReductiveGL2RepresentedClosure ctx
+  IsGoodEmbeddingWithRespectTo := fun embedding =>
+    Function.Bijective embedding.f
+
+/-- Gate 3B supplies the reductivity clause of the fixed modular boundary at
+the exact represented schematic closure. -/
+theorem exactClosure_isReductiveWithRespectTo
+    (p : ℕ) (hp : p.Prime) :
+    rankTwoBoundary.IsReductiveZariskiClosureWithRespectTo
+      (ModularCurveGoodLattice.context p hp) := by
+  refine ⟨representedClosureModel p hp, ?_⟩
+  dsimp [GoodLatticeSourceContext.RepresentedClosureModel.HasReductiveGL2GeometricFibres]
+  intro K _ _ _
+  letI : Algebra (StandardModularZariskiClosure.input p hp).R K := by
+    change Algebra (IntLocalizedAt p hp) K
+    infer_instance
+  refine ⟨StandardModularZariskiClosure.closureFibreEquiv p hp K, ?_⟩
+  exact StandardModularClosureGeometricReductivity.exactClosure_hasReductiveGeometricFibres
+    p hp K
+
+/-- The actual modular embedding is the full rank-two similitude embedding. -/
+theorem embedding_isGoodWithRespectTo
+    (p : ℕ) (hp : p.Prime) :
+    rankTwoBoundary.IsGoodEmbeddingWithRespectTo
+      (ModularCurveGoodLattice.context p hp).embedding :=
+  StandardModularZariskiClosure.context_embedding_bijective p hp
 
 end StandardModularGoodEmbedding
 end VasiuICM

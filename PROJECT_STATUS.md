@@ -184,10 +184,10 @@ The modular constructors no longer use the legacy
 `IntegralModelAtP.modelReductive` field or a caller-supplied fppf theorem for
 the explicit map `GL2 -> PGL2`; the canonical fppf theorem is constructed and
 consumed internally.  The represented adjoint integral model is consumed
-through the fixed `PGL2/Z_(p)` carrier.  After the hostile source-semantics
-audit, the genuine `reductiveZariskiClosureAtP` proposition is again visible
-in the modular production signature: the complete split `A1` presentation is
-not silently redefined to mean SGA 3 reductivity.
+through the fixed `PGL2/Z_(p)` carrier.  The modular production signature now
+also fixes the rank-two good-embedding boundary internally: its reductivity
+clause is the honest geometric-fibre theorem for the actual represented
+closure, and its embedding clause is the proved full `GL2 = GSp2` point map.
 
 ## Unresolved Semantics And Mathematics
 
@@ -196,10 +196,10 @@ not silently redefined to mean SGA 3 reductivity.
   equivalence, actual Weyl-translated second chart, two-open cover, and reduced
   root datum are proved.  Genuine geometric reductivity, unramified models,
   and hyperspecial named levels are now also proved for the exact `GL2`,
-  represented `PGL2`, and `GL2 x G_m` objects.  The remaining issue is the
-  Gate 3C translation from that exact mathematics to the arbitrary
-  `GoodEmbeddingBoundary`: `reductiveZariskiClosureAtP`, arbitrary `E`, and
-  caller-supplied Corollary 5.8.6 remain live.
+  represented `PGL2`, and `GL2 x G_m` objects.  Gate 3C is closed: the fixed
+  rank-two boundary consumes these results, the exact Corollary 5.8.6 route is
+  internal, and datum maps now carry typed real-base-change and Hodge-square
+  compatibility instead of `HEq` tags.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -245,15 +245,9 @@ as conditional on that source step.
 
 ## Active Decision
 
-Gate 3B is closed.  The shortest live edge is Gate 3C: replace the arbitrary
-good-embedding boundary by the actual represented closure and embedding
-propositions, state Corollary 5.8.6 at those exact indices, and remove
-`E`, `reductiveZariskiClosureAtP`, and caller-supplied `corollary586` from the
-modular production constructors.  The proved Gate 3B certificates must be
-consumed directly and must not be moved into a new caller field.
-
-After that, strengthen the canonical-model interface and
-construct the three modular canonical models at a neat principal level
+Gates 3B and 3C are closed.  The shortest live edge is Gate 3D: strengthen the
+canonical-model interface and construct the three modular canonical models at
+a neat principal level
 `N >= 3`.  The full-level `j`-line and period/Weierstrass development remain
 useful auxiliary mathematics, but their coarse level is not the base of the
 finite-etale production tower.  Reciprocity at the standard `Q(i)` point is

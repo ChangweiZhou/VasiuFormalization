@@ -7,6 +7,7 @@ import RequestProject.Vasiu.ModularCurveDerivedGroup
 import RequestProject.Vasiu.ModularCurveGoodLattice
 import RequestProject.Vasiu.ModularCurveShimuraDatum
 import RequestProject.Vasiu.ModularCurveToricTarget
+import RequestProject.Vasiu.ModularCurveToricTargetHodgeCompatibility
 import RequestProject.Vasiu.StandardModularAdjointLevels
 import RequestProject.Vasiu.StandardModularGroupModels
 import RequestProject.Vasiu.StandardModularPGL2IntegralModel
@@ -131,31 +132,52 @@ def IsAdjointAbelianType (G : AffineGroupHopf ℚ) (X : Datum) : Prop :=
       AffineGroupHopf.Hom.IsCentralQuotient
         GL2Adjoint.centre GL2Adjoint.adjointQuotient
 
-/-- Datum maps are fixed by the constructed identity and quotient morphisms.
-The nonidentity case additionally requires the proved Hodge-factorization
-equation. -/
+open ModularCurveToricTargetHodgeCompatibility
+
+/-- The chosen real represented group attached to each literal modular
+datum.  The toric target uses its explicit real direct-product realization;
+the other two are literal real base changes. -/
+noncomputable def datumRealGroup : Datum → AffineGroupHopf ℝ
+  | .cover => ModularCurveShimura.realBaseChange
+  | .adjoint => ModularCurveShimura.adjointGroup.baseChange ℝ
+  | .target => ModularCurveToricTarget.realGroup
+
+/-- The actual Deligne morphism attached to each literal modular datum. -/
+noncomputable def datumHodge :
+    (X : Datum) →
+      AffineGroupHopf.Hom DeligneTorus.affineGroup (datumRealGroup X)
+  | .cover => ModularCurveShimura.h
+  | .adjoint => ModularCurveShimura.adjointH
+  | .target => ModularCurveToricTarget.h
+
+/-- A map of literal modular data is represented after real base change by
+an actual morphism commuting with the actual Deligne morphisms.  The
+realization includes coordinate equivalences and the pointwise base-change
+diagram, so it does not use `HEq` to tag a rational map with an intended
+constant. -/
 def MapsDatum {G₁ G₂ : AffineGroupHopf ℚ}
     (f : AffineGroupHopf.Hom G₁ G₂) : Datum → Datum → Prop
-  | .cover, .cover =>
-      HEq f (AffineGroupHopf.Hom.id ModularCurveShimura.rationalGroup)
-  | .cover, .adjoint =>
-      HEq f GL2Adjoint.adjointQuotient ∧
-      ModularCurveShimura.adjointH =
-        AffineGroupHopf.Hom.comp GL2Adjoint.adjointQuotientReal
-          ModularCurveShimura.h
+  | .cover, .cover => Nonempty (HodgeMapRealization f
+      (datumRealGroup .cover) (datumRealGroup .cover)
+      (datumHodge .cover) (datumHodge .cover))
+  | .cover, .adjoint => Nonempty (HodgeMapRealization f
+      (datumRealGroup .cover) (datumRealGroup .adjoint)
+      (datumHodge .cover) (datumHodge .adjoint))
   | .adjoint, .cover => False
-  | .adjoint, .adjoint =>
-      HEq f (AffineGroupHopf.Hom.id ModularCurveShimura.adjointGroup)
+  | .adjoint, .adjoint => Nonempty (HodgeMapRealization f
+      (datumRealGroup .adjoint) (datumRealGroup .adjoint)
+      (datumHodge .adjoint) (datumHodge .adjoint))
   | .cover, .target => False
   | .adjoint, .target => False
-  | .target, .cover => HEq f ModularCurveToricTarget.toCover
-  | .target, .adjoint =>
-      HEq f ModularCurveToricTarget.toAdjoint ∧
-      ModularCurveShimura.adjointH =
-        AffineGroupHopf.Hom.comp GL2Adjoint.adjointQuotientReal
-          ModularCurveShimura.h
-  | .target, .target =>
-      HEq f (AffineGroupHopf.Hom.id ModularCurveToricTarget.group)
+  | .target, .cover => Nonempty (HodgeMapRealization f
+      (datumRealGroup .target) (datumRealGroup .cover)
+      (datumHodge .target) (datumHodge .cover))
+  | .target, .adjoint => Nonempty (HodgeMapRealization f
+      (datumRealGroup .target) (datumRealGroup .adjoint)
+      (datumHodge .target) (datumHodge .adjoint))
+  | .target, .target => Nonempty (HodgeMapRealization f
+      (datumRealGroup .target) (datumRealGroup .target)
+      (datumHodge .target) (datumHodge .target))
 
 def adjointDatum : Datum → Datum
   | .cover => .adjoint
@@ -193,7 +215,12 @@ theorem cover_isHodgeType :
 
 theorem quotient_mapsDatum :
     boundary.MapsDatum GL2Adjoint.adjointQuotient .cover .adjoint :=
-  ⟨HEq.rfl, ModularCurveShimura.adjointH_factorization⟩
+  ⟨{
+    sourceCoordEquiv := BialgEquiv.refl ℝ _
+    targetCoordEquiv := BialgEquiv.refl ℝ _
+    realMap := GL2Adjoint.adjointQuotient.baseChange ℝ
+    realMap_commutes := ModularCurveShimura.adjointH_factorization.symm
+    baseChange_compatible := fun _ => rfl }⟩
 
 theorem adjoint_isShimuraPair :
     boundary.IsShimuraPair ModularCurveShimura.adjointGroup .adjoint :=
@@ -220,11 +247,37 @@ theorem target_isShimuraPair :
 
 theorem targetToCover_mapsDatum :
     boundary.MapsDatum ModularCurveToricTarget.toCover .target .cover :=
-  HEq.rfl
+  ⟨{
+    sourceCoordEquiv := targetRealBaseChangeCoordEquiv
+    targetCoordEquiv := BialgEquiv.refl ℝ _
+    realMap := AffineGroupHopf.directProductFst ModularCurveShimura.realBaseChange
+      (AffineGroupHopf.multiplicativeGroup ℝ)
+    realMap_commutes := ModularCurveToricTarget.h_projects_to_modular_h
+    baseChange_compatible := fun x =>
+      DFunLike.congr_fun targetRealComparison_toCover x }⟩
 
 theorem targetToAdjoint_mapsDatum :
     boundary.MapsDatum ModularCurveToricTarget.toAdjoint .target .adjoint :=
-  ⟨HEq.rfl, ModularCurveShimura.adjointH_factorization⟩
+  ⟨{
+    sourceCoordEquiv := targetRealBaseChangeCoordEquiv
+    targetCoordEquiv := BialgEquiv.refl ℝ _
+    realMap := AffineGroupHopf.Hom.comp
+      (GL2Adjoint.adjointQuotient.baseChange ℝ)
+      (AffineGroupHopf.directProductFst ModularCurveShimura.realBaseChange
+        (AffineGroupHopf.multiplicativeGroup ℝ))
+    realMap_commutes := by
+      change AffineGroupHopf.Hom.comp
+          (AffineGroupHopf.Hom.comp
+            (GL2Adjoint.adjointQuotient.baseChange ℝ)
+            (AffineGroupHopf.directProductFst
+              ModularCurveShimura.realBaseChange
+              (AffineGroupHopf.multiplicativeGroup ℝ)))
+          ModularCurveToricTarget.h = ModularCurveShimura.adjointH
+      rw [AffineGroupHopf.Hom.comp_assoc]
+      rw [ModularCurveToricTarget.h_projects_to_modular_h]
+      exact ModularCurveShimura.adjointH_factorization.symm
+    baseChange_compatible := fun x =>
+      DFunLike.congr_fun targetRealComparison_toAdjoint x }⟩
 
 /-- The represented modular adjoint datum as an actual semantic object.  This
 construction uses the literal SV predicates, represented `PGL₂`, constructed
@@ -570,6 +623,41 @@ def VasiuCorollary586 (E : GoodEmbeddingBoundary.{0}) : Prop :=
     max 5 (Module.finrank ℚ ctx.embedding.space.W / 2) ≤ p →
     E.IsGoodLatticeWithRespectTo ctx →
     E.IsGoodEmbeddingWithRespectTo ctx.embedding
+
+/-- Va3 Corollary 5.8.6 on the fixed rank-two represented semantics.  A good
+lattice supplies an actual represented closure model; the model's generic
+isomorphism and its compatibility with the stored embedding force that
+embedding to be the full similitude group. -/
+theorem standardRankTwoCorollary586 :
+    VasiuCorollary586 StandardModularGoodEmbedding.rankTwoBoundary := by
+  intro G _ p hp ctx _ hgood
+  obtain ⟨C, -⟩ := hgood.2
+  let e := C.genericEmbedding_isIsomorphism.pointsMulEquiv ℚ
+  constructor
+  · intro x y hxy
+    apply C.sourcePointsEquiv.symm.injective
+    apply e.injective
+    apply C.ambientGenericPointsEquiv.injective
+    change C.ambientGenericPointsEquiv
+        (AffineGroupHopf.Hom.pointsMap C.genericEmbedding
+          (C.sourcePointsEquiv.symm x)) =
+      C.ambientGenericPointsEquiv
+        (AffineGroupHopf.Hom.pointsMap C.genericEmbedding
+          (C.sourcePointsEquiv.symm y))
+    rw [C.embedding_compatibility, C.embedding_compatibility]
+    simpa using hxy
+  · intro y
+    let a := C.ambientGenericPointsEquiv.symm y
+    let g := e.symm a
+    refine ⟨C.sourcePointsEquiv g, ?_⟩
+    rw [← C.embedding_compatibility g]
+    change C.ambientGenericPointsEquiv
+      (AffineGroupHopf.Hom.pointsMap C.genericEmbedding g) = y
+    have hmap : AffineGroupHopf.Hom.pointsMap C.genericEmbedding g = a := by
+      change e g = a
+      exact e.apply_symm_apply a
+    rw [hmap]
+    exact C.ambientGenericPointsEquiv.apply_symm_apply y
 
 /-- On the actual rank-two modular context, Va3 Corollary 5.8.6 derives the
 good-embedding assertion from the remaining reductivity clause of the good

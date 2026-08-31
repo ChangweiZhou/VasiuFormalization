@@ -4529,3 +4529,75 @@ hidden behind `GoodEmbeddingBoundary` and the Corollary 5.8.6 constructor in
 `StandardModularClosureGeometricReductivity.exactClosure_hasReductiveGeometricFibres`
 and the proved perfect lattice, then prototype removal of the three Gate 3C
 caller parameters in a small probe before editing `M1Production`.
+
+## Gate 3C closure checkpoint (2026-08-31)
+
+Mathematical progress:
+
+- defined `RepresentedClosureModel.HasReductiveGL2GeometricFibres` and
+  `GoodLatticeSourceContext.HasReductiveGL2RepresentedClosure`; these quantify
+  over the actual extension-contraction closure after every algebraically
+  closed field extension and require smoothness, connectedness, and
+  triviality of every smooth connected functorially normal unipotent closed
+  subgroup in an actual faithful `GL2` coordinate realization;
+- constructed the fixed `StandardModularGoodEmbedding.rankTwoBoundary` and
+  proved its reductivity clause from
+  `exactClosure_hasReductiveGeometricFibres` at the exact modular context;
+- proved `standardRankTwoCorollary586`.  From any represented closure model,
+  its source-points equivalence, generic-embedding isomorphism, ambient
+  similitude equivalence, and compatibility square force the stored
+  symplectic embedding to be bijective.  The modular good-lattice proof
+  supplies this represented closure plus the already proved perfect lattice;
+- removed arbitrary `E`, caller `reductiveZariskiClosureAtP`, and caller
+  `corollary586` from both `M1Production.modularTransferData` and
+  `M1Production.modularHonestM1Witness`.  The fixed boundary and both the
+  Corollary and Gate 3B reductivity theorems are supplied internally;
+- constructed the exact real-base-change coordinate equivalence for the
+  represented toric target `GL2 x G_m`, transported its Deligne morphism, and
+  proved the typed Hodge squares for the actual target-to-cover and
+  target-to-adjoint maps;
+- replaced every `HEq` branch in `ModularCurveLiteralSemantics.MapsDatum` by
+  `HodgeMapRealization`, which carries source and target real coordinate
+  equivalences, an actual real morphism, its Deligne-morphism equation, and a
+  pointwise proof that it is the base change of the rational map.
+
+Exact current theorem/frontier: Gate 3C is closed by its production signature
+and typed-datum-map exits.  The live counts remain `HonestM1Witness 12 / 14`
+and exact modular `Va3Lemma623SourceData 0 / 17`.  Gate 3D is now the shortest
+M1 dependency: replace the unconstrained
+`ModelGeometryBoundary.genericShimuraVariety` choice by a fixed
+group/datum/level-indexed canonical-model interface with algebraic complex
+uniformization, Galois and Hecke equivariance, all-special-pair reciprocity,
+uniqueness, and a fixed healthy-regular test class.
+
+Failed approaches worth retaining: a good-embedding predicate defined merely
+as the desired conclusion would be circular and was rejected.  The successful
+rank-two boundary instead uses an actual represented closure and an actual
+full-similitude point map.  The explicit toric target Hodge morphism is not
+definitionally typed over `group.baseChange R`; it must be transported through
+the tensor-product base-change bialgebra equivalence.  Broad simplification did
+not expose the projection diagram reliably; induction on tensor generators
+and explicit base-change formulas did.
+
+Verification level:
+
+- PROBE PASSES: complete fixed boundary, universal rank-two Corollary,
+  no-caller-argument transfer construction, toric real-base-change comparison,
+  both Hodge squares, and the typed `MapsDatum` producers;
+- PRODUCTION SOURCE CHECK PASSES: `StandardModularGoodEmbedding`,
+  `ModularCurveToricTargetHodgeCompatibility`,
+  `ModularCurveLiteralSemantics`, and `M1Production`;
+- MODULE BUILD / OLEAN REFRESH PASSES for
+  `StandardModularGoodEmbedding`,
+  `ModularCurveToricTargetHodgeCompatibility`,
+  `ModularCurveLiteralSemantics`, and the final focused `M1Production`
+  checkpoint; the resulting `M1Production.olean` is newer than its source;
+- no repository-wide build, retired audit gate/report, completion marker, or
+  user-needed marker was used.
+
+Exact next mathematical action: inspect `ModelGeometryBoundary`,
+`ComplexUniformization`, and the existing modular `j`-line/CM reciprocity
+objects; state the smallest fixed Gate 3D canonical-model interface at the
+actual cover, adjoint, and target indices, beginning with the algebraic complex
+uniformization and uniqueness fields needed to rule out an arbitrary constant
+scheme.

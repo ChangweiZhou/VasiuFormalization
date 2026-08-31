@@ -434,7 +434,7 @@ from `IntegralModelAtP`.
 
 ### Gate 3C - Fixed Good-Embedding Semantics
 
-**Status: open; highest-leverage edge.**
+**Status: closed.**
 
 Replace the arbitrary modular `GoodEmbeddingBoundary` by the fixed actual
 closure and embedding propositions.  State Va3 Corollary 5.8.6 at those exact
@@ -451,6 +451,17 @@ Exit: `reductiveZariskiClosureAtP`, arbitrary `E`, and caller-supplied
 `corollary586` have all disappeared from `M1Production`, without moving into a
 new aggregate input.  Gate 3B remains closed independently of this boundary
 translation; Gate 3C is what removes the still-live caller parameters.
+
+Closure evidence: `StandardModularGoodEmbedding.rankTwoBoundary` uses an
+actual represented closure with honest reductive geometric fibres and the
+full rank-two similitude embedding.  `standardRankTwoCorollary586` derives the
+fixed Corollary implication from the represented generic isomorphism and its
+point-level compatibility.  `M1Production.modularTransferData` and
+`modularHonestM1Witness` expose none of the three retired caller inputs.
+`ModularCurveToricTargetHodgeCompatibility` identifies the real base change of
+the toric target and proves the actual cover and adjoint Hodge squares; the
+literal `MapsDatum` relation now consumes those typed diagrams and contains no
+`HEq` map tags.
 
 ### Gate 3D - Canonical-Model Interface Hardening
 
@@ -679,21 +690,13 @@ proof.
 
 ## Immediate Mathematical Action
 
-Gate 3B is closed at the exact cover, adjoint, and target models.  The live
-production signature still exposes
-
-```lean
-E.IsReductiveZariskiClosureWithRespectTo
-  (ModularCurveGoodLattice.context p hp)
-```
-
-because the arbitrary `GoodEmbeddingBoundary` proposition has not yet been
-replaced by the proved exact closure theorem.  The exact next action is Gate
-3C: define the fixed actual good-embedding proposition at
-`ModularCurveGoodLattice.context p hp`, state Corollary 5.8.6 at that object,
-and eliminate `E`, `reductiveZariskiClosureAtP`, and caller-supplied
-`corollary586` from the modular production constructors without moving them
-into another input structure.
+Gates 3B and 3C are closed at the exact modular objects and production
+signatures.  The exact next action is Gate 3D: replace the arbitrary
+`ModelGeometryBoundary.genericShimuraVariety` choice with an exact
+group/datum/level-indexed modular canonical-model interface carrying algebraic
+complex uniformization, Galois and Hecke equivariance, all-special-pair
+reciprocity, uniqueness up to unique isomorphism, and one fixed
+healthy-regular test class.
 
 The malformed universal Va3 6.5.1.1(b) input is already removed and must not
 be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis

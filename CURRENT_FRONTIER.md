@@ -200,16 +200,13 @@ The following are no longer frontier items:
 
 ## Highest-Leverage Edge
 
-Gate 3B is closed: the exact cover, represented adjoint, and target have
+Gates 3B and 3C are closed: the exact cover, represented adjoint, and target have
 internally proved smooth reductive integral models and hyperspecial named
 levels, including the nontrivial equality between the adjoint matrix-integral
-subgroup and represented `PGL2(Z_p)`.  The highest-leverage live edge is Gate
-3C.  Replace the arbitrary good-embedding boundary with the proved exact
-closure mathematics, state Corollary 5.8.6 at the actual modular context, and
-remove `E`, `reductiveZariskiClosureAtP`, and `corollary586` from the production
-signature without moving them into another input.
-
-After that, harden the canonical-model interface and construct the
+subgroup and represented `PGL2(Z_p)`.  The modular production constructors now
+fix the honest rank-two closure boundary and Corollary theorem internally, and
+their datum maps use typed real Hodge compatibility.  The highest-leverage live
+edge is Gate 3D: harden the canonical-model interface and construct the
 cover/adjoint/target canonical models at a neat principal level `N >= 3`.
 Only then does the Va3 `0 / 17` source-field chain become the frontier.
 
@@ -302,19 +299,17 @@ global factorization are now all proved at the exact represented objects.
 
 The critical chain is:
 
-1. fix good-embedding semantics and consume Corollary 5.8.6 without arbitrary
-   `E`, `corollary586`, or a moved reductivity assumption;
-2. strengthen the exact modular canonical-model interface, including one
+1. strengthen the exact modular canonical-model interface, including one
    fixed healthy-regular test class and reciprocity for all special pairs;
-3. construct cover, adjoint, and target canonical models and their maps at a
+2. construct cover, adjoint, and target canonical models and their maps at a
    neat principal level `N >= 3`;
-4. construct the base/cover integral models and a nonconstant strong
+3. construct the base/cover integral models and a nonconstant strong
    finite-etale tower tied to actual compact-open inclusions;
-5. construct the `Va3Lemma623SourceData` chain
+4. construct the `Va3Lemma623SourceData` chain
    `E, C, I, A, K, Q, H, R, P`;
-6. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
+5. prove the source clauses `N, SFF, T, G, V, F` and the healthy-regular
    restriction;
-7. prove nontriviality of the resulting transfer and invoke
+6. prove nontriviality of the resulting transfer and invoke
    `modularHonestM1Witness` and `actualTargetMSpine`.
 
 The open-and-closed conclusion in `V` is currently a source field. The public
@@ -334,9 +329,9 @@ at the constructed objects.
   inclusions; the production route must use the stronger finite-etale tower.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality
   certificate; `HonestM1Witness` is the relevant gate.
-- The arbitrary good-embedding conclusion and its Corollary 5.8.6 implication
-  remain boundary inputs until Gate 3C, despite the exact Gate 3B group-scheme
-  theorem now being proved.
+- The generic source constructor still supports arbitrary good-embedding
+  boundaries for non-modular clients, but the modular M1 path fixes and proves
+  its rank-two boundary internally.
 
 ## Verification Policy
 
