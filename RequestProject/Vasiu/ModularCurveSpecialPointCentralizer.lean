@@ -1012,6 +1012,189 @@ theorem hodgeConjugator_tensor_contraction
   rw [hodgeConjugator_inv_mul_apply]
   split <;> simp_all
 
+/-- Reassociate the five finite sums in the conjugated universal matrix
+comultiplication and contract the middle conjugator index.  This is the
+finite-sum identity needed to compare the two sides of the entry-generator
+comultiplication law without expanding the `Fin 2` coordinates. -/
+theorem hodgeConjugator_five_sum_contraction
+    (J : HodgeDomain)
+    (U V : Fin 2 → Fin 2 → DeligneTorus.affineGroup.Coord) :
+    (∑ k, ∑ a, ∑ r, ∑ p, ∑ b,
+      (U a r * algebraMap ℝ DeligneTorus.affineGroup.Coord
+          (((hodgeConjugator J.1 J.2)⁻¹ :
+            Matrix (Fin 2) (Fin 2) ℝ) r k)) ⊗ₜ[ℝ]
+        (algebraMap ℝ DeligneTorus.affineGroup.Coord
+            ((hodgeConjugator J.1 J.2 :
+              Matrix (Fin 2) (Fin 2) ℝ) k p) * V p b)) =
+      ∑ a, ∑ r, ∑ b, U a r ⊗ₜ[ℝ] V r b := by
+  have hreorder :
+      (∑ k, ∑ a, ∑ r, ∑ p, ∑ b,
+        (U a r * algebraMap ℝ DeligneTorus.affineGroup.Coord
+            (((hodgeConjugator J.1 J.2)⁻¹ :
+              Matrix (Fin 2) (Fin 2) ℝ) r k)) ⊗ₜ[ℝ]
+          (algebraMap ℝ DeligneTorus.affineGroup.Coord
+              ((hodgeConjugator J.1 J.2 :
+                Matrix (Fin 2) (Fin 2) ℝ) k p) * V p b)) =
+        ∑ a, ∑ r, ∑ p, ∑ b, ∑ k,
+          (U a r * algebraMap ℝ DeligneTorus.affineGroup.Coord
+              (((hodgeConjugator J.1 J.2)⁻¹ :
+                Matrix (Fin 2) (Fin 2) ℝ) r k)) ⊗ₜ[ℝ]
+            (algebraMap ℝ DeligneTorus.affineGroup.Coord
+                ((hodgeConjugator J.1 J.2 :
+                  Matrix (Fin 2) (Fin 2) ℝ) k p) * V p b) := by
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro a _
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro r _
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro p _
+    rw [Finset.sum_comm]
+  rw [hreorder]
+  have hcollapse :
+      (∑ a, ∑ r, ∑ p, ∑ b, ∑ k,
+        (U a r * algebraMap ℝ DeligneTorus.affineGroup.Coord
+            (((hodgeConjugator J.1 J.2)⁻¹ :
+              Matrix (Fin 2) (Fin 2) ℝ) r k)) ⊗ₜ[ℝ]
+          (algebraMap ℝ DeligneTorus.affineGroup.Coord
+              ((hodgeConjugator J.1 J.2 :
+                Matrix (Fin 2) (Fin 2) ℝ) k p) * V p b)) =
+        ∑ a, ∑ r, ∑ p, ∑ b,
+          if r = p then U a r ⊗ₜ[ℝ] V p b else 0 := by
+    apply Finset.sum_congr rfl
+    intro a _
+    apply Finset.sum_congr rfl
+    intro r _
+    apply Finset.sum_congr rfl
+    intro p _
+    apply Finset.sum_congr rfl
+    intro b _
+    exact hodgeConjugator_tensor_contraction J (U a r) (V p b) r p
+  rw [hcollapse]
+  apply Finset.sum_congr rfl
+  intro a _
+  apply Finset.sum_congr rfl
+  intro r _
+  rw [Finset.sum_comm]
+  apply Finset.sum_congr rfl
+  intro b _
+  simp
+
+/-- The arbitrary-Hodge pullback preserves comultiplication on every ambient
+`GL₂` matrix-coordinate generator.  This is the exact generator law needed to
+upgrade the conjugated universal matrix from an algebra map to a represented
+Deligne-to-`GL₂` morphism. -/
+theorem hodgeUniversalAmbientPullback_comul_entry
+    (J : HodgeDomain) (i j : Fin 2) :
+    Coalgebra.comul (R := ℝ)
+        (hodgeUniversalAmbientPullback J
+          (GeneralLinearCoordinate.entry (Fin 2) ℝ i j)) =
+      ∑ k,
+        hodgeUniversalAmbientPullback J
+            (GeneralLinearCoordinate.entry (Fin 2) ℝ i k) ⊗ₜ[ℝ]
+          hodgeUniversalAmbientPullback J
+            (GeneralLinearCoordinate.entry (Fin 2) ℝ k j) := by
+  rw [hodgeUniversalAmbientPullback_entry, hodgeUniversalRealGL2_apply]
+  simp only [map_sum]
+  simp_rw [comul_scalar_mul_inclusion_mul_scalar]
+  simp_rw [hodgeUniversalAmbientPullback_entry,
+    hodgeUniversalRealGL2_apply]
+  simp only [TensorProduct.sum_tmul, TensorProduct.tmul_sum]
+  let U : Fin 2 → Fin 2 → DeligneTorus.affineGroup.Coord := fun a r ↦
+    algebraMap ℝ DeligneTorus.affineGroup.Coord
+        ((hodgeConjugator J.1 J.2 : Matrix (Fin 2) (Fin 2) ℝ) i a) *
+      DeligneTorus.inclusion
+        (GeneralLinearCoordinate.entry (Fin 2) ℝ a r)
+  let V : Fin 2 → Fin 2 → DeligneTorus.affineGroup.Coord := fun r b ↦
+    DeligneTorus.inclusion
+        (GeneralLinearCoordinate.entry (Fin 2) ℝ r b) *
+      algebraMap ℝ DeligneTorus.affineGroup.Coord
+        (((hodgeConjugator J.1 J.2)⁻¹ :
+          Matrix (Fin 2) (Fin 2) ℝ) b j)
+  have hleft :
+      (∑ a, ∑ b, ∑ r,
+        (U a r * algebraMap ℝ DeligneTorus.affineGroup.Coord
+            (((hodgeConjugator J.1 J.2)⁻¹ :
+              Matrix (Fin 2) (Fin 2) ℝ) b j)) ⊗ₜ[ℝ]
+          DeligneTorus.inclusion
+            (GeneralLinearCoordinate.entry (Fin 2) ℝ r b)) =
+        ∑ a, ∑ r, ∑ b, U a r ⊗ₜ[ℝ] V r b := by
+    apply Finset.sum_congr rfl
+    intro a _
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro r _
+    apply Finset.sum_congr rfl
+    intro b _
+    rw [mul_comm (U a r)]
+    rw [← Algebra.smul_def]
+    rw [TensorProduct.smul_tmul]
+    simp [V, Algebra.smul_def, mul_comm]
+  change (∑ a, ∑ b, ∑ r,
+      (U a r * algebraMap ℝ DeligneTorus.affineGroup.Coord
+          (((hodgeConjugator J.1 J.2)⁻¹ :
+            Matrix (Fin 2) (Fin 2) ℝ) b j)) ⊗ₜ[ℝ]
+        DeligneTorus.inclusion
+          (GeneralLinearCoordinate.entry (Fin 2) ℝ r b)) = _
+  rw [hleft, ← hodgeConjugator_five_sum_contraction J U V]
+  simp only [U, V, mul_assoc, Fin.sum_univ_two]
+  abel
+
+/-- The universal Hodge pullback preserves the counit as an equality of
+algebra maps.  This is the packaging form required by a represented affine
+group morphism, obtained from the generator calculation above. -/
+theorem hodgeUniversalAmbientPullback_counit
+    (J : HodgeDomain) :
+    DeligneTorus.shapeHopfIdeal.counitQuot.comp
+        (hodgeUniversalAmbientPullback J) =
+      GeneralLinearCoordinate.counitAlgHom (Fin 2) ℝ := by
+  apply GeneralLinearCoordinate.algHom_ext_entry (Fin 2) ℝ
+  intro i j
+  exact hodgeUniversalAmbientPullback_counit_entry J i j
+
+/-- The universal Hodge pullback preserves comultiplication as an equality of
+algebra maps.  This upgrades the generator calculation to the second Hopf law
+required by the represented Deligne-to-`GL₂` morphism. -/
+theorem hodgeUniversalAmbientPullback_comul
+    (J : HodgeDomain) :
+    DeligneTorus.shapeHopfIdeal.comulQuot.comp
+        (hodgeUniversalAmbientPullback J) =
+      (Algebra.TensorProduct.map (hodgeUniversalAmbientPullback J)
+          (hodgeUniversalAmbientPullback J)).comp
+        (GeneralLinearCoordinate.comulAlgHom (Fin 2) ℝ) := by
+  apply GeneralLinearCoordinate.algHom_ext_entry (Fin 2) ℝ
+  intro i j
+  change Coalgebra.comul (R := ℝ)
+      (hodgeUniversalAmbientPullback J
+        (GeneralLinearCoordinate.entry (Fin 2) ℝ i j)) =
+    (Algebra.TensorProduct.map (hodgeUniversalAmbientPullback J)
+      (hodgeUniversalAmbientPullback J))
+      (GeneralLinearCoordinate.comulAlgHom (Fin 2) ℝ
+        (GeneralLinearCoordinate.entry (Fin 2) ℝ i j))
+  rw [GeneralLinearCoordinate.comulAlgHom_entry, map_sum]
+  simp_rw [Algebra.TensorProduct.map_tmul]
+  exact hodgeUniversalAmbientPullback_comul_entry J i j
+
+/-- The represented algebraic Hodge morphism attached to an arbitrary complex
+structure `J`: the universal Deligne-torus matrix, conjugated into the direct
+real `GL₂` determined by `J`. -/
+noncomputable def hodgeUniversalHom (J : HodgeDomain) :
+    AffineGroupHopf.Hom DeligneTorus.affineGroup
+      DeligneTorus.ambientGroup where
+  toFun := hodgeUniversalAmbientPullback J
+  map_add' := map_add (hodgeUniversalAmbientPullback J)
+  map_smul' := map_smul (hodgeUniversalAmbientPullback J)
+  counit_comp := by
+    ext x
+    exact DFunLike.congr_fun (hodgeUniversalAmbientPullback_counit J) x
+  map_comp_comul := by
+    ext x
+    exact (DFunLike.congr_fun (hodgeUniversalAmbientPullback_comul J) x).symm
+  map_one' := map_one (hodgeUniversalAmbientPullback J)
+  map_mul' := map_mul (hodgeUniversalAmbientPullback J)
+
 /-- The determinant of the arbitrary-`J` Hodge matrix is the complex norm.
 In particular, a nonzero complex number acts by an invertible represented
 matrix.  This is the exact invertibility prerequisite for packaging

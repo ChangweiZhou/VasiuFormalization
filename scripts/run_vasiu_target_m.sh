@@ -1718,10 +1718,12 @@ stop_runner() {
     ((now < deadline)) || break
     sleep 1
   done
+  # The supervisor may exit before its independently spawned worker group.
+  # Always drain that group before discarding the lock metadata that identifies it.
+  terminate_process_group "$worker_group_pid" || true
   if pid_is_alive "$lock_pid" && \
       [[ "$lock_mode" == supervisor-v2 || "$lock_mode" == supervisor-v3 ||
         "$lock_mode" == supervisor-v4 || "$lock_mode" == supervisor-v5 ]]; then
-    terminate_process_group "$worker_group_pid" || true
     kill -KILL "$lock_pid" 2>/dev/null || true
   fi
   if ! pid_is_alive "$lock_pid"; then

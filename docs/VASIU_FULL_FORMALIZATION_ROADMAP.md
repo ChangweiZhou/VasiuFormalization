@@ -164,19 +164,21 @@ group and generic-fibre isomorphism; the modular path contains no
 `AffineGroupHopf.IsReductive` predicate. The represented `PGL2/Z_(p)` model is
 consumed through `FixedStandardIntegralModelAtP.representedPGL2`.
 
-The exact frontier is now Stage 3: the represented modular closure has been
-constructed and identified with fixed `GL2/Z_(p)`, but its genuine SGA 3
-reductivity and the source-faithful connection to the good-embedding boundary
-remain open. Every field-valued fibre is now explicitly identified with
+The exact frontier remains Stage 3, but the good-embedding translation is now
+source-faithful. The represented modular closure is identified with fixed
+`GL2/Z_(p)`, and the universal rank-two enveloping-lattice calculation now
+constructs its generic image as an actual kernel and its integral closure as
+the contraction of that kernel. Every field-valued fibre is explicitly identified with
 standard represented `GL2` over that field, and its actual determinant kernel
 `SL2/K`, opposite roots, coroot, and Weyl/coroot identity are transported into
 the exact closure fibre; both weight-`±2` coroot-conjugation identities are
 also proved there, as is the opposite-root Gauss decomposition on
 `D(1 + uv)`; arbitrary determinant-one points on the upper-left-entry unit
 locus now also have an explicit `U⁻ T U⁺` factorization at the exact closure-
-fibre indices. This rank-one data and the proved flatness,
-smoothness, and connectedness of the closure do not themselves prove
-reductivity and must not be reported as doing so.
+fibre indices. Gate 3B's fixed-model reductivity theorems are proved, but the
+dependent transfer carrier still records only the level-equality half of
+hyperspeciality. Gate 3D's indexed canonical-model theorem remains the main
+mathematical dependency before the modular Va3 source producer can begin.
 
 ## Confirmed Defects
 
@@ -444,8 +446,8 @@ integral points.
 
 ### Gate 3C - Fixed Good-Embedding Semantics
 
-**Status: production signature closed; universal source-faithfulness repair
-open.**
+**Status: production signature and universal source-faithfulness repair
+closed.**
 
 Replace the arbitrary modular `GoodEmbeddingBoundary` by the fixed actual
 closure and embedding propositions.  State Va3 Corollary 5.8.6 at those exact
@@ -463,27 +465,35 @@ Exit: `reductiveZariskiClosureAtP`, arbitrary `E`, and caller-supplied
 new aggregate input.  Gate 3B remains closed independently of this boundary
 translation; Gate 3C is what removes the still-live caller parameters.
 
-Closure evidence: `StandardModularGoodEmbedding.rankTwoBoundary` uses an
-actual represented closure with honest reductive geometric fibres and the
-full rank-two similitude embedding.  `standardRankTwoCorollary586` derives the
-fixed Corollary implication from the represented generic isomorphism and its
-point-level compatibility.  `M1Production.modularTransferData` and
-`modularHonestM1Witness` expose none of the three retired caller inputs.
+Closure evidence: `StandardModularGoodEmbedding.rankTwoBoundary` now consumes
+`Va3RankTwoGoodEmbedding.IsGoodEmbedding` directly. Its `EnvelopingDatum`
+carries each actual faithfully flat integral base, actual free rank-two
+module, basis, perfect alternating form, localization at `p`, and generic-
+fibre coordinate identification. For each such datum,
+`RankTwoRealization.genericMap` is the actual scalar-extended represented
+embedding, `genericImageIdeal` is its kernel, and `closureIdeal` is the
+contraction of that kernel along the integral coordinate map. The standard
+modular generic embedding is an isomorphism, so the kernel is bottom; faithful
+flatness and integrality make the coordinate map injective, so its contraction
+is bottom; hence the closure is full represented `GL2/R`, with proved
+flatness and reductive geometric fibres.
+
+The former represented-image definition built from the identity morphism and
+its aggregate `RankTwoSection51RepresentedCertificate` have been removed;
+they no longer stand in for the actual stabilizer image. The fixed Corollary
+5.8.6 route remains indexed by the exact modular context, and
+`M1Production.modularTransferData` and `modularHonestM1Witness` expose none of
+the three retired caller inputs.
 `ModularCurveToricTargetHodgeCompatibility` identifies the real base change of
 the toric target and proves the actual cover and adjoint Hodge squares; the
 literal `MapsDatum` relation now consumes those typed diagrams and contains no
 `HEq` map tags.
 
-Source-faithfulness correction: the current
-`identityTensorStabilizerHasUniversalReductiveClosure` field quantifies over
-base changes of the one fixed represented standard closure.  Va3 section 5.1
-requires the closure theorem for every faithfully flat integral base and free
-rank-two enveloping lattice.  The passing theorem
-`rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` supplies the
-arbitrary-lattice functor-of-points stabilizer identification, but not yet the
-represented affine group/Hopf equivalence, schematic closure, or reductive
-geometric fibres.  Gate 3C is source-faithful only after that universal theorem
-replaces the fixed-model field proof.
+Source-faithfulness closure is therefore the actual kernel-contraction theorem
+above, not a chosen identity image. The empty invariant tensor family is used
+explicitly: in symplectic rank two its enveloping condition is exactly the
+perfect alternating form, while quantification over arbitrary generic
+coordinate automorphisms is stronger than restricting to basis changes.
 
 ### Gate 3D - Canonical-Model Interface Hardening
 
@@ -514,12 +524,22 @@ interface; they do not yet supply algebraic Hecke correspondences on a
 rational scheme or reciprocity for every special pair.
 
 The current tree also constructs the actual principal congruence subgroup for
-every `N >= 3`.  For every represented special Hodge point it constructs the
-special quadratic field, its represented Hopf-ideal centralizer and real torus,
-and an equivalence between quadratic-field units and rational centralizer
-points.  The next exact special-pair theorem is the comultiplication
-compatibility of `hodgeUniversalAmbientPullback`, needed to promote the current
-point map to an algebraic Deligne-torus morphism.  The new
+every `N >= 3` and packages it in
+`StandardModularCanonicalModel.principalComplexIndex`. For every represented
+special Hodge point it constructs the special quadratic field, its represented
+Hopf-ideal centralizer and real torus, the identification of the rational
+commutant with the two-dimensional algebra spanned by `1` and the Hodge
+matrix, and an equivalence between quadratic-field units and rational
+centralizer points. The special-point chain further identifies the real
+commutant with `C`, identifies its real torus points with `C^×`, constructs the
+CM embedding into `C`, and compares the standard `Q(i)` point with the
+existing shape torus. The counit and comultiplication laws for
+`hodgeUniversalAmbientPullback` now pass as equalities of the actual
+coordinate-algebra maps, and `hodgeUniversalHom J` consumes them in an
+`AffineGroupHopf.Hom DeligneTorus.affineGroup DeligneTorus.ambientGroup` for
+every represented Hodge domain `J`.  Thus the arbitrary-special-point
+Deligne-torus-to-direct-real-`GL₂` morphism is no longer only a point-map
+calculation.  The new
 `HeckeCompatibleModelTower` takes its model, uniformization, and Hecke maps as
 fields; it is an interface prerequisite and does not close this gate.
 
@@ -731,33 +751,27 @@ proof.
 
 ## Immediate Mathematical Action
 
-First close the source-faithfulness repair behind Gate 3C.  Lift
-`rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` from its
-functor-of-points statement to the represented affine group/Hopf equivalence
-for an arbitrary faithfully flat integral based free rank-two lattice,
-identify its integral schematic closure with the genuine rank-two similitude
-model, and prove reductive geometric fibres.  Consume that universal theorem
-in `RankTwoSection51RepresentedCertificate` instead of using the fixed standard
-closure theorem for an arbitrary-lattice source clause.
-
-Second, close the smaller Gate 3B carrier repair by adding the honest dependent
-target-unramified certificate and filling it internally from
-`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP`.
-
-Then resume Gate 3D at the comultiplication law for
-`hodgeUniversalAmbientPullback`, and replace the arbitrary
-`ModelGeometryBoundary.genericShimuraVariety` choice with an exact
-group/datum/level-indexed modular canonical-model interface carrying algebraic
-complex uniformization, Galois and Hecke equivariance, all-special-pair
-reciprocity, uniqueness up to unique isomorphism, and one fixed healthy-regular
-test class.
+Resume Gate 3D at the now-constructed exact modular principal-level index
+`StandardModularCanonicalModel.principalComplexIndex p hp c`.  Construct its
+`CanonicalModelAlgebraicUniformization` by bridging the existing modular
+rational-scheme uniformization to the complex points of the indexed
+`GenericShimuraVariety`; then consume it in the indexed Hecke and
+all-special-pair reciprocity certificates.  Uniqueness up to unique
+isomorphism and the fixed healthy-regular test class remain required before
+the arbitrary `ModelGeometryBoundary.genericShimuraVariety` choice is fully
+eliminated. In parallel, strengthen the dependent target integral-model
+carrier so it consumes the already proved exact target unramified certificate
+rather than retaining only equality with integral points; this is the
+remaining Gate 3B carrier repair and must not be presented as a new source
+assumption.
 
 The malformed universal Va3 6.5.1.1(b) input is already removed and must not
 be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis
 is paused as the main frontier until Gates 3C-3D are source-faithful.  The
 existing full-level period, Weierstrass, and `j`-line results remain useful
-auxiliary mathematics; the production tower will start at a neat level
-`N >= 3`, and canonical reciprocity must cover every relevant special pair.
+auxiliary mathematics; the production tower now starts at the exact principal
+level index `N >= 3`, and canonical reciprocity must cover every relevant
+special pair.
 
 ## Development Discipline
 

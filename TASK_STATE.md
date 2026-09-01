@@ -4,77 +4,110 @@
 
 **Authoritative roadmap:** Revision 5.6.
 
-## Current checkpoint (2026-09-01, project rescan and source-faithfulness correction)
+## Current checkpoint (2026-09-01, source repair and Aristotle merge)
 
-The live tree is ahead of commit `30cd4db`.  The fixed-model mathematics and
-production caller cleanup from Gates 3B/3C are real, but the accumulated state
-ledger overstates their source-level closure.  Two exact repairs precede a
-return to the canonical-model frontier:
+The detached runner is stopped. Its supervisor, worker, `caffeinate`, Lake,
+and Lean descendants were terminated, and the lock and screen session are
+absent. The stop path in `scripts/run_vasiu_target_m.sh` is repaired:
+`stop_runner` now drains the recorded worker process group unconditionally
+before deleting the lock metadata. Previously that cleanup ran only when the
+supervisor survived its grace period, so a prompt supervisor exit could orphan
+the active Lean build.
 
-1. `RankTwoSection51RepresentedCertificate.identityTensorStabilizerHasUniversalReductiveClosure`
-   currently quantifies only over base changes of the one fixed represented
-   standard closure.  Va3 section 5.1 requires the corresponding statement for
-   every faithfully flat integral base and free rank-two enveloping lattice.
-   The new theorem
-   `rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` proves the
-   arbitrary-lattice functor-of-points stabilizer identification, but no affine
-   group/Hopf equivalence, schematic-closure identification, or reductive-fibre
-   theorem has yet been constructed at those arbitrary indices.
-2. `StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` proves
-   the genuine exact target theorem, and `M1Production` exposes it.  The
-   dependent `CorrectedPreabelianTransferData` carrier nevertheless stores only
-   `targetPAdicLevel_isHyperspecial`, the equality with integral points, and not
-   the unramified-model half required by its source semantics.
+Mathematical progress:
 
-Gate 3D has also advanced without closing.  The current centralizer module
-constructs the special quadratic field for every represented special Hodge
-point, its exact represented Hopf-ideal centralizer, the real torus inclusion,
-the Hodge-unit point map, and an equivalence between quadratic-field units and
-rational centralizer points.  The immediate missing theorem there is the full
-comultiplication compatibility of `hodgeUniversalAmbientPullback`; until that
-map is a Hopf morphism, it does not supply the algebraic special-pair morphism
-needed for all-special-pair reciprocity.  The new principal-level module gives
-the actual congruence subgroup for `N >= 3`.  The new
-`HeckeCompatibleModelTower` remains supplied structure data and is not yet a
-canonical-model construction or trusted source theorem.
+- Replaced the invalid arbitrary-lattice represented-image shortcut in
+  `StandardModularGoodEmbedding`. The deleted definition took the kernel of
+  the ambient identity morphism while leaving the genuine represented natural
+  equivalence unused; it did not construct the image of the actual embedding.
+- Integrated and strengthened Aristotle's
+  `Va3RankTwoGoodEmbedding`. An `EnvelopingDatum` now carries the actual
+  faithfully flat integral base, actual free rank-two module, basis, perfect
+  alternating form, localization, and generic coordinate identification.
+  `RankTwoRealization.genericMap` constructs the scalar-extended comorphism,
+  `genericImageIdeal` is its kernel, and `closureIdeal` is its contraction.
+  For the modular embedding the generic map is injective, so the image ideal
+  is bottom; the integral coordinate map is injective, so the contracted ideal
+  is bottom; the resulting closure is full represented `GL₂/R`, flat, with
+  the already proved reductive geometric fibres.
+- `StandardModularGoodEmbedding.rankTwoBoundary` now consumes that actual
+  kernel-contraction predicate directly. The aggregate
+  `RankTwoSection51RepresentedCertificate` and its identity-image closure
+  claims were removed. Gate 3C's modular production signature remains closed,
+  now with the source-faithful universal rank-two calculation behind it.
+- Merged the useful Aristotle special-point chain:
+  `ModularCurveSpecialPointTorus`, `TorusPoints`,
+  `ComplexStructure`, `RealTorusPoints`, `CMType`, and
+  `StandardComparison`. It proves the rational commutant is the algebra
+  spanned by `1` and the Hodge matrix, identifies quadratic-field units with
+  rational centralizer points, identifies the real commutant and torus points
+  with `ℂ` and `ℂˣ`, constructs the CM embedding, and compares the standard
+  `ℚ(i)` point with the existing shape torus.
+- The current centralizer source constructs
+  `hodgeUniversalHom J : AffineGroupHopf.Hom DeligneTorus.affineGroup
+  DeligneTorus.ambientGroup` from proved counit and comultiplication laws.
+- `StandardModularCanonicalModelIndex` fixes the actual principal-level
+  canonical-model index at every `N >= 3`.
+- `M1Production.modularTransferData_target_isUnramifiedAtP` exposes the
+  smoothness, exact target reductive-fibre theorem, and generic-fibre
+  isomorphism at the dependent modular transfer target. The generic transfer
+  carrier still stores only the integral-point equality half, so Gate 3B's
+  carrier repair remains open.
 
-Progress counts remain paired and unchanged:
+Progress counts remain:
 
 ```text
 HonestM1Witness anti-vacuity clauses: 12 / 14
 Va3Lemma623SourceData fields proved at modular indices: 0 / 17
 ```
 
-Failed approaches worth retaining: equality of stabilizer point sets does not
-construct a represented group or its schematic closure; base changes of the
-fixed standard lattice do not discharge the arbitrary-enveloping-lattice
-quantifier; equality of a named p-adic level with model integral points does
-not by itself prove the rational group unramified; and a structure carrying
-chosen models, uniformizations, and Hecke maps does not prove existence or
-uniqueness of canonical models.
+Exact current frontier: Gate 3D/3E remains the highest-weight M1 edge. At
+`StandardModularCanonicalModel.principalComplexIndex p hp c`, construct an
+actual algebraic modular canonical model with complex uniformization, algebraic
+Hecke equivariance across levels, reciprocity for every relevant special pair,
+and uniqueness up to unique isomorphism. The arbitrary
+`ModelGeometryBoundary.genericShimuraVariety` choice must then disappear from
+the modular production path. A smaller parallel repair is to strengthen
+`CorrectedPreabelianTransferData` with an honest generic unramified-model
+notion and fill it from the existing exact target theorem, rather than adding
+another modular assumption.
 
-Verification on the current uncommitted tree:
+Failed approaches worth retaining:
 
+- Do not define a represented image as the kernel of the identity merely
+  because a point-functor equivalence is available; the actual generic
+  comorphism must occur in the kernel.
+- A bare algebra equivalence to a quotient does not equip that quotient with
+  the Hopf structure needed for a reductive group scheme. In the rank-two
+  proof the contracted ideal is instead proved equal to bottom, identifying
+  the closure with the already represented `StandardGL2`.
+- The empty `StandardModularCanonicalModelUniformization` scaffold was
+  removed. The next file must contain the complete indexed theorem, not imports
+  and roadmap prose.
+- Equality of a named p-adic level with model integral points is not by itself
+  unramifiedness or genuine hyperspeciality.
+
+Verification level:
+
+- PRODUCTION SOURCE CHECK PASSES:
+  `Va3RankTwoGoodEmbedding.lean` and
+  `StandardModularGoodEmbedding.lean`.
 - FOCUSED SOURCE CHECK PASSES:
-  `StandardModularGoodEmbedding.lean`,
-  `ModularCurveSpecialPointCentralizer.lean`, and
-  `CorrectedPreabelianTransferSourceData.lean`;
-- NEW FOCUSED MODULE CHECK PASSES:
-  `StandardModularGL2PrincipalLevel.lean` and
-  `CanonicalShimuraModelHecke.lean`;
-- `git diff --check` passes;
-- no named build, broad build, retired audit, or downstream M1 rebuild was
-  run for this rescan.
+  `StandardModularCanonicalModelIndex.lean`.
+- MODULE BUILD / `.olean` REFRESH PASSES:
+  `Va3RankTwoGoodEmbedding`, all six merged special-point modules and their
+  refreshed centralizer dependency, and
+  `RequestProject.Vasiu.M1Production`.
+- `bash -n scripts/run_vasiu_target_m.sh` and `git diff --check` pass.
+- No repository-wide build, retired semantic audit, or completion marker ran.
 
-Exact next mathematical action: generalize the arbitrary free rank-two module
-from a chosen `Fin 2` basis to an actual represented `GSp2` affine group,
-transport the stabilizer equality to a Hopf equivalence, identify its integral
-schematic closure, and prove reductive geometric fibres.  Consume that theorem
-in `RankTwoSection51RepresentedCertificate` so the universal section 5.1 clause
-is no longer filled by the fixed standard closure theorem.  Then add and fill
-the dependent target-unramified certificate from
-`exactTarget_isUnramifiedAtP`; only after both repairs return to the Gate 3D
-Hopf comultiplication theorem.
+Exact next mathematical action: in a small probe, instantiate
+`CanonicalModelAlgebraicUniformization` at
+`principalComplexIndex p hp c` using the existing rational modular scheme and
+represented principal-level complex quotient. State the exact missing
+scheme-level comparison theorem if the current API cannot express it, then
+prove the indexed Hecke and all-special-pair reciprocity fields before editing
+the production canonical-model module.
 
 ## Current checkpoint (2026-08-31, PGL2 connected fibres proved; legacy reductivity overclaim removed)
 
@@ -4423,6 +4456,42 @@ that Gate 3B edge is closed.
 
 ## Controlling frontier checkpoint (2026-08-31)
 
+Cycle consolidation (2026-09-01):
+
+- **Mathematical progress:** constructed
+  `rankTwoSection51FreeModuleTensorStabilizerRepresentedHom`, the actual
+  multiplicative map from the arbitrary based faithfully flat integral
+  rank-two tensor stabilizer into the represented integral ambient group, by
+  conjugating through the chosen basis and applying the existing represented
+  points equivalence.  Proved
+  `rankTwoSection51FreeModuleTensorStabilizerRepresentedHom_injective`, so the
+  represented map faithfully remembers the original lattice automorphism.
+- **Exact theorem/frontier:** the injectivity theorem passes in production and
+  supplies the multiplicative/injective half of the represented lift required
+  by Gate 3C.  No production caller premise disappeared.  Equality with
+  `rankTwoSection51FreeModuleTensorStabilizerRepresentedPoint`, surjectivity,
+  the resulting `MulEquiv`, integral schematic-closure identification, and
+  reductive geometric fibres remain open.
+- **Failed approaches worth remembering:** broad unfolding/simplification of
+  the equality between the new homomorphism and the earlier represented-point
+  formula stops at the exact equality between basis conjugation of the stored
+  stabilizer automorphism and the `rankTwoBasisMatrix` of its image under
+  `rankTwoLinearAutomorphismsToSimilitudes`.  Prove that narrow compatibility
+  lemma explicitly; do not repeat the broad unfolding endpoint.
+- **Verification level:** mirrored `/private/tmp` probe passes; focused
+  production `lake env lean
+  RequestProject/Vasiu/StandardModularGoodEmbedding.lean` passes.  One focused
+  named build was used only after the probe exposed a stale `.olean`.  No broad
+  build, audit subsystem, regression suite, marker, commit, or network action
+  was used.
+- **Exact next mathematical action:** prove the narrow basis-matrix
+  compatibility identifying the represented homomorphism with
+  `rankTwoSection51FreeModuleTensorStabilizerRepresentedPoint`; prove
+  surjectivity and package the map as the arbitrary-lattice represented
+  `MulEquiv`; then identify its integral schematic closure with the genuine
+  rank-two similitude model, prove reductive geometric fibres, and consume it
+  in `RankTwoSection51RepresentedCertificate`.
+
 This entry supersedes conflicting stage claims in earlier historical entries.
 The live source was re-read at this checkpoint.  Both
 `M1Production.modularTransferData` and
@@ -4604,6 +4673,38 @@ caller parameters in a small probe before editing `M1Production`.
 
 ## Gate 3C closure checkpoint (2026-08-31)
 
+Latest cycle consolidation (2026-09-01):
+
+- Mathematical progress: added
+  `StandardModularCanonicalModel.rationalHodgeDomain`, proving that the actual
+  represented `GL₂(ℚ)` conjugation preserves the modular Hodge conjugacy class
+  and satisfies the action laws, and constructed
+  `StandardModularCanonicalModel.principalComplexIndex p hp c`.  The latter is
+  the exact dependent canonical-model index containing the represented modular
+  group, actual principal congruence level `K(c)` with `c.1 >= 3`, cover datum,
+  rational reflex prime, and represented Hodge domain.
+- Exact theorem/frontier: `rationalHodgeDomain` and `principalComplexIndex`
+  pass a focused production Lean check.  No production caller premise has yet
+  disappeared; this is the nearest checked prerequisite for instantiating
+  `CanonicalModelAlgebraicUniformization` and the existing all-special-pair and
+  Hecke certificates at one honest modular principal level.  Gate 3D remains
+  open at that algebraic-uniformization construction.
+- Failed approaches worth remembering: the principal subgroup itself has type
+  `Subgroup`, so the dependent index needs the explicit
+  `FiniteAdelicLevel` package `⟨generalLinearTwoFiniteAdelePrincipalLevel c.1⟩`.
+  A chosen `J : HodgeDomain` is a point, not the required Hodge domain; package
+  the entire conjugacy class with its rational conjugation action.  Qualify the
+  literal cover datum and `basePrime` through `ModularCurveLiteralSemantics`.
+- Verification level: the mirrored `/private/tmp` probe and focused production
+  `lake env lean RequestProject/Vasiu/StandardModularCanonicalModelIndex.lean`
+  both pass.  No named build, broad build, audit subsystem, regression suite,
+  marker, commit, or network action was used.
+- Exact next mathematical action: construct the algebraic complex
+  uniformization at `principalComplexIndex p hp c`, bridging the existing
+  modular rational-scheme uniformization to the exact
+  `GenericShimuraVariety` complex points.  Then consume it in the indexed Hecke
+  and all-special-pair reciprocity certificates before asserting uniqueness.
+
 Mathematical progress:
 
 - defined `RepresentedClosureModel.HasReductiveGL2GeometricFibres` and
@@ -4644,25 +4745,123 @@ Mathematical progress:
   pullback from direct real `GL2` coordinates to Deligne-torus coordinates,
   with its checked entry equation.  This is the concrete coordinate map that
   must next be upgraded to a bialgebra/Hopf morphism before factoring through
-  the exact real centralizer torus.
+  the exact real centralizer torus;
+- proved `rankTwoAlternatingForm_basis_similitude_map`: for an arbitrary based
+  rank-two module and every commutative-ring homomorphism, the exact
+  alternating-form similitude identity and its determinant multiplier commute
+  with coefficient transport.  The internally constructed
+  `RankTwoSection51RepresentedCertificate` now consumes this theorem through
+  `freeModuleSimilitudeIdentityIsRingHomNatural`;
+- defined `rankTwoBasisMatrix` and proved
+  `rankTwoBasisMatrix_map_similitude`: after every commutative-ring map, the
+  scalar-extended coordinate matrix of an arbitrary based rank-two
+  endomorphism satisfies the exact standard alternating-form similitude law
+  on all vectors over the target ring.  This is the first checked
+  functor-of-points prerequisite beyond source-vector coefficient naturality;
+- constructed `rankTwoBasisMatrixMappedGL2Point`, packaging the base-changed
+  arbitrary-basis matrix as an actual target-ring `GL2` point, and proved
+  `rankTwoBasisMatrixMappedGL2Point_pointsMapAlg`: for every localized algebra
+  map, its image under the represented ambient's `AffineGroupHopf.Points.mapAlg`
+  is exactly the represented point of the mapped matrix.  The proof uses the
+  coordinate-ring extensionality theorem on every matrix entry, so this is an
+  equality of represented points rather than only an equality of matrices;
+- defined `rankTwoSection51FreeModuleTensorStabilizerSubgroup` with the exact
+  identity-tensor stabilizer as carrier and proved its group laws, then
+  constructed
+  `rankTwoSection51FreeModuleTensorStabilizerMulEquivSimilitudes`.  The
+  `RankTwoSection51RepresentedCertificate` now consumes this actual
+  multiplicative equivalence through a `Nonempty (Stabilizer ≃* GSp₂)` field;
+  its former objectwise `∃!`-preimage field has disappeared.
 
-Exact current theorem/frontier: Gate 3C is closed by its production signature
-and typed-datum-map exits.  The live counts remain `HonestM1Witness 12 / 14`
-and exact modular `Va3Lemma623SourceData 0 / 17`.  Gate 3D is now the shortest
-M1 dependency: replace the unconstrained
-`ModelGeometryBoundary.genericShimuraVariety` choice by a fixed
-group/datum/level-indexed canonical-model interface with algebraic complex
-uniformization, Galois and Hecke equivariance, all-special-pair reciprocity,
-uniqueness, and a fixed healthy-regular test class.  Its nearest checked
-prerequisite is now `hodgeUniversalAmbientPullback` together with
-`hodgeUniversalRealGL2_apply`; no production caller premise has yet
-disappeared.  The exact next mathematical action is to prove the pullback's
-counit and comultiplication laws, package it as the represented morphism
-`DeligneTorus.affineGroup ⟶ DeligneTorus.ambientGroup`, transport it to the
-rational `GL2` real base change, and factor it through `realTorus J hJ`, where
-it must recover `hodgeUnitsToRealTorus_imaginary`.
+Mathematical progress (2026-09-01 continuation cycle): defined
+`rankTwoSection51FreeModuleTensorStabilizerRepresentedPoint` from the genuine
+arbitrary-lattice stabilizer--similitude equivalence and proved both its exact
+underlying-automorphism compatibility and algebra-map naturality.  This is the
+first checked represented-point construction on the active Gate 3C dependency
+path, rather than another objectwise preimage statement.
 
-Failed approaches worth retaining: a good-embedding predicate defined merely
+Exact current theorem/frontier: the source-faithfulness repair still has Gate
+3C open.  The newly checked theorem
+`rankTwoSection51FreeModuleTensorStabilizerRepresentedHom_apply` identifies the
+represented multiplicative hom on every arbitrary-lattice stabilizer element
+with the previously constructed natural basis-matrix represented point.  Its
+proof uses the exact `LinearMap.toMatrix_mulVec_repr` coordinate identity and
+the live represented-points equivalence, so the multiplicative and natural
+constructions are now joined rather than merely parallel.  No production
+caller premise disappeared: surjectivity and packaging as the represented
+`MulEquiv`, followed by integral schematic-closure identification and
+reductive geometric fibres, remain open before
+`RankTwoSection51RepresentedCertificate` can stop using the fixed standard
+closure theorem.
+
+Failed approaches worth remembering from this continuation: a direct broad
+`simp` could not identify the basis `equivFun` coercion with `repr`, nor the
+hand-defined `rankTwoBasisMatrix` with `LinearMap.toMatrix`; rewriting the
+generic `MulEquiv.apply_symm_apply` also missed the syntactically dependent
+composition.  The successful proof pins down the matrix equality entrywise,
+uses `toMatrix_mulVec_repr`, and applies the concrete represented equivalence's
+`apply_symm_apply` equality by congruence.  Do not repeat the broad-unfolding
+route.
+
+Verification level for this continuation: focused production
+`lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean` passes
+after the compatibility theorem.  The required probe mirror was created and
+copied to `/private/tmp`, but its trial namespace did not match the live
+`VasiuICM.StandardModularGoodEmbedding` namespace, so verification proceeded
+on the authoritative production source; no named build was used.  No broad
+build, audit subsystem, regression suite, marker, commit, network operation,
+or roadmap transition was used.
+
+Exact next mathematical action: package the checked injectivity and
+surjectivity of `rankTwoSection51FreeModuleTensorStabilizerRepresentedHom` as
+the represented `MulEquiv`, and use the existing apply theorem to verify its
+agreement with
+`rankTwoSection51FreeModuleTensorStabilizerRepresentedPoint`.  This is the
+immediate prerequisite for identifying the genuine integral schematic
+closure, proving reductive geometric fibres, and consuming the universal
+result in `RankTwoSection51RepresentedCertificate`.
+
+Failed approaches worth remembering from this cycle: the first probe imported
+a stale named `.olean`, so all live frontier declarations appeared unknown;
+the permitted focused named build repaired it.  The declarations live in
+`VasiuICM.StandardModularGoodEmbedding`.  The first production insertion also
+landed between an existing docstring and its theorem, and the first certificate
+constructor lambda did not introduce explicit typeclass binders; both were
+fixed narrowly and should not be repeated.
+
+Verification level: the mirrored `/private/tmp` probe passes, the one permitted
+focused named build of `RequestProject.Vasiu.StandardModularGoodEmbedding`
+passes, and focused production
+`lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean` passes
+with the certificate consuming the new equivalence.  No broad build, retired
+audit subsystem, regression suite, marker, commit, or network operation ran.
+
+The exact next mathematical action is to lift the consumed multiplicative
+stabilizer/similitude equivalence and the represented-point naturality lemma to
+the represented affine
+group/Hopf equivalence, identify its genuine integral schematic closure,
+prove reductive geometric fibres, and replace the fixed-standard closure proof
+in the certificate.  Gate 3D remains paused behind this repair.
+
+Failed approaches worth remembering: applying the point equivalence and
+extending linear maps left the coordinate naturality opaque.  Extensionality
+of the coordinate algebra via `GeneralLinearCoordinate.algHom_ext_entry`,
+followed by `pointOfMatrix_entry`, exposes exactly the mapped matrix entries.
+The probe initially imported a stale `.olean`; the one permitted focused named
+build refreshed `StandardModularGoodEmbedding` before the final proof check.
+
+Verification level for this cycle:
+`/private/tmp/RankTwoMappedPointNaturalityProbe.lean`, the focused named build
+`lake build RequestProject.Vasiu.StandardModularGoodEmbedding`, and focused
+production `lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean`
+pass.  No broad build, audit subsystem, regression suite, marker,
+commit, or network operation was used.
+
+Failed approaches worth retaining: the initial base-change probe showed that
+the coordinate matrix definition must be `noncomputable` because basis
+evaluation has no executable code, and the matrix-vector Unicode notation was
+misparsed here; use explicit `Matrix.mulVec` and expose the bilinear-form
+application with `change` before `ring`.  A good-embedding predicate defined merely
 as the desired conclusion would be circular and was rejected.  The successful
 rank-two boundary instead uses an actual represented closure and an actual
 full-similitude point map.  The explicit toric target Hodge morphism is not
@@ -4678,7 +4877,16 @@ matrix nonsingular inverses were not definitionally transparent; the successful
 entry proof used `GeneralLinearGroup.coe_inv`, `map_inv`, explicit finite-sum
 reassociation, and the represented point equivalence.
 
+For the new certificate field, writing `∀ (R S : Type) [CommRing R] ...`
+changed implicit-instance binder order and prevented direct theorem
+assignment; matching the theorem's nested binder order
+`∀ (R : Type) [CommRing R] (S : Type) ...` resolves the mismatch.
+
 Verification level:
+
+- FOCUSED LEAN PASSES: `/private/tmp/RankTwoNaturalityProbe.lean` and
+  `RequestProject/Vasiu/StandardModularGoodEmbedding.lean` after the theorem
+  was consumed by `RankTwoSection51RepresentedCertificate`.
 
 - PROBE PASSES: complete fixed boundary, universal rank-two Corollary,
   no-caller-argument transfer construction, toric real-base-change comparison,
@@ -5304,3 +5512,69 @@ Verification level:
   theorem as the universal Va3 §5.1 very-well-positioned clause and consume
   it in `RankTwoSection51RepresentedCertificate` without relabelling the
   fixed standard closure as the universal result.
+
+- **Mathematical progress (2026-09-01 mapped-point continuation):** constructed
+  `rankTwoBasisMatrixMappedGL2Point`, which packages the base change of the
+  arbitrary-basis coordinate matrix of every rank-two linear automorphism as
+  an actual target-ring `Matrix.GeneralLinearGroup (Fin 2)` point.  The proof
+  uses `rankTwoBasisMatrix_det_isUnit`; its companion coercion theorem exposes
+  exactly the mapped coordinate matrix needed for represented-point
+  naturality.
+- **Exact theorem/frontier:** `rankTwoBasisMatrixMappedGL2Point` and
+  `rankTwoBasisMatrixMappedGL2Point_coe` pass in
+  `StandardModularGoodEmbedding`.  They are the nearest checked prerequisite
+  for proving compatibility with `AffineGroupHopf.Points.mapAlg` and hence
+  lifting the arbitrary-lattice stabilizer/similitude equivalence to a
+  represented affine group/Hopf equivalence.  No production caller premise
+  disappeared; Gate 3C remains open.
+- **Failed approaches worth retaining:** `Matrix.det_map` did not rewrite the
+  elaborated mapped matrix directly; expanding `Matrix.det_fin_two` proves
+  determinant-unit preservation without coercion ambiguity.  Using
+  `Matrix.GeneralLinearGroup.mk'` also left its explicit invertibility argument
+  and coercion opaque; `mk''` consumes the proved `IsUnit` witness and has the
+  required value simplification.
+- **Verification level:** focused production
+  `lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean`
+  passes.  No named build, broad build, audit subsystem, regression suite,
+  completion marker, or user-needed marker was used.
+- **Exact next mathematical action:** prove that
+  `rankTwoBasisMatrixMappedGL2Point` commutes with localized-base algebra maps
+  and, under `StandardModularZariskiClosure.pointsLinearEquiv`, agrees with
+  `AffineGroupHopf.Points.mapAlg`; then combine that naturality with
+  `rankTwoSection51FreeModuleTensorStabilizer_existsUnique_preimage` to build
+  the represented arbitrary-lattice stabilizer/similitude equivalence.
+
+- **Mathematical progress (2026-09-01 continuation):** proved the exact
+  comultiplication law for `hodgeUniversalAmbientPullback` on every ambient
+  `GL₂` entry generator.  The proof expands both conjugated universal
+  matrices, moves the inverse-conjugator scalar through the balanced tensor
+  product, and closes the resulting five sums with
+  `hodgeConjugator_five_sum_contraction`.
+- **Exact theorem/frontier:**
+  `hodgeUniversalAmbientPullback_comul_entry` passes in
+  `ModularCurveSpecialPointCentralizer`.  No production caller premise has
+  disappeared yet; this is the nearest checked prerequisite for extending
+  the already proved counit/comultiplication entry laws to the full coordinate
+  algebra and packaging the represented Deligne-to-`GL₂` morphism.  The
+  active roadmap nevertheless keeps that Gate 3D packaging paused behind the
+  still-missing arbitrary-lattice represented equivalence of Gate 3C.
+- **Failed approaches worth retaining:** applying `Finset.sum_comm` while
+  peeling the two sides in lockstep mismatches the three-sum and five-sum
+  shapes.  Normalize the left side separately by the balanced-tensor scalar
+  relation, rewrite it backwards through the five-sum contraction, and use
+  finite additive normalization only for the final reordering.  The initial
+  probe import also exposed a stale centralizer `.olean`.
+- **Verification level:** `/private/tmp/HodgeComulProbe.lean` and focused
+  production `lake env lean
+  RequestProject/Vasiu/ModularCurveSpecialPointCentralizer.lean` pass.  One
+  focused named build refreshed the stale centralizer `.olean`; no broad
+  build, audit subsystem, regression suite, completion marker, or user-needed
+  marker was used.
+- **Exact next mathematical action:** obey the active Gate 3C roadmap action:
+  prove algebra-map naturality of the arbitrary based-free-rank-two
+  stabilizer/similitude equivalences, lift them to the represented affine
+  group/Hopf equivalence, identify the schematic closure with the genuine
+  rank-two similitude model, prove reductive geometric fibres, and consume
+  that universal result in `RankTwoSection51RepresentedCertificate`.  Only
+  then resume Gate 3D by extending the entry laws to the full coordinate
+  algebra and packaging the represented Hodge morphism.

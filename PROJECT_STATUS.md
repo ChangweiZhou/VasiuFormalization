@@ -258,22 +258,24 @@ as conditional on that source step.
 
 ## Active Decision
 
-The fixed-object theorems and production signatures formerly reported as
-Gates 3B/3C are closed, but two source-consumption repairs are now explicit.
-The highest-leverage edge is the universal section 5.1 arbitrary-lattice
-closure theorem: the functor-of-points stabilizer has been identified with the
-rank-two similitude group, but the represented affine group/Hopf equivalence,
-schematic closure, and reductive geometric fibres remain.  Next, the already
-proved exact target unramified theorem must be carried by the dependent
-transfer data rather than reducing hyperspeciality to an equality alone.
+Gate 3C's universal section 5.1 calculation is now source-faithful. For every
+actual faithfully flat integral base and based free rank-two module with a
+perfect alternating form, the represented generic map is constructed, its
+image is its kernel, and its integral schematic closure is the contraction of
+that kernel. The modular generic map and integral coordinate map are both
+injective, so the closure is full represented `GL2/R`, with proved flatness
+and reductive geometric fibres. The former identity-map image shortcut and
+aggregate certificate have been removed.
 
-After these repairs, resume Gate 3D at the Hopf comultiplication law for
-`hodgeUniversalAmbientPullback`, then harden the canonical-model interface and
-construct the three modular canonical models at an actual neat principal level
-`N >= 3`.  The full-level `j`-line and period/Weierstrass development remain
-useful auxiliary mathematics, but their coarse level is not the base of the
-finite-etale production tower.  Reciprocity at the standard `Q(i)` point is
-not a replacement for reciprocity at all relevant special pairs.
+The highest-leverage edge is now Gate 3D/3E at the exact neat principal-level
+index: construct the algebraic modular canonical model, its complex
+uniformization, algebraic Hecke equivariance, reciprocity for every relevant
+special pair, and uniqueness up to unique isomorphism. The full-level `j`-line
+and period/Weierstrass development remain useful auxiliary mathematics, but
+their coarse level is not the base of the finite-etale production tower. A
+smaller Gate 3B repair still must carry the already proved exact target
+unramified theorem through the dependent transfer data rather than reducing
+hyperspeciality to integral-point equality alone.
 
 The first intrinsic Hecke prerequisite for Gate 3D is now proved.
 `ModularCurveHeckeCorrespondence` descends level inclusions and finite-adelic
@@ -285,16 +287,20 @@ reflect the represented special-point condition.  No scheme-level Hecke map,
 canonical model, or reciprocity theorem is inferred from these point-level
 facts.
 
-The current uncommitted tree additionally constructs the actual principal
-congruence subgroup for every `N >= 3` and a level-indexed
+The current tree additionally constructs the actual principal congruence
+subgroup for every `N >= 3`, its exact
+`StandardModularCanonicalModel.principalComplexIndex`, and a level-indexed
 `HeckeCompatibleModelTower` interface.  The latter still takes its models,
 uniformizations, and algebraic Hecke maps as structure fields, so it is an
 interface prerequisite rather than an existence or uniqueness theorem.  For
 every represented special Hodge point, the tree now constructs the special
-quadratic field, its represented Hopf-ideal centralizer and real torus, and
-identifies quadratic-field units with rational centralizer points.  The
-algebraic Deligne-torus morphism remains blocked by the comultiplication law
-for `hodgeUniversalAmbientPullback`.
+quadratic field, its represented Hopf-ideal centralizer and real torus,
+identifies quadratic-field units with rational centralizer points, identifies
+the real commutant and torus points with `C` and `C^×`, constructs the CM
+embedding, and proves the standard `Q(i)` comparison. The counit and
+comultiplication laws now package the arbitrary-special-point map as the
+actual represented morphism `hodgeUniversalHom J`. These are reciprocity
+prerequisites, not the scheme-level canonical model theorem.
 
 The first full-level lattice sub-obligation is now proved: the actual
 `rationalAdelicLattice g` has an extended rational basis, an actual

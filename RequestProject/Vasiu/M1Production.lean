@@ -1333,6 +1333,28 @@ noncomputable def modularTransferData :
     coverNormalization_over coverNormalization_isNormalization
     coverModel_proEtale coverModel_isICM
 
+/-- The target integral model stored by the canonical modular transfer carrier
+is genuinely unramified at `p`: it is smooth, has reductive geometric fibres,
+and has the represented target as its generic fibre.  Unlike the separate
+hyperspecial-level equality, this certificate is stated at the exact dependent
+`targetIntegralModel` field consumed downstream. -/
+theorem modularTransferData_target_isUnramifiedAtP :
+    (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+      baseModel_isICM baseTower coverModel coverGenericToBaseModel
+      coverNormalization coverNormalization_over
+      coverNormalization_isNormalization coverModel_proEtale
+      coverModel_isICM).targetIntegralModel.model.IsSmooth ∧
+      StandardModularTargetGeometricReductivity.ExactTargetHasReductiveGeometricFibres
+        p hp ∧
+      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel coverGenericToBaseModel
+        coverNormalization coverNormalization_over
+        coverNormalization_isNormalization coverModel_proEtale
+        coverModel_isICM).targetIntegralModel.genericFibreComparison.IsIsomorphism := by
+  simpa [modularTransferData, correctedPreabelianTransferData,
+    modularTargetIntegralModel] using
+    StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP p hp
+
 theorem modularTransferData_targetAwayFromPLevel :
     (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
       baseModel_isICM baseTower coverModel coverGenericToBaseModel

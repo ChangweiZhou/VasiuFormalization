@@ -205,33 +205,32 @@ The following are no longer frontier items:
 
 ## Highest-Leverage Edge
 
-The fixed exact cover, represented adjoint, and target have internally proved
-smooth reductive integral models and hyperspecial named levels, and the modular
-production constructors no longer expose the generic closure, Corollary 5.8.6,
-or boundary arguments.  Two source-faithfulness repairs remain before Gate 3D
-can again be the controlling edge.
+Gate 3C's universal rank-two source calculation is now repaired. The production
+boundary consumes the actual generic comorphism, its kernel, and contraction
+for every faithfully flat integral base and actual based free rank-two module
+with perfect alternating form. The former identity-map image and aggregate
+certificate have been removed.
 
-The highest-leverage repair is the universal Va3 section 5.1 theorem.  The
-current
-`rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` proves the
-stabilizer equality on every faithfully flat integral based free rank-two
-lattice.  It must now be lifted to an affine group/Hopf equivalence, its
-integral schematic closure identified with the genuine rank-two similitude
-model, and its geometric fibres proved reductive.  The fixed standard closure
-theorem cannot discharge this arbitrary-lattice quantifier.
+The controlling edge is Gate 3D/3E at
+`StandardModularCanonicalModel.principalComplexIndex p hp c`: construct the
+actual algebraic modular canonical model and its complex uniformization, prove
+algebraic Hecke equivariance across principal levels, reciprocity for every
+relevant special pair, and uniqueness up to unique isomorphism. This must make
+the modular generic scheme independent of
+`ModelGeometryBoundary.genericShimuraVariety`.
 
-The second repair is smaller: carry the already proved
-`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` theorem in
-the exact dependent `CorrectedPreabelianTransferData` target.  Its current
-`targetPAdicLevel_isHyperspecial` field records only equality with integral
-points and therefore omits the unramified-model half of the source statement.
+The special-point prerequisites have advanced: the represented Hodge morphism
+is now a Hopf morphism, the rational and real centralizer tori are identified
+with the associated quadratic field and `C^×), the CM embedding is
+constructed, and the standard `Q(i)` comparison is proved. These are inputs
+to all-special-pair reciprocity; they are not yet the scheme-level canonical
+model theorem.
 
-Gate 3D then resumes at the missing comultiplication compatibility of
-`hodgeUniversalAmbientPullback`.  The arbitrary-special-point quadratic field,
-represented centralizer, real torus, Hodge-unit point map, and rational-point
-unit equivalence now pass focused source checking.  The principal congruence
-level for `N >= 3` also passes.  `HeckeCompatibleModelTower` remains a supplied
-interface, not a canonical-model existence theorem.
+A smaller parallel Gate 3B repair remains: carry the already proved
+`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` theorem
+through the exact dependent `CorrectedPreabelianTransferData` target. Its
+current `targetPAdicLevel_isHyperspecial` field records only equality with
+integral points and omits the unramified-model half.
 
 ## Parked Canonical-Model Mathematics
 
