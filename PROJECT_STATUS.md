@@ -1,6 +1,6 @@
 # Project Status
 
-**Authoritative status, Revision 5.5, 2026-08-30.** Older reports are
+**Authoritative status, Revision 5.6, 2026-09-01.** Older reports are
 historical where they conflict with this file.
 
 ## Targets
@@ -14,6 +14,11 @@ historical where they conflict with this file.
 
 M1 is a nonvacuity milestone, not the completion of Vasiu's theorem for
 `D_n^H`, `n >= 4`. No modular `Va3Lemma623SourceData` exists yet.
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
 
 ## Current Mathematical Reality
 
@@ -196,10 +201,18 @@ closure, and its embedding clause is the proved full `GL2 = GSp2` point map.
   equivalence, actual Weyl-translated second chart, two-open cover, and reduced
   root datum are proved.  Genuine geometric reductivity, unramified models,
   and hyperspecial named levels are now also proved for the exact `GL2`,
-  represented `PGL2`, and `GL2 x G_m` objects.  Gate 3C is closed: the fixed
-  rank-two boundary consumes these results, the exact Corollary 5.8.6 route is
-  internal, and datum maps now carry typed real-base-change and Hodge-square
-  compatibility instead of `HEq` tags.
+  represented `PGL2`, and `GL2 x G_m` objects.  The production caller cleanup
+  is closed: the fixed rank-two boundary consumes these results, the exact
+  Corollary 5.8.6 route is internal, and datum maps now carry typed
+  real-base-change and Hodge-square compatibility instead of `HEq` tags.
+  Source-faithfulness is not yet closed: its section 5.1 universal closure
+  field is still proved only for base changes of the fixed standard lattice,
+  rather than every faithfully flat integral base and free rank-two enveloping
+  lattice.
+- The exact target unramified theorem is proved, but the dependent
+  `CorrectedPreabelianTransferData` carrier stores only equality of the target
+  p-adic level with model integral points.  It still needs the unramified-model
+  half at the stored dependent target.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -245,9 +258,18 @@ as conditional on that source step.
 
 ## Active Decision
 
-Gates 3B and 3C are closed.  The shortest live edge is Gate 3D: strengthen the
-canonical-model interface and construct the three modular canonical models at
-a neat principal level
+The fixed-object theorems and production signatures formerly reported as
+Gates 3B/3C are closed, but two source-consumption repairs are now explicit.
+The highest-leverage edge is the universal section 5.1 arbitrary-lattice
+closure theorem: the functor-of-points stabilizer has been identified with the
+rank-two similitude group, but the represented affine group/Hopf equivalence,
+schematic closure, and reductive geometric fibres remain.  Next, the already
+proved exact target unramified theorem must be carried by the dependent
+transfer data rather than reducing hyperspeciality to an equality alone.
+
+After these repairs, resume Gate 3D at the Hopf comultiplication law for
+`hodgeUniversalAmbientPullback`, then harden the canonical-model interface and
+construct the three modular canonical models at an actual neat principal level
 `N >= 3`.  The full-level `j`-line and period/Weierstrass development remain
 useful auxiliary mathematics, but their coarse level is not the base of the
 finite-etale production tower.  Reciprocity at the standard `Q(i)` point is
@@ -262,6 +284,17 @@ is proved to be the projection of the existing full-tower action.
 reflect the represented special-point condition.  No scheme-level Hecke map,
 canonical model, or reciprocity theorem is inferred from these point-level
 facts.
+
+The current uncommitted tree additionally constructs the actual principal
+congruence subgroup for every `N >= 3` and a level-indexed
+`HeckeCompatibleModelTower` interface.  The latter still takes its models,
+uniformizations, and algebraic Hecke maps as structure fields, so it is an
+interface prerequisite rather than an existence or uniqueness theorem.  For
+every represented special Hodge point, the tree now constructs the special
+quadratic field, its represented Hopf-ideal centralizer and real torus, and
+identifies quadratic-field units with rational centralizer points.  The
+algebraic Deligne-torus morphism remains blocked by the comultiplication law
+for `hodgeUniversalAmbientPullback`.
 
 The first full-level lattice sub-obligation is now proved: the actual
 `rationalAdelicLattice g` has an extended rational basis, an actual

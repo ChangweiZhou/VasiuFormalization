@@ -1,6 +1,6 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.5, updated 2026-08-30.** This revision incorporates the hostile
+**Revision 5.6, updated 2026-09-01.** This revision incorporates the hostile
 source-semantics audit of the live tree.  It removes the malformed universal
 derived-isogeny premise, reopens reductivity and hyperspeciality, strengthens
 the canonical-model exit, and chooses a neat production level for the later
@@ -400,7 +400,8 @@ gate is a prerequisite and does not remove a reductivity source premise.
 
 ### Gate 3B - Genuine Reductivity, Unramifiedness, And Hyperspeciality
 
-**Status: closed.**
+**Status: fixed-model mathematics closed; dependent carrier consumption repair
+open.**
 
 Prove a genuine, narrowly indexed theorem for each exact standard integral
 model used by production:
@@ -428,13 +429,23 @@ defined adjoint matrix-integrality subgroup,
 proves the nontrivial equality with the exact represented `PGL2(Z_p)` level by
 closed-subgroup factorization through the integral schematic-image ideal.
 
+The exact target theorem
+`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` is proved
+and exposed in `M1Production`.  However,
+`CorrectedPreabelianTransferData.targetPAdicLevel_isHyperspecial` currently
+stores only equality of the named subgroup with model integral points.  The
+dependent carrier still needs the genuine unramified-model certificate at its
+stored target; equality alone is only the second half of hyperspeciality.
+
 Exit: production consumes genuine unramified-model and hyperspecial-level
-certificates for all three groups, and no field or comment infers them merely
-from `IntegralModelAtP`.
+certificates for all three groups at the dependent objects, and no field or
+comment infers them merely from `IntegralModelAtP` or from equality with
+integral points.
 
 ### Gate 3C - Fixed Good-Embedding Semantics
 
-**Status: closed.**
+**Status: production signature closed; universal source-faithfulness repair
+open.**
 
 Replace the arbitrary modular `GoodEmbeddingBoundary` by the fixed actual
 closure and embedding propositions.  State Va3 Corollary 5.8.6 at those exact
@@ -463,6 +474,17 @@ the toric target and proves the actual cover and adjoint Hodge squares; the
 literal `MapsDatum` relation now consumes those typed diagrams and contains no
 `HEq` map tags.
 
+Source-faithfulness correction: the current
+`identityTensorStabilizerHasUniversalReductiveClosure` field quantifies over
+base changes of the one fixed represented standard closure.  Va3 section 5.1
+requires the closure theorem for every faithfully flat integral base and free
+rank-two enveloping lattice.  The passing theorem
+`rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` supplies the
+arbitrary-lattice functor-of-points stabilizer identification, but not yet the
+represented affine group/Hopf equivalence, schematic closure, or reductive
+geometric fibres.  Gate 3C is source-faithful only after that universal theorem
+replaces the fixed-model field proof.
+
 ### Gate 3D - Canonical-Model Interface Hardening
 
 **Status: open.**
@@ -490,6 +512,16 @@ and right translation preserve and reflect the represented special locus.
 These are the intrinsic quotient-side Hecke operations required by the
 interface; they do not yet supply algebraic Hecke correspondences on a
 rational scheme or reciprocity for every special pair.
+
+The current tree also constructs the actual principal congruence subgroup for
+every `N >= 3`.  For every represented special Hodge point it constructs the
+special quadratic field, its represented Hopf-ideal centralizer and real torus,
+and an equivalence between quadratic-field units and rational centralizer
+points.  The next exact special-pair theorem is the comultiplication
+compatibility of `hodgeUniversalAmbientPullback`, needed to promote the current
+point map to an algebraic Deligne-torus morphism.  The new
+`HeckeCompatibleModelTower` takes its model, uniformization, and Hecke maps as
+fields; it is an interface prerequisite and does not close this gate.
 
 ### Gate 3E - Actual Modular Generic Canonical Models
 
@@ -699,13 +731,26 @@ proof.
 
 ## Immediate Mathematical Action
 
-Gates 3B and 3C are closed at the exact modular objects and production
-signatures.  The exact next action is Gate 3D: replace the arbitrary
+First close the source-faithfulness repair behind Gate 3C.  Lift
+`rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` from its
+functor-of-points statement to the represented affine group/Hopf equivalence
+for an arbitrary faithfully flat integral based free rank-two lattice,
+identify its integral schematic closure with the genuine rank-two similitude
+model, and prove reductive geometric fibres.  Consume that universal theorem
+in `RankTwoSection51RepresentedCertificate` instead of using the fixed standard
+closure theorem for an arbitrary-lattice source clause.
+
+Second, close the smaller Gate 3B carrier repair by adding the honest dependent
+target-unramified certificate and filling it internally from
+`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP`.
+
+Then resume Gate 3D at the comultiplication law for
+`hodgeUniversalAmbientPullback`, and replace the arbitrary
 `ModelGeometryBoundary.genericShimuraVariety` choice with an exact
 group/datum/level-indexed modular canonical-model interface carrying algebraic
 complex uniformization, Galois and Hecke equivariance, all-special-pair
-reciprocity, uniqueness up to unique isomorphism, and one fixed
-healthy-regular test class.
+reciprocity, uniqueness up to unique isomorphism, and one fixed healthy-regular
+test class.
 
 The malformed universal Va3 6.5.1.1(b) input is already removed and must not
 be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis

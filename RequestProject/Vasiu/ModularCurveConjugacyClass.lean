@@ -28,6 +28,75 @@ theorem hImaginaryMatrix_mem_hodgeConjugacyClass :
   refine ⟨1, ?_⟩
   simp
 
+/-- A chosen represented real change of basis carrying the distinguished
+modular Hodge complex structure to a specified point of its conjugacy class.
+This is the concrete group element needed to conjugate the standard Hodge
+morphism at an arbitrary point of the modular Hodge domain. -/
+noncomputable def hodgeConjugator
+    (J : RealGL2) (hJ : J ∈ HodgeConjugacyClass) : RealGL2 :=
+  Classical.choose hJ
+
+/-- The selected change of basis conjugates the distinguished represented
+Hodge complex structure to the requested point, at the exact matrix index. -/
+theorem hodgeConjugator_spec
+    (J : RealGL2) (hJ : J ∈ HodgeConjugacyClass) :
+    J = hodgeConjugator J hJ * hImaginaryMatrix *
+      (hodgeConjugator J hJ)⁻¹ :=
+  Classical.choose_spec hJ
+
+/-- The inverse form of `hodgeConjugator_spec`, matching the contravariant
+direction used by the coordinate-ring pullback of inner conjugation. -/
+theorem hodgeConjugator_inv_spec
+    (J : RealGL2) (hJ : J ∈ HodgeConjugacyClass) :
+    hImaginaryMatrix = (hodgeConjugator J hJ)⁻¹ * J *
+      hodgeConjugator J hJ := by
+  calc
+    hImaginaryMatrix =
+        (hodgeConjugator J hJ)⁻¹ *
+          (hodgeConjugator J hJ * hImaginaryMatrix *
+            (hodgeConjugator J hJ)⁻¹) *
+          hodgeConjugator J hJ := by group
+    _ = (hodgeConjugator J hJ)⁻¹ * J *
+          hodgeConjugator J hJ := by
+      rw [← hodgeConjugator_spec J hJ]
+
+/-- Inner conjugation by the selected change of basis, packaged as the
+actual multiplicative automorphism on represented real points.  This is the
+point-level map whose coordinate-ring pullback will be used to construct the
+Hodge morphism at `J`. -/
+noncomputable def hodgePointConjugation
+    (J : RealGL2) (hJ : J ∈ HodgeConjugacyClass) : RealGL2 →* RealGL2 where
+  toFun x := hodgeConjugator J hJ * x * (hodgeConjugator J hJ)⁻¹
+  map_one' := by simp
+  map_mul' x y := by group
+
+/-- Point-level conjugation has the inverse obtained from the inverse change
+of basis. -/
+theorem hodgePointConjugation_bijective
+    (J : RealGL2) (hJ : J ∈ HodgeConjugacyClass) :
+    Function.Bijective (hodgePointConjugation J hJ) := by
+  refine ⟨?_, ?_⟩
+  · intro x y hxy
+    have := congrArg
+      (fun z : RealGL2 =>
+        (hodgeConjugator J hJ)⁻¹ * z * hodgeConjugator J hJ) hxy
+    simpa [hodgePointConjugation] using this
+  · intro y
+    refine ⟨(hodgeConjugator J hJ)⁻¹ * y * hodgeConjugator J hJ, ?_⟩
+    change hodgeConjugator J hJ *
+        ((hodgeConjugator J hJ)⁻¹ * y * hodgeConjugator J hJ) *
+        (hodgeConjugator J hJ)⁻¹ = y
+    group
+
+/-- The packaged conjugation sends the represented matrix of the standard
+Hodge morphism to the requested point of the modular Hodge domain. -/
+theorem hodgePointConjugation_hImaginaryMatrix
+    (J : RealGL2) (hJ : J ∈ HodgeConjugacyClass) :
+    hodgePointConjugation J hJ hImaginaryMatrix = J := by
+  change hodgeConjugator J hJ * hImaginaryMatrix *
+      (hodgeConjugator J hJ)⁻¹ = J
+  exact (hodgeConjugator_spec J hJ).symm
+
 /-- The constructed class is stable under the actual conjugation action of
 `GL₂(ℝ)`. -/
 theorem hodgeConjugacyClass_conjugation_stable

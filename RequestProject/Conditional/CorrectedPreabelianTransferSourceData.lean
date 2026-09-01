@@ -6,6 +6,7 @@ import RequestProject.Conditional.ICMBaseChangeCore
 import RequestProject.Conditional.ICMExtensionPropertyBaseChange
 import RequestProject.Foundations.SmoothFppfDescent
 import RequestProject.Concrete.GlobalFpqcTorsorQuotient
+import RequestProject.Vasiu.StandardModularPAdicLevel
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
@@ -600,6 +601,27 @@ structure IntegralModelScheme (O : Type) [CommRing O] where
 
 namespace IntegralModelScheme
 
+/-- Transport an integral model across an equality of reflex fields, carrying
+the prime and hence its local base ring at the same dependent index.  For the
+Gate 3D cover this turns the model over the base prime into the model over the
+transported cover prime, rather than pairing the cover datum with the wrong
+reflex field. -/
+noncomputable def transportReflexField
+    {E₁ E₂ : ReflexNumberField} (h : E₁ = E₂)
+    (w₂ : ReflexPrimeDatum E₂) (M : IntegralModelScheme w₂.localRing) :
+    IntegralModelScheme (h.symm ▸ w₂).localRing := by
+  subst E₂
+  exact M
+
+@[simp] theorem transportReflexField_rfl
+    {E : ReflexNumberField} (w : ReflexPrimeDatum E)
+    (M : IntegralModelScheme w.localRing) :
+    transportReflexField rfl w M = M := rfl
+
+end IntegralModelScheme
+
+namespace IntegralModelScheme
+
 /-- **`M_{O'}`**: the actual base change of an actual model along an actual ring
 homomorphism, as an actual fibre product of schemes.  GST forms `M_{O_(v₂)}`
 this way. -/
@@ -793,12 +815,328 @@ scheme and structure map remain input.  Once these are fixed, however, being
 an integral canonical model is the actual `ICMGeometry.IsIntegralCanonicalModel`
 predicate, not another caller-chosen proposition. -/
 structure GenericShimuraVariety (E : ReflexNumberField) (w : ReflexPrimeDatum E) where
-  /-- Vasiu's healthy-regular test schemes over `O_(v)`. -/
+  /-- The healthy-regular test schemes over `O_(v)`.  Production boundary
+  data below prove that this is the single class fixed for the arithmetic
+  base, rather than a group/datum/level-dependent choice. -/
   testClass : ICMGeometry.HealthyRegularTestClass w.localRing
   /-- The actual generic Shimura variety over the fraction field of `O_(v)`. -/
   carrier : Scheme.{0}
   /-- Its actual structure morphism over `Frac(O_(v))`. -/
   structureMorphism : carrier ⟶ ICMGeometry.genericBase w.localRing
+
+/-- A represented Hodge domain for a rational affine group.  Its symmetry is
+the action of the actual rational-point group `G(ℚ)`, not an unrelated
+abstract group supplied by a canonical-model boundary. -/
+structure RationalHodgeDomain (G : AffineGroupHopf.{0, v} ℚ) where
+  /-- The points of the Hermitian symmetric domain/conjugacy class. -/
+  carrier : Type v
+  /-- The natural left action of `G(ℚ)` on the represented domain. -/
+  rationalPointAction : MulAction (G.Points ℚ) carrier
+
+attribute [instance] RationalHodgeDomain.rationalPointAction
+
+/-- Scalar extension sends an actual rational point of `G` to its finite
+adelic point. -/
+noncomputable def rationalPointToFiniteAdele
+    (G : AffineGroupHopf.{0, v} ℚ) :
+    G.Points ℚ →* G.Points RationalFiniteAdeleRing :=
+  AffineGroupHopf.Points.mapAlg G
+    (Algebra.ofId ℚ RationalFiniteAdeleRing)
+
+/-- The double-coset relation on `X × G(𝔸_f)`: rational points act
+diagonally on the left, while the represented finite-adelic level acts on the
+right. -/
+def adelicEquivalent
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G)
+    (a b : D.carrier × G.Points RationalFiniteAdeleRing) : Prop :=
+  ∃ q : G.Points ℚ, ∃ h : H.subgroup,
+    b.1 = q • a.1 ∧
+    b.2 = rationalPointToFiniteAdele G q * a.2 * h.1
+
+theorem adelicEquivalent_refl
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G)
+    (a : D.carrier × G.Points RationalFiniteAdeleRing) :
+    adelicEquivalent G D H a a := by
+  refine ⟨1, 1, ?_, ?_⟩
+  · simp
+  · simp [rationalPointToFiniteAdele]
+
+theorem adelicEquivalent_symm
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G)
+    {a b : D.carrier × G.Points RationalFiniteAdeleRing}
+    (hab : adelicEquivalent G D H a b) :
+    adelicEquivalent G D H b a := by
+  rcases hab with ⟨q, h, hD, hA⟩
+  refine ⟨q⁻¹, h⁻¹, ?_, ?_⟩
+  · rw [hD]
+    simp
+  · rw [hA]
+    simp [rationalPointToFiniteAdele, mul_assoc]
+
+theorem adelicEquivalent_trans
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G)
+    {a b c : D.carrier × G.Points RationalFiniteAdeleRing}
+    (hab : adelicEquivalent G D H a b)
+    (hbc : adelicEquivalent G D H b c) :
+    adelicEquivalent G D H a c := by
+  rcases hab with ⟨q₁, h₁, hD₁, hA₁⟩
+  rcases hbc with ⟨q₂, h₂, hD₂, hA₂⟩
+  refine ⟨q₂ * q₁, h₁ * h₂, ?_, ?_⟩
+  · rw [hD₂, hD₁]
+    exact (mul_smul q₂ q₁ a.1).symm
+  · rw [hA₂, hA₁]
+    simp only [map_mul, Subgroup.coe_mul]
+    simp [mul_assoc]
+
+/-- The setoid presenting the adelic double quotient. -/
+def adelicSetoid
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G) :
+    Setoid (D.carrier × G.Points RationalFiniteAdeleRing) where
+  r := adelicEquivalent G D H
+  iseqv := ⟨adelicEquivalent_refl G D H,
+    adelicEquivalent_symm G D H, adelicEquivalent_trans G D H⟩
+
+/-- The represented complex adelic quotient
+`G(ℚ) \ (X × G(𝔸_f) / H)` at the exact level subgroup `H`. -/
+def AdelicDoubleQuotient
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G) := Quotient (adelicSetoid G D H)
+
+/-- Enlarging the finite-adelic level enlarges the adelic equivalence
+relation.  This is the exact relation-level input for the degeneracy maps in
+the Shimura tower. -/
+theorem adelicEquivalent_mono
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    {H₁ H₂ : FiniteAdelicLevel G} (hH : H₁.subgroup ≤ H₂.subgroup)
+    {a b : D.carrier × G.Points RationalFiniteAdeleRing}
+    (hab : adelicEquivalent G D H₁ a b) :
+    adelicEquivalent G D H₂ a b := by
+  rcases hab with ⟨q, h, hD, hA⟩
+  exact ⟨q, ⟨h.1, hH h.2⟩, hD, hA⟩
+
+/-- The canonical degeneracy map from a finer finite-adelic level to a
+coarser one.  Hecke equivariance for canonical models is formulated against
+these exact tower maps, rather than an invalid action at an arbitrary fixed
+level. -/
+def adelicDoubleQuotientMapOfLE
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    {H₁ H₂ : FiniteAdelicLevel G} (hH : H₁.subgroup ≤ H₂.subgroup) :
+    AdelicDoubleQuotient G D H₁ → AdelicDoubleQuotient G D H₂ :=
+  Quotient.map id (fun _ _ hab ↦ adelicEquivalent_mono G D hH hab)
+
+namespace FiniteAdelicLevel
+
+/-- The exact conjugate level `g⁻¹Hg`.  Its pointwise definition uses the
+equivalent membership condition `gkg⁻¹ ∈ H`, which is the condition forced by
+right multiplication on the finite-adelic coordinate of a double quotient. -/
+noncomputable def conjugate
+    {G : AffineGroupHopf.{0, v} ℚ} (H : FiniteAdelicLevel G)
+    (g : G.Points RationalFiniteAdeleRing) : FiniteAdelicLevel G where
+  subgroup := H.subgroup.comap (MulAut.conj g).toMonoidHom
+
+/-- Conjugating by a fixed finite-adelic point preserves inclusions of exact
+level subgroups. -/
+theorem conjugate_mono
+    {G : AffineGroupHopf.{0, v} ℚ} {H₁ H₂ : FiniteAdelicLevel G}
+    (hH : H₁.subgroup ≤ H₂.subgroup)
+    (g : G.Points RationalFiniteAdeleRing) :
+    (H₁.conjugate g).subgroup ≤ (H₂.conjugate g).subgroup :=
+  Subgroup.comap_mono hH
+
+end FiniteAdelicLevel
+
+private theorem rightTranslate_mul_conj
+    {A : Type*} [Group A] (q a h g : A) :
+    (q * a * h) * g = q * (a * g) * (g⁻¹ * h * g) := by
+  calc
+    (q * a * h) * g = q * (a * (h * g)) :=
+      (mul_assoc (q * a) h g).trans (mul_assoc q a (h * g))
+    _ = q * (a * (g * (g⁻¹ * (h * g)))) :=
+      congrArg (fun z ↦ q * (a * z)) (mul_inv_cancel_left g (h * g)).symm
+    _ = q * (a * (g * ((g⁻¹ * h) * g))) :=
+      congrArg (fun z ↦ q * (a * (g * z))) (mul_assoc g⁻¹ h g).symm
+    _ = q * ((a * g) * ((g⁻¹ * h) * g)) :=
+      congrArg (fun z ↦ q * z) (mul_assoc a g ((g⁻¹ * h) * g)).symm
+    _ = q * (a * g) * (g⁻¹ * h * g) :=
+      (mul_assoc q (a * g) ((g⁻¹ * h) * g)).symm
+
+/-- The conjugated level element forced by right translation, together with
+the exact group identity needed to descend translation to the quotient.  This
+small opaque lemma keeps the large represented point-group terms out of the
+kernel reduction of `adelicEquivalent_rightTranslate`. -/
+private theorem rightTranslate_conjugate_witness
+    {A : Type*} [Group A] (H : Subgroup A) (g : A) (h : H) :
+    ∃ h' : H.comap (MulAut.conj g).toMonoidHom,
+      ∀ q a : A, (q * a * h.1) * g = q * (a * g) * h'.1 := by
+  refine ⟨⟨g⁻¹ * h.1 * g, ?_⟩, ?_⟩
+  · change g * (g⁻¹ * h.1 * g) * g⁻¹ ∈ H
+    simpa only [mul_assoc, mul_inv_cancel_left, mul_inv_cancel, mul_one]
+      using h.2
+  · intro q a
+    exact rightTranslate_mul_conj q a h.1 g
+
+/-- Right multiplication by `g` sends the represented adelic relation at
+level `H` to the represented relation at the exact conjugate level `g⁻¹Hg`.
+This is the relation-level input for the Hecke map on adelic quotients. -/
+theorem adelicEquivalent_rightTranslate
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G) (g : G.Points RationalFiniteAdeleRing)
+    {a b : D.carrier × G.Points RationalFiniteAdeleRing}
+    (hab : adelicEquivalent G D H a b) :
+    adelicEquivalent G D (H.conjugate g)
+      (a.1, a.2 * g) (b.1, b.2 * g) := by
+  rcases hab with ⟨q, h, hD, hA⟩
+  rcases rightTranslate_conjugate_witness H.subgroup g h with ⟨h', hmul⟩
+  refine ⟨q, h', hD, ?_⟩
+  change b.2 * g =
+    rationalPointToFiniteAdele G q * (a.2 * g) * h'.1
+  rw [hA]
+  exact hmul _ _
+
+/-- Right multiplication by `g` on the finite-adelic coordinate descends to
+the represented adelic double quotient, with target at the exact conjugate
+level `g⁻¹Hg`. -/
+noncomputable def adelicDoubleQuotientRightTranslate
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    (H : FiniteAdelicLevel G) (g : G.Points RationalFiniteAdeleRing) :
+    AdelicDoubleQuotient G D H → AdelicDoubleQuotient G D (H.conjugate g) :=
+  Quotient.map (fun a ↦ (a.1, a.2 * g))
+    (fun _ _ hab ↦ adelicEquivalent_rightTranslate G D H g hab)
+
+/-- Right translation commutes with every exact level-degeneracy map.  In
+particular, applying this square to a common intersection level gives the
+finite-level compatibility required to define the corresponding Hecke
+correspondence. -/
+theorem adelicDoubleQuotientRightTranslate_natural
+    (G : AffineGroupHopf.{0, v} ℚ) (D : RationalHodgeDomain G)
+    {H₁ H₂ : FiniteAdelicLevel G} (hH : H₁.subgroup ≤ H₂.subgroup)
+    (g : G.Points RationalFiniteAdeleRing)
+    (x : AdelicDoubleQuotient G D H₁) :
+    adelicDoubleQuotientMapOfLE G D (H₁.conjugate_mono hH g)
+        (adelicDoubleQuotientRightTranslate G D H₁ g x) =
+      adelicDoubleQuotientRightTranslate G D H₂ g
+        (adelicDoubleQuotientMapOfLE G D hH x) := by
+  refine Quotient.inductionOn x ?_
+  intro a
+  rfl
+
+/-- The complex points of a generic Shimura scheme lying over a fixed
+geometric point of its actual generic arithmetic base.  Keeping the triangle
+in the type prevents a bare equivalence with all scheme morphisms from being
+mistaken for algebraic complex uniformization. -/
+def GenericShimuraVariety.ComplexPointsOver
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    (V : GenericShimuraVariety E w)
+    (b : Spec (CommRingCat.of ℂ) ⟶ ICMGeometry.genericBase w.localRing) :=
+  {x : Spec (CommRingCat.of ℂ) ⟶ V.carrier // x ≫ V.structureMorphism = b}
+
+/-- An actual morphism of generic Shimura schemes over the same arithmetic
+base induces the corresponding map on complex points over a fixed geometric
+base point.  This is the algebraic side of the finite-level Hecke square. -/
+noncomputable def GenericShimuraVariety.ComplexPointsOver.map
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    {V W : GenericShimuraVariety E w}
+    {b : Spec (CommRingCat.of ℂ) ⟶ ICMGeometry.genericBase w.localRing}
+    (f : V.carrier ⟶ W.carrier)
+    (hf : f ≫ W.structureMorphism = V.structureMorphism) :
+    V.ComplexPointsOver b → W.ComplexPointsOver b :=
+  fun x ↦ ⟨x.1 ≫ f, by rw [Category.assoc, hf, x.2]⟩
+
+/-- The absolute automorphism group of the complex coefficient field. -/
+abbrev AbsoluteComplexGalois := ℂ ≃+* ℂ
+
+/-- Absolute complex automorphisms act on complex-valued scheme points by
+contravariant precomposition on `Spec ℂ`. -/
+noncomputable instance complexSchemePointMulAction (X : Scheme) :
+    MulAction AbsoluteComplexGalois (Spec (CommRingCat.of ℂ) ⟶ X) where
+  smul σ x := Spec.map (CommRingCat.ofHom σ.toRingHom) ≫ x
+  one_smul x := by
+    change Spec.map (CommRingCat.ofHom
+      (1 : AbsoluteComplexGalois).toRingHom) ≫ x = x
+    rw [show CommRingCat.ofHom
+      (1 : AbsoluteComplexGalois).toRingHom =
+        𝟙 (CommRingCat.of ℂ) from rfl, Spec.map_id, Category.id_comp]
+  mul_smul σ τ x := by
+    change Spec.map (CommRingCat.ofHom (σ * τ).toRingHom) ≫ x =
+      Spec.map (CommRingCat.ofHom σ.toRingHom) ≫
+        Spec.map (CommRingCat.ofHom τ.toRingHom) ≫ x
+    rw [← Category.assoc, ← Spec.map_comp]
+    rfl
+
+/-- The exact complex Galois group over a geometric point of an arithmetic
+base: precisely those automorphisms whose action fixes that point. -/
+noncomputable abbrev ComplexGaloisAtBasePoint {X : Scheme}
+    (b : Spec (CommRingCat.of ℂ) ⟶ X) : Subgroup AbsoluteComplexGalois :=
+  MulAction.stabilizer AbsoluteComplexGalois b
+
+/-- The stabilizer of the arithmetic base point acts on the corresponding
+fibre of complex points. -/
+noncomputable instance GenericShimuraVariety.complexPointsOverMulAction
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    (V : GenericShimuraVariety E w)
+    (b : Spec (CommRingCat.of ℂ) ⟶ ICMGeometry.genericBase w.localRing) :
+    MulAction (ComplexGaloisAtBasePoint b) (V.ComplexPointsOver b) where
+  smul σ x := ⟨σ.1 • x.1, by
+    change (Spec.map (CommRingCat.ofHom σ.1.toRingHom) ≫ x.1) ≫
+      V.structureMorphism = b
+    rw [Category.assoc, x.2]
+    exact σ.2⟩
+  one_smul x := Subtype.ext (one_smul AbsoluteComplexGalois x.1)
+  mul_smul σ τ x := Subtype.ext (mul_smul σ.1 τ.1 x.1)
+
+/-- Algebraic complex uniformization of an actual generic Shimura scheme by
+an already constructed adelic double quotient `Q`.  The datum records the
+chosen complex geometric point of the reflex-prime generic base and an
+equivalence with the corresponding fibre of scheme-valued complex points.
+It is deliberately only a uniformization datum: Galois/Hecke equivariance and
+special-point reciprocity are separate canonical-model obligations. -/
+structure AlgebraicComplexUniformization
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    (Q : Type*) (V : GenericShimuraVariety E w) where
+  basePoint : Spec (CommRingCat.of ℂ) ⟶ ICMGeometry.genericBase w.localRing
+  equiv : Q ≃ V.ComplexPointsOver basePoint
+
+/-- Every point supplied by algebraic complex uniformization lies over the
+recorded complex point of the generic arithmetic base. -/
+theorem AlgebraicComplexUniformization.equiv_structureMorphism
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    {Q : Type*} {V : GenericShimuraVariety E w}
+    (U : AlgebraicComplexUniformization Q V) (q : Q) :
+    (U.equiv q).1 ≫ V.structureMorphism = U.basePoint :=
+  (U.equiv q).2
+
+/-- Algebraic Galois action on the represented adelic quotient, transported
+through its exact complex uniformization.  The acting group is the stabilizer
+of the recorded arithmetic base point, so the action remains on the exact
+complex fibre rather than silently moving to a conjugate fibre. -/
+noncomputable def AlgebraicComplexUniformization.galoisAction
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    {Q : Type*} {V : GenericShimuraVariety E w}
+    (U : AlgebraicComplexUniformization Q V) :
+    MulAction (ComplexGaloisAtBasePoint U.basePoint) Q where
+  smul σ q := U.equiv.symm (σ • U.equiv q)
+  one_smul q := by
+    change U.equiv.symm (1 • U.equiv q) = q
+    rw [one_smul, U.equiv.symm_apply_apply]
+  mul_smul σ τ q := by
+    change U.equiv.symm ((σ * τ) • U.equiv q) =
+      U.equiv.symm (σ • U.equiv (U.equiv.symm (τ • U.equiv q)))
+    rw [U.equiv.apply_symm_apply, mul_smul]
+
+/-- The represented uniformization is equivariant for the induced quotient
+action and the actual algebraic action on its exact complex fibre. -/
+theorem AlgebraicComplexUniformization.equiv_galoisAction
+    {E : ReflexNumberField} {w : ReflexPrimeDatum E}
+    {Q : Type*} {V : GenericShimuraVariety E w}
+    (U : AlgebraicComplexUniformization Q V)
+    (σ : ComplexGaloisAtBasePoint U.basePoint) (q : Q) :
+    U.equiv ((U.galoisAction).smul σ q) = σ • U.equiv q := by
+  simp [AlgebraicComplexUniformization.galoisAction]
 
 /-- The generic Shimura-variety functoriality used in GST §8.2.4.  A map of
 Shimura pairs with compatible level gives a morphism from the target Shimura
@@ -989,6 +1327,28 @@ theorem smooth_genericFibreProj_isNormalization_id
     j' hj' s using 1
   exact hs.symm
 
+/-- The exact arithmetic index of a finite-level Shimura variety.
+
+Unlike a loose tuple `(G, H, X, E, v)`, this represented object makes the
+reflex prime depend definitionally on the reflex field of `X`.  It is the
+index over which the canonical-model interface is to be assembled: a level
+cannot accidentally be paired with a datum for another group, and a prime
+cannot be supplied over an unrelated number field. -/
+structure CanonicalModelIndex (S : ShimuraDatumBoundary.{v}) where
+  group : AffineGroupHopf.{0, v} ℚ
+  level : FiniteAdelicLevel group
+  datum : S.Datum
+  reflexPrime : ReflexPrimeDatum (S.reflexField datum)
+
+/-- The analytic refinement of a canonical-model index.  Besides the exact
+arithmetic tuple `(G,H,X,v)`, it carries the represented Hodge domain on which
+the actual rational points of `G` act.  This is precisely the extra datum
+needed to form the complex adelic quotient at the dependent group and level;
+it cannot be recovered from the former loose `S.Datum` token alone. -/
+structure CanonicalModelComplexIndex (S : ShimuraDatumBoundary.{v})
+    extends CanonicalModelIndex S where
+  hodgeDomain : RationalHodgeDomain toCanonicalModelIndex.group
+
 /-- **The canonical-Shimura-geometry boundary of the preabelian transfer.**
 
 Compare the old carrier, which had ten independent caller-chosen predicates on
@@ -1003,12 +1363,25 @@ and disappear from the boundary entirely. Pro-étaleness is likewise now the
 concrete finite-étale-tower/limit notion of `VasiuProEtaleCover`; what remains
 here is the canonical generic Shimura scheme and the functoriality/pro-finiteness
 theorem cited by Vasiu. -/
+
 structure ModelGeometryBoundary (S : ShimuraDatumBoundary.{v}) where
+  /-- Vasiu's one fixed healthy-regular test class for each reflex-prime
+  arithmetic base.  This is base geometry, not data that may vary with an
+  arbitrarily selected group/datum/level Shimura-scheme carrier. -/
+  healthyRegularTestClass :
+    (E : ReflexNumberField) → (w : ReflexPrimeDatum E) →
+      ICMGeometry.HealthyRegularTestClass w.localRing
   /-- The actual generic Shimura variety `Sh_H(G,X)` over `Frac(O_(v))` and
-  the healthy-regular test class used in its extension property. -/
+  its structure morphism. -/
   genericShimuraVariety : (G : AffineGroupHopf.{0, v} ℚ) → FiniteAdelicLevel G →
     S.Datum → (E : ReflexNumberField) → (w : ReflexPrimeDatum E) →
     GenericShimuraVariety E w
+  /-- Every indexed generic Shimura variety uses the one class fixed by its
+  reflex-prime arithmetic base. -/
+  genericShimuraVariety_testClass :
+    ∀ (G : AffineGroupHopf.{0, v} ℚ) (H : FiniteAdelicLevel G)
+      (X : S.Datum) (E : ReflexNumberField) (w : ReflexPrimeDatum E),
+      (genericShimuraVariety G H X E w).testClass = healthyRegularTestClass E w
   /-- **Deligne functoriality plus Va3 §2.4 pro-finiteness.**  An actual finite
   map of actual Shimura quadruples induces the actual generic Shimura morphism
   over the actual reflex-prime base map.  The resulting integral morphism is
@@ -1027,6 +1400,137 @@ structure ModelGeometryBoundary (S : ShimuraDatumBoundary.{v}) where
         (genericShimuraVariety G₂ H₂ X₂ (S.reflexField X₂) v₂)
         (genericShimuraVariety G₁ H₁ X₁ (S.reflexField X₁) v₁)
         f.genericBaseMap
+
+/-- The first non-negotiable part of the canonical-model interface at an
+exact analytic index: algebraic complex uniformization by the represented
+adelic double quotient for that same `G`, `X`, and `H`. -/
+structure CanonicalModelAlgebraicUniformization
+    (B : ModelGeometryBoundary S) (I : CanonicalModelComplexIndex S) where
+  uniformization : AlgebraicComplexUniformization
+    (AdelicDoubleQuotient I.group I.hodgeDomain I.level)
+    (B.genericShimuraVariety I.group I.level I.datum
+      (S.reflexField I.datum) I.reflexPrime)
+
+/-- The exact algebraic uniformization certificate is a bijection from the
+represented adelic quotient to complex scheme points over its recorded
+arithmetic base point. -/
+theorem CanonicalModelAlgebraicUniformization.bijective
+    {B : ModelGeometryBoundary S} {I : CanonicalModelComplexIndex S}
+    (C : CanonicalModelAlgebraicUniformization B I) :
+    Function.Bijective C.uniformization.equiv :=
+  C.uniformization.equiv.bijective
+
+/-- A represented special pair at an exact canonical-model index.  The pair
+contains an actual rational torus embedded in the indexed group and an actual
+point of the indexed Hodge domain fixed by every rational point of that
+torus.  Thus neither the ambient group nor the special Hodge point can be
+chosen independently of the `CanonicalModelComplexIndex`. -/
+structure CanonicalModelSpecialPair (I : CanonicalModelComplexIndex S) where
+  torus : AffineGroupHopf.{0, v} ℚ
+  embedding : AffineGroupHopf.Hom torus I.group
+  embedding_points_injective : ∀ (A : Type v) [CommRing A] [Algebra ℚ A],
+    Function.Injective (AffineGroupHopf.Hom.pointsMap (A := A) embedding)
+  hodgePoint : I.hodgeDomain.carrier
+  hodgePoint_fixed : ∀ t : torus.Points ℚ,
+    (AffineGroupHopf.Hom.pointsMap (A := ℚ) embedding t) • hodgePoint = hodgePoint
+
+/-- The point `[h,a]` of the represented adelic double quotient determined
+by a represented special pair and a finite-adelic coordinate `a`. -/
+noncomputable def CanonicalModelSpecialPair.quotientPoint
+    {I : CanonicalModelComplexIndex S} (P : CanonicalModelSpecialPair I)
+    (a : I.group.Points RationalFiniteAdeleRing) :
+    AdelicDoubleQuotient I.group I.hodgeDomain I.level :=
+  Quotient.mk _ (P.hodgePoint, a)
+
+/-- An embedded rational point of the special torus does not change the
+represented special point: it fixes the Hodge coordinate and its scalar
+extension is absorbed by the left `G(ℚ)`-quotient.  This is the quotient-level
+rational invariance needed for reflex reciprocity. -/
+theorem CanonicalModelSpecialPair.quotientPoint_rational_torus
+    {I : CanonicalModelComplexIndex S} (P : CanonicalModelSpecialPair I)
+    (t : P.torus.Points ℚ) (a : I.group.Points RationalFiniteAdeleRing) :
+    P.quotientPoint a =
+      P.quotientPoint
+        (rationalPointToFiniteAdele I.group
+          (AffineGroupHopf.Hom.pointsMap P.embedding t) * a) := by
+  apply Quotient.sound
+  refine ⟨AffineGroupHopf.Hom.pointsMap P.embedding t, 1, ?_, ?_⟩
+  · exact (P.hodgePoint_fixed t).symm
+  · simp
+
+/-- Reflex reciprocity for one represented special pair.  The reciprocity map
+lands in the finite-adelic points of the pair's actual torus; its image in the
+indexed ambient group therefore comes from `P.embedding`, rather than from a
+caller-selected action on the quotient.  The law compares that exact right
+translation with the algebraic Galois action transported from complex scheme
+points by the indexed uniformization. -/
+structure CanonicalModelSpecialPairReciprocity
+    (B : ModelGeometryBoundary S) (I : CanonicalModelComplexIndex S)
+    (C : CanonicalModelAlgebraicUniformization B I)
+    (P : CanonicalModelSpecialPair I) where
+  reflexReciprocity :
+    ComplexGaloisAtBasePoint C.uniformization.basePoint →*
+      P.torus.Points RationalFiniteAdeleRing
+  law : ∀ (σ : ComplexGaloisAtBasePoint C.uniformization.basePoint)
+      (a : I.group.Points RationalFiniteAdeleRing),
+    (C.uniformization.galoisAction).smul σ (P.quotientPoint a) =
+      P.quotientPoint
+        (a * AffineGroupHopf.Hom.pointsMap P.embedding (reflexReciprocity σ))
+
+/-- The all-special-pair reciprocity obligation at one exact complex index.
+It quantifies over every represented special pair for the indexed group,
+datum, level, and Hodge domain; a single chosen CM point cannot discharge it. -/
+structure CanonicalModelAllSpecialPairReciprocity
+    (B : ModelGeometryBoundary S) (I : CanonicalModelComplexIndex S)
+    (C : CanonicalModelAlgebraicUniformization B I) where
+  atPair : (P : CanonicalModelSpecialPair I) →
+    CanonicalModelSpecialPairReciprocity B I C P
+
+/-- The canonical-model Galois action satisfies reflex reciprocity at every
+represented special pair and every finite-adelic coordinate. -/
+theorem CanonicalModelAllSpecialPairReciprocity.galois_specialPoint
+    {B : ModelGeometryBoundary S} {I : CanonicalModelComplexIndex S}
+    {C : CanonicalModelAlgebraicUniformization B I}
+    (R : CanonicalModelAllSpecialPairReciprocity B I C)
+    (P : CanonicalModelSpecialPair I)
+    (σ : ComplexGaloisAtBasePoint C.uniformization.basePoint)
+    (a : I.group.Points RationalFiniteAdeleRing) :
+    (C.uniformization.galoisAction).smul σ (P.quotientPoint a) =
+      P.quotientPoint
+        (a * AffineGroupHopf.Hom.pointsMap P.embedding
+          ((R.atPair P).reflexReciprocity σ)) :=
+  (R.atPair P).law σ a
+
+/-- Represented finite-level Hecke equivariance for an exact canonical-model
+index.  Right translation by `g` on the finite-adelic coordinate changes the
+level from `H` to the exact conjugate `g⁻¹Hg`; the certificate supplies an
+actual morphism of the two algebraic generic Shimura schemes and requires its
+map on complex points to agree with that represented quotient map. -/
+structure CanonicalModelHeckeEquivariance
+    (B : ModelGeometryBoundary S) (I : CanonicalModelComplexIndex S)
+    (C : CanonicalModelAlgebraicUniformization B I)
+    (g : I.group.Points RationalFiniteAdeleRing) where
+  conjugateUniformization :
+    CanonicalModelAlgebraicUniformization B
+      { I with level := I.level.conjugate g }
+  heckeMap :
+    (B.genericShimuraVariety I.group I.level I.datum
+      (S.reflexField I.datum) I.reflexPrime).carrier ⟶
+    (B.genericShimuraVariety I.group (I.level.conjugate g) I.datum
+      (S.reflexField I.datum) I.reflexPrime).carrier
+  heckeMap_over_base : heckeMap ≫
+      (B.genericShimuraVariety I.group (I.level.conjugate g) I.datum
+        (S.reflexField I.datum) I.reflexPrime).structureMorphism =
+      (B.genericShimuraVariety I.group I.level I.datum
+        (S.reflexField I.datum) I.reflexPrime).structureMorphism
+  basePoint_eq : conjugateUniformization.uniformization.basePoint =
+    C.uniformization.basePoint
+  equivariant : ∀ q,
+    conjugateUniformization.uniformization.equiv
+        (adelicDoubleQuotientRightTranslate I.group I.hodgeDomain I.level g q) =
+      basePoint_eq ▸
+        GenericShimuraVariety.ComplexPointsOver.map heckeMap heckeMap_over_base
+          (C.uniformization.equiv q)
 
 namespace ModelGeometryBoundary
 
@@ -1162,7 +1666,7 @@ end DerivedImageData
 variable {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
   {Lb : GoodEmbeddingBoundary.{v}}
 
-/-- **The corrected source data of GST §8.2.4.**
+/- **The corrected source data of GST §8.2.4.**
 
 Its fields are partitioned exactly as Objective C6 requires.
 
@@ -1183,6 +1687,53 @@ local levels remain separate source obligations.
 **External boundary.**  The chosen generic Shimura varieties, the Shimura
 vocabulary `S`, and the good-embedding boundary
 `Lb` inherited from Jobs A and B.  The ICM clauses themselves are concrete. -/
+namespace IntegralModelAtP
+
+/-- The actual `p`-adic integral level attached to the integral model stored
+in the transfer carrier: extend a `Z_p`-point to `Q_p`, identify the resulting
+generic-fibre point with a point of `G`, and take the image subgroup. -/
+noncomputable def padicIntegralLevel
+    {p : ℕ} {hp : p.Prime} {G : AffineGroupHopf.{0, v} ℚ}
+    (M : IntegralModelAtP p hp G) :
+    Subgroup (G.Points (RationalPadicField p hp)) := by
+  letI : Fact p.Prime := ⟨hp⟩
+  letI : Algebra (IntLocalizedAt p hp) ℤ_[p] :=
+    RingHom.toAlgebra (intLocalizedAtToPadicInt p)
+  letI : Algebra (IntLocalizedAt p hp) ℚ_[p] :=
+    RingHom.toAlgebra (intLocalizedAtToPadic p)
+  letI : IsScalarTower (IntLocalizedAt p hp) ℤ_[p] ℚ_[p] :=
+    IsScalarTower.of_algebraMap_eq'
+      (padicInt_inclusion_comp_intLocalizedAtToPadicInt p).symm
+  letI : IsScalarTower (IntLocalizedAt p hp) ℚ ℚ_[p] :=
+    IsScalarTower.of_algebraMap_eq' rfl
+  exact
+    ((AffineGroupHopf.Hom.pointsMap (A := ℚ_[p])
+        M.genericFibreComparison).comp
+      ((AffineGroupHopf.pointsBaseChangeEquiv M.model ℚ ℚ_[p]).symm.toMonoidHom.comp
+        (AffineGroupHopf.Points.mapAlg M.model
+          (IsScalarTower.toAlgHom (IntLocalizedAt p hp) ℤ_[p] ℚ_[p])))).range
+
+end IntegralModelAtP
+
+/-- The cover and adjoint reflex fields are equal as soon as the toric reflex
+field is already contained in the adjoint reflex field.
+
+This is the reusable, semantically prior form of the reflex-field calculation
+needed to index the cover canonical model: it depends only on the corrected
+Hodge cover and the source-field inclusion, not on any integral-model data. -/
+theorem coverReflexField_eq_of_toric_le
+    {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
+    {L : GoodEmbeddingBoundary.{v}}
+    (C : CorrectedGoodHodgeCoverSourceData p hp S L)
+    (h : (S.toricReflexField C.coverDatum).field ≤
+      (S.reflexField C.adjointDatum).field) :
+    S.reflexField C.coverDatum = S.reflexField C.adjointDatum := by
+  apply ReflexNumberField.ext
+  rw [C.reflexField_eq_sup]
+  exact sup_eq_left.mpr h
+
+/-- The corrected source data of GST §8.2.4, on the actual represented
+groups, integral models, levels, Shimura data, reflex fields, and schemes. -/
 structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
     (S : ShimuraDatumBoundary.{v})
     (Lb : GoodEmbeddingBoundary.{v}) (B : ModelGeometryBoundary.{v} S) where
@@ -1231,6 +1782,12 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
   targetIntegralModel : IntegralModelAtP.{v} p hp targetGroup
   /-- The actual local level `H_{2p} <= G₂(Q_p)`. -/
   targetPAdicLevel : PAdicLevel p hp targetGroup
+  /-- **The target level is hyperspecial at the chosen integral model:** the
+  named subgroup `H_{2p}` is literally the `Z_p`-points of the represented
+  target model.  This is the level-identification half of the GST §8.2.4
+  unramified/hyperspecial source input, at the exact dependent target. -/
+  targetPAdicLevel_isHyperspecial :
+    targetPAdicLevel.subgroup = targetIntegralModel.padicIntegralLevel
   /-- The actual prime-to-`p` level `H₂^p <= G₂(A_f^p)`. -/
   targetAwayFromPLevel : AwayFromPLevel p hp targetGroup
   /-- The actual assembled level `H₂ <= G₂(A_f)`. -/
@@ -1497,9 +2054,7 @@ adjoint field. -/
 theorem coverReflexField_eq (D : CorrectedPreabelianTransferData p hp S Lb B) :
     S.reflexField D.hodgeCover.coverDatum =
       S.reflexField D.hodgeCover.adjointDatum := by
-  apply ReflexNumberField.ext
-  rw [D.hodgeCover.reflexField_eq_sup]
-  exact sup_eq_left.mpr D.toricReflexField_le_adjoint
+  exact coverReflexField_eq_of_toric_le D.hodgeCover D.toricReflexField_le_adjoint
 
 /-- **`E(G₂,X₂) ⊇ E(G₁,X₁)`**, *proved* from the actual equality
 `E(G₁,X₁) = E(G,X)` and the actual inclusion `E(G,X) ≤ E(G₂,X₂)`.  This is the
@@ -1515,6 +2070,16 @@ source equality `E(G₁,X₁) = E(G,X)`. -/
 noncomputable def coverPrime (D : CorrectedPreabelianTransferData p hp S Lb B) :
     ReflexPrimeDatum (S.reflexField D.hodgeCover.coverDatum) :=
   D.coverReflexField_eq.symm ▸ D.basePrime
+
+/-- The represented group, finite-adelic level, datum, and transported prime
+for the cover, assembled at their exact dependent indices.  This is the
+canonical-model index consumed by the Gate 3D boundary migration. -/
+noncomputable def coverCanonicalModelIndex
+    (D : CorrectedPreabelianTransferData p hp S Lb B) : CanonicalModelIndex S where
+  group := D.hodgeCover.coverGroup
+  level := D.hodgeCover.coverFiniteAdelicLevel
+  datum := D.hodgeCover.coverDatum
+  reflexPrime := D.coverPrime
 
 /-- The transported cover prime lies below `v₂` for the actual inclusion
 `E(G₁,X₁) ⊆ E(G₂,X₂)`. -/
@@ -6907,10 +7472,15 @@ Every *actual* notion used by the carrier (smoothness, étaleness, open and
 closed immersions, the schemes themselves, the prime, the localization) still
 has to be exhibited. -/
 noncomputable def geometryBoundary : ModelGeometryBoundary.{0} shimuraBoundary where
+  healthyRegularTestClass := fun _ w =>
+    ICMGeometry.HealthyRegularTestClass.smoothTestClass w.localRing
   genericShimuraVariety := fun _ _ _ _ w =>
     { testClass := ICMGeometry.HealthyRegularTestClass.smoothTestClass w.localRing
       carrier := ICMGeometry.genericBase w.localRing
       structureMorphism := 𝟙 _ }
+  genericShimuraVariety_testClass := by
+    intros
+    rfl
   finiteMapFunctoriality := by
     intro G₁ G₂ X₁ X₂ H₁ H₂ v₁ v₂ f
     haveI : IsIso (Limits.pullback.snd (𝟙 (ICMGeometry.genericBase v₂.localRing))
@@ -7013,6 +7583,11 @@ noncomputable def data :
           (AffineGroupHopf.ClosedSubgroup.whole G).toAffineGroup.Coord).commutes r)⟩
   targetIntegralModel := integralModel
   targetPAdicLevel := PAdicLevel.top
+  targetPAdicLevel_isHyperspecial := by
+    ext x
+    simp [PAdicLevel.top, IntegralModelAtP.padicIntegralLevel]
+    refine ⟨1, ?_⟩
+    exact (subsingleton_G_points _).elim _ _
   targetAwayFromPLevel := AwayFromPLevel.top
   targetFiniteAdelicLevel := FiniteAdelicLevel.top
   targetToBasePAdicLevelCompatibility := by

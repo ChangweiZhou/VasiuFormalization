@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.5, updated 2026-08-30.
+**Roadmap:** Revision 5.6, updated 2026-09-01.
 
 ## Target Status
 
@@ -14,6 +14,11 @@ M1      open
 M1 is a nonvacuity test on the modular adjoint type `A1`; it is not the full
 `D_n^H` theorem. No modular `Va3Lemma623SourceData` has been constructed, so
 there is still no invocation of `actualTargetMSpine` on an honest witness.
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
 
 ## Closed Edges
 
@@ -200,15 +205,33 @@ The following are no longer frontier items:
 
 ## Highest-Leverage Edge
 
-Gates 3B and 3C are closed: the exact cover, represented adjoint, and target have
-internally proved smooth reductive integral models and hyperspecial named
-levels, including the nontrivial equality between the adjoint matrix-integral
-subgroup and represented `PGL2(Z_p)`.  The modular production constructors now
-fix the honest rank-two closure boundary and Corollary theorem internally, and
-their datum maps use typed real Hodge compatibility.  The highest-leverage live
-edge is Gate 3D: harden the canonical-model interface and construct the
-cover/adjoint/target canonical models at a neat principal level `N >= 3`.
-Only then does the Va3 `0 / 17` source-field chain become the frontier.
+The fixed exact cover, represented adjoint, and target have internally proved
+smooth reductive integral models and hyperspecial named levels, and the modular
+production constructors no longer expose the generic closure, Corollary 5.8.6,
+or boundary arguments.  Two source-faithfulness repairs remain before Gate 3D
+can again be the controlling edge.
+
+The highest-leverage repair is the universal Va3 section 5.1 theorem.  The
+current
+`rankTwoSection51FreeModuleTensorStabilizer_image_eq_similitudes` proves the
+stabilizer equality on every faithfully flat integral based free rank-two
+lattice.  It must now be lifted to an affine group/Hopf equivalence, its
+integral schematic closure identified with the genuine rank-two similitude
+model, and its geometric fibres proved reductive.  The fixed standard closure
+theorem cannot discharge this arbitrary-lattice quantifier.
+
+The second repair is smaller: carry the already proved
+`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` theorem in
+the exact dependent `CorrectedPreabelianTransferData` target.  Its current
+`targetPAdicLevel_isHyperspecial` field records only equality with integral
+points and therefore omits the unramified-model half of the source statement.
+
+Gate 3D then resumes at the missing comultiplication compatibility of
+`hodgeUniversalAmbientPullback`.  The arbitrary-special-point quadratic field,
+represented centralizer, real torus, Hodge-unit point map, and rational-point
+unit equivalence now pass focused source checking.  The principal congruence
+level for `N >= 3` also passes.  `HeckeCompatibleModelTower` remains a supplied
+interface, not a canonical-model existence theorem.
 
 ## Parked Canonical-Model Mathematics
 

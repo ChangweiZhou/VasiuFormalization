@@ -1327,13 +1327,29 @@ noncomputable def modularTransferData :
     CorrectedPreabelianTransferData p hp boundary
       StandardModularGoodEmbedding.rankTwoBoundary B :=
   correctedPreabelianTransferData
-    StandardModularGoodEmbedding.rankTwoBoundary B five_le_p
-    standardRankTwoCorollary586
-    (StandardModularGoodEmbedding.exactClosure_isReductiveWithRespectTo p hp)
+    (p := p) (hp := hp) (B := B) five_le_p
     standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
     coverModel coverGenericToBaseModel coverNormalization
     coverNormalization_over coverNormalization_isNormalization
     coverModel_proEtale coverModel_isICM
+
+theorem modularTransferData_targetAwayFromPLevel :
+    (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+      baseModel_isICM baseTower coverModel coverGenericToBaseModel
+      coverNormalization coverNormalization_over
+      coverNormalization_isNormalization coverModel_proEtale
+      coverModel_isICM).targetAwayFromPLevel =
+        modularTargetAwayFromPLevel p hp := by
+  rfl
+
+theorem modularTransferData_targetFiniteAdelicLevel :
+    (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+      baseModel_isICM baseTower coverModel coverGenericToBaseModel
+      coverNormalization coverNormalization_over
+      coverNormalization_isNormalization coverModel_proEtale
+      coverModel_isICM).targetFiniteAdelicLevel =
+        modularTargetFiniteAdelicLevel := by
+  rfl
 
 /-- Assemble the twelve proved modular M1 clauses at the exact objects sent
 down the Target-M spine.  The only anti-vacuity inputs left are a nonconstant
@@ -1378,13 +1394,19 @@ noncomputable def modularHonestM1Witness
   adjointAwayFromPLevel_isCompactOpen :=
     modularAdjointAwayFromPLevel_isCompactOpen p hp
   targetAwayFromPLevel_isCompactOpen :=
-    modularTargetAwayFromPLevel_isCompactOpen p hp
+    by
+      rw [ActualTargetMSpineInput.ofCorrected_data,
+        modularTransferData_targetAwayFromPLevel]
+      exact modularTargetAwayFromPLevel_isCompactOpen p hp
   coverFiniteAdelicLevel_isCompactOpen :=
     modularCoverFiniteAdelicLevel_isCompactOpen
   adjointFiniteAdelicLevel_isCompactOpen :=
     modularAdjointFiniteAdelicLevel_isCompactOpen
   targetFiniteAdelicLevel_isCompactOpen :=
-    modularTargetFiniteAdelicLevel_isCompactOpen
+    by
+      rw [ActualTargetMSpineInput.ofCorrected_data,
+        modularTransferData_targetFiniteAdelicLevel]
+      exact modularTargetFiniteAdelicLevel_isCompactOpen
   tower_nonconstant := tower_nonconstant
   transfer_nontrivial := transfer_nontrivial
 

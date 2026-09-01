@@ -98,8 +98,8 @@ for argument in "$@"; do
             "$argument" == *'.codex-runs/probes'* ]]; then
         probe_workflow_seen=1
       fi
-      if [[ "$argument" == *'The roadmap Immediate Mathematical Action in the handoff is the only stage-specific supervisor policy'* &&
-            "$argument" == *'TASK_STATE supplies continuity but never overrides roadmap order'* &&
+      if [[ "$argument" == *'Source-derived audit guard generated from exact live source patterns'* &&
+            "$argument" == *'TASK_STATE supplies continuity but never overrides the active source-derived guard or roadmap order'* &&
             "$argument" == *'The next cycle will load that new action automatically'* &&
             "$argument" == *'Never edit this runner to advance a gate or stage'* &&
             "$argument" == *'source delta is only a supervisor liveness signal'* ]]; then
@@ -193,6 +193,18 @@ case "${VASIU_FAKE_MODE:-success}" in
     printf 'error: invalid Codex CLI argument combination\n' >&2
     exit 2
     ;;
+  two-failures-then-usage)
+    count_file="$VASIU_FAKE_FAILURE_COUNT_FILE"
+    count="$(cat "$count_file" 2>/dev/null || printf '0')"
+    count=$((count + 1))
+    printf '%s\n' "$count" > "$count_file"
+    if ((count <= 2)); then
+      printf '{"type":"turn.failed"}\n'
+      exit 7
+    fi
+    printf 'error: invalid Codex CLI argument combination\n' >&2
+    exit 2
+    ;;
   temporary-failure-then-usage)
     if [[ ! -e "$VASIU_FAKE_TEMPFAIL_MARKER" ]]; then
       : > "$VASIU_FAKE_TEMPFAIL_MARKER"
@@ -243,6 +255,27 @@ case "${VASIU_FAKE_MODE:-success}" in
 esac
 EOF
 chmod +x "$FAKE_CODEX"
+
+FAKE_LAKE="$TEST_ROOT/fake-lake"
+cat > "$FAKE_LAKE" <<'EOF'
+#!/usr/bin/env bash
+set -eu
+case "${VASIU_FAKE_LAKE_MODE:-success}" in
+  success)
+    printf 'fixture lake success\n'
+    exit 0
+    ;;
+  failure)
+    printf 'fixture runner-owned postcheck failure\n' >&2
+    exit 9
+    ;;
+  *)
+    exit 64
+    ;;
+esac
+EOF
+chmod +x "$FAKE_LAKE"
+export VASIU_LAKE_BIN="$FAKE_LAKE"
 
 run_case() {
   local name="$1"
@@ -678,7 +711,10 @@ run_mathematical_stall_case() {
   VASIU_FAKE_PREFLIGHT_LOG="$preflight_log" \
   VASIU_RUNNER_STATE_DIR="$state_dir" \
   VASIU_RUNNER_PROGRESS_ROOT="$progress_root" \
-  VASIU_RUNNER_MAX_NO_PROGRESS_CYCLES=2 \
+  VASIU_RUNNER_MAX_NO_PROGRESS_CYCLES=1 \
+  VASIU_RUNNER_DEEP_RECOVERY_CYCLES=1 \
+  VASIU_RUNNER_STALL_COOLDOWN_SECONDS=0 \
+  VASIU_RUNNER_MAX_STALL_COOLDOWNS=1 \
   VASIU_RUNNER_IDLE_TIMEOUT_SECONDS=3 \
   VASIU_RUNNER_HARD_TIMEOUT_SECONDS=15 \
   VASIU_RUNNER_WATCHDOG_POLL_SECONDS=1 \
@@ -689,30 +725,20 @@ run_mathematical_stall_case() {
   set -e
 
   if [[ "$actual_status" != 79 ]]; then
-    printf 'FAIL mathematical-stall: expected 79, got %s\n' \
+    printf 'FAIL mathematical-stall: expected terminal status 79, got %s\n' \
       "$actual_status" >&2
-    sed -n '1,200p' "$output_file" >&2
+    sed -n '1,240p' "$output_file" >&2
     return 1
   fi
-  grep -q 'without a RequestProject Lean source delta (1/2)' "$output_file"
-  grep -q 'Source-neutral stall: 2/2' "$output_file"
-  grep -q 'supervisor is stopping' "$output_file"
-  grep -q 'MANDATORY STALL-RECOVERY MODE' "$prompt_log"
-  grep -q 'TASK_STATE supplies continuity but never overrides roadmap order' \
-    "$prompt_log"
+  grep -q 'deep same-edge recovery mode is next' "$output_file"
+  grep -q 'cooling down for 0s before a fresh same-roadmap retry' "$output_file"
+  grep -q 'cooldown limit exceeded' "$output_file"
+  grep -q 'DEEP STALL-RECOVERY MODE' "$prompt_log"
+  grep -q 'active source-derived guard or roadmap order' "$prompt_log"
   grep -q 'BOUNDED RUNNER HANDOFF FOR THIS CYCLE' "$prompt_log"
-  if grep -q 'Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, PROJECT_STATUS.md' \
-      "$prompt_log"; then
-    printf 'FAIL mathematical-stall: prompt still mandates wholesale state reads\n' >&2
-    return 1
-  fi
-  if grep -q 'The exact closure currently has' "$prompt_log"; then
-    printf 'FAIL mathematical-stall: prompt retained a hard-coded frontier\n' >&2
-    return 1
-  fi
   cycle_count="$(grep -c '^Continue the Vasiu/Moonen formalization' "$prompt_log")"
-  if [[ "$cycle_count" != 2 ]]; then
-    printf 'FAIL mathematical-stall: expected 2 cycles, got %s\n' \
+  if [[ "$cycle_count" != 4 ]]; then
+    printf 'FAIL mathematical-stall: expected 4 cycles across one cooldown, got %s\n' \
       "$cycle_count" >&2
     return 1
   fi
@@ -726,7 +752,7 @@ run_mathematical_stall_case() {
     printf 'FAIL mathematical-stall: supervisor left a lock\n' >&2
     return 1
   fi
-  printf 'PASS repeated-source-neutral-cycles-stop (status 79)\n'
+  printf 'PASS bounded-stall-escalation-cooldown-and-terminal-cap\n'
 }
 
 run_progress_reset_case() {
@@ -762,8 +788,10 @@ run_progress_reset_case() {
     sed -n '1,200p' "$output_file" >&2
     return 1
   fi
-  grep -q 'RequestProject Lean source delta; source-activity streak reset' \
+  grep -q 'verified RequestProject Lean source delta' \
     "$output_file"
+  grep -q 'Runner-owned production postcheck passed' "$output_file"
+  grep -q 'Saved verified rollback checkpoint' "$output_file"
   if grep -q 'Source-neutral stall:' "$output_file"; then
     printf 'FAIL progress-reset: a source delta was counted as a stall\n' >&2
     return 1
@@ -774,6 +802,210 @@ run_progress_reset_case() {
     return 1
   fi
   printf 'PASS Lean-source-delta-resets-stall-counter\n'
+}
+
+run_source_audit_guard_case() {
+  local state_dir="$TEST_ROOT/state-source-audit-guard"
+  local roadmap_file="$TEST_ROOT/source-audit-roadmap.md"
+  local task_state_file="$TEST_ROOT/source-audit-task-state.md"
+  local context_file="$state_dir/current-context.md"
+  local good_file="$TEST_ROOT/source-audit-good.lean"
+  local transfer_file="$TEST_ROOT/source-audit-transfer.lean"
+  local output_file="$TEST_ROOT/source-audit.output"
+  local guard_line roadmap_line
+
+  mkdir -p "$state_dir"
+  cat > "$roadmap_file" <<'EOF'
+# Roadmap
+## Immediate Mathematical Action
+stale-roadmap-marker
+EOF
+  cat > "$task_state_file" <<'EOF'
+# Persistent Task State
+
+## checkpoint
+Exact current theorem/frontier: fixture
+Exact next mathematical action: fixture
+EOF
+  cat > "$good_file" <<'EOF'
+noncomputable def rankTwoBoundary : GoodEmbeddingBoundary where
+  IsReductiveZariskiClosureWithRespectTo := fun _ => True
+  IsGoodEmbeddingWithRespectTo := fun embedding =>
+    Function.Bijective embedding.f
+
+theorem exactClosure_isReductiveWithRespectTo : True := trivial
+EOF
+  cat > "$transfer_file" <<'EOF'
+structure CorrectedPreabelianTransferData where
+  targetIntegralModel : Nat
+  targetPAdicLevel : Nat
+namespace CorrectedPreabelianTransferData
+EOF
+
+  VASIU_CODEX_BIN="$FAKE_CODEX" VASIU_FAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_ROADMAP_FILE="$roadmap_file" \
+  VASIU_RUNNER_TASK_STATE_FILE="$task_state_file" \
+  VASIU_RUNNER_CONTEXT_FILE="$context_file" \
+  VASIU_RUNNER_GOOD_EMBEDDING_SOURCE_FILE="$good_file" \
+  VASIU_RUNNER_TRANSFER_SOURCE_FILE="$transfer_file" \
+    /bin/bash "$RUNNER" --once > "$output_file" 2>&1
+
+  grep -q 'MANDATORY SOURCE-SEMANTICS REPAIR' "$context_file"
+  grep -q 'MANDATORY SOURCE-API REPAIR' "$context_file"
+  guard_line="$(grep -n 'Source-derived audit guard' "$context_file" | head -n1 | cut -d: -f1)"
+  roadmap_line="$(grep -n 'Roadmap immediate action' "$context_file" | head -n1 | cut -d: -f1)"
+  if ((guard_line >= roadmap_line)); then
+    printf 'FAIL source-audit-guard: guard did not precede roadmap\n' >&2
+    return 1
+  fi
+  printf 'PASS source-derived-audit-guard-precedes-roadmap\n'
+}
+
+run_explicit_checkpoint_marker_case() {
+  local state_dir="$TEST_ROOT/state-explicit-marker"
+  local task_state_file="$TEST_ROOT/explicit-marker-TASK_STATE.md"
+  local roadmap_file="$TEST_ROOT/explicit-marker-roadmap.md"
+  local context_file="$state_dir/current-context.md"
+  local output_file="$TEST_ROOT/explicit-marker.output"
+
+  mkdir -p "$state_dir"
+  printf '# Roadmap\n\n## Immediate Mathematical Action\n\nmarker-roadmap\n' > "$roadmap_file"
+  cat > "$task_state_file" <<'EOF'
+# Persistent Task State
+## stale
+Exact current theorem/frontier: stale-must-not-load
+Exact next mathematical action: stale-must-not-load
+<!-- VASIU_RUNNER_CURRENT_CHECKPOINT_BEGIN -->
+## controlling checkpoint
+Mathematical/API progress:
+explicit-marker-progress
+Exact current theorem/frontier: explicit-marker-frontier
+Failed approaches worth retaining:
+explicit-marker-failure
+Verification level:
+explicit-marker-verification
+Exact next mathematical action: explicit-marker-next
+<!-- VASIU_RUNNER_CURRENT_CHECKPOINT_END -->
+## later history
+Exact current theorem/frontier: later-must-not-load
+Exact next mathematical action: later-must-not-load
+EOF
+  VASIU_CODEX_BIN="$FAKE_CODEX" VASIU_FAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_TASK_STATE_FILE="$task_state_file" \
+  VASIU_RUNNER_ROADMAP_FILE="$roadmap_file" \
+  VASIU_RUNNER_CONTEXT_FILE="$context_file" \
+  VASIU_RUNNER_SOURCE_AUDIT_GUARD=0 \
+    /bin/bash "$RUNNER" --once > "$output_file" 2>&1
+  grep -q 'explicit-marker-frontier' "$context_file"
+  grep -q 'explicit-marker-next' "$context_file"
+  if grep -q 'stale-must-not-load\|later-must-not-load' "$context_file"; then
+    printf 'FAIL explicit-marker: non-controlling state leaked into handoff\n' >&2
+    return 1
+  fi
+  printf 'PASS explicit-current-checkpoint-marker\n'
+}
+
+run_postcheck_success_checkpoint_case() {
+  local state_dir="$TEST_ROOT/state-postcheck-success"
+  local progress_root="$TEST_ROOT/progress-postcheck-success"
+  local progress_file="$progress_root/Progress.lean"
+  local progress_marker="$TEST_ROOT/postcheck-success.marker"
+  local output_file="$TEST_ROOT/postcheck-success.output"
+  local actual_status latest_checkpoint
+
+  mkdir -p "$state_dir" "$progress_root"
+  printf 'theorem seed : True := True.intro\n' > "$progress_file"
+  set +e
+  VASIU_CODEX_BIN="$FAKE_CODEX" \
+  VASIU_FAKE_MODE=progress-then-usage \
+  VASIU_FAKE_PROGRESS_FILE="$progress_file" \
+  VASIU_FAKE_PROGRESS_MARKER="$progress_marker" \
+  VASIU_FAKE_LAKE_MODE=success \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_PROGRESS_ROOT="$progress_root" \
+  VASIU_RUNNER_FAILURE_RETRY_SECONDS=0 \
+    /bin/bash "$RUNNER" --supervisor > "$output_file" 2>&1
+  actual_status=$?
+  set -e
+  [[ "$actual_status" == 78 ]] || {
+    printf 'FAIL postcheck-success: expected terminal fixture 78, got %s\n' "$actual_status" >&2
+    return 1
+  }
+  grep -q 'Runner-owned production postcheck passed' "$output_file"
+  grep -q 'Saved verified rollback checkpoint' "$output_file"
+  latest_checkpoint="$(cat "$state_dir/vasiu-target-m-latest-checkpoint")"
+  [[ -d "$latest_checkpoint" && -s "$latest_checkpoint/metadata.txt" ]] || {
+    printf 'FAIL postcheck-success: verified checkpoint missing\n' >&2
+    return 1
+  }
+  printf 'PASS runner-owned-postcheck-and-rollback-checkpoint\n'
+}
+
+run_postcheck_failure_recovery_case() {
+  local state_dir="$TEST_ROOT/state-postcheck-failure"
+  local progress_root="$TEST_ROOT/progress-postcheck-failure"
+  local progress_file="$progress_root/Progress.lean"
+  local progress_marker="$TEST_ROOT/postcheck-failure.marker"
+  local output_file="$TEST_ROOT/postcheck-failure.output"
+  local prompt_log="$TEST_ROOT/postcheck-failure.prompts"
+  local actual_status
+
+  mkdir -p "$state_dir" "$progress_root"
+  printf 'theorem seed : True := True.intro\n' > "$progress_file"
+  set +e
+  VASIU_CODEX_BIN="$FAKE_CODEX" \
+  VASIU_FAKE_MODE=progress-then-usage \
+  VASIU_FAKE_PROGRESS_FILE="$progress_file" \
+  VASIU_FAKE_PROGRESS_MARKER="$progress_marker" \
+  VASIU_FAKE_PROMPT_LOG="$prompt_log" \
+  VASIU_FAKE_LAKE_MODE=failure \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_PROGRESS_ROOT="$progress_root" \
+  VASIU_RUNNER_FAILURE_RETRY_SECONDS=0 \
+    /bin/bash "$RUNNER" --supervisor > "$output_file" 2>&1
+  actual_status=$?
+  set -e
+  [[ "$actual_status" == 78 ]] || {
+    printf 'FAIL postcheck-failure: expected terminal fixture 78, got %s\n' "$actual_status" >&2
+    return 1
+  }
+  grep -q 'Runner-owned production postcheck failed' "$output_file"
+  grep -q 'MANDATORY POSTCHECK-REPAIR MODE' "$prompt_log"
+  grep -q 'fixture runner-owned postcheck failure' \
+    "$state_dir/vasiu-target-m-last-postcheck-failure.log"
+  if [[ -e "$state_dir/vasiu-target-m-latest-checkpoint" ]]; then
+    printf 'FAIL postcheck-failure: broken cycle created a verified checkpoint\n' >&2
+    return 1
+  fi
+  printf 'PASS failed-postcheck-forces-repair-and-no-checkpoint\n'
+}
+
+run_exponential_backoff_case() {
+  local state_dir="$TEST_ROOT/state-backoff"
+  local output_file="$TEST_ROOT/backoff.output"
+  local count_file="$TEST_ROOT/backoff.count"
+  local actual_status
+
+  mkdir -p "$state_dir"
+  set +e
+  VASIU_CODEX_BIN="$FAKE_CODEX" \
+  VASIU_FAKE_MODE=two-failures-then-usage \
+  VASIU_FAKE_FAILURE_COUNT_FILE="$count_file" \
+  VASIU_RUNNER_STATE_DIR="$state_dir" \
+  VASIU_RUNNER_FAILURE_RETRY_SECONDS=1 \
+  VASIU_RUNNER_FAILURE_BACKOFF_MAX_SECONDS=4 \
+    /bin/bash "$RUNNER" --supervisor > "$output_file" 2>&1
+  actual_status=$?
+  set -e
+  [[ "$actual_status" == 78 ]] || {
+    printf 'FAIL backoff: expected terminal fixture 78, got %s\n' "$actual_status" >&2
+    return 1
+  }
+  grep -q 'Retrying after failure in 1 seconds' "$output_file"
+  grep -q 'Retrying after failure in 2 seconds' "$output_file"
+  printf 'PASS exponential-failure-backoff\n'
 }
 
 run_reserved_status_collision_case() {
@@ -1012,6 +1244,11 @@ run_preflight_failure_case
 run_nonretryable_supervisor_case
 run_mathematical_stall_case
 run_progress_reset_case
+run_source_audit_guard_case
+run_explicit_checkpoint_marker_case
+run_postcheck_success_checkpoint_case
+run_postcheck_failure_recovery_case
+run_exponential_backoff_case
 run_reserved_status_collision_case
 run_telemetry_status_case
 run_daemon_case

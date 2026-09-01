@@ -11,8 +11,16 @@ CONSOLE_LOG_FILE="${VASIU_RUNNER_CONSOLE_LOG_FILE:-$STATE_DIR/vasiu-target-m-run
 SCREEN_NAME="${VASIU_RUNNER_SCREEN_NAME:-vasiu-target-m}"
 DEFAULT_INTERVAL_SECONDS=0
 DEFAULT_FAILURE_RETRY_SECONDS=15
-DEFAULT_IDLE_TIMEOUT_SECONDS=540
+DEFAULT_IDLE_TIMEOUT_SECONDS=1200
 DEFAULT_HARD_TIMEOUT_SECONDS=14400
+DEFAULT_DEEP_RECOVERY_CYCLES=2
+DEFAULT_STALL_COOLDOWN_SECONDS=1800
+DEFAULT_MAX_STALL_COOLDOWNS=0
+DEFAULT_FAILURE_BACKOFF_MAX_SECONDS=900
+DEFAULT_POSTCHECK_ENABLED=1
+DEFAULT_POSTCHECK_TARGET=RequestProject/Vasiu/M1Production.lean
+DEFAULT_CHECKPOINT_MAX_COUNT=24
+DEFAULT_SOURCE_AUDIT_GUARD=1
 DEFAULT_WATCHDOG_POLL_SECONDS=5
 DEFAULT_TERMINATION_GRACE_SECONDS=10
 DEFAULT_LOG_MAX_BYTES=10485760
@@ -26,12 +34,22 @@ DEFAULT_RUNNER_MODEL=gpt-5.6-sol
 DEFAULT_RUNNER_REASONING_EFFORT=high
 PREFLIGHT_CONTRACT_VERSION=3
 NO_PROGRESS_STATUS=75
+DEEP_RECOVERY_STATUS=76
+POSTCHECK_FAILURE_STATUS=77
 CONFIG_ERROR_STATUS=78
 MATHEMATICAL_STALL_STATUS=79
 INTERVAL_SECONDS="${VASIU_RUNNER_INTERVAL_SECONDS:-$DEFAULT_INTERVAL_SECONDS}"
 FAILURE_RETRY_SECONDS="${VASIU_RUNNER_FAILURE_RETRY_SECONDS:-$DEFAULT_FAILURE_RETRY_SECONDS}"
 IDLE_TIMEOUT_SECONDS="${VASIU_RUNNER_IDLE_TIMEOUT_SECONDS:-$DEFAULT_IDLE_TIMEOUT_SECONDS}"
 HARD_TIMEOUT_SECONDS="${VASIU_RUNNER_HARD_TIMEOUT_SECONDS:-$DEFAULT_HARD_TIMEOUT_SECONDS}"
+DEEP_RECOVERY_CYCLES="${VASIU_RUNNER_DEEP_RECOVERY_CYCLES:-$DEFAULT_DEEP_RECOVERY_CYCLES}"
+STALL_COOLDOWN_SECONDS="${VASIU_RUNNER_STALL_COOLDOWN_SECONDS:-$DEFAULT_STALL_COOLDOWN_SECONDS}"
+MAX_STALL_COOLDOWNS="${VASIU_RUNNER_MAX_STALL_COOLDOWNS:-$DEFAULT_MAX_STALL_COOLDOWNS}"
+FAILURE_BACKOFF_MAX_SECONDS="${VASIU_RUNNER_FAILURE_BACKOFF_MAX_SECONDS:-$DEFAULT_FAILURE_BACKOFF_MAX_SECONDS}"
+POSTCHECK_ENABLED="${VASIU_RUNNER_POSTCHECK_ENABLED:-$DEFAULT_POSTCHECK_ENABLED}"
+POSTCHECK_TARGET="${VASIU_RUNNER_POSTCHECK_TARGET:-$DEFAULT_POSTCHECK_TARGET}"
+CHECKPOINT_MAX_COUNT="${VASIU_RUNNER_CHECKPOINT_MAX_COUNT:-$DEFAULT_CHECKPOINT_MAX_COUNT}"
+SOURCE_AUDIT_GUARD="${VASIU_RUNNER_SOURCE_AUDIT_GUARD:-$DEFAULT_SOURCE_AUDIT_GUARD}"
 WATCHDOG_POLL_SECONDS="${VASIU_RUNNER_WATCHDOG_POLL_SECONDS:-$DEFAULT_WATCHDOG_POLL_SECONDS}"
 TERMINATION_GRACE_SECONDS="${VASIU_RUNNER_TERMINATION_GRACE_SECONDS:-$DEFAULT_TERMINATION_GRACE_SECONDS}"
 LOG_MAX_BYTES="${VASIU_RUNNER_LOG_MAX_BYTES:-$DEFAULT_LOG_MAX_BYTES}"
@@ -46,11 +64,16 @@ TASK_STATE_FILE="${VASIU_RUNNER_TASK_STATE_FILE:-$ROOT_DIR/TASK_STATE.md}"
 ROADMAP_FILE="${VASIU_RUNNER_ROADMAP_FILE:-$ROOT_DIR/docs/VASIU_FULL_FORMALIZATION_ROADMAP.md}"
 CONTEXT_FILE="${VASIU_RUNNER_CONTEXT_FILE:-$STATE_DIR/vasiu-target-m-current-context.md}"
 LAST_MESSAGE_FILE="${VASIU_RUNNER_LAST_MESSAGE_FILE:-$STATE_DIR/vasiu-target-m-last-successful-message.md}"
+LAST_POSTCHECK_FILE="${VASIU_RUNNER_LAST_POSTCHECK_FILE:-$STATE_DIR/vasiu-target-m-last-postcheck-failure.log}"
+CHECKPOINT_ROOT="${VASIU_RUNNER_CHECKPOINT_ROOT:-$STATE_DIR/checkpoints}"
+GOOD_EMBEDDING_SOURCE_FILE="${VASIU_RUNNER_GOOD_EMBEDDING_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularGoodEmbedding.lean}"
+TRANSFER_SOURCE_FILE="${VASIU_RUNNER_TRANSFER_SOURCE_FILE:-$ROOT_DIR/RequestProject/Conditional/CorrectedPreabelianTransferSourceData.lean}"
 LAKE_GUARD_SCRIPT="$ROOT_DIR/scripts/vasiu_runner_lake_guard.sh"
 RUNNER_BIN_DIR="$STATE_DIR/vasiu-target-m-bin"
 RUNNER_MODEL="${VASIU_RUNNER_MODEL:-$DEFAULT_RUNNER_MODEL}"
 RUNNER_REASONING_EFFORT="${VASIU_RUNNER_REASONING_EFFORT:-$DEFAULT_RUNNER_REASONING_EFFORT}"
 CODEX_BIN="${VASIU_CODEX_BIN:-}"
+LAKE_BIN="${VASIU_LAKE_BIN:-}"
 ONCE=0
 MODE=daemon
 
@@ -66,9 +89,11 @@ Usage: scripts/run_vasiu_target_m.sh [MODE] [--interval SECONDS]
 Run theorem-gated Vasiu Target M continuation cycles while they pursue the
 current mathematical frontier. With no mode, start a detached screen supervisor. The
 supervisor restarts its caffeinated worker after recoverable failures. A silent
-Codex cycle is stopped after 9 minutes, leaving time to force cleanup and retry
-within 10 minutes. Repeated source-neutral cycles stop as a mathematical stall
-instead of looping indefinitely. Each cycle uses an ephemeral Codex session, a
+Codex cycle is stopped by the configurable idle watchdog, and every cycle also
+has a hard runtime limit. Repeated source-neutral cycles escalate to a deeper
+same-edge recovery strategy and then enter a cooldown before a fresh retry,
+instead of hammering the same theorem or stopping permanently. Each cycle uses
+an ephemeral Codex session, a
 section-aware current-state handoff, cached final-message continuity, guarded
   Lean invocations, and compact event logging so old history, duplicate checks,
   and large Lean output do not accumulate into later cycles.
@@ -89,6 +114,18 @@ Environment:
                                  Maximum silence before cleanup (default: 540).
   VASIU_RUNNER_HARD_TIMEOUT_SECONDS
                                  Maximum cycle runtime (default: 14400).
+  VASIU_RUNNER_DEEP_RECOVERY_CYCLES
+                                 Additional same-frontier recovery cycles before
+                                 entering cooldown (default: 2).
+  VASIU_RUNNER_STALL_COOLDOWN_SECONDS
+                                 Cooldown after a mathematical stall before a
+                                 fresh retry (default: 1800).
+  VASIU_RUNNER_MAX_STALL_COOLDOWNS
+                                 Maximum cooldown episodes before stopping;
+                                 0 means unlimited (default: 0).
+  VASIU_RUNNER_FAILURE_BACKOFF_MAX_SECONDS
+                                 Cap for exponential retry backoff after actual
+                                 command/postcheck failures (default: 900).
   VASIU_RUNNER_WATCHDOG_POLL_SECONDS
                                  Watchdog polling interval (default: 5).
   VASIU_RUNNER_TERMINATION_GRACE_SECONDS
@@ -115,11 +152,20 @@ Environment:
   VASIU_RUNNER_LAST_MESSAGE_FILE  Last successful cycle summary used for
                                  lightweight continuity.
   VASIU_RUNNER_MAX_NO_PROGRESS_CYCLES
-                                 Stop after this many consecutive successful
-                                 cycles without a RequestProject Lean change
-                                 (default: 3).
+                                 Enter deep same-edge recovery after this many
+                                 consecutive successful cycles without a
+                                 RequestProject Lean change (default: 3).
   VASIU_RUNNER_PROGRESS_ROOT      Lean source root used by the mathematical
                                  progress guard (default: RequestProject).
+  VASIU_RUNNER_POSTCHECK_ENABLED    Enforce a runner-owned Lean postcheck after
+                                 every source-changing successful cycle (default: 1).
+  VASIU_RUNNER_POSTCHECK_TARGET     Lean production root checked after source
+                                 changes (default: RequestProject/Vasiu/M1Production.lean).
+  VASIU_RUNNER_CHECKPOINT_MAX_COUNT Number of verified rollback snapshots to
+                                 retain (default: 24).
+  VASIU_RUNNER_SOURCE_AUDIT_GUARD   Inject live-source hostile-audit overrides
+                                 ahead of stale roadmap prose (default: 1).
+  VASIU_LAKE_BIN                    Real Lake executable override for testing.
   VASIU_RUNNER_MODEL              Codex model for continuation cycles
                                  (default: gpt-5.6-sol).
   VASIU_RUNNER_REASONING_EFFORT   Codex reasoning effort (default: high).
@@ -207,6 +253,35 @@ done
   exit 2
 }
 
+[[ "$DEEP_RECOVERY_CYCLES" =~ ^[0-9]+$ ]] || {
+  echo "deep recovery cycles must be a non-negative integer" >&2
+  exit 2
+}
+[[ "$STALL_COOLDOWN_SECONDS" =~ ^[0-9]+$ ]] || {
+  echo "stall cooldown must be a non-negative integer number of seconds" >&2
+  exit 2
+}
+[[ "$MAX_STALL_COOLDOWNS" =~ ^[0-9]+$ ]] || {
+  echo "maximum stall cooldowns must be a non-negative integer" >&2
+  exit 2
+}
+[[ "$FAILURE_BACKOFF_MAX_SECONDS" =~ ^[0-9]+$ ]] || {
+  echo "failure backoff cap must be a non-negative integer number of seconds" >&2
+  exit 2
+}
+[[ "$POSTCHECK_ENABLED" == 0 || "$POSTCHECK_ENABLED" == 1 ]] || {
+  echo "postcheck setting must be 0 or 1" >&2
+  exit 2
+}
+[[ "$CHECKPOINT_MAX_COUNT" =~ ^[1-9][0-9]*$ ]] || {
+  echo "checkpoint retention count must be a positive integer" >&2
+  exit 2
+}
+[[ "$SOURCE_AUDIT_GUARD" == 0 || "$SOURCE_AUDIT_GUARD" == 1 ]] || {
+  echo "source audit guard setting must be 0 or 1" >&2
+  exit 2
+}
+
 [[ "$WATCHDOG_POLL_SECONDS" =~ ^[1-9][0-9]*$ ]] || {
   echo "watchdog polling interval must be a positive integer number of seconds" >&2
   exit 2
@@ -269,9 +344,9 @@ esac
 
 RUNNER_PROMPT='Continue the Vasiu/Moonen formalization for exactly one autonomous continuation cycle in the current project.
 
-Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, and the bounded runner handoff whose absolute path appears at the end of this prompt exactly once. The handoff contains a roadmap execution brief selected fresh for this cycle, the previous successful cycle summary when available, named sections from the newest complete TASK_STATE checkpoint, a bounded dirty-file summary, and recent commit subjects. Do not reopen TASK_STATE.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, the handoff, or the full roadmap during discovery. Consult at most one specifically relevant source subsection only when the live code leaves an actual ambiguity. At final checkpointing, patch only the named newest TASK_STATE fields from the handoff; never print or reread the whole checkpoint. Inspect exact live production signatures before trusting status prose, and preserve unrelated user changes.
+Read MATH_FIRST_DIRECTIVE.md if present, AGENTS.md, and the bounded runner handoff whose absolute path appears at the end of this prompt exactly once. The handoff contains a roadmap execution brief selected fresh for this cycle, the previous successful cycle summary when available, named sections from the newest complete TASK_STATE checkpoint, a bounded dirty-file summary, and recent commit subjects. Do not reopen TASK_STATE.md, PROJECT_STATUS.md, CURRENT_FRONTIER.md, the handoff, or the full roadmap during discovery. Consult at most one specifically relevant source subsection only when the live code leaves an actual ambiguity. At final checkpointing, patch only the explicitly marked controlling TASK_STATE checkpoint when markers exist, otherwise the named newest complete checkpoint from the handoff; never print or reread the whole historical file. Inspect exact live production signatures before trusting status prose, and preserve unrelated user changes.
 
-The roadmap Immediate Mathematical Action in the handoff is the only stage-specific supervisor policy. Follow it before later roadmap work. Live Lean source remains authoritative: if source, roadmap action, and checkpoint disagree, correct the roadmap and checkpoint from exact source evidence before proceeding. TASK_STATE supplies continuity but never overrides roadmap order. Construct actual represented objects and prove honest mathematics at exact dependent indices; a helper theorem, wrapper, renamed assumption, or prose claim does not close a gate until its stated exit holds at the production consumer.
+The handoff may contain a Source-derived audit guard generated from exact live source patterns. When present, that guard has priority over the roadmap until its stated source defect disappears. Otherwise the roadmap Immediate Mathematical Action is the stage-specific supervisor policy. Follow the active guard/roadmap before later work. Live Lean source remains authoritative: if source, audit guard, roadmap action, and checkpoint disagree, correct the roadmap and checkpoint from exact source evidence before proceeding. TASK_STATE supplies continuity but never overrides the active source-derived guard or roadmap order. Construct actual represented objects and prove honest mathematics at exact dependent indices; a helper theorem, wrapper, renamed assumption, or prose claim does not close a gate until its stated exit holds at the production consumer.
 
 When the current gate exit is proved and consumed, synchronize the roadmap status and Immediate Mathematical Action. The next cycle will load that new action automatically. Never edit this runner to advance a gate or stage.
 
@@ -332,16 +407,64 @@ resolve_codex_bin() {
   fi
 }
 
+resolve_lake_bin() {
+  local resolved_bin
+  if [[ -z "$LAKE_BIN" ]]; then
+    LAKE_BIN="$(command -v lake 2>/dev/null || true)"
+  elif [[ "$LAKE_BIN" != */* ]]; then
+    resolved_bin="$(command -v "$LAKE_BIN" 2>/dev/null || true)"
+    LAKE_BIN="$resolved_bin"
+  fi
+  if [[ -z "$LAKE_BIN" || ! -x "$LAKE_BIN" ]]; then
+    echo "lake is required but was not found or is not executable" >&2
+    return 127
+  fi
+}
+
+validate_runtime_dependencies() {
+  local command_name postcheck_path
+  local required_commands=(git jq rg shasum awk sed find mkfifo caffeinate)
+  for command_name in "${required_commands[@]}"; do
+    command -v "$command_name" >/dev/null 2>&1 || {
+      echo "required unattended-runner command is missing: $command_name" >&2
+      return 127
+    }
+  done
+  [[ -x "$LAKE_GUARD_SCRIPT" ]] || {
+    echo "runner Lake guard is missing or not executable: $LAKE_GUARD_SCRIPT" >&2
+    return 127
+  }
+  git -C "$ROOT_DIR" rev-parse --is-inside-work-tree >/dev/null 2>&1 || {
+    echo "runner root is not a Git working tree: $ROOT_DIR" >&2
+    return 2
+  }
+  resolve_lake_bin
+  if ((POSTCHECK_ENABLED)); then
+    if [[ "$POSTCHECK_TARGET" == /* ]]; then
+      postcheck_path="$POSTCHECK_TARGET"
+    else
+      postcheck_path="$ROOT_DIR/$POSTCHECK_TARGET"
+    fi
+    [[ -f "$postcheck_path" ]] || {
+      echo "postcheck target does not exist: $postcheck_path" >&2
+      return 2
+    }
+  fi
+  if [[ "$MODE" == daemon ]]; then
+    command -v screen >/dev/null 2>&1 || {
+      echo "screen is required for detached supervision" >&2
+      return 127
+    }
+  fi
+}
+
 prepare_lake_guard() {
   [[ -x "$LAKE_GUARD_SCRIPT" ]] || {
     echo "runner Lake guard is missing or not executable: $LAKE_GUARD_SCRIPT" >&2
     return 127
   }
-  real_lake_bin="$(command -v lake 2>/dev/null || true)"
-  [[ -n "$real_lake_bin" && -x "$real_lake_bin" ]] || {
-    echo "lake is required but was not found or is not executable" >&2
-    return 127
-  }
+  resolve_lake_bin
+  real_lake_bin="$LAKE_BIN"
   mkdir -p "$RUNNER_BIN_DIR"
   ln -sf "$LAKE_GUARD_SCRIPT" "$RUNNER_BIN_DIR/lake"
 }
@@ -440,7 +563,8 @@ remove_stale_lock() {
       "$LOCK_DIR/cycle_started_epoch" "$LOCK_DIR/last_activity_epoch" \
       "$LOCK_DIR/codex_path" "$LOCK_DIR/codex_version" \
       "$LOCK_DIR/model" "$LOCK_DIR/reasoning_effort" \
-      "$LOCK_DIR/no_progress_streak" "$LOCK_DIR/last_cycle_outcome"
+      "$LOCK_DIR/no_progress_streak" "$LOCK_DIR/failure_streak" \
+      "$LOCK_DIR/stall_cooldown_count" "$LOCK_DIR/last_cycle_outcome"
     rmdir "$LOCK_DIR" 2>/dev/null || return 1
   fi
 }
@@ -465,6 +589,8 @@ acquire_supervisor_lock() {
   date -u '+%Y-%m-%dT%H:%M:%SZ' > "$LOCK_DIR/started_at"
   date +%s > "$LOCK_DIR/started_epoch"
   printf '0\n' > "$LOCK_DIR/no_progress_streak"
+  printf '0\n' > "$LOCK_DIR/failure_streak"
+  printf '0\n' > "$LOCK_DIR/stall_cooldown_count"
   printf 'starting\n' > "$LOCK_DIR/last_cycle_outcome"
 }
 
@@ -478,7 +604,8 @@ cleanup_supervisor_lock() {
       "$LOCK_DIR/cycle_started_epoch" "$LOCK_DIR/last_activity_epoch" \
       "$LOCK_DIR/codex_path" "$LOCK_DIR/codex_version" \
       "$LOCK_DIR/model" "$LOCK_DIR/reasoning_effort" \
-      "$LOCK_DIR/no_progress_streak" "$LOCK_DIR/last_cycle_outcome"
+      "$LOCK_DIR/no_progress_streak" "$LOCK_DIR/failure_streak" \
+      "$LOCK_DIR/stall_cooldown_count" "$LOCK_DIR/last_cycle_outcome"
     rmdir "$LOCK_DIR" 2>/dev/null || true
   fi
 }
@@ -687,11 +814,72 @@ validate_roadmap_action() {
   return 1
 }
 
+build_source_audit_guard() {
+  local output_file="$1"
+  local boundary_tmp="$active_cycle_dir/source-audit-boundary.tmp"
+  local transfer_tmp="$active_cycle_dir/source-audit-transfer.tmp"
+  local has_issue=0
+
+  : > "$output_file"
+  ((SOURCE_AUDIT_GUARD)) || return 0
+
+  if [[ -r "$GOOD_EMBEDDING_SOURCE_FILE" ]]; then
+    awk '/def rankTwoBoundary/,/theorem exactClosure_isReductiveWithRespectTo/' \
+      "$GOOD_EMBEDDING_SOURCE_FILE" > "$boundary_tmp" || return 1
+    if grep -Fq 'Function.Bijective embedding.f' "$boundary_tmp"; then
+      has_issue=1
+      cat >> "$output_file" <<'EOF'
+## Source-derived audit guard
+
+MANDATORY SOURCE-SEMANTICS REPAIR BEFORE LATER ROADMAP WORK:
+The live `StandardModularGoodEmbedding.rankTwoBoundary` still defines the
+source-facing good-embedding predicate by `Function.Bijective embedding.f`.
+Do not treat Gate 3C as source-faithfully closed from this definition alone.
+Replace it by the actual Va3 §5.1/§5.8.1 rank-two good-embedding condition, or
+isolate the narrow exact source theorem genuinely required at the modular
+indices. Preserve the already removed caller `E`, reductivity premise, and
+caller Corollary 5.8.6 inputs; do not move them into another structure.
+EOF
+    fi
+  fi
+
+  if [[ -r "$TRANSFER_SOURCE_FILE" ]]; then
+    awk '/^structure CorrectedPreabelianTransferData /,/^namespace CorrectedPreabelianTransferData/' \
+      "$TRANSFER_SOURCE_FILE" > "$transfer_tmp" || return 1
+    if ! grep -Eiq '^[[:space:]]+[[:alnum:]_]*(unramified|hyperspecial)[[:alnum:]_]*[[:space:]]*:' \
+        "$transfer_tmp"; then
+      if ((has_issue == 0)); then
+        printf '%s\n\n' '## Source-derived audit guard' >> "$output_file"
+      fi
+      has_issue=1
+      cat >> "$output_file" <<'EOF'
+MANDATORY SOURCE-API REPAIR:
+The live `CorrectedPreabelianTransferData` structure still has no typed field
+whose name records the source assumptions of target unramifiedness and
+hyperspeciality. The exact modular certificates may already exist elsewhere,
+but they must be consumed in the transfer dependency chain at the GST §8.2.4
+source position. Add the smallest honest certificate and instantiate it
+internally on the modular path; do not add a new modular caller assumption.
+EOF
+    fi
+  fi
+
+  if ((has_issue)); then
+    cat >> "$output_file" <<'EOF'
+
+This generated guard is source-pattern driven. It disappears automatically
+once the offending live-source patterns are repaired. Until then it overrides
+any roadmap sentence claiming the corresponding source-faithful gate is closed.
+EOF
+  fi
+}
+
 write_cycle_context() {
   local context_dir context_tmp checkpoint_tmp checkpoint_lines
   local section_prefix bounded_checkpoint_tmp retained_tail_lines
   local header_budget progress_budget frontier_budget failed_budget
   local verification_budget next_budget last_message_lines roadmap_brief_tmp
+  local audit_guard_tmp begin_count end_count
 
   context_dir="$(dirname "$CONTEXT_FILE")" || return 1
   context_tmp="$CONTEXT_FILE.tmp.$$"
@@ -699,11 +887,22 @@ write_cycle_context() {
   section_prefix="$active_cycle_dir/checkpoint-section"
   bounded_checkpoint_tmp="$active_cycle_dir/bounded-current-checkpoint.md"
   roadmap_brief_tmp="$active_cycle_dir/roadmap-brief.md"
+  audit_guard_tmp="$active_cycle_dir/source-audit-guard.md"
   mkdir -p "$context_dir" || return 1
 
   build_roadmap_action "$roadmap_brief_tmp" || return 1
+  build_source_audit_guard "$audit_guard_tmp" || return 1
 
   if [[ -r "$TASK_STATE_FILE" ]]; then
+    begin_count="$(grep -Fc '<!-- VASIU_RUNNER_CURRENT_CHECKPOINT_BEGIN -->' "$TASK_STATE_FILE" || true)"
+    end_count="$(grep -Fc '<!-- VASIU_RUNNER_CURRENT_CHECKPOINT_END -->' "$TASK_STATE_FILE" || true)"
+    if [[ "$begin_count" == 1 && "$end_count" == 1 ]]; then
+      awk '
+        /<!-- VASIU_RUNNER_CURRENT_CHECKPOINT_BEGIN -->/ { capture = 1; next }
+        /<!-- VASIU_RUNNER_CURRENT_CHECKPOINT_END -->/ { capture = 0; exit }
+        capture { print }
+      ' "$TASK_STATE_FILE" > "$checkpoint_tmp" || return 1
+    else
     awk '
       function clear_current(i) {
         for (i in current) delete current[i]
@@ -741,6 +940,7 @@ write_cycle_context() {
         }
       }
     ' "$TASK_STATE_FILE" > "$checkpoint_tmp" || return 1
+    fi
     checkpoint_lines="$(wc -l < "$checkpoint_tmp" | tr -d '[:space:]')" || \
       return 1
     if [[ ! "$checkpoint_lines" =~ ^[0-9]+$ ]] || ((checkpoint_lines <= 5)); then
@@ -816,9 +1016,23 @@ write_cycle_context() {
     printf '# Bounded Vasiu runner handoff\n\n'
     printf 'Generated: %s\n\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
     printf 'This is the single current-cycle bootstrap. Do not reopen it or read historical state wholesale. Live Lean source remains authoritative.\n\n'
+    if [[ -s "$audit_guard_tmp" ]]; then
+      cat "$audit_guard_tmp"
+      printf '\n'
+    fi
     printf '## Roadmap immediate action\n\n'
     cat "$roadmap_brief_tmp"
     printf '\n'
+    if [[ -r "$LAST_POSTCHECK_FILE" && -s "$LAST_POSTCHECK_FILE" ]]; then
+      printf '## Previous runner-owned postcheck failure
+
+```text
+'
+      tail -n 80 "$LAST_POSTCHECK_FILE"
+      printf '```
+
+'
+    fi
     if [[ -r "$LAST_MESSAGE_FILE" && -s "$LAST_MESSAGE_FILE" ]]; then
       printf '## Previous successful cycle summary\n\n'
       last_message_lines="$(wc -l < "$LAST_MESSAGE_FILE" | tr -d '[:space:]')"
@@ -843,23 +1057,145 @@ write_cycle_context() {
   } > "$context_tmp" || return 1
   mv -f "$context_tmp" "$CONTEXT_FILE" || return 1
   rm -f "$checkpoint_tmp" "$bounded_checkpoint_tmp" "$roadmap_brief_tmp" \
-    "$section_prefix.header" "$section_prefix.progress" \
+    "$audit_guard_tmp" "$active_cycle_dir/source-audit-boundary.tmp" \
+    "$active_cycle_dir/source-audit-transfer.tmp" "$section_prefix.header" "$section_prefix.progress" \
     "$section_prefix.frontier" "$section_prefix.failed" \
     "$section_prefix.verification" "$section_prefix.next" || return 1
 }
 
 build_cycle_prompt() {
-  local no_progress_streak
+  local no_progress_streak last_cycle_outcome deep_threshold
 
   no_progress_streak="$(read_epoch_file "$LOCK_DIR/no_progress_streak")"
+  last_cycle_outcome="$(cat "$LOCK_DIR/last_cycle_outcome" 2>/dev/null || true)"
+  deep_threshold=$((MAX_NO_PROGRESS_CYCLES + DEEP_RECOVERY_CYCLES))
   printf '%s\n\n' "$RUNNER_PROMPT"
   printf 'BOUNDED RUNNER HANDOFF FOR THIS CYCLE: read `%s` before acting. Do not replace this bounded bootstrap with a wholesale read of the historical state files.\n' \
     "$CONTEXT_FILE"
+  if [[ "$last_cycle_outcome" == postcheck-failure ]]; then
+    printf '\n%s\n' "MANDATORY POSTCHECK-REPAIR MODE: the previous cycle changed Lean source but the runner-owned production postcheck failed. Read the bounded postcheck tail in the handoff, repair that exact failure first, and do not advance the roadmap until the production root passes."
+  fi
   if ((no_progress_streak == 0)); then
     return 0
   fi
   printf '\n'
-  printf '%s\n' "MANDATORY STALL-RECOVERY MODE: the previous ${no_progress_streak} successful Codex cycle(s) changed no Lean source under RequestProject. Do not repeat source/API searches, obstruction probes, false-boundary examples, signature recounts, or another TASK_STATE-only report. Use the already-recorded findings. This cycle must implement the first honest focused prerequisite in RequestProject, merge a passing probe theorem, and run its focused Lean check. A RequestProject source-neutral result will increase the enforced stall count; at ${MAX_NO_PROGRESS_CYCLES} consecutive source-neutral cycles the supervisor stops instead of looping."
+  if ((no_progress_streak < MAX_NO_PROGRESS_CYCLES)); then
+    printf '%s\n' "MANDATORY STALL-RECOVERY MODE: the previous ${no_progress_streak} successful Codex cycle(s) changed no Lean source under RequestProject. Do not repeat source/API searches, obstruction probes, false-boundary examples, signature recounts, or another TASK_STATE-only report. Use the already-recorded findings. Implement the first honest focused prerequisite in RequestProject and run its focused Lean check."
+  else
+    printf '%s\n' "DEEP STALL-RECOVERY MODE: ${no_progress_streak} consecutive successful cycles have changed no Lean source. Do not attack the identical proof shape again. Move exactly one dependency backward on the SAME roadmap edge, prove the nearest independently useful prerequisite, wire it toward the blocked theorem, and check it. Do not switch projects or unrelated stages. The runner will enter a ${STALL_COOLDOWN_SECONDS}s cooldown after ${deep_threshold} source-neutral cycles instead of terminating permanently."
+  fi
+}
+
+run_production_postcheck() {
+  local postcheck_log="$STATE_DIR/vasiu-target-m-postcheck.current.log"
+  local postcheck_status
+
+  ((POSTCHECK_ENABLED)) || {
+    rm -f "$LAST_POSTCHECK_FILE"
+    return 0
+  }
+  log_line "Running runner-owned postcheck: lake env lean $POSTCHECK_TARGET"
+  set +e
+  (
+    cd "$ROOT_DIR" || exit 127
+    env PATH="$RUNNER_BIN_DIR:$PATH" \
+      VASIU_REAL_LAKE_BIN="$real_lake_bin" \
+      VASIU_LAKE_GUARD_STATE_DIR="$STATE_DIR/lake-guard" \
+      VASIU_LAKE_GUARD_PROJECT_ROOT="$ROOT_DIR" \
+      lake env lean "$POSTCHECK_TARGET"
+  ) > "$postcheck_log" 2>&1
+  postcheck_status=$?
+  set -e
+  if ((postcheck_status == 0)); then
+    rm -f "$LAST_POSTCHECK_FILE" "$postcheck_log"
+    log_line "Runner-owned production postcheck passed"
+    return 0
+  fi
+  {
+    printf 'postcheck_status=%s target=%s time=%s
+' \
+      "$postcheck_status" "$POSTCHECK_TARGET" "$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+    tail -n 80 "$postcheck_log"
+  } > "$LAST_POSTCHECK_FILE"
+  rm -f "$postcheck_log"
+  log_line "Runner-owned production postcheck failed with status $postcheck_status"
+  return "$postcheck_status"
+}
+
+prune_verified_checkpoints() {
+  local checkpoint_count remove_count checkpoint_path i
+  local -a checkpoint_paths=()
+  [[ -d "$CHECKPOINT_ROOT" ]] || return 0
+  while IFS= read -r checkpoint_path; do
+    checkpoint_paths+=("$checkpoint_path")
+  done < <(find "$CHECKPOINT_ROOT" -mindepth 1 -maxdepth 1 -type d -print | LC_ALL=C sort)
+  checkpoint_count=${#checkpoint_paths[@]}
+  ((checkpoint_count > CHECKPOINT_MAX_COUNT)) || return 0
+  remove_count=$((checkpoint_count - CHECKPOINT_MAX_COUNT))
+  for ((i = 0; i < remove_count; i++)); do
+    rm -rf "${checkpoint_paths[$i]}"
+  done
+}
+
+create_verified_checkpoint() {
+  local checkpoint_id checkpoint_dir path
+  mkdir -p "$CHECKPOINT_ROOT"
+  checkpoint_id="$(date -u '+%Y%m%dT%H%M%SZ').$$"
+  checkpoint_dir="$(mktemp -d "$CHECKPOINT_ROOT/${checkpoint_id}.XXXXXX")" || return 1
+  mkdir -p "$checkpoint_dir/untracked"
+  git -C "$ROOT_DIR" rev-parse HEAD > "$checkpoint_dir/head.txt" 2>/dev/null || true
+  git -C "$ROOT_DIR" status --short > "$checkpoint_dir/status.txt" 2>/dev/null || true
+  git -C "$ROOT_DIR" diff --binary > "$checkpoint_dir/worktree.patch" 2>/dev/null || true
+  git -C "$ROOT_DIR" diff --cached --binary > "$checkpoint_dir/index.patch" 2>/dev/null || true
+  lean_source_fingerprint > "$checkpoint_dir/requestproject-lean.sha256"
+  printf 'verified_postcheck_target=%s
+created=%s
+' \
+    "$POSTCHECK_TARGET" "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" > "$checkpoint_dir/metadata.txt"
+  [[ -s "$LAST_MESSAGE_FILE" ]] && cp "$LAST_MESSAGE_FILE" "$checkpoint_dir/last-message.md"
+  while IFS= read -r -d '' path; do
+    case "$path" in
+      RequestProject/*.lean|docs/*.md|scripts/*.sh|TASK_STATE.md|CURRENT_FRONTIER.md|PROJECT_STATUS.md|MATH_FIRST_DIRECTIVE.md|AGENTS.md)
+        mkdir -p "$checkpoint_dir/untracked/$(dirname "$path")"
+        cp -p "$ROOT_DIR/$path" "$checkpoint_dir/untracked/$path" 2>/dev/null || true
+        ;;
+    esac
+  done < <(git -C "$ROOT_DIR" ls-files --others --exclude-standard -z 2>/dev/null || true)
+  printf '%s
+' "$checkpoint_dir" > "$STATE_DIR/vasiu-target-m-latest-checkpoint"
+  prune_verified_checkpoints
+  log_line "Saved verified rollback checkpoint: $checkpoint_dir"
+}
+
+reset_failure_streak() {
+  [[ -d "$LOCK_DIR" ]] && printf '0
+' > "$LOCK_DIR/failure_streak"
+}
+
+next_failure_backoff() {
+  local failure_streak delay exponent
+  failure_streak="$(read_epoch_file "$LOCK_DIR/failure_streak")"
+  failure_streak=$((failure_streak + 1))
+  printf '%s
+' "$failure_streak" > "$LOCK_DIR/failure_streak"
+  if ((FAILURE_RETRY_SECONDS == 0)); then
+    printf '0'
+    return 0
+  fi
+  delay="$FAILURE_RETRY_SECONDS"
+  exponent=1
+  while ((exponent < failure_streak)); do
+    if ((FAILURE_BACKOFF_MAX_SECONDS > 0 && delay >= FAILURE_BACKOFF_MAX_SECONDS)); then
+      delay="$FAILURE_BACKOFF_MAX_SECONDS"
+      break
+    fi
+    delay=$((delay * 2))
+    exponent=$((exponent + 1))
+  done
+  if ((FAILURE_BACKOFF_MAX_SECONDS > 0 && delay > FAILURE_BACKOFF_MAX_SECONDS)); then
+    delay="$FAILURE_BACKOFF_MAX_SECONDS"
+  fi
+  printf '%s' "$delay"
 }
 
 runner_telemetry_is_recent() {
@@ -887,6 +1223,9 @@ cleanup_cycle_files() {
       "$active_cycle_dir/current-checkpoint.md" \
       "$active_cycle_dir/bounded-current-checkpoint.md" \
       "$active_cycle_dir/roadmap-brief.md" \
+      "$active_cycle_dir/source-audit-guard.md" \
+      "$active_cycle_dir/source-audit-boundary.tmp" \
+      "$active_cycle_dir/source-audit-transfer.tmp" \
       "$active_cycle_dir/roadmap-brief.md.tmp.$$" \
       "$active_cycle_dir/roadmap-brief.md.plan.$$" \
       "$active_cycle_dir/roadmap-brief.md.titles.$$" \
@@ -969,7 +1308,7 @@ run_cycle() {
   local fifo_path activity_file telemetry_activity_file cycle_last_message_file
   local activity_sequence last_activity_sequence=0
   local effective_prompt source_fingerprint_before source_fingerprint_after
-  local no_progress_streak progress_guard=0
+  local no_progress_streak deep_threshold progress_guard=0
 
   rotate_file_if_needed "$LOG_FILE"
   mkdir -p "$STATE_DIR"
@@ -1085,20 +1424,41 @@ run_cycle() {
   if ((cycle_status == 0 && progress_guard == 1)); then
     source_fingerprint_after="$(lean_source_fingerprint)"
     if [[ "$source_fingerprint_after" != "$source_fingerprint_before" ]]; then
-      printf '0\n' > "$LOCK_DIR/no_progress_streak"
-      printf 'lean-source-activity\n' > "$LOCK_DIR/last_cycle_outcome"
-      log_line "Cycle finished with a RequestProject Lean source delta; source-activity streak reset (liveness only, not a gate-closure claim)"
+      if run_production_postcheck; then
+        printf '0
+' > "$LOCK_DIR/no_progress_streak"
+        printf '0
+' > "$LOCK_DIR/stall_cooldown_count"
+        printf 'lean-source-verified
+' > "$LOCK_DIR/last_cycle_outcome"
+        reset_failure_streak
+        create_verified_checkpoint
+        log_line "Cycle finished with a verified RequestProject Lean source delta; source-activity and stall counters reset"
+      else
+        printf 'postcheck-failure
+' > "$LOCK_DIR/last_cycle_outcome"
+        cycle_status="$POSTCHECK_FAILURE_STATUS"
+      fi
     else
       no_progress_streak="$(read_epoch_file "$LOCK_DIR/no_progress_streak")"
       no_progress_streak=$((no_progress_streak + 1))
-      printf '%s\n' "$no_progress_streak" > "$LOCK_DIR/no_progress_streak"
-      if ((no_progress_streak >= MAX_NO_PROGRESS_CYCLES)); then
-        printf 'source-neutral-stall\n' > "$LOCK_DIR/last_cycle_outcome"
-        log_line "Source-neutral stall: ${no_progress_streak}/${MAX_NO_PROGRESS_CYCLES} consecutive successful cycles changed no RequestProject Lean source"
+      printf '%s
+' "$no_progress_streak" > "$LOCK_DIR/no_progress_streak"
+      deep_threshold=$((MAX_NO_PROGRESS_CYCLES + DEEP_RECOVERY_CYCLES))
+      if ((no_progress_streak >= deep_threshold)); then
+        printf 'source-neutral-stall
+' > "$LOCK_DIR/last_cycle_outcome"
+        log_line "Source-neutral stall: ${no_progress_streak}/${deep_threshold} consecutive successful cycles changed no RequestProject Lean source"
         cycle_status="$MATHEMATICAL_STALL_STATUS"
+      elif ((no_progress_streak >= MAX_NO_PROGRESS_CYCLES)); then
+        printf 'deep-recovery-required
+' > "$LOCK_DIR/last_cycle_outcome"
+        log_line "Cycle remains source-neutral (${no_progress_streak}/${deep_threshold}); deep same-edge recovery mode is next"
+        cycle_status="$DEEP_RECOVERY_STATUS"
       else
-        printf 'no-lean-source-activity\n' > "$LOCK_DIR/last_cycle_outcome"
-        log_line "Cycle completed without a RequestProject Lean source delta (${no_progress_streak}/${MAX_NO_PROGRESS_CYCLES}); mandatory recovery mode is next"
+        printf 'no-lean-source-activity
+' > "$LOCK_DIR/last_cycle_outcome"
+        log_line "Cycle completed without a RequestProject Lean source delta (${no_progress_streak}/${deep_threshold}); mandatory recovery mode is next"
         cycle_status="$NO_PROGRESS_STATUS"
       fi
     fi
@@ -1118,7 +1478,7 @@ run_cycle() {
 }
 
 run_worker() {
-  local cycle_status cycle_outcome
+  local cycle_status cycle_outcome failure_delay
 
   if [[ -d "$LOCK_DIR" ]]; then
     printf '%s\n' "$$" > "$LOCK_DIR/worker_pid"
@@ -1129,13 +1489,14 @@ run_worker() {
   trap 'worker_signal_exit 129' HUP
   prepare_lake_guard
   record_codex_metadata
-  log_line "Worker started with PID $$; idle watchdog ${IDLE_TIMEOUT_SECONDS}s; hard limit ${HARD_TIMEOUT_SECONDS}s; success interval ${INTERVAL_SECONDS}s; failure retry ${FAILURE_RETRY_SECONDS}s"
+  log_line "Worker started with PID $$; idle watchdog ${IDLE_TIMEOUT_SECONDS}s; hard limit ${HARD_TIMEOUT_SECONDS}s; success interval ${INTERVAL_SECONDS}s; failure retry base ${FAILURE_RETRY_SECONDS}s; postcheck=${POSTCHECK_ENABLED}:${POSTCHECK_TARGET}"
   if ((ONCE)); then
     run_cycle
     return $?
   fi
 
   if run_cycle; then
+    reset_failure_streak
     if ((INTERVAL_SECONDS > 0)); then
       log_line "Sleeping $INTERVAL_SECONDS seconds before the next cycle"
       sleep "$INTERVAL_SECONDS"
@@ -1147,18 +1508,25 @@ run_worker() {
     cycle_outcome="$(cat "$LOCK_DIR/last_cycle_outcome" 2>/dev/null || true)"
     if ((cycle_status == NO_PROGRESS_STATUS)) && \
         [[ "$cycle_outcome" == no-lean-source-activity ]]; then
+      reset_failure_streak
       log_line "Reloading immediately with mandatory mathematical stall recovery"
+    elif ((cycle_status == DEEP_RECOVERY_STATUS)) && \
+        [[ "$cycle_outcome" == deep-recovery-required ]]; then
+      reset_failure_streak
+      log_line "Reloading immediately with deep same-edge recovery"
     elif ((cycle_status == MATHEMATICAL_STALL_STATUS)) && \
         [[ "$cycle_outcome" == source-neutral-stall ]]; then
-      log_line "Source-neutral stall threshold reached; worker is stopping instead of repeating the same frontier"
+      reset_failure_streak
+      log_line "Source-neutral stall threshold reached; handing control to supervisor cooldown"
       return "$MATHEMATICAL_STALL_STATUS"
     elif ((cycle_status == 2)); then
       log_line "Non-retryable Codex CLI usage error; worker is stopping"
       return "$CONFIG_ERROR_STATUS"
     else
-      log_line "Retrying after failure in $FAILURE_RETRY_SECONDS seconds (exit status $cycle_status)"
-      if ((FAILURE_RETRY_SECONDS > 0)); then
-        sleep "$FAILURE_RETRY_SECONDS"
+      failure_delay="$(next_failure_backoff)"
+      log_line "Retrying after failure in ${failure_delay} seconds (exit status $cycle_status)"
+      if ((failure_delay > 0)); then
+        sleep "$failure_delay"
       fi
     fi
   fi
@@ -1180,7 +1548,7 @@ stop_supervisor() {
 }
 
 run_supervisor() {
-  local worker_status
+  local worker_status stall_cooldown_count
   acquire_supervisor_lock
   trap cleanup_supervisor_lock EXIT
   trap 'stop_supervisor 130' INT
@@ -1191,7 +1559,7 @@ run_supervisor() {
   while :; do
     log_line "Launching caffeinated worker"
     set -m
-    caffeinate -dimsu -- /bin/bash "$SCRIPT_PATH" --worker \
+    caffeinate -ims -- /bin/bash "$SCRIPT_PATH" --worker \
       --interval "$INTERVAL_SECONDS" &
     supervisor_child_pid=$!
     printf '%s\n' "$supervisor_child_pid" > "$LOCK_DIR/worker_group_pid"
@@ -1208,8 +1576,21 @@ run_supervisor() {
       return "$CONFIG_ERROR_STATUS"
     fi
     if ((worker_status == MATHEMATICAL_STALL_STATUS)); then
-      log_line "Worker reported a repeated mathematical stall; supervisor is stopping"
-      return "$MATHEMATICAL_STALL_STATUS"
+      stall_cooldown_count="$(read_epoch_file "$LOCK_DIR/stall_cooldown_count")"
+      stall_cooldown_count=$((stall_cooldown_count + 1))
+      printf '%s
+' "$stall_cooldown_count" > "$LOCK_DIR/stall_cooldown_count"
+      if ((MAX_STALL_COOLDOWNS > 0 && stall_cooldown_count > MAX_STALL_COOLDOWNS)); then
+        log_line "Mathematical stall cooldown limit exceeded ($((stall_cooldown_count - 1))/${MAX_STALL_COOLDOWNS}); supervisor is stopping"
+        return "$MATHEMATICAL_STALL_STATUS"
+      fi
+      printf '0
+' > "$LOCK_DIR/no_progress_streak"
+      log_line "Worker reported a mathematical stall; cooling down for ${STALL_COOLDOWN_SECONDS}s before a fresh same-roadmap retry (episode ${stall_cooldown_count})"
+      if ((STALL_COOLDOWN_SECONDS > 0)); then
+        sleep "$STALL_COOLDOWN_SECONDS"
+      fi
+      continue
     fi
     log_line "Worker exited with status $worker_status; supervisor will restart it in ${FAILURE_RETRY_SECONDS}s"
     if ((FAILURE_RETRY_SECONDS > 0)); then
@@ -1222,7 +1603,7 @@ report_status() {
   local lock_pid lock_mode worker_pid worker_state screen_state
   local cycle_pid cycle_state last_activity idle_seconds idle_state now
   local codex_version runner_model runner_reasoning_effort
-  local no_progress_streak last_cycle_outcome telemetry_recent=0
+  local no_progress_streak failure_streak stall_cooldown_count last_cycle_outcome telemetry_recent=0
   lock_pid="$(read_lock_pid)"
   lock_mode="$(cat "$LOCK_DIR/mode" 2>/dev/null || true)"
   worker_pid="$(cat "$LOCK_DIR/worker_pid" 2>/dev/null || true)"
@@ -1234,6 +1615,8 @@ report_status() {
   [[ -n "$runner_reasoning_effort" ]] || \
     runner_reasoning_effort="pending:$RUNNER_REASONING_EFFORT"
   no_progress_streak="$(read_epoch_file "$LOCK_DIR/no_progress_streak")"
+  failure_streak="$(read_epoch_file "$LOCK_DIR/failure_streak")"
+  stall_cooldown_count="$(read_epoch_file "$LOCK_DIR/stall_cooldown_count")"
   last_cycle_outcome="$(cat "$LOCK_DIR/last_cycle_outcome" 2>/dev/null || true)"
   if runner_telemetry_is_recent; then
     telemetry_recent=1
@@ -1278,20 +1661,20 @@ report_status() {
     screen_state=absent
   fi
   if pid_is_alive "$lock_pid"; then
-    printf 'runner=active supervisor_pid=%s worker=%s cycle=%s idle=%s no_progress=%s/%s outcome=%s model=%s effort=%s session=ephemeral event_cap=%s context_lines=%s mode=%s screen=%s codex=%s\n' \
+    printf 'runner=active supervisor_pid=%s worker=%s cycle=%s idle=%s no_progress=%s/%s failures=%s stall_cooldowns=%s outcome=%s model=%s effort=%s session=ephemeral event_cap=%s context_lines=%s mode=%s screen=%s codex=%s\n' \
       "$lock_pid" "$worker_state" "$cycle_state" "$idle_state" \
-      "$no_progress_streak" "$MAX_NO_PROGRESS_CYCLES" \
-      "${last_cycle_outcome:-unknown}" "$runner_model" \
+      "$no_progress_streak" "$((MAX_NO_PROGRESS_CYCLES + DEEP_RECOVERY_CYCLES))" \
+      "$failure_streak" "$stall_cooldown_count" "${last_cycle_outcome:-unknown}" "$runner_model" \
       "$runner_reasoning_effort" "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" \
       "${lock_mode:-legacy}" \
       "$screen_state" "${codex_version:-unknown}"
     return 0
   fi
   if ((telemetry_recent)); then
-    printf 'runner=active-telemetry supervisor_pid=%s worker=%s cycle=%s idle=%s no_progress=%s/%s outcome=%s model=%s effort=%s session=ephemeral event_cap=%s context_lines=%s mode=%s screen=%s codex=%s\n' \
+    printf 'runner=active-telemetry supervisor_pid=%s worker=%s cycle=%s idle=%s no_progress=%s/%s failures=%s stall_cooldowns=%s outcome=%s model=%s effort=%s session=ephemeral event_cap=%s context_lines=%s mode=%s screen=%s codex=%s\n' \
       "${lock_pid:-unknown}" "$worker_state" "$cycle_state" "$idle_state" \
-      "$no_progress_streak" "$MAX_NO_PROGRESS_CYCLES" \
-      "${last_cycle_outcome:-unknown}" "$runner_model" \
+      "$no_progress_streak" "$((MAX_NO_PROGRESS_CYCLES + DEEP_RECOVERY_CYCLES))" \
+      "$failure_streak" "$stall_cooldown_count" "${last_cycle_outcome:-unknown}" "$runner_model" \
       "$runner_reasoning_effort" "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" \
       "${lock_mode:-legacy}" \
       "$screen_state" "${codex_version:-unknown}"
@@ -1362,10 +1745,8 @@ if ! validate_roadmap_action; then
   exit "$CONFIG_ERROR_STATUS"
 fi
 resolve_codex_bin
-command -v caffeinate >/dev/null || {
-  echo "macOS caffeinate is required but was not found on PATH" >&2
-  exit 127
-}
+validate_runtime_dependencies
+prepare_lake_guard
 if [[ "$MODE" == check ||
       "${VASIU_RUNNER_PREFLIGHT_CONTRACT:-}" != "$PREFLIGHT_CONTRACT_VERSION" ]]; then
   validate_codex_exec_contract
@@ -1373,11 +1754,12 @@ if [[ "$MODE" == check ||
 fi
 
 if [[ "$MODE" == check ]]; then
-  printf 'runner preflight=passed codex=%s model=%s effort=%s session=ephemeral sandbox=workspace-write scratch=/private/tmp approval=never json=enabled event_cap=%s context_lines=%s roadmap=validated roadmap_lines=%s progress_guard=RequestProject-Lean max_no_progress=%s\n' \
+  printf 'runner preflight=passed codex=%s model=%s effort=%s session=ephemeral sandbox=workspace-write scratch=/private/tmp approval=never json=enabled event_cap=%s context_lines=%s roadmap=validated roadmap_lines=%s progress_guard=RequestProject-Lean max_no_progress=%s deep_recovery=%s stall_cooldown=%s postcheck=%s checkpoint_retention=%s\n' \
     "$("$CODEX_BIN" --version 2>/dev/null | tail -n 1)" \
     "$RUNNER_MODEL" "$RUNNER_REASONING_EFFORT" \
     "$EVENT_MAX_CHARS" "$CONTEXT_MAX_LINES" "$ROADMAP_MAX_LINES" \
-    "$MAX_NO_PROGRESS_CYCLES"
+    "$MAX_NO_PROGRESS_CYCLES" "$DEEP_RECOVERY_CYCLES" \
+    "$STALL_COOLDOWN_SECONDS" "$POSTCHECK_TARGET" "$CHECKPOINT_MAX_COUNT"
   exit 0
 fi
 
@@ -1418,7 +1800,7 @@ case "$MODE" in
       exit 1
     fi
     remove_stale_lock || true
-    exec caffeinate -dimsu -- /bin/bash "$SCRIPT_PATH" --worker-once \
+    exec caffeinate -ims -- /bin/bash "$SCRIPT_PATH" --worker-once \
       --interval "$INTERVAL_SECONDS"
     ;;
   supervisor)

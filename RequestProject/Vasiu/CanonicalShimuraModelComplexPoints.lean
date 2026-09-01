@@ -131,6 +131,34 @@ structure ComplexUniformization
     (X : RationalScheme) where
   equiv : ModularCurveShimura.ComplexShimuraPoints K ≃ RationalComplexPoints X
 
+/-- The algebraic Galois action on a rational model's complex points induces
+an action on the exact adelic double quotient through its complex
+uniformization.  Thus the Galois action used by canonical-model reciprocity is
+not extra caller-selected data: it is determined by the rational scheme and
+its uniformization. -/
+noncomputable def ComplexUniformization.galoisAction
+    {K : Subgroup ModularCurveShimura.FiniteAdelicGL2}
+    {X : RationalScheme} (U : ComplexUniformization K X) :
+    MulAction ComplexGalois (ModularCurveShimura.ComplexShimuraPoints K) where
+  smul σ z := U.equiv.symm (σ • U.equiv z)
+  one_smul z := by
+    change U.equiv.symm (1 • U.equiv z) = z
+    rw [one_smul, U.equiv.symm_apply_apply]
+  mul_smul σ τ z := by
+    change U.equiv.symm ((σ * τ) • U.equiv z) =
+      U.equiv.symm (σ • U.equiv (U.equiv.symm (τ • U.equiv z)))
+    rw [U.equiv.apply_symm_apply, mul_smul]
+
+/-- The complex-uniformization equivalence is equivariant for the induced
+double-quotient Galois action and the actual algebraic Galois action on the
+rational scheme. -/
+theorem ComplexUniformization.equiv_galoisAction
+    {K : Subgroup ModularCurveShimura.FiniteAdelicGL2}
+    {X : RationalScheme} (U : ComplexUniformization K X)
+    (σ : ComplexGalois) (z : ModularCurveShimura.ComplexShimuraPoints K) :
+    U.equiv ((U.galoisAction).smul σ z) = σ • U.equiv z := by
+  simp [ComplexUniformization.galoisAction]
+
 /-- Complex uniformization is invariant under isomorphism over `Spec ℚ`. -/
 noncomputable def ComplexUniformization.of_iso
     {K : Subgroup ModularCurveShimura.FiniteAdelicGL2}

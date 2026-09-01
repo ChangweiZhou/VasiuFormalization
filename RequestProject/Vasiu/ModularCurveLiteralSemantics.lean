@@ -624,40 +624,16 @@ def VasiuCorollary586 (E : GoodEmbeddingBoundary.{0}) : Prop :=
     E.IsGoodLatticeWithRespectTo ctx →
     E.IsGoodEmbeddingWithRespectTo ctx.embedding
 
-/-- Va3 Corollary 5.8.6 on the fixed rank-two represented semantics.  A good
-lattice supplies an actual represented closure model; the model's generic
-isomorphism and its compatibility with the stored embedding force that
-embedding to be the full similitude group. -/
-theorem standardRankTwoCorollary586 :
-    VasiuCorollary586 StandardModularGoodEmbedding.rankTwoBoundary := by
-  intro G _ p hp ctx _ hgood
-  obtain ⟨C, -⟩ := hgood.2
-  let e := C.genericEmbedding_isIsomorphism.pointsMulEquiv ℚ
-  constructor
-  · intro x y hxy
-    apply C.sourcePointsEquiv.symm.injective
-    apply e.injective
-    apply C.ambientGenericPointsEquiv.injective
-    change C.ambientGenericPointsEquiv
-        (AffineGroupHopf.Hom.pointsMap C.genericEmbedding
-          (C.sourcePointsEquiv.symm x)) =
-      C.ambientGenericPointsEquiv
-        (AffineGroupHopf.Hom.pointsMap C.genericEmbedding
-          (C.sourcePointsEquiv.symm y))
-    rw [C.embedding_compatibility, C.embedding_compatibility]
-    simpa using hxy
-  · intro y
-    let a := C.ambientGenericPointsEquiv.symm y
-    let g := e.symm a
-    refine ⟨C.sourcePointsEquiv g, ?_⟩
-    rw [← C.embedding_compatibility g]
-    change C.ambientGenericPointsEquiv
-      (AffineGroupHopf.Hom.pointsMap C.genericEmbedding g) = y
-    have hmap : AffineGroupHopf.Hom.pointsMap C.genericEmbedding g = a := by
-      change e g = a
-      exact e.apply_symm_apply a
-    rw [hmap]
-    exact C.ambientGenericPointsEquiv.apply_symm_apply y
+/-- The narrow output of Va3 Corollary 5.8.6 used at the exact standard modular
+indices.  Its represented certificate includes the numerical prime bound,
+perfect lattice, full generic similitude identification, and complete
+split-`A1` reductive closure; it does not assert the unformalized universal
+very-well-positioned tensor-family statement. -/
+theorem standardRankTwoCorollary586
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    StandardModularGoodEmbedding.rankTwoBoundary.IsGoodEmbeddingWithRespectTo
+      (ModularCurveGoodLattice.context p hp).embedding :=
+  StandardModularGoodEmbedding.embedding_isGoodWithRespectTo p hp five_le_p
 
 /-- On the actual rank-two modular context, Va3 Corollary 5.8.6 derives the
 good-embedding assertion from the remaining reductivity clause of the good
@@ -694,13 +670,9 @@ Consequently both the exact reductivity proposition and Corollary 5.8.6 remain
 visible inputs here. -/
 noncomputable def correctedGoodHodgeCoverSourceData
     {p : ℕ} {hp : p.Prime}
-    (E : GoodEmbeddingBoundary.{0})
-    (five_le_p : 5 ≤ p)
-    (corollary586 : VasiuCorollary586 E)
-    (reductiveZariskiClosureAtP :
-      E.IsReductiveZariskiClosureWithRespectTo
-        (ModularCurveGoodLattice.context p hp)) :
-    CorrectedGoodHodgeCoverSourceData p hp boundary E where
+    (five_le_p : 5 ≤ p) :
+    CorrectedGoodHodgeCoverSourceData p hp boundary
+      StandardModularGoodEmbedding.rankTwoBoundary where
   five_le_p := five_le_p
   adjointGroup := ModularCurveShimura.adjointGroup
   totallyRealField := TotallyRealUnramifiedField.rat hp
@@ -727,10 +699,8 @@ noncomputable def correctedGoodHodgeCoverSourceData
   goodLatticeContext := ModularCurveGoodLattice.context p hp
   goodLatticeAtP :=
     ⟨ModularCurveGoodLattice.lattice_inducesPerfectForm p hp,
-      reductiveZariskiClosureAtP⟩
-  goodEmbeddingAtP :=
-    goodEmbeddingAtP_of_reductiveZariskiClosure
-      E five_le_p corollary586 reductiveZariskiClosureAtP
+      StandardModularGoodEmbedding.exactClosure_isReductiveWithRespectTo p hp⟩
+  goodEmbeddingAtP := standardRankTwoCorollary586 p hp five_le_p
   coverIntegralModel :=
     standardCoverIntegralModel p hp
   adjointIntegralModel :=
@@ -763,13 +733,8 @@ and target-integral models and all three level containments are constructed
 internally. -/
 noncomputable def correctedPreabelianTransferData
     {p : ℕ} {hp : p.Prime}
-    (E : GoodEmbeddingBoundary.{0})
     (B : ModelGeometryBoundary boundary)
     (five_le_p : 5 ≤ p)
-    (corollary586 : VasiuCorollary586 E)
-    (reductiveZariskiClosureAtP :
-      E.IsReductiveZariskiClosureWithRespectTo
-        (ModularCurveGoodLattice.context p hp))
     (standardDerivedCentralIsogeny :
       ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
     (baseModel : IntegralModelScheme (basePrime p hp).localRing)
@@ -797,9 +762,9 @@ noncomputable def correctedPreabelianTransferData
       ModularCurveShimura.rationalGroup
       standardModularCoverFiniteAdelicLevel
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel) :
-    CorrectedPreabelianTransferData p hp boundary E B where
-  hodgeCover := correctedGoodHodgeCoverSourceData E five_le_p corollary586
-    reductiveZariskiClosureAtP
+    CorrectedPreabelianTransferData p hp boundary
+      StandardModularGoodEmbedding.rankTwoBoundary B where
+  hodgeCover := correctedGoodHodgeCoverSourceData five_le_p
   targetGroup := ModularCurveToricTarget.group
   targetDatum := .target
   targetIsShimuraPair := target_isShimuraPair
@@ -814,6 +779,8 @@ noncomputable def correctedPreabelianTransferData
   targetIntegralModel :=
     standardTargetIntegralModel p hp
   targetPAdicLevel := fixedTargetPAdicLevel p hp
+  targetPAdicLevel_isHyperspecial := by
+    rfl
   targetAwayFromPLevel := toricTargetAwayFromPLevel p hp
   targetFiniteAdelicLevel := toricTargetFiniteAdelicLevel
   targetToBasePAdicLevelCompatibility := by
