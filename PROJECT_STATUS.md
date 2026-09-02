@@ -1,6 +1,6 @@
 # Project Status
 
-**Authoritative status, Revision 5.6, 2026-09-01.** Older reports are
+**Authoritative status, Revision 5.8, 2026-09-02.** Older reports are
 historical where they conflict with this file.
 
 ## Targets
@@ -182,6 +182,22 @@ The modular branch now also contains:
 - the three represented nonzero half-period points are proved pairwise
   distinct modulo the actual period lattice, consumed at the exact indices by
   `M1Production.modularPeriodPair_halfPeriod_points_pairwise_distinct_mod_lattice`;
+- the exact dependent target-unramified certificate in
+  `CorrectedPreabelianTransferData`, filled internally by the modular
+  constructor from the proved smooth/reductive-fibre/generic-fibre theorem;
+- the based rank-two represented similitude equivalence for the actual carried
+  module, basis, and perfect alternating form, consumed by
+  `Va3RankTwoGoodEmbedding.genericMap`;
+- the compact-open prime-to-`p` production levels at the coprime index
+  `N = 3`, for cover, adjoint, and toric target, together with every required
+  map and exact consumption by `ModularCurveLiteralSemantics`, `M1Production`,
+  and `StandardModularCanonicalModel.principalComplexIndex`;
+- direct and all-conjugates rational torsion-freeness of the production cover
+  level, with the latter attached to the exact canonical-model index;
+- the exact arbitrary-special-point producer
+  `StandardModularCanonicalModel.specialPair`, whose torus is the represented
+  rational centralizer and whose Hodge point is proved fixed by every rational
+  torus point using commutativity after scalar extension;
 - a compiled M1 root whose `modularHonestM1Witness` fills twelve anti-vacuity
   clauses at the exact dependent objects.
 
@@ -205,14 +221,14 @@ closure, and its embedding clause is the proved full `GL2 = GSp2` point map.
   is closed: the fixed rank-two boundary consumes these results, the exact
   Corollary 5.8.6 route is internal, and datum maps now carry typed
   real-base-change and Hodge-square compatibility instead of `HEq` tags.
-  Source-faithfulness is not yet closed: its section 5.1 universal closure
-  field is still proved only for base changes of the fixed standard lattice,
-  rather than every faithfully flat integral base and free rank-two enveloping
-  lattice.
-- The exact target unramified theorem is proved, but the dependent
-  `CorrectedPreabelianTransferData` carrier stores only equality of the target
-  p-adic level with model integral points.  It still needs the unramified-model
-  half at the stored dependent target.
+  Source-faithfulness is closed on this rank-two edge: the universal section
+  5.1 construction quantifies over every faithfully flat integral base and
+  based free rank-two module with perfect alternating form, and the actual
+  module, basis, and form feed the represented similitude equivalence used by
+  the kernel/contraction proof.
+- The exact target unramified theorem is now consumed by the dependent
+  `CorrectedPreabelianTransferData` carrier in addition to the independent
+  equality of the p-adic level with model integral points.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
 - No actual scheme-level modular canonical model or nonconstant finite-etale
@@ -258,24 +274,27 @@ as conditional on that source step.
 
 ## Active Decision
 
-Gate 3C's universal section 5.1 calculation is now source-faithful. For every
+Gates 3B and 3C are closed, and the production fine-level prerequisite is
+installed. For every
 actual faithfully flat integral base and based free rank-two module with a
 perfect alternating form, the represented generic map is constructed, its
 image is its kernel, and its integral schematic closure is the contraction of
 that kernel. The modular generic map and integral coordinate map are both
 injective, so the closure is full represented `GL2/R`, with proved flatness
 and reductive geometric fibres. The former identity-map image shortcut and
-aggregate certificate have been removed.
+aggregate certificate have been removed. The production and canonical-model
+indices now use `H_p K^p(3)` with `Nat.Coprime 3 p`, compact-openness, and the
+proved all-conjugates rational torsion condition.
 
-The highest-leverage edge is now Gate 3D/3E at the exact neat principal-level
-index: construct the algebraic modular canonical model, its complex
+The highest-leverage edge is now Gate 3D/3E at the exact certified
+`principalComplexIndex` for `H_p K^p(3)`: construct the algebraic modular canonical model, its complex
 uniformization, algebraic Hecke equivariance, reciprocity for every relevant
 special pair, and uniqueness up to unique isomorphism. The full-level `j`-line
 and period/Weierstrass development remain useful auxiliary mathematics, but
-their coarse level is not the base of the finite-etale production tower. A
-smaller Gate 3B repair still must carry the already proved exact target
-unramified theorem through the dependent transfer data rather than reducing
-hyperspeciality to integral-point equality alone.
+their coarse level is not the base of the finite-etale production tower. The
+local Mathlib tree has no scheme-level fine modular curve or canonical-model
+existence theorem, so this edge requires an honest project construction or one
+narrowly indexed trusted classical import.
 
 The first intrinsic Hecke prerequisite for Gate 3D is now proved.
 `ModularCurveHeckeCorrespondence` descends level inclusions and finite-adelic
@@ -287,9 +306,11 @@ reflect the represented special-point condition.  No scheme-level Hecke map,
 canonical model, or reciprocity theorem is inferred from these point-level
 facts.
 
-The current tree additionally constructs the actual principal congruence
-subgroup for every `N >= 3`, its exact
-`StandardModularCanonicalModel.principalComplexIndex`, and a level-indexed
+The current tree additionally constructs the actual prime-to-`p` principal
+subgroup for every index carrying `N >= 3` and `Nat.Coprime N p`, its assembled
+hyperspecial level, its exact
+`StandardModularCanonicalModel.principalComplexIndex`, the all-conjugates
+rational torsion theorem at `N = 3`, and a level-indexed
 `HeckeCompatibleModelTower` interface.  The latter still takes its models,
 uniformizations, and algebraic Hecke maps as structure fields, so it is an
 interface prerequisite rather than an existence or uniqueness theorem.  For

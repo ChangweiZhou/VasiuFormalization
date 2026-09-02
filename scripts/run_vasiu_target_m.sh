@@ -11,12 +11,12 @@ CONSOLE_LOG_FILE="${VASIU_RUNNER_CONSOLE_LOG_FILE:-$STATE_DIR/vasiu-target-m-run
 SCREEN_NAME="${VASIU_RUNNER_SCREEN_NAME:-vasiu-target-m}"
 DEFAULT_INTERVAL_SECONDS=0
 DEFAULT_FAILURE_RETRY_SECONDS=15
-DEFAULT_IDLE_TIMEOUT_SECONDS=1200
+DEFAULT_IDLE_TIMEOUT_SECONDS=600
 DEFAULT_HARD_TIMEOUT_SECONDS=14400
 DEFAULT_DEEP_RECOVERY_CYCLES=2
-DEFAULT_STALL_COOLDOWN_SECONDS=1800
+DEFAULT_STALL_COOLDOWN_SECONDS=600
 DEFAULT_MAX_STALL_COOLDOWNS=0
-DEFAULT_FAILURE_BACKOFF_MAX_SECONDS=900
+DEFAULT_FAILURE_BACKOFF_MAX_SECONDS=600
 DEFAULT_POSTCHECK_ENABLED=1
 DEFAULT_POSTCHECK_TARGET=RequestProject/Vasiu/M1Production.lean
 DEFAULT_CHECKPOINT_MAX_COUNT=24
@@ -67,7 +67,13 @@ LAST_MESSAGE_FILE="${VASIU_RUNNER_LAST_MESSAGE_FILE:-$STATE_DIR/vasiu-target-m-l
 LAST_POSTCHECK_FILE="${VASIU_RUNNER_LAST_POSTCHECK_FILE:-$STATE_DIR/vasiu-target-m-last-postcheck-failure.log}"
 CHECKPOINT_ROOT="${VASIU_RUNNER_CHECKPOINT_ROOT:-$STATE_DIR/checkpoints}"
 GOOD_EMBEDDING_SOURCE_FILE="${VASIU_RUNNER_GOOD_EMBEDDING_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularGoodEmbedding.lean}"
+RANK_TWO_GOOD_EMBEDDING_SOURCE_FILE="${VASIU_RUNNER_RANK_TWO_GOOD_EMBEDDING_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/Va3RankTwoGoodEmbedding.lean}"
 TRANSFER_SOURCE_FILE="${VASIU_RUNNER_TRANSFER_SOURCE_FILE:-$ROOT_DIR/RequestProject/Conditional/CorrectedPreabelianTransferSourceData.lean}"
+CANONICAL_INDEX_SOURCE_FILE="${VASIU_RUNNER_CANONICAL_INDEX_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularCanonicalModelIndex.lean}"
+PRINCIPAL_LEVEL_SOURCE_FILE="${VASIU_RUNNER_PRINCIPAL_LEVEL_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularGL2PrincipalLevel.lean}"
+PRIME_TO_P_NEATNESS_SOURCE_FILE="${VASIU_RUNNER_PRIME_TO_P_NEATNESS_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularPrimeToPLevelNeatness.lean}"
+LITERAL_SEMANTICS_SOURCE_FILE="${VASIU_RUNNER_LITERAL_SEMANTICS_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/ModularCurveLiteralSemantics.lean}"
+M1_PRODUCTION_SOURCE_FILE="${VASIU_RUNNER_M1_PRODUCTION_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/M1Production.lean}"
 LAKE_GUARD_SCRIPT="$ROOT_DIR/scripts/vasiu_runner_lake_guard.sh"
 RUNNER_BIN_DIR="$STATE_DIR/vasiu-target-m-bin"
 RUNNER_MODEL="${VASIU_RUNNER_MODEL:-$DEFAULT_RUNNER_MODEL}"
@@ -111,7 +117,7 @@ Environment:
   VASIU_RUNNER_FAILURE_RETRY_SECONDS
                                  Delay after a failed cycle (default: 15).
   VASIU_RUNNER_IDLE_TIMEOUT_SECONDS
-                                 Maximum silence before cleanup (default: 540).
+                                 Maximum silence before cleanup (default: 600).
   VASIU_RUNNER_HARD_TIMEOUT_SECONDS
                                  Maximum cycle runtime (default: 14400).
   VASIU_RUNNER_DEEP_RECOVERY_CYCLES
@@ -119,13 +125,13 @@ Environment:
                                  entering cooldown (default: 2).
   VASIU_RUNNER_STALL_COOLDOWN_SECONDS
                                  Cooldown after a mathematical stall before a
-                                 fresh retry (default: 1800).
+                                 fresh retry (default: 600).
   VASIU_RUNNER_MAX_STALL_COOLDOWNS
                                  Maximum cooldown episodes before stopping;
                                  0 means unlimited (default: 0).
   VASIU_RUNNER_FAILURE_BACKOFF_MAX_SECONDS
                                  Cap for exponential retry backoff after actual
-                                 command/postcheck failures (default: 900).
+                                 command/postcheck failures (default: 600).
   VASIU_RUNNER_WATCHDOG_POLL_SECONDS
                                  Watchdog polling interval (default: 5).
   VASIU_RUNNER_TERMINATION_GRACE_SECONDS
@@ -817,7 +823,10 @@ validate_roadmap_action() {
 build_source_audit_guard() {
   local output_file="$1"
   local boundary_tmp="$active_cycle_dir/source-audit-boundary.tmp"
+  local rank_two_tmp="$active_cycle_dir/source-audit-rank-two.tmp"
   local transfer_tmp="$active_cycle_dir/source-audit-transfer.tmp"
+  local canonical_index_tmp="$active_cycle_dir/source-audit-canonical-index.tmp"
+  local principal_level_tmp="$active_cycle_dir/source-audit-principal-level.tmp"
   local has_issue=0
 
   : > "$output_file"
@@ -846,7 +855,7 @@ EOF
   if [[ -r "$TRANSFER_SOURCE_FILE" ]]; then
     awk '/^structure CorrectedPreabelianTransferData /,/^namespace CorrectedPreabelianTransferData/' \
       "$TRANSFER_SOURCE_FILE" > "$transfer_tmp" || return 1
-    if ! grep -Eiq '^[[:space:]]+[[:alnum:]_]*(unramified|hyperspecial)[[:alnum:]_]*[[:space:]]*:' \
+    if ! grep -Eq '^[[:space:]]+targetIntegralModel_isUnramifiedAtP[[:space:]]*:' \
         "$transfer_tmp"; then
       if ((has_issue == 0)); then
         printf '%s\n\n' '## Source-derived audit guard' >> "$output_file"
@@ -854,14 +863,86 @@ EOF
       has_issue=1
       cat >> "$output_file" <<'EOF'
 MANDATORY SOURCE-API REPAIR:
-The live `CorrectedPreabelianTransferData` structure still has no typed field
-whose name records the source assumptions of target unramifiedness and
-hyperspeciality. The exact modular certificates may already exist elsewhere,
-but they must be consumed in the transfer dependency chain at the GST §8.2.4
-source position. Add the smallest honest certificate and instantiate it
-internally on the modular path; do not add a new modular caller assumption.
+The live `CorrectedPreabelianTransferData` structure still has no exact
+`targetIntegralModel_isUnramifiedAtP` field. The existing
+`targetPAdicLevel_isHyperspecial` field only identifies a subgroup with model
+integral points and does not certify smoothness, reductive geometric fibres,
+or the generic fibre. Add the smallest honest dependent certificate and
+instantiate it internally on the modular path; do not add a new modular caller
+assumption.
 EOF
     fi
+  fi
+
+  if [[ -r "$RANK_TWO_GOOD_EMBEDDING_SOURCE_FILE" ]]; then
+    awk '/noncomputable def genericMap /,/noncomputable def genericImageIdeal /' \
+      "$RANK_TWO_GOOD_EMBEDDING_SOURCE_FILE" > "$rank_two_tmp" || return 1
+    if ! grep -Fq 'D.form' "$rank_two_tmp" || ! grep -Fq 'D.basis' "$rank_two_tmp"; then
+      if ((has_issue == 0)); then
+        printf '%s\n\n' '## Source-derived audit guard' >> "$output_file"
+      fi
+      has_issue=1
+      cat >> "$output_file" <<'EOF'
+MANDATORY RANK-TWO SEMANTIC HARDENING:
+The live `Va3RankTwoGoodEmbedding.genericMap` still does not visibly consume
+the actual enveloping datum's `D.form` and `D.basis`. Prove the represented
+based `GSp(D.M,D.form) ≅ GL₂/D.R` theorem and route the generic map through it.
+This is one focused hardening theorem; do not reopen Gate 3C or replace the
+kernel-contraction calculation by another certificate structure.
+EOF
+    fi
+  fi
+
+  if [[ -r "$PRINCIPAL_LEVEL_SOURCE_FILE" ]]; then
+    awk '/def ModularPrincipalLevelIndex/,/theorem ModularPrincipalLevelIndex.ne_zero/' \
+      "$PRINCIPAL_LEVEL_SOURCE_FILE" > "$principal_level_tmp" || return 1
+  fi
+
+  if [[ -r "$CANONICAL_INDEX_SOURCE_FILE" ]]; then
+    awk '/def principalComplexIndex/,/^end StandardModularCanonicalModel/' \
+      "$CANONICAL_INDEX_SOURCE_FILE" > "$canonical_index_tmp" || return 1
+  fi
+
+  if [[ ! -r "$PRINCIPAL_LEVEL_SOURCE_FILE" ]] || \
+      ! grep -Fq 'Nat.Coprime N p' "$principal_level_tmp" || \
+      [[ ! -r "$PRIME_TO_P_NEATNESS_SOURCE_FILE" ]] || \
+      ! grep -Fq 'def IsConjugateRationallyTorsionFreeLevel' \
+        "$PRIME_TO_P_NEATNESS_SOURCE_FILE" || \
+      ! grep -Fq 'standardModularCoverPrimeToPLevelThree_isConjugateRationallyTorsionFree' \
+        "$PRIME_TO_P_NEATNESS_SOURCE_FILE" || \
+      [[ ! -r "$CANONICAL_INDEX_SOURCE_FILE" ]] || \
+      ! grep -Fq 'level := standardModularCoverPrimeToPFiniteAdelicLevel' \
+        "$canonical_index_tmp" || \
+      ! grep -Fq 'principalComplexIndex_level_isConjugateRationallyTorsionFree' \
+        "$canonical_index_tmp" || \
+      [[ ! -r "$LITERAL_SEMANTICS_SOURCE_FILE" ]] || \
+      ! grep -Fq 'standardModularCoverPrimeToPFiniteAdelicLevel' \
+        "$LITERAL_SEMANTICS_SOURCE_FILE" || \
+      ! grep -Fq 'standardModularAdjointPrimeToPFiniteAdelicLevel' \
+        "$LITERAL_SEMANTICS_SOURCE_FILE" || \
+      ! grep -Fq 'toricTargetPrimeToPFiniteAdelicLevel' \
+        "$LITERAL_SEMANTICS_SOURCE_FILE" || \
+      [[ ! -r "$M1_PRODUCTION_SOURCE_FILE" ]] || \
+      ! grep -Fq 'standardModularCoverPrimeToPFiniteAdelicLevel' \
+        "$M1_PRODUCTION_SOURCE_FILE" || \
+      ! grep -Fq 'standardModularAdjointPrimeToPFiniteAdelicLevel' \
+        "$M1_PRODUCTION_SOURCE_FILE" || \
+      ! grep -Fq 'toricTargetPrimeToPFiniteAdelicLevel' \
+        "$M1_PRODUCTION_SOURCE_FILE"; then
+      if ((has_issue == 0)); then
+        printf '%s\n\n' '## Source-derived audit guard' >> "$output_file"
+      fi
+      has_issue=1
+      cat >> "$output_file" <<'EOF'
+MANDATORY PRODUCTION-LEVEL REPAIR BEFORE CANONICAL-MODEL WORK:
+The live sources do not yet jointly exhibit every required fine-level fact:
+an index carrying `Nat.Coprime N p`, the exact assembled `H_p K^p(3)` level,
+the all-conjugates rational torsion-freeness theorem, its attachment to
+`principalComplexIndex`, and consumption of the cover/adjoint/target fine
+levels by both `ModularCurveLiteralSemantics` and `M1Production`. Direct
+rational torsion-freeness is not a substitute for the all-conjugates theorem.
+Repair the first missing exact source fact before canonical-model work.
+EOF
   fi
 
   if ((has_issue)); then

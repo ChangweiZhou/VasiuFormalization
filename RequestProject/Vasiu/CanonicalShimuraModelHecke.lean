@@ -18,12 +18,15 @@ namespace CanonicalShimuraModel
 open CategoryTheory AlgebraicGeometry
 open ModularCurveShimura
 
-/-- The actual modular principal level attached to an index `N ≥ 3`. -/
-noncomputable def modularPrincipalLevel (c : ModularPrincipalLevelIndex) :
+/-- The actual modular principal level attached to an index `N ≥ 3` prime to
+the fixed residue characteristic `p`. -/
+noncomputable def modularPrincipalLevel {p : ℕ}
+    (c : ModularPrincipalLevelIndex p) :
     Subgroup FiniteAdelicGL2 :=
   generalLinearTwoFiniteAdelePrincipalLevel c.1
 
-theorem modularPrincipalLevel_le_integral (c : ModularPrincipalLevelIndex) :
+theorem modularPrincipalLevel_le_integral {p : ℕ}
+    (c : ModularPrincipalLevelIndex p) :
     modularPrincipalLevel c ≤ generalLinearTwoFiniteAdeleIntegralLevel :=
   generalLinearTwoFiniteAdelePrincipalLevel_le_integral c.1
 

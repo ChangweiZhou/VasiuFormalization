@@ -3,6 +3,7 @@ import RequestProject.Concrete.TotallyRealSourceField
 import RequestProject.Concrete.AffineGroupMorphismProperties
 import RequestProject.Concrete.ReductiveGroupScheme
 import RequestProject.Concrete.AffineGroupBaseChange
+import RequestProject.Concrete.GeometricReductiveFibres
 import RequestProject.Concrete.AdelicLevel
 import RequestProject.Concrete.GenericFibreLocalization
 import RequestProject.Concrete.SplitTorusBaseChange
@@ -288,6 +289,14 @@ structure IntegralModelAtP (p : ℕ) (hp : p.Prime)
 namespace IntegralModelAtP
 
 variable {p : ℕ} {hp : p.Prime} {G : AffineGroupHopf.{0, v} ℚ}
+
+/-- An honest unramified integral model: the represented model is smooth,
+its algebraically closed field-valued fibres are genuinely reductive in the
+representation-theoretic geometric sense, and its generic fibre is the named
+rational group. -/
+def IsUnramified (M : IntegralModelAtP p hp G) : Prop :=
+  M.model.IsSmooth ∧ M.model.HasReductiveGeometricFibres ∧
+    M.genericFibreComparison.IsIsomorphism
 
 /-- The integral model is schematically dense in its rational generic fibre,
 derived from the carried flatness proof. -/
@@ -927,6 +936,12 @@ noncomputable def integralModel : IntegralModelAtP 5 prime_five G where
     infer_instance
   genericFibreComparison := comparison
   genericFibreComparison_isIso := comparison_isIso
+
+theorem integralModel_isUnramified : integralModel.IsUnramified := by
+  refine ⟨?_, AffineGroupHopf.trivial_hasReductiveGeometricFibres Zp,
+    comparison_isIso⟩
+  change Algebra.Smooth Zp Zp
+  exact ⟨inferInstance, inferInstance⟩
 
 /-! ### The model itself -/
 

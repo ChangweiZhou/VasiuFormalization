@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.6, updated 2026-09-01.
+**Roadmap:** Revision 5.8, updated 2026-09-02.
 
 ## Target Status
 
@@ -202,17 +202,34 @@ The following are no longer frontier items:
   claimed;
 - removal of the malformed universal Va3 6.5.1.1(b) premise based on a
   caller-selected, potentially non-derived closed subgroup.
+- the dependent Gate 3B carrier repair: the exact target unramified-model
+  certificate is stored at the dependent target and filled internally by the
+  modular constructor, alongside the exact hyperspecial integral-points
+  equality;
+- the Gate 3C based-rank-two hardening: the actual carried module, basis, and
+  perfect alternating form feed the represented `GSp₂ ≅ GL₂` coordinate
+  equivalence consumed by `genericMap`;
+- the fine-level prerequisite: `ModularPrincipalLevelIndex p` carries
+  `N >= 3` and `Nat.Coprime N p`; the production cover, adjoint, and target
+  use the compact-open level at `N = 3`; and the exact cover level has proved
+  all-conjugates rational torsion-freeness at the canonical-model index;
+- the arbitrary-special-point producer at the exact canonical-model index:
+  `StandardModularCanonicalModel.specialPair` uses the actual rational
+  centralizer inclusion, proves universal point-map injectivity, and proves
+  torus-fixedness of the Hodge point from commutativity after real scalar
+  extension.
 
 ## Highest-Leverage Edge
 
-Gate 3C's universal rank-two source calculation is now repaired. The production
+Gates 3B and 3C and the fine-level migration are closed. The production
 boundary consumes the actual generic comorphism, its kernel, and contraction
 for every faithfully flat integral base and actual based free rank-two module
 with perfect alternating form. The former identity-map image and aggregate
 certificate have been removed.
 
-The controlling edge is Gate 3D/3E at
-`StandardModularCanonicalModel.principalComplexIndex p hp c`: construct the
+The controlling edge is Gate 3D/3E at the fixed index
+`StandardModularCanonicalModel.principalComplexIndex p hp
+  (ModularPrincipalLevelIndex.three p hp five_le_p)`: construct the
 actual algebraic modular canonical model and its complex uniformization, prove
 algebraic Hecke equivariance across principal levels, reciprocity for every
 relevant special pair, and uniqueness up to unique isomorphism. This must make
@@ -221,16 +238,18 @@ the modular generic scheme independent of
 
 The special-point prerequisites have advanced: the represented Hodge morphism
 is now a Hopf morphism, the rational and real centralizer tori are identified
-with the associated quadratic field and `C^×), the CM embedding is
-constructed, and the standard `Q(i)` comparison is proved. These are inputs
-to all-special-pair reciprocity; they are not yet the scheme-level canonical
-model theorem.
+with the associated quadratic field and `C^×`, the CM embedding is
+constructed, the standard `Q(i)` comparison is proved, and every arbitrary
+special Hodge point now gives an exact indexed `CanonicalModelSpecialPair`
+fixed by its rational torus. These are inputs to all-special-pair reciprocity;
+the reciprocity law and scheme-level canonical model are still open.
 
-A smaller parallel Gate 3B repair remains: carry the already proved
-`StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` theorem
-through the exact dependent `CorrectedPreabelianTransferData` target. Its
-current `targetPAdicLevel_isHyperspecial` field records only equality with
-integral points and omits the unramified-model half.
+The local dependency scan found no Mathlib scheme-level modular-curve or
+canonical-model existence theorem. The next implementation must therefore
+either construct the fine modular curve and its characterization in project
+code or consume one narrowly indexed trusted classical theorem. It must not
+turn the conclusion into a caller field or compare a newly named object with
+the still-arbitrary boundary choice.
 
 ## Parked Canonical-Model Mathematics
 
@@ -321,10 +340,11 @@ global factorization are now all proved at the exact represented objects.
 
 The critical chain is:
 
-1. strengthen the exact modular canonical-model interface, including one
-   fixed healthy-regular test class and reciprocity for all special pairs;
-2. construct cover, adjoint, and target canonical models and their maps at a
-   neat principal level `N >= 3`;
+1. construct the actual cover canonical model at the fixed coprime
+   `H_p K^p(3)` index, with algebraic complex uniformization, Hecke
+   equivariance, all-special-pair reciprocity, and uniqueness;
+2. construct adjoint and target canonical models and their finite maps at the
+   already installed exact fine levels;
 3. construct the base/cover integral models and a nonconstant strong
    finite-etale tower tied to actual compact-open inclusions;
 4. construct the `Va3Lemma623SourceData` chain
@@ -334,16 +354,15 @@ The critical chain is:
 6. prove nontriviality of the resulting transfer and invoke
    `modularHonestM1Witness` and `actualTargetMSpine`.
 
-The quotient-side Hecke part of item 1 has begun on actual objects:
+The quotient-side Hecke part of item 1 is proved on actual objects:
 `rightTranslateLevelEquiv` identifies the level-`K` quotient with the quotient
 at `r⁻¹ K r`, `rightTranslateLevel_towerToLevel` proves that this is induced
 from the full-tower action, and the three special-locus theorems prove Hecke
-stability of the actual rank-two CM criterion.  The highest-leverage missing
-prerequisite is no longer the quotient action itself.  It is the construction,
-for every represented special Hodge point, of its rational CM torus and
-special-pair reciprocity datum.  The current `Q(i)` construction supplies only
-one point and therefore cannot discharge the all-special-pair canonical-model
-condition.
+stability of the actual rank-two CM criterion. The arbitrary-special-point
+rational and real CM tori and Hodge morphisms are also constructed. The
+highest-leverage missing theorem is now the scheme-level fine modular curve
+with the all-special-pair reciprocity law; the existing standard `Q(i)` Artin
+reciprocity carrier alone cannot discharge it.
 
 The open-and-closed conclusion in `V` is currently a source field. The public
 endpoint must remain explicitly conditional until Va3 Remark 3.2.15 is proved
@@ -355,9 +374,9 @@ at the constructed objects.
   weighted root generation without coroot or rank-one relations.
 - `ModelGeometryBoundary.genericShimuraVariety` remains caller supplied and can
   ignore its group/datum/level indices.
-- `ComplexUniformization` is only a bare set equivalence; it lacks Galois and
-  Hecke equivariance, all-special-pair reciprocity, algebraicity, and
-  uniqueness.
+- The existing canonical-model interfaces derive a Galois action from an
+  algebraic complex-point equivalence, but no fixed scheme producer supplies
+  algebraic Hecke maps, all-special-pair reciprocity, and uniqueness.
 - The weak `FiniteLevelTower` is not indexed by actual compact-open
   inclusions; the production route must use the stronger finite-etale tower.
 - `CorrectedPreabelianTransferData.actual_content` is not an anti-triviality

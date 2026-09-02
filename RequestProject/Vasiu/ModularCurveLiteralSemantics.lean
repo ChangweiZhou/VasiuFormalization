@@ -8,10 +8,11 @@ import RequestProject.Vasiu.ModularCurveGoodLattice
 import RequestProject.Vasiu.ModularCurveShimuraDatum
 import RequestProject.Vasiu.ModularCurveToricTarget
 import RequestProject.Vasiu.ModularCurveToricTargetHodgeCompatibility
-import RequestProject.Vasiu.StandardModularAdjointLevels
+import RequestProject.Vasiu.StandardModularAdjointPrimeToPLevel
 import RequestProject.Vasiu.StandardModularGroupModels
 import RequestProject.Vasiu.StandardModularPGL2IntegralModel
 import RequestProject.Vasiu.StandardModularGoodEmbedding
+import RequestProject.Vasiu.StandardModularUnramifiedHyperspecial
 import RequestProject.Vasiu.TargetMSpine
 
 /-!
@@ -709,14 +710,20 @@ noncomputable def correctedGoodHodgeCoverSourceData
   adjointPAdicLevel := standardModularAdjointPAdicLevel p hp
   pAdicLevelCompatibility :=
     standardModularCoverPAdicLevel_mapsTo_adjoint p hp
-  coverAwayFromPLevel := standardModularCoverAwayFromPLevel p hp
-  adjointAwayFromPLevel := standardModularAdjointAwayFromPLevel p hp
+  coverAwayFromPLevel := standardModularCoverPrimeToPPrincipalLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
+  adjointAwayFromPLevel := standardModularAdjointPrimeToPAwayFromPLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
   awayFromPLevelCompatibility :=
-    standardModularCoverAwayFromPLevel_mapsTo_adjoint p hp
-  coverFiniteAdelicLevel := standardModularCoverFiniteAdelicLevel
-  adjointFiniteAdelicLevel := standardModularAdjointFiniteAdelicLevel
+    standardModularCoverPrimeToPPrincipalLevel_mapsTo_adjoint p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
+  coverFiniteAdelicLevel := standardModularCoverPrimeToPFiniteAdelicLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
+  adjointFiniteAdelicLevel := standardModularAdjointPrimeToPFiniteAdelicLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
   finiteAdelicLevelCompatibility :=
-    standardModularCoverFiniteAdelicLevel_mapsTo_adjoint
+    standardModularCoverPrimeToPFiniteAdelicLevel_mapsTo_adjoint p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-! ## Direct modular preabelian-transfer supplier -/
 
@@ -740,13 +747,15 @@ noncomputable def correctedPreabelianTransferData
     (baseModel : IntegralModelScheme (basePrime p hp).localRing)
     (baseModel_isICM : B.IsIntegralCanonicalModel
       ModularCurveShimura.adjointGroup
-      standardModularAdjointFiniteAdelicLevel
+      (standardModularAdjointPrimeToPFiniteAdelicLevel p hp
+        (ModularPrincipalLevelIndex.three p hp five_le_p))
       (.adjoint) (boundary.reflexField (.adjoint)) (basePrime p hp) baseModel)
     (baseTower : FiniteLevelTower (basePrime p hp).localRing baseModel)
     (coverModel : IntegralModelScheme (basePrime p hp).localRing)
     (coverGenericToBaseModel : GenericToModelMap
       (B.genericShimuraVariety ModularCurveShimura.rationalGroup
-        standardModularCoverFiniteAdelicLevel
+        (standardModularCoverPrimeToPFiniteAdelicLevel p hp
+          (ModularPrincipalLevelIndex.three p hp five_le_p))
         (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)).carrier
       baseModel.carrier)
     (coverNormalization : coverModel.carrier ⟶ baseModel.carrier)
@@ -760,7 +769,8 @@ noncomputable def correctedPreabelianTransferData
       ProEtale.IsVasiuProEtaleCover coverNormalization)
     (coverModel_isICM : B.IsIntegralCanonicalModel
       ModularCurveShimura.rationalGroup
-      standardModularCoverFiniteAdelicLevel
+      (standardModularCoverPrimeToPFiniteAdelicLevel p hp
+        (ModularPrincipalLevelIndex.three p hp five_le_p))
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel) :
     CorrectedPreabelianTransferData p hp boundary
       StandardModularGoodEmbedding.rankTwoBoundary B where
@@ -778,11 +788,17 @@ noncomputable def correctedPreabelianTransferData
       standardDerivedCentralIsogeny
   targetIntegralModel :=
     standardTargetIntegralModel p hp
+  targetIntegralModel_isUnramifiedAtP := by
+    simpa [IntegralModelAtP.IsUnramified, standardTargetIntegralModel,
+      StandardModularUnramifiedHyperspecial.ExactTargetIsUnramifiedAtP] using
+      StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP p hp
   targetPAdicLevel := fixedTargetPAdicLevel p hp
   targetPAdicLevel_isHyperspecial := by
     rfl
-  targetAwayFromPLevel := toricTargetAwayFromPLevel p hp
-  targetFiniteAdelicLevel := toricTargetFiniteAdelicLevel
+  targetAwayFromPLevel := toricTargetPrimeToPAwayFromPLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
+  targetFiniteAdelicLevel := toricTargetPrimeToPFiniteAdelicLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
   targetToBasePAdicLevelCompatibility := by
     simpa [ModularCurveToricTarget.toAdjoint] using
       PAdicLevel.mapsTo_comp (fixedTargetPAdicLevel p hp)
@@ -792,23 +808,12 @@ noncomputable def correctedPreabelianTransferData
         GL2Adjoint.adjointQuotient
         (fixedTargetPAdicLevel_mapsTo_cover p hp)
         (standardModularCoverPAdicLevel_mapsTo_adjoint p hp)
-  targetToBaseAwayFromPLevelCompatibility := by
-    simpa [ModularCurveToricTarget.toAdjoint] using
-      AwayFromPLevel.mapsTo_comp (toricTargetAwayFromPLevel p hp)
-        (standardModularCoverAwayFromPLevel p hp)
-        (standardModularAdjointAwayFromPLevel p hp)
-        ModularCurveToricTarget.toCover
-        GL2Adjoint.adjointQuotient
-        (toricTargetAwayFromPLevel_mapsTo_cover p hp)
-        (standardModularCoverAwayFromPLevel_mapsTo_adjoint p hp)
-  targetToBaseFiniteAdelicLevelCompatibility := by
-    simpa [ModularCurveToricTarget.toAdjoint] using
-      FiniteAdelicLevel.mapsTo_comp toricTargetFiniteAdelicLevel
-        standardModularCoverFiniteAdelicLevel
-        standardModularAdjointFiniteAdelicLevel
-        ModularCurveToricTarget.toCover GL2Adjoint.adjointQuotient
-        toricTargetFiniteAdelicLevel_mapsTo_cover
-        standardModularCoverFiniteAdelicLevel_mapsTo_adjoint
+  targetToBaseAwayFromPLevelCompatibility :=
+    toricTargetPrimeToPAwayFromPLevel_mapsTo_adjoint p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
+  targetToBaseFiniteAdelicLevelCompatibility :=
+    toricTargetPrimeToPFiniteAdelicLevel_mapsTo_adjoint p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
   targetToCover := ModularCurveToricTarget.toCover
   targetToCover_mapsDatum := targetToCover_mapsDatum
   targetToCover_coverDerivedEmbedding_commutes :=
@@ -816,9 +821,11 @@ noncomputable def correctedPreabelianTransferData
   targetToCoverPAdicLevelCompatibility :=
     fixedTargetPAdicLevel_mapsTo_cover p hp
   targetToCoverAwayFromPLevelCompatibility :=
-    toricTargetAwayFromPLevel_mapsTo_cover p hp
+    toricTargetPrimeToPAwayFromPLevel_mapsTo_cover p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
   targetToCoverFiniteAdelicLevelCompatibility :=
-    toricTargetFiniteAdelicLevel_mapsTo_cover
+    toricTargetPrimeToPFiniteAdelicLevel_mapsTo_cover p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
   toricReflexField_le_adjoint := by
     rw [reflexField_eq_rat]
     change ReflexNumberField.rat.field ≤ ReflexNumberField.rat.field

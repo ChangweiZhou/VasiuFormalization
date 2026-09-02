@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.StandardModularClosureGeometricReductivity
 import RequestProject.Vasiu.StandardModularToricTargetGeometry
+import RequestProject.Concrete.GeometricReductiveFibres
 import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
 
 /-!
@@ -216,6 +217,42 @@ theorem exactTarget_hasReductiveGeometricFibres
   · intro H hsmooth _ hnormal hunipotent
     exact smooth_normal_unipotent_closedSubgroup_eq_trivial_via
       (targetFibreEquiv p hp K) H hsmooth hnormal hunipotent
+
+/-- The exact target satisfies the generic, representation-theoretic
+geometric-fibre reductivity predicate used by integral-model carriers. The
+two product projections turn intrinsic linear unipotence into the existing
+`GL₂`-block and `Gₘ`-character calculation. -/
+theorem exactTarget_hasIntrinsicReductiveGeometricFibres
+    (p : ℕ) (hp : p.Prime) :
+    (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative
+      p hp).model.HasReductiveGeometricFibres := by
+  intro K _ _ _
+  let G := (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative
+    p hp).model.baseChange K
+  have hExact := exactTarget_hasReductiveGeometricFibres p hp K
+  refine ⟨hExact.1, hExact.2.1, ?_⟩
+  intro H hsmooth hconnected hnormal hunipotent
+  apply hExact.2.2 H hsmooth hconnected hnormal
+  intro A _ _ g hg
+  let e := targetFibreEquiv p hp K
+  let theta : AffineGroupHopf.Hom G (StandardTarget K) :=
+    e.symm.toBialgHom
+  let rho : AffineGroupHopf.Hom G (StandardGL2 K) :=
+    AffineGroupHopf.Hom.comp
+      (AffineGroupHopf.directProductFst (StandardGL2 K)
+        (AffineGroupHopf.multiplicativeGroup K)) theta
+  let chi : AffineGroupHopf.Hom G
+      (AffineGroupHopf.multiplicativeGroup K) :=
+    AffineGroupHopf.Hom.comp
+      (AffineGroupHopf.directProductSnd (StandardGL2 K)
+        (AffineGroupHopf.multiplicativeGroup K)) theta
+  constructor
+  · have h := hunipotent.2 (Fin 2) A g hg rho
+    simpa [rho, theta, e, AffineGroupHopf.Hom.pointsMap_comp,
+      targetPointsEquiv, MatrixIsUnipotent] using h
+  · have h := hunipotent.1 A g hg chi
+    simpa [chi, theta, e, AffineGroupHopf.Hom.pointsMap_comp,
+      targetPointsEquiv] using h
 
 end StandardModularTargetGeometricReductivity
 end VasiuICM

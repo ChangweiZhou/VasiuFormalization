@@ -30,8 +30,8 @@ def ExactAdjointIsUnramifiedAtP (p : ℕ) (hp : p.Prime) : Prop :=
 def ExactTargetIsUnramifiedAtP (p : ℕ) (hp : p.Prime) : Prop :=
   (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative
     p hp).model.IsSmooth ∧
-  StandardModularTargetGeometricReductivity.ExactTargetHasReductiveGeometricFibres
-    p hp ∧
+  (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative
+    p hp).model.HasReductiveGeometricFibres ∧
   (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative
     p hp).genericFibreComparison.IsIsomorphism
 
@@ -56,7 +56,7 @@ theorem exactAdjoint_isUnramifiedAtP
 theorem exactTarget_isUnramifiedAtP (p : ℕ) (hp : p.Prime) :
     ExactTargetIsUnramifiedAtP p hp := by
   exact ⟨standardToricTargetModel_isSmooth p hp,
-    StandardModularTargetGeometricReductivity.exactTarget_hasReductiveGeometricFibres
+    StandardModularTargetGeometricReductivity.exactTarget_hasIntrinsicReductiveGeometricFibres
       p hp,
     (FixedStandardIntegralModelAtP.generalLinearTwoTimesMultiplicative
       p hp).genericFibreComparison_isIsomorphism⟩

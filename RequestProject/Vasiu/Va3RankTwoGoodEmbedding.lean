@@ -1,6 +1,7 @@
 import RequestProject.Vasiu.StandardModularClosureGeometricReductivity
 import RequestProject.Conditional.CorrectedHodgeCoverSourceData
 import RequestProject.Concrete.PerfectAlternating
+import RequestProject.Vasiu.BasedRankTwoSimilitude
 
 /-!
 # Va3 §5.8.1: good embeddings with respect to `p`, in symplectic rank two
@@ -259,7 +260,8 @@ noncomputable def genericMap (r : RankTwoRealization e) (D : EnvelopingDatum p h
     (StandardGL2 D.Rp).Coord →ₐ[D.Rp] (r.source.baseChange D.Rp).Coord :=
   (AlgHomClass.toAlgHom (r.stdEmbedding.baseChange D.Rp)).comp
     (((coordinateBaseChangeEquiv (Fin 2) ℚ D.Rp).symm.toAlgHom).comp
-      D.ident.toAlgEquiv.toAlgHom)
+      ((BasedRankTwoSimilitude.coordinateEquiv D.R D.Rp D.M D.basis D.form
+        D.form_isPerfectAlternating).trans D.ident).toAlgEquiv.toAlgHom)
 
 /-- The scheme-theoretic image ideal of `G_{R[1/p]}` in `GSp(M,ψ)_{R[1/p]}`. -/
 noncomputable def genericImageIdeal (r : RankTwoRealization e)
@@ -398,7 +400,8 @@ theorem genericMap_injective (D : EnvelopingDatum p hp) :
       ((realization p hp).stdEmbedding.baseChange D.Rp) :=
     hom_baseChange_injective _ (realization_stdEmbedding_injective p hp) D.Rp
   intro x y hxy
-  exact D.ident.injective
+  exact ((BasedRankTwoSimilitude.coordinateEquiv D.R D.Rp D.M D.basis D.form
+      D.form_isPerfectAlternating).trans D.ident).injective
     ((GeneralLinearCoordinate.coordinateBaseChangeEquiv (Fin 2) ℚ D.Rp).symm.injective
       (hbase hxy))
 

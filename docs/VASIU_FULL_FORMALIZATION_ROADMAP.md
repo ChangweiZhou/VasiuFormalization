@@ -1,10 +1,16 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.6, updated 2026-09-01.** This revision incorporates the hostile
-source-semantics audit of the live tree.  It removes the malformed universal
-derived-isogeny premise, reopens reductivity and hyperspeciality, strengthens
-the canonical-model exit, and chooses a neat production level for the later
-finite-etale tower. Audit documents are evidence, not executable instructions.
+**Revision 5.8, updated 2026-09-02.** This revision incorporates the
+consolidated hostile audit of commit `c72b2c2` and the resulting repairs. Gate
+3B now carries genuine unramifiedness at the exact dependent target, Gate 3C
+routes the actual based alternating module through `GSp₂ ≅ GL₂`, and the
+production path now uses the compact-open prime-to-`p` level `H_p K^p(3)` with
+`Nat.Coprime 3 p` and a proved all-conjugates rational torsion-freeness
+certificate. The active frontier is the actual canonical-model theorem at
+that exact index. Every represented special Hodge point now also produces an
+exact `CanonicalModelSpecialPair` at this index, with torus-fixedness proved
+from the commutative centralizer rather than supplied as a source field. Audit
+documents are evidence, not executable instructions.
 
 The implementation order is dependency driven. The critical path removes
 live modular production assumptions in order; a bounded risk-discovery lane
@@ -154,7 +160,17 @@ The modular branch currently provides:
     matrix entries; and the exact algebraic implication that a vanishing
     lattice discriminant collapses the simple half-period branch values is
     consumed by `M1Production`; the three represented nonzero half-period
-    classes are also proved pairwise distinct modulo the exact lattice.
+    classes are also proved pairwise distinct modulo the exact lattice;
+11. genuine unramified-model data in the dependent transfer carrier, filled
+    internally at the exact modular target and paired with the exact
+    hyperspecial integral-points equality;
+12. the represented based rank-two similitude identification for the actual
+    carried module, basis, and perfect alternating form, consumed by the
+    good-embedding generic map;
+13. the production cover, adjoint, and toric-target levels at
+    `H_p K^p(3)`, including compact-openness, exact level compatibilities,
+    `Nat.Coprime 3 p`, and all-conjugates rational torsion-freeness at the
+    canonical-model index.
 
 The rational adjoint fppf input, rational adjoint reductivity source input `R`,
 and all three integral reductivity caller inputs have been removed from the
@@ -164,8 +180,8 @@ group and generic-fibre isomorphism; the modular path contains no
 `AffineGroupHopf.IsReductive` predicate. The represented `PGL2/Z_(p)` model is
 consumed through `FixedStandardIntegralModelAtP.representedPGL2`.
 
-The exact frontier remains Stage 3, but the good-embedding translation is now
-source-faithful. The represented modular closure is identified with fixed
+The exact frontier remains Stage 3, but Gates 3B and 3C and the production
+level prerequisite are closed. The represented modular closure is identified with fixed
 `GL2/Z_(p)`, and the universal rank-two enveloping-lattice calculation now
 constructs its generic image as an actual kernel and its integral closure as
 the contraction of that kernel. Every field-valued fibre is explicitly identified with
@@ -175,10 +191,11 @@ the exact closure fibre; both weight-`±2` coroot-conjugation identities are
 also proved there, as is the opposite-root Gauss decomposition on
 `D(1 + uv)`; arbitrary determinant-one points on the upper-left-entry unit
 locus now also have an explicit `U⁻ T U⁺` factorization at the exact closure-
-fibre indices. Gate 3B's fixed-model reductivity theorems are proved, but the
-dependent transfer carrier still records only the level-equality half of
-hyperspeciality. Gate 3D's indexed canonical-model theorem remains the main
-mathematical dependency before the modular Va3 source producer can begin.
+fibre indices. The dependent carrier now consumes the genuine unramified
+certificate as well as the level equality, and the actual carried form and
+basis are load-bearing in the generic map. Gate 3D/3E's indexed
+canonical-model theorem remains the main mathematical dependency before the
+modular Va3 source producer can begin.
 
 ## Confirmed Defects
 
@@ -195,14 +212,14 @@ construct the actual derived subgroup or characterize it universally.
 
 ### Flat integral models are not unramified certificates
 
-`IntegralModelAtP` supplies an actual flat represented model and an actual
-generic-fibre isomorphism.  It does not imply smoothness, connected reductive
-geometric fibres, unramifiedness of the rational group at `p`, or
-hyperspeciality of a named subgroup of `G(Q_p)`.  The fixed `GL2`, represented
-`PGL2`, and `GL2 x G_m` objects are valuable exact carriers, but all three
-still need genuine narrowly indexed unramified-model and hyperspecial-level
-theorems.  Rational `Z_(p)`-integral point subgroups must not be called
-hyperspecial `Z_p`-levels.
+`IntegralModelAtP` by itself supplies only an actual flat represented model and
+an actual generic-fibre isomorphism. It does not imply smoothness, connected
+reductive geometric fibres, unramifiedness, or hyperspeciality. This defect is
+now repaired on the modular M1 path: the fixed `GL2`, represented `PGL2`, and
+`GL2 x G_m` models have narrowly indexed geometric-reductivity and
+unramifiedness theorems, and the dependent target carrier stores and consumes
+that honest certificate together with the exact integral-points equality. The
+logical warning remains binding for any future generic model.
 
 ### Weighted root generation is not reductivity
 
@@ -402,8 +419,7 @@ gate is a prerequisite and does not remove a reductivity source premise.
 
 ### Gate 3B - Genuine Reductivity, Unramifiedness, And Hyperspeciality
 
-**Status: fixed-model mathematics closed; dependent carrier consumption repair
-open.**
+**Status: complete at the exact dependent production objects.**
 
 Prove a genuine, narrowly indexed theorem for each exact standard integral
 model used by production:
@@ -433,21 +449,20 @@ closed-subgroup factorization through the integral schematic-image ideal.
 
 The exact target theorem
 `StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP` is proved
-and exposed in `M1Production`.  However,
-`CorrectedPreabelianTransferData.targetPAdicLevel_isHyperspecial` currently
-stores only equality of the named subgroup with model integral points.  The
-dependent carrier still needs the genuine unramified-model certificate at its
-stored target; equality alone is only the second half of hyperspeciality.
+and exposed in `M1Production`. `CorrectedPreabelianTransferData` now stores the
+dependent field `targetIntegralModel_isUnramifiedAtP`, whose predicate requires
+smoothness, connected reductive geometric fibres, and the actual generic-fibre
+comparison. `ModularCurveLiteralSemantics.correctedPreabelianTransferData`
+fills it internally from the fixed target theorem. It is not a caller argument.
 
-Exit: production consumes genuine unramified-model and hyperspecial-level
+Exit satisfied: production consumes genuine unramified-model and hyperspecial-level
 certificates for all three groups at the dependent objects, and no field or
 comment infers them merely from `IntegralModelAtP` or from equality with
 integral points.
 
 ### Gate 3C - Fixed Good-Embedding Semantics
 
-**Status: production signature and universal source-faithfulness repair
-closed.**
+**Status: complete, including the based rank-two semantic hardening.**
 
 Replace the arbitrary modular `GoodEmbeddingBoundary` by the fixed actual
 closure and embedding propositions.  State Va3 Corollary 5.8.6 at those exact
@@ -495,9 +510,16 @@ explicitly: in symplectic rank two its enveloping condition is exactly the
 perfect alternating form, while quantification over arbitrary generic
 coordinate automorphisms is stronger than restricting to basis changes.
 
+Hardening exit satisfied: `BasedRankTwoSimilitude.coordinateEquiv` is the
+represented, basis-dependent identification `GSp(M, form) ≅ GL₂/R` for the
+actual `D.M`, `D.basis`, and perfect alternating `D.form`.
+`Va3RankTwoGoodEmbedding.RankTwoRealization.genericMap` is routed through that
+equivalence before the generic-fibre coordinate identification, so all three
+carried fields are visibly load-bearing in the kernel-contraction calculation.
+
 ### Gate 3D - Canonical-Model Interface Hardening
 
-**Status: open.**
+**Status: interface open; exact fine-level prerequisite complete.**
 
 Before promoting the `j`-line, replace the bare set equivalence in
 `ComplexUniformization` by an exact modular interface indexed by `(G,X,K,E)`.
@@ -523,9 +545,17 @@ These are the intrinsic quotient-side Hecke operations required by the
 interface; they do not yet supply algebraic Hecke correspondences on a
 rational scheme or reciprocity for every special pair.
 
-The current tree also constructs the actual principal congruence subgroup for
-every `N >= 3` and packages it in
-`StandardModularCanonicalModel.principalComplexIndex`. For every represented
+The current tree constructs `K^p(N)` for indices carrying both `N >= 3` and
+`Nat.Coprime N p`, assembles it with the fixed hyperspecial component, and uses
+that exact level for the cover, adjoint, target, transfer, and
+`StandardModularCanonicalModel.principalComplexIndex`. For `N = 3`,
+`StandardModularPrimeToPLevelNeatness` proves the precise all-conjugates
+arithmetic freeness statement: every rational finite-order element lying in
+any finite-adelic conjugate of `H_p K^p(3)` is trivial. The theorem is exposed
+at the canonical-model index by
+`principalComplexIndex_level_isConjugateRationallyTorsionFree`. This is the
+smallness certificate needed on the current path; it is not mislabeled as the
+stronger eigenvalue-group definition of adelic neatness. For every represented
 special Hodge point it constructs the special quadratic field, its represented
 Hopf-ideal centralizer and real torus, the identification of the rational
 commutant with the two-dimensional algebra spanned by `1` and the Hodge
@@ -539,14 +569,22 @@ coordinate-algebra maps, and `hodgeUniversalHom J` consumes them in an
 `AffineGroupHopf.Hom DeligneTorus.affineGroup DeligneTorus.ambientGroup` for
 every represented Hodge domain `J`.  Thus the arbitrary-special-point
 Deligne-torus-to-direct-real-`GL₂` morphism is no longer only a point-map
-calculation.  The new
+calculation. `StandardModularCanonicalModelSpecialPairs.specialPair` now
+packages every arbitrary represented special Hodge point into the exact
+`CanonicalModelSpecialPair` at `principalComplexIndex`: the embedding is the
+actual closed centralizer inclusion, its point maps are injective over every
+commutative algebra, and rational torus points fix the Hodge point because
+both scalar-extended points lie in the same commutative centralizer. This
+removes a project-side existence/fixedness premise from the eventual
+all-special-pair reciprocity theorem, but does not prove that reciprocity law
+or construct the canonical scheme. The new
 `HeckeCompatibleModelTower` takes its model, uniformization, and Hecke maps as
 fields; it is an interface prerequisite and does not close this gate.
 
 ### Gate 3E - Actual Modular Generic Canonical Models
 
-**Status: supporting full-level mathematics in progress; production model not
-started.** `StandardModularJLine` constructs the rational affine
+**Status: exact fine level installed; production canonical model is the active
+frontier.** `StandardModularJLine` constructs the rational affine
 `j`-line, identifies its complex points with `C`, proves compatibility with
 the rational Galois action, and identifies those points with variable-change
 classes of actual complex elliptic Weierstrass models.  The full-level
@@ -583,12 +621,16 @@ This is followed by comparison of the actual
 period-lattice homothety quotient with complex elliptic Weierstrass moduli,
 before descending the classical `j`-coordinate and its inverse.
 
-For production choose a principal neat level `N >= 3` (or an equivalently
-proved neat compact open), construct the cover, adjoint, and toric-target
-generic models at that level, and prove their finite maps.  This avoids the
-ramification of fine-level maps to the coarse full-level `j`-line at the
-elliptic points `j = 0, 1728`.  A stack-based full-level route is out of scope
-unless the roadmap is explicitly revised again.
+The production-level prerequisite is complete. The chosen index is `N = 3`
+for `p >= 5`; it carries `Nat.Coprime 3 p`, the direct `K^p(3)` subgroup, the
+assembled `H_p K^p(3)` subgroup, compact-openness, cover/adjoint/target
+compatibilities, direct and all-conjugates rational torsion-freeness, and exact
+consumption by `M1Production.modularTransferData` and
+`principalComplexIndex`. The next work is therefore the cover, adjoint, and
+toric-target generic models and their finite maps at these exact indices. The
+coarse full-level `j`-line remains auxiliary because fine-level maps to it
+ramify at the elliptic orbifold points. A stack-based full-level route is out
+of scope unless the roadmap is explicitly revised again.
 
 For M1, the fixed theorem may be a narrowly indexed trusted classical modular
 canonical-model theorem under the external theorem policy above. A general
@@ -620,8 +662,9 @@ theorem policy.
 
 Construct:
 
-1. the base integral canonical model at a fixed neat principal level
-   `N >= 3`;
+1. the base integral canonical model at the certified level
+   `H_p K^p(3)`, with `Nat.Coprime 3 p` and proved all-conjugates rational
+   torsion-freeness;
 2. the cover normalization and pro-etale map;
 3. the cover ICM proof;
 4. a finite-level tower with actual compact-open indices, finite-etale
@@ -751,27 +794,36 @@ proof.
 
 ## Immediate Mathematical Action
 
-Resume Gate 3D at the now-constructed exact modular principal-level index
-`StandardModularCanonicalModel.principalComplexIndex p hp c`.  Construct its
-`CanonicalModelAlgebraicUniformization` by bridging the existing modular
-rational-scheme uniformization to the complex points of the indexed
-`GenericShimuraVariety`; then consume it in the indexed Hecke and
-all-special-pair reciprocity certificates.  Uniqueness up to unique
-isomorphism and the fixed healthy-regular test class remain required before
-the arbitrary `ModelGeometryBoundary.genericShimuraVariety` choice is fully
-eliminated. In parallel, strengthen the dependent target integral-model
-carrier so it consumes the already proved exact target unramified certificate
-rather than retaining only equality with integral points; this is the
-remaining Gate 3B carrier repair and must not be presented as a new source
-assumption.
+Execute these dependencies in order:
 
-The malformed universal Va3 6.5.1.1(b) input is already removed and must not
-be rebuilt as an arbitrary derived-subgroup choice.  Canonical-model analysis
-is paused as the main frontier until Gates 3C-3D are source-faithful.  The
-existing full-level period, Weierstrass, and `j`-line results remain useful
-auxiliary mathematics; the production tower now starts at the exact principal
-level index `N >= 3`, and canonical reciprocity must cover every relevant
-special pair.
+1. Construct or import under the external-theorem policy the actual modular
+   cover canonical scheme at
+   `StandardModularCanonicalModel.principalComplexIndex p hp (three ...)`.
+   Its theorem must return the scheme together with algebraic complex
+   uniformization, Hecke equivariance, reciprocity for every relevant special
+   pair, and uniqueness up to unique isomorphism. The relevant represented
+   pairs themselves are now produced by
+   `StandardModularCanonicalModel.specialPair`; the missing theorem must prove
+   reciprocity for them rather than request their fixedness from a caller.
+2. Construct the corresponding adjoint and toric-target generic models and
+   the finite maps between them at the exact fine levels already consumed by
+   `M1Production`.
+3. Replace the modular uses of
+   `ModelGeometryBoundary.genericShimuraVariety` with those fixed objects and
+   verify that changing the arbitrary boundary can no longer alter the M1
+   generic schemes.
+4. Continue to Stage 4: construct the base integral model, cover
+   normalization, pro-etale map, cover ICM theorem, and nonconstant finite-etale
+   tower at the same certified levels.
+
+Stop rather than count progress if a cycle supplies these conclusions as new
+caller-selected structure fields, substitutes direct rational
+torsion-freeness for the proved all-conjugates condition, uses full `K(N)`
+without `Nat.Coprime N p`, builds a canonical model at a level not consumed by
+`modularTransferData`, or reports `12/14` without `0/17`. The malformed
+universal Va3 6.5.1.1(b) input remains removed. Full-level period,
+Weierstrass, and `j`-line results are auxiliary until the corrected production
+level is installed.
 
 ## Development Discipline
 

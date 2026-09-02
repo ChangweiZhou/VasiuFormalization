@@ -168,11 +168,31 @@ theorem generalLinearTwoFiniteAdelePrincipalLevel_le_integral (N : ℕ) :
   intro g hg
   exact hg.1
 
-/-- Indices in the torsion-free range for modular principal levels. -/
-def ModularPrincipalLevelIndex := {N : ℕ // 3 ≤ N}
+/-- Principal-level indices at the fixed residue characteristic `p`.
 
-theorem ModularPrincipalLevelIndex.ne_zero (c : ModularPrincipalLevelIndex) :
+The lower bound is the arithmetic range in which torsion-freeness is to be
+proved.  Coprimality is part of the index itself: a level divisible by `p`
+cannot be supplied to the prime-to-`p` modular production path. -/
+def ModularPrincipalLevelIndex (p : ℕ) :=
+  {N : ℕ // 3 ≤ N ∧ Nat.Coprime N p}
+
+theorem ModularPrincipalLevelIndex.ne_zero {p : ℕ}
+    (c : ModularPrincipalLevelIndex p) :
     c.1 ≠ 0 := by
-  exact Nat.ne_of_gt (lt_of_lt_of_le (by decide : 0 < 3) c.2)
+  exact Nat.ne_of_gt (lt_of_lt_of_le (by decide : 0 < 3) c.2.1)
+
+theorem three_coprime_of_prime_five_le
+    (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p) : Nat.Coprime 3 p := by
+  rw [Nat.coprime_comm, hp.coprime_iff_not_dvd]
+  intro h
+  have hp_le_three : p ≤ 3 := Nat.le_of_dvd (by decide : 0 < 3) h
+  omega
+
+/-- The fixed principal level `N = 3`, available at every production prime
+`p ≥ 5`. -/
+def ModularPrincipalLevelIndex.three
+    (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p) :
+    ModularPrincipalLevelIndex p :=
+  ⟨3, le_rfl, three_coprime_of_prime_five_le p hp hp5⟩
 
 end VasiuICM

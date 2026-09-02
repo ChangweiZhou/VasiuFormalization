@@ -801,130 +801,162 @@ theorem modularCoverFiniteAdelePoint_eval_continuous
   AffineGroupHopf.Points.evaluation_continuous modularGroup
     modularFiniteAdeleRing x
 
-/-- The actual integral finite-adelic level of the modular cover, identified
-with `GL_2(A_f)` through the standard represented model. -/
-noncomputable def modularCoverFiniteAdelicLevel :
+/-- The production cover level `GL₂(Z_p)K^p(3)` in finite-adelic points. -/
+noncomputable def modularCoverFiniteAdelicLevel
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     FiniteAdelicLevel modularGroup :=
-  ⟨generalLinearTwoFiniteAdeleIntegralLevel⟩
+  standardModularCoverPrimeToPFiniteAdelicLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
 
-theorem modularCoverFiniteAdelicLevel_isOpen :
+theorem modularCoverFiniteAdelicLevel_isOpen
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     @IsOpen (modularGroup.Points modularFiniteAdeleRing)
       modularCoverFiniteAdelePointTopology
-      (modularCoverFiniteAdelicLevel.subgroup :
+      ((modularCoverFiniteAdelicLevel p hp five_le_p).subgroup :
         Set (modularGroup.Points modularFiniteAdeleRing)) :=
-  generalLinearTwoFiniteAdeleIntegralLevel_isOpen
+  (standardModularCoverPrimeToPFiniteAdelicLevel_isCompactOpen p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)).2
 
 /-- The canonical modular cover level in finite-adelic points is compact
 open. -/
 theorem modularCoverFiniteAdelicLevel_isCompactOpen :
-    modularCoverFiniteAdelicLevel.IsCompactOpen := by
+    ∀ (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p),
+    (modularCoverFiniteAdelicLevel p hp five_le_p).IsCompactOpen := by
+  intro p hp five_le_p
   simpa [modularCoverFiniteAdelicLevel] using
-    generalLinearTwoFiniteAdelicLevel_isCompactOpen
+    standardModularCoverPrimeToPFiniteAdelicLevel_isCompactOpen p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The actual integral finite-adelic level of the distinct target
 `GL_2 x G_m`. -/
-noncomputable def modularTargetFiniteAdelicLevel :
+noncomputable def modularTargetFiniteAdelicLevel
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     FiniteAdelicLevel ModularCurveToricTarget.group :=
-  toricTargetFiniteAdelicLevel
+  toricTargetPrimeToPFiniteAdelicLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
 
-theorem modularTargetFiniteAdelicLevel_isOpen :
+theorem modularTargetFiniteAdelicLevel_isOpen
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     @IsOpen (ModularCurveToricTarget.group.Points modularFiniteAdeleRing)
       modularTargetFiniteAdelePointTopology
-      (modularTargetFiniteAdelicLevel.subgroup :
+      ((modularTargetFiniteAdelicLevel p hp five_le_p).subgroup :
         Set (ModularCurveToricTarget.group.Points modularFiniteAdeleRing)) :=
-  toricTargetFiniteAdelicLevel_isOpen
+  (toricTargetPrimeToPFiniteAdelicLevel_isCompactOpen p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)).2
 
 /-- The canonical modular target level in finite-adelic points is compact
 open. -/
 theorem modularTargetFiniteAdelicLevel_isCompactOpen :
-    modularTargetFiniteAdelicLevel.IsCompactOpen := by
+    ∀ (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p),
+    (modularTargetFiniteAdelicLevel p hp five_le_p).IsCompactOpen := by
+  intro p hp five_le_p
   simpa [modularTargetFiniteAdelicLevel] using
-    toricTargetFiniteAdelicLevel_isCompactOpen
+    toricTargetPrimeToPFiniteAdelicLevel_isCompactOpen p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The constructed target finite-adelic level maps into the constructed cover
 level under the first projection. -/
-theorem modularTargetFiniteAdelicLevel_mapsTo_cover :
-    modularTargetFiniteAdelicLevel.MapsTo modularCoverFiniteAdelicLevel
+theorem modularTargetFiniteAdelicLevel_mapsTo_cover
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularTargetFiniteAdelicLevel p hp five_le_p).MapsTo
+      (modularCoverFiniteAdelicLevel p hp five_le_p)
       ModularCurveToricTarget.toCover := by
   simpa [modularTargetFiniteAdelicLevel, modularCoverFiniteAdelicLevel] using
-    toricTargetFiniteAdelicLevel_mapsTo_cover
+    toricTargetPrimeToPFiniteAdelicLevel_mapsTo_cover p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The actual adjoint full finite-adelic level, obtained as the image of the
 fixed cover level under `GL_2 -> PGL_2`. -/
-noncomputable def modularAdjointFiniteAdelicLevel :
+noncomputable def modularAdjointFiniteAdelicLevel
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     FiniteAdelicLevel ModularCurveShimura.adjointGroup :=
-  standardModularAdjointFiniteAdelicLevel
+  standardModularAdjointPrimeToPFiniteAdelicLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The canonical full finite-adelic adjoint level is compact open. -/
 theorem modularAdjointFiniteAdelicLevel_isCompactOpen :
-    modularAdjointFiniteAdelicLevel.IsCompactOpen := by
+    ∀ (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p),
+    (modularAdjointFiniteAdelicLevel p hp five_le_p).IsCompactOpen := by
+  intro p hp five_le_p
   simpa [modularAdjointFiniteAdelicLevel] using
-    standardModularAdjointFiniteAdelicLevel_isCompactOpen
+    standardModularAdjointPrimeToPFiniteAdelicLevel_isCompactOpen p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The fixed cover finite-adelic level maps onto the fixed adjoint image
 level. -/
-theorem modularCoverFiniteAdelicLevel_mapsTo_adjoint :
-    modularCoverFiniteAdelicLevel.MapsTo modularAdjointFiniteAdelicLevel
+theorem modularCoverFiniteAdelicLevel_mapsTo_adjoint
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularCoverFiniteAdelicLevel p hp five_le_p).MapsTo
+      (modularAdjointFiniteAdelicLevel p hp five_le_p)
       GL2Adjoint.adjointQuotient := by
   simpa [modularCoverFiniteAdelicLevel, modularAdjointFiniteAdelicLevel] using
-    standardModularCoverFiniteAdelicLevel_mapsTo_adjoint
+    standardModularCoverPrimeToPFiniteAdelicLevel_mapsTo_adjoint p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The direct integral cover level away from `p`. -/
 noncomputable def modularCoverAwayFromPLevel
-    (p : ℕ) (hp : p.Prime) :
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     AwayFromPLevel p hp modularGroup :=
-  standardModularCoverAwayFromPLevel p hp
+  standardModularCoverPrimeToPPrincipalLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The direct integral target level away from `p`. -/
 noncomputable def modularTargetAwayFromPLevel
-    (p : ℕ) (hp : p.Prime) :
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     AwayFromPLevel p hp ModularCurveToricTarget.group :=
-  toricTargetAwayFromPLevel p hp
+  toricTargetPrimeToPAwayFromPLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The adjoint image of the direct integral cover level away from `p`. -/
 noncomputable def modularAdjointAwayFromPLevel
-    (p : ℕ) (hp : p.Prime) :
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
     AwayFromPLevel p hp ModularCurveShimura.adjointGroup :=
-  standardModularAdjointAwayFromPLevel p hp
+  standardModularAdjointPrimeToPAwayFromPLevel p hp
+    (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The canonical adjoint level away from `p` is compact open. -/
 theorem modularAdjointAwayFromPLevel_isCompactOpen
-    (p : ℕ) (hp : p.Prime) :
-    (modularAdjointAwayFromPLevel p hp).IsCompactOpen := by
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularAdjointAwayFromPLevel p hp five_le_p).IsCompactOpen := by
   simpa [modularAdjointAwayFromPLevel] using
-    standardModularAdjointAwayFromPLevel_isCompactOpen p hp
+    standardModularAdjointPrimeToPAwayFromPLevel_isCompactOpen p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The direct integral cover level away from `p` is compact open. -/
 theorem modularCoverAwayFromPLevel_isCompactOpen
-    (p : ℕ) (hp : p.Prime) :
-    (modularCoverAwayFromPLevel p hp).IsCompactOpen := by
-  simpa [modularCoverAwayFromPLevel,
-    standardModularCoverAwayFromPLevel] using
-    standardModularCoverAwayFromPIntegralLevel_isCompactOpen p hp
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularCoverAwayFromPLevel p hp five_le_p).IsCompactOpen := by
+  simpa [modularCoverAwayFromPLevel] using
+    standardModularCoverPrimeToPPrincipalLevel_isCompactOpen p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The direct integral target level away from `p` is compact open. -/
 theorem modularTargetAwayFromPLevel_isCompactOpen
-    (p : ℕ) (hp : p.Prime) :
-    (modularTargetAwayFromPLevel p hp).IsCompactOpen := by
-  simpa [modularTargetAwayFromPLevel, toricTargetAwayFromPLevel] using
-    toricTargetAwayFromPIntegralLevel_isCompactOpen
-      (ell := p) (hell := hp)
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularTargetAwayFromPLevel p hp five_le_p).IsCompactOpen := by
+  simpa [modularTargetAwayFromPLevel] using
+    toricTargetPrimeToPAwayFromPLevel_isCompactOpen p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The direct target level away from `p` maps into the direct cover level. -/
 theorem modularTargetAwayFromPLevel_mapsTo_cover
-    (p : ℕ) (hp : p.Prime) :
-    (modularTargetAwayFromPLevel p hp).MapsTo
-      (modularCoverAwayFromPLevel p hp) ModularCurveToricTarget.toCover := by
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularTargetAwayFromPLevel p hp five_le_p).MapsTo
+      (modularCoverAwayFromPLevel p hp five_le_p)
+      ModularCurveToricTarget.toCover := by
   simpa [modularTargetAwayFromPLevel, modularCoverAwayFromPLevel] using
-    toricTargetAwayFromPLevel_mapsTo_cover p hp
+    toricTargetPrimeToPAwayFromPLevel_mapsTo_cover p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 /-- The direct cover level maps onto its fixed adjoint image level. -/
 theorem modularCoverAwayFromPLevel_mapsTo_adjoint
-    (p : ℕ) (hp : p.Prime) :
-    (modularCoverAwayFromPLevel p hp).MapsTo
-      (modularAdjointAwayFromPLevel p hp) GL2Adjoint.adjointQuotient := by
+    (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p) :
+    (modularCoverAwayFromPLevel p hp five_le_p).MapsTo
+      (modularAdjointAwayFromPLevel p hp five_le_p)
+      GL2Adjoint.adjointQuotient := by
   simpa [modularCoverAwayFromPLevel, modularAdjointAwayFromPLevel] using
-    standardModularCoverAwayFromPLevel_mapsTo_adjoint p hp
+    standardModularCoverPrimeToPPrincipalLevel_mapsTo_adjoint p hp
+      (ModularPrincipalLevelIndex.three p hp five_le_p)
 
 theorem modularTargetFiniteAdelePoint_eval_continuous
     (x : ModularCurveToricTarget.group.Coord) :
@@ -1297,13 +1329,13 @@ variable (standardDerivedCentralIsogeny :
 variable (baseModel : IntegralModelScheme (basePrime p hp).localRing)
 variable (baseModel_isICM : B.IsIntegralCanonicalModel
   ModularCurveShimura.adjointGroup
-  standardModularAdjointFiniteAdelicLevel
+  (modularAdjointFiniteAdelicLevel p hp five_le_p)
   (.adjoint) (boundary.reflexField (.adjoint)) (basePrime p hp) baseModel)
 variable (baseTower : FiniteLevelTower (basePrime p hp).localRing baseModel)
 variable (coverModel : IntegralModelScheme (basePrime p hp).localRing)
 variable (coverGenericToBaseModel : GenericToModelMap
   (B.genericShimuraVariety ModularCurveShimura.rationalGroup
-    standardModularCoverFiniteAdelicLevel
+    (modularCoverFiniteAdelicLevel p hp five_le_p)
     (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)).carrier
   baseModel.carrier)
 variable (coverNormalization : coverModel.carrier ⟶ baseModel.carrier)
@@ -1317,7 +1349,7 @@ variable (coverModel_proEtale :
   ProEtale.IsVasiuProEtaleCover coverNormalization)
 variable (coverModel_isICM : B.IsIntegralCanonicalModel
   ModularCurveShimura.rationalGroup
-  standardModularCoverFiniteAdelicLevel
+  (modularCoverFiniteAdelicLevel p hp five_le_p)
   (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel)
 
 /-- The canonical modular transfer carrier, with all proved group, integral
@@ -1343,17 +1375,12 @@ theorem modularTransferData_target_isUnramifiedAtP :
       baseModel_isICM baseTower coverModel coverGenericToBaseModel
       coverNormalization coverNormalization_over
       coverNormalization_isNormalization coverModel_proEtale
-      coverModel_isICM).targetIntegralModel.model.IsSmooth ∧
-      StandardModularTargetGeometricReductivity.ExactTargetHasReductiveGeometricFibres
-        p hp ∧
-      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-        baseModel_isICM baseTower coverModel coverGenericToBaseModel
-        coverNormalization coverNormalization_over
-        coverNormalization_isNormalization coverModel_proEtale
-        coverModel_isICM).targetIntegralModel.genericFibreComparison.IsIsomorphism := by
-  simpa [modularTransferData, correctedPreabelianTransferData,
-    modularTargetIntegralModel] using
-    StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP p hp
+      coverModel_isICM).targetIntegralModel.IsUnramified :=
+  (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+    baseModel_isICM baseTower coverModel coverGenericToBaseModel
+    coverNormalization coverNormalization_over
+    coverNormalization_isNormalization coverModel_proEtale
+    coverModel_isICM).targetIntegralModel_isUnramifiedAtP
 
 theorem modularTransferData_targetAwayFromPLevel :
     (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
@@ -1361,7 +1388,7 @@ theorem modularTransferData_targetAwayFromPLevel :
       coverNormalization coverNormalization_over
       coverNormalization_isNormalization coverModel_proEtale
       coverModel_isICM).targetAwayFromPLevel =
-        modularTargetAwayFromPLevel p hp := by
+        modularTargetAwayFromPLevel p hp five_le_p := by
   rfl
 
 theorem modularTransferData_targetFiniteAdelicLevel :
@@ -1370,7 +1397,7 @@ theorem modularTransferData_targetFiniteAdelicLevel :
       coverNormalization coverNormalization_over
       coverNormalization_isNormalization coverModel_proEtale
       coverModel_isICM).targetFiniteAdelicLevel =
-        modularTargetFiniteAdelicLevel := by
+        modularTargetFiniteAdelicLevel p hp five_le_p := by
   rfl
 
 /-- Assemble the twelve proved modular M1 clauses at the exact objects sent
@@ -1412,23 +1439,23 @@ noncomputable def modularHonestM1Witness
   targetPAdicLevel_isCompactOpen :=
     @modularTargetPAdicLevel_isCompactOpen p ⟨hp⟩
   coverAwayFromPLevel_isCompactOpen :=
-    modularCoverAwayFromPLevel_isCompactOpen p hp
+    modularCoverAwayFromPLevel_isCompactOpen p hp five_le_p
   adjointAwayFromPLevel_isCompactOpen :=
-    modularAdjointAwayFromPLevel_isCompactOpen p hp
+    modularAdjointAwayFromPLevel_isCompactOpen p hp five_le_p
   targetAwayFromPLevel_isCompactOpen :=
     by
       rw [ActualTargetMSpineInput.ofCorrected_data,
         modularTransferData_targetAwayFromPLevel]
-      exact modularTargetAwayFromPLevel_isCompactOpen p hp
+      exact modularTargetAwayFromPLevel_isCompactOpen p hp five_le_p
   coverFiniteAdelicLevel_isCompactOpen :=
-    modularCoverFiniteAdelicLevel_isCompactOpen
+    modularCoverFiniteAdelicLevel_isCompactOpen p hp five_le_p
   adjointFiniteAdelicLevel_isCompactOpen :=
-    modularAdjointFiniteAdelicLevel_isCompactOpen
+    modularAdjointFiniteAdelicLevel_isCompactOpen p hp five_le_p
   targetFiniteAdelicLevel_isCompactOpen :=
     by
       rw [ActualTargetMSpineInput.ofCorrected_data,
         modularTransferData_targetFiniteAdelicLevel]
-      exact modularTargetFiniteAdelicLevel_isCompactOpen
+      exact modularTargetFiniteAdelicLevel_isCompactOpen p hp five_le_p
   tower_nonconstant := tower_nonconstant
   transfer_nontrivial := transfer_nontrivial
 

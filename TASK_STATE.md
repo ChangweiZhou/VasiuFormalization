@@ -1,8 +1,142 @@
 # Persistent Task State
 
-**Updated:** 2026-09-01
+**Updated:** 2026-09-02
 
-**Authoritative roadmap:** Revision 5.6.
+**Authoritative roadmap:** Revision 5.8.
+
+## Current checkpoint (2026-09-01, audit repairs and fine-level certification)
+
+The detached runner remains stopped. This cycle did not start a supervisor,
+worker, `caffeinate`, Lake daemon, or scheduled task.
+
+Mathematical progress:
+
+- Closed the Gate 3B dependent-carrier defect. The transfer carrier now stores
+  `targetIntegralModel_isUnramifiedAtP : targetIntegralModel.IsUnramified`, and
+  the modular constructor fills it internally from
+  `StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP`. The
+  certificate contains smoothness, connected reductive geometric fibres, and
+  the actual generic-fibre comparison; it is not inferred from the separate
+  integral-points equality and is not a new caller argument.
+- Closed the Gate 3C based-rank-two hardening. The focused
+  `BasedRankTwoSimilitude.coordinateEquiv` identifies the represented
+  similitude functor of the actual carried free module, basis, and perfect
+  alternating form with represented `GL₂`. `Va3RankTwoGoodEmbedding.genericMap`
+  now routes through this equivalence, so `D.M`, `D.basis`, and `D.form` are
+  load-bearing in the kernel/contraction calculation.
+- Replaced the provisional full-level production path by the exact
+  prime-to-`p` level. `ModularPrincipalLevelIndex p` now carries `N >= 3` and
+  `Nat.Coprime N p`; for `p >= 5` the fixed index is `N = 3`. The direct
+  `K^p(3)` level, assembled `H_p K^p(3)` cover level, represented adjoint
+  level, and toric-target level are compact open and have the exact required
+  compatibility maps. `ModularCurveLiteralSemantics`, `M1Production`, and
+  `StandardModularCanonicalModel.principalComplexIndex` all consume those
+  same fine levels.
+- Proved the missing all-conjugates arithmetic freeness theorem in the new
+  focused module `StandardModularPrimeToPLevelNeatness`. The predicate
+  `ModularCurveShimura.IsConjugateRationallyTorsionFreeLevel K` quantifies over
+  every rational torsion element in every finite-adelic conjugate of `K`.
+  `standardModularCoverPrimeToPLevelThree_isConjugateRationallyTorsionFree`
+  proves it for `H_p K^p(3)`: conjugacy invariance makes rational trace and
+  determinant visible in the integral/congruence level, determinant congruence
+  excludes `-1`, trace bounds leave `-1` or `2`, and the quadratic congruence
+  `(det-1)-(trace-2) mod 9` excludes trace `-1`.
+- Attached that exact theorem to the exact canonical-model index through
+  `principalComplexIndex_level_isConjugateRationallyTorsionFree`. The result is
+  deliberately not called eigenvalue-group adelic neatness; it is the precise
+  all-conjugates rational torsion condition proved and needed here.
+- Constructed `StandardModularCanonicalModel.specialPair` at the exact
+  `principalComplexIndex` for every represented special Hodge point. Its torus
+  is the existing rational witness centralizer, its embedding is the actual
+  closed-subgroup inclusion and is injective on points over every commutative
+  algebra, and every rational torus point fixes the Hodge point. The last fact
+  is proved after scalar extension to `ℝ` from commutativity of the exact
+  rank-two centralizer; it is not a caller field or a selected compatibility
+  predicate.
+- Updated the roadmap to Revision 5.8 and changed the runner's source-derived
+  guard to test the exact coprime index, fine levels, production migration,
+  all-conjugates theorem, and canonical-index attachment. The old guard could
+  no longer mistake direct rational torsion-freeness or a textual
+  `Nat.Coprime` omission for completion.
+
+Progress counts remain:
+
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+```
+
+Exact current theorem/frontier:
+
+Gate 3D/3E is now the shortest unresolved M1 dependency. At
+`StandardModularCanonicalModel.principalComplexIndex p hp
+  (ModularPrincipalLevelIndex.three p hp five_le_p)`, construct the actual
+fine-level modular scheme independently of
+`ModelGeometryBoundary.genericShimuraVariety`, together with:
+
+1. algebraic complex uniformization by the exact represented adelic quotient;
+2. algebraic Hecke maps at every conjugate level and their quotient action;
+3. reflex reciprocity for every represented special pair now produced by
+   `StandardModularCanonicalModel.specialPair`, not only `Q(i)`;
+4. uniqueness up to a unique isomorphism over the reflex field;
+5. the corresponding adjoint and toric-target schemes and finite maps.
+
+The local Mathlib scan found modular forms and analytic congruence subgroups,
+but no scheme-level fine modular curve, elliptic-moduli scheme, Shimura
+variety, or canonical-model existence theorem. Therefore this is a genuinely
+missing large source theorem/construction. It may be supplied only by an
+honest project proof or a narrowly indexed trusted imported classical theorem;
+it must not become an axiom, caller field, arbitrary-scheme compatibility
+wrapper, or cardinality construction.
+
+Failed approaches worth retaining:
+
+- Direct rational torsion-freeness of `K` does not prove torsion-freeness of
+  all arithmetic stabilizers; the arbitrary adelic conjugator must occur in
+  the theorem statement and proof.
+- `N >= 3` alone does not keep the `p`-component hyperspecial. Coprimality with
+  `p` must be encoded in the level index before canonical-model construction.
+- The coarse full-level `j`-line cannot be silently reused as the bottom
+  fine-level scheme; fine-level maps ramify at the coarse orbifold points.
+- An interface structure containing a scheme, uniformization, Hecke laws, and
+  reciprocity as supplied fields is not an existence theorem. A producer must
+  construct the fixed scheme first.
+- Mathlib currently supplies no theorem that can be imported under a nearby
+  name to close this edge; repeated API searches should not replace the
+  mathematical construction or exact external theorem identification.
+
+Verification level:
+
+- PROBE PASSES: `/private/tmp/PrimeToPNeatnessProbe.lean`.
+- PROBE PASSES: `/private/tmp/StandardModularSpecialPairProbe.lean`.
+- PRODUCTION SOURCE CHECK PASSES:
+  `StandardModularPrimeToPLevelNeatness.lean`,
+  `StandardModularCanonicalModelIndex.lean`,
+  `StandardModularCanonicalModelSpecialPairs.lean`,
+  `ModularCurveLiteralSemantics.lean`, and `M1Production.lean` at their latest
+  relevant source states.
+- MODULE BUILD / `.olean` REFRESH PASSES:
+  `StandardModularPrimeToPLevelNeatness`,
+  `StandardModularCanonicalModelIndex`,
+  `StandardModularAdjointPrimeToPLevel`,
+  `ModularCurveLiteralSemantics`, and the previously refreshed focused
+  dependencies named in this checkpoint's implementation chain.
+- RUNNER NONSTARTING PREFLIGHT PASSES:
+  `bash -n scripts/run_vasiu_target_m.sh`,
+  `./scripts/run_vasiu_target_m.sh --check`, and `git diff --check`.
+- No repository-wide build, retired semantic audit/report, completion marker,
+  or user-needed marker ran.
+
+Exact next mathematical action: construct the independent actual fine modular
+curve without referencing `ModelGeometryBoundary`, or identify and encode the
+one narrowly indexed trusted classical construction theorem at the fixed
+`principalComplexIndex`. Its conclusion must provide the fixed scheme,
+algebraic uniformization, algebraic Hecke action, reciprocity for every
+`specialPair`, and uniqueness. The coprime compact-open level,
+all-conjugates freeness, represented quotient, Hodge domain, Hecke
+translations, and arbitrary-special-point special pairs are now proved
+project-side. Do not edit the giant transfer module merely to move the
+arbitrary scheme behind another field.
 
 ## Current checkpoint (2026-09-01, source repair and Aristotle merge)
 

@@ -1780,6 +1780,9 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
   /-- An actual flat `Z_(p)`-model of `G₂` with the correct generic fibre.
   This field does not by itself prove that `G_{2,Q_p}` is unramified. -/
   targetIntegralModel : IntegralModelAtP.{v} p hp targetGroup
+  /-- **The exact target model is unramified:** it is smooth, has genuinely
+  reductive geometric fibres, and has the named target as generic fibre. -/
+  targetIntegralModel_isUnramifiedAtP : targetIntegralModel.IsUnramified
   /-- The actual local level `H_{2p} <= G₂(Q_p)`. -/
   targetPAdicLevel : PAdicLevel p hp targetGroup
   /-- **The target level is hyperspecial at the chosen integral model:** the
@@ -7582,6 +7585,7 @@ noncomputable def data :
           RepresentedHodgeCoverModel.data.adjointGroup).toAffineGroup.Coord →ₐ[ℚ]
           (AffineGroupHopf.ClosedSubgroup.whole G).toAffineGroup.Coord).commutes r)⟩
   targetIntegralModel := integralModel
+  targetIntegralModel_isUnramifiedAtP := integralModel_isUnramified
   targetPAdicLevel := PAdicLevel.top
   targetPAdicLevel_isHyperspecial := by
     ext x
