@@ -1,16 +1,20 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.8, updated 2026-09-02.** This revision incorporates the
+**Revision 5.9, updated 2026-09-02.** This revision incorporates the
 consolidated hostile audit of commit `c72b2c2` and the resulting repairs. Gate
 3B now carries genuine unramifiedness at the exact dependent target, Gate 3C
 routes the actual based alternating module through `GSp₂ ≅ GL₂`, and the
 production path now uses the compact-open prime-to-`p` level `H_p K^p(3)` with
 `Nat.Coprime 3 p` and a proved all-conjugates rational torsion-freeness
-certificate. The active frontier is the actual canonical-model theorem at
-that exact index. Every represented special Hodge point now also produces an
-exact `CanonicalModelSpecialPair` at this index, with torus-fixedness proved
-from the commutative centralizer rather than supplied as a source field. Audit
-documents are evidence, not executable instructions.
+certificate. Every represented special Hodge point now also produces an exact
+`CanonicalModelSpecialPair` at this index, with torus-fixedness proved from
+the commutative centralizer rather than supplied as a source field. The
+project now also constructs a fixed nonzero affine level-three scheme, a
+smooth universal Weierstrass family, and two distinct universal
+three-division sections. The active frontier is the honest moduli
+characterization and exact adelic uniformization of that fixed scheme; none
+of the remaining canonical-model laws are inferred from the construction
+alone. Audit documents are evidence, not executable instructions.
 
 The implementation order is dependency driven. The critical path removes
 live modular production assumptions in order; a bounded risk-discovery lane
@@ -581,9 +585,20 @@ or construct the canonical scheme. The new
 `HeckeCompatibleModelTower` takes its model, uniformization, and Hecke maps as
 fields; it is an interface prerequisite and does not close this gate.
 
+`StandardModularFineLevelThreeScheme` now constructs a fixed rational affine
+scheme from `Q[B,C]/(B^3-(B+C)^3)`, localized at
+`C * a3 * (a1^3-27*a3)`. It proves that this ring is nonzero, constructs the
+Weierstrass family `Y^2 + a1*X*Y + a3*Y = X^3`, proves its discriminant is a
+unit, and supplies two distinct sections satisfying the curve equation and
+the three-division polynomial. This removes the arbitrary choice from the
+object-construction subproblem. It does not yet prove that these sections are
+a full level-three basis in every geometric fibre, that the scheme represents
+the corresponding moduli functor, or any canonical-model law.
+
 ### Gate 3E - Actual Modular Generic Canonical Models
 
-**Status: exact fine level installed; production canonical model is the active
+**Status: explicit fine-level scheme and smooth family constructed; their
+moduli characterization and canonical-model theorem are the active
 frontier.** `StandardModularJLine` constructs the rational affine
 `j`-line, identifies its complex points with `C`, proves compatibility with
 the rational Galois action, and identifies those points with variable-change
@@ -591,12 +606,15 @@ classes of actual complex elliptic Weierstrass models.  The full-level
 analytic/adelic `j`-uniformization remains useful as a coarse canonical-model
 test, but it is not the bottom object of the production finite-etale tower.
 
-Obtain the generic Shimura scheme from the actual modular group, datum, reflex
-field, prime, and finite-adelic level. Its interface must include the
-generic-fibre or complex-quotient comparison, Hecke equivariance, special-pair
-reciprocity, and uniqueness up to unique isomorphism. The current CM and
-point-set tower modules are supporting mathematics, not this scheme-level
-canonical model.
+First prove that `StandardModularFineLevelThreeScheme.scheme`, with its two
+universal sections, represents the exact full-level-three elliptic-curve
+moduli problem used by the certified prime-to-`p` index. This includes proving
+that the sections give a basis of the geometric three-torsion, not merely that
+they are distinct roots of `Psi_3`. Then identify its complex points with the
+exact represented adelic quotient at `principalComplexIndex`. The resulting
+fixed model must carry algebraic Hecke equivariance, special-pair reciprocity,
+and uniqueness up to unique isomorphism. The current CM and point-set tower
+modules are supporting mathematics, not this scheme-level canonical model.
 
 The normalized full-level quotient now has its exact stabilizer theorem:
 `StandardModularRationalHodgeStabilizer` identifies its rational relation with
@@ -626,8 +644,10 @@ for `p >= 5`; it carries `Nat.Coprime 3 p`, the direct `K^p(3)` subgroup, the
 assembled `H_p K^p(3)` subgroup, compact-openness, cover/adjoint/target
 compatibilities, direct and all-conjugates rational torsion-freeness, and exact
 consumption by `M1Production.modularTransferData` and
-`principalComplexIndex`. The next work is therefore the cover, adjoint, and
-toric-target generic models and their finite maps at these exact indices. The
+`principalComplexIndex`. The cover's explicit candidate scheme and universal
+family are now fixed as above. The next work is its moduli and complex-quotient
+characterization, followed by the adjoint and toric-target generic models and
+their finite maps at these exact indices. The
 coarse full-level `j`-line remains auxiliary because fine-level maps to it
 ramify at the elliptic orbifold points. A stack-based full-level route is out
 of scope unless the roadmap is explicitly revised again.
@@ -796,15 +816,19 @@ proof.
 
 Execute these dependencies in order:
 
-1. Construct or import under the external-theorem policy the actual modular
-   cover canonical scheme at
+1. Prove that the already constructed fixed object
+   `StandardModularFineLevelThreeScheme.scheme`, with its universal elliptic
+   curve and two sections, represents the exact full-level-three moduli
+   problem at
    `StandardModularCanonicalModel.principalComplexIndex p hp (three ...)`.
-   Its theorem must return the scheme together with algebraic complex
-   uniformization, Hecke equivariance, reciprocity for every relevant special
-   pair, and uniqueness up to unique isomorphism. The relevant represented
-   pairs themselves are now produced by
-   `StandardModularCanonicalModel.specialPair`; the missing theorem must prove
-   reciprocity for them rather than request their fixedness from a caller.
+   The nearest prerequisite is to prove fibrewise exact order three and the
+   basis property. Then prove the algebraic complex uniformization by the
+   exact represented adelic quotient, Hecke equivariance, reciprocity for
+   every `StandardModularCanonicalModel.specialPair`, and uniqueness up to
+   unique isomorphism. A narrowly indexed trusted classical theorem may
+   supply these characterization conclusions under the external-theorem
+   policy, but it must identify this fixed object rather than select an
+   arbitrary scheme.
 2. Construct the corresponding adjoint and toric-target generic models and
    the finite maps between them at the exact fine levels already consumed by
    `M1Production`.

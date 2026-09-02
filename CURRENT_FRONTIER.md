@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.8, updated 2026-09-02.
+**Roadmap:** Revision 5.9, updated 2026-09-02.
 
 ## Target Status
 
@@ -217,7 +217,11 @@ The following are no longer frontier items:
   `StandardModularCanonicalModel.specialPair` uses the actual rational
   centralizer inclusion, proves universal point-map injectivity, and proves
   torus-fixedness of the Hodge point from commutativity after real scalar
-  extension.
+  extension;
+- the fixed nonzero affine level-three scheme
+  `StandardModularFineLevelThreeScheme.scheme`, its universal elliptic
+  Weierstrass family, and two distinct universal sections satisfying both the
+  curve equation and the three-division polynomial.
 
 ## Highest-Leverage Edge
 
@@ -229,11 +233,13 @@ certificate have been removed.
 
 The controlling edge is Gate 3D/3E at the fixed index
 `StandardModularCanonicalModel.principalComplexIndex p hp
-  (ModularPrincipalLevelIndex.three p hp five_le_p)`: construct the
-actual algebraic modular canonical model and its complex uniformization, prove
-algebraic Hecke equivariance across principal levels, reciprocity for every
-relevant special pair, and uniqueness up to unique isomorphism. This must make
-the modular generic scheme independent of
+  (ModularPrincipalLevelIndex.three p hp five_le_p)`: prove that the now-fixed
+affine scheme and its two universal sections represent the required
+full-level-three elliptic moduli problem, starting with fibrewise exact order
+and the basis property, and identify its complex points with the exact adelic
+quotient. Then prove algebraic Hecke equivariance across principal levels,
+reciprocity for every relevant special pair, and uniqueness up to unique
+isomorphism. This must make the modular generic scheme independent of
 `ModelGeometryBoundary.genericShimuraVariety`.
 
 The special-point prerequisites have advanced: the represented Hodge morphism
@@ -245,11 +251,12 @@ fixed by its rational torus. These are inputs to all-special-pair reciprocity;
 the reciprocity law and scheme-level canonical model are still open.
 
 The local dependency scan found no Mathlib scheme-level modular-curve or
-canonical-model existence theorem. The next implementation must therefore
-either construct the fine modular curve and its characterization in project
-code or consume one narrowly indexed trusted classical theorem. It must not
-turn the conclusion into a caller field or compare a newly named object with
-the still-arbitrary boundary choice.
+canonical-model existence theorem. The affine scheme and smooth family are
+now constructed in project code, so the next implementation must prove their
+moduli characterization and exact complex uniformization or consume one
+narrowly indexed trusted classical theorem identifying that fixed object. It
+must not turn the conclusion into a caller field or compare a newly named
+object with the still-arbitrary boundary choice.
 
 ## Parked Canonical-Model Mathematics
 

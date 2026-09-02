@@ -2,9 +2,9 @@
 
 **Updated:** 2026-09-02
 
-**Authoritative roadmap:** Revision 5.8.
+**Authoritative roadmap:** Revision 5.9.
 
-## Current checkpoint (2026-09-01, audit repairs and fine-level certification)
+## Current checkpoint (2026-09-02, explicit fine-level-three scheme)
 
 The detached runner remains stopped. This cycle did not start a supervisor,
 worker, `caffeinate`, Lake daemon, or scheduled task.
@@ -53,11 +53,20 @@ Mathematical progress:
   is proved after scalar extension to `ℝ` from commutativity of the exact
   rank-two centralizer; it is not a caller field or a selected compatibility
   predicate.
-- Updated the roadmap to Revision 5.8 and changed the runner's source-derived
+- Constructed the fixed rational affine scheme
+  `StandardModularFineLevelThreeScheme.scheme` from
+  `Q[B,C]/(B^3-(B+C)^3)` after inverting `C`, `a3`, and
+  `a1^3-27*a3`. The module proves the coordinate ring nonzero by an explicit
+  complex point, constructs the universal equation
+  `Y^2 + a1*X*Y + a3*Y = X^3`, computes its discriminant, proves that
+  discriminant a unit, and constructs two distinct sections satisfying both
+  the curve equation and `Psi_3`. This object is independent of
+  `ModelGeometryBoundary.genericShimuraVariety`.
+- Updated the roadmap to Revision 5.9 and changed the runner's source-derived
   guard to test the exact coprime index, fine levels, production migration,
-  all-conjugates theorem, and canonical-index attachment. The old guard could
-  no longer mistake direct rational torsion-freeness or a textual
-  `Nat.Coprime` omission for completion.
+  all-conjugates theorem, canonical-index attachment, and the concrete
+  fine-level-three object. The guard records that the object prerequisite is
+  complete without mistaking it for the still-open canonical-model theorem.
 
 Progress counts remain:
 
@@ -70,9 +79,12 @@ Exact current theorem/frontier:
 
 Gate 3D/3E is now the shortest unresolved M1 dependency. At
 `StandardModularCanonicalModel.principalComplexIndex p hp
-  (ModularPrincipalLevelIndex.three p hp five_le_p)`, construct the actual
-fine-level modular scheme independently of
-`ModelGeometryBoundary.genericShimuraVariety`, together with:
+  (ModularPrincipalLevelIndex.three p hp five_le_p)`, prove that the fixed
+`StandardModularFineLevelThreeScheme.scheme` and its two universal sections
+represent the exact full-level-three elliptic moduli problem. The nearest
+missing prerequisite is fibrewise exact order three and the basis property;
+vanishing of `Psi_3` and distinctness of the two sections do not by themselves
+prove this. After the moduli characterization, construct:
 
 1. algebraic complex uniformization by the exact represented adelic quotient;
 2. algebraic Hecke maps at every conjugate level and their quotient action;
@@ -101,6 +113,9 @@ Failed approaches worth retaining:
 - An interface structure containing a scheme, uniformization, Hecke laws, and
   reciprocity as supplied fields is not an existence theorem. A producer must
   construct the fixed scheme first.
+- A coordinate presentation with two distinct `Psi_3` roots is not yet a
+  fine-moduli theorem. Exact order, the full torsion-basis condition, and the
+  universal property must be proved after arbitrary geometric base change.
 - Mathlib currently supplies no theorem that can be imported under a nearby
   name to close this edge; repeated API searches should not replace the
   mathematical construction or exact external theorem identification.
@@ -109,7 +124,9 @@ Verification level:
 
 - PROBE PASSES: `/private/tmp/PrimeToPNeatnessProbe.lean`.
 - PROBE PASSES: `/private/tmp/StandardModularSpecialPairProbe.lean`.
+- PROBE PASSES: `/private/tmp/LevelThreeSchemeProbe.lean`.
 - PRODUCTION SOURCE CHECK PASSES:
+  `StandardModularFineLevelThreeScheme.lean`,
   `StandardModularPrimeToPLevelNeatness.lean`,
   `StandardModularCanonicalModelIndex.lean`,
   `StandardModularCanonicalModelSpecialPairs.lean`,
@@ -127,16 +144,15 @@ Verification level:
 - No repository-wide build, retired semantic audit/report, completion marker,
   or user-needed marker ran.
 
-Exact next mathematical action: construct the independent actual fine modular
-curve without referencing `ModelGeometryBoundary`, or identify and encode the
-one narrowly indexed trusted classical construction theorem at the fixed
-`principalComplexIndex`. Its conclusion must provide the fixed scheme,
-algebraic uniformization, algebraic Hecke action, reciprocity for every
-`specialPair`, and uniqueness. The coprime compact-open level,
-all-conjugates freeness, represented quotient, Hodge domain, Hecke
-translations, and arbitrary-special-point special pairs are now proved
-project-side. Do not edit the giant transfer module merely to move the
-arbitrary scheme behind another field.
+Exact next mathematical action: over an arbitrary field-valued point of
+`StandardModularFineLevelThreeScheme.scheme`, promote the two mapped sections
+to points of the mapped elliptic curve, prove that each has exact order three,
+and prove that they form a basis of the geometric three-torsion. Use that
+result to state and prove the scheme's full-level-three moduli
+characterization, then identify its complex points with the exact represented
+adelic quotient. Only after that proceed to algebraic Hecke maps,
+all-special-pair reciprocity, uniqueness, and the adjoint/target models. Do not
+edit the giant transfer module or move these conclusions behind caller fields.
 
 ## Current checkpoint (2026-09-01, source repair and Aristotle merge)
 

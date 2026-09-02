@@ -1,6 +1,6 @@
 # Project Status
 
-**Authoritative status, Revision 5.8, 2026-09-02.** Older reports are
+**Authoritative status, Revision 5.9, 2026-09-02.** Older reports are
 historical where they conflict with this file.
 
 ## Targets
@@ -231,8 +231,11 @@ closure, and its embedding clause is the proved full `GL2 = GSp2` point map.
   equality of the p-adic level with model integral points.
 - `ModelGeometryBoundary.genericShimuraVariety` can return an arbitrary scheme
   unrelated by its type to the group, datum, or level.
-- No actual scheme-level modular canonical model or nonconstant finite-etale
-  tower is constructed.
+- A fixed nonzero affine level-three scheme, a smooth universal elliptic
+  Weierstrass family, and two distinct universal three-division sections are
+  now constructed. Their full-level-three moduli characterization, exact
+  complex adelic uniformization, canonical-model laws, and the nonconstant
+  finite-etale tower are not yet proved.
 - The represented period equation is not yet known to have nonzero
   discriminant.  Therefore it has not yet produced an actual
   `ComplexEllipticModel` or a descended `j` map.
@@ -287,14 +290,17 @@ indices now use `H_p K^p(3)` with `Nat.Coprime 3 p`, compact-openness, and the
 proved all-conjugates rational torsion condition.
 
 The highest-leverage edge is now Gate 3D/3E at the exact certified
-`principalComplexIndex` for `H_p K^p(3)`: construct the algebraic modular canonical model, its complex
-uniformization, algebraic Hecke equivariance, reciprocity for every relevant
-special pair, and uniqueness up to unique isomorphism. The full-level `j`-line
-and period/Weierstrass development remain useful auxiliary mathematics, but
-their coarse level is not the base of the finite-etale production tower. The
-local Mathlib tree has no scheme-level fine modular curve or canonical-model
-existence theorem, so this edge requires an honest project construction or one
-narrowly indexed trusted classical import.
+`principalComplexIndex` for `H_p K^p(3)`: prove that the fixed scheme in
+`StandardModularFineLevelThreeScheme` represents the required full-level-three
+elliptic moduli problem and identify its complex points with the exact adelic
+quotient. Then prove algebraic Hecke equivariance, reciprocity for every
+relevant special pair, and uniqueness up to unique isomorphism. The full-level
+`j`-line and period/Weierstrass development remain useful auxiliary
+mathematics, but their coarse level is not the base of the finite-etale
+production tower. The local Mathlib tree has no scheme-level fine modular
+curve or canonical-model existence theorem, so the characterization requires
+an honest project proof or one narrowly indexed trusted classical import that
+identifies this fixed object.
 
 The first intrinsic Hecke prerequisite for Gate 3D is now proved.
 `ModularCurveHeckeCorrespondence` descends level inclusions and finite-adelic

@@ -72,6 +72,7 @@ TRANSFER_SOURCE_FILE="${VASIU_RUNNER_TRANSFER_SOURCE_FILE:-$ROOT_DIR/RequestProj
 CANONICAL_INDEX_SOURCE_FILE="${VASIU_RUNNER_CANONICAL_INDEX_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularCanonicalModelIndex.lean}"
 PRINCIPAL_LEVEL_SOURCE_FILE="${VASIU_RUNNER_PRINCIPAL_LEVEL_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularGL2PrincipalLevel.lean}"
 PRIME_TO_P_NEATNESS_SOURCE_FILE="${VASIU_RUNNER_PRIME_TO_P_NEATNESS_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularPrimeToPLevelNeatness.lean}"
+FINE_LEVEL_THREE_SCHEME_SOURCE_FILE="${VASIU_RUNNER_FINE_LEVEL_THREE_SCHEME_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/StandardModularFineLevelThreeScheme.lean}"
 LITERAL_SEMANTICS_SOURCE_FILE="${VASIU_RUNNER_LITERAL_SEMANTICS_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/ModularCurveLiteralSemantics.lean}"
 M1_PRODUCTION_SOURCE_FILE="${VASIU_RUNNER_M1_PRODUCTION_SOURCE_FILE:-$ROOT_DIR/RequestProject/Vasiu/M1Production.lean}"
 LAKE_GUARD_SCRIPT="$ROOT_DIR/scripts/vasiu_runner_lake_guard.sh"
@@ -945,12 +946,53 @@ Repair the first missing exact source fact before canonical-model work.
 EOF
   fi
 
+  if [[ ! -r "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE" ]] || \
+      ! grep -Fq 'noncomputable def scheme : RationalScheme' \
+        "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE" || \
+      ! grep -Fq 'def universalCurve : WeierstrassCurve CoordinateRing' \
+        "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE" || \
+      ! grep -Fq 'theorem universalCurve_isElliptic' \
+        "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE" || \
+      ! grep -Fq 'theorem firstLevelPoint_psiThree' \
+        "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE" || \
+      ! grep -Fq 'theorem secondLevelPoint_psiThree' \
+        "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE" || \
+      ! grep -Fq 'theorem levelPoints_ne' \
+        "$FINE_LEVEL_THREE_SCHEME_SOURCE_FILE"; then
+    if ((has_issue == 0)); then
+      printf '%s\n\n' '## Source-derived audit guard' >> "$output_file"
+    fi
+    has_issue=1
+    cat >> "$output_file" <<'EOF'
+MANDATORY FIXED-SCHEME PREREQUISITE REPAIR:
+The live sources no longer exhibit the fixed nonzero affine level-three
+scheme, its elliptic universal family, and the two distinct universal
+three-division sections proved in
+`StandardModularFineLevelThreeScheme`. Restore or repair that focused
+mathematics before attempting the canonical-model characterization. Do not
+replace it by `ModelGeometryBoundary.genericShimuraVariety` or a caller field.
+EOF
+  else
+    cat >> "$output_file" <<'EOF'
+## Source-derived completed prerequisite
+
+The live `StandardModularFineLevelThreeScheme` already constructs the fixed
+nonzero affine level-three scheme, its elliptic universal family, and two
+distinct sections on `Psi_3`. Reuse this object; do not reconstruct another
+arbitrary scheme. Gate 3E remains open: the next theorem must prove fibrewise
+exact order and the torsion-basis/universal-property characterization, then
+the exact complex adelic uniformization, Hecke equivariance, reciprocity, and
+uniqueness.
+EOF
+  fi
+
   if ((has_issue)); then
     cat >> "$output_file" <<'EOF'
 
-This generated guard is source-pattern driven. It disappears automatically
-once the offending live-source patterns are repaired. Until then it overrides
-any roadmap sentence claiming the corresponding source-faithful gate is closed.
+The mandatory repair paragraphs above are source-pattern driven and disappear
+automatically once the offending live-source patterns are repaired. Until
+then they override any roadmap sentence claiming the corresponding
+source-faithful gate is closed.
 EOF
   fi
 }
