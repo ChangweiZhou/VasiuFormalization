@@ -1,5 +1,126 @@
 # Persistent Task State
 
+- **Mathematical progress (2026-09-02 affine-scheme universal-property
+  continuation):** transported the checked coordinate-ring classification
+  contravariantly through the full faithfulness of affine spectrum.  For
+  every rational `CommRing` in the fixed universe, morphisms from its affine
+  spectrum into the underlying scheme of the already constructed
+  `StandardModularFineLevelThreeScheme.scheme` are now equivalent to the
+  concrete admissible normalized level-three parameter pairs.
+- **Exact theorem/frontier:**
+  `affineSchemeHomEquivAdmissibleParameters` passes in
+  `StandardModularFineLevelThreeUniversalProperty`; its helper
+  `specHomEquivCoordinateRingHom` proves the exact contravariant affine
+  spectrum/ring-hom correspondence.  No production caller premise has
+  disappeared yet: this is the nearest checked prerequisite for the fixed
+  scheme's universal-property characterization at
+  `StandardModularCanonicalModel.principalComplexIndex p hp`, and Gate 3E
+  remains open.
+- **Failed approaches worth retaining:** `Functor.mapFullyFaithful` is not the
+  Mathlib API in this checkout; use `Scheme.Spec.preimage` together with
+  `Scheme.Spec.map_preimage` and `Scheme.Spec.preimage_map`.  Because the
+  fixed rational scheme is universe zero, the affine test ring must be in
+  `Type`, not an unrestricted `Type*`.  The initial downstream probe also
+  exposed a stale universal-property `.olean`.
+- **Verification level:** `/private/tmp/StandardModularFineLevelThreeUniversalPropertyProbe.lean`
+  and focused production `lake env lean
+  RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean`
+  pass.  One justified focused named build refreshed the stale imported
+  `.olean`; no repository-wide build, audit subsystem, regression suite,
+  completion marker, or user-needed marker was used.
+- **Exact next mathematical action:** upgrade the affine equivalence to
+  morphisms over `Spec ℚ` into the fixed rational scheme, then identify its
+  `AdmissibleParameters` with normalized Weierstrass elliptic families whose
+  two already proved exact-order sections form the full level-three basis.
+  Use that equivalence to state and prove the fixed object's exact universal
+  property at `principalComplexIndex p hp` before beginning the algebraic
+  complex adelic uniformization.
+
+- **Mathematical progress (2026-09-02 affine universal-property
+  continuation):** added the concrete coordinate-ring uniqueness theorem
+  `coordinateRing_ringHom_ext` for the already fixed
+  `StandardModularFineLevelThreeScheme.scheme`.  It proves that any two maps
+  from the localized level-three coordinate ring into a commutative ring are
+  equal as soon as they agree on the actual universal parameters `b` and `c`.
+  The proof descends successively through the localization, the defining
+  quotient, and the two-variable polynomial presentation.
+- **Exact theorem/frontier:**
+  `StandardModularFineLevelThreeUniversalProperty.coordinateRing_ringHom_ext`
+  passes in production.  No production caller premise disappeared in this
+  cycle.  This is the exact nearest-prerequisite theorem supplying uniqueness
+  of the classifying affine morphism in the fixed scheme's full-level-three
+  moduli characterization; existence of that morphism from normalized
+  full-level-three Weierstrass data remains open before the checked fibrewise
+  basis theorem `levelThreeTorsionHom_surjective` can be consumed by the full
+  characterization.
+- **Failed approaches worth remembering:** applying
+  `MvPolynomial.ringHom_ext` as though it only requested the two variables
+  made `fin_cases` target the rational coefficient type.  Its rational-
+  constant goal also does not close by a bare `simp` through the quotient and
+  localization composites.  First prove equality of the two composite ring
+  homomorphisms from `ℚ` by `Subsingleton.elim`, then use the variable goals
+  for `b` and `c`.
+- **Verification level:** the mirrored
+  `/private/tmp/FineLevelThreeUniversalPropertyProbe.lean` passes, and focused
+  production `lake env lean
+  RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean`
+  passes.  No named build, broad build, audit subsystem, regression suite,
+  completion marker, commit, or network operation was used.
+- **Exact next mathematical action:** prove the existence half of the same
+  affine presentation: from elements `bR cR` satisfying
+  `bR ^ 3 = (bR + cR) ^ 3` and invertibility of the image of
+  `denominatorBase`, construct a ring homomorphism
+  `CoordinateRing →+* R` sending `b` to `bR` and `c` to `cR`, and pair it
+  with `coordinateRing_ringHom_ext` as the actual coordinate-ring universal
+  property.  Then obtain these normalized parameters from an arbitrary full
+  level-three elliptic family and consume
+  `levelThreeTorsionHom_surjective` at the production
+  `principalComplexIndex p hp (three ...)`.
+
+## Previous complete checkpoint (2026-09-02, fibrewise level-three basis)
+
+- **Mathematical progress (2026-09-02 autonomous continuation):** encoded
+  every point of the actual subgroup `threeTorsionInFiber f` by either the
+  identity or its genuine `(x,y)` coordinates, with `x` in the specialized
+  `Ψ₃` root finset and `y` in the corresponding quadratic fibre root
+  finset.  The encoding is injective, so the earlier four-root and two-root
+  bounds give `Nat.card (threeTorsionInFiber f) ≤ 9`.  Combining that upper
+  bound with `levelThreeTorsionHom_injective` proves that the fixed pair of
+  universal sections spans all fibrewise three-torsion.
+- **Exact theorem/frontier:**
+  `threeTorsionCoordinateCode`,
+  `threeTorsionCoordinateCode_injective`,
+  `threeTorsionInFiber_natCard_le_nine`, and
+  `levelThreeTorsionHom_surjective` now pass in
+  `StandardModularFineLevelThreeExactOrder`.  No pre-existing production
+  caller premise disappeared; the exact nearest-prerequisite theorem
+  `levelThreeTorsionHom_surjective` is now checked and, together with the
+  existing injectivity theorem, supplies the full fibrewise torsion-basis
+  input for the fixed scheme's level-three moduli characterization.
+- **Failed approaches worth retaining:** the first probe import exposed a
+  stale focused `.olean`, so the named exact-order module was refreshed once.
+  Rewriting `Polynomial.mem_roots` does not directly match membership in
+  `roots.toFinset`; pass through `Multiset.mem_toFinset`.  Equality of the
+  dependent coordinate `Sigma` produces a heterogeneous equality in the
+  `y`-fibre, resolved by eliminating the `x` equality and then the resulting
+  `HEq`.
+- **Verification level:** mirrored
+  `/private/tmp/ThreeTorsionCardProbe.lean` and focused production
+  `lake env lean
+  RequestProject/Vasiu/StandardModularFineLevelThreeExactOrder.lean` pass.
+  One focused named build refreshed the stale exact-order `.olean`; no broad
+  build, audit subsystem, regression suite, completion marker, user-needed
+  marker, commit, or network action was used.
+- **Exact next mathematical action:** formulate and prove the exact
+  full-level-three moduli universal property for the already fixed
+  `StandardModularFineLevelThreeScheme.scheme`, consuming
+  `levelThreeTorsionHom_surjective` (with the existing injectivity and exact
+  order results) as its fibrewise basis proof.  The object must occur at
+  `StandardModularCanonicalModel.principalComplexIndex p hp (three ...)`;
+  after that characterization, prove its exact algebraic complex adelic
+  uniformization, Hecke equivariance, special-pair reciprocity, and uniqueness
+  up to unique isomorphism.
+
 **Updated:** 2026-09-02
 
 **Authoritative roadmap:** Revision 5.9.
@@ -10,6 +131,31 @@ The detached runner remains stopped. This cycle did not start a supervisor,
 worker, `caffeinate`, Lake daemon, or scheduled task.
 
 Mathematical progress:
+
+- Current-cycle consolidation (2026-09-02): proved the nearest affine
+  universal-property prerequisite in
+  `StandardModularFineLevelThreeUniversalProperty`.  The definitions
+  `parameterEval`, `affineParameterEval`, and `coordinateRingMap` evaluate an
+  admissible pair in a rational target ring, descend through
+  `B^3 = (B+C)^3`, and extend across the localization from the actual
+  denominator-unit hypothesis.  The computation lemmas
+  `coordinateRingMap_b` and `coordinateRingMap_c`, together with the existing
+  `coordinateRing_ringHom_ext`, give
+  `existsUnique_coordinateRingMap`: an admissible normalized pair determines
+  a unique map from the fixed coordinate ring.  No production caller premise
+  disappeared yet; this focused theorem is the exact nearest prerequisite for
+  the fixed scheme's universal-property characterization at
+  `principalComplexIndex p hp`.  Failed probe approaches worth retaining:
+  the target needs an explicit `Algebra ℚ R` instance, the generic
+  `IsLocalization.lift_eq` rewrite does not match `Away.lift`, and the two
+  image equations must be paired before constructing the `∃!` witness.
+  Verification: the mirrored `/private/tmp` probe and focused
+  `lake env lean RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean`
+  both pass; `git diff --check` passes.  Exact next mathematical action: prove
+  the converse (every coordinate-ring map yields a relation-satisfying pair
+  with unit denominator), package the resulting equivalence with admissible
+  pairs, and use it to identify normalized full-level-three Weierstrass data
+  with morphisms to this fixed scheme at the production index.
 
 - Closed the Gate 3B dependent-carrier defect. The transfer carrier now stores
   `targetIntegralModel_isUnramifiedAtP : targetIntegralModel.IsUnramified`, and
@@ -4821,286 +4967,17 @@ hidden behind `GoodEmbeddingBoundary` and the Corollary 5.8.6 constructor in
 and the proved perfect lattice, then prototype removal of the three Gate 3C
 caller parameters in a small probe before editing `M1Production`.
 
-## Gate 3C closure checkpoint (2026-08-31)
+## Gate 3E fixed affine universal-property checkpoint (2026-09-02)
 
-Latest cycle consolidation (2026-09-01):
+Mathematical progress: Proved that arbitrary `CoordinateRing` maps yield normalized admissible parameter pairs and packaged the resulting bijection.
 
-- Mathematical progress: added
-  `StandardModularCanonicalModel.rationalHodgeDomain`, proving that the actual
-  represented `GL₂(ℚ)` conjugation preserves the modular Hodge conjugacy class
-  and satisfies the action laws, and constructed
-  `StandardModularCanonicalModel.principalComplexIndex p hp c`.  The latter is
-  the exact dependent canonical-model index containing the represented modular
-  group, actual principal congruence level `K(c)` with `c.1 >= 3`, cover datum,
-  rational reflex prime, and represented Hodge domain.
-- Exact theorem/frontier: `rationalHodgeDomain` and `principalComplexIndex`
-  pass a focused production Lean check.  No production caller premise has yet
-  disappeared; this is the nearest checked prerequisite for instantiating
-  `CanonicalModelAlgebraicUniformization` and the existing all-special-pair and
-  Hecke certificates at one honest modular principal level.  Gate 3D remains
-  open at that algebraic-uniformization construction.
-- Failed approaches worth remembering: the principal subgroup itself has type
-  `Subgroup`, so the dependent index needs the explicit
-  `FiniteAdelicLevel` package `⟨generalLinearTwoFiniteAdelePrincipalLevel c.1⟩`.
-  A chosen `J : HodgeDomain` is a point, not the required Hodge domain; package
-  the entire conjugacy class with its rational conjugation action.  Qualify the
-  literal cover datum and `basePrime` through `ModularCurveLiteralSemantics`.
-- Verification level: the mirrored `/private/tmp` probe and focused production
-  `lake env lean RequestProject/Vasiu/StandardModularCanonicalModelIndex.lean`
-  both pass.  No named build, broad build, audit subsystem, regression suite,
-  marker, commit, or network action was used.
-- Exact next mathematical action: construct the algebraic complex
-  uniformization at `principalComplexIndex p hp c`, bridging the existing
-  modular rational-scheme uniformization to the exact
-  `GenericShimuraVariety` complex points.  Then consume it in the indexed Hecke
-  and all-special-pair reciprocity certificates before asserting uniqueness.
+Exact current theorem/frontier: `coordinateRingHomEquivAdmissibleParameters` in `RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean` passes focused Lean; no production caller premise disappeared, and it feeds the fixed-scheme universal-property identification. Gate 3E remains open.
 
-Mathematical progress:
+Failed approaches worth remembering: Initial `simpa [map_pow, map_add]` hit a typeclass timeout. Quotient/MvPolynomial extensionality needed coefficient-map uniqueness via `Subsingleton.elim` plus explicit `convert`; generator unfolding needed `b`/`bBase`/`bPolynomial` and the analogous `c` definitions. The initial probe import lacked the module `.olean`.
 
-- defined `RepresentedClosureModel.HasReductiveGL2GeometricFibres` and
-  `GoodLatticeSourceContext.HasReductiveGL2RepresentedClosure`; these quantify
-  over the actual extension-contraction closure after every algebraically
-  closed field extension and require smoothness, connectedness, and
-  triviality of every smooth connected functorially normal unipotent closed
-  subgroup in an actual faithful `GL2` coordinate realization;
-- constructed the fixed `StandardModularGoodEmbedding.rankTwoBoundary` and
-  proved its reductivity clause from
-  `exactClosure_hasReductiveGeometricFibres` at the exact modular context;
-- proved `standardRankTwoCorollary586`.  From any represented closure model,
-  its source-points equivalence, generic-embedding isomorphism, ambient
-  similitude equivalence, and compatibility square force the stored
-  symplectic embedding to be bijective.  The modular good-lattice proof
-  supplies this represented closure plus the already proved perfect lattice;
-- removed arbitrary `E`, caller `reductiveZariskiClosureAtP`, and caller
-  `corollary586` from both `M1Production.modularTransferData` and
-  `M1Production.modularHonestM1Witness`.  The fixed boundary and both the
-  Corollary and Gate 3B reductivity theorems are supplied internally;
-- constructed the exact real-base-change coordinate equivalence for the
-  represented toric target `GL2 x G_m`, transported its Deligne morphism, and
-  proved the typed Hodge squares for the actual target-to-cover and
-  target-to-adjoint maps;
-- replaced every `HEq` branch in `ModularCurveLiteralSemantics.MapsDatum` by
-  `HodgeMapRealization`, which carries source and target real coordinate
-  equivalences, an actual real morphism, its Deligne-morphism equation, and a
-  pointwise proof that it is the base change of the rational map;
-- proved `hodgeUnitsToRealTorus_imaginary` at every special Hodge point.  The
-  multiplicative lift of the arbitrary-`J` Hodge action to its exact
-  represented real centralizer sends the Deligne imaginary unit to
-  `hodgeTorusPoint J hJ`, through the actual closed-subgroup inclusion and the
-  represented identity `hodgeMatrix J i = J`;
-- proved `hodgeAlgebraHom_I`, constructed the universal conjugated invertible
-  matrix `hodgeUniversalRealGL2 J` over the actual Deligne-torus coordinate
-  ring, and proved `hodgeUniversalRealGL2_apply` at every exact matrix entry;
-- constructed `hodgeUniversalAmbientPullback J`, the resulting algebra-hom
-  pullback from direct real `GL2` coordinates to Deligne-torus coordinates,
-  with its checked entry equation.  This is the concrete coordinate map that
-  must next be upgraded to a bialgebra/Hopf morphism before factoring through
-  the exact real centralizer torus;
-- proved `rankTwoAlternatingForm_basis_similitude_map`: for an arbitrary based
-  rank-two module and every commutative-ring homomorphism, the exact
-  alternating-form similitude identity and its determinant multiplier commute
-  with coefficient transport.  The internally constructed
-  `RankTwoSection51RepresentedCertificate` now consumes this theorem through
-  `freeModuleSimilitudeIdentityIsRingHomNatural`;
-- defined `rankTwoBasisMatrix` and proved
-  `rankTwoBasisMatrix_map_similitude`: after every commutative-ring map, the
-  scalar-extended coordinate matrix of an arbitrary based rank-two
-  endomorphism satisfies the exact standard alternating-form similitude law
-  on all vectors over the target ring.  This is the first checked
-  functor-of-points prerequisite beyond source-vector coefficient naturality;
-- constructed `rankTwoBasisMatrixMappedGL2Point`, packaging the base-changed
-  arbitrary-basis matrix as an actual target-ring `GL2` point, and proved
-  `rankTwoBasisMatrixMappedGL2Point_pointsMapAlg`: for every localized algebra
-  map, its image under the represented ambient's `AffineGroupHopf.Points.mapAlg`
-  is exactly the represented point of the mapped matrix.  The proof uses the
-  coordinate-ring extensionality theorem on every matrix entry, so this is an
-  equality of represented points rather than only an equality of matrices;
-- defined `rankTwoSection51FreeModuleTensorStabilizerSubgroup` with the exact
-  identity-tensor stabilizer as carrier and proved its group laws, then
-  constructed
-  `rankTwoSection51FreeModuleTensorStabilizerMulEquivSimilitudes`.  The
-  `RankTwoSection51RepresentedCertificate` now consumes this actual
-  multiplicative equivalence through a `Nonempty (Stabilizer ≃* GSp₂)` field;
-  its former objectwise `∃!`-preimage field has disappeared.
+Verification level: The temporary probe and `lake env lean RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean` pass. One focused named build refreshed exactly that module after the missing-`.olean` failure. No broad build, audit, regression, marker, or commit was used.
 
-Mathematical progress (2026-09-01 continuation cycle): defined
-`rankTwoSection51FreeModuleTensorStabilizerRepresentedPoint` from the genuine
-arbitrary-lattice stabilizer--similitude equivalence and proved both its exact
-underlying-automorphism compatibility and algebra-map naturality.  This is the
-first checked represented-point construction on the active Gate 3C dependency
-path, rather than another objectwise preimage statement.
-
-Exact current theorem/frontier: the source-faithfulness repair still has Gate
-3C open.  The newly checked theorem
-`rankTwoSection51FreeModuleTensorStabilizerRepresentedHom_apply` identifies the
-represented multiplicative hom on every arbitrary-lattice stabilizer element
-with the previously constructed natural basis-matrix represented point.  Its
-proof uses the exact `LinearMap.toMatrix_mulVec_repr` coordinate identity and
-the live represented-points equivalence, so the multiplicative and natural
-constructions are now joined rather than merely parallel.  No production
-caller premise disappeared: surjectivity and packaging as the represented
-`MulEquiv`, followed by integral schematic-closure identification and
-reductive geometric fibres, remain open before
-`RankTwoSection51RepresentedCertificate` can stop using the fixed standard
-closure theorem.
-
-Failed approaches worth remembering from this continuation: a direct broad
-`simp` could not identify the basis `equivFun` coercion with `repr`, nor the
-hand-defined `rankTwoBasisMatrix` with `LinearMap.toMatrix`; rewriting the
-generic `MulEquiv.apply_symm_apply` also missed the syntactically dependent
-composition.  The successful proof pins down the matrix equality entrywise,
-uses `toMatrix_mulVec_repr`, and applies the concrete represented equivalence's
-`apply_symm_apply` equality by congruence.  Do not repeat the broad-unfolding
-route.
-
-Verification level for this continuation: focused production
-`lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean` passes
-after the compatibility theorem.  The required probe mirror was created and
-copied to `/private/tmp`, but its trial namespace did not match the live
-`VasiuICM.StandardModularGoodEmbedding` namespace, so verification proceeded
-on the authoritative production source; no named build was used.  No broad
-build, audit subsystem, regression suite, marker, commit, network operation,
-or roadmap transition was used.
-
-Exact next mathematical action: package the checked injectivity and
-surjectivity of `rankTwoSection51FreeModuleTensorStabilizerRepresentedHom` as
-the represented `MulEquiv`, and use the existing apply theorem to verify its
-agreement with
-`rankTwoSection51FreeModuleTensorStabilizerRepresentedPoint`.  This is the
-immediate prerequisite for identifying the genuine integral schematic
-closure, proving reductive geometric fibres, and consuming the universal
-result in `RankTwoSection51RepresentedCertificate`.
-
-Failed approaches worth remembering from this cycle: the first probe imported
-a stale named `.olean`, so all live frontier declarations appeared unknown;
-the permitted focused named build repaired it.  The declarations live in
-`VasiuICM.StandardModularGoodEmbedding`.  The first production insertion also
-landed between an existing docstring and its theorem, and the first certificate
-constructor lambda did not introduce explicit typeclass binders; both were
-fixed narrowly and should not be repeated.
-
-Verification level: the mirrored `/private/tmp` probe passes, the one permitted
-focused named build of `RequestProject.Vasiu.StandardModularGoodEmbedding`
-passes, and focused production
-`lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean` passes
-with the certificate consuming the new equivalence.  No broad build, retired
-audit subsystem, regression suite, marker, commit, or network operation ran.
-
-The exact next mathematical action is to lift the consumed multiplicative
-stabilizer/similitude equivalence and the represented-point naturality lemma to
-the represented affine
-group/Hopf equivalence, identify its genuine integral schematic closure,
-prove reductive geometric fibres, and replace the fixed-standard closure proof
-in the certificate.  Gate 3D remains paused behind this repair.
-
-Failed approaches worth remembering: applying the point equivalence and
-extending linear maps left the coordinate naturality opaque.  Extensionality
-of the coordinate algebra via `GeneralLinearCoordinate.algHom_ext_entry`,
-followed by `pointOfMatrix_entry`, exposes exactly the mapped matrix entries.
-The probe initially imported a stale `.olean`; the one permitted focused named
-build refreshed `StandardModularGoodEmbedding` before the final proof check.
-
-Verification level for this cycle:
-`/private/tmp/RankTwoMappedPointNaturalityProbe.lean`, the focused named build
-`lake build RequestProject.Vasiu.StandardModularGoodEmbedding`, and focused
-production `lake env lean RequestProject/Vasiu/StandardModularGoodEmbedding.lean`
-pass.  No broad build, audit subsystem, regression suite, marker,
-commit, or network operation was used.
-
-Failed approaches worth retaining: the initial base-change probe showed that
-the coordinate matrix definition must be `noncomputable` because basis
-evaluation has no executable code, and the matrix-vector Unicode notation was
-misparsed here; use explicit `Matrix.mulVec` and expose the bilinear-form
-application with `change` before `ring`.  A good-embedding predicate defined merely
-as the desired conclusion would be circular and was rejected.  The successful
-rank-two boundary instead uses an actual represented closure and an actual
-full-similitude point map.  The explicit toric target Hodge morphism is not
-definitionally typed over `group.baseChange R`; it must be transported through
-the tensor-product base-change bialgebra equivalence.  Broad simplification did
-not expose the projection diagram reliably; induction on tensor generators
-and explicit base-change formulas did.  For the imaginary-point comparison,
-base-change equivalences did not normalize through `.symm.toMonoidHom`
-definitionally; explicit `apply_symm_apply` equalities followed by the
-closed-subgroup inclusion reduced the proof to the represented matrix identity.
-For the universal conjugated matrix, coercions between `GL2`, matrices, and
-matrix nonsingular inverses were not definitionally transparent; the successful
-entry proof used `GeneralLinearGroup.coe_inv`, `map_inv`, explicit finite-sum
-reassociation, and the represented point equivalence.
-
-For the new certificate field, writing `∀ (R S : Type) [CommRing R] ...`
-changed implicit-instance binder order and prevented direct theorem
-assignment; matching the theorem's nested binder order
-`∀ (R : Type) [CommRing R] (S : Type) ...` resolves the mismatch.
-
-Verification level:
-
-- FOCUSED LEAN PASSES: `/private/tmp/RankTwoNaturalityProbe.lean` and
-  `RequestProject/Vasiu/StandardModularGoodEmbedding.lean` after the theorem
-  was consumed by `RankTwoSection51RepresentedCertificate`.
-
-- PROBE PASSES: complete fixed boundary, universal rank-two Corollary,
-  no-caller-argument transfer construction, toric real-base-change comparison,
-  both Hodge squares, and the typed `MapsDatum` producers;
-- PRODUCTION SOURCE CHECK PASSES: `StandardModularGoodEmbedding`,
-  `ModularCurveToricTargetHodgeCompatibility`,
-  `ModularCurveLiteralSemantics`, `M1Production`, and the new exact
-  imaginary-point theorem in `ModularCurveSpecialPointCentralizer`; the
-  2026-09-01 continuation probe and focused production check of
-  `ModularCurveSpecialPointCentralizer.lean` also pass with
-  `hodgeUniversalAmbientPullback` and its exact entry formula;
-- MODULE BUILD / OLEAN REFRESH PASSES for
-  `StandardModularGoodEmbedding`,
-  `ModularCurveToricTargetHodgeCompatibility`,
-  `ModularCurveLiteralSemantics`, and the final focused `M1Production`
-  checkpoint; the resulting `M1Production.olean` is newer than its source;
-- no repository-wide build, retired audit gate/report, completion marker, or
-  user-needed marker was used.
-
-Mathematical progress (2026-09-01 continuation): in addition to
-`hodgeUniversalAmbientPullback_counit_entry` and
-`comul_scalar_mul_inclusion_mul_scalar`, proved
-`hodgeConjugator_inv_mul_apply` and
-`hodgeConjugator_tensor_contraction`.  The latter moves the two conjugator
-scalars across the balanced tensor product and contracts their exact middle
-finite sum to the Kronecker-delta tensor at the production `Fin 2` indices.
-
-Exact theorem/frontier: `hodgeConjugator_tensor_contraction` passes in
-`ModularCurveSpecialPointCentralizer`.  No production caller premise
-disappeared; together with `comul_scalar_mul_inclusion_mul_scalar`, it is now
-the nearest checked tensor-level prerequisite for the full finite-sum
-comultiplication law of `hodgeUniversalAmbientPullback`, which remains open.
-
-Failed approaches worth retaining: treating quotient `Coalgebra.comul`
-directly as `Bialgebra.comulAlgHom` is not definitionally valid for the live
-quotient instance.  Rewriting `map_mul` under `TensorProduct.map` also asks for
-a nonexistent multiplicative structure on that linear map.  Lift through the
-Hopf quotient first, prove the ambient `GeneralLinearCoordinate.comulAlgHom`
-identity separately, then rewrite it before applying the quotient tensor map.
-For the counit calculation, retain the earlier explicit
-`HopfIdeal.counitQuot_mk` and `Matrix.GeneralLinearGroup.coe_inv` route.
-Expanding all `Fin 2` tensor sums and invoking `match_scalars` did expose the
-right weighted inverse-matrix equations, but repeated scalar normalization
-timed out even after hoisting common work; do not repeat that brute-force
-endpoint.  Reassociate the five finite sums so that the middle level index is
-innermost, then rewrite its balanced-tensor summand directly with
-`hodgeConjugator_tensor_contraction`; no tensor-basis matching is needed.
-
-Verification level: focused production
-`lake env lean RequestProject/Vasiu/ModularCurveSpecialPointCentralizer.lean`
-passes after the new contraction theorem.  One focused named build was used
-only after the probe import exposed a stale `.olean`; no broad build, audit
-subsystem, regression suite, marker, commit, or network operation was used.
-
-Exact next mathematical action: prove comultiplication compatibility for
-`hodgeUniversalAmbientPullback` on every ambient `GL₂` entry generator,
-expanding with `comul_scalar_mul_inclusion_mul_scalar`, distributing the two
-tensor factors over their finite sums, reassociating to the middle level
-index, and closing that sum with `hodgeConjugator_tensor_contraction`.  Then
-extend the counit/comultiplication generator laws to the full coordinate
-algebra, package the represented Deligne-to-`GL₂` morphism, and factor it
-through `realTorus J hJ` with the exact imaginary-unit image from
-`hodgeUnitsToRealTorus_imaginary`.
-
+Exact next mathematical action: Transport the ring-hom equivalence contravariantly to morphisms into the fixed affine `scheme`, then identify admissible normalized Weierstrass/full-level-three families and prove the universal-property characterization at `StandardModularCanonicalModel.principalComplexIndex p hp`; do not move to uniformization first.
 ## Gate 3D intrinsic Hecke checkpoint (2026-09-01)
 
 Current-cycle consolidation:

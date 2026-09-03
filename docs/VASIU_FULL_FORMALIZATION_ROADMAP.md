@@ -606,15 +606,18 @@ classes of actual complex elliptic Weierstrass models.  The full-level
 analytic/adelic `j`-uniformization remains useful as a coarse canonical-model
 test, but it is not the bottom object of the production finite-etale tower.
 
-First prove that `StandardModularFineLevelThreeScheme.scheme`, with its two
-universal sections, represents the exact full-level-three elliptic-curve
-moduli problem used by the certified prime-to-`p` index. This includes proving
-that the sections give a basis of the geometric three-torsion, not merely that
-they are distinct roots of `Psi_3`. Then identify its complex points with the
-exact represented adelic quotient at `principalComplexIndex`. The resulting
-fixed model must carry algebraic Hecke equivariance, special-pair reciprocity,
-and uniqueness up to unique isomorphism. The current CM and point-set tower
-modules are supporting mathematics, not this scheme-level canonical model.
+The fibrewise basis prerequisite is now complete:
+`levelThreeTorsionHom_injective` and `levelThreeTorsionHom_surjective` identify
+the two universal sections with a basis of the actual subgroup annihilated by
+three over every field-valued point.  Next prove that
+`StandardModularFineLevelThreeScheme.scheme`, with this fixed universal family
+and basis, represents the exact full-level-three elliptic-curve moduli problem
+used by the certified prime-to-`p` index. Then identify its complex points with
+the exact represented adelic quotient at `principalComplexIndex`. The
+resulting fixed model must carry algebraic Hecke equivariance, special-pair
+reciprocity, and uniqueness up to unique isomorphism. The current CM and
+point-set tower modules are supporting mathematics, not this scheme-level
+canonical model.
 
 The normalized full-level quotient now has its exact stabilizer theorem:
 `StandardModularRationalHodgeStabilizer` identifies its rational relation with
@@ -821,14 +824,16 @@ Execute these dependencies in order:
    curve and two sections, represents the exact full-level-three moduli
    problem at
    `StandardModularCanonicalModel.principalComplexIndex p hp (three ...)`.
-   The nearest prerequisite is to prove fibrewise exact order three and the
-   basis property. Then prove the algebraic complex uniformization by the
-   exact represented adelic quotient, Hecke equivariance, reciprocity for
-   every `StandardModularCanonicalModel.specialPair`, and uniqueness up to
-   unique isomorphism. A narrowly indexed trusted classical theorem may
-   supply these characterization conclusions under the external-theorem
-   policy, but it must identify this fixed object rather than select an
-   arbitrary scheme.
+   The fibrewise exact-order and basis prerequisite is complete: the fixed
+   level homomorphism is injective and surjective onto the actual subgroup
+   annihilated by three.  Next prove the exact universal-property
+   characterization of this fixed scheme, then the algebraic complex
+   uniformization by the exact represented adelic quotient, Hecke
+   equivariance, reciprocity for every
+   `StandardModularCanonicalModel.specialPair`, and uniqueness up to unique
+   isomorphism. A narrowly indexed trusted classical theorem may supply these
+   characterization conclusions under the external-theorem policy, but it
+   must identify this fixed object rather than select an arbitrary scheme.
 2. Construct the corresponding adjoint and toric-target generic models and
    the finite maps between them at the exact fine levels already consumed by
    `M1Production`.
