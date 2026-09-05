@@ -986,10 +986,15 @@ docs/CANONICAL_MODEL_CONTRACT_REPAIR.md. Reuse the proved exact centralizer
 Hodge lift, identity/scalar exclusion, actual standard cocharacter coefficient
 field Q(i), represented complex torus splitting, standard represented pair,
 generic geometric-Frobenius convention adapter, and cocharacter descent to
-Q(i) in ModularCurveCMCocharacterDescent. Next prove the represented reflex
-norm; selectively port FLT's Artin theorem
-and prove the CM special-point Galois-action equation on the fixed model.
-The norm and Artin constructions alone do not prove that equation. Do not restore the
+Q(i) in ModularCurveCMCocharacterDescent. The ordered one-third-period points,
+full three-torsion basis, and fixed-scheme coordinate-ring map with curve and
+both section equations are proved in StandardModularMarkedPeriodComparison.
+Reuse periodThreeTorsionEquiv and markedPeriodClassifyingMap_spec.
+Next descend through the exact principal-level quotient without discarding
+the finite-adelic marking. General CM arithmetic is not a prerequisite for
+this geometric bridge. Port Artin only at an identified arithmetic consumer;
+the donor presupposes an abelian extension, not a constructed modular-point field.
+The norm and Artin constructions alone do not prove the CM Galois equation. Do not restore the
 retired contract or count its removal as a proved canonical-model theorem.
 Reuse existing exact-order, coordinate-moduli and FLT period-order results;
 do not mistake them for intrinsic elliptic-family or geometric kernel

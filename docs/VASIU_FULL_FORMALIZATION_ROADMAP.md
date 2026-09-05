@@ -1,8 +1,9 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.11, checkpoint updated 2026-09-05.** The audit of `4e159af` supersedes
-the former special-pair completion claim. The immediate task is contract
-repair, not proving the invalid reciprocity interface. See
+**Revision 5.12, checkpoint updated 2026-09-05.** The audit of `4e159af` supersedes
+the former special-pair completion claim. The marked period-to-level-three
+point construction is proved; the immediate task is its exact principal-level
+adelic descent, not a general CM arithmetic port. See
 `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md` for the remaining declarations,
 source conventions, and verification scope. The four original milestones
 and frozen Milestone 3/4 substeps are unchanged.
@@ -23,10 +24,14 @@ subgroup identification. The actual rational CM subgroup now has an explicit
 rank-two complex split-torus bialgebra isomorphism and a positive represented
 special-pair producer. The generic arithmetic-to-geometric reciprocity
 convention adapter and descent of the actual cocharacter to the exact CM
-torus over Q(i) are proved. The next edge is its represented reflex norm and a
-minimized standalone port and specialization of
-FLT's finite-abelian idelic Artin theorem, consuming that inversion adapter. The donor
-top-level closure is 328 Lean-4.33 modules and is not yet ported. None of these supporting results removes a
+torus over Q(i) are proved. `StandardModularMarkedPeriodComparison` now connects
+the additive uniformization to the fixed marked level-three classifier: it
+proves the full three-torsion basis and constructs a rational algebra map
+with curve and both section equations. Exact marked adelic descent is next. Reflex norm,
+Artin specialization, and the actual CM Galois equation remain separate later
+obligations. The donor Artin closure is 328 Lean-4.33 modules and is not yet
+ported; its theorem presupposes an abelian extension rather than constructing
+the modular-point field or proving its Galois action. None of these supporting results removes a
 modular Va3 source field. The
 project now also constructs a fixed nonzero affine level-three scheme, a
 smooth universal Weierstrass family, and two distinct universal
@@ -827,24 +832,40 @@ proof.
 
 Execute these dependencies in order:
 
-1. Finish the canonical-contract mathematics described in
-   `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. Reuse the proved Hodge lift,
-   standard complex torus splitting, represented pair, coefficient field Q(i),
-   generic geometric-Frobenius convention adapter, and cocharacter descent to
-   Q(i) in `ModularCurveCMCocharacterDescent`. Construct its represented reflex norm, selectively port the finite
-   Artin theorem, and prove the special-point Galois-action equation on the
-   fixed model. The last equation does not follow just by composing maps.
-   Before connectedness or intrinsic-family work, consult the source-checked
-   candidates in `docs/FLT_REUSE_LEDGER.md`; the coordinate normal-form package
-   does not itself supply the intrinsic family comparison.
-2. Prove that the already constructed fixed object
+1. Reuse the completed `StandardModularMarkedPeriodComparison` bridge.
+   `periodThreeTorsionEquiv` constructs `(ZMod 3 × ZMod 3) ≃+ E_J(ℂ)[3]`
+   from the stored ordered periods. `markedPeriodClassifyingMap` constructs
+   `CoordinateRing →ₐ[ℚ] ℂ`; `markedPeriodClassifyingMap_spec` proves the
+   variable-change curve equation and both ordered section equations. No CM
+   assumption or classifying-map oracle is used. This closes the bounded
+   point-construction ticket, not the canonical-model gate.
+2. Reuse `StandardModularResidualPeriodMarking`: the map now accepts every
+   residual basis in `GL₂(ZMod 3)`, with curve and both section equations.
+   The column-vector action, composition, and integer-lift formula are proved.
+   The actual Hodge change of periods transforms `(m,n)` to `(dm-bn,an-cm)`;
+   `integral_thirdPeriodArgument` and `integral_thirdPeriodPoint` prove this
+   scaling formula, not yet a curve-level isomorphism. Next prove the actual
+   variable-change compatibility of uniformization with that scaling and
+   both marked points. Descend that construction through the exact `H_p K^p(3)` quotient, retaining
+   the finite-adelic marking (for example through `X × GL₂(ZMod 3)`). Prove
+   forward/inverse round trips by marked classification and lattice rigidity;
+   full-level reduction that forgets the marking is insufficient. Then prove
+   the remaining geometric/family and level compatibilities for these maps.
+   Preserve the proved CM constructions, but do not make general CM arithmetic
+   a prerequisite for this complex-point bridge. Before an Artin port, identify
+   its exact finite extension, abelianity proof, stabilizer, and consumer.
+   Reflex norm plus Artin map does not prove the actual CM Galois equation.
+   A correct unfilled arithmetic specification is allowed; a supplied
+   certificate is not a construction. Consult `docs/FLT_REUSE_LEDGER.md`
+   before intrinsic-family or connectedness work. Prove that the fixed object
    `StandardModularFineLevelThreeScheme.scheme`, with its universal elliptic
    curve and two sections, represents the exact full-level-three moduli
    problem at
    `StandardModularCanonicalModel.principalComplexIndex p hp (three ...)`.
    The fibrewise exact-order and basis prerequisite is complete: the fixed
    level homomorphism is injective and surjective onto the actual subgroup
-   annihilated by three.  Next prove the exact universal-property
+   annihilated by three, and the period curve is now explicitly marked.
+   Neither result identifies the intrinsic geometric kernel. Prove the exact universal-property
    characterization of this fixed scheme, then the algebraic complex
    uniformization by the exact represented adelic quotient, Hecke
    equivariance, reciprocity for every

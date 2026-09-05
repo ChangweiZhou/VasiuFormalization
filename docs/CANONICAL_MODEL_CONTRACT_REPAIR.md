@@ -205,13 +205,18 @@ the Artin map that will be passed to the adapter.
 
 ## Next Action
 
-Minimize and probe-port the FLT finite-abelian Artin theorem's dependency
-closure against Lean 4.28, starting below the 328-module top-level closure.
-At the consumer boundary, reuse the proved cocharacter descent to Q(i),
-construct its represented reflex norm, and specialize the finite-level Artin
-map. Explicitly invert FLT's arithmetic Frobenius for the geometric convention.
-Do not restore a caller-supplied reciprocity homomorphism, import the donor tree
-as an external dependency, or reopen closed GL2/PGL2 geometry.
+The bounded point-construction bridge is now proved in
+`StandardModularMarkedPeriodComparison`: both one-third-period points, the full
+three-torsion basis, and a coordinate-ring map with curve and marked-section
+equations. Reuse it and descend through the exact principal-level quotient retaining the adelic
+marking. This complex-point construction needs no CM assumption and does not
+close the canonical-model gate. Preserve the proved CM descent. At the later
+arithmetic consumer, construct the reflex norm, identify the required abelian
+extension, and select the Artin/CM donor theorems that prove the actual model's
+Galois equation. The Artin endpoint alone does not supply class-field existence
+or that equation. A correctly stated, explicitly unfilled specification is
+legitimate; assuming it is not mathematical progress. Do not restore the
+retired contract, import the donor checkout, or reopen closed GL2/PGL2 geometry.
 
 ## Focused Verification
 

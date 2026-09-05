@@ -141,10 +141,18 @@ These candidates were inspected, not imported or certified on 4.28.
 
 Cocharacter descent to Q(i) is now proved in the focused Vasiu module
 `ModularCurveCMCocharacterDescent`; it is project mathematics, not a donor port.
-The remaining dependency order is represented reflex norm, selective Artin
-port, and the special-point Galois-action theorem on the
-fixed model. Composing the norm with Artin data is not itself a proof of the
-last theorem. The connectedness and intrinsic-family tasks retain their
+The marked period-to-level-three consumer is now proved in
+`StandardModularMarkedPeriodComparison`: the copied uniformization produces
+the actual full three-torsion basis and feeds the fixed field classifier,
+yielding the coordinate-ring map with curve and both section equations.
+The next step retains that marking in the principal-level quotient. This
+point construction is not yet a quotient or intrinsic-family equivalence.
+Reflex norm, selective Artin port,
+and the actual special-point Galois-action theorem remain later arithmetic
+tasks. The donor Artin theorem presupposes a finite abelian extension; it does
+not construct the modular-point field or prove its action. Composing the norm
+with Artin data is not itself a proof of the last theorem. A substantial port
+needs an exact arithmetic consumer first. The connectedness and intrinsic-family tasks retain their
 separate geometric hypotheses. No numerical project-completion estimate is
 derived from this inspection; production counts remain 12/14 and 0/17.
 

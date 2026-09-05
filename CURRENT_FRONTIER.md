@@ -248,12 +248,22 @@ arithmetic-to-geometric reciprocity convention adapter is proved. The actual
 cocharacter now descends to the exact rational CM torus over Q(i), with equality
 of the complete complex rational-coordinate pullback proved in
 `CMCocharacterDescent.descendedCocharacter_complex` in the focused module
-`ModularCurveCMCocharacterDescent`. The next missing mathematics is the represented
-reflex norm, specialization of the finite-level Artin theorem, and the CM
-special-point Galois-action equation.
-The FLT donor proves the finite-abelian idelic theorem, but its 328-module
-Lean-4.33 closure must be minimized and ported to this standalone Lean-4.28
-tree. These steps still precede the marked adelic comparison.
+`ModularCurveCMCocharacterDescent`. The revised immediate edge is the ordered
+three-torsion marking on the period curve, followed by its actual coordinate-ring
+classifying map and exact principal-level adelic comparison. The first two
+are now proved in `StandardModularMarkedPeriodComparison`:
+`periodThreeTorsionEquiv` and `markedPeriodClassifyingMap_spec`. The latter
+identifies the curve and both specified ordered points under one variable
+change. `StandardModularResidualPeriodMarking` now extends the classifying
+map to every `GL₂(ZMod 3)` marking, proves the matrix composition and integral
+lift formulas, and identifies the actual integral Hodge transformation of
+one-third-period arguments by the adjugate matrix. Curve-level covariance of
+uniformization and then exact principal-level adelic descent remain open.
+The represented reflex norm, Artin specialization, and actual CM Galois-action
+equation remain separate later obligations, not prerequisites for that bridge.
+Before a standalone Artin port, identify the finite extension and its abelianity,
+and the theorem relating it to the modular-point field. The donor endpoint
+does not construct those inputs or prove the CM equation.
 
 Gates 3B and 3C and the fine-level migration are closed. The production
 boundary consumes the actual generic comorphism, its kernel, and contraction

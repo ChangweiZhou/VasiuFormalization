@@ -1,11 +1,12 @@
 # Project Status
 
-**Authoritative status, Revision 5.11, 2026-09-05.** Older reports are
+**Authoritative status, Revision 5.12, 2026-09-05.** Older reports are
 historical where they conflict with this file.
 
 The audit of `4e159af` found a specification defect in the canonical-model
-special-pair and reciprocity interfaces. Their repair is the immediate
-frontier; subgroup fixedness alone does not express a special pair. See
+special-pair and reciprocity interfaces. Remaining arithmetic repair is not
+a prerequisite for the marked complex-point construction; subgroup fixedness
+alone does not express a special pair. See
 `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. The exact centralizer Hodge lift and
 identity/scalar exclusion are now proved. The actual standard cocharacter's
 coefficient field is proved to be Q(i), with its Galois subgroup identified.
@@ -18,7 +19,15 @@ entire rational coordinate algebra. The represented reflex norm, specialization
 of the finite-level Artin theorem, and the CM Galois-action equation remain open. The
 donor FLT theorem is substantive but has a 328-module Lean-4.33 closure that
 is not yet ported.
-This checkpoint closes no M1 edge.
+`StandardModularMarkedPeriodComparison` now proves the full three-torsion basis
+of each represented period curve and constructs its point of the fixed
+level-three scheme, with the curve and both ordered section equations.
+`StandardModularResidualPeriodMarking` extends this to every residual
+`GL₂(ZMod 3)` basis, with a proved composition law and integer-lift formula.
+The integral Hodge period argument transforms by the adjugate coefficient
+matrix; that scaling identity is proved. Curve-level compatibility of this
+transformation is next, followed by exact principal-level adelic descent.
+This checkpoint closes no M1 production gate.
 The standalone FLT and coordinate-moduli proofs are retained. Their scope is
 additive point uniformization and coordinate-marked affine moduli, not yet an
 intrinsic elliptic-family comparison or identification of the geometric

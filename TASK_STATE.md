@@ -6064,3 +6064,113 @@ Verification level:
   the CM Galois-action equation is a further theorem, not a formal consequence
   of composing the two maps. The intrinsic-family and connectedness gaps
   retain the donor qualifications in the reuse ledger.
+
+## 2026-09-05 ordered marked-period bridge completed
+
+- **Ordering correction:** the feedback at checkpoint `0116dba` correctly
+  separates the geometric marked-period construction from CM arithmetic.
+  The roadmap and runner handoff now prioritize exact marked adelic descent.
+  The CM descent proofs are preserved. General reflex norms and an Artin port
+  are not prerequisites for the complex-point comparison. The donor Artin
+  endpoint presupposes a finite abelian extension and does not construct the
+  modular-point field or prove its CM Galois action.
+- **Mathematics:** new focused module
+  `RequestProject/Vasiu/StandardModularMarkedPeriodComparison.lean` defines
+  `thirdPeriodPoint J m n = u_J((m + n * period J)/3)` at the actual represented
+  period curve, for every Hodge J. `thirdPeriodPoint_eq_zero_iff` proves the
+  exact kernel condition `3 | m` and `3 | n`; `thirdPeriodPoint_spans` proves
+  every curve point killed by three occurs. `periodThreeTorsionEquiv` is the
+  resulting additive equivalence from `ZMod 3 × ZMod 3` to the actual subgroup
+  killed by three. `periodThreeTorsionMap_intCast` identifies its formula.
+- **Classifier consumed:** the two stored period points have exact order
+  three, are distinct and not negatives. `thirdPeriodPoints_affine` proves
+  they have affine coordinates with distinct x-values. The existing
+  `existsUnique_param_of_levelThreeBasis` is applied to these actual points
+  and the proved nonzero discriminant. `markedPeriodClassifyingMap J` is a
+  constructed `CoordinateRing →ₐ[ℚ] ℂ`; its `_spec` theorem identifies the
+  period curve with the universal fibre under one variable change, carrying
+  both specified points to the two universal sections. The choice selects
+  proved classifier output, not a caller-supplied map or source certificate.
+- **Verification:** complete `/private/tmp/MarkedPeriodThreeProbe.lean` PASSES.
+  Axiom prints for `periodThreeTorsionEquiv` and
+  `markedPeriodClassifyingMap_spec` contain only `propext`, `Classical.choice`,
+  and `Quot.sound`. PRODUCTION SOURCE CHECK PASSES for the new focused module.
+  No `.olean` refresh or downstream regression was needed or performed.
+  `bash -n scripts/run_vasiu_target_m.sh` and `git diff --check` pass. No runner
+  was started and no global build or audit was run.
+- **Failed approaches/API lessons:** unfold `ne_eq` before rewriting the
+  kernel iff inside disequalities. Unfold `Set.mem_setOf_eq` in subgroup
+  closure proofs; use `nsmul_add` and `neg_nsmul` for natural scalar actions,
+  not the order-theoretic `nsmul_neg`. Simplify the cast of an integer
+  difference before applying `sub_eq_zero` in ZMod. Point case analysis already
+  rewrites the target, so use `rfl` for the resulting coordinate equalities.
+  `paramHom` returns a ring homomorphism; `RingHom.toRatAlgHom` gives its
+  canonical rational algebra structure with unchanged underlying map.
+- **Exact current frontier:** the bounded marked complex-point ticket is
+  closed. This does not establish principal-level quotient descent, an
+  intrinsic-family identification, Hecke equivariance, CM reciprocity, or a
+  canonical-model gate. Inspection of `M1Production.modularHonestM1Witness`
+  still finds `sourceData`, `tower_nonconstant`, and `transfer_nontrivial` as
+  caller parameters. Counts remain 12/14 anti-vacuity and 0/17 Va3 fields;
+  M1 and Target M remain open. No completion or human-blocker marker.
+- **Exact next mathematical action:** extend the ordered marking by change
+  of basis in `GL₂(ZMod 3)` and prove the corresponding integral GL2 action
+  compatibility using the stored period conventions. Relate reduction modulo
+  three of the integral finite-adelic group to the exact assembled
+  `H_p K^p(3)` level in `StandardModularGL2PrimeToPPrincipalLevel`; retain the
+  residual basis during adelic normalization. Use this to descend the
+  constructed classifying map, then prove forward/inverse round trips at
+  `StandardModularCanonicalModel.principalComplexIndex p hp (three ...)`.
+  Do not reuse a full-level quotient argument that drops the marking, and do
+  not count the existing one-J point map as that quotient equivalence.
+
+## 2026-09-05 residual markings and integral period coefficients
+
+- **Mathematical progress:** new focused module
+  `RequestProject/Vasiu/StandardModularResidualPeriodMarking.lean` constructs
+  a full three-torsion basis and a fixed-scheme classifying map for every
+  `(J,g)` with `g : GL₂(ZMod 3)`. `residualPeriodClassifyingMap_spec` proves
+  the actual curve and both ordered-section equations. Exact order and
+  distinct x-coordinates are derived from the transported basis, not supplied
+  by a caller. This removes the restriction to the stored identity marking.
+- **Conventions proved:** `residualBasisChange_apply` uses column vectors;
+  `residualBasisChange_mul` and `residualPeriodPoint_mul` prove composition.
+  `residualPeriodPoint_integral` identifies reduction of an integral matrix
+  with its actual integer linear combinations of the stored periods.
+  `integral_thirdPeriodArgument` separately proves that the repository's
+  integral Hodge action by z = [[a,b],[c,d]] scales the transformed argument
+  by d-c*tau and changes coefficients to (d*m-b*n,a*n-c*m), i.e. the adjugate,
+  not z itself. `integral_thirdPeriodPoint` consumes that identity under the
+  actual uniformization. It does not identify that operation with an algebraic
+  curve isomorphism; that is the next theorem.
+- **Verification:** the previously checked `StandardModularMarkedPeriodComparison`
+  received a focused `.olean` refresh because the new leaf needs its import.
+  Complete `/private/tmp/ResidualMarkingProbe.lean` PASSES. The axiom print of
+  `residualPeriodClassifyingMap_spec` contains only `propext`,
+  `Classical.choice`, and `Quot.sound`. PRODUCTION SOURCE CHECK PASSES for
+  `StandardModularResidualPeriodMarking`. No `.olean` refresh for the new leaf,
+  downstream regression, whole-project build, audit harness, or runner launch.
+  `git diff --check` passes.
+- **Failed approaches worth retaining:** matrix-vector notation was not in
+  scope; explicit `Matrix.mulVec` resolves it without new infrastructure.
+  `LinearEquiv.finTwoArrow` and `GeneralLinearGroup.toLin` already supply the
+  invertible residual action; there is no need to hand-roll matrix inverses
+  or count finite points. `field_simp` uses the proved nonzero denominator
+  and `ring` finishes the period identity; extra fallback tactics were unused
+  and removed before the production check.
+- **Current frontier:** constructed map on Hodge points with residual bases,
+  not yet on the adelic double quotient. No M1 caller parameter disappeared.
+  Reinspection of `M1Production.modularHonestM1Witness` still finds
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial`.
+  Counts remain 12/14 anti-vacuity and 0/17 exact Va3 fields. No completion or
+  human-blocker marker was created.
+- **Exact next mathematical action:** prove uniformization's variable-change
+  covariance under the actual lattice scaling d-c*tau. Reuse
+  `scaled_periodLattice_mem_iff` and the existing homothety/Weierstrass
+  machinery; identify the curve and both one-third-period images under the
+  same algebraic change of variables. Combine this with the adjugate
+  coefficient formula and marked-classifier uniqueness to prove integral
+  equivariance of the residual classifying map. Then identify the residual
+  integral finite-adelic reduction kernel with the exact assembled
+  `H_p K^p(3)` level, and prove quotient descent and its inverse round trips.
+  Do not replace this with full-level j-invariance or discard the marking.
