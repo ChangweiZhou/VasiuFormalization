@@ -6,7 +6,9 @@ import RequestProject.Vasiu.StandardModularFineLevelThreeGroupScheme
 The fine level-three base carries the primitive cube root of unity
 `ζ = B / (B + C)` encoded by its defining relation `B³ = (B + C)³`; by
 `levelPairing_basis` this is exactly the value of the `μ₃`-pairing on the two
-universal level-three sections.
+ordered coordinate basis. This is the determinant pairing; the explicit
+Miller calculation in `StandardModularFineLevelThreeWeilPairing` gives its
+inverse on the ordered universal sections.
 
 Every complex point `f` of the fine level-three scheme therefore has a
 **cyclotomic component invariant** `complexComponent f = f ζ`, a primitive cube
@@ -20,10 +22,11 @@ root of unity in `ℂ`.  This module proves:
 * `exists_two_complexPoints_component_ne`: both values occur.
 
 So the complex points of the fixed fine level-three scheme fall into two
-nonempty classes according to the Weil-pairing value of the universal basis, and
+nonempty classes according to the determinant-pairing label of the basis, and
 the nontrivial element of `Gal(ℚ(ζ₃)/ℚ)`, realized on `ℂ`-points as complex
 conjugation, exchanges those two classes.  This is the exchange of the two
-geometric components by Galois.
+cyclotomic labels by Galois. Geometric connectedness of each class is not
+proved here.
 -/
 
 namespace VasiuICM
@@ -85,7 +88,7 @@ theorem complexComponent_conj_ne (f : CoordinateRing →+* ℂ) :
   exact complexComponent_im_ne_zero f him
 
 /-- **Complex conjugation squares the cyclotomic component**, i.e. exchanges the
-two primitive cube roots of unity attached to the two geometric components. -/
+two primitive cube roots of unity used as cyclotomic labels. -/
 theorem complexComponent_conj (f : CoordinateRing →+* ℂ) :
     complexComponent ((starRingEnd ℂ).comp f) = complexComponent f ^ 2 := by
   set z := complexComponent f with hz
@@ -107,7 +110,7 @@ theorem complexComponent_conj (f : CoordinateRing →+* ℂ) :
   rw [hzz]
   linear_combination hsum - hq
 
-/-- The two geometric components are both realized by complex points: there are
+/-- Both cyclotomic labels are realized by complex points: there are
 complex points of the fine level-three scheme with different cyclotomic
 components. -/
 theorem exists_two_complexPoints_component_ne :

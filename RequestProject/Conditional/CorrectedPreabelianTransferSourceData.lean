@@ -1420,86 +1420,10 @@ theorem CanonicalModelAlgebraicUniformization.bijective
     Function.Bijective C.uniformization.equiv :=
   C.uniformization.equiv.bijective
 
-/-- A represented special pair at an exact canonical-model index.  The pair
-contains an actual rational torus embedded in the indexed group and an actual
-point of the indexed Hodge domain fixed by every rational point of that
-torus.  Thus neither the ambient group nor the special Hodge point can be
-chosen independently of the `CanonicalModelComplexIndex`. -/
-structure CanonicalModelSpecialPair (I : CanonicalModelComplexIndex S) where
-  torus : AffineGroupHopf.{0, v} ℚ
-  embedding : AffineGroupHopf.Hom torus I.group
-  embedding_points_injective : ∀ (A : Type v) [CommRing A] [Algebra ℚ A],
-    Function.Injective (AffineGroupHopf.Hom.pointsMap (A := A) embedding)
-  hodgePoint : I.hodgeDomain.carrier
-  hodgePoint_fixed : ∀ t : torus.Points ℚ,
-    (AffineGroupHopf.Hom.pointsMap (A := ℚ) embedding t) • hodgePoint = hodgePoint
-
-/-- The point `[h,a]` of the represented adelic double quotient determined
-by a represented special pair and a finite-adelic coordinate `a`. -/
-noncomputable def CanonicalModelSpecialPair.quotientPoint
-    {I : CanonicalModelComplexIndex S} (P : CanonicalModelSpecialPair I)
-    (a : I.group.Points RationalFiniteAdeleRing) :
-    AdelicDoubleQuotient I.group I.hodgeDomain I.level :=
-  Quotient.mk _ (P.hodgePoint, a)
-
-/-- An embedded rational point of the special torus does not change the
-represented special point: it fixes the Hodge coordinate and its scalar
-extension is absorbed by the left `G(ℚ)`-quotient.  This is the quotient-level
-rational invariance needed for reflex reciprocity. -/
-theorem CanonicalModelSpecialPair.quotientPoint_rational_torus
-    {I : CanonicalModelComplexIndex S} (P : CanonicalModelSpecialPair I)
-    (t : P.torus.Points ℚ) (a : I.group.Points RationalFiniteAdeleRing) :
-    P.quotientPoint a =
-      P.quotientPoint
-        (rationalPointToFiniteAdele I.group
-          (AffineGroupHopf.Hom.pointsMap P.embedding t) * a) := by
-  apply Quotient.sound
-  refine ⟨AffineGroupHopf.Hom.pointsMap P.embedding t, 1, ?_, ?_⟩
-  · exact (P.hodgePoint_fixed t).symm
-  · simp
-
-/-- Reflex reciprocity for one represented special pair.  The reciprocity map
-lands in the finite-adelic points of the pair's actual torus; its image in the
-indexed ambient group therefore comes from `P.embedding`, rather than from a
-caller-selected action on the quotient.  The law compares that exact right
-translation with the algebraic Galois action transported from complex scheme
-points by the indexed uniformization. -/
-structure CanonicalModelSpecialPairReciprocity
-    (B : ModelGeometryBoundary S) (I : CanonicalModelComplexIndex S)
-    (C : CanonicalModelAlgebraicUniformization B I)
-    (P : CanonicalModelSpecialPair I) where
-  reflexReciprocity :
-    ComplexGaloisAtBasePoint C.uniformization.basePoint →*
-      P.torus.Points RationalFiniteAdeleRing
-  law : ∀ (σ : ComplexGaloisAtBasePoint C.uniformization.basePoint)
-      (a : I.group.Points RationalFiniteAdeleRing),
-    (C.uniformization.galoisAction).smul σ (P.quotientPoint a) =
-      P.quotientPoint
-        (a * AffineGroupHopf.Hom.pointsMap P.embedding (reflexReciprocity σ))
-
-/-- The all-special-pair reciprocity obligation at one exact complex index.
-It quantifies over every represented special pair for the indexed group,
-datum, level, and Hodge domain; a single chosen CM point cannot discharge it. -/
-structure CanonicalModelAllSpecialPairReciprocity
-    (B : ModelGeometryBoundary S) (I : CanonicalModelComplexIndex S)
-    (C : CanonicalModelAlgebraicUniformization B I) where
-  atPair : (P : CanonicalModelSpecialPair I) →
-    CanonicalModelSpecialPairReciprocity B I C P
-
-/-- The canonical-model Galois action satisfies reflex reciprocity at every
-represented special pair and every finite-adelic coordinate. -/
-theorem CanonicalModelAllSpecialPairReciprocity.galois_specialPoint
-    {B : ModelGeometryBoundary S} {I : CanonicalModelComplexIndex S}
-    {C : CanonicalModelAlgebraicUniformization B I}
-    (R : CanonicalModelAllSpecialPairReciprocity B I C)
-    (P : CanonicalModelSpecialPair I)
-    (σ : ComplexGaloisAtBasePoint C.uniformization.basePoint)
-    (a : I.group.Points RationalFiniteAdeleRing) :
-    (C.uniformization.galoisAction).smul σ (P.quotientPoint a) =
-      P.quotientPoint
-        (a * AffineGroupHopf.Hom.pointsMap P.embedding
-          ((R.atPair P).reflexReciprocity σ)) :=
-  (R.atPair P).law σ a
+/- The former special-pair/reciprocity declarations were retired after the
+4e159af audit: subgroup fixedness does not express Hodge factorization.
+The valid fixed-point lemmas live in CanonicalModelSubgroupFixedPoint;
+the invalid old contract is reproduced only in a focused regression. -/
 
 /-- Represented finite-level Hecke equivariance for an exact canonical-model
 index.  Right translation by `g` on the finite-adelic coordinate changes the

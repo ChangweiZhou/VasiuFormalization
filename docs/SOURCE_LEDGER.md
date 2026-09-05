@@ -1,3 +1,16 @@
+> **2026-09-05 CONTRACT CHECKPOINT.** The `4e159af` audit invalidates the old
+> special-pair/reciprocity specification. Subgroup fixedness is not Hodge
+> factorization; a supplied surjective homomorphism is not a proved Artin map.
+> See `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md` and the current frontier. The
+> actual centralizer Hodge lift and identity/scalar exclusions are now proved.
+> The actual standard cocharacter's coefficient field is proved to be Q(i),
+> with finite dimensionality and its explicit Galois fixing subgroup. The
+> standard represented torus splitting and positive represented-pair producer
+> are proved. Cocharacter descent, reflex norm, and the finite-level Artin
+> adapter remain open; these are not supplied assumptions disguised as producers. The
+> valid FLT ports and coordinate-moduli results are retained at their stated
+> narrow types. No modular Va3 source field was produced by their integration.
+
 > **STATUS ROLLBACK.**  The headline verdicts in this document are withdrawn.
 > `PROJECT_STATUS.md` is authoritative.  Every Moonen-facing endpoint in this
 > repository is classified **blueprint**: it specifies what must be supplied to
@@ -2681,29 +2694,31 @@ Final classifications:
   and forms the exact topological quotient
   `T(𝔸_f)/closure(T(ℚ))`. Automorphisms fixing `i` are an actual subgroup of
   the existing `Aut_ℚ(ℂ)` carrier.
-- **Narrow B_SRC input.** `Va3Section27StandardCMReciprocity` retains the
-  global-Artin reciprocity homomorphism from that fixed Galois subgroup to the
-  fixed actual quotient, together with its class-field-theoretic
-  surjectivity. It contains no selected torus, finite-adelic target, scheme,
-  canonical model, integral model, normalization, pro-etale assertion, or
-  transfer conclusion. A finite-adelic representative is chosen internally
-  from the quotient, and `SatisfiesStandardCMReciprocity` states the later
-  scheme-side equation separately.
-- **A/B/C classification and status.** The quotient construction and
-  commutativity proof are Rule **C** internal mathematics. The Artin map is
-  Rule **B**, an exact actual-object-indexed classical input cited by Va3
-  §2.7. `caller_modular_canonical_model_geometry` is advanced but not retired:
+- **Retired source claim.** The former
+  `Va3Section27StandardCMReciprocity` supplied-map interface, its representative
+  choice, its scheme-side predicate, and its isomorphism transport theorem are
+  deleted. Surjectivity alone did not identify its map with global Artin
+  reciprocity or a reflex norm. The interface must not be restored under a new
+  name.
+- **A/B/C classification and status.** The quotient construction,
+  commutativity proof, arbitrary-coordinate point, and left/right Hecke square
+  are Rule **C** internal mathematics. The donor FLT repository proves the
+  finite-abelian idelic Artin theorem, but its 328-module Lean-4.33 closure is
+  not yet a checked standalone port to this Lean-4.28 repository. It is no
+  longer classified as a caller-supplied source map. The standalone
+  `FLT.geometricReciprocity` adapter already proves the mandatory convention
+  inversion and preserves both kernel and surjectivity; it assumes no Artin
+  existence theorem.
+  `caller_modular_canonical_model_geometry` is advanced but not retired:
   the equation is presently for the standard CM pair, while Va3 §2.8 requires
   every special pair and the production level-index adapter remains open.
-- **Transport and verification.** After the focused
-  `ModularCurveSpecialPoints.olean` refresh,
-  `lake env lean RequestProject/Vasiu/ModularCurveCMReciprocity.lean` passes.
-  `SatisfiesStandardCMReciprocity.of_iso` proves that the actual standard-pair
-  equation is preserved by every isomorphism of rational schemes over
-  `Spec ℚ`. This is semantically prior to uniqueness of a canonical model;
-  it does not promote the standard pair to the all-special-pairs condition of
-  Va3 §2.8. No broad build, audit-root build, global report, R6/R7 regression,
-  or retired semantic harness ran.
+- **Verification.** After the focused `ModularCurveSpecialPoints.olean`
+  refresh, `lake env lean
+  RequestProject/Vasiu/ModularCurveCMReciprocity.lean` passes. The surviving
+  theorem is the coordinate-level left-reciprocity/right-Hecke associativity
+  square; it neither assumes nor constructs the Artin/reflex-norm map. No broad
+  build, audit-root build, global report, R6/R7 regression, or retired semantic
+  harness ran.
 
 ## Revision 5 hostile-audit reconciliation (2026-08-27)
 

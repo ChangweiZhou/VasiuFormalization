@@ -1,5 +1,12 @@
 # Fine level-three scheme: normalization, classifying map, functor of points
 
+> Historical donor report, not certification of the current checkout. The
+> commands and hashes below describe the author's earlier snapshot; named
+> audit files may not be present here. Current status is in PROJECT_STATUS.md
+> and CURRENT_FRONTIER.md. Coordinate-marked representability and a transported
+> Hopf structure do not yet identify the intrinsic geometric elliptic-family
+> functor or its `[3]` kernel. Do not rerun the historical broad build.
+
 ## Provenance
 
 * Starting commit (`git rev-parse HEAD` before any edit): `a12977579eccc9e57a3ef1605afb77755e45ac18`.

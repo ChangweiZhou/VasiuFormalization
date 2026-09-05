@@ -1,18 +1,37 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.9, updated 2026-09-02.** This revision incorporates the
+**Revision 5.11, checkpoint updated 2026-09-05.** The audit of `4e159af` supersedes
+the former special-pair completion claim. The immediate task is contract
+repair, not proving the invalid reciprocity interface. See
+`docs/CANONICAL_MODEL_CONTRACT_REPAIR.md` for the remaining declarations,
+source conventions, and verification scope. The four original milestones
+and frozen Milestone 3/4 substeps are unchanged.
+
+The preceding revision incorporated the
 consolidated hostile audit of commit `c72b2c2` and the resulting repairs. Gate
 3B now carries genuine unramifiedness at the exact dependent target, Gate 3C
 routes the actual based alternating module through `GSp₂ ≅ GL₂`, and the
 production path now uses the compact-open prime-to-`p` level `H_p K^p(3)` with
 `Nat.Coprime 3 p` and a proved all-conjugates rational torsion-freeness
-certificate. Every represented special Hodge point now also produces an exact
-`CanonicalModelSpecialPair` at this index, with torus-fixedness proved from
-the commutative centralizer rather than supplied as a source field. The
+certificate. Every represented special Hodge point also produces a subgroup
+fixed-point witness, with fixedness proved from the commutative centralizer.
+The separate `ModularCurveSpecialPointHodgeFactorization` now proves the
+exact Hodge lift at every special J, and `ModularCurveHodgeNonScalar` rules
+out identity/scalar-image factorizations. The actual standard cocharacter's
+minimal Laurent coefficient field is proved to be Q(i), with explicit Galois
+subgroup identification. The actual rational CM subgroup now has an explicit
+rank-two complex split-torus bialgebra isomorphism and a positive represented
+special-pair producer. The generic arithmetic-to-geometric reciprocity
+convention adapter and descent of the actual cocharacter to the exact CM
+torus over Q(i) are proved. The next edge is its represented reflex norm and a
+minimized standalone port and specialization of
+FLT's finite-abelian idelic Artin theorem, consuming that inversion adapter. The donor
+top-level closure is 328 Lean-4.33 modules and is not yet ported. None of these supporting results removes a
+modular Va3 source field. The
 project now also constructs a fixed nonzero affine level-three scheme, a
 smooth universal Weierstrass family, and two distinct universal
-three-division sections. The active frontier is the honest moduli
-characterization and exact adelic uniformization of that fixed scheme; none
+three-division sections. After contract repair, the frontier is the intrinsic
+moduli comparison and exact adelic uniformization of that fixed scheme; none
 of the remaining canonical-model laws are inferred from the construction
 alone. Audit documents are evidence, not executable instructions.
 
@@ -570,15 +589,15 @@ coordinate-algebra maps, and `hodgeUniversalHom J` consumes them in an
 `AffineGroupHopf.Hom DeligneTorus.affineGroup DeligneTorus.ambientGroup` for
 every represented Hodge domain `J`.  Thus the arbitrary-special-point
 Deligne-torus-to-direct-real-`GL₂` morphism is no longer only a point-map
-calculation. `StandardModularCanonicalModelSpecialPairs.specialPair` now
-packages every arbitrary represented special Hodge point into the exact
-`CanonicalModelSpecialPair` at `principalComplexIndex`: the embedding is the
+calculation. The modular centralizer fixed-point construction
+packages every represented special Hodge point at
+`principalComplexIndex`: the embedding is the
 actual closed centralizer inclusion, its point maps are injective over every
 commutative algebra, and rational torus points fix the Hodge point because
 both scalar-extended points lie in the same commutative centralizer. This
-removes a project-side existence/fixedness premise from the eventual
-all-special-pair reciprocity theorem, but does not prove that reciprocity law
-or construct the canonical scheme. The new
+proves a fixed-point lemma only. It does not establish a source-faithful
+special pair, remove a reciprocity premise, or construct a canonical scheme.
+The new
 `HeckeCompatibleModelTower` takes its model, uniformization, and Hecke maps as
 fields; it is an interface prerequisite and does not close this gate.
 
@@ -808,7 +827,17 @@ proof.
 
 Execute these dependencies in order:
 
-1. Prove that the already constructed fixed object
+1. Finish the canonical-contract mathematics described in
+   `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. Reuse the proved Hodge lift,
+   standard complex torus splitting, represented pair, coefficient field Q(i),
+   generic geometric-Frobenius convention adapter, and cocharacter descent to
+   Q(i) in `ModularCurveCMCocharacterDescent`. Construct its represented reflex norm, selectively port the finite
+   Artin theorem, and prove the special-point Galois-action equation on the
+   fixed model. The last equation does not follow just by composing maps.
+   Before connectedness or intrinsic-family work, consult the source-checked
+   candidates in `docs/FLT_REUSE_LEDGER.md`; the coordinate normal-form package
+   does not itself supply the intrinsic family comparison.
+2. Prove that the already constructed fixed object
    `StandardModularFineLevelThreeScheme.scheme`, with its universal elliptic
    curve and two sections, represents the exact full-level-three moduli
    problem at
@@ -819,18 +848,18 @@ Execute these dependencies in order:
    characterization of this fixed scheme, then the algebraic complex
    uniformization by the exact represented adelic quotient, Hecke
    equivariance, reciprocity for every
-   `StandardModularCanonicalModel.specialPair`, and uniqueness up to unique
+   genuine represented special pair, and uniqueness up to unique
    isomorphism. A narrowly indexed trusted classical theorem may supply these
    characterization conclusions under the external-theorem policy, but it
    must identify this fixed object rather than select an arbitrary scheme.
-2. Construct the corresponding adjoint and toric-target generic models and
+3. Construct the corresponding adjoint and toric-target generic models and
    the finite maps between them at the exact fine levels already consumed by
    `M1Production`.
-3. Replace the modular uses of
+4. Replace the modular uses of
    `ModelGeometryBoundary.genericShimuraVariety` with those fixed objects and
    verify that changing the arbitrary boundary can no longer alter the M1
    generic schemes.
-4. Continue to Stage 4: construct the base integral model, cover
+5. Continue to Stage 4: construct the base integral model, cover
    normalization, pro-etale map, cover ICM theorem, and nonconstant finite-etale
    tower at the same certified levels.
 

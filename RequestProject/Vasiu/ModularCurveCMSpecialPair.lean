@@ -12,8 +12,10 @@ base-changes that closed subgroup to `ℝ`, proves that the ambient general-line
 base-change equivalence carries its defining Hopf ideal to the defining ideal
 of the represented Deligne torus, and factors the modular Hodge morphism
 through the resulting real quotient.  The factor is proved to be an actual
-represented-group isomorphism, so the construction supplies the special-pair
-object required before the Va3 §2.7 reciprocity input.
+represented-group isomorphism. This is genuine standard-CM Hodge
+factorization. Together with `ModularCurveCMTorusSplitting`, it supplies the
+standard positive producer for the repaired represented-special-pair type.
+No Artin map is constructed here.
 -/
 
 namespace VasiuICM.ModularCurveCMSpecialPair

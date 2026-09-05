@@ -1,5 +1,11 @@
 # Fine level-three moduli: Zariski descent, sheaf property, non-reduced bases
 
+> Historical donor report, not certification of the current checkout. Its
+> hashes and verification commands refer to the earlier snapshot below.
+> Current scope: descent of the project-defined coordinate-marked functor,
+> not yet descent/representability of intrinsic elliptic families on schemes.
+> PROJECT_STATUS.md and CURRENT_FRONTIER.md control current progress claims.
+
 This report records exactly what was added in this increment, what was verified,
 and — equally important — what was **not** achieved.  Documentation and file
 names are not evidence; every claim below corresponds to a named Lean theorem

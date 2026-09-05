@@ -1,11 +1,20 @@
 import RequestProject.Vasiu.StandardModularCanonicalModelIndex
+import RequestProject.Conditional.CanonicalModelSubgroupFixedPoint
 import RequestProject.Vasiu.ModularCurveSpecialPointTorus
+import RequestProject.Vasiu.ModularCurveCMTorusSplitting
 
 /-!
-# Special pairs at the exact modular canonical-model index
+# Represented special pairs and centralizer fixed points
+
+The standard CM point is a certified represented special pair: its rational
+closed subgroup has an explicit rank-two complex splitting and the actual
+Hodge morphism factors through its real base change.  For arbitrary represented
+special Hodge points, the file separately retains the weaker centralizer
+fixed-point construction; it is not promoted to a special pair without a
+torus-splitting proof.
 
 Every represented modular special Hodge point determines its actual rational
-centralizer torus inside `GL₂/ℚ`.  This module packages that construction at
+centralizer subgroup inside `GL₂/ℚ`. This module packages that construction at
 the prime-to-`p` principal-level canonical-model index and proves that all
 rational points of the torus fix the selected Hodge point.
 
@@ -20,13 +29,26 @@ namespace StandardModularCanonicalModel
 
 open ModularCurveShimura
 
-/-- The exact canonical-model special pair attached to an arbitrary
-represented modular special Hodge point. -/
-noncomputable def specialPair
+/-- The standard modular CM point is an honest represented special pair.
+
+Its rational torus is the matrix-shape closed subgroup, its complex fibre is
+the split rank-two torus by explicit Hopf coordinates, and the actual modular
+Hodge morphism factors through its real scalar extension. -/
+noncomputable def standardCMRepresentedSpecialPair :
+    RepresentedSpecialPair ModularCurveShimura.rationalGroup
+      DeligneTorus.affineGroup ModularCurveShimura.h where
+  closedSubgroup := ComplexMultiplicationTorus.closedSubgroup ℚ
+  rank := 2
+  complexSplitting := CMDirectTorusSplit.rationalTorusComplexSplitting
+  hodgeFactor := ModularCurveCMSpecialPair.hToRealTorus
+  hodgeFactorization := ModularCurveCMSpecialPair.inclusion_comp_hToRealTorus
+
+/-- The centralizer fixed-point witness at a represented modular special point. -/
+noncomputable def centralizerFixedPoint
     (p : ℕ) (hp : p.Prime) (c : ModularPrincipalLevelIndex p)
     (J : HodgeDomain) (hJ : IsSpecialHodgePoint J) :
-    CanonicalModelSpecialPair (principalComplexIndex p hp c) where
-  torus := ModularCurveSpecialCentralizer.rationalTorus J hJ
+    CanonicalModelSubgroupFixedPoint (principalComplexIndex p hp c) where
+  subgroup := ModularCurveSpecialCentralizer.rationalTorus J hJ
   embedding := ModularCurveSpecialCentralizer.rationalInclusion J hJ
   embedding_points_injective := by
     intro A _ _

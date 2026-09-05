@@ -1,6 +1,6 @@
 # FLT reuse ledger
 
-Date: 2026-09-04
+Initial port record: 2026-09-04. Supplemental source inspection: 2026-09-05.
 
 ## Source and policy
 
@@ -111,13 +111,42 @@ rediscovered without a toolchain change:
 | Henselian etale section lifting | strict-Henselian connected-component comparison | apply to the actual finite-etale local chart and prove uniqueness/component and normalization compatibility |
 | dense-open open-immersion criterion | Va3 component normalization comparison (`V`) | establish the exact local quasi-finiteness, separatedness, reducedness, normal stalks, and dense section for the constructed morphism |
 
-The R01 ordered-period adapter is complete.  The shortest immediate consumer
-action is to identify the two transported one-third-period points with the
+The R01 ordered-period adapter is complete. After the canonical-contract
+repair prerequisites, its next consumer action is to identify the two transported one-third-period points with the
 universal marked basis, compute the Weil-pairing/component convention, and use
 that result in the exact principal-level adelic classifying equivalence.  The
 affine Weil-restriction Hopf transport is the next independent source
 construction candidate.  R04 and R03 are retained for their later exact
 roadmap consumers.
+
+## Supplemental CM and moduli inspection (2026-09-05)
+
+The new GPT-6 suggestions were checked against actual donor definitions and
+proof bodies. They are candidate evidence, not completion certificates.
+
+| Candidate | Source-checked scope | Remaining Vasiu obligation |
+| --- | --- | --- |
+| Finite-abelian idelic Artin reciprocity | The previously inspected theorem constructs the map, norm/principal-ideles kernel, surjectivity, and arithmetic Frobenius formula. | Minimize and port the 328-module donor closure to 4.28, specialize to the exact CM levels, and prove compatibility between levels. The project already proves the generic geometric-convention inversion adapter. |
+| `GeometricallyConnected.of_comp_of_surjective` | The 17-line donor proof uses the surjective map between geometric pullbacks to transfer connectedness from the source. | Supply an actual surjective cover with geometrically connected composite. The donor imports `Mathlib.AlgebraicGeometry.Geometrically.Connected`, absent from the pinned 4.28 tree; its necessary API needs a selective backport. |
+| `GeometricallyConnected.descendsAlong_surjective` | This is descent after a surjective change of base, proved using residue-field points and pullback pasting. It is distinct from the preceding theorem about a surjective map of total spaces. | Construct a surjective base change and prove connectedness after that change. Neither theorem alone proves the Vasiu cyclotomic factors connected. The explicit punctured-line presentation remains a candidate geometric input. |
+| `RigidWeierstrassData.exists_levelModuliPackageAbs_surjective_of_represents_of_section` | The proof constructs a quotient representing coordinate data modulo variable changes from `hrep`, a normal-form predicate, naturality, and unique normal-form sections. Its representing algebra is a quotient of the supplied raw representing algebra. | This overlaps the already-proved Vasiu coordinate normalization and `moduliFunctorNatIso`. `RigidWeierstrassData` contains a curve over each algebra; it does not identify its quotient with proper smooth elliptic families over arbitrary schemes or with the geometric `[3]` kernel. An independent intrinsic comparison remains necessary. |
+
+The inspected donor files are
+`P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_of_comp_of_surjective.lean`,
+`P2M/Sol/S_AlgebraicGeometry_GeometricallyConnected_descendsAlong_surjective.lean`,
+`P2M/Sol/S_ModularCurve_RigidWeierstrassData_exists_levelModuliPackageAbs_surjective_of_represents_of_section.lean`,
+and the definitions `Def_ModularCurve_WeierstrassLevelModuliDatum`,
+`Def_ModularCurve_LevelModuliPackage`, and `Def_ModularCurve_LevelModuliPackageAbs`.
+These candidates were inspected, not imported or certified on 4.28.
+
+Cocharacter descent to Q(i) is now proved in the focused Vasiu module
+`ModularCurveCMCocharacterDescent`; it is project mathematics, not a donor port.
+The remaining dependency order is represented reflex norm, selective Artin
+port, and the special-point Galois-action theorem on the
+fixed model. Composing the norm with Artin data is not itself a proof of the
+last theorem. The connectedness and intrinsic-family tasks retain their
+separate geometric hypotheses. No numerical project-completion estimate is
+derived from this inspection; production counts remain 12/14 and 0/17.
 
 ## Verification record
 

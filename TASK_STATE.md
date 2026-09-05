@@ -1,5 +1,9 @@
 # Persistent Task State
 
+Current controlling checkpoint: **2026-09-05 represented Hodge and CM field repair** at
+the end of this file. It supersedes earlier special-pair and intrinsic
+group-scheme completion claims. The old entries below are historical.
+
 - **Mathematical progress (2026-09-02 affine-scheme universal-property
   continuation):** transported the checked coordinate-ring classification
   contravariantly through the full faithfulness of affine spectrum.  For
@@ -5717,3 +5721,346 @@ Verification level:
   the exact Weil-pairing/component convention.  Merge only once that complete
   marked analytic comparison passes, then use it in the represented
   principal-level adelic quotient equivalence.
+
+## 2026-09-04 audit contract containment
+
+- **Progress:** reviewed the Downloads audit of `4e159af` against live source
+  and Milne Definitions 12.5/12.8. Proved the old all-pairs reciprocity
+  certificate forces trivial Galois action on every adelic quotient point,
+  using the represented identity closed subgroup at each Hodge point. The
+  invalid definitions were removed from production and preserved only in
+  `Audit/CanonicalModelContractRegression`. The valid centralizer fixedness
+  result is retained under `CanonicalModelSubgroupFixedPoint` and
+  `StandardModularCanonicalModel.centralizerFixedPoint`, without special-pair
+  or reciprocity claims. This is containment, not a complete replacement.
+- **Orientation:** the explicit Miller expression at any algebraically
+  admissible auxiliary witness has the conjugate cyclotomic label and differs
+  from the ordered determinant label. A persistent regression consumes the
+  existing computation and Galois-component theorem, with an explicit proved
+  auxiliary witness. It does not identify an intrinsic relative Weil pairing.
+- **Exact frontier:** construct the Hopf-map factorization through
+  `ModularCurveSpecialCentralizer.realTorus J hJ` whose composition with
+  `realInclusion J hJ` equals `hodgeUniversalHom J` after the exact general
+  linear coordinate-base-change equivalence. The full expression is in
+  `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. The generic indexed Hodge domain
+  still lacks a represented Hodge morphism. A genuine torus identification,
+  special-pair producer, special reflex field, reflex norm and Artin
+  compatibility remain open. Do not restore fixedness as their replacement.
+- **Scope correction:** additive point uniformization is not a family or
+  analytic-space comparison. Coordinate-marked affine representability is
+  not yet the intrinsic elliptic-family moduli problem; the transported Hopf
+  group is not yet identified with the geometric `[3]` kernel. Cyclotomic
+  labels are not yet proved geometrically connected. README, status, frontier,
+  roadmap, source ledger, affected source comments and historical report
+  notices now make these distinctions. The runner's stale instruction was
+  corrected, but no runner was started.
+- **Production signature:** `M1Production.modularHonestM1Witness` still takes
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial`, over the
+  caller-provided geometry/models/tower. No caller premise was removed and
+  the counts remain 12/14 anti-vacuity clauses and 0/17 exact source fields.
+- **Failed approaches worth retaining:** the closed-subgroup injectivity
+  theorem already quantifies over the test algebra; do not eta-expand it
+  with an extra anonymous argument. To rewrite a trivial-subgroup point-map
+  equality in the old-law proof, first use `change` to expose the identical
+  `badPair.embedding` expression. Do not try to fix reciprocity by changing
+  only the multiplication side or adding an `IsTorus` field. The exact Hodge
+  lift statement needs explicit local coordinate `HopfAlgebra` instances
+  over Q and R; without them tensor-product coalgebra synthesis fails.
+- **Verification:** PROBE PASSES for the negative theorem and orientation
+  bridge. PRODUCTION SOURCE CHECK AND `.olean` REFRESH PASSES for
+  `CorrectedPreabelianTransferSourceData` (one certification),
+  `CanonicalModelSubgroupFixedPoint`, and the renamed modular fixed-point
+  producer. DOWNSTREAM FOCUSED REGRESSION PASSES for both persistent regression
+  files, including left-factor/right-Hecke associativity. Their axiom prints
+  contain only `propext`, `Classical.choice`, and `Quot.sound`. Other existing
+  Lean module edits are comments only. `bash -n` passes for the runner.
+  No M1 build, full project build, global audit, runner launch,
+  completion marker, or user-needed marker was used.
+  The Hodge-factorization obligation itself also type-checks in
+  `/private/tmp/HodgeFactorizationStatementProbe.lean`; this is statement
+  validation only, not a proof. Its reproducible source is in the repair note.
+- **Exact next mathematical action:** prove annihilation of the base-changed
+  centralizer ideal by the actual Hodge comorphism, descend through the
+  quotient, and consume that lift in a source-faithful represented special
+  pair with identity/scalar-subgroup negative tests and a genuine modular CM
+  producer. Then implement the pair reflex/norm/Artin specification before
+  resuming the marked principal-level comparison. Preserve all valid FLT
+  ports; do not re-prove the existing ordered-period swap.
+
+## 2026-09-05 represented Hodge and CM field repair
+
+- **Mathematical progress:** `ModularCurveSpecialPointHodgeFactorization`
+  constructs `hodgeToRealCentralizer J hJ` for every actual special Hodge
+  point. Its composition with `realInclusion J hJ` is the actual
+  `hodgeUniversalHom J` after the precise GL2 coordinate base-change
+  equivalence (`hodgeToRealCentralizer_comp`). The universal Hodge matrix is
+  a linear combination of 1 and J, so it commutes with the rational witness
+  over the universal Deligne coordinate algebra. The closed-subgroup point
+  property supplies the quotient lift, scalar extension supplies the real
+  lift, and surjectivity descends counit/comultiplication compatibility.
+  No Hodge-factorization field or new axiom was assumed.
+- **Negative theorem:** `ModularCurveHodgeNonScalar` recovers J by evaluating
+  the actual Hodge comorphism at the imaginary Deligne point. It proves
+  `no_hodgeFactor_through_scalar_image` and the specialization
+  `no_hodgeFactor_through_identitySubgroup`. Thus the audit's fixedness
+  counterexample cannot satisfy the genuine Hodge-factorization equation.
+  These are not yet tests of a completed general special-pair type.
+- **CM field theorem:** `ModularCurveCMSpecialReflexField` proves
+  `actualHodge_coefficients_minimal`: the Laurent coefficients of
+  `fromActualHodge` on the rational GL2 matrix generators generate exactly
+  `specialCocharacterField = IntermediateField.adjoin Q {Complex.I}`.
+  This field is finite over Q by the monic polynomial `X^2+1`, and is not Q.
+  `specialCocharacter_stabilizer` computes the stabilizer of the actual
+  Laurent matrix. `standardCMGaloisEquiv` identifies the legacy subgroup
+  with automorphisms of C over the embedded field, without changing its
+  action. No argument of the legacy reciprocity structure is used.
+- **Exact remaining frontier:** complex splitting of the actual standard
+  rational CM group, with conclusion
+  `Nonempty (((ModularCurveCMSpecialPair.rationalTorus).baseChange C).Coord
+    ≃ₐc[C] (splitTorus C 2).Coord)` (C means the complex field here).
+  The executable Unicode statement is in
+  `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. There is still no fully corrected
+  general indexed special-pair type with a genuine positive producer.
+  The generic Hodge index does not carry its represented morphism. After
+  splitting, use the exact Hodge lift to build that producer; then descend
+  the cocharacter to the proved Q(i) field, construct its reflex norm, and
+  state/construct the actual maximal-abelian Artin compatibility. Computing
+  coefficients is not cocharacter descent, norm construction or reciprocity.
+- **Source convention correction:** checked Va3 Section 2.7 in the local TeX
+  and Milne Section 11 equation (59). Both use geometric Frobenius for the
+  map entering the canonical-model law; Milne's preceding `rec` is arithmetic
+  but `art` is its inverse. The prior repair note's arithmetic instruction
+  was wrong and is corrected. Va3 Section 2.8 prints a right factor whereas
+  Milne (62) uses a left factor. The working quotient convention uses Milne's
+  left factor; the exact comparison with Va3 remains explicit work, not an
+  unproved claim that inversion changes multiplication sides.
+- **Failed approaches worth retaining:** a global `rw` of the universal
+  Deligne matrix also rewrites its scalar coefficients; use `conv_lhs`.
+  Supply the composite Q-algebra structure and scalar tower on the Deligne
+  coordinate algebra. `BialgHom` has no `.toAlgHom` field: use fully typed
+  coercions, and `ext` for equality. In tensor comultiplication rewrites use
+  the actual coerced linear maps, not syntactically different `.toLinearMap`
+  routes. Expose `Hom.pointsMap` before base-change naturality. Broad simp
+  with Laurent definitions can loop via `single_eq_C_mul_T`; use explicit
+  `rw`, typed Finsupp coefficient expressions and `split_ifs` instead.
+  Matrix `ext` can descend to coefficients prematurely; use `Matrix.ext`.
+  Use `div_left_inj'` over C, not the group-only `div_left_inj`.
+  Applying a term of opaque multiplicative-group `Coord` to an exponent
+  still fails after a mere Laurent type ascription; `(fun f : L => f n)`
+  supplies the elaborator with the coefficient-function type explicitly.
+- **Verification level:** PROBE PASSES for the complete Hodge-factorization,
+  non-scalar/identity-exclusion, and CM-field developments. PRODUCTION SOURCE
+  CHECK AND MODULE `.olean` REFRESH PASSES for all three new focused modules.
+  DOWNSTREAM FOCUSED REGRESSION PASSES for
+  `RequestProject/Audit/CanonicalModelContractRegression.lean`, including
+  the old-contract obstruction and all new transitive-axiom prints. Only
+  `propext`, `Classical.choice`, and `Quot.sound` appear. `git diff --check`
+  and runner `bash -n` pass. The existing pairing regression from the prior
+  checkpoint is unchanged. No large production re-certification, M1/full
+  build, global audit, or runner launch occurred in this checkpoint.
+  `CMTorusSplittingStatementProbe.lean` also passes: this checks the exact
+  remaining bialgebra-isomorphism statement, not an existence proof.
+- **Production signature inspected:** `M1Production.modularHonestM1Witness`
+  still consumes `sourceData`, `tower_nonconstant`, and
+  `transfer_nontrivial`, at caller-provided model/geometry/tower indices.
+  No exact Va3 field has been produced. Counts remain 12/14 anti-vacuity
+  clauses and 0/17 exact modular source fields. Repair and Target M remain
+  incomplete. No completion or user-needed marker is warranted.
+- **Exact next mathematical action:** in a small probe, split the complex
+  scalar extension of the standard shape torus. For its universal matrix
+  `[[a,-b],[b,a]]`, use `u=a+i*b`, `v=a-i*b`, inverse
+  `a=(u+v)/2`, `b=(u-v)/(2*i)`, and `u*v=det`. Extend both maps to the
+  Laurent algebras and prove their round trips and coalgebra compatibility.
+  Include the quotient/base-change comparison. Consume the resulting actual
+  bialgebra isomorphism and the proved Hodge factorization in the faithful
+  indexed pair; do not redo the Hodge lift or replace torus splitting with
+  commutativity, point-only equivalences, or a supplied conclusion.
+
+## 2026-09-05 full canonical-contract repair checkpoint
+
+- **Mathematical progress:** `ModularCurveCMTorusSplitting` now proves the
+  actual bialgebra isomorphism
+  `CMDirectTorusSplit.rationalTorusComplexSplitting` from the complex scalar
+  extension of the represented rational CM torus to `splitTorus C 2`. The
+  proof constructs the two eigen-coordinates `u = a + i*b` and
+  `v = a - i*b`, derives their invertibility from `u*v = det`, constructs the
+  Laurent-algebra maps in both directions, proves both inverse identities,
+  proves counit and comultiplication compatibility, and transports through
+  the rational-torus quotient/base-change comparison. This is an object-level
+  Hopf/bialgebra result, not a pointwise splitting.
+- **Closed repair edge HA-01 (standard pair):**
+  `RepresentedSpecialPair` now requires an actual closed subgroup, an actual
+  complex split-torus bialgebra isomorphism, an actual Hodge-factor map, and
+  its exact inclusion-composition equation.
+  `StandardModularCanonicalModel.standardCMRepresentedSpecialPair` combines
+  the proved rank-two splitting with `hToRealTorus` and
+  `inclusion_comp_hToRealTorus`. The identity/scalar-image rejection theorems
+  remain in the focused regression. The weaker arbitrary-J centralizer
+  fixed-point witness remains separately named and is not promoted without a
+  splitting proof.
+- **HA-02 contract correction:** `standardCMTowerPointAt` and
+  `standardCMPointAt` expose every finite-adelic coordinate. Right Hecke
+  translation remains on the right, and `leftReciprocity_rightHecke` proves
+  the exact associativity square for left multiplication. The former supplied
+  reciprocity structure, representative choice, scheme-side predicate, and
+  isomorphism transport theorem are deleted rather than quarantined under a
+  new name. No homomorphism is accepted until it is constructed from Artin
+  reciprocity and the reflex norm.
+- **Correction from FLT source inspection:** global Artin reciprocity is not
+  absent from the donor. The theorem
+  `NumberField.exists_idelicArtinMap_ker_eq_and_surjective_and_eq_finprod_artinFrob_of_isAdmissibleModulusOfDegree_finrank`
+  constructs an actual idelic Artin map for every finite abelian Galois
+  extension, proves its principal-ideles/norm kernel, surjectivity, and its
+  Frobenius product formula. Its solution constructs the map from the proved
+  ray-class Artin symbol and quotient/norm comparison; it does not assume the
+  desired map. `artinFrob` is definitionally `arithFrobAt`, so the Vasiu/Milne
+  geometric-Frobenius adapter must invert it explicitly.
+- **Convention adapter proved:**
+  `RequestProject.External.FLT.GeometricArtinAdapter` defines pointwise
+  inversion `geometricReciprocity` for homomorphisms into a commutative group
+  and proves preservation of kernel and surjectivity. It also proves that an
+  arithmetic Frobenius value is sent to its geometric inverse. This is the
+  exact convention bridge needed by the eventual FLT specialization and does
+  not assume existence of an Artin map.
+- **Port feasibility result:** the exact non-Mathlib import closure of that
+  donor theorem is 328 FLT modules: 61 `Definitions`, 133 `Theorems`, and 134
+  generated `P2M` proof modules, totaling about 94,120 lines. The donor uses
+  Lean 4.33.1/mathlib `db584cd...`; this project uses Lean/mathlib 4.28.0.
+  Wholesale copying is not a checked standalone port and would amount to an
+  uncontrolled toolchain migration. The theorem is nevertheless a genuine
+  source-proved route and must be minimized before global class field theory
+  is treated as an external boundary.
+- **Failed approaches worth retaining:** the first production point formula
+  guessed a nonexistent exported `standardSpecialHodgePoint`; the existing
+  tower definition stores the subtype inline, and using that exact term makes
+  the unit-coordinate comparison definitional. A downstream regression cannot
+  see a new declaration through a stale importing `.olean`; refresh the exact
+  changed module once. Do not copy the FLT top-level theorem wrapper alone: it
+  delegates to a generated solution and its substantive ray-class/norm-index
+  closure. Do not copy all 328 files without proving Lean-4.28 compatibility.
+- **Verification:** PROBE PASSES for the complete torus splitting.
+  PRODUCTION SOURCE CHECK PASSES for
+  `ModularCurveCMTorusSplitting`, `ModularCurveCMReciprocity`, and
+  `StandardModularCanonicalModelSpecialPairs`. MODULE BUILD / `.olean`
+  REFRESH PASSES for all three. DOWNSTREAM FOCUSED REGRESSION PASSES for
+  `RequestProject/Audit/CanonicalModelContractRegression.lean`; the new
+  splitting, positive pair, and left/right square print only `propext`,
+  `Classical.choice`, and `Quot.sound`. `git diff --check` and runner
+  `bash -n` pass. PROBE PASSES and PRODUCTION SOURCE CHECK PASSES for the
+  standalone `GeometricArtinAdapter`; it imports no donor source tree. No
+  repository-wide build, M1 build, global audit, or runner launch occurred.
+- **Production signature:** `M1Production.modularHonestM1Witness` still takes
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial`. Counts remain
+  12/14 anti-vacuity clauses and 0/17 exact modular Va3 source fields. This
+  repair does not close Gate 3D/3E, M1, or Target M.
+- **Exact next mathematical action:** first descend the actual standard Hodge
+  cocharacter through the represented CM torus to the proved field Q(i) and
+  construct its represented reflex norm. In a separate small port probe,
+  minimize the FLT Artin theorem below its 328-module top-level closure against
+  Lean 4.28, beginning with its ray-class Artin-symbol and norm-index boundary.
+  Specialize to the finite abelian extensions cut out by the actual principal
+  levels, invert arithmetic Frobenius to geometric Frobenius explicitly, and
+  wire the resulting finite-level reciprocity theorem into the canonical-model
+  equation. Do not reintroduce a caller-supplied homomorphism or make the donor
+  repository a runtime dependency.
+
+## 2026-09-05 supplemental FLT feedback and descent probe
+
+- **Source inspection:** verified the actual donor proof bodies for geometric
+  connectedness under a surjective map of total spaces and descent after a
+  surjective base change. These are different statements. Both need actual
+  geometric input; the donor's `Geometrically.Connected` Mathlib module is
+  absent from the pinned 4.28 tree. No connectedness theorem was imported or
+  applied to a Vasiu component in this checkpoint.
+- **Moduli scope correction:** inspected `RigidWeierstrassData`,
+  `LevelModuliDatum`, `LevelModuliPackageAbs`, and the normal-form producer's
+  full proof. It constructs coordinate-quotient representability from raw
+  representability and unique natural normal forms. It does not construct the
+  comparison with intrinsic elliptic families or their geometric `[3]`
+  kernels. Its scope overlaps the existing coordinate-moduli theorem.
+- **Reciprocity gap retained:** the represented reflex norm and the finite
+  Artin map do not by themselves prove the special-point Galois-action law on
+  the independent modular scheme. That CM theorem remains explicit. The
+  feedback's numerical completion estimate is not adopted.
+- **Descent probe:** `/private/tmp/CMCocharacterDescentProbe.lean` contains a
+  candidate matrix over the embedded field Q(i), its coefficient inclusion
+  into complex Laurent polynomials, candidate coalgebra proofs, and a factor
+  through the direct CM shape subgroup. PROBE DOES NOT PASS. Nothing from this
+  probe has been merged into production or counted as a theorem.
+- **Failures worth retaining:** use `AddMonoidAlgebra.mapRangeRingHom`, not
+  nonexistent `LaurentPolynomial.map`. Its single-value lemma has three
+  explicit arguments. `ext i j` on a Laurent-valued matrix descends into
+  coefficients; use `Matrix.ext` when the entry equality is already available.
+  `RingHom.map_det` yields `mapMatrix`, requiring an explicit `change` before
+  rewriting with a `Matrix.map` equation. The remaining expensive failures
+  are typeclass search for `Module K K` and scalar actions when K is the
+  concrete intermediate field. Increasing compilation frequency does not
+  resolve them: first isolate/cache the scalar instances or establish the
+  algebraic calculation over an abstract field, then specialize to Q(i).
+- **Handoff repair:** the runner text no longer asks to redo the proved
+  complex torus splitting. The roadmap's actual injected Immediate
+  Mathematical Action now starts with the current contract prerequisites.
+  The reuse ledger records the exact new donor scopes and missing hypotheses.
+- **Verification:** `git diff --check` and runner `bash -n` pass. The descent
+  probe finished with errors as recorded above. No production Lean source was
+  changed during this supplemental inspection; no build or runner was launched.
+- **Production frontier:** inspected `M1Production.modularHonestM1Witness`;
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial` remain caller
+  parameters. No stage closure; counts remain 12/14 and 0/17. The full repair,
+  M1, and Target M remain incomplete.
+- **Exact next action:** finish the small cocharacter probe by isolating its
+  field/scalar instances and proving counit/comultiplication compatibility.
+  Then factor it through the rational CM subgroup base-changed to Q(i) and
+  prove comparison with the actual Hodge cocharacter. Only after that passes
+  merge a focused production module and construct the represented reflex norm.
+  Use the existing Artin donor proof for the subsequent finite-level port.
+
+## 2026-09-05 cocharacter descent completed on the pinned toolchain
+
+- **Mathematical progress:** the new focused production module
+  `RequestProject/Vasiu/ModularCurveCMCocharacterDescent.lean` constructs the
+  standard CM cocharacter over the actual embedded field Q(i). It proves the
+  Laurent matrix determinant, counit, and comultiplication identities, factors
+  through the CM defining ideal, and transports through the existing
+  quotient/base-change bialgebra equivalence to the exact scalar extension of
+  `ModularCurveCMSpecialPair.rationalTorus`.
+- **Exact theorem:** `CMCocharacterDescent.descendedCocharacter_complex`
+  proves `coefficientAlgHom.comp descendedRationalPullback =
+  actualRationalPullback`. These are maps on the full rational GL2 coordinate
+  algebra; the right-hand map is extracted from the already constructed Hodge
+  morphism. This is not just a pointwise or specialized matrix comparison.
+- **Failures resolved:** a reducible abbreviation for the intermediate-field
+  carrier caused repeated scalar-instance search timeouts. A named field
+  carrier with explicit inherited field and rational-algebra instances resolves
+  the issue without changing its elements or equations. Use explicit
+  `BialgHom.comp` for coordinate-map order; `AffineGroupHopf.Hom.comp` uses the
+  opposite geometric order. `AlgHomClass.toAlgHom` handles the packaged
+  morphisms. Restrict the actual Hodge pullback through R and then Q to avoid
+  asking for an absent direct Q-algebra instance on its double tensor source.
+  Unfold `HopfIdeal.baseChangeIdeal`, then explicitly expose the rational
+  shape ideal before applying `Ideal.span_le`.
+- **Verification:** PROBE PASSES for the complete construction and comparison.
+  PRODUCTION SOURCE CHECK PASSES for the new focused module. The probe axiom
+  print contains only `propext`, `Classical.choice`, and `Quot.sound`.
+  No `.olean` refresh, downstream build, whole-project build, or runner launch
+  occurred. The other CM-reciprocity source edit only corrects a stale comment.
+- **Toolchain decision:** elan already has Lean 4.33.1 installed, while both
+  repository pins remain 4.28.0. Installing or selecting a compiler alone does
+  not supply the donor Mathlib APIs. Recommend an isolated migration trial
+  against the donor's exact Lean/Mathlib pair before changing the active pins;
+  no toolchain change was made. The descent proof now works on 4.28.
+- **Production frontier:** cocharacter descent is closed as a prerequisite.
+  The represented reflex norm, finite-level Artin specialization, and CM
+  special-point Galois-action theorem remain open. No modular Va3 source field
+  was constructed: `sourceData`, `tower_nonconstant`, and `transfer_nontrivial`
+  remain caller parameters of `modularHonestM1Witness`; counts stay 12/14 and
+  0/17. No M1 or Target-M completion claim or marker.
+- **Exact next mathematical action:** apply Va3 section 2.7 to the proved
+  descended cocharacter. Identify the rational CM torus with the represented
+  restriction of scalars of G_m from Q(i), then construct restriction of the
+  cocharacter followed by the torus norm. Prove its compatibility with the
+  actual rational CM inclusion on arbitrary rational test algebras before
+  using it at finite adeles. Reuse the selected FLT Artin proof afterward;
+  the CM Galois-action equation is a further theorem, not a formal consequence
+  of composing the two maps. The intrinsic-family and connectedness gaps
+  retain the donor qualifications in the reuse ledger.

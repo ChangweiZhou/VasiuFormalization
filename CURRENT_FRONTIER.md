@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.9, updated 2026-09-02.
+**Roadmap:** Revision 5.10, mathematical checkpoint 2026-09-05.
 
 ## Target Status
 
@@ -213,19 +213,47 @@ The following are no longer frontier items:
   `N >= 3` and `Nat.Coprime N p`; the production cover, adjoint, and target
   use the compact-open level at `N = 3`; and the exact cover level has proved
   all-conjugates rational torsion-freeness at the canonical-model index;
-- the arbitrary-special-point producer at the exact canonical-model index:
-  `StandardModularCanonicalModel.specialPair` uses the actual rational
+- the centralizer fixed-point producer at the exact canonical-model index:
+  the modular construction uses the actual rational
   centralizer inclusion, proves universal point-map injectivity, and proves
   torus-fixedness of the Hodge point from commutativity after real scalar
-  extension;
+  extension; the separate `ModularCurveSpecialPointHodgeFactorization` now
+  proves the exact Hopf-map factorization. Identity/scalar-image
+  factorizations are ruled out by `ModularCurveHodgeNonScalar`. The standard
+  CM subgroup now has an explicit rank-two complex bialgebra splitting, and
+  these proofs are combined in the positive
+  `standardCMRepresentedSpecialPair` producer;
+- the standard actual Hodge cocharacter's Laurent coefficient field: it is
+  exactly Q(i), finite over Q and not Q, with the proved actual stabilizer and
+  explicit `Aut(C/Q(i))` identification in `ModularCurveCMSpecialReflexField`;
 - the fixed nonzero affine level-three scheme
   `StandardModularFineLevelThreeScheme.scheme`, its universal elliptic
-  Weierstrass family, full finite group-scheme level-three basis, and stable
+  Weierstrass family, a split torsion algebra with transported Hopf structure,
+  an isomorphism from the constant level group to that Hopf group, and stable
   base-change laws; the project-defined marked level-three moduli functor on
   commutative `Q`-algebras is naturally isomorphic to this scheme's functor of
   points by `moduliFunctorNatIso`, with Zariski and faithfully-flat descent.
 
 ## Highest-Leverage Edge
+
+The audit of `4e159af` changes the immediate order: first repair the
+special-pair/reciprocity specification. The old fixed-point definition admits
+the identity subgroup at every Hodge point; its all-pairs law forces trivial
+Galois action. This was an impossible intended contract, not a Lean
+inconsistency. No reciprocal-law caller input has been discharged.
+See `docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. The Hodge lift is proved and the
+standard cocharacter coefficient field is computed; do not redo these edges.
+The standard represented-pair repair is complete. The generic
+arithmetic-to-geometric reciprocity convention adapter is proved. The actual
+cocharacter now descends to the exact rational CM torus over Q(i), with equality
+of the complete complex rational-coordinate pullback proved in
+`CMCocharacterDescent.descendedCocharacter_complex` in the focused module
+`ModularCurveCMCocharacterDescent`. The next missing mathematics is the represented
+reflex norm, specialization of the finite-level Artin theorem, and the CM
+special-point Galois-action equation.
+The FLT donor proves the finite-abelian idelic theorem, but its 328-module
+Lean-4.33 closure must be minimized and ported to this standalone Lean-4.28
+tree. These steps still precede the marked adelic comparison.
 
 Gates 3B and 3C and the fine-level migration are closed. The production
 boundary consumes the actual generic comorphism, its kernel, and contraction
@@ -248,8 +276,9 @@ The special-point prerequisites have advanced: the represented Hodge morphism
 is now a Hopf morphism, the rational and real centralizer tori are identified
 with the associated quadratic field and `C^×`, the CM embedding is
 constructed, the standard `Q(i)` comparison is proved, and every arbitrary
-special Hodge point now gives an exact indexed `CanonicalModelSpecialPair`
-fixed by its rational torus. These are inputs to all-special-pair reciprocity;
+special Hodge point gives an indexed centralizer fixed-point witness.
+The missing represented factorization cannot be replaced by fixedness.
+These are prerequisites for a corrected all-special-pair reciprocity statement;
 the reciprocity law and scheme-level canonical model are still open.
 
 The local dependency scan found no Mathlib scheme-level modular-curve or
@@ -340,7 +369,8 @@ global factorization are now all proved at the exact represented objects.
 
 The critical chain is:
 
-1. construct the actual cover canonical model at the fixed coprime
+1. repair the represented special-pair and reflex/Artin contract, then
+   construct the actual cover canonical model at the fixed coprime
    `H_p K^p(3)` index, with algebraic complex uniformization, Hecke
    equivariance, all-special-pair reciprocity, and uniqueness;
 2. construct adjoint and target canonical models and their finite maps at the
@@ -360,9 +390,13 @@ at `r⁻¹ K r`, `rightTranslateLevel_towerToLevel` proves that this is induced
 from the full-tower action, and the three special-locus theorems prove Hecke
 stability of the actual rank-two CM criterion. The arbitrary-special-point
 rational and real CM tori and Hodge morphisms are also constructed. The
-highest-leverage missing theorem is now the scheme-level fine modular curve
-with the all-special-pair reciprocity law; the existing standard `Q(i)` Artin
-reciprocity carrier alone cannot discharge it.
+Hodge lift through the exact real centralizer and the represented complex
+torus splitting are now proved and packaged as the standard CM represented
+pair. Cocharacter descent to Q(i) is now proved. The immediate missing theorem
+is the represented norm, followed by the minimized FLT finite-level Artin port with an
+explicit arithmetic-to-geometric Frobenius inversion. Only then resume the
+fine modular comparison. The former `Q(i)` supplied-map carrier has been
+deleted and cannot be reintroduced as a substitute for these constructions.
 
 The open-and-closed conclusion in `V` is currently a source field. The public
 endpoint must remain explicitly conditional until Va3 Remark 3.2.15 is proved

@@ -1,7 +1,15 @@
 import RequestProject.Vasiu.StandardModularFineLevelThreeGroupSchemeStructure
 
 /-!
-# The Weil pairing of the universal level-three basis
+# An explicit Miller expression for the universal level-three basis
+
+Scope: this file computes the displayed Miller expression. It does not
+construct an intrinsic relative Weil pairing or prove its agreement with the
+geometric elliptic family's pairing. `AdmissibleAux` includes both denominator
+invertibility and the polynomial identity forcing the value; the generic
+cancellation theorem is conditional. The five explicit admissibility proofs
+below are the independently checked witnesses, not a proof of admissibility
+for every geometrically permitted auxiliary point.
 
 The two universal sections `P = (0,0)` and `Q = (C, B+C)` of the fine
 level-three family are three-torsion, hence inflection points of the universal
@@ -21,7 +29,9 @@ pairing of the universal basis is
 is the primitive cube root of unity encoded by the defining relation
 `B³ = (B+C)³` of the fine level-three base — equivalently
 `e₃(P,Q) · B = B + C`.  The value is independent of the auxiliary section: the
-identity is proved for **every** admissible `S`.
+identity is proved for **every** `S` satisfying the stated algebraic
+`AdmissibleAux` conditions. The value is the inverse of the determinant pairing
+on the ordered coordinate basis; it is not that basis's cyclotomic label.
 
 ## Main declarations
 

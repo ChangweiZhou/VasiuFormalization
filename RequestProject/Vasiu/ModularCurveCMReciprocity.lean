@@ -1,6 +1,5 @@
 import RequestProject.Vasiu.ModularCurveCMSpecialPair
 import RequestProject.Vasiu.ModularCurveSpecialPoints
-import RequestProject.Vasiu.CanonicalShimuraModelComplexPoints
 import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
 
 /-!
@@ -9,21 +8,24 @@ import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
 Va3 §2.7 defines the reciprocity map of a special pair with target
 `T(𝔸_f) / closure(T(ℚ))`; §2.8 then uses that map in the Galois action on
 special points.  This module constructs that target for the already represented
-standard modular CM torus.  In particular, the source input below does not
-choose a finite-adelic representative and does not contain a scheme, canonical
-model, integral model, or transfer conclusion.
+standard modular CM torus. The construction does not choose a finite-adelic
+representative and contains no supplied reciprocity map or canonical-model
+conclusion.
 
-The one retained classical input is the exact standard-special-pair instance
-of global Artin reciprocity, with the convention in Va3 §2.7 that a
-uniformizer maps to geometric Frobenius.  Its source is Va3 §2.7, which in
-turn invokes global class field theory.  The canonical-model equation remains
-a separate predicate.
+The former conditional input supplied a surjective homomorphism whose type did
+not identify it with global Artin reciprocity or the reflex norm. That input
+and its scheme-side predicate have been removed. Va3 §2.7 uses the convention
+that a uniformizer maps to geometric Frobenius. This file now contains only
+the actual quotient and the multiplication-side geometry needed by the future
+proved reciprocity theorem.
 -/
 
 namespace VasiuICM.ModularCurveCMReciprocity
 
-open ModularCurveShimura CanonicalShimuraModel
-open CategoryTheory AlgebraicGeometry
+open ModularCurveShimura
+
+/-- Absolute complex automorphisms over the rational modular reflex field. -/
+abbrev ComplexGalois := ℂ ≃ₐ[ℚ] ℂ
 
 /-- Matrix realization of represented `GL₂(𝔸_f)`. -/
 abbrev FiniteAdelicMatrixGL2 :=
@@ -141,33 +143,6 @@ def standardCMGalois : Subgroup ComplexGalois where
     apply σ.injective
     simpa using hσ.symm
 
-/-- **Narrow B_SRC input: Va3 §2.7, standard modular CM special pair.**
-
-This is the global-Artin reciprocity homomorphism after restriction from
-`Aut(ℂ/ℚ(i))` to the maximal abelian algebraic extension and after the
-constructed cocharacter/norm map of the represented standard special pair.
-The target is fixed above; callers do not choose a torus, quotient, or target
-group.  Surjectivity records the class-field-theoretic reciprocity theorem and
-rules out an arbitrary trivial homomorphism. -/
-structure Va3Section27StandardCMReciprocity where
-  reciprocity : standardCMGalois →* ReciprocityTarget
-  surjective : Function.Surjective reciprocity
-
-/-- A chosen finite-adelic torus representative of the source-defined
-reciprocity class.  This choice is made internally from the actual quotient. -/
-noncomputable def reciprocityRepresentative
-    (R : Va3Section27StandardCMReciprocity) (σ : standardCMGalois) :
-    finiteAdelicCMTorus :=
-  Classical.choose
-    (QuotientGroup.mk'_surjective reciprocityDenominator (R.reciprocity σ))
-
-theorem reciprocityRepresentative_class
-    (R : Va3Section27StandardCMReciprocity) (σ : standardCMGalois) :
-    QuotientGroup.mk' reciprocityDenominator (reciprocityRepresentative R σ) =
-      R.reciprocity σ :=
-  Classical.choose_spec
-    (QuotientGroup.mk'_surjective reciprocityDenominator (R.reciprocity σ))
-
 /-- Forget the proved CM-shape membership and return the corresponding
 represented `GL₂(𝔸_f)` point. -/
 noncomputable def finiteAdelicCMTorusToGL2 :
@@ -175,42 +150,43 @@ noncomputable def finiteAdelicCMTorusToGL2 :
   (GeneralLinearCoordinate.affineGroupPointsMulEquiv
       (Fin 2) ℚ).symm.toMonoidHom.comp finiteAdelicCMTorus.subtype
 
-/-- The exact standard-special-point reciprocity equation at a finite level.
-It is intentionally separate from the §2.7 source input: this predicate has a
-scheme and a Galois action, while the source input above does not. -/
-def SatisfiesStandardCMReciprocity
-    (K : Subgroup FiniteAdelicGL2)
-    (X : RationalScheme) (U : ComplexUniformization K X)
-    (R : Va3Section27StandardCMReciprocity) : Prop :=
-  ∀ σ : standardCMGalois,
-    σ.1 • U.equiv (ModularCurveShimura.standardSpecialPoint K) =
-      U.equiv (towerToLevel K
-        (towerRightTranslate
-          (finiteAdelicCMTorusToGL2 (reciprocityRepresentative R σ))
-          ModularCurveShimura.standardSpecialTowerPoint))
+/-- The standard CM point with arbitrary finite-adelic coordinate on the full
+modular tower.  Keeping the coordinate explicit is essential: reciprocity
+multiplies it on the left, whereas Hecke correspondences multiply it on the
+right. -/
+noncomputable def standardCMTowerPointAt (a : FiniteAdelicGL2) :
+    ComplexShimuraTowerPoints :=
+  Quotient.mk ModularCurveShimura.fullComplexUniformizationSetoid
+    (⟨ModularCurveShimura.hImaginaryMatrix,
+        ModularCurveShimura.hImaginaryMatrix_mem_hodgeConjugacyClass⟩, a)
 
-/-- The standard-pair reciprocity condition is invariant under an actual
-isomorphism of models over `Spec ℚ`.  This is the transport statement needed
-before the standard clause can be included in the source-faithful canonical-
-model predicate; it does not assert canonicality from the standard point
-alone. -/
-theorem SatisfiesStandardCMReciprocity.of_iso
-    {K : Subgroup FiniteAdelicGL2}
-    {X Y : RationalScheme}
-    (U : ComplexUniformization K X)
-    (R : Va3Section27StandardCMReciprocity)
-    (hR : SatisfiesStandardCMReciprocity K X U R)
-    (e : X.left ≅ Y.left) (he : e.hom ≫ Y.hom = X.hom) :
-    SatisfiesStandardCMReciprocity K Y (U.of_iso e he) R := by
-  intro σ
-  change rationalComplexPointsEquiv e he
-      (σ.1 • U.equiv (standardSpecialPoint K)) =
-    rationalComplexPointsEquiv e he
-      (U.equiv (towerToLevel K
-        (towerRightTranslate
-          (finiteAdelicCMTorusToGL2 (reciprocityRepresentative R σ))
-          standardSpecialTowerPoint)))
-  rw [rationalComplexPointsEquiv_equivariant]
-  exact congrArg (rationalComplexPointsEquiv e he) (hR σ)
+@[simp] theorem standardCMTowerPointAt_one :
+    standardCMTowerPointAt 1 = ModularCurveShimura.standardSpecialTowerPoint := rfl
+
+/-- The standard CM point with arbitrary finite-adelic coordinate at level
+`K`. -/
+noncomputable def standardCMPointAt
+    (K : Subgroup FiniteAdelicGL2) (a : FiniteAdelicGL2) :
+    ComplexShimuraPoints K :=
+  towerToLevel K (standardCMTowerPointAt a)
+
+@[simp] theorem standardCMPointAt_one (K : Subgroup FiniteAdelicGL2) :
+    standardCMPointAt K 1 = ModularCurveShimura.standardSpecialPoint K := rfl
+
+/-- Right Hecke translation remains on the right of the arbitrary adelic
+coordinate. -/
+theorem towerRightTranslate_standardCMTowerPointAt
+    (a g : FiniteAdelicGL2) :
+    towerRightTranslate g (standardCMTowerPointAt a) =
+      standardCMTowerPointAt (a * g) := rfl
+
+/-- A left reciprocity factor commutes with subsequent right Hecke
+translation.  This is the exact multiplication-side square required by the
+double-quotient convention; it is not an Artin reciprocity theorem. -/
+theorem leftReciprocity_rightHecke
+    (r a g : FiniteAdelicGL2) :
+    towerRightTranslate g (standardCMTowerPointAt (r * a)) =
+      standardCMTowerPointAt (r * (a * g)) := by
+  rw [towerRightTranslate_standardCMTowerPointAt, mul_assoc]
 
 end VasiuICM.ModularCurveCMReciprocity

@@ -12,7 +12,8 @@ The main endpoint packages those three facts as an additive equivalence
 
 `C / periodLattice J ~= (model J).toAffine.Point`.
 
-This is an actual complex uniformization of Vasiu's represented period model;
+This is an additive point-group uniformization of the represented period model,
+not an analytic-space isomorphism or a marked family-level comparison;
 it does not choose an elliptic curve or store a uniformization assertion in a
 source-data field.
 -/

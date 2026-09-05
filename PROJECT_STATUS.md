@@ -1,7 +1,28 @@
 # Project Status
 
-**Authoritative status, Revision 5.9, 2026-09-02.** Older reports are
+**Authoritative status, Revision 5.11, 2026-09-05.** Older reports are
 historical where they conflict with this file.
+
+The audit of `4e159af` found a specification defect in the canonical-model
+special-pair and reciprocity interfaces. Their repair is the immediate
+frontier; subgroup fixedness alone does not express a special pair. See
+`docs/CANONICAL_MODEL_CONTRACT_REPAIR.md`. The exact centralizer Hodge lift and
+identity/scalar exclusion are now proved. The actual standard cocharacter's
+coefficient field is proved to be Q(i), with its Galois subgroup identified.
+The represented rank-two complex torus splitting and positive standard CM
+special-pair producer are now proved. The generic arithmetic-to-geometric
+reciprocity convention adapter is also proved. `ModularCurveCMCocharacterDescent`
+constructs the cocharacter on the exact rational CM torus base-changed to Q(i)
+and identifies its complex pullback with the actual Hodge cocharacter on the
+entire rational coordinate algebra. The represented reflex norm, specialization
+of the finite-level Artin theorem, and the CM Galois-action equation remain open. The
+donor FLT theorem is substantive but has a 328-module Lean-4.33 closure that
+is not yet ported.
+This checkpoint closes no M1 edge.
+The standalone FLT and coordinate-moduli proofs are retained. Their scope is
+additive point uniformization and coordinate-marked affine moduli, not yet an
+intrinsic elliptic-family comparison or identification of the geometric
+`[3]` kernel. Cyclotomic labels have not yet been proved geometrically connected.
 
 ## Targets
 
@@ -189,8 +210,8 @@ The modular branch now also contains:
   and `StandardModularCanonicalModel.principalComplexIndex`;
 - direct and all-conjugates rational torsion-freeness of the production cover
   level, with the latter attached to the exact canonical-model index;
-- the exact arbitrary-special-point producer
-  `StandardModularCanonicalModel.specialPair`, whose torus is the represented
+- the exact centralizer fixed-point producer,
+  whose subgroup is the represented
   rational centralizer and whose Hodge point is proved fixed by every rational
   torus point using commutativity after scalar extension;
 - a compiled M1 root whose `modularHonestM1Witness` fills twelve anti-vacuity
@@ -278,15 +299,16 @@ aggregate certificate have been removed. The production and canonical-model
 indices now use `H_p K^p(3)` with `Nat.Coprime 3 p`, compact-openness, and the
 proved all-conjugates rational torsion condition.
 
-The highest-leverage edge is now Gate 3D/3E at the exact certified
+The highest-leverage edge is contract repair within Gate 3D/3E at the exact
 `principalComplexIndex` for `H_p K^p(3)`.  The fixed scheme in
 `StandardModularFineLevelThreeScheme` already represents the project-defined
-marked Weierstrass/full-level-three functor on affine `Q`-bases.  Prove that
+marked Weierstrass/full-level-three functor on affine `Q`-bases. First repair
+the represented special-pair/reflex/Artin specification. Then prove that
 this exact functor is the modular problem at the certified principal level and
 identify its complex points with the represented adelic quotient. Then prove
 algebraic Hecke equivariance, reciprocity for every relevant special pair, and
 uniqueness up to unique isomorphism. The coarse `j`-line and period
-uniformization are now completed auxiliary mathematics, but their coarse level
+additive point uniformization are checked auxiliary mathematics, but their coarse level
 is not the base of the finite-etale production tower. The local Mathlib tree
 has no scheme-level fine modular curve or canonical-model existence theorem,
 so the remaining comparison requires an honest project proof or one narrowly

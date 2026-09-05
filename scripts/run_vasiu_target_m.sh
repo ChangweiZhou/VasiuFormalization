@@ -979,10 +979,23 @@ EOF
 The live `StandardModularFineLevelThreeScheme` already constructs the fixed
 nonzero affine level-three scheme, its elliptic universal family, and two
 distinct sections on `Psi_3`. Reuse this object; do not reconstruct another
-arbitrary scheme. Gate 3E remains open: the next theorem must prove fibrewise
-exact order and the torsion-basis/universal-property characterization, then
-the exact complex adelic uniformization, Hecke equivariance, reciprocity, and
-uniqueness.
+arbitrary scheme. Gate 3E remains open. The 4e159af audit found that subgroup
+fixedness does not define a genuine special pair and that the former
+all-pairs reciprocity certificate forces trivial Galois action. First follow
+docs/CANONICAL_MODEL_CONTRACT_REPAIR.md. Reuse the proved exact centralizer
+Hodge lift, identity/scalar exclusion, actual standard cocharacter coefficient
+field Q(i), represented complex torus splitting, standard represented pair,
+generic geometric-Frobenius convention adapter, and cocharacter descent to
+Q(i) in ModularCurveCMCocharacterDescent. Next prove the represented reflex
+norm; selectively port FLT's Artin theorem
+and prove the CM special-point Galois-action equation on the fixed model.
+The norm and Artin constructions alone do not prove that equation. Do not restore the
+retired contract or count its removal as a proved canonical-model theorem.
+Reuse existing exact-order, coordinate-moduli and FLT period-order results;
+do not mistake them for intrinsic elliptic-family or geometric kernel
+identifications. After contract repair, resume the marked adelic comparison
+with the explicit inverse Miller/component convention, then genuine Hecke,
+reciprocity and uniqueness proofs. Production counters remain unchanged.
 EOF
   fi
 

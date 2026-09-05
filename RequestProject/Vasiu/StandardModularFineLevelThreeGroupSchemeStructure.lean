@@ -5,20 +5,25 @@ import RequestProject.Verified.HopfTransportBialgHom
 import RequestProject.Concrete.AffineGroupMorphismProperties
 
 /-!
-# `E[3]` as a finite group scheme, and the universal level-three basis
+# A transported finite Hopf group and its level-three basis
+
+Scope: `E[3]` below is shorthand for the chosen, explicitly split torsion
+algebra. This module transports a Hopf structure to that algebra and proves
+fieldwise compatibility with elliptic-curve addition. It does not identify
+this object with the independently constructed geometric kernel of `[3]` on
+the universal elliptic scheme. That relative kernel comparison remains open.
 
 `StandardModularFineLevelThreeGroupLaw` proves that the nine universal
 three-torsion sections of the fine level-three family are closed under the
 chord–tangent construction of the universal Weierstrass curve, over the base
 ring `R = CoordinateRing` itself, and that the resulting addition makes the
 index set `SecIdx` an abelian group.  `StandardModularFineLevelThreeGroupScheme`
-proves that evaluation at those nine sections identifies the coordinate algebra
-of `E[3]` with the algebra of functions on the index set.
+proves that evaluation at those nine sections identifies the chosen torsion
+algebra with the algebra of functions on the index set.
 
-Combining the two, this module equips `E[3]` with an actual **finite group
-scheme** structure over the fine level-three base — a Hopf algebra structure on
-its coordinate algebra, whose comultiplication is the curve's own group law
-transported along the (proved) splitting — and constructs
+Combining the two, this module equips that algebra with an actual **finite group
+scheme** structure over the fine level-three base: its comultiplication
+transports the index group law along the proved splitting. It constructs
 
 `levelBasisGroupHom : (ℤ/3ℤ)²_S ⟶ E[3]`,
 
@@ -28,8 +33,8 @@ universal sections `P = (0,0)` and `Q = (C, B+C)`, which is proved to be an
 
 ## Main declarations
 
-* `threeTorsionGroupScheme`: `E[3]` as an affine group scheme over the fine
-  level-three base;
+* `threeTorsionGroupScheme`: the transported affine Hopf group over the fine
+  level-three base, pending its intrinsic geometric kernel identification;
 * `constantLevelGroupScheme'`: the constant group scheme `(ℤ/3ℤ)²_S`;
 * `levelBasisGroupHom`: the morphism of group schemes induced by the two
   universal sections;

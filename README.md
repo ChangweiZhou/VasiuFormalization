@@ -6,7 +6,7 @@ model program and its Moonen-facing applications.
 - Lean/Mathlib: `v4.28.0`
 - Primary objective: one honest nondegenerate modular invocation of the
   corrected Va3 transfer spine
-- Current roadmap: Revision 5.1
+- Current roadmap: Revision 5.10 (2026-09-05 repair checkpoint)
 
 ## Status
 
@@ -35,9 +35,30 @@ generation, and closes scheme-level fppf descent of smoothness.
 
 `M1Production.modularHonestM1Witness` indexes the twelve proved modular
 anti-vacuity clauses against the exact production objects. The remaining work
-is not level topology: it is the fppf `GL2 -> PGL2` quotient theorem, a
-source-faithful good-embedding/canonical-model path, a nonconstant tower, and
+is not level topology or the now-proved fppf `GL2 -> PGL2` quotient theorem:
+it is the source-faithful canonical-model path, a nonconstant tower, and
 construction of the seventeen-field Va3 source package.
+
+The audit of `4e159af` exposed an invalid special-pair/reciprocity contract.
+Fixedness under a subgroup is not factorization of the represented Hodge
+morphism through a torus. That contract must not be used as a canonical-model
+specification. The exact centralizer Hodge lift, exclusion of identity/scalar
+images, and the standard actual cocharacter coefficient field Q(i) are now
+proved. The represented rank-two complex torus splitting and the positive
+standard CM special-pair producer are now proved as well. The generic
+arithmetic-to-geometric reciprocity convention adapter and descent of the
+actual cocharacter to Q(i) are proved. The represented reflex norm and
+specialization of the finite-level Artin theorem
+remain open before the marked adelic comparison. The FLT donor contains the
+required finite-abelian Artin theorem, but its large Lean-4.33 dependency
+closure is not yet ported to this standalone Lean-4.28 repository.
+
+The standalone FLT ports provide genuine supporting proofs, not a production
+milestone. The period comparison is an additive point-group equivalence;
+the marked moduli functor classifies coordinate Weierstrass data on rational
+affine bases. Its identification with intrinsic elliptic families and their
+geometric `[3]` kernel remains open. Progress remains **12/14 anti-vacuity
+clauses and 0/17 modular Va3 source fields**, not a completion percentage.
 
 Target M has not been reached. M1 is only a modular `A1` nonvacuity milestone;
 it does not establish Vasiu's advertised `D_n^H`, `n >= 4`, theorem. No
