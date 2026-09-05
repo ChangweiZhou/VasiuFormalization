@@ -5605,3 +5605,115 @@ Verification level:
   that universal result in `RankTwoSection51RepresentedCertificate`.  Only
   then resume Gate 3D by extending the entry laws to the full coordinate
   algebra and packaging the represented Hodge morphism.
+
+## Standalone FLT reuse pass (2026-09-04)
+
+- **Mathematical progress:** completed a whole-tree endpoint/import scan of the
+  pinned Anthropic FLT snapshot and copied six selective proof closures into
+  `RequestProject/External/FLT`.  In this continuation the newly integrated
+  mathematics is: Henselian lifting of etale algebra maps and prescribed
+  special-fibre scheme points; affine Weil restriction represented by an
+  algebra with a natural points equivalence; and the exact `g2/E4`, `g3/E6`
+  identities for `PeriodPair.ofTau`.  Earlier closures for period
+  uniformization, torsion `weierstrassP` modular forms, and the dense-open
+  open-immersion criterion remain included.  All source proofs are copied
+  into Vasiu; no external FLT checkout is imported.
+- **Exact theorem/frontier:** the public endpoints
+  `HenselianLocalRing.exists_algHom_lift_of_etale`,
+  `AlgebraicGeometry.exists_section_comp_eq_of_etale_of_henselianLocalRing`,
+  `Algebra.exists_weilRestriction_points_equiv`, and
+  `PeriodPair.g2_ofTau_and_g3_ofTau` pass in production modules.  They are
+  honest prerequisites, but no Target-M caller premise disappeared in this
+  pass.  The nearest reuse frontier is the ordered-period adapter from FLT's
+  `(tau, 1)` `PeriodPair.ofTau` to Vasiu's `(1, tau)` period pair, including the
+  induced ordered 3-torsion basis and Weil-pairing convention, followed by an
+  actual use in the principal-level classifying equivalence.
+- **Failed approaches worth retaining:** do not retry the field-normalization,
+  finite-adele, module-descent, or effective finite-etale descent closures on
+  Mathlib 4.28 without first supplying the post-4.28 APIs listed in
+  `docs/FLT_REUSE_LEDGER.md`.  The framed/theta fine-moduli producers are
+  genuine but have 3,137/3,936-file closures and globally modify a large
+  instance/simp environment; they are not a selective port.  The Pic0 Weil
+  pairing is a 665-plus-file function-field construction, not a direct
+  relative elliptic-family pairing.
+- **Verification level:** scratch probes passed before each production merge;
+  focused module builds passed for `HenselianEtaleLifting`,
+  `AffineWeilRestriction`, and `PeriodPairEisenstein`, in addition to the
+  previously passing `OpenImmersionCriterion` and
+  `PeriodPairTorsionModularForm`.  Both import-order probes with the actual
+  Hodge-cover, strict-Henselian, and modular-curve modules pass.  Public axiom
+  prints contain only `propext`, `Classical.choice`, and `Quot.sound`.  No
+  repository-wide build or retired audit subsystem was run.
+- **Exact next mathematical action:** prove in a small probe the explicit
+  homothety/change-of-basis comparison between `PeriodPair.ofTau tau` and
+  `EisensteinTauLattice.tauPair tau`, compute its effect on the ordered
+  one-third-period basis, and use `PeriodPair.isUniformization_toPoint` plus
+  the torsion modular-form theorem in the exact current level-three
+  classifying-map consumer.  Do not count the R01 closure as a Stage-2 exit
+  until that consumer no longer relies on an arbitrary or unproved complex
+  uniformization premise.
+
+## Standalone FLT consumer integration checkpoint (2026-09-04)
+
+- **Mathematical progress:** completed the R01 consumer adapters rather than
+  leaving the copied FLT theorem at an external namespace boundary.
+  `StandardModularPeriodUniformization` applies
+  `PeriodPair.isUniformization_toPoint` to the exact represented period pair,
+  proves the kernel is its actual lattice, and constructs
+  `torusAddEquivCurve`, an additive equivalence from the complex torus to the
+  affine points of the represented elliptic model.
+  `StandardModularTauTorsionModularForm` proves that FLT's `(tau, 1)` and
+  Vasiu's `(1, tau)` period pairs have equal lattices, identifies FLT's torsion
+  argument with the exact `latEquiv` coordinate divided by `N`, and transports
+  the modular-form, slash-action, and cusp-limit theorem to Vasiu's convention.
+- **Rescan correction:** the current uncommitted Aristotle source had advanced
+  beyond the older state prose.  `StandardModularLatticeDiscriminant` proves
+  `lattice_delta_ne_zero` for every `PeriodPair` by the translated-`℘` ODE;
+  `StandardModularPeriodJInvariant`,
+  `StandardModularLatticeJRigidity`, and `LatticeJSurjectivity` construct the
+  actual elliptic model, descend and rigidify its `j`-map, and prove the
+  period-lattice/complex-elliptic-moduli equivalence.  The fine-level chain now
+  constructs the finite group-scheme basis and proves
+  `moduliFunctorNatIso`, Zariski descent, faithfully-flat descent, field
+  classification, cyclotomic splitting, and a non-reduced deformation witness.
+  The rescan also found and repaired a stale identifier in
+  `StandardModularLatticeHomothetyRigidity`: its full-level injectivity theorem
+  now explicitly targets the actual `fullLevelPeriodLatticeModuliClass`
+  instead of allowing the nonexistent old name to be auto-generalized.
+- **Exact theorem/frontier:** Gate 3D/3E remains open, but its former
+  discriminant, coarse lattice-`j`, and affine marked-moduli representation
+  prerequisites are closed.  The exact unresolved theorem is to identify the
+  two one-third-period points transported through `torusAddEquivCurve` with
+  the universal marked basis (including the Weil-pairing/component sign), and
+  use that marked comparison to identify the fixed fine-level scheme's complex
+  points with the exact represented adelic quotient at
+  `StandardModularCanonicalModel.principalComplexIndex`.  Algebraic Hecke
+  equivariance, all-special-pair reciprocity, and uniqueness then remain before
+  the arbitrary generic scheme can disappear from the modular caller.
+- **Failed approaches worth retaining:** equality of the lattices of
+  `(tau, 1)` and `(1, tau)` does not identify the ordered period pairs or the
+  ordered level basis; the basis permutation and Weil-pairing sign must be
+  computed explicitly.  The proved `MarkedLevelThree` functor is the
+  project-defined affine Weierstrass moduli problem; representability alone
+  must not be relabelled as the exact Shimura quotient or canonical-model
+  theorem.  Undefined legacy names can be silently accepted as auto-implicit
+  parameters; leaf builds are therefore required even when adjacent modules
+  compile.  Keep the Mathlib-4.28 compatibility failures and large-closure
+  deferrals from the preceding FLT checkpoint.
+- **Verification level:** PROBE PASSES for
+  `/private/tmp/PeriodUniformizationProbe.lean` and
+  `/private/tmp/TauTorsionAdapterProbe.lean`.  MODULE BUILD / `.olean` REFRESH
+  PASSES for both Vasiu adapters, `LatticeJSurjectivity`,
+  `StandardModularFineLevelThreeDescent`, `UniversalProperty`,
+  `FieldClassification`, `CyclotomicSplit`, and `NilpotentDeformation`.
+  Focused builds also pass for `StandardModularLatticeHomothetyRigidity` and
+  `StandardModularWeierstrassFibre` after the leaf inventory.
+  Existing focused builds for all six copied FLT closures also pass.  No
+  repository-wide build, retired audit subsystem, or M1 production rebuild was
+  run.
+- **Exact next mathematical action:** in a small probe, compute the images of
+  the ordered classes `1/3` and `tau/3` under `torusAddEquivCurve`, compare
+  them with `universalMarked` after the analytic coefficient change, and prove
+  the exact Weil-pairing/component convention.  Merge only once that complete
+  marked analytic comparison passes, then use it in the represented
+  principal-level adelic quotient equivalence.

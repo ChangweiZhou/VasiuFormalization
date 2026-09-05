@@ -156,15 +156,12 @@ The modular branch currently provides:
     `Va3Lemma623SourceData` fields.
 11. an actual represented period coordinate, integral period lattice, and
     homothety quotient, with integral-action invariance; the homothety class
-    is now descended through the exact rational Hodge quotient and transported
-    to the represented full-level complex quotient by
-    `StandardModularPeriodLatticeQuotient`; the period coordinate is now an
-    exact equivalence with the non-real complex numbers, via an explicit
-    represented conjugating matrix and exact reconstruction of all four
-    matrix entries; and the exact algebraic implication that a vanishing
-    lattice discriminant collapses the simple half-period branch values is
-    consumed by `M1Production`; the three represented nonzero half-period
-    classes are also proved pairwise distinct modulo the exact lattice;
+    is descended through the exact rational Hodge quotient and transported to
+    the represented full-level complex quotient; the global rank-two lattice
+    discriminant theorem is proved; the resulting period-lattice `j`-map is a
+    bijection onto `C`; and the copied FLT uniformization closure supplies an
+    actual additive equivalence from the represented complex torus to its
+    affine elliptic curve;
 11. genuine unramified-model data in the dependent transfer carrier, filled
     internally at the exact modular target and paired with the exact
     hyperspecial integral-points equality;
@@ -585,72 +582,64 @@ or construct the canonical scheme. The new
 `HeckeCompatibleModelTower` takes its model, uniformization, and Hecke maps as
 fields; it is an interface prerequisite and does not close this gate.
 
-`StandardModularFineLevelThreeScheme` now constructs a fixed rational affine
+`StandardModularFineLevelThreeScheme` constructs a fixed rational affine
 scheme from `Q[B,C]/(B^3-(B+C)^3)`, localized at
-`C * a3 * (a1^3-27*a3)`. It proves that this ring is nonzero, constructs the
-Weierstrass family `Y^2 + a1*X*Y + a3*Y = X^3`, proves its discriminant is a
-unit, and supplies two distinct sections satisfying the curve equation and
-the three-division polynomial. This removes the arbitrary choice from the
-object-construction subproblem. It does not yet prove that these sections are
-a full level-three basis in every geometric fibre, that the scheme represents
-the corresponding moduli functor, or any canonical-model law.
+`C * a3 * (a1^3-27*a3)`.  Its universal Weierstrass family has invertible
+discriminant, and its two universal sections induce an isomorphism
+`(Z/3Z)^2_S -> E[3]` stable under arbitrary base change.  The normalization,
+classifying-map, and rigidity theorems give a natural isomorphism
+`moduliFunctorNatIso` between the project-defined marked level-three functor on
+commutative `Q`-algebras and this scheme's functor of points; Zariski and
+faithfully-flat descent are also proved.  This closes the affine marked-moduli
+representation subproblem, but not its identification with the exact Shimura
+moduli problem or any canonical-model law.
 
 ### Gate 3E - Actual Modular Generic Canonical Models
 
-**Status: explicit fine-level scheme and smooth family constructed; their
-moduli characterization and canonical-model theorem are the active
-frontier.** `StandardModularJLine` constructs the rational affine
+**Status: affine marked fine-moduli representation complete; exact Shimura
+comparison and canonical-model theorem are the active frontier.**
+`StandardModularJLine` constructs the rational affine
 `j`-line, identifies its complex points with `C`, proves compatibility with
 the rational Galois action, and identifies those points with variable-change
 classes of actual complex elliptic Weierstrass models.  The full-level
 analytic/adelic `j`-uniformization remains useful as a coarse canonical-model
 test, but it is not the bottom object of the production finite-etale tower.
 
-The fibrewise basis prerequisite is now complete:
-`levelThreeTorsionHom_injective` and `levelThreeTorsionHom_surjective` identify
-the two universal sections with a basis of the actual subgroup annihilated by
-three over every field-valued point.  Next prove that
-`StandardModularFineLevelThreeScheme.scheme`, with this fixed universal family
-and basis, represents the exact full-level-three elliptic-curve moduli problem
-used by the certified prime-to-`p` index. Then identify its complex points with
-the exact represented adelic quotient at `principalComplexIndex`. The
-resulting fixed model must carry algebraic Hecke equivariance, special-pair
-reciprocity, and uniqueness up to unique isomorphism. The current CM and
-point-set tower modules are supporting mathematics, not this scheme-level
-canonical model.
+The fibrewise and group-scheme basis prerequisites are complete, as is the
+natural functor-of-points representation of the project-defined
+`MarkedLevelThree` quotient.  Next identify that exact marked functor with the
+full-level-three elliptic-curve moduli problem used by the certified
+prime-to-`p` index, and identify its complex points with the exact represented
+adelic quotient at `principalComplexIndex`. The resulting fixed model must
+carry algebraic Hecke equivariance, special-pair reciprocity, and uniqueness up
+to unique isomorphism. The current CM and point-set tower modules are
+supporting mathematics, not this scheme-level canonical model.
 
-The normalized full-level quotient now has its exact stabilizer theorem:
+The normalized full-level quotient has its exact stabilizer theorem:
 `StandardModularRationalHodgeStabilizer` identifies its rational relation with
-the action of the actual represented `GL₂(ℤ)` points.  The remaining analytic
-step now has an actual `PeriodPair` with periods `1` and the non-real period,
-its integral period lattice, and a denominator-scaled change-of-lattice
-equivalence under every represented integral matrix, consumed by
-`M1Production`.  The represented Hodge domain is now exactly equivalent to
-the subtype of non-real complex numbers by
-`M1Production.modularHodgePeriodEquiv`.  The first actual short Weierstrass
-equation attached to the represented period pair is now constructed in
-`StandardModularPeriodWeierstrass`; its discriminant is exactly
-`g₂ ^ 3 - 27 * g₃ ^ 2`, and its `℘`-parametrization is proved on-curve away
-from the lattice.  The off-lattice repeated-root obstruction is now proved for
-all three represented half-period values at the exact period pair.  In
-addition, if the displayed discriminant vanishes, the exact algebraic theorem
-`weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` forces the first branch
-value to equal the second and third.  The global converse branch-value
-separation/nonvanishing theorem remains open; distinctness of the underlying
-two-torsion classes has now been proved but does not supply that fiber theorem.
-This is followed by comparison of the actual
-period-lattice homothety quotient with complex elliptic Weierstrass moduli,
-before descending the classical `j`-coordinate and its inverse.
+the action of the actual represented `GL₂(ℤ)` points.  Its period coordinate,
+integral lattice, and denominator-scaled change-of-lattice equivalence are
+proved.  `StandardModularLatticeDiscriminant.lattice_delta_ne_zero` closes the
+global rank-two discriminant theorem; `StandardModularPeriodJInvariant`,
+`StandardModularLatticeJRigidity`, and `LatticeJSurjectivity` identify period
+lattices up to homothety with complex elliptic Weierstrass moduli and prove the
+`j`-coordinate bijective.  The standalone FLT closure is consumed by
+`StandardModularPeriodUniformization.torusAddEquivCurve`, while
+`StandardModularTauTorsionModularForm` reconciles the `(tau,1)` versus
+`(1,tau)` ordering and transfers the torsion modular-form theorem.  The
+remaining analytic task is therefore the marked level-three identification
+with the exact represented adelic quotient, including the Weil-pairing and
+component convention, not coarse discriminant or `j`-surjectivity.
 
 The production-level prerequisite is complete. The chosen index is `N = 3`
 for `p >= 5`; it carries `Nat.Coprime 3 p`, the direct `K^p(3)` subgroup, the
 assembled `H_p K^p(3)` subgroup, compact-openness, cover/adjoint/target
 compatibilities, direct and all-conjugates rational torsion-freeness, and exact
 consumption by `M1Production.modularTransferData` and
-`principalComplexIndex`. The cover's explicit candidate scheme and universal
-family are now fixed as above. The next work is its moduli and complex-quotient
-characterization, followed by the adjoint and toric-target generic models and
-their finite maps at these exact indices. The
+`principalComplexIndex`. The cover's explicit scheme, universal family, and
+affine marked-moduli representation are fixed as above. The next work is the
+exact Shimura-moduli and complex-quotient comparison, followed by the adjoint
+and toric-target generic models and their finite maps at these exact indices. The
 coarse full-level `j`-line remains auxiliary because fine-level maps to it
 ramify at the elliptic orbifold points. A stack-based full-level route is out
 of scope unless the roadmap is explicitly revised again.

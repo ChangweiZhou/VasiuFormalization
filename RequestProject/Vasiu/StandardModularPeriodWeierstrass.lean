@@ -100,7 +100,9 @@ theorem simple_cubic_roots_eq_of_discriminant_eq_zero
   rw [hg₂, hsval]
   ring
 
-private lemma analyticOrder_sub_finite {L : PeriodPair} {z₀ r : ℂ}
+/-- The represented `℘`-function is not locally constant at any point off its
+lattice: `℘ - r` has finite analytic order there. -/
+theorem analyticOrder_sub_finite {L : PeriodPair} {z₀ r : ℂ}
     (hz₀ : z₀ ∉ L.lattice) :
     analyticOrderAt (fun z ↦ ℘[L] z - r) z₀ ≠ ⊤ := by
   intro htop

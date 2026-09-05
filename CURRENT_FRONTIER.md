@@ -172,22 +172,22 @@ The following are no longer frontier items:
   invariants, its exact discriminant formula, and the actual `℘`-point
   equation away from the represented period lattice, proved in
   `StandardModularPeriodWeierstrass` and consumed by `M1Production`;
-- the exact production iff reducing ellipticity of that model to
-  nonvanishing of `g₂ ^ 3 - 27 * g₃ ^ 2`; the classical rank-two lattice
-  nonvanishing theorem remains open; the local theorem that an off-lattice
-  `℘`-value cannot be a repeated cubic root is now proved, and all three
-  represented half-period values are proved simple at the exact period pair;
-  algebraically, vanishing of that discriminant now forces any two of those
-  simple branch values to coincide, by
-  `weierstrassP_halfPeriod_values_eq_of_delta_eq_zero`;
-- the exact contrapositive interface that separation of the first two
-  represented half-period values implies discriminant nonvanishing, exposed
-  by `weierstrassP_delta_ne_zero_of_halfPeriod_value_ne` and consumed at the
-  modular indices by
-  `M1Production.modularPeriodPair_delta_ne_zero_of_halfPeriod_value_ne`;
-- the three represented nonzero half-period points are now proved pairwise
-  distinct modulo the exact period lattice by
-  `M1Production.modularPeriodPair_halfPeriod_points_pairwise_distinct_mod_lattice`;
+- the classical rank-two lattice theorem
+  `StandardModularLatticeDiscriminant.lattice_delta_ne_zero`, proved from the
+  translated-`℘` differential equation and valid for every `PeriodPair`; it
+  closes the nonvanishing of `g₂ ^ 3 - 27 * g₃ ^ 2` and constructs the actual
+  `ComplexEllipticModel` in `StandardModularPeriodJInvariant`;
+- descent of that elliptic model and its `j`-invariant to period lattices up to
+  homothety, injectivity from lattice rigidity, and surjectivity by the
+  open/closed modular-function argument in `LatticeJSurjectivity`; in
+  particular `periodLatticeModuliEquivComplexEllipticModuli` is an actual
+  equivalence;
+- the copied FLT uniformization theorem is applied at the represented period
+  pair in `StandardModularPeriodUniformization`, producing the additive
+  equivalence `torusAddEquivCurve` from the exact complex torus to the actual
+  affine elliptic curve; `StandardModularTauTorsionModularForm` also proves the
+  ordered-period lattice comparison and transports the torsion modular-form,
+  slash-action, and cusp-limit theorem to Vasiu's `(1, tau)` convention;
 
 - actual object-level source-faithful split rank-one data at every exact
   represented closure fibre, including the transported torus, opposite roots,
@@ -220,8 +220,10 @@ The following are no longer frontier items:
   extension;
 - the fixed nonzero affine level-three scheme
   `StandardModularFineLevelThreeScheme.scheme`, its universal elliptic
-  Weierstrass family, and two distinct universal sections satisfying both the
-  curve equation and the three-division polynomial.
+  Weierstrass family, full finite group-scheme level-three basis, and stable
+  base-change laws; the project-defined marked level-three moduli functor on
+  commutative `Q`-algebras is naturally isomorphic to this scheme's functor of
+  points by `moduliFunctorNatIso`, with Zariski and faithfully-flat descent.
 
 ## Highest-Leverage Edge
 
@@ -233,13 +235,13 @@ certificate have been removed.
 
 The controlling edge is Gate 3D/3E at the fixed index
 `StandardModularCanonicalModel.principalComplexIndex p hp
-  (ModularPrincipalLevelIndex.three p hp five_le_p)`: prove that the now-fixed
-affine scheme and its two universal sections represent the required
-full-level-three elliptic moduli problem, starting with fibrewise exact order
-and the basis property, and identify its complex points with the exact adelic
-quotient. Then prove algebraic Hecke equivariance across principal levels,
-reciprocity for every relevant special pair, and uniqueness up to unique
-isomorphism. This must make the modular generic scheme independent of
+  (ModularPrincipalLevelIndex.three p hp five_le_p)`.  The fixed affine scheme
+now represents the project-defined marked Weierstrass/full-level-three functor
+on affine `Q`-bases, so the next theorem must identify that exact functor and
+its complex points with the represented principal-level adelic quotient. Then
+prove algebraic Hecke equivariance across principal levels, reciprocity for
+every relevant special pair, and uniqueness up to unique isomorphism. This
+must make the modular generic scheme independent of
 `ModelGeometryBoundary.genericShimuraVariety`.
 
 The special-point prerequisites have advanced: the represented Hodge morphism
@@ -251,12 +253,13 @@ fixed by its rational torus. These are inputs to all-special-pair reciprocity;
 the reciprocity law and scheme-level canonical model are still open.
 
 The local dependency scan found no Mathlib scheme-level modular-curve or
-canonical-model existence theorem. The affine scheme and smooth family are
-now constructed in project code, so the next implementation must prove their
-moduli characterization and exact complex uniformization or consume one
-narrowly indexed trusted classical theorem identifying that fixed object. It
-must not turn the conclusion into a caller field or compare a newly named
-object with the still-arbitrary boundary choice.
+canonical-model existence theorem.  Project code now proves the affine
+functor-of-points characterization, but not its equality with the exact Shimura
+moduli problem or its adelic complex uniformization.  The next implementation
+must prove that comparison or consume one narrowly indexed trusted classical
+theorem identifying this fixed object. It must not turn the conclusion into a
+caller field or compare a newly named object with the still-arbitrary boundary
+choice.
 
 ## Parked Canonical-Model Mathematics
 
@@ -280,32 +283,21 @@ coordinate, whose rational Möbius covariance is now proved at the actual
  actual quotient of the represented period lattices by nonzero complex
  homothety, and the attached class is invariant under the exact represented
  `GL₂(ℤ)` action; that class has now been descended to the exact rational
- Hodge quotient and transported to the full-level quotient.  The remaining
- boundary is the classical comparison of that lattice quotient with the
- actual complex elliptic Weierstrass moduli, followed by `j`-descent and the
- analytic canonical-model and uniformization construction.
+ Hodge quotient and transported to the full-level quotient.  The classical
+ comparison with complex elliptic Weierstrass moduli and the descended
+ `j`-coordinate are now proved by `StandardModularPeriodJInvariant`,
+ `StandardModularLatticeJRigidity`, and `LatticeJSurjectivity`.  The remaining
+ boundary is the exact comparison of the represented quotient, including its
+ finite-level marking, with the fixed fine-level scheme and its canonical laws.
 
-The first actual short Weierstrass equation attached to the represented
-period pair is now available.  Its discriminant is exactly
-`g₂ ^ 3 - 27 * g₃ ^ 2`, and the represented `℘`-parametrization satisfies the
-equation away from the lattice.  The nonvanishing theorem for this expression
-is still the precise analytic boundary; it must be proved before the object
-can be placed in `ComplexEllipticModel`.  A genuine local step is now checked:
-`weierstrassP_value_not_repeated_root` rules out repeated cubic roots at
-off-lattice values, and
-`M1Production.modularPeriodPair_halfPeriod_cubic_roots_simple` consumes the
-corresponding simplicity theorem for all three represented half-period values
-at the actual represented period pair.  The remaining global step is their
-pairwise branch-value separation (equivalently, the rank-two lattice
-nonvanishing theorem).  The new algebraic theorem
-`weierstrassP_halfPeriod_values_eq_of_delta_eq_zero` proves the exact
-contrapositive target shape: if the discriminant vanished, the first branch
-value would equal the second and third.  Local simplicity alone does not prove
-that separation, and distinctness of the underlying two-torsion classes does
-not prove it either.  The exact algebraic converse interface is now exposed:
-separation of the first two actual half-period values implies that the
-displayed discriminant is nonzero, but the separation theorem itself remains
-the missing global fiber/degree result.
+The represented short Weierstrass equation has now crossed the former analytic
+boundary.  `StandardModularLatticeDiscriminant.lattice_delta_ne_zero` proves
+its discriminant nonzero for every rank-two period pair by a translated-`℘`
+ODE argument, and `periodPair_model_isElliptic` supplies the exact ellipticity
+witness.  `StandardModularPeriodUniformization.torusAddEquivCurve` then gives
+the actual additive complex-torus uniformization.  This closes the coarse
+lattice/elliptic-curve comparison; it does not by itself identify the marked
+level-three family with the exact adelic Shimura quotient.
 
 The full-level reduction is now complete across
 `StandardModularFullLevelLattice` and `StandardModularFullLevelSaturation`:
@@ -324,9 +316,10 @@ be identified with the actual complex `j`-line.
 The point-level period coordinate is now an equivalence rather than only a
 non-realness statement: `coordinateMatrix_period` reconstructs every actual
 represented Hodge matrix, and `period_hodgePointOfPeriod` constructs its
-actual conjugate for every non-real `τ`.  This does not supply the missing
-nonvanishing lattice-discriminant theorem or identify period-lattice classes
-with Weierstrass models.
+actual conjugate for every non-real `τ`.  Together with the proved
+discriminant and lattice-rigidity chain, this identifies period-lattice classes
+with complex elliptic Weierstrass moduli.  It still does not supply the exact
+marked principal-level adelic quotient comparison.
 
 The local interface is now source-faithful: the prime-local factor is built
 using the canonical inverse of `PadicInt.adicCompletionIntegersEquiv ℤ P`, and
