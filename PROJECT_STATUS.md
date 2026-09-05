@@ -25,8 +25,27 @@ level-three scheme, with the curve and both ordered section equations.
 `StandardModularResidualPeriodMarking` extends this to every residual
 `GL₂(ZMod 3)` basis, with a proved composition law and integer-lift formula.
 The integral Hodge period argument transforms by the adjugate coefficient
-matrix; that scaling identity is proved. Curve-level compatibility of this
-transformation is next, followed by exact principal-level adelic descent.
+matrix; that scaling identity is proved. `StandardModularPeriodCovariance`
+now proves curve-level compatibility and the corresponding formula for every
+affine three-torsion point under one variable change. The new
+`StandardModularPeriodClassifierEquivariance` consumes this proof and marked
+uniqueness to identify the actual classifying algebra maps under integral
+conjugation and the adjugate residual action.
+`StandardModularPrincipalLevelEquality` identifies the assembled production
+subgroup with the full integral principal subgroup using the level index's
+coprimality. `StandardModularIntegralResidueThree` constructs the scalar
+residue map on the integral completion product, proves surjectivity and
+kernel `(3)`, and connects vanishing to `finiteAdeleIntegralMultiple 3`.
+`StandardModularIntegralMatrixResidueThree` now constructs reduction on the
+actual integral matrix and represented-point subgroups and proves that the
+kernel is the exact production principal level at three. Integer matrix
+lifts now prove group-level surjectivity and identify the exact integral
+level-three quotient with GL2(ZMod 3), including its map on representatives.
+`StandardModularPeriodFactorizationIndependence` now proves equality of the
+marked classifying algebra maps from any two rational-times-integral
+factorizations, including the determinant-sign and reduction compatibilities.
+Constructing the map on the exact principal-level Shimura double quotient
+and proving its inverse round trips remain open.
 This checkpoint closes no M1 production gate.
 The standalone FLT and coordinate-moduli proofs are retained. Their scope is
 additive point uniformization and coordinate-marked affine moduli, not yet an

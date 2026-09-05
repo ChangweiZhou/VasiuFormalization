@@ -6174,3 +6174,353 @@ Verification level:
   integral finite-adelic reduction kernel with the exact assembled
   `H_p K^p(3)` level, and prove quotient descent and its inverse round trips.
   Do not replace this with full-level j-invariance or discard the marking.
+
+## 2026-09-05 actual marked uniformization covariance proved
+
+- **Source mathematics:** searched Mathlib's actual lattice-sum definitions,
+  the copied FLT `weierstrassP_smulPeriodPair` proof, and donor
+  `P2M/Sol/S_PeriodPair_weierstrassP_scale.lean`. The required subsidiary claim
+  is elementary reindexing by the actual lattice homothety, not a new
+  analytic-space abstraction. The local proof adapts that argument and the
+  already proved `G_of_homothety` pattern to both Weierstrass coordinates.
+- **Mathematical progress:** focused module
+  `RequestProject/Vasiu/StandardModularPeriodCovariance.lean` proves
+  `weierstrass_coordinates_of_homothety`: the exact weights s^(-2) and s^(-3)
+  for the Weierstrass function and its derivative on homothetic lattices.
+  `curve_and_coordinates_of_homothety` uses the existing g2/g3 weight formulas
+  to prove the curve and coordinate equations for one scaling variable change.
+  `affine_toPoint_of_homothety` connects those equations to the actual
+  `PeriodPair.toPoint`, using its lattice/nonlattice cases, not an arbitrary
+  isomorphism of point groups.
+- **Actual-object endpoint:** `exists_integralPeriodVariableChange` constructs
+  one variable change from the period curve at
+  `rationalConjugateHodgePoint (integralMatrixPoint z) J` to `model J`.
+  It carries every affine point `thirdPeriodPoint K m n` to
+  `thirdPeriodPoint J (d*m-b*n) (a*n-c*m)`, with both new affine coordinates
+  given by that same variable change. Hence it applies to both ordered
+  marked points and all residual markings. The homothety hypothesis is
+  discharged by `scaled_periodLattice_mem_iff`; the nonzero scaling factor
+  follows from the actual period transformation and nonzero imaginary part.
+- **Verification:** refreshed only the existing residual-marking `.olean`,
+  needed by the new downstream probe. Complete
+  `/private/tmp/PeriodCovarianceProbe.lean` PASSES; the endpoint's axiom print
+  is only `propext`, `Classical.choice`, `Quot.sound`. PRODUCTION SOURCE CHECK
+  PASSES for `StandardModularPeriodCovariance`, without warnings. No `.olean`
+  refresh for the new leaf, downstream regression, broad build, audit, or
+  runner launch. `git diff --check` passes.
+- **Proof-search notes:** no failed mathematical approach in this cycle.
+  The donor's ordered scaling theorem is narrower than the needed lattice
+  homothety, so directly reindex the sums using a local equivalence of the
+  existing lattice subtypes. The derivative is defined as a negative tsum;
+  rewrite `mul_neg` before pulling its scalar into the sum. In the point proof,
+  a supplied affine point cannot uniformize a lattice element; after applying
+  `toPoint_of_notMem`, constructor equality identifies its coordinates.
+  No new carrier, structure, caller boundary, or external dependency added.
+- **Exact next mathematical action:** prove integral equivariance of
+  `residualPeriodClassifyingMap`. For z=[[a,b],[c,d]], let K=z.J and let
+  A_z=[[d,-b],[-c,a]], represented invertibly as det(z)*z^(-1).
+  Prove `F(K,g) = F(J, reduceModThree(A_z)*g)` by combining the covariance
+  theorem, integer-lift/residual action formulas, and
+  `param_eq_of_variableChange`; use coordinate-ring extensionality to get
+  equality of algebra maps, not only j-invariants. Then identify the exact
+  assembled level's reduction kernel and construct the adelic quotient map
+  and inverse round trips. This is still not a proved quotient equivalence.
+- **Production status:** reinspection of `M1Production.modularHonestM1Witness`
+  still finds `sourceData`, `tower_nonconstant`, and `transfer_nontrivial` as
+  caller parameters. Counts remain 12/14 anti-vacuity and 0/17 exact Va3 fields.
+  The covariance prerequisite is proved; no M1 gate or Target-M completion is
+  claimed, and no completion or human-blocker marker is created.
+
+## 2026-09-05 integral equivariance of the actual classifier proved
+
+- **Mathematical progress:** new focused module
+  `RequestProject/Vasiu/StandardModularPeriodClassifierEquivariance.lean`
+  proves `residualPeriodClassifyingMap_integral` for every integral invertible
+  matrix z, Hodge point J, and residual basis g. Its conclusion is
+  `F(z.J,g) = F(J,reduce(adj(z))*g)` as rational algebra maps from the fixed
+  coordinate ring to C. It is not merely a j-invariant or point-cardinality
+  statement. The existing curve/marked-point covariance is consumed directly.
+- **Proof:** derive admissibility of each fibre's parameters from the fixed
+  ring relation and units. Compose the target normalization with the actual
+  covariance variable change. `param_eq_of_variableChange` identifies both
+  parameters, and `coordinateRing_ringHom_ext` gives equality of the maps.
+  The actual adjugate is represented as an invertible integral matrix using
+  Mathlib's `det_adjugate`; its entry formula is `adjugate_fin_two`. The
+  residual point formula then follows from the proved integer-lift formula.
+  All auxiliary uniqueness/fibre lemmas are private; no new carrier,
+  assumption aggregate, or caller certificate was introduced.
+- **Verification:** refreshed the previous covariance `.olean` only because
+  this leaf imports it. Complete
+  `/private/tmp/PeriodClassifierEquivarianceProbe.lean` PASSES; the endpoint
+  axiom print is only `propext`, `Classical.choice`, and `Quot.sound`.
+  PRODUCTION SOURCE CHECK PASSES for the new leaf. No new-leaf `.olean`
+  refresh, downstream regression, broad build, global audit, or runner launch.
+- **Failed approaches retained:** explicit `map_ofNat` is needed when
+  simplifying the fibre's coefficients through its algebra map. Pass
+  `(phi : CoordinateRing →+* C)` explicitly to the fibre nonzero lemmas.
+  Open `StandardModularHodgePeriod` for `rationalConjugateHodgePoint`;
+  leaving it unresolved causes an autoImplicit elaboration failure, not a
+  mathematical obstruction. The adjugate's second row yields the two terms
+  in reverse order; `add_comm` reconciles the integer coefficient formulas.
+  All these failures were resolved in scratch before editing production.
+- **Exact next mathematical action:** identify the production level with
+  the modulo-three reduction kernel on the integral finite-adelic group.
+  For p >= 5, prove at the existing objects that the assembled
+  `generalLinearTwoPrimeToPAssembledPrincipalLevel p hp 3` agrees with the
+  full integral principal level at three: multiplication by three is a unit
+  at p, so no extra congruence condition is imposed there. Construct reduction
+  at the place three and prove the kernel assertion. Mathlib already has
+  `PadicInt.toZMod` and `PadicInt.ker_toZMod`; relate these to the actual
+  adic-completion integral components rather than assume a residue map.
+  Then descend the now-equivariant classifier through the actual adelic
+  quotient and prove the inverse round trips, preserving residual marking.
+- **Production status:** `M1Production.modularHonestM1Witness` still takes
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial`. Counts remain
+  12/14 and 0/17. Integral equivariance is a completed prerequisite, not the
+  full adelic quotient equivalence, canonical-model gate, or M1 completion.
+  No external mathematical boundary, completion marker, or human blocker is
+  claimed.
+
+## 2026-09-05 exact assembled principal subgroup equality proved
+
+- **Mathematical progress:** new focused module
+  `RequestProject/Vasiu/StandardModularPrincipalLevelEquality.lean` proves
+  `assembledPrincipalLevel_eq_full`: for p prime and nonzero N coprime to p,
+  `generalLinearTwoPrimeToPAssembledPrincipalLevel p hp N =
+  generalLinearTwoFiniteAdelePrincipalLevel N`. The theorem compares the
+  actual represented subgroups, not replacement level carriers.
+  `standardModularCoverPrimeToPFiniteAdelicLevel_subgroup_eq_principal`
+  specializes it to every existing `ModularPrincipalLevelIndex p`, including
+  the production level three. Coprimality comes from the index itself.
+- **Source mathematics and proof:** use Mathlib's
+  `Rat.HeightOneSpectrum.adicCompletionIntegers.padicIntEquiv`,
+  `PadicInt.isUnit_iff`, and `PadicInt.norm_natCast_eq_one_iff` to prove that
+  N is a unit in the omitted completion integer ring. The private prime
+  identification uses the existing ideal generator and prime divisibility
+  theorem. `finiteAdeleIntegralMultiple_iff_away` constructs the integral
+  witness componentwise as x_v/N, using the away witness elsewhere and the
+  unit at p, then assembles it through `rationalFiniteAdeleIntegralMap`.
+  Applying this to entries of g-1 proves the subgroup equality; restriction
+  also preserves matrix and inverse integrality by the existing coordinate
+  and antipode-entry formulas. No new abstraction or assumption package.
+- **Verification:** complete `/private/tmp/PrimeToPLevelEqualityProbe.lean`
+  PASSES; the subgroup theorem's axiom print is only `propext`,
+  `Classical.choice`, `Quot.sound`. PRODUCTION SOURCE CHECK PASSES for the
+  new leaf. It imports an already built level module; no module refresh,
+  downstream regression, broad build, audit, or runner launch was needed.
+  `git diff --check` passes.
+- **Failed approaches retained:** the prime divisor API is
+  `Nat.Prime.dvd_iff_eq`, not `Nat.prime_dvd_prime_iff`. Give the completion
+  integer ring the local `Ring.toIntAlgebra` instance expected by its p-adic
+  equivalence, and install the `Fact` prime witness explicitly. The generic
+  completion's natural-cast nonzero fact is best obtained by mapping to its
+  actual p-adic field, not relying on an absent CharZero instance. The
+  integral-set `mem_iff` lemmas take an explicit argument. Valuation-subring
+  `mul_mem` takes the two elements before their proofs. Broad simp on the
+  inverse equivalence caused a CharP search timeout; explicitly rewriting
+  `e.symm_apply_apply` resolves it without increasing heartbeat limits.
+- **Exact next mathematical action:** construct reduction modulo three of
+  the actual integral finite-adelic matrix group, using the component at
+  the place three, the existing completion/p-adic-integer equivalence, and
+  `PadicInt.toZMod`. Prove its kernel is the full integral principal level
+  at three, using `PadicInt.ker_toZMod` at three and invertibility of three
+  at every other place. Rewrite with the proved assembled-level equality.
+  Then use the integral-equivariant classifier to construct the exact
+  principal-level adelic quotient map and prove its inverse round trips.
+  Neither the residue map nor this kernel theorem is inferred merely from
+  the now-proved equality of the two congruence definitions.
+- **Production status:** `modularHonestM1Witness` still takes `sourceData`,
+  `tower_nonconstant`, and `transfer_nontrivial`; checked in `M1Production`.
+  Counts remain 12/14 and 0/17. No M1 gate, full quotient equivalence, external
+  mathematical boundary, or Target-M completion is claimed. No marker created.
+
+## Integral finite-adele residue at three (2026-09-05)
+
+- Mathematical progress: `StandardModularIntegralResidueThree` constructs
+  `integralFiniteAdeleModThree` on the existing integral completion product,
+  by evaluation at the actual place three and the completion/p-adic ring
+  equivalence followed by `PadicInt.toZMod`. The map is surjective, with
+  integer representatives as lifts. `integralFiniteAdeleModThree_ker` proves
+  its kernel is the ideal generated by three.
+  `integralFiniteAdeleModThree_eq_zero_iff_multiple` identifies vanishing
+  with the existing `finiteAdeleIntegralMultiple 3` after the existing
+  integral-product inclusion into finite adeles. No replacement level or
+  caller-supplied mathematical premise was introduced.
+- Source mathematics: Mathlib's `PadicInt.ker_toZMod`,
+  `PadicInt.maximalIdeal_eq_span_p`, and `PadicInt.norm_natCast_eq_one_iff`.
+  At three use the local residue kernel; elsewhere three is a unit since
+  the prime is different. Assemble the componentwise divisibility witnesses.
+- Verification: complete `/private/tmp/IntegralResidueThreeProbe.lean`
+  PASSES with standard axioms `propext`, `Classical.choice`, `Quot.sound`.
+  PRODUCTION SOURCE CHECK PASSES for
+  `RequestProject/Vasiu/StandardModularIntegralResidueThree.lean`.
+  No named build, downstream regression, global audit, or runner launch.
+- Failed approaches: nested `RingHom.comp` construction made even its
+  evaluation `rfl` hit a kernel timeout. An 800000-heartbeat attempt was
+  stopped, not accepted as evidence. Use the explicit evaluation function
+  with proved ring laws; give the additivity field an explicit target type
+  rather than asking unconstrained `map_add` typeclass search to recover the
+  completion domain. Fix the prime as a named `Nat.Primes` term and supply
+  `Ring.toIntAlgebra` at the fully written completion type for the equivalence.
+  The passing proof needs no increased heartbeat limit. Small product-ring
+  lemmas isolate dependent component assembly.
+- Exact next mathematical action: construct reduction on the actual integral
+  finite-adelic matrix subgroup, using its matrix and inverse integrality.
+  Apply the proved scalar kernel entrywise to identify its kernel with the
+  existing full principal subgroup at three, then rewrite with
+  `assembledPrincipalLevel_eq_full`. Only then descend the marked period
+  classifier to the exact principal-level quotient and prove its round trips.
+- Production signature inspection: `M1Production.modularHonestM1Witness`
+  still takes `sourceData`, `tower_nonconstant`, `transfer_nontrivial`.
+  Counts remain 12/14 and 0/17. The scalar residue theorem is a proved
+  prerequisite, not closure of the matrix kernel, canonical-model gate, M1,
+  or Target M. No external mathematical boundary or marker is declared.
+
+## Integral matrix reduction kernel (2026-09-05)
+
+- Mathematical progress: `StandardModularIntegralMatrixResidueThree` constructs
+  `integralMatrixModThree` on the existing integral finite-adelic matrix
+  subgroup and `integralPointModThree` on the existing represented integral
+  point subgroup. No new integrality carrier or supplied lift is used.
+  `integralMatrixModThree_ker` and `integralPointModThree_ker` identify their
+  kernels with the existing principal subgroup at three, pulled back along
+  the respective subgroup inclusion.
+- Exact production-level result: `integralPointModThree_ker_modular_level`
+  proves the kernel equals the pullback of
+  `(standardModularCoverPrimeToPFiniteAdelicLevel p hp
+  (ModularPrincipalLevelIndex.three p hp hp5)).subgroup`, for every production
+  prime with `hp5 : 5 ≤ p`. This is the actual represented subgroup, not an
+  alternative congruence definition. It consumes the proved assembled-level
+  equality and scalar kernel.
+- Proof: reuse `GeneralLinearTwoFiniteAdeleCompactness.integralRingHom` and
+  `inversePairMatrixUnit_surjective`. The lifted matrix and inverse are
+  genuine units over the integral product. Injectivity of the existing
+  inclusion proves that the lift respects multiplication and identity.
+  Mathlib `Matrix.GeneralLinearGroup.map` then performs reduction. Apply the
+  scalar divisibility theorem to each entry of the lifted matrix minus one.
+- Verification: full `/private/tmp/IntegralMatrixResidueProbe.lean` PASSES;
+  all three kernel theorems use only `propext`, `Classical.choice`, `Quot.sound`.
+  Named builds refreshed only `StandardModularIntegralResidueThree` and
+  `StandardModularPrincipalLevelEquality`, which the probe genuinely imports.
+  PRODUCTION SOURCE CHECK PASSES for
+  `RequestProject/Vasiu/StandardModularIntegralMatrixResidueThree.lean`. No broad
+  build, global audit, M1 refresh, or runner operation.
+- Failed approaches: `map_ite` is not an available lemma here; split on
+  equality of the two finite indices and use `map_one`/`map_zero`. The point
+  equivalence is in `GeneralLinearCoordinate`; open that namespace. The
+  matrix proof itself needed no new mathematical assumption or large automation.
+- Exact next mathematical theorem: `Function.Surjective integralPointModThree`.
+  Do not infer GL surjectivity from surjectivity of the scalar ring map.
+  An inspected standalone FLT proof is available in
+  `fermats-last-theorem-main.zip`, member
+  `fermats-last-theorem-main/P2M/Sol/S_ModularCurve_surjective_specialLinearGroup_map_zmod.lean`.
+  Its `solution (N : ℕ) [NeZero N]` proves surjectivity of
+  `Matrix.SpecialLinearGroup.map (n := Fin 2) (Int.castRingHom (ZMod N))`
+  using coprime integer lifts and Bezout. Copy and adapt that narrow proof
+  locally, not a runtime import from Downloads. For N=3 use determinant
+  ±1 and an integral diagonal sign matrix to lift GL2, then map these
+  integer matrices into the actual integral finite-adelic subgroup. Use the
+  proved kernel to identify the quotient and descend the marked classifier.
+- Signature inspection: M1 still takes `sourceData`, `tower_nonconstant`,
+  and `transfer_nontrivial` (lines 1408/1415/1421). Counts remain 12/14 and
+  0/17. This closes the reduction-kernel prerequisite, not surjectivity,
+  quotient uniformization, an M1 gate, or Target M. No external boundary or
+  marker is declared.
+
+## Integer lifts and actual level-three quotient (2026-09-05)
+
+- Mathematical progress: copied and adapted the FLT coprime-lift/Bezout proof
+  into `RequestProject/External/FLT/IntegerMatrixLifting.lean`. The theorem
+  `IntegerMatrixLifting.specialLinear_mod_surjective` proves integer SL2
+  reduction is surjective for every nonzero modulus. The new
+  `generalLinear_mod_three_surjective` lifts every GL2 matrix modulo three:
+  its nonzero determinant is ±1, and negating the first row reduces the
+  negative case to the proved determinant-one lifting theorem.
+- Exact production-object progress: `integralMatrixModThree_surjective` and
+  `integralPointModThree_surjective` construct preimages in the existing
+  integral finite-adelic matrix and represented-point subgroups. Integer
+  matrices and their inverses map to integral entries; injectivity of the
+  integral-product inclusion identifies the existing chosen lift, and
+  `map_intCast` proves its residue is the required matrix. No lift oracle,
+  new source parameter, or replacement group was introduced.
+- `integralPointLevelThreeQuotientEquiv p hp hp5` is now an actual group
+  isomorphism from the integral represented subgroup modulo the pullback of
+  the exact assembled production level-three subgroup to GL2(ZMod 3).
+  `integralPointLevelThreeQuotientEquiv_mk` proves the map on representatives
+  is precisely `integralPointModThree`. Normality follows from the already
+  proved kernel equality. This is not the full Shimura double quotient.
+- Verification: complete `/private/tmp/IntegerMatrixLiftingProbe.lean` and
+  `/private/tmp/IntegralMatrixSurjectivityProbe.lean` PASS. The integer module
+  BUILD / .olean REFRESH PASSES, needed by the downstream probe. Axiom prints
+  for the lifting, represented surjectivity, and quotient isomorphism contain
+  only `propext`, `Classical.choice`, `Quot.sound`. PRODUCTION SOURCE CHECK
+  PASSES for `StandardModularIntegralMatrixResidueThree.lean`. No repository-wide build,
+  M1 refresh, audit, or runner operation.
+- Failed approaches: donor `Prime.dvd_finsetProd_iff` is named
+  `Prime.dvd_finset_prod_iff` here. For prime divisibility use
+  `hq'.dvd_iff_eq hp.ne_one` with the prime being divided on the left of the
+  lemma. Do not simplify `mk''` deeply: change the entry goal to the original
+  matrix before the four finite-index cases. The represented GL equivalence
+  needs `(A := RationalFiniteAdeleRing)` when let-bound without a target type.
+- Exact next mathematical action: use the existing
+  `rationalAdelicLatticeLeftFactor_factorization` and the now-proved finite
+  quotient to retain the GL2(ZMod 3) marking in the principal-level adelic
+  construction. Prove reduction compatibility for integral integer transition
+  matrices with the matrix reduction in `residualPeriodClassifyingMap_integral`;
+  then use that theorem to prove independence of factorization and descent to
+  the exact principal complex quotient. Prove inverse round trips using marked
+  classification and lattice rigidity, not j-invariants alone.
+- Signature inspection: `M1Production.modularHonestM1Witness` still takes
+  `sourceData`, `tower_nonconstant`, `transfer_nontrivial` at 1408/1415/1421.
+  Counts remain 12/14 and 0/17. The integer lifting and finite group quotient
+  are closed prerequisites, not a canonical-model gate or M1 completion.
+  No external mathematical boundary or completion/user-needed marker.
+
+## Marked factorization independence (2026-09-05)
+
+- Mathematical progress: `StandardModularPeriodFactorizationIndependence`
+  proves `residualPeriodClassifyingMap_factorization_independent` for the
+  actual rational algebra maps. If `rationalMatrixToFiniteAdeles q * k =
+  rationalMatrixToFiniteAdeles r * l`, with k and l in the existing integral
+  matrix subgroup, the maps at the Hodge points conjugated by q^-1 and r^-1,
+  with markings `integralMatrixModThree k` and `integralMatrixModThree l`,
+  are equal. No replacement quotient, supplied comparison map, or new source
+  parameter is used.
+- Mathematical ingredients: `exists_integral_factorization_transition`
+  constructs an actual z in GL2(Z) with z=q^-1*r and k=z*l, using the proved
+  rational/integral intersection theorem. The source equivariance involves
+  adj(z), not z^-1 alone. `residualPeriodClassifyingMap_neg` uses the central
+  involution -I to show simultaneous sign change preserves the classifying
+  map. `residualPeriodClassifyingMap_simultaneous_integral` then proves
+  F(z.J,reduce(z)*g)=F(J,g), using adj(z)*z=det(z)*I and det(z)=±1.
+- Actual reduction compatibility: added `integralMatrixModThree_of_integer`
+  and `integralMatrixModThree_integer_transition` to the existing residue
+  module. Their proof uses injectivity of the integral-product inclusion and
+  `map_intCast`; the new factorization theorem consumes the transition
+  equation directly via `residualPeriodClassifyingMap_adelic_integral_transition`.
+- Verification: `/private/tmp/IntegralReductionCompatibilityProbe.lean` and
+  full `/private/tmp/PeriodIntegralActionProbe.lean` PASS. All printed axiom
+  dependencies are `propext`, `Classical.choice`, `Quot.sound`. Named builds
+  refreshed the classifier dependency closure and the updated residue module
+  for actual downstream imports. The classifier build also refreshed several
+  prerequisite .oleans; it was not a repository-wide build or proof-search
+  loop. PRODUCTION SOURCE CHECK PASSES for
+  `StandardModularPeriodFactorizationIndependence.lean`.
+- Failed approaches / cautions: unrestricted `ext i j` on finite-adelic
+  matrices descends into the completion coordinate as well. Use
+  `apply Matrix.ext; intro i j` to stop at the required ring-valued entry.
+  Do not silently replace adj(z) by z^-1: determinant -1 must be handled,
+  even though the central involution ultimately makes its effect trivial on
+  the marked moduli point.
+- Exact next mathematical action: define the adelic marked classifying map
+  using `rationalAdelicLatticeBasisChange`, `rationalAdelicLatticeIntegralFactor`,
+  and `rationalAdelicLatticeLeftFactor_factorization`. Use the now-proved
+  factorization independence to prove invariance under rational left action
+  and principal-level right action, then descend to the exact existing
+  principal complex quotient. The inverse and its two round trips remain
+  separate obligations requiring marked classification and lattice rigidity.
+- Production signatures rechecked: `M1Production.modularHonestM1Witness`
+  still takes `sourceData`, `tower_nonconstant`, `transfer_nontrivial` at
+  1408/1415/1421. Counts remain 12/14 and 0/17. Factorization independence is
+  proved, but no Shimura double-quotient equivalence, canonical-model gate,
+  M1, or Target-M completion is claimed. No external boundary or marker.

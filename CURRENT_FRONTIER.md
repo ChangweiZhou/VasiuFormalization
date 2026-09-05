@@ -257,8 +257,30 @@ identifies the curve and both specified ordered points under one variable
 change. `StandardModularResidualPeriodMarking` now extends the classifying
 map to every `GL₂(ZMod 3)` marking, proves the matrix composition and integral
 lift formulas, and identifies the actual integral Hodge transformation of
-one-third-period arguments by the adjugate matrix. Curve-level covariance of
-uniformization and then exact principal-level adelic descent remain open.
+one-third-period arguments by the adjugate matrix.
+`exists_integralPeriodVariableChange` in the focused module
+`StandardModularPeriodCovariance` now proves the curve-level
+covariance and carries every affine three-torsion point by that same variable
+change. `residualPeriodClassifyingMap_integral` in
+`StandardModularPeriodClassifierEquivariance` now proves equality of the actual
+classifying algebra maps under the adjugate residual action.
+`StandardModularPrincipalLevelEquality` now proves that the exact assembled
+subgroup equals the full integral principal subgroup at every coprime
+production level. `StandardModularIntegralResidueThree` proves surjective
+scalar reduction on the existing integral completion product, with kernel
+`(3)` and the exact `finiteAdeleIntegralMultiple 3` characterization.
+`StandardModularIntegralMatrixResidueThree` now constructs reduction on the
+actual integral matrix and represented-point subgroups and identifies the
+kernel with the exact production level-three subgroup at every p ≥ 5.
+Integer matrix lifts now prove group-level surjectivity, and
+`integralPointLevelThreeQuotientEquiv` identifies the exact integral
+production-level quotient with GL2(ZMod 3), with its representative formula.
+`StandardModularPeriodFactorizationIndependence` now proves independence of
+the actual marked classifying algebra map from rational-times-integral
+factorization, using integer transition matrices, reduction compatibility,
+and the central involution for determinant -1. Next construct the adelic map
+and prove rational-left and principal-right invariance before descending to
+the existing Shimura double quotient. Its inverse remains unproved.
 The represented reflex norm, Artin specialization, and actual CM Galois-action
 equation remain separate later obligations, not prerequisites for that bridge.
 Before a standalone Artin port, identify the finite extension and its abelianity,

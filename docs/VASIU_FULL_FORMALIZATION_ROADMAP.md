@@ -844,9 +844,37 @@ Execute these dependencies in order:
    The column-vector action, composition, and integer-lift formula are proved.
    The actual Hodge change of periods transforms `(m,n)` to `(dm-bn,an-cm)`;
    `integral_thirdPeriodArgument` and `integral_thirdPeriodPoint` prove this
-   scaling formula, not yet a curve-level isomorphism. Next prove the actual
-   variable-change compatibility of uniformization with that scaling and
-   both marked points. Descend that construction through the exact `H_p K^p(3)` quotient, retaining
+   scaling formula. `StandardModularPeriodCovariance` now proves the actual
+   variable-change compatibility: `exists_integralPeriodVariableChange` uses
+   one variable change for the curve and every affine three-torsion point,
+   hence both ordered marked points. `StandardModularPeriodClassifierEquivariance`
+   now proves `residualPeriodClassifyingMap_integral`: equality of the actual
+   algebra maps at `(z.J,g)` and `(J,reduce(adj(z))*g)`, using marked uniqueness.
+   `StandardModularPrincipalLevelEquality` now identifies the assembled
+   subgroup with the full integral principal subgroup at every production
+   level index, using coprimality at p. `StandardModularIntegralResidueThree`
+   now constructs surjective scalar reduction on the actual integral
+   completion product, proves kernel `(3)`, and identifies vanishing with
+   `finiteAdeleIntegralMultiple 3`. `StandardModularIntegralMatrixResidueThree`
+   now constructs reduction on the actual integral matrix and represented
+   point subgroups, and proves its kernel is the exact assembled production
+   level-three subgroup for p ≥ 5. The locally copied and adapted
+   `External/FLT/IntegerMatrixLifting` now proves integer SL2 lifting and GL2
+   lifting modulo three. These construct actual preimages in the integral
+   represented subgroup: `integralPointModThree_surjective` is proved, and
+   `integralPointLevelThreeQuotientEquiv` identifies the exact production
+   integral quotient with GL2(ZMod 3), with its map on representatives.
+   Reduction compatibility for integer transition matrices is now proved.
+   `StandardModularPeriodFactorizationIndependence` proves independence of
+   the actual marked classifying algebra maps from rational-times-integral
+   factorization. It handles the adjugate determinant sign through the central
+   involution and consumes an actual integral transition matrix from the
+   rational/integral intersection theorem. Next define the adelic map using
+   the existing lattice factorization, and prove rational-left and
+   principal-level-right invariance. The finite group quotient is not yet
+   the Shimura double quotient.
+   Descend the construction
+   through that quotient, retaining
    the finite-adelic marking (for example through `X × GL₂(ZMod 3)`). Prove
    forward/inverse round trips by marked classification and lattice rigidity;
    full-level reduction that forgets the marking is insufficient. Then prove

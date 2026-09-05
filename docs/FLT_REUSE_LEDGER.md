@@ -147,6 +147,11 @@ the actual full three-torsion basis and feeds the fixed field classifier,
 yielding the coordinate-ring map with curve and both section equations.
 The next step retains that marking in the principal-level quotient. This
 point construction is not yet a quotient or intrinsic-family equivalence.
+The FLT proof `P2M/Sol/S_PeriodPair_weierstrassP_scale.lean` was also inspected
+and its lattice-sum reindexing argument adapted in
+`StandardModularPeriodCovariance`. The narrowed local proof covers the exact
+homothetic lattices, both the Weierstrass function and its derivative, and the
+actual curve/marked-point variable change. No donor checkout import is used.
 Reflex norm, selective Artin port,
 and the actual special-point Galois-action theorem remain later arithmetic
 tasks. The donor Artin theorem presupposes a finite abelian extension; it does
@@ -186,3 +191,18 @@ only `propext`, `Classical.choice`, and `Quot.sound`.
 
 No repository-wide build, global audit subsystem, foreign `.olean`, or remote
 dependency was used.
+
+## Integer matrix lifting (2026-09-05)
+
+`IntegerMatrixLifting.lean` locally copies and adapts the proof in the archive
+member `P2M/Sol/S_ModularCurve_surjective_specialLinearGroup_map_zmod.lean`.
+The donor's coprime-lift and Bezout argument proves SL2 integer reduction
+surjective for every nonzero modulus. The added determinant-sign argument
+proves GL2 integer reduction surjective modulo three. Both probes and the
+focused named module build pass with only the standard logical axioms.
+There is no `P2M.Util` or Downloads import; the proof uses local Mathlib.
+
+Production consumer: `StandardModularIntegralMatrixResidueThree` uses this
+theorem to prove surjectivity on the actual integral finite-adelic represented
+subgroup and identify its exact level-three quotient with GL2(ZMod 3).
+No claim of full modular double-quotient uniformization is made.
