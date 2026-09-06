@@ -830,6 +830,24 @@ proof.
 
 ## Immediate Mathematical Action
 
+**User priority (2026-09-06): reduce the 0/17 modular source count.** The
+default next task is now the component prerequisite for C, not further
+CM finite-adele arithmetic. `StandardModularFineLevelThreeComponentSplit`
+proves that the actual complex scalar-extended coordinate ring is a product
+of two nonzero cyclotomic quotient rings. The first is cut out by zeta-root,
+the second by zeta+root+1; points are supplied by the existing complex
+evaluation and its conjugate. `StandardModularFineLevelThreeComponentCurve`
+now proves `firstFactorEquiv` and `firstFactor_isDomain`: the first actual
+quotient is explicitly a localization of C[X] at a nonzero polynomial, with
+both inverse laws proved. `StandardModularFineLevelThreeComponentConjugate`
+now constructs the conjugation equivalence of the actual quotients and proves
+the second is a domain; both prime spectra are proved connected. Next prove
+geometric integrality under scalar extension. Then identify
+the selected component with the production generic objects. The existing
+arbitrary generic-scheme boundary still prevents filling C directly.
+The fixed factors' connectedness is not production geometric connectedness
+and does not change 0/17.
+
 Execute these dependencies in order:
 
 1. Reuse the completed `StandardModularMarkedPeriodComparison` bridge.
@@ -869,20 +887,77 @@ Execute these dependencies in order:
    the actual marked classifying algebra maps from rational-times-integral
    factorization. It handles the adjugate determinant sign through the central
    involution and consumes an actual integral transition matrix from the
-   rational/integral intersection theorem. Next define the adelic map using
-   the existing lattice factorization, and prove rational-left and
-   principal-level-right invariance. The finite group quotient is not yet
-   the Shimura double quotient.
-   Descend the construction
-   through that quotient, retaining
-   the finite-adelic marking (for example through `X × GL₂(ZMod 3)`). Prove
-   forward/inverse round trips by marked classification and lattice rigidity;
-   full-level reduction that forgets the marking is insufficient. Then prove
-   the remaining geometric/family and level compatibilities for these maps.
+   rational/integral intersection theorem.
+   `StandardModularAdelicPeriodComparison` now constructs the adelic marked
+   map, proves rational-left and principal-level-right invariance, and
+   descends it through the existing Shimura double quotient.
+   `modularPrincipalThreePeriodClassifyingMap` specializes this map to the
+   exact assembled production subgroup for p >= 5. The map retains the
+   finite-adelic marking. `StandardModularPeriodMarkingRecovery` recovers
+   residual matrices from independent three-torsion points and transports
+   exact order three under variable change. `StandardModularMarkedPeriodSurjectivity`
+   reconstructs a period model of each universal marked fibre and proves
+   residual classifier surjectivity by marked uniqueness.
+   `StandardModularAdelicPeriodSection` lifts this reconstruction to the
+   exact production quotient, proving surjectivity and a right-inverse law.
+   `StandardModularPeriodVariableChangeRigidity` now recovers the integral
+   matrix while retaining the actual scalar and torsion-point formula.
+   `StandardModularResidualMarkedRigidity` identifies the simultaneous
+   integral transition from both marked sections, including determinant -1.
+   `StandardModularAdelicPeriodEquivalence` proves injectivity using the
+   exact principal reduction kernel and the remaining round trip.
+   `modularPrincipalThreePeriodEquiv` is the resulting equivalence of the
+   constructed maps at the exact production subgroup. The point-valued
+   marked comparison is closed; the canonical-model gate is not.
+   Next prove the remaining geometric/family and level compatibilities
+   for these maps.
+   The local Deuring normalization now works over arbitrary commutative
+   Q-algebras in `StandardModularFineLevelThreeRingNormalization`, with the
+   actual coordinate-ring map, curve equality, and two section equations.
+   Its hypotheses are the displayed curve and division-polynomial equations
+   and unit smoothness/abscissa factors. Normalization and tangent denominator
+   units are derived, not additional assumptions. Next derive these chart
+   hypotheses from intrinsic full-level-three elliptic families and prove
+   compatibility on overlaps; the local result alone is not representability.
    Preserve the proved CM constructions, but do not make general CM arithmetic
    a prerequisite for this complex-point bridge. Before an Artin port, identify
    its exact finite extension, abelianity proof, stabilizer, and consumer.
    Reflex norm plus Artin map does not prove the actual CM Galois equation.
+   The split standard-CM norm calculation is now proved in
+   `ModularCurveCMReflexNormSplitCalculation`: the two conjugate evaluations
+   of the actual descended cocharacter multiply to the existing universal
+   CM-torus matrix, with equality on the full rational GL2 coordinate algebra.
+   `ModularCurveCMRestrictionOfScalars` now proves the actual
+   restriction-of-scalars identification: `(K tensor[Q] A)^units` is naturally
+   isomorphic to the fixed rational CM torus's A-points. The quadratic-field
+   identification, scalar extension, matrix-unit image, and naturality are
+   proved for arbitrary commutative Q-algebras. `ModularCurveCMReflexNorm`
+   now proves the equality with the two actual conjugate-cocharacter
+   evaluations and existence/uniqueness of its rational represented morphism.
+   Uniqueness uses the scalar-extended universal point and injectivity of
+   Q -> C scalar extension. This closes the standard-CM reflex-norm
+   characterization under the proved restriction-of-scalars identification.
+   `ModularCurveCMReflexNormQuotient` now proves that diagonal K-units have
+   exactly the existing principal rational-torus image, and constructs the
+   surjective norm map modulo principal elements into the fixed reciprocity
+   quotient. Next identify the tensor source with actual finite ideles,
+   preserving topology and diagonal maps, then prove Artin well-definedness.
+   `ModularCurveCMGaussianArithmetic` now proves the actual K is the fraction
+   field of GaussianInt and GaussianInt is its full ring of integers, with
+   the actual embeddings preserved. `ModularCurveCMGaussianCompletion` now
+   proves the continuous completion embeddings, ramification valuation formula,
+   preservation/reflection of integrality, and local tensor diagonal formula.
+   Next prove local completion base change K tensor[Q] Q_p = product of K_w
+   for Gaussian primes w above p. Finite-product density is now proved in
+   `ModularCurveCMGaussianWeakApproximation` by integral approximation,
+   Chinese remainder, and a common nonzero denominator, at the actual finite
+   primes-over index. Next prove surjectivity by finite-dimensional closedness
+   of the tensor image containing that diagonal, then the local dimension sum.
+   Use the donor
+   finite-adele theorem only after its missing pinned-version prerequisites
+   are proved. The principal-element theorem does not identify the full
+   Artin kernel. CM Galois reciprocity remains open; none of these source
+   calculations alone closes the canonical-model gate.
    A correct unfilled arithmetic specification is allowed; a supplied
    certificate is not a construction. Consult `docs/FLT_REUSE_LEDGER.md`
    before intrinsic-family or connectedness work. Prove that the fixed object

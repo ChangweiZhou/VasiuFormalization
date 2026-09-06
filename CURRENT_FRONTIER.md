@@ -1,6 +1,6 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.10, mathematical checkpoint 2026-09-05.
+**Roadmap:** Revision 5.10, mathematical checkpoint 2026-09-06.
 
 ## Target Status
 
@@ -21,6 +21,20 @@ Va3Lemma623SourceData fields proved at modular indices: 0 / 17
 ```
 
 ## Closed Edges
+
+**Current priority override:** work toward the actual Va3 source fields.
+The new `StandardModularFineLevelThreeComponentSplit.coordinateRingSplit`
+identifies the complex scalar extension of the fixed level-three coordinate
+ring with a product of two nonzero quotient rings. Concrete complex points
+prove both factors nonzero. `StandardModularFineLevelThreeComponentCurve`
+now identifies the first quotient with a localization of C[X] at a nonzero
+polynomial and proves it is a domain. `StandardModularFineLevelThreeComponentConjugate`
+now exchanges the actual quotient rings by complex conjugation, proves the
+second factor is a domain, and proves both prime spectra connected.
+Next prove geometric base change, then address the selected component's identification with the
+production generic scheme required by `Va3GenericComponentComparison`.
+Do not resume the CM tensor-surjectivity branch as the default next task.
+No source field is counted merely for this splitting.
 
 The following are no longer frontier items:
 
@@ -278,11 +292,80 @@ production-level quotient with GL2(ZMod 3), with its representative formula.
 `StandardModularPeriodFactorizationIndependence` now proves independence of
 the actual marked classifying algebra map from rational-times-integral
 factorization, using integer transition matrices, reduction compatibility,
-and the central involution for determinant -1. Next construct the adelic map
-and prove rational-left and principal-right invariance before descending to
-the existing Shimura double quotient. Its inverse remains unproved.
-The represented reflex norm, Artin specialization, and actual CM Galois-action
-equation remain separate later obligations, not prerequisites for that bridge.
+and the central involution for determinant -1.
+`StandardModularAdelicPeriodComparison` constructs the adelic marked map,
+proves rational-left and principal-right invariance, and descends it through
+the existing Shimura double quotient. `modularPrincipalThreePeriodClassifyingMap`
+specializes it to the exact production subgroup for p >= 5.
+`StandardModularPeriodMarkingRecovery` recovers a residual matrix from any
+independent ordered pair of period three-torsion points and proves transport
+of exact order three under variable change. `StandardModularMarkedPeriodSurjectivity`
+uses the actual universal fibre, period-model existence, and marked uniqueness
+to prove surjectivity of the residual marked classifier.
+`StandardModularAdelicPeriodSection` now proves surjectivity at the exact
+production subgroup and constructs `modularPrincipalThreePeriodSection` with
+its right-inverse law. `StandardModularPeriodVariableChangeRigidity` retains
+the actual scalar and torsion-point formula while recovering the integral
+matrix. `StandardModularResidualMarkedRigidity` uses both marked sections
+to prove the simultaneous Hodge/residual transition, including determinant -1.
+`StandardModularAdelicPeriodEquivalence` uses the exact reduction kernel to
+prove injectivity and the remaining round trip. Thus
+`modularPrincipalThreePeriodEquiv p hp hp5` is the constructed point-valued
+equivalence at the production subgroup, not an arbitrary set equivalence.
+The remaining geometric/family and level compatibilities must be proved for
+these fixed maps; intrinsic family representability is not supplied by this
+point-valued theorem.
+`StandardModularFineLevelThreeRingNormalization` now proves normalization
+over arbitrary commutative Q-algebras of a Deuring chart satisfying the curve
+and three-division-polynomial equations, with unit `a3`, smoothness factor,
+and abscissa. It derives both normalization denominator units and the tangent
+denominator unit; these are not supplied as extra fields. Its coordinate-ring
+map identifies the actual universal curve and both sections under one
+variable change. Intrinsic elliptic families still require local chart
+existence, the intrinsic torsion-to-polynomial implication, and gluing.
+Artin specialization and the actual CM Galois-action equation remain separate
+later obligations, not prerequisites for that bridge.
+The user-directed source-mathematics pass has now proved the standard CM
+cocharacter product from Va3 section 2.7 in
+`ModularCurveCMReflexNormSplitCalculation`. Both factors are evaluated from
+the descended cocharacter; their universal product equals the existing
+represented split CM-torus inclusion on the whole rational coordinate
+algebra. `ModularCurveCMRestrictionOfScalars` now proves the actual
+`Res_(Q(i)/Q) Gm` functor identification with the fixed rational CM torus:
+`restrictionOfScalarsPointsEquiv` is a group equivalence for every commutative
+Q-algebra, with proved naturality and explicit matrix entries. It uses the
+actual embedded cocharacter field and no supplied representation theorem.
+`ModularCurveCMReflexNorm` now proves the two embedding evaluations and their
+cocharacter-product equality for every tensor unit over every complex algebra.
+`existsUnique_represented_reflexNorm` proves uniqueness of the rational Hopf
+morphism with this formula by injective scalar extension of the universal
+point. Thus the standard-CM represented reflex norm is characterized, with
+identity representative under the proved restriction-of-scalars identification.
+`ModularCurveCMReflexNormQuotient` now proves the exact image of diagonal
+K-units is the principal rational-torus subgroup. The norm kills them in
+the existing reciprocity quotient and descends to a surjective homomorphism
+from the tensor-unit group modulo those diagonal units. Next identify this
+tensor source with the actual finite ideles, with topology and diagonal-map
+compatibility, before proving the full Artin-kernel assertion.
+`ModularCurveCMGaussianArithmetic` now proves `IsFractionRing GaussianInt K`
+at the actual embedding i -> imaginary, and proves GaussianInt is the full
+integral closure of Z in K, with an embedding-compatible equivalence to O_K.
+`ModularCurveCMGaussianCompletion` constructs each contracted rational prime
+and the continuous completion embedding, proves the ramification valuation
+formula and preservation/reflection of integrality, and constructs the local
+tensor map with its exact diagonal formula. The standalone supporting proof
+is `External/FLT/AdicCompletionEmbedding`.
+Next prove the local decomposition K tensor[Q] Q_p into the product of the
+completions at Gaussian primes above p. Density is now proved by
+`ModularCurveCMGaussianWeakApproximation.diagonal_dense_above`, at Mathlib's
+actual finite primes-over index. `External/FLT/AdicWeakApproximation` proves
+integral approximation, Chinese-remainder simultaneous approximation, and
+common-denominator reduction for arbitrary completed targets.
+Next assemble the local maps on that exact index and prove surjectivity by
+finite-dimensional closedness of the image, which contains the now-proved
+dense K-diagonal. Then prove injectivity by the local dimension sum.
+No
+finite-idelic identification or CM Galois-action theorem is claimed yet.
 Before a standalone Artin port, identify the finite extension and its abelianity,
 and the theorem relating it to the modular-point field. The donor endpoint
 does not construct those inputs or prove the CM equation.

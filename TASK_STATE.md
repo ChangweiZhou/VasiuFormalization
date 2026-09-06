@@ -6524,3 +6524,849 @@ Verification level:
   1408/1415/1421. Counts remain 12/14 and 0/17. Factorization independence is
   proved, but no Shimura double-quotient equivalence, canonical-model gate,
   M1, or Target-M completion is claimed. No external boundary or marker.
+
+## Exact principal-level forward comparison (2026-09-05)
+
+- Rechecked the recommendation attached as
+  `94c27ed8-d95a-4ce0-a296-9088d095342d/pasted-text.txt` against source.
+  Its first bounded ticket is complete: the full three-torsion basis,
+  marked classifying map, curve equation, and both section equations are
+  proved in `StandardModularMarkedPeriodComparison`. Residual bases,
+  covariance, integer lifting, reduction kernel, and factorization
+  independence are also proved. These were not the full quotient equivalence.
+- New mathematics: `StandardModularAdelicPeriodComparison` constructs
+  `adelicPeriodClassifyingMap` from the existing rational-times-integral
+  lattice factorization and actual residual marking. Its factorization
+  formula uses the previously proved independence theorem.
+  `adelicPeriodClassifyingMap_rational_left` proves invariance under the
+  simultaneous rational action. `adelicPeriodClassifyingMap_principal_right`
+  proves invariance under the existing level-three subgroup using the
+  actual reduction kernel. `principalThreePeriodClassifyingMap` descends
+  through the existing `ComplexShimuraPoints` relation, with its representative
+  formula proved. `modularPrincipalThreePeriodClassifyingMap p hp hp5` is
+  defined at the exact assembled production subgroup, not a replacement level.
+- Verification: complete `/private/tmp/AdelicMarkedMapProbe.lean` PASSES,
+  including the exact production-level specialization. All four printed
+  axiom sets contain only `propext`, `Classical.choice`, and `Quot.sound`.
+  PRODUCTION SOURCE CHECK PASSES for the new focused module. The named
+  factorization-independence module BUILD / .olean REFRESH PASSES because
+  this probe needed that import. No new leaf .olean refresh, M1 regression,
+  whole-project build, global audit, or runner operation was performed.
+- Failed approach: `congr 1` on the large dependent classifying-map
+  expression hit the default heartbeat bound. Explicit `congrArg` on the
+  Hodge-point argument avoids that failure. After group normalization, the
+  local rational-factor abbreviation needs `rfl`. No heartbeat increase.
+- Exact next theorem: prove
+  `Function.Bijective (modularPrincipalThreePeriodClassifyingMap p hp hp5)`
+  by constructing a marked inverse and its round trips. Start with the
+  universal marked fibre of an arbitrary coordinate-ring algebra map.
+  Use lattice j-surjectivity and `exists_variableChange_of_j_eq` to obtain
+  a period model, pull both marked sections back through uniformization,
+  identify their residual GL2(ZMod 3) basis, and lift it integrally. Prove
+  equality by marked classification, not equality of j-invariants alone.
+  For the other round trip, use lattice rigidity plus the marked transition
+  to produce the actual principal-level double-quotient relation.
+- Items from the note still open: the inverse and round trips; geometric,
+  family, and level compatibility at these maps; general special-pair
+  inputs; the represented standard reflex norm; the exact finite-level
+  arithmetic consumer and CM Galois equation. The source-ledger convention
+  distinction is already explicit. An unconsumed general Artin port and the
+  tiny Q(i) regression remain deferred as requested. This cycle does not
+  claim to have closed all items or to have found an external boundary.
+- Production signature inspection: `modularHonestM1Witness` still takes
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial` at
+  1408/1415/1421. Counts remain 12/14 and 0/17. No gate closure, M1 or Target-M
+  completion, or marker is claimed. Progress is recoverable in the new
+  production module and the passing probe.
+
+## Marked reconstruction and production right inverse (2026-09-05)
+
+- New mathematical results in `StandardModularPeriodMarkingRecovery`:
+  `addOrderOf_three_of_tangent` and `variableChange_preserves_order_three`
+  recover and transport exact order three using the actual affine group
+  law. `exists_residualBasisChange_columns` proves that two nonzero vectors
+  over F3 which are neither equal nor opposite form an invertible matrix.
+  `exists_residualPeriodPoint_basis` applies that result to the existing
+  period three-torsion equivalence. No basis oracle or replacement group.
+- `StandardModularMarkedPeriodSurjectivity.exists_period_model` constructs
+  a represented period model for every complex elliptic Weierstrass curve,
+  using the existing lattice j-surjectivity and Mathlib's actual
+  `exists_variableChange_of_j_eq`. `exists_period_fibre_marking` transports
+  both actual universal sections back to that model, retaining exact order
+  three, distinct x-coordinates, the curve equation, and both section equations.
+  `residualPeriodClassifyingMap_surjective` recovers the residual marking
+  and applies marked uniqueness to prove equality of coordinate-ring maps,
+  not just j-invariants. The existing `classifyingMap_unique` theorem was
+  made public, with no change to its statement or proof, for this consumer.
+- `StandardModularAdelicPeriodSection` uses actual integral matrix lifting
+  and the existing factorization formula to prove
+  `principalThreePeriodClassifyingMap_surjective` and its exact production
+  specialization `modularPrincipalThreePeriodClassifyingMap_surjective`.
+  `modularPrincipalThreePeriodSection` chooses the proven preimages;
+  `modularPrincipalThreePeriodSection_right_inverse` proves that classifying
+  the reconstructed quotient point returns the original algebraic point.
+  This is a right inverse, not yet a two-sided inverse or an arbitrary set
+  equivalence. Its existence is derived, not stored as a source field.
+- Verification: prerequisite probe `/private/tmp/MarkedPeriodRecoveryProbe.lean`
+  passed before the fibre reconstruction was appended. The complete focused
+  `/private/tmp/PeriodFibreSurjectivityProbe.lean` and
+  `/private/tmp/AdelicPeriodSectionProbe.lean` PASS. Printed axioms of the
+  residual surjectivity and production right-inverse theorem are exactly
+  `propext`, `Classical.choice`, `Quot.sound`.
+  MODULE BUILD / .olean REFRESH PASSES for the recovery, marked surjectivity,
+  and adelic comparison modules, genuinely needed by the downstream probe.
+  The build also refreshed stale named dependencies in the lattice-j and
+  factorization chains. PRODUCTION SOURCE CHECK PASSES for the new adelic
+  section module. No M1 regression, whole-project build, global audit,
+  completion marker, or runner operation was performed.
+- Failed approaches: directly rewriting a period pair inside `W.j` gives
+  an invalid dependent motive because the ellipticity instance depends on
+  the pair. Rewrite the existing lattice-invariant expression instead.
+  Repeatedly elaborating `(fibreCurve phi).toAffine.Nonsingular` triggered
+  expensive irrelevant `AffineRing` typeclass searches; name the fibre as
+  a local `W : WeierstrassCurve Complex` and work at that fixed curve.
+  Use explicitly typed cancellation and the existing equality-transport
+  theorem for nonsingular order-three points instead of broad dependent
+  rewriting. `Point.some.injEq` is a parametrized generated equation:
+  use `rw [Point.some.injEq]`, not `.mpr` on the uninstantiated declaration.
+  No heartbeat increase was needed by the final proofs.
+- Exact next theorem:
+  `Function.Injective (modularPrincipalThreePeriodClassifyingMap p hp hp5)`.
+  On normalized representatives, prove that equality of the marked algebra
+  maps gives `ComplexUniformizationRel` at the principal subgroup, not only
+  the full integral subgroup. Compose the two classifying variable changes;
+  refine `isHomothetic_of_isomorphicModel` to retain its scalar `(V.u)^-1`,
+  and retain the scalar equations in `rationalHodgeRel_of_isHomothetic` when
+  recovering the integral matrix. Use exact period-point covariance and
+  equality of both sections to identify the residual matrices, then use
+  the proved reduction kernel. Injectivity gives the remaining round trip
+  for the now-constructed section. No external boundary is declared.
+- The geometric/family/level compatibilities, represented reflex norm,
+  general special-pair inputs, and actual CM Galois equation remain open.
+  M1 production signatures still take `sourceData`, `tower_nonconstant`,
+  `transfer_nontrivial` (1408/1415/1421). Counts remain 12/14 and 0/17.
+  This cycle closes surjectivity and one round trip, not all requested items.
+
+## Exact marked principal-level equivalence (2026-09-05)
+
+- Closed the injectivity and second-round-trip obligations left by the
+  previous entry. `StandardModularAdelicPeriodEquivalence` proves
+  `modularPrincipalThreePeriodClassifyingMap_injective` and
+  `modularPrincipalThreePeriodSection_left_inverse`, and constructs
+  `modularPrincipalThreePeriodEquiv` at the exact assembled production
+  subgroup. Its forward map and inverse are the previously constructed
+  marked classifier and section, not maps obtained by comparing cardinalities.
+- `StandardModularPeriodVariableChangeRigidity` proves
+  `integral_matrix_of_scaled_lattice`, retaining the actual scalar equation
+  when recovering the integral matrix. It proves purity of variable changes
+  between the short period models, the exact lattice scaling, and
+  `integralMatrix_of_periodVariableChange`, retaining the affine torsion-point
+  covariance formula. These remove the need to assume marked lattice rigidity.
+- `StandardModularResidualMarkedRigidity` composes the two actual classifying
+  variable changes and uses both ordered sections to identify the residual
+  matrix. `simultaneous_integral_transition_of_classifyingMap_eq` proves
+  that equality of marked algebra maps yields an integral matrix acting
+  simultaneously on the Hodge point and residual basis. The inverse adjugate
+  has the required Hodge action for both determinant signs; the negative
+  central matrix is explicitly handled. Existing `residual_adjugate_formula`
+  was made public without changing its statement or proof.
+- The final quotient proof normalizes each adelic representative while
+  retaining its marking. If the normalized classifying maps agree, reduction
+  of `k^-1 * a^-1 * l` is one, so the existing kernel theorem supplies an
+  element of the actual principal subgroup. This proves the existing
+  `ComplexUniformizationRel`, hence injectivity on the existing quotient.
+- Verification: complete scalar/lattice, variable-change, residual-marked,
+  and `/private/tmp/AdelicInjectivityProbe.lean` PROBES PASS.
+  MODULE BUILD / .olean REFRESH PASSES for variable-change and residual-marked
+  rigidity and the adelic section dependency chain, needed by downstream
+  probes. PRODUCTION SOURCE CHECK PASSES for
+  `RequestProject/Vasiu/StandardModularAdelicPeriodEquivalence.lean`.
+  The final leaf was not rebuilt merely to refresh an unused .olean.
+  No downstream M1 regression, broad build, global report, runner operation,
+  or completion marker. No new axioms or admitted proofs were introduced.
+- Failed approaches worth retaining: a reverse rewrite of the equation for
+  the zero X-coordinate also rewrites the zero Y-coordinate. Use an explicit
+  `calc` for the pair of variable-change coordinates before applying the
+  inverse identity. Parenthesize the inverse adjugate in dependent arguments.
+  In the quotient proof, unfold the local represented-point equivalence `e`
+  before `MulEquiv.apply_symm_apply`; otherwise `change` does not identify
+  its application to the inverse map definitionally.
+- Current frontier: the explicit point-valued principal-level marked
+  comparison requested in the note is now closed. The geometric/family and
+  level/Hecke compatibilities of these fixed maps, the represented reflex
+  norm, general special-pair inputs, and the actual CM Galois equation remain
+  open. This is not closure of the canonical-model gate or all requested items.
+- Exact next mathematical action: inspect the ring-valued normalization
+  prerequisite of intrinsic family representability. Starting from
+  `StandardModularFineLevelThreeFieldClassification.exists_param_of_deuring`,
+  prove its narrow commutative-Q-algebra version with unit hypotheses on
+  `a3`, `a1^3 - 27*a3`, and `x`, retaining the displayed curve and division
+  polynomial equations and both section equations. Search the standalone
+  FLT extraction and donor corpus for that normalization first. Identify
+  which denominator-unit facts must be derived locally, then connect the
+  resulting parameters to the existing ring-valued
+  `affineRationalSchemeHomEquivAdmissibleParameters`. Do not replace the
+  family theorem by an assumption or claim that complex points prove it.
+- Reinspected `M1Production.modularHonestM1Witness`: `sourceData`,
+  `tower_nonconstant`, and `transfer_nontrivial` are still caller inputs
+  (1408/1415/1421). Counts remain 12/14 and 0/17. No external mathematical
+  boundary is declared. All source changes are recoverable in the worktree.
+
+## Ring-valued marked Deuring normalization (2026-09-05)
+
+- Completed the preceding entry's narrow ring-normalization existence task
+  in `StandardModularFineLevelThreeRingNormalization.lean`. The theorem
+  `exists_ring_classification` works over every commutative Q-algebra R,
+  with unit `a3`, `a1^3 - 27*a3`, and `x`, and the equations
+  `y^2 + a1*x*y + a3*y = x^3` and
+  `3*x^3 + a1^2*x^2 + 3*a1*a3*x + 3*a3^2 = 0`.
+  It constructs an actual `VariableChange R` and
+  `StandardModularFineLevelThreeScheme.CoordinateRing ->+* R`, proves equality
+  of the transformed Deuring curve with the mapped universal curve, and
+  proves both coordinate equations for each of the two marked sections.
+  No field, domain, reducedness, or caller-selected normalization is assumed.
+- `normalization_denominators_units` clears the field proof's denominators
+  by multiplying its polynomial identity by 27. Its exact conclusion is
+  invertibility of `DD = a1^2*y + 6*x*y + 3*a3*x` and
+  `NN = 3*x^2 - a1*y`. The identity `DD*P = 27*a3^4*(a1^3-27*a3)`
+  proves the first; `NN*(3*x*NN-a1*DD)=DD^2` proves the second.
+  `exists_normalization_scale` constructs the unit NN/DD and proves its two
+  polynomial equations by unit cancellation, not field cancellation.
+- `exists_normalized_ring_parameters` consumes that scale, derives the
+  cubic parameter relation and the fixed localization's denominator unit,
+  and calls the existing `coordinateRingMap`. The result retains coefficient
+  and section equations. `tangent_denominator_isUnit` also derives the second
+  tangent unit, using `DD*(2*y+a1*x+a3)=NN^2`; the existing `NormalMarked`
+  interface requires that unit as an input. These are proved unit facts,
+  not new source fields asserting the desired normalization.
+- Reuse inspection: the FLT ledger records the distinction between
+  coordinate data and intrinsic families. Inspected the donor
+  `/private/tmp/anthropic-flt-aa2d8/Definitions/Def_WeierstrassCurve_LevelThreeModulus.lean`:
+  its basic Deuring polynomial data are ring-valued, but its later tangent
+  slope/modulus division section is field-valued. The project field proof
+  already supplied the required polynomial identity; it was generalized
+  directly instead of importing a donor normal-form interface. No external
+  checkout is a dependency of the new production source.
+- Verification: denominator, scale, parameter, and complete ring-classification
+  PROBES PASS in `/private/tmp`. PRODUCTION SOURCE CHECK PASSES for
+  `RequestProject/Vasiu/StandardModularFineLevelThreeRingNormalization.lean`,
+  with no warnings. No named build or .olean refresh was needed this cycle;
+  no M1 downstream regression, broad build, global report, or runner action.
+- Failed approaches: field-style `exact_mod_cast` did not simplify the ring
+  homomorphism image of the numeral 3; explicitly use `map_ofNat`.
+  Rewrite the smoothness expression before replacing its embedded a3 formula,
+  or the larger rewrite pattern disappears. Unrestricted generic map lemmas
+  while rewriting universal coefficients triggered `DistribMulAction
+  AffineRing AffineRing` instance search. Use the explicitly typed coefficient
+  equality and `f.map_sub`, `f.map_mul`, `map_ofNat f`, `f.map_one`.
+  No heartbeat or instance-search limit was raised.
+- Exact next action: prove uniqueness of this ring classifying map using
+  the existing `MarkedLevelThree.normalize_unique`, not a new uniqueness
+  field. Construct its Deuring `MarkedLevelThree` input from the same
+  hypotheses: the tangent unit is now derived, and the denominator-free
+  order-three identity follows from the curve/division-polynomial equations
+  by the polynomial identity in `deuring_cubic_of_tangent` read backwards.
+  Use `coordinateRing_ringHom_ext` after rigidity identifies both parameters.
+  Then derive local Weierstrass/Deuring charts and these polynomial hypotheses
+  from intrinsic full-level-three elliptic families and prove overlap descent.
+- Remaining scope is explicit: existence on this ring chart is closed,
+  but global intrinsic family representability, level/Hecke compatibility,
+  represented reflex norm, and actual CM Galois reciprocity are not closed.
+  Reinspected `M1Production.modularHonestM1Witness`: `sourceData`,
+  `tower_nonconstant`, `transfer_nontrivial` remain caller inputs. Counts
+  remain 12/14 and 0/17. No M1/Target-M completion or external mathematical
+  boundary is claimed; no marker was created. Earlier worktree changes remain
+  intact and the new proof is recoverable in production source.
+
+## Source mathematics: the split CM norm in Va3 section 2.7 (2026-09-06)
+
+- Followed the user's switch to translating remaining Vasiu mathematics.
+  Read `Va3_src/Va3_2003.tex`, section 2.7 (lines 941-966). The source defines
+  `N_h` by restriction of scalars of the descended cocharacter followed by
+  the torus norm. It does not identify that norm with the scalar field norm,
+  and its Artin convention is geometric Frobenius. Neither convention was
+  changed. The split formula proved here is the standard-CM specialization
+  of that construction, not a quotation of an explicit formula in the source.
+- Added `ModularCurveCMReflexNormSplitCalculation.lean`.
+  `evaluate` and `evaluateConjugate` evaluate the already constructed
+  `CMCocharacterDescent` cocharacter via the two embeddings of Q(i).
+  `firstFactor_from_descendedCocharacter` and
+  `conjugateFactor_from_descendedCocharacter` prove that these factors are
+  exactly the evaluated descended rational pullback on the entire rational
+  GL2 coordinate algebra. No new cocharacter or compatibility assumption.
+- `cocharacter_product_matrix` proves, over every commutative complex
+  algebra A and for all units u,v, that their product is
+  `[[ (u+v)/2, i*(u-v)/2 ], [ -i*(u-v)/2, (u+v)/2 ]]`, where division by two
+  denotes the image of the complex coefficient. It uses the elementary
+  identities `2*h=1` and `j^2+h^2=0` for `h=1/2` and `j=i/2`.
+  This is a ring identity: no domain or reducedness hypothesis is needed.
+- At the universal units of the existing split torus,
+  `universal_cocharacter_product` identifies this product with the existing
+  `CMDirectTorusSplit.splitMatrixUnit`.
+  `universal_product_pullback` proves equality with its represented inclusion
+  on the whole rational coordinate algebra. Thus the split eigen-coordinates
+  are (u,v), not the dimension-losing scalar norm uv. The universal morphism
+  is the one computed from the cocharacter, not an identity chosen by fiat.
+- Reuse search: searched Mathlib and the donor FLT Definitions for reflex
+  norm/cocharacter-norm statements; no matching endpoint was found. The
+  standalone FLT affine Weil-restriction existence theorem is available,
+  but supplies no CM-specific norm formula. The existing project cocharacter,
+  torus splitting, Laurent evaluation, and matrix-group representation
+  suffice for the split calculation, so no donor closure was imported.
+- Verification: complete `/private/tmp/CMReflexUniversalProbe.lean` PASSES.
+  Printed axioms of `cocharacter_product_matrix` and
+  `universal_product_pullback` are exactly `propext`, `Classical.choice`,
+  `Quot.sound`. PRODUCTION SOURCE CHECK PASSES for the new focused module.
+  MODULE BUILD / .olean REFRESH PASSES for
+  `RequestProject.Vasiu.ModularCurveCMCocharacterDescent`, which had no built
+  .olean and was needed by the probe; its named dependency chain refreshed
+  CMReciprocity and CMSpecialReflexField. No new leaf .olean refresh, M1
+  regression, broad build, global audit, runner action, or heartbeat increase.
+- Failed approaches: unfolding general-linear units down to their chosen
+  inverses obscures the entries; use `GeneralLinearGroup.map_apply` instead.
+  Numerals under conjugation require explicit `map_ofNat`. After simplifying
+  matrices, Lean normalized the coefficient `1/2` to `2^-1`; the explicit
+  equality to the named half coefficient is needed before polynomial
+  combination. The rational structures on the split coordinate algebras are
+  the explicit composites through C, with their actual scalar-tower proofs.
+- Exact next source theorem: for `K = CMCocharacterDescent.K`, identify the
+  actual functor `A |-> (K tensor[Q] A)^units` with
+  `A |-> ModularCurveCMSpecialPair.rationalTorus.Points A`, naturally in every
+  commutative Q-algebra A. First prove the actual K-basis (1, imaginary),
+  then use it to prove the tensor/unit identification rather than assume a
+  restriction-of-scalars equivalence. Under its complex splitting, connect
+  the two embeddings to the evaluated factors now proved, and descend the
+  product to the rational reflex-norm morphism. A precise Lean target for
+  that prerequisite is a natural family
+  `(K ⊗[Q] A)ˣ ≃* rationalTorus.Points A`; its proof remains work, not a new
+  source field. No external mathematical boundary is declared.
+- The rational reflex norm, CM Galois-action theorem, global intrinsic
+  family comparison, and Hecke compatibility are not claimed complete.
+  Reinspected `M1Production.modularHonestM1Witness`: `sourceData`,
+  `tower_nonconstant`, and `transfer_nontrivial` remain caller inputs at
+  1408/1415/1421. Counts remain 12/14 and 0/17; no gate or completion marker.
+  Existing uncommitted mathematics was preserved.
+
+## Source mathematics: the actual CM restriction of scalars (2026-09-06)
+
+- Selected the next bounded source edge in Va3 section 2.7: identify the
+  actual norm-source functor `(K tensor[Q] A)^units`, where
+  `K = CMCocharacterDescent.K`, with the existing represented rational CM
+  torus. This is the exact prerequisite left by the split-cocharacter
+  calculation, not a new abstraction or an assumed representation theorem.
+- Added `ModularCurveCMRestrictionOfScalars.lean` (335 lines).
+  `quadraticFieldEquiv` identifies Mathlib's `QuadraticAlgebra Q (-1) 0`
+  with the actual embedded cocharacter field by proving that the complex
+  evaluation has field range `IntermediateField.adjoin Q {Complex.I}`.
+  `cmFieldBasis` has proved values 1 and the actual `imaginary` element.
+  The donor search found no more direct CM endpoint; reused Mathlib's
+  quadratic-algebra universal property, basis, and unit/norm criterion.
+  No external-folder dependency or new axiom was added.
+- `quadraticBaseChangeEquiv` proves the scalar-extension isomorphism
+  `A tensor[Q] QI equiv_A QuadraticAlgebra A (-1) 0`, with both inverse
+  laws proved using the universal property and tensor induction.
+  `quadraticMatrix` sends `a+bi` to `[[a,-b],[b,a]]` as an injective ring
+  homomorphism. Its determinant is the quadratic norm.
+  `mem_quadraticMatrixUnits_range_iff` proves that its unit image is exactly
+  the invertible CM-shaped matrices; invertibility of the quadratic element
+  is derived from the determinant, not supplied as an extra assumption.
+- `restrictionOfScalarsPointsEquiv` proves
+  `(K tensor[Q] A)^units equiv_* rationalTorus.Points A` at the existing
+  represented object, using the proved exact image and the existing closed
+  subgroup inclusion's injectivity. `restrictionOfScalarsPointsEquiv_matrix`
+  records the actual matrix. `restrictionOfScalarsPointsEquiv_natural`
+  proves compatibility with every Q-algebra map A -> B on both the tensor
+  units and represented points. All statements hold for arbitrary
+  commutative Q-algebras, including nonreduced algebras.
+- Verification: field, scalar-extension, and matrix-image probes developed
+  separately; complete `/private/tmp/CMRestrictionOfScalarsProbe.lean`
+  PASSES. Printed axioms of the full equivalence and its naturality theorem
+  are exactly `propext`, `Classical.choice`, `Quot.sound`.
+  PRODUCTION SOURCE CHECK PASSES for
+  `RequestProject/Vasiu/ModularCurveCMRestrictionOfScalars.lean`.
+  No MODULE BUILD / .olean REFRESH or DOWNSTREAM REGRESSION was needed or
+  run. No broad build, semantic report, runner action, or source assumption.
+- Failed approaches worth retaining: K is a named carrier, so simplification
+  of its complex coercion needs the actual underlying intermediate field
+  made explicit. The quadratic field's rational algebra instance is fixed
+  locally to `QuadraticAlgebra.instAlgebra` to avoid the field-instance
+  diamond. The range equivalence is `MonoidHom.ofInjective`, imported from
+  `Mathlib.Algebra.Group.Subgroup.Ker`, not `MulEquiv.ofInjective`.
+  For tensor coefficient formulas, explicitly expose
+  `algebraMap Q (QA A) r = (algebraMap Q A r, 0)`; otherwise coordinate
+  simplification stalls. No failed proof was merged into production.
+- Exact next mathematical action: for a commutative complex algebra A,
+  construct the two tensor evaluations `e, ebar : K tensor[Q] A ->+* A`
+  induced by the actual inclusion K -> C and its conjugate. Prove, for
+  every tensor unit w, the equation
+  `torusMatrix A (restrictionOfScalarsPointsEquiv A w) =
+    CMReflexNorm.firstFactor (Units.map e.toMonoidHom w) *
+    CMReflexNorm.conjugateFactor (Units.map ebar.toMonoidHom w)`.
+  Use `cmTensorEquiv_tmul`, tensor induction, and the already proved
+  `CMReflexNorm.cocharacter_product_matrix`. This must identify the rational
+  point map with Vasiu's cocharacter-norm construction; do not merely name
+  the equivalence a reflex norm. After this comparison, complete its
+  represented-morphism interpretation at the same objects.
+- The restriction-of-scalars prerequisite is closed, but rational
+  reflex-norm identification, CM Galois reciprocity, intrinsic-family
+  representability, and Hecke compatibility are not claimed complete.
+  Reinspected `M1Production.modularHonestM1Witness` at lines 1408/1415/1421:
+  `sourceData`, `tower_nonconstant`, and `transfer_nontrivial` remain caller
+  inputs. Counts remain 12/14 and 0/17; no M1/Target-M completion marker or
+  external mathematical boundary. All preceding worktree changes preserved.
+
+## Source mathematics: rational standard-CM reflex norm (2026-09-06)
+
+- Re-read the authoritative frontier, current production source, and Va3
+  section 2.7 (lines 941-966). Selected the exact remaining comparison:
+  identify the rational CM map from tensor units with the norm of the actual
+  descended cocharacter. This is the standard Q(i) specialization of the
+  source construction, not a general theorem for all special tori. The
+  geometric-Frobenius Artin convention is unchanged.
+- Added `ModularCurveCMReflexNorm.lean`. `tensorEvaluation` and
+  `tensorEvaluationConjugate` are induced by the actual embedded field and
+  its complex conjugate. The two coordinate theorems prove that they send
+  every tensor to `a+i*b` and `a-i*b`, where `(a,b)` are its proved quadratic
+  coordinates. They use tensor induction and the actual field-equivalence
+  theorem, not caller-selected embeddings or evaluation formulas.
+- `rational_map_eq_cocharacter_product` proves, for every commutative
+  complex algebra A and every unit w in `K tensor[Q] A`, that the existing
+  rational CM matrix is exactly
+  `firstFactor (Units.map (tensorEvaluation A).toMonoidHom w) *
+   conjugateFactor (Units.map (tensorEvaluationConjugate A).toMonoidHom w)`.
+  Both factors come from the already proved descended cocharacter. The
+  polynomial calculation uses only `2*(1/2)=1` and `2*(i/2)*i=-1`; no field,
+  reducedness, domain, or additional scalar-tower hypothesis on A is needed.
+- `existsUnique_represented_reflexNorm` proves existence and uniqueness of
+  an actual rational Hopf morphism with that formula on all complex-algebra
+  tensor units. Its source is the fixed torus representing the genuine
+  restriction-of-scalars functor by the preceding natural equivalence.
+  The witness is identity under that proved identification, but the norm
+  characterization is proved from the actual cocharacter product, not
+  defined to mean identity. Uniqueness evaluates on the universal point in
+  `C tensor[Q] rationalTorus.Coord` and descends by injectivity of scalar
+  extension. This closes the standard-CM represented norm characterization.
+- Reuse: searched donor FLT Definitions and the relevant Mathlib arithmetic
+  and quadratic-algebra files for reflex/cocharacter norms; no matching
+  endpoint was found. The proof uses the existing project source mathematics
+  and Mathlib's `Algebra.TensorProduct.includeRight_injective` from flatness
+  over Q. No generic descent interface or external-folder import was added.
+- Verification: complete `/private/tmp/CMReflexNormRationalProbe.lean`
+  PASSES, including the existence/uniqueness theorem. Printed axioms of
+  both main theorems are exactly `propext`, `Classical.choice`, `Quot.sound`.
+  PRODUCTION SOURCE CHECK PASSES for the new focused module.
+  MODULE BUILD / .olean REFRESH PASSES for the two required leaf imports
+  `ModularCurveCMRestrictionOfScalars` and
+  `ModularCurveCMReflexNormSplitCalculation`; upstream jobs were replayed.
+  No new leaf .olean refresh, DOWNSTREAM REGRESSION, broad build, semantic
+  report, or runner action was performed.
+- Failed approach worth retaining: a restricted `simp only` did not reduce
+  the matrix indices generated by `fin_cases`, leaving vector applications
+  opaque to `linear_combination`. Use `dsimp [quadraticMatrix]` first; this
+  reduces the indices without normalizing `1/2` away from the coefficient
+  identities. All proof iteration remained in scratch before one source merge.
+- Exact next mathematical action in the Va3 section 2.7 source branch:
+  construct the finite-adelic norm into the existing `ReciprocityTarget`
+  from `restrictionOfScalarsPointsEquiv FiniteAdeles`. For each `k : K^units`,
+  prove that the tensor unit induced by the actual `includeLeft :
+  K -> K tensor[Q] FiniteAdeles` has trivial quotient image. Use the proved
+  naturality from Q to FiniteAdeles to identify its torus point with a
+  diagonal rational point and hence with the existing denominator subgroup.
+  Then identify the actual finite-idelic source and prove the kernel/closure
+  statement needed to factor through Artin. A supplied Artin map or a
+  surjectivity certificate is not a replacement for that mathematics.
+- Artin well-definedness, actual CM Galois action, intrinsic-family
+  representability, and Hecke compatibility remain open. No general
+  reflex-norm theorem for arbitrary special tori is claimed. Reinspected
+  `M1Production.modularHonestM1Witness` at 1408/1415/1421: `sourceData`,
+  `tower_nonconstant`, and `transfer_nontrivial` remain caller inputs.
+  Counts stay 12/14 and 0/17. No gate or completion marker; no external
+  mathematical boundary declared. Prior dirty changes were preserved.
+
+## Source mathematics: principal-element descent of the CM norm (2026-09-06)
+
+- Re-read the state files, exact production objects, and Va3 section 2.7
+  (lines 941-966). Selected principal-element independence of the standard-CM
+  norm in the existing target `T(A_f) / closure(T(Q))`, the next concrete
+  prerequisite for the reciprocity construction. No Artin map was supplied.
+- Added `ModularCurveCMReflexNormQuotient.lean`. `principalTensorUnits`
+  is the actual map on units induced by `k -> k tensor 1`.
+  `rationalUnitsTorusEquiv` uses the tensor right-unit equivalence and the
+  already proved restriction-of-scalars identification; it is an equivalence
+  from the actual field units to the actual rational torus points.
+  `finiteNorm` specializes that same proved norm to FiniteAdeles and lands
+  in the existing represented CM subgroup, not a new reciprocity carrier.
+- `finiteNorm_principal` proves compatibility with the existing diagonal
+  rational-torus map, using the proved naturality from Q to FiniteAdeles.
+  `finiteNorm_principal_image` proves the exact subgroup equality
+  `Subgroup.map finiteNorm principalTensorUnits.range = principalRationalCMTorus`.
+  The reverse inclusion uses the proved rational-unit equivalence, so this
+  is equality of the actual images, not merely a membership certificate.
+- `quotientNorm_principal` proves cancellation of every diagonal K-unit in
+  the existing reciprocity quotient, using inclusion of the principal
+  subgroup into its topological closure. `normModuloPrincipal` is the
+  resulting homomorphism from tensor units modulo diagonal K-units, with
+  the kernel inclusion proved rather than supplied. Its evaluation formula
+  and surjectivity are proved. Neither equality of the principal subgroup
+  with its closure nor injectivity of this quotient map is claimed.
+- Verification: complete `/private/tmp/CMNormQuotientProbe.lean` PASSES.
+  Printed axioms of the exact image, principal cancellation, and quotient
+  surjectivity theorems are exactly `propext`, `Classical.choice`, `Quot.sound`.
+  PRODUCTION SOURCE CHECK PASSES for the new focused module.
+  MODULE BUILD / .olean REFRESH PASSES for the required previously unbuilt
+  import `ModularCurveCMReflexNorm`; upstream jobs were replayed. No new
+  quotient-module .olean refresh, DOWNSTREAM REGRESSION, broad build,
+  semantic report, or runner action was needed or performed.
+- Failed approach worth retaining: normality inference for the named
+  diagonal range failed even though the tensor algebra is commutative.
+  Resolve its units' CommGroup instance locally and prove the narrow named
+  `principalTensorUnits_normal` instance using `Subgroup.normal_of_comm`.
+  Do not make normality a caller input. All failed iterations stayed in
+  scratch; no admitted proof or new axiom entered production.
+- Reuse inspection: Mathlib supplies the quotient lift and closure inclusion.
+  The donor `Def_DedekindDomain_FiniteAdeleRing_BaseChange.lean` has genuine
+  `baseChangeAdeleContinuousAlgEquiv` and `baseChangeContinuousAlgEquiv`
+  endpoints (lines 720/724), under finite-extension and Dedekind/fraction-field
+  hypotheses. The existing R05 ledger records completion/valuation APIs
+  missing from pinned 4.28. No foreign .olean or external-folder import was
+  added, and the tensor-source group was not relabelled as actual ideles.
+- Exact next mathematical action: construct the actual embedding
+  `GaussianInt ->+* CMCocharacterDescent.K` sending i to `imaginary` via
+  `Zsqrtd.lift`. Prove every element of K is a fraction of two Gaussian
+  integers using `quadraticFieldEquiv` and the rational-coordinate
+  denominators; discharge `IsFractionRing GaussianInt K` at that embedding.
+  Use Mathlib's existing Gaussian integer Euclidean-domain mathematics and
+  finite-module results. Then specialize the finite-adele comparison to
+  `(A,K,L,B) = (Z,Q,actual K,GaussianInt)`, proving missing local completion
+  prerequisites before importing the endpoint. The final identification
+  must preserve topology and the actual diagonal maps.
+- The full Artin-kernel/closure statement and actual CM Galois equation
+  remain open. The constructed domain is explicitly
+  `(K tensor[Q] FiniteAdeles)^units / diagonal(K^units)`, not an assumed
+  Artin-kernel quotient. Reinspected `M1Production.modularHonestM1Witness`
+  at 1408/1415/1421: `sourceData`, `tower_nonconstant`, and
+  `transfer_nontrivial` remain caller inputs; counts stay 12/14 and 0/17.
+  No M1/Target-M completion or external mathematical boundary is claimed;
+  no marker created. Prior worktree mathematics remains intact.
+
+## Source mathematics: actual Gaussian integral model (2026-09-06)
+
+- Selected the arithmetic prerequisite for the Vasiu section 2.7 CM
+  finite-adele comparison. Re-read current state, source and production
+  signatures; searched Mathlib and the donor completion/base-change source.
+- Added `ModularCurveCMGaussianArithmetic.lean`. `gaussianEmbedding` sends
+  the Gaussian generator to the actual `CMCocharacterDescent.imaginary`.
+  Injectivity follows from Mathlib's Zsqrtd lift theorem and the impossibility
+  of an integer square being -1. `field_coordinates` uses the already proved
+  quadratic equivalence, not a replacement field.
+- `exists_gaussian_fraction` clears the two rational-coordinate denominators
+  explicitly and proves every actual K-element is a quotient of Gaussian
+  integers with nonzero denominator. This supplies `IsFractionRing GaussianInt K`.
+- Constructed the integral rank-two basis via the integral quadratic algebra.
+  Finite Z-module structure and Mathlib's integrally-closed Gaussian arithmetic
+  yield `IsIntegralClosure GaussianInt Z K`. `isIntegral_iff_gaussian` identifies
+  exactly the integral elements. `gaussianIntegersEquiv` identifies GaussianInt
+  with `NumberField.RingOfIntegers K`; `gaussianIntegersEquiv_embedding` proves
+  compatibility with the actual maps into K. Also supplied NumberField K.
+- Verification: complete `/private/tmp/CMGaussianArithmeticProbe.lean` PASSES.
+  Printed axioms of the fraction theorem, integral-element characterization,
+  and ring-of-integers equivalence are only propext, Classical.choice,
+  Quot.sound. IsFractionRing and IsDedekindDomain instances synthesize.
+  PRODUCTION SOURCE CHECK PASSES for the new focused module. No MODULE BUILD,
+  .olean refresh, DOWNSTREAM REGRESSION, broad build, global audit, or runner
+  action was needed or performed.
+- Failed scratch approach: `IsFractionRing.of_field` requires explicit ring
+  and field arguments; omitting them caused a type mismatch and a spurious
+  nested Exists elimination error. `field_simp` already closes the denominator
+  equality; multiplication compatibility is closed by the narrow Zsqrtd simp
+  lemmas. Trailing ring calls were unnecessary. No admitted proof was added.
+- Exact next mathematical action: construct maps from Q_p to K_w for actual
+  Gaussian primes w above p, proving restricted-valuation compatibility, then
+  prove K tensor[Q] Q_p is the product of those completions. The donor
+  `Def_DedekindDomain_Completion_BaseChange.lean` endpoint `baseChangeAlgEquiv`
+  (line 1058) proves this using dense image/finite-dimensional closedness
+  (line 583) and the local dimension sum (line 1034). Specialize
+  (A,K,L,B) = (Z,Q,actual K,GaussianInt). Missing pinned-version completion
+  APIs still need proofs; no foreign-folder import or assumption is a substitute.
+  Preserve diagonal maps and topology when assembling finite adeles later.
+- Reinspected modularHonestM1Witness: sourceData, tower_nonconstant, and
+  transfer_nontrivial remain caller inputs (1408/1415/1421). Counts remain
+  12/14 and 0/17. Local/finite-adelic comparison, full Artin kernel, and CM
+  Galois reciprocity remain open. No M1/Target-M completion or external
+  mathematical boundary is claimed. No marker created; prior work preserved.
+
+## Source mathematics: actual CM completion embeddings (2026-09-06)
+
+- Re-read the live instructions, roadmap, state, git history and production
+  signature. The selected edge is the local-completion prerequisite for the
+  finite-idelic interpretation of the norm in Va3 section 2.7 (941-955), not
+  a new reciprocity interface. Existing uncommitted mathematics was preserved.
+- Copied and adapted the donor ideal-factorization proof into the standalone
+  `RequestProject/External/FLT/AdicCompletionEmbedding.lean`. For Dedekind
+  domains and a prime w whose actual contraction is v, `count_factors_map`
+  proves multiplicities in extended ideals are multiplied by e(w/v).
+  `intValuation_restrict` and `valuation_restrict` derive the corresponding
+  valuation formula on integral elements and fractions. These are proofs,
+  not supplied compatibility hypotheses.
+- Positivity of the ramification index and an explicit logarithmic bound
+  prove continuity of the actual field embedding. The completion map is
+  constructed using Mathlib's completion universal map. Dense-completion
+  induction proves its valuation formula on every completed element;
+  `completionEmbedding_integral_iff` proves preservation AND reflection of
+  membership in the integer rings.
+- Added `ModularCurveCMGaussianCompletion.lean`. Every Gaussian prime w
+  receives its actual contracted nonzero rational prime, with nonzeroness
+  proved using integrality. The actual Q -> K embedding satisfies
+  `w.valuation K (algebraMap Q K x) = (rationalPrime w).valuation Q x ^ e`.
+  `rationalCompletionEmbedding` constructs the continuous Q-algebra map
+  between these completions with no caller-selected prime or comparison map.
+  The valuation and integral-ring theorems specialize to these exact objects.
+  `localTensorMap` constructs K tensor[Q] Q_v -> K_w, and
+  `localTensorMap_diagonal` proves x tensor 1 maps to the actual K-image.
+- Verification: complete CMValuationBaseChangeProbe and
+  CMGaussianCompletionProbe PASSED. PRODUCTION SOURCE CHECK PASSES for both
+  new modules. Named .olean REFRESH PASSES for AdicCompletionEmbedding and
+  the previously source-checked ModularCurveCMGaussianArithmetic, using
+  focused `lake env lean -o` commands because the actual-field probe imports
+  them. No GaussianCompletion .olean refresh or downstream regression was
+  needed. Printed axioms of completion valuation and actual local tensor map
+  are only propext, Classical.choice, Quot.sound. No broad builds, global
+  audit, runner action, or custom axiom.
+- Failed approaches worth retaining: the donor's ramificationIdx' is
+  ramificationIdx (algebraMap A B) in pinned Mathlib. Explicitly include the
+  contraction and injectivity hypotheses in section theorems; open scoped
+  Classical for factor-count statement elaboration. Separate map_top from
+  rewriting top as one; use exp_nsmul rather than unfolding exponentials.
+  Re-run map_div after transporting scalar towers. The integer-ring
+  membership lemma takes explicit ring/field arguments; changing directly to
+  Valued.v <= 1 avoids unresolved implicit fields. A production header placed
+  before imports was rejected immediately and moved after imports; all
+  mathematical iterations remained in probes.
+- Important correction to the old R05 risk note: pinned 4.28 adicCompletion
+  is already Valuation.Completion. The donor's ofCompletion/toCompletion and
+  value-group transport machinery is not needed here. The new source uses
+  only local Mathlib imports, with FLT provenance and existing license notice.
+- Exact next mathematical action: for a finite injective family of Gaussian
+  primes, prove DenseRange of the actual diagonal K map into their completed
+  product. First prove approximation of each local integer by Gaussian
+  integers, then combine with the existing
+  IsDedekindDomain.exists_forall_sub_mem_ideal (Chinese remainder), and clear
+  the finitely many local denominators. Donor reference:
+  Def_DedekindDomain_AdicValuation_InlineSpecific.lean:167,277,359 and
+  Def_DedekindDomain_Completion_BaseChange.lean:285. Assemble localTensorMap
+  over the primes above v, prove surjectivity using finite-dimensional
+  closedness (donor:583), then injectivity via ramification/inertia dimension
+  comparison (donor:1034). Product bijectivity is NOT proved this cycle.
+- Reinspected M1Production: sourceData, tower_nonconstant, transfer_nontrivial
+  remain caller inputs at 1408/1415/1421. Counts remain 12/14 and 0/17.
+  Finite-idelic equivalence, Artin kernel, and actual CM Galois reciprocity
+  remain open. No M1/Target-M completion or external mathematical boundary
+  is claimed, and no completion/user marker was created.
+
+## Source mathematics: weak approximation above a rational prime (2026-09-06)
+
+- Selected the finite-product density prerequisite for the local tensor
+  comparison in the section 2.7 CM reciprocity branch. Read live instructions,
+  roadmap/state, git status/history, Va3 941-959, donor approximation proofs,
+  and Mathlib's ideal/valuation/Chinese-remainder APIs. Preserved prior work.
+- Added standalone `External/FLT/AdicWeakApproximation.lean`, adapting the
+  pinned FLT source with provenance and existing license reference.
+  `exists_mul_sub_small` proves arbitrary-precision congruence y*a-b when
+  v(b) <= v(a), by the ideal identity P^n + (a) = P^ord_P(a).
+  `approximate_integral_fraction` handles nonunit denominators without an
+  extra coprimality assumption. `approximate_completion_integer` combines
+  completion density and the open integer ball to approximate every local
+  integer by an element of the original Dedekind domain.
+- `approximate_integer_family` uses the existing genuine Chinese-remainder
+  theorem for distinct primes. `common_denominator` multiplies finitely many
+  local denominators to clear all targets simultaneously.
+  `approximate_completion_family` divides the resulting simultaneous integral
+  approximation back in the actual fraction field, adjusting each precision
+  by the valuation of that denominator. `diagonal_dense` proves DenseRange
+  of its diagonal map into the finite completed product, in the actual
+  product topology. These prove density; no density field is introduced.
+- Added `ModularCurveCMGaussianWeakApproximation.lean`. `primeAbove` uses
+  Mathlib's actual `v.asIdeal.primesOver GaussianInt`, with nonzero prime
+  ideals proved and the finite instance derived from existing Gaussian
+  arithmetic. `approximate_above` and `diagonal_dense_above` prove the exact
+  actual-K statements over ALL Gaussian primes above a rational prime v.
+  There is no supplied finite index set, density premise, or alternative K.
+- Verification: complete CMIntegralApproximationProbe and
+  CMGaussianWeakApproximationProbe PASS. PRODUCTION SOURCE CHECK PASSES for
+  both new modules. Named .olean REFRESH PASSES only for AdicWeakApproximation
+  (focused lean -o), needed by the actual-field probe. No refresh of unchanged
+  Gaussian arithmetic or the new actual specialization, no downstream
+  regression, full build, audit, or runner action. Printed axioms of generic
+  and actual density are only propext, Classical.choice, Quot.sound.
+- Failed scratch approaches: integral valuations need intValuation_ne_zero
+  rather than the field-specific Valuation.ne_zero_iff. Use the qualified
+  WithZero.pos_iff_ne_zero for division inequalities; the unqualified name
+  inferred the wrong order structure. Completion valuation is not definitionally
+  the field valuation: rewrite valuedCompletion_apply. Supply both arguments
+  to intValuation_le_pow_iff_mem, and explicit carrier arguments to
+  ValuationSubring.mul_mem. Division subtraction reverses the denominator
+  factor order; close with the actual commutativity identity. No proof was
+  admitted or moved to production before the complete probe passed.
+- Exact next mathematical action: assemble the already constructed local
+  tensor maps on this primes-over index and prove the resulting map
+  K tensor[Q] Q_v -> product_w K_w is surjective. Equip the target with the
+  Q_v-action induced by the continuous completion maps; its finite-dimensional
+  image is closed and contains the now-proved dense K-diagonal. Mathlib has
+  Submodule.closed_of_finiteDimensional in Topology/Algebra/Module/FiniteDimension
+  (533), requiring a complete nontrivially normed scalar field and continuous
+  scalar action. Rat.HeightOneSpectrum.adicCompletion.padicEquiv supplies the
+  actual continuous Q-algebra equivalence to Q_p if needed. Donor reference:
+  Def_DedekindDomain_Completion_BaseChange:583. After surjectivity, prove the
+  local ramification/inertia dimension sum and injectivity (donor:1034).
+- Reinspected modularHonestM1Witness: sourceData, tower_nonconstant, and
+  transfer_nontrivial remain caller inputs at 1408/1415/1421. Counts remain
+  12/14 and 0/17. No tensor-product bijectivity, finite-adele equivalence,
+  Artin-kernel, or CM Galois theorem is claimed. M1 and Target M remain open;
+  no completion/user marker or external mathematical boundary declared.
+
+## Conjugate cyclotomic factor and connected spectra (2026-09-06)
+
+- Read controlling instructions, current status/frontier/roadmap, git state
+  and history, and the previous component checkpoint. Preserved dirty work.
+  Re-inspected Va3GenericComponentComparison and Va3Lemma623SourceData;
+  geometric connectedness at the exact production cover is still required.
+- Added StandardModularFineLevelThreeComponentConjugate.lean after a complete
+  passing probe. `tensorConjugation` conjugates the C tensor factor and fixes
+  CoordinateRing. It fixes universalRoot, sends firstFactor to secondFactor,
+  and proves the exact principal-ideal transport `conjugation_ideal`.
+  `factorConjugation` is the induced ring equivalence of the actual quotients.
+  `secondFactor_isDomain` transports the previously proved first-factor
+  domain theorem. `firstFactor_connected` and `secondFactor_connected`
+  establish ConnectedSpace of both actual PrimeSpectrum types by domain
+  irreducibility. No caller assumption or new abstraction was introduced.
+- PROBE PASSES: /private/tmp/LevelThreeConjugateProbe.lean, including both
+  connectedness results. Printed axioms of secondFactor_isDomain are only
+  propext, Classical.choice, Quot.sound. MODULE .olean REFRESH PASSES for
+  ComponentCurve, needed for this import. PRODUCTION SOURCE CHECK PASSES for
+  ComponentConjugate without warnings. git diff --check passes. No refresh of
+  ComponentConjugate.olean was needed.
+  No whole-project build, regression, audit, runner action, commit, or push.
+- Failed scratch attempts: starRingEquiv targets the opposite ring; use
+  `(starRingAut : C equiv+* C)` instead. AlgEquiv.refl's types are implicit;
+  give an explicit equivalence type rather than positional type arguments.
+  Parenthesize the typed term inside `(f := (...))`. Pass the ring equivalence
+  itself to Function.Injective.isDomain to avoid coercion inference ambiguity.
+- Exact next theorem: for every field K with Algebra C K, prove
+  IsDomain (K tensor[C] (R/firstIdeal)) and the analogous second-factor
+  statement, then obtain geometric connectedness of the fixed factor schemes.
+  Use the actual firstFactorEquiv and localization/polynomial base change;
+  the mapped denominator remains nonzero by injectivity of the field map.
+  Conjugation is Q-linear, not C-linear: do not tensor factorConjugation as a
+  C-algebra equivalence. Handle the second factor with the conjugate scalar
+  structure or an explicit second-root polynomial presentation.
+- Searched local Mathlib localization base-change and geometric-integrality
+  APIs and the vendored FLT code. IsLocalization.tensorProduct_tensorProduct
+  and IsLocalization.Away.tensorEquiv are relevant; no direct algebraically
+  closed domain tensor-product result was located in those searches.
+- Production still takes sourceData, tower_nonconstant, transfer_nontrivial
+  (M1Production:1408/1415/1421). The generic-scheme identification and exact
+  component comparison remain open. Count stays 12/14 and 0/17. No external
+  mathematical boundary or completion/user marker is declared.
+
+## First cyclotomic factor: actual affine curve presentation (2026-09-06)
+
+- Continued the C prerequisite on the actual ring from ComponentSplit. Added
+  StandardModularFineLevelThreeComponentCurve.lean after the complete probe
+  passed. For F = (C tensor[Q] CoordinateRing)/firstIdeal and the fixed root r,
+  proved b = lambda*c where lambda = r/(1-r) and
+  3*lambda^2+3*lambda+1=0.
+- Set a3Poly = X*(-lambda-3*(1+lambda)*X),
+  smoothPoly = (3*X-1)^3-27*a3Poly, and D = X*a3Poly*smoothPoly.
+  Proved D is nonzero by evaluations at zero and polynomial domain laws.
+  The actual localization denominator maps to c*a3*smoothFactor, a unit.
+- Constructed maps both ways using the existing coordinateRingMap,
+  tensor-product, quotient, and localization universal properties. Proved
+  both inverse laws using coordinateRing_ringHom_ext. `firstFactorEquiv`
+  is a C-algebra equivalence F equiv Localization.Away D.
+  `firstFactor_isDomain` transports genuine domain structure through it.
+  No assumption, axiom, or replacement component interface was introduced.
+- PROBE PASSES: /private/tmp/LevelThreeComponentCurveProbe.lean, including
+  the equivalence and domain theorem. Printed axioms: propext,
+  Classical.choice, Quot.sound only. Refreshed ComponentSplit.olean once
+  because this probe genuinely imports it. PRODUCTION SOURCE CHECK PASSES
+  for ComponentCurve, with no warnings. No ComponentCurve .olean refresh,
+  downstream regression, or repository-wide build run. git diff --check passes.
+- Failed approaches worth retaining: Polynomial.aeval_C takes the evaluation
+  point before the coefficient. Tensor lifts leave algebraMap 1, requiring
+  map_one before one_mul. Avoid rewriting denom with rw through dependent
+  localization types; simp only unfolds the polynomial expression. Give
+  mul_assoc all arguments in the cancellation proof. Broad simp is unneeded.
+- Exact next action: construct complex-conjugation on C tensor[Q] CoordinateRing,
+  fixing the right factor and sending firstIdeal to secondIdeal; use its
+  induced quotient ring equivalence to transfer the domain proof. Then prove
+  the corresponding polynomial-localization presentation is geometrically
+  integral under field extension, and identify the selected component with
+  the exact production generic scheme. A domain over C alone is not being
+  reported as the full geometric base-change theorem.
+- Re-inspected M1Production: sourceData, tower_nonconstant, transfer_nontrivial
+  remain caller parameters at 1408/1415/1421. The arbitrary production generic
+  scheme still prevents filling C directly. Count remains 12/14 and 0/17.
+  No completion marker, user blocker, runner operation, commit or push.
+
+## Source-field priority: fixed level-three cyclotomic splitting (2026-09-06)
+
+- Followed the user's priority change toward 0/17. Inspected the exact
+  Va3Lemma623SourceData signature and E/C/I prerequisites, current status,
+  roadmap, instructions, git state/history, and Va3 6.2.3 (4708-4715).
+  E requires a finite etale Galois arithmetic cover with actions and quotient;
+  C requires actual selected components, scalar-extension compatibility,
+  comparison, and geometric connectedness. An arbitrary identity E would
+  not discharge these conditions. No partial aggregate was introduced.
+- Selected the fixed level-three component calculation as a prerequisite
+  for C. The existing group-scheme module already proves the actual
+  coordinate-ring zeta is a primitive cube root; no duplicate proof added.
+  Searched the FLT modular source and local Mathlib CRT APIs before using
+  the actual project ring. Kept the CM arithmetic branch unchanged.
+- Added StandardModularFineLevelThreeComponentSplit.lean. At the actual
+  ring R = C tensor[Q] CoordinateRing, the chosen root is coordinateEval zeta,
+  not a caller parameter. The actual universal zeta satisfies X^2+X+1.
+  `roots_distinct` proves 2*root+1 is nonzero. The two factors
+  universalRoot-root and universalRoot+root+1 have zero product and explicit
+  Bezout coefficients. Their principal ideals are comaximal with product zero.
+  `coordinateRingSplit` is the CRT ring equivalence
+  R = (R/firstIdeal) x (R/secondIdeal).
+- `root_conjugate` proves the other root is complex conjugation of the
+  chosen root. The existing coordinateEval and its conjugate extend to
+  actual complex algebra maps on R and kill the respective factors.
+  `firstPoint` and `secondPoint` construct maps from both quotient rings to C;
+  these prove Nontrivial for EACH factor. No empty-factor decomposition is
+  being counted. This is an actual algebraic splitting, not just a partition
+  of complex points. Neither factor is yet proved connected or integral.
+- Verification: complete LevelThreeComponentSplitProbe PASSES, including
+  both quotient points. PRODUCTION SOURCE CHECK PASSES for the focused
+  module. Printed axioms for the split and second point are only propext,
+  Classical.choice, Quot.sound. No .olean refresh, downstream regression,
+  full build, audit, runner, commit, or push was needed or performed.
+- Failed scratch approaches: broad simp/linear_combination unfolded some
+  tensor algebra maps to pure tensors while leaving others opaque. Explicit
+  map laws and a ring calc avoid the mismatch. The inherited instance search
+  needs the existing source's 200000 synth heartbeat allowance. There are
+  no Complex.pow_two_re/im lemmas here; expand pow_two then mul_re/mul_im.
+  Give explicit Ideal <= RingHom.ker types to quotient-lift proofs.
+- Exact next mathematical action: identify each nonzero factor as a
+  localization of C[X] at the actual denominator polynomial. For the first
+  root r, set lambda = r/(1-r); the equation zeta=r and invertibility of
+  b+c give b=lambda*c. Then a1=3*c-1 and
+  a3=c*(-lambda-3*(1+lambda)*c). Construct inverse maps by c <-> X,
+  using coordinateRingMap and localization universal properties, and prove
+  the denominator is a nonzero polynomial. Repeat at r'=-1-r, preferably
+  with the same mathematical proof valid over every field containing r.
+  This should prove geometric integrality of the proposed factors rather
+  than merely another consequence of supplied connectedness.
+- Production obstruction remains precise: ModelGeometryBoundary.genericShimuraVariety
+  (CorrectedPreabelianTransferSourceData:1376) is not yet identified with
+  this fixed scheme. C's exact coverGeometricallyConnected/comparison fields
+  (3924ff) cannot be filled from the splitting alone. After proving factor
+  geometry, construct the exact model/component identification instead of
+  assuming it. Do not infer the finite arithmetic E solely from this complex
+  splitting; the Va3 source chooses it from the actual reflex-field maps.
+- Count remains 0/17; modularHonestM1Witness still takes sourceData,
+  tower_nonconstant, transfer_nontrivial. This cycle proves a direct C
+  prerequisite, NOT a completed source field. No external boundary,
+  M1/Target-M completion, or user/completion marker is declared. Updated
+  authoritative files to keep source-field work ahead of the CM side branch.

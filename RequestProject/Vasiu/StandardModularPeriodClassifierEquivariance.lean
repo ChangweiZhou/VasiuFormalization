@@ -39,7 +39,7 @@ private theorem fibre_admissible (phi : CoordinateRing →ₐ[ℚ] ℂ) :
   · rw [← hs]
     exact (smoothFactor_isUnit.map phi).ne_zero
 
-private theorem classifyingMap_unique (phi psi : CoordinateRing →ₐ[ℚ] ℂ)
+theorem classifyingMap_unique (phi psi : CoordinateRing →ₐ[ℚ] ℂ)
     {W : WeierstrassCurve ℂ} {x0 y0 x1 y1 : ℂ} {V V' : VariableChange ℂ}
     (hV : V • W = fibreCurve phi)
     (h0x : variableChangeX V x0 = 0) (h0y : variableChangeY V x0 y0 = 0)
@@ -61,7 +61,7 @@ def integralAdjugate (z : IntegralMatrixGL2) : IntegralMatrixGL2 :=
     rw [Matrix.det_adjugate]
     exact (Matrix.GeneralLinearGroup.det z).isUnit.pow _)
 
-private theorem residual_adjugate_formula (J : HodgeDomain) (z : IntegralMatrixGL2)
+theorem residual_adjugate_formula (J : HodgeDomain) (z : IntegralMatrixGL2)
     (g : ResidualLevelThreeBasis) (x : ZMod 3 × ZMod 3) :
     residualPeriodPoint J ((Matrix.GeneralLinearGroup.map (Int.castRingHom (ZMod 3))
       (integralAdjugate z))*g) x =
