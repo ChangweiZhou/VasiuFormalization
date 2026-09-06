@@ -831,8 +831,34 @@ proof.
 ## Immediate Mathematical Action
 
 **User priority (2026-09-06): reduce the 0/17 modular source count.** The
-default next task is now the component prerequisite for C, not further
-CM finite-adele arithmetic. `StandardModularFineLevelThreeComponentSplit`
+first issue is now the distinction between reflex base and component base.
+`StandardModularVa3Arithmetic` proves that the actual modular reflex-prime
+localization is an equivalence. `StandardModularFineLevelThreeComponentField`
+proves that the actual level-three coordinate ring nevertheless contains
+the quadratic Galois field Q[X]/(X^2+X+1), with root mapping to universal zeta.
+Do not select identity E and count Q as solved without establishing C at that
+base. Va3 6.2.3 proves geometric connectedness after extension to K0; the
+current C contract places it over Frac(E.extensionRing). Resolve that
+distinction by a justified component-splitting finite-etale base and descent,
+or by proving the source-exact strict-base comparison, not by dropping a
+condition. `StandardModularIntegralComponentBase` now proves that the
+integral cyclotomic algebra over the fixed IntLocalizedAt p hp is a rank-two
+domain, with finite etale surjective spectrum map at p >= 5 and a finite
+faithful conjugation group whose fixed ring is the base.
+`StandardModularIntegralComponentTorsor` now proves the canonical tensor
+torsor map bijective using (2*zeta+1)^2 = -3 and the basis 1,zeta. It applies
+the existing fpqc theorem to prove the quotient against arbitrary schemes
+and constructs the Galois-base datum at the exact modular reflex-prime ring,
+including the compatible fraction-field action. These arithmetic steps are
+no longer open. Next prove the source-faithful component comparison and the
+identification with the production generic schemes. C's
+`targetComponentBaseChangeIso` requires the entire original component to
+become a single component after extension, in addition to its geometric-
+connectedness condition. A splitting extension alone does not justify both.
+No narrowed production source producer is retained; the count remains 0/17.
+
+The component geometry already available remains useful:
+`StandardModularFineLevelThreeComponentSplit`
 proves that the actual complex scalar-extended coordinate ring is a product
 of two nonzero cyclotomic quotient rings. The first is cut out by zeta-root,
 the second by zeta+root+1; points are supplied by the existing complex
@@ -841,8 +867,12 @@ now proves `firstFactorEquiv` and `firstFactor_isDomain`: the first actual
 quotient is explicitly a localization of C[X] at a nonzero polynomial, with
 both inverse laws proved. `StandardModularFineLevelThreeComponentConjugate`
 now constructs the conjugation equivalence of the actual quotients and proves
-the second is a domain; both prime spectra are proved connected. Next prove
-geometric integrality under scalar extension. Then identify
+the second is a domain; both prime spectra are proved connected.
+`StandardModularFineLevelThreeComponentBaseChange.firstFactor_baseChange_isDomain`
+now proves the first actual quotient remains a domain after every field
+extension of C. Next prove the second-factor version with its conjugate
+scalar structure, and transfer these results to scheme-level geometric
+connectedness. Then identify
 the selected component with the production generic objects. The existing
 arbitrary generic-scheme boundary still prevents filling C directly.
 The fixed factors' connectedness is not production geometric connectedness

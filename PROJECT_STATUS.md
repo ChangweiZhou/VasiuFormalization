@@ -1,10 +1,31 @@
 # Project Status
 
-**Authoritative status, Revision 5.25, 2026-09-06.** Older reports are
+**Authoritative status, Revision 5.29, 2026-09-06.** Older reports are
 historical where they conflict with this file.
 
+`StandardModularIntegralComponentBase` now proves that the fixed integral
+cyclotomic algebra is a rank-two domain with a finite etale surjective
+spectrum map at p >= 5. Its conjugation group is finite and faithful, with
+fixed ring exactly the base. `StandardModularIntegralComponentTorsor` now
+proves the canonical tensor torsor identity and the quotient against all
+schemes, and constructs `modularCyclotomicGaloisBase` at the exact modular
+reflex-prime ring with compatible integral and generic actions. The source-
+faithful component comparison remains open. In particular, C additionally
+asks that a whole base component become one component after extension;
+the new splitting base cannot simply be substituted without this proof.
+No E or C production caller has yet been removed; the count remains 0/17.
+
 Current user priority is removal of modular Va3 source inputs, not further
-standalone CM arithmetic. `StandardModularFineLevelThreeComponentSplit`
+standalone CM arithmetic. The reflex-base calculation now passes in
+`StandardModularVa3Arithmetic`: target and cover primes equal the base prime,
+and the actual localization map is the canonical equivalence. This does NOT
+justify choosing the identity Galois base for the current C contract.
+`StandardModularFineLevelThreeComponentField` constructs the degree-two Galois
+field Q[X]/(X^2+X+1) and its injection into the actual coordinate ring, taking
+the root to universal zeta. Component constants and reflex fields must be
+kept distinct. No identity-specialized producer was retained; count is 0/17.
+
+`StandardModularFineLevelThreeComponentSplit`
 now proves an exact product decomposition of the fixed coordinate ring after
 complex scalar extension into two nonzero cyclotomic factors. Each has a
 constructed complex point. `StandardModularFineLevelThreeComponentCurve`
@@ -12,8 +33,11 @@ now constructs an explicit complex algebra equivalence from the first actual
 quotient to a localization of C[X] at a proved nonzero polynomial, proving
 `firstFactor_isDomain`. `StandardModularFineLevelThreeComponentConjugate`
 constructs conjugation between the actual quotients, proves the second is
-a domain, and proves both prime spectra connected. Geometric base change and
-production component comparison remain open. The source-field count remains
+a domain, and proves both prime spectra connected.
+`StandardModularFineLevelThreeComponentBaseChange.firstFactor_baseChange_isDomain`
+now proves the actual first quotient remains a domain after every field
+extension of C. The second factor's scalar twist, scheme-level geometric
+connectedness, and production component comparison remain open. The count remains
 0/17; this is a proved prerequisite for C, not a completed source field.
 
 `StandardModularAdelicPeriodComparison` now constructs the marked classifying

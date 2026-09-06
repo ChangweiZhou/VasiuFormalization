@@ -1,8 +1,123 @@
 # Persistent Task State
 
-Current controlling checkpoint: **2026-09-05 represented Hodge and CM field repair** at
-the end of this file. It supersedes earlier special-pair and intrinsic
-group-scheme completion claims. The old entries below are historical.
+Current controlling checkpoint: **2026-09-06 cyclotomic torsor and modular
+arithmetic quotient**, recorded immediately below. Earlier entries are historical where they
+conflict with this checkpoint; no modular source-field closure is claimed.
+
+## 2026-09-06 Cyclotomic Torsor and Modular Arithmetic Quotient
+
+- **Mathematical progress:** `StandardModularIntegralComponentTorsor` proves
+  `rootDifference_unit`, `tensor_expansion`, and `cyclotomic_torsor` for the
+  actual canonical map A tensor_R A -> product_G A. Injectivity and
+  surjectivity are proved explicitly with the basis 1,zeta and the unit
+  2*zeta+1, whose square is -3. No torsor assumption is introduced.
+  `cyclotomic_scheme_quotient` applies the existing general-target fpqc
+  descent theorem to prove the quotient against ALL scheme targets.
+- **Arithmetic producer:** `cyclotomicActions_compatible` proves the integral
+  and fraction-field actions commute with the actual generic inclusion.
+  `integralCyclotomicGaloisBase p hp h` constructs every field of
+  `Va3FiniteGaloisBase (IntLocalizedAt p hp)` from proved mathematics.
+  `modularBasePrimeRingEquiv` identifies the actual modular reflex-prime
+  localization with IntLocalizedAt. `modularCyclotomicGaloisBase p hp h`
+  therefore constructs the arithmetic datum over the exact
+  `(ModularCurveLiteralSemantics.basePrime p hp).localRing`. This is a
+  component-splitting base, not an identification with the reflex-generated
+  extension in Va3's proof.
+- **Exact remaining frontier:** C, not abstract fpqc descent or the arithmetic
+  torsor. In addition to `coverGeometricallyConnected`, the current
+  `Va3GenericComponentComparison` requires `targetComponentBaseChangeIso`:
+  the WHOLE base component must become one connected component over E.
+  A splitting extension alone does not establish these simultaneous
+  conditions. Va3 6.2.3 instead invokes comparison and geometric connectedness
+  over K0. Do not wire this new E into a narrowed M1 interface while assuming
+  that C is admissible. No universal impossibility theorem for C is claimed.
+  The arbitrary generic-scheme choice in B also still needs actual-object
+  identification before the fixed level-three component results can fill C.
+- **Exact next mathematical action:** prove scheme-level geometric
+  connectedness of the actual cyclotomic components from their polynomial
+  localization presentations (including the second component's scalar
+  twist), and construct their source-exact comparison over the common strict
+  base. Reconcile `targetComponentBaseChangeIso` and
+  `coverGeometricallyConnected` with this source theorem and the actual
+  production generic objects; do not merely delete a field or select E by
+  convenience. The completed arithmetic quotient needs no further wrappers.
+- **Failed approaches worth retaining:** local notation `A` makes named
+  argument `(A := A)` fail to parse; let the torsor-component target infer it.
+  The generic action proof uses `FractionRing.liftAlgebra R (FractionRing A)`
+  with explicit arguments, and faithfulness needs the explicit acted-on
+  type in `eq_of_smul_eq_smul`. The modular prime is transported using
+  `Eq.mpr (congrArg ReflexPrimeDatum e)`, not a definitionally identical raw
+  prime; eliminate e in a general helper. Give both denominator submonoids
+  explicitly to `IsLocalization.ringEquivOfRingEquiv`.
+- **Verification:** complete `/private/tmp/IntegralCyclotomicTorsorProbe.lean`
+  PASSES. Printed torsor, scheme quotient, and both Galois-base producers have
+  only propext, Classical.choice, and Quot.sound. The integral arithmetic
+  dependency's MODULE BUILD / OLEAN REFRESH PASSES (needed by this probe).
+  PRODUCTION SOURCE CHECK PASSES for the new
+  `StandardModularIntegralComponentTorsor` module. Its remaining warnings
+  concern unused section variables and simp arguments only. This module
+  has not been built to a fresh olean; no downstream import needed it yet.
+  No whole-project build, M1 regression, global audit, or runner operation.
+- **Signature inspection:** `modularHonestM1Witness` still takes the complete
+  sourceData plus tower_nonconstant and transfer_nontrivial. Its source
+  structure still has all 17 fields. Counts remain 12/14 and 0/17 on the
+  production path. The new modular-prime arithmetic producer is genuine,
+  but it has not removed the E choice from that caller interface. No
+  completion marker, user-needed marker, or external blocker is declared.
+
+## 2026-09-06 Integral Cyclotomic Component Base
+
+- **Source assessment:** reread Va3 6.2.3 at `Va3_src/Va3_2003.tex:4705`.
+  The source compares components after extension to K0 and to the common
+  strict local base. The present C contract instead asks for geometric
+  connectedness over Frac(E.extensionRing). This is a formalization/base-indexing
+  discrepancy, not a demonstrated gap in Vasiu. Reflex and component fields
+  must remain distinct; the withdrawn identity E/Q specialization stays withdrawn.
+- **Mathematics proved:** `StandardModularIntegralComponentBase` constructs
+  `Extension R = AdjoinRoot (X^2+X+1)`. It proves a basis 1,zeta, rank two,
+  finite freeness, faithful flatness, etaleness when 3 is a unit, and the
+  nonidentity involution zeta -> -zeta-1. Its fixed subalgebra is precisely
+  the scalar subalgebra. The finite subgroup generated by conjugation acts
+  faithfully and satisfies Mathlib's `IsGaloisGroup`. For the fixed
+  `IntLocalizedAt p hp`, irreducibility is transported from the already
+  proved rational cyclotomic polynomial, giving an actual domain. The
+  spectrum map is proved finite, surjective, and etale for p >= 5.
+- **Exact frontier:** the canonical torsor map
+  `FiniteGroupQuotient.torsorMap O (Extension O) (galoisGroup O)` must be
+  proved bijective, where `O = IntLocalizedAt p hp` and p >= 5. Equivalently,
+  prove the actual tensor decomposition A tensor_O A = product_G A, with
+  components a tensor b -> a * (sigma acting on b). This is not supplied
+  by the fixed-ring statement alone. The general-target quotient theorem
+  already exists in `Concrete/FpqcFiniteGroupTorsor.lean` and
+  `Concrete/GlobalFpqcTorsorQuotient.lean`; do not re-prove fpqc descent.
+  After this, construct the integral/generic compatible actions over the
+  exact target local ring and justify the enlarged component base against C.
+- **Failed approaches retained:** standard etaleness can be proved with
+  g=1 and the explicit Bezout identity f'*(-f'/3)+f*(4/3)=1. Normalize
+  polynomial C numerals before `ring`. Use the explicit power-basis
+  `basis_eq_pow` projection after reindexing, and `simp only` in the basis
+  expansion (unrestricted simp rewrites `sum_repr` away). The scheme
+  `HasRingHomProperty.Spec_iff` map argument is implicit. Avoid unrestricted
+  simplification of a universally quantified scalar-map-as-smul lemma.
+- **Verification:** complete `/private/tmp/CyclotomicEtaleProbe.lean` passes;
+  printed etaleness, domain, and Galois-group proofs use only propext,
+  Classical.choice, and Quot.sound. The rational component-field module was
+  built once because the domain proof needs its fresh imported theorem.
+  PRODUCTION SOURCE CHECK PASSES for `StandardModularIntegralComponentBase`;
+  the only output is a nonblocking simp-style suggestion. MODULE BUILD /
+  OLEAN REFRESH PASSES for the rational component-field dependency only.
+  The new integral module was source-checked, not built to a fresh olean;
+  no downstream regression or M1 milestone certification was run.
+  No whole-project build, global audit, or runner operation was invoked.
+- **Production signature inspection:** `modularHonestM1Witness` still takes
+  full `Va3Lemma623SourceData`, tower nonconstancy, and transfer nontriviality.
+  All 17 source fields remain in the structure. Counts stay 12/14 and 0/17;
+  the new arithmetic is a proved prerequisite, not a completed E or C.
+- **Exact next action:** prove that 2*zeta+1 is a unit from
+  `(2*zeta+1)^2 = -3`, then construct the inverse of the two-component
+  torsor map using the basis 1,zeta. Apply the existing fpqc quotient
+  theorem, and transport to the actual modular target local ring. No
+  external mathematical blocker or completion is being declared.
 
 - **Mathematical progress (2026-09-02 affine-scheme universal-property
   continuation):** transported the checked coordinate-ring classification
@@ -7223,6 +7338,114 @@ Verification level:
   12/14 and 0/17. No tensor-product bijectivity, finite-adele equivalence,
   Artin-kernel, or CM Galois theorem is claimed. M1 and Target M remain open;
   no completion/user marker or external mathematical boundary declared.
+
+## Reflex-base versus component-base correction (2026-09-06)
+
+- Attempted the proposed E-first closure. Proved in
+  StandardModularVa3Arithmetic.lean, for transfer data on the literal modular
+  semantics, targetPrime_eq, coverPrime_eq, localizationHom_eq (the canonical
+  local-ring equivalence), and arithmeticBaseMap_isIso. These are actual
+  reflex-field and prime computations, not an arbitrary identity adapter.
+- A scratch identity Galois-base construction, identity-group effective
+  component descent, and a fourteen-argument source assembler all passed
+  with only standard axioms. A complete M1 probe using them also passed.
+  HOWEVER, this does not establish that the chosen base admits the required
+  C. The level-three cyclotomic components introduce a separate field issue.
+  Consequently the proposed producer was withdrawn, M1Production restored
+  exactly, and no E/Q/hp2 count increase is claimed. This is a mathematical
+  rejection of a narrowing specialization, not merely a Lean build failure.
+- Exact issue: the prospective target
+  `Va3GenericComponentComparison D (identityReflexBase D)` still requires
+  `coverGeometricallyConnected` over the identity base's fraction field.
+  The rational reflex computation alone supplies no such theorem. Va3 6.2.3
+  (Va3_src/Va3_2003.tex:4712) uses geometric connectedness over K0, whereas
+  the current C field requires it over Frac(E.extensionRing). Do not equate
+  the minimal reflex-generated extension with a component-splitting base.
+- Added StandardModularFineLevelThreeComponentField.lean: the explicit
+  polynomial X^2+X+1 over Q has no rational root and is irreducible;
+  its AdjoinRoot field K has finrank 2 and IsGalois Q K. The actual algebra
+  hom intoCoordinateRing is injective and sends the adjoined root to the
+  existing universal zeta. This is the algebraic component-constant extension,
+  beyond the pre-existing pointwise conjugation lemmas. No integral E,
+  component identification, or source field is claimed from it alone.
+- PROBE PASSES for the retained arithmetic and component-field theorems;
+  printed axioms are propext, Classical.choice, Quot.sound only. Focused
+  PRODUCTION SOURCE CHECKS PASS for ComponentField and the final reduced
+  arithmetic module, without warnings. git diff --check passes.
+  Refreshed baseline M1.olean
+  because its old build had obsolete level signatures; the unchanged current
+  baseline built successfully. No broad build, audit, or runner action.
+  Temporary producer .olean and the obsolete arithmetic .olean were removed
+  when the specialization was withdrawn. M1Production has no source diff.
+- Scratch failures: local notation containing dependent section variables
+  silently produced placeholder dependencies in the assembler despite exit
+  zero; explicit terms removed them. Always inspect printed axioms/signature.
+  The obsolete M1.olean exposed old principal-level signatures; do not adapt
+  proofs to that stale API. In the attempted production edit a doc comment
+  preceding `open ... in` caused a parser error; use open before the doc.
+  Polynomial compute_degree and monicity leave numeric goals; norm_num closes
+  them. AdjoinRoot requires an explicit quotient change for the finrank lemma;
+  use liftAlgHom/liftAlgHom_root rather than deprecated liftHom.
+- Exact next mathematical action: at the actual target local ring (identified
+  with Z_(p)), construct the cyclotomic algebra O[X]/(X^2+X+1). Prove finite
+  freeness and etaleness for p >= 5, using the polynomial's derivative and
+  invertibility of 3, then construct conjugation and its actual quotient over
+  O. Relate its fraction field and the component comparison to the K just
+  constructed. Any enlargement of Va3's reflex-generated base must have a
+  proved descent justification. Alternatively repair the C comparison to
+  the source's common strict base only with its actual mathematical proof.
+- Other items remain open: C production identification; I integral component;
+  N normal-flat clopen extension for the actual healthy-regular class; Q at
+  an admissible base; SFF special-fibre nonemptiness; T pro-etale EP descent.
+  The abstract healthy class still only gives smooth implies healthy, so
+  normality/flatness/open restriction cannot simply be inferred from it.
+  Count remains 12/14 and 0/17. No completion/user marker, commit, or push.
+
+## Synchronization and first-factor field base change (2026-09-06)
+
+- At the user's request committed all current source/status work as 6669109,
+  Prove modular period comparison and cyclotomic component geometry (26 files).
+  Fetched GitHub first, confirmed no divergence, and fast-forward pushed both
+  github/main and github/archon-pilot. Pushed origin/archon-pilot to Vasiu2
+  and switched that folder to archon-pilot, preserving its untracked files.
+  Confirmed GitHub refs and Vasiu2 HEAD equal
+  6669109735bee07957857ac48200b60757da694c. No force push or rebase. Vasiu2's
+  old origin tracking refs were not rewritten; its divergence message refers
+  to those old refs, not a failed synchronization. Subsequent work below is
+  a new uncommitted iteration, not included in that pushed checkpoint.
+- Proved localizationTensor_isDomain: for fields k and K with Algebra k K,
+  and nonzero d in k[X], Localization.Away d tensor[k] K is a domain.
+  Constructed the polynomial tensor equivalence via Mathlib's one-variable
+  MvPolynomial equivalence. Used localization base change and the injectivity
+  of the tensor includeLeft map to show the denominator remains nonzero.
+  This is a mathematical base-change proof, not an assumed geometric property.
+- Added StandardModularFineLevelThreeComponentBaseChange.lean after the
+  complete probe passed. `firstFactor_baseChange_isDomain` proves
+  IsDomain (K tensor[C] StandardModularLevelThreeComponentCurve.F) for EVERY
+  field K with Algebra C K, via firstFactorEquiv and tensor commutation.
+  No source hypothesis, custom axiom, or substitute object was introduced.
+- PROBE PASSES: /private/tmp/PolynomialLocalizationBaseChangeProbe.lean.
+  The actual endpoint's printed axioms are propext, Classical.choice,
+  Quot.sound only. PRODUCTION SOURCE CHECK PASSES for ComponentBaseChange
+  without warnings; git diff --check passes. No upstream
+  .olean refresh, broad build, audit, or downstream regression was needed.
+- Failed approaches: pin the PUnit universe in pUnitAlgEquiv to avoid an
+  unconstrained universe. The base-change algebra must be supplied by the
+  actual tensor map; use its commutes law for the scalar tower and explicit
+  map_tmul/map_one for the compatibility. Specify the localization submonoid
+  in isDomain_of_le_nonZeroDivisors. Nested instance search failed at the
+  quotient ring even though isolated CommRing/Algebra synthesis passed;
+  local cached instances of the existing structures resolve it. Keep the
+  project's 200000 synth heartbeat allowance. Do not repeat the large trace.
+- Exact next mathematical action: prove the second quotient remains a domain
+  under all field extensions by accounting for conjugation on scalars (the
+  existing factorConjugation is Q-linear, not C-linear). Then obtain the
+  scheme-level geometrically connected statement using affine pullback/tensor
+  identification. Finally construct the exact production component comparison;
+  the arbitrary generic-scheme choice has not disappeared.
+- M1Production still accepts sourceData, tower_nonconstant, transfer_nontrivial;
+  no Va3 source field has been discharged. Counts remain 12/14 and 0/17.
+  No completion/user marker or external mathematical boundary declared.
 
 ## Conjugate cyclotomic factor and connected spectra (2026-09-06)
 

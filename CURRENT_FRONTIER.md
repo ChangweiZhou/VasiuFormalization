@@ -23,6 +23,24 @@ Va3Lemma623SourceData fields proved at modular indices: 0 / 17
 ## Closed Edges
 
 **Current priority override:** work toward the actual Va3 source fields.
+The actual modular reflex-prime maps are now proved to be equivalences in
+`StandardModularVa3Arithmetic`. Do not infer that identity E satisfies C:
+the level-three ring contains the injected quadratic Galois field constructed
+in `StandardModularFineLevelThreeComponentField`. Va3 6.2.3 checks geometric
+connectedness over K0; the current C asks for it over the finite Galois field.
+Resolve this base distinction before selecting E or claiming trivial Q.
+`StandardModularIntegralComponentBase` now constructs the rank-two integral
+cyclotomic domain and proves its spectrum map finite, etale, and surjective
+at p >= 5. Conjugation generates a finite faithful group with fixed ring
+the base. `StandardModularIntegralComponentTorsor` now proves the canonical
+tensor torsor map bijective, the quotient against arbitrary schemes, and
+compatible integral/generic actions. `modularCyclotomicGaloisBase` constructs
+the arithmetic datum at the exact modular reflex-prime ring. Next justify
+the source-exact component comparison: C also requires a whole base component
+to remain one connected component after extension. A splitting field alone
+does not prove this, nor identify the fixed scheme with B's generic objects.
+An unsupported specialization is not a production field closure.
+
 The new `StandardModularFineLevelThreeComponentSplit.coordinateRingSplit`
 identifies the complex scalar extension of the fixed level-three coordinate
 ring with a product of two nonzero quotient rings. Concrete complex points
@@ -31,7 +49,10 @@ now identifies the first quotient with a localization of C[X] at a nonzero
 polynomial and proves it is a domain. `StandardModularFineLevelThreeComponentConjugate`
 now exchanges the actual quotient rings by complex conjugation, proves the
 second factor is a domain, and proves both prime spectra connected.
-Next prove geometric base change, then address the selected component's identification with the
+`StandardModularFineLevelThreeComponentBaseChange` now proves the first
+quotient remains a domain after every field extension of C. Next handle the
+second factor's conjugate scalar structure and scheme-level geometric
+connectedness, then address the selected component's identification with the
 production generic scheme required by `Va3GenericComponentComparison`.
 Do not resume the CM tensor-surjectivity branch as the default next task.
 No source field is counted merely for this splitting.
