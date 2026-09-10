@@ -40,6 +40,12 @@ import RequestProject.Vasiu.StandardModularEllipticLattice
 import RequestProject.Vasiu.StandardModularEllipticLatticeModuli
 import RequestProject.Vasiu.StandardModularPeriodLatticeQuotient
 import RequestProject.Vasiu.StandardModularPeriodWeierstrass
+import RequestProject.Vasiu.StandardModularVa3ReflexGaloisBase
+import RequestProject.Vasiu.StandardModularVa3GeometricBase
+import RequestProject.Vasiu.StandardModularCoverNormalization
+import RequestProject.Vasiu.StandardModularVa3SourceFields
+import RequestProject.Vasiu.StandardModularVa3K0ComponentConnectedness
+import RequestProject.Conditional.Va3ComponentGeometricConnectedness
 
 /-!
 # M1 production root
@@ -1332,25 +1338,22 @@ variable (baseModel_isICM : B.IsIntegralCanonicalModel
   (modularAdjointFiniteAdelicLevel p hp five_le_p)
   (.adjoint) (boundary.reflexField (.adjoint)) (basePrime p hp) baseModel)
 variable (baseTower : FiniteLevelTower (basePrime p hp).localRing baseModel)
-variable (coverModel : IntegralModelScheme (basePrime p hp).localRing)
-variable (coverGenericToBaseModel : GenericToModelMap
-  (B.genericShimuraVariety ModularCurveShimura.rationalGroup
-    (modularCoverFiniteAdelicLevel p hp five_le_p)
-    (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)).carrier
-  baseModel.carrier)
-variable (coverNormalization : coverModel.carrier ⟶ baseModel.carrier)
-variable (coverNormalization_over :
-  coverNormalization ≫ baseModel.structureMorphism =
-    coverModel.structureMorphism)
-variable (coverNormalization_isNormalization :
-  SchemeNormalization.IsNormalizationOfIn coverGenericToBaseModel.hom
-    coverNormalization)
+/-! The cover model, the generic-to-model morphism, the normalization morphism,
+its factorization over `Spec O_(v)`, and the proof that it is a normalization
+are no longer caller inputs: they are the single relative normalization
+constructed in `StandardModularCoverNormalization` from the base integral
+canonical model and Deligne functoriality.  The two remaining cover inputs are
+Va3 6.1.2's deep clauses, now stated at the internally constructed objects. -/
 variable (coverModel_proEtale :
-  ProEtale.IsVasiuProEtaleCover coverNormalization)
+  ProEtale.IsVasiuProEtaleCover
+    (coverNormalizationMorphism B five_le_p standardDerivedCentralIsogeny
+      baseModel baseModel_isICM))
 variable (coverModel_isICM : B.IsIntegralCanonicalModel
   ModularCurveShimura.rationalGroup
   (modularCoverFiniteAdelicLevel p hp five_le_p)
-  (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp) coverModel)
+  (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)
+  (coverNormalizationModel B five_le_p standardDerivedCentralIsogeny baseModel
+    baseModel_isICM))
 
 /-- The canonical modular transfer carrier, with all proved group, integral
 model, and adelic-level fields fixed.  Its arguments are exactly the remaining
@@ -1358,11 +1361,9 @@ model-geometry and source-theorem inputs. -/
 noncomputable def modularTransferData :
     CorrectedPreabelianTransferData p hp boundary
       StandardModularGoodEmbedding.rankTwoBoundary B :=
-  correctedPreabelianTransferData
-    (p := p) (hp := hp) (B := B) five_le_p
+  correctedPreabelianTransferDataOfBase
+    (p := p) (hp := hp) B five_le_p
     standardDerivedCentralIsogeny baseModel baseModel_isICM baseTower
-    coverModel coverGenericToBaseModel coverNormalization
-    coverNormalization_over coverNormalization_isNormalization
     coverModel_proEtale coverModel_isICM
 
 /-- The target integral model stored by the canonical modular transfer carrier
@@ -1372,30 +1373,22 @@ hyperspecial-level equality, this certificate is stated at the exact dependent
 `targetIntegralModel` field consumed downstream. -/
 theorem modularTransferData_target_isUnramifiedAtP :
     (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-      baseModel_isICM baseTower coverModel coverGenericToBaseModel
-      coverNormalization coverNormalization_over
-      coverNormalization_isNormalization coverModel_proEtale
+      baseModel_isICM baseTower coverModel_proEtale
       coverModel_isICM).targetIntegralModel.IsUnramified :=
   (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-    baseModel_isICM baseTower coverModel coverGenericToBaseModel
-    coverNormalization coverNormalization_over
-    coverNormalization_isNormalization coverModel_proEtale
+    baseModel_isICM baseTower coverModel_proEtale
     coverModel_isICM).targetIntegralModel_isUnramifiedAtP
 
 theorem modularTransferData_targetAwayFromPLevel :
     (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-      baseModel_isICM baseTower coverModel coverGenericToBaseModel
-      coverNormalization coverNormalization_over
-      coverNormalization_isNormalization coverModel_proEtale
+      baseModel_isICM baseTower coverModel_proEtale
       coverModel_isICM).targetAwayFromPLevel =
         modularTargetAwayFromPLevel p hp five_le_p := by
   rfl
 
 theorem modularTransferData_targetFiniteAdelicLevel :
     (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-      baseModel_isICM baseTower coverModel coverGenericToBaseModel
-      coverNormalization coverNormalization_over
-      coverNormalization_isNormalization coverModel_proEtale
+      baseModel_isICM baseTower coverModel_proEtale
       coverModel_isICM).targetFiniteAdelicLevel =
         modularTargetFiniteAdelicLevel p hp five_le_p := by
   rfl
@@ -1408,24 +1401,15 @@ noncomputable def modularHonestM1Witness
     (sourceData :
       Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData
         (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-          baseModel_isICM baseTower coverModel coverGenericToBaseModel
-          coverNormalization coverNormalization_over
-          coverNormalization_isNormalization
-          coverModel_proEtale coverModel_isICM))
+          baseModel_isICM baseTower coverModel_proEtale coverModel_isICM))
     (tower_nonconstant :
       (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-        baseModel_isICM baseTower coverModel coverGenericToBaseModel
-        coverNormalization coverNormalization_over
-        coverNormalization_isNormalization
-        coverModel_proEtale coverModel_isICM).baseTower.IsNonconstant)
+        baseModel_isICM baseTower coverModel_proEtale coverModel_isICM).baseTower.IsNonconstant)
     (transfer_nontrivial : sourceData.HasNontrivialTransfer) :
     HonestM1Witness p hp
       (ActualShimuraDatum.ofCorrected
         (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
-          baseModel_isICM baseTower coverModel coverGenericToBaseModel
-          coverNormalization coverNormalization_over
-          coverNormalization_isNormalization
-          coverModel_proEtale coverModel_isICM).hodgeCover)
+          baseModel_isICM baseTower coverModel_proEtale coverModel_isICM).hodgeCover)
       StandardModularGoodEmbedding.rankTwoBoundary B where
   input := ActualTargetMSpineInput.ofCorrected _ sourceData
   positiveDimension := modularPositiveDimension p hp
@@ -1458,6 +1442,176 @@ noncomputable def modularHonestM1Witness
       exact modularTargetFiniteAdelicLevel_isCompactOpen p hp five_le_p
   tower_nonconstant := tower_nonconstant
   transfer_nontrivial := transfer_nontrivial
+
+/-! ## The focused modular producer of Va3 6.2.3's source package -/
+
+/-- **The focused modular producer of Va3 Lemma 6.2.3's source data at the
+exact production transfer datum.**
+
+Three of the seventeen source fields are no longer arguments: the
+reflex-generated finite Galois base `E`, the restriction clause `hrestrict`,
+and Va3's standing hypothesis `hp2 : p ≠ 2`.  Applying this producer to the
+remaining fourteen fields yields the source package consumed by
+`modularHonestM1Witness`. -/
+noncomputable def modularVa3SourceDataProducer :=
+  StandardModularVa3SourceFields.modularVa3Lemma623SourceData
+    (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+      baseModel_isICM baseTower coverModel_proEtale coverModel_isICM)
+    five_le_p
+
+/-! ## The `E` field of Va3's source data at the production index -/
+
+/-- **Va3 6.2.3's reflex-generated finite Galois base, at the exact
+production transfer datum.**
+
+Va3 takes the Galois extension of `Spec(E(G₂,X₂)_(p))` generated by
+`Spec(E(G₁,X₁)_(p))`.  All modular reflex fields are the computed field `ℚ`,
+the target prime is the base prime and the reflex-prime localization map is an
+isomorphism, so that extension is the target reflex base itself.  This is the
+field `E` of `Va3Lemma623SourceData` at the exact index consumed there; it
+depends on no caller-selected generic or integral model, only on the fixed
+modular reflex prime.  It is not a component-splitting base, and no
+`Va3GenericComponentComparison` is asserted here. -/
+noncomputable def modularVa3ReflexGaloisBase :
+    Va3FiniteGaloisBase
+      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).targetPrime.localRing :=
+  StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase _
+
+/-- The production Galois base is the identity cover, as Va3's construction
+demands when the source and target reflex fields coincide. -/
+theorem modularVa3ReflexGaloisBase_baseMap :
+    (modularVa3ReflexGaloisBase B five_le_p standardDerivedCentralIsogeny
+        baseModel baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).base.baseMap =
+      𝟙 (ICMGeometry.baseScheme
+        (modularTransferData B five_le_p standardDerivedCentralIsogeny
+          baseModel baseModel_isICM baseTower coverModel_proEtale
+          coverModel_isICM).targetPrime.localRing) := rfl
+
+/-! ## Va3's geometric comparison base `K₀` at the production index -/
+
+/-- The production transfer datum carries the fixed modular reflex prime. -/
+theorem modularTransferData_basePrime :
+    (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).basePrime = basePrime p hp := rfl
+
+/-- **Va3 6.2.3's geometric comparison base `K₀`, at the exact production
+transfer datum.**
+
+This is the *other* base of Va3 6.2.3: `K₀ = W(𝔽)[1/p]` (Va3, line 664), at
+which the source compares connected components and invokes geometric
+connectedness, as opposed to the reflex-generated finite Galois base `E`
+above, which carries the Galois-descent datum.  It is constructed at the exact
+index `D.targetPrime.localRing = (targetReflexGaloisBase D).extensionRing`, at
+which the field `comparisonBase` of `Va3GenericComponentComparison` is
+consumed, and depends on no caller-selected generic or integral model.
+
+At the modular indices `E` is the identity cover while `K₀` contains the
+cyclotomic component field `ℚ(ζ₃)` for `p ≠ 3`; the two are not identified.
+No component comparison and no geometric-connectedness clause about a modular
+scheme is asserted here. -/
+noncomputable def modularVa3GeometricComparisonBase :
+    Va3GeometricComparisonBase
+      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).targetPrime.localRing :=
+  letI : Fact p.Prime := ⟨hp⟩
+  StandardModularVa3ComparisonBase.targetComparisonBase _
+    (modularTransferData_basePrime B five_le_p standardDerivedCentralIsogeny
+      baseModel baseModel_isICM baseTower coverModel_proEtale coverModel_isICM)
+
+/-- The production geometric comparison base is Va3's field `K₀`, the fraction
+field of the Witt ring of an algebraically closed field of characteristic
+`p`. -/
+theorem modularVa3GeometricComparisonBase_K0 :
+    letI : Fact p.Prime := ⟨hp⟩
+    (modularVa3GeometricComparisonBase B five_le_p standardDerivedCentralIsogeny
+        baseModel baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).K0 =
+      StandardModularVa3ComparisonBase.wittFractionField p := rfl
+
+/-! ## Va3 6.2.3's generic component comparison at the production index -/
+
+/-- **Va3 Lemma 6.2.3's generic component comparison, at the exact production
+transfer datum.**
+
+Informal source: `Va3_src/Va3_2003.tex`, Lemma 6.2.3, line 4712 — the paragraph
+in which a connected component `C` of the target Shimura variety is chosen over
+the target reflex field, extended to the reflex-generated finite Galois base,
+matched with a connected component on the auxiliary Hodge-cover side, and
+compared over `K₀`; equivalently the component step in the proof of
+`prop:tame-going-up` (§8.1 of `Vasiu_integral_models_streamlined.tex`).
+
+This is the field `C` of `Va3Lemma623SourceData`, constructed — not assumed —
+at the exact index consumed there, from the modular objects already proved in
+this repository:
+
+* the reflex-generated finite Galois base `E` is
+  `modularVa3ReflexGaloisBase`, the identity cover at the modular indices;
+* the geometric comparison base is `modularVa3GeometricComparisonBase`, Va3's
+  own `K₀ = Frac(W(𝔽̄_p))`;
+* the selected component over the Galois base, its identification with the
+  scalar extension of `C`, the comparison, and the `K₀`-level
+  geometric-connectedness clause are all derived by
+  `Va3GenericComponentComparison.ofGeometricallyConnectedOfIsIso`.
+
+Exactly three inputs remain, and all three concern the *caller-selected*
+model-geometry boundary `B` rather than any modular-curve theorem: the chosen
+component of `B`'s target generic Shimura variety, its geometric connectedness
+over the generic base, and the fact that the base-changed finite Shimura
+morphism of `B` is an isomorphism.  That the first of them cannot be supplied
+uniformly in `B` is proved in
+`StandardModularComponentComparisonObstruction.not_forall_exists_component`; the
+componentwise geometric-connectedness statement that Va3 actually uses is
+available for the fixed level-three modular object at `K₀` in
+`StandardModularVa3ComparisonBase.geometricallyConnected_component_levelThreeBase_K0`. -/
+noncomputable def modularVa3GenericComponentComparison
+    (C : SchemeConnectedComponent
+      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).targetGenericShimuraVariety.carrier)
+    (hC : geometrically (fun Z : Scheme.{0} => ConnectedSpace Z)
+      (C.inclusion ≫
+        (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+          baseModel_isICM baseTower coverModel_proEtale
+          coverModel_isICM).targetGenericShimuraVariety.structureMorphism))
+    [IsIso (modularVa3ReflexGaloisBase B five_le_p standardDerivedCentralIsogeny
+      baseModel baseModel_isICM baseTower coverModel_proEtale
+      coverModel_isICM).genericComparisonOverExtension] :
+    Va3GenericComponentComparison
+      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel_proEtale coverModel_isICM)
+      (modularVa3ReflexGaloisBase B five_le_p standardDerivedCentralIsogeny
+        baseModel baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM) :=
+  Va3GenericComponentComparison.ofGeometricallyConnectedOfIsIso _ C hC
+    (modularVa3GeometricComparisonBase B five_le_p standardDerivedCentralIsogeny
+      baseModel baseModel_isICM baseTower coverModel_proEtale coverModel_isICM)
+
+/-- The comparison base of the constructed component comparison is Va3's own
+`K₀ = Frac(W(𝔽̄_p))`, not the fraction field of the reflex-generated Galois
+base `E`. -/
+theorem modularVa3GenericComponentComparison_comparisonBase
+    (C : SchemeConnectedComponent
+      (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+        baseModel_isICM baseTower coverModel_proEtale
+        coverModel_isICM).targetGenericShimuraVariety.carrier)
+    (hC : geometrically (fun Z : Scheme.{0} => ConnectedSpace Z)
+      (C.inclusion ≫
+        (modularTransferData B five_le_p standardDerivedCentralIsogeny baseModel
+          baseModel_isICM baseTower coverModel_proEtale
+          coverModel_isICM).targetGenericShimuraVariety.structureMorphism))
+    [IsIso (modularVa3ReflexGaloisBase B five_le_p standardDerivedCentralIsogeny
+      baseModel baseModel_isICM baseTower coverModel_proEtale
+      coverModel_isICM).genericComparisonOverExtension] :
+    letI : Fact p.Prime := ⟨hp⟩
+    (modularVa3GenericComponentComparison B five_le_p standardDerivedCentralIsogeny
+        baseModel baseModel_isICM baseTower coverModel_proEtale coverModel_isICM
+        C hC).comparisonBase.K0 =
+      StandardModularVa3ComparisonBase.wittFractionField p := rfl
 
 end M1Production
 end VasiuICM

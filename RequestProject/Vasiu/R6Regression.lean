@@ -49,8 +49,8 @@ theorem corrected_transfer_target_to_base_is_actual_finite_quadruple_map
     Nonempty (FiniteShimuraQuadrupleMap S
       D.targetGroup D.hodgeCover.adjointGroup
       D.targetDatum D.hodgeCover.adjointDatum
-      D.targetIntegralModel.rationalIntegralLevel
-      D.hodgeCover.adjointIntegralModel.rationalIntegralLevel
+      D.targetFiniteAdelicLevel
+      D.hodgeCover.adjointFiniteAdelicLevel
       D.targetPrime D.basePrime) :=
   ⟨D.targetToBaseFiniteMap⟩
 
@@ -69,8 +69,8 @@ theorem corrected_transfer_va3_comparison_is_actual_finite_quadruple_map
     Nonempty (FiniteShimuraQuadrupleMap S
       D.targetGroup D.hodgeCover.coverGroup
       D.targetDatum D.hodgeCover.coverDatum
-      D.targetIntegralModel.rationalIntegralLevel
-      D.hodgeCover.coverIntegralModel.rationalIntegralLevel
+      D.targetFiniteAdelicLevel
+      D.hodgeCover.coverFiniteAdelicLevel
       D.targetPrime D.coverPrime) :=
   ⟨D.targetToCoverFiniteMap⟩
 
@@ -205,9 +205,13 @@ theorem corrected_transfer_generic_component_comparison_is_induced_by_finite_map
     (C : Va3GenericComponentComparison D E) :
     C.comparison.iso.hom ≫ C.coverComponent.inclusion =
         C.targetComponent.inclusion ≫ E.genericComparisonOverExtension ∧
-      geometrically (fun X : Scheme.{0} => ConnectedSpace X)
-        (C.coverComponent.inclusion ≫ E.coverGenericOverExtensionStruct) :=
-  ⟨C.comparison.commutes, C.coverGeometricallyConnected⟩
+      (∀ Z : SchemeConnectedComponent (C.comparisonBase.pullbackAlong
+          (C.coverComponent.inclusion ≫ E.coverGenericOverExtensionStruct)),
+        geometrically (fun X : Scheme.{0} => ConnectedSpace X)
+          (Z.inclusion ≫ C.comparisonBase.structMap
+            (C.coverComponent.inclusion ≫
+              E.coverGenericOverExtensionStruct))) :=
+  ⟨C.comparison.commutes, C.coverComponentOverK0_geometricallyConnected⟩
 
 theorem corrected_transfer_generic_component_action_is_constructed
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
@@ -466,7 +470,8 @@ theorem corrected_transfer_target_prime_model_is_actual_pullback
 
 theorem represented_transfer_reflexive_localization_is_identity :
     RepresentedPreabelianTransferModel.data.localizationHom =
-      RingHom.id RepresentedPreabelianTransferModel.prime.localRing :=
+      (ReflexPrimeDatum.localRingEquivOfEq
+        RepresentedPreabelianTransferModel.data_targetPrime.symm).toRingHom :=
   RepresentedPreabelianTransferModel.data_localizationHom
 
 theorem represented_transfer_reflexive_base_change_projection_isIso :
@@ -484,7 +489,7 @@ theorem represented_transfer_reflexive_target_generic_map_is_over_base :
     RepresentedPreabelianTransferModel.data_targetGenericToBaseChange.hom ≫
         RepresentedPreabelianTransferModel.data.baseModelOverTargetPrime.structureMorphism =
       (genericInclusionMap
-        RepresentedPreabelianTransferModel.prime.localRing).hom :=
+        RepresentedPreabelianTransferModel.data.targetPrime.localRing).hom :=
   RepresentedPreabelianTransferModel.data_targetGenericToBaseChange_over
 
 theorem corrected_transfer_exposes_derived_point_equivalence
@@ -500,11 +505,12 @@ theorem corrected_transfer_preserves_hyperspecial_level_membership
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
     {Lb : GoodEmbeddingBoundary.{v}} {B : ModelGeometryBoundary.{v} S}
     (D : CorrectedPreabelianTransferData p hp S Lb B)
-    {g : D.targetGroup.Points ℚ}
-    (hg : g ∈ D.targetIntegralModel.rationalIntegralLevel) :
-    AffineGroupHopf.Hom.pointsMap (A := ℚ) D.targetToBase g ∈
-      D.hodgeCover.adjointIntegralModel.rationalIntegralLevel :=
-  D.pointsMap_mem_base_level hg
+    {g : D.targetGroup.Points (RationalPadicField p hp)}
+    (hg : g ∈ D.targetPAdicLevel.subgroup) :
+    AffineGroupHopf.Hom.pointsMap
+        (A := RationalPadicField p hp) D.targetToBase g ∈
+      D.hodgeCover.adjointPAdicLevel.subgroup :=
+  D.pointsMap_mem_base_pAdicLevel hg
 
 theorem corrected_transfer_surjective_etale_transition_is_proetale
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
@@ -537,7 +543,7 @@ theorem corrected_transfer_consumes_external_theorem_on_actual_data
           ProEtale.IsVasiuProEtaleCover n ∧
           IsIntegralHom (n ≫ i) ∧
           B.IsIntegralCanonicalModel D.targetGroup
-            D.targetIntegralModel.rationalIntegralLevel D.targetDatum
+            D.targetFiniteAdelicLevel D.targetDatum
             (S.reflexField D.targetDatum) D.targetPrime M₂ ∧
           Smooth M₂.structureMorphism := by
   obtain ⟨hreflex, M₂, U, i, n, g, hopen, hclosed, hpro, hnorm, hicm, hsmooth⟩ :=

@@ -1,8 +1,54 @@
 # Persistent Task State
 
-Current controlling checkpoint: **2026-09-06 cyclotomic torsor and modular
-arithmetic quotient**, recorded immediately below. Earlier entries are historical where they
-conflict with this checkpoint; no modular source-field closure is claimed.
+Current controlling checkpoint: **2026-09-09 Aristotle archive integration**.
+Earlier entries are historical where they conflict with this checkpoint.
+
+## 2026-09-09 Aristotle Integration
+
+- **Input:** Downloads/output-final_aristotle.zip, dated 2026-09-09, merged
+  onto e1285e3. The input is a source snapshot without Git history.
+- **Mathematics imported:** geometric connectedness of the actual level-three
+  components over K0; integral level-three algebra, smoothness, nonempty fibres
+  and generic-fibre identification; relative cover normalization; reflex-base
+  and healthy-regular restriction proofs; SL2 kernel centrality, finiteness,
+  finite presentation and sign involution; CM local decomposition and an
+  injective finite-adele comparison. These are not unconditional M1.
+- **Production change:** modularTransferData now constructs its cover model,
+  generic-to-model map and normalization, removing five caller arguments.
+  B, the base model and its ICM proof, baseTower, cover pro-etaleness and
+  cover ICM remain inputs. modularHonestM1Witness still takes the complete
+  sourceData, tower_nonconstant and transfer_nontrivial.
+- **Source counts:** 12/14 witness clauses; 0/17 inputs eliminated from the
+  final witness interface. The optional modularVa3SourceDataProducer supplies
+  E, hrestrict and hp2 internally but still needs fourteen fields including C.
+  Its presence is not a completed source package or an unconditional 3/17
+  production closure.
+- **Exact frontier:** identify the actual group/datum/level-indexed generic
+  models and construct the component comparison along their actual map.
+  C now records componentwise geometric connectedness over a separate K0,
+  consistent with Va3 line 4712. Its E-level comparison and
+  targetComponentBaseChangeIso are still stronger carried requirements, not
+  consequences proved merely by choosing K0. The imported conditional C
+  constructor still assumes a selected component, geometric connectedness
+  over the original generic base, and IsIso of the generic comparison.
+  The proved K0 component theorem does not supply those three inputs.
+- **Rejected approaches:** do not use the archive's
+  StandardModularFixedModelBoundary: assigning the same curve at every group
+  and level makes its functoriality an isomorphism by construction, not by
+  Shimura theory. That file and its M1 consumers were not merged. No old
+  reports, global audit artifacts, runner settings, or deletion of existing
+  focused regressions were imported. The one-field extension-property wrapper
+  was replaced by the existing HasExtensionProperty hypothesis.
+- **Verification:** targeted integration build in progress; final result will
+  be recorded before commit. No full-project build or global audit.
+- **Exact next mathematical action:** use the proved fixed-scheme K0 component
+  geometry to construct the comparison for the actual target/cover indices;
+  do not try to prove original-base geometric connectedness from a split
+  K0 theorem. Keep the rational and cyclotomic component bases distinct.
+  SL2 faithful flatness, global adelic surjectivity, the integral extension
+  property, the actual modular tower, and remaining Va3 fields remain open.
+- **Integration details:** docs/ARISTOTLE_INTEGRATION_20260909.md. No completion
+  or human-needed marker is warranted.
 
 ## 2026-09-06 Cyclotomic Torsor and Modular Arithmetic Quotient
 

@@ -1,61 +1,36 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.10, mathematical checkpoint 2026-09-06.
+**Roadmap:** Revision 5.13, mathematical checkpoint 2026-09-09.
 
 ## Target Status
 
-```text
-K-IMP   complete (conditional implementation)
-K-CERT  open
-M0-T    open
-M1      open
-```
+K-IMP is a conditional implementation. K-CERT, M0-T and M1 remain open.
+M1 is an A1 nonvacuity milestone, not the full D_n^H theorem.
 
-M1 is a nonvacuity test on the modular adjoint type `A1`; it is not the full
-`D_n^H` theorem. No modular `Va3Lemma623SourceData` has been constructed, so
-there is still no invocation of `actualTargetMSpine` on an honest witness.
+The 2026-09-09 Aristotle integration adds componentwise geometric
+connectedness over Va3's actual K0, the integral level-three model with
+smoothness, surjectivity and generic-fibre comparison, the relative cover
+normalization, and supporting SL2/CM arithmetic. See
+`docs/ARISTOTLE_INTEGRATION_20260909.md` for scope and verification.
 
-```text
-HonestM1Witness anti-vacuity clauses: 12 / 14
-Va3Lemma623SourceData fields proved at modular indices: 0 / 17
-```
+The current `modularTransferData` constructs five previously supplied cover
+normalization arguments. It still takes B, the base model and its ICM proof,
+baseTower, cover pro-etaleness and cover ICM. `modularHonestM1Witness` still
+takes the full sourceData, tower_nonconstant and transfer_nontrivial.
+Counts remain **12/14** and **0/17 eliminated from the final witness
+interface**. An optional source producer supplies E, hrestrict and hp2 but
+still takes fourteen fields. This is not an unconditional source package.
+
+The component contract now distinguishes the reflex-generated E from K0.
+The actual fixed level-three components are geometrically connected over K0.
+The remaining E-level comparison, whole-component base-change isomorphism,
+and identification with B's exact generic objects are not thereby proved.
+The conditional C constructor still assumes original-base geometric
+connectedness and an isomorphism of the generic comparison. Do not infer these
+from the K0 result. The level-blind fixed-boundary shortcut in the archive
+was excluded, so B has not been eliminated.
 
 ## Closed Edges
-
-**Current priority override:** work toward the actual Va3 source fields.
-The actual modular reflex-prime maps are now proved to be equivalences in
-`StandardModularVa3Arithmetic`. Do not infer that identity E satisfies C:
-the level-three ring contains the injected quadratic Galois field constructed
-in `StandardModularFineLevelThreeComponentField`. Va3 6.2.3 checks geometric
-connectedness over K0; the current C asks for it over the finite Galois field.
-Resolve this base distinction before selecting E or claiming trivial Q.
-`StandardModularIntegralComponentBase` now constructs the rank-two integral
-cyclotomic domain and proves its spectrum map finite, etale, and surjective
-at p >= 5. Conjugation generates a finite faithful group with fixed ring
-the base. `StandardModularIntegralComponentTorsor` now proves the canonical
-tensor torsor map bijective, the quotient against arbitrary schemes, and
-compatible integral/generic actions. `modularCyclotomicGaloisBase` constructs
-the arithmetic datum at the exact modular reflex-prime ring. Next justify
-the source-exact component comparison: C also requires a whole base component
-to remain one connected component after extension. A splitting field alone
-does not prove this, nor identify the fixed scheme with B's generic objects.
-An unsupported specialization is not a production field closure.
-
-The new `StandardModularFineLevelThreeComponentSplit.coordinateRingSplit`
-identifies the complex scalar extension of the fixed level-three coordinate
-ring with a product of two nonzero quotient rings. Concrete complex points
-prove both factors nonzero. `StandardModularFineLevelThreeComponentCurve`
-now identifies the first quotient with a localization of C[X] at a nonzero
-polynomial and proves it is a domain. `StandardModularFineLevelThreeComponentConjugate`
-now exchanges the actual quotient rings by complex conjugation, proves the
-second factor is a domain, and proves both prime spectra connected.
-`StandardModularFineLevelThreeComponentBaseChange` now proves the first
-quotient remains a domain after every field extension of C. Next handle the
-second factor's conjugate scalar structure and scheme-level geometric
-connectedness, then address the selected component's identification with the
-production generic scheme required by `Va3GenericComponentComparison`.
-Do not resume the CM tensor-surjectivity branch as the default next task.
-No source field is counted merely for this splitting.
 
 The following are no longer frontier items:
 

@@ -1,12 +1,10 @@
 # Vasiu-Moonen Formalization Roadmap
 
-**Revision 5.12, checkpoint updated 2026-09-05.** The audit of `4e159af` supersedes
-the former special-pair completion claim. The marked period-to-level-three
-point construction is proved; the immediate task is its exact principal-level
-adelic descent, not a general CM arithmetic port. See
-`docs/CANONICAL_MODEL_CONTRACT_REPAIR.md` for the remaining declarations,
-source conventions, and verification scope. The four original milestones
-and frozen Milestone 3/4 substeps are unchanged.
+**Revision 5.13, checkpoint updated 2026-09-09.** The selective Aristotle
+integration preserves the canonical-model contract repairs and excludes the
+archive's level-blind fixed-boundary construction. M1 and Target M remain open.
+The immediate task is the actual indexed generic-model/component comparison,
+not reproving the now completed fixed-scheme K0 component geometry.
 
 The preceding revision incorporated the
 consolidated hostile audit of commit `c72b2c2` and the resulting repairs. Gate
@@ -84,7 +82,7 @@ Two progress counts must always be displayed together:
 
 ```text
 HonestM1Witness anti-vacuity clauses: 12 / 14
-Va3Lemma623SourceData fields proved at modular indices: 0 / 17
+Va3 source inputs eliminated from final witness interface: 0 / 17
 ```
 
 The first ratio is not a completion percentage. One remaining witness input
@@ -830,53 +828,34 @@ proof.
 
 ## Immediate Mathematical Action
 
-**User priority (2026-09-06): reduce the 0/17 modular source count.** The
-first issue is now the distinction between reflex base and component base.
-`StandardModularVa3Arithmetic` proves that the actual modular reflex-prime
-localization is an equivalence. `StandardModularFineLevelThreeComponentField`
-proves that the actual level-three coordinate ring nevertheless contains
-the quadratic Galois field Q[X]/(X^2+X+1), with root mapping to universal zeta.
-Do not select identity E and count Q as solved without establishing C at that
-base. Va3 6.2.3 proves geometric connectedness after extension to K0; the
-current C contract places it over Frac(E.extensionRing). Resolve that
-distinction by a justified component-splitting finite-etale base and descent,
-or by proving the source-exact strict-base comparison, not by dropping a
-condition. `StandardModularIntegralComponentBase` now proves that the
-integral cyclotomic algebra over the fixed IntLocalizedAt p hp is a rank-two
-domain, with finite etale surjective spectrum map at p >= 5 and a finite
-faithful conjugation group whose fixed ring is the base.
-`StandardModularIntegralComponentTorsor` now proves the canonical tensor
-torsor map bijective using (2*zeta+1)^2 = -3 and the basis 1,zeta. It applies
-the existing fpqc theorem to prove the quotient against arbitrary schemes
-and constructs the Galois-base datum at the exact modular reflex-prime ring,
-including the compatible fraction-field action. These arithmetic steps are
-no longer open. Next prove the source-faithful component comparison and the
-identification with the production generic schemes. C's
-`targetComponentBaseChangeIso` requires the entire original component to
-become a single component after extension, in addition to its geometric-
-connectedness condition. A splitting extension alone does not justify both.
-No narrowed production source producer is retained; the count remains 0/17.
+The 2026-09-09 Aristotle integration adds componentwise geometric
+connectedness over Va3's actual K0, the integral level-three model with
+smoothness, surjectivity and generic-fibre comparison, the relative cover
+normalization, and supporting SL2/CM arithmetic. See
+`docs/ARISTOTLE_INTEGRATION_20260909.md` for scope and verification.
 
-The component geometry already available remains useful:
-`StandardModularFineLevelThreeComponentSplit`
-proves that the actual complex scalar-extended coordinate ring is a product
-of two nonzero cyclotomic quotient rings. The first is cut out by zeta-root,
-the second by zeta+root+1; points are supplied by the existing complex
-evaluation and its conjugate. `StandardModularFineLevelThreeComponentCurve`
-now proves `firstFactorEquiv` and `firstFactor_isDomain`: the first actual
-quotient is explicitly a localization of C[X] at a nonzero polynomial, with
-both inverse laws proved. `StandardModularFineLevelThreeComponentConjugate`
-now constructs the conjugation equivalence of the actual quotients and proves
-the second is a domain; both prime spectra are proved connected.
-`StandardModularFineLevelThreeComponentBaseChange.firstFactor_baseChange_isDomain`
-now proves the first actual quotient remains a domain after every field
-extension of C. Next prove the second-factor version with its conjugate
-scalar structure, and transfer these results to scheme-level geometric
-connectedness. Then identify
-the selected component with the production generic objects. The existing
-arbitrary generic-scheme boundary still prevents filling C directly.
-The fixed factors' connectedness is not production geometric connectedness
-and does not change 0/17.
+The current `modularTransferData` constructs five previously supplied cover
+normalization arguments. It still takes B, the base model and its ICM proof,
+baseTower, cover pro-etaleness and cover ICM. `modularHonestM1Witness` still
+takes the full sourceData, tower_nonconstant and transfer_nontrivial.
+Counts remain **12/14** and **0/17 eliminated from the final witness
+interface**. An optional source producer supplies E, hrestrict and hp2 but
+still takes fourteen fields. This is not an unconditional source package.
+
+The component contract now distinguishes the reflex-generated E from K0.
+The actual fixed level-three components are geometrically connected over K0.
+The remaining E-level comparison, whole-component base-change isomorphism,
+and identification with B's exact generic objects are not thereby proved.
+The conditional C constructor still assumes original-base geometric
+connectedness and an isomorphism of the generic comparison. Do not infer these
+from the K0 result. The level-blind fixed-boundary shortcut in the archive
+was excluded, so B has not been eliminated.
+
+**Next action:** construct the source-exact comparison on the actual
+indexed target and cover generic schemes using the proved K0 component
+geometry. Do not assign one scheme at all levels to force functoriality to
+be an isomorphism. Do not count the optional three-field source producer as
+an inhabited C, a nontrivial transfer, or an honest M1 invocation.
 
 Execute these dependencies in order:
 

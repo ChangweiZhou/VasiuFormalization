@@ -1,44 +1,30 @@
 # Project Status
 
-**Authoritative status, Revision 5.29, 2026-09-06.** Older reports are
+**Authoritative status, Revision 5.30, 2026-09-09.** Older reports are
 historical where they conflict with this file.
 
-`StandardModularIntegralComponentBase` now proves that the fixed integral
-cyclotomic algebra is a rank-two domain with a finite etale surjective
-spectrum map at p >= 5. Its conjugation group is finite and faithful, with
-fixed ring exactly the base. `StandardModularIntegralComponentTorsor` now
-proves the canonical tensor torsor identity and the quotient against all
-schemes, and constructs `modularCyclotomicGaloisBase` at the exact modular
-reflex-prime ring with compatible integral and generic actions. The source-
-faithful component comparison remains open. In particular, C additionally
-asks that a whole base component become one component after extension;
-the new splitting base cannot simply be substituted without this proof.
-No E or C production caller has yet been removed; the count remains 0/17.
+The 2026-09-09 Aristotle integration adds componentwise geometric
+connectedness over Va3's actual K0, the integral level-three model with
+smoothness, surjectivity and generic-fibre comparison, the relative cover
+normalization, and supporting SL2/CM arithmetic. See
+`docs/ARISTOTLE_INTEGRATION_20260909.md` for scope and verification.
 
-Current user priority is removal of modular Va3 source inputs, not further
-standalone CM arithmetic. The reflex-base calculation now passes in
-`StandardModularVa3Arithmetic`: target and cover primes equal the base prime,
-and the actual localization map is the canonical equivalence. This does NOT
-justify choosing the identity Galois base for the current C contract.
-`StandardModularFineLevelThreeComponentField` constructs the degree-two Galois
-field Q[X]/(X^2+X+1) and its injection into the actual coordinate ring, taking
-the root to universal zeta. Component constants and reflex fields must be
-kept distinct. No identity-specialized producer was retained; count is 0/17.
+The current `modularTransferData` constructs five previously supplied cover
+normalization arguments. It still takes B, the base model and its ICM proof,
+baseTower, cover pro-etaleness and cover ICM. `modularHonestM1Witness` still
+takes the full sourceData, tower_nonconstant and transfer_nontrivial.
+Counts remain **12/14** and **0/17 eliminated from the final witness
+interface**. An optional source producer supplies E, hrestrict and hp2 but
+still takes fourteen fields. This is not an unconditional source package.
 
-`StandardModularFineLevelThreeComponentSplit`
-now proves an exact product decomposition of the fixed coordinate ring after
-complex scalar extension into two nonzero cyclotomic factors. Each has a
-constructed complex point. `StandardModularFineLevelThreeComponentCurve`
-now constructs an explicit complex algebra equivalence from the first actual
-quotient to a localization of C[X] at a proved nonzero polynomial, proving
-`firstFactor_isDomain`. `StandardModularFineLevelThreeComponentConjugate`
-constructs conjugation between the actual quotients, proves the second is
-a domain, and proves both prime spectra connected.
-`StandardModularFineLevelThreeComponentBaseChange.firstFactor_baseChange_isDomain`
-now proves the actual first quotient remains a domain after every field
-extension of C. The second factor's scalar twist, scheme-level geometric
-connectedness, and production component comparison remain open. The count remains
-0/17; this is a proved prerequisite for C, not a completed source field.
+The component contract now distinguishes the reflex-generated E from K0.
+The actual fixed level-three components are geometrically connected over K0.
+The remaining E-level comparison, whole-component base-change isomorphism,
+and identification with B's exact generic objects are not thereby proved.
+The conditional C constructor still assumes original-base geometric
+connectedness and an isomorphism of the generic comparison. Do not infer these
+from the K0 result. The level-blind fixed-boundary shortcut in the archive
+was excluded, so B has not been eliminated.
 
 `StandardModularAdelicPeriodComparison` now constructs the marked classifying
 map on the actual level-three Shimura double quotient, with rational-left
