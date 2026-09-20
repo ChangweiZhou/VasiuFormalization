@@ -14,6 +14,7 @@ import RequestProject.Vasiu.StandardModularPGL2IntegralModel
 import RequestProject.Vasiu.StandardModularGoodEmbedding
 import RequestProject.Vasiu.StandardModularUnramifiedHyperspecial
 import RequestProject.Vasiu.TargetMSpine
+import RequestProject.Vasiu.ModularCurveSL2FaithfullyFlat
 
 /-!
 # Literal Shimura semantics for the modular curve
@@ -27,6 +28,18 @@ carrier below is not chosen by its caller.
 
 namespace VasiuICM
 namespace ModularCurveLiteralSemantics
+
+/-- **The standard `SL₂ → PGL₂` central isogeny.**
+
+Informal source: the central isogeny `G₁^der → G^der` of
+`\begin{proposition}[Good Hodge cover]` (`prop:good-cover`) and
+`\begin{theorem}[Vasiu's abelian type]` (`thm:abelian-main`) in
+`Vasiu_integral_models_streamlined.tex`.  This used to be a caller-supplied
+input on the modular production path; it is now the theorem
+`ModularCurveSL2FaithfullyFlat.standardSL2AdjointCentralIsogeny`. -/
+theorem standardDerivedCentralIsogeny :
+    ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny :=
+  ModularCurveSL2FaithfullyFlat.standardSL2AdjointCentralIsogeny
 
 /-- The two actual data on the modular route: the Hodge-type `GL₂` datum and
 its represented adjoint quotient datum. -/
@@ -732,8 +745,9 @@ open CategoryTheory
 /-- Construct the preabelian transfer carrier for the distinct modular toric
 target while fixing every presently constructed semantic field internally.
 
-The standard `SL₂ → PGL₂` central isogeny is consumed here through its exact
-SGA 3 source theorem; callers do not state the later target-ordered conclusion.
+The standard `SL₂ → PGL₂` central isogeny is no longer a caller input: it is
+the proved theorem `standardDerivedCentralIsogeny`, and callers do not state
+the later target-ordered conclusion either.
 The remaining explicit inputs include the still-open genuine reductivity
 bridge and the R1D/GST canonical-model package.  Rational, adjoint-integral,
 and target-integral models and all three level containments are constructed
@@ -742,8 +756,6 @@ noncomputable def correctedPreabelianTransferData
     {p : ℕ} {hp : p.Prime}
     (B : ModelGeometryBoundary boundary)
     (five_le_p : 5 ≤ p)
-    (standardDerivedCentralIsogeny :
-      ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
     (baseModel : IntegralModelScheme (basePrime p hp).localRing)
     (baseModel_isICM : B.IsIntegralCanonicalModel
       ModularCurveShimura.adjointGroup

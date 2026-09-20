@@ -1223,10 +1223,19 @@ structure Va3FiniteAdelicMapCompatibility
         D.targetGenericToBaseChangeLift =
       D.targetGenericToBaseChangeLift ≫
         (baseGenericAction (finiteAdelicMap gamma)).toHom
-  /-- The compact open subgroup used in Va3 3.3.2 lies in the kernel of the
-  finite-adelic homomorphism. -/
-  compactOpen_mem_ker : ∀ gamma : H.compactOpen.toSubgroup,
-    finiteAdelicMap gamma.1.1 = 1
+  /-- The compact open subgroup used in Va3 3.3.2 acts trivially on the
+  generic fibre of the ambient model through the finite-adelic homomorphism.
+
+  Va3 6.2.3 phrases this as `𝒽₀` lying in the kernel of
+  `G₂(𝔸_f^p) → G(𝔸_f^p)`; that is a sufficient but strictly stronger
+  condition, and it is unsatisfiable for the actual modular ambient group
+  `G₂(𝔸_f) = (GL₂ × 𝔾ₘ)(𝔸_f)`, whose map to `PGL₂(𝔸_f)` has central kernel
+  containing no open subgroup.  Only the triviality of the induced *action* is
+  ever used downstream, and it is what the actual datum satisfies: the image
+  of `𝒽₀` lies in the level subgroup of `G(𝔸_f^p)` at which the ambient
+  integral model is taken. -/
+  compactOpen_actsTrivially : ∀ gamma : H.compactOpen.toSubgroup,
+    baseGenericAction (finiteAdelicMap gamma.1.1) = 1
 
 attribute [instance]
   Va3FiniteAdelicMapCompatibility.baseAmbientGroupStructure
@@ -1251,7 +1260,7 @@ theorem targetComponentMap_compact_invariant
         D.targetGenericToBaseChangeLift := by
   rw [← Category.assoc, H.genericAction_ambient]
   simp only [Category.assoc]
-  rw [P.targetGeneric_equivariant, P.compactOpen_mem_ker]
+  rw [P.targetGeneric_equivariant, P.compactOpen_actsTrivially gamma]
   simp
 
 /-- The same compact-kernel invariance after composing with the actual
@@ -1740,6 +1749,61 @@ structure Va3ProEtaleExtensionPropertyDescent
       ICMGeometry.HasExtensionProperty
         D.targetGenericShimuraVariety.testClass fY
 
+/-- **The single instance of Va3 3.2.3.1(6) that the component step of
+Va3 Lemma 6.2.3 actually consumes.**
+
+The general descent statement above is applied exactly once, at the actual
+compact-quotient projection `C_p ⟶ C_p/𝒽₀` of the field `R`.  Isolating that
+instance keeps the hypothesis of Va3 6.2.3 as weak as the proof needs; the
+general statement implies it (`Va3ProEtaleExtensionPropertyDescent.toCompactQuotient`),
+and it is available unconditionally whenever the compact-quotient projection is
+an isomorphism (`va3CompactQuotientExtensionPropertyDescent_of_isIso`), which is
+what happens at every index where the chosen compact-open level acts trivially
+on the descended component. -/
+structure Va3CompactQuotientExtensionPropertyDescent
+    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
+    (K : I.BaseChangeCompatibility)
+    (Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K))
+    (H : Va3TargetComponentStabilizerData D E C)
+    (R : Va3TargetComponentCompactQuotientData I A K Q H) : Prop where
+  /-- EP passes from `C_p` down to the compact quotient `C_p/𝒽₀`. -/
+  descends :
+    ICMGeometry.HasExtensionProperty
+        D.targetGenericShimuraVariety.testClass
+        (R.quotient.proj ≫ R.quotient.structMor) →
+      ICMGeometry.HasExtensionProperty
+        D.targetGenericShimuraVariety.testClass R.quotient.structMor
+
+/-- The general pro-etale descent statement of Va3 3.2.3.1(6) gives the single
+instance the component step consumes. -/
+theorem Va3ProEtaleExtensionPropertyDescent.toCompactQuotient
+    {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
+    {K : I.BaseChangeCompatibility}
+    {Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K)}
+    {H : Va3TargetComponentStabilizerData D E C}
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    (T : Va3ProEtaleExtensionPropertyDescent D) :
+    Va3CompactQuotientExtensionPropertyDescent I A K Q H R :=
+  ⟨T.descends R.quotient.proj R.quotient.structMor R.projection_proEtale⟩
+
+/-- **The instance of Va3 3.2.3.1(6) used by Va3 6.2.3 is unconditional when the
+compact-quotient projection is an isomorphism.**  That is the case at every
+index where the chosen compact open subgroup `𝒽₀` acts trivially on the
+Mumford-descended component, so that `C_p` *is* its own quotient; the extension
+property is then transported along the isomorphism by [Va3, 3.2.3.1 5′)]. -/
+theorem va3CompactQuotientExtensionPropertyDescent_of_isIso
+    {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
+    {K : I.BaseChangeCompatibility}
+    {Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K)}
+    {H : Va3TargetComponentStabilizerData D E C}
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    [IsIso R.quotient.proj] :
+    Va3CompactQuotientExtensionPropertyDescent I A K Q H R :=
+  ⟨fun h => ICMGeometry.hasExtensionProperty_of_iso (asIso R.quotient.proj) rfl h⟩
+
 /-- The compact quotient inherits EP from `C_p` by Va3 3.2.3.1(6). -/
 theorem compactQuotient_extensionProperty
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
@@ -1748,11 +1812,10 @@ theorem compactQuotient_extensionProperty
       (I.galoisComponentDescentDatum A K))
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
-    (T : Va3ProEtaleExtensionPropertyDescent D) :
+    (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R) :
     ICMGeometry.HasExtensionProperty
       D.targetGenericShimuraVariety.testClass R.quotient.structMor := by
-  apply T.descends R.quotient.proj R.quotient.structMor
-    R.projection_proEtale
+  apply T.descends
   rw [R.projection_over]
   exact I.descendedComponent_extensionProperty A K Q
 
@@ -1786,7 +1849,7 @@ theorem componentInducedCompactQuotientModel_extensionProperty
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
-    (T : Va3ProEtaleExtensionPropertyDescent D) :
+    (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R) :
     ICMGeometry.HasExtensionProperty
       D.targetGenericShimuraVariety.testClass
       (Q.componentInducedCompactQuotientModel I A K H R).structureMorphism := by
@@ -1841,7 +1904,7 @@ theorem componentInducedCompactQuotientModel_isICM
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (F : Va3SelectedSourceComponentFaithfulFlatness I)
-    (T : Va3ProEtaleExtensionPropertyDescent D) :
+    (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R) :
     ICMGeometry.IsIntegralCanonicalModel
       D.targetGenericShimuraVariety.testClass
       (Q.componentInducedCompactQuotientModel I A K H R).structureMorphism
@@ -3376,6 +3439,25 @@ structure Va3CompactQuotientProFinite
     (R : Va3TargetComponentCompactQuotientData I A K Q H) : Prop where
   projection_integral : IsIntegralHom R.quotient.proj
 
+/-- **The pro-finiteness clause is unconditional when the compact-quotient
+projection is an isomorphism.**
+
+At an index where the chosen compact open subgroup `𝒽₀` acts trivially on the
+Mumford-descended component, the finite-level quotient `C_p/𝒽₀` is `C_p` itself
+and the projection is the identity: a finite étale stage of the tower, hence
+integral.  This is the "projective limit of finite étale levels" of
+[Va3, 2.9, 3.2.2 1)] in the case of a tower that is constant. -/
+theorem va3CompactQuotientProFinite_of_isIso
+    {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
+    {K : I.BaseChangeCompatibility}
+    {Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K)}
+    {H : Va3TargetComponentStabilizerData D E C}
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    [IsIso R.quotient.proj] :
+    Va3CompactQuotientProFinite I A K Q H R :=
+  ⟨inferInstance⟩
+
 /-- Pro-finite integrality is preserved by the componentwise pullback used to
 assemble the global compact-quotient projection. -/
 theorem componentInducedCompactQuotientProjection_integral
@@ -3704,6 +3786,55 @@ noncomputable def targetNormalizationCompactQuotientProjection
       I A K H R P hrestrict V F).hom ≫
     Q.componentInducedCompactQuotientProjection I A K H R
 
+/-- **When the compact open subgroup acts trivially on `C_p`, the assembled
+compact-quotient projection is an isomorphism.**
+
+The global projection is the base change of the single projection
+`C_p ⟶ C_p/𝒽₀` along the fold map of the Hecke-translate coproduct, so it
+inherits invertibility from it. -/
+instance componentInducedCompactQuotientProjection_isIso
+    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
+    (K : I.BaseChangeCompatibility)
+    (Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K))
+    (H : Va3TargetComponentStabilizerData D E C)
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    [IsIso R.quotient.proj] :
+    IsIso (Q.componentInducedCompactQuotientProjection I A K H R) := by
+  unfold componentInducedCompactQuotientProjection
+  infer_instance
+
+/-- **The transfer output of Va3 6.2.3 is an isomorphism whenever the chosen
+compact open subgroup acts trivially on the Mumford-descended component.**
+
+The pro-etale projection from the target normalization onto the compact level
+is the constructed comparison isomorphism followed by the assembled
+compact-quotient projection; if the latter is invertible, so is the whole
+morphism.  In particular `HasNontrivialTransfer` fails at any index at which
+the compact-open level acts trivially. -/
+theorem targetNormalizationCompactQuotientProjection_isIso
+    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
+    (K : I.BaseChangeCompatibility)
+    (Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K))
+    (H : Va3TargetComponentStabilizerData D E C)
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    (P : Va3FiniteAdelicMapCompatibility D E C H)
+    (hrestrict : ∀ {Y : Scheme.{0}}
+      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
+      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
+        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
+          (fY ≫ D.arithmeticBaseMap.baseMap))
+    {G hcompact hambient hp2}
+    (V : Va3Remark3215CompactLevelOpenClosed
+      I A K Q H R P hrestrict G hcompact hambient hp2)
+    (F : Va3CompactQuotientProFinite I A K Q H R)
+    [IsIso R.quotient.proj] :
+    IsIso (Q.targetNormalizationCompactQuotientProjection
+      I A K H R P hrestrict V F) := by
+  unfold targetNormalizationCompactQuotientProjection
+  infer_instance
+
 /-- The target normalization is a Vasiu pro-etale cover of the actual compact
 open-and-closed locus. -/
 theorem targetNormalizationCompactQuotientProjection_proEtale
@@ -3869,7 +4000,7 @@ noncomputable def va3Lemma623TransferTheorem
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
-    (T : Va3ProEtaleExtensionPropertyDescent D)
+    (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R)
     (G : Va3CompactLevelGenericClosedEmbedding
       I A K Q H R P hrestrict)
     (hp2 : p ≠ 2)
@@ -3917,7 +4048,7 @@ structure Va3Lemma623SourceData
   N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
     D.targetGenericShimuraVariety.testClass
   SFF : Va3SelectedSourceComponentFaithfulFlatness I
-  T : Va3ProEtaleExtensionPropertyDescent D
+  T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R
   G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict
   hp2 : p ≠ 2
   V : Va3Remark3215CompactLevelOpenClosed

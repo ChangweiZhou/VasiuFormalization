@@ -143,7 +143,7 @@ def modularVa3Lemma623SourceData
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
-    (T : Va3ProEtaleExtensionPropertyDescent D)
+    (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R)
     (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P (hrestrict D))
     (V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P (hrestrict D) G
       (Q.componentInducedCompactQuotientModel_isICM I A K H R N SFF T)

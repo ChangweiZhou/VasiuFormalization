@@ -1,36 +1,1589 @@
 # Current Frontier
 
-**Roadmap:** Revision 5.13, mathematical checkpoint 2026-09-09.
+**Roadmap:** K-CERT round, mathematical checkpoint 2026-09-20: **the live M1
+path no longer takes an opaque `ModularPrimeToPICM` argument.**  Full account:
+`K_CERT_ROUND_REPORT.md`; the field-by-field audit is
+`K_CERT_PART_A_FIELD_AUDIT.md`.  New modules
+`RequestProject/Vasiu/StandardModularPrimeToPCompactOpenLevels.lean`,
+`RequestProject/Vasiu/StandardModularActualPrimeToPCarrier.lean`,
+`RequestProject/Vasiu/StandardModularActualPrimeToPProduction.lean`; no existing
+module was modified.
+
+## Closed this round
+
+* **[Va3, §2.1] for the prime-to-`p` point group** — `primeToPGroup` is a
+  topological group, locally compact and totally disconnected (three theorems
+  replacing three instance fields).
+* **The production's compact open levels are actual** —
+  `modularPrimeToPPrincipalLevel` (the existing
+  `standardModularAdjointPrimeToPAwayFromPLevel`, as a `CompactOpenSubgroup`),
+  with `modularPrimeToPPrincipalLevel_antitone` supplying `fineLevel_le`.
+* **The carrier** — `actualModularPrimeToPICM` and
+  `ActualModularPrimeToPSource.carrier`, with Parts C (derived full EP), D
+  (finite-level geometry), E (anti-vacuity) and B (generic wiring at the exact
+  production index) as theorems at the actual carrier.
+* **The endpoint** — `targetMConclusion_ofActualModularSource`.
+* **The obstruction** — `levelThree_proj_not_isIso`: no `ModularPrimeToPICM` can
+  be a finite-level truncation, so the residual clauses genuinely concern the
+  pro-object.
+
+## Live frontier after this round
+
+The twelve pro-object clauses of [Va3, 3.2.3 1), 2), 3)] listed in
+`K_CERT_ROUND_REPORT.md` (the model, the action, the compact-open quotient
+system, the smooth tower, faithful flatness, the pro-étale clause, the
+projective-limit clause, the level-wise extension clause, the level-three
+identification and the anti-vacuity witness), plus the ambient-pair round's
+unchanged residuals downstream of the carrier.  K-CERT is **not** closed.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.40, mathematical checkpoint 2026-09-20: **the production
+ambient is now an explicit pair `(𝓜 , 𝓜/H₀)`.**  Full account:
+`VA3_AMBIENT_PAIR_ROUND_REPORT.md`.  New modules
+`RequestProject/Conditional/FullAmbientModelPair.lean`,
+`RequestProject/Vasiu/StandardModularVa3AmbientPair.lean`,
+`RequestProject/Vasiu/StandardModularVa3AmbientPairConsumers.lean`; no existing
+module was modified.
+
+## Closed this round
+
+* **The ambient pair interface.**  `FullHeckeICM.FullAmbientPair` (generic) and
+  `StandardModularActualProduction.ModularAmbientPair` (modular): a full
+  prime-to-`p` object `𝓜`, a compact open subgroup `H₀` below its base level, the
+  finite member `𝓜/H₀` and the quotient projection.  Everything but the carrier
+  and the generic identification of [Va3, 3.2.3 1)] is derived — the full-object
+  predicate on one side, Mathlib `Smooth`, `LocallyOfFiniteType`, `QuasiCompact`,
+  `Surjective`, healthy regularity and the finite-étale transitions on the other.
+* **The two finite-type consumers are migrated.**  Over `ofAmbientPair` the
+  strict-henselization component geometry
+  (`ambientOverStrict_isLocallyNoetherian_ofAmbientPair`) and Va3 6.2.3's
+  compact-quotient clauses (`deckQuotient_smooth_ofAmbientPair`,
+  `correctedHeckeInputs_ofAmbientPair`) are fed the finite member.
+* **The public endpoint has no `Smooth 𝓜`.**
+  `targetMConclusion_ofAmbientPair` consumes the pair; the old
+  `targetMConclusion_ofFullObject` and
+  `baseModel_isICM_iff_isFullICM_and_smooth` survive only as the audit.
+* **Guards.** `ModularAmbientPair.not_smooth_fullModel`,
+  `ModularAmbientPair.separation`, on top of the retained level-three and
+  non-discreteness regressions.
+
+## Live frontier after this round
+
+The pair endpoint's residual is the **extension property of the finite member**
+`𝓜/H^p_fine` ([Va3, 3.2.3 3)] read at a finite level), refutable at level three
+and therefore a constraint on the production's level.  It is load-bearing at
+exactly two live sites — `Va3FiniteAdelicMapCompatibility.baseIntegralAction`
+and `StandardModularVa3BaseModelQuotient.va3TBase` — and Part D of the round
+report states the exact theorem types that would remove it: descent of the
+prime-to-`p` action along the quotient projection for elements normalising `H₀`
+(a consequence of the pair's universal property, but a change to a frozen 6.2.3
+statement), and the conditional transfer of the extension property from `𝓜` to
+`𝓜/H₀` along the pro-étale projection.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.39, mathematical checkpoint 2026-09-19 (third round):
+**the full prime-to-`p` object and its finite compact-open quotients are now
+separated at the level of predicates.**  Full account:
+`VA3_FULL_OBJECT_PREDICATE_SEPARATION_ROUND_REPORT.md`.  New modules
+`RequestProject/Conditional/FullPrimeToPCanonicalModel.lean`,
+`RequestProject/Conditional/HealthyRegularGenericActionExtension.lean`,
+`RequestProject/Vasiu/StandardModularVa3FullObjectPredicate.lean`; no existing
+module was modified.
+
+## Closed this round
+
+* **A source-faithful predicate for the full object.**
+  `ICMGeometry.IsFullPrimeToPCanonicalModel` (flat, surjective, quasi-compact,
+  generic identification, EP) and its boundary form
+  `ModelGeometryBoundary.IsFullPrimeToPCanonicalModel`.  It contains no Mathlib
+  `Smooth` and no `LocallyOfFinitePresentation`.
+* **Va3's full object satisfies it from the source clause alone.**
+  `FullPrimeToPICM.isFullPrimeToPCanonicalModel` and, at the modular production
+  index, `baseModel_isFullICM_of_genericIso`: the only input is the generic
+  identification of [Va3, 3.2.3 1)].
+* **The residual defect is now a single named Prop.**
+  `baseModel_isICM_iff_isFullICM_and_smooth`: for the full object, the live
+  production clause is *equivalent* to the source-faithful predicate together
+  with `Smooth 𝓜`, and the latter is refutable
+  (`not_baseModel_isICM_full_of_action_nondiscrete`).
+* **The architectural defect is a theorem.**
+  `not_exists_productionInput_baseModel_eq_of_action_nondiscrete`: no
+  `ActualModularProductionInput` can have Va3's full object as base model when
+  the prime-to-`p` action is non-discrete.
+* **Cover side.** `coverModel_isFullICM_of_genericIso` and
+  `not_coverModel_isICM_full_of_action_nondiscrete`.
+* **The EP action-extension argument never needed smoothness.**
+  `ICMGeometry.extendGenericActionOfHealthyRegular` runs it from healthy
+  regularity; `extendGenericAction_eq_ofHealthyRegular` is the compatibility
+  bridge.
+* **Finite-level geometry as derived theorems.**
+  `FullPrimeToPICM.finiteLevelGeometry`, `level_isHealthyRegular`, and their
+  modular forms.
+
+## Live frontier after this round
+
+The field types of `ActualModularProductionInput` and
+`CorrectedPreabelianTransferData` still read `IsIntegralCanonicalModel` for the
+ambient object.  Migrating them is blocked by exactly two *genuine* source
+theorems, both of which need a finite-type ambient where the repository
+currently uses the full object:
+
+1. local noetherianity / local connectedness of the ambient over the strict
+   henselization (`ambientModelOverStrict_isLocallyNoetherian`) — source-correct
+   for `𝒞_p/ℋ₀`, not for `𝒞_p`;
+2. Va3 6.2.3's smoothness clause for `𝒞_p/𝒽₀`
+   (`deckQuotientDerived_smooth`) — the quotient must be taken to a compact-open
+   level.
+
+The next round's program is the *ambient-pair split* of the 6.2.3 assembly:
+`𝓜` carrying EP/flatness/quasi-compactness, `𝓜/H₀` carrying smoothness of
+finite type, with the deck quotient and the component analysis routed through
+the finite level.  A secondary identified step is enlarging the modular
+boundary's healthy-regular test class beyond `smoothTestClass`, so that
+`T.IsHealthyRegular 𝓜` (Va3's "regular formally smooth") is available without
+Mathlib smoothness.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.38, mathematical checkpoint 2026-09-19 (second round):
+**the live frontier is the production carrier, not Va3 Lemma 6.2.3.**  Va3 6.2.3
+is closed at the corrected compact open subgroup `H₀⁺ = ⟨K(3), δ⟩`: all
+seventeen source fields, the deck quotient and deck torsor, the nontriviality of
+the transfer, `hproj`, `hbaseLevelCorrectedDerived`, `hequivCorrectedDerived` and
+the adelic topological-group clauses of [Va3, §2.1] are theorems, and the only
+wiring structure that survives, `Va3WiringInputs`, has the single field
+`hqcBase`.  Sections below the first horizontal rule are historical where they
+conflict with this checkpoint; in particular every wiring field named there
+other than `hqcBase` (`hproj`, `hqc`, `hsurj`, `hft`, `htop`, `htd`, `hlc`,
+`baseAction`, `hbaseLevel`, `hequiv`, `htopFull`, `hlcFull`, `htdFull`) has been
+eliminated and is a theorem.
+
+## Closed this round
+
+Full account: `VA3_FULL_MODEL_QUASICOMPACT_ROUND_REPORT.md`.  New modules
+`RequestProject/Conditional/FullPrimeToPQuasiCompact.lean`,
+`RequestProject/Vasiu/StandardModularVa3PrimeToPFullProduction.lean`; extended
+module `RequestProject/Vasiu/StandardModularVa3PrimeToPLevelAudit.lean`.
+
+* **Quasi-compactness of the full prime-to-`p` model is a theorem.**
+  `FullHeckeICM.FullPrimeToPICM.quasiCompact_model`: `𝓜 ⟶ Spec O` is
+  quasi-compact, from the two halves of [Va3, 3.2.3 2)] — the levels below `H₀`
+  are of finite type, the transitions between them are finite hence affine, and
+  `𝓜` is their projective limit (`isLimitOfLevels`, restricted to the cofinal
+  subsystem below `H₀` by `CompactOpenSubgroup.inf`) — through Mathlib's
+  inverse-limit theorem `Scheme.compactSpace_of_isLimit`.  No finite level
+  replaces `𝓜` and no new hypothesis was introduced.
+* **The production base is restored to the full model.**  `ofPrimeToPFull`,
+  `va3WiringInputsFull`, `baseTower_isNonconstant_full`,
+  `honestM1WitnessCorrectedFull`, `targetMConclusion_ofPrimeToPFull`: the
+  ambient model of the modular production is Va3's `𝓜`, its tower is the
+  carrier's own compact-open tower, and both Va3 6.2.3's quasi-compactness
+  clause and the nonconstancy of the tower are theorems.
+* **Hostile audit of the finite-level shortcut.**  `isIso_of_icm_comparison` and
+  `not_icm_at_two_comparable_levels`: two comparable finite levels are never
+  both integral canonical models of the same generic object compatibly with the
+  transition, so the retained finite-level clause cannot be repaired by moving
+  to a finer level, and no theorem of the carrier gives the extension property
+  at any finite level.  The finite-level route is classified **conditional**.
+* **The full-model clause is reduced to two ingredients.**
+  `baseModel_isICM_full_of_smooth_of_genericIso`: the generic-fibre
+  identification `𝓜_K ≅ Sh` of [Va3, 3.2.3 1)], and Mathlib's `Smooth` for `𝓜`.
+  Surjectivity, the extension property and quasi-compactness are theorems.
+
+* **The smoothness strengthening is refutable.**  New module
+  `RequestProject/Conditional/FullPrimeToPFinitePresentation.lean`:
+  `exists_level_retraction_of_lfp` (local finite presentation of the limit makes
+  it a retract of one finite level), `exists_level_action_trivial_of_lfp` (hence
+  a whole compact open level acts trivially), `not_smooth_model`,
+  `not_isIntegralCanonicalModel_model`, and at the modular index
+  `not_baseModel_isICM_full_of_action_nondiscrete`.
+
+**Not achieved.**  Neither production route is closed, and this checkpoint does
+not claim otherwise.  The base-model clause of `ActualModularProductionInput` is
+stated with the finite-level predicate `ICMGeometry.IsIntegralCanonicalModel`,
+whose extension-property field is refuted at the level-three finite level and
+whose Mathlib-smoothness field is refuted at the full model as soon as the
+prime-to-`p` action is non-discrete.  The indicated repair — restating that
+clause with the source predicate `FullHeckeICM.FullPrimeToPICM`, plus a carrier
+clause `action_nondiscrete` — changes the signature consumed by the closed
+Va3 6.2.3 machinery and was not carried out this round; see section 4 of the
+round report.  Also still open: an actual `ModularPrimeToPICM`, the
+generic-fibre identification, and the [Va3, 6.1.2] clauses for the Hodge cover.
+
+---
+
+
+# Current Frontier
+
+**Roadmap:** Revision 5.37, mathematical checkpoint 2026-09-19 (the field `K`
+of Va3 6.2.3 is unconditional at the actual modular production index, and the
+quasi-compactness clause of Va3 6.2.3 is shown to be exactly quasi-compactness
+of the ambient model `𝓜`).  Sections below the first horizontal rule are
+historical where they conflict with this checkpoint.
+
+## Closed this round
+
+Full account: `VA3_HPROJ_AMBIENT_QC_ROUND_REPORT.md`.  New modules
+`RequestProject/Vasiu/StandardModularVa3AmbientQuasiCompact.lean`,
+`RequestProject/Vasiu/StandardModularVa3DescendedQuasiCompact.lean`.
+
+* **`hproj` is a theorem and is wired in.**  The already proved
+  `va3WiringInputs_hproj` (`StandardModularActualProductionProjection.lean`,
+  previously imported by nothing) is now imported by the production index; the
+  field `hproj` has been deleted from `Va3WiringInputs` and `va3K` consumes the
+  theorem.  No replacement assumption, and no downstream repair was needed.
+* **The quasi-compactness clause is ambient quasi-compactness.**
+  `quasiCompact_descendedComponent_iff_baseModel`: Va3 6.2.3's clause for the
+  Mumford-descended component `𝒞_p` holds if and only if
+  `𝓜 ⟶ Spec O_(v)` is quasi-compact.  The forward direction uses integrality
+  of `𝒞_p ⟶ 𝓜_{O_(v₂)}` and base-change stability; the converse uses
+  surjectivity of that morphism and right cancellation.
+* **Reduced caller signature.**  `Va3WiringInputs` now has only `hqcBase`
+  (quasi-compactness of `𝓜`) and `baseAction`; the former field `hqc` survives
+  as a derived theorem of the same name and statement.
+* **[Va3, §2.1] removed from the Hecke input bundles.**  `Va3CorrectedHeckeInputs`
+  and `Va3FullHeckeInputs` no longer carry `htopFull`, `hlcFull`, `htdFull`:
+  all three are theorems about `G₂(𝔸_f)`, and their consumers use the theorems
+  directly.
+
+**Not achieved.**  Quasi-compactness of `𝓜 ⟶ Spec O_(v)` itself: the
+integral-canonical-model predicate does not supply it, and the carried
+compact-open tower does not assert that its projections are affine.  Also
+still open: `baseAction`, `hbaseLevel`, `hequiv`, nonconstancy of the base
+compact-open tower, and the production input itself.
+
+---
+
+
+# Current Frontier
+
+**Roadmap:** Revision 5.36, mathematical checkpoint 2026-09-18 (the caller
+scaffolding of the honest M1 witness is deconditioned as far as the present
+architecture allows: every clause of [Va3, §2.1] is a theorem at the modular
+index, and so are the finite-type clause and surjectivity of the Hodge-cover
+model).  Sections below the first horizontal rule are historical where they
+conflict with this checkpoint.
+
+## Closed this round
+
+Full account: `VA3_WIRING_DECONDITIONING_ROUND_REPORT.md`.  New modules
+`RequestProject/Foundations/FiniteAdeleLocallyCompact.lean`,
+`RequestProject/Vasiu/StandardModularAdelicLocalCompactness.lean`.
+
+* **The finite adele ring of `ℚ` is locally compact.**
+  `locallyCompactSpace_finiteAdeleRing_rat`, the smallest dependency closure of
+  the authorized FLT donor instance
+  `NumberField.AdelicHaar.locallyCompactSpace_finiteAdeleRing`
+  (`Definitions/Def_NumberField_AdelicHaar.lean`, commit
+  `aa2d8b34692b16c70f699536de0d8e75b9a3e9ef`), specialized to `ℤ ⊂ ℚ`; see
+  `FLT_REUSE_LEDGER.md`.  The earlier statement that this was unavailable is
+  withdrawn.
+* **[Va3, §2.1] is a theorem in full.**  `toricIdeleGroup_locallyCompact` and
+  `fullAmbientGroup_locallyCompact`, from the compact open integral levels of
+  the two ambient point groups.
+* **`hsurj` and `hft` are theorems.**  `va3WiringInputs_hsurj` (from
+  `normalizationModel_isICM` and `icm_surjective`) and
+  `descendedComponent_locallyOfFiniteType`.
+* **Reduced caller signatures.**  `Va3WiringInputs` now has only `hproj`,
+  `hqc`, `baseAction`; `Va3CorrectedHeckeCore` only `hbaseLevel`, `hequiv`.  No
+  replacement wrapper or assumption was introduced.
+
+**Not achieved.**  `hproj`: it constrains the `Classical.choose` witness of the
+Hodge-cover ICM existential, which the ICM predicate does not pin down; the
+next bridge is to carry that generic-fibre identification as data on the
+transfer carrier.  `hqc`: its object is the infinite-level Hodge-cover model,
+whereas the available quasi-compactness is for the finite-level quotients of
+the strong prime-to-`p` carrier `ModularPrimeToPICM`; the next bridge is to
+connect `ActualModularProductionInput` to that carrier.  Also still open:
+`baseAction`, `hbaseLevel`, `hequiv`, nonconstancy of the base compact-open
+tower, and the production input itself.
+
+---
+
+
+# Current Frontier
+
+**Roadmap:** Revision 5.35, mathematical checkpoint 2026-09-18 (the corrected
+compact level is consumed: the assembled transfer is provably nontrivial, the
+honest M1 witness needs no Va3 6.2.3 argument, and the five clauses Va3 6.2.3
+asserts about `𝒞_p/𝒽₀` are theorems).  Sections below the first horizontal rule
+are historical where they conflict with this checkpoint.
+
+## Closed this round
+
+Full account: `VA3_CORRECTED_LEVEL_CLOSURE_ROUND_REPORT.md`.  New modules
+`RequestProject/Vasiu/StandardModularVa3HonestM1Corrected.lean`,
+`RequestProject/Vasiu/StandardModularVa3DeckQuotientDerived.lean`,
+`RequestProject/Vasiu/StandardModularAdelicTopologicalGroup.lean`,
+`RequestProject/Vasiu/StandardModularVa3RedundantWiringClauses.lean`,
+`RequestProject/Concrete/AffineGroupPointsTopologicalGroup.lean`,
+`RequestProject/Foundations/QuasiCompactRightCancel.lean`.
+
+* **The transfer is nontrivial.**
+  `hasNontrivialTransfer_va3SourceDataProducerCorrectedFinal`: the corrected
+  compact-quotient projection is not invertible, hence neither is the assembled
+  projection of the target normalization onto the compact level.
+* **The honest M1 witness at the corrected level.**
+  `honestM1WitnessCorrectedFinal`: only nonconstancy of the base compact-open
+  tower remains, besides the caller wiring bundles.
+* **Va3 6.2.3's clauses about `𝒞_p/𝒽₀`.**  `deckQuotientDerived` and its
+  smoothness, local finite type and quasi-compactness; the reduced bundle
+  `Va3CorrectedHeckeCore` with `toInputs` and `honestM1WitnessCorrectedCore`.
+* **[Va3, §2.1] as a theorem, except for local compactness.**
+  `AffineGroupHopf.Points.isTopologicalGroup_evaluationTopology` and
+  `totallyDisconnectedSpace_evaluationTopology`, instantiated at `𝔾ₘ(𝔸_f)` and
+  `G₂(𝔸_f)`; total disconnectedness of the finite adele ring is proved from
+  scratch (`nonarchimedeanAddGroup_of_valued`,
+  `totallyDisconnectedSpace_of_valued`,
+  `totallyDisconnectedSpace_finiteAdeleRing`).
+* **Redundant wiring clauses.**  `va3WiringInputs_htop`, `va3WiringInputs_htd`,
+  `descendedComponent_locallyOfFiniteType` (the clauses `htop`, `htd`, `hft`).
+
+**Not achieved.**  Local compactness of `FiniteAdeleRing ℤ ℚ` and of the
+ambient point groups; the wiring inputs `hproj`, `hqc`, `baseAction`, `hsurj`;
+the clauses `hbaseLevel`, `hequiv`; nonconstancy of the base compact-open
+tower; the production input itself.
+
+**Next items.**  (i) Local compactness of the ambient point groups, for which
+the coordinate-evaluation topology must first be identified with the topology of
+a closed subspace of a finite power of `𝔸_f`, and `𝔸_f` itself must be shown
+locally compact.  (ii) The remaining wiring inputs, chiefly the `𝓜`-coordinate
+naturality equation `hproj` of the field `K`.
+
+---
+
+
+# Current Frontier
+
+**Roadmap:** Revision 5.34, mathematical checkpoint 2026-09-17 (third round:
+Va3 6.2.3's field `V` — Remark 3.2.15 at the constructed compact level — is a
+theorem, at every index; fifteen of the seventeen fields are internal).
+Sections below the first horizontal rule are historical where they conflict
+with this checkpoint.
+
+## Closed this round: Remark 3.2.15, hence the field `V`
+
+Full account: `VA3_FIELD_V_REMARK3215_ROUND_REPORT.md`.  New modules
+`RequestProject/Conditional/Va3Remark3215FromExtensionProperty.lean`,
+`RequestProject/Conditional/Va3Remark3215CompactLevelDerived.lean`,
+`RequestProject/Conditional/Va3CompactQuotientRealizationIndependence.lean`.
+
+* **[Va3, Remark 3.2.15] as a theorem.**
+  `ICMGeometry.Remark3215.isOpenImmersion_of_generic_clopen` and
+  `isClosedImmersion_of_generic_clopen`: a morphism between two integral
+  canonical models whose generic fibre is an open and a closed immersion is
+  itself an open and a closed immersion.  The only inputs are the field `N`,
+  generic-fibre density, and the extension property of the two models.
+* **The field `V`.**
+  `Va3EffectiveGaloisComponentDescent.va3Remark3215CompactLevelOpenClosed_of_icm`
+  instantiates it at the compact-level morphism `𝒞_p/𝒽₀ ⟶ 𝓜_{O_(v₂)}`; no new
+  source datum is consumed, so `V` stops being a caller field at every index.
+* **Fifteen of seventeen.**  `va3SourceDataProducerCorrectedWithV` supplies all
+  fields except `T` and `F`.
+* **`T` and `F` are level-invariants.**
+  `va3CompactQuotientExtensionPropertyDescent_of_comparison`,
+  `va3CompactQuotientProFinite_of_comparison`: both remaining clauses transport
+  along the comparison isomorphism of any two realizations of `𝒞_p/𝒽₀`, so they
+  depend only on the compact open level.
+
+**Not achieved.**  `T` ([Va3, 3.2.3.1 6)]) and `F` ([Va3, 2.9, 3.2.2 1)]).  For
+`T` the obstruction is identified precisely in the round report (extending the
+deck torsor of a healthy regular test scheme across a codimension-one special
+fibre).  For `F` the missing step is the **integral** identification of the
+abstract Mumford-descended component with the concrete integral level-three
+model; the concrete deck quotient is already known to be finite
+(`isFinite_deckQuotientProj`), and only the generic identification is available
+so far.
+
+**Next items.**  (i) The integral identification of the descended component with
+the concrete level-three model, which closes `F`.  (ii) `T`, for which a new
+mathematical input is needed.
+
+---
+
+
+**Roadmap:** Revision 5.33, mathematical checkpoint 2026-09-17 (the corrected
+compact level `H₀⁺ = ⟨K(3), δ⟩` now *has* an actual, genuinely nontrivial
+finite-level quotient of the integral level-three model, and Va3 6.2.3's field
+`G` is reduced to one invertibility statement).  Sections below the first
+horizontal rule are historical where they conflict with this checkpoint.
+
+## Closed this round: the corrected level quotient, and the residue of `G`
+
+Full account: `VA3_CORRECTED_LEVEL_QUOTIENT_ROUND_REPORT.md`.  New modules
+`RequestProject/Conditional/FiniteLevelQuotientFactorization.lean`,
+`RequestProject/Vasiu/StandardModularCorrectedCompactQuotient.lean`,
+`RequestProject/Conditional/Va3CompactLevelSingletonEmbedding.lean`,
+`RequestProject/Vasiu/StandardModularVa3FullGenericEmbeddingSingleton.lean`.
+
+* **[Va3, §3.4.5] as a transport principle.**
+  `IsFiniteLevelQuotient.of_factorization` (and its converse
+  `to_factorization`): when the action of a level `H` factors, through a
+  homomorphism onto a group `Δ`, into a `Δ`-action, a quotient by all of `Δ` is
+  a quotient by `H`.
+* **The corrected level has an actual quotient.**
+  `isFiniteLevelQuotient_correctedCompactOpen`, `correctedCompactQuotient`: the
+  integral order-two deck quotient of the level-three model is an actual
+  finite-level quotient by `H₀⁺`, with the full universal property against all
+  scheme targets.  It is genuinely nontrivial:
+  `c_notMem_invariantSubalgebra` (the coordinate `C` is not deck-invariant) and
+  `correctedCompactQuotient_rat_proj_not_isIso` (over `ℚ` the projection is the
+  degree-two cover-to-adjoint morphism).
+* **The corrected quotient satisfies the continuity clause.**
+  `RequestProject/Vasiu/StandardModularCorrectedQuotientEtale.lean`: the
+  Artin–Tate lemma gives finite type, hence noetherianity, of the deck
+  invariants, hence finite presentation of the cover over them, hence
+  `etale_deckQuotientProj` and `isVasiuProEtaleCover_deckQuotientProj` — the
+  projection is finite étale and a Vasiu pro-étale cover.
+* **Field `G` reduced to one translate.**
+  `subsingleton_orbitComponent_of_connected`,
+  `isIso_genericFibreMap_componentInducedCompactQuotientToAmbient`,
+  `va3CompactLevelGenericClosedEmbedding_of_translate_isIso`, and at the
+  modular index `va3HFullDeck_orbitComponent_subsingleton`,
+  `va3GFullDeck_of_translate_isIso`: with a connected target generic Shimura
+  variety the Hecke-translate coproduct collapses, so `G` follows from
+  invertibility of the generic fibre of a **single** translated compact-level
+  morphism.
+
+**Not achieved.**  That single input is not supplied: it needs the abstract
+Mumford-descended component of `ActualModularProductionInput` to be identified
+with the concrete integral level-three model, and the production input is still
+caller-supplied.  `T`, `F`, `V` remain caller fields for the reasons recorded
+in the previous round.
+
+**Next items.**  (i) Identify the descended component at the actual production
+index with the concrete integral level-three model, so that the corrected
+quotient of this round becomes the field `R` of the production datum.  (ii)
+With that, supply the single-translate invertibility input and bank `G`, then
+re-derive `T`, `F` and `V` at the corrected level.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.32, mathematical checkpoint 2026-09-16 (Va3 6.2.3's
+field `G` proved **impossible** on the corrected compact quotient; `T`, `F`,
+`V` deliberately not re-banked; transfer nontriviality settled in both
+branches).  Sections below the first horizontal rule are historical where they
+conflict with this checkpoint.
+
+## Closed this round: the deck obstruction to Va3 3.2.14
+
+Full account: `VA3_FIELD_G_DECK_OBSTRUCTION_ROUND_REPORT.md`.  New modules
+`RequestProject/Conditional/Va3CompactLevelEmbeddingObstruction.lean`,
+`RequestProject/Vasiu/StandardModularVa3FullGenericEmbeddingObstruction.lean`.
+
+* **`G` fails on the corrected quotient, as a theorem.**  If the
+  compact-quotient projection `𝒞_p ⟶ 𝒞_p/𝒽₀` is invertible, the field `G`
+  forces every automorphism of the target generic Shimura variety over the
+  reflex field commuting with the generic comparison to be the identity
+  (`va3CompactLevelGenericClosedEmbedding_deckAut_eq_id`).  The field `P`
+  supplies such automorphisms for every ambient element whose image acts
+  trivially on the ambient model
+  (`ambientAction_targetGenericToBaseChange_invariant`), so `G` is `IsEmpty`
+  in the presence of a deck class
+  (`isEmpty_va3CompactLevelGenericClosedEmbedding_of_ambient_deck`,
+  `va3GFull_isEmpty_of_deck`, `va3GFull_isEmpty`).
+* **The fix is located precisely.**
+  `va3CompactLevelGenericClosedEmbedding_of_isIso` reduces `G` to invertibility
+  of the compact-level generic map; that can only happen for a compact open
+  subgroup containing the deck class, where `R.proj` is provably not
+  invertible.  Constructing the *integral* quotient of `𝒞_p` by the order-two
+  deck action is therefore mandatory, not optional.
+* **Transfer nontriviality is settled both ways.**  At the production level the
+  transfer output is invertible (`va3FullHecke_not_hasNontrivialTransfer`); in
+  the branch where `𝒽₀` meets a nontrivial determinant class it is not
+  (`va3FullHecke_transfer_not_isIso_of_chi`, from the new general converse
+  `targetNormalizationCompactQuotientProjection_not_isIso`).
+* **Accounting unchanged: 13 of 17.**  `T`, `F`, `G`, `V` remain caller fields;
+  nothing was banked through `IsIso R.proj` this round.
+
+
+**Roadmap:** Revision 5.31, mathematical checkpoint 2026-09-16 (Va3 6.2.3's
+fields `H`, `R`, `P` rebuilt over the *full* prime-to-`p` ambient group and
+re-banked; `T`, `F` withdrawn).  Sections below the first horizontal rule are
+historical where they conflict with this checkpoint.
+
+## Closed this round: the component-label fallacy, and the repaired `H`, `R`, `P`
+
+Full account: `VA3_H_R_P_FULL_ACTION_REPAIR_REPORT.md`.  New modules
+`RequestProject/Vasiu/StandardModularDeckTargetAction.lean`,
+`StandardModularVa3FullHeckeStabilizer.lean`,
+`StandardModularVa3QuotientNontriviality.lean`,
+`StandardModularVa3FullCompactQuotient.lean`,
+`StandardModularVa3FullFiniteAdelicMap.lean`,
+`StandardModularVa3FullProducer.lean`.
+
+* **The diagnosis is now a theorem.**  `componentLabelTrivial_not_autTrivial`:
+  at the exact production level the toric component-label action is trivial and
+  the automorphism group of the same target scheme over the same base still
+  contains a non-identity involution — the deck involution of the fine
+  level-three cover.  Triviality of the label action does *not* imply
+  triviality of the scheme action.
+* **Field `H` rebuilt** over the actual ambient group
+  `G₂(𝔸_f) = (GL₂ × 𝔾ₘ)(𝔸_f)` with the actual compact open subgroup
+  `toricTargetPrimeToPFiniteAdelicLevel p hp 3` and an action combining the
+  class-set relabelling with the deck (determinant) part; the action is proved
+  non-trivial wherever the level-three determinant character is
+  (`va3HFull_genericAction_ne_one`).  The determinant character is an explicit
+  parameter, documented as source data of [Va3, §3.2.3(1)].
+* **Field `R` rebuilt** over that `H` and that compact open subgroup
+  (`va3TargetComponentCompactQuotientDataRFull`), together with the dichotomy
+  `va3RFull_dichotomy`: if `𝒽₀` meets a nontrivial determinant class then *no*
+  field `R` has invertible projection
+  (`va3RFull_proj_not_isIso_of_chi`, `finiteLevelQuotient_proj_not_isIso_of_action_ne_one`,
+  the extension property being proved faithful by `extendGenericAction_ne_one`);
+  otherwise `𝒽₀ ⊆ ker χ` and the projection is the identity — now attributable
+  to an identified source-level hypothesis about the actual group and level
+  rather than to any replacement of the ambient group.
+* **Field `P` rebuilt** over the whole group.  The field type
+  `Va3FiniteAdelicMapCompatibility` was migrated from the unsatisfiable kernel
+  clause to the clause its consumers actually use — triviality of the *action*
+  of the image of `𝒽₀` — and `va3FiniteAdelicMapCompatibilityPFull` supplies it
+  for the actual homomorphism `G₂(𝔸_f) ⟶ G^{ad}(𝔸_f)`, the compact-open clause
+  being **proved** from `toricTargetPrimeToPFiniteAdelicLevel_mapsTo_adjoint`.
+* **Accounting.**  `va3SourceDataProducerFullHecke` supplies **13 of 17**
+  fields internally: the baseline `E`, `C`, `I`, `A`, `hrestrict`, `N`, `hp2`,
+  the conditional `K`, `Q`, `SFF`, and `H`, `R`, `P` over the full ambient
+  group.  Caller fields: `T`, `F`, `G`, `V`.  The conservative
+  `va3SourceDataProducerBanked` (10 of 17) is retained, as are the old
+  producer, its fields and `not_hasNontrivialTransfer`, all labelled
+  regressions for the rejected toric-only specialization.
+
+**Not achieved, with reasons recorded in the report.**  A *nontrivial* compact
+quotient is still not constructed: it needs the quotient of the **integral**
+descended component by an order-two action, available so far only as the
+*generic* cover-to-adjoint quotient.  `T` and `F` are therefore not restored,
+since their only derivation runs through `IsIso R.proj`.  Work on `G`, `V`
+remains suspended: the constructed generic comparison at this index is still
+the surjective degree-two quotient onto the adjoint model rather than an
+immersion into it.
+
+**Next items.**  (i) Build the level-three determinant character
+`𝔸_f^× → ℤ/2` from `𝔸_f^× = ℚ^×_{>0} × Ẑ^×` and the proved residue map
+`integralFiniteAdeleModThree`.  (ii) Weaken the `P` clause to the action form
+and rewire its two consumers.  (iii) Construct the integral compact quotient by
+the deck class.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.29, mathematical checkpoint 2026-09-16 (Va3 6.2.3's
+fields `T` and `F` internal at the actual production index; the transfer at
+that index proved trivial).  Sections below the first horizontal rule are
+historical where they conflict with this checkpoint.
+
+## Closed this round: `T`, `F`, and the triviality of the transfer
+
+Full account: `VA3_FIELDS_T_F_ROUND_REPORT.md`.
+
+* **Field `T`** was narrowed to the single instance the component step of
+  Va3 6.2.3 actually consumes (`Va3CompactQuotientExtensionPropertyDescent`),
+  the old general pro-etale clause being kept and proved to imply it.  At the
+  actual index the narrow clause is a theorem with no caller argument, because
+  the compact-open level acts trivially on `C_p`, so the compact-quotient
+  projection is an isomorphism.
+* **Field `F`** (pro-finiteness of that projection) is a theorem at the actual
+  index for the same reason.
+* `va3SourceDataProducerFull` now supplies **fifteen of the seventeen** fields
+  internally; only `G` (Va3 3.2.14) and `V` (Remark 3.2.15) remain.
+* **`not_hasNontrivialTransfer`**: at the actual modular production index the
+  Va3 6.2.3 transfer output is an isomorphism, so the nontriviality clause of
+  `honestM1WitnessFull` is *refuted*, whatever `G` and `V` are.  The index is
+  degenerate: the toric class set is a singleton, the Hecke-translate index is
+  a singleton (`va3H_orbitComponent_subsingleton`), and the compact quotient
+  is not a quotient.
+
+**Not achieved, with reasons recorded in the report.**  `G` is not proved and
+there is concrete evidence against it at this index (the generic compact-level
+morphism is the repository's proved-non-invertible toric-target-to-adjoint
+degree-two quotient; the refutation chain is identified but not formalized).
+`V` is not derived; the derivation route from the already available
+normal-flat generic-clopen extension theorem and ICM uniqueness is written out
+step by step in the report.  `ActualModularProductionInput` is still entirely
+caller-supplied: the arbitrary-full-level producers proposed as donors do not
+exist in this repository or in the pinned Mathlib.
+
+**Next item.**  Either execute the four-step derivation of `V` from `G`
+recorded in the report, or — more usefully — revisit the modular realisation
+itself, since the ambient model of the production datum is the adjoint model
+and the toric target maps *onto* it rather than into it, which is the wrong
+direction for Va3 3.2.14.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.28, mathematical checkpoint 2026-09-15 (Va3 6.2.3's
+fields `H`, `R`, `P` wired at the actual production index).  Sections below the
+first horizontal rule are historical where they conflict with this checkpoint.
+
+## Closed this round: the actual production index consuming `H`, `R`, `P`
+
+Full account: `VA3_FIELDS_H_R_P_WIRING_ROUND_REPORT.md`.  New module
+`RequestProject/Vasiu/StandardModularActualProductionIndex.lean`.
+
+* The modules constructing Va3 6.2.3's fields `H`
+  (`StandardModularVa3TargetStabilizer`), `R`
+  (`StandardModularVa3TargetCompactQuotient`) and `P`
+  (`StandardModularVa3FiniteAdelicMap`) at the actual modular production datum
+  were not consumed by any producer of `Va3Lemma623SourceData`.  They now are.
+* **Field `N` at the exact production test class** is proved with no caller
+  argument (`va3NormalFlatGenericClopenExtensionN`): the actual boundary
+  interprets healthy regularity by the smooth test class, and the target
+  reflex-prime ring is the discrete valuation ring `ℤ_(p)`
+  (`targetLocalRing_isDVR`).
+* **`va3SourceDataProducerFull`** is Va3 6.2.3's source package at the actual
+  production datum with thirteen of the seventeen fields internal — `E`, `C`,
+  `I`, `A`, `K`, `Q`, `H`, `R`, `P`, `hrestrict`, `N`, `SFF`, `hp2` — leaving
+  `T`, `G`, `V`, `F` to the caller.  All endpoints depend only on `propext`,
+  `Classical.choice`, `Quot.sound`.
+
+**Side audit.**  `FLT_FULL_LEVEL_PRODUCER_AUDIT.md` records that the FLT
+arbitrary full-level package machinery is *not present* in this repository or
+environment (only the copied closures of `docs/FLT_REUSE_LEDGER.md` are), so no
+donor closure could be built or adapted; the note pins down the four concrete
+interface items an eventual adapter would have to hit.
+
+**Next item.**  The four remaining Va3 6.2.3 fields at the actual production
+index: `T` (descent of the extension property along Vasiu pro-étale covers,
+which rests on purity of the branch locus, still `Open`), `G`, `V` and `F`.  The
+`𝓜`-coordinate equation inside `K`, the ambient topological-group properties of
+[Va3, §2.1], the finite-type clause for the descended component and the ambient
+Hecke action of [Va3, §3.2.3(1)] remain narrow source inputs.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.27, mathematical checkpoint 2026-09-15 (the Jacobian
+criterion).  Sections below the first horizontal rule are historical where they
+conflict with this checkpoint.
+
+## Closed this round: the last input of Va3 6.2.3's field `N`
+
+Full account: `VA3_FIELD_N_JACOBIAN_ROUND_REPORT.md`.  New modules
+`RequestProject/Foundations/JacobianIndependence.lean`,
+`RequestProject/Foundations/RegularQuotientIndependent.lean`,
+`RequestProject/Foundations/StandardSmoothRegular.lean` and
+`RequestProject/Verified/SmoothRegularStalksUnconditional.lean`.
+
+* **The Jacobian criterion is proved at an arbitrary prime** (no rationality of
+  the point is used): differentiating a putative dependence
+  `s · f i₀ = a + ∑ j, c j · f j` (`a ∈ P²`, `s ∉ P`) with the partial
+  derivatives and reducing modulo `P` produces a nonzero vector in the kernel of
+  the jacobian matrix over the domain `k[x_ι] ⧸ P`, contradicting `det ∉ P`
+  (`jacobian_no_relation`).
+* **The quotient of a regular local ring by sequentially independent elements is
+  regular** (`isRegularLocalRing_quotient_span_prefix_of_independent`), by
+  iterating the one-element statement.
+* Hence **a standard smooth algebra over a field is a regular ring**
+  (`isRegularRing_of_isStandardSmooth`), and through the ported reduction to the
+  standard smooth case, **`SmoothFieldFiberRegularStalksInput` is a theorem**
+  (`smoothFieldFiberRegularStalksInput`).
+* Consequently every statement of the previous round loses its hypothesis:
+  smooth over a discrete valuation ring ⇒ regular local rings, the stalks of a
+  smooth `O`-scheme are regular hence domains, and **Va3 6.2.3's field `N` for
+  the smooth test class is unconditional**
+  (`normalFlatGenericClopenExtension_smoothTestClass_unconditional`).
+
+* The dimension restriction disappears as well: **smooth over an arbitrary regular ring ⇒
+  regular local rings** (`isRegularLocalRing_atPrime_of_smooth_over_regular`,
+  `isRegularRing_of_smooth_over_regular`).
+
+**Next item.**  The remaining fields of `Va3Lemma623SourceData` are the
+Shimura-theoretic ones: `H` is blocked on the canonical Shimura Hecke action, the
+`𝓜`-coordinate equation inside `K` remains a source input, and `T` (descent of
+the extension property along Vasiu pro-étale covers) needs effective descent of
+morphisms along pro-finite covers together with stability of the healthy regular
+test class under them — which rests on the purity of the branch locus, still
+recorded as `Open`.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.26, mathematical checkpoint 2026-09-14 (later round:
+"smooth over a discrete valuation ring ⇒ regular local rings").  Sections below
+the first horizontal rule are historical where they conflict with this
+checkpoint.
+
+## Closed this round: the last geometric input of field `N`, and two build repairs
+
+Full account: `VA3_FIELD_N_SMOOTH_STALKS_ROUND_REPORT.md`.  New modules
+`RequestProject/Foundations/LocalizationQuotientAtPrime.lean`,
+`RequestProject/Foundations/SmoothGenericFibreRegular.lean`,
+`RequestProject/Foundations/SmoothOverDVRRegularStalks.lean` and
+`RequestProject/Conditional/Va3SmoothStalksRegular.lean`.
+
+* The checked-out tree did **not** build: `Foundations/RegularLocalCut.lean` had
+  two elaboration errors and `External/FLT/SmoothRegular/EtaleLocalization.lean`
+  hit a deterministic timeout inside a `defeq` search.  Both are repaired (the
+  latter by supplying explicit arguments: 286 s timeout → 13 s), and the whole
+  library builds again (8940 jobs, no `sorry`, no custom axioms).
+* **Regularity ascends from the fibres to a smooth algebra over a discrete
+  valuation ring**: for `A` smooth over `O` and `p` a prime of `A`, `A_p` is
+  regular — the generic-fibre case through the smooth `Frac O`-algebra `A[1/ϖ]`,
+  the special-fibre case through the flat local ascent over the regular local
+  ring `O` with special fibre `(A ⧸ m_O A)_p`
+  (`isRegularLocalRing_localization_atPrime_of_smooth_dvr`).
+* Scheme level: all local rings of a smooth `O`-scheme are regular, hence domains
+  (`isRegularLocalRing_stalk_of_smooth`, `isDomain_stalk_of_smooth`), so **Va3
+  6.2.3's field `N` for the smooth test class**
+  (`normalFlatGenericClopenExtension_smoothTestClass_of_smoothFieldInput`) now
+  has exactly one hypothesis left.
+
+**Next item.**  That single hypothesis is `SmoothFieldFiberRegularStalksInput`:
+*a smooth algebra over a field has regular localizations*.  The ported closure
+reduces it to the standard-smooth case and proves the étale, artinian-reduced and
+polynomial-ring cases; the missing step is the Jacobian criterion — independence,
+in the cotangent space of the local ring, of the `c` defining equations of a
+standard smooth presentation with invertible jacobian.  `H` remains blocked on
+the canonical Shimura Hecke action, and the `𝓜`-coordinate equation left in `K`
+remains a source input.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.25, mathematical checkpoint 2026-09-14 (the geometric
+inputs of Va3 6.2.3's field `N`).  Sections below the first horizontal rule are
+historical where they conflict with this checkpoint.
+
+## Closed this round: the flatness input of field `N`, and regular local rings
+
+Full account: `VA3_FIELD_N_REGULARITY_ROUND_REPORT.md`.  New modules
+`RequestProject/Foundations/FlatGenericDensitySchemes.lean`,
+`RequestProject/Foundations/RegularLocalRing.lean` and
+`RequestProject/Conditional/Va3FlatGenericFibreDensity.lean`.
+
+* The affine density core is **globalised**: for a flat morphism `f : Y ⟶ Spec O`
+  the locus where a nonzerodivisor of `O` is invertible is dense in `Y`
+  (`dense_basicOpen_appTop_of_flat`, via the affine-local transfer of the `Flat`
+  morphism property), hence **the generic fibre of a flat scheme over an
+  arithmetic discrete valuation ring is dense**
+  (`denseRange_genericFibreProj_of_flat`).  The density hypothesis of field `N`
+  for the smooth test class is therefore a theorem
+  (`normalFlatGenericClopenExtension_smoothTestClass_of_domainStalks`).
+* The regular-local-ring theory the previous frontier named as absent from pinned
+  Mathlib is built: embedding dimension, the Nakayama dictionary with generating
+  sets of `m`, Krull's height bound, and **`IsRegularLocalRing.isDomain`: a
+  regular local ring is a domain** (fields and discrete valuation rings are
+  recorded as regular, so the notion is not vacuous).
+* Consequently field `N` for the smooth test class now needs only Va3's own
+  regularity hypothesis
+  (`normalFlatGenericClopenExtension_smoothTestClass_of_regularStalks`).
+
+**Next item.**  "Smooth over a discrete valuation ring ⇒ regular local rings",
+the single remaining hypothesis of field `N` on the smooth test class; it needs
+regularity of smooth algebras over a regular base.  `H` remains blocked on the
+canonical Shimura Hecke action, and the `𝓜`-coordinate equation left in `K`
+remains a source input.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.24, mathematical checkpoint 2026-09-13 (Va3 6.2.3's
+field `N`).  Sections below the first horizontal rule are historical where they
+conflict with this checkpoint.
+
+## Closed this round: Va3 6.2.3's field `N`
+
+Full account: `VA3_FIELD_N_ROUND_REPORT.md`.  New modules
+`RequestProject/Foundations/NormalSchemeComponents.lean`,
+`RequestProject/Foundations/GenericClopenGrouping.lean` and
+`RequestProject/Conditional/Va3NormalFlatClopenExtensionFromInputs.lean`.
+
+* The infrastructure the previous frontier named as the blocker is built: a
+  locally noetherian scheme with domain stalks (normality in the form the
+  argument consumes) has clopen, pairwise disjoint irreducible components, equal
+  to its connected components, each an **integral** open subscheme.
+* Those components are **grouped** along a morphism from a dense open part to a
+  coproduct of schemes: each component gets a well-defined summand index, and the
+  resulting opens are a pairwise disjoint open cover over which the morphism
+  decomposes.
+* `normalFlatGenericClopenExtension_of_inputs` — **field `N` is a theorem** given
+  four separated source-level inputs (open generic point, local noetherianness,
+  domain stalks, dense generic fibre) plus stability of the test class under open
+  subschemes.
+* `genericInclusion_isOpenImmersion` discharges the first input over a discrete
+  valuation ring, and `normalFlatGenericClopenExtension_smoothTestClass`
+  discharges three of them for the smooth test class.
+* `RequestProject/Foundations/FlatGenericDensity.lean` proves the **affine core**
+  of the remaining flatness input: for a flat algebra over a base ring, the locus
+  where a nonzerodivisor of the base is invertible is dense in its spectrum.
+
+**Accounting.**  Va3 6.2.3 fields at the corrected modular production index:
+`E`, `A`, `C`, `I`, `hrestrict`, `hp2`, `SFF` (surjective cover model), `K` (one
+equation), `Q` (given `K`), and **`N` for a test class with the two remaining
+geometric properties**; seven remain (`H`, `R`, `P`, `T`, `G`, `V`, `F`).
+
+**Next item.**  The two remaining hypotheses of
+`normalFlatGenericClopenExtension_smoothTestClass`: "smooth over a discrete
+valuation ring ⇒ domain stalks" (needs regular local rings, absent from pinned
+Mathlib) and "flat over a discrete valuation ring ⇒ dense generic fibre", whose
+affine core is now proved and whose globalisation needs the affine-local transfer
+of the `Flat` morphism property.  `H`
+remains blocked on the canonical Shimura Hecke action, and the `𝓜`-coordinate
+equation left in `K` remains a source input.  The construction of an actual
+`ModularPrimeToPICM`, and of the adjoint integral canonical model that
+`ActualModularProductionInput` takes as input, remain open.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.23, mathematical checkpoint 2026-09-13 (Va3 6.2.3's
+fields `K` and `Q` at the corrected production).  Sections below the first
+horizontal rule are historical where they conflict with this checkpoint.
+
+## Closed this round: Va3 6.2.3's fields `K` and `Q` at the corrected production
+
+Full account: `VA3_FIELD_K_Q_ROUND_REPORT.md`.  New module
+`RequestProject/Vasiu/StandardModularVa3BaseChangeCompatibility.lean`.
+
+* **Field `K`, clause 1 is now a theorem**: `genericSemilinearMap_one` proves it
+  at the identity Galois element for an arbitrary datum, and
+  `genericSemilinearMap_eq_of_subsingleton` proves the whole clause whenever
+  Va3's reflex-generated Galois group is trivial — which it is at every modular
+  index, all reflex fields being the computed field `ℚ`.
+* **Field `K`, clause 2 is split and half proved**: `targetAmbientMap_struct`
+  proves its `Spec O_(v₂)` coordinate unconditionally, so
+  `targetAmbientMap_eq_of_proj` reduces the clause to the single `𝓜`-coordinate
+  naturality equation of Va3 3.2.14--3.2.15 (the generic restriction of
+  `ν : 𝓜₁ → 𝓜` is Deligne's generic Shimura functoriality morphism).
+* `va3BaseChangeCompatibilityK` — **field `K` at the corrected production
+  datum with exactly one caller argument**, that equation.
+* **Field `Q`**: `trivialGaloisBase_effectiveDescent` proves that over the
+  trivial reflex-generated Galois base the component descent datum is effective
+  (the component itself is the quotient), and
+  `va3EffectiveGaloisComponentDescentQ` supplies the field at the corrected
+  production datum, with `K` as its only argument.
+
+**Accounting.**  Va3 6.2.3 fields at the corrected modular production index:
+`E`, `A`, `C`, `I`, `hrestrict`, `hp2`, `SFF` (surjective cover model),
+`K` (one equation) and `Q` (given `K`); eight remain (`H`, `R`, `P`, `N`, `T`,
+`G`, `V`, `F`).
+
+**Next item.**  `H` — Va3's prime-to-`p` component stabilizer with its natural
+Hecke action on the target generic Shimura variety and Va3 Lemma 3.3.2's
+transitivity — is blocked on the canonical Shimura Hecke action, and was
+deliberately not inhabited by a trivial group or trivial action (that would
+collapse `R`, `G`, `V`, `F`).  The available routes are `N` (normal-flat
+generic-clopen extension for the smooth test class, which needs the
+"normal locally noetherian scheme = disjoint union of integral schemes"
+infrastructure that pinned Mathlib lacks) and the `𝓜`-coordinate equation left
+in `K`.  The construction of an actual `ModularPrimeToPICM`, and of the adjoint
+integral canonical model that `ActualModularProductionInput` takes as input,
+remain open.
+
+---
+
+# Current Frontier
+
+**Roadmap:** Revision 5.22, mathematical checkpoint 2026-09-13 (corrected
+production at the actual generic objects).  Sections below the first horizontal
+rule are historical where they conflict with this checkpoint.
+
+## Closed this round: the corrected production datum, and Va3 6.2.3's `C` and `I` on it
+
+Full account: `ACTUAL_PRODUCTION_CI_ROUND_REPORT.md`.
+
+* `StandardModularActualProduction.ActualModularProductionInput` — the source's
+  own data at `actualModularBoundary` (the adjoint integral canonical model with
+  its compact-open tower, and the Hodge-cover model `𝓜₁` with an actual
+  integral, étale, surjective `ν₁ : 𝓜₁ ⟶ 𝓜`), and `transferData`, the corrected
+  production transfer carrier over that boundary.
+* Va3 6.1.2 at the actual objects: `normalization_isNormalization`,
+  `normalization_isVasiuProEtaleCover`, `normalizationModel_isICM`.  **The
+  normalization morphism is no longer an isomorphism**: it is one exactly when
+  `ν₁` is (`isIso_coverNormalizationMorphism_iff`), and that would force the
+  actual Hodge-cover and adjoint generic objects to be isomorphic
+  (`cover_iso_adjoint_of_isIso_coverNormalizationMorphism`).
+* `StandardModularActualExactPresentation.exactModularBoundaryPresentation` —
+  the **argument-free** Va3 6.2.3 component presentation at the exact actual
+  package.  Va3's `K₀` clause is now required only at the two indices the
+  component step inspects; the adjoint index carries `Spec R^σ`, connected.
+* `va3ComponentComparisonC` (**field `C`**) and `va3SourceIntegralComponentI`
+  (**field `I`**) at the corrected datum, both with no caller argument, plus
+  `va3SourceIntegralComponent_faithfullyFlat` (`SFF`, for a surjective cover
+  model) and `va3SourceExtensionDataA` (`A`).
+* The collapsed-boundary specializations of `C`, `I`, `SFF` and their producer
+  in `StandardModularHeckeVa3Component` are retired (commented out, with the
+  reason); the general component machinery is retained.
+
+**Accounting.**  Va3 6.2.3 fields at the corrected modular production index:
+**6 / 17** (`E`, `A`, `C`, `I`, `hrestrict`, `hp2`); eleven remain
+(`K`, `Q`, `H`, `R`, `P`, `N`, `SFF`, `T`, `G`, `V`, `F`).  Source-faithful
+anti-vacuity is unchanged.
+
+**Next item.**  Va3 6.2.3's field `K` (`I.BaseChangeCompatibility`) at the
+corrected datum; then `Q`, `H`, `R`, … .  The construction of an actual
+`ModularPrimeToPICM`, and of the adjoint integral canonical model that
+`ActualModularProductionInput` takes as input, remain open.
+
+---
+
+**Roadmap:** Revision 5.21, mathematical checkpoint 2026-09-13 (actual-boundary
+Va3 6.1.2 / 6.2.3).  Sections below the first horizontal rule are historical
+where they conflict with this checkpoint.
+
+## Closed this round: the cover normalization and the component presentation at the actual objects
+
+Full account: `ACTUAL_BOUNDARY_VA3_ROUND_REPORT.md`.
+
+* Va3 6.1.2's two cover clauses no longer need invertibility of the
+  cover-to-adjoint comparison: a smooth cover model with an actual integral
+  morphism to the base model **is** the relative normalization
+  (`StandardModularActualCoverNormalization.CoverModelPresentation.toBase_isNormalization`),
+  so clauses (i) and (ii) follow from pro-etaleness and the
+  integral-canonical-model property of that model, also at
+  `actualModularBoundary`.
+* The Va3 6.2.3 component presentation is index-aware, and the blanket
+  invertibility of Deligne functoriality — refuted at the actual adjoint
+  quotient — is gone from the structure.
+* `StandardModularActualVa3Component.actualBoundaryPresentation`: the boundary
+  carrying the three actual generic objects carries a component presentation,
+  given connectedness and the `K0` clause of those three objects.  Over it,
+  Va3 6.2.3's fields `C`, `I` and `SFF` are available
+  (`actual_va3ComponentComparison`, `actual_sourceIntegralComponent`,
+  `actual_sourceIntegralComponent_faithfullyFlat`), with the required
+  functoriality isomorphism a theorem at the toric-target-to-cover index
+  (`toricToCover_functoriality_hom_isIso`).
+
+**Next item.**  Build an actual `CorrectedPreabelianTransferData` over
+`actualModularBoundary` — i.e. move the modular production itself off the
+index-blind boundary, supplying a cover-model presentation for its Hodge-cover
+model.  After that: the remaining ten fields of `Va3Lemma623SourceData`
+(`K`, `Q`, `H`, `R`, `P`, `N`, `T`, `G`, `V`, `F`) at the new index, and the
+construction of an actual `ModularPrimeToPICM`.
+
+---
+
+
+
+**Roadmap:** Revision 5.20, mathematical checkpoint 2026-09-13 (generic
+reconstruction).  Sections below the first horizontal rule are historical where
+they conflict with this checkpoint.
+
+## Closed this round: the actual generic Shimura schemes at the exact production indices
+
+Full account: `MODULAR_GENERIC_RECONSTRUCTION_ROUND3_REPORT.md`.
+
+* The three exact indices are frozen and proved pairwise distinct although
+  their reflex data agree (`StandardModularExactGenericIndices`).
+* The toric class set `ℚ^× \ 𝔸_f^× / H^{tor}` at the exact production level is
+  a singleton, and the actual toric-target object (a class-set coproduct of
+  copies of the Hodge cover) maps isomorphically to the cover *because of that
+  theorem* (`StandardModularExactGenericObjects`, with the load-bearing test
+  `codiagonal_not_isIso_of_two` in
+  `StandardModularGenericReconstructionRegressions`).
+* The actual adjoint object is `Spec R^σ`, the deck invariants of the fine
+  level-three coordinate ring, with a finite, integral, deck-coequalizing
+  quotient morphism having the universal property and provably **not**
+  invertible (`StandardModularAdjointGenericObject`).
+* `ModularGenericPackage` / `exactModularGenericPackage` carry exactly these
+  three objects and two morphisms; `actualModularBoundary` shows the global
+  `ModelGeometryBoundary` indexing can hold them without inventing data,
+  because no map of modular Shimura data goes adjoint → cover.
+* The round-1 prime-to-`p` object is wired to them: the generic fibre of its
+  compact-open quotient `𝓜/H^p(3)` *is* the actual cover object, and `𝓜_K` maps
+  to all three (`StandardModularPrimeToPGenericWiring`).
+
+**Next item.**  The transfer carrier `heckeModularTransferData` still uses the
+index-blind boundary, because Va3 6.1.2's two cover clauses were proved there
+from invertibility of the cover-to-adjoint comparison, which is now refuted at
+the actual objects.  Proving Va3 6.1.2 for the actual pro-étale normalization,
+and revalidating `C` and `I` over `actualModularBoundary`, is the next step; `K`
+remains untouched.
+
+## Closed this round: Va3 6.2.3's fields `C` and `I` at the prime-to-`p` boundary
+
+Full account: `VA3_CI_REINDEXING_REPORT.md`.  This is item (i) of the frozen
+order recorded in the previous checkpoint.
+
+* `StandardModularVa3GenericBoundaryComponent.ModularGenericPresentation` — the
+  three boundary-level inputs of Va3 6.2.3's component step: a single generic
+  object `W` over `Spec ℚ` at the modular reflex prime, its connectedness and
+  the source's `K₀` clause for it, and isomorphy of Deligne functoriality.
+* For every boundary carrying one: `hK0` (**[Va3, 6.2.3] the `K₀` clause**),
+  `va3ComponentComparison` (**field `C`**) and `sourceIntegralComponent`
+  (**field `I`**), together with the base-map isomorphy and connectedness
+  lemmas they rest on.  The fixed-boundary proofs were *reindexed*, not
+  reproved.
+* `StandardModularHeckeVa3Component.fixedBoundaryPresentation` — the fixed
+  level-three boundary carries a presentation (anti-vacuity), and
+  `levelThreeGenericObjectPresentation` shows the generic-object presentation is
+  inhabited as well.
+* `StandardModularHeckeVa3Component.heckeVa3ComponentComparison`,
+  `heckeVa3SourceIntegralComponent`, `heckeVa3SourceExtensionData`,
+  `heckeVa3SourceDataProducerExactCI` — `C`, `I` and `A` at the **source-faithful
+  production** `heckeModularTransferData X five_le_p`, i.e. over the full
+  prime-to-`p` Hecke-equivariant integral canonical model.  With
+  `heckeVa3SourceFaithfulFlatness` (**field `SFF`**, from [Va3, 3.2.3 1)]
+  surjectivity of `𝓜`), seven of Va3 6.2.3's seventeen fields
+  (`E`, `A`, `C`, `I`, `SFF`, `hrestrict`, `hp2`) are now proved at that
+  index.
+
+**Remaining caller assumptions introduced.**  A `GenericObjectPresentation` of
+`X.genericObject` (the generic fibre of `𝓜` is a connected `ℚ`-scheme whose
+components remain geometrically connected over `K₀`) and connectedness of `𝓜`.
+Both are Va3's own properties of the full object; neither is claimed to be
+derivable from the other clauses of `ModularPrimeToPICM`.
+
+**Not closed.**  (ii) the remaining ten fields of `Va3Lemma623SourceData`
+(`K`, `Q`, `H`, `R`, `P`, `N`, `T`, `G`, `V`, `F`) at the new index;
+(iii) the construction of an actual `ModularPrimeToPICM` (the prime-to-`p`
+modular tower and the extension property at its limit).  `ModularPrimeToPICM p hp`
+is still a premise of the modular production.
+
+---
+
+
+**Roadmap:** Revision 5.18, mathematical checkpoint 2026-09-12 (later round).
+Sections below the first horizontal rule are historical where they conflict
+with this checkpoint.
+
+## Closed this round: the full object is no longer confused with its finite levels
+
+Full account: `FULL_OBJECT_SMOOTHNESS_SEPARATION_REPORT.md`.
+
+* `VasiuICM.ProEtaleEP.hasExtensionProperty_of_levelwise` — **[Va3, 3.2.3 3)] by
+  pro-etale descent**: a model that is the projective limit of a system of
+  finite levels, and whose induced finite-level generic morphisms all extend
+  uniquely, has the extension property.  With
+  `hom_ext_of_isLimit`, `genericFibre_hom_ext_of_isLimit` and the converse
+  `levelwise_of_hasExtensionProperty`
+  (`RequestProject/Conditional/ProEtaleExtensionPropertyDescent.lean`).
+* `VasiuICM.FullHeckeICM.FullPrimeToPICM` — the **source-facing full prime-to-`p`
+  Hecke integral canonical model**
+  (`RequestProject/Conditional/FullPrimeToPHeckeICM.lean`): faithfully flat
+  model, prime-to-`p` action, quotients over all compact opens, [Va3, 3.2.3 2)]
+  smoothness **of the finite quotients**, pro-etale realization, projective
+  limit clause and the level-wise extension clause.  *No Mathlib `Smooth` of the
+  full model.*  Derived: `model_extensionProperty`, `quotient_smooth`,
+  `quotient_surjective`, `isICM_quotient_of_ep`, `isICM_of_smooth`.
+* `ModularPrimeToPICM` — restructured accordingly: `model_smooth` removed,
+  `model_extensionProperty` is now a **theorem** (via `toFull`), and the source
+  clauses `model_flat`, `isProEtaleAtBaseLevelData`, `isLimitOfLevels`,
+  `levelwiseExtension` are its fields.  New anti-vacuity theorems:
+  `witness_action_ne_one`, `witness_not_mem_fineLevel`,
+  `fineLevel_lt_levelThree` (an actual *strict* inclusion of actual compact open
+  levels).
+* `ModularSmoothPrimeToPICM` — the legacy carrier: the full object **plus** the
+  Mathlib smoothness of the full model that `ICMGeometry.IsIntegralCanonicalModel`
+  demands and that [Va3, 3.2.3 2)] does not supply.  The legacy transfer
+  endpoints `heckeModularTransferData`, `heckeModularHonestM1Witness` consume
+  this carrier, so the extra hypothesis is visible in their types.
+
+**Not closed.**  `ModularPrimeToPICM p hp` is still a premise of the modular
+production: it is not inhabited.  It cannot be inhabited degenerately
+(`levelThreeIso` forces the actual level-three quotient, `witness_moves` forces a
+nontrivial action), and inhabiting it needs, in order: moduli of elliptic curves
+with arbitrary prime-to-`p` level structure over `Z_(p)`; the projective limit
+of that tower with the identification of its compact-open quotients; and
+Neron-Ogg-Safarevic in the exact shape of the field `levelwiseExtension`.  None
+of these is in Mathlib or in this repository.
+
+**Accounting.**  Va3 6.2.3 fields at modular indices: 4 / 17
+(`E`, `A`, `hrestrict`, `hp2`); `C`, `I` remain machinery awaiting rewiring.
+Source-faithful anti-vacuity: 12 / 14 (not raised: the compact-open tower is
+internally nonconstant, but the object carrying it is not constructed).
+
+---
+
+**Roadmap:** Revision 5.17, mathematical checkpoint 2026-09-12.
+Sections below the first horizontal rule are historical where they conflict
+with this checkpoint.
+
+## Closed this round: the source-faithful modular M1 carrier
+
+The modular production no longer treats the fine level-three modular scheme as
+Va3's integral canonical model, and no longer consumes the refuted finite-level
+extension property.  Full account: `HECKE_PRIME_TO_P_REPAIR_REPORT.md`.
+
+* `StandardModularGenericBoundary.boundaryOfGeneric` — the modular
+  model-geometry boundary with the generic object as a parameter, with Deligne
+  functoriality still an isomorphism; and Va3 6.1.2's two deep cover clauses
+  (`coverNormalizationMorphism_isVasiuProEtaleCover`,
+  `coverNormalizationModel_isICM`) proved there for *every* base integral
+  canonical model, from smoothness alone.
+* `StandardModularHeckePrimeToPModel.ModularPrimeToPICM` — the full
+  prime-to-`p` object: `G^ad(𝔸_f^p)`-action, quotients `𝓜/H^p` over actual
+  compact open levels, [Va3, 3.2.3 2)] at a base level, and the [Va3, 3.2.3 1),
+  3), 6)] clauses for the full model.  Derived: `toEquivariantICM`
+  (`HeckeICM.EquivariantIntegralCanonicalModelData`), `heckeEtaleTower`
+  (`HeckeICM.finiteEtaleTowerBelow`), the legacy `baseTower`, and
+  `baseTower_isNonconstant` — the latter from the general criterion
+  `transition_not_isIso_of_moved_projection`.
+* `StandardModularHeckeProduction.heckeModularTransferData`,
+  `heckeModularHonestM1Witness` — the production endpoints, whose only
+  assumptions are the prime-to-`p` model itself, `5 ≤ p`, and Va3 6.2.3's
+  source package.  Guards: `isEmpty_va3LevelThreeExtensionProperty`,
+  `not_nonempty_fixedModularProduction`.
+
+**Next items, in the frozen order.**  (i) reindex Va3 6.2.3's fields `C` and `I`
+from the fixed level-three boundary to `boundaryOfGeneric` at the prime-to-`p`
+model (they are reusable machinery — see item 5 of the report — not results to
+re-prove); (ii) the remaining eleven fields of `Va3Lemma623SourceData`
+(`K`, `Q`, `H`, `R`, `P`, `N`, `SFF`, `T`, `G`, `V`, `F`) at the new indices;
+(iii) the construction of an actual `ModularPrimeToPICM`, i.e. the prime-to-`p`
+modular tower and the extension property at its limit.
+
+---
+
+**Roadmap:** Revision 5.16, mathematical checkpoint 2026-09-11 (later round).
+Sections below the horizontal rule are historical where they conflict with
+this checkpoint.
+
+## Closed this round: Va3 6.2.3's field `I`
+
+* `StandardModularVa3SourceIntegralComponent.sourceIntegralComponent` — Va3
+  6.2.3's **integral component `C''_p`**, with both of its generic-fibre
+  identifications, is constructed for every transfer datum over the fixed
+  modular boundary whose cover model is connected.  Ingredients: the arithmetic
+  generic base maps at that boundary are isomorphisms of copies of `Spec ℚ`
+  (`sourceBase_genericMap_isIso`), so the base change of the Hodge-cover
+  generic Shimura variety along the source base map is Va3's cover-side generic
+  object (`exists_coverGenericComparison`), and the generic fibre of the
+  base-changed cover model is therefore that object
+  (`ambientGenericIso`, `ambientGenericIso_over`).
+* `M1Production.fixedModularVa3SourceIntegralComponent` and
+  `M1Production.fixedModularVa3SourceDataProducerExactCI` — the same at the
+  exact production index: `E`, `A`, `C`, `I`, `hrestrict` and `hp2` of
+  `Va3Lemma623SourceData` are now all supplied internally.
+* Build repair in `StandardModularLevelThreeEvaluation.lean` (an `ext` step
+  that no longer elaborates); the whole project builds again.
+
+**State of the earlier items.**  Va3 6.1.2's two deep cover clauses
+(`coverModel_proEtale`, `coverModel_isICM`) are theorems at the fixed modular
+boundary (`StandardModularCoverNormalizationTrivial`), resting on the structure
+theorem `StandardModularLevelThreePolynomialPresentation.coordinateRingEquiv`
+and on the normality of the integral fine level-three model
+(`StandardModularLevelThreeIntegrallyClosed`,
+`StandardModularLevelThreeModelNormalization`).  The single remaining input of
+`M1Production.fixedModularTransferData` is the classical extension property
+`Va3LevelThreeExtensionProperty`, and
+`StandardModularLevelThreeNoExtensionProperty` proves that **it is false at a
+single finite level**: the EP is a property of the pro-étale limit over all
+prime-to-`p` levels.
+
+**Next items, in the frozen order.**  (i) the prime-to-`p` level tower above
+level three and the extension property at its limit — the honest replacement
+for the falsified finite-level `hEP`; (ii) the remaining eleven fields of
+`Va3Lemma623SourceData` (`K`, `Q`, `H`, `R`, `P`, `N`, `SFF`, `T`, `G`, `V`,
+`F`) at the modular indices.
+
+---
+
+
+**Roadmap:** Revision 5.15, mathematical checkpoint 2026-09-11.
+Sections below the horizontal rule are historical where they conflict with
+this checkpoint.
+
+## Closed this round: the normalization clause at the modular component base
+
+* `StandardModularCyclotomicOrderIntegrallyClosed.mem_range_extMap_of_isIntegral`
+  — the cyclotomic order `R[X]/(X^2+X+1)` is integrally closed in
+  `S[X]/(X^2+X+1)` whenever `2, 3` are units in `R` and `R` is integrally
+  closed in `S` (trace `2a - b`, norm `a^2 - ab + b^2`, discriminant identity
+  `3b^2 = 4N - T^2`).  Modular instance at `Z_(p) subset Q`, `p >= 5`:
+  `modular_range_extMap_eq_integralClosure`.
+* `NormalizationOfIntegrallyClosed` — normalizing an already integrally closed
+  affine model changes nothing: `fromNormalization` is an isomorphism, hence a
+  Vasiu pro-etale cover, and the model itself is the normalization.
+* `StandardModularComponentBaseNormalization` — consequently Va3 6.1.2's
+  normalization is trivial at the component base `Spec O_(v)[zeta_3]` of the
+  fixed tower, and its normalization morphism satisfies the source's pro-etale
+  clause.
+
+This is the component-base half of item (ii) below.  The full modular integral
+model is a localization of a polynomial extension of this component base; the
+structure theorem identifying it as such, and hence `coverModel_proEtale` and
+`coverModel_isICM` at the constructed normalization, remain open.
+
+---
+
+**Roadmap:** Revision 5.14, mathematical checkpoint 2026-09-10 (later round).
+Sections below the horizontal rule are historical where they conflict with
+this checkpoint.
+
+## Closed this round: Va3 6.2.3's `K_0` clause at the fixed modular boundary
+
+* `StandardModularGenericBaseRational` — Va3's arithmetic generic base at the
+  modular reflex prime *is* `Spec Q`: the canonical map `Frac(O_(v)) -> Q` is
+  bijective (`genericBaseToRat_bijective`, `ratToGenericBase_isIso`), and the
+  comparison base map factors as `Frac(O_(v)) -> Q -> K_0`
+  (`genericBaseToK0_eq`, `specMap_genericBaseToK0_eq`).
+* `StandardModularFixedGenericK0Components.geometrically_connectedSpace_component_fixedGeneric_K0`
+  — the source clause at the fixed modular generic scheme itself: every
+  connected component of its base change along `Spec K_0 -> Spec Frac(O_(v))`
+  is geometrically connected over `K_0`.  Ingredients: the general base-change
+  transport `pullbackIsoOfIsoSquare` and the proved componentwise statement for
+  `Spec CoordinateRing` over `K_0`.
+* `StandardModularVa3K0Clause.hK0_of_fixedBoundary` — **Va3 6.2.3's clause
+  "each connected component of `Sh_{H1}(G1,X1)_{E(G2,X2)} K_0` is geometrically
+  connected over `K_0`" is now a theorem at the fixed modular boundary**, at the
+  exact index at which `Va3GenericComponentComparison` consumes it, for every
+  transfer datum over that boundary and every trivial-Galois-base cover
+  component.  Supporting facts: any morphism to `Spec Q` from the spectrum of a
+  ring admitting a unique `Q`-algebra structure is canonical
+  (`hom_to_specRat_unique`), hence the finite Shimura map's arithmetic base map
+  is an isomorphism (`genericBaseMap_isIso`), and the cover-side generic object
+  over the trivial Galois base is connected
+  (`connectedSpace_coverGenericOverExtension`).
+* `StandardModularVa3K0Clause.modularVa3ComponentComparisonAtK0OfCoverComparison`
+  — the resulting producer of Va3's field `C`: `hK0` is no longer an input, and
+  the only remaining input is the cover-side component with its comparison
+  isomorphism induced by the finite Shimura morphism.  That input is still
+  deliberately not manufactured from the level-blindness of the fixed boundary
+  (`StandardModularFixedBoundaryLevelAudit`).
+
+**Next items, in the frozen order.**  (i) the cover-side component comparison,
+which requires a level-aware fixed boundary; (ii) Va3 6.1.2's two deep cover
+clauses at the constructed normalization (`coverModel_proEtale`,
+`coverModel_isICM`); (iii) prime-to-`p` compact-open levels above level three in
+the tower; (iv) the remaining fields of `Va3Lemma623SourceData`.
+
+---
+
+**Roadmap:** Revision 5.13, mathematical checkpoint 2026-09-10.
+Sections below the horizontal rule are historical where they conflict with
+this checkpoint.
+
+## Closed this round: the finite-level tower, and Va3 6.2.3's field `A`
+
+* `StandardModularLevelThreeComponentTower.tower` — an actual finite-level
+  tower over the fixed integral fine level-three modular model, made of its
+  connected-component (determinant) quotients `Spec O_(v)[zeta_3]` and
+  `Spec O_(v)`; the transition is the actual finite etale surjective cyclotomic
+  spectrum map and is not an isomorphism, so the tower is genuinely
+  nonconstant.  Its ingredient
+  `StandardModularIntegralLevelThree.zeta_cyclotomic` puts the primitive cube
+  root of unity `zeta = B/(B + C)` in the level-three algebra over an arbitrary
+  base ring.
+* `M1Production.fixedModularBaseTower` — hence the tower is no longer a caller
+  argument, and `fixedModularTransferData_baseTower_isNonconstant` discharges
+  the anti-vacuity clause.
+* `StandardModularVa3SourceExtensionData.modularVa3SourceExtensionData` — Va3
+  6.2.3's healthy-base-change package `A` at the fixed modular boundary.
+* A pre-existing whole-project build failure in
+  `RequestProject/Vasiu/SmoothSourceExtensionData.lean` was repaired.
+
+```text
+K-IMP   complete (conditional implementation)
+K-CERT  open
+M0-T    open
+M1      open
+
+Va3Lemma623SourceData fields proved at modular indices: 4 / 17
+Live M1 caller inputs at the fixed boundary: 3 (hEP, coverModel_proEtale,
+  coverModel_isICM)
+```
+
+**Next items, in the frozen order.**  (i) Va3 6.1.2's two deep cover clauses at
+the constructed normalization (`coverModel_proEtale`, `coverModel_isICM`);
+(ii) prime-to-`p` compact-open levels above level three in the tower;
+(iii) the remaining thirteen fields of `Va3Lemma623SourceData`.
+
+---
+
+**Roadmap:** Revision 5.12, mathematical checkpoint 2026-09-10.
+Sections below the horizontal rule are historical where they conflict with
+this checkpoint.
+
+## Closed this round: the `SL2 -> PGL2` central isogeny, in full
+
+The retained classical premise
+`ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny` is now a
+theorem, `ModularCurveSL2FaithfullyFlat.standardSL2AdjointCentralIsogeny`.
+The one clause that was still open, faithful flatness of the coordinate map
+`O(PGL2) -> O(SL2)`, is proved in two steps:
+
+* `ModularCurveSL2AdjointInjective.coordRingHom_injective` — the coordinate map
+  is injective (`SL2 -> PGL2` is schematically dominant).  Over the rank-two
+  free extension `O(GL2)[s]/(s^2 - det^{-1})` the scaled matrix `s.g` has
+  determinant one, hence defines a point factoring through `O(SL2)`, and the
+  adjoint representation does not see the scalar `s`.
+* `ModularCurveSL2FaithfullyFlat.coordRingHom_faithfullyFlat` — `O(SL2)` is a
+  projective, hence flat, `O(PGL2)`-module, by the explicit dual basis coming
+  from the `mu_2` parity projections of the sign involution `g |-> -g`
+  (`ModularCurveSL2SignInvolution`) and the relation `ad - bc = 1`;
+  faithfulness follows because the even-part coordinate function is an
+  `O(PGL2)`-linear retraction sending `1` to `1`.  (`O(SL2)` is *not* free over
+  `O(PGL2)`, so a basis argument is not available.)
+
+**Production input removed.**  `standardDerivedCentralIsogeny` is gone from
+every caller signature: `ModularCurveLiteralSemantics.correctedPreabelianTransferData`,
+the whole cover-normalization chain in `StandardModularCoverNormalization`, and
+the `M1Production` producers.  The live signature of the fixed-boundary
+producer is now
+
+```text
+M1Production.fixedModularTransferData
+  five_le_p, hEP, baseTower, coverModel_proEtale, coverModel_isICM
+```
+
+i.e. one narrow classical source theorem (the level-three extension property
+[Va3, 3.2.3 3)], stated at the fixed morphism), the finite-level tower, and
+Va3 6.1.2's two deep cover clauses at the internally constructed normalization.
+
+```text
+K-IMP   complete (conditional implementation)
+K-CERT  open
+M0-T    open
+M1      open
+
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 3 / 17
+Live M1 caller inputs at the fixed boundary: 5 (five_le_p, hEP, baseTower,
+  coverModel_proEtale, coverModel_isICM)
+```
+
+M1 remains a nonvacuity test on the modular adjoint type `A1`; it is not the
+full `D_n^H` theorem, and no modular `Va3Lemma623SourceData` has been
+constructed, so there is still no invocation of `actualTargetMSpine` on an
+honest witness.
+
+**Next items, in the frozen order.**  (i) Va3 6.1.2's two deep cover clauses at
+the constructed normalization (`coverModel_proEtale`, `coverModel_isICM`);
+(ii) an actual compact-open finite-level tower over the fixed level-three
+model; (iii) the remaining fields of `Va3Lemma623SourceData`.
+
+---
+
+**Roadmap:** Revision 5.10, mathematical checkpoint 2026-09-06.
+
+
+## Closed this round: three clauses of the `SL2 -> PGL2` classical premise
+
+`ModularCurveToricTarget.kernelCoord_moduleFinite` proves that the
+scheme-theoretic kernel of the constructed `SL2 -> PGL2` has coordinate algebra
+finite over `Q` (the kernel is `mu_2` as a scheme), and
+`ModularCurveSL2FiniteOverAdjoint.coordRingHom_finite` /
+`coordRingHom_finitePresentation` prove that the morphism is finite and its
+coordinate map of finite presentation.  By
+`ModularCurveSL2FiniteOverAdjoint.centralIsogeny_of_faithfullyFlat` the retained
+premise `SGA3StandardSL2AdjointCentralIsogeny` now follows from faithful
+flatness of `O(PGL2) -> O(SL2)` alone; that single clause is the remaining
+frontier item on this branch (see `TASK_STATE.md` for the intended route).
 
 ## Target Status
 
-K-IMP is a conditional implementation. K-CERT, M0-T and M1 remain open.
-M1 is an A1 nonvacuity milestone, not the full D_n^H theorem.
+```text
+K-IMP   complete (conditional implementation)
+K-CERT  open
+M0-T    open
+M1      open
+```
 
-The 2026-09-09 Aristotle integration adds componentwise geometric
-connectedness over Va3's actual K0, the integral level-three model with
-smoothness, surjectivity and generic-fibre comparison, the relative cover
-normalization, and supporting SL2/CM arithmetic. See
-`docs/ARISTOTLE_INTEGRATION_20260909.md` for scope and verification.
+M1 is a nonvacuity test on the modular adjoint type `A1`; it is not the full
+`D_n^H` theorem. No modular `Va3Lemma623SourceData` has been constructed, so
+there is still no invocation of `actualTargetMSpine` on an honest witness.
 
-The current `modularTransferData` constructs five previously supplied cover
-normalization arguments. It still takes B, the base model and its ICM proof,
-baseTower, cover pro-etaleness and cover ICM. `modularHonestM1Witness` still
-takes the full sourceData, tower_nonconstant and transfer_nontrivial.
-Counts remain **12/14** and **0/17 eliminated from the final witness
-interface**. An optional source producer supplies E, hrestrict and hp2 but
-still takes fourteen fields. This is not an unconditional source package.
+```text
+HonestM1Witness anti-vacuity clauses: 12 / 14
+Va3Lemma623SourceData fields proved at modular indices: 3 / 17
+Live M1 caller model arguments: 5 (was 10)
+```
 
-The component contract now distinguishes the reflex-generated E from K0.
-The actual fixed level-three components are geometrically connected over K0.
-The remaining E-level comparison, whole-component base-change isomorphism,
-and identification with B's exact generic objects are not thereby proved.
-The conditional C constructor still assumes original-base geometric
-connectedness and an isomorphism of the generic comparison. Do not infer these
-from the K0 result. The level-blind fixed-boundary shortcut in the archive
-was excluded, so B has not been eliminated.
+The three constructed fields are `E`, Va3's reflex-generated finite Galois
+base, at the exact index `D.targetPrime.localRing`
+(`M1Production.modularVa3ReflexGaloisBase`); `hrestrict`, the restriction
+clause, proved in `StandardModularVa3SourceFields.hrestrict` from the fact
+that the modular target reflex prime *is* the base reflex prime, so the
+arithmetic base morphism is the spectrum of the canonical identification of
+two equal local rings; and `hp2 : p ≠ 2`, derived from `5 ≤ p`.  All three are
+wired into the focused producer
+`StandardModularVa3SourceFields.modularVa3Lemma623SourceData`, exposed at the
+production index as `M1Production.modularVa3SourceDataProducer`.  The
+remaining fourteen fields are untouched.
+
+**Caller signature reduction.**  `M1Production.modularTransferData` no longer
+takes `coverModel`, `coverGenericToBaseModel`, `coverNormalization`,
+`coverNormalization_over` or `coverNormalization_isNormalization`.  All five
+are constructed in `StandardModularCoverNormalization`: the actual finite map
+of Shimura quadruples `G₁ → G^ad` at the fixed modular reflex prime, Deligne
+functoriality applied to it, the resulting generic-to-model morphism through
+the base model's generic-fibre identification, and Mathlib's actual relative
+normalization (Stacks 035H) of the base model in that generic object.  The
+remaining model arguments are `baseModel`, `baseModel_isICM`, `baseTower`,
+`coverModel_proEtale` and `coverModel_isICM`, the last two now stated at the
+internally constructed normalization.
+
+**Why the base model cannot follow.**
+`StandardModularBaseModelObstruction.not_forall_exists_baseModel` proves that
+no construction can produce, for *every* model-geometry boundary, an integral
+canonical model at the modular index: over the boundary that interprets every
+generic Shimura variety by the empty scheme there is none, since a faithfully
+flat model has a nonempty generic fibre.  So `baseModel`/`baseModel_isICM`
+(and with them the base tower and the two cover clauses, whose statements
+refer to the generic Shimura variety) can only be removed after a boundary
+whose generic Shimura varieties are *constructed* is fixed.  That is a
+separate contract change, not a missing modular-curve theorem.
+
+**Tower nonconstancy.**  `StandardModularNonconstantTower.tower_isNonconstant`
+exhibits an actual `FiniteLevelTower` over the fixed modular integral base
+whose nontrivial transition is the finite, étale, surjective spectrum map of
+the integral cyclotomic extension and is *not* an isomorphism.  This shows the
+nonconstancy clause is satisfiable by actual schemes; it is not the
+production's `baseTower`, whose model is caller-selected.
 
 ## Closed Edges
+
+**Va3 6.2.3's component comparison `C` is constructed at the exact production
+index.**  `M1Production.modularVa3GenericComponentComparison` inhabits
+`Va3GenericComponentComparison` at `M1Production.modularTransferData`, with the
+already proved reflex-generated trivial Galois base `E` and the already proved
+actual `K₀ = Frac(W(𝔽̄_p))` as comparison base.  It is a direct application of
+`ofGeometricallyConnectedOfIsIso`; no new sufficient-condition structure was
+introduced.  Three inputs remain, and all three are about the caller-selected
+`ModelGeometryBoundary`: a represented connected component of
+`D.targetGenericShimuraVariety.carrier`, its geometric connectedness over the
+generic base, and `IsIso E.genericComparisonOverExtension`.  Because the
+producer is not argument-free, **no source field count changes**: it is still
+3 / 17.
+
+**Why that is a contract frontier, proved.**
+`StandardModularComponentComparisonObstruction.exists_boundary_without_generic_components`
+and `not_forall_exists_component`: over the already constructed
+`emptyGenericBoundary` no index admits a represented connected component at
+all, so `targetComponentOverBase` cannot be a function of `B`.  Removing `B`
+from the modular production path requires changing the transfer carrier itself
+— `ModelGeometryBoundary` demands both a generic Shimura variety at *every*
+index and functoriality for *every* finite quadruple map, so overriding the
+finitely many production indices inside an arbitrary boundary does not
+typecheck.  That carrier specialization is the exact next step.
+
+**`SL₂ → PGL₂` kernel is `μ₂` on points.**
+`ModularCurveToricTarget.mem_kernel_points_iff_mu2` (in
+`RequestProject/Vasiu/ModularCurveSL2KernelMu2.lean`): for every commutative
+`ℚ`-algebra `A`, an `SL₂`-point is in the kernel iff its matrix is `a·1` with
+`a² = 1`.  `centralIsogeny_of_kernel_finite` no longer takes a `Module.Flat ℚ`
+argument (automatic over a field), so the retained classical premise reduces to
+two facts: the *scheme-theoretic* `ℚ[a]/(a²-1)` presentation of the kernel
+(giving `Module.Finite ℚ`) and fppf surjectivity of `O(PGL₂) → O(SL₂)`.
+
+**Va3 6.2.3's component clause now holds at Va3's own comparison base.**
+`StandardModularVa3K0ComponentConnectedness` specializes the componentwise
+geometric-connectedness theorem for the split fine level-three base to
+`K0 = Frac(W(F-bar_p))`, using the primitive cube root of unity already
+constructed there for `p != 3`; `not_preconnectedSpace_base_K0` records that
+this base really does split, so the clause must be componentwise.  This closes
+the "geometric connectedness of the actual modular components over the
+comparison base" input; the *comparison* field of
+`Va3GenericComponentComparison`, and the identification of the abstract cover
+with the fixed modular scheme, are unaffected and still open.
+
+
+**Specification defect found and repaired (base conflation in `C`).**
+`Va3GenericComponentComparison` used to ask for geometric connectedness of the
+selected cover component over the fraction field of the *reflex-generated*
+Galois base `E`.  Va3 6.2.3 asks for it over `K0 = W(F)[1/p]`, a different
+base: `E_(p)` is generated by the source reflex field over the target reflex
+field and by nothing else, whereas `K0` is the geometric comparison base.  In
+the modular specialization all reflex fields are `Q`, so the old clause was
+strictly stronger than the source and unfillable, while the component-splitting
+field `Q(zeta_3)` must not be substituted for `E`.  The contract now carries
+`Va3GeometricComparisonBase` and states the clause at `K0`, exactly as in the
+source; the `E`-level component identification is kept, is documented as the
+project-level datum along which the descent datum is transported, and is proved
+to imply Va3's own `K0`-level identification
+(`Va3GenericComponentComparison.comparisonOverK0`).  With that distinction
+restored, the reflex-generated `E` at the modular indices is the identity
+cover and is now constructed
+(`StandardModularVa3ReflexGaloisBase`, `M1Production.modularVa3ReflexGaloisBase`).
+This is `E` only: no `C` is asserted, and no claim is made that the identity
+base splits any connected component.
+
+**Va3's `K0` is now constructed as a field** in
+`StandardModularVa3ComparisonBase`: `Frac(W(F-bar_p))` has characteristic
+zero, contains a primitive cube root of unity for p != 3, receives the fine
+level-three component field `Q[X]/(X^2+X+1)`, and receives the modular
+reflex-prime local ring.
+
+**It is now an actual `Va3GeometricComparisonBase`.**  The recorded blocking
+defect (`IsFractionRing O (Frac O)` at `O = (basePrime p hp).localRing`) is
+resolved by `StandardModularVa3GeometricBase.fractionRingLift`: the
+fraction-field extension of an injective map of a domain into a field is
+constructed once, generically, where the tautological localization structure
+is the one instance search finds, and the resulting bare ring homomorphism
+specializes to the reflex-prime carrier with no diamond.  `K0` is therefore
+installed as `modularComparisonBase` at the fixed modular reflex prime, as
+`targetComparisonBase` at the exact index `D.targetPrime.localRing`, and as
+`M1Production.modularVa3GeometricComparisonBase` at the exact production
+transfer datum.  This is the `comparisonBase` field of
+`Va3GenericComponentComparison`, not a whole `C`; the counts are unchanged.
+
+**Negative regression installed.**
+`Va3ComponentSplittingRegression.not_connected_selfBaseChange`: `Spec Q(zeta_3)`
+is connected but `Spec (Q(zeta_3) tensor_Q Q(zeta_3))` is not.  "A connected
+component over the base remains one connected component after an arbitrary
+splitting extension" is therefore not a theorem and must not be demanded of
+any base; Va3 supplies geometric connectedness separately, at `K0`.
+
+**Fixed modular generic scheme (first step).**
+`StandardModularLevelThreeGenericScheme` proves that complex points of an
+affine `Q`-scheme over `Spec Q` are exactly its `Q`-algebra maps into `C`,
+uses that to upgrade the proved point-valued period equivalence to an actual
+`ComplexUniformization` of the *fixed* fine level-three scheme at the exact
+index `H_p K^p(3)`, and puts that fixed scheme over
+`ICMGeometry.genericBase (basePrime p hp).localRing`, yielding
+`fixedGenericShimuraVariety` whose only argument is the arithmetic base's
+healthy-regular test class.  The production transfer datum still consumes
+`ModelGeometryBoundary.genericShimuraVariety`; no caller input disappeared and
+no new generic-scheme boundary was introduced.
+
+**`SL2 -> PGL2`.**  Kernel centrality is proved
+(`ModularCurveToricTarget.standardCoverDerivedToAdjoint_kernel_isCentral`);
+`centralIsogeny_of_kernel_finite` now isolates the two remaining classical
+facts (kernel coordinate algebra finite over `Q`, i.e. the scheme-theoretic
+kernel is `mu_2`, and fppf surjectivity of `O(PGL2) -> O(SL2)`); flatness is
+no longer an argument because it is automatic over a field, and the kernel is
+proved to be `mu_2` on algebra-valued points in
+`ModularCurveSL2KernelMu2.mem_kernel_points_iff_mu2`.  The retained premise
+`SGA3StandardSL2AdjointCentralIsogeny` is otherwise unchanged.
+
+**Current priority override:** work toward the actual Va3 source fields.
+The actual modular reflex-prime maps are proved to be equivalences in
+`StandardModularVa3Arithmetic`.
+`StandardModularIntegralComponentBase` now constructs the rank-two integral
+cyclotomic domain and proves its spectrum map finite, etale, and surjective
+at p >= 5. Conjugation generates a finite faithful group with fixed ring
+the base. `StandardModularIntegralComponentTorsor` now proves the canonical
+tensor torsor map bijective, the quotient against arbitrary schemes, and
+compatible integral/generic actions. `modularCyclotomicGaloisBase` constructs
+the arithmetic datum at the exact modular reflex-prime ring. Next justify
+the source-exact component comparison: C also requires a whole base component
+to remain one connected component after extension. A splitting field alone
+does not prove this, nor identify the fixed scheme with B's generic objects.
+An unsupported specialization is not a production field closure.
+
+The new `StandardModularFineLevelThreeComponentSplit.coordinateRingSplit`
+identifies the complex scalar extension of the fixed level-three coordinate
+ring with a product of two nonzero quotient rings. Concrete complex points
+prove both factors nonzero. `StandardModularFineLevelThreeComponentCurve`
+now identifies the first quotient with a localization of C[X] at a nonzero
+polynomial and proves it is a domain. `StandardModularFineLevelThreeComponentConjugate`
+now exchanges the actual quotient rings by complex conjugation, proves the
+second factor is a domain, and proves both prime spectra connected.
+`StandardModularFineLevelThreeComponentBaseChange` now proves the first
+quotient remains a domain after every field extension of C. Next handle the
+second factor's conjugate scalar structure and scheme-level geometric
+connectedness, then address the selected component's identification with the
+production generic scheme required by `Va3GenericComponentComparison`.
+Do not resume the CM tensor-surjectivity branch as the default next task.
+No source field is counted merely for this splitting.
 
 The following are no longer frontier items:
 
@@ -351,16 +1904,31 @@ and the continuous completion embedding, proves the ramification valuation
 formula and preservation/reflection of integrality, and constructs the local
 tensor map with its exact diagonal formula. The standalone supporting proof
 is `External/FLT/AdicCompletionEmbedding`.
-Next prove the local decomposition K tensor[Q] Q_p into the product of the
-completions at Gaussian primes above p. Density is now proved by
-`ModularCurveCMGaussianWeakApproximation.diagonal_dense_above`, at Mathlib's
-actual finite primes-over index. `External/FLT/AdicWeakApproximation` proves
-integral approximation, Chinese-remainder simultaneous approximation, and
-common-denominator reduction for arbitrary completed targets.
-Next assemble the local maps on that exact index and prove surjectivity by
-finite-dimensional closedness of the image, which contains the now-proved
-dense K-diagonal. Then prove injectivity by the local dimension sum.
-No
+The local decomposition `K tensor[Q] Q_v = prod_{w | v} K_w` at the actual
+finite index of Gaussian primes above `v` is proved and bijective
+(`ModularCurveCMGaussianLocalDecomposition`): density is
+`ModularCurveCMGaussianWeakApproximation.diagonal_dense_above`, and
+`External/FLT/AdicWeakApproximation` supplies integral approximation, the
+Chinese-remainder simultaneous approximation, and common-denominator reduction
+for arbitrary completed targets.
+
+The finite-adelic comparison itself is now constructed.
+`External/FLT/FiniteAdeleBaseChange` proves functoriality of the finite adele
+ring along an integral extension of Dedekind domains: the contraction map
+`below` on height-one spectra with finite fibres, the induced ring homomorphism
+`mapAdeles`, its coordinate formula at a place over a prescribed place,
+compatibility with the two diagonals, evaluation at a single place (surjective),
+and continuity for the restricted-product topologies.
+`ModularCurveCMFiniteAdeleComparison` specializes this to `Z -> GaussianInt`,
+`Q -> K`, constructs the K-algebra comparison
+`tensorMap : K tensor[Q] A_{Q,f} -> A_{K,f}`, proves that its block above every
+rational prime is exactly the local decomposition map precomposed with
+evaluation at that prime, that each such block is surjective, and that
+`tensorMap` is injective.
+
+What is still missing for the identification with the finite ideles is global
+surjectivity, i.e. the integral statement `O_K tensor[Z] Z_v = prod_{w | v} O_w`
+at almost every rational prime.  No
 finite-idelic identification or CM Galois-action theorem is claimed yet.
 Before a standalone Artin port, identify the finite extension and its abelianity,
 and the theorem relating it to the modular-point field. The donor endpoint

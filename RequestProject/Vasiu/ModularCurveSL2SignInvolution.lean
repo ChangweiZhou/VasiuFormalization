@@ -87,28 +87,14 @@ theorem exists_factor_of_det_eq_one {A : Type} [CommRing A] [Algebra ℚ A]
     have : Coalgebra.counit (R := ℚ) (LaurentPolynomial.T n : LaurentPolynomial ℚ) = 1 := by
       simp
     simp [Bialgebra.counitAlgHom, this]
-  -- Hence `f` kills the kernel ideal cutting out `SL₂`.
-  have hker : ∀ a ∈ ModularCurveDerived.specialLinear.ideal.toIdeal, f a = 0 := by
-    intro a ha
-    have hle : Ideal.map
-        (ModularCurveDerived.determinantAlgHom : LaurentPolynomial ℚ →ₐ[ℚ] C2)
-        (HopfIdeal.augmentationIdeal ℚ (LaurentPolynomial ℚ)) ≤ RingHom.ker f.toRingHom := by
-      refine Ideal.map_le_iff_le_comap.mpr ?_
-      intro x hx
-      have hcx : Coalgebra.counit (R := ℚ) x = 0 := HopfIdeal.mem_augmentationIdeal.mp hx
-      have hfx : f (ModularCurveDerived.determinantAlgHom x) = 0 := by
-        have := DFunLike.congr_fun hcomp x
-        simp only [AlgHom.comp_apply] at this
-        rw [this]
-        simp [Bialgebra.counitAlgHom, hcx]
-      simpa [Ideal.mem_comap, RingHom.mem_ker] using hfx
-    exact hle ha
   -- The point therefore lies in `SL₂(A)`, i.e. factors through `O(SL₂)`.
   have hmem : (AffineGroupHopf.Points.ofAlgHom f :
       ModularCurveShimura.rationalGroup.Points A) ∈
       ModularCurveDerived.specialLinear.points A := by
-    rw [AffineGroupHopf.ClosedSubgroup.mem_points_iff]
-    exact hker
+    rw [ModularCurveDerived.mem_specialLinear_points_iff]
+    refine AffineGroupHopf.Points.ext fun x => ?_
+    rw [AffineGroupHopf.Hom.pointsMap_apply, AffineGroupHopf.Points.one_apply]
+    exact DFunLike.congr_fun hcomp x
   obtain ⟨h, hh⟩ := hmem
   refine ⟨AffineGroupHopf.Points.toAlgHom h, fun x => ?_⟩
   have := DFunLike.congr_fun hh x
@@ -141,12 +127,13 @@ theorem negTautPoint_determinantElement :
   have hmat : matrixOfPoint (Fin 2) ℚ negTautPoint =
       -(Matrix.of fun i j => slQuotient (entry (Fin 2) ℚ i j)) := by
     ext i j
+    simp only [Matrix.neg_apply, Matrix.of_apply]
     exact negTautPoint_entry i j
-  rw [hmat, Matrix.det_neg]
   have h1 : Matrix.det (Matrix.of fun i j => slQuotient (entry (Fin 2) ℚ i j)) = 1 := by
     rw [Matrix.det_fin_two]
     simpa [slEntry00, slEntry01, slEntry10, slEntry11] using sl_det_relation
-  simpa only [Fintype.card_fin, neg_one_sq, one_mul] using h1
+  rw [hmat, Matrix.det_neg, h1]
+  norm_num
 
 /-- **The sign involution of `SL₂`**, `g ↦ −g`, on the coordinate algebra.
 
@@ -172,19 +159,19 @@ theorem slSignHom_entry (i j : Fin 2) :
 
 /-- **The sign involution is an involution.** -/
 theorem slSignHom_involutive (x : SLCoord) : slSignHom (slSignHom x) = x := by
-  have hgen : ∀ x ∈ Algebra.adjoin ℚ
-      ({slEntry00, slEntry01, slEntry10, slEntry11} : Set SLCoord),
-      slSignHom (slSignHom x) = x := by
-    intro x hx
-    induction hx using Algebra.adjoin_induction with
-    | mem y hy =>
-      rcases hy with rfl | rfl | rfl | rfl <;>
-        simp only [slSignHom_slEntry00, slSignHom_slEntry01,
-          slSignHom_slEntry10, slSignHom_slEntry11, map_neg, neg_neg]
-    | algebraMap r => rw [AlgHom.commutes, AlgHom.commutes]
-    | add y z _ _ hy hz => rw [map_add, map_add, hy, hz]
-    | mul y z _ _ hy hz => rw [map_mul, map_mul, hy, hz]
-  exact hgen x (by rw [adjoin_rat_entries_top]; trivial)
+  obtain ⟨y, rfl⟩ := slQuotient_surjective x
+  have hcomp : (slSignHom.comp negTautPoint) = slQuotient := by
+    have hmat : matrixUnitOfPoint (Fin 2) ℚ (slSignHom.comp negTautPoint) =
+        matrixUnitOfPoint (Fin 2) ℚ slQuotient := by
+      apply Matrix.GeneralLinearGroup.ext
+      intro i j
+      show slSignHom (negTautPoint (entry (Fin 2) ℚ i j)) =
+        slQuotient (entry (Fin 2) ℚ i j)
+      rw [negTautPoint_entry, map_neg, slSignHom_entry, neg_neg]
+    have := congrArg (pointOfMatrix (Fin 2) ℚ) hmat
+    rwa [pointOfMatrix_matrixUnitOfPoint, pointOfMatrix_matrixUnitOfPoint] at this
+  rw [slSignHom_slQuotient]
+  exact congrArg (fun f : C2 →ₐ[ℚ] SLCoord => f y) hcomp
 
 /-! ### The sign involution fixes the adjoint image -/
 
@@ -209,7 +196,7 @@ theorem representation_neg {R : Type} [CommRing R]
       rw [inv_neg]
       rfl
     rw [h1, h2]
-    simp [Matrix.neg_mul, Matrix.mul_neg]
+    simp
   simp only [GL2Adjoint.representation, MonoidHom.comp_apply, hconj]
 
 /-- The adjoint coordinate map read on matrices: the `GL₃`-matrix of the point
@@ -287,7 +274,7 @@ theorem parityEven_add_parityOdd (x : SLCoord) : parityEven x + parityOdd x = x 
 
 @[simp] theorem parityOdd_add (x y : SLCoord) :
     parityOdd (x + y) = parityOdd x + parityOdd y := by
-  simp only [parityOdd, map_sub, map_add]
+  simp only [parityOdd, map_add]
   ring
 
 @[simp] theorem parityEven_zero : parityEven 0 = 0 := by simp [parityEven]
@@ -343,8 +330,9 @@ theorem mul_entry_mem {x y : SLCoord} (hx : x ∈ entrySet) (hy : y ∈ entrySet
 theorem parityEven_entry {x : SLCoord} (hx : x ∈ entrySet) : parityEven x = 0 := by
   simp only [entrySet, Set.mem_insert_iff, Set.mem_singleton_iff] at hx
   rcases hx with rfl | rfl | rfl | rfl <;>
-    simp only [parityEven, slSignHom_slEntry00, slSignHom_slEntry01,
-      slSignHom_slEntry10, slSignHom_slEntry11, add_neg_cancel, mul_zero]
+    · rw [parityEven]
+      simp only [slSignHom_slEntry00, slSignHom_slEntry01, slSignHom_slEntry10,
+        slSignHom_slEntry11, add_neg_cancel, mul_zero]
 
 theorem parityOdd_entry {x : SLCoord} (hx : x ∈ entrySet) : parityOdd x = x := by
   simp only [entrySet, Set.mem_insert_iff, Set.mem_singleton_iff] at hx

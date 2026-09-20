@@ -294,8 +294,14 @@ addressed downstream: clause 1 is *proved* in
 (`kernelCoord_moduleFinite`), and the finite-presentation half of clause 2 is
 *proved* in `RequestProject/Vasiu/ModularCurveSL2FiniteOverAdjoint.lean`
 (`coordRingHom_finitePresentation`), so that by
-`ModularCurveSL2FiniteOverAdjoint.centralIsogeny_of_faithfullyFlat` only
-faithful flatness of `O(PGL₂) → O(SL₂)` remains classical.
+`ModularCurveSL2FiniteOverAdjoint.centralIsogeny_of_faithfullyFlat` the premise
+reduced to faithful flatness of `O(PGL₂) → O(SL₂)`.  That last clause is now
+also *proved*, in
+`RequestProject/Vasiu/ModularCurveSL2FaithfullyFlat.lean`
+(`coordRingHom_faithfullyFlat`), so `SGA3StandardSL2AdjointCentralIsogeny`
+itself is a theorem
+(`ModularCurveSL2FaithfullyFlat.standardSL2AdjointCentralIsogeny`) and is no
+longer supplied by any caller.
 
 1. `Module.Finite ℚ` of the coordinate algebra of the constructed kernel — the
    statement that the scheme-theoretic kernel is `μ₂`, i.e. that the ideal
@@ -307,11 +313,12 @@ faithful flatness of `O(PGL₂) → O(SL₂)` remains classical.
    coordinate-algebra presentation;
 2. `IsFppfSurjective standardCoverDerivedToAdjoint`, i.e. faithful flatness and
    finite presentation of the coordinate map `O(PGL₂) → O(SL₂)`.  The analogous
-   statement for `GL₂ → PGL₂` is proved in this development by an explicit
-   two-chart Laurent computation; the `SL₂` statement needs the corresponding
-   `μ₂`-torsor chart computation, which is not a consequence of the `GL₂` one
-   (the map `O(GL₂) → O(SL₂)` is surjective, not flat, so it cannot be
-   descended along). -/
+   statement for `GL₂ → PGL₂` was proved in this development by an explicit
+   two-chart Laurent computation, and is not transportable to `SL₂` (the map
+   `O(GL₂) → O(SL₂)` is surjective, not flat, so it cannot be descended
+   along); the `SL₂` statement is proved separately in
+   `RequestProject/Vasiu/ModularCurveSL2FaithfullyFlat.lean`, by the `μ₂`
+   parity dual basis of `O(SL₂)` over the adjoint image. -/
 theorem centralIsogeny_of_kernel_finite
     (hfin : Module.Finite ℚ
       (AffineGroupHopf.Hom.kernel standardCoverDerivedToAdjoint).toAffineGroup.Coord)

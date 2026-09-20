@@ -61,9 +61,9 @@ theorem actual_vasiu_proetale_is_stable_under_etale_postcomposition
 theorem actual_proetale_realization_projects_to_a_level
     {Y : Scheme.{u}} {T : FiniteEtaleTower Y}
     (R : ProEtaleRealization T) (i₀ : T.Level)
-    (hsurj : Surjective (R.proj i₀)) :
+    (hsurj : Surjective (R.proj i₀)) (hflat : Flat (R.proj i₀)) :
     IsVasiuProEtaleCover (R.proj i₀) :=
-  isVasiuProEtaleCover_proj R i₀ hsurj
+  isVasiuProEtaleCover_proj R i₀ hsurj hflat
 
 theorem empty_morphism_is_not_actual_vasiu_proetale :
     ¬ IsVasiuProEtaleCover

@@ -26,9 +26,9 @@ Contents.
   rational fine level-three modular scheme, i.e. to the carrier of
   `StandardModularLevelThreeGenericScheme.fixedGenericShimuraVariety`.
 
-Smoothness and surjectivity are proved below. The extension property remains
-an explicit hypothesis of the final conditional theorem; no unconditional
-integral canonical model theorem is asserted.
+What is *not* claimed: smoothness, faithful flatness and the extension property
+[Va3, 3.2.3 3)] of this model are not proved here, so no
+`IsIntegralCanonicalModel` statement is asserted.
 -/
 
 noncomputable section
@@ -159,6 +159,23 @@ theorem modularIntegralLevelThreeModel_surjective (five_le_p : 5 ≤ p) :
     Surjective (modularIntegralLevelThreeModel p hp).structureMorphism :=
   StandardModularIntegralLevelThreeModel.surjective_structureMorphism _ (three_isUnit p hp five_le_p)
 
+/-- **The retained classical input: the extension property of the fine
+level-three modular curve at the fixed reflex prime** [Va3, 3.2.3 3)].
+
+This is the single narrow classical theorem that Part A of the modular
+production cannot derive: every `Frac(O_(v))`-morphism from the generic fibre
+of a healthy regular `O_(v)`-scheme to the generic fibre of the level-three
+model extends uniquely over `O_(v)`.  Note that it is stated *at the already
+fixed objects*: the arithmetic base is the fixed modular reflex-prime local
+ring, the model is the actual integral fine level-three model constructed
+above, and the test class is the one attached to that base.  No scheme, level
+or morphism is chosen by this premise. -/
+structure Va3LevelThreeExtensionProperty
+    (T : ICMGeometry.HealthyRegularTestClass ((basePrime p hp).localRing)) : Prop where
+  /-- [Va3, 3.2.3 3)] at the fixed integral level-three model. -/
+  hasExtensionProperty : ICMGeometry.HasExtensionProperty T
+    (modularIntegralLevelThreeModel p hp).structureMorphism
+
 /-- **The integral canonical model theorem at the fixed modular generic
 scheme.**
 
@@ -178,8 +195,7 @@ The other three clauses are proved, not assumed:
 * the generic-fibre identification from `genericFibreIsoFixed_over`. -/
 theorem modularIntegralLevelThreeModel_isIntegralCanonicalModel (five_le_p : 5 ≤ p)
     (T : ICMGeometry.HealthyRegularTestClass ((basePrime p hp).localRing))
-    (hEP : ICMGeometry.HasExtensionProperty T
-      (modularIntegralLevelThreeModel p hp).structureMorphism) :
+    (hEP : Va3LevelThreeExtensionProperty p hp T) :
     ICMGeometry.IsIntegralCanonicalModel T
       (modularIntegralLevelThreeModel p hp).structureMorphism
       (fixedGenericStructureMorphism p hp)
@@ -187,7 +203,7 @@ theorem modularIntegralLevelThreeModel_isIntegralCanonicalModel (five_le_p : 5 �
   smooth := modularIntegralLevelThreeModel_smooth p hp
   surjective := modularIntegralLevelThreeModel_surjective p hp five_le_p
   genericIso_over := genericFibreIsoFixed_over p hp
-  extensionProperty := hEP
+  extensionProperty := hEP.hasExtensionProperty
 
 end StandardModularIntegralLevelThreeProduction
 end VasiuICM

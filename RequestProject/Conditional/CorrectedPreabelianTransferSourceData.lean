@@ -6997,6 +6997,14 @@ theorem projection_surjective
     Surjective R.quotient.proj :=
   R.projection_proEtale.surjective
 
+/-- In particular the compact-open quotient projection is flat: the
+Deligne-continuity clause of Va3 6.2.3 says that it is a pro-étale *cover*,
+and a cover is faithfully flat. -/
+theorem projection_flat
+    (R : Va3TargetComponentCompactQuotientData I A K Q H) :
+    Flat R.quotient.proj :=
+  R.projection_proEtale.flat
+
 /-- The quotient projection is automatically a morphism over the target
 reflex ring by the categorical quotient universal property. -/
 theorem projection_over

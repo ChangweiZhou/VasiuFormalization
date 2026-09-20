@@ -89,8 +89,17 @@ structure ProEtaleRealization {Y : Scheme.{u}} (T : FiniteEtaleTower Y) where
   cone : Cone T.overDiagram
   /-- The cone is an actual limit cone: `X = lim X_i`. -/
   isLimit : IsLimit cone
-  /-- The resulting morphism to the base is an actual cover. -/
+  /-- The resulting morphism to the base is an actual cover: it is actually
+  surjective. -/
   cover_surjective : Surjective cone.pt.hom
+  /-- The resulting morphism to the base is an actual cover: it is actually
+  flat.  Together with `cover_surjective` this is the faithful flatness which
+  the word "cover" carries in [Va3, 3.2.2 1)] and [GST, §8.2.3]: a cofiltered
+  limit of étale covers is faithfully flat.  Pinned Mathlib does not construct
+  cofiltered limits of schemes, so — exactly as for the surjective half, which
+  was already recorded here — the flat half is carried as data of the
+  realization rather than re-derived from the limit cone. -/
+  cover_flat : Flat cone.pt.hom
 
 namespace ProEtaleRealization
 
@@ -125,6 +134,10 @@ theorem proj_transition {i j : T.Level} (h : i ≤ j) :
 theorem structureMorphism_surjective : Surjective R.structureMorphism :=
   R.cover_surjective
 
+/-- The structure morphism of a realization is actually flat. -/
+theorem structureMorphism_flat : Flat R.structureMorphism :=
+  R.cover_flat
+
 end ProEtaleRealization
 
 /-! ## 2. The source-facing notion -/
@@ -153,6 +166,14 @@ namespace VasiuProEtaleCoverData
 
 variable {f : X ⟶ Y}
 
+/-- A Vasiu pro-étale cover is in particular actually flat — the flat half of
+the faithful flatness which the word "cover" carries in [Va3, 3.2.2 1)]. -/
+theorem flat (D : VasiuProEtaleCoverData f) : Flat f := by
+  rw [← D.iso_hom_structureMorphism]
+  haveI : Flat D.realization.structureMorphism := D.realization.cover_flat
+  haveI : IsIso D.iso.hom := inferInstance
+  infer_instance
+
 /-- A Vasiu pro-étale cover is in particular an actual surjection — the "cover"
 half of the source's terminology. -/
 theorem surjective (D : VasiuProEtaleCoverData f) : Surjective f := by
@@ -169,6 +190,10 @@ theorem exists_level_factorization (D : VasiuProEtaleCoverData f) (i : D.tower.L
     rw [Category.assoc, D.realization.proj_toBase, D.iso_hom_structureMorphism]⟩
 
 end VasiuProEtaleCoverData
+
+/-- A Vasiu pro-étale cover is actually flat. -/
+theorem IsVasiuProEtaleCover.flat {f : X ⟶ Y} (h : IsVasiuProEtaleCover f) : Flat f :=
+  h.elim fun D => D.flat
 
 /-- A Vasiu pro-étale cover is an actual surjection. -/
 theorem IsVasiuProEtaleCover.surjective {f : X ⟶ Y} (h : IsVasiuProEtaleCover f) :
@@ -204,6 +229,9 @@ noncomputable def ofCoverRealization (f : X ⟶ Y) (hf : Etale f) (hf' : Surject
   cone := coneOfDiagramInitial punitOpIsInitial _
   isLimit := limitOfDiagramInitial punitOpIsInitial _
   cover_surjective := hf'
+  cover_flat := by
+    haveI : Etale f := hf
+    exact (inferInstance : Flat f)
 
 /-- **An actual étale surjection is a Vasiu pro-étale cover.** This implication
 is a theorem, rather than a field of the model-geometry boundary. -/
@@ -252,6 +280,10 @@ noncomputable def ProEtaleRealization.postcompose {T : FiniteEtaleTower Y}
     haveI := R.cover_surjective
     haveI := hg'
     exact inferInstanceAs (Surjective (R.cone.pt.hom ≫ g))
+  cover_flat := by
+    haveI := R.cover_flat
+    haveI : Etale g := hg
+    exact inferInstanceAs (Flat (R.cone.pt.hom ≫ g))
 
 /-- **A Vasiu pro-étale cover composed with an actual étale cover is a Vasiu
 pro-étale cover.**  This is the stability used in [GST §8.2.3]: `𝓝₁` is a
@@ -286,6 +318,8 @@ noncomputable def ProEtaleRealization.baseChange {T : FiniteEtaleTower Y}
   cover_surjective := by
     haveI := R.cover_surjective
     exact MorphismProperty.pullback_snd (P := @Surjective) _ _ R.cover_surjective
+  cover_flat :=
+    MorphismProperty.pullback_snd (P := @Flat) _ _ R.cover_flat
 
 /-- **Vasiu pro-étale covers are stable under actual base change.**  Stated for
 an arbitrary actual pullback square, so that the user's own pullback (for
@@ -324,6 +358,7 @@ noncomputable def ProEtaleRealization.reindex {T : FiniteEtaleTower Y}
     haveI := T.reindexFunctor_initial e he
     exact (Functor.Initial.isLimitWhiskerEquiv (T.reindexFunctor e) R.cone).symm R.isLimit
   cover_surjective := R.cover_surjective
+  cover_flat := R.cover_flat
 
 /-! ## 6b. The cover of a finite level (GST §8.2.3) -/
 
@@ -346,7 +381,8 @@ realizes it; the surjectivity of the projection `X ⟶ X_{i₀}` (which does not
 follow formally from surjectivity of `X ⟶ Y`) is the one honest hypothesis,
 exactly as in the source, where it is obtained from the purity theorem. -/
 noncomputable def ProEtaleRealization.above {T : FiniteEtaleTower Y}
-    (R : ProEtaleRealization T) (i₀ : T.Level) (hsurj : Surjective (R.proj i₀)) :
+    (R : ProEtaleRealization T) (i₀ : T.Level) (hsurj : Surjective (R.proj i₀))
+    (hflat : Flat (R.proj i₀)) :
     ProEtaleRealization (T.above i₀) where
   cone :=
     { pt := Over.mk (R.proj i₀)
@@ -367,15 +403,16 @@ noncomputable def ProEtaleRealization.above {T : FiniteEtaleTower Y}
     simp [ProEtaleRealization.reindex, ProEtaleRealization.proj,
       FiniteEtaleTower.reindexFunctor, upperInclusion]
   cover_surjective := hsurj
+  cover_flat := hflat
 
 /-- **The projection of a Vasiu pro-étale cover onto a finite level is again a
 Vasiu pro-étale cover** (GST §8.2.3), given the actual surjectivity of that
 projection. -/
 theorem isVasiuProEtaleCover_proj {T : FiniteEtaleTower Y} (R : ProEtaleRealization T)
-    (i₀ : T.Level) (hsurj : Surjective (R.proj i₀)) :
+    (i₀ : T.Level) (hsurj : Surjective (R.proj i₀)) (hflat : Flat (R.proj i₀)) :
     IsVasiuProEtaleCover (R.proj i₀) :=
   ⟨{ tower := T.above i₀
-     realization := R.above i₀ hsurj
+     realization := R.above i₀ hsurj hflat
      iso := Iso.refl _
      iso_hom_structureMorphism := Category.id_comp _ }⟩
 
@@ -423,12 +460,14 @@ the colimit of the coordinate rings), so the only content left in a
 realization is the actual surjectivity of the actual limit structure
 morphism — a genuine mathematical hypothesis, not a formalization gap. -/
 noncomputable def affineRealization (T : FiniteEtaleTower Y) [∀ i, IsAffine (T.obj i)]
-    (hsurj : ∀ c : Cone T.overDiagram, IsLimit c → Surjective c.pt.hom) :
+    (hsurj : ∀ c : Cone T.overDiagram, IsLimit c → Surjective c.pt.hom)
+    (hflat : ∀ c : Cone T.overDiagram, IsLimit c → Flat c.pt.hom) :
     ProEtaleRealization T :=
   haveI := hasLimit_overDiagram_of_hasLimit_diagram T (hasLimit_diagram_of_affine T)
   { cone := limit.cone T.overDiagram
     isLimit := limit.isLimit _
-    cover_surjective := hsurj _ (limit.isLimit _) }
+    cover_surjective := hsurj _ (limit.isLimit _)
+    cover_flat := hflat _ (limit.isLimit _) }
 
 /-! ## 8. Nontriviality -/
 
@@ -440,6 +479,9 @@ noncomputable def constRealization (L : Type u) [Preorder L] [Nonempty L]
   cone := constCone Lᵒᵖ (Over.mk f)
   isLimit := isLimitConstCone _ _
   cover_surjective := hf'
+  cover_flat := by
+    haveI : Etale f := hf
+    exact (inferInstance : Flat f)
 
 /-- **An inhabited example with an actually infinite, actually directed set of
 levels**: `Spec ℤ` is a Vasiu pro-étale cover of itself along the `ℕ`-indexed

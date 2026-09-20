@@ -59,8 +59,7 @@ the induced derived map is the standard `SL₂ → PGL₂` map, which is a centr
 isogeny by the retained SGA 3 theorem.  Finite-adelic level compatibility is
 the already proved modular level containment. -/
 def coverToAdjointFiniteTripleMap (five_le_p : 5 ≤ p)
-    (standardDerivedCentralIsogeny :
-      ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny) :
+    :
     FiniteShimuraTripleMap boundary
       ModularCurveShimura.rationalGroup ModularCurveShimura.adjointGroup
       (.cover) (.adjoint)
@@ -97,8 +96,7 @@ All modular reflex fields are the one computed field `ℚ`, so the reflex-field
 inclusion is the identity and the cover prime is the base prime lying over
 itself. -/
 def coverToAdjointFiniteMap (five_le_p : 5 ≤ p)
-    (standardDerivedCentralIsogeny :
-      ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny) :
+    :
     FiniteShimuraQuadrupleMap boundary
       ModularCurveShimura.rationalGroup ModularCurveShimura.adjointGroup
       (.cover) (.adjoint)
@@ -107,7 +105,7 @@ def coverToAdjointFiniteMap (five_le_p : 5 ≤ p)
       (standardModularAdjointPrimeToPFiniteAdelicLevel p hp
         (ModularPrincipalLevelIndex.three p hp five_le_p))
       (basePrime p hp) (basePrime p hp) where
-  tripleMap := coverToAdjointFiniteTripleMap five_le_p standardDerivedCentralIsogeny
+  tripleMap := coverToAdjointFiniteTripleMap five_le_p
   targetReflexField_le_source := le_rfl
   sourcePrime_liesOver_target := (basePrime p hp).liesOver_refl
 
@@ -120,8 +118,7 @@ of the modular data**, obtained from the boundary's Deligne functoriality
 theorem applied to the constructed finite quadruple map.  No caller supplies
 it. -/
 def coverGenericFunctoriality (five_le_p : 5 ≤ p)
-    (standardDerivedCentralIsogeny :
-      ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny) :
+    :
     GenericShimuraBaseChangeMap
       (B.genericShimuraVariety ModularCurveShimura.adjointGroup
         (standardModularAdjointPrimeToPFiniteAdelicLevel p hp
@@ -131,15 +128,13 @@ def coverGenericFunctoriality (five_le_p : 5 ≤ p)
         (standardModularCoverPrimeToPFiniteAdelicLevel p hp
           (ModularPrincipalLevelIndex.three p hp five_le_p))
         (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp))
-      (coverToAdjointFiniteMap five_le_p standardDerivedCentralIsogeny).genericBaseMap :=
+      (coverToAdjointFiniteMap five_le_p).genericBaseMap :=
   B.finiteMapFunctoriality
-    (coverToAdjointFiniteMap five_le_p standardDerivedCentralIsogeny)
+    (coverToAdjointFiniteMap five_le_p)
 
 /-! ## 3. The generic-to-model morphism in which the normalization is taken -/
 
 variable (five_le_p : 5 ≤ p)
-variable (standardDerivedCentralIsogeny :
-  ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny)
 variable (baseModel : IntegralModelScheme (basePrime p hp).localRing)
 variable (baseModel_isICM : B.IsIntegralCanonicalModel
   ModularCurveShimura.adjointGroup
@@ -173,14 +168,14 @@ def coverToBaseModelHom :
           (ModularPrincipalLevelIndex.three p hp five_le_p))
         (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)).carrier ⟶
       baseModel.carrier :=
-    (coverGenericFunctoriality B five_le_p standardDerivedCentralIsogeny).hom ≫
+    (coverGenericFunctoriality B five_le_p).hom ≫
       pullback.fst
         (B.genericShimuraVariety ModularCurveShimura.adjointGroup
           (standardModularAdjointPrimeToPFiniteAdelicLevel p hp
             (ModularPrincipalLevelIndex.three p hp five_le_p))
           (.adjoint) (boundary.reflexField (.adjoint))
           (basePrime p hp)).structureMorphism
-        (coverToAdjointFiniteMap five_le_p standardDerivedCentralIsogeny).genericBaseMap ≫
+        (coverToAdjointFiniteMap five_le_p).genericBaseMap ≫
       (baseGenericIso B five_le_p baseModel baseModel_isICM).inv ≫
       ICMGeometry.genericFibreProj baseModel.structureMorphism
 
@@ -188,8 +183,7 @@ def coverToBaseModelHom :
 it is the spectrum of an actual ring homomorphism. -/
 instance coverToAdjointFiniteMap_genericBaseMap_isAffineHom :
     IsAffineHom
-      (coverToAdjointFiniteMap (p := p) (hp := hp) five_le_p
-        standardDerivedCentralIsogeny).genericBaseMap := by
+      (coverToAdjointFiniteMap (p := p) (hp := hp) five_le_p).genericBaseMap := by
   change IsAffineHom (Spec.map _)
   infer_instance
 
@@ -197,7 +191,7 @@ instance coverToAdjointFiniteMap_genericBaseMap_isAffineHom :
 integral, both arithmetic base changes are affine, and the remaining factor is
 an isomorphism. -/
 theorem coverToBaseModelHom_quasiCompact :
-    QuasiCompact (coverToBaseModelHom B five_le_p standardDerivedCentralIsogeny
+    QuasiCompact (coverToBaseModelHom B five_le_p
       baseModel baseModel_isICM) := by
   letI : QuasiCompact (ICMGeometry.genericInclusion (basePrime p hp).localRing) :=
     genericInclusion_quasiCompact _
@@ -211,7 +205,7 @@ theorem coverToBaseModelHom_quasiCompact :
 /-- The generic-to-model morphism is quasi-separated, by the same three
 factors. -/
 theorem coverToBaseModelHom_quasiSeparated :
-    QuasiSeparated (coverToBaseModelHom B five_le_p standardDerivedCentralIsogeny
+    QuasiSeparated (coverToBaseModelHom B five_le_p
       baseModel baseModel_isICM) := by
   letI : QuasiSeparated (ICMGeometry.genericInclusion (basePrime p hp).localRing) :=
     genericInclusion_quasiSeparated _
@@ -231,12 +225,10 @@ def coverGenericToBaseModel :
           (ModularPrincipalLevelIndex.three p hp five_le_p))
         (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)).carrier
       baseModel.carrier where
-  hom := coverToBaseModelHom B five_le_p standardDerivedCentralIsogeny baseModel
+  hom := coverToBaseModelHom B five_le_p baseModel
     baseModel_isICM
-  quasiCompact := coverToBaseModelHom_quasiCompact B five_le_p
-    standardDerivedCentralIsogeny baseModel baseModel_isICM
-  quasiSeparated := coverToBaseModelHom_quasiSeparated B five_le_p
-    standardDerivedCentralIsogeny baseModel baseModel_isICM
+  quasiCompact := coverToBaseModelHom_quasiCompact B five_le_p baseModel baseModel_isICM
+  quasiSeparated := coverToBaseModelHom_quasiSeparated B five_le_p baseModel baseModel_isICM
 
 /-! ## 4. The cover model as the actual relative normalization -/
 
@@ -244,34 +236,34 @@ def coverGenericToBaseModel :
 Mathlib's relative normalization (Stacks 035H) of the base model in the
 constructed generic object. -/
 def coverNormalizationMorphism :
-    (coverGenericToBaseModel B five_le_p standardDerivedCentralIsogeny baseModel
+    (coverGenericToBaseModel B five_le_p baseModel
         baseModel_isICM).hom.normalization ⟶ baseModel.carrier :=
-  (coverGenericToBaseModel B five_le_p standardDerivedCentralIsogeny baseModel
+  (coverGenericToBaseModel B five_le_p baseModel
     baseModel_isICM).hom.fromNormalization
 
 /-- **The actual cover integral model `𝓜₁`**: the normalization scheme, with
 its structure morphism over `Spec O_(v)` given by composing `ν` with the base
 model's structure morphism. -/
 def coverNormalizationModel : IntegralModelScheme (basePrime p hp).localRing where
-  carrier := (coverGenericToBaseModel B five_le_p standardDerivedCentralIsogeny
+  carrier := (coverGenericToBaseModel B five_le_p
     baseModel baseModel_isICM).hom.normalization
   structureMorphism :=
-    coverNormalizationMorphism B five_le_p standardDerivedCentralIsogeny baseModel
+    coverNormalizationMorphism B five_le_p baseModel
       baseModel_isICM ≫ baseModel.structureMorphism
 
 @[simp] theorem coverNormalizationModel_structureMorphism :
-    (coverNormalizationModel B five_le_p standardDerivedCentralIsogeny baseModel
+    (coverNormalizationModel B five_le_p baseModel
         baseModel_isICM).structureMorphism =
-      coverNormalizationMorphism B five_le_p standardDerivedCentralIsogeny baseModel
+      coverNormalizationMorphism B five_le_p baseModel
         baseModel_isICM ≫ baseModel.structureMorphism := rfl
 
 /-- The constructed morphism `𝓜₁ → 𝓜` really is the normalization of `𝓜` in
 the constructed generic object. -/
 theorem coverNormalizationMorphism_isNormalization :
     SchemeNormalization.IsNormalizationOfIn
-      (coverGenericToBaseModel B five_le_p standardDerivedCentralIsogeny baseModel
+      (coverGenericToBaseModel B five_le_p baseModel
         baseModel_isICM).hom
-      (coverNormalizationMorphism B five_le_p standardDerivedCentralIsogeny baseModel
+      (coverNormalizationMorphism B five_le_p baseModel
         baseModel_isICM) :=
   SchemeNormalization.isNormalizationOfIn_self _
 
@@ -291,28 +283,27 @@ def correctedPreabelianTransferDataOfBase
     (baseTower : FiniteLevelTower (basePrime p hp).localRing baseModel)
     (coverModel_proEtale :
       ProEtale.IsVasiuProEtaleCover
-        (coverNormalizationMorphism B five_le_p standardDerivedCentralIsogeny
+        (coverNormalizationMorphism B five_le_p
           baseModel baseModel_isICM))
     (coverModel_isICM : B.IsIntegralCanonicalModel
       ModularCurveShimura.rationalGroup
       (standardModularCoverPrimeToPFiniteAdelicLevel p hp
         (ModularPrincipalLevelIndex.three p hp five_le_p))
       (.cover) (boundary.reflexField (.adjoint)) (basePrime p hp)
-      (coverNormalizationModel B five_le_p standardDerivedCentralIsogeny baseModel
+      (coverNormalizationModel B five_le_p baseModel
         baseModel_isICM)) :
     CorrectedPreabelianTransferData p hp boundary
       StandardModularGoodEmbedding.rankTwoBoundary B :=
-  correctedPreabelianTransferData B five_le_p standardDerivedCentralIsogeny
+  correctedPreabelianTransferData B five_le_p
     baseModel baseModel_isICM baseTower
-    (coverNormalizationModel B five_le_p standardDerivedCentralIsogeny baseModel
+    (coverNormalizationModel B five_le_p baseModel
       baseModel_isICM)
-    (coverGenericToBaseModel B five_le_p standardDerivedCentralIsogeny baseModel
+    (coverGenericToBaseModel B five_le_p baseModel
       baseModel_isICM)
-    (coverNormalizationMorphism B five_le_p standardDerivedCentralIsogeny baseModel
+    (coverNormalizationMorphism B five_le_p baseModel
       baseModel_isICM)
     rfl
-    (coverNormalizationMorphism_isNormalization B five_le_p
-      standardDerivedCentralIsogeny baseModel baseModel_isICM)
+    (coverNormalizationMorphism_isNormalization B five_le_p baseModel baseModel_isICM)
     coverModel_proEtale coverModel_isICM
 
 end ModularCurveLiteralSemantics

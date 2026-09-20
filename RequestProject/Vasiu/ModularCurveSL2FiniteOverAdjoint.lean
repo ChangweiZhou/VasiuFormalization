@@ -45,8 +45,9 @@ independently meaningful statement:
 * therefore the retained classical premise now follows from **faithful flatness
   alone**: `centralIsogeny_of_faithfullyFlat`.
 
-Faithful flatness of `O(PGL₂) → O(SL₂)` is not proved here; it is the single
-remaining classical clause.
+Faithful flatness of `O(PGL₂) → O(SL₂)` is not proved here; it is proved in
+`RequestProject/Vasiu/ModularCurveSL2FaithfullyFlat.lean`, which therefore
+turns `SGA3StandardSL2AdjointCentralIsogeny` into a theorem.
 
 No `sorry`, no new axiom.
 -/
@@ -402,11 +403,13 @@ theorem coordRingHom_finitePresentation :
 flatness alone.**
 
 Centrality, finiteness and flatness of the kernel and finite presentation of the
-coordinate map are all proved; what remains of
+coordinate map are all proved; the remaining clause of
 `ModularCurveToricTarget.SGA3StandardSL2AdjointCentralIsogeny` — the premise
 standing for the central isogeny `G₁^der → G^der` of `prop:good-cover` and
 `thm:abelian-main` in `Vasiu_integral_models_streamlined.tex` — is faithful
-flatness of `O(PGL₂) → O(SL₂)`. -/
+flatness of `O(PGL₂) → O(SL₂)`, which is proved in
+`RequestProject/Vasiu/ModularCurveSL2FaithfullyFlat.lean`
+(`coordRingHom_faithfullyFlat`). -/
 theorem centralIsogeny_of_faithfullyFlat
     (hflat : standardCoverDerivedToAdjoint.coordRingHom.FaithfullyFlat) :
     SGA3StandardSL2AdjointCentralIsogeny :=
