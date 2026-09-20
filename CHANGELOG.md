@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-09-20 — K-CERT rescue round: represented tower, actual inverse limit, faithful flatness as a theorem
+
+Full account: `K_CERT_RESCUE_ROUND_REPORT.md`; donor audit: `K_CERT_DONOR_AUDIT.md`.
+New modules `RequestProject/External/FLT/LevelModuliPackage.lean`,
+`RequestProject/Concrete/LevelModuliTower.lean`,
+`RequestProject/Conditional/CofinalLevelLimit.lean`,
+`RequestProject/Vasiu/StandardModularActualPrimeToPTower.lean`; no existing
+module was modified.
+
+* The pinned FLT donor's level-moduli representability core
+  (`LevelModuliDatum`, `LevelModuliPackageAbs`) is ported; every other donor
+  closure inspected is rejected on measured size and toolchain drift.
+* `LevelModuli.PrincipalLevelTower`: the represented finite levels, their
+  level-forgetting transition morphisms over `Spec A` with identity and
+  composition laws, and the **actual inverse limit** `Spec (colim_i B₀ i)` with
+  the projective-limit universal property `existsUnique_lift`.
+* `FiniteLevelSystem.isLimitOfLevels_of_cofinal`: the projective-limit clause on
+  a cofinal family of levels gives the clause on all compact open levels;
+  `isLimitOfLevels_of_principal` is the modular instance, conditional on the
+  isolated statement `PrincipalLevelsCofinal`.
+* `ActualModularPrimeToPTowerSource.model_flat` and `.model_surjective`: the
+  faithful flatness of [Va3, 3.2.3 1)] is now a **theorem** of the other
+  clauses, so the K-CERT residual drops from twelve clauses to ten
+  (`actualModularPrimeToPICM_ofTower`).
+
 ## 2026-09-20 — K-CERT: the actual modular prime-to-`p` carrier
 
 Full account: `K_CERT_ROUND_REPORT.md`; field audit: `K_CERT_PART_A_FIELD_AUDIT.md`.
