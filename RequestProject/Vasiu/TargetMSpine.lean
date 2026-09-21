@@ -1,3 +1,4 @@
+import RequestProject.Conditional.FullPrimeToPSourceConclusion
 import RequestProject.Conditional.Va3ComponentNormalization
 import RequestProject.Vasiu.ActualHodgeSiegelCarrier
 import RequestProject.Audit.Attributes
@@ -216,6 +217,20 @@ structure HonestM1Witness (p : ℕ) (hp : p.Prime)
   tower_nonconstant : input.data.baseTower.IsNonconstant
   transfer_nontrivial : input.sourceData.HasNontrivialTransfer
 
+/-- **The finite-adelic-level Target-M conclusion.**
+
+This is a *finite-level* statement: `B.IsIntegralCanonicalModel` is applied at
+`I.data.targetFiniteAdelicLevel`, and the final clause is Mathlib
+`Smooth M₂.structureMorphism`, which is the correct notion for a finite-type
+quotient.  It is valid finite-level geometry and is **not** the all-level source
+conclusion of [Va3, 3.2.3].
+
+The full-object statement — full generic object, equivariant generic
+identification, prime-to-`p` action, compact-open quotient system and a good
+base level with its smooth tower — is
+`VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion`, which deliberately does
+*not* assert Mathlib `Smooth` of the infinite-level structure morphism.  Neither
+statement implies the other as they stand. -/
 abbrev TargetMConclusion {p : ℕ} {hp : p.Prime}
     {R : TargetMResidualBoundary.{v}}
     {B : ModelGeometryBoundary.{v} R.shimuraDatum}

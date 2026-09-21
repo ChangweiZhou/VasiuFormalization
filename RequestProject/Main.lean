@@ -158,7 +158,17 @@ section MainResults
 
 variable {Sch : Type u} [Category Sch] {Gen : Type v} [Category Gen]
 
-/-- **Theorem (Hodge type; status: proved) — Theorem `thm:hodge-main`, §1.2.**
+/-- **Conditional assembly lemma for the Hodge-type theorem — Theorem
+`thm:hodge-main`, §1.2.**
+
+**Status: this is a logical assembly lemma, not the concrete production
+endpoint.**  `Sch` and `Gen` are arbitrary categories and `Healthy`, `Smooth`,
+`FormallySmooth` are arbitrary predicates on them; the substantive content —
+the extension property `hep`, the formal-smoothness chain `hchain` and the
+generic identification `hi` — enters as hypotheses.  Discharging them at the
+actual modular objects is the production work, and is *not* done here.  For the
+source-faithful full-object statement see
+`VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion`.
 
 The source: "Let `p > 2`, let `(G,X)` be of Hodge type, and let `G_{Q_p}` be
 unramified.  Suppose there are a symplectic embedding, a self-dual `ℤ_{(p)}`
@@ -189,8 +199,13 @@ theorem hodge_main (genFib : Sch ⥤ Gen) (Healthy Smooth FormallySmooth : Sch �
     IsICM genFib Healthy Smooth Sh N :=
   ⟨fs_smooth (hchain hadm), hep, ⟨hi⟩⟩
 
-/-- **Theorem (Vasiu's abelian type; status: proved) — Theorem
+/-- **Conditional assembly lemma for the abelian-type theorem — Theorem
 `thm:abelian-main`, §1.2.**
+
+**Status: this is a logical assembly lemma, not the concrete production
+endpoint.**  It transports an assumed `IsICM` along assumed descent of
+smoothness and of the extension property, over arbitrary categories and
+arbitrary predicates.  It does not construct an integral canonical model.
 
 The source: "Let `p ≥ 5`.  Suppose `(G,X)` is of abelian type in Vasiu's
 narrower sense … If `G` is unramified at `p`, then `Sh_H(G,X)` has an integral
