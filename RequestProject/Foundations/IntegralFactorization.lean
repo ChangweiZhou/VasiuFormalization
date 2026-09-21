@@ -124,8 +124,96 @@ theorem existsUnique_lift (φ : B →ₐ[A] K) :
 
 end Integral
 
+/-! ## The affine-chart form: the *test scheme's* ring is the normal one
+
+On an affine chart of the normalization situation the integrally closed ring is
+not the base `A` but the coordinate ring `R` of the (normal) test scheme.  The
+statement needed there is the following relative form, of which the absolute
+lemma above is the case `A = R`.
+
+Note that no tensor product is required: `b` is integral over `A`, so `φ b` is
+integral over `A`, hence integral over `R` by `IsIntegral.tower_top`, hence
+lies in `R` because `R` is integrally closed in its fraction field. -/
+
+section Relative
+
+variable {A : Type u} [CommRing A]
+variable {R : Type u} [CommRing R] [IsDomain R] [IsIntegrallyClosed R] [Algebra A R]
+variable {F : Type u} [CommRing F] [Algebra R F] [IsFractionRing R F]
+variable [Algebra A F] [IsScalarTower A R F]
+variable {B : Type v} [CommRing B] [Algebra A B] [Algebra.IsIntegral A B]
+
+/-- Every value of an `A`-algebra map `B →ₐ[A] F` already lies in `R`. -/
+theorem exists_algebraMap_eq_of_tower (φ : B →ₐ[A] F) (b : B) :
+    ∃ r : R, algebraMap R F r = φ b :=
+  IsIntegrallyClosed.isIntegral_iff.mp
+    (IsIntegral.tower_top
+      (IsIntegral.map φ (Algebra.IsIntegral.isIntegral (R := A) b)))
+
+/-- The chosen preimage in `R`. -/
+def relLiftFun (φ : B →ₐ[A] F) (b : B) : R :=
+  Classical.choose (exists_algebraMap_eq_of_tower (R := R) φ b)
+
+@[simp]
+theorem algebraMap_relLiftFun (φ : B →ₐ[A] F) (b : B) :
+    algebraMap R F (relLiftFun (R := R) φ b) = φ b :=
+  Classical.choose_spec (exists_algebraMap_eq_of_tower (R := R) φ b)
+
+theorem relLiftFun_criterion (φ : B →ₐ[A] F) {r : R} {b : B}
+    (h : algebraMap R F r = φ b) : relLiftFun (R := R) φ b = r :=
+  IsFractionRing.injective R F (by rw [algebraMap_relLiftFun, h])
+
+/-- **The affine-chart normalization-lifting map.**
+
+`φ` corestricted along the normal ring `R`.  It is an `A`-algebra map because
+`A → F` factors through `R`. -/
+def relLift (φ : B →ₐ[A] F) : B →ₐ[A] R where
+  toFun := relLiftFun (R := R) φ
+  map_one' := relLiftFun_criterion φ (by simp)
+  map_mul' x y := IsFractionRing.injective R F (by simp)
+  map_zero' := relLiftFun_criterion φ (by simp)
+  map_add' x y := IsFractionRing.injective R F (by simp)
+  commutes' a := relLiftFun_criterion φ (by
+    rw [← IsScalarTower.algebraMap_apply A R F, AlgHom.commutes])
+
+@[simp]
+theorem algebraMap_relLift_apply (φ : B →ₐ[A] F) (b : B) :
+    algebraMap R F (relLift (R := R) φ b) = φ b :=
+  algebraMap_relLiftFun φ b
+
+/-- The factorization identity, as an equality of `A`-algebra maps. -/
+theorem toAlgHom_comp_relLift (φ : B →ₐ[A] F) :
+    (IsScalarTower.toAlgHom A R F).comp (relLift (R := R) φ) = φ := by
+  ext b
+  simp
+
+/-- **Uniqueness of the affine-chart lift.**  This is the clause that makes the
+chartwise lifts glue on overlaps. -/
+theorem relLift_unique (φ : B →ₐ[A] F) (ψ : B →ₐ[A] R)
+    (hψ : (IsScalarTower.toAlgHom A R F).comp ψ = φ) : ψ = relLift (R := R) φ := by
+  ext b
+  refine IsFractionRing.injective R F ?_
+  have h : algebraMap R F (ψ b) = φ b := congrArg (fun f : B →ₐ[A] F => f b) hψ
+  rw [h, algebraMap_relLift_apply]
+
+/-- **The affine-chart normalization-lifting lemma.**
+
+Let `R` be a normal domain with fraction field `F`, an `A`-algebra, and let `B`
+be an integral `A`-algebra.  Then every `A`-algebra map `B → F` factors
+uniquely through `R`.
+
+Geometrically: a morphism from a normal affine test scheme into the base, whose
+generic fibre lifts through the normalization, lifts through the normalization
+on that chart — uniquely, so the chartwise lifts agree on overlaps. -/
+theorem existsUnique_relLift (φ : B →ₐ[A] F) :
+    ∃! ψ : B →ₐ[A] R, (IsScalarTower.toAlgHom A R F).comp ψ = φ :=
+  ⟨relLift (R := R) φ, toAlgHom_comp_relLift φ, fun ψ hψ => relLift_unique φ ψ hψ⟩
+
+end Relative
+
 end IntegralFactorization
 end VasiuICM
 
 #print axioms VasiuICM.IntegralFactorization.lift
 #print axioms VasiuICM.IntegralFactorization.existsUnique_lift
+#print axioms VasiuICM.IntegralFactorization.existsUnique_relLift
