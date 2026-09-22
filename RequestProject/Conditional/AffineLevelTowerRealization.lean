@@ -151,9 +151,63 @@ theorem isSmoothIntegralModelBelow_affine
       (realizationBelow D hD haff hsurj hflat).structureMorphism :=
   isSmoothIntegralModelBelow_realization D hD _
 
+/-! ## [Va3, 3.2.3 1)]: faithful flatness at the constructed object
+
+Clause 1) asks for `𝓜` to be **faithfully flat** over `O_(v)`, carrying a
+continuous action and an equivariant generic identification.  The continuity
+half is, following the continuity audit in
+`RequestProject/Conditional/FiniteLevelIntegralModels.lean`, recorded as the
+actual existence of the actual finite-level quotients with their universal
+property, which `FiniteLevelSystem` supplies.  The faithful-flatness half is
+proved here at the constructed object.
+
+The argument is the source's own factorization: `𝓜 ⟶ Spec O_(v)` factors as the
+pro-étale cover `𝓜 ⟶ 𝓜/H₀`, which is flat and surjective because it is realized
+as a limit of étale covers, followed by `𝓜/H₀ ⟶ Spec O_(v)`, which is flat
+because it is smooth.  Surjectivity of the second factor is the one clause the
+smooth-tower data does not contain, so it appears as an explicit hypothesis of
+the faithfully-flat statement and nowhere else. -/
+
+section FaithfullyFlat
+
+variable (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
+variable (R : ProEtaleRealization (HeckeICM.finiteEtaleTowerBelow D hD))
+
+/-- The structure morphism of the constructed object over the arithmetic base:
+the limit projection to `𝓜/H₀` followed by `𝓜/H₀ ⟶ Spec O_(v)`. -/
+def modelToBase : R.carrier ⟶ S :=
+  R.structureMorphism ≫ (D H₀).structMor
+
+/-- **[Va3, 3.2.3 1)], flat half.**  `𝓜` is flat over the arithmetic base: the
+pro-étale cover `𝓜 ⟶ 𝓜/H₀` is flat, and `𝓜/H₀ ⟶ Spec O_(v)` is flat because it
+is smooth. -/
+theorem modelToBase_flat : Flat (modelToBase D hD R) := by
+  haveI : Flat R.structureMorphism := R.structureMorphism_flat
+  haveI : Smooth (D H₀).structMor := hD.smooth (le_refl _)
+  haveI : Flat (D H₀).structMor := inferInstance
+  exact MorphismProperty.comp_mem _ _ _ ‹Flat R.structureMorphism› ‹Flat (D H₀).structMor›
+
+/-- **[Va3, 3.2.3 1)], surjective half**, given surjectivity of `𝓜/H₀` over the
+arithmetic base.  The limit projection is surjective because it is realized as a
+limit of surjective étale covers. -/
+theorem modelToBase_surjective (hbase : Surjective (D H₀).structMor) :
+    Surjective (modelToBase D hD R) := by
+  haveI : Surjective R.structureMorphism := R.structureMorphism_surjective
+  haveI := hbase
+  exact MorphismProperty.comp_mem _ _ _ ‹Surjective R.structureMorphism› hbase
+
+/-- **[Va3, 3.2.3 1)]: the constructed object is faithfully flat over the
+arithmetic base.** -/
+theorem modelToBase_faithfullyFlat (hbase : Surjective (D H₀).structMor) :
+    Flat (modelToBase D hD R) ∧ Surjective (modelToBase D hD R) :=
+  ⟨modelToBase_flat D hD R, modelToBase_surjective D hD R hbase⟩
+
+end FaithfullyFlat
+
 end AffineLevelTowerRealization
 end VasiuICM
 
 #print axioms VasiuICM.AffineLevelTowerRealization.realizationBelow
 #print axioms VasiuICM.AffineLevelTowerRealization.isVasiuProEtaleCover_structureMorphism
 #print axioms VasiuICM.AffineLevelTowerRealization.isSmoothIntegralModelBelow_affine
+#print axioms VasiuICM.AffineLevelTowerRealization.modelToBase_faithfullyFlat
