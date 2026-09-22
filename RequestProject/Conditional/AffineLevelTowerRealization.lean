@@ -87,8 +87,73 @@ theorem isVasiuProEtaleCover_structureMorphism
      iso := Iso.refl _
      iso_hom_structureMorphism := by simp }⟩
 
+/-! ## [Va3, 3.2.3 2)] at the constructed object
+
+The source states clause 2) twice.  The second form is the operative one:
+
+> "there is a compact open subgroup `H₀` of `G(𝔸_f^p)` such that `𝓜` is a
+> pro-étale cover of the smooth scheme `𝓜/H₀` of finite type over `O_(v)`."
+
+Every part of that is about `H₀` and the levels **below** it, so it is available
+at the object constructed above, with no appeal to the projective-limit clause
+over *all* compact open levels and hence no appeal to cofinality of the
+principal tower. -/
+
+/-- **[Va3, 3.2.3 2)] for an integral model realized as the limit of its affine
+level tower.**
+
+The four conjuncts are the source's: the transitions below `H₀` are finite étale
+between the quotients; `𝓜/H₀` is smooth over the arithmetic base; it is of
+finite type there; and `𝓜` is a pro-étale cover of it. -/
+structure IsSmoothIntegralModelBelow (D : FiniteLevelSystem ρ) (H₀ : CompactOpenSubgroup Γ)
+    {A : Scheme.{u}} (toBaseLevel : A ⟶ (D H₀).Q) : Prop where
+  /-- `𝓜/H₀` is smooth over the arithmetic base. -/
+  baseLevel_smooth : Smooth (D H₀).structMor
+  /-- `𝓜/H₀` is locally of finite type over the arithmetic base. -/
+  baseLevel_locallyOfFiniteType : LocallyOfFiniteType (D H₀).structMor
+  /-- `𝓜/H₀` is quasi-compact over the arithmetic base; with the previous
+  clause, of finite type. -/
+  baseLevel_quasiCompact : QuasiCompact (D H₀).structMor
+  /-- Each transition below `H₀` is finite étale surjective. -/
+  transition_finiteEtale : ∀ ⦃H₁ H₂ : CompactOpenSubgroup Γ⦄
+    (h : H₁.toSubgroup ≤ H₂.toSubgroup), H₂.toSubgroup ≤ H₀.toSubgroup →
+    Etale (D.transition h) ∧ IsFinite (D.transition h) ∧ Surjective (D.transition h)
+  /-- `𝓜` is a pro-étale cover of `𝓜/H₀`. -/
+  proEtale : ProEtale.IsVasiuProEtaleCover toBaseLevel
+
+/-- **The constructed ambient object satisfies [Va3, 3.2.3 2)].**
+
+Nothing here is supplied: the smooth-tower data gives the first four clauses,
+and the pro-étale clause is a theorem about the constructed limit rather than a
+field of a carrier. -/
+theorem isSmoothIntegralModelBelow_realization
+    (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
+    (R : ProEtaleRealization (HeckeICM.finiteEtaleTowerBelow D hD)) :
+    IsSmoothIntegralModelBelow D H₀ R.structureMorphism where
+  baseLevel_smooth := hD.smooth (le_refl _)
+  baseLevel_locallyOfFiniteType := hD.locallyOfFiniteType (le_refl _)
+  baseLevel_quasiCompact := hD.quasiCompact (le_refl _)
+  transition_finiteEtale := by
+    intro H₁ H₂ h h₂
+    exact ⟨hD.etale h h₂, hD.finite h h₂, hD.surjective h h₂⟩
+  proEtale := isVasiuProEtaleCover_structureMorphism D hD R
+
+/-- The same, for the object constructed from affine levels: here even the
+realization is built rather than supplied. -/
+theorem isSmoothIntegralModelBelow_affine
+    (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
+    (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q)
+    (hsurj : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
+      IsLimit c → Surjective c.pt.hom)
+    (hflat : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
+      IsLimit c → Flat c.pt.hom) :
+    IsSmoothIntegralModelBelow D H₀
+      (realizationBelow D hD haff hsurj hflat).structureMorphism :=
+  isSmoothIntegralModelBelow_realization D hD _
+
 end AffineLevelTowerRealization
 end VasiuICM
 
 #print axioms VasiuICM.AffineLevelTowerRealization.realizationBelow
 #print axioms VasiuICM.AffineLevelTowerRealization.isVasiuProEtaleCover_structureMorphism
+#print axioms VasiuICM.AffineLevelTowerRealization.isSmoothIntegralModelBelow_affine
