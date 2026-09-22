@@ -14,8 +14,8 @@ compact open subgroup `H₀` below which the quotients `𝓜/H^p` are smooth of
 finite type.  Neither clause is expressible in the five-field predicate, and
 neither follows from it.
 
-This module adds exactly those missing clauses, so that a full-object claim and
-a finite-level claim can no longer be confused in the types:
+This module adds action, equivariance and finite-quotient data, so that a
+full-object candidate and a finite-level conclusion have distinct types:
 
 * `FullPrimeToPSourceConclusion` — the full-object conclusion: the five clauses
   **plus** the action, the equivariance of the generic identification, the
@@ -27,7 +27,13 @@ a finite-level claim can no longer be confused in the types:
   `Smooth` legitimately appears: on the **finite** quotients, not on the full
   object.
 
-**What this module deliberately does not do.**  It does not assert Mathlib
+**What remains unproved.** The structure contains no projective-limit or
+pro-etale realization clause. Existence of categorical quotients alone is not
+a proof of their inverse-limit identification with `model`; this module does
+not prove that its fields imply Deligne continuity. Its name must therefore
+not be read as certification of every clause of [Va3, 3.2.3].
+
+It does not assert Mathlib
 `Smooth` of `structureMorphism`; the repository has already shown that this is
 the wrong notion at the infinite-level object.  It does not construct any
 inhabitant.  It is an interface repair, and every field is a clause of the
@@ -48,9 +54,10 @@ universe u
 
 variable {O : Type u} [CommRing O]
 
-/-- **The full prime-to-`p` source conclusion of [Va3, 3.2.3].**
+/-- Full-object data for part of the prime-to-`p` source conclusion.
 
-Every field is a clause of the source definition.  In particular the generic
+This does not supply a projective-limit identification or a continuity theorem.
+In particular the generic
 object `generic` is supplied as an independent scheme with its own `K`-structure
 morphism: it is *not* defined to be the generic fibre of `model`, which would
 make the identification vacuous, and it is *not* a finite-level quotient. -/

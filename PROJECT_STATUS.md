@@ -1,7 +1,28 @@
 # Project Status
 
-**Authoritative status, Revision 5.30, 2026-09-09.** Older reports are
-historical where they conflict with this file.
+**Controlling update, 2026-09-21.** The independent rescan and focused repairs
+are recorded in `TASK_STATE.md` and `CURRENT_FRONTIER.md`; those current
+entries supersede the historical status below. K-CERT, M1 and Target M remain
+open. A conditional carrier constructor is not an actual modular inhabitant.
+
+Principal congruence cofinality is now proved for every prime and its explicit
+argument has been removed from the principal-to-all-level limit theorem.
+Normalization-lift uniqueness is proved; the affine existence theorem now
+derives its integrally-closed-in hypothesis for localizations and verifies
+generic agreement. Global chart gluing, independent modular levels, faithful
+flatness of their limit and the actual full-model producer remain unfinished.
+No final source-field count or milestone is advanced by these repairs.
+
+Bundled generic-action extension and model-independent tower types already
+exist. The quotient-tower reconstruction still assumes an existing full model
+and action, plus limit flatness/surjectivity. `FullPrimeToPSourceConclusion`
+has no limit-realization or proved continuity clause and has not replaced the
+finite-level endpoint. Comments claiming more have been corrected locally.
+
+Focused probes and source checks pass; only needed named dependencies were
+built. No whole-project build or global audit was run.
+
+## Historical Status: Revision 5.30, 2026-09-09
 
 The 2026-09-09 Aristotle integration adds componentwise geometric
 connectedness over Va3's actual K0, the integral level-three model with

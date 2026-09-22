@@ -12,13 +12,14 @@ integral algebra is the actual normalization ring
 project already uses as the affine model of `Scheme.normalization`
 (`SchemeNormalization.affineNormalizationIso`).
 
-This module records that specialization.  It is the **algebraic content** of the
-lifting clause `NormalizationLiftsHealthyRegular`: on a chart where the test
-scheme is `Spec R` with `R` a normal domain, a morphism to the base together
-with a generic lift into `Frac(R)` lifts through the normalization, uniquely.
+This module records that specialization and its affine scheme realization.
+The fraction-field versions apply to normal domains. The localization version
+`exists_specChartLift_localization` instead uses the actual localized generic
+chart ring and proves both compatibility with the base and agreement with the
+prescribed generic morphism, without assuming it is `Frac(R)`.
 
-What is *not* done here: the passage from these chartwise lifts to a morphism of
-schemes.  That requires covering the test scheme by affine charts and gluing,
+What is *not* done here: the passage from these affine lifts to a global morphism
+from a general test scheme. That requires covering it by affine charts and gluing,
 using the uniqueness clause below on overlaps, together with the identification
 `SchemeNormalization.affineNormalizationIso`.  Until that is done,
 `NormalizationLiftsHealthyRegular` remains an input of
@@ -31,6 +32,9 @@ discharge it.
   actual normalization ring.
 * `normalizationLift` and `normalizationLift_unique` — its constructive and
   uniqueness halves, the latter being what makes chartwise lifts glue.
+* `exists_specChartLift_localization` — an affine scheme lift with its actual
+  generic restriction, deriving `IsIntegrallyClosedIn R F` for a localization
+  at non-zero-divisors rather than assuming it.
 -/
 
 noncomputable section
@@ -140,6 +144,30 @@ theorem specChartLift_unique (φ : ringNormalizationIn A L →ₐ[A] F)
   exact congrArg AlgHom.toRingHom (IntegralFactorization.inLift_unique φ ψ hψ)
 
 end SchemeLevel
+
+open scoped nonZeroDivisors
+open AlgebraicGeometry CategoryTheory
+
+/-- Lift a generic affine chart map through the normalization and recover that
+same map on the generic localization. This derives the integrally-closed-in
+hypothesis from the chart's normality and the non-zero-divisor denominators. -/
+theorem exists_specChartLift_localization
+    {A L R F : Type u} [CommRing A] [CommRing L] [Algebra A L]
+    [CommRing R] [Algebra A R] [IsIntegrallyClosed R]
+    [CommRing F] [Algebra R F] [Algebra A F] [IsScalarTower A R F]
+    (M : Submonoid R) [IsLocalization M F] (hM : M ≤ R⁰)
+    (φ : ringNormalizationIn A L →ₐ[A] F) :
+    ∃ w : Spec (CommRingCat.of R) ⟶ specNormalizationIn A L,
+      w ≫ normalizationMorphism A L = Spec.map (CommRingCat.ofHom (algebraMap A R)) ∧
+      Spec.map (CommRingCat.ofHom (algebraMap R F)) ≫ w =
+        Spec.map (CommRingCat.ofHom φ.toRingHom) := by
+  letI : IsIntegrallyClosedIn R F :=
+    IntegralFactorization.integrallyClosedIn_localization R F M hM
+  refine ⟨specChartLift φ, specChartLift_over φ, ?_⟩
+  rw [specChartLift, ← Spec.map_comp]
+  congr 1
+  ext b
+  exact IntegralFactorization.algebraMap_inLift_apply φ b
 
 end NormalizationChartLifting
 end VasiuICM

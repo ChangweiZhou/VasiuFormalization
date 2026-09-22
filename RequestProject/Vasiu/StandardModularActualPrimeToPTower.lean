@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.StandardModularActualPrimeToPCarrier
 import RequestProject.Conditional.CofinalLevelLimit
+import RequestProject.Vasiu.StandardModularPrincipalCongruenceBasis
 
 /-!
 # K-CERT rescue round: faithful flatness as a theorem, and the principal-level route to the limit
@@ -31,12 +32,10 @@ its ten clauses are exactly the previous twelve minus these two.
 The module also supplies the **principal-level route** to the projective-limit
 clause:
 
-* `PrincipalLevelsCofinal` — the isolated cofinality statement of Part D: every
-  compact open level of `G^ad(𝔸_f^p)` contains a principal level `K(N)^p`.  It
-  is the one purely group-theoretic input of that route, and it is stated (not
-  assumed globally) so that everything below is conditional on it in the visible
-  hypothesis, never in an axiom;
-* `isLimitOfLevels_of_principal` — given cofinality, the projective-limit clause
+* `principalLevelsCofinal` proves that every compact open level of
+  `G^ad(𝔸_f^p)` contains a principal level `K(N)^p`, using the proved
+  neighborhood basis of the actual principal congruence subgroups;
+* `isLimitOfLevels_of_principal` — the projective-limit clause
   over the **principal** levels `K(N)^p` implies the clause over *all* compact
   open levels, which is the shape the carrier needs.  So a construction of the
   tower only has to produce the limit property along the principal congruence
@@ -66,12 +65,18 @@ variable {p : ℕ} {hp : p.Prime}
 levels `K(N)^p` are cofinal among the compact open subgroups of `G^ad(𝔸_f^p)`,
 i.e. they form a fundamental system of neighbourhoods of the identity.
 
-This is the one group-theoretic input of the principal-level route to
-[Va3, 3.2.3 2)].  It is *stated* here, and every result which needs it takes it
-as an explicit hypothesis; nothing in the repository assumes it. -/
+This property is proved below as `principalLevelsCofinal`; it is no longer a
+caller input to the principal-level limit theorem. -/
 def PrincipalLevelsCofinal (p : ℕ) (hp : p.Prime) : Prop :=
   ∀ H : CompactOpenSubgroup (primeToPGroup p hp), ∃ c : ModularPrincipalLevelIndex p,
     (modularPrimeToPPrincipalLevel p hp c).toSubgroup ≤ H.toSubgroup
+
+/-- Every compact open subgroup contains an actual principal congruence level. -/
+theorem principalLevelsCofinal (p : ℕ) (hp : p.Prime) :
+    PrincipalLevelsCofinal p hp := by
+  intro H
+  exact StandardModularPrincipalCongruenceBasis.principalLevelsNhdsBasis p hp
+    (H.toSubgroup : Set (primeToPGroup p hp)) (H.isOpen'.mem_nhds H.toSubgroup.one_mem)
 
 /-- Cofinality of the principal levels, in the form consumed by the general
 cofinal-limit theorem. -/
@@ -81,14 +86,14 @@ theorem isCofinalLevelIndex_of_principalLevelsCofinal (h : PrincipalLevelsCofina
 /-- **Part D + Part F: the projective-limit clause needs only the principal
 levels.**
 
-If the principal levels `K(N)^p` are cofinal, then a level system which is the
+Since the principal levels `K(N)^p` are cofinal, a level system which is the
 projective limit of its principal members is the projective limit of *all* its
 compact-open members — which is exactly the `isLimitOfLevels` clause of
 [Va3, 3.2.3 2)] required by `ModularPrimeToPICM`.
 
 So the construction of the modular tower only has to exhibit the limit along the
 principal congruence tower, as the source does. -/
-theorem isLimitOfLevels_of_principal (hcof : PrincipalLevelsCofinal p hp)
+theorem isLimitOfLevels_of_principal
     {M : Scheme.{0}} {f : M ⟶ ICMGeometry.baseScheme (basePrime p hp).localRing}
     {ρ : HeckeAction (primeToPGroup p hp) f} (D : FiniteLevelSystem ρ)
     (hlim : ∀ ⦃Z : Scheme.{0}⦄ (g : ∀ c : ModularPrincipalLevelIndex p,
@@ -102,7 +107,8 @@ theorem isLimitOfLevels_of_principal (hcof : PrincipalLevelsCofinal p hp)
       (∀ ⦃H₁ H₂ : CompactOpenSubgroup (primeToPGroup p hp)⦄
           (h : H₁.toSubgroup ≤ H₂.toSubgroup), g H₁ ≫ D.transition h = g H₂) →
       ∃! v : Z ⟶ M, ∀ H, v ≫ (D H).proj = g H :=
-  D.isLimitOfLevels_of_cofinal (modularPrimeToPPrincipalLevel p hp) hcof hlim
+  D.isLimitOfLevels_of_cofinal (modularPrimeToPPrincipalLevel p hp)
+    (principalLevelsCofinal p hp) hlim
 
 /-! ## 2. Part G — faithful flatness of the full object is a theorem -/
 

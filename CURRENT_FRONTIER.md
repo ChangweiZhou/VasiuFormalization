@@ -1,5 +1,36 @@
 # Current Frontier
 
+## Controlling Checkpoint: 2026-09-21
+
+**K-CERT and M1 remain open.** The current source takes an actual modular
+full-model source package; it does not yet construct that package. Historical
+claims below about a constructed carrier or closed endpoint refer to
+conditional constructors, not existence of the required inputs.
+
+Newly proved: actual principal congruence levels form an identity-neighborhood
+basis for every prime. `isLimitOfLevels_of_principal` now uses the proved
+cofinality internally and no longer takes `hcof`. Also proved: uniqueness of
+normalization lifts for flat reduced tests over a domain; integrally closedness
+inside a localization at non-zero-divisors; an affine normalization lift with
+both its base equation and its prescribed generic restriction.
+
+Next: identify those affine lifts with the actual relative-normalization
+charts, prove compatibility on overlaps and glue. The precise outstanding
+statement is the `hex` premise of
+`GenericDominance.normalizationLiftsHealthyRegular_of_extends`. The hypothesis
+must come from normality/flatness of the actual tests, not a new source field.
+
+The actual independent modular tower, flatness/surjectivity of its affine
+limit, full generic identification and full-source endpoint are still open.
+`AffineLevelTowerRealization` is reconstruction from an existing quotient
+system, not the independent producer. The already-proved healthy-regular
+action extension is conditional on EP and does not establish continuity.
+
+Focused proofs and source checks pass; exact levels are recorded in
+`TASK_STATE.md`. No whole-project build or downstream milestone regression.
+
+## Historical Checkpoints
+
 **Roadmap:** K-CERT round, mathematical checkpoint 2026-09-20: **the live M1
 path no longer takes an opaque `ModularPrimeToPICM` argument.**  Full account:
 `K_CERT_ROUND_REPORT.md`; the field-by-field audit is

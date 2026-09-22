@@ -37,6 +37,9 @@ an affine chart — and the uniqueness clause is what makes the affine lifts glu
 * `IntegralFactorization.lift_unique` — uniqueness.
 * `IntegralFactorization.existsUnique_lift` — the two combined, in the `∃!`
   shape consumed by the scheme-level gluing argument.
+* `IntegralFactorization.integrallyClosedIn_localization` — the hypothesis of
+  `inLift` follows for a localization at non-zero-divisors of an integrally
+  closed ring; the localization need not be its full fraction ring.
 -/
 
 -- `IsDomain A` is carried by the section for `IsIntegrallyClosed`/`IsFractionRing`;
@@ -300,6 +303,32 @@ theorem existsUnique_inLift (φ : B →ₐ[A] F) :
   ⟨inLift (R := R) φ, toAlgHom_comp_inLift φ, fun ψ hψ => inLift_unique φ ψ hψ⟩
 
 end RelativeIn
+
+section Localization
+
+open scoped nonZeroDivisors
+
+/-- An integrally closed ring is integrally closed in any localization at
+non-zero-divisors. The localization embeds into the total fraction ring, so
+integrality there descends back to the original ring. No domain hypothesis is
+needed, and the localization is not identified with the fraction ring. -/
+theorem integrallyClosedIn_localization
+    (R F : Type*) [CommRing R] [CommRing F] [Algebra R F]
+    [IsIntegrallyClosed R] (M : Submonoid R) [IsLocalization M F]
+    (hM : M ≤ R⁰) : IsIntegrallyClosedIn R F := by
+  let hunit : ∀ x : M, IsUnit (algebraMap R (FractionRing R) x) :=
+    fun x => IsLocalization.map_units (FractionRing R) ⟨x.1, hM x.2⟩
+  let j : F →ₐ[R] FractionRing R :=
+    IsLocalization.liftAlgHom (f := Algebra.ofId R (FractionRing R)) hunit
+  have hj : Function.Injective j := by
+    change Function.Injective (IsLocalization.lift hunit : F → FractionRing R)
+    rw [IsLocalization.lift_injective_iff]
+    intro x y
+    exact (IsLocalization.injective F hM).eq_iff.trans
+      (IsFractionRing.injective R (FractionRing R)).eq_iff.symm
+  exact j.isIntegrallyClosedIn hj inferInstance
+
+end Localization
 
 end IntegralFactorization
 end VasiuICM

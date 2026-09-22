@@ -25,8 +25,9 @@ assume separately:
 
 Together with separatedness of the integral model these give the *uniqueness* half of
 [Va3, 3.2.3 3)] for free.  So the extension property of an integral canonical model is
-equivalent to a pure **existence** statement, and every interface in this development
-that assumes an `∃!` may instead assume an `∃`.
+equivalent to a pure **existence** statement under these hypotheses. This does
+not remove uniqueness assumptions for arbitrary test classes or nonseparated
+targets.
 
 ## Contents
 
@@ -168,8 +169,8 @@ def HasExtensionPropertyExistence (T : HealthyRegularTestClass O) {M : Scheme.{u
 /-- **Existence implies the extension property.**
 
 For a separated integral model over a domain `O` and Vasiu's own test class (regular and
-flat), the uniqueness clause of [Va3, 3.2.3 3)] is automatic.  So no interface in this
-development has to *assume* an `∃!`: assuming the `∃` is equivalent. -/
+flat), the uniqueness clause of [Va3, 3.2.3 3)] is automatic. For these
+hypotheses, assuming the `∃` is equivalent to assuming `∃!`. -/
 theorem hasExtensionProperty_of_exists [IsDomain O] {T : HealthyRegularTestClass O}
     (hT : IsFlatReducedTestClass T) {M : Scheme.{u}} (f : M ⟶ baseScheme O) [IsSeparated f]
     (hex : HasExtensionPropertyExistence T f) : HasExtensionProperty T f := by
@@ -188,6 +189,29 @@ theorem hasExtensionProperty_iff_exists [IsDomain O] {T : HealthyRegularTestClas
     HasExtensionProperty T f ↔ HasExtensionPropertyExistence T f :=
   ⟨fun h _ fY hY u hu => h.exists_extension fY hY u hu,
    hasExtensionProperty_of_exists hT f⟩
+
+/-- For the relative normalization, integrality of `nu` supplies separatedness.
+Flat reduced test schemes therefore need only an existence proof for lifting.
+No separatedness assumption on the ambient model is needed. -/
+theorem normalizationLiftsHealthyRegular_of_extends [IsDomain O]
+    {T : HealthyRegularTestClass O} (hT : IsFlatReducedTestClass T)
+    (D : SchemeNormalization.SchemeNormalizationData (baseScheme O))
+    (hex : ∀ ⦃Y : Scheme.{u}⦄ (fY : Y ⟶ baseScheme O), T.IsHealthyRegular fY →
+      ∀ (v : Y ⟶ D.model) (hv : v ≫ D.modelToBase = fY)
+        (u : genericFibre fY ⟶ genericFibre D.structureMorphism),
+        u ≫ genericFibreMap D.nu rfl = genericFibreMap v hv →
+        ∃ w : {w : Y ⟶ D.normalization // w ≫ D.structureMorphism = fY},
+          w.1 ≫ D.nu = v ∧ genericFibreMap w.1 w.2 = u) :
+    NormalizationFirstEP.NormalizationLiftsHealthyRegular T D := by
+  intro Y fY hY v hv u hu
+  obtain ⟨w, hw⟩ := hex fY hY v hv u hu
+  haveI := hT.reduced fY hY
+  haveI := hT.flat fY hY
+  refine ⟨w, hw, ?_⟩
+  intro z hz
+  apply Subtype.ext
+  exact hom_ext_of_genericFibreMap_eq z.2 w.2 (hz.1.trans hw.1.symm)
+    (hz.2.trans hw.2.symm)
 
 end GenericDominance
 end VasiuICM

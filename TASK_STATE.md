@@ -1,5 +1,114 @@
 # Persistent Task State
 
+## Controlling Checkpoint: 2026-09-21
+
+Independent source/signature rescan of baseline `92ce58c`, followed by focused
+mathematical repairs. This section supersedes conflicting status claims in
+the historical entries below. **K-CERT, M1 and Target M remain open.**
+
+### Mathematical Progress
+
+* `StandardModularPrincipalCongruenceBasis.principalLevel_intersection_eq_one`
+  proves that the actual adjoint principal levels have trivial intersection,
+  using the faithful GL3 embedding and the additive adelic congruence ideals.
+* `principalLevelsNhdsBasis` proves the identity-neighborhood basis for every
+  prime, including 2 and 3, by compactness and common refinements. The actual
+  `StandardModularActualPrimeToPTower.isLimitOfLevels_of_principal` now consumes
+  this proof internally: its `hcof` caller parameter is deleted. Its quotient
+  system and principal-limit hypothesis remain. This is not a new M1 producer.
+* `GenericDominance.normalizationLiftsHealthyRegular_of_extends` now exists:
+  flat reduced tests over a domain have unique normalization lifts whenever
+  lifts exist. Integrality of `D.nu` supplies separatedness; no separatedness
+  of the ambient model is assumed. Existence is still the `hex` premise.
+* `IntegralFactorization.integrallyClosedIn_localization` derives
+  `IsIntegrallyClosedIn R F` from `IsIntegrallyClosed R`, `IsLocalization M F`
+  and `M <= nonZeroDivisors R`. It needs no domain assumption and does not
+  identify `F` with `FractionRing R`.
+* `NormalizationChartLifting.exists_specChartLift_localization` constructs the
+  affine scheme lift, proves it lies over the base, and proves that restriction
+  to `Spec F` recovers the prescribed generic map. This discharges the local
+  integrally-closed-in premise under the stated localization hypotheses, not
+  the global healthy-regular lifting clause.
+
+### Rescan Corrections
+
+The bundled action extension already exists as
+`ICMGeometry.extendGenericActionOfHealthyRegular` with its generic compatibility
+theorem. No duplicate `liftAction` API was added. The independent
+`FiniteEtaleTower` and `PrincipalLevelTower` types also already exist; their
+actual modular instances are the missing mathematics. `FiniteEtaleTower` alone
+does not contain `IsFinite` fields, so its name is not a finiteness certificate.
+
+Corrected comments in `GenericActionExtension`, `AffineLevelTowerRealization`
+and `FullPrimeToPSourceConclusion`. The reconstruction theorem starts from an
+existing full model/action/quotient system and still assumes `hsurj` and
+`hflat`. The full-source structure has no limit-realization clause and proves
+no Deligne continuity theorem. Its import into `TargetMSpine` does not change
+the finite-level endpoint into the full source theorem.
+
+### Exact Remaining Frontier
+
+`ActualModularPrimeToPTowerSource` still takes the full model, action, quotient
+system, smooth tower, pro-etale and limit clauses, levelwise extension,
+level-three identification and a moving witness. The source-based production
+endpoint additionally retains generic identifications, the finite member's EP
+and cover hypotheses. No inhabitant of these actual modular data was built in
+this cycle; no final Va3-source-field elimination is claimed.
+
+For the next normalization step the unproved target is the `hex` argument of
+`normalizationLiftsHealthyRegular_of_extends`: from `fY`, `v`, `hv`, `u` and
+`u >> genericFibreMap D.nu rfl = genericFibreMap v hv`, construct
+`w : Y -> D.normalization` with `w >> D.structureMorphism = fY`,
+`w >> D.nu = v` and `genericFibreMap w _ = u`, using the genuine normality and
+flatness of the healthy-regular test scheme. The new affine theorem supplies
+the local existence and generic agreement, but its charts have not been
+identified with the actual scheme-normalization charts or glued.
+
+### Failed Approaches Worth Retaining
+
+* In the adjoint point calculation, unrestricted `ext i j` descends into the
+  adele coordinates; use `Matrix.ext` explicitly.
+* A `T2Space` instance on the represented point group was not available in the
+  compactness probe. Closedness follows directly because the principal levels
+  are open subgroups; no new topology instance is needed.
+* To handle every prime, refine an arbitrary admissible integer `N` to
+  `N * (p + 1)` before applying the level intersection argument.
+* `normalizationDesc` points from a normalization into an integral
+  factorization. It does not directly construct the required test-scheme lift.
+* Do not retry a new tower/action abstraction or treat the generic localization
+  as the whole fraction ring. Existing objects and the new localization lemma
+  provide the relevant starting point.
+
+### Verification
+
+* PROBE PASSES: principal basis; removal of the cofinality parameter;
+  normalization uniqueness; localization normality and affine generic agreement.
+* PRODUCTION SOURCE CHECK PASSES: `StandardModularActualPrimeToPTower`,
+  `StandardModularPrincipalLevelBasis`, `GenericDominanceUniqueness`,
+  `NormalizationChartLifting`.
+* MODULE BUILD / .olean REFRESH PASSES: the new
+  `StandardModularPrincipalCongruenceBasis` and the changed
+  `Foundations.IntegralFactorization`. The original
+  `GenericDominanceUniqueness` .olean was built to support its probe; the final
+  edited version received a source check, not another build.
+* DOWNSTREAM REGRESSION: not run. No whole-project build, global audit, runner
+  restart or completion marker. The large upstream modules were not edited.
+
+### Exact Next Mathematical Action
+
+Transport `exists_specChartLift_localization` through
+`SchemeNormalization.affineNormalizationIso` on an affine refinement of
+`v : Y -> D.model`. Derive the localization and non-zero-divisor hypotheses
+from flatness over the arithmetic domain and the actual chart comparison;
+derive integrally closed sections from normality (the copied FLT
+`IsIntegral.isIntegrallyClosed_sections_of_forall_isIntegrallyClosed_stalk`
+is available for integral charts). Prove overlap agreement by generic density,
+then glue and supply `hex`. Do not assume the whole test scheme is integral.
+The independent-level construction and flat/surjective affine-limit theorem
+remain separate open steps; principal cofinality is no longer their obstacle.
+
+## Historical Checkpoints
+
 Current controlling checkpoint: **2026-09-20 — the production ambient is an
 explicit pair `(𝓜 , 𝓜/H₀)`**; see `VA3_AMBIENT_PAIR_ROUND_REPORT.md` and the top
 section of `CURRENT_FRONTIER.md`.  New modules:

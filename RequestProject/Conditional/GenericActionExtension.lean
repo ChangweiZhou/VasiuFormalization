@@ -9,11 +9,11 @@ import RequestProject.Conditional.IntegralCanonicalModelGeometry
 > `𝓜_r` is uniquely determined by its generic fibre `𝓜_{r,ℚ}` and by the
 > universal property expressed by the property (iii)."
 
-Property (iii) is the extension property.  So the source does **not** build the
-prime-to-`p` action on the full object out of its finite-level quotients: it
-takes the action on the generic fibre and extends it, uniquely, through the
-extension property.  Uniqueness is what makes the extension a group action
-rather than an unrelated family of endomorphisms.
+Property (iii) is the extension property for regular formally smooth test
+schemes. When the model belongs to the test class, a given generic action
+can be extended through EP. Uniqueness makes the extensions compatible with
+composition. This argument does not rule out constructing actions using
+finite levels, and does not prove Deligne continuity by itself.
 
 That is what this module formalizes, for an arbitrary model with the extension
 property which is itself a member of the test class — the hypothesis under
@@ -23,14 +23,15 @@ which the source applies (iii) to `𝓜_r`, which is regular and formally smooth
 
 * `liftEndo` — the unique extension of a generic endomorphism over the base.
 * `liftEndo_id`, `liftEndo_comp` — functoriality, by uniqueness.
-* `liftMonoidHom` — hence a monoid map from generic endomorphisms to
-  endomorphisms of the model.
-* `liftAction` — an action of `Γ` on the generic fibre by `K`-automorphisms
-  extends to an action on the model over the base, i.e. a `HeckeAction`-shaped
-  monoid map into `AutOver f`.
-* `genericFibreMap_liftAction` — the extension really induces the given action
-  on the generic fibre, which is the equivariance of the generic identification
-  in [Va3, 3.2.3 1)].
+* `exists_unique_lift_of_generic_aut` — individual generic automorphisms
+  extend uniquely to automorphisms of the model.
+
+The bundled group action and its generic compatibility already exist as
+`extendGenericActionOfHealthyRegular` and
+`extendGenericActionOfHealthyRegular_generic` in
+`HealthyRegularGenericActionExtension.lean`. This smaller module proves the
+endomorphism laws without importing the transfer layer; it does not duplicate
+that action construction under new names.
 -/
 
 noncomputable section
@@ -106,9 +107,9 @@ theorem liftEndo_comp_liftEndo (u u' : GenericEndo f)
 
 An automorphism of the generic fibre over `Spec K`, given with its inverse,
 extends to an automorphism of the model over `Spec O` inducing it.  This is the
-source's construction of the prime-to-`p` action on the full object: not built
-from the finite levels, but extended from the generic fibre through property
-(iii) and pinned down by its uniqueness. -/
+endomorphism-level extension argument through property (iii), pinned down by
+its uniqueness. Bundling it into an action is done in
+`HealthyRegularGenericActionExtension.lean`. -/
 theorem exists_unique_lift_of_generic_aut
     (hEP : HasExtensionProperty T f) (hM : T.IsHealthyRegular f) (u u' : GenericEndo f)
     (h : u.1 ≫ u'.1 = 𝟙 (genericFibre f)) (h' : u'.1 ≫ u.1 = 𝟙 (genericFibre f)) :

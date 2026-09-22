@@ -1,5 +1,35 @@
 # Vasiu-Moonen Formalization Roadmap
 
+## Controlling Checkpoint: 2026-09-21
+
+Independent rescan of `92ce58c` confirms that **K-CERT, M1 and Target M remain
+open**. Conditional source-package constructors are not existence proofs.
+This checkpoint and `Immediate Mathematical Action` below supersede older
+frontier claims while preserving their history.
+
+Closed supporting edge: the actual adjoint principal congruence subgroups form
+an identity-neighborhood basis for every prime. The principal-to-all-level
+limit theorem now proves cofinality internally; `hcof` is no longer a parameter.
+Normalization lifting now has a proved uniqueness reduction and an affine
+existence theorem with the prescribed generic restriction. The latter derives
+integrally-closedness in the generic localization without identifying it with
+the whole fraction ring or assuming the chart ring is a domain.
+
+Still open: global normalization lifting; the independent actual modular
+levels and their finite-etale tower; flatness and surjectivity of the affine
+limit; the full generic identification; and the actual full-source producer
+and endpoint. `AffineLevelTowerRealization` reconstructs a limit from a
+pre-existing model/action/quotient system and retains `hflat` and `hsurj`.
+`FullPrimeToPSourceConclusion` neither proves continuity nor carries a limit
+realization. These are not completed gates.
+
+Do not add another tower or action abstraction: `FiniteEtaleTower`,
+`PrincipalLevelTower` and `extendGenericActionOfHealthyRegular` already exist.
+Construct their actual source inputs. See `TASK_STATE.md` for theorem names,
+verification levels and the exact remaining lift statement.
+
+## Historical Checkpoint: Revision 5.13
+
 **Revision 5.13, checkpoint updated 2026-09-09.** The selective Aristotle
 integration preserves the canonical-model contract repairs and excludes the
 archive's level-blind fixed-boundary construction. M1 and Target M remain open.
@@ -827,6 +857,35 @@ proof.
   reusable candidates for upstreaming, independently of Target M.
 
 ## Immediate Mathematical Action
+
+The 2026-09-21 repair closes principal-level cofinality, not the modular
+producer. Do not repeat the cofinality reduction or create another level-only
+tower type.
+
+Next prove the existence premise `hex` of
+`GenericDominance.normalizationLiftsHealthyRegular_of_extends` from actual
+normal, flat healthy-regular test schemes. For `v : Y -> D.model` and its
+compatible generic lift `u`, construct `w : Y -> D.normalization` over the
+arithmetic base such that `w >> D.nu = v` and `genericFibreMap w _ = u`.
+
+1. Refine the inverse images of affine ambient opens by affine test charts.
+   Derive their integrally closed sections and identify their generic rings
+   as localizations at non-zero-divisors. Do not assume the whole test scheme
+   is integral or replace its generic ring by a fraction field.
+2. Apply the proved `exists_specChartLift_localization` and transport through
+   the actual `SchemeNormalization.affineNormalizationIso` comparison.
+3. Prove agreement on overlaps using generic density and separatedness of
+   the normalization morphism; glue the maps and prove both required
+   equations. Then the proved uniqueness theorem supplies the full lifting
+   clause. A new caller hypothesis asserting local lifts does not close it.
+
+Subsequent independent obligations are the actual modular level producer and
+faithfully flat affine-limit theorem, followed by generic identification, EP,
+action/continuity and a full-source endpoint. Reuse the existing independent
+tower and healthy-regular action APIs. Do not treat the reconstruction theorem
+or the uninhabited full-source structure as supplying these objects.
+
+## Historical Mathematical Action: 2026-09-09
 
 The 2026-09-09 Aristotle integration adds componentwise geometric
 connectedness over Va3's actual K0, the integral level-three model with
