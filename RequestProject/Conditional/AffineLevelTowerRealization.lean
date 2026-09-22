@@ -204,6 +204,47 @@ theorem modelToBase_faithfullyFlat (hbase : Surjective (D H₀).structMor) :
 
 end FaithfullyFlat
 
+/-! ## Discharging the pro-étale clause from finite-level moduli data
+
+The production carriers of the modular chain carry
+`IsVasiuProEtaleCover (levels H₀).proj` as a **field**: the caller asserts, as a
+bare existence, that the model is a pro-étale cover of its base-level quotient.
+
+Once the levels below `H₀` are affine that assertion is no longer needed.  The
+tower, its realization and the limit cone are all constructed above, so the only
+things a caller can still be asked for are
+
+* surjectivity and flatness of the limit structure morphism, which
+  `ProEtale.affineRealization` isolates because pinned Mathlib has no cofiltered
+  limits of schemes, and
+* an identification of the model with the constructed limit under which the
+  projection is the limit structure morphism.
+
+Neither is an assertion about pro-étaleness.  `isVasiuProEtaleCover_proj_of_affine`
+turns them into the clause. -/
+
+/-- **The pro-étale clause of [Va3, 3.2.3 2)], derived from finite-level moduli
+data instead of assumed.**
+
+If the quotients below `H₀` are affine and the model is identified with the
+constructed limit of the tower below `H₀`, compatibly with the projection, then
+the projection *is* a pro-étale cover — no caller assertion of that fact is
+required. -/
+theorem isVasiuProEtaleCover_proj_of_affine
+    (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
+    (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q)
+    (hsurj : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
+      IsLimit c → Surjective c.pt.hom)
+    (hflat : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
+      IsLimit c → Flat c.pt.hom)
+    (e : M ≅ (realizationBelow D hD haff hsurj hflat).carrier)
+    (he : e.hom ≫ (realizationBelow D hD haff hsurj hflat).structureMorphism =
+      (D H₀).proj) :
+    ProEtale.IsVasiuProEtaleCover (D H₀).proj := by
+  rw [← he]
+  exact ProEtale.isVasiuProEtaleCover_of_iso e
+    (isVasiuProEtaleCover_structureMorphism D hD (realizationBelow D hD haff hsurj hflat))
+
 end AffineLevelTowerRealization
 end VasiuICM
 
@@ -211,3 +252,4 @@ end VasiuICM
 #print axioms VasiuICM.AffineLevelTowerRealization.isVasiuProEtaleCover_structureMorphism
 #print axioms VasiuICM.AffineLevelTowerRealization.isSmoothIntegralModelBelow_affine
 #print axioms VasiuICM.AffineLevelTowerRealization.modelToBase_faithfullyFlat
+#print axioms VasiuICM.AffineLevelTowerRealization.isVasiuProEtaleCover_proj_of_affine
