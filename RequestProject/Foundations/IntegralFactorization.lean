@@ -211,9 +211,100 @@ theorem existsUnique_relLift (φ : B →ₐ[A] F) :
 
 end Relative
 
+/-! ## The form the geometry actually needs: integrally closed *in* a given ring
+
+On a chart of the normalization situation the test scheme `Spec R` is flat over
+the arithmetic base `Spec O`, so its **generic fibre is `Spec (R ⊗_O K)`**, not
+`Spec (Frac R)`.  For `O` a discrete valuation ring with uniformizer `π` this is
+`Spec (R[1/π])`, and normality of the test scheme says that `R` is integrally
+closed **in** `R[1/π]` — which is `IsIntegrallyClosedIn R F`, not
+`IsIntegrallyClosed R`.
+
+So the section above, stated with `IsFractionRing R F`, is not yet in the shape
+the geometry consumes.  This section removes that mismatch: `F` is an arbitrary
+`R`-algebra in which `R` is integrally closed, and both the domain hypothesis
+and the fraction-field hypothesis disappear.  The previous section is the case
+`F = Frac R`.
+
+Injectivity of `R → F`, which the uniqueness half needs, is part of
+`IsIntegrallyClosedIn` rather than an extra assumption. -/
+
+section RelativeIn
+
+variable {A : Type u} [CommRing A]
+variable {R : Type u} [CommRing R] [Algebra A R]
+variable {F : Type u} [CommRing F] [Algebra R F] [IsIntegrallyClosedIn R F]
+variable [Algebra A F] [IsScalarTower A R F]
+variable {B : Type v} [CommRing B] [Algebra A B] [Algebra.IsIntegral A B]
+
+/-- `R → F` is injective, as part of being integrally closed in `F`. -/
+theorem algebraMap_injective_in (R F : Type u) [CommRing R] [CommRing F] [Algebra R F]
+    [IsIntegrallyClosedIn R F] : Function.Injective (algebraMap R F) :=
+  IsIntegralClosure.algebraMap_injective R R F
+
+/-- Every value of an `A`-algebra map `B →ₐ[A] F` lies in `R`. -/
+theorem exists_algebraMap_eq_in (φ : B →ₐ[A] F) (b : B) :
+    ∃ r : R, algebraMap R F r = φ b :=
+  IsIntegrallyClosedIn.isIntegral_iff.mp
+    (IsIntegral.tower_top
+      (IsIntegral.map φ (Algebra.IsIntegral.isIntegral (R := A) b)))
+
+/-- The chosen preimage in `R`. -/
+def inLiftFun (φ : B →ₐ[A] F) (b : B) : R :=
+  Classical.choose (exists_algebraMap_eq_in (R := R) φ b)
+
+@[simp]
+theorem algebraMap_inLiftFun (φ : B →ₐ[A] F) (b : B) :
+    algebraMap R F (inLiftFun (R := R) φ b) = φ b :=
+  Classical.choose_spec (exists_algebraMap_eq_in (R := R) φ b)
+
+theorem inLiftFun_criterion (φ : B →ₐ[A] F) {r : R} {b : B}
+    (h : algebraMap R F r = φ b) : inLiftFun (R := R) φ b = r :=
+  algebraMap_injective_in R F (by rw [algebraMap_inLiftFun, h])
+
+/-- **The chart lifting map, in the form the geometry needs.** -/
+def inLift (φ : B →ₐ[A] F) : B →ₐ[A] R where
+  toFun := inLiftFun (R := R) φ
+  map_one' := inLiftFun_criterion φ (by simp)
+  map_mul' x y := algebraMap_injective_in R F (by simp)
+  map_zero' := inLiftFun_criterion φ (by simp)
+  map_add' x y := algebraMap_injective_in R F (by simp)
+  commutes' a := inLiftFun_criterion φ (by
+    rw [← IsScalarTower.algebraMap_apply A R F, AlgHom.commutes])
+
+@[simp]
+theorem algebraMap_inLift_apply (φ : B →ₐ[A] F) (b : B) :
+    algebraMap R F (inLift (R := R) φ b) = φ b :=
+  algebraMap_inLiftFun (R := R) φ b
+
+theorem toAlgHom_comp_inLift (φ : B →ₐ[A] F) :
+    (IsScalarTower.toAlgHom A R F).comp (inLift (R := R) φ) = φ := by
+  ext b
+  simp
+
+theorem inLift_unique (φ : B →ₐ[A] F) (ψ : B →ₐ[A] R)
+    (hψ : (IsScalarTower.toAlgHom A R F).comp ψ = φ) : ψ = inLift (R := R) φ := by
+  ext b
+  refine algebraMap_injective_in R F ?_
+  have h : algebraMap R F (ψ b) = φ b := congrArg (fun g : B →ₐ[A] F => g b) hψ
+  rw [h, algebraMap_inLift_apply]
+
+/-- **The chart normalization-lifting lemma, in the shape the normalization
+situation consumes.**
+
+`R` is the coordinate ring of a normal affine test scheme, `F` the coordinate
+ring of its generic fibre, `B` the normalization ring.  No domain hypothesis and
+no fraction field: only that `R` is integrally closed in `F`. -/
+theorem existsUnique_inLift (φ : B →ₐ[A] F) :
+    ∃! ψ : B →ₐ[A] R, (IsScalarTower.toAlgHom A R F).comp ψ = φ :=
+  ⟨inLift (R := R) φ, toAlgHom_comp_inLift φ, fun ψ hψ => inLift_unique φ ψ hψ⟩
+
+end RelativeIn
+
 end IntegralFactorization
 end VasiuICM
 
 #print axioms VasiuICM.IntegralFactorization.lift
 #print axioms VasiuICM.IntegralFactorization.existsUnique_lift
 #print axioms VasiuICM.IntegralFactorization.existsUnique_relLift
+#print axioms VasiuICM.IntegralFactorization.existsUnique_inLift
