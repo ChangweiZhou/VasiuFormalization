@@ -1,5 +1,6 @@
 import RequestProject.Foundations.IntegralFactorization
 import RequestProject.Concrete.AffineNormalization
+import Mathlib.AlgebraicGeometry.GammaSpecAdjunction
 
 /-!
 # Chartwise lifting through the normalization
@@ -83,8 +84,67 @@ theorem existsUnique_normalizationLift (φ : ringNormalizationIn A L →ₐ[A] F
       (IsScalarTower.toAlgHom A R F).comp ψ = φ :=
   IntegralFactorization.existsUnique_relLift φ
 
+/-! ## The chart lift as a morphism of schemes
+
+`existsUnique_inLift` is an algebra statement.  To feed it to a gluing argument
+(`AlgebraicGeometry.Scheme.OpenCover.glueMorphisms`) it has to be a morphism of
+schemes over the base, with the corresponding uniqueness.
+
+On an affine chart that is exactly `Spec` of the algebra lift.  Uniqueness
+transfers because `Scheme.Spec` is fully faithful, so two morphisms of affine
+schemes agreeing as ring maps are equal.
+
+This is the chart-level input to the gluing argument, not the gluing argument
+itself: covering a general normal test scheme by affines and gluing these lifts
+is still to be done, and until then `NormalizationLiftsHealthyRegular` remains
+an input of `NormalizationFirstEP.hasExtensionProperty_normalization`. -/
+
+section SchemeLevel
+
+open AlgebraicGeometry CategoryTheory
+
+variable {A : Type u} [CommRing A]
+variable {L : Type u} [CommRing L] [Algebra A L]
+variable {R : Type u} [CommRing R] [Algebra A R]
+variable {F : Type u} [CommRing F] [Algebra R F] [IsIntegrallyClosedIn R F]
+variable [Algebra A F] [IsScalarTower A R F]
+
+/-- **The chart lift, as a morphism of affine schemes.**
+
+`Spec` of the algebra lift: a morphism from the affine test chart to the affine
+normalization. -/
+noncomputable def specChartLift (φ : ringNormalizationIn A L →ₐ[A] F) :
+    Spec (CommRingCat.of R) ⟶ specNormalizationIn A L :=
+  Spec.map (CommRingCat.ofHom
+    (IntegralFactorization.inLift (R := R) φ).toRingHom)
+
+/-- The chart lift lies over the base: it is a morphism of `Spec A`-schemes. -/
+theorem specChartLift_over (φ : ringNormalizationIn A L →ₐ[A] F) :
+    specChartLift (R := R) φ ≫ normalizationMorphism A L =
+      Spec.map (CommRingCat.ofHom (algebraMap A R)) := by
+  rw [specChartLift, normalizationMorphism, ← Spec.map_comp]
+  congr 1
+  ext a
+  exact (IntegralFactorization.inLift (R := R) φ).commutes a
+
+/-- **Uniqueness of the chart lift at the level of schemes.**
+
+Two morphisms of affine schemes whose ring maps induce the same map into `F`
+are equal, because `Scheme.Spec` is fully faithful and `R → F` is injective. -/
+theorem specChartLift_unique (φ : ringNormalizationIn A L →ₐ[A] F)
+    (ψ : ringNormalizationIn A L →ₐ[A] R)
+    (hψ : (IsScalarTower.toAlgHom A R F).comp ψ = φ) :
+    Spec.map (CommRingCat.ofHom ψ.toRingHom) = specChartLift (R := R) φ := by
+  rw [specChartLift]
+  congr 2
+  exact congrArg AlgHom.toRingHom (IntegralFactorization.inLift_unique φ ψ hψ)
+
+end SchemeLevel
+
 end NormalizationChartLifting
 end VasiuICM
 
 #print axioms VasiuICM.NormalizationChartLifting.normalizationLift
 #print axioms VasiuICM.NormalizationChartLifting.existsUnique_normalizationLift
+#print axioms VasiuICM.NormalizationChartLifting.specChartLift
+#print axioms VasiuICM.NormalizationChartLifting.specChartLift_unique
