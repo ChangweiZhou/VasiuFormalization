@@ -26,12 +26,13 @@ suppressed authored-discarded finding:
 <reason>
 ```
 
-for every attached reason (see `Moonenv.suppressionSuffix`), so the generated
-report `AUDIT/gate_report.md` carries the justification next to the finding, and
-`RequestProject/Audit/GateTests.lean` contains a regression fixture pinning both
-halves of the behaviour: an unsuppressed authored discarded binder is a
-warning/error without a reason, a justified one is informational *with* its
-reason.
+for every attached reason (see `Moonenv.suppressionSuffix`), so a gate run
+carries the justification next to the finding.  (The generated
+`AUDIT/gate_report.md` and the former regression fixture in
+`RequestProject/Audit/GateTests.lean` pinning both halves of the behaviour — an
+unsuppressed authored discarded binder is a warning/error without a reason, a
+justified one is informational *with* its reason — were retired with the audit
+subsystem.)
 
 Nothing here changes any proof.  In particular no mathematical proof was edited
 in order to satisfy the gate: two of the three findings are elaborator false

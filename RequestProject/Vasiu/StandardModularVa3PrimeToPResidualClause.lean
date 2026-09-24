@@ -36,7 +36,10 @@ exposes only those:
 * the **generic identification** `e`, `he` of [Va3, 3.2.3 1)] — the generic
   fibre of `𝓜/H^p_fine` is the exact adjoint generic Shimura object of the
   production index, as a `K`-scheme;
-* the **extension property** `hep` of [Va3, 3.2.3 3)] for that finite level.
+* the **extension property** `hep` of that finite level at the smooth test class
+  ([Va3, 3.2.3 3)] read at a finite level and restricted to smooth test schemes;
+  the source puts the extension property on the full object only, so this is not
+  a source clause — audit item 2a).
 
 `baseModel_isICM_of_genericIso_of_extensionProperty` reassembles the retained
 clause from those two, and `honestM1WitnessCorrectedResidual` /
@@ -103,7 +106,8 @@ clause `baseModel_isICM` of `ofPrimeToP` needs exactly
 * `e`, `he`: the generic identification of the finite level `𝓜/H^p_fine` with
   the exact adjoint generic object of the production index, over `Spec K` —
   the source's own clause [Va3, 3.2.3 1)]; and
-* `hep`: the extension property of that finite level — [Va3, 3.2.3 3)].
+* `hep`: the smooth-test-class extension property of that finite level —
+  [Va3, 3.2.3 3)] read at a finite level (not a source clause; audit item 2a).
 
 Smoothness and surjectivity are theorems of the carrier
 (`productionBaseModel_smooth`, `productionBaseModel_surjective`), and so is the

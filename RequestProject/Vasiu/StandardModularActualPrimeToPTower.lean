@@ -140,7 +140,9 @@ structure ActualModularPrimeToPTowerSource (p : ℕ) (hp : p.Prime) (five_le_p :
     (∀ ⦃H₁ H₂ : CompactOpenSubgroup (primeToPGroup p hp)⦄
         (h : H₁.toSubgroup ≤ H₂.toSubgroup), g H₁ ≫ levels.transition h = g H₂) →
     ∃! v : Z ⟶ model.carrier, ∀ H, v ≫ (levels H).proj = g H
-  /-- [Va3, 3.2.3 3)]: the level-wise extension clause. -/
+  /-- The level-wise extension clause at the **smooth test class**: the
+  smooth-test-class restriction of [Va3, 3.2.3 3)], which tests against the
+  larger healthy-regular class. -/
   levelwiseExtension : ∀ ⦃Y : Scheme.{0}⦄
       (fY : Y ⟶ ICMGeometry.baseScheme (basePrime p hp).localRing),
     (ICMGeometry.HealthyRegularTestClass.smoothTestClass
@@ -250,8 +252,9 @@ def toSource : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine where
 datum.** -/
 def carrier : ModularPrimeToPICM p hp := S.toSource.carrier
 
-/-- The full extension property of [Va3, 3.2.3 3)] for the reduced datum: still
-a theorem, derived from the projective-limit and level-wise clauses. -/
+/-- The full extension property for the reduced datum at the smooth test class
+(the smooth-test-class restriction of [Va3, 3.2.3 3)]): still a theorem, derived
+from the projective-limit and level-wise clauses. -/
 theorem model_extensionProperty :
     ICMGeometry.HasExtensionProperty
       (ICMGeometry.HealthyRegularTestClass.smoothTestClass (basePrime p hp).localRing)

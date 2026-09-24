@@ -133,10 +133,16 @@ of integral models is the Čerednik–Drinfeld item (i).
 **(v) Surjectivity of the transitions need not be ported at all.**
 The donor's forgetting theorems conclude `IsFinite π ∧ Etale π` and say nothing about
 surjectivity, which `IsSmoothLevelTower` also requires.
-`RequestProject/Conditional/FiniteEtaleSurjectivity.lean` proves surjectivity from
-finiteness, étaleness, connectedness of the coarser level and nonemptiness of the finer
-one, and `RequestProject/Conditional/LevelTowerSurjectivity.lean` builds the whole
-`IsSmoothLevelTower` bundle without a surjectivity hypothesis.
+*Corrected 2026-09-24 (audit item 10 of `HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`).*
+The original version of this paragraph derived surjectivity from connectedness of the
+levels, which is not a source fact: finite-level Shimura varieties are not geometrically
+connected in general.  `RequestProject/Conditional/LevelTowerSurjectivity.lean` now
+derives transition surjectivity from surjectivity of the quotient projections
+`𝓜 → 𝓜/H` (pro-étale covers by [Va3, 3.2.3 2)]), and
+`RequestProject/Concrete/FiniteEtaleTowerOfFinite.lean` (`ofSurjectiveCone`) does the
+same for `FiniteEtaleTower`.  The connected-base lemma in
+`RequestProject/Conditional/FiniteEtaleSurjectivity.lean` remains true but is not on the
+production path.
 
 ## 4. Recommended cut
 

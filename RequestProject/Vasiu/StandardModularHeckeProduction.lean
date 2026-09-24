@@ -65,8 +65,8 @@ variable {p : ℕ} {hp : p.Prime}
 
 /-! ## 1. The production guard: the old finite-level input is refuted -/
 
-/-- **Production guard, [Va3, 3.2.3 3)] at a single finite level is
-unsatisfiable.**
+/-- **Production guard, the (smooth-test-class) extension property of
+[Va3, 3.2.3 3)] at a single finite level is unsatisfiable.**
 
 `StandardModularLevelThreeNoExtensionProperty.not_va3LevelThreeExtensionProperty`
 shows the fine level-three modular curve has no extension property; hence the

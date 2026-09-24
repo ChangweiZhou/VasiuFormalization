@@ -118,7 +118,8 @@ The fields are, in order: the full model and its action ([Va3, 3.2.3 1)]); the
 compact-open quotient system with its universal property, its smooth finite-type
 tower below `K(3)^p`, its pro-étale clause and the projective-limit clause
 ([Va3, 3.2.3 2)]); faithful flatness ([Va3, 3.2.3 1)]); the level-wise extension
-clause ([Va3, 3.2.3 3)], Néron–Ogg–Šafarevič at full prime-to-`p` level); the
+clause at the smooth test class (the smooth-test-class consequence of
+[Va3, 3.2.3 3)], Néron–Ogg–Šafarevič at full prime-to-`p` level); the
 identification of `𝓜/H^p(3)` with the actual integral fine level-three model;
 and the anti-vacuity witness. -/
 structure ActualModularPrimeToPSource (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p)
@@ -147,8 +148,10 @@ structure ActualModularPrimeToPSource (p : ℕ) (hp : p.Prime) (five_le_p : 5 �
     (∀ ⦃H₁ H₂ : CompactOpenSubgroup (primeToPGroup p hp)⦄
         (h : H₁.toSubgroup ≤ H₂.toSubgroup), g H₁ ≫ levels.transition h = g H₂) →
     ∃! v : Z ⟶ model.carrier, ∀ H, v ≫ (levels H).proj = g H
-  /-- [Va3, 3.2.3 3)]: the level-wise extension clause, the only classical input
-  of the extension property of the full object. -/
+  /-- The level-wise extension clause at the **smooth test class**: the smooth-test-class
+  consequence of [Va3, 3.2.3 3)] (via
+  `hasExtensionProperty_smoothTestClass_of_hasExtensionProperty`), the only classical
+  input of the extension property of the full object. -/
   levelwiseExtension : ∀ ⦃Y : Scheme.{0}⦄
       (fY : Y ⟶ ICMGeometry.baseScheme (basePrime p hp).localRing),
     (ICMGeometry.HealthyRegularTestClass.smoothTestClass
@@ -232,7 +235,8 @@ def carrier (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
 
 /-! ## 2. Part C — the extension property of the full object is derived -/
 
-/-- **Part C: [Va3, 3.2.3 3)] for the actual modular carrier, as a theorem.**
+/-- **Part C: the smooth-test-class restriction of [Va3, 3.2.3 3)] for the
+actual modular carrier, as a theorem.**
 
 The extension property of the full object is *not* a field of
 `ActualModularPrimeToPSource`: it is `ModularPrimeToPICM.model_extensionProperty`,

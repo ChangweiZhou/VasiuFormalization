@@ -43,8 +43,9 @@ TYPE_EXACT
 The field-by-field classification, which is what actually matters, is the
 document `GLOBAL_SOURCE_TYPE_CENSUS.md`; the reasons below name the field group
 that determines the governing status and point at that document.  The statuses
-are published in `AUDIT/gate_report.md` by
-`Moonenv.sourceTypeCensusSection`.
+are rendered by `Moonenv.sourceTypeCensusSection`; the generated
+`AUDIT/gate_report.md` they used to be published in was retired with the audit
+subsystem.
 
 This is *not* mathematics and *not* a gate result: nothing here proves or
 disproves anything, and no status downgrades or upgrades a gate finding.

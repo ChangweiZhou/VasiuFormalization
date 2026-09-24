@@ -174,7 +174,9 @@ structure ModularPrimeToPICM (p : ℕ) (hp : p.Prime) where
         (h : H₁.toSubgroup ≤ H₂.toSubgroup), g H₁ ≫ levels.transition h = g H₂) →
     ∃! v : Z ⟶ model.carrier, ∀ H, v ≫ (levels H).proj = g H
   /-- **The level-wise extension clause** — the only classical input of the
-  extension property of [Va3, 3.2.3 3)].
+  extension property of the full object at the smooth test class (the
+  smooth-test-class restriction of [Va3, 3.2.3 3)]; the source's test class is
+  the larger healthy-regular class).
 
   For every healthy regular test scheme `Y` over `O_(v)` and every `K`-morphism
   `u : Y_K ⟶ 𝓜_K` into the generic fibre of the **full** object, the induced
@@ -265,8 +267,8 @@ def toFull : FullHeckeICM.FullPrimeToPICM (primeToPGroup p hp)
   isLimitOfLevels := fun ⦃_Z⦄ g hg => X.isLimitOfLevels g hg
   levelwiseExtension := fun ⦃_Y⦄ fY hY u hu H => X.levelwiseExtension fY hY u hu H
 
-/-- **[Va3, 3.2.3 3)] for the actual full prime-to-`p` modular object, as a
-theorem.**
+/-- **The smooth-test-class restriction of [Va3, 3.2.3 3)] for the actual full
+prime-to-`p` modular object, as a theorem.**
 
 The extension property of `𝓜` is *proved*, not assumed: it follows from the two
 source clauses `isLimitOfLevels` (`𝓜` is the projective limit of its compact-open

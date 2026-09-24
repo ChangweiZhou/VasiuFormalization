@@ -32,8 +32,9 @@ This module constructs one.
 * `modularIntegralLevelThreeModel_isICM` — at the fixed boundary, the actual
   integral fine level-three model over `Spec O_(v)` is an actual integral
   canonical model, given the single narrow classical input
-  `Va3LevelThreeExtensionProperty` [Va3, 3.2.3 3)], which is stated at the
-  already fixed scheme, level and morphism.
+  `Va3LevelThreeExtensionProperty` (the smooth-test-class consequence of
+  [Va3, 3.2.3 3)], via `hasExtensionProperty_smoothTestClass_of_hasExtensionProperty`),
+  which is stated at the already fixed scheme, level and morphism.
 
 Scope.  The interpretation is *level-blind*: it depends on the reflex prime
 only, so it attaches the same fixed modular scheme to the cover, adjoint and
@@ -341,7 +342,8 @@ the fixed modular boundary.**
 This is the statement that `StandardModularBaseModelObstruction` shows to be
 unprovable while the boundary is a parameter: at the fixed boundary it is a
 theorem, given the single narrow classical input `Va3LevelThreeExtensionProperty`
-[Va3, 3.2.3 3)] at the already fixed morphism.  Smoothness, surjectivity and
+(the smooth-test-class consequence of [Va3, 3.2.3 3)] at the already fixed
+morphism).  Smoothness, surjectivity and
 the generic-fibre identification are proved, not assumed.  It holds at every
 group, level and datum index, because the fixed interpretation depends only on
 the arithmetic base. -/

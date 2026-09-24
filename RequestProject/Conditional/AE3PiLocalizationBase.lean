@@ -243,8 +243,9 @@ end R0
 Vasiu §4.3.6(3): `R` is a noetherian reduced local `O`-algebra, faithfully flat
 over `O`, and the strict henselization of `R₀`.
 
-**Hard prohibition, enforced by a regression guard in
-`RequestProject/Audit/GateTests.lean`**: this layer never carries `IsDomain R`,
+**Hard prohibition** (documented design invariant; the former regression guard in
+`RequestProject/Audit/GateTests.lean` was retired with the audit subsystem):
+this layer never carries `IsDomain R`,
 `Field K`, `Algebra R K` or `IsFractionRing R K`.  `R` may have several minimal
 components — that is exactly what the chart ideals `I_i` of §4.3.6(3) describe.
 -/

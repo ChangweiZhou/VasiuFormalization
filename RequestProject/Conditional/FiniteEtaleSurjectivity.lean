@@ -19,9 +19,13 @@ condition is not independent data: the image of a finite étale morphism is open
 universally closed), hence clopen, hence everything as soon as the source is
 nonempty.
 
-This deletes the `Surjective` conjunct from every transition hypothesis of the
-tower interfaces in `RequestProject/Conditional/AffineLevelTowerRealization.lean`
-whenever the level below is connected.
+The lemma is true and stays available for genuinely connected towers, but it is
+**not** used on the Shimura production path: finite-level Shimura varieties are not
+geometrically connected in general, so connectedness is not a source fact (audit
+item 10 of `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`).  There the
+transition surjectivity is derived from the quotient projections instead
+(`FiniteLevel.surjective_transition_of_surjective_proj`,
+`ProEtale.FiniteEtaleTower.ofSurjectiveCone`).
 -/
 
 namespace VasiuICM

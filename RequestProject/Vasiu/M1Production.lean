@@ -1622,8 +1622,8 @@ longer caller data.  The boundary is the fixed modular one of
 modular reflex prime is the fixed rational fine level-three modular scheme; the
 base integral model is the actual integral fine level-three model over
 `Spec O_(v)`; and its integral-canonical-model property is a theorem there,
-resting only on the narrow classical extension property [Va3, 3.2.3 3)] stated
-at the already fixed morphism.  Compare
+resting only on the narrow extension property at the smooth test class
+([Va3, 3.2.3 3)] read at one finite level) stated at the already fixed morphism.  Compare
 `StandardModularBaseModelObstruction.not_forall_exists_baseModel`, which shows
 that this replacement is impossible while the boundary is a parameter. -/
 
@@ -1674,9 +1674,9 @@ are the theorems
 `StandardModularCoverNormalizationTrivial.coverNormalizationMorphism_isVasiuProEtaleCover`
 and `StandardModularCoverNormalizationTrivial.coverNormalizationModel_isICM`,
 proved from the normality of the integral fine level-three model in its own
-generic fibre.  The single remaining input is the classical extension property
-[Va3, 3.2.3 3)] of the fine level-three modular curve, stated at the fixed
-morphism.
+generic fibre.  The single remaining input is the smooth-test-class extension
+property of the fine level-three modular curve ([Va3, 3.2.3 3)] read at one
+finite level), stated at the fixed morphism.
 
 **Not source-faithful; superseded.**  That single remaining input is *refuted*
 by `StandardModularLevelThreeNoExtensionProperty.not_va3LevelThreeExtensionProperty`:

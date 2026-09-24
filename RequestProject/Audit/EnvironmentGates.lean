@@ -27,10 +27,11 @@ The gates are:
 * `G11` decorative case splits / branch-evidence erasure.
 
 The list above, the runner table `gateRunners`, and the published catalogue
-`gateCatalogue` are kept in agreement by the self-consistency regression in
-`RequestProject/Audit/GateTests.lean`: the catalogue identifiers must be exactly
-the identifiers the implemented runners are declared to emit, and no gate may
-emit an identifier outside that list.
+`gateCatalogue` must be kept in agreement by hand: the catalogue identifiers must
+be exactly the identifiers the implemented runners are declared to emit, and no
+gate may emit an identifier outside that list.  (The former self-consistency
+regression in `RequestProject/Audit/GateTests.lean` was retired with the audit
+subsystem.)
 -/
 
 open Lean Meta
@@ -1048,10 +1049,11 @@ def gateG10 : CoreM (Array Finding) := do
 
 /-- The gate runner table: the single source of truth for *which gates exist*.
 Each entry lists the gate identifiers the runner may emit, together with the
-runner itself.  `runGatesOn` executes exactly this table, `implementedGateIds`
-is derived from it, and the self-consistency regression in
-`RequestProject/Audit/GateTests.lean` requires the published `gateCatalogue` to
-list exactly these identifiers, in this order. -/
+runner itself.  `runGatesOn` executes exactly this table and `implementedGateIds`
+is derived from it; the published `gateCatalogue` must list exactly these
+identifiers, in this order (kept in agreement by hand — the former
+`RequestProject/Audit/GateTests.lean` self-consistency regression was retired
+with the audit subsystem). -/
 def gateRunners (ms : List Name) (allModules : List Name) :
     List (List String × MetaM (Array Finding)) :=
   [ (["G0"], liftM gateG0),
@@ -1158,9 +1160,9 @@ def markdownReport (fs : Array Finding) : String := Id.run do
     s := s ++ s!"| {g} | {what} | {impl} | {e} / {w} / {i} |\n"
   s := s ++ "\nThe identifiers in this table are exactly the identifiers the implemented gate\n"
   s := s ++ "runners may emit (`Moonenv.implementedGateIds`, derived from the runner table\n"
-  s := s ++ "`Moonenv.gateRunners`).  The self-consistency regression in\n"
-  s := s ++ "`RequestProject/Audit/GateTests.lean` fails the build if the two ever diverge,\n"
-  s := s ++ "so a gate cannot be advertised here under a nonexistent or recycled identifier.\n"
+  s := s ++ "`Moonenv.gateRunners`).  The catalogue is kept in agreement with the runner\n"
+  s := s ++ "table by hand (the former `RequestProject/Audit/GateTests.lean`\n"
+  s := s ++ "self-consistency regression was retired with the audit subsystem).\n"
   s := s ++ "\n## 2. Current repository violation count\n\n"
   s := s ++ s!"* violations (error): {errs.size}\n"
   s := s ++ s!"* warnings: {warns.size}\n"

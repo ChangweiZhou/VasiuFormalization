@@ -27,9 +27,9 @@ homomorphism `O(H) →ₐc[k] O(G)` in the opposite direction.
 * There are no caller-selected predicates `IsAffine`, `IsGroup`,
   `IsRepresentable`, `IsFiniteType`.  Affineness is the choice of carrier,
   the group structure is the Hopf structure, and finite type is an actual
-  `Algebra.FiniteType` proof carried by the structure.  A regression guard in
-  `RequestProject/Audit/GateTests.lean` fails the build if such predicates are
-  added.
+  `Algebra.FiniteType` proof carried by the structure.  Design invariant: no such
+  predicates may be added (the former `RequestProject/Audit/GateTests.lean`
+  regression guard was retired with the audit subsystem).
 * Morphisms are `BialgHom`s.  Mathlib's `BialgHom` does **not** record antipode
   compatibility, and it does not need to: for Hopf algebras the compatibility is
   automatic, and it is *proved* here as

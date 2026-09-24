@@ -58,8 +58,11 @@ has no smoothness hypothesis on the full prime-to-`p` object; the audit
 `baseModel_isICM_iff_isFullICM_and_smooth` remains only as the regression
 recording why the old single-object interface was too strong.
 
-The one source clause that remains an argument is the **extension property of
-the finite member** ([Va3, 3.2.3 3)] read at a finite level).  It is not
+The one clause that remains an argument is the **extension property of the
+finite member** at the smooth test class ([Va3, 3.2.3 3)] read at a finite level
+and restricted to smooth test schemes; the source puts the extension property
+on the full object only, so this is not a source clause — see audit item 2a of
+`docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`).  It is not
 supplied here and it is not claimed: `StandardModularVa3PrimeToPLevelAudit`
 keeps it refutable at the level-three level, so it is a statement about a
 strictly finer prime-to-`p` level, and the round report records the exact
@@ -145,9 +148,10 @@ theorem full_surjective : Surjective P.fullModel.structureMorphism :=
 theorem full_quasiCompact : QuasiCompact P.fullModel.structureMorphism :=
   P.carrier.quasiCompact_model
 
-/-- [Va3, 3.2.3 3)]: the full member has the extension property.  This is a
-theorem of the carrier, by pro-étale descent from the level-wise extension
-clause — it is never assumed. -/
+/-- The full member has the extension property at the smooth test class (the
+smooth-test-class restriction of [Va3, 3.2.3 3)]).  This is a theorem of the
+carrier, by pro-étale descent from the level-wise extension clause — it is
+never assumed. -/
 theorem full_extensionProperty :
     ICMGeometry.HasExtensionProperty
       (ICMGeometry.HealthyRegularTestClass.smoothTestClass ((basePrime p hp).localRing))
@@ -347,8 +351,10 @@ The production's ambient object is the pair's **finite** member, so
   `ModularAmbientPair.finite_quasiCompact`;
 
 and what remains are the two genuine source items at that index: the generic
-identification `e`, `he` of [Va3, 3.2.3 1)] and the extension property `hep` of
-[Va3, 3.2.3 3)].  Neither is a smoothness assumption on the full object. -/
+identification `e`, `he` of [Va3, 3.2.3 1)] and the smooth-test-class extension
+property `hep` of the finite member ([Va3, 3.2.3 3)] read at a finite level —
+not a source clause, see audit item 2a).  Neither is a smoothness assumption on
+the full object. -/
 theorem ambientClause_ofAmbientPair
     (e : ICMGeometry.genericFibre P.finiteModel.structureMorphism ≅
       (adjointGenericObject p hp five_le_p).carrier)
@@ -426,9 +432,10 @@ Informal source: `Vasiu_integral_models_streamlined.tex`, §8 (the transfer
 proposition), fed by [Va3, Lemma 6.2.3] at the corrected compact open subgroup
 `H₀⁺ = ⟨K(3), δ⟩`.
 
-Its ambient inputs are exactly the two source clauses at the finite member,
-[Va3, 3.2.3 1)] and [Va3, 3.2.3 3)]; there is **no** smoothness hypothesis on
-the full prime-to-`p` object. -/
+Its ambient inputs are the two clauses at the finite member, [Va3, 3.2.3 1)]
+and the smooth-test-class extension property ([Va3, 3.2.3 3)] read at a finite
+level — not a source clause, see audit item 2a); there is **no** smoothness
+hypothesis on the full prime-to-`p` object. -/
 def honestM1WitnessOfAmbientPair :
     HonestM1Witness p hp
       (ActualShimuraDatum.ofCorrected

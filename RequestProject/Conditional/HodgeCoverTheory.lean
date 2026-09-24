@@ -41,8 +41,9 @@ space is a module with a perfect alternating form).  Accordingly
 perfect alternating *in that global sense*, and the alternation and perfectness
 statements below are theorems rather than fields.  See
 `SEMANTIC_DEFINITION_SOURCE_FIDELITY.md` and
-`ARCHITECTURE_INVERSION_CLUSTER_1_REPORT.md`; a regression guard in
-`RequestProject.Audit.GateTests` fails the build if the field is reintroduced.
+`ARCHITECTURE_INVERSION_CLUSTER_1_REPORT.md`.  Design invariant: the field must
+not be reintroduced (the former `RequestProject.Audit.GateTests` regression
+guard was retired with the audit subsystem).
 
 **Architecture inversion, cluster 2 — good lattices.**  The second notion.
 Vasiu `math/0307098` §5.8.3 defines goodness of a lattice *with respect to an
@@ -103,9 +104,9 @@ containment laws are theorems.  The two *values* `ReflexField` and
 `ToricReflexField` stay external: `E(G,X)` cannot be computed before `X` and
 `μ_X` are formalized.  The containments `E(G,X) ≤ E(cover)` and
 `E(toric) ≤ E(cover)` are now theorems.  See
-`ARCHITECTURE_INVERSION_CLUSTER_3_REPORT.md`; a regression guard in
-`RequestProject.Audit.GateTests` fails the build if the two removed fields are
-reintroduced.
+`ARCHITECTURE_INVERSION_CLUSTER_3_REPORT.md`.  Design invariant: the two removed
+fields must not be reintroduced (the former `RequestProject.Audit.GateTests`
+regression guard was retired with the audit subsystem).
 -/
 
 namespace VasiuICM

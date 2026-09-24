@@ -100,7 +100,10 @@ be isomorphisms. -/
 structure GSVMapFamily (E : ReflexNumberField) (w : ReflexPrimeDatum E) where
   /-- The generic Shimura scheme attached to each datum. -/
   obj : boundary.Datum → GenericShimuraVariety E w
-  /-- Each of them carries the smooth healthy-regular class of the base. -/
+  /-- Each of them carries the smooth test class of the base.  This is a
+  restriction of the source's healthy-regular class ([Va3, 3.2.2 1)]): an
+  extension property against it is the smooth-test-class restriction of
+  [Va3, 3.2.3 3)], not the source clause. -/
   testClass_eq : ∀ X, (obj X).testClass =
     ICMGeometry.HealthyRegularTestClass.smoothTestClass w.localRing
   /-- The actual comparison morphism in each allowed direction. -/
@@ -369,7 +372,11 @@ objects.**
 
 At the modular reflex prime it attaches the actual Hodge-cover, adjoint and
 toric-target generic Shimura schemes of the package, and its Deligne
-functoriality is built from the actual finite morphisms between them. -/
+functoriality is built from the actual finite morphisms between them.
+
+Its test class is `smoothTestClass`, so every extension property stated through
+this boundary is the smooth-test-class restriction of [Va3, 3.2.3 3)]; the
+source's healthy-regular class is not yet formalized (audit item 6b). -/
 def actualModularBoundary : ModelGeometryBoundary.{0} boundary where
   healthyRegularTestClass := fun _ w =>
     ICMGeometry.HealthyRegularTestClass.smoothTestClass w.localRing
