@@ -222,8 +222,15 @@ structure HonestM1Witness (p : ℕ) (hp : p.Prime)
 This is a *finite-level* statement: `B.IsIntegralCanonicalModel` is applied at
 `I.data.targetFiniteAdelicLevel`, and the final clause is Mathlib
 `Smooth M₂.structureMorphism`, which is the correct notion for a finite-type
-quotient.  It is valid finite-level geometry and is **not** the all-level source
-conclusion of [Va3, 3.2.3].
+quotient.  It is **not** valid finite-level geometry: `IsIntegralCanonicalModel`
+includes the extension property, which the source places on the all-level object
+only ([Va3, 3.2.3 1), 6)]; a finite quotient gets it only over extensible pairs,
+[Va3, 3.2.3.2 a)]).  The extension property fails at every finite level of a
+non-compact modular curve (`StandardModularLevelThreeNoExtensionProperty`), so this
+conclusion is false for the real modular target (audit item 1 of
+`docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`).  The corrected statement is
+`TargetMConclusionSourceFaithful` (`RequestProject.Vasiu.TargetMSourceFaithful`),
+which this one implies.
 
 The full-object statement — full generic object, equivariant generic
 identification, prime-to-`p` action, compact-open quotient system and a good

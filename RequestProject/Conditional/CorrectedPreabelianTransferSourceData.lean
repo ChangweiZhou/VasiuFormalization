@@ -1775,7 +1775,12 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
   scheme over the actual `Spec O_(v)`. -/
   baseModel : IntegralModelScheme basePrime.localRing
   /-- `M` is the integral canonical model (external predicate, actual
-  objects). -/
+  objects).  `M` lives at the finite level `H_p`, so this single-object
+  predicate asserts the extension property at a finite level, which is false
+  for real non-compact data (audit item 2a).  Within this file only the generic
+  identification, smoothness and surjectivity are used, except by
+  `baseModel_extensionProperty`; the corrected type is
+  `ModelGeometryBoundary.IsFiniteLevelOfICM`. -/
   baseModel_isICM : B.IsIntegralCanonicalModel hodgeCover.adjointGroup
     hodgeCover.adjointFiniteAdelicLevel hodgeCover.adjointDatum
     (S.reflexField hodgeCover.adjointDatum) basePrime baseModel
@@ -1804,7 +1809,9 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
   /-- **`M₁` is a pro-étale cover of `M`** (GST Cor. 8.2.3), on the actual
   morphism. -/
   coverModel_proEtale : ProEtale.IsVasiuProEtaleCover coverNormalization
-  /-- `M₁` is the integral canonical model of `(G₁,X₁,H_{1p},v)`. -/
+  /-- `M₁` is the integral canonical model of `(G₁,X₁,H_{1p},v)`.  As for
+  `baseModel_isICM`, this asserts the extension property at a finite level
+  (audit item 2b); only `coverModel_extensionProperty` uses that part. -/
   coverModel_isICM : B.IsIntegralCanonicalModel hodgeCover.coverGroup
     hodgeCover.coverFiniteAdelicLevel hodgeCover.coverDatum
     (S.reflexField hodgeCover.adjointDatum)
@@ -7444,7 +7451,13 @@ an actual open immersion into the actual base change `M_{O_(v₂)}`, and an actu
 `M_{O_(v₂)}` in `Sh(G₂,X₂)/H_{2p}`, and makes `M₂` an integral canonical model
 of `(G₂,X₂,H_{2p},v₂)`.  Closedness of `U → M_{O_(v₂)}` follows from
 the preceding theorem, because the normalization morphism is integral and the
-pro-étale cover is surjective. -/
+pro-étale cover is surjective.
+
+The conclusion asserts the single-object `IsIntegralCanonicalModel` — including
+the extension property — at the finite level `H_{2p}`, which is false for real
+non-compact targets (audit item 1).  The corrected statement is
+`Va3Lemma623SourceFaithfulTransferTheorem` (`RequestProject.Conditional.FiniteLevelOfICM`),
+which this one implies. -/
 structure Va3Lemma623TransferTheorem {B : ModelGeometryBoundary.{v} S}
     (D : CorrectedPreabelianTransferData p hp S Lb B) where
   /-- The implication itself. -/

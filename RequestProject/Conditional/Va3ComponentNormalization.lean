@@ -1733,12 +1733,17 @@ theorem componentInducedTargetModel_isICM
 cover.**
 
 Vasiu states that `Y₁ ⟶ Y` pro-etale implies `Y₁` has EP iff `Y` has
-EP.  The repository's concrete pro-etale carrier records the inverse limit of
-finite etale covers and surjectivity, but pinned Mathlib has no theorem giving
-the compatible local lifting needed to descend an arbitrary morphism through
-that limit.  This narrow source theorem is therefore isolated on the actual
-target healthy-regular class.  It returns only EP, not an integral model,
-comparison, normalization, or open immersion. -/
+EP.  **The descent half, which is what this structure asserts, is false in
+general** (finding S1 of `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`):
+`𝓜 → 𝓜/K(3)^p` is a pro-etale cover, `𝓜` has EP, and the finite quotient does
+not (`StandardModularLevelThreeNoExtensionProperty`).  So this structure is
+uninhabited for real Shimura data, and so is every package that takes it as a
+field.  Descent does hold once the cover is trivialized:
+`ICMGeometry.hasExtensionProperty_of_section`
+(`RequestProject.Conditional.ExtensionPropertySplitDescent`) proves it along any
+split morphism.  Va3 6.2.3 needs EP only on `𝒞_p`, not on the finite quotient
+`𝒞_p/𝒽₀`; with the corrected target (`ModelGeometryBoundary.IsFiniteLevelOfICM`)
+this field is not needed. -/
 structure Va3ProEtaleExtensionPropertyDescent
     (D : CorrectedPreabelianTransferData p hp S Lb B) : Prop where
   descends : ∀ {X Y : Scheme.{0}} (q : X ⟶ Y)
@@ -1804,7 +1809,11 @@ theorem va3CompactQuotientExtensionPropertyDescent_of_isIso
     Va3CompactQuotientExtensionPropertyDescent I A K Q H R :=
   ⟨fun h => ICMGeometry.hasExtensionProperty_of_iso (asIso R.quotient.proj) rfl h⟩
 
-/-- The compact quotient inherits EP from `C_p` by Va3 3.2.3.1(6). -/
+/-- The compact quotient inherits EP from `C_p` by Va3 3.2.3.1(6).  The
+hypothesis `T` is the false descent half of that remark at a finite quotient
+(finding S1); for real data it is only available when the projection splits
+(`va3CompactQuotientExtensionPropertyDescent_of_isIso`,
+`ICMGeometry.hasExtensionProperty_of_section`). -/
 theorem compactQuotient_extensionProperty
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
