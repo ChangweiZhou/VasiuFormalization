@@ -21,10 +21,14 @@ prescribed generic morphism, without assuming it is `Frac(R)`.
 What is *not* done here: the passage from these affine lifts to a global morphism
 from a general test scheme. That requires covering it by affine charts and gluing,
 using the uniqueness clause below on overlaps, together with the identification
-`SchemeNormalization.affineNormalizationIso`.  Until that is done,
-`NormalizationLiftsHealthyRegular` remains an input of
-`NormalizationFirstEP.hasExtensionProperty_normalization`; this module does not
-discharge it.
+`SchemeNormalization.affineNormalizationIso`.  This module does not discharge
+`NormalizationLiftsHealthyRegular`.
+
+**Superseded 2026-09-24.** `RequestProject.Conditional.NormalizationLifting` proves
+`NormalizationLiftsHealthyRegular` for every test class whose members are integrally closed in
+their generic fibre (in particular the smooth test class over an integrally closed domain),
+by a global argument through Mathlib's relative normalization and its universal property; no
+chartwise gluing is needed.
 
 ## Contents (no `sorry`, no new axioms)
 
@@ -100,8 +104,8 @@ schemes agreeing as ring maps are equal.
 
 This is the chart-level input to the gluing argument, not the gluing argument
 itself: covering a general normal test scheme by affines and gluing these lifts
-is still to be done, and until then `NormalizationLiftsHealthyRegular` remains
-an input of `NormalizationFirstEP.hasExtensionProperty_normalization`. -/
+is not done here; `NormalizationLifting.normalizationLiftsHealthyRegular` proves the global
+statement by a different route. -/
 
 section SchemeLevel
 

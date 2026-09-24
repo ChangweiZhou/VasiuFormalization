@@ -192,7 +192,9 @@ theorem hasExtensionProperty_iff_exists [IsDomain O] {T : HealthyRegularTestClas
 
 /-- For the relative normalization, integrality of `nu` supplies separatedness.
 Flat reduced test schemes therefore need only an existence proof for lifting.
-No separatedness assumption on the ambient model is needed. -/
+No separatedness assumption on the ambient model is needed.  The existence half `hex` is
+proved, for generically normal test classes, in
+`NormalizationLifting.normalizationLiftsHealthyRegular`. -/
 theorem normalizationLiftsHealthyRegular_of_extends [IsDomain O]
     {T : HealthyRegularTestClass O} (hT : IsFlatReducedTestClass T)
     (D : SchemeNormalization.SchemeNormalizationData (baseScheme O))

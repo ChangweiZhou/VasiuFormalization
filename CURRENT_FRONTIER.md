@@ -27,7 +27,21 @@ transitions, `ProEtale.FiniteEtaleTower.limit_hom_flat_of_affineHom`).  It and
 and the generic identification alone, without `hep`
 (`ActualModularProductionInput.productionBaseModel_isFiniteLevelOfICM`).
 
-Next, in order:
+Third round (same day): the extension property ascends to relative normalizations
+(`NormalizationLifting`, `NormalizationAllLevelCover`; the lifting clause `hex` is now a
+theorem for generically normal test classes, the smooth class included).  Since the Hodge
+cover and the target model are relative normalizations of the base model, their corrected
+clauses follow from the base's (`TransferCoverFromBase`, `TransferTargetFromBase`), and the
+corrected Va3 6.2.3 transfer theorem reduces to its geometric content
+(`Va3Lemma623SourceFaithfulTransferTheorem.ofGeometry`).  For the carrier-based modular
+production the extension-property content comes from the carrier alone
+(`ofPrimeToP_sourceFaithfulTransfer`).
+
+Next, in order (supersedes the list below where they differ): (a) the `geometry` argument of
+`ofGeometry` without finite-level extension properties; (b) `hrestrict` for the modular
+datum; (c) retype `CorrectedPreabelianTransferData`; (d) Tiers C and D.
+
+Previous list:
 
 1. Retype the inputs `baseModel_isICM` / `coverModel_isICM` of
    `CorrectedPreabelianTransferData` to `IsFiniteLevelOfICM`, and reprove the Va3 6.2.3

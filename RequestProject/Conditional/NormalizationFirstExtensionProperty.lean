@@ -31,6 +31,8 @@ clause for all compact open levels.
   fibre of the normalization, lifts uniquely through the normalization morphism
   `ν`.  This is Stacks 035Q / [Va3, 3.4.1] in exactly the shape the extension
   property consumes; it mentions no finite level and no compact open subgroup.
+  Proved for generically normal test classes (the smooth class included) in
+  `NormalizationLifting.normalizationLiftsHealthyRegular`.
 * `hasExtensionProperty_normalization` — **the normalization-first extension
   property**: if the ambient model has the extension property and the
   normalization absorbs healthy regular test schemes, then the relative

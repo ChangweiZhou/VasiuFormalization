@@ -22,6 +22,14 @@ clauses. The production's finite member satisfies the corrected ambient clause w
 the finite-level extension property `hep`; the live spine does not consume that yet.
 Labeling findings N01–N03, N07, N09, N12–N14 of the second 2026-09-20 audit are fixed.
 
+Third round, same day: the extension property now ascends to relative normalizations
+(Va3 3.2.3.1 5)), proved from Mathlib's normalization universal property for test classes
+integrally closed in their generic fibres (the smooth class included). Consequently the
+Hodge-cover and target models get their corrected clauses from the base model's, and the
+corrected Va3 6.2.3 transfer theorem reduces to its geometric content. For the modular
+pilot the extension-property content comes from the carrier alone. The geometric content
+itself is still produced only through the old finite-level inputs.
+
 Process correction: commit `c815593` records a whole-project `lake build`, contrary to
 `AGENTS.md`; the "no whole-project build" line of the 2026-09-21 update below refers to
 that checkpoint only. This session built only Mathlib itself (the prebuilt cache hosts

@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-09-24 (third round) — The extension property ascends to relative normalizations
+
+* `Conditional/NormalizationLifting`: lifting through relative normalization; smooth schemes
+  over an integrally closed domain are integrally closed in their generic fibre;
+  `NormalizationLiftsHealthyRegular` proved for generically normal test classes;
+  [Va3, 3.2.3.1 5)] as `hasExtensionProperty_of_isNormalizationOfIn`.
+* `Conditional/NormalizationAllLevelCover`, `Conditional/AllLevelCoverBaseChange`: the
+  corrected clause ascends to normalizations and survives change of arithmetic base.
+* `Conditional/TransferCoverFromBase`, `Conditional/TransferTargetFromBase`: cover and target
+  corrected clauses from the base's; `Va3Lemma623SourceFaithfulTransferTheorem.ofGeometry`.
+* `Vasiu/StandardModularCoverFromBase`, `Vasiu/StandardModularTargetFromCarrier`: the modular
+  boundary is generically normal; the carrier supplies the extension-property content of the
+  corrected modular transfer.
+
 ## 2026-09-24 (second round) — The pro-étale clause is a theorem; K-CERT residual down to nine clauses
 
 Ledger in `TASK_STATE.md` ("Second round").

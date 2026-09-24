@@ -7,6 +7,76 @@ Tier A merged and completed, first steps of Tiers B, C and D. This section super
 conflicting status claims below. **K-CERT, M1 and Target M remain open.** The M1
 endpoint is still not instantiable with real modular data.
 
+### Third round (same day): extension property through relative normalizations
+
+**Work-graph analysis.** Every model the transfer produces is a relative normalization of
+the base model: the Hodge cover `M₁` of `M` (`coverNormalization_isNormalization`) and the
+target `M₂ = targetNormalizationModel g` of `M_{O_(v₂)}` (`targetNormalization_isNormalization`).
+So the edge "the extension property ascends to relative normalizations" ([Va3, 3.2.3.1 5)])
+cuts through the most false inputs at once: `coverModel_isICM` and the extension-property
+half of the transfer conclusion.  It also closes the open `hex` premise of
+`GenericDominance.normalizationLiftsHealthyRegular_of_extends` (2026-09-21 frontier) and
+feeds the normalization-first route to the carrier.  Tier C (carrier construction) and
+Tier D (healthy-regular class) are larger and pay off only through a spine that real data
+can satisfy, so this edge came first.
+
+* `Conditional/NormalizationLifting`: lifting through Mathlib's relative normalization for
+  any source integrally closed in `j : Y' → Y` (`existsUnique_lift_fromNormalization`, via the
+  pullback `Y ×_𝓜 𝓝`, `normalizationDesc` and `normalization.hom_ext`); a scheme smooth over
+  an integrally closed domain is integrally closed in its generic fibre (normalization
+  commutes with smooth base change, Stacks 03GV); `IsGenericallyNormalTestClass`, proved for
+  the smooth class; **`normalizationLiftsHealthyRegular`** (the `hex` premise, now a theorem
+  for such classes); `hasExtensionProperty_of_isNormalizationOfIn` ([Va3, 3.2.3.1 5)]).
+* `Conditional/NormalizationAllLevelCover`: `M₁ ×_M 𝓜` has the extension property when `𝓜`
+  has (`hasExtensionProperty_pullback_normalization`), so the corrected clause
+  `HasAllLevelCoverWithEP` ascends to relative normalizations.
+* `Conditional/AllLevelCoverBaseChange`: the corrected clause survives a cartesian change of
+  arithmetic base (`hasAllLevelCoverWithEP_baseChange`).
+* `Conditional/TransferCoverFromBase`: the cover's extension property (old form) and its
+  corrected clause follow from the base's (`coverModel_isFiniteLevelOfICM_of_baseModel`).
+  Within the data as it stands, the extension-property half of `coverModel_isICM` is
+  redundant (finding N11, half removed).
+* `Conditional/TransferTargetFromBase`: the target model's corrected clause follows from the
+  base's (`targetNormalizationModel_hasAllLevelCoverWithEP`), and
+  **`Va3Lemma623SourceFaithfulTransferTheorem.ofGeometry`**: the corrected Va3 6.2.3 transfer
+  theorem reduces to its geometric content (open immersion `U → M_{O_(v₂)}`, pro-étale cover
+  `M₂ → U`, finite-level model structure of `M₂`) plus the base's corrected clause.  No
+  extension property of a finite level is used.
+* `Vasiu/StandardModularCoverFromBase`, `Vasiu/StandardModularTargetFromCarrier`: the actual
+  modular boundary is generically normal at every prime; for the carrier-based production
+  `ofPrimeToP X …` the corrected base clause is the carrier's `fineLevelAllLevelCover X`, so
+  `ofPrimeToP_sourceFaithfulTransfer` needs only the geometry and the test-class restriction
+  `hrestrict`.  The only extension-property input left in the corrected modular transfer is
+  the carrier's level-wise extension clause.
+* Docstrings of `NormalizationChartLifting`, `GenericDominanceUniqueness`,
+  `NormalizationFirstExtensionProperty` updated (they described the lifting clause as open).
+
+**Verification (third round).** Focused per-module build (`lake env lean -o` in dependency
+order) of `NormalizationLifting`, `NormalizationAllLevelCover`, `AllLevelCoverBaseChange`,
+`TransferCoverFromBase` and their import cones (the cone includes the rebuilt
+`CorrectedPreabelianTransferSourceData`, whose olean the second round's docstring edit had made
+stale), `ALL OK`.  `TransferTargetFromBase`, `StandardModularCoverFromBase` and
+`StandardModularTargetFromCarrier` were elaborated with `lake env lean` against the existing
+oleans of their cones; some of those oleans predate the second round's comment-only docstring
+edits (code identical after stripping comments), and a focused rebuild of that cone was
+running at commit time.  All new declarations: `propext`, `Classical.choice`, `Quot.sound`.
+The three docstring updates are comment-only by the stripping check.
+
+**Next edges, in order.**
+
+1. The `geometry` argument of `ofGeometry`, free of finite-level extension properties.  The
+   existing chain (`Va3ComponentNormalization`, `va3Lemma623TransferTheorem`) produces it
+   through the old inputs: `hom_ext` uses (uniqueness — replaceable by separatedness,
+   `GenericDominance.hom_ext_of_genericFibreMap_eq`), and existence uses — the ambient Hecke
+   action `baseIntegralAction` (to be descended from the carrier's all-level action), the
+   component extension properties, the compact-quotient field `T` and Remark 3.2.15's `V`.
+2. `hrestrict` for the modular transfer datum (restriction of the smooth test class along
+   `O_(v) → O_(v₂)`).
+3. Retype `CorrectedPreabelianTransferData` (`baseModel_isICM` → corrected clause; drop the
+   extension-property half of `coverModel_isICM`) once step 1 no longer consumes them.
+4. Generic normality of the healthy-regular class (regular ⇒ normal) and purity (Tier D);
+   the carrier construction (Tier C3).
+
 ### Second round (same day): the pro-étale clause is a theorem
 
 * `Conditional/ThinLimitFlatness`: the projection of a limit of a thin cofiltered
