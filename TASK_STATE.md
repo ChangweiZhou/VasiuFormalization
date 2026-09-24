@@ -1,6 +1,163 @@
 # Persistent Task State
 
-## Controlling Checkpoint: 2026-09-21
+## Controlling Checkpoint: 2026-09-24
+
+Response to `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md` (baseline `ba10fd1`):
+Tier A merged and completed, first steps of Tiers B, C and D. This section supersedes
+conflicting status claims below. **K-CERT, M1 and Target M remain open.** The M1
+endpoint is still not instantiable with real modular data.
+
+### Tier A — claims match code
+
+The external Tier A archive (`vasiu-tier-a-fixed.zip`, `RequestProject/` only) was
+reviewed file by file against pinned Lean/Mathlib `v4.28.0` before merging.
+
+* **Merged** — item 8 docstrings (`DiscardedSuppressions`, `EnvironmentGates` docstring
+  hunks only, `AffineGroupHopf`, `AE3PiLocalizationBase`, `HodgeCoverTheory`); item 6a
+  relabels in `StandardModularActualPrimeToPCarrier` and
+  `StandardModularFixedModelBoundary`; item 9 `SmoothTestClassFlatReduced` (repaired:
+  `IsFlatReducedTestClass` is a structure, so the archive's `instance` was restated as
+  the theorem `ICMGeometry.smoothTestClass_isFlatReduced`); item 10 direction.
+* **Not merged** — edits written against a newer Mathlib that do not compile at
+  `v4.28.0`: `SetLike.coe_injective` (the field is `coe_injective'`),
+  `Subgroup.isClosed_of_discreteTopology` (the name is `isClosed_of_discrete`),
+  `MorphismProperty.pullbackMap` (the name is `pullback_map`), and the accompanying
+  proof rewrites in `FiniteEtaleTower` and `FiniteLevelIntegralModels`; the
+  `EnvironmentGates` switch to `Lean.collectAxioms` and the removal of
+  `Lean.ofReduceBool`/`Lean.trustCompiler` from `permittedAxioms` (an audit-policy
+  change outside Tier A); the replacement of `import Mathlib` by narrow imports in eleven
+  files (outside Tier A and unverified against the pinned Mathlib); and the extra
+  `Main.lean` import (an orphan instance in the capstone file is not wiring).
+* **Completed here** —
+  * item 6a: every remaining smooth-test-class extension property is labelled "the
+    smooth-test-class restriction of [Va3, 3.2.3 3)]" (`…PrimeToPTower`,
+    `…HeckePrimeToPModel`, `…Carrier` Part C, `…Va3AmbientPair`,
+    `…Va3PrimeToPResidualClause`, `M1Production`, `…HeckeProduction`,
+    `…ActualGenericBoundary`); finite-member `hep` sites say it is not a source clause;
+  * item 8: the two remaining `AUDIT/gate_report.md` descriptions
+    (`DiscardedSuppressions`, `SourceTypeCensus`);
+  * item 10: transition surjectivity is now **derived from the quotient projections**
+    (`FiniteLevel.surjective_transition_of_surjective_proj`, using
+    `(D H₁).proj ≫ D.transition h = (D H₂).proj`), with `isSmoothLevelTower_of_proEtale`
+    in the source shape of [Va3, 3.2.3 2)]; `FiniteEtaleTower.ofSurjectiveCone` replaces
+    the connectedness constructor `ofFiniteEtale`.  The archive instead made transition
+    surjectivity a raw input.  `FiniteEtaleSurjectivity` stays as a true, unused lemma;
+  * item 4: see the wiring table below;
+  * item 11: README roadmap line; the process note below.
+
+**Item 4 wiring table** (consumers outside the defining file):
+
+| declaration | status |
+|---|---|
+| `IsFlatReducedTestClass` | inhabited: `ICMGeometry.smoothTestClass_isFlatReduced` |
+| `hasExtensionProperty_of_exists` | consumed by `hasExtensionProperty_smoothTestClass_of_exists`; no production consumer |
+| `isSmoothLevelTower_of_baseLevel` | reworked (projections); no actual level system to consume it |
+| `ofFiniteEtale` | replaced by `ofSurjectiveCone`; no consumer |
+| `FullGenericPresentation` | unwired: needs a level-indexed generic boundary (item 7) |
+| `IsFullPrimeToPHeckeAction` | unwired: needs the actual action (Tier C item 3) |
+| `FullPrimeToPSourceConclusion` | imported by `TargetMSpine`, not consumed by the endpoint |
+| `normalizationLiftsHealthyRegular_of_extends` | unwired: its `hex` premise is open |
+| `hasExtensionProperty_iff_bijective` | unwired: donor Néron bundle not ported |
+
+"Checkpoint A complete" (commit `28f3498`) meant these interfaces exist, not that they are
+used.
+
+**Process note (item 11).** Commit `c815593` records `lake build: LAKE_EXIT=0`, a
+whole-project build, contrary to `AGENTS.md`; the 2026-09-21 statement "No whole-project
+build" refers to that checkpoint only.  The 2026-09-12 claim below that "the refuted
+finite-level extension property is gone from the production path" is **false**: it moved
+from level three to the finite member `𝓜/K(N)^p` (`hep`) and to the cover (audit
+items 2a, 2b).
+
+### Tier B — statements real data can satisfy (started)
+
+* `Conditional/AllLevelCoverWithEP`: `ICMGeometry.IsSmoothIntegralModel` (finite-level
+  geometry, no EP) and `ICMGeometry.AllLevelCoverWithEP` (pro-étale all-level object
+  with EP; faithful flatness derived).
+* `Conditional/FiniteLevelOfICM`: `ModelGeometryBoundary.IsFiniteLevelModel`,
+  `IsFiniteLevelOfICM`; the old predicate implies the new one
+  (`IsIntegralCanonicalModel.toIsFiniteLevelOfICM`); the corrected transfer statement
+  `Va3Lemma623SourceFaithfulTransferTheorem` and
+  `gst_8_2_4_preabelian_transfer_sourceFaithful`.
+* `Vasiu/TargetMSourceFaithful`: `TargetMConclusionSourceFaithful`, implied by
+  `TargetMConclusion`, and `targetMSpine_sourceFaithful_of_transfer` (item 1).
+* S1: `Conditional/ExtensionPropertySplitDescent` proves the true descent (along a
+  split morphism, `hasExtensionProperty_of_section`); `Va3ProEtaleExtensionPropertyDescent`
+  and `compactQuotient_extensionProperty` are documented as the false general descent.
+* Docstrings of `TargetMConclusion`, `Va3Lemma623TransferTheorem`, `baseModel_isICM`,
+  `coverModel_isICM` now say what is false.
+
+**Still open in Tier B.** The *inputs* of `CorrectedPreabelianTransferData`
+(`baseModel_isICM`, `coverModel_isICM`) keep the finite-level predicate. In the transfer
+file they supply only the generic isomorphism, smoothness and surjectivity except in
+`baseModel_extensionProperty` / `coverModel_extensionProperty`; those feed the Va3 6.2.3
+component step (`Va3ComponentNormalization`: generic Hecke action extended to the finite
+ambient through its EP, `hom_ext` uniqueness, `ambientModel_isICM`). Retyping the inputs
+means reproving that step with EP on the all-level objects; then the production's `hep`
+and `coverModel_isICM` become carrier theorems. Items 2c/7 need level-indexed generic
+objects (Tier C).
+
+### Tier C — started
+
+* Item 5 closed: `Foundations/DirectedSystemFlatness` (directed unions of flat /
+  faithfully flat modules and algebras) and
+  `Conditional/AffineTowerLimitFaithfullyFlat` (`limit_hom_flat`, `limit_hom_surjective`,
+  `affineRealizationOfAffine`).  `AffineLevelTowerRealization.realizationBelow` and its
+  two consumers no longer take `hsurj`/`hflat`.
+* Item 3 (constructing the carrier) not started.
+* `Vasiu/StandardModularAllLevelCover`: the carrier `ModularPrimeToPICM` supplies the
+  corrected predicate's all-level object over `𝓜/H₀` from its own clauses
+  (`baseLevelAllLevelCover`). It does not yet replace `hep`: the production's finite
+  member is `𝓜/K(N)^p` and the carrier has its pro-étale clause only at `H₀`. Deriving it
+  at the finer level needs flatness/surjectivity of limits with finite (not affine)
+  levels — the affine theorem above, applied over affine opens of the level
+  (`isLimitOpensCone`) — plus the cofinal restriction of `isLimitOfLevels`.
+
+### Tier D — groundwork
+
+* `Conditional/ExtensiblePairExtension`: `IsExtensiblePair` ([Va3, 3.2.1 1)] over the
+  base), `HasExtensiblePairExtensionProperty` and the named source proposition
+  `Va3ExtensiblePairDescent` ([Va3, 3.2.3.2 a)]); the finite member of the corrected
+  predicate has the source's finite-level property given that proposition.
+* `Conditional/ExtensiblePairUniqueness`: the open member of an extensible pair is dense,
+  so the uniqueness half is automatic for separated models and flat reduced test classes
+  (`hasExtensiblePairExtensionProperty_of_exists`).
+* The healthy class, purity and the proof of 3.2.3.2 a) are not started.
+
+### Verification
+
+* The prebuilt Mathlib cache hosts (`lakecache.blob.core.windows.net`,
+  `mathlib4.lean-cache.cloud`) and `release.lean-lang.org` are blocked by this
+  environment's network policy; the toolchain came from GitHub releases and Mathlib
+  `v4.28.0` was built from source (`lake build Mathlib`, 8025 jobs, no errors).
+* Archive evidence: the archive's `Concrete/FiniteEtaleTower.lean` fails at `v4.28.0`
+  (`Unknown constant CategoryTheory.MorphismProperty.pullbackMap`); the repository's
+  version compiles.  The archive's `SmoothTestClassFlatReduced.lean` failed
+  (`Foundations.IsRegularLocalRing (Localization.AtPrime p)` not synthesized; field
+  binder shape) and was repaired.
+* MODULE BUILD PASSES (focused named `lake build`, no whole-project build): every new
+  module and every module with a code change, with their import cones —
+  `LevelTowerSurjectivity`, `FiniteEtaleTowerOfFinite`, `FiniteEtaleSurjectivity`,
+  `AffineLevelTowerRealization`, `DirectedSystemFlatness`,
+  `AffineTowerLimitFaithfullyFlat`, `ExtensionPropertySplitDescent`,
+  `AllLevelCoverWithEP`, `ExtensiblePairExtension`, `ExtensiblePairUniqueness`,
+  `SmoothTestClassFlatReduced`, `FiniteLevelOfICM`, `TargetMSourceFaithful`,
+  `StandardModularAllLevelCover`, `EnvironmentGates`; the docstring-edited
+  `CorrectedPreabelianTransferSourceData`, `Va3ComponentNormalization`, `TargetMSpine`,
+  `HeckePrimeToPModel`, `FixedModelBoundary`, `AffineGroupHopf`, `AE3PiLocalizationBase`,
+  `HodgeCoverTheory`, `VasiuProEtaleCover` were compiled inside those cones.
+  A second focused build compiled the remaining docstring-edited modules
+  (`M1Production`, `StandardModularActualGenericBoundary`, `…ActualPrimeToPCarrier`,
+  `…ActualPrimeToPTower`, `…HeckeProduction`, `…Va3AmbientPair`,
+  `…Va3PrimeToPResidualClause`, `DiscardedSuppressions`, `SourceTypeCensus`) and the
+  downstream endpoint `StandardModularActualPrimeToPProduction` (8621 jobs, no errors).
+* Every docstring-only edit was also checked to change comments only (code identical to
+  `HEAD` after stripping nested comments).
+* `#print axioms`: all new public declarations depend only on `propext`,
+  `Classical.choice`, `Quot.sound`.
+* DOWNSTREAM REGRESSION (R6/R7): not run; reserved for milestones.
+
+## Checkpoint: 2026-09-21 (superseded by 2026-09-24)
 
 Independent source/signature rescan of baseline `92ce58c`, followed by focused
 mathematical repairs. This section supersedes conflicting status claims in
@@ -421,7 +578,9 @@ Current controlling checkpoint: **2026-09-12 the modular M1 carrier is
 source-faithful: its base object is a prime-to-`p` Hecke-equivariant integral
 canonical model, its tower is indexed by actual compact open prime-to-`p`
 subgroups, and the refuted finite-level extension property is gone from the
-production path**, recorded immediately below.  Earlier entries are historical
+production path**, recorded immediately below.  *(Corrected 2026-09-24: the last
+clause is false — the finite-level extension property moved from level three to
+the finite member `𝓜/K(N)^p` (`hep`) and to the cover; audit items 2a/2b.)*  Earlier entries are historical
 where they conflict with this checkpoint.
 
 ## 2026-09-12 The prime-to-`p` repair of the modular M1 carrier

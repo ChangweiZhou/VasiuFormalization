@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-09-24 — Audit tiers A–D: Tier A merged, corrected targets, affine limits faithfully flat
+
+Response to `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`; ledger in `TASK_STATE.md`.
+
+* **Tier A.** The external Tier A archive was merged where it compiles at pinned
+  `v4.28.0` and is in scope (stale `GateTests` docstrings, smooth-class EP relabels,
+  `smoothTestClass_isFlatReduced`); edits written for a newer Mathlib and the
+  out-of-scope import narrowing were not merged. Completed: all remaining relabels and
+  stale report references; transition surjectivity derived from the quotient
+  projections instead of connectedness (`surjective_transition_of_surjective_proj`,
+  `isSmoothLevelTower_of_proEtale`, `FiniteEtaleTower.ofSurjectiveCone`); README and
+  status corrections.
+* **Tier B.** `AllLevelCoverWithEP`, `IsSmoothIntegralModel`, `IsFiniteLevelModel`,
+  `IsFiniteLevelOfICM`: the extension property on the all-level object, as in
+  [Va3, 3.2.3]. `TargetMConclusionSourceFaithful`, `Va3Lemma623SourceFaithfulTransferTheorem`,
+  `gst_8_2_4_preabelian_transfer_sourceFaithful`; the old statements imply the new.
+  `hasExtensionProperty_of_section`: the true (split) case of Va3 3.2.3.1 6) descent.
+  `baseLevelAllLevelCover`: the modular carrier supplies the corrected predicate at `H₀`.
+* **Tier C.** `Module.Flat.of_directedSystem`, `Module.FaithfullyFlat.of_directedSystem`;
+  `FiniteEtaleTower.limit_hom_flat`, `limit_hom_surjective`: the limit of an affine
+  étale tower is faithfully flat. `realizationBelow` no longer takes `hsurj`/`hflat`.
+* **Tier D.** `IsExtensiblePair`, `HasExtensiblePairExtensionProperty`,
+  `Va3ExtensiblePairDescent` ([Va3, 3.2.1 1), 3.2.3.2 a)]); uniqueness is automatic
+  (`hasExtensiblePairExtensionProperty_of_exists`).
+
 ## 2026-09-20 — K-CERT rescue round: represented tower, actual inverse limit, faithful flatness as a theorem
 
 Full account: `K_CERT_RESCUE_ROUND_REPORT.md`; donor audit: `K_CERT_DONOR_AUDIT.md`.

@@ -6,7 +6,9 @@ model program and its Moonen-facing applications.
 - Lean/Mathlib: `v4.28.0`
 - Primary objective: one honest nondegenerate modular invocation of the
   corrected Va3 transfer spine
-- Current roadmap: Revision 5.10 (2026-09-05 repair checkpoint)
+- Current roadmap: controlling checkpoint 2026-09-24 of
+  [the roadmap](docs/VASIU_FULL_FORMALIZATION_ROADMAP.md), following the tiered repair
+  plan of [the 2026-09-22 hostile audit](docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md)
 
 ## Status
 
@@ -59,6 +61,13 @@ the marked moduli functor classifies coordinate Weierstrass data on rational
 affine bases. Its identification with intrinsic elliptic families and their
 geometric `[3]` kernel remains open. Progress remains **12/14 anti-vacuity
 clauses and 0/17 modular Va3 source fields**, not a completion percentage.
+
+The 2026-09-22 audit found that the M1 target itself was unsatisfiable by real
+data: `TargetMConclusion` asserts the extension property of a finite-level model,
+which fails for non-compact modular curves. The corrected target
+`TargetMConclusionSourceFaithful` puts the extension property on the all-level
+object; the spine's inputs still carry the finite-level predicate (Tier B of the
+audit's plan).
 
 Target M has not been reached. M1 is only a modular `A1` nonvacuity milestone;
 it does not establish Vasiu's advertised `D_n^H`, `n >= 4`, theorem. No

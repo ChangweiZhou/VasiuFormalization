@@ -1,6 +1,18 @@
 # Vasiu-Moonen Formalization Roadmap
 
-## Controlling Checkpoint: 2026-09-21
+## Controlling Checkpoint: 2026-09-24
+
+The repair plan is the four tiers of `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`
+§4. **Tier A** (claims match code) is complete. **Tier B** (statements satisfiable by
+real data) has its corrected target and predicates; the remaining Tier B work is the
+input retype of `CorrectedPreabelianTransferData` with the Va3 6.2.3 component step, and
+the fine-level pro-étale clause. **Tier C**: item 5 (flatness/surjectivity of the affine
+limit) is proved; item 3 (constructing the modular carrier) is the critical path and is
+not started. **Tier D**: extensible pairs and the statement of Va3 3.2.3.2 a) exist; the
+healthy class and purity are not started. K-CERT, M1 and Target M remain open.
+`CURRENT_FRONTIER.md` lists the next actions in order.
+
+## Historical Checkpoint: 2026-09-21
 
 Independent rescan of `92ce58c` confirms that **K-CERT, M1 and Target M remain
 open**. Conditional source-package constructors are not existence proofs.

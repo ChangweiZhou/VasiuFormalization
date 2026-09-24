@@ -1,6 +1,34 @@
 # Current Frontier
 
-## Controlling Checkpoint: 2026-09-21
+## Controlling Checkpoint: 2026-09-24
+
+**K-CERT and M1 remain open; the M1 endpoint is still not instantiable with real
+data.** The 2026-09-22 audit showed its target asserts the extension property of a
+finite-level model, which fails for non-compact modular curves.
+
+Newly proved or corrected (details in `TASK_STATE.md`): the corrected predicates
+`ICMGeometry.AllLevelCoverWithEP` / `ModelGeometryBoundary.IsFiniteLevelOfICM`, the
+corrected target `TargetMConclusionSourceFaithful` and GST 8.2.4 statement, EP descent
+along split morphisms (the true part of Va3 3.2.3.1 6)), flatness and surjectivity of the
+limit of an affine étale tower (`realizationBelow` no longer takes `hsurj`/`hflat`),
+transition surjectivity from quotient projections, the smooth test class as a flat
+reduced test class, and extensible pairs with the statement of Va3 3.2.3.2 a).
+
+Next, in order:
+
+1. Retype the inputs `baseModel_isICM` / `coverModel_isICM` of
+   `CorrectedPreabelianTransferData` to `IsFiniteLevelOfICM`, and reprove the Va3 6.2.3
+   component step (`Va3ComponentNormalization`) with the extension property on the
+   all-level objects: the generic Hecke action must be extended on `𝓜`, not on the finite
+   ambient model.
+2. Supply the pro-étale clause at the production's fine level `K(N)^p` (the carrier has it
+   only at `H₀`; `StandardModularAllLevelCover` shows the corrected predicate holds at
+   `H₀` from the carrier alone). Then `hep` and `coverModel_isICM` become carrier
+   theorems.
+3. Level-indexed generic objects for the modular boundary (items 2c and 7); these need
+   Tier C item 3.
+
+## Historical Checkpoint: 2026-09-21
 
 **K-CERT and M1 remain open.** The current source takes an actual modular
 full-model source package; it does not yet construct that package. Historical

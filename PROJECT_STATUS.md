@@ -1,5 +1,24 @@
 # Project Status
 
+**Controlling update, 2026-09-24.** Response to
+`docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`; details in `TASK_STATE.md`.
+Tier A of the audit's plan (claims match code) is merged and completed: the external
+Tier A archive was reviewed against pinned Lean/Mathlib `v4.28.0`, its Tier A fixes were
+merged, and its edits written for a newer Mathlib (which do not compile here) and its
+out-of-scope import narrowing were not. Tier B has started: the corrected predicates
+(`IsFiniteLevelOfICM`, extension property on the all-level object), the corrected M1
+target `TargetMConclusionSourceFaithful`, the corrected GST 8.2.4 statement, and the true
+split form of the S1 descent. The spine's inputs still carry the finite-level predicate,
+so the M1 endpoint is still not instantiable with real data. Tier C item 5 is closed: the
+limit of an affine étale tower is flat and surjective over each level, and
+`realizationBelow` no longer assumes it. Tier D has groundwork only (extensible pairs and
+the statement of Va3 3.2.3.2 a)). K-CERT, M1 and Target M remain open.
+
+Process correction: commit `c815593` records a whole-project `lake build`, contrary to
+`AGENTS.md`; the "no whole-project build" line of the 2026-09-21 update below refers to
+that checkpoint only. This session built only Mathlib itself (the prebuilt cache hosts
+are blocked by the network policy) and focused project modules.
+
 **Controlling update, 2026-09-21.** The independent rescan and focused repairs
 are recorded in `TASK_STATE.md` and `CURRENT_FRONTIER.md`; those current
 entries supersede the historical status below. K-CERT, M1 and Target M remain
