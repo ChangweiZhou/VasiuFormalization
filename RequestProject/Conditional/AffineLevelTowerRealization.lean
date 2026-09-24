@@ -1,5 +1,6 @@
 import RequestProject.Conditional.HeckeEquivariantICM
 import RequestProject.Conditional.VasiuProEtaleCover
+import RequestProject.Conditional.AffineTowerLimitFaithfullyFlat
 
 /-!
 # Reconstructing a limit from an existing affine quotient tower
@@ -24,10 +25,12 @@ What is supplied by the caller and what is constructed:
 
 * **constructed** — the limit scheme, its cone, the fact that it *is* a limit,
   the projections to every level below the base level, and their compatibility
-  with the transitions;
-* **supplied** — the existing model, action, quotient system, smooth tower,
-  affineness, and surjectivity and flatness of the limit structure morphism.
-  The last two properties are not derived here from the affine limit cone.
+  with the transitions; surjectivity and flatness of the limit structure
+  morphism are theorems (`ProEtale.FiniteEtaleTower.limit_hom_surjective`,
+  `ProEtale.FiniteEtaleTower.limit_hom_flat`: a directed union of faithfully
+  flat algebras is faithfully flat);
+* **supplied** — the existing model, action, quotient system, smooth tower and
+  affineness.
 
 The model-independent `FiniteEtaleTower` and `PrincipalLevelTower` types already
 exist in `Concrete/FiniteEtaleTower.lean` and `Concrete/LevelModuliTower.lean`.
@@ -64,18 +67,14 @@ abbrev BelowLevel (H₀ : CompactOpenSubgroup Γ) : Type _ :=
 /-- A limit realization of the affine quotient tower of an existing model.
 
 Given a level system whose quotients below `H₀` are affine, the limit of the
-tower is *constructed* — it is `Spec` of the colimit of the coordinate rings.
-In addition to the quotient system, smooth tower and affineness, surjectivity
-and flatness of the resulting structure morphism remain inputs. -/
+tower is *constructed* — it is `Spec` of the colimit of the coordinate rings —
+and surjectivity and flatness of its structure morphism are theorems
+(audit item 5 of `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`). -/
 def realizationBelow (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
-    (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q)
-    (hsurj : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
-      IsLimit c → Surjective c.pt.hom)
-    (hflat : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
-      IsLimit c → Flat c.pt.hom) :
+    (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q) :
     ProEtaleRealization (HeckeICM.finiteEtaleTowerBelow D hD) :=
   haveI : ∀ i, IsAffine ((HeckeICM.finiteEtaleTowerBelow D hD).obj i) := haff
-  ProEtale.affineRealization _ hsurj hflat
+  ProEtale.affineRealizationOfAffine _
 
 /-- **The constructed ambient object is a pro-étale cover of `𝓜/H₀`.**
 
@@ -144,13 +143,9 @@ theorem isSmoothIntegralModelBelow_realization
 realization is built rather than supplied. -/
 theorem isSmoothIntegralModelBelow_affine
     (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
-    (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q)
-    (hsurj : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
-      IsLimit c → Surjective c.pt.hom)
-    (hflat : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
-      IsLimit c → Flat c.pt.hom) :
+    (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q) :
     IsSmoothIntegralModelBelow D H₀
-      (realizationBelow D hD haff hsurj hflat).structureMorphism :=
+      (realizationBelow D hD haff).structureMorphism :=
   isSmoothIntegralModelBelow_realization D hD _
 
 /-! ## [Va3, 3.2.3 1)]: faithful flatness at the constructed object
@@ -162,8 +157,8 @@ an action nor a proof of Deligne continuity or a generic identification.
 
 The argument is the source's own factorization: `𝓜 ⟶ Spec O_(v)` factors as the
 pro-étale cover `𝓜 ⟶ 𝓜/H₀`, whose flatness and surjectivity are fields of the
-supplied realization, followed by `𝓜/H₀ ⟶ Spec O_(v)`, which is flat
-because it is smooth.  Surjectivity of the second factor is the one clause the
+realization (theorems for the affine realization `realizationBelow`), followed
+by `𝓜/H₀ ⟶ Spec O_(v)`, which is flat because it is smooth.  Surjectivity of the second factor is the one clause the
 smooth-tower data does not contain, so it appears as an explicit hypothesis of
 the faithfully-flat statement and nowhere else. -/
 
@@ -187,8 +182,9 @@ theorem modelToBase_flat : Flat (modelToBase D hD R) := by
   exact MorphismProperty.comp_mem _ _ _ ‹Flat R.structureMorphism› ‹Flat (D H₀).structMor›
 
 /-- **[Va3, 3.2.3 1)], surjective half**, given surjectivity of `𝓜/H₀` over the
-arithmetic base. Surjectivity of the limit projection is supplied by the
-realization; it is not proved here from finite-level surjectivity. -/
+arithmetic base. Surjectivity of the limit projection is a field of the
+realization; for the affine realization `realizationBelow` it is the theorem
+`ProEtale.FiniteEtaleTower.limit_hom_surjective`. -/
 theorem modelToBase_surjective (hbase : Surjective (D H₀).structMor) :
     Surjective (modelToBase D hD R) := by
   haveI : Surjective R.structureMorphism := R.structureMorphism_surjective
@@ -210,15 +206,13 @@ The production carriers of the modular chain carry
 bare existence, that the model is a pro-étale cover of its base-level quotient.
 
 Given the existing quotient system, smooth tower and affineness, one can replace
-that assertion by the following still-unproved inputs:
+that assertion by the following still-unproved input: an identification of the
+model with the constructed limit under which the projection is the limit
+structure morphism.  (Surjectivity and flatness of the limit structure morphism
+used to be further inputs; they are now theorems.)
 
-* surjectivity and flatness of the limit structure morphism, which
-  `ProEtale.affineRealization` requires in addition to its constructed cone, and
-* an identification of the model with the constructed limit under which the
-  projection is the limit structure morphism.
-
-`isVasiuProEtaleCover_proj_of_affine` turns these inputs into the clause. It does
-not remove them from the modular producer. -/
+`isVasiuProEtaleCover_proj_of_affine` turns this input into the clause. It does
+not remove it from the modular producer. -/
 
 /-- **The pro-étale clause of [Va3, 3.2.3 2)], derived from finite-level moduli
 data instead of assumed.**
@@ -230,17 +224,13 @@ required. -/
 theorem isVasiuProEtaleCover_proj_of_affine
     (D : FiniteLevelSystem ρ) (hD : IsSmoothLevelTower D H₀)
     (haff : ∀ i : BelowLevel H₀, IsAffine (D i.1).Q)
-    (hsurj : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
-      IsLimit c → Surjective c.pt.hom)
-    (hflat : ∀ c : Cone (HeckeICM.finiteEtaleTowerBelow D hD).overDiagram,
-      IsLimit c → Flat c.pt.hom)
-    (e : M ≅ (realizationBelow D hD haff hsurj hflat).carrier)
-    (he : e.hom ≫ (realizationBelow D hD haff hsurj hflat).structureMorphism =
+    (e : M ≅ (realizationBelow D hD haff).carrier)
+    (he : e.hom ≫ (realizationBelow D hD haff).structureMorphism =
       (D H₀).proj) :
     ProEtale.IsVasiuProEtaleCover (D H₀).proj := by
   rw [← he]
   exact ProEtale.isVasiuProEtaleCover_of_iso e
-    (isVasiuProEtaleCover_structureMorphism D hD (realizationBelow D hD haff hsurj hflat))
+    (isVasiuProEtaleCover_structureMorphism D hD (realizationBelow D hD haff))
 
 end AffineLevelTowerRealization
 end VasiuICM

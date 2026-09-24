@@ -96,9 +96,9 @@ structure ProEtaleRealization {Y : Scheme.{u}} (T : FiniteEtaleTower Y) where
   flat.  Together with `cover_surjective` this is the faithful flatness which
   the word "cover" carries in [Va3, 3.2.2 1)] and [GST, §8.2.3]: a cofiltered
   limit of étale covers is faithfully flat.  Pinned Mathlib does not construct
-  cofiltered limits of schemes, so — exactly as for the surjective half, which
-  was already recorded here — the flat half is carried as data of the
-  realization rather than re-derived from the limit cone. -/
+  general cofiltered limits of schemes, so both halves are carried as data of
+  the realization.  For towers of affine schemes they are theorems
+  (`ProEtale.FiniteEtaleTower.limit_hom_flat`, `limit_hom_surjective`). -/
   cover_flat : Flat cone.pt.hom
 
 namespace ProEtaleRealization
@@ -456,9 +456,11 @@ theorem hasLimit_overDiagram_of_hasLimit_diagram (T : FiniteEtaleTower Y)
 
 /-- **The affine case of the realization is effective.**  For a tower of actual
 affine schemes the inverse limit is actually constructed (it is the `Spec` of
-the colimit of the coordinate rings), so the only content left in a
-realization is the actual surjectivity of the actual limit structure
-morphism — a genuine mathematical hypothesis, not a formalization gap. -/
+the colimit of the coordinate rings).  The surjectivity and flatness inputs
+here are theorems: `ProEtale.FiniteEtaleTower.limit_hom_surjective` and
+`ProEtale.FiniteEtaleTower.limit_hom_flat`, packaged as
+`ProEtale.affineRealizationOfAffine`
+(`RequestProject.Conditional.AffineTowerLimitFaithfullyFlat`). -/
 noncomputable def affineRealization (T : FiniteEtaleTower Y) [∀ i, IsAffine (T.obj i)]
     (hsurj : ∀ c : Cone T.overDiagram, IsLimit c → Surjective c.pt.hom)
     (hflat : ∀ c : Cone T.overDiagram, IsLimit c → Flat c.pt.hom) :
