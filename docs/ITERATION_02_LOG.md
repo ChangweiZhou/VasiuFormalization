@@ -61,7 +61,25 @@ For an affine tower `𝓜 = lim Spec B_i`, the criterion applies to `B = colim B
 Conclusion so far: the purity block need not be charged to the modular pilot in full; its
 place is taken by items 1–4, of which 2 is the substantive one.
 
-## Track A — component (next)
+## Track A — component
+
+Done: `RequestProject/Conditional/Va3ComponentKernelInvariance.lean`.
+
+* `descendedToAmbient_compact_invariant_of_isSeparated`: the compact kernel does not move the
+  map `C_p → M_{O_(v₂)}`, proved from separatedness of the ambient model, a DVR target base, and
+  smoothness of `C_p` (reduced, flat, dense generic fibre) — no extension property, no
+  `hrestrict`.  The old proof used the ambient model's finite-level extension property for
+  uniqueness only.
+* `compactQuotientToAmbientOfIsSeparated` and `…_eq`: the compact-quotient-to-ambient map built
+  this way **is** (by `rfl`) the existing `compactQuotientToAmbient`, so every consumer of that
+  map is independent of the false premise: it entered only through a proof argument.
+
+Still open on track A: the stabilizer action on `C_p` (`descendedStabilizerAction`) is built by
+extension through `C_p`'s own extension property; for the kernel it should come from lifting
+through a relative normalization, which first needs `C_p → M_{O_(v₂)}` exhibited as one.  The
+open-and-closed geometry (Remark 3.2.15) still has to be proved at the actual objects.
+
+### Earlier plan for track A
 
 Targets: the exact relative-normalization identification of the descended component; the
 compact-kernel action by lifting (`NormalizationLifting.existsUnique_lift_fromNormalization`);
