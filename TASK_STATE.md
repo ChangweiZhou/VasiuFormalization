@@ -7,6 +7,68 @@ Tier A merged and completed, first steps of Tiers B, C and D. This section super
 conflicting status claims below. **K-CERT, M1 and Target M remain open.** The M1
 endpoint is still not instantiable with real modular data.
 
+### Second round (same day): the pro-étale clause is a theorem
+
+* `Conditional/ThinLimitFlatness`: the projection of a limit of a thin cofiltered
+  diagram of affine schemes is flat on global sections (`flat_π_appTop_of_thin`, a
+  directed union of flat algebras); for a finite étale tower with **affine transitions**
+  (levels not affine) every limit projection is flat (`FiniteEtaleTower.flat_π_of_affineHom`:
+  restrict over affine opens of the level with Mathlib's `isLimitOpensCone`, glue since
+  flatness is local on the target) and the limit is flat over the base
+  (`limit_hom_flat_of_affineHom`).  This closes the gap left by item 5, which needed
+  affine levels.
+* `Conditional/LevelProjectionProEtale`: if `𝓜` is the limit of all its compact-open
+  quotients and the tower below `H` is smooth (finite étale transitions), then
+  `𝓜 → 𝓜/H` is a Vasiu pro-étale cover (`FiniteLevel.isVasiuProEtaleCover_proj`):
+  the limit realization comes from the cofinal restriction of the limit clause, flatness
+  from `flat_proj` (above), surjectivity from Stacks 01Z2 (`surjective_proj`).  The same
+  at every `H ≤ H₀` (`isVasiuProEtaleCover_proj_of_le`).  Also: flatness cancels along
+  étale morphisms (`flat_hasOfPostcompProperty_etale`, `flat_proj_of_le`).
+* **K-CERT residual reduced.** The pro-étale clause and flatness are no longer fields of
+  the modular carrier: `ModularPrimeToPICM` lost `isProEtaleAtBaseLevelData` and
+  `model_flat` (now the theorems `isProEtaleAtBaseLevel'`, `model_flat`);
+  `ActualModularPrimeToPSource` lost `isProEtaleAtBaseLevel` and `model_flat`;
+  `ActualModularPrimeToPTowerSource` lost `isProEtaleAtBaseLevel` (nine clauses remain:
+  `model`, `action`, `levels`, `isSmoothTower`, `isLimitOfLevels`,
+  `levelwiseExtension`, `levelThreeIso` with `levelThreeIso_over`, and the witness).
+  The unbundled constructors `actualModularPrimeToPICM` and
+  `actualModularPrimeToPICM_ofTower` lost the same arguments.  The conditional
+  `FullHeckeICM.FullPrimeToPICM` (arbitrary `Γ`, no topological-group hypothesis) keeps
+  its field; `ModularPrimeToPICM.toFull` fills it with the theorem.
+* **Corrected ambient clause without `hep` (audit item 2a).** `Vasiu/StandardModularAllLevelCover`:
+  the production's finite member `𝓜/K(N)^p` carries the corrected predicate from the
+  carrier alone (`StandardModularActualProduction.fineLevelAllLevelCover`), and
+  `ActualModularProductionInput.productionBaseModel_isFiniteLevelOfICM` proves the
+  corrected ambient clause `IsFiniteLevelOfICM` of the production from the generic
+  identification `e`, `he` only — not from the finite-level extension property `hep`.
+  The live spine still consumes the old single-object clause (`baseModel_isICM`), so
+  `hep` stays an input of the live endpoint until that field is retyped (Tier B).
+* **Labels (second-audit findings).** N13: the sixteen superseded sections of
+  `CURRENT_FRONTIER.md` are headed "Superseded frontier — Revision … (date)"; only the
+  first section is current.  N14: `docs/PROJECT_LAYOUT.md` has measured counts (1099
+  modules) and no longer calls `Main.lean` the capstone (its closure has 165 modules,
+  none under `Vasiu/`).  N01, N02, N03, N09: `Main.lean`, `Framework.IsICM`,
+  `gst_corollary_8_2_3`, `Va3Lemma623TransferTheorem` now say what they are.  N07/N12:
+  the Faltings citations `[Va3, 3.2.2 1), 3.2.17]` now point to the corrected proof
+  (Vasiu, *A purity theorem for abelian schemes*, Michigan Math. J. 52 (2004),
+  arXiv `math/0209095`, Prop. 4.1, as quoted in the second audit; the local extract
+  is not checked in) and state the ramification scope.
+* **Recorded, not changed.**
+  * The false field `T` of `Va3Lemma623SourceData` (finite-level EP of the compact
+    quotient) cannot simply be dropped: the clause `V` is proved from it through
+    `va3Remark3215CompactLevelOpenClosed_of_icm`.  Removing it needs the finite-level
+    argument of [Va3, 3.2.3.2 b)].
+  * F11 (whole-cover connectedness): stronger than the source's componentwise
+    requirement; likely true for the modular pilot; deferred.
+  * F06 depends on the level-blind boundary (Tier C).
+  * FLT donor (external review re-checked against `docs/FLT_DONOR_PORT_COST_2026-09-22.md`):
+    the binding gaps are unchanged — no `N ∣ M` level-forgetting map for the modular
+    moduli datum, and smoothness only after base change to the fraction field.  Before
+    any port, check that the donor's levels (`Γ₀`-power × level-`ℓ`, as recorded) can
+    form a cofinal family: `Γ₀`/`Γ₁`-type levels all contain the upper unipotent
+    subgroup, so without full level-`N` structure for every prime-to-`p` `N` their limit
+    is not `𝓜`.  Not checked against the donor source, which is not in this checkout.
+
 ### Tier A — claims match code
 
 The external Tier A archive (`vasiu-tier-a-fixed.zip`, `RequestProject/` only) was
@@ -107,11 +169,7 @@ objects (Tier C).
 * Item 3 (constructing the carrier) not started.
 * `Vasiu/StandardModularAllLevelCover`: the carrier `ModularPrimeToPICM` supplies the
   corrected predicate's all-level object over `𝓜/H₀` from its own clauses
-  (`baseLevelAllLevelCover`). It does not yet replace `hep`: the production's finite
-  member is `𝓜/K(N)^p` and the carrier has its pro-étale clause only at `H₀`. Deriving it
-  at the finer level needs flatness/surjectivity of limits with finite (not affine)
-  levels — the affine theorem above, applied over affine opens of the level
-  (`isLimitOpensCone`) — plus the cofinal restriction of `isLimitOfLevels`.
+  (`baseLevelAllLevelCover`); at `𝓜/K(N)^p` too since the second round (above).
 
 ### Tier D — groundwork
 
@@ -153,6 +211,15 @@ objects (Tier C).
   downstream endpoint `StandardModularActualPrimeToPProduction` (8621 jobs, no errors).
 * Every docstring-only edit was also checked to change comments only (code identical to
   `HEAD` after stripping nested comments).
+* Second round: focused per-module build (`lake env lean -o` in dependency order, no
+  whole-project build) of every module that mentions the changed carrier structures or
+  `LevelProjectionProEtale` — 484 modules in the import cone, the stale ones rebuilt,
+  `ALL OK`; this includes `M1Production`, `StandardModularActualPrimeToPProduction` and
+  every constructor site of the three structures.  The label edits of the second round
+  (N01–N03, N07, N09, N12) are comment-only by the same stripping check; each edited file
+  was re-elaborated with `lake env lean` except `Main.lean`, whose 165-module import cone
+  is not built in this environment.  `#print axioms` of the new declarations and of the
+  changed constructors: `propext`, `Classical.choice`, `Quot.sound`.
 * `#print axioms`: all new public declarations depend only on `propext`,
   `Classical.choice`, `Quot.sound`.
 * DOWNSTREAM REGRESSION (R6/R7): not run; reserved for milestones.

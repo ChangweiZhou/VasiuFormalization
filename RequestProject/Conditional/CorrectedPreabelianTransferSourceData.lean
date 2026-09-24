@@ -7439,7 +7439,12 @@ theorem isClosedImmersion_of_isOpenImmersion_of_surjective_of_comp_isIntegral
   letI : UniversallyClosed i := UniversallyClosed.of_comp_surjective n i
   exact IsClosedImmersion.of_isPreimmersion i i.isClosedMap.isClosed_range
 
-/-- **[Va3, Lem. 6.2.3] / [Va6, Prop. 2.4.3], the transfer theorem.**
+/-- **The transfer theorem of GST §8.2.4, built from the proof of [Va3, Lem. 6.2.3] /
+[Va6, Prop. 2.4.3] — not the statement of Lemma 6.2.3** (audit N09 of
+`VASIU_HOSTILE_AUDIT_2026-09-20_ROUND2.md`).  Lemma 6.2.3 is an equivalence (the model
+of one quadruple exists and has the EP iff the other's does) together with a clause on
+connected components over `O_(v)^sh`; this structure has different hypotheses and a
+one-directional conclusion.
 
 Inputs, all actual: `M₁` is a pro-étale cover of `M`; `E(G₁,X₁) = E(G,X)`;
 `E(G,X) ≤ E(G₂,X₂)`; `G₁^der ≅ G₂^der`; `G₂^der → G^der` is an isogeny.

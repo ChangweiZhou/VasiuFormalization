@@ -10,7 +10,8 @@ Informal source references.
   `G(𝔸_f^p)`-action whose restriction to the generic fibre is the natural one;
   the EP says that every `L`-morphism `Y_L → T_L` from a **healthy regular**
   `O`-scheme `Y` extends uniquely to `Y → T`.
-* `Va3_src/Va3_2003.tex`, 3.2.2 1), 3.2.17 (Faltings): a regular formally smooth
+* `Va3_src/Va3_2003.tex`, 3.2.2 1), 3.2.17 (Faltings; the proof of 3.2.17, Step B, is
+  corrected in Vasiu's purity paper `math/0209095`, Prop. 4.1): a regular formally smooth
   scheme over a DVR of mixed characteristic whose residue characteristic exceeds
   one plus the ramification index is healthy; in particular every **smooth**
   `O`-scheme is healthy regular.

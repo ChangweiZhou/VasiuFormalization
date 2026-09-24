@@ -190,7 +190,7 @@ theorem finite_quasiCompact : QuasiCompact P.finiteModel.structureMorphism :=
 theorem finite_surjective : Surjective P.finiteModel.structureMorphism :=
   productionBaseModel_surjective P.carrier
 
-/-- [Va3, 3.2.2 1), 3.2.17] (Faltings): the finite member is an admissible
+/-- [Va3, 3.2.2 1)], [Pur, Prop. 4.1] (Faltings): the finite member is an admissible
 healthy regular test scheme.  This is what a finite level may be used *for*; it
 is **not** the statement that a finite level *has* the extension property, which
 `StandardModularLevelThreeNoExtensionProperty` refutes at the level-three

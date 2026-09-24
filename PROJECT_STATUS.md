@@ -14,6 +14,14 @@ limit of an affine étale tower is flat and surjective over each level, and
 `realizationBelow` no longer assumes it. Tier D has groundwork only (extensible pairs and
 the statement of Va3 3.2.3.2 a)). K-CERT, M1 and Target M remain open.
 
+Second round, same day: the pro-étale clause of Va3 3.2.3 2) is now a theorem of the
+limit clause and the finite étale tower (flatness of limits of towers with affine
+transitions, surjectivity by Stacks 01Z2), at every level below the base level. It and
+the flatness of `𝓜` are no longer carrier fields, so the K-CERT residual has nine
+clauses. The production's finite member satisfies the corrected ambient clause without
+the finite-level extension property `hep`; the live spine does not consume that yet.
+Labeling findings N01–N03, N07, N09, N12–N14 of the second 2026-09-20 audit are fixed.
+
 Process correction: commit `c815593` records a whole-project `lake build`, contrary to
 `AGENTS.md`; the "no whole-project build" line of the 2026-09-21 update below refers to
 that checkpoint only. This session built only Mathlib itself (the prebuilt cache hosts

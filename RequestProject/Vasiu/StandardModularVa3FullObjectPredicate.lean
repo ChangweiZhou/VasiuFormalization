@@ -436,7 +436,7 @@ theorem finiteLevelGeometry {H : CompactOpenSubgroup (primeToPGroup p hp)}
   FullHeckeICM.FullPrimeToPICM.finiteLevelGeometry X.toFull h
 
 /-- **The finite levels are admissible healthy regular test schemes**
-([Va3, 3.2.2 1), 3.2.17]: Faltings' theorem).  This is what a finite level may
+([Va3, 3.2.2 1)], [Pur, Prop. 4.1]: Faltings' theorem).  This is what a finite level may
 be used *for*; it is not the statement that a finite level *has* the extension
 property, which `StandardModularLevelThreeNoExtensionProperty` refutes at the
 level-three level. -/

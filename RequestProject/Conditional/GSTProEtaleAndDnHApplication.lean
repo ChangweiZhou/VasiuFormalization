@@ -97,17 +97,20 @@ def of_tower
 
 end GSTProEtaleSystemData
 
-/-- **Source-facing conclusion of GST Corollary 8.2.3.** -/
+/-- **Propositional shape of the conclusion of GST Corollary 8.2.3** (a conjunction of
+bare `Prop` parameters, not the scheme-level statement). -/
 def GSTCorollary823Conclusion
     (NormalizationProEtale UpperRegularFormallySmooth ExtensionProperty
       SmoothFiniteTypeQuotients IsIntegralCanonicalModel : Prop) : Prop :=
   NormalizationProEtale ∧ UpperRegularFormallySmooth ∧ ExtensionProperty ∧
     SmoothFiniteTypeQuotients ∧ IsIntegralCanonicalModel
 
-/-- **GST Corollary 8.2.3, logical assembly.**  The implication parameters make
-explicit the standard inverse-limit, smoothness, quotient, and extension-property
-steps.  This deliberately does not identify one finite étale algebra with the
-whole pro-étale Shimura tower. -/
+/-- **Propositional skeleton of GST Corollary 8.2.3 — not its statement.**  All
+thirteen parameters are bare `Prop`s and the proof is modus ponens along the supplied
+implications (audit N03 of `VASIU_HOSTILE_AUDIT_2026-09-20_ROUND2.md`); nothing here is
+about schemes.  The implication parameters name the standard inverse-limit, smoothness,
+quotient, and extension-property steps.  This deliberately does not identify one finite
+étale algebra with the whole pro-étale Shimura tower. -/
 theorem gst_corollary_8_2_3
     {FiniteLevelsCompatible EveryFiniteTransitionFiniteEtale
       NormalizationIsInverseLimit LowerRegularFormallySmooth

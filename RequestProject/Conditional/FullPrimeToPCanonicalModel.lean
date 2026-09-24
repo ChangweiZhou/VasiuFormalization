@@ -233,7 +233,7 @@ theorem finiteLevelGeometry (X : FullPrimeToPICM Γ O T) {H : CompactOpenSubgrou
 
 omit [IsTopologicalGroup Γ] in
 /-- **A finite compact-open level is a legitimate healthy regular test scheme**
-([Va3, 3.2.2 1), 3.2.17]: Faltings' theorem, smooth implies healthy regular).
+([Va3, 3.2.2 1)], [Pur, Prop. 4.1]: Faltings' theorem, smooth implies healthy regular).
 
 This is where the extension property may be *tested*; the source does not say
 that a finite level *has* the extension property. -/

@@ -29,7 +29,13 @@ varieties of preabelian type*).
   `O_(v)` having the EP is called an integral canonical model."
 * **[Va3, 3.2.2 1), 3.2.17] (Faltings).**  "A regular scheme formally smooth over a discrete
   valuation ring of mixed characteristic, having a residue field of characteristic greater than
-  one plus its ramification index, is healthy."
+  one plus its ramification index, is healthy."  Vasiu later reported that Step B of the
+  proof in [Va3, 3.2.17] reproduces an erroneous argument of Faltings; the correction is
+  [Pur, Prop. 4.1], where [Pur] is A. Vasiu, *A purity theorem for abelian schemes*,
+  Michigan Math. J. 52 (2004), arXiv `math/0209095` (audit N07 of
+  `VASIU_HOSTILE_AUDIT_2026-09-20_ROUND2.md`, which quotes the passage; the local extract
+  is not checked in).  Below, "[Va3, 3.2.2 1)], [Pur, Prop. 4.1]" cites the statement and
+  its corrected proof.
 * **[Va3, 3.2.4] and [Va3, 3.2.3.1 7)] (uniqueness).**  "Any (local) integral canonical model
   `𝓝` of `Sh_H(G,X)` is uniquely determined up to a unique isomorphism"; "a regular formally
   smooth scheme over `O` having the SEP is uniquely determined by its generic fibre".
@@ -61,9 +67,9 @@ schemes, hence no "healthy" (an extension property for abelian schemes across co
 closed subsets of the special fibre).  It is isolated as the single structure
 `HealthyRegularTestClass`, whose field `IsHealthyRegular` is indexed by the *actual* test
 scheme and the *actual* structure morphism `Y → Spec O`, and which carries one honest
-constraint (`healthy_of_smooth`) recording Faltings' theorem [Va3, 3.2.2 1), 3.2.17] in the
-situation of the source (`O = O_(v)` of absolute ramification index one, residue
-characteristic `p ≥ 3`).  Nothing else is external: the extension property, the smoothness,
+constraint (`healthy_of_smooth`) recording Faltings' theorem [Va3, 3.2.2 1)],
+[Pur, Prop. 4.1] in the situation of the source (`O = O_(v)` of absolute ramification index
+one, residue characteristic `p ≥ 3`).  Nothing else is external: the extension property, the smoothness,
 the generic fibre, the identification and the uniqueness theorem are all actual mathematics.
 
 ## Main definitions
@@ -234,15 +240,21 @@ cannot yet be defined; it is isolated here, and only here, as a predicate on the
 test scheme `Y` and its **actual** structure morphism `Y ⟶ Spec O`.
 
 The single constraint `healthy_of_smooth` records Faltings' theorem as quoted in
-[Va3, 3.2.2 1)] and proved in [Va3, 3.2.17]: a regular scheme formally smooth over a DVR of
-mixed characteristic whose residue characteristic exceeds one plus the ramification index is
-healthy.  In the situation of the source (`O = O_(v)`, absolute ramification index one,
-`p ≥ 3`) this applies to every smooth `O`-scheme, which is exactly what the constraint says. -/
+[Va3, 3.2.2 1)], with the proof of [Va3, 3.2.17] as corrected in [Pur, Prop. 4.1] (see the
+module docstring): a regular scheme formally smooth over a DVR of mixed characteristic whose
+residue characteristic exceeds one plus the ramification index is healthy.  In the situation
+of the source (`O = O_(v)`, absolute ramification index one, `p ≥ 3`) this applies to every
+smooth `O`-scheme, which is exactly what the constraint says.
+
+**Scope (audit N12).**  The type does not carry the ramification hypothesis: `O` is an
+arbitrary commutative ring and `IsHealthyRegular` an arbitrary predicate, so the structure
+constrains admissible test classes but does not assert Faltings' theorem.  Its only inhabitant
+used by the production, `smoothTestClass`, satisfies the constraint by definition. -/
 structure HealthyRegularTestClass (O : Type u) [CommRing O] where
   /-- `Y ⟶ Spec O` is a healthy regular scheme over `O` in the sense of
   [Va3, 3.2.1 2)]. -/
   IsHealthyRegular : {Y : Scheme.{u}} → (Y ⟶ baseScheme O) → Prop
-  /-- Faltings' theorem [Va3, 3.2.2 1), 3.2.17] in the situation of the source: a smooth
+  /-- Faltings' theorem [Va3, 3.2.2 1)], [Pur, Prop. 4.1] in the situation of the source: a smooth
   `O`-scheme is a healthy regular scheme over `O`. -/
   healthy_of_smooth : ∀ {Y : Scheme.{u}} (fY : Y ⟶ baseScheme O), Smooth fY →
     IsHealthyRegular fY
@@ -375,7 +387,7 @@ theorem IsIntegralCanonicalModel.flat {T : HealthyRegularTestClass O} {M X : Sch
   infer_instance
 
 /-- The model of an integral canonical model is a permitted test scheme: it is smooth, hence
-healthy regular by Faltings' theorem [Va3, 3.2.2 1), 3.2.17].  This is the step that makes
+healthy regular by Faltings' theorem [Va3, 3.2.2 1)], [Pur, Prop. 4.1].  This is the step that makes
 [Va3, 3.2.4] work. -/
 theorem IsIntegralCanonicalModel.isHealthyRegular {T : HealthyRegularTestClass O}
     {M X : Scheme.{u}} {f : M ⟶ baseScheme O} {xK : X ⟶ genericBase O}
@@ -474,7 +486,7 @@ theorem compareGenericFibres_over (h₁ : e₁.hom ≫ xK = genericFibreStruct f
 /-- **The comparison morphism between two integral canonical models** of the same generic
 variety: the unique `O`-morphism `M₁ ⟶ M₂` inducing the comparison isomorphism on generic
 fibres.  It exists because `M₁` is smooth, hence a permitted test scheme
-([Va3, 3.2.2 1), 3.2.17]), and `M₂` has the extension property [Va3, 3.2.3 3)]. -/
+([Va3, 3.2.2 1)], [Pur, Prop. 4.1]), and `M₂` has the extension property [Va3, 3.2.3 3)]. -/
 theorem exists_icm_comparison (h₁ : IsIntegralCanonicalModel T f₁ xK e₁)
     (h₂ : IsIntegralCanonicalModel T f₂ xK e₂) :
     ∃ (v : M₁ ⟶ M₂) (hv : v ≫ f₂ = f₁),
@@ -489,7 +501,7 @@ uniquely isomorphic over `Spec O`, by an isomorphism inducing the prescribed com
 generic-fibre identifications.  This is actual category theory: existence and uniqueness both
 come from the actual extension property, applied with the *other* model as test scheme (legal
 because an integral canonical model is smooth, hence healthy regular by
-[Va3, 3.2.2 1), 3.2.17]). -/
+[Va3, 3.2.2 1)], [Pur, Prop. 4.1]). -/
 theorem icm_uniquely_isomorphic (h₁ : IsIntegralCanonicalModel T f₁ xK e₁)
     (h₂ : IsIntegralCanonicalModel T f₂ xK e₂) :
     ∃! Φ : {Φ : M₁ ≅ M₂ // Φ.hom ≫ f₂ = f₁},

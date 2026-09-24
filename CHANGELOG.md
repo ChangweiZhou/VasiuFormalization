@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-09-24 (second round) — The pro-étale clause is a theorem; K-CERT residual down to nine clauses
+
+Ledger in `TASK_STATE.md` ("Second round").
+
+* `Conditional/ThinLimitFlatness`: limits of thin cofiltered diagrams of affine schemes
+  are flat over each stage; a finite étale tower with affine transitions has flat limit
+  projections and a flat limit (`FiniteEtaleTower.limit_hom_flat_of_affineHom`).
+* `Conditional/LevelProjectionProEtale`: `FiniteLevel.flat_proj`, `surjective_proj`,
+  `isVasiuProEtaleCover_proj`, `isVasiuProEtaleCover_proj_of_le`: the pro-étale clause of
+  [Va3, 3.2.3 2)] follows from the limit clause and the finite étale tower.
+* Carrier fields removed (now theorems of the same name): `ModularPrimeToPICM`
+  (`isProEtaleAtBaseLevelData` → `isProEtaleAtBaseLevel'`, `model_flat`),
+  `ActualModularPrimeToPSource` (`isProEtaleAtBaseLevel`, `model_flat`),
+  `ActualModularPrimeToPTowerSource` (`isProEtaleAtBaseLevel`).
+* `StandardModularAllLevelCover`: `fineLevelAllLevelCover` and
+  `productionBaseModel_isFiniteLevelOfICM` — the corrected ambient clause of the modular
+  production without the finite-level extension property `hep`.
+* Labels: N01, N02, N03, N09 (abstract/propositional statements say what they are),
+  N07/N12 (Faltings citations point to the corrected proof, purity paper Prop. 4.1),
+  N13 (superseded frontier headings), N14 (layout counts and endpoint).
+
 ## 2026-09-24 — Audit tiers A–D: Tier A merged, corrected targets, affine limits faithfully flat
 
 Response to `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`; ledger in `TASK_STATE.md`.

@@ -72,11 +72,16 @@ def HasEP (genFib : Sch ⥤ Gen) (Healthy : Sch → Prop) (T : Sch) : Prop :=
 
 The source (Definition, *Integral canonical model*): a smooth `O`-scheme `𝒩`
 with `𝒩_E ≃ Sh_H(G,X)` on the generic fibre, whose small finite levels are of
-finite type with finite-étale transition maps, and which has EP.  The
-finite-type / finite-étale-tower / Hecke-equivariance clauses concern the level
-tower and are recorded in the docstrings of the relevant statements; the three
-properties that carry the *logical* content (smoothness, EP, and the generic
-identification with the Shimura variety `Sh`) are collected here. -/
+finite type with finite-étale transition maps, and which has EP.
+
+**This is a fragment of that definition, over an arbitrary category** (audit N02 of
+`VASIU_HOSTILE_AUDIT_2026-09-20_ROUND2.md`): only smoothness, EP and the generic
+identification are kept.  The finite-type, finite-étale-tower and Hecke-equivariance
+clauses are *not* formalized here (a clause in a docstring is not a hypothesis).  The
+scheme-level predicates are `ICMGeometry.IsIntegralCanonicalModel` (single object),
+`ModelGeometryBoundary.IsFiniteLevelOfICM` and `ICMGeometry.AllLevelCoverWithEP` (EP on
+the all-level object), and the carriers `FullHeckeICM.FullPrimeToPICM`,
+`StandardModularHeckePrimeToPModel.ModularPrimeToPICM`. -/
 structure IsICM (genFib : Sch ⥤ Gen) (Healthy Smooth : Sch → Prop)
     (Sh : Gen) (N : Sch) : Prop where
   /-- `𝒩` is smooth over `O`. -/

@@ -3,33 +3,38 @@
 This file is a map of the repository.  It is descriptive: it records what is
 where and how to work on it, and makes no claim about the mathematical status
 of any individual result (that is the job of the docstrings, of
-`docs/SOURCE_LEDGER.md`, and of the audit gates in `AUDIT/`).
+`docs/SOURCE_LEDGER.md`, of `TASK_STATE.md`, and of the focused audit guards in
+`RequestProject/Audit/`).
 
 ## Directory map
 
-All Lean sources live under `RequestProject/` (569 modules at the time of
-writing) and are built by the single `lean_lib` declared in `lakefile.toml`
-with the glob `RequestProject.+`, so *every* file in the tree is a build
-target.
+All Lean sources live under `RequestProject/` (1099 modules, counted 2026-09-24) and
+are built by the single `lean_lib` declared in `lakefile.toml` with the glob
+`RequestProject.+`, so *every* file in the tree is a build target.
 
 | directory | modules | role |
 | --- | --- | --- |
-| `RequestProject/` (top level) | 26 | capstone (`Main.lean`), the framework/bridge/descent/tensor interfaces, and the `Moonen*Core` source-transcription cores |
-| `RequestProject/Verified/` | 133 | unconditional mathematics: statements proved from Mathlib with no project-specific hypotheses supplied by the caller |
-| `RequestProject/Conditional/` | 186 | results proved *from named hypotheses* corresponding to the source's dependency ledger; this is where the corrected AE.3 / P2 work lives |
-| `RequestProject/Concrete/` | 57 | concrete carriers: represented affine group schemes, Hopf algebras, lattices, quotient/patching algebra |
-| `RequestProject/Crystalline/` | 79 | crystalline / Dieudonné / `p`-divisible-group infrastructure |
-| `RequestProject/Foundations/` | 1 | general topology/commutative-algebra preliminaries |
-| `RequestProject/Audit/` | 55 | semantic gates, registries and regression guards that are checked *inside* Lean |
-| `RequestProject/Open/` | 4 | statements deliberately left open, recorded as targets |
+| `RequestProject/` (top level) | 26 | the abstract framework (`Framework.lean`, `Main.lean`), bridge/descent/tensor interfaces, and the `Moonen*Core` source-transcription cores |
+| `RequestProject/Vasiu/` | 363 | the Vasiu programme: modular pilot, carriers, productions, Target M spine and M1 endpoint |
+| `RequestProject/Conditional/` | 240 | results proved *from named hypotheses* corresponding to the source's dependency ledger; the corrected ICM predicates, pro-étale and extension-property machinery, and the corrected AE.3 / P2 work |
+| `RequestProject/Verified/` | 152 | unconditional mathematics: statements proved from Mathlib with no project-specific hypotheses supplied by the caller |
+| `RequestProject/Crystalline/` | 86 | crystalline / Dieudonné / `p`-divisible-group infrastructure |
+| `RequestProject/Concrete/` | 73 | concrete carriers: represented affine group schemes, Hopf algebras, lattices, quotient/patching algebra |
+| `RequestProject/Audit/` | 59 | focused guards and regression files checked *inside* Lean (no global aggregator; see `AGENTS.md`) |
+| `RequestProject/External/` | 43 | vendored external Lean developments (`External/FLT/`) |
+| `RequestProject/Foundations/` | 22 | general topology/commutative-algebra preliminaries |
+| `RequestProject/Open/` | 7 | statements deliberately left open, recorded as targets |
 | `RequestProject/Scratch/` | 28 | API audits and over-claim regressions; kept as evidence, not part of the critical path |
 
-`RequestProject/Main.lean` is the capstone: it transitively imports 163 of the
-569 modules — the ones on the assembled critical path.  The remaining modules
-are either infrastructure that the critical path does not (yet) consume, audit
-gates, or scratch evidence.  A module not being reachable from `Main.lean` is
-therefore not by itself a defect, but it *is* the right place to look when
-asking what has been built and not yet wired in.
+**`RequestProject/Main.lean` is not the endpoint of the Vasiu programme** (audit N14).
+It transitively imports 165 modules, none of them under `RequestProject/Vasiu/`; its
+theorems are abstract categorical statements over arbitrary categories (audit N01, N02),
+not statements about schemes.  The programme's critical path runs through
+`RequestProject/Vasiu/`: the Target M spine (`Vasiu/TargetMSpine.lean`, 136 modules in
+its import closure; the corrected target `Vasiu/TargetMSourceFaithful.lean`, 139) and the
+M1 endpoint (`Vasiu/M1Production.lean`, 330).  A module not reachable from these is not
+by itself a defect, but it *is* the right place to look when asking what has been built
+and not yet wired in.
 
 This is not hypothetical.  On 2026-08-23 an import audit found that the whole
 source-correct quotient-indexed reduced AE.3 chain
@@ -53,7 +58,9 @@ The connecting edge is now
 * `docs/SOURCE_LEDGER.md` — source identifiers and per-edge status.
 * `docs/AE3_P2_*_PROGRESS_REPORT.md` — the two narrow P2 progress reports.
 * `docs/P2_STATUS.md` — the current P2 frontier, maintained as work proceeds.
-* `AUDIT/` — generated gate/axiom reports.
+* `TASK_STATE.md`, `CURRENT_FRONTIER.md` (first section only), `PROJECT_STATUS.md` —
+  the current checkpoint.  The global gate report (`AUDIT/gate_report.*`) is retired
+  (`AGENTS.md`).
 
 ## Build conventions (agile, no whole-project builds)
 

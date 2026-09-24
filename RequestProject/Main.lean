@@ -73,14 +73,21 @@ import RequestProject.Open.GSTOrdinaryDensity
 /-!
 # Main results and the type hierarchy (Sections 1, 2.1, 9)
 
-This capstone file assembles the formalization of
-`Vasiu_integral_models_streamlined.tex`.  It contains:
+This file assembles the abstract layer of the formalization of
+`Vasiu_integral_models_streamlined.tex`.  **It is not the endpoint of the Vasiu
+programme** (audit N01, N14 of `VASIU_HOSTILE_AUDIT_2026-09-20_ROUND2.md`): its import
+closure contains no module under `RequestProject/Vasiu/`, and its main statements are
+over arbitrary categories `Sch`, `Gen` with arbitrary predicates, not over schemes.  The
+scheme-level programme runs through `RequestProject/Vasiu/TargetMSpine.lean` and
+`RequestProject/Vasiu/M1Production.lean`.  It contains:
 
 * the Shimura *type hierarchy* of §2.1 (Definition *Types*: Hodge / abelian
   (narrow) / preabelian), with the genuine implications between the types;
-* the four **main results** of §1.2 (Theorems *Hodge type*, *Practical
-  large-prime form*, *Vasiu's abelian type*, *Preabelian type*), proved as the
-  linear assemblies dictated by the source's dependency ledger (§1.3); and
+* abstract **assembly lemmas** shaped like the main results of §1.2 (Theorems *Hodge
+  type*, *Vasiu's abelian type*, *Preabelian type*), which repackage their hypotheses —
+  the extension property among them — along the source's dependency ledger (§1.3); they
+  do not prove the source's theorems; the *Practical large-prime form* is only named
+  (`PracticalLargePrimeStatement`), not proved; and
 * the frozen source-derived finite-level GST kernel, exported as
   `Conditional.gst_preabelian_finiteLevel_sourceDerived`; and
 * the arithmetic core of the representative orthogonal example of §9.2.
@@ -267,8 +274,8 @@ theorem preabelian_conditional {R : Type*} [CommRing R] [IsDomain R]
   Conditional.tame_going_up_of_density_purity_and_descent genFib Healthy Smooth N₁ D
     hCL_generic smooth_of_unramified ep_of_unramified hi
 
-/-- **Theorem (Practical large-prime form; status: proved) — §1.2 of the
-source.**
+/-- **Statement (Practical large-prime form; named, not proved) — §1.2 of the
+source.**  This is a `def` of a `Prop`; no theorem in this repository proves it.
 
 The source: for a fixed saturated symplectic embedding, "outside an effectively
 computable finite set of primes, every prime `p ≥ 5` for which the schematic

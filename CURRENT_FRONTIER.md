@@ -1,5 +1,8 @@
 # Current Frontier
 
+Only this first section is current.  Every later top-level section is a superseded
+frontier, kept as history and headed "Superseded frontier" (audit N13).
+
 ## Controlling Checkpoint: 2026-09-24
 
 **K-CERT and M1 remain open; the M1 endpoint is still not instantiable with real
@@ -14,6 +17,16 @@ limit of an affine étale tower (`realizationBelow` no longer takes `hsurj`/`hfl
 transition surjectivity from quotient projections, the smooth test class as a flat
 reduced test class, and extensible pairs with the statement of Va3 3.2.3.2 a).
 
+Second round (same day): the pro-étale clause of Va3 3.2.3 2) is a **theorem** of the
+limit clause and the finite étale tower, at every level below `H₀`
+(`FiniteLevel.isVasiuProEtaleCover_proj`, via flatness of limits of towers with affine
+transitions, `ProEtale.FiniteEtaleTower.limit_hom_flat_of_affineHom`).  It and
+`model_flat` are no longer carrier fields: the K-CERT residual
+`ActualModularPrimeToPTowerSource` has nine clauses.  The production's finite member
+`𝓜/K(N)^p` satisfies the corrected ambient clause `IsFiniteLevelOfICM` from the carrier
+and the generic identification alone, without `hep`
+(`ActualModularProductionInput.productionBaseModel_isFiniteLevelOfICM`).
+
 Next, in order:
 
 1. Retype the inputs `baseModel_isICM` / `coverModel_isICM` of
@@ -21,10 +34,8 @@ Next, in order:
    component step (`Va3ComponentNormalization`) with the extension property on the
    all-level objects: the generic Hecke action must be extended on `𝓜`, not on the finite
    ambient model.
-2. Supply the pro-étale clause at the production's fine level `K(N)^p` (the carrier has it
-   only at `H₀`; `StandardModularAllLevelCover` shows the corrected predicate holds at
-   `H₀` from the carrier alone). Then `hep` and `coverModel_isICM` become carrier
-   theorems.
+2. Feed `productionBaseModel_isFiniteLevelOfICM` into the retyped spine (step 1), so
+   that `hep` leaves the live endpoint; the same for `coverModel_isICM`.
 3. Level-indexed generic objects for the modular boundary (items 2c and 7); these need
    Tier C item 3.
 
@@ -97,7 +108,7 @@ unchanged residuals downstream of the carrier.  K-CERT is **not** closed.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.40 (2026-09-20)
 
 **Roadmap:** Revision 5.40, mathematical checkpoint 2026-09-20: **the production
 ambient is now an explicit pair `(𝓜 , 𝓜/H₀)`.**  Full account:
@@ -144,7 +155,7 @@ statement), and the conditional transfer of the extension property from `𝓜` t
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.39 (2026-09-19)
 
 **Roadmap:** Revision 5.39, mathematical checkpoint 2026-09-19 (third round):
 **the full prime-to-`p` object and its finite compact-open quotients are now
@@ -210,7 +221,7 @@ Mathlib smoothness.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.38 (2026-09-19)
 
 **Roadmap:** Revision 5.38, mathematical checkpoint 2026-09-19 (second round):
 **the live frontier is the production carrier, not Va3 Lemma 6.2.3.**  Va3 6.2.3
@@ -280,7 +291,7 @@ generic-fibre identification, and the [Va3, 6.1.2] clauses for the Hodge cover.
 ---
 
 
-# Current Frontier
+# Superseded frontier — Revision 5.37 (2026-09-19)
 
 **Roadmap:** Revision 5.37, mathematical checkpoint 2026-09-19 (the field `K`
 of Va3 6.2.3 is unconditional at the actual modular production index, and the
@@ -322,7 +333,7 @@ compact-open tower, and the production input itself.
 ---
 
 
-# Current Frontier
+# Superseded frontier — Revision 5.36 (2026-09-18)
 
 **Roadmap:** Revision 5.36, mathematical checkpoint 2026-09-18 (the caller
 scaffolding of the honest M1 witness is deconditioned as far as the present
@@ -368,7 +379,7 @@ tower, and the production input itself.
 ---
 
 
-# Current Frontier
+# Superseded frontier — Revision 5.35 (2026-09-18)
 
 **Roadmap:** Revision 5.35, mathematical checkpoint 2026-09-18 (the corrected
 compact level is consumed: the assembled transfer is provably nontrivial, the
@@ -420,7 +431,7 @@ naturality equation `hproj` of the field `K`.
 ---
 
 
-# Current Frontier
+# Superseded frontier — Revision 5.34 (2026-09-17)
 
 **Roadmap:** Revision 5.34, mathematical checkpoint 2026-09-17 (third round:
 Va3 6.2.3's field `V` — Remark 3.2.15 at the constructed compact level — is a
@@ -526,7 +537,7 @@ re-derive `T`, `F` and `V` at the corrected level.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.32 (2026-09-16)
 
 **Roadmap:** Revision 5.32, mathematical checkpoint 2026-09-16 (Va3 6.2.3's
 field `G` proved **impossible** on the corrected compact quotient; `T`, `F`,
@@ -634,7 +645,7 @@ the deck class.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.29 (2026-09-16)
 
 **Roadmap:** Revision 5.29, mathematical checkpoint 2026-09-16 (Va3 6.2.3's
 fields `T` and `F` internal at the actual production index; the transfer at
@@ -680,7 +691,7 @@ direction for Va3 3.2.14.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.28 (2026-09-15)
 
 **Roadmap:** Revision 5.28, mathematical checkpoint 2026-09-15 (Va3 6.2.3's
 fields `H`, `R`, `P` wired at the actual production index).  Sections below the
@@ -722,7 +733,7 @@ Hecke action of [Va3, §3.2.3(1)] remain narrow source inputs.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.27 (2026-09-15)
 
 **Roadmap:** Revision 5.27, mathematical checkpoint 2026-09-15 (the Jacobian
 criterion).  Sections below the first horizontal rule are historical where they
@@ -769,7 +780,7 @@ recorded as `Open`.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.26 (2026-09-14)
 
 **Roadmap:** Revision 5.26, mathematical checkpoint 2026-09-14 (later round:
 "smooth over a discrete valuation ring ⇒ regular local rings").  Sections below
@@ -812,7 +823,7 @@ remains a source input.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.25 (2026-09-14)
 
 **Roadmap:** Revision 5.25, mathematical checkpoint 2026-09-14 (the geometric
 inputs of Va3 6.2.3's field `N`).  Sections below the first horizontal rule are
@@ -850,7 +861,7 @@ remains a source input.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.24 (2026-09-13)
 
 **Roadmap:** Revision 5.24, mathematical checkpoint 2026-09-13 (Va3 6.2.3's
 field `N`).  Sections below the first horizontal rule are historical where they
@@ -900,7 +911,7 @@ equation left in `K` remains a source input.  The construction of an actual
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.23 (2026-09-13)
 
 **Roadmap:** Revision 5.23, mathematical checkpoint 2026-09-13 (Va3 6.2.3's
 fields `K` and `Q` at the corrected production).  Sections below the first
@@ -948,7 +959,7 @@ remain open.
 
 ---
 
-# Current Frontier
+# Superseded frontier — Revision 5.22 (2026-09-13)
 
 **Roadmap:** Revision 5.22, mathematical checkpoint 2026-09-13 (corrected
 production at the actual generic objects).  Sections below the first horizontal

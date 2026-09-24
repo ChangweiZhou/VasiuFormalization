@@ -289,7 +289,7 @@ theorem transition_finiteEtale (S : ActualModularPrimeToPSource p hp five_le_p f
   S.carrier.transition_etale h h₂
 
 /-- **Part D: the finite levels are admissible healthy regular test schemes**
-([Va3, 3.2.2 1), 3.2.17]).  This is *not* the extension property of a finite
+([Va3, 3.2.2 1)], [Pur, Prop. 4.1]).  This is *not* the extension property of a finite
 level, which is refuted at the level-three level. -/
 theorem level_isHealthyRegular (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine)
     {H : CompactOpenSubgroup (primeToPGroup p hp)}

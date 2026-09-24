@@ -179,7 +179,7 @@ surjectivity factoring through it. -/
 theorem finite_surjective : Surjective P.finiteStruct :=
   P.full.quotient_surjective P.level
 
-/-- [Va3, 3.2.2 1), 3.2.17] (Faltings): the finite member is an admissible
+/-- [Va3, 3.2.2 1)], [Pur, Prop. 4.1] (Faltings): the finite member is an admissible
 healthy regular test scheme.  This is what a finite level may be used *for*; it
 is not the statement that a finite level *has* the extension property. -/
 theorem finite_isHealthyRegular : T.IsHealthyRegular P.finiteStruct :=
