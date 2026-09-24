@@ -144,3 +144,20 @@ domain only when `-3` is not a square mod `p` (otherwise it has two components, 
 choices of `ζ₃`) — work componentwise or use a variant without the domain hypothesis; and the
 backport cost of 155 modules from Lean `4.33.1` (`P2M` proof wrappers, Mathlib 4.33 names) is
 not yet measured on a sample module.
+
+### Backport trial (measured)
+
+Compiled the donor closure of `etale_schemeNsmul_of_isUnit_of_smoothOfRelativeDimension`
+(10 files, about 1,950 lines) **unchanged** under this project's Lean/Mathlib `v4.28.0`, in
+dependency order, outside the repository (`lean --root=<donor>`, scratch output directory):
+
+| File | Result |
+|---|---|
+| `P2M.Util` (the donor's proof-wrapper elaborator) | compiles |
+| `Def_AlgebraicGeometry_NeronModelPropertyBundleCarrier`, `Def_AlgebraicGeometry_RelativeGroupLaw`, `Def_GoodReductionJacobian_RelativeGroupLawKernel` | compile |
+| `P2M/Sol/S_…formallyUnramified_schemeNsmul_of_forall_sqZero` (first proof) | fails: `AlgebraicGeometry.FormallyUnramified.of_hom_ext` does not exist in Mathlib 4.28 |
+
+So the definitions and the `P2M` wrapper port as they stand; the cost is in proofs that use
+Mathlib lemmas newer than 4.28, each of which must be backported or reproved.  Next step on
+track B: supply `FormallyUnramified.of_hom_ext` (or reprove the one use) and continue the trial
+to the end of this closure, then to the 155-module core.
