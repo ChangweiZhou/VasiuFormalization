@@ -153,6 +153,37 @@ that is roughly 40–110 iterations; the bottom-up range above is higher at the 
 charges for infrastructure (moduli of elliptic curves, abelian schemes, crystalline theory,
 toroidal compactifications) that pinned Mathlib does not have.
 
+### Effect of the FLT donor
+
+The table above already uses the donor (`anthropics/fermats-last-theorem` at `aa2d8b3`, Lean
+`4.33.1`) for block B, **backported** to this project's Lean/Mathlib `v4.28.0`.  The other
+route is to **upgrade** this project to the donor's toolchain, so that donor material is
+imported rather than rewritten.  What the donor supplies and lacks is taken from
+`K_CERT_DONOR_AUDIT.md` and `docs/FLT_DONOR_PORT_COST_2026-09-22.md`.
+
+| Block | Donor supplies | Donor lacks | Backport | Upgrade |
+|---|---|---|---:|---:|
+| A. Corrected spine | nothing relevant | all of it (this project's Va3 6.2.3 chain) | 2–4 | 2–4 |
+| B. Modular carrier | single-level moduli packages; smoothness over the fraction field; flatness over a DVR; `GL₂` relabelling; Néron infrastructure; torsion specialization | `N ∣ M` level maps; possibly a cofinal family of levels (full level `N`); smoothness over `ℤ_(p)`; the all-level object with its Hecke action and quotients | 9–20 | 5–12, plus 2–4 for the upgrade |
+| C. M1 closure | — | — | 1–3 | 1–3 |
+| D. Healthy-regular class | abelian schemes, Néron models | the purity theorem (extension across codimension ≥ 2); regular ⇒ normal | 6–15 | 5–12 |
+| E. M2-DH | the Siegel fine moduli scheme (ambient model) | Hodge cycles, good embeddings, the Va3 §6 source package | 20–45 | 18–40 |
+| F. Hodge-type existence and 6.1.2 | nothing (no crystalline theory, no toroidal compactifications) | all of it | 40–100 | 40–100 |
+| **M1, smooth test class** | | | **12–27** | **10–23** |
+| **Everything** | | | **roughly 80–190** | **roughly 70–175** |
+
+So the donor saves about 10–15% even on the upgrade route.  For M1, the missing pieces (level
+maps, the all-level object, the Hecke action) are exactly what the donor lacks; for the whole
+programme, block F dominates and neither Mathlib nor the donor covers it.  The 40–110 figure of
+the cross-check above is the donor-aware person-year estimate of the 2026-09-20 document
+converted to iterations; it is lower mainly because it does not charge separately for missing
+infrastructure (moduli of elliptic curves, crystalline theory, toroidal compactifications).
+
+Caveats: whether the donor's levels (`Γ₀`-power × level-`ℓ`, as recorded) can form a cofinal
+family is unchecked; if not, block B loses much of the donor's help.  About a third of
+iteration 1 went to one-time costs, so later iterations may be larger, which could lower every
+range by roughly 20–30% without changing which block dominates.
+
 **What moves these numbers.**
 
 * Toolchain: upgrading the project to the FLT donor's Lean/Mathlib (repo estimate 1–3 months,

@@ -6,7 +6,8 @@
 `docs/ITERATION_01_REVIEW_2026-09-24.md`: its measured size, the mathematical gaps found (source
 gaps S1 and S2, errors in this repository's own mathematics), and the estimate of remaining
 iterations (M1 with the smooth test class: 12–27; source-faithful M1: 18–42; through M2-DH:
-38–87; everything: roughly 80–190).
+38–87; everything: roughly 80–190; upgrading to the FLT donor's toolchain instead of
+backporting: M1 10–23, everything roughly 70–175).
 
 Response to `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md` (baseline `ba10fd1`):
 Tier A merged and completed, first steps of Tiers B, C and D. This section supersedes
