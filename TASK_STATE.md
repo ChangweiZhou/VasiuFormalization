@@ -74,11 +74,13 @@ The three docstring updates are comment-only by the stripping check.
    * `Va3Remark3215CompactLevelOpenClosed` is indexed by the ICM proofs `hcompact`,
      `hambient` but its fields are pure geometry (open and closed immersion); restating it
      without those indices makes it a clause real data can satisfy.
-   * The chain mixes levels.  `Va3TargetComponentCompactQuotientData` treats the descended
-     component `C_p` as a pro-étale cover of its quotient by the compact open `𝒽₀` (the
-     all-level picture), while in the corrected route the base model `M` is a finite level.
-     The stabilizer action on `C_p` is built by extending through `C_p`'s extension property
-     (`descendedStabilizerAction`).  For the compact kernel it could instead come from lifting
+   * The chain puts all-level properties on finite-level objects.  In Va3 6.2.3 the component
+     `𝒞_p` is a component of the all-level model and has the extension property; in the
+     corrected route the base model `M` is a finite level, so the descended component `C_p` is
+     too, yet the stabilizer action on it is built by extending through its extension property
+     (`descendedStabilizerAction`), and Remark 3.2.15 is invoked with finite-level ICM
+     hypotheses — the source's 3.2.15 assumes integral canonical models, i.e. all-level
+     objects, and concludes about the finite quotients `𝓜/H₀`.  For the compact kernel it could instead come from lifting
      through the normalization (`NormalizationLifting.existsUnique_lift_fromNormalization`):
      kernel elements do not move the generic map to the ambient model
      (`genericFibreProj_descendedCompactAction_toAmbient`), provided `C_p → M_{O_(v₂)}` is
@@ -145,6 +147,25 @@ The three docstring updates are comment-only by the stripping check.
   * F11 (whole-cover connectedness): stronger than the source's componentwise
     requirement; likely true for the modular pilot; deferred.
   * F06 depends on the level-blind boundary (Tier C).
+  * **Source check S2 (Va3 6.2.3, direction "`G₁` has an ICM ⇒ `G₂` has one").**  Effectiveness
+    of the Galois descent of `𝒞''_p` is justified by "[Mu1, p. 112]" (Mumford, *Abelian
+    varieties*: the quotient by a finite group exists when every orbit lies in an affine open).
+    That needs an orbit condition — in practice quasi-projectivity of the finite levels, which
+    is exactly how Vasiu justifies the same citation in 6.2.2 A) (l. 4587) — but Lemma 6.2.3
+    does not assume it, and 3.2.3.2 "Expectation iii)" lists effective Galois descent without
+    quasi-projectivity as unproved.  Not load-bearing for Theorem 2: in 6.4.1 the models to
+    which 6.2.3 is applied are carried along as pro-étale covers of quasi-projective smooth
+    schemes.  The repository's descent (`Va3EffectiveGaloisComponentDescent`) runs in the GST
+    §8.2.4 direction and proves the orbit condition (`componentAction_orbit_hasAffineOpen`),
+    so it is not affected.
+  * **S1 mechanism.**  Va3 3.2.3.1 6) derives "EP iff" from 3.2.2 4) C), which concerns the
+    healthiness of *test schemes* under pro-étale covers.  Ascent is fine; for descent, a test
+    morphism `Z_K → Y_K` pulls the cover `Y₁ → Y` back only to a cover of `Z_K`, which can be
+    ramified along the special fibre of `Z` (codimension one), so it does not extend to a
+    pro-étale cover of `Z`.  Counterexample: `𝓜 → 𝓜/K(3)^p` for modular curves; the failure
+    of the extension property at level three is the machine-checked
+    `not_hasExtensionProperty_modularIntegralLevelThreeModel`.  Descent along covers coming from
+    an étale extension of the base ring (3.2.2 4) B), as used in 6.2.3) is valid.
   * FLT donor (external review re-checked against `docs/FLT_DONOR_PORT_COST_2026-09-22.md`):
     the binding gaps are unchanged — no `N ∣ M` level-forgetting map for the modular
     moduli datum, and smoothness only after base change to the fraction field.  Before
