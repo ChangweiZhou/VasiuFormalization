@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-09-24 — Iteration 1 review
+
+`docs/ITERATION_01_REVIEW_2026-09-24.md`: iteration 1 measured (11 commits, 19 new modules,
+about 3,200 Lean lines); mathematical gaps (Va3 3.2.3.1 6) descent false — S1; missing
+quasi-projectivity hypothesis in the proof of Va3 6.2.3 — S2; this repository's finite-level
+extension-property errors); estimate of remaining iterations by milestone.
+
 ## 2026-09-24 (third round) — The extension property ascends to relative normalizations
 
 * `Conditional/NormalizationLifting`: lifting through relative normalization; smooth schemes

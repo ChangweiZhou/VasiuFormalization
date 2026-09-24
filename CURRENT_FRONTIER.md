@@ -5,6 +5,9 @@ frontier, kept as history and headed "Superseded frontier" (audit N13).
 
 ## Controlling Checkpoint: 2026-09-24
 
+Iteration 1 review, mathematical gaps and iteration estimate:
+`docs/ITERATION_01_REVIEW_2026-09-24.md`.
+
 **K-CERT and M1 remain open; the M1 endpoint is still not instantiable with real
 data.** The 2026-09-22 audit showed its target asserts the extension property of a
 finite-level model, which fails for non-compact modular curves.
