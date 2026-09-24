@@ -114,3 +114,33 @@ group scheme; division polynomials exist.
 reduction, and `IsGoodReduction` (with `isGoodReduction_iff_isElliptic_reduction`).  That is the
 right setting for the codimension-one points of test schemes (imperfect residue fields allowed).
 Néron–Ogg–Šafarevič itself (unramified Tate module ⇒ good reduction) is not in Mathlib.
+
+## Track B — donor benchmark (2026-09-24)
+
+Donor checked out read-only at `anthropics/fermats-last-theorem` **HEAD `6e837e7`** (not the
+snapshot `aa2d8b3` pinned in earlier audits), Lean `v4.33.1`.  Closure sizes are the donor's own
+non-Mathlib import closures (method of `docs/FLT_DONOR_PORT_COST_2026-09-22.md`).
+
+| Donor declaration | What it gives | Closure |
+|---|---|---|
+| `WeierstrassProjModel.exists_relativeGroupLaw_isPointsEval_of_isElliptic_of_invertible_two` | a relative group law on the projective Weierstrass model of an elliptic curve over a Noetherian domain with `2` invertible, agreeing with Mathlib's point group on field points | 72 modules / 21.9k lines |
+| `GoodReductionJacobian.RelativeGroupLaw.etale_schemeNsmul_of_isUnit_of_smoothOfRelativeDimension` | `[n]` is étale for a commutative smooth group law over a local base, `n` invertible | 11 / 1.9k |
+| `GoodReductionJacobian.RelativeGroupLaw.isFinite_and_flat_schemeNsmul_of_isUnit` | `[n]` is finite and flat for an abelian-scheme bundle, `n` invertible | 82 / 16.0k |
+| union of the three | | **155 / 38.5k** |
+| `ModularCurve.FullLevel.exists_levelModuliPackageAbs_isIntegral_adjoin_…_gamma0Pow` (Drinfeld-level producer) | a representing package for the nontrivial Drinfeld-level datum, `q` prime | 395 / 62.4k |
+
+Definitions: `WeierstrassProjModel.RelativeGroupLaw.IsDrinfeldBasisOver` (basis divisor equals
+the `q`-torsion ideal) is stated **relative to a group-law structure**; with the first row that
+structure exists for elliptic curves.
+
+**Decision for track B.**  Do not port the 395-module producer (prime `q` only, no
+prime-power refinements, no forgetting maps).  Port the 155-module core (group law, finite étale
+`[n]`), and build the frame schemes here: `E[N] = [N]⁻¹(0)` is finite étale over the base
+when `N` is invertible; the full-level-`N` frame scheme is the open-and-closed part of
+`E[N] ×_S E[N]` where the pair is a basis; the `9 → 3` forgetting map is `(P,Q) ↦ (3P,3Q)`,
+finite étale, and surjective because `[3] : E[9] → E[3]` is.  Open points: the group-law
+theorem assumes a **domain** base, while the level-three coordinate ring over `ℤ_(p)` is a
+domain only when `-3` is not a square mod `p` (otherwise it has two components, the two
+choices of `ζ₃`) — work componentwise or use a variant without the domain hypothesis; and the
+backport cost of 155 modules from Lean `4.33.1` (`P2M` proof wrappers, Mathlib 4.33 names) is
+not yet measured on a sample module.
