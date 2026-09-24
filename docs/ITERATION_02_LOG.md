@@ -93,3 +93,24 @@ frame scheme, forgetting map, finite étaleness, independent surjectivity, gener
 interpretation — and a benchmark of the donor's Drinfeld-level producer against it.  Known
 Mathlib gap: no group law on an elliptic curve over a base scheme, no `E[N]` as a finite étale
 group scheme; division polynomials exist.
+
+## Track B scoping (2026-09-24)
+
+* The integral level-three model is an explicit presentation
+  (`StandardModularIntegralLevelThreeAlgebra`: `R[B,C]/(B³-(B+C)³)` localized, universal curve
+  `y² + a₁xy + a₃y = x³`); its module docstring states that the universal curve, the level
+  sections and the **moduli interpretation over a general base are not re-derived**.  So the
+  review's prerequisite A (family-level interpretation) is genuinely open.
+* Pinned Mathlib has division polynomials (`EllipticCurve/DivisionPolynomial/Basic`, `Degree`)
+  but **no** multiplication formula `x(nP) = φₙ/ψₙ²`, no group law on a Weierstrass curve over a
+  base scheme, and no `E[N]` as a finite étale scheme.  The `3 → 9` frame scheme therefore needs
+  either that formula (for `n = 3` it can be stated with explicit `φ₃, ψ₃`) or the donor's
+  Drinfeld-level material.  Benchmarking the donor is now the first step of track B.
+
+## Track C — Mathlib support for the arithmetic input
+
+`Mathlib/AlgebraicGeometry/EllipticCurve/Reduction.lean` provides, over the fraction field of an
+**arbitrary** DVR: integral models (`exists_isIntegral`), minimal models (`exists_isMinimal`),
+reduction, and `IsGoodReduction` (with `isGoodReduction_iff_isElliptic_reduction`).  That is the
+right setting for the codimension-one points of test schemes (imperfect residue fields allowed).
+Néron–Ogg–Šafarevič itself (unramified Tate module ⇒ good reduction) is not in Mathlib.
