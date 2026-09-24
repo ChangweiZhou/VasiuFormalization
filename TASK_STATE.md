@@ -55,11 +55,11 @@ can satisfy, so this edge came first.
 order) of `NormalizationLifting`, `NormalizationAllLevelCover`, `AllLevelCoverBaseChange`,
 `TransferCoverFromBase` and their import cones (the cone includes the rebuilt
 `CorrectedPreabelianTransferSourceData`, whose olean the second round's docstring edit had made
-stale), `ALL OK`.  `TransferTargetFromBase`, `StandardModularCoverFromBase` and
-`StandardModularTargetFromCarrier` were elaborated with `lake env lean` against the existing
-oleans of their cones; some of those oleans predate the second round's comment-only docstring
-edits (code identical after stripping comments), and a focused rebuild of that cone was
-running at commit time.  All new declarations: `propext`, `Classical.choice`, `Quot.sound`.
+stale), `ALL OK`.  A second focused build of `StandardModularCoverFromBase`,
+`StandardModularTargetFromCarrier`, `TransferTargetFromBase`, `ExtensiblePairUniqueness`,
+`SmoothTestClassFlatReduced`, `NormalizationChartLifting` and their cones (every olean made
+stale by the second round's docstring edits rebuilt; no whole-project build), `ALL OK`.
+All new declarations: `propext`, `Classical.choice`, `Quot.sound`.
 The three docstring updates are comment-only by the stripping check.
 
 **Next edges, in order.**
@@ -70,6 +70,20 @@ The three docstring updates are comment-only by the stripping check.
    `GenericDominance.hom_ext_of_genericFibreMap_eq`), and existence uses — the ambient Hecke
    action `baseIntegralAction` (to be descended from the carrier's all-level action), the
    component extension properties, the compact-quotient field `T` and Remark 3.2.15's `V`.
+   Two findings for that step:
+   * `Va3Remark3215CompactLevelOpenClosed` is indexed by the ICM proofs `hcompact`,
+     `hambient` but its fields are pure geometry (open and closed immersion); restating it
+     without those indices makes it a clause real data can satisfy.
+   * The chain mixes levels.  `Va3TargetComponentCompactQuotientData` treats the descended
+     component `C_p` as a pro-étale cover of its quotient by the compact open `𝒽₀` (the
+     all-level picture), while in the corrected route the base model `M` is a finite level.
+     The stabilizer action on `C_p` is built by extending through `C_p`'s extension property
+     (`descendedStabilizerAction`).  For the compact kernel it could instead come from lifting
+     through the normalization (`NormalizationLifting.existsUnique_lift_fromNormalization`):
+     kernel elements do not move the generic map to the ambient model
+     (`genericFibreProj_descendedCompactAction_toAmbient`), provided `C_p → M_{O_(v₂)}` is
+     exhibited as a relative normalization.  A level-consistent restatement of the component
+     step comes before any retyping.
 2. `hrestrict` for the modular transfer datum (restriction of the smooth test class along
    `O_(v) → O_(v₂)`).
 3. Retype `CorrectedPreabelianTransferData` (`baseModel_isICM` → corrected clause; drop the
