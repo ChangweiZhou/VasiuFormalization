@@ -116,12 +116,16 @@ fields here — they are the actual modular data fixed above.
 
 The fields are, in order: the full model and its action ([Va3, 3.2.3 1)]); the
 compact-open quotient system with its universal property, its smooth finite-type
-tower below `K(3)^p`, its pro-étale clause and the projective-limit clause
-([Va3, 3.2.3 2)]); faithful flatness ([Va3, 3.2.3 1)]); the level-wise extension
+tower below `K(3)^p` and the projective-limit clause ([Va3, 3.2.3 2)]); surjectivity
+onto `Spec O_(v)` ([Va3, 3.2.3 1)]); the level-wise extension
 clause at the smooth test class (the smooth-test-class consequence of
 [Va3, 3.2.3 3)], Néron–Ogg–Šafarevič at full prime-to-`p` level); the
 identification of `𝓜/H^p(3)` with the actual integral fine level-three model;
-and the anti-vacuity witness. -/
+and the anti-vacuity witness.
+
+The pro-étale clause of [Va3, 3.2.3 2)] and the flatness half of [Va3, 3.2.3 1)] are
+**not** fields: they are theorems of the tower and limit clauses
+(`isProEtaleAtBaseLevel`, `model_flat` below; 2026-09-24). -/
 structure ActualModularPrimeToPSource (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p)
     (fineIndex : ModularPrincipalLevelIndex p) (three_dvd_fineIndex : 3 ∣ fineIndex.1) where
   /-- [Va3, 3.2.3 1)]: the full integral model `𝓜` over `Spec O_(v)`. -/
@@ -136,12 +140,6 @@ structure ActualModularPrimeToPSource (p : ℕ) (hp : p.Prime) (five_le_p : 5 �
   isSmoothTower : IsSmoothLevelTower levels (actualBaseLevel p hp five_le_p)
   /-- [Va3, 3.2.3 1)]: `𝓜` is surjective onto `Spec O_(v)`. -/
   model_surjective : Surjective model.structureMorphism
-  /-- [Va3, 3.2.3 1)]: `𝓜` is flat over `Spec O_(v)`. -/
-  model_flat : Flat model.structureMorphism
-  /-- [Va3, 3.2.3 2)], pro-étale formulation: `𝓜` is a pro-étale cover of
-  `𝓜/K(3)^p`. -/
-  isProEtaleAtBaseLevel :
-    ProEtale.IsVasiuProEtaleCover (levels (actualBaseLevel p hp five_le_p)).proj
   /-- [Va3, 3.2.3 2)]: `𝓜 = lim_{H^p} 𝓜/H^p`, as a universal property. -/
   isLimitOfLevels : ∀ ⦃Z : Scheme.{0}⦄
       (g : ∀ H : CompactOpenSubgroup (primeToPGroup p hp), Z ⟶ (levels H).Q),
@@ -204,8 +202,6 @@ def carrier (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
   baseLevel := actualBaseLevel p hp five_le_p
   isSmoothTower := S.isSmoothTower
   model_surjective := S.model_surjective
-  model_flat := S.model_flat
-  isProEtaleAtBaseLevelData := S.isProEtaleAtBaseLevel
   isLimitOfLevels := fun ⦃_Z⦄ g hg => S.isLimitOfLevels g hg
   levelwiseExtension := fun ⦃_Y⦄ fY hY u hu H => S.levelwiseExtension fY hY u hu H
   levelThree := actualLevelThree p hp five_le_p
@@ -220,6 +216,18 @@ def carrier (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
 
 @[simp] theorem carrier_model (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
     S.carrier.model = S.model := rfl
+
+/-- **[Va3, 3.2.3 2)], pro-étale formulation**, as a theorem of the tower and limit
+clauses (`ModularPrimeToPICM.isProEtaleAtBaseLevel'`). -/
+theorem isProEtaleAtBaseLevel (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
+    ProEtale.IsVasiuProEtaleCover (S.levels (actualBaseLevel p hp five_le_p)).proj :=
+  S.carrier.isProEtaleAtBaseLevel'
+
+/-- **[Va3, 3.2.3 1)]: `𝓜` is flat over `Spec O_(v)`**, as a theorem
+(`ModularPrimeToPICM.model_flat`). -/
+theorem model_flat (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
+    Flat S.model.structureMorphism :=
+  S.carrier.model_flat
 
 @[simp] theorem carrier_baseLevel
     (S : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine) :
@@ -394,9 +402,6 @@ def actualModularPrimeToPICM (five_le_p : 5 ≤ p)
     (levels : FiniteLevelSystem action)
     (isSmoothTower : IsSmoothLevelTower levels (actualBaseLevel p hp five_le_p))
     (model_surjective : Surjective model.structureMorphism)
-    (model_flat : Flat model.structureMorphism)
-    (isProEtaleAtBaseLevel :
-      ProEtale.IsVasiuProEtaleCover (levels (actualBaseLevel p hp five_le_p)).proj)
     (isLimitOfLevels : ∀ ⦃Z : Scheme.{0}⦄
         (g : ∀ H : CompactOpenSubgroup (primeToPGroup p hp), Z ⟶ (levels H).Q),
       (∀ ⦃H₁ H₂ : CompactOpenSubgroup (primeToPGroup p hp)⦄
@@ -424,7 +429,7 @@ def actualModularPrimeToPICM (five_le_p : 5 ≤ p)
       (levels (actualFineLevel p hp fineIndex)).proj) :
     ModularPrimeToPICM p hp :=
   ActualModularPrimeToPSource.carrier
-    { model, action, levels, isSmoothTower, model_surjective, model_flat, isProEtaleAtBaseLevel,
+    { model, action, levels, isSmoothTower, model_surjective,
       isLimitOfLevels, levelwiseExtension, levelThreeIso, levelThreeIso_over, witness,
       witness_mem, witness_moves :
       ActualModularPrimeToPSource p hp five_le_p fineIndex three_dvd_fineIndex }

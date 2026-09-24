@@ -1,40 +1,48 @@
 import RequestProject.Conditional.CofinalLevelLimit
 import RequestProject.Conditional.HeckeEquivariantICM
+import RequestProject.Conditional.ThinLimitFlatness
 import Mathlib.AlgebraicGeometry.AffineTransitionLimit
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-!
-# The pro-étale clause at every level below the base level
+# The pro-étale clause of [Va3, 3.2.3 2)] is a theorem
 
 Informal source reference: `Va3_src/Va3_2003.tex`, 3.2.3 2): "there is a compact open
-subgroup `H₀` … such that `𝓜` is a pro-étale cover of the smooth scheme `𝓜/H₀`".  The
-same then holds for every `H ⊆ H₀`: the levels below `H` are cofinal, so `𝓜` is also the
-limit of the finite étale tower below `𝓜/H`.
+subgroup `H₀` … such that `𝓜` is a pro-étale cover of the smooth scheme `𝓜/H₀`".  For
+Vasiu a pro-étale cover is the projective limit of a finite étale tower; flatness and
+surjectivity of the limit morphism are consequences.  So once `𝓜` is the limit of all its
+compact-open quotients and the tower below `H` is finite étale, `𝓜 → 𝓜/H` is a pro-étale
+cover, for `H = H₀` and for every `H ⊆ H₀`.
 
-The prime-to-`p` carriers of this repository record the pro-étale clause only at the base
-level (`isProEtaleAtBaseLevelData`), while the production's finite member is a finer
-quotient `𝓜/K(N)^p`.  This module proves the clause at every `H ≤ H₀` from the limit
-clause, the smooth level tower and flatness at `H₀`:
+This module proves that, so the pro-étale clause is not an independent input of the
+prime-to-`p` carriers (until 2026-09-24 the modular carrier had it as the field
+`isProEtaleAtBaseLevelData`, recorded only at `H₀` while the production's finite member is
+the finer quotient `𝓜/K(N)^p`):
 
-* **flatness** cancels along étale morphisms, because the diagonal of an étale morphism is
-  an open immersion (`flat_hasOfPostcompProperty_etale`); so `𝓜 → 𝓜/H` is flat as soon as
-  `𝓜 → 𝓜/H₀ = (𝓜 → 𝓜/H) ≫ (𝓜/H → 𝓜/H₀)` is;
-* **surjectivity** is a compactness argument ([Stacks 01Z2], Mathlib's
-  `Scheme.nonempty_of_isLimit`): over a point `y` of `𝓜/H` the fibres of the finer levels
-  are nonempty affine schemes with affine transitions, and their limit is the fibre of `𝓜`;
 * the **limit realization** below `H` comes from the limit clause over all compact open
   levels, restricted to the cofinal family of levels below `H`
-  (`FiniteLevelSystem.cofinal_of_isLimitOfLevels`).
+  (`FiniteLevelSystem.cofinal_of_isLimitOfLevels`);
+* **flatness**: the transitions are finite, hence affine, so over an affine open of `𝓜/H`
+  the tower is a tower of affine schemes whose limit is flat
+  (`ProEtale.FiniteEtaleTower.limit_hom_flat_of_affineHom`);
+* **surjectivity** is a compactness argument ([Stacks 01Z2], Mathlib's
+  `Scheme.nonempty_of_isLimit`): over a point `y` of `𝓜/H` the fibres of the finer levels
+  are nonempty affine schemes with affine transitions, and their limit is the fibre of `𝓜`.
+
+Separately, flatness cancels along étale morphisms, because the diagonal of an étale
+morphism is an open immersion (`flat_hasOfPostcompProperty_etale`, `flat_proj_of_le`).
 
 ## Contents
 
 * `IsSmoothLevelTower.mono` — the smooth tower below `H₀` is a smooth tower below `H`.
 * `flat_proj_of_le` — `𝓜 → 𝓜/H` is flat if `𝓜 → 𝓜/H₀` is.
 * `levelCone`, `isLimitLevelCone` — `𝓜` is the limit of the tower below `𝓜/H`.
-* `surjective_proj_of_le` — `𝓜 → 𝓜/H` is surjective, for every `H ≤ H₀`.
-* `isVasiuProEtaleCover_proj_of_le` — `𝓜 → 𝓜/H` is a Vasiu pro-étale cover.
+* `surjective_proj`, `surjective_proj_of_le` — `𝓜 → 𝓜/H` is surjective.
+* `flat_proj` — `𝓜 → 𝓜/H` is flat.
+* `isVasiuProEtaleCover_proj`, `isVasiuProEtaleCover_proj_of_le` — `𝓜 → 𝓜/H` is a Vasiu
+  pro-étale cover, for every `H` below the base level.
 -/
 
 noncomputable section
@@ -166,31 +174,39 @@ theorem surjective_proj_of_le (hD : IsSmoothLevelTower D H₀) (hlim : IsLimitOf
     (hH : H.toSubgroup ≤ H₀.toSubgroup) : Surjective (D H).proj :=
   surjective_proj D (hD.mono D hH) hlim
 
-/-- **[Va3, 3.2.3 2)] at every level below the base level.**  If `𝓜` is the limit of all
-its compact-open quotients, the tower below `H₀` is smooth, and `𝓜 → 𝓜/H₀` is flat, then
-for every `H ≤ H₀` the projection `𝓜 → 𝓜/H` is a Vasiu pro-étale cover: the limit of the
-finite étale tower below `𝓜/H`, flat and surjective. -/
-theorem isVasiuProEtaleCover_proj_of_le (hD : IsSmoothLevelTower D H₀)
-    (hlim : IsLimitOfLevels D) (hflat₀ : Flat (D H₀).proj)
-    (hH : H.toSubgroup ≤ H₀.toSubgroup) :
+/-- **Flatness of `𝓜 → 𝓜/H` from the limit clause alone.**  The tower below `𝓜/H` has
+finite, hence affine, transitions, so its limit is flat over `𝓜/H`
+(`ProEtale.FiniteEtaleTower.limit_hom_flat_of_affineHom`); no flatness input is needed. -/
+theorem flat_proj (hD : IsSmoothLevelTower D H) (hlim : IsLimitOfLevels D) :
+    Flat (D H).proj :=
+  (HeckeICM.finiteEtaleTowerBelow D hD).limit_hom_flat_of_affineHom
+    (fun {i _} h => by
+      haveI := hD.finite h i.2
+      change IsAffineHom (D.transition h)
+      infer_instance)
+    (levelCone D hD) (isLimitLevelCone D hD hlim)
+
+/-- **[Va3, 3.2.3 2)] as a theorem**: if `𝓜` is the limit of all its compact-open quotients
+and the tower below `H` is smooth, then `𝓜 → 𝓜/H` is a Vasiu pro-étale cover — the limit of
+the finite étale tower below `𝓜/H`, flat (`flat_proj`) and surjective (`surjective_proj`).
+No pro-étale or flatness input is needed. -/
+theorem isVasiuProEtaleCover_proj (hD : IsSmoothLevelTower D H) (hlim : IsLimitOfLevels D) :
     ProEtale.IsVasiuProEtaleCover (D H).proj :=
-  let hDH := hD.mono D hH
-  ⟨{ tower := HeckeICM.finiteEtaleTowerBelow D hDH
+  ⟨{ tower := HeckeICM.finiteEtaleTowerBelow D hD
      realization :=
-       { cone := levelCone D hDH
-         isLimit := isLimitLevelCone D hDH hlim
-         cover_surjective := surjective_proj D hDH hlim
-         cover_flat := flat_proj_of_le D hD hH hflat₀ }
+       { cone := levelCone D hD
+         isLimit := isLimitLevelCone D hD hlim
+         cover_surjective := surjective_proj D hD hlim
+         cover_flat := flat_proj D hD hlim }
      iso := Iso.refl _
      iso_hom_structureMorphism := Category.id_comp _ }⟩
 
-/-- **The pro-étale clause propagates down from the base level**: a pro-étale projection
-`𝓜 → 𝓜/H₀` gives pro-étale projections `𝓜 → 𝓜/H` for every `H ≤ H₀`. -/
-theorem isVasiuProEtaleCover_proj_of_proEtale_base (hD : IsSmoothLevelTower D H₀)
-    (hlim : IsLimitOfLevels D) (h₀ : ProEtale.IsVasiuProEtaleCover (D H₀).proj)
-    (hH : H.toSubgroup ≤ H₀.toSubgroup) :
+/-- **[Va3, 3.2.3 2)] at every level below the base level**: for every `H ≤ H₀` the
+projection `𝓜 → 𝓜/H` is a Vasiu pro-étale cover. -/
+theorem isVasiuProEtaleCover_proj_of_le (hD : IsSmoothLevelTower D H₀)
+    (hlim : IsLimitOfLevels D) (hH : H.toSubgroup ≤ H₀.toSubgroup) :
     ProEtale.IsVasiuProEtaleCover (D H).proj :=
-  isVasiuProEtaleCover_proj_of_le D hD hlim h₀.flat hH
+  isVasiuProEtaleCover_proj D (hD.mono D hH) hlim
 
 end FiniteLevel
 end VasiuICM

@@ -27,7 +27,13 @@ second being (via the production's `levelThreeIso`) the smooth surjective
 structure morphism of `modularIntegralLevelThreeModel`.  They are proved here as
 `ActualModularPrimeToPTowerSource.model_flat` and `.model_surjective`, and the
 residual source datum `ActualModularPrimeToPTowerSource` no longer carries them:
-its ten clauses are exactly the previous twelve minus these two.
+its clauses are exactly the previous twelve minus these two.
+
+**2026-09-24.** The pro-étale clause at the base level is not independent either: it
+is a theorem of the smooth tower and the projective-limit clause
+(`FiniteLevel.isVasiuProEtaleCover_proj`: the limit of a tower with finite transitions
+is flat and surjective over each level).  It is no longer a field; the residual datum
+has nine clauses, and `isProEtaleAtBaseLevel` below is a theorem.
 
 The module also supplies the **principal-level route** to the projective-limit
 clause:
@@ -115,9 +121,9 @@ theorem isLimitOfLevels_of_principal
 /-- **The residual source datum of K-CERT after the rescue round.**
 
 Exactly the clauses of the previous round's `ActualModularPrimeToPSource`
-**minus** `model_surjective` and `model_flat`, which are now theorems
-(`model_flat`, `model_surjective` below).  Everything else is unchanged and has
-the same type as the corresponding field of
+**minus** `model_surjective`, `model_flat` and the pro-étale clause, which are now
+theorems (`model_flat`, `model_surjective`, `isProEtaleAtBaseLevel` below).  Everything
+else is unchanged and has the same type as the corresponding field of
 `StandardModularHeckePrimeToPModel.ModularPrimeToPICM`. -/
 structure ActualModularPrimeToPTowerSource (p : ℕ) (hp : p.Prime) (five_le_p : 5 ≤ p)
     (fineIndex : ModularPrincipalLevelIndex p) (three_dvd_fineIndex : 3 ∣ fineIndex.1) where
@@ -131,9 +137,6 @@ structure ActualModularPrimeToPTowerSource (p : ℕ) (hp : p.Prime) (five_le_p :
   /-- [Va3, 3.2.3 2)]: the smooth finite-type tower with finite étale
   transitions below `K(3)^p`. -/
   isSmoothTower : IsSmoothLevelTower levels (actualBaseLevel p hp five_le_p)
-  /-- [Va3, 3.2.3 2)]: `𝓜` is a pro-étale cover of `𝓜/K(3)^p`. -/
-  isProEtaleAtBaseLevel :
-    ProEtale.IsVasiuProEtaleCover (levels (actualBaseLevel p hp five_le_p)).proj
   /-- [Va3, 3.2.3 2)]: `𝓜 = lim_{H^p} 𝓜/H^p`. -/
   isLimitOfLevels : ∀ ⦃Z : Scheme.{0}⦄
       (g : ∀ H : CompactOpenSubgroup (primeToPGroup p hp), Z ⟶ (levels H).Q),
@@ -176,6 +179,14 @@ variable {five_le_p : 5 ≤ p} {fineIndex : ModularPrincipalLevelIndex p}
   {hfine : 3 ∣ fineIndex.1}
 
 variable (S : ActualModularPrimeToPTowerSource p hp five_le_p fineIndex hfine)
+
+/-- **[Va3, 3.2.3 2)]: `𝓜` is a pro-étale cover of `𝓜/K(3)^p`**, as a theorem of the
+smooth tower and the projective-limit clause (`FiniteLevel.isVasiuProEtaleCover_proj`). -/
+theorem isProEtaleAtBaseLevel :
+    ProEtale.IsVasiuProEtaleCover (S.levels (actualBaseLevel p hp five_le_p)).proj := by
+  haveI := primeToPGroup_isTopologicalGroup p hp
+  exact FiniteLevel.isVasiuProEtaleCover_proj S.levels S.isSmoothTower
+    (fun _ g hg => S.isLimitOfLevels g hg)
 
 /-- The structure morphism of the actual level-three quotient is flat: through
 `levelThreeIso` it is the structure morphism of the actual integral fine
@@ -230,16 +241,14 @@ theorem model_surjective : Surjective S.model.structureMorphism := by
   haveI := S.levelThree_structMor_surjective
   infer_instance
 
-/-- The ten-clause residual datum produces the twelve-clause datum of the
-previous round, the two flatness clauses being supplied by the theorems above. -/
+/-- The reduced residual datum produces the datum of the previous round, surjectivity
+being supplied by the theorem above. -/
 def toSource : ActualModularPrimeToPSource p hp five_le_p fineIndex hfine where
   model := S.model
   action := S.action
   levels := S.levels
   isSmoothTower := S.isSmoothTower
   model_surjective := S.model_surjective
-  model_flat := S.model_flat
-  isProEtaleAtBaseLevel := S.isProEtaleAtBaseLevel
   isLimitOfLevels := fun ⦃_Z⦄ g hg => S.isLimitOfLevels g hg
   levelwiseExtension := fun ⦃_Y⦄ fY hY u hu H => S.levelwiseExtension fY hY u hu H
   levelThreeIso := S.levelThreeIso
@@ -267,15 +276,14 @@ end ActualModularPrimeToPTowerSource
 with its residual clauses listed individually.**
 
 The arguments are the previous round's twelve residual clauses **minus**
-`model_surjective` and `model_flat`, which are now theorems of the others. -/
+`model_surjective`, `model_flat` and the pro-étale clause, which are now theorems of
+the others. -/
 def actualModularPrimeToPICM_ofTower (five_le_p : 5 ≤ p)
     (fineIndex : ModularPrincipalLevelIndex p) (three_dvd_fineIndex : 3 ∣ fineIndex.1)
     (model : IntegralModelScheme (basePrime p hp).localRing)
     (action : HeckeAction (primeToPGroup p hp) model.structureMorphism)
     (levels : FiniteLevelSystem action)
     (isSmoothTower : IsSmoothLevelTower levels (actualBaseLevel p hp five_le_p))
-    (isProEtaleAtBaseLevel :
-      ProEtale.IsVasiuProEtaleCover (levels (actualBaseLevel p hp five_le_p)).proj)
     (isLimitOfLevels : ∀ ⦃Z : Scheme.{0}⦄
         (g : ∀ H : CompactOpenSubgroup (primeToPGroup p hp), Z ⟶ (levels H).Q),
       (∀ ⦃H₁ H₂ : CompactOpenSubgroup (primeToPGroup p hp)⦄
@@ -303,7 +311,7 @@ def actualModularPrimeToPICM_ofTower (five_le_p : 5 ≤ p)
       (levels (actualFineLevel p hp fineIndex)).proj) :
     ModularPrimeToPICM p hp :=
   ActualModularPrimeToPTowerSource.carrier
-    { model, action, levels, isSmoothTower, isProEtaleAtBaseLevel, isLimitOfLevels,
+    { model, action, levels, isSmoothTower, isLimitOfLevels,
       levelwiseExtension, levelThreeIso, levelThreeIso_over, witness, witness_mem,
       witness_moves :
       ActualModularPrimeToPTowerSource p hp five_le_p fineIndex three_dvd_fineIndex }

@@ -1,6 +1,7 @@
 import RequestProject.Vasiu.StandardModularGenericBoundary
 import RequestProject.Conditional.HeckeEquivariantICM
 import RequestProject.Conditional.FullPrimeToPHeckeICM
+import RequestProject.Conditional.LevelProjectionProEtale
 
 /-!
 # The modular prime-to-`p` integral canonical model, with its compact-open tower
@@ -155,16 +156,8 @@ structure ModularPrimeToPICM (p : ℕ) (hp : p.Prime) where
   étale surjective transitions. -/
   isSmoothTower : IsSmoothLevelTower levels baseLevel
   /-- **[Va3, 3.2.3 1)]**: the full model is actually surjective onto
-  `Spec O_(v)`; with flatness this is "faithfully flat". -/
+  `Spec O_(v)`; with flatness (the theorem `model_flat`) this is "faithfully flat". -/
   model_surjective : Surjective model.structureMorphism
-  /-- **[Va3, 3.2.3 1)]**: the full model is actually flat over `Spec O_(v)`;
-  with the previous field this is "faithfully flat".  For a finite level this
-  would follow from smoothness; for the full object it is an actual clause. -/
-  model_flat : Flat model.structureMorphism
-  /-- **[Va3, 3.2.3 2)], pro-étale formulation**: `𝓜` is an actual pro-étale
-  cover of its finite-type smooth quotient `𝓜/H₀`. -/
-  isProEtaleAtBaseLevelData :
-    ProEtale.IsVasiuProEtaleCover (levels baseLevel).proj
   /-- **`𝓜 = lim_{H^p} 𝓜/H^p`**: the projective-limit half of [Va3, 3.2.3 2)],
   as an actual universal property.  It is this clause, not Mathlib smoothness of
   the limit, that the source attaches to the full object. -/
@@ -245,6 +238,29 @@ namespace ModularPrimeToPICM
 
 variable {p : ℕ} {hp : p.Prime} (X : ModularPrimeToPICM p hp)
 
+/-! ### The pro-étale clause and flatness, as theorems -/
+
+/-- **[Va3, 3.2.3 2)], pro-étale formulation**, at the actual modular object, as a
+theorem: `𝓜` is the limit of its compact-open quotients (`isLimitOfLevels`) and the
+tower below `H₀` is finite étale (`isSmoothTower`), so `𝓜 ⟶ 𝓜/H₀` is the limit of
+that tower, flat and surjective (`FiniteLevel.isVasiuProEtaleCover_proj`).  Until
+2026-09-24 this was the carrier field `isProEtaleAtBaseLevelData`. -/
+theorem isProEtaleAtBaseLevel' :
+    ProEtale.IsVasiuProEtaleCover (X.levels X.baseLevel).proj := by
+  haveI := X.topGroup
+  exact FiniteLevel.isVasiuProEtaleCover_proj X.levels X.isSmoothTower
+    (fun _ g hg => X.isLimitOfLevels g hg)
+
+/-- **[Va3, 3.2.3 1)]: the full model is flat over `Spec O_(v)`**, as a theorem: `𝓜 ⟶
+Spec O_(v)` factors as the pro-étale cover `𝓜 ⟶ 𝓜/H₀` (flat) followed by the smooth
+structure morphism of `𝓜/H₀`.  With `model_surjective` this is "faithfully flat".  Until
+2026-09-24 this was a carrier field. -/
+theorem model_flat : Flat X.model.structureMorphism := by
+  rw [← (X.levels X.baseLevel).proj_structMor]
+  haveI : Flat (X.levels X.baseLevel).proj := X.isProEtaleAtBaseLevel'.flat
+  haveI : Smooth (X.levels X.baseLevel).structMor := X.isSmoothTower.smooth (le_refl _)
+  infer_instance
+
 /-! ### The full prime-to-`p` object, and its extension property as a theorem -/
 
 /-- **The modular datum is an actual full prime-to-`p` Hecke integral canonical
@@ -263,7 +279,7 @@ def toFull : FullHeckeICM.FullPrimeToPICM (primeToPGroup p hp)
   levels := X.levels
   baseLevel := X.baseLevel
   isSmoothTower := X.isSmoothTower
-  isProEtaleAtBaseLevel := X.isProEtaleAtBaseLevelData
+  isProEtaleAtBaseLevel := X.isProEtaleAtBaseLevel'
   isLimitOfLevels := fun ⦃_Z⦄ g hg => X.isLimitOfLevels g hg
   levelwiseExtension := fun ⦃_Y⦄ fY hY u hu H => X.levelwiseExtension fY hY u hu H
 
@@ -283,11 +299,6 @@ theorem model_extensionProperty : ICMGeometry.HasExtensionProperty
     (ICMGeometry.HealthyRegularTestClass.smoothTestClass (basePrime p hp).localRing)
     X.model.structureMorphism :=
   X.toFull.model_extensionProperty
-
-/-- **[Va3, 3.2.3 2)], pro-étale formulation**, at the actual modular object. -/
-theorem isProEtaleAtBaseLevel' :
-    ProEtale.IsVasiuProEtaleCover (X.levels X.baseLevel).proj :=
-  X.isProEtaleAtBaseLevelData
 
 /-! ### The strong Hecke-equivariant layer -/
 

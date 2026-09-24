@@ -255,7 +255,7 @@ theorem proEtaleCoverOfSmoothQuasiCompact :
       QuasiCompact P.finiteModel.structureMorphism ∧
       LocallyOfFiniteType P.finiteModel.structureMorphism ∧
       P.projection ≫ P.finiteModel.structureMorphism = P.fullModel.structureMorphism :=
-  ⟨P.carrier.isProEtaleAtBaseLevelData, P.finite_smooth, P.finite_quasiCompact,
+  ⟨P.carrier.isProEtaleAtBaseLevel', P.finite_smooth, P.finite_quasiCompact,
     P.finite_locallyOfFiniteType, P.projection_structMor⟩
 
 /-! ## The guard: the two members must not be confused -/

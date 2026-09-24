@@ -18,13 +18,14 @@ over the finite quotient carrying the extension property.
 
 This module shows that the source-faithful carrier `ModularPrimeToPICM` already supplies
 that at its base level `H₀`, with **no input beyond the carrier**: the projection
-`𝓜 ⟶ 𝓜/H₀` is its pro-étale clause, and the extension property of `𝓜` is the carrier
-theorem `model_extensionProperty`.  Consequently `𝓜/H₀` has the finite-level extension
+`𝓜 ⟶ 𝓜/H₀` is pro-étale (the carrier theorem `isProEtaleAtBaseLevel'`, from the limit
+clause and the smooth tower), and the extension property of `𝓜` is the carrier theorem
+`model_extensionProperty`.  Consequently `𝓜/H₀` has the finite-level extension
 property of [Va3, 3.2.3.2 a)] given that source proposition.
 
-The same holds at every finer level: `FiniteLevel.isVasiuProEtaleCover_proj_of_proEtale_base`
-derives the pro-étale clause at every `H ≤ H₀` from the base-level clause, the limit
-clause and the smooth tower.  So the production's finite member `𝓜/K(N)^p` has the
+The same holds at every finer level: `FiniteLevel.isVasiuProEtaleCover_proj_of_le`
+derives the pro-étale clause at every `H ≤ H₀` from the limit clause and the smooth
+tower.  So the production's finite member `𝓜/K(N)^p` has the
 corrected predicate from the carrier alone (`fineLevelAllLevelCover`), and the corrected
 ambient clause `IsFiniteLevelOfICM` of the production needs only the generic
 identification `e`, `he` — **not** the finite-level extension property `hep`
@@ -53,7 +54,7 @@ def baseLevelAllLevelCover :
       (X.levels X.baseLevel).structMor where
   carrier := X.model.carrier
   proj := (X.levels X.baseLevel).proj
-  proj_proEtale := X.isProEtaleAtBaseLevelData
+  proj_proEtale := X.isProEtaleAtBaseLevel'
   extensionProperty := by
     rw [(X.levels X.baseLevel).proj_structMor]
     exact X.model_extensionProperty
@@ -72,13 +73,13 @@ theorem baseLevel_hasExtensiblePairExtensionProperty
   exact X.baseLevelAllLevelCover.hasExtensiblePairExtensionProperty V
 
 /-- **The pro-étale clause of [Va3, 3.2.3 2)] at every level below the base level**,
-derived from the carrier's base-level clause, limit clause and smooth tower. -/
+derived from the carrier's limit clause and smooth tower. -/
 theorem isProEtale_proj_of_le {H : FiniteLevel.CompactOpenSubgroup (primeToPGroup p hp)}
     (hH : H.toSubgroup ≤ X.baseLevel.toSubgroup) :
     ProEtale.IsVasiuProEtaleCover (X.levels H).proj := by
   haveI := X.topGroup
-  exact FiniteLevel.isVasiuProEtaleCover_proj_of_proEtale_base X.levels X.isSmoothTower
-    (fun _ g hg => X.isLimitOfLevels g hg) X.isProEtaleAtBaseLevelData hH
+  exact FiniteLevel.isVasiuProEtaleCover_proj_of_le X.levels X.isSmoothTower
+    (fun _ g hg => X.isLimitOfLevels g hg) hH
 
 /-- **The all-level object over any level `𝓜/H` below the base level**, from the carrier
 alone. -/
