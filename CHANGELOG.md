@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-09-25 — Iteration 2: `Y(9) → Y(3)` end to end
+
+* `Vasiu/StandardModularIntegralLevelNine`: explicit level-nine cover of integral `Y(3)` —
+  étale, finite, free, surjective on spectra; universal marking; level-nine structure in every
+  field fibre; realisation of all lifts over algebraically closed points.
+* `Foundations/KummerNormalForm` (kernel-checked normal-form arithmetic),
+  `Foundations/CubeRootExtension`, `Vasiu/StandardModularLevelNine{Data,ChecksP,ChecksQ,
+  Fibre,Structure}`, `Vasiu/StandardModularIntegralUniversalCurve`; generators in
+  `scripts/level_nine/`.
+* Earlier in the iteration: `Foundations/CodimOneExtension`,
+  `Conditional/Va3ComponentKernelInvariance`.
+* Corrections: the `Y(3)` domain claim; the `FiniteLevelOfICM` finite-type docstring.
+* `docs/ITERATION_02_LOG.md`: results, limits, revised estimate. Gates: 0 / 17 unchanged.
+
 ## 2026-09-24 — Iteration 1 review
 
 `docs/ITERATION_01_REVIEW_2026-09-24.md`: iteration 1 measured (11 commits, 19 new modules,

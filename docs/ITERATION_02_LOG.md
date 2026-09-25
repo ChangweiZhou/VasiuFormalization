@@ -179,3 +179,86 @@ Next: port the donor's relative group law to this family (domain base), `E[9]`, 
 scheme, `(P,Q) ↦ (3P,3Q)`, finite étaleness, surjectivity, generic interpretation.
 Roadmap gates closed this iteration so far: **0/17** (unchanged; the production still carries
 `hep`, `baseModel_isICM`, `coverModel_isICM`).
+
+## Track B — `Y(9) → Y(3)` end to end (done, 2026-09-25)
+
+The artifact requested by the external review of `1f86c93`, over the integral level-three
+model `A = CoordinateRing R` for **every** base ring `R` (in particular `ℤ_(p)`), all with
+standard axioms only.
+
+**Method.**  On integral `Y(3)` the smooth factor is `(3c - ω)³`, so `Y(3)` is the `c`-line
+minus the four cusps `c = 0, ∞, -ω²/3, ω/3`, and `3`, `ω`, `c`, `e = 3c + ω²`, `f = 3c - ω` are
+units.  The trisections of `T = (0,0)` and of `Q₀` are torsors under `E[3] ≅ μ₃²`; PARI/GP
+(Lagrange resolvents over `E[3]`, `scripts/level_nine/`) gives them as Kummer extensions by
+cube roots of
+`(ω-1)c²`, `-9ωc²e²` (for `T`) and `9(ω+2)cf`, `9(ω-1)c` (for `Q₀`) — cusp units, with `∛ω = ζ₉`
+appearing as expected — together with explicit coordinates of `P`, `Q` in the Kummer basis.
+
+**Verification.**  The identities (Weierstrass equation, doubling = chord for `3P = T` and
+`3Q = Q₀`, invertibility certificates, Galois equivariance) are too large for
+`linear_combination` (a first attempt ran out of memory).  They are checked by kernel
+evaluation of normal forms over a small verified arithmetic
+(`Foundations/KummerNormalForm`: integer polynomials, `ℤ[ω]`, the Kummer basis `uⁱvʲ`, each
+with an evaluation homomorphism lemma) and transported to any commutative ring
+(`Vasiu/StandardModularLevelNineData`, `…ChecksP`, `…ChecksQ`; 28 identities, about 2 minutes
+and ≤ 6 GB per file).
+
+**Results.**
+
+| Requested item | Declaration |
+|---|---|
+| actual scheme | `LevelNine R = LP ⊗_A LQ` (four cube-root extensions) |
+| finite étale | `levelNine_etale`, `levelNine_finite`, `levelNine_free` (via `CubeRootExtension.etale`, standard étale pairs) |
+| independent surjectivity | `levelNine_comap_surjective` (faithful flatness, not a moduli argument) |
+| universal family and marking | `curveOver`, `markingP_onCurve`, `markingQ_onCurve` (ring-level Weierstrass equations) |
+| generic interpretation | `fibre_levelNine`: at every field point `3P = T`, `3Q = Q₀`, `P, Q` independent of order 9; `every_lift_realised` + `point_injective`: over an algebraically closed point the level-nine lifts of `(T, Q₀)` are exactly the markings of the points over it |
+
+Supporting: `Foundations/CubeRootExtension` (`A[u]/(u³-κ)` étale, surjective on spectra),
+`Vasiu/StandardModularLevelNineFibre` (chord/tangent glue on scaled coordinates, `3P = T`,
+equivariance), `Vasiu/StandardModularLevelNineStructure` (the level-three basis exhausts
+`E[3]` via the repository's bound `#E[3] ≤ 9`; injectivity; `levelNineLifts_bijective`).
+
+**Not done / honest limits.**
+
+* No functor-of-points representability over arbitrary bases (the family-level moduli gap
+  of the review remains, at levels 3 and 9 alike).
+* The bijection over non-closed fields (Galois descent of the cube-root data) is not proved;
+  over closed fields it is.
+* No connection yet to the repository's tower objects (`ModularPrincipalLevelIndex`, the
+  prime-to-`p` carrier) or to the adelic action; the level-nine generic fibre is not compared
+  with the Shimura double quotient at `K(9)`.
+* The method is specific to `3 → 9` (explicit Kummer theory with `μ₃` in the base).  General
+  `N → NM` needs either the same computation per level (not scalable) or the donor's group law
+  and `E[N]`.  Its value is as a verified test case and as evidence about cost.
+
+**Cost measured.**  About 3,000 Lean lines this iteration (11 new modules), of which the
+level-nine artifact is roughly 2,200 plus generated data.  One `3 → 9` edge with explicit
+formulas cost about one working session, including building the verification layer.
+
+## Track A — status at cycle end
+
+Unchanged beyond `Va3ComponentKernelInvariance`.  `descendedStabilizerAction` is still built by
+`extendGenericAction` from `descendedComponent_extensionProperty`, which descends
+`I.sourceComponent_extensionProperty` — itself the finite-level extension property of the
+source model (the false premise).  Replacing it needs `C_p → M_{O_(v₂)}` exhibited as a
+relative normalization; that identification was not reached.  Remark 3.2.15 geometry and the
+wiring of `ofGeometry` into a corrected witness are also open, so the **0 / 17** counter is
+unchanged.
+
+## Track 0 — status at cycle end
+
+The false docstring claim ("`Smooth` forces finite type") in `Conditional/FiniteLevelOfICM` is
+corrected (comment-only).  Adding quasi-compactness to `IsSmoothIntegralModel` is **deferred**:
+it rebuilds hundreds of downstream modules (the 8,000-line transfer file alone takes about 23
+minutes) and changes no theorem's truth; it is recorded as an open item.
+
+## Iteration 2 summary and revised estimate
+
+Done: codimension-one extension criterion (track C); kernel invariance without finite-level EP
+(track A, one consumer); the complete `Y(9) → Y(3)` artifact (track B); corrections (the
+`Y(3)` domain claim, the finite-type docstring).  Not done: any roadmap gate (0 / 17).
+
+Evidence for the estimate: the explicit route produced a full verified tower edge in one
+session, but does not generalise; the donor route is still blocked at its first backported
+proof.  The review's envelope (15–30 cycles for smooth-class M1) stands; the tower block is
+now better understood, not smaller.  Remaining for M1 (smooth class): about **15–28** cycles.

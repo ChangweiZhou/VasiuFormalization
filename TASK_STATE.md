@@ -1,6 +1,17 @@
 # Persistent Task State
 
-## Controlling Checkpoint: 2026-09-24
+## Controlling Checkpoint: 2026-09-25 (iteration 2 closed)
+
+Iteration 2 is recorded in `docs/ITERATION_02_LOG.md`.  Delivered: codimension-one extension
+criterion; kernel invariance without finite-level EP; the complete `Y(9) → Y(3)` artifact over
+integral `Y(3)` (`Vasiu/StandardModularIntegralLevelNine`).  Roadmap gates **0 / 17**
+unchanged; K-CERT, M1 and Target M remain open.  Open next: family-level moduli; tower/adelic
+connection of level nine; scalable level maps; `descendedStabilizerAction` via normalization;
+Remark 3.2.15; `ofGeometry` wiring; quasi-compactness in the finite-level predicate (deferred).
+Estimate for smooth-class M1: about 15–28 further cycles.
+
+
+## Historical Checkpoint: 2026-09-24
 
 **Iteration 1** (the whole cycle since the move to the cloud environment) is reviewed in
 `docs/ITERATION_01_REVIEW_2026-09-24.md`: its measured size, the mathematical gaps found (source

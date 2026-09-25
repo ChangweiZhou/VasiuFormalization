@@ -3,26 +3,30 @@
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 
-## Controlling Checkpoint: 2026-09-25 (iteration 2, in progress)
+## Controlling Checkpoint: 2026-09-25 (iteration 2, closed)
 
 Roadmap gates closed: **0/17** (unchanged). The production still carries `hep`,
 `baseModel_isICM`, `coverModel_isICM` and the old `TargetMConclusion`.
 
-Iteration 2 so far (details in `docs/ITERATION_02_LOG.md`):
+Iteration 2 (details and estimate in `docs/ITERATION_02_LOG.md`):
 
 * `Foundations/CodimOneExtension` — ring maps into `A[1/π]` extend uniquely over `A` if they do
   at the minimal primes over `πA`; applies to smooth algebras over a DVR.
 * `Conditional/Va3ComponentKernelInvariance` — compact-kernel invariance of `C_p → M_{O_(v₂)}`
   from separatedness; `compactQuotientToAmbient` no longer depends on finite-level EP.
-* `Vasiu/StandardModularIntegralUniversalCurve` — the universal elliptic curve over integral
-  `Y(3)` for every base ring, with its level sections and base change.
-* Log correction: integral `Y(3)` over `ℤ_(p)` is a domain (already proved in
-  `StandardModularLevelThreeIntegrallyClosed`).
+* **`Y(9) → Y(3)` end to end** over integral `Y(3)` for every base ring:
+  `Vasiu/StandardModularIntegralLevelNine` (étale, finite, free, surjective on spectra,
+  universal marking, fibrewise level-nine structure, geometric fibres), built on
+  `Foundations/KummerNormalForm`, `Foundations/CubeRootExtension`,
+  `Vasiu/StandardModularLevelNine{Data,ChecksP,ChecksQ,Fibre,Structure}` and
+  `Vasiu/StandardModularIntegralUniversalCurve`.
+* Corrections: integral `Y(3)` over `ℤ_(p)` is a domain; `Smooth` does not force finite type.
 
-Live frontier: complete `Y(9) → Y(3)` end to end (relative group law port, `E[9]`, frame
-scheme, finite étale forgetting map, surjectivity, generic interpretation); family-level moduli
-interpretation; adelic action; `descendedStabilizerAction` without EP; Track 0 quasi-compactness
-fix.
+Live frontier: family-level moduli interpretation (levels 3 and 9); connecting the level-nine
+cover to the tower/carrier objects and the adelic action; a scalable `N → NM` route (donor group
+law or general Kummer/Weil-pairing theory); `descendedStabilizerAction` without EP (needs the
+relative-normalization identification of `C_p`); Remark 3.2.15; wiring `ofGeometry` into a
+corrected witness; quasi-compactness in the finite-level predicate (deferred for rebuild cost).
 
 ## Historical Checkpoint: 2026-09-24
 

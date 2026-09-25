@@ -17,11 +17,13 @@ Informal source references.
 
 ## Why this module exists
 
-`ICMGeometry.IsIntegralCanonicalModel` puts Mathlib `Smooth` (which forces finite type)
-and the extension property on **one** object.  At a finite level that is false for real
-Shimura data: `StandardModularLevelThreeNoExtensionProperty` refutes the extension
-property of a finite level of a non-compact modular curve, and the same multiplicative
-reduction witness works at every finite level.  So every statement asserting
+`ICMGeometry.IsIntegralCanonicalModel` puts Mathlib `Smooth` (locally of finite presentation;
+it does **not** force finite type, which also needs quasi-compactness — see
+`docs/ITERATION_02_LOG.md`, track 0) and the extension property on **one** object.
+At a finite level that is false for real Shimura data:
+`StandardModularLevelThreeNoExtensionProperty` refutes the extension property of a
+finite level of a non-compact modular curve, and the same multiplicative reduction
+witness works at every finite level.  So every statement asserting
 `ModelGeometryBoundary.IsIntegralCanonicalModel` of a finite-level model — the M1 target
 `TargetMConclusion`, the transfer conclusion of `Va3Lemma623TransferTheorem`, the base
 and cover fields of `CorrectedPreabelianTransferData` — is unsatisfiable by the real
