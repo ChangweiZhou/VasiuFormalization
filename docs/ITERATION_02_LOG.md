@@ -138,12 +138,14 @@ prime-power refinements, no forgetting maps).  Port the 155-module core (group l
 `[n]`), and build the frame schemes here: `E[N] = [N]⁻¹(0)` is finite étale over the base
 when `N` is invertible; the full-level-`N` frame scheme is the open-and-closed part of
 `E[N] ×_S E[N]` where the pair is a basis; the `9 → 3` forgetting map is `(P,Q) ↦ (3P,3Q)`,
-finite étale, and surjective because `[3] : E[9] → E[3]` is.  Open points: the group-law
-theorem assumes a **domain** base, while the level-three coordinate ring over `ℤ_(p)` is a
-domain only when `-3` is not a square mod `p` (otherwise it has two components, the two
-choices of `ζ₃`) — work componentwise or use a variant without the domain hypothesis; and the
-backport cost of 155 modules from Lean `4.33.1` (`P2M` proof wrappers, Mathlib 4.33 names) is
-not yet measured on a sample module.
+finite étale, and surjective because `[3] : E[9] → E[3]` is.  Correction (2026-09-25, external review): the earlier claim here — that the
+level-three coordinate ring over `ℤ_(p)` is a domain only when `-3` is not a square mod `p` —
+was **wrong**: it confused a reducible special fibre with a non-domain total ring.  After
+inverting `C`, the relation is `3t²+3t+1 = 0` (`t = B/C`), monic up to the unit `3` and
+irreducible over `ℚ`, so the ring is flat over `ℤ_(p)` inside a domain.  It is already proved:
+`StandardModularLevelThreeIntegrallyClosed` (l. 291) shows the modular coordinate ring is a
+domain.  So the donor's group-law theorem (domain base) applies to the whole integral `Y(3)`; no
+componentwise workaround.  The backport cost of the 155 modules was measured below.
 
 ### Backport trial (measured)
 
@@ -161,3 +163,19 @@ So the definitions and the `P2M` wrapper port as they stand; the cost is in proo
 Mathlib lemmas newer than 4.28, each of which must be backported or reproved.  Next step on
 track B: supply `FormallyUnramified.of_hom_ext` (or reprove the one use) and continue the trial
 to the end of this closure, then to the 155-module core.
+
+## Track B — end-to-end `Y(9) → Y(3)`, step 1 (2026-09-25)
+
+Priority set by the external review of `1f86c93`: one complete artifact (actual scheme,
+universal family and marking, finite étale, independent surjectivity, generic interpretation)
+before any further narrowing.
+
+Done: `RequestProject/Vasiu/StandardModularIntegralUniversalCurve.lean` (standard axioms).
+Over the integral coordinate ring `CoordinateRing R`, for **every** base ring `R`:
+`universalCurve R` (`y² + a₁xy + a₃y = x³`), `universalCurve_isElliptic`, the two level sections
+`(0,0)`, `(C, B+C)` on the curve and on `Ψ₃`, and `map_universalCurve` (base change).
+
+Next: port the donor's relative group law to this family (domain base), `E[9]`, the frame
+scheme, `(P,Q) ↦ (3P,3Q)`, finite étaleness, surjectivity, generic interpretation.
+Roadmap gates closed this iteration so far: **0/17** (unchanged; the production still carries
+`hep`, `baseModel_isICM`, `coverModel_isICM`).

@@ -3,7 +3,28 @@
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 
-## Controlling Checkpoint: 2026-09-24
+## Controlling Checkpoint: 2026-09-25 (iteration 2, in progress)
+
+Roadmap gates closed: **0/17** (unchanged). The production still carries `hep`,
+`baseModel_isICM`, `coverModel_isICM` and the old `TargetMConclusion`.
+
+Iteration 2 so far (details in `docs/ITERATION_02_LOG.md`):
+
+* `Foundations/CodimOneExtension` — ring maps into `A[1/π]` extend uniquely over `A` if they do
+  at the minimal primes over `πA`; applies to smooth algebras over a DVR.
+* `Conditional/Va3ComponentKernelInvariance` — compact-kernel invariance of `C_p → M_{O_(v₂)}`
+  from separatedness; `compactQuotientToAmbient` no longer depends on finite-level EP.
+* `Vasiu/StandardModularIntegralUniversalCurve` — the universal elliptic curve over integral
+  `Y(3)` for every base ring, with its level sections and base change.
+* Log correction: integral `Y(3)` over `ℤ_(p)` is a domain (already proved in
+  `StandardModularLevelThreeIntegrallyClosed`).
+
+Live frontier: complete `Y(9) → Y(3)` end to end (relative group law port, `E[9]`, frame
+scheme, finite étale forgetting map, surjectivity, generic interpretation); family-level moduli
+interpretation; adelic action; `descendedStabilizerAction` without EP; Track 0 quasi-compactness
+fix.
+
+## Historical Checkpoint: 2026-09-24
 
 Iteration 1 review, mathematical gaps and iteration estimate:
 `docs/ITERATION_01_REVIEW_2026-09-24.md`.
