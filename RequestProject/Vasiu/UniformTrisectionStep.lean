@@ -17,6 +17,8 @@ with `3 • P' = R` (`fibre_trisect`).  Nothing here refers to the level: the sa
 step `Y(3ⁿ) → Y(3ⁿ⁺¹)` for each basis vector.
 -/
 
+set_option synthInstance.maxHeartbeats 400000
+
 namespace VasiuICM
 namespace UniformTrisection
 
@@ -194,6 +196,100 @@ theorem fibre_trisect (φ : Tri al w XR YR hY →+* F) (h3 : (3 : F) ≠ 0) {a1 
   exact three_nsmul_trisect h3 hl hA1 hA3 hA3ne hwF hRn hyR hDR hu hv
 
 end Fibre
+
+/-! ## Two trisections: the step `Y(3ⁿ) → Y(3ⁿ⁺¹)` for a basis `(P, Q)` -/
+
+section Double
+
+variable (al w XP YP XQ YQ : B) (hP : IsUnit YP) (hQ : IsUnit YQ)
+
+/-- Trisect `P`, then `Q` over the result. -/
+abbrev Tri2 : Type :=
+  Tri (algebraMap B (Tri al w XP YP hP) al) (algebraMap B (Tri al w XP YP hP) w)
+    (algebraMap B (Tri al w XP YP hP) XQ) (algebraMap B (Tri al w XP YP hP) YQ)
+    (hQ.map (algebraMap B (Tri al w XP YP hP)))
+
+variable {al w XP YP XQ YQ}
+
+theorem map_scaled {S S' : Type*} [CommRing S] [CommRing S'] (f : S →+* S') {a X Y : S}
+    (h : Y ^ 2 + 3 * a * X * Y + (a ^ 3 - 1) * Y = X ^ 3) :
+    f Y ^ 2 + 3 * f a * f X * f Y + (f a ^ 3 - 1) * f Y = f X ^ 3 := by
+  have := congrArg f h
+  simp only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] at this
+  exact this
+
+theorem map_w {S S' : Type*} [CommRing S] [CommRing S'] (f : S →+* S') {w : S}
+    (h : w ^ 2 + w + 1 = 0) : f w ^ 2 + f w + 1 = 0 := by
+  have := congrArg f h
+  simp only [map_add, map_pow, map_one, map_zero] at this
+  exact this
+
+theorem three_map {S S' : Type*} [CommRing S] [CommRing S'] (f : S →+* S')
+    (h : IsUnit (3 : S)) : IsUnit (3 : S') := by
+  have := h.map f; rwa [map_ofNat] at this
+
+theorem tri2_etale (h3 : IsUnit (3 : B)) (hw : w ^ 2 + w + 1 = 0)
+    (hRP : YP ^ 2 + 3 * al * XP * YP + (al ^ 3 - 1) * YP = XP ^ 3)
+    (hRQ : YQ ^ 2 + 3 * al * XQ * YQ + (al ^ 3 - 1) * YQ = XQ ^ 3) :
+    Algebra.Etale B (Tri2 al w XP YP XQ YQ hP hQ) := by
+  haveI : Algebra.Etale B (Tri al w XP YP hP) := tri_etale hP h3 hw hRP
+  haveI : Algebra.Etale (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ) :=
+    tri_etale _ (three_map (algebraMap B (Tri al w XP YP hP)) h3)
+      (map_w (algebraMap B (Tri al w XP YP hP)) hw) (map_scaled (algebraMap B (Tri al w XP YP hP)) hRQ)
+  exact Algebra.Etale.comp B (Tri al w XP YP hP) _
+
+theorem tri2_finite : Module.Finite B (Tri2 al w XP YP XQ YQ hP hQ) := by
+  haveI : Module.Finite B (Tri al w XP YP hP) := tri_finite _
+  haveI : Module.Finite (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ) := tri_finite _
+  exact Module.Finite.trans (Tri al w XP YP hP) _
+
+theorem tri2_free : Module.Free B (Tri2 al w XP YP XQ YQ hP hQ) := by
+  haveI : Module.Free B (Tri al w XP YP hP) := tri_free _
+  haveI : Module.Free (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ) := tri_free _
+  exact Module.Free.trans (S := Tri al w XP YP hP)
+
+set_option maxHeartbeats 1600000 in
+theorem tri2_comap_surjective :
+    Function.Surjective (PrimeSpectrum.comap (algebraMap B (Tri2 al w XP YP XQ YQ hP hQ))) := by
+  rw [IsScalarTower.algebraMap_eq B (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ),
+    PrimeSpectrum.comap_comp]
+  exact (tri_comap_surjective _).comp (tri_comap_surjective _)
+
+end Double
+
+section DoubleFibre
+
+variable {al w XP YP XQ YQ : B} {hP : IsUnit YP} {hQ : IsUnit YQ}
+variable {F : Type*} [Field F] [DecidableEq F]
+
+set_option maxHeartbeats 1600000 in
+/-- **Fibrewise double trisection.**  At a field-valued point of `Tri2` over which `P`, `Q` have
+scaled coordinates `(λ²x, λ³y)`, there are points `P'`, `Q'` with `3P' = P`, `3Q' = Q`. -/
+theorem fibre_trisect2 (ψ : Tri2 al w XP YP XQ YQ hP hQ →+* F) (h3 : (3 : F) ≠ 0)
+    {a1 a3 lam xP yP xQ yQ : F} (hl : lam ≠ 0)
+    (hA1 : lam * a1 = 3 * ψ (algebraMap B _ al))
+    (hA3 : lam ^ 3 * a3 = ψ (algebraMap B _ al) ^ 3 - 1)
+    (hA3ne : ψ (algebraMap B _ al) ^ 3 - 1 ≠ 0) (hw : w ^ 2 + w + 1 = 0)
+    (hXP : ψ (algebraMap B _ XP) = lam ^ 2 * xP) (hYP : ψ (algebraMap B _ YP) = lam ^ 3 * yP)
+    (hXQ : ψ (algebraMap B _ XQ) = lam ^ 2 * xQ) (hYQ : ψ (algebraMap B _ YQ) = lam ^ 3 * yQ)
+    (hRP : (W a1 a3).toAffine.Nonsingular xP yP) (hDP : 2 * yP + a1 * xP + a3 ≠ 0)
+    (hRQ : (W a1 a3).toAffine.Nonsingular xQ yQ) (hDQ : 2 * yQ + a1 * xQ + a3 ≠ 0) :
+    ∃ P' Q' : (W a1 a3).toAffine.Point, 3 • P' = Point.some hRP ∧ 3 • Q' = Point.some hRQ := by
+  have e : ∀ x : B, ψ (algebraMap (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ)
+      (algebraMap B (Tri al w XP YP hP) x)) = ψ (algebraMap B _ x) := fun x =>
+    (congrArg ψ (IsScalarTower.algebraMap_apply B (Tri al w XP YP hP)
+      (Tri2 al w XP YP XQ YQ hP hQ) x)).symm
+  obtain ⟨hP', eP⟩ := fibre_trisect hP
+    (ψ.comp (algebraMap (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ))) h3 hl
+    (by rw [RingHom.comp_apply, e]; exact hA1) (by rw [RingHom.comp_apply, e]; exact hA3)
+    (by rw [RingHom.comp_apply, e]; exact hA3ne) hw (by rw [RingHom.comp_apply, e]; exact hXP)
+    (by rw [RingHom.comp_apply, e]; exact hYP) hRP hDP
+  obtain ⟨hQ', eQ⟩ := fibre_trisect _ ψ h3 hl (by rw [e]; exact hA1) (by rw [e]; exact hA3)
+    (by rw [e]; exact hA3ne) (map_w _ hw) (by rw [e]; exact hXQ) (by rw [e]; exact hYQ)
+    hRQ hDQ
+  exact ⟨_, _, eP, eQ⟩
+
+end DoubleFibre
 
 end UniformTrisection
 end VasiuICM

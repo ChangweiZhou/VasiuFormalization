@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-09-26 — Iteration 3: the uniform trisection step and `Y(27) → Y(9)`
+
+* `Vasiu/StandardModularIntegralLevelNineScheme`: the level-nine scheme over integral `Y(3)`.
+* `Foundations/PolyNormalForm`, `Foundations/TripleFormulaChecks`, `Foundations/TripleFormula`:
+  kernel-reflected polynomial identities; multiplication by three on `y² + a₁xy + a₃y = x³`.
+* `Vasiu/UniformTrisection{Data,IsogenyChecks,SlopeCheck,Generic}`, `Vasiu/UniformTrisection`:
+  `3 • P' = R` over a field for any affine `R` with `y_R ≠ 0` and `R` not 2-torsion, factored
+  through the 3-isogeny with kernel `⟨(0,0)⟩`.
+* `Vasiu/UniformTrisectionStep`: the trisection algebra `B[u]/(u³ − Y_R)[v]/(v³ − rad)` is
+  finite, free, étale and surjective, with fibrewise `3P' = R`; `Tri2` for a basis.
+* `Foundations/IndependenceLift`: independence of order `3ᵏ` lifts through trisection.
+* `Vasiu/StandardModularIntegralLevelTwentySeven{,Fibre}`: `Y(27) → Y(9)` finite étale;
+  the fibrewise level-27 theorem is pending (generic `fibre_trisect2` proved).
+* Terminology: "fibrewise modular interpretation" in place of "generic interpretation".
+* `docs/ITERATION_03_LOG.md`. Gates: 0 / 17 unchanged.
+
 ## 2026-09-25 — Iteration 2: `Y(9) → Y(3)` end to end
 
 * `Vasiu/StandardModularIntegralLevelNine`: explicit level-nine cover of integral `Y(3)` —

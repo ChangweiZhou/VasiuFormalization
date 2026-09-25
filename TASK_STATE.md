@@ -1,6 +1,26 @@
 # Persistent Task State
 
-## Controlling Checkpoint: 2026-09-25 (iteration 2 closed)
+## Controlling Checkpoint: 2026-09-26 (iteration 3 closed)
+
+Iteration 3 is recorded in `docs/ITERATION_03_LOG.md`.  Delivered:
+* the level-nine scheme packaging;
+* a level-independent uniform trisection step (field theorem, finite étale algebra, and
+  fibrewise `3P' = R`);
+* `Y(27) → Y(9)` finite étale (fibrewise level-27 theorem written, not yet compiled).
+
+Roadmap gates **0 / 17** unchanged.
+
+Open next:
+* the recursive tower and realisation of all lifts;
+* the K-CERT comparison;
+* the carrier/adelic connection;
+* quasi-compactness in the finite-level predicate;
+* the transfer lane and the Hecke lane.
+
+Estimate for smooth-class M1: about 14–28 further cycles (15–28 at iteration 2).
+
+
+## Historical Checkpoint: 2026-09-25 (iteration 2 closed)
 
 Iteration 2 is recorded in `docs/ITERATION_02_LOG.md`.  Delivered: codimension-one extension
 criterion; kernel invariance without finite-level EP; the complete `Y(9) → Y(3)` artifact over

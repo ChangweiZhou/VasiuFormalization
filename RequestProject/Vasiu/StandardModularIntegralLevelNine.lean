@@ -21,8 +21,10 @@ cube root of unity (`hw`, `three_isUnit`).
 * **The universal family and marking.**  The base-changed universal curve carries the explicit
   points `P` over `LP` and `Q` over `LQ`, hence over `LevelNine R` (`markingP_onCurve`,
   `markingQ_onCurve`: Weierstrass equations in the rings themselves).
-* **The fibres.**  For every field-valued point `ψ` of `LevelNine R`, `3P = T`, `3Q = Q₀` and
-  `P, Q` are independent of order nine (`fibre_levelNine`).  For every algebraically closed
+* **The fibres (fibrewise modular interpretation).**  For every field-valued point `ψ` of
+  `LevelNine R`, `3P = T`, `3Q = Q₀` and `P, Q` are independent of order nine
+  (`fibre_levelNine`).  This is not a comparison with the Shimura variety at level `K(9)`;
+  that bridge belongs to K-CERT.  For every algebraically closed
   point `φ` of `A`, the points of `LevelNine R` over `φ` correspond bijectively to the
   level-nine structures `(P, Q)` lifting `(T, Q₀)`: every lift is the marking of a point over `φ`
   (`every_lift_realised`), and distinct cube-root data give distinct lifts

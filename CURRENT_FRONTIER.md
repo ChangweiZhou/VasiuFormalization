@@ -3,7 +3,35 @@
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 
-## Controlling Checkpoint: 2026-09-25 (iteration 2, closed)
+## Controlling Checkpoint: 2026-09-26 (iteration 3, closed)
+
+Roadmap gates closed: **0/17** (unchanged).
+
+Iteration 3 (details in `docs/ITERATION_03_LOG.md`):
+
+* `Vasiu/StandardModularIntegralLevelNineScheme`: `Spec(LevelNine)` as a scheme, with an étale,
+  finite, surjective morphism to the integral level-three model.
+* **Uniform trisection step** (level-independent, no Kummer formulas per level):
+  - `Foundations/PolyNormalForm`: a verified normal-form engine.
+  - `Foundations/TripleFormula{Checks,}`: multiplication by three.
+  - `Vasiu/UniformTrisection{Data,IsogenyChecks,SlopeCheck,Generic,}`: `3P' = R` for any
+    affine `R` with `y_R ≠ 0` and `R` not 2-torsion, through the 3-isogeny.
+  - `Vasiu/UniformTrisectionStep`: the finite étale trisection algebra, one point or two.
+  - `Foundations/IndependenceLift`.
+* **`Y(27) → Y(9)`**: `Vasiu/StandardModularIntegralLevelTwentySeven{,Fibre}` (étale, finite,
+  free, surjective; the fibrewise level-27 theorem is written but not yet compiled).
+* Terminology: the level-nine and level-27 results are *fibrewise* modular interpretations.
+
+Live frontier:
+* the recursive tower `Y(3ⁿ)`, and realisation of all lifts above level nine;
+* the comparison with `Sh_{K(3ⁿ)}` (K-CERT);
+* the connection to the carrier and the adelic action;
+* quasi-compactness in the finite-level predicate, when the corrected M1 signature is wired;
+* the transfer lane (relative normalization, `descendedStabilizerAction`, retyping
+  `CorrectedPreabelianTransferData`, `ofGeometry` hitting the corrected witness);
+* the Hecke lane.
+
+## Historical Checkpoint: 2026-09-25 (iteration 2, closed)
 
 Roadmap gates closed: **0/17** (unchanged). The production still carries `hep`,
 `baseModel_isICM`, `coverModel_isICM` and the old `TargetMConclusion`.

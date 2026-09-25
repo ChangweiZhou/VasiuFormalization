@@ -167,7 +167,7 @@ to the end of this closure, then to the 155-module core.
 ## Track B — end-to-end `Y(9) → Y(3)`, step 1 (2026-09-25)
 
 Priority set by the external review of `1f86c93`: one complete artifact (actual scheme,
-universal family and marking, finite étale, independent surjectivity, generic interpretation)
+universal family and marking, finite étale, independent surjectivity, fibrewise modular interpretation)
 before any further narrowing.
 
 Done: `RequestProject/Vasiu/StandardModularIntegralUniversalCurve.lean` (standard axioms).
@@ -176,7 +176,7 @@ Over the integral coordinate ring `CoordinateRing R`, for **every** base ring `R
 `(0,0)`, `(C, B+C)` on the curve and on `Ψ₃`, and `map_universalCurve` (base change).
 
 Next: port the donor's relative group law to this family (domain base), `E[9]`, the frame
-scheme, `(P,Q) ↦ (3P,3Q)`, finite étaleness, surjectivity, generic interpretation.
+scheme, `(P,Q) ↦ (3P,3Q)`, finite étaleness, surjectivity, fibrewise modular interpretation.
 Roadmap gates closed this iteration so far: **0/17** (unchanged; the production still carries
 `hep`, `baseModel_isICM`, `coverModel_isICM`).
 
@@ -211,7 +211,7 @@ and ≤ 6 GB per file).
 | finite étale | `levelNine_etale`, `levelNine_finite`, `levelNine_free` (via `CubeRootExtension.etale`, standard étale pairs) |
 | independent surjectivity | `levelNine_comap_surjective` (faithful flatness, not a moduli argument) |
 | universal family and marking | `curveOver`, `markingP_onCurve`, `markingQ_onCurve` (ring-level Weierstrass equations) |
-| generic interpretation | `fibre_levelNine`: at every field point `3P = T`, `3Q = Q₀`, `P, Q` independent of order 9; `every_lift_realised` + `point_injective`: over an algebraically closed point the level-nine lifts of `(T, Q₀)` are exactly the markings of the points over it |
+| fibrewise modular interpretation (no comparison with `Sh_{K(9)}`; that bridge is K-CERT) | `fibre_levelNine`: at every field point `3P = T`, `3Q = Q₀`, `P, Q` independent of order 9; `every_lift_realised` + `point_injective`: over an algebraically closed point the level-nine lifts of `(T, Q₀)` are exactly the markings of the points over it |
 
 Supporting: `Foundations/CubeRootExtension` (`A[u]/(u³-κ)` étale, surjective on spectra),
 `Vasiu/StandardModularLevelNineFibre` (chord/tangent glue on scaled coordinates, `3P = T`,
