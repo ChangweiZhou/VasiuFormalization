@@ -68,6 +68,8 @@ def k5 (p : List Int) : List (List (List (List (List Int)))) := [[[[p, []]]]]
 
 def sub5 (x y : List (List (List (List (List Int))))) := o5.add x (o5.neg y)
 
+abbrev E5 := List (List (List (List (List Int))))
+
 /-- `X(P')`. -/
 def Xp : List (List (List (List (List Int)))) := [[[[[],[]],[[0,-1],[]],[[1],[]]],[[[0,1],[]],[[1],[]]],[[[1],[]]]],[[[[],[]],[[],[-1]]],[[[-1],[-1]]]],[[[[-1,0,0,1],[]],[[0,0,1],[0,0,1]],[[],[0,1]]],[[[],[0,0,1]],[[0,1],[]]],[[[0,-1],[0,-1]]]]]
 /-- `Y(P')`. -/
