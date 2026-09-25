@@ -1,0 +1,10 @@
+
+end
+
+end StandardModularLevelNine
+end VasiuICM
+
+/-! ## Soundness check -/
+
+#print axioms VasiuICM.StandardModularLevelNine.P_dblY
+#print axioms VasiuICM.StandardModularLevelNine.Q_dblY

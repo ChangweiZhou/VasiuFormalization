@@ -1,0 +1,102 @@
+import RequestProject.Foundations.KummerNormalForm
+
+/-!
+# Level nine over integral level three: explicit data and kernel-checked identities
+
+Iteration 2, track B (`docs/ITERATION_02_LOG.md`): the explicit cover `Y(9) → Y(3)`.
+
+## The setting
+
+On the integral level-three model the universal curve is `E : y² + a₁xy + a₃y = x³` with
+`a₁ = 3c - 1`, `a₃ = (ω - 1)c² + (ω + 2)c/3` (`ω` a primitive cube root of unity, `c` the
+coordinate), and the level-three basis `T = (0, 0)`, `Q₀ = (c, (1 - ω)c/3)`.  The cusps are
+`c = 0`, `e := 3c + ω² = 0`, `f := 3c - ω = 0` (and `c = ∞`); `3`, `c`, `e`, `f` are units.
+
+The points `P` with `3P = T` form a torsor under `E[3] ≅ μ₃²`; by Kummer theory they are
+rational over the cube roots `u`, `v` of
+
+* `κ_u = (ω - 1)c²`, `κ_v = -9ωc²e²` (point `P`, target `T`),
+* `κ_u = 9(ω + 2)c f`, `κ_v = 9(ω - 1)c` (point `Q`, target `Q₀`).
+
+The coordinates were found with PARI/GP (Lagrange resolvents of the trisection field over the
+Galois group `E[3]`) and are recorded here as literal normal forms, **scaled** by
+`λ = 27 c e` so that all data are polynomial: `x = X/λ²`, `y = Y/λ³`.  `Xn`, `Dn`, `Zn`
+are polynomial inverses of `X`, of the tangent denominator `D = 2Y + A₁X + A₃`, and of
+`X - X(Q₀)`, up to the units `Kx`, `Kd`, `Kz` (monomials in `3, c, e, f`).
+
+## What is checked here
+
+Every identity is verified by kernel evaluation of normal forms (`decide +kernel`, via
+`RequestProject/Foundations/KummerNormalForm.lean`) and then transported to an arbitrary
+commutative ring in which `ω² + ω + 1 = 0`, `u³ = κ_u`, `v³ = κ_v` hold:
+
+* `onCurve`: `Y² + A₁XY + A₃Y = X³` (with `A₁ = λa₁`, `A₃ = λ³a₃`);
+* `xinv`, `tinv`, `zinv`: `X·Xn = Kx`, `D·Dn = Kd`, `(X - X(Q₀))·Zn = Kz`;
+* `dblX`, `dblY`: the doubling of the point equals the chord sum `T - P` (resp. `Q₀ - Q`),
+  i.e. `3P = T` (resp. `3Q = Q₀`), in cleared-denominator form;
+* `eqTx`, `eqTy`, `eqQx`, `eqQy`: Galois equivariance, `P(ωu, v) = P + T` and
+  `P(u, ωv) = P + Q₀` (same for `Q`), in cleared-denominator form.
+
+The field-level group-law statements are derived from these in
+`StandardModularLevelNineMarking`.
+-/
+
+namespace VasiuICM
+namespace StandardModularLevelNine
+
+open KummerNormalForm
+
+noncomputable section
+
+/-! ## Constants -/
+
+/-- An integer constant. -/
+def zc (n : Int) : ZW := ⟨[n], []⟩
+/-- `ω`. -/
+def zW : ZW := ⟨[], [1]⟩
+/-- `c`. -/
+def zC : ZW := ⟨[0, 1], []⟩
+
+/-- Powers. -/
+def zpow (a : ZW) : Nat → ZW
+  | 0 => zc 1
+  | n + 1 => ZW.mul (zpow a n) a
+
+/-- `e = 3c + ω²`. -/
+def zE : ZW := ZW.add (ZW.mul (zc 3) zC) (ZW.mul zW zW)
+/-- `f = 3c - ω`. -/
+def zF : ZW := ZW.add (ZW.mul (zc 3) zC) (ZW.neg zW)
+
+/-- The unit `3^k c^a e^b f^g`. -/
+def unitMonomial (k a b g : Nat) : ZW :=
+  ZW.mul (ZW.mul (ZW.mul (zpow (zc 3) k) (zpow zC a)) (zpow zE b)) (zpow zF g)
+
+/-- The scaling factor `λ = 27 c e`. -/
+def zLam : ZW := ZW.mul (ZW.mul (zc 27) zC) zE
+/-- `λ³ / 3 = 3⁸ c³ e³`. -/
+def zLam3d3 : ZW := ZW.mul (ZW.mul (zc 6561) (zpow zC 3)) (zpow zE 3)
+/-- `A₁ = λ a₁ = λ (3c - 1)`. -/
+def zA1 : ZW := ZW.mul zLam (ZW.add (ZW.mul (zc 3) zC) (zc (-1)))
+/-- `A₃ = λ³ a₃ = λ³ (ω - 1) c² + (λ³/3)(ω + 2) c`. -/
+def zA3 : ZW :=
+  ZW.add (ZW.mul (zpow zLam 3) (ZW.mul (ZW.add zW (zc (-1))) (zpow zC 2)))
+    (ZW.mul zLam3d3 (ZW.mul (ZW.add zW (zc 2)) zC))
+/-- `X(Q₀) = λ² c`. -/
+def zXq0 : ZW := ZW.mul (zpow zLam 2) zC
+/-- `Y(Q₀) = λ³ (1 - ω) c / 3`. -/
+def zYq0 : ZW := ZW.mul zLam3d3 (ZW.mul (ZW.add (zc 1) (ZW.neg zW)) zC)
+
+/-- `κ_u = (ω - 1) c²` for the point `P`. -/
+def kuP : ZW := ZW.mul (ZW.add zW (zc (-1))) (zpow zC 2)
+/-- `κ_v = -9 ω c² e²` for the point `P`. -/
+def kvP : ZW := ZW.mul (ZW.mul (ZW.mul (zc (-9)) zW) (zpow zC 2)) (zpow zE 2)
+/-- `κ_u = 9 (ω + 2) c f` for the point `Q`. -/
+def kuQ : ZW := ZW.mul (ZW.mul (ZW.mul (zc 9) (ZW.add zW (zc 2))) zC) zF
+/-- `κ_v = 9 (ω - 1) c` for the point `Q`. -/
+def kvQ : ZW := ZW.mul (ZW.mul (zc 9) (ZW.add zW (zc (-1)))) zC
+
+theorem zc_eval {S : Type*} [CommRing S] (w x : S) (n : Int) : (zc n).eval w x = n := by
+  simp [zc, ZW.eval]
+
+/-! ## Literal normal forms -/
+
