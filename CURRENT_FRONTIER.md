@@ -19,7 +19,7 @@ Iteration 3 (details in `docs/ITERATION_03_LOG.md`):
   - `Vasiu/UniformTrisectionStep`: the finite étale trisection algebra, one point or two.
   - `Foundations/IndependenceLift`.
 * **`Y(27) → Y(9)`**: `Vasiu/StandardModularIntegralLevelTwentySeven{,Fibre}` (étale, finite,
-  free, surjective; the fibrewise level-27 theorem is written but not yet compiled).
+  free, surjective; fibrewise level-27 structure over the level-9 one).
 * Terminology: the level-nine and level-27 results are *fibrewise* modular interpretations.
 
 Live frontier:

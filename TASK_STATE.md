@@ -6,7 +6,7 @@ Iteration 3 is recorded in `docs/ITERATION_03_LOG.md`.  Delivered:
 * the level-nine scheme packaging;
 * a level-independent uniform trisection step (field theorem, finite étale algebra, and
   fibrewise `3P' = R`);
-* `Y(27) → Y(9)` finite étale (fibrewise level-27 theorem written, not yet compiled).
+* `Y(27) → Y(9)` finite étale, with a fibrewise level-27 structure (`fibre_levelTwentySeven`).
 
 Roadmap gates **0 / 17** unchanged.
 

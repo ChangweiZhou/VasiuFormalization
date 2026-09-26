@@ -92,10 +92,8 @@ trisection.
 `LevelTwentySeven = Tri2(P₉, Q₉)` over `Y(9)`, with `λ = 3/(3c − ω)` and `α = a₁λ/3`.
 
 * It is étale, finite, free and surjective over `Y(9)` (`levelTwentySeven_*`).
-* `fibre_levelTwentySeven` (**pending**: written in the note at the end of
-  `StandardModularIntegralLevelTwentySeven.lean`; the level-27 field data `fibre_data` compiles,
-  but applying `fibre_trisect2` at the concrete base does not elaborate in reasonable time; the generic ingredient `fibre_trisect2` is proved): at every field point there are `P₂₇` and `Q₂₇` with `3P₂₇ = P₉`
-  and `3Q₂₇ = Q₉`, independent of order 27.
+* `fibre_levelTwentySeven`: at every field point there are `P₂₇` and `Q₂₇` with `3P₂₇ = P₉`
+  and `3Q₂₇ = Q₉`, independent of order 27 (standard axioms only).
 * The unit hypotheses are proved fibrewise (`isUnit_of_fibres`).  `y(P₉) = 0` would force
   `P₉ = (0,0)`, which is 3-torsion.  `D(P₉) = 0` would make `P₉` 2-torsion.  Both contradict
   independence of order nine.
@@ -110,6 +108,29 @@ open conditions above.  Stating the whole tower as a single recursive definition
   (via `N_ω`, `N_{ω²}` and the `L_ζ`), and surjectivity then follows by counting.
 * The recursive tower `Y(3ⁿ)` for all `n`, and its scheme packaging above level nine.
 * The comparison of these covers with `Sh_{K(3ⁿ)}` (K-CERT).
+
+### Elaboration fix (follow-up)
+
+The level-27 fibre theorem first failed to elaborate, and the level-27 module's `.olean` write
+hung.  Bisection showed the cost was not the size of the dependent statement: even a bare
+specialisation of `fibre_trisect2` to the `Y(9)` ring hung.  The cause was abbreviation
+transparency.  `Tri`/`Tri2` were `abbrev`s of nested `AdjoinRoot` towers, so typeclass search and
+defeq checks unfolded them.
+
+Fix (`UniformTrisectionStep`): `Tri` and `Tri2` are now opaque `def`s over internal
+`TriRaw`/`Tri2Raw`, with the instances registered once — `CommRing`, `Algebra (Tri1) (Tri)`,
+`Algebra B (Tri)`, `IsScalarTower`, `Module.Finite`/`Free`, and for `Tri2` the
+`Algebra B` instance built from the composite of the two canonical maps (`triMap`, `tri2Map`).
+The remaining concrete-level costs (the `D ≠ 0` witnesses, and comparing `W a₁ a₃` with the
+fibre curve) moved into lemmas stated for a generic point (`D_P9`, `D_Q9`,
+`levelTwentySeven_of_trisect`).
+
+Gates:
+* the step module now checks in 14 s (before: 42 s);
+* a bare specialisation of `fibre_trisect2` to `Y(9)` elaborates and writes its `.olean` in 8 s
+  (before: hang);
+* `StandardModularIntegralLevelTwentySeven`, including the fibre theorem, writes its `.olean`
+  in 119 s (before: hang).
 
 ## Unchanged
 

@@ -12,7 +12,8 @@
   finite, free, étale and surjective, with fibrewise `3P' = R`; `Tri2` for a basis.
 * `Foundations/IndependenceLift`: independence of order `3ᵏ` lifts through trisection.
 * `Vasiu/StandardModularIntegralLevelTwentySeven{,Fibre}`: `Y(27) → Y(9)` finite étale;
-  the fibrewise level-27 theorem is pending (generic `fibre_trisect2` proved).
+  with a fibrewise level-27 structure (`fibre_levelTwentySeven`); `Tri`/`Tri2` made opaque with an
+  explicit instance layer.
 * Terminology: "fibrewise modular interpretation" in place of "generic interpretation".
 * `docs/ITERATION_03_LOG.md`. Gates: 0 / 17 unchanged.
 

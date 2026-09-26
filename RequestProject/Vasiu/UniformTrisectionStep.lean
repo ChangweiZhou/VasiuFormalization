@@ -43,13 +43,43 @@ theorem uu_mul_uInv : uu YR * uInv YR hY = 1 := by
 /-- `t = X_R u⁻¹`. -/
 noncomputable def tt : Tri1 YR := algebraMap B (Tri1 YR) XR * uInv YR hY
 
-/-- `B[u]/(u³ - Y_R)[v]/(v³ - rad)`. -/
-abbrev Tri : Type :=
-  CubeRootExtension.Ext (rad (algebraMap B (Tri1 YR) al) (algebraMap B (Tri1 YR) w) (uu YR)
-    (tt XR YR hY))
+/-- The second radicand over `Tri1`. -/
+noncomputable def radT : Tri1 YR :=
+  rad (algebraMap B (Tri1 YR) al) (algebraMap B (Tri1 YR) w) (uu YR) (tt XR YR hY)
+
+/-- The underlying cube-root extension (internal; use `Tri`). -/
+abbrev TriRaw : Type := CubeRootExtension.Ext (radT al w XR YR hY)
+
+/-- `B[u]/(u³ - Y_R)[v]/(v³ - rad)`, opaque.  Its instances are registered once below, so
+downstream code sees a small, stable typeclass graph instead of the nested `AdjoinRoot`. -/
+def Tri : Type := TriRaw al w XR YR hY
+
+noncomputable instance : CommRing (Tri al w XR YR hY) :=
+  inferInstanceAs (CommRing (TriRaw al w XR YR hY))
+noncomputable instance : Algebra (Tri1 YR) (Tri al w XR YR hY) :=
+  inferInstanceAs (Algebra (Tri1 YR) (TriRaw al w XR YR hY))
+noncomputable instance : Algebra B (Tri al w XR YR hY) :=
+  inferInstanceAs (Algebra B (TriRaw al w XR YR hY))
+instance : IsScalarTower B (Tri1 YR) (Tri al w XR YR hY) :=
+  inferInstanceAs (IsScalarTower B (Tri1 YR) (TriRaw al w XR YR hY))
+instance : Module.Finite (Tri1 YR) (Tri al w XR YR hY) :=
+  inferInstanceAs (Module.Finite (Tri1 YR) (TriRaw al w XR YR hY))
+instance : Module.Free (Tri1 YR) (Tri al w XR YR hY) :=
+  inferInstanceAs (Module.Free (Tri1 YR) (TriRaw al w XR YR hY))
+
+/-- The canonical map `B → Tri`. -/
+noncomputable abbrev triMap : B →+* Tri al w XR YR hY := algebraMap B (Tri al w XR YR hY)
 
 /-- The second cube root `v`. -/
-noncomputable def vv : Tri al w XR YR hY := CubeRootExtension.root _
+noncomputable def vv : Tri al w XR YR hY := (CubeRootExtension.root _ : TriRaw al w XR YR hY)
+
+theorem vv_cube : vv al w XR YR hY ^ 3 =
+    algebraMap (Tri1 YR) (Tri al w XR YR hY) (radT al w XR YR hY) :=
+  CubeRootExtension.root_pow _
+
+theorem comap_surjective_tri :
+    Function.Surjective (PrimeSpectrum.comap (algebraMap (Tri1 YR) (Tri al w XR YR hY))) :=
+  CubeRootExtension.comap_surjective (radT al w XR YR hY)
 
 variable {al w XR YR}
 
@@ -120,7 +150,8 @@ theorem three_isUnit_tri1 : IsUnit (3 : Tri1 YR) := by
 theorem tri_etale : Algebra.Etale B (Tri al w XR YR hY) := by
   haveI : Algebra.Etale B (Tri1 YR) := CubeRootExtension.etale YR h3 hY
   haveI : Algebra.Etale (Tri1 YR) (Tri al w XR YR hY) :=
-    CubeRootExtension.etale _ (three_isUnit_tri1 (YR := YR) h3) (rad_isUnit_tri hY hw hR)
+    CubeRootExtension.etale (radT al w XR YR hY) (three_isUnit_tri1 (YR := YR) h3)
+      (rad_isUnit_tri hY hw hR)
   exact Algebra.Etale.comp B (Tri1 YR) (Tri al w XR YR hY)
 
 omit h3 hw hR in
@@ -132,11 +163,12 @@ omit h3 hw hR in
 theorem tri_free : Module.Free B (Tri al w XR YR hY) := Module.Free.trans (S := Tri1 YR)
 
 omit h3 hw hR in
+set_option maxHeartbeats 1600000 in
 /-- **Surjective on spectra.** -/
 theorem tri_comap_surjective :
     Function.Surjective (PrimeSpectrum.comap (algebraMap B (Tri al w XR YR hY))) := by
   rw [IsScalarTower.algebraMap_eq B (Tri1 YR) (Tri al w XR YR hY), PrimeSpectrum.comap_comp]
-  exact (CubeRootExtension.comap_surjective _).comp (CubeRootExtension.comap_surjective _)
+  exact (CubeRootExtension.comap_surjective YR).comp (comap_surjective_tri al w XR YR hY)
 end Etale
 
 /-! ## The fibrewise trisection -/
@@ -188,7 +220,7 @@ theorem fibre_trisect (φ : Tri al w XR YR hY →+* F) (h3 : (3 : F) ≠ 0) {a1 
     rw [map_mul, hsc, hX, eq_div_iff hu0, mul_assoc, mul_comm (ψ1 _), hinv, mul_one]
   have hv : φ (vv al w XR YR hY) ^ 3 = rad (φ (algebraMap B _ al)) (φ (algebraMap B _ w))
       (φ (u2 hY)) (lam ^ 2 * xR / φ (u2 hY)) := by
-    rw [← map_pow, vv, root_pow, ← RingHom.comp_apply, ← hψ1, map_rad, hsc, hsc, htt]
+    rw [← map_pow, vv_cube, ← RingHom.comp_apply, ← hψ1, radT, map_rad, hsc, hsc, htt]
     rfl
   have hwF : φ (algebraMap B _ w) ^ 2 + φ (algebraMap B _ w) + 1 = 0 := by
     rw [← map_pow, ← map_pow, ← map_one φ, ← map_one (algebraMap B _), ← map_add, ← map_add,
@@ -203,11 +235,28 @@ section Double
 
 variable (al w XP YP XQ YQ : B) (hP : IsUnit YP) (hQ : IsUnit YQ)
 
-/-- Trisect `P`, then `Q` over the result. -/
-abbrev Tri2 : Type :=
+/-- Internal: `Tri` of `Q` over `Tri` of `P`. -/
+abbrev Tri2Raw : Type :=
   Tri (algebraMap B (Tri al w XP YP hP) al) (algebraMap B (Tri al w XP YP hP) w)
     (algebraMap B (Tri al w XP YP hP) XQ) (algebraMap B (Tri al w XP YP hP) YQ)
     (hQ.map (algebraMap B (Tri al w XP YP hP)))
+
+/-- Trisect `P`, then `Q` over the result (opaque). -/
+def Tri2 : Type := Tri2Raw al w XP YP XQ YQ hP hQ
+
+noncomputable instance : CommRing (Tri2 al w XP YP XQ YQ hP hQ) :=
+  inferInstanceAs (CommRing (Tri2Raw al w XP YP XQ YQ hP hQ))
+noncomputable instance : Algebra (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ) :=
+  inferInstanceAs (Algebra (Tri al w XP YP hP) (Tri2Raw al w XP YP XQ YQ hP hQ))
+noncomputable instance : Algebra B (Tri2 al w XP YP XQ YQ hP hQ) :=
+  ((algebraMap (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ)).comp
+    (algebraMap B (Tri al w XP YP hP))).toAlgebra
+instance : IsScalarTower B (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ) :=
+  IsScalarTower.of_algebraMap_eq fun _ => rfl
+
+/-- The canonical map `Tri(P) → Tri2`. -/
+noncomputable abbrev tri2Map : Tri al w XP YP hP →+* Tri2 al w XP YP XQ YQ hP hQ :=
+  algebraMap (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ)
 
 variable {al w XP YP XQ YQ}
 
@@ -284,8 +333,8 @@ theorem fibre_trisect2 (ψ : Tri2 al w XP YP XQ YQ hP hQ →+* F) (h3 : (3 : F) 
     (by rw [RingHom.comp_apply, e]; exact hA1) (by rw [RingHom.comp_apply, e]; exact hA3)
     (by rw [RingHom.comp_apply, e]; exact hA3ne) hw (by rw [RingHom.comp_apply, e]; exact hXP)
     (by rw [RingHom.comp_apply, e]; exact hYP) hRP hDP
-  obtain ⟨hQ', eQ⟩ := fibre_trisect _ ψ h3 hl (by rw [e]; exact hA1) (by rw [e]; exact hA3)
-    (by rw [e]; exact hA3ne) (map_w _ hw) (by rw [e]; exact hXQ) (by rw [e]; exact hYQ)
+  obtain ⟨hQ', eQ⟩ := fibre_trisect _ ψ h3 hl (by exact hA1) (by exact hA3)
+    (by exact hA3ne) (map_w _ hw) (by exact hXQ) (by exact hYQ)
     hRQ hDQ
   exact ⟨_, _, eP, eQ⟩
 

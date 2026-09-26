@@ -14,8 +14,9 @@ Iteration 3, track B (`docs/ITERATION_03_LOG.md`).  The level-nine points `P₉`
 
 * `levelTwentySeven_etale`, `…_finite`, `…_comap_surjective`: finite étale and surjective over
   `Y(9)` (hence over `Y(3)`).
-* `fibre_data`: the field-level hypotheses of the step at every point of `Y(9)`.  The
-  fibrewise level-27 theorem itself is **pending** (see the note at the end of the file).
+* `fibre_levelTwentySeven`: at every field-valued point, points `P₂₇`, `Q₂₇` with
+  `3P₂₇ = P₉`, `3Q₂₇ = Q₉`, independent of order `27` — the **fibrewise modular
+  interpretation** at level `27` (via `fibre_data` and `UniformTrisection.fibre_trisect2`).
 
 The unit hypotheses of the step (`y(P₉)`, `y(Q₉)` invertible) are proved fibrewise: at a field
 point, `y = 0` forces the point to be `(0, 0)`, which is `3`-torsion, contradicting `3P₉ = T ≠ 0`.
@@ -69,6 +70,24 @@ theorem D_ne_zero_of_indep {x y : F} (h : p.curve.toAffine.Nonsingular x y)
     rw [two_zsmul]; nth_rewrite 2 [← hneg]; exact add_neg_cancel _
   have := h9 2 h2
   norm_num at this
+
+/-- Generic final step: trisections of an order-nine basis are a level-27 basis. -/
+theorem levelTwentySeven_of_trisect {xP yP xQ yQ : F}
+    (hP : p.curve.toAffine.Nonsingular xP yP) (hQ : p.curve.toAffine.Nonsingular xQ yQ)
+    (h9 : ∀ m n : ℤ, m • Point.some hP + n • Point.some hQ = 0 → (9 : ℤ) ∣ m ∧ (9 : ℤ) ∣ n)
+    (P' Q' : (TripleFormula.W p.a1 p.a3).toAffine.Point) (eP : 3 • P' = Point.some hP)
+    (eQ : 3 • Q' = Point.some hQ) :
+    ∃ P Q : p.curve.toAffine.Point, (3 : ℕ) • P = Point.some hP ∧
+      (3 : ℕ) • Q = Point.some hQ ∧ IndepOfOrder 27 P Q := by
+  refine ⟨P', Q', eP, eQ, ?_⟩
+  have hi : IndepOfOrder (3 ^ (1 + 1)) (Point.some hP) (Point.some hQ) := fun m n h => by
+    have := h9 m n h
+    norm_num; exact this
+  have := IndepOfOrder.lift hi
+    (by rw [show (3 : ℤ) = ((3 : ℕ) : ℤ) from rfl, natCast_zsmul]; exact eP)
+    (by rw [show (3 : ℤ) = ((3 : ℕ) : ℤ) from rfl, natCast_zsmul]; exact eQ)
+  norm_num at this
+  exact this
 
 end FieldFacts
 
@@ -331,11 +350,39 @@ theorem fibre_data (ψ9 : L9 →+* F) :
   · show ψ9 (lamU R ^ _ * _) = _
     rw [map_mul, map_pow, map_yQ9]
 
-/-! The fibrewise level-27 theorem — at every field point `ψ` of `Y(27)`, points `P₂₇`, `Q₂₇`
-with `3P₂₇ = P₉`, `3Q₂₇ = Q₉`, independent of order `27` — follows from `fibre_data`,
-`fibre_levelNine`, `UniformTrisection.fibre_trisect2` and `IndepOfOrder.lift`, but applying
-`fibre_trisect2` at this concrete base does not elaborate in reasonable time (pending,
-`docs/ITERATION_03_LOG.md`). -/
+/-- `P₉` is not `2`-torsion at any field point of `Y(9)`. -/
+theorem D_P9 (ψ9 : L9 →+* F) :
+    2 * ((rootsP R ψ9).Y / (fieldParams R (ψ9.comp ι)).lam ^ 3) +
+      (fieldParams R (ψ9.comp ι)).a1 * ((rootsP R ψ9).X / (fieldParams R (ψ9.comp ι)).lam ^ 2) +
+      (fieldParams R (ψ9.comp ι)).a3 ≠ 0 :=
+  D_ne_zero_of_indep _ (rootsP R ψ9).nonsingular fun m hm =>
+    ((fibre_levelNine R ψ9).2.2 m 0 (by rw [zero_smul, add_zero]; exact hm)).1
+
+/-- `Q₉` is not `2`-torsion at any field point of `Y(9)`. -/
+theorem D_Q9 (ψ9 : L9 →+* F) :
+    2 * ((rootsQ R ψ9).Y / (fieldParams R (ψ9.comp ι)).lam ^ 3) +
+      (fieldParams R (ψ9.comp ι)).a1 * ((rootsQ R ψ9).X / (fieldParams R (ψ9.comp ι)).lam ^ 2) +
+      (fieldParams R (ψ9.comp ι)).a3 ≠ 0 :=
+  D_ne_zero_of_indep _ (rootsQ R ψ9).nonsingular fun n hn =>
+    ((fibre_levelNine R ψ9).2.2 0 n (by rw [zero_smul, zero_add]; exact hn)).2
+
+/-- **Fibrewise modular interpretation at level 27.**  At every field-valued point `ψ` of
+`Y(27)`, lying over the point `ψ₉` of `Y(9)`, there are points `P₂₇`, `Q₂₇` of the fibre curve
+with `3P₂₇ = P₉`, `3Q₂₇ = Q₉`, independent of order `27`. -/
+theorem fibre_levelTwentySeven (ψ : LevelTwentySeven R →+* F) :
+    ∃ P Q : (fieldParams R ((ψ.comp (algebraMap L9 (LevelTwentySeven R))).comp ι)).curve.toAffine.Point,
+      (3 : ℕ) • P = (rootsP R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))).point ∧ (3 : ℕ) • Q = (rootsQ R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))).point ∧
+      IndepOfOrder 27 P Q := by
+  obtain ⟨hl, h3, hA1, hA3, hA3u, hXP, hYP, hXQ, hYQ⟩ := fibre_data (R := R) (F := F) (ψ.comp (algebraMap L9 (LevelTwentySeven R)))
+  have h9 := fibre_levelNine (F := F) R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))
+  obtain ⟨P', Q', eP, eQ⟩ := @fibre_trisect2 (LevelNine R) _ (alN R) (wN R) (XRP R) (YRP R)
+    (XRQ R) (YRQ R) (YRP_isUnit R) (YRQ_isUnit R) F _ _ ψ h3
+    (fieldParams R ((ψ.comp (algebraMap L9 (LevelTwentySeven R))).comp ι)).a1 (fieldParams R ((ψ.comp (algebraMap L9 (LevelTwentySeven R))).comp ι)).a3 ((ψ.comp (algebraMap L9 (LevelTwentySeven R))) (lamU R))
+    _ _ _ _ hl hA1 hA3 hA3u (wN_rel R) hXP hYP hXQ hYQ
+    (rootsP R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))).nonsingular (D_P9 (R := R) (F := F) (ψ.comp (algebraMap L9 (LevelTwentySeven R))))
+    (rootsQ R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))).nonsingular (D_Q9 (R := R) (F := F) (ψ.comp (algebraMap L9 (LevelTwentySeven R))))
+  exact levelTwentySeven_of_trisect _ (rootsP R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))).nonsingular (rootsQ R (ψ.comp (algebraMap L9 (LevelTwentySeven R)))).nonsingular
+    h9.2.2 P' Q' eP eQ
 
 end Fibre27
 
