@@ -350,7 +350,7 @@ def va3SourceDataProducerFull     (G : Va3CompactLevelGenericClosedEmbedding M.v
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     Va3Lemma623SourceData M.transferData :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData
-    M.transferData five_le_p M.va3ComponentComparisonC M.va3SourceIntegralComponentI
+    M.transferData five_le_p M.transferData_baseEP M.va3ComponentComparisonC M.va3SourceIntegralComponentI
     M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
     M.va3NormalFlatGenericClopenExtensionN M.va3SFF M.va3T G V M.va3F
 
@@ -467,7 +467,7 @@ def va3SourceDataProducerBanked     (H : Va3TargetComponentStabilizerData M.tran
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     Va3Lemma623SourceData M.transferData :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData
-    M.transferData five_le_p M.va3ComponentComparisonC M.va3SourceIntegralComponentI
+    M.transferData five_le_p M.transferData_baseEP M.va3ComponentComparisonC M.va3SourceIntegralComponentI
     M.va3SourceExtensionDataA M.va3K M.va3Q H R P
     M.va3NormalFlatGenericClopenExtensionN M.va3SFF T G V Fpf
 

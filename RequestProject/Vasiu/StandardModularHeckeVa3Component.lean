@@ -316,6 +316,7 @@ def heckeVa3SourceDataProducerExactCI [ConnectedSpace X.model.carrier]
     (Q : GenericObjectPresentation p hp X.genericObject) :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData
     (heckeModularTransferData X five_le_p) five_le_p
+    (heckeModularTransferData_baseEP X five_le_p)
     (heckeVa3ComponentComparison X five_le_p Q)
     (heckeVa3SourceIntegralComponent X five_le_p Q)
     (heckeVa3SourceExtensionData X five_le_p)
