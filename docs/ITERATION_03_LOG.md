@@ -101,12 +101,35 @@ trisection.
 The same construction applies verbatim at every level `3ⁿ ≥ 9`, because it uses only the three
 open conditions above.  Stating the whole tower as a single recursive definition is not done.
 
+### The recursive tower (follow-up)
+
+* `Vasiu/UniformTrisectionTower`:
+  - `TowerLevel` bundles a ring, a scaled level-three curve (`λ`, `a₁`, `a₃`, `α`, `ω`) and a
+    basis `(P, Q)` whose `Y` and `D` are units; `TowerLevel.next` trisects both points with
+    `Tri2`.
+  - The new coordinates are the ring-level `xP`/`yP` of the step; `map_xP`/`map_yP` say that
+    ring maps commute with them.
+  - The unit conditions propagate by fibre arguments with no order input (`tri_units`):
+    `y(P') = 0` forces `P' = (0,0)`, so `R = 3P' = 0`; `D(P') = 0` forces `R = P'`, so
+    `D(R) = 0`.
+  - `next_trisect`: at every field point, `3P' = P` and `3Q' = Q`.
+  - `indep_next`, `indep_iterate`: fibrewise independence of order `3ᵏ⁺¹` propagates to
+    `3ᵏ⁺¹⁺ⁿ`.
+  - `next_etale`, `next_finite`, `next_free`, `next_comap_surjective`.
+* `Vasiu/StandardModularIntegralTower`:
+  - `levelNineTower R` is the Y(9) basis in the uniform scaling, with `D(P₉)`, `D(Q₉)` units
+    by the fibrewise order-nine argument.
+  - `tower R n` is `Y(3ⁿ⁺²)`.
+  - `tower_indep`: at every field point the marked basis is independent of order `3ⁿ⁺²`.
+  - Standard axioms only.
+
 ### Not done in this track
 
 * Realisation of every level-27 structure over algebraically closed points (the analogue of
   `every_lift_realised`).  Injectivity is expected from explicit recovery of `(u, v)` from `P'`
   (via `N_ω`, `N_{ω²}` and the `L_ζ`), and surjectivity then follows by counting.
-* The recursive tower `Y(3ⁿ)` for all `n`, and its scheme packaging above level nine.
+* Scheme packaging of the tower above level nine, and the comparison of `tower R n` with
+  `LevelTwentySeven` at `n = 1`.
 * The comparison of these covers with `Sh_{K(3ⁿ)}` (K-CERT).
 
 ### Elaboration fix (follow-up)

@@ -14,6 +14,8 @@
 * `Vasiu/StandardModularIntegralLevelTwentySeven{,Fibre}`: `Y(27) → Y(9)` finite étale;
   with a fibrewise level-27 structure (`fibre_levelTwentySeven`); `Tri`/`Tri2` made opaque with an
   explicit instance layer.
+* `Vasiu/UniformTrisectionTower`, `Vasiu/StandardModularIntegralTower`: the recursive tower
+  `Y(3ⁿ⁺²)` over `Y(9)`; each step finite étale; fibrewise independence of order `3ⁿ⁺²`.
 * Terminology: "fibrewise modular interpretation" in place of "generic interpretation".
 * `docs/ITERATION_03_LOG.md`. Gates: 0 / 17 unchanged.
 

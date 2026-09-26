@@ -7,11 +7,12 @@ Iteration 3 is recorded in `docs/ITERATION_03_LOG.md`.  Delivered:
 * a level-independent uniform trisection step (field theorem, finite étale algebra, and
   fibrewise `3P' = R`);
 * `Y(27) → Y(9)` finite étale, with a fibrewise level-27 structure (`fibre_levelTwentySeven`).
+* the recursive tower `Y(3ⁿ⁺²)` (`StandardModularIntegralTower.tower`, `tower_indep`).
 
 Roadmap gates **0 / 17** unchanged.
 
 Open next:
-* the recursive tower and realisation of all lifts;
+* scheme packaging of the tower and realisation of all lifts;
 * the K-CERT comparison;
 * the carrier/adelic connection;
 * quasi-compactness in the finite-level predicate;

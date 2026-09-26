@@ -18,12 +18,14 @@ Iteration 3 (details in `docs/ITERATION_03_LOG.md`):
     affine `R` with `y_R ≠ 0` and `R` not 2-torsion, through the 3-isogeny.
   - `Vasiu/UniformTrisectionStep`: the finite étale trisection algebra, one point or two.
   - `Foundations/IndependenceLift`.
+* **The recursive tower** `Vasiu/UniformTrisectionTower`, `Vasiu/StandardModularIntegralTower`:
+  `Y(3ⁿ⁺²)` for all `n`, each step finite étale, fibrewise basis of order `3ⁿ⁺²`.
 * **`Y(27) → Y(9)`**: `Vasiu/StandardModularIntegralLevelTwentySeven{,Fibre}` (étale, finite,
   free, surjective; fibrewise level-27 structure over the level-9 one).
 * Terminology: the level-nine and level-27 results are *fibrewise* modular interpretations.
 
 Live frontier:
-* the recursive tower `Y(3ⁿ)`, and realisation of all lifts above level nine;
+* scheme packaging of the tower, and realisation of all lifts above level nine;
 * the comparison with `Sh_{K(3ⁿ)}` (K-CERT);
 * the connection to the carrier and the adelic action;
 * quasi-compactness in the finite-level predicate, when the corrected M1 signature is wired;
