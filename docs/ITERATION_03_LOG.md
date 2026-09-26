@@ -115,9 +115,10 @@ open conditions above.  Stating the whole tower as a single recursive definition
 
 * Quasi-compactness in the finite-level predicate.  It is still deferred; it should be fixed
   when the corrected M1 signature is wired.
-* The transfer lane: relative normalization and `descendedStabilizerAction`.  Remark 3.2.15
-  was closed in iteration 2's component track; `CorrectedPreabelianTransferData` is not yet
-  retyped.
+* The transfer lane: relative normalization and `descendedStabilizerAction`.  The repository has a conditional implementation of the compact-level Remark 3.2.15 step under
+  the old finite-level ICM witnesses (`Va3Remark3215CompactLevelOpenClosed` is parameterised by
+  old `IsIntegralCanonicalModel` witnesses); the corrected level-consistent, source-faithful
+  version remains open.  `CorrectedPreabelianTransferData` is not yet retyped.
 * The Hecke lane.
 * Roadmap gates: **0 / 17**.
 
