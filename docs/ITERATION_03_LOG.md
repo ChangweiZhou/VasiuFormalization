@@ -92,8 +92,9 @@ trisection.
 `LevelTwentySeven = Tri2(P₉, Q₉)` over `Y(9)`, with `λ = 3/(3c − ω)` and `α = a₁λ/3`.
 
 * It is étale, finite, free and surjective over `Y(9)` (`levelTwentySeven_*`).
-* `fibre_levelTwentySeven` (**pending**: written in `…LevelTwentySevenFibre.lean`, not yet
-  compiled; the generic ingredient `fibre_trisect2` is proved): at every field point there are `P₂₇` and `Q₂₇` with `3P₂₇ = P₉`
+* `fibre_levelTwentySeven` (**pending**: written in the note at the end of
+  `StandardModularIntegralLevelTwentySeven.lean`; the level-27 field data `fibre_data` compiles,
+  but applying `fibre_trisect2` at the concrete base does not elaborate in reasonable time; the generic ingredient `fibre_trisect2` is proved): at every field point there are `P₂₇` and `Q₂₇` with `3P₂₇ = P₉`
   and `3Q₂₇ = Q₉`, independent of order 27.
 * The unit hypotheses are proved fibrewise (`isUnit_of_fibres`).  `y(P₉) = 0` would force
   `P₉ = (0,0)`, which is 3-torsion.  `D(P₉) = 0` would make `P₉` 2-torsion.  Both contradict

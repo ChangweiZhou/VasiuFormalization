@@ -14,9 +14,8 @@ Iteration 3, track B (`docs/ITERATION_03_LOG.md`).  The level-nine points `P₉`
 
 * `levelTwentySeven_etale`, `…_finite`, `…_comap_surjective`: finite étale and surjective over
   `Y(9)` (hence over `Y(3)`).
-* `fibre_levelTwentySeven`: at every field-valued point, points `P₂₇`, `Q₂₇` with
-  `3P₂₇ = P₉`, `3Q₂₇ = Q₉`, independent of order `27` — the **fibrewise modular
-  interpretation** at level `27`.
+* `fibre_data`: the field-level hypotheses of the step at every point of `Y(9)`.  The
+  fibrewise level-27 theorem itself is **pending** (see the note at the end of the file).
 
 The unit hypotheses of the step (`y(P₉)`, `y(Q₉)` invertible) are proved fibrewise: at a field
 point, `y = 0` forces the point to be `(0, 0)`, which is `3`-torsion, contradicting `3P₉ = T ≠ 0`.
@@ -281,6 +280,64 @@ theorem levelTwentySeven_comap_surjective :
 
 end Tower
 
+
+/-! ## The fibres of `Y(27)` -/
+
+section Fibre27
+
+variable {R : Type} [CommRing R]
+
+local notation "A" => CoordinateRing R
+local notation "L9" => LevelNine R
+local notation "ι" => algebraMap A (LevelNine R)
+
+variable {F : Type} [Field F] [DecidableEq F]
+
+theorem fieldParams_a1 (φ : A →+* F) : (fieldParams R φ).a1 = φ (a1Coord R) := by
+  simp [FieldParams.a1, fieldParams, a1Coord_formula]
+  left; exact (map_ofNat φ 3).symm
+
+theorem fieldParams_a3 (φ : A →+* F) : (fieldParams R φ).a3 = φ (a3Coord R) := by
+  have := congrArg WeierstrassCurve.a₃ (curve_map R φ)
+  simp only [WeierstrassCurve.map_a₃, universalCurve, FieldParams.curve_a₃] at this
+  exact this.symm
+
+/-- The field-level data of the uniform step at a point `ψ₉` of `Y(9)`. -/
+theorem fibre_data (ψ9 : L9 →+* F) :
+    ψ9 (lamU R) ≠ 0 ∧ (3 : F) ≠ 0 ∧
+    ψ9 (lamU R) * (fieldParams R (ψ9.comp ι)).a1 = 3 * ψ9 (alN R) ∧
+    ψ9 (lamU R) ^ 3 * (fieldParams R (ψ9.comp ι)).a3 = ψ9 (alN R) ^ 3 - 1 ∧
+    ψ9 (alN R) ^ 3 - 1 ≠ 0 ∧
+    ψ9 (XRP R) = ψ9 (lamU R) ^ 2 * ((rootsP R ψ9).X / (fieldParams R (ψ9.comp ι)).lam ^ 2) ∧
+    ψ9 (YRP R) = ψ9 (lamU R) ^ 3 * ((rootsP R ψ9).Y / (fieldParams R (ψ9.comp ι)).lam ^ 3) ∧
+    ψ9 (XRQ R) = ψ9 (lamU R) ^ 2 * ((rootsQ R ψ9).X / (fieldParams R (ψ9.comp ι)).lam ^ 2) ∧
+    ψ9 (YRQ R) = ψ9 (lamU R) ^ 3 * ((rootsQ R ψ9).Y / (fieldParams R (ψ9.comp ι)).lam ^ 3) := by
+  have hA3u := ((alN_cube_sub_one_isUnit R).map ψ9).ne_zero
+  simp only [map_sub, map_pow, map_one] at hA3u
+  have hA3 := congrArg ψ9 (lamU_a3 R)
+  simp only [map_sub, map_pow, map_one, map_mul] at hA3
+  refine ⟨((lamU_isUnit R).map ψ9).ne_zero, ?_, ?_, ?_, hA3u, ?_, ?_, ?_, ?_⟩
+  · have := ((three_isUnit9 R).map ψ9).ne_zero
+    rwa [map_ofNat] at this
+  · rw [fieldParams_a1]
+    simp only [lamU, alN, RingHom.comp_apply, map_mul, map_ofNat]; ring
+  · rw [fieldParams_a3, RingHom.comp_apply]; exact hA3
+  · show ψ9 (lamU R ^ _ * _) = _
+    rw [map_mul, map_pow, map_xP9]
+  · show ψ9 (lamU R ^ _ * _) = _
+    rw [map_mul, map_pow, map_yP9]
+  · show ψ9 (lamU R ^ _ * _) = _
+    rw [map_mul, map_pow, map_xQ9]
+  · show ψ9 (lamU R ^ _ * _) = _
+    rw [map_mul, map_pow, map_yQ9]
+
+/-! The fibrewise level-27 theorem — at every field point `ψ` of `Y(27)`, points `P₂₇`, `Q₂₇`
+with `3P₂₇ = P₉`, `3Q₂₇ = Q₉`, independent of order `27` — follows from `fibre_data`,
+`fibre_levelNine`, `UniformTrisection.fibre_trisect2` and `IndepOfOrder.lift`, but applying
+`fibre_trisect2` at this concrete base does not elaborate in reasonable time (pending,
+`docs/ITERATION_03_LOG.md`). -/
+
+end Fibre27
 
 end StandardModularLevelNine
 end VasiuICM
