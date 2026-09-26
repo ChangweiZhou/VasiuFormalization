@@ -210,19 +210,13 @@ def ofPrimeToP (X : ModularPrimeToPICM p hp)
     (coverModel_connected : ConnectedSpace coverPresentation.model.carrier) :
     _root_.VasiuICM.StandardModularActualProduction.ActualModularProductionInput p hp five_le_p where
   baseModel := productionBaseModel X
-  baseGenericIso := Classical.choose baseModel_isICM
-  baseModel_isSmoothIntegralModel :=
-    (Classical.choose_spec baseModel_isICM).toIsSmoothIntegralModel
-  baseModel_allLevelEP := ⟨ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty
-    (Classical.choose_spec baseModel_isICM).extensionProperty⟩
+  baseModel_isICM := baseModel_isICM
   baseModel_quasiCompact := productionBaseModel_quasiCompact X
   baseTower := coarserLevelTower X
   coverPresentation := coverPresentation
   toBase_etale := toBase_etale
   toBase_surjective := toBase_surjective
-  coverGenericIso := Classical.choose coverModel_isICM
-  coverModel_isSmoothIntegralModel :=
-    (Classical.choose_spec coverModel_isICM).toIsSmoothIntegralModel
+  coverModel_isICM := coverModel_isICM
   coverModel_connected := coverModel_connected
 
 variable (X : ModularPrimeToPICM p hp)
