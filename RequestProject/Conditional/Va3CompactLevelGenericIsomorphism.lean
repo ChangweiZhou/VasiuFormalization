@@ -66,8 +66,8 @@ def ambientGenericIso :
     ICMGeometry.genericFibre D.baseModelOverTargetPrime.structureMorphism ≅
       Limits.pullback D.baseGenericShimuraVariety.structureMorphism D.genericBaseMap :=
   ICMBaseChange.baseChangeGenericIso D.arithmeticBaseMap
-    (Classical.choose D.baseModel_isICM)
-    (Classical.choose_spec D.baseModel_isICM).genericIso_over
+    (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
+    (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over
 
 /-- The generic-to-model morphism of the transfer datum is the boundary's
 functoriality morphism followed by the ambient generic identification and the
@@ -90,8 +90,8 @@ theorem ambientGenericIso_inv_struct :
     Limits.pullback.snd D.baseGenericShimuraVariety.structureMorphism
       D.arithmeticBaseMap.genericMap
   rw [← ICMBaseChange.baseChangeGenericIso_over D.arithmeticBaseMap
-    (Classical.choose D.baseModel_isICM)
-    (Classical.choose_spec D.baseModel_isICM).genericIso_over]
+    (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
+    (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over]
   simp [ambientGenericIso]
 
 /-- **The generic fibre of the Mumford-descended ambient morphism.**
@@ -135,12 +135,13 @@ theorem compactQuotientToAmbient_over
       (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap)) :
-    Q.compactQuotientToAmbient I A K H R P hrestrict ≫
+          (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP) :
+    Q.compactQuotientToAmbient I A K H R P hrestrict hEP ≫
         D.baseModelOverTargetPrime.structureMorphism =
       R.quotient.structMor := by
   apply R.quotient.isQuotient.hom_ext
-  rw [Q.projection_compactQuotientToAmbient_assoc I A K H R P hrestrict,
+  rw [Q.projection_compactQuotientToAmbient_assoc I A K H R P hrestrict hEP,
     R.projection_over]
   exact Q.descendedToAmbient_over I A K
 
@@ -172,6 +173,7 @@ theorem isIso_genericFibreMap_compactQuotientToAmbient
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
           (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP)
     {sigma : Q.descendedComponent.carrier ⟶ Q.descendedComponent.carrier}
     (hsigma : sigma ≫ Q.descendedComponent.structureMorphism =
       Q.descendedComponent.structureMorphism)
@@ -181,8 +183,8 @@ theorem isIso_genericFibreMap_compactQuotientToAmbient
       (ICMGeometry.genericFibreMap (Q.descendedToAmbient I A K)
         (Q.descendedToAmbient_over I A K))) :
     IsIso (ICMGeometry.genericFibreMap
-      (Q.compactQuotientToAmbient I A K H R P hrestrict)
-      (Q.compactQuotientToAmbient_over I A K H R P hrestrict)) := by
+      (Q.compactQuotientToAmbient I A K H R P hrestrict hEP)
+      (Q.compactQuotientToAmbient_over I A K H R P hrestrict hEP)) := by
   haveI : Epi (ICMGeometry.genericFibreMap R.quotient.proj
       (R.quotient.proj_structMor)) :=
     ICMGeometry.epi_genericFibreMap _ _ hflat hsurj
@@ -193,10 +195,10 @@ theorem isIso_genericFibreMap_compactQuotientToAmbient
       R.quotient.proj_structMor]
     exact ICMGeometry.genericFibreMap_congr _ _ hinv
   · rw [← ICMGeometry.genericFibreMap_comp R.quotient.proj R.quotient.proj_structMor
-      (Q.compactQuotientToAmbient I A K H R P hrestrict)
-      (Q.compactQuotientToAmbient_over I A K H R P hrestrict)]
+      (Q.compactQuotientToAmbient I A K H R P hrestrict hEP)
+      (Q.compactQuotientToAmbient_over I A K H R P hrestrict hEP)]
     exact ICMGeometry.genericFibreMap_congr _ _
-      (Q.projection_compactQuotientToAmbient I A K H R P hrestrict)
+      (Q.projection_compactQuotientToAmbient I A K H R P hrestrict hEP)
 
 /-- Each translated compact-quotient morphism is the untranslated one followed
 by the ambient Hecke automorphism attached to the translating element. -/
@@ -212,15 +214,16 @@ theorem translatedCompactQuotientToAmbient_eq_comp
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
           (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP)
     (U : H.OrbitComponent) :
-    Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U =
-      Q.compactQuotientToAmbient I A K H R P hrestrict ≫
-        (P.baseIntegralAction hrestrict
+    Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U =
+      Q.compactQuotientToAmbient I A K H R P hrestrict hEP ≫
+        (P.baseIntegralAction hrestrict hEP
           (P.finiteAdelicMap
             (Va3TargetComponentStabilizerData.translatingElement H U))).toHom := by
   apply R.quotient.isQuotient.hom_ext
-  rw [Q.projection_translatedCompactQuotientToAmbient I A K H R P hrestrict U,
-    ← Category.assoc, Q.projection_compactQuotientToAmbient I A K H R P hrestrict]
+  rw [Q.projection_translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U,
+    ← Category.assoc, Q.projection_compactQuotientToAmbient I A K H R P hrestrict hEP]
   rfl
 
 /-- **The translated compact-level generic morphism is an isomorphism**, under
@@ -237,6 +240,7 @@ theorem isIso_genericFibreMap_translatedCompactQuotientToAmbient
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
           (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP)
     {sigma : Q.descendedComponent.carrier ⟶ Q.descendedComponent.carrier}
     (hsigma : sigma ≫ Q.descendedComponent.structureMorphism =
       Q.descendedComponent.structureMorphism)
@@ -247,20 +251,20 @@ theorem isIso_genericFibreMap_translatedCompactQuotientToAmbient
         (Q.descendedToAmbient_over I A K)))
     (U : H.OrbitComponent) :
     IsIso (ICMGeometry.genericFibreMap
-      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U)
-      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict U)) := by
-  haveI := Q.isIso_genericFibreMap_compactQuotientToAmbient I A K H R P hrestrict
+      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U)
+      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict hEP U)) := by
+  haveI := Q.isIso_genericFibreMap_compactQuotientToAmbient I A K H R P hrestrict hEP
     hsigma hinv hflat hsurj hquot
-  set act := (P.baseIntegralAction hrestrict
+  set act := (P.baseIntegralAction hrestrict hEP
     (P.finiteAdelicMap (Va3TargetComponentStabilizerData.translatingElement H U))) with hact
-  have hdecomp := Q.translatedCompactQuotientToAmbient_eq_comp I A K H R P hrestrict U
+  have hdecomp := Q.translatedCompactQuotientToAmbient_eq_comp I A K H R P hrestrict hEP U
   have hover : act.toHom ≫ D.baseModelOverTargetPrime.structureMorphism =
       D.baseModelOverTargetPrime.structureMorphism := FiniteLevel.AutOver.toHom_over act
   have hcongr : ICMGeometry.genericFibreMap
-        (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U)
-        (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict U) =
-      ICMGeometry.genericFibreMap (Q.compactQuotientToAmbient I A K H R P hrestrict)
-          (Q.compactQuotientToAmbient_over I A K H R P hrestrict) ≫
+        (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U)
+        (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict hEP U) =
+      ICMGeometry.genericFibreMap (Q.compactQuotientToAmbient I A K H R P hrestrict hEP)
+          (Q.compactQuotientToAmbient_over I A K H R P hrestrict hEP) ≫
         ICMGeometry.genericFibreMap act.toHom hover := by
     rw [← ICMGeometry.genericFibreMap_comp]
     exact ICMGeometry.genericFibreMap_congr _ _ hdecomp

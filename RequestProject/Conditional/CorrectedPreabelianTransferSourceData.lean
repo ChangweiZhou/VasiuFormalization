@@ -2,6 +2,7 @@ import RequestProject.Conditional.CorrectedHodgeCoverSourceData
 import RequestProject.Conditional.VasiuProEtaleCover
 import RequestProject.Conditional.FiniteLevelIntegralModels
 import RequestProject.Conditional.IntegralCanonicalModelGeometry
+import RequestProject.Conditional.AllLevelCoverWithEP
 import RequestProject.Conditional.ICMBaseChangeCore
 import RequestProject.Conditional.ICMExtensionPropertyBaseChange
 import RequestProject.Foundations.SmoothFppfDescent
@@ -1553,6 +1554,77 @@ theorem IsIntegralCanonicalModel.exists_model_iso (B : ModelGeometryBoundary S)
     ICMGeometry.icm_uniquely_isomorphic heM heN
   exact ⟨phi, hphi⟩
 
+section FiniteLevelPredicates
+
+variable {S : ShimuraDatumBoundary.{v}} (B : ModelGeometryBoundary.{v} S)
+
+/-- **`M` is a finite-level model of `(G,X,H,v)`** — [Va3, 3.2.3 2)] at the level `H`:
+smooth and surjective over `Spec O_(v)`, with an actual generic identification with the
+boundary's generic Shimura variety.  No extension property. -/
+def IsFiniteLevelModel (G : AffineGroupHopf.{0, v} ℚ) (H : FiniteAdelicLevel G) (X : S.Datum)
+    (E : ReflexNumberField) (w : ReflexPrimeDatum E) (M : IntegralModelScheme w.localRing) :
+    Prop :=
+  let V := B.genericShimuraVariety G H X E w
+  ∃ e : ICMGeometry.genericFibre M.structureMorphism ≅ V.carrier,
+    ICMGeometry.IsSmoothIntegralModel M.structureMorphism V.structureMorphism e
+
+/-- **`M` is the finite level `H` of an integral canonical model of `(G,X,v)`** —
+[Va3, 3.2.3 1), 2), 3)] with the extension property placed where the source places it:
+`M` is a finite-level model, and an all-level object with the extension property (for the
+boundary's test class) is a pro-étale cover of `M`. -/
+def IsFiniteLevelOfICM (G : AffineGroupHopf.{0, v} ℚ) (H : FiniteAdelicLevel G) (X : S.Datum)
+    (E : ReflexNumberField) (w : ReflexPrimeDatum E) (M : IntegralModelScheme w.localRing) :
+    Prop :=
+  B.IsFiniteLevelModel G H X E w M ∧
+    ICMGeometry.HasAllLevelCoverWithEP (B.genericShimuraVariety G H X E w).testClass
+      M.structureMorphism
+
+variable {B} {G : AffineGroupHopf.{0, v} ℚ} {H : FiniteAdelicLevel G} {X : S.Datum}
+  {E : ReflexNumberField} {w : ReflexPrimeDatum E} {M : IntegralModelScheme w.localRing}
+
+/-- The old single-object predicate gives the finite-level geometry. -/
+theorem IsIntegralCanonicalModel.toIsFiniteLevelModel
+    (h : B.IsIntegralCanonicalModel G H X E w M) : B.IsFiniteLevelModel G H X E w M := by
+  obtain ⟨e, he⟩ := h
+  exact ⟨e, he.toIsSmoothIntegralModel⟩
+
+/-- **The old single-object predicate implies the new one**, along the identity cover.
+Everything proved against `IsIntegralCanonicalModel` therefore also proves the corrected
+statement; the corrected statement is strictly weaker and is the one real data can
+satisfy. -/
+theorem IsIntegralCanonicalModel.toIsFiniteLevelOfICM
+    (h : B.IsIntegralCanonicalModel G H X E w M) : B.IsFiniteLevelOfICM G H X E w M :=
+  ⟨IsIntegralCanonicalModel.toIsFiniteLevelModel h,
+    ⟨ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty (B.icm_extensionProperty h)⟩⟩
+
+/-- A finite-level model is smooth over `Spec O_(v)`. -/
+theorem IsFiniteLevelModel.smooth (h : B.IsFiniteLevelModel G H X E w M) :
+    Smooth M.structureMorphism := by
+  obtain ⟨_, he⟩ := h
+  exact he.smooth
+
+/-- A finite-level model is surjective onto `Spec O_(v)`. -/
+theorem IsFiniteLevelModel.surjective (h : B.IsFiniteLevelModel G H X E w M) :
+    Surjective M.structureMorphism := by
+  obtain ⟨_, he⟩ := h
+  exact he.surjective
+
+/-- The finite level of an integral canonical model is smooth over `Spec O_(v)`. -/
+theorem IsFiniteLevelOfICM.smooth (h : B.IsFiniteLevelOfICM G H X E w M) :
+    Smooth M.structureMorphism :=
+  h.1.smooth
+
+/-- A finite-level model with the extension property is an integral canonical model in
+the old single-object sense. -/
+theorem IsFiniteLevelModel.toIsIntegralCanonicalModel (h : B.IsFiniteLevelModel G H X E w M)
+    (hep : ICMGeometry.HasExtensionProperty (B.genericShimuraVariety G H X E w).testClass
+      M.structureMorphism) :
+    B.IsIntegralCanonicalModel G H X E w M := by
+  obtain ⟨e, he⟩ := h
+  exact ⟨e, he.toIsIntegralCanonicalModel hep⟩
+
+end FiniteLevelPredicates
+
 end ModelGeometryBoundary
 
 /-! ## 6. The corrected preabelian transfer source data -/
@@ -1774,14 +1846,12 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
   /-- **`M`**, the actual integral canonical model of `(G,X,H_p,v)`: an actual
   scheme over the actual `Spec O_(v)`. -/
   baseModel : IntegralModelScheme basePrime.localRing
-  /-- `M` is the integral canonical model (external predicate, actual
-  objects).  `M` lives at the finite level `H_p`, so this single-object
-  predicate asserts the extension property at a finite level, which is false
-  for real non-compact data (audit item 2a).  Within this file only the generic
-  identification, smoothness and surjectivity are used, except by
-  `baseModel_extensionProperty`; the corrected type is
-  `ModelGeometryBoundary.IsFiniteLevelOfICM`. -/
-  baseModel_isICM : B.IsIntegralCanonicalModel hodgeCover.adjointGroup
+  /-- `M` is the finite level `H_p` of an integral canonical model ([Va3, 3.2.3]): a
+  finite-level model (smooth, surjective, generically identified) with a pro-étale
+  all-level object over it carrying the extension property.  (Iteration 4: this replaces
+  the old single-object predicate, which asserted the extension property at the finite
+  level itself — false for real non-compact data, audit item 2a.) -/
+  baseModel_isFiniteLevelOfICM : B.IsFiniteLevelOfICM hodgeCover.adjointGroup
     hodgeCover.adjointFiniteAdelicLevel hodgeCover.adjointDatum
     (S.reflexField hodgeCover.adjointDatum) basePrime baseModel
   /-- **The finite-level tower `M/H^(p)`** of GST Cor. 8.2.3, with actually
@@ -1809,10 +1879,10 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
   /-- **`M₁` is a pro-étale cover of `M`** (GST Cor. 8.2.3), on the actual
   morphism. -/
   coverModel_proEtale : ProEtale.IsVasiuProEtaleCover coverNormalization
-  /-- `M₁` is the integral canonical model of `(G₁,X₁,H_{1p},v)`.  As for
-  `baseModel_isICM`, this asserts the extension property at a finite level
-  (audit item 2b); only `coverModel_extensionProperty` uses that part. -/
-  coverModel_isICM : B.IsIntegralCanonicalModel hodgeCover.coverGroup
+  /-- `M₁` is a finite-level model of `(G₁,X₁,H_{1p},v)`: geometry only.  Its all-level
+  extension property follows from the base's (`TransferCoverFromBase`, [Va3, 3.2.3.1 5)]);
+  the old single-object predicate (audit item 2b) is no longer demanded. -/
+  coverModel_isFiniteLevelModel : B.IsFiniteLevelModel hodgeCover.coverGroup
     hodgeCover.coverFiniteAdelicLevel hodgeCover.coverDatum
     (S.reflexField hodgeCover.adjointDatum)
     basePrime coverModel
@@ -2382,8 +2452,8 @@ noncomputable def targetGenericToBaseChange
     (F : D.TargetGenericFunctoriality) :
     GenericToModelMap D.targetGenericShimuraVariety.carrier
       D.baseModelOverTargetPrime.carrier := by
-  let e := Classical.choose D.baseModel_isICM
-  let he := Classical.choose_spec D.baseModel_isICM
+  let e := Classical.choose D.baseModel_isFiniteLevelOfICM.1
+  let he := Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1
   let e₂ := ICMBaseChange.baseChangeGenericIso D.arithmeticBaseMap e
     he.genericIso_over
   letI : QuasiCompact (ICMGeometry.genericInclusion D.targetPrime.localRing) :=
@@ -2419,8 +2489,8 @@ theorem targetGenericToBaseChange_over
         D.baseModelOverTargetPrime.structureMorphism =
       D.targetGenericShimuraVariety.structureMorphism ≫
         ICMGeometry.genericInclusion D.targetPrime.localRing := by
-  let e := Classical.choose D.baseModel_isICM
-  let he := Classical.choose_spec D.baseModel_isICM
+  let e := Classical.choose D.baseModel_isFiniteLevelOfICM.1
+  let he := Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1
   let e₂ := ICMBaseChange.baseChangeGenericIso D.arithmeticBaseMap e
     he.genericIso_over
   have he₂inv : e₂.inv ≫
@@ -2458,24 +2528,24 @@ it is an integral canonical model.  In the old carrier `IsSourceSmooth` was an
 independent caller-chosen predicate. -/
 theorem baseModel_smooth (D : CorrectedPreabelianTransferData p hp S Lb B) :
     Smooth D.baseModel.structureMorphism :=
-  B.icm_smooth D.baseModel_isICM
+  D.baseModel_isFiniteLevelOfICM.1.smooth
 
 /-- **`M₁` is actually smooth over `Spec O_(v)`**, derived the same way. -/
 theorem coverModel_smooth (D : CorrectedPreabelianTransferData p hp S Lb B) :
     Smooth D.coverModel.structureMorphism :=
-  B.icm_smooth D.coverModel_isICM
+  D.coverModel_isFiniteLevelModel.smooth
 
 /-- The Hodge-cover model is surjective over `Spec O_(v)`, as part of its
 actual integral-canonical-model property. -/
 theorem coverModel_surjective (D : CorrectedPreabelianTransferData p hp S Lb B) :
     Surjective D.coverModel.structureMorphism :=
-  B.icm_surjective D.coverModel_isICM
+  D.coverModel_isFiniteLevelModel.surjective
 
 /-- The base model is actually faithfully supported over `O_(v)`: its
 structure morphism is surjective, as part of the concrete ICM definition. -/
 theorem baseModel_surjective (D : CorrectedPreabelianTransferData p hp S Lb B) :
     Surjective D.baseModel.structureMorphism :=
-  B.icm_surjective D.baseModel_isICM
+  D.baseModel_isFiniteLevelOfICM.1.surjective
 
 /-- **The target-prime ambient model is smooth.**  GST's
 `M_{O_(v₂)}` is the actual base change of the source integral canonical model
@@ -2529,14 +2599,53 @@ theorem coverModelOverTargetPrime_surjective
     (Spec.map (CommRingCat.ofHom D.localizationHom)))
   infer_instance
 
-/-- The base model has Vasiu's actual extension property. -/
-theorem baseModel_extensionProperty (D : CorrectedPreabelianTransferData p hp S Lb B) :
+/-- **The old single-object extension property of `M` at its finite level** (audit item 2a).
+It is no longer part of the transfer data (iteration 4); the theorems that still use it take it
+as an explicit hypothesis, so each remaining use is visible.  It fails for real non-compact
+data. -/
+def BaseFiniteLevelEP (D : CorrectedPreabelianTransferData p hp S Lb B) : Prop :=
+  ICMGeometry.HasExtensionProperty
+    (B.genericShimuraVariety D.hodgeCover.adjointGroup
+      D.hodgeCover.adjointFiniteAdelicLevel D.hodgeCover.adjointDatum
+      (S.reflexField D.hodgeCover.adjointDatum) D.basePrime).testClass
+    D.baseModel.structureMorphism
+
+/-- The old single-object extension property of `M₁` at its finite level (audit item 2b);
+explicit hypothesis, as `BaseFiniteLevelEP`. -/
+def CoverFiniteLevelEP (D : CorrectedPreabelianTransferData p hp S Lb B) : Prop :=
+  ICMGeometry.HasExtensionProperty
+    (B.genericShimuraVariety D.hodgeCover.coverGroup
+      D.hodgeCover.coverFiniteAdelicLevel D.hodgeCover.coverDatum
+      (S.reflexField D.hodgeCover.adjointDatum) D.basePrime).testClass
+    D.coverModel.structureMorphism
+
+/-- The base model has the old finite-level extension property, *given* `BaseFiniteLevelEP`. -/
+theorem baseModel_extensionProperty (D : CorrectedPreabelianTransferData p hp S Lb B)
+    (hEP : D.BaseFiniteLevelEP) :
     ICMGeometry.HasExtensionProperty
       (B.genericShimuraVariety D.hodgeCover.adjointGroup
         D.hodgeCover.adjointFiniteAdelicLevel D.hodgeCover.adjointDatum
         (S.reflexField D.hodgeCover.adjointDatum) D.basePrime).testClass
       D.baseModel.structureMorphism :=
-  B.icm_extensionProperty D.baseModel_isICM
+  hEP
+
+/-- The old single-object ICM property of `M`, from the corrected field and
+`BaseFiniteLevelEP`. -/
+theorem baseModel_isICM_of (D : CorrectedPreabelianTransferData p hp S Lb B)
+    (hEP : D.BaseFiniteLevelEP) :
+    B.IsIntegralCanonicalModel D.hodgeCover.adjointGroup
+      D.hodgeCover.adjointFiniteAdelicLevel D.hodgeCover.adjointDatum
+      (S.reflexField D.hodgeCover.adjointDatum) D.basePrime D.baseModel :=
+  D.baseModel_isFiniteLevelOfICM.1.toIsIntegralCanonicalModel hEP
+
+/-- The old single-object ICM property of `M₁`, from the corrected field and
+`CoverFiniteLevelEP`. -/
+theorem coverModel_isICM_of (D : CorrectedPreabelianTransferData p hp S Lb B)
+    (hEP : D.CoverFiniteLevelEP) :
+    B.IsIntegralCanonicalModel D.hodgeCover.coverGroup
+      D.hodgeCover.coverFiniteAdelicLevel D.hodgeCover.coverDatum
+      (S.reflexField D.hodgeCover.adjointDatum) D.basePrime D.coverModel :=
+  D.coverModel_isFiniteLevelModel.toIsIntegralCanonicalModel hEP
 
 /-- The target-prime ambient model has the extension property for the target
 Shimura test class as soon as the single source clause actually used in the
@@ -2552,7 +2661,8 @@ theorem baseModelOverTargetPrime_extensionProperty
       (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap)) :
+          (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP) :
     ICMGeometry.HasExtensionProperty
       D.targetGenericShimuraVariety.testClass
       D.baseModelOverTargetPrime.structureMorphism := by
@@ -2562,16 +2672,18 @@ theorem baseModelOverTargetPrime_extensionProperty
       D.baseModel.structureMorphism)
   exact ICMBaseChange.hasExtensionProperty_baseChange_of_restrict
     D.arithmeticBaseMap D.arithmeticBaseMap_cartesian hrestrict
-    D.baseModel_extensionProperty
+    (D.baseModel_extensionProperty hEP)
 
-/-- The Hodge-cover model has Vasiu's actual extension property. -/
-theorem coverModel_extensionProperty (D : CorrectedPreabelianTransferData p hp S Lb B) :
+/-- The Hodge-cover model has the old finite-level extension property, *given*
+`CoverFiniteLevelEP`. -/
+theorem coverModel_extensionProperty (D : CorrectedPreabelianTransferData p hp S Lb B)
+    (hEP : D.CoverFiniteLevelEP) :
     ICMGeometry.HasExtensionProperty
       (B.genericShimuraVariety D.hodgeCover.coverGroup
         D.hodgeCover.coverFiniteAdelicLevel D.hodgeCover.coverDatum
         (S.reflexField D.hodgeCover.adjointDatum) D.basePrime).testClass
       D.coverModel.structureMorphism :=
-  B.icm_extensionProperty D.coverModel_isICM
+  hEP
 
 /-- The source normalization morphism is actually integral, because it is
 identified with the constructed relative normalization. -/
@@ -2888,16 +3000,16 @@ theorem sourceModel_smooth (H : Va3CommonStrictHenselization D) :
 /-- The source integral-canonical-model witness base changes to the common
 strict henselization.  This is the precise model available before Va3's
 connected-component comparison is constructed. -/
-theorem sourceModel_isICM (H : Va3CommonStrictHenselization D) :
-    let e := Classical.choose D.coverModel_isICM
+theorem sourceModel_isICM (H : Va3CommonStrictHenselization D) (hEP : D.CoverFiniteLevelEP) :
+    let e := Classical.choose D.coverModel_isFiniteLevelModel
     ICMGeometry.IsIntegralCanonicalModel H.testClass
       H.sourceModel.structureMorphism
       (Limits.pullback.snd D.coverGenericShimuraVariety.structureMorphism
         H.sourceBase.genericMap)
       (ICMBaseChange.baseChangeGenericIso H.sourceBase e
-        (Classical.choose_spec D.coverModel_isICM).genericIso_over) := by
-  let e := Classical.choose D.coverModel_isICM
-  let he := Classical.choose_spec D.coverModel_isICM
+        (Classical.choose_spec D.coverModel_isFiniteLevelModel).genericIso_over) := by
+  let e := Classical.choose D.coverModel_isFiniteLevelModel
+  let he := (Classical.choose_spec D.coverModel_isFiniteLevelModel).toIsIntegralCanonicalModel hEP
   exact ICMBaseChange.baseChange_isICM H.sourceBase H.sourceCartesian
     H.sourceHealthyBaseChange he
 
@@ -3236,6 +3348,25 @@ structure SourceExtensionData
       FiniteGroupQuotient.IsGlobalFpqcTorsor
         (E.genericBaseChangeAction xK) ⊤
         (Limits.pullback.fst xK E.base.genericMap)
+  /-- **The base-changed source model has the extension property** for `testClass`.
+  (Iteration 4.)  Formerly derived from the old single-object extension property of `M₁`
+  at its finite level, which the transfer data no longer carries; it is now an explicit input
+  of the Va3 6.2.3 component step.  `sourceEP_of_coverEP` is the old derivation. -/
+  sourceEP : ICMGeometry.HasExtensionProperty testClass
+    (ICMBaseChange.baseChangeStruct E.sourceBase D.coverModel.structureMorphism)
+
+/-- The old derivation of `SourceExtensionData.sourceEP`: base change of the (explicitly
+assumed) old finite-level extension property of `M₁`. -/
+theorem sourceEP_of_coverEP (E : Va3FiniteGaloisBase D.targetPrime.localRing)
+    {testClass : ICMGeometry.HealthyRegularTestClass E.extensionRing}
+    (hcart : ICMBaseChange.IsCartesian E.sourceBase)
+    (hhealthy : ICMBaseChange.HealthyRegularBaseChangeTheorem
+      D.coverGenericShimuraVariety.testClass testClass E.sourceBase)
+    (hEP : D.CoverFiniteLevelEP) :
+    ICMGeometry.HasExtensionProperty testClass
+      (ICMBaseChange.baseChangeStruct E.sourceBase D.coverModel.structureMorphism) :=
+  ICMBaseChange.hasExtensionProperty_baseChange E.sourceBase hcart hhealthy
+    (D.coverModel_extensionProperty hEP)
 
 /-- Every scalar extension along Va3's generic Galois cover is therefore the
 actual categorical quotient by the displayed Galois action.  This is the
@@ -3588,8 +3719,9 @@ theorem sourceModel_smooth
 /-- The auxiliary integral model retains its actual extension property after
 passage to Va3's finite Galois base.  This is the deduction made immediately
 before the words "we have a natural Galois-descent datum" in the proof of
-Va3, Lemma 6.2.3: it is proved here from the source ICM's EP and the exact
-3.2.2(4)/3.2.3.3 base-change package above. -/
+Va3, Lemma 6.2.3.  Since iteration 4 it is the explicit component-step input
+`SourceExtensionData.sourceEP` (the old derivation from `M₁`'s finite-level EP is
+`sourceEP_of_coverEP`). -/
 theorem sourceModel_extensionProperty
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
     (A : E.SourceExtensionData) :
@@ -3598,9 +3730,7 @@ theorem sourceModel_extensionProperty
   change ICMGeometry.HasExtensionProperty A.testClass
     (ICMBaseChange.baseChangeStruct E.sourceBase
       D.coverModel.structureMorphism)
-  exact ICMBaseChange.hasExtensionProperty_baseChange E.sourceBase
-    A.sourceCartesian A.sourceHealthyBaseChange
-    D.coverModel_extensionProperty
+  exact A.sourceEP
 
 /-- In fact the whole auxiliary ICM base changes to an actual ICM over the
 finite Galois extension.  The generic-fibre isomorphism is the canonical base
@@ -3608,16 +3738,16 @@ change of the already carried source ICM isomorphism; no comparison or action
 is supplied by the caller. -/
 theorem sourceModel_isICM
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (A : E.SourceExtensionData) :
-    let e := Classical.choose D.coverModel_isICM
+    (A : E.SourceExtensionData) (hEP : D.CoverFiniteLevelEP) :
+    let e := Classical.choose D.coverModel_isFiniteLevelModel
     ICMGeometry.IsIntegralCanonicalModel A.testClass
       E.sourceModel.structureMorphism
       (Limits.pullback.snd D.coverGenericShimuraVariety.structureMorphism
         E.sourceBase.genericMap)
       (ICMBaseChange.baseChangeGenericIso E.sourceBase e
-        (Classical.choose_spec D.coverModel_isICM).genericIso_over) := by
-  let e := Classical.choose D.coverModel_isICM
-  let he := Classical.choose_spec D.coverModel_isICM
+        (Classical.choose_spec D.coverModel_isFiniteLevelModel).genericIso_over) := by
+  let e := Classical.choose D.coverModel_isFiniteLevelModel
+  let he := (Classical.choose_spec D.coverModel_isFiniteLevelModel).toIsIntegralCanonicalModel hEP
   exact ICMBaseChange.baseChange_isICM E.sourceBase A.sourceCartesian
     A.sourceHealthyBaseChange he
 
@@ -7743,10 +7873,11 @@ noncomputable def data :
   baseReflexField_le := le_rfl
   basePrime := prime
   baseModel := IntegralModelScheme.affine _
-  baseModel_isICM :=
-    ⟨ICMGeometry.idGenericIso _,
-      ICMGeometry.isIntegralCanonicalModel_id
-        (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)⟩
+  baseModel_isFiniteLevelOfICM :=
+    ModelGeometryBoundary.IsIntegralCanonicalModel.toIsFiniteLevelOfICM
+      ⟨ICMGeometry.idGenericIso _,
+        ICMGeometry.isIntegralCanonicalModel_id
+          (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)⟩
   baseTower := FiniteLevelTower.const _
   coverModel := IntegralModelScheme.affine _
   coverGenericToBaseModel := genericInclusionMap prime.localRing
@@ -7756,10 +7887,11 @@ noncomputable def data :
     simpa [IntegralModelScheme.affine] using
       (genericInclusion_isNormalization_id prime.localRing)
   coverModel_proEtale := ProEtale.isVasiuProEtaleCover_id _
-  coverModel_isICM :=
-    ⟨ICMGeometry.idGenericIso _,
-      ICMGeometry.isIntegralCanonicalModel_id
-        (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)⟩
+  coverModel_isFiniteLevelModel :=
+    ModelGeometryBoundary.IsIntegralCanonicalModel.toIsFiniteLevelModel
+      ⟨ICMGeometry.idGenericIso _,
+        ICMGeometry.isIntegralCanonicalModel_id
+          (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)⟩
 
 @[simp]
 theorem data_targetPrime : data.targetPrime = prime := by

@@ -107,9 +107,10 @@ theorem compactQuotientToAmbientOfIsSeparated_eq
       (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap)) :
+          (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP) :
     Q.compactQuotientToAmbientOfIsSeparated I A K H R P =
-      Q.compactQuotientToAmbient I A K H R P hrestrict := rfl
+      Q.compactQuotientToAmbient I A K H R P hrestrict hEP := rfl
 
 end Va3EffectiveGaloisComponentDescent
 

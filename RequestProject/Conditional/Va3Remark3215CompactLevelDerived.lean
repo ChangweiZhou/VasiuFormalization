@@ -74,7 +74,8 @@ theorem va3Remark3215CompactLevelOpenClosed_of_icm
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
           (fY ≫ D.arithmeticBaseMap.baseMap))
-    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict)
+    (hEP : D.BaseFiniteLevelEP)
+    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict hEP)
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (hcompact : ICMGeometry.IsIntegralCanonicalModel
@@ -90,23 +91,23 @@ theorem va3Remark3215CompactLevelOpenClosed_of_icm
         D.baseModelOverTargetPrime.structureMorphism)
       (Iso.refl _))
     (hp2 : p ≠ 2) :
-    Va3Remark3215CompactLevelOpenClosed I A K Q H R P hrestrict G
+    Va3Remark3215CompactLevelOpenClosed I A K Q H R P hrestrict hEP G
       hcompact hambient hp2 := by
   haveI := G.generic_isOpenImmersion
   haveI := G.generic_isClosedImmersion
   exact
     { integral_isOpenImmersion :=
         ICMGeometry.Remark3215.isOpenImmersion_of_generic_clopen
-          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict)
-          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict)
+          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
+          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict hEP)
           N hambient.isHealthyRegular
           (fun fY hY => A.targetGenericFibre_dense fY hY)
           hcompact.isHealthyRegular
           hcompact.extensionProperty hambient.extensionProperty
       integral_isClosedImmersion :=
         ICMGeometry.Remark3215.isClosedImmersion_of_generic_clopen
-          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict)
-          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict)
+          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
+          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict hEP)
           N hambient.isHealthyRegular
           (fun fY hY => A.targetGenericFibre_dense fY hY)
           hcompact.isHealthyRegular

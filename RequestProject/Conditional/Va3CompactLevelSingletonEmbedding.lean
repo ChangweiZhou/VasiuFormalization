@@ -110,14 +110,15 @@ theorem isIso_genericFibreMap_componentInducedCompactQuotientToAmbient
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
           (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP)
     [Subsingleton H.OrbitComponent] (U : H.OrbitComponent)
     (hU : IsIso (ICMGeometry.genericFibreMap
-      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U)
-      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict U))) :
+      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U)
+      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict hEP U))) :
     IsIso (ICMGeometry.genericFibreMap
-      (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict)
+      (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
       (Q.componentInducedCompactQuotientToAmbient_over
-        I A K H R P hrestrict)) := by
+        I A K H R P hrestrict hEP)) := by
   haveI : IsIso (Sigma.ι (fun _ : H.OrbitComponent => R.quotient.Q) U) :=
     isIso_sigma_ι_const_of_subsingleton _ U
   have hiota : Sigma.ι (fun _ : H.OrbitComponent => R.quotient.Q) U ≫
@@ -125,18 +126,18 @@ theorem isIso_genericFibreMap_componentInducedCompactQuotientToAmbient
       R.quotient.structMor := by
     simp [componentInducedCompactQuotientModel]
   have hcomp : Sigma.ι (fun _ : H.OrbitComponent => R.quotient.Q) U ≫
-      Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict =
-      Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U := by
+      Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP =
+      Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U := by
     simp [componentInducedCompactQuotientToAmbient]
   have hsplit : ICMGeometry.genericFibreMap
-      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U)
-      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict U) =
+      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U)
+      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict hEP U) =
       ICMGeometry.genericFibreMap
           (Sigma.ι (fun _ : H.OrbitComponent => R.quotient.Q) U) hiota ≫
         ICMGeometry.genericFibreMap
-          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict)
+          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
           (Q.componentInducedCompactQuotientToAmbient_over
-            I A K H R P hrestrict) := by
+            I A K H R P hrestrict hEP) := by
     rw [← ICMGeometry.genericFibreMap_comp]
     exact ICMGeometry.genericFibreMap_congr _ _ hcomp.symm
   haveI : IsIso (ICMGeometry.genericFibreMap
@@ -151,9 +152,9 @@ theorem isIso_genericFibreMap_componentInducedCompactQuotientToAmbient
   haveI : IsIso (ICMGeometry.genericFibreMap
         (Sigma.ι (fun _ : H.OrbitComponent => R.quotient.Q) U) hiota ≫
       ICMGeometry.genericFibreMap
-        (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict)
+        (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
         (Q.componentInducedCompactQuotientToAmbient_over
-          I A K H R P hrestrict)) := by
+          I A K H R P hrestrict hEP)) := by
     rw [← hsplit]; exact hU
   exact IsIso.of_isIso_comp_left
     (ICMGeometry.genericFibreMap
@@ -182,14 +183,15 @@ def va3CompactLevelGenericClosedEmbedding_of_translate_isIso
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
         D.baseGenericShimuraVariety.testClass.IsHealthyRegular
           (fY ≫ D.arithmeticBaseMap.baseMap))
+    (hEP : D.BaseFiniteLevelEP)
     [Subsingleton H.OrbitComponent] (U : H.OrbitComponent)
     (hU : IsIso (ICMGeometry.genericFibreMap
-      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict U)
-      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict U))) :
-    Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict :=
-  Q.va3CompactLevelGenericClosedEmbedding_of_isIso I A K H R P hrestrict
+      (Q.translatedCompactQuotientToAmbient I A K H R P hrestrict hEP U)
+      (Q.translatedCompactQuotientToAmbient_over I A K H R P hrestrict hEP U))) :
+    Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict hEP :=
+  Q.va3CompactLevelGenericClosedEmbedding_of_isIso I A K H R P hrestrict hEP
     (Q.isIso_genericFibreMap_componentInducedCompactQuotientToAmbient
-      I A K H R P hrestrict U hU)
+      I A K H R P hrestrict hEP U hU)
 
 end Va3EffectiveGaloisComponentDescent
 

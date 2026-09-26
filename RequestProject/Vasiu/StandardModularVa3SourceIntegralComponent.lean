@@ -108,7 +108,7 @@ model of the transfer datum. -/
 def coverGenericIso :
     ICMGeometry.genericFibre D.coverModel.structureMorphism ≅
       D.coverGenericShimuraVariety.carrier :=
-  Classical.choose D.coverModel_isICM
+  Classical.choose D.coverModel_isFiniteLevelModel
 
 omit [Fact p.Prime] [IsDomain D.targetPrime.localRing] in
 /-- The cover-model generic-fibre identification is an identification of
@@ -116,7 +116,7 @@ omit [Fact p.Prime] [IsDomain D.targetPrime.localRing] in
 theorem coverGenericIso_over :
     (coverGenericIso D).hom ≫ D.coverGenericShimuraVariety.structureMorphism =
       ICMGeometry.genericFibreStruct D.coverModel.structureMorphism :=
-  (Classical.choose_spec D.coverModel_isICM).genericIso_over
+  (Classical.choose_spec D.coverModel_isFiniteLevelModel).genericIso_over
 
 /-- The base change of the cover-model generic-fibre identification to Va3's
 Galois base. -/

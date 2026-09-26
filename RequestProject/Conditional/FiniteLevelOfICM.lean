@@ -71,78 +71,11 @@ universe v
 
 open AlgebraicGeometry CategoryTheory
 
-/-! ## 1. The boundary-indexed predicates -/
+/-! ## 1. The boundary-indexed predicates
 
-namespace ModelGeometryBoundary
-
-variable {S : ShimuraDatumBoundary.{v}} (B : ModelGeometryBoundary.{v} S)
-
-/-- **`M` is a finite-level model of `(G,X,H,v)`** — [Va3, 3.2.3 2)] at the level `H`:
-smooth and surjective over `Spec O_(v)`, with an actual generic identification with the
-boundary's generic Shimura variety.  No extension property. -/
-def IsFiniteLevelModel (G : AffineGroupHopf.{0, v} ℚ) (H : FiniteAdelicLevel G) (X : S.Datum)
-    (E : ReflexNumberField) (w : ReflexPrimeDatum E) (M : IntegralModelScheme w.localRing) :
-    Prop :=
-  let V := B.genericShimuraVariety G H X E w
-  ∃ e : ICMGeometry.genericFibre M.structureMorphism ≅ V.carrier,
-    ICMGeometry.IsSmoothIntegralModel M.structureMorphism V.structureMorphism e
-
-/-- **`M` is the finite level `H` of an integral canonical model of `(G,X,v)`** —
-[Va3, 3.2.3 1), 2), 3)] with the extension property placed where the source places it:
-`M` is a finite-level model, and an all-level object with the extension property (for the
-boundary's test class) is a pro-étale cover of `M`. -/
-def IsFiniteLevelOfICM (G : AffineGroupHopf.{0, v} ℚ) (H : FiniteAdelicLevel G) (X : S.Datum)
-    (E : ReflexNumberField) (w : ReflexPrimeDatum E) (M : IntegralModelScheme w.localRing) :
-    Prop :=
-  B.IsFiniteLevelModel G H X E w M ∧
-    ICMGeometry.HasAllLevelCoverWithEP (B.genericShimuraVariety G H X E w).testClass
-      M.structureMorphism
-
-variable {B} {G : AffineGroupHopf.{0, v} ℚ} {H : FiniteAdelicLevel G} {X : S.Datum}
-  {E : ReflexNumberField} {w : ReflexPrimeDatum E} {M : IntegralModelScheme w.localRing}
-
-/-- The old single-object predicate gives the finite-level geometry. -/
-theorem IsIntegralCanonicalModel.toIsFiniteLevelModel
-    (h : B.IsIntegralCanonicalModel G H X E w M) : B.IsFiniteLevelModel G H X E w M := by
-  obtain ⟨e, he⟩ := h
-  exact ⟨e, he.toIsSmoothIntegralModel⟩
-
-/-- **The old single-object predicate implies the new one**, along the identity cover.
-Everything proved against `IsIntegralCanonicalModel` therefore also proves the corrected
-statement; the corrected statement is strictly weaker and is the one real data can
-satisfy. -/
-theorem IsIntegralCanonicalModel.toIsFiniteLevelOfICM
-    (h : B.IsIntegralCanonicalModel G H X E w M) : B.IsFiniteLevelOfICM G H X E w M :=
-  ⟨IsIntegralCanonicalModel.toIsFiniteLevelModel h,
-    ⟨ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty (B.icm_extensionProperty h)⟩⟩
-
-/-- A finite-level model is smooth over `Spec O_(v)`. -/
-theorem IsFiniteLevelModel.smooth (h : B.IsFiniteLevelModel G H X E w M) :
-    Smooth M.structureMorphism := by
-  obtain ⟨_, he⟩ := h
-  exact he.smooth
-
-/-- A finite-level model is surjective onto `Spec O_(v)`. -/
-theorem IsFiniteLevelModel.surjective (h : B.IsFiniteLevelModel G H X E w M) :
-    Surjective M.structureMorphism := by
-  obtain ⟨_, he⟩ := h
-  exact he.surjective
-
-/-- The finite level of an integral canonical model is smooth over `Spec O_(v)`. -/
-theorem IsFiniteLevelOfICM.smooth (h : B.IsFiniteLevelOfICM G H X E w M) :
-    Smooth M.structureMorphism :=
-  h.1.smooth
-
-/-- A finite-level model with the extension property is an integral canonical model in
-the old single-object sense. -/
-theorem IsFiniteLevelModel.toIsIntegralCanonicalModel (h : B.IsFiniteLevelModel G H X E w M)
-    (hep : ICMGeometry.HasExtensionProperty (B.genericShimuraVariety G H X E w).testClass
-      M.structureMorphism) :
-    B.IsIntegralCanonicalModel G H X E w M := by
-  obtain ⟨e, he⟩ := h
-  exact ⟨e, he.toIsIntegralCanonicalModel hep⟩
-
-end ModelGeometryBoundary
+`ModelGeometryBoundary.IsFiniteLevelModel` and `ModelGeometryBoundary.IsFiniteLevelOfICM` now
+live in `CorrectedPreabelianTransferSourceData`, whose transfer structure uses them
+(iteration 4). -/
 
 /-! ## 2. The GST 8.2.4 transfer theorem with the corrected conclusion -/
 

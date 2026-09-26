@@ -32,9 +32,9 @@ domain (`NormalizationLifting.smoothTestClass_isGenericallyNormal`), the class o
 modular boundary.  For Vasiu's healthy regular class it is normality of regular schemes
 (Tier D).
 
-Retyping the fields of `CorrectedPreabelianTransferData` is not done here: it changes an
-8000-line module and its consumers.  This module supplies the replacement for
-`coverModel_isICM` that the retyped structure will use.
+Since iteration 4 the fields of `CorrectedPreabelianTransferData` are the corrected predicates
+(`baseModel_isFiniteLevelOfICM`, `coverModel_isFiniteLevelModel`), and
+`coverModel_isFiniteLevelOfICM` derives the cover's corrected predicate from them.
 -/
 
 noncomputable section
@@ -111,17 +111,30 @@ theorem coverModel_isFiniteLevelOfICM_of_baseModel
       (S.reflexField D.hodgeCover.adjointDatum) D.basePrime D.coverModel :=
   ⟨hcover, D.coverModel_hasAllLevelCoverWithEP_of_baseModel hT hbase.2⟩
 
-/-- Within the data as it stands, the extension-property half of `coverModel_isICM` is
-redundant: it is a theorem of `baseModel_isICM`. -/
-theorem coverModel_extensionProperty_eq_derived
+/-- **The cover is the finite level of an integral canonical model**, from the data's own
+fields (iteration 4): its finite-level geometry is the field `coverModel_isFiniteLevelModel`,
+and its all-level extension property is transported from the base's corrected field. -/
+theorem coverModel_isFiniteLevelOfICM
     (hT : NormalizationLifting.IsGenericallyNormalTestClass
       (B.healthyRegularTestClass (S.reflexField D.hodgeCover.adjointDatum) D.basePrime)) :
+    B.IsFiniteLevelOfICM D.hodgeCover.coverGroup
+      D.hodgeCover.coverFiniteAdelicLevel D.hodgeCover.coverDatum
+      (S.reflexField D.hodgeCover.adjointDatum) D.basePrime D.coverModel :=
+  D.coverModel_isFiniteLevelOfICM_of_baseModel hT D.coverModel_isFiniteLevelModel
+    D.baseModel_isFiniteLevelOfICM
+
+/-- Given the old finite-level extension property of the base (`BaseFiniteLevelEP`, no longer
+part of the data), the cover's old finite-level extension property follows. -/
+theorem coverModel_extensionProperty_eq_derived
+    (hT : NormalizationLifting.IsGenericallyNormalTestClass
+      (B.healthyRegularTestClass (S.reflexField D.hodgeCover.adjointDatum) D.basePrime))
+    (hEP : D.BaseFiniteLevelEP) :
     ICMGeometry.HasExtensionProperty
       (B.genericShimuraVariety D.hodgeCover.coverGroup
         D.hodgeCover.coverFiniteAdelicLevel D.hodgeCover.coverDatum
         (S.reflexField D.hodgeCover.adjointDatum) D.basePrime).testClass
       D.coverModel.structureMorphism :=
-  D.coverModel_extensionProperty_of_baseModel hT D.baseModel_extensionProperty
+  D.coverModel_extensionProperty_of_baseModel hT (D.baseModel_extensionProperty hEP)
 
 end CorrectedPreabelianTransferData
 
