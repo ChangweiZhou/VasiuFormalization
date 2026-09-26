@@ -223,15 +223,15 @@ theorem isIso_genericFibreMap_translatedCompactQuotientToAmbientCorrected
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) U)
+        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U)
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) U)) :=
+        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U)) :=
   (M.va3EffectiveGaloisComponentDescentQ K).isIso_genericFibreMap_translatedCompactQuotientToAmbient
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
     (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-    (StandardModularVa3SourceFields.hrestrict M.transferData)
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
     (FiniteLevel.AutOver.toHom_over
       (M.descendedDeckAction K (Multiplicative.ofAdd (1 : ZMod 2))))
     (M.descendedDeckAction_generator_comp_proj K htop hlc htd R)
@@ -263,7 +263,7 @@ def va3CompactLevelGenericClosedEmbeddingGCorrected
     Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) :=
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP :=
   M.va3GCorrected_of_translate_isIso K htop hlc htd R P
     (M.selectedOrbitComponent htop hlc htd)
     (M.isIso_genericFibreMap_translatedCompactQuotientToAmbientCorrected K htop hlc htd R P

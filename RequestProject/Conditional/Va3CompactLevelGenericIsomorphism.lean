@@ -66,8 +66,8 @@ def ambientGenericIso :
     ICMGeometry.genericFibre D.baseModelOverTargetPrime.structureMorphism ≅
       Limits.pullback D.baseGenericShimuraVariety.structureMorphism D.genericBaseMap :=
   ICMBaseChange.baseChangeGenericIso D.arithmeticBaseMap
-    (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
-    (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over
+    (D.baseGenericIso)
+    (D.baseModel_isSmoothIntegralModel).genericIso_over
 
 /-- The generic-to-model morphism of the transfer datum is the boundary's
 functoriality morphism followed by the ambient generic identification and the
@@ -90,8 +90,8 @@ theorem ambientGenericIso_inv_struct :
     Limits.pullback.snd D.baseGenericShimuraVariety.structureMorphism
       D.arithmeticBaseMap.genericMap
   rw [← ICMBaseChange.baseChangeGenericIso_over D.arithmeticBaseMap
-    (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
-    (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over]
+    (D.baseGenericIso)
+    (D.baseModel_isSmoothIntegralModel).genericIso_over]
   simp [ambientGenericIso]
 
 /-- **The generic fibre of the Mumford-descended ambient morphism.**

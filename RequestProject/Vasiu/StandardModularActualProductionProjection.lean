@@ -182,8 +182,8 @@ theorem targetGenericToBaseChange_hom_eq'
     (D : CorrectedPreabelianTransferData p hp S Lb B) (F : D.TargetGenericFunctoriality) :
     (D.targetGenericToBaseChange F).hom =
       F.hom ≫ (ICMBaseChange.baseChangeGenericIso D.arithmeticBaseMap
-          (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
-          (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over).inv ≫
+          (D.baseGenericIso)
+          (D.baseModel_isSmoothIntegralModel).genericIso_over).inv ≫
         ICMGeometry.genericFibreProj D.baseModelOverTargetPrime.structureMorphism := rfl
 
 theorem baseModelOverTargetPrime_structureMorphism
@@ -203,23 +203,23 @@ theorem targetGenericToBaseChange_hom_fst
         pullback.fst D.baseModel.structureMorphism D.arithmeticBaseMap.baseMap =
       (F.hom ≫ pullback.fst D.baseGenericShimuraVariety.structureMorphism
           D.genericBaseMap) ≫
-        (Classical.choose D.baseModel_isFiniteLevelOfICM.1).inv ≫
+        (D.baseGenericIso).inv ≫
           ICMGeometry.genericFibreProj D.baseModel.structureMorphism := by
   have h := baseChangeGenericIso_inv_proj D.arithmeticBaseMap
-    (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
-    (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over
+    (D.baseGenericIso)
+    (D.baseModel_isSmoothIntegralModel).genericIso_over
   calc (D.targetGenericToBaseChange F).hom ≫
         pullback.fst D.baseModel.structureMorphism D.arithmeticBaseMap.baseMap
       = F.hom ≫ ((ICMBaseChange.baseChangeGenericIso D.arithmeticBaseMap
-            (Classical.choose D.baseModel_isFiniteLevelOfICM.1)
-            (Classical.choose_spec D.baseModel_isFiniteLevelOfICM.1).genericIso_over).inv ≫
+            (D.baseGenericIso)
+            (D.baseModel_isSmoothIntegralModel).genericIso_over).inv ≫
           ICMGeometry.genericFibreProj (ICMBaseChange.baseChangeStruct
             D.arithmeticBaseMap D.baseModel.structureMorphism) ≫
           ICMBaseChange.baseChangeProj D.arithmeticBaseMap
             D.baseModel.structureMorphism) := rfl
     _ = F.hom ≫ (pullback.fst D.baseGenericShimuraVariety.structureMorphism
           D.arithmeticBaseMap.genericMap ≫
-          (Classical.choose D.baseModel_isFiniteLevelOfICM.1).inv ≫
+          (D.baseGenericIso).inv ≫
             ICMGeometry.genericFibreProj D.baseModel.structureMorphism) := by rw [h]
     _ = _ := by rw [← Category.assoc]; rfl
 

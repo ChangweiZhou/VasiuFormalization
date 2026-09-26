@@ -845,7 +845,11 @@ noncomputable def correctedPreabelianTransferData
   baseReflexField_le := le_rfl
   basePrime := basePrime p hp
   baseModel := baseModel
-  baseModel_isICM := baseModel_isICM
+  baseGenericIso := Classical.choose baseModel_isICM
+  baseModel_isSmoothIntegralModel :=
+    (Classical.choose_spec baseModel_isICM).toIsSmoothIntegralModel
+  baseModel_allLevelEP := ⟨ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty
+    (Classical.choose_spec baseModel_isICM).extensionProperty⟩
   baseTower := baseTower
   coverModel := coverModel
   coverGenericToBaseModel := coverGenericToBaseModel
@@ -853,7 +857,9 @@ noncomputable def correctedPreabelianTransferData
   coverNormalization_over := coverNormalization_over
   coverNormalization_isNormalization := coverNormalization_isNormalization
   coverModel_proEtale := coverModel_proEtale
-  coverModel_isICM := coverModel_isICM
+  coverGenericIso := Classical.choose coverModel_isICM
+  coverModel_isSmoothIntegralModel :=
+    (Classical.choose_spec coverModel_isICM).toIsSmoothIntegralModel
 
 end ModularCurveLiteralSemantics
 end VasiuICM

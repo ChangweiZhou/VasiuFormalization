@@ -106,21 +106,21 @@ def va3GFullDeck_of_translate_isIso
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHFullDeck htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) U)
+        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U)
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHFullDeck htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) U))) :
+        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U))) :
     Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHFullDeck htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) :=
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP :=
   letI := M.va3HFullDeck_orbitComponent_subsingleton htop hlc htd
   Va3EffectiveGaloisComponentDescent.va3CompactLevelGenericClosedEmbedding_of_translate_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
     (M.va3EffectiveGaloisComponentDescentQ K)
     (M.va3TargetComponentStabilizerDataHFullDeck htop hlc htd) R P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) U hU
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U hU
 
 end ActualModularProductionInput
 

@@ -109,12 +109,12 @@ theorem va3GFull_isEmpty_of_deck
     IsEmpty (Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData)) :=
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP) :=
   Va3EffectiveGaloisComponentDescent.isEmpty_va3CompactLevelGenericClosedEmbedding_of_ambient_deck
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
     (M.va3EffectiveGaloisComponentDescentQ K)
     (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) g
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP g
     (M.targetFullAmbientAction_ne_one chi g hg) hbase
 
 /-- **The same statement for the constructed field `R` of the corrected
@@ -131,7 +131,7 @@ theorem va3GFull_isEmpty (Y : Va3FullHeckeInputs M)
     (hbase : Y.baseAction (M.fullFiniteAdelicMap g) = 1) :
     IsEmpty (Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull Y.va3PFull
-      (StandardModularVa3SourceFields.hrestrict M.transferData)) := by
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP) := by
   haveI : IsIso (Y.va3RFull).quotient.proj :=
     M.va3RFull_proj_isIso_of_chi_trivial M.va3K Y.chi
     StandardModularAdelicTopologicalGroup.fullAmbientGroup_isTopologicalGroup
@@ -162,15 +162,15 @@ theorem va3FullHecke_not_hasNontrivialTransfer
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull)
     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull Y.va3PFull
-      (StandardModularVa3SourceFields.hrestrict M.transferData))
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull Y.va3PFull
-      (StandardModularVa3SourceFields.hrestrict M.transferData) G
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K
         Y.va3HFull Y.va3RFull
         M.va3NormalFlatGenericClopenExtensionN M.va3SFF T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData))
+      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     ¬ (M.va3SourceDataProducerFullHecke Y T Fpf G V).HasNontrivialTransfer := by
   haveI : IsIso (Y.va3RFull).quotient.proj :=
@@ -183,7 +183,7 @@ theorem va3FullHecke_not_hasNontrivialTransfer
   exact h (targetNormalizationCompactQuotientProjection_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K M.va3Q
     Y.va3HFull Y.va3RFull Y.va3PFull
-    (StandardModularVa3SourceFields.hrestrict M.transferData) V Fpf)
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP V Fpf)
 
 /-- **The fork at the corrected quotient.**
 
@@ -223,7 +223,7 @@ theorem va3FullHeckeBranchDichotomy
           M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
           (M.va3EffectiveGaloisComponentDescentQ K)
           (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-          (StandardModularVa3SourceFields.hrestrict M.transferData))) ∧
+          (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)) ∧
     ((⟨g, Subgroup.mem_top g⟩ :
         (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd).stabilizer) ∈
       (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd).compactOpen.toSubgroup →
@@ -266,7 +266,7 @@ theorem va3FullHecke_transfer_not_isIso_of_chi
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) G hcompact
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G hcompact
       hambient hp2)
     (Fpf : Va3CompactQuotientProFinite M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
@@ -278,12 +278,12 @@ theorem va3FullHecke_transfer_not_isIso_of_chi
     ¬ IsIso ((M.va3EffectiveGaloisComponentDescentQ K).targetNormalizationCompactQuotientProjection
       M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
       (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) V Fpf) :=
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP V Fpf) :=
   Va3EffectiveGaloisComponentDescent.targetNormalizationCompactQuotientProjection_not_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
     (M.va3EffectiveGaloisComponentDescentQ K)
     (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) V Fpf
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP V Fpf
     (M.va3RFull_proj_not_isIso_of_chi K chi htop hlc htd R g hg hmem)
 
 end ActualModularProductionInput

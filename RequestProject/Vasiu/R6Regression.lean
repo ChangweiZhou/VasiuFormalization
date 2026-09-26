@@ -141,15 +141,15 @@ theorem corrected_transfer_galois_source_model_is_icm_after_base_change
     {Lb : GoodEmbeddingBoundary.{v}} {B : ModelGeometryBoundary.{v} S}
     (D : CorrectedPreabelianTransferData p hp S Lb B)
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (A : E.SourceExtensionData) :
-    let e := Classical.choose D.coverModel_isFiniteLevelModel
+    (A : E.SourceExtensionData) (hEP : D.CoverFiniteLevelEP) :
+    let e := D.coverGenericIso
     ICMGeometry.IsIntegralCanonicalModel A.testClass
       E.sourceModel.structureMorphism
       (Limits.pullback.snd D.coverGenericShimuraVariety.structureMorphism
         E.sourceBase.genericMap)
       (ICMBaseChange.baseChangeGenericIso E.sourceBase e
-        (Classical.choose_spec D.coverModel_isFiniteLevelModel).genericIso_over) :=
-  E.sourceModel_isICM A
+        D.coverModel_isSmoothIntegralModel.genericIso_over) :=
+  E.sourceModel_isICM A hEP
 
 theorem corrected_transfer_galois_generic_semilinear_map_extends_uniquely
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}

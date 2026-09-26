@@ -172,15 +172,15 @@ def va3SourceDataProducerFullHecke
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull)
     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull Y.va3PFull
-      (StandardModularVa3SourceFields.hrestrict M.transferData))
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HFull Y.va3RFull Y.va3PFull
-      (StandardModularVa3SourceFields.hrestrict M.transferData) G
+      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K
         Y.va3HFull Y.va3RFull
         M.va3NormalFlatGenericClopenExtensionN M.va3SFF T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData))
+      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     Va3Lemma623SourceData M.transferData :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData

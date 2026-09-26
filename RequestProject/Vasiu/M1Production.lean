@@ -1708,6 +1708,24 @@ noncomputable def fixedModularTransferData (five_le_p : 5 ≤ p)
     (StandardModularCoverNormalizationTrivial.coverNormalizationModel_isICM
       five_le_p (fixedModularBaseModel_isICM five_le_p hEP) _ _ _)
 
+/-- The old finite-level extension property of the fixed modular base model, from the
+level-three hypothesis `hEP` (iteration 4: the transfer data no longer carries it). -/
+theorem fixedModularTransferData_baseEP (five_le_p : 5 ≤ p)
+    (hEP : StandardModularIntegralLevelThreeProduction.Va3LevelThreeExtensionProperty p hp
+      (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)) :
+    (fixedModularTransferData five_le_p hEP).BaseFiniteLevelEP :=
+  (StandardModularFixedModelBoundary.modularModelGeometryBoundary p hp).icm_extensionProperty
+    (fixedModularBaseModel_isICM five_le_p hEP)
+
+/-- The old finite-level extension property of the fixed modular cover model. -/
+theorem fixedModularTransferData_coverEP (five_le_p : 5 ≤ p)
+    (hEP : StandardModularIntegralLevelThreeProduction.Va3LevelThreeExtensionProperty p hp
+      (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)) :
+    (fixedModularTransferData five_le_p hEP).CoverFiniteLevelEP :=
+  (StandardModularFixedModelBoundary.modularModelGeometryBoundary p hp).icm_extensionProperty
+    (StandardModularCoverNormalizationTrivial.coverNormalizationModel_isICM
+      five_le_p (fixedModularBaseModel_isICM five_le_p hEP) _ _ _)
+
 /-- **The anti-vacuity clause `FiniteLevelTower.IsNonconstant` is a theorem at
 the fixed modular boundary**: the tower carried by the fixed transfer datum is
 the constructed component tower, whose cyclotomic transition is not an
@@ -1791,6 +1809,7 @@ noncomputable def fixedModularVa3SourceDataProducer (five_le_p : 5 ≤ p)
       (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)) :=
   StandardModularVa3SourceExtensionData.fixedModularVa3Lemma623SourceData
     (fixedModularTransferData five_le_p hEP) five_le_p
+    (fixedModularTransferData_baseEP five_le_p hEP) (fixedModularTransferData_coverEP five_le_p hEP)
 
 end M1Production
 end VasiuICM

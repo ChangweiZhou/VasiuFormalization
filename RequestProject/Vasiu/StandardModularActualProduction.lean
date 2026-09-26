@@ -464,6 +464,18 @@ theorem va3SourceIntegralComponent_faithfullyFlat
     (exactModularBoundaryPresentation (p := p) (hp := hp) five_le_p)
     M.transferData rfl hsurj M.va3ComponentComparisonC M.coverGenericIso M.coverGenericIso_over
 
+/-- The old finite-level extension property of the production's base model, from the
+production's (old) integral-canonical-model input.  Since iteration 4 the transfer data no
+longer carries it; the Va3 6.2.3 producers take it explicitly. -/
+theorem transferData_baseEP : M.transferData.BaseFiniteLevelEP :=
+  (actualModularBoundary (exactModularGenericPackage p hp five_le_p)).icm_extensionProperty
+    M.baseModel_isICM
+
+/-- The old finite-level extension property of the production's cover model. -/
+theorem transferData_coverEP : M.transferData.CoverFiniteLevelEP :=
+  (actualModularBoundary (exactModularGenericPackage p hp five_le_p)).icm_extensionProperty
+    M.normalizationModel_isICM
+
 /-- **Va3 Lemma 6.2.3's field `A` at the corrected production datum**: the
 healthy-base-change package at the trivial reflex-generated Galois base.  The
 boundary interprets healthy regularity by the smooth test class at every index,
@@ -479,6 +491,7 @@ def va3SourceExtensionDataA :
     (by
       haveI := StandardModularVa3Arithmetic.arithmeticBaseMap_isIso M.transferData
       infer_instance)
+    M.transferData_coverEP
 
 /-- **The Va3 6.2.3 source-data producer at the corrected production datum.**
 
@@ -487,8 +500,8 @@ Six of the seventeen fields are supplied internally — `E`, `A`, `C`, `I`,
 `SFF`, `T`, `G`, `V`, `F`) are still the caller's. -/
 def va3SourceDataProducer :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData
-    M.transferData five_le_p M.va3ComponentComparisonC M.va3SourceIntegralComponentI
-    M.va3SourceExtensionDataA
+    M.transferData five_le_p M.transferData_baseEP M.va3ComponentComparisonC
+    M.va3SourceIntegralComponentI M.va3SourceExtensionDataA
 
 /-- **The honest modular M1 witness at the corrected production datum.**
 

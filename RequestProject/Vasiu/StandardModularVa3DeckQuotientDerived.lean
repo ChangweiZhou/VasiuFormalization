@@ -111,7 +111,7 @@ theorem descendedCoverMorphism_deck_invariant (d : Multiplicative (ZMod 2)) :
   have hinv := M.va3Q.descendedToAmbient_compact_invariant M.va3SourceIntegralComponentI
     M.va3SourceExtensionDataA M.va3K
     (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) ⟨⟨g, Subgroup.mem_top g⟩, hg⟩
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP ⟨⟨g, Subgroup.mem_top g⟩, hg⟩
   rw [hstab, hchar] at hinv
   exact hinv
 

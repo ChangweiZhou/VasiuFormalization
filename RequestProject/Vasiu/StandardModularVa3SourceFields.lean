@@ -123,11 +123,14 @@ Three of the seventeen fields are supplied internally rather than by the
 caller: the reflex-generated finite Galois base `E`
 (`StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase`), the restriction
 clause `hrestrict`, and Va3's standing hypothesis `hp2 : p ≠ 2`, which is
-derived from `5 ≤ p`.  The remaining fourteen fields are still explicit; each
+derived from `5 ≤ p`.  Since iteration 4 the old finite-level extension property of the base
+model, `hEP : D.BaseFiniteLevelEP`, is an explicit input (it is no longer a field of the
+transfer data).  The remaining fourteen fields are still explicit; each
 one removed from this signature is one field of Va3 6.2.3 proved at the
 modular indices. -/
 def modularVa3Lemma623SourceData
     (D : CorrectedPreabelianTransferData p hp boundary Lb B) (five_le_p : 5 ≤ p)
+    (hEP : D.BaseFiniteLevelEP)
     (C : Va3GenericComponentComparison D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D))
     (I : Va3SourceIntegralComponent D
@@ -144,10 +147,10 @@ def modularVa3Lemma623SourceData
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
     (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R)
-    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P (hrestrict D))
-    (V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P (hrestrict D) G
+    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P (hrestrict D) hEP)
+    (V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P (hrestrict D) hEP G
       (Q.componentInducedCompactQuotientModel_isICM I A K H R N SFF T)
-      (ambientModel_isICM (hrestrict D)) (hp2 five_le_p))
+      (ambientModel_isICM (hrestrict D) hEP) (hp2 five_le_p))
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     Va3Lemma623SourceData D where
   E := StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D
@@ -160,6 +163,7 @@ def modularVa3Lemma623SourceData
   R := R
   P := P
   hrestrict := hrestrict D
+  hEP := hEP
   N := N
   SFF := SFF
   T := T

@@ -296,6 +296,7 @@ def heckeVa3SourceExtensionData :
       haveI := StandardModularVa3Arithmetic.arithmeticBaseMap_isIso
         (heckeModularTransferData X five_le_p)
       infer_instance)
+    (heckeModularTransferData_coverEP X five_le_p)
 
 /- **Retired at the actual-boundary round.**  The producer below fed the
 collapsed-boundary `C` and `I` into Va3 6.2.3's source package; the live
