@@ -1,6 +1,12 @@
 # Persistent Task State
 
-## Controlling Checkpoint: 2026-09-26 (iteration 3 closed)
+## Controlling Checkpoint: 2026-09-26 (iteration 4, T1 done)
+
+* `CorrectedPreabelianTransferData` no longer demands the old finite-level EP; focused cone OK.
+* Next: replace `Va3Lemma623SourceData.hEP` by the all-level EP (`descendedStabilizerAction`,
+  corrected Remark 3.2.15), then quasi-compactness; later Hecke and the `Sh` comparison.
+
+## Historical Checkpoint: 2026-09-26 (iteration 3 closed)
 
 Iteration 3 is recorded in `docs/ITERATION_03_LOG.md`.  Delivered:
 * the level-nine scheme packaging;

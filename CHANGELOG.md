@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-09-26 — Iteration 4 (T1): `CorrectedPreabelianTransferData` retyped
+
+* The old finite-level ICM fields are replaced by generic isomorphisms (data), finite-level
+  smoothness, and the all-level extension property of the base; the cover's all-level EP is
+  `TransferCoverFromBase.coverModel_isFiniteLevelOfICM`.
+* The old finite-level EP is now explicit (`BaseFiniteLevelEP`/`CoverFiniteLevelEP`); the Va3
+  6.2.3 component step carries it as `Va3Lemma623SourceData.hEP`.  See `docs/ITERATION_04_LOG.md`.
+
 ## 2026-09-26 — Iteration 3: the uniform trisection step and `Y(27) → Y(9)`
 
 * `Vasiu/StandardModularIntegralLevelNineScheme`: the level-nine scheme over integral `Y(3)`.

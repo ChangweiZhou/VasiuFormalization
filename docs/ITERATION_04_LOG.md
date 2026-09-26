@@ -72,3 +72,8 @@ extension property is the open step of the corrected transfer path.
 theorems (`transferData_baseEP`/`_coverEP`, `fixedModularTransferData_baseEP`/`_coverEP`,
 `heckeModularTransferData_baseEP`/`_coverEP`), so their public signatures are unchanged, apart
 from the explicit `hEP`/`hEPc` arguments of the generic modular source-data producers.
+
+**Build.** The focused cone (every module that mentions the transfer data or its `hrestrict`
+terms, plus downstream importers) builds with `ALL OK`.  The prime-to-`p` production inputs
+(`ActualModularProductionInput`) keep their own old-ICM fields; only
+`CorrectedPreabelianTransferData` was retyped.
