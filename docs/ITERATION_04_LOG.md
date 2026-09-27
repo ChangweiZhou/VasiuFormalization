@@ -124,3 +124,37 @@ Iteration 5 (T2b) moves the component to the all-level object:
    compact-kernel invariance by separatedness (`Va3ComponentKernelInvariance`).
 
 Estimate for smooth-class M1: about 11–23 substantial cycles (unchanged).
+
+### T2b, step 1 — the source model is the all-level cover; `sourceEP` is a theorem
+
+* `CorrectedPreabelianTransferData` gains the all-level Hodge-cover object as data:
+  `coverAllLevel : AllLevelCoverWithEP … coverModel.structureMorphism`, with
+  `coverAllLevel_healthy` (𝓜₁ is a healthy regular test scheme) and `coverAllLevel_integral`.
+* New D-level objects: `coverAllLevelModel`, `coverAllLevelToBase = proj ≫ ν`,
+  `coverAllLevelOverTargetPrime`, `coverAllLevelToBaseOverTargetPrime` (+ pullback square,
+  integrality).
+* `Va3FiniteGaloisBase.sourceModel` and the strict-henselian `sourceModel` are now base changes of
+  `𝓜₁`, not of the finite `M₁`; the source-component chain maps through `𝓜₁ ⟶ M`.
+* **`SourceExtensionData.sourceEP` is no longer an input**: it is the theorem
+  `SourceExtensionData.sourceEP`, the base change of `𝓜₁`'s all-level extension property.
+  `sourceEP_of_coverEP` and the `hEPc`/`CoverFiniteLevelEP` arguments of the modular producers
+  are gone.
+* The old smoothness/ICM lemmas of the source model (`sourceModel_smooth`, `sourceModel_isICM`,
+  strict-henselian versions) are removed; `sourceModel_healthy` replaces them.
+* **New explicit residual**: `Va3SourceIntegralComponent.sourceComponent_smooth` (and the same
+  field in `Va3GaloisComponentDescentDatum`).  Finite type and smoothness of the selected
+  component are not true at all levels; in Va3 6.2.3 they belong to `𝒞_p/ℋ₀`.  Everything that
+  consumed smoothness of `C''_p`/`C_p` (descended smoothness, stabilizer action via
+  `extendGenericAction`, finite type of `descendedToAmbient`, normalization-identity lemmas) now
+  rests on this one field.
+* Modular productions: their all-level cover is the identity (`IsIso coverAllLevel.proj`
+  instances on `modularTransferData`, `fixedModularTransferData`, `transferData`,
+  `heckeModularTransferData`); their finite-level facts are transported along it
+  (`allLevelIso`, `allLevelIso_inv_proj`).  They still feed old ICM inputs.
+
+Focused cone: `ALL OK`.
+
+Remaining wrong-level inputs: `hEP` (ambient finite EP), `P.baseGenericAction` (full-group action
+at finite level), `sourceComponent_smooth` (finite type of the all-level component).  Next: move
+the finite-type consumers to the compact quotient `𝒞_p/ℋ₀`, and the ambient action to
+`AllLevelHeckeSource`.

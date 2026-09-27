@@ -7,6 +7,13 @@
   `IsFiniteLevelQuotient.normalizerAction`; `finiteAction` on the finite model without
   finite-level EP.
 
+## 2026-09-27 — Iteration 4 (T2a, T2b step 1)
+
+* `Conditional/AllLevelHeckeSource`: all-level object with genuine action; normalizer descent.
+* `CorrectedPreabelianTransferData.coverAllLevel` (+ healthy, integral); the Va3 6.2.3 source
+  model is the base change of `𝓜₁`; `SourceExtensionData.sourceEP` derived, field removed.
+* Component smoothness is the explicit field `Va3SourceIntegralComponent.sourceComponent_smooth`.
+
 ## 2026-09-26 — Iteration 4 (T1): `CorrectedPreabelianTransferData` retyped
 
 * The old finite-level ICM fields are replaced by generic isomorphisms (data), finite-level
