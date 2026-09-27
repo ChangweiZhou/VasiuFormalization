@@ -109,3 +109,18 @@ of the level acts.  So the field `P` is a third wrong-level input, alongside `hE
 `sourceEP`.  The translated component maps `C_p → M` (`translatedDescendedToAmbient`) must
 therefore be built through `𝓜`: the component has to be taken in the all-level object, with the
 finite level reached as the quotient.  That is T2b.
+
+## Close
+
+Iteration 4 closed with T1 and T2a.  Roadmap gates: **0 / 17** (unchanged).
+
+Remaining wrong-level inputs of the Va3 6.2.3 chain: `hEP`, `sourceEP`, `P.baseGenericAction`.
+Iteration 5 (T2b) moves the component to the all-level object:
+
+1. `Va3FiniteGaloisBase.sourceModel` := base change of the all-level cover `𝓜₁`, so `sourceEP`
+   follows from `sourceEP_of_coverEP` applied to the legitimate all-level EP;
+2. `descendedComponent_smooth` (18 uses) → healthy regularity; finite type only for `C_p/𝒽₀`;
+3. `P` and `hEP` → `AllLevelHeckeSource` on the ambient model; translated maps through `𝓜`;
+   compact-kernel invariance by separatedness (`Va3ComponentKernelInvariance`).
+
+Estimate for smooth-class M1: about 11–23 substantial cycles (unchanged).

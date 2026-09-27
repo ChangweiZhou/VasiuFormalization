@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-09-27 — Iteration 4 closed (T2a)
+
+* `Conditional/AllLevelHeckeSource`: `AllLevelHeckeSource` (all-level object, EP, generic
+  action, level quotient); integral action derived from all-level EP; normalizer descent
+  `IsFiniteLevelQuotient.normalizerAction`; `finiteAction` on the finite model without
+  finite-level EP.
+
 ## 2026-09-26 — Iteration 4 (T1): `CorrectedPreabelianTransferData` retyped
 
 * The old finite-level ICM fields are replaced by generic isomorphisms (data), finite-level

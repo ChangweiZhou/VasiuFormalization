@@ -1,6 +1,17 @@
 # Persistent Task State
 
-## Controlling Checkpoint: 2026-09-26 (iteration 4, T1 done)
+## Controlling Checkpoint: 2026-09-27 (iteration 4 closed)
+
+* T1: transfer data retyped (no finite-level EP); focused cone OK.
+* T2a: `Conditional/AllLevelHeckeSource` (all-level action, normalizer descent).
+* Open residuals: `Va3Lemma623SourceData.hEP`, `SourceExtensionData.sourceEP`,
+  `P.baseGenericAction` (full-group action at finite level).
+* Iteration 5 (T2b): re-level `Va3FiniteGaloisBase.sourceModel` to the base change of the
+  all-level cover (makes `sourceEP` honest); replace `descendedComponent_smooth` by healthy
+  regularity; ambient `P`/`hEP` by `AllLevelHeckeSource`, translations through `𝓜`.
+  Then corrected Remark 3.2.15, quasi-compactness; later Hecke and the `Sh` comparison.
+
+## Historical Checkpoint: 2026-09-26 (iteration 4, T1 done)
 
 * `CorrectedPreabelianTransferData` no longer demands the old finite-level EP; focused cone OK.
 * Next: replace `Va3Lemma623SourceData.hEP` by the all-level EP (`descendedStabilizerAction`,

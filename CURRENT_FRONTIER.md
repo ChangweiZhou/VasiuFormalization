@@ -3,7 +3,7 @@
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 
-## Controlling Checkpoint: 2026-09-27 (iteration 4, T1 done)
+## Controlling Checkpoint: 2026-09-27 (iteration 4, closed: T1 + T2a)
 
 Roadmap gates closed: **0/17** (unchanged).
 
@@ -16,7 +16,13 @@ Roadmap gates closed: **0/17** (unchanged).
   - `SourceExtensionData.sourceEP` (EP on a base change of the finite cover `M₁`), produced
     by `sourceEP_of_coverEP` from `CoverFiniteLevelEP`.
 
-Live frontier (T2): move the component construction to the all-level object.  Introduce an
+* T2a: `Conditional/AllLevelHeckeSource` — the all-level ambient object with its genuine
+  action (derived from the all-level EP); the normalizer of the level acts on the finite model
+  by descent, without finite-level EP.
+* Third wrong-level input identified: `Va3FiniteAdelicMapCompatibility.baseGenericAction`
+  (a full-group action on the finite level).
+
+Live frontier (T2b, iteration 5): move the component construction to the all-level object.  Introduce an
 all-level source structure (carrier, projection to finite level, EP, generic identification,
 prime-to-`p` action, generic equivariance, compact-open quotients), take the component `𝒞_p`
 and its action from it, and rewrite `Va3SourceIntegralComponent` / `SourceExtensionData`
