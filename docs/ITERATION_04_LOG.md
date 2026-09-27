@@ -158,3 +158,24 @@ Remaining wrong-level inputs: `hEP` (ambient finite EP), `P.baseGenericAction` (
 at finite level), `sourceComponent_smooth` (finite type of the all-level component).  Next: move
 the finite-type consumers to the compact quotient `𝒞_p/ℋ₀`, and the ambient action to
 `AllLevelHeckeSource`.
+
+### Build time
+
+`CorrectedPreabelianTransferSourceData.lean` (8000 lines, ~10 min) is split into a chain of six
+modules; the original name is the last part, so importers are unchanged:
+`CorrectedPreabelianTransferBase` → `CorrectedPreabelianTransferDataCore` →
+`Va3GaloisBaseSourceModel` → `Va3SourceIntegralComponentCore` →
+`Va3GaloisComponentDescentCore` → `CorrectedPreabelianTransferSourceData`.
+
+Profiling showed ~75% of that time was the kernel checking two proofs:
+
+* `componentSemilinearMap_mul` (~400 s): a proof stated as `f ≫ (i ≫ s) = …` was used where
+  `(f ≫ i) ≫ s = …` was expected; the kernel proved associativity of scheme composition by
+  unfolding.  Stating it with the expected bracketing: < 0.2 s.
+* `descendedTargetGenericComparison_toAmbient` (~44 s): a `change` across an `Iso.trans` chain;
+  replaced by `simp only [..., Iso.trans_hom, Iso.symm_hom, Category.assoc]`: < 0.5 s.
+
+Core chain from scratch: ~3.5 min (parts 21–49 s).  Whole affected cone (170 modules) with three
+parallel jobs: 33 min wall (was ~67 min serial).  Remaining slow modules: the kernel `decide`
+checks of levels 9 and 27, and elaboration of `keyA`/`keyB` in
+`StandardModularActualProductionProjection` (~4 min).
