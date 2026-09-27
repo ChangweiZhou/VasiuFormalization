@@ -2545,7 +2545,7 @@ theorem sourceComponentOverStrict_isLocallyNoetherian
   letI : Smooth (sourceComponentOverStrict I Sh F).structureMorphism :=
     ICMBaseChange.baseChange_smooth F.toStrict
       (E.sourceComponentStructure I.sourceComponent)
-      (E.sourceComponent_smooth I.sourceComponent)
+      I.sourceComponent_smooth
   exact LocallyOfFiniteType.isLocallyNoetherian
     (sourceComponentOverStrict I Sh F).structureMorphism
 
