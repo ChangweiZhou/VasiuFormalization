@@ -3,7 +3,29 @@
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 
-## Controlling Checkpoint: 2026-09-26 (iteration 3, closed)
+## Controlling Checkpoint: 2026-09-27 (iteration 4, T1 done)
+
+Roadmap gates closed: **0/17** (unchanged).
+
+* `CorrectedPreabelianTransferData` no longer demands finite-level EP: the base carries its
+  generic isomorphism, finite-level smoothness and an all-level cover with EP; the cover's
+  all-level EP is derived by relative normalization (`TransferCoverFromBase`).
+* The false finite-level EP is localized in two explicit residuals:
+  - `Va3Lemma623SourceData.hEP : D.BaseFiniteLevelEP` (EP on the finite ambient `M`), used by
+    `baseIntegralAction` and about 40 declarations downstream;
+  - `SourceExtensionData.sourceEP` (EP on a base change of the finite cover `M₁`), produced
+    by `sourceEP_of_coverEP` from `CoverFiniteLevelEP`.
+
+Live frontier (T2): move the component construction to the all-level object.  Introduce an
+all-level source structure (carrier, projection to finite level, EP, generic identification,
+prime-to-`p` action, generic equivariance, compact-open quotients), take the component `𝒞_p`
+and its action from it, and rewrite `Va3SourceIntegralComponent` / `SourceExtensionData`
+around it, so that both `hEP` and `sourceEP` disappear.  Then corrected Remark 3.2.15 and
+quasi-compactness.  Beyond: the Hecke action on the tower and the `Sh_{K(3ⁿ)}` comparison.
+
+Estimate for smooth-class M1: about 11–23 substantial cycles.
+
+## Superseded frontier: 2026-09-26 (iteration 3, closed)
 
 Roadmap gates closed: **0/17** (unchanged).
 

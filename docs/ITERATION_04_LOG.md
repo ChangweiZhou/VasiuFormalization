@@ -77,3 +77,12 @@ from the explicit `hEP`/`hEPc` arguments of the generic modular source-data prod
 terms, plus downstream importers) builds with `ALL OK`.  The prime-to-`p` production inputs
 (`ActualModularProductionInput`) keep their own old-ICM fields; only
 `CorrectedPreabelianTransferData` was retyped.
+
+### Review after T1
+
+Two finite-level EP residuals remain, not one: `Va3Lemma623SourceData.hEP` (ambient `M`) and
+`SourceExtensionData.sourceEP` (base change of the finite cover `M₁`).  Merely replacing `hEP`
+by the all-level EP is too small a step: `HasAllLevelCoverWithEP` does not record the generic
+identification, the prime-to-`p` action or its equivariance.  T2 therefore introduces an
+all-level source structure carrying the genuine action and re-levels the component chain on it,
+removing both residuals.
