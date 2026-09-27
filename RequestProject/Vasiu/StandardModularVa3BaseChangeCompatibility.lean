@@ -189,7 +189,7 @@ Deligne's generic Shimura functoriality morphism into `M_{O_(v₂)}`. -/
 theorem targetAmbientMap_eq_of_proj (I : Va3SourceIntegralComponent D E C)
     (hproj :
       ICMGeometry.genericFibreProj (E.sourceComponentStructure I.sourceComponent) ≫
-          I.sourceProjection ≫ D.coverNormalization =
+          I.sourceProjection ≫ D.coverAllLevelToBase =
         (I.genericIso.hom ≫ C.comparison.iso.inv ≫
             C.targetComponent.inclusion ≫
             Limits.pullback.fst
@@ -224,7 +224,7 @@ def baseChangeCompatibility_of_subsingleton_of_proj [Subsingleton E.group]
     (I : Va3SourceIntegralComponent D E C)
     (hproj :
       ICMGeometry.genericFibreProj (E.sourceComponentStructure I.sourceComponent) ≫
-          I.sourceProjection ≫ D.coverNormalization =
+          I.sourceProjection ≫ D.coverAllLevelToBase =
         (I.genericIso.hom ≫ C.comparison.iso.inv ≫
             C.targetComponent.inclusion ≫
             Limits.pullback.fst
@@ -339,7 +339,7 @@ def va3BaseChangeCompatibilityK
                 M.transferData).sourceComponentStructure
               M.va3SourceIntegralComponentI.sourceComponent) ≫
           M.va3SourceIntegralComponentI.sourceProjection ≫
-            M.transferData.coverNormalization =
+            M.transferData.coverAllLevelToBase =
         (M.va3SourceIntegralComponentI.genericIso.hom ≫
             M.va3ComponentComparisonC.comparison.iso.inv ≫
             M.va3ComponentComparisonC.targetComponent.inclusion ≫
