@@ -864,11 +864,11 @@ noncomputable def correctedPreabelianTransferData
     (Classical.choose_spec coverModel_isICM).extensionProperty
   coverAllLevel_healthy := by
     refine ICMGeometry.HealthyRegularTestClass.healthy_of_smooth _ _ ?_
-    change Smooth (𝟙 _ ≫ _)
+    change AlgebraicGeometry.Smooth (𝟙 _ ≫ _)
     rw [Category.id_comp]
     exact (Classical.choose_spec coverModel_isICM).smooth
   coverAllLevel_integral := by
-    change IsIntegralHom (𝟙 _)
+    change AlgebraicGeometry.IsIntegralHom (𝟙 _)
     infer_instance
 
 end ModularCurveLiteralSemantics
