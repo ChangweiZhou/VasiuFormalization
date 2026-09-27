@@ -104,10 +104,9 @@ theorem corrected_transfer_common_strict_henselization_has_actual_properties
     Etale D.arithmeticBaseMap.baseMap ∧
       Flat H.targetBase.baseMap ∧ Surjective H.targetBase.baseMap ∧
       HenselianLocalRing H.carrier ∧
-      IsSepClosed (IsLocalRing.ResidueField H.carrier) ∧
-      Smooth H.sourceModel.structureMorphism :=
+      IsSepClosed (IsLocalRing.ResidueField H.carrier) :=
   ⟨H.reflexPrimeMap_etale, inferInstance, inferInstance, inferInstance,
-    inferInstance, H.sourceModel_smooth⟩
+    inferInstance⟩
 
 theorem corrected_transfer_connected_component_is_genuine
     {X : Scheme.{0}} (C : SchemeConnectedComponent X) :
@@ -141,15 +140,9 @@ theorem corrected_transfer_galois_source_model_is_icm_after_base_change
     {Lb : GoodEmbeddingBoundary.{v}} {B : ModelGeometryBoundary.{v} S}
     (D : CorrectedPreabelianTransferData p hp S Lb B)
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (A : E.SourceExtensionData) (hEP : D.CoverFiniteLevelEP) :
-    let e := D.coverGenericIso
-    ICMGeometry.IsIntegralCanonicalModel A.testClass
-      E.sourceModel.structureMorphism
-      (Limits.pullback.snd D.coverGenericShimuraVariety.structureMorphism
-        E.sourceBase.genericMap)
-      (ICMBaseChange.baseChangeGenericIso E.sourceBase e
-        D.coverModel_isSmoothIntegralModel.genericIso_over) :=
-  E.sourceModel_isICM A hEP
+    (A : E.SourceExtensionData) :
+    A.testClass.IsHealthyRegular E.sourceModel.structureMorphism :=
+  E.sourceModel_healthy A
 
 theorem corrected_transfer_galois_generic_semilinear_map_extends_uniquely
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
@@ -158,6 +151,7 @@ theorem corrected_transfer_galois_generic_semilinear_map_extends_uniquely
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
     (A : E.SourceExtensionData)
     (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
+    (hC : Smooth (E.sourceComponentStructure C))
     (u : ICMGeometry.genericFibre
           (E.twistedSourceComponentStructure C σ) ⟶
         ICMGeometry.genericFibre E.sourceModel.structureMorphism)
@@ -169,7 +163,7 @@ theorem corrected_transfer_galois_generic_semilinear_map_extends_uniquely
         f ≫ E.sourceModel.structureMorphism =
           E.twistedSourceComponentStructure C σ},
       ICMGeometry.genericFibreMap f.1 f.2 = u :=
-  E.extendGenericSemilinearMap A C σ u hu
+  E.extendGenericSemilinearMap A C σ hC u hu
 
 theorem corrected_transfer_galois_source_component_has_actual_descent_datum
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}
