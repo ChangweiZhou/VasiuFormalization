@@ -155,6 +155,7 @@ theorem toricToCover_functoriality_hom_isIso
 
 variable {Lb : GoodEmbeddingBoundary}
     (D : CorrectedPreabelianTransferData p hp boundary Lb (actualModularBoundary P))
+    [IsIso D.coverAllLevel.proj]
 
 /-- **Va3 Lemma 6.2.3's field `C` at the boundary carrying the actual generic
 objects.**
