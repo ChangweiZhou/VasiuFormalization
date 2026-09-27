@@ -86,3 +86,26 @@ by the all-level EP is too small a step: `HasAllLevelCoverWithEP` does not recor
 identification, the prime-to-`p` action or its equivariance.  T2 therefore introduces an
 all-level source structure carrying the genuine action and re-levels the component chain on it,
 removing both residuals.
+
+### T2a — the all-level ambient object with its genuine action
+
+`Conditional/AllLevelHeckeSource` (standard axioms only):
+
+* `FiniteLevel.IsFiniteLevelQuotient.normalizerAction`: for any quotient `π : 𝓜 → 𝓜/K`, the
+  normalizer of `K` acts on `𝓜/K` over the base, and `π` is equivariant
+  (`proj_normalizerAction`).  Pure descent through the universal property.
+* `ICMGeometry.AllLevelHeckeSource T f Γ`: an all-level object `𝓜 → M` which is healthy regular
+  with the extension property, carries the generic `Γ`-action, and has `M` as its quotient by
+  a level `K`.
+* `AllLevelHeckeSource.action`: the integral `Γ`-action on `𝓜`, derived from the generic one
+  by the **all-level** extension property.
+* `AllLevelHeckeSource.finiteAction`, `proj_finiteAction`: the normalizer of `K` acts
+  integrally on the finite model `M`, with no finite-level extension property.
+
+**Diagnosis recorded for T2b.**  `Va3FiniteAdelicMapCompatibility.baseGenericAction` asks for an
+action of the whole group `G(𝔸_f^p)` on the generic fibre of the *finite* ambient model.  The
+natural Hecke action does not exist there (`g` maps `Sh_K` to `Sh_{gKg⁻¹}`); only the normalizer
+of the level acts.  So the field `P` is a third wrong-level input, alongside `hEP` and
+`sourceEP`.  The translated component maps `C_p → M` (`translatedDescendedToAmbient`) must
+therefore be built through `𝓜`: the component has to be taken in the all-level object, with the
+finite level reached as the quotient.  That is T2b.
