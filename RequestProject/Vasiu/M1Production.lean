@@ -1367,6 +1367,13 @@ noncomputable def modularTransferData :
     (p := p) (hp := hp) B five_le_p baseModel baseModel_isICM baseTower
     coverModel_proEtale coverModel_isICM
 
+/-- The all-level cover of this finite-level transfer datum is the identity (iteration 4, T2b):
+the modular productions supply no genuine all-level object yet. -/
+instance modularTransferData_coverAllLevel_proj_isIso :
+    IsIso (modularTransferData B five_le_p baseModel baseModel_isICM baseTower coverModel_proEtale coverModel_isICM).coverAllLevel.proj := by
+  change IsIso (𝟙 _)
+  infer_instance
+
 /-- The target integral model stored by the canonical modular transfer carrier
 is genuinely unramified at `p`: it is smooth, has reductive geometric fibres,
 and has the represented target as its generic fibre.  Unlike the separate
@@ -1707,6 +1714,15 @@ noncomputable def fixedModularTransferData (five_le_p : 5 ≤ p)
       five_le_p (fixedModularBaseModel_isICM five_le_p hEP))
     (StandardModularCoverNormalizationTrivial.coverNormalizationModel_isICM
       five_le_p (fixedModularBaseModel_isICM five_le_p hEP) _ _ _)
+
+/-- The all-level cover of this finite-level transfer datum is the identity (iteration 4, T2b):
+the modular productions supply no genuine all-level object yet. -/
+instance fixedModularTransferData_coverAllLevel_proj_isIso {five_le_p : 5 ≤ p}
+    {hEP : StandardModularIntegralLevelThreeProduction.Va3LevelThreeExtensionProperty p hp
+      (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)} :
+    IsIso (fixedModularTransferData five_le_p hEP).coverAllLevel.proj := by
+  change IsIso (𝟙 _)
+  infer_instance
 
 /-- The old finite-level extension property of the fixed modular base model, from the
 level-three hypothesis `hEP` (iteration 4: the transfer data no longer carries it). -/

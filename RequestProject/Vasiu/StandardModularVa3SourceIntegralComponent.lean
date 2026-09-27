@@ -73,6 +73,7 @@ variable {Lb : GoodEmbeddingBoundary}
 variable (D : CorrectedPreabelianTransferData p hp boundary Lb
   (modularModelGeometryBoundary p hp))
 variable [IsDomain D.targetPrime.localRing]
+variable [IsIso D.coverAllLevel.proj]
 
 /-- Va3's reflex-generated Galois base at the modular indices: the trivial one. -/
 local notation "E₀" => trivialGaloisBase D.targetPrime.localRing
@@ -106,17 +107,21 @@ theorem sourceBase_genericMap_isIso (hbase : D.basePrime = basePrime p hp) :
 /-- The generic-fibre identification carried by the cover integral canonical
 model of the transfer datum. -/
 def coverGenericIso :
-    ICMGeometry.genericFibre D.coverModel.structureMorphism ≅
+    ICMGeometry.genericFibre D.coverAllLevel.structureMorphism ≅
       D.coverGenericShimuraVariety.carrier :=
-  D.coverGenericIso
+  ICMGeometry.genericFibreMapIso (asIso D.coverAllLevel.proj)
+    (show D.coverAllLevel.proj ≫ D.coverModel.structureMorphism =
+      D.coverAllLevel.structureMorphism from rfl) ≪≫ D.coverGenericIso
 
 omit [Fact p.Prime] [IsDomain D.targetPrime.localRing] in
 /-- The cover-model generic-fibre identification is an identification of
 `K`-schemes. -/
 theorem coverGenericIso_over :
     (coverGenericIso D).hom ≫ D.coverGenericShimuraVariety.structureMorphism =
-      ICMGeometry.genericFibreStruct D.coverModel.structureMorphism :=
-  D.coverModel_isSmoothIntegralModel.genericIso_over
+      ICMGeometry.genericFibreStruct D.coverAllLevel.structureMorphism := by
+  simp only [coverGenericIso, Iso.trans_hom, Category.assoc,
+    D.coverModel_isSmoothIntegralModel.genericIso_over]
+  exact ICMGeometry.genericFibreMap_struct _ _
 
 /-- The base change of the cover-model generic-fibre identification to Va3's
 Galois base. -/
@@ -235,8 +240,10 @@ theorem connectedSpace_sourceModel [ConnectedSpace D.coverModel.carrier] :
         = D.arithmeticBaseMap.baseMap := Category.id_comp _
     rw [h]
     infer_instance
+  haveI : ConnectedSpace D.coverAllLevel.carrier :=
+    connectedSpace_of_schemeIso (asIso D.coverAllLevel.proj).symm
   exact connectedSpace_of_schemeIso
-    (pullbackIsoOfIsIsoRight D.coverModel.structureMorphism
+    (pullbackIsoOfIsIsoRight D.coverAllLevel.structureMorphism
       (Va3FiniteGaloisBase.sourceBase (D := D) E₀).baseMap)
 
 /-- **Va3 6.2.3's integral component `C''_p` at the fixed modular boundary.**
@@ -265,7 +272,16 @@ def sourceIntegralComponent (hbase : D.basePrime = basePrime p hp)
       genericIso_ambient := by
         simp only [Iso.trans_hom, Iso.symm_hom, asIso_inv, Category.assoc, IsIso.inv_hom_id,
           Category.comp_id]
-        rfl }
+        rfl
+      sourceComponent_smooth := by
+        haveI : Smooth D.coverModel.structureMorphism := D.coverModel_isSmoothIntegralModel.smooth
+        haveI : Smooth D.coverAllLevel.structureMorphism := by
+          change Smooth (D.coverAllLevel.proj ≫ D.coverModel.structureMorphism)
+          infer_instance
+        haveI : Smooth (Va3FiniteGaloisBase.sourceModel (D := D) E₀).structureMorphism :=
+          ICMBaseChange.baseChange_smooth _ _ inferInstance
+        change Smooth ((wholeSchemeComponent _ x).inclusion ≫ _)
+        infer_instance }
 
 end StandardModularVa3SourceIntegralComponent
 
