@@ -161,9 +161,8 @@ All seven clauses of `Va3FiniteGaloisBase.SourceExtensionData` are proved:
   an isomorphism and hence a global fpqc torsor for the trivial group
   (`FiniteGroupQuotient.isGlobalFpqcTorsor_of_isIso`).
 
-The last field, `sourceEP`, is supplied by the old derivation from `hEP :
-D.CoverFiniteLevelEP` (iteration 4: the finite-level extension property of `M₁` is an
-explicit hypothesis, no longer a field of the transfer data).
+The extension property of the source model is no longer a field: it is derived from the
+all-level cover (`SourceExtensionData.sourceEP`, iteration 4, T2b).
 
 The two test-class hypotheses say that the ambient boundary interprets Vasiu's
 healthy regular schemes by the smooth ones; they hold at the fixed modular
@@ -175,8 +174,7 @@ def trivialGaloisBase_sourceExtensionData
       ICMGeometry.HealthyRegularTestClass.smoothTestClass D.basePrime.localRing)
     (htarget : D.targetGenericShimuraVariety.testClass =
       ICMGeometry.HealthyRegularTestClass.smoothTestClass D.targetPrime.localRing)
-    (hsmooth : Smooth D.arithmeticBaseMap.baseMap)
-    (hEP : D.CoverFiniteLevelEP) :
+    (hsmooth : Smooth D.arithmeticBaseMap.baseMap) :
     (trivialGaloisBase D.targetPrime.localRing).SourceExtensionData where
   testClass := ICMGeometry.HealthyRegularTestClass.smoothTestClass D.targetPrime.localRing
   sourceCartesian := by
@@ -205,16 +203,5 @@ def trivialGaloisBase_sourceExtensionData
       exact inferInstanceAs (IsIso (𝟙 (ICMGeometry.genericBase D.targetPrime.localRing)))
     exact FiniteGroupQuotient.isGlobalFpqcTorsor_of_isIso _ _ _
       (fun γ _ => Va3FiniteGaloisBase.genericBaseChangeAction_toHom_fst _ xK γ)
-  sourceEP := by
-    refine Va3FiniteGaloisBase.sourceEP_of_coverEP _ ?_ ?_ hEP
-    · have h := D.arithmeticBaseMap_cartesian
-      simpa [Va3FiniteGaloisBase.sourceBase, ICMBaseChange.ArithmeticBaseMap.comp,
-        ICMBaseChange.IsCartesian, ICMBaseChange.ArithmeticBaseMap.id] using h
-    · rw [hcover]
-      refine ICMBaseChange.healthyRegularBaseChange_smooth _ ?_
-      show Smooth ((ICMBaseChange.ArithmeticBaseMap.id _).baseMap ≫
-        D.arithmeticBaseMap.baseMap)
-      rw [ArithmeticBaseMap.id_baseMap, Category.id_comp]
-      exact hsmooth
 
 end VasiuICM

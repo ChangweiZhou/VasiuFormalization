@@ -86,13 +86,12 @@ three hypotheses are the two test-class identities and the smoothness of the
 arithmetic base map proved above. -/
 def modularVa3SourceExtensionData
     (D : CorrectedPreabelianTransferData p hp boundary Lb
-      (StandardModularFixedModelBoundary.modularModelGeometryBoundary p hp))
-    (hEPc : D.CoverFiniteLevelEP) :
+      (StandardModularFixedModelBoundary.modularModelGeometryBoundary p hp)) :
     (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D).SourceExtensionData :=
   trivialGaloisBase_sourceExtensionData D
     (coverGenericShimuraVariety_testClass D)
     (targetGenericShimuraVariety_testClass D)
-    (arithmeticBaseMap_smooth D) hEPc
+    (arithmeticBaseMap_smooth D)
 
 
 open Va3EffectiveGaloisComponentDescent in
@@ -108,34 +107,34 @@ def fixedModularVa3Lemma623SourceData
     (D : CorrectedPreabelianTransferData p hp boundary Lb
       (StandardModularFixedModelBoundary.modularModelGeometryBoundary p hp))
     (five_le_p : 5 ≤ p)
-    (hEP : D.BaseFiniteLevelEP) (hEPc : D.CoverFiniteLevelEP)
+    (hEP : D.BaseFiniteLevelEP)
     (C : Va3GenericComponentComparison D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D))
     (I : Va3SourceIntegralComponent D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D) C)
     (K : I.BaseChangeCompatibility)
     (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum (modularVa3SourceExtensionData D hEPc) K))
+      (I.galoisComponentDescentDatum (modularVa3SourceExtensionData D) K))
     (H : Va3TargetComponentStabilizerData D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D) C)
-    (R : Va3TargetComponentCompactQuotientData I (modularVa3SourceExtensionData D hEPc) K Q H)
+    (R : Va3TargetComponentCompactQuotientData I (modularVa3SourceExtensionData D) K Q H)
     (P : Va3FiniteAdelicMapCompatibility D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D) C H)
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
-    (T : Va3CompactQuotientExtensionPropertyDescent I (modularVa3SourceExtensionData D hEPc) K Q H R)
-    (G : Va3CompactLevelGenericClosedEmbedding I (modularVa3SourceExtensionData D hEPc) K Q H R P
+    (T : Va3CompactQuotientExtensionPropertyDescent I (modularVa3SourceExtensionData D) K Q H R)
+    (G : Va3CompactLevelGenericClosedEmbedding I (modularVa3SourceExtensionData D) K Q H R P
       (StandardModularVa3SourceFields.hrestrict D) hEP)
-    (V : Va3Remark3215CompactLevelOpenClosed I (modularVa3SourceExtensionData D hEPc) K Q H R P
+    (V : Va3Remark3215CompactLevelOpenClosed I (modularVa3SourceExtensionData D) K Q H R P
       (StandardModularVa3SourceFields.hrestrict D) hEP G
-      (Q.componentInducedCompactQuotientModel_isICM I (modularVa3SourceExtensionData D hEPc) K H R N SFF T)
+      (Q.componentInducedCompactQuotientModel_isICM I (modularVa3SourceExtensionData D) K H R N SFF T)
       (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict D) hEP)
       (StandardModularVa3SourceFields.hp2 five_le_p))
-    (F : Va3CompactQuotientProFinite I (modularVa3SourceExtensionData D hEPc) K Q H R) :
+    (F : Va3CompactQuotientProFinite I (modularVa3SourceExtensionData D) K Q H R) :
     Va3Lemma623SourceData D :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData D five_le_p hEP C I
-    (modularVa3SourceExtensionData D hEPc) K Q H R P N SFF T G V F
+    (modularVa3SourceExtensionData D) K Q H R P N SFF T G V F
 
 end StandardModularVa3SourceExtensionData
 end VasiuICM

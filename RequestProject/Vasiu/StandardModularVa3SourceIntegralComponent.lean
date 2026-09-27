@@ -342,7 +342,7 @@ noncomputable def fixedModularVa3SourceDataProducerExactCI (five_le_p : 5 ≤ p)
       (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)) :=
   StandardModularVa3SourceExtensionData.fixedModularVa3Lemma623SourceData
     (fixedModularTransferData five_le_p hEP) five_le_p
-    (fixedModularTransferData_baseEP five_le_p hEP) (fixedModularTransferData_coverEP five_le_p hEP)
+    (fixedModularTransferData_baseEP five_le_p hEP)
     (fixedModularVa3ComponentComparison five_le_p hEP)
     (fixedModularVa3SourceIntegralComponent five_le_p hEP)
 

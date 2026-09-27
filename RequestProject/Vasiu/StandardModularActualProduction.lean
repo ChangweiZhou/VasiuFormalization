@@ -491,7 +491,6 @@ def va3SourceExtensionDataA :
     (by
       haveI := StandardModularVa3Arithmetic.arithmeticBaseMap_isIso M.transferData
       infer_instance)
-    M.transferData_coverEP
 
 /-- **The Va3 6.2.3 source-data producer at the corrected production datum.**
 
