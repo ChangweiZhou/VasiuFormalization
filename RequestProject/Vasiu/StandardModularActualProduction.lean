@@ -299,6 +299,12 @@ def transferData : CorrectedPreabelianTransferData p hp boundary
     five_le_p M.baseModel M.baseModel_isICM M.baseTower
     M.normalization_isVasiuProEtaleCover M.normalizationModel_isICM
 
+/-- The all-level cover of this finite-level transfer datum is the identity (iteration 4, T2b). -/
+instance transferData_coverAllLevel_proj_isIso :
+    IsIso M.transferData.coverAllLevel.proj := by
+  change IsIso (𝟙 _)
+  infer_instance
+
 omit [Fact p.Prime] in
 /-- The corrected carrier sits at the modular reflex prime. -/
 theorem transferData_basePrime : M.transferData.basePrime = basePrime p hp := rfl

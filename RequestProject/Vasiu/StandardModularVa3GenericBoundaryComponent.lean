@@ -137,6 +137,7 @@ variable {p : ℕ} {hp : p.Prime} [Fact p.Prime]
 variable {Lb : GoodEmbeddingBoundary} {B : ModelGeometryBoundary.{0} boundary}
 variable (P : ModularGenericPresentation p hp B)
 variable (D : CorrectedPreabelianTransferData p hp boundary Lb B)
+variable [IsIso D.coverAllLevel.proj]
 
 /-- Va3's reflex-generated Galois base at the modular indices: the trivial
 one. -/
@@ -417,18 +418,40 @@ def va3ComponentComparison (hbase : D.basePrime = basePrime p hp)
 
 /-- The generic-fibre identification carried by the cover integral canonical
 model of the transfer datum. -/
-def coverGenericIso :
-    ICMGeometry.genericFibre D.coverModel.structureMorphism ≅
+def allLevelIso
+    (e : ICMGeometry.genericFibre D.coverModel.structureMorphism ≅
+      D.coverGenericShimuraVariety.carrier) :
+    ICMGeometry.genericFibre D.coverAllLevel.structureMorphism ≅
       D.coverGenericShimuraVariety.carrier :=
-  D.coverGenericIso
+  ICMGeometry.genericFibreMapIso (asIso D.coverAllLevel.proj)
+    (show D.coverAllLevel.proj ≫ D.coverModel.structureMorphism =
+      D.coverAllLevel.structureMorphism from rfl) ≪≫ e
+
+omit [Fact p.Prime] in
+/-- Transporting a generic identification of `M₁` along the (identity) all-level cover keeps
+it over the generic base. -/
+theorem allLevelIso_over
+    (e : ICMGeometry.genericFibre D.coverModel.structureMorphism ≅
+      D.coverGenericShimuraVariety.carrier)
+    (he : e.hom ≫ D.coverGenericShimuraVariety.structureMorphism =
+      ICMGeometry.genericFibreStruct D.coverModel.structureMorphism) :
+    (allLevelIso D e).hom ≫ D.coverGenericShimuraVariety.structureMorphism =
+      ICMGeometry.genericFibreStruct D.coverAllLevel.structureMorphism := by
+  simp only [allLevelIso, Iso.trans_hom, Category.assoc, he]
+  exact ICMGeometry.genericFibreMap_struct D.coverAllLevel.proj rfl
+
+def coverGenericIso :
+    ICMGeometry.genericFibre D.coverAllLevel.structureMorphism ≅
+      D.coverGenericShimuraVariety.carrier :=
+  allLevelIso D D.coverGenericIso
 
 omit [Fact p.Prime] in
 /-- The cover-model generic-fibre identification is an identification of
 `K`-schemes. -/
 theorem coverGenericIso_over :
     (coverGenericIso D).hom ≫ D.coverGenericShimuraVariety.structureMorphism =
-      ICMGeometry.genericFibreStruct D.coverModel.structureMorphism :=
-  D.coverModel_isSmoothIntegralModel.genericIso_over
+      ICMGeometry.genericFibreStruct D.coverAllLevel.structureMorphism :=
+  allLevelIso_over D _ D.coverModel_isSmoothIntegralModel.genericIso_over
 
 /-- The base change of the cover-model generic-fibre identification to Va3's
 Galois base. -/
@@ -511,7 +534,8 @@ def ambientGenericIsoOf
       ICMGeometry.genericFibreStruct D.coverModel.structureMorphism) :
     ICMGeometry.genericFibre (Va3FiniteGaloisBase.sourceModel (D := D) E₀).structureMorphism ≅
       Va3FiniteGaloisBase.coverGenericOverExtension (D := D) E₀ :=
-  (ICMBaseChange.baseChangeGenericIso (Va3FiniteGaloisBase.sourceBase (D := D) E₀) e he).trans
+  (ICMBaseChange.baseChangeGenericIso (Va3FiniteGaloisBase.sourceBase (D := D) E₀)
+    (allLevelIso D e) (allLevelIso_over D e he)).trans
     (canonicalCoverComparison D)
 
 omit [Fact p.Prime] in
@@ -626,8 +650,10 @@ theorem connectedSpace_sourceModel [ConnectedSpace D.coverModel.carrier] :
         = D.arithmeticBaseMap.baseMap := Category.id_comp _
     rw [h]
     infer_instance
+  haveI : ConnectedSpace D.coverAllLevel.carrier :=
+    connectedSpace_of_schemeIso (asIso D.coverAllLevel.proj).symm
   exact connectedSpace_of_schemeIso
-    (pullbackIsoOfIsIsoRight D.coverModel.structureMorphism
+    (pullbackIsoOfIsIsoRight D.coverAllLevel.structureMorphism
       (Va3FiniteGaloisBase.sourceBase (D := D) E₀).baseMap)
 
 include P in
@@ -660,7 +686,16 @@ def sourceIntegralComponent (hbase : D.basePrime = basePrime p hp)
       genericIso_ambient := by
         simp only [Iso.trans_hom, Iso.symm_hom, asIso_inv, Category.assoc, IsIso.inv_hom_id,
           Category.comp_id]
-        rfl }
+        rfl
+      sourceComponent_smooth := by
+        haveI : Smooth D.coverModel.structureMorphism := D.coverModel_isSmoothIntegralModel.smooth
+        haveI : Smooth D.coverAllLevel.structureMorphism := by
+          change Smooth (D.coverAllLevel.proj ≫ D.coverModel.structureMorphism)
+          infer_instance
+        haveI : Smooth (Va3FiniteGaloisBase.sourceModel (D := D) E₀).structureMorphism :=
+          ICMBaseChange.baseChange_smooth _ _ inferInstance
+        change Smooth ((wholeSchemeComponent _ _).inclusion ≫ _)
+        infer_instance }
 
 include P in
 /-- **Va3 6.2.3's field `SFF` for the constructed integral component.**
@@ -680,8 +715,11 @@ theorem sourceIntegralComponent_faithfullyFlat (hbase : D.basePrime = basePrime 
   surjective := by
     show Surjective (𝟙 _ ≫ (Va3FiniteGaloisBase.sourceModel (D := D) E₀).structureMorphism)
     rw [Category.id_comp]
+    haveI := hsurj
     exact ICMBaseChange.baseChange_surjective (Va3FiniteGaloisBase.sourceBase (D := D) E₀)
-      D.coverModel.structureMorphism hsurj
+      D.coverAllLevel.structureMorphism
+      (show Surjective (D.coverAllLevel.proj ≫ D.coverModel.structureMorphism) by
+        infer_instance)
 
 include P in
 /-- **Va3 6.2.3's integral component `C''_p`, built from a supplied generic
@@ -716,7 +754,16 @@ def sourceIntegralComponentOf (hbase : D.basePrime = basePrime p hp)
       genericIso_ambient := by
         simp only [Iso.trans_hom, Iso.symm_hom, asIso_inv, Category.assoc, IsIso.inv_hom_id,
           Category.comp_id]
-        rfl }
+        rfl
+      sourceComponent_smooth := by
+        haveI : Smooth D.coverModel.structureMorphism := D.coverModel_isSmoothIntegralModel.smooth
+        haveI : Smooth D.coverAllLevel.structureMorphism := by
+          change Smooth (D.coverAllLevel.proj ≫ D.coverModel.structureMorphism)
+          infer_instance
+        haveI : Smooth (Va3FiniteGaloisBase.sourceModel (D := D) E₀).structureMorphism :=
+          ICMBaseChange.baseChange_smooth _ _ inferInstance
+        change Smooth ((wholeSchemeComponent _ _).inclusion ≫ _)
+        infer_instance }
 
 include P in
 /-- **Va3 6.2.3's field `SFF` for the component built from a supplied generic
@@ -735,8 +782,11 @@ theorem sourceIntegralComponentOf_faithfullyFlat (hbase : D.basePrime = basePrim
   surjective := by
     show Surjective (𝟙 _ ≫ (Va3FiniteGaloisBase.sourceModel (D := D) E₀).structureMorphism)
     rw [Category.id_comp]
+    haveI := hsurj
     exact ICMBaseChange.baseChange_surjective (Va3FiniteGaloisBase.sourceBase (D := D) E₀)
-      D.coverModel.structureMorphism hsurj
+      D.coverAllLevel.structureMorphism
+      (show Surjective (D.coverAllLevel.proj ≫ D.coverModel.structureMorphism) by
+        infer_instance)
 
 end
 

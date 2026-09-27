@@ -124,6 +124,12 @@ def heckeModularTransferData :
     (coverNormalizationModel_isICM p hp X.genericObject
       X.genericObject_testClass five_le_p X.model (X.heckeBoundary_baseModel_isICM X.model_smooth _ _ _) _ _ _)
 
+/-- The all-level cover of this finite-level transfer datum is the identity (iteration 4, T2b). -/
+instance heckeModularTransferData_coverAllLevel_proj_isIso :
+    IsIso (heckeModularTransferData X five_le_p).coverAllLevel.proj := by
+  change IsIso (𝟙 _)
+  infer_instance
+
 /-- The old finite-level extension property of the Hecke carrier's base model, from the
 carrier's (old) integral-canonical-model input (iteration 4: explicit, no longer a field of the
 transfer data). -/
