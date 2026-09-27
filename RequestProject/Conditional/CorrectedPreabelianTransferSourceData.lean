@@ -1905,6 +1905,23 @@ structure CorrectedPreabelianTransferData (p : ℕ) (hp : p.Prime)
     (B.genericShimuraVariety hodgeCover.coverGroup
       hodgeCover.coverFiniteAdelicLevel hodgeCover.coverDatum
       (S.reflexField hodgeCover.adjointDatum) basePrime).structureMorphism coverGenericIso
+  /-- **The all-level Hodge-cover object `𝓜₁ ⟶ M₁`** (iteration 4, T2b).  Va3 6.2.3 takes its
+  component `𝒞_p` in the all-level object, which has the extension property; the finite level is
+  reached as a quotient.  Its existence follows from the base's all-level object by relative
+  normalization (`TransferCoverFromBase.coverModel_hasAllLevelCoverWithEP_of_baseModel`). -/
+  coverAllLevel : ICMGeometry.AllLevelCoverWithEP
+    (B.genericShimuraVariety hodgeCover.coverGroup
+      hodgeCover.coverFiniteAdelicLevel hodgeCover.coverDatum
+      (S.reflexField hodgeCover.adjointDatum) basePrime).testClass
+    coverModel.structureMorphism
+  /-- `𝓜₁` is a healthy regular test scheme (regular formally smooth, [Va3, 6.2.3]). -/
+  coverAllLevel_healthy :
+    (B.genericShimuraVariety hodgeCover.coverGroup
+      hodgeCover.coverFiniteAdelicLevel hodgeCover.coverDatum
+      (S.reflexField hodgeCover.adjointDatum) basePrime).testClass.IsHealthyRegular
+      coverAllLevel.structureMorphism
+  /-- `𝓜₁ ⟶ M₁` is integral (a limit of finite étale covers). -/
+  coverAllLevel_integral : IsIntegralHom coverAllLevel.proj
 
 namespace CorrectedPreabelianTransferData
 
@@ -2781,6 +2798,87 @@ theorem coverNormalizationOverTargetPrime_integral
     (P := @IsIntegralHom) D.coverNormalizationOverTargetPrime_isPullback
       D.coverNormalization_isIntegralHom
 
+/-! ### The all-level Hodge-cover object over the target reflex prime (iteration 4, T2b)
+
+Va3 6.2.3 selects its component in the all-level object `𝓜₁`, not in the finite level `M₁`.
+The source chain below is therefore stated for `𝓜₁` with its map `𝓜₁ ⟶ M₁ ⟶ M`. -/
+
+/-- `𝓜₁` as an integral model over `O_(v)`. -/
+noncomputable def coverAllLevelModel
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    IntegralModelScheme D.basePrime.localRing where
+  carrier := D.coverAllLevel.carrier
+  structureMorphism := D.coverAllLevel.structureMorphism
+
+/-- The composite `𝓜₁ ⟶ M₁ ⟶ M`. -/
+noncomputable def coverAllLevelToBase
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    D.coverAllLevel.carrier ⟶ D.baseModel.carrier :=
+  D.coverAllLevel.proj ≫ D.coverNormalization
+
+@[reassoc (attr := simp)]
+theorem coverAllLevelToBase_over
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    D.coverAllLevelToBase ≫ D.baseModel.structureMorphism =
+      D.coverAllLevel.structureMorphism := by
+  simp only [coverAllLevelToBase, Category.assoc, D.coverNormalization_over]
+  rfl
+
+/-- `𝓜₁ ⟶ M` is integral. -/
+theorem coverAllLevelToBase_isIntegralHom
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    IsIntegralHom D.coverAllLevelToBase := by
+  letI := D.coverAllLevel_integral
+  letI := D.coverNormalization_isIntegralHom
+  change IsIntegralHom (D.coverAllLevel.proj ≫ D.coverNormalization)
+  infer_instance
+
+/-- **`𝓜₁,O_(v₂)`**, the base change of the all-level cover to the target reflex prime. -/
+noncomputable def coverAllLevelOverTargetPrime
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    IntegralModelScheme D.targetPrime.localRing :=
+  D.coverAllLevelModel.baseChange D.localizationHom
+
+/-- The base change of `𝓜₁ ⟶ M` to the target reflex prime. -/
+noncomputable def coverAllLevelToBaseOverTargetPrime
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    D.coverAllLevelOverTargetPrime.carrier ⟶ D.baseModelOverTargetPrime.carrier :=
+  Limits.pullback.lift
+    (Limits.pullback.fst D.coverAllLevel.structureMorphism
+      (Spec.map (CommRingCat.ofHom D.localizationHom)) ≫ D.coverAllLevelToBase)
+    (Limits.pullback.snd D.coverAllLevel.structureMorphism
+      (Spec.map (CommRingCat.ofHom D.localizationHom)))
+    (by rw [Category.assoc, D.coverAllLevelToBase_over, Limits.pullback.condition])
+
+theorem coverAllLevelToBaseOverTargetPrime_isPullback
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    IsPullback
+      (Limits.pullback.fst D.coverAllLevel.structureMorphism
+        (Spec.map (CommRingCat.ofHom D.localizationHom)))
+      D.coverAllLevelToBaseOverTargetPrime
+      D.coverAllLevelToBase
+      (Limits.pullback.fst D.baseModel.structureMorphism
+        (Spec.map (CommRingCat.ofHom D.localizationHom))) := by
+  let g := Spec.map (CommRingCat.ofHom D.localizationHom)
+  refine IsPullback.of_bot ?_
+    (by simp only [coverAllLevelToBaseOverTargetPrime, Limits.pullback.lift_fst])
+    (IsPullback.of_hasPullback D.baseModel.structureMorphism g)
+  rw [D.coverAllLevelToBase_over]
+  convert IsPullback.of_hasPullback D.coverAllLevel.structureMorphism g using 1
+  change D.coverAllLevelToBaseOverTargetPrime ≫
+      Limits.pullback.snd D.baseModel.structureMorphism
+        (Spec.map (CommRingCat.ofHom D.localizationHom)) =
+    Limits.pullback.snd D.coverAllLevel.structureMorphism
+      (Spec.map (CommRingCat.ofHom D.localizationHom))
+  simp only [coverAllLevelToBaseOverTargetPrime, Limits.pullback.lift_snd]
+
+theorem coverAllLevelToBaseOverTargetPrime_integral
+    (D : CorrectedPreabelianTransferData p hp S Lb B) :
+    IsIntegralHom D.coverAllLevelToBaseOverTargetPrime := by
+  exact MorphismProperty.of_isPullback
+    (P := @IsIntegralHom) D.coverAllLevelToBaseOverTargetPrime_isPullback
+      D.coverAllLevelToBase_isIntegralHom
+
 /-- **The base-changed Hodge-cover normalization is still a cover.**
 This is the surjectivity half of the concrete pro-étale realization over the
 target reflex prime.  Together with
@@ -3008,9 +3106,9 @@ strict henselization. -/
 noncomputable def sourceModel (H : Va3CommonStrictHenselization D) :
     IntegralModelScheme H.carrier where
   carrier := ICMBaseChange.baseChangeModel H.sourceBase
-    D.coverModel.structureMorphism
+    D.coverAllLevel.structureMorphism
   structureMorphism := ICMBaseChange.baseChangeStruct H.sourceBase
-    D.coverModel.structureMorphism
+    D.coverAllLevel.structureMorphism
 
 /-- The actual base change of the constructed target normalization to the
 same common strict henselization. -/
@@ -3021,30 +3119,6 @@ noncomputable def targetModel (H : Va3CommonStrictHenselization D)
     (D.targetNormalizationModel g).structureMorphism
   structureMorphism := ICMBaseChange.baseChangeStruct H.targetBase
     (D.targetNormalizationModel g).structureMorphism
-
-/-- The source model over the common strict henselization remains smooth.
-This is a proved base-change consequence of the already proved source ICM,
-not a field of the strict-henselization boundary. -/
-theorem sourceModel_smooth (H : Va3CommonStrictHenselization D) :
-    Smooth H.sourceModel.structureMorphism :=
-  ICMBaseChange.baseChange_smooth H.sourceBase
-    D.coverModel.structureMorphism D.coverModel_smooth
-
-/-- The source integral-canonical-model witness base changes to the common
-strict henselization.  This is the precise model available before Va3's
-connected-component comparison is constructed. -/
-theorem sourceModel_isICM (H : Va3CommonStrictHenselization D) (hEP : D.CoverFiniteLevelEP) :
-    let e := D.coverGenericIso
-    ICMGeometry.IsIntegralCanonicalModel H.testClass
-      H.sourceModel.structureMorphism
-      (Limits.pullback.snd D.coverGenericShimuraVariety.structureMorphism
-        H.sourceBase.genericMap)
-      (ICMBaseChange.baseChangeGenericIso H.sourceBase e
-        D.coverModel_isSmoothIntegralModel.genericIso_over) := by
-  let e := D.coverGenericIso
-  let he := D.coverModel_isSmoothIntegralModel.toIsIntegralCanonicalModel hEP
-  exact ICMBaseChange.baseChange_isICM H.sourceBase H.sourceCartesian
-    H.sourceHealthyBaseChange he
 
 end Va3CommonStrictHenselization
 
@@ -3381,25 +3455,16 @@ structure SourceExtensionData
       FiniteGroupQuotient.IsGlobalFpqcTorsor
         (E.genericBaseChangeAction xK) ⊤
         (Limits.pullback.fst xK E.base.genericMap)
-  /-- **The base-changed source model has the extension property** for `testClass`.
-  (Iteration 4.)  Formerly derived from the old single-object extension property of `M₁`
-  at its finite level, which the transfer data no longer carries; it is now an explicit input
-  of the Va3 6.2.3 component step.  `sourceEP_of_coverEP` is the old derivation. -/
-  sourceEP : ICMGeometry.HasExtensionProperty testClass
-    (ICMBaseChange.baseChangeStruct E.sourceBase D.coverModel.structureMorphism)
 
-/-- The old derivation of `SourceExtensionData.sourceEP`: base change of the (explicitly
-assumed) old finite-level extension property of `M₁`. -/
-theorem sourceEP_of_coverEP (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    {testClass : ICMGeometry.HealthyRegularTestClass E.extensionRing}
-    (hcart : ICMBaseChange.IsCartesian E.sourceBase)
-    (hhealthy : ICMBaseChange.HealthyRegularBaseChangeTheorem
-      D.coverGenericShimuraVariety.testClass testClass E.sourceBase)
-    (hEP : D.CoverFiniteLevelEP) :
-    ICMGeometry.HasExtensionProperty testClass
-      (ICMBaseChange.baseChangeStruct E.sourceBase D.coverModel.structureMorphism) :=
-  ICMBaseChange.hasExtensionProperty_baseChange E.sourceBase hcart hhealthy
-    (D.coverModel_extensionProperty hEP)
+/-- **The base-changed source model has the extension property** (iteration 4, T2b): the
+source model is the base change of the all-level cover `𝓜₁`, whose extension property is
+legitimate, and the extension property survives the base change ([Va3, 3.2.3.3]). -/
+theorem SourceExtensionData.sourceEP (E : Va3FiniteGaloisBase D.targetPrime.localRing)
+    (A : E.SourceExtensionData) :
+    ICMGeometry.HasExtensionProperty A.testClass
+      (ICMBaseChange.baseChangeStruct E.sourceBase D.coverAllLevel.structureMorphism) :=
+  ICMBaseChange.hasExtensionProperty_baseChange E.sourceBase A.sourceCartesian
+    A.sourceHealthyBaseChange D.coverAllLevel.extensionProperty
 
 /-- Every scalar extension along Va3's generic Galois cover is therefore the
 actual categorical quotient by the displayed Galois action.  This is the
@@ -3420,9 +3485,9 @@ noncomputable def sourceModel
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
     IntegralModelScheme E.extensionRing where
   carrier := ICMBaseChange.baseChangeModel E.sourceBase
-    D.coverModel.structureMorphism
+    D.coverAllLevel.structureMorphism
   structureMorphism := ICMBaseChange.baseChangeStruct E.sourceBase
-    D.coverModel.structureMorphism
+    D.coverAllLevel.structureMorphism
 
 /-- **The chosen finite Galois factor inside the common strict
 henselization.**
@@ -3494,17 +3559,17 @@ noncomputable def sourceModelIso
       (ICMBaseChange.baseChangeProj F.toStrict
           E.sourceModel.structureMorphism ≫
         ICMBaseChange.baseChangeProj E.sourceBase
-          D.coverModel.structureMorphism)
+          D.coverAllLevel.structureMorphism)
       (F.sourceModelOverStrict.structureMorphism)
-      D.coverModel.structureMorphism Sh.sourceBase.baseMap := by
+      D.coverAllLevel.structureMorphism Sh.sourceBase.baseMap := by
     rw [← F.sourceBase_baseMap]
     exact (IsPullback.of_hasPullback
       E.sourceModel.structureMorphism F.toStrict.baseMap).paste_horiz
         (IsPullback.of_hasPullback
-          D.coverModel.structureMorphism E.sourceBase.baseMap)
+          D.coverAllLevel.structureMorphism E.sourceBase.baseMap)
   exact hIter.isoIsPullback _ _
     (IsPullback.of_hasPullback
-      D.coverModel.structureMorphism Sh.sourceBase.baseMap)
+      D.coverAllLevel.structureMorphism Sh.sourceBase.baseMap)
 
 @[reassoc (attr := simp)]
 theorem sourceModelIso_hom_proj
@@ -3513,11 +3578,11 @@ theorem sourceModelIso_hom_proj
     (F : E.StrictHenselizationFactorization Sh) :
     F.sourceModelIso.hom ≫
         ICMBaseChange.baseChangeProj Sh.sourceBase
-          D.coverModel.structureMorphism =
+          D.coverAllLevel.structureMorphism =
       ICMBaseChange.baseChangeProj F.toStrict
           E.sourceModel.structureMorphism ≫
         ICMBaseChange.baseChangeProj E.sourceBase
-          D.coverModel.structureMorphism := by
+          D.coverAllLevel.structureMorphism := by
   exact IsPullback.isoIsPullback_hom_fst _ _ _ _
 
 @[reassoc (attr := simp)]
@@ -3537,10 +3602,10 @@ square of the pullback-pasting diagram for the tower
 `O_(v) → O_(v₂) → O_E`. -/
 noncomputable def sourceModelToCoverModelOverTargetPrime
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
-    E.sourceModel.carrier ⟶ D.coverModelOverTargetPrime.carrier :=
+    E.sourceModel.carrier ⟶ D.coverAllLevelOverTargetPrime.carrier :=
   Limits.pullback.lift
     (ICMBaseChange.baseChangeProj E.sourceBase
-      D.coverModel.structureMorphism)
+      D.coverAllLevel.structureMorphism)
     (E.sourceModel.structureMorphism ≫ E.base.baseMap)
     (by
       rw [ICMBaseChange.baseChange_condition]
@@ -3550,17 +3615,17 @@ noncomputable def sourceModelToCoverModelOverTargetPrime
 theorem sourceModelToCoverModelOverTargetPrime_proj
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
     E.sourceModelToCoverModelOverTargetPrime ≫
-        Limits.pullback.fst D.coverModel.structureMorphism
+        Limits.pullback.fst D.coverAllLevel.structureMorphism
           D.arithmeticBaseMap.baseMap =
       ICMBaseChange.baseChangeProj E.sourceBase
-        D.coverModel.structureMorphism := by
+        D.coverAllLevel.structureMorphism := by
   exact Limits.pullback.lift_fst _ _ _
 
 @[reassoc (attr := simp)]
 theorem sourceModelToCoverModelOverTargetPrime_struct
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
     E.sourceModelToCoverModelOverTargetPrime ≫
-        D.coverModelOverTargetPrime.structureMorphism =
+        D.coverAllLevelOverTargetPrime.structureMorphism =
       E.sourceModel.structureMorphism ≫ E.base.baseMap := by
   exact Limits.pullback.lift_snd _ _ _
 
@@ -3571,32 +3636,32 @@ theorem sourceModelToCoverModelOverTargetPrime_isPullback
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
     IsPullback E.sourceModelToCoverModelOverTargetPrime
       E.sourceModel.structureMorphism
-      D.coverModelOverTargetPrime.structureMorphism E.base.baseMap := by
+      D.coverAllLevelOverTargetPrime.structureMorphism E.base.baseMap := by
   have houter : IsPullback
       (E.sourceModelToCoverModelOverTargetPrime ≫
-        Limits.pullback.fst D.coverModel.structureMorphism
+        Limits.pullback.fst D.coverAllLevel.structureMorphism
           D.arithmeticBaseMap.baseMap)
-      E.sourceModel.structureMorphism D.coverModel.structureMorphism
+      E.sourceModel.structureMorphism D.coverAllLevel.structureMorphism
       (E.base.baseMap ≫ D.arithmeticBaseMap.baseMap) := by
     rw [E.sourceModelToCoverModelOverTargetPrime_proj]
     change IsPullback
-      (Limits.pullback.fst D.coverModel.structureMorphism E.sourceBase.baseMap)
-      (Limits.pullback.snd D.coverModel.structureMorphism E.sourceBase.baseMap)
-      D.coverModel.structureMorphism E.sourceBase.baseMap
-    exact IsPullback.of_hasPullback D.coverModel.structureMorphism
+      (Limits.pullback.fst D.coverAllLevel.structureMorphism E.sourceBase.baseMap)
+      (Limits.pullback.snd D.coverAllLevel.structureMorphism E.sourceBase.baseMap)
+      D.coverAllLevel.structureMorphism E.sourceBase.baseMap
+    exact IsPullback.of_hasPullback D.coverAllLevel.structureMorphism
       E.sourceBase.baseMap
   have hright : IsPullback
-      (Limits.pullback.fst D.coverModel.structureMorphism
+      (Limits.pullback.fst D.coverAllLevel.structureMorphism
         D.arithmeticBaseMap.baseMap)
-      D.coverModelOverTargetPrime.structureMorphism
-      D.coverModel.structureMorphism D.arithmeticBaseMap.baseMap := by
+      D.coverAllLevelOverTargetPrime.structureMorphism
+      D.coverAllLevel.structureMorphism D.arithmeticBaseMap.baseMap := by
     change IsPullback
-      (Limits.pullback.fst D.coverModel.structureMorphism
+      (Limits.pullback.fst D.coverAllLevel.structureMorphism
         D.arithmeticBaseMap.baseMap)
-      (Limits.pullback.snd D.coverModel.structureMorphism
+      (Limits.pullback.snd D.coverAllLevel.structureMorphism
         D.arithmeticBaseMap.baseMap)
-      D.coverModel.structureMorphism D.arithmeticBaseMap.baseMap
-    exact IsPullback.of_hasPullback D.coverModel.structureMorphism
+      D.coverAllLevel.structureMorphism D.arithmeticBaseMap.baseMap
+    exact IsPullback.of_hasPullback D.coverAllLevel.structureMorphism
       D.arithmeticBaseMap.baseMap
   exact IsPullback.of_right houter
     E.sourceModelToCoverModelOverTargetPrime_struct hright
@@ -3621,16 +3686,16 @@ noncomputable def sourceModelBaseChangeAut
   let aInv := E.action sigma⁻¹
   let e : E.sourceModel.carrier ≅ E.sourceModel.carrier :=
     { hom := Limits.pullback.lift
-        (Limits.pullback.fst D.coverModel.structureMorphism
+        (Limits.pullback.fst D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap)
-        (Limits.pullback.snd D.coverModel.structureMorphism
+        (Limits.pullback.snd D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap ≫ a.toHom) (by
           rw [Category.assoc, E.action_toHom_sourceBase]
           exact Limits.pullback.condition)
       inv := Limits.pullback.lift
-        (Limits.pullback.fst D.coverModel.structureMorphism
+        (Limits.pullback.fst D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap)
-        (Limits.pullback.snd D.coverModel.structureMorphism
+        (Limits.pullback.snd D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap ≫ aInv.toHom) (by
           rw [Category.assoc, E.action_toHom_sourceBase]
           exact Limits.pullback.condition)
@@ -3644,9 +3709,9 @@ noncomputable def sourceModelBaseChangeAut
         · simp [a, aInv] }
   exact Over.isoMk e (by
     change e.hom ≫
-        Limits.pullback.snd D.coverModel.structureMorphism
+        Limits.pullback.snd D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap ≫ E.sourceBase.baseMap =
-      Limits.pullback.snd D.coverModel.structureMorphism
+      Limits.pullback.snd D.coverAllLevel.structureMorphism
         E.sourceBase.baseMap ≫ E.sourceBase.baseMap
     simp [e, a, sourceBase, ICMBaseChange.ArithmeticBaseMap.comp,
       Category.assoc])
@@ -3656,9 +3721,9 @@ theorem sourceModelBaseChangeAut_toHom
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) (sigma : E.group) :
     (E.sourceModelBaseChangeAut sigma).toHom =
       Limits.pullback.lift
-        (Limits.pullback.fst D.coverModel.structureMorphism
+        (Limits.pullback.fst D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap)
-        (Limits.pullback.snd D.coverModel.structureMorphism
+        (Limits.pullback.snd D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap ≫ (E.action sigma).toHom) (by
           rw [Category.assoc, E.action_toHom_sourceBase]
           exact Limits.pullback.condition) := by
@@ -3676,26 +3741,26 @@ noncomputable def sourceModelBaseChangeAction
     apply FiniteLevel.AutOver.toHom_injective
     apply Limits.pullback.hom_ext
     · change (E.sourceModelBaseChangeAut 1).toHom ≫
-          Limits.pullback.fst D.coverModel.structureMorphism
+          Limits.pullback.fst D.coverAllLevel.structureMorphism
             E.sourceBase.baseMap =
         (1 : FiniteLevel.AutOver
           (E.sourceModel.structureMorphism ≫ E.sourceBase.baseMap)).toHom ≫
-          Limits.pullback.fst D.coverModel.structureMorphism
+          Limits.pullback.fst D.coverAllLevel.structureMorphism
             E.sourceBase.baseMap
       simp [sourceModelBaseChangeAut_toHom]
       exact Category.id_comp
-        (Limits.pullback.fst D.coverModel.structureMorphism
+        (Limits.pullback.fst D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap)
     · change (E.sourceModelBaseChangeAut 1).toHom ≫
-          Limits.pullback.snd D.coverModel.structureMorphism
+          Limits.pullback.snd D.coverAllLevel.structureMorphism
             E.sourceBase.baseMap =
         (1 : FiniteLevel.AutOver
           (E.sourceModel.structureMorphism ≫ E.sourceBase.baseMap)).toHom ≫
-          Limits.pullback.snd D.coverModel.structureMorphism
+          Limits.pullback.snd D.coverAllLevel.structureMorphism
             E.sourceBase.baseMap
       simp [sourceModelBaseChangeAut_toHom]
       exact Category.id_comp
-        (Limits.pullback.snd D.coverModel.structureMorphism
+        (Limits.pullback.snd D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap)
   map_mul' sigma tau := by
     apply FiniteLevel.AutOver.toHom_injective
@@ -3712,9 +3777,9 @@ theorem sourceModelBaseChangeAction_toHom_proj
     (E : Va3FiniteGaloisBase D.targetPrime.localRing) (sigma : E.group) :
     (E.sourceModelBaseChangeAction sigma).toHom ≫
         ICMBaseChange.baseChangeProj E.sourceBase
-          D.coverModel.structureMorphism =
+          D.coverAllLevel.structureMorphism =
       ICMBaseChange.baseChangeProj E.sourceBase
-        D.coverModel.structureMorphism := by
+        D.coverAllLevel.structureMorphism := by
   change _ ≫ Limits.pullback.fst _ _ = Limits.pullback.fst _ _
   simp [sourceModelBaseChangeAction]
 
@@ -3742,12 +3807,13 @@ noncomputable def targetModel
   structureMorphism := ICMBaseChange.baseChangeStruct E.base
     (D.targetNormalizationModel g).structureMorphism
 
-/-- The source model remains smooth over the finite Galois base. -/
-theorem sourceModel_smooth
-    (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
-    Smooth E.sourceModel.structureMorphism :=
-  ICMBaseChange.baseChange_smooth E.sourceBase
-    D.coverModel.structureMorphism D.coverModel_smooth
+/-- **The source model is a healthy regular test scheme** over the finite Galois base: the
+base change of the healthy regular all-level cover `𝓜₁` (iteration 4, T2b; formerly smoothness
+of the base change of the finite level `M₁`). -/
+theorem sourceModel_healthy
+    (E : Va3FiniteGaloisBase D.targetPrime.localRing) (A : E.SourceExtensionData) :
+    A.testClass.IsHealthyRegular E.sourceModel.structureMorphism :=
+  A.sourceHealthyBaseChange.ascend _ D.coverAllLevel_healthy
 
 /-- The auxiliary integral model retains its actual extension property after
 passage to Va3's finite Galois base.  This is the deduction made immediately
@@ -3762,27 +3828,8 @@ theorem sourceModel_extensionProperty
       E.sourceModel.structureMorphism := by
   change ICMGeometry.HasExtensionProperty A.testClass
     (ICMBaseChange.baseChangeStruct E.sourceBase
-      D.coverModel.structureMorphism)
+      D.coverAllLevel.structureMorphism)
   exact A.sourceEP
-
-/-- In fact the whole auxiliary ICM base changes to an actual ICM over the
-finite Galois extension.  The generic-fibre isomorphism is the canonical base
-change of the already carried source ICM isomorphism; no comparison or action
-is supplied by the caller. -/
-theorem sourceModel_isICM
-    (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (A : E.SourceExtensionData) (hEP : D.CoverFiniteLevelEP) :
-    let e := D.coverGenericIso
-    ICMGeometry.IsIntegralCanonicalModel A.testClass
-      E.sourceModel.structureMorphism
-      (Limits.pullback.snd D.coverGenericShimuraVariety.structureMorphism
-        E.sourceBase.genericMap)
-      (ICMBaseChange.baseChangeGenericIso E.sourceBase e
-        D.coverModel_isSmoothIntegralModel.genericIso_over) := by
-  let e := D.coverGenericIso
-  let he := D.coverModel_isSmoothIntegralModel.toIsIntegralCanonicalModel hEP
-  exact ICMBaseChange.baseChange_isICM E.sourceBase A.sourceCartesian
-    A.sourceHealthyBaseChange he
 
 /-- The structure morphism of a selected source component over Va3's finite
 Galois extension ring. -/
@@ -3791,15 +3838,6 @@ noncomputable abbrev sourceComponentStructure
     (C : SchemeConnectedComponent E.sourceModel.carrier) :
     C.carrier ⟶ ICMGeometry.baseScheme E.extensionRing :=
   C.inclusion ≫ E.sourceModel.structureMorphism
-
-/-- A selected component of the smooth auxiliary source model is itself
-smooth over the finite Galois extension. -/
-theorem sourceComponent_smooth
-    (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (C : SchemeConnectedComponent E.sourceModel.carrier) :
-    Smooth (E.sourceComponentStructure C) := by
-  letI : Smooth E.sourceModel.structureMorphism := E.sourceModel_smooth
-  infer_instance
 
 /-- The same component with its extension-base structure twisted by a Galois
 element.  A semilinear automorphism with multiplier `σ` is exactly an
@@ -3814,9 +3852,10 @@ noncomputable def twistedSourceComponentStructure
 smoothness, hence gives a permitted healthy-regular test scheme. -/
 theorem twistedSourceComponent_smooth
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group) :
+    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
+    (hC : Smooth (E.sourceComponentStructure C)) :
     Smooth (E.twistedSourceComponentStructure C σ) := by
-  letI : Smooth (E.sourceComponentStructure C) := E.sourceComponent_smooth C
+  letI : Smooth (E.sourceComponentStructure C) := hC
   letI : IsIso (E.action σ).toHom := by
     change IsIso (FiniteLevel.AutOver.toIso (E.action σ)).hom
     infer_instance
@@ -3828,11 +3867,12 @@ its generic fibre, also after a Galois twist.  Indeed, its image in the
 irreducible base is a nonempty open, hence contains the generic point. -/
 theorem twistedSourceComponent_genericFibre_nonempty
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group) :
+    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
+    (hC : Smooth (E.sourceComponentStructure C)) :
     Nonempty (ICMGeometry.genericFibre
       (E.twistedSourceComponentStructure C σ)) := by
   let f := E.twistedSourceComponentStructure C σ
-  letI : Smooth f := E.twistedSourceComponent_smooth C σ
+  letI : Smooth f := E.twistedSourceComponent_smooth C σ hC
   letI : UniversallyOpen f := inferInstance
   letI : IrreducibleSpace (ICMGeometry.baseScheme E.extensionRing) := by
     change IrreducibleSpace (PrimeSpectrum E.extensionRing)
@@ -3949,6 +3989,7 @@ theorem extendGenericSemilinearMap
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
     (A : E.SourceExtensionData)
     (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
+    (hC : Smooth (E.sourceComponentStructure C))
     (u : ICMGeometry.genericFibre
           (E.twistedSourceComponentStructure C σ) ⟶
         ICMGeometry.genericFibre E.sourceModel.structureMorphism)
@@ -3963,7 +4004,7 @@ theorem extendGenericSemilinearMap
   exact E.sourceModel_extensionProperty A
     (E.twistedSourceComponentStructure C σ)
     (A.testClass.healthy_of_smooth _
-      (E.twistedSourceComponent_smooth C σ)) u hu
+      (E.twistedSourceComponent_smooth C σ hC)) u hu
 
 /-- The target generic Shimura variety after extension to the fraction field
 of Va3's finite Galois base. -/
@@ -4713,6 +4754,11 @@ structure Va3SourceIntegralComponent
     genericIso.hom ≫ C.coverComponent.inclusion =
       ICMGeometry.genericFibreMap sourceComponent.inclusion (by rfl) ≫
         ambientGenericIso.hom
+  /-- **The selected component is smooth of finite type** over the Galois base (iteration 4,
+  T2b: an explicit input).  The source model is now the all-level object, which is not of
+  finite type; in Va3 6.2.3 finite type and smoothness belong to the compact quotient
+  `𝒞_p/ℋ₀`, not to `𝒞_p`.  Moving these consumers to the compact quotient is the next step. -/
+  sourceComponent_smooth : Smooth (E.sourceComponentStructure sourceComponent)
 
 namespace Va3GenericComponentComparison
 
@@ -5136,10 +5182,10 @@ theorem genericSemilinearMap_over
 the original auxiliary source model. -/
 noncomputable def sourceProjection
     (I : Va3SourceIntegralComponent D E C) :
-    I.sourceComponent.carrier ⟶ D.coverModel.carrier :=
+    I.sourceComponent.carrier ⟶ D.coverAllLevel.carrier :=
   I.sourceComponent.inclusion ≫
     ICMBaseChange.baseChangeProj E.sourceBase
-      D.coverModel.structureMorphism
+      D.coverAllLevel.structureMorphism
 
 /-- The projection back to the original source model is affine: the component
 inclusion is closed, and the arithmetic base-change projection is affine. -/
@@ -5149,13 +5195,13 @@ theorem sourceProjection_isAffineHom
   letI : IsAffineHom I.sourceComponent.inclusion := by infer_instance
   letI : IsAffineHom
       (ICMBaseChange.baseChangeProj E.sourceBase
-        D.coverModel.structureMorphism) :=
+        D.coverAllLevel.structureMorphism) :=
     ICMBaseChange.isAffineHom_baseChangeProj E.sourceBase
-      D.coverModel.structureMorphism
+      D.coverAllLevel.structureMorphism
   change IsAffineHom
     (I.sourceComponent.inclusion ≫
       ICMBaseChange.baseChangeProj E.sourceBase
-        D.coverModel.structureMorphism)
+        D.coverAllLevel.structureMorphism)
   infer_instance
 
 /-- The selected component over the finite Galois base maps to the actual
@@ -5166,15 +5212,15 @@ noncomputable def toTargetAmbientOverExtension
     (I : Va3SourceIntegralComponent D E C) :
     I.sourceComponent.carrier ⟶ D.baseModelOverTargetPrime.carrier :=
   Limits.pullback.lift
-    (I.sourceProjection ≫ D.coverNormalization)
+    (I.sourceProjection ≫ D.coverAllLevelToBase)
     (I.sourceComponent.inclusion ≫ E.sourceModel.structureMorphism ≫
       E.base.baseMap)
     (by
       calc
-        (I.sourceProjection ≫ D.coverNormalization) ≫
+        (I.sourceProjection ≫ D.coverAllLevelToBase) ≫
               D.baseModel.structureMorphism =
-            I.sourceProjection ≫ D.coverModel.structureMorphism := by
-              rw [Category.assoc, D.coverNormalization_over]
+            I.sourceProjection ≫ D.coverAllLevel.structureMorphism := by
+              rw [Category.assoc, D.coverAllLevelToBase_over]
         _ = (I.sourceComponent.inclusion ≫ E.sourceModel.structureMorphism) ≫
               E.sourceBase.baseMap := by
               simp only [sourceProjection, Category.assoc]
@@ -5187,7 +5233,7 @@ noncomputable def toTargetAmbientOverExtension
 maps canonically to the target-prime base change of the Hodge-cover model. -/
 noncomputable def toCoverModelOverTargetPrime
     (I : Va3SourceIntegralComponent D E C) :
-    I.sourceComponent.carrier ⟶ D.coverModelOverTargetPrime.carrier :=
+    I.sourceComponent.carrier ⟶ D.coverAllLevelOverTargetPrime.carrier :=
   I.sourceComponent.inclusion ≫
     E.sourceModelToCoverModelOverTargetPrime
 
@@ -5195,7 +5241,7 @@ noncomputable def toCoverModelOverTargetPrime
 theorem toCoverModelOverTargetPrime_fst
     (I : Va3SourceIntegralComponent D E C) :
     I.toCoverModelOverTargetPrime ≫
-        Limits.pullback.fst D.coverModel.structureMorphism
+        Limits.pullback.fst D.coverAllLevel.structureMorphism
           D.arithmeticBaseMap.baseMap =
       I.sourceProjection := by
   rw [toCoverModelOverTargetPrime, Category.assoc,
@@ -5206,7 +5252,7 @@ theorem toCoverModelOverTargetPrime_fst
 theorem toCoverModelOverTargetPrime_struct
     (I : Va3SourceIntegralComponent D E C) :
     I.toCoverModelOverTargetPrime ≫
-        D.coverModelOverTargetPrime.structureMorphism =
+        D.coverAllLevelOverTargetPrime.structureMorphism =
       I.sourceComponent.inclusion ≫ E.sourceModel.structureMorphism ≫
         E.base.baseMap := by
   rw [toCoverModelOverTargetPrime, Category.assoc,
@@ -5218,7 +5264,7 @@ theorem toTargetAmbientOverExtension_fst
     I.toTargetAmbientOverExtension ≫
         Limits.pullback.fst D.baseModel.structureMorphism
           D.arithmeticBaseMap.baseMap =
-      I.sourceProjection ≫ D.coverNormalization := by
+      I.sourceProjection ≫ D.coverAllLevelToBase := by
   simp [toTargetAmbientOverExtension,
     CorrectedPreabelianTransferData.baseModelOverTargetPrime,
     IntegralModelScheme.baseChange,
@@ -5240,14 +5286,14 @@ base-changed Hodge-cover normalization. -/
 theorem toCoverModelOverTargetPrime_comp_normalization
     (I : Va3SourceIntegralComponent D E C) :
     I.toCoverModelOverTargetPrime ≫
-        D.coverNormalizationOverTargetPrime =
+        D.coverAllLevelToBaseOverTargetPrime =
       I.toTargetAmbientOverExtension := by
   apply Limits.pullback.hom_ext
   · simp only [Category.assoc]
-    rw [← D.coverNormalizationOverTargetPrime_isPullback.w]
+    rw [← D.coverAllLevelToBaseOverTargetPrime_isPullback.w]
     change (I.toCoverModelOverTargetPrime ≫
-        Limits.pullback.fst D.coverModel.structureMorphism
-          D.arithmeticBaseMap.baseMap) ≫ D.coverNormalization =
+        Limits.pullback.fst D.coverAllLevel.structureMorphism
+          D.arithmeticBaseMap.baseMap) ≫ D.coverAllLevelToBase =
       I.toTargetAmbientOverExtension ≫
         Limits.pullback.fst D.baseModel.structureMorphism
           D.arithmeticBaseMap.baseMap
@@ -5257,7 +5303,7 @@ theorem toCoverModelOverTargetPrime_comp_normalization
       CorrectedPreabelianTransferData.coverNormalizationOverTargetPrime,
       Limits.pullback.lift_snd]
     change I.toCoverModelOverTargetPrime ≫
-        D.coverModelOverTargetPrime.structureMorphism =
+        D.coverAllLevelOverTargetPrime.structureMorphism =
       I.toTargetAmbientOverExtension ≫
         D.baseModelOverTargetPrime.structureMorphism
     rw [I.toCoverModelOverTargetPrime_struct,
@@ -5286,8 +5332,8 @@ theorem toTargetAmbientOverExtension_integral
   rw [← I.toCoverModelOverTargetPrime_comp_normalization]
   letI : IsIntegralHom I.toCoverModelOverTargetPrime :=
     I.toCoverModelOverTargetPrime_integral
-  letI : IsIntegralHom D.coverNormalizationOverTargetPrime :=
-    D.coverNormalizationOverTargetPrime_integral
+  letI : IsIntegralHom D.coverAllLevelToBaseOverTargetPrime :=
+    D.coverAllLevelToBaseOverTargetPrime_integral
   infer_instance
 
 /-- The source-component map lifts to the actual Galois scalar extension of
@@ -5406,7 +5452,7 @@ noncomputable def extendedSemilinearMap
       f ≫ E.sourceModel.structureMorphism =
         E.twistedSourceComponentStructure I.sourceComponent sigma} :=
   Classical.choose
-    (E.extendGenericSemilinearMap A I.sourceComponent sigma
+    (E.extendGenericSemilinearMap A I.sourceComponent sigma I.sourceComponent_smooth
       (I.genericSemilinearMap sigma)
       (I.genericSemilinearMap_over sigma)).exists
 
@@ -5419,7 +5465,7 @@ theorem extendedSemilinearMap_generic
         (I.extendedSemilinearMap A sigma).2 =
       I.genericSemilinearMap sigma :=
   Classical.choose_spec
-    (E.extendGenericSemilinearMap A I.sourceComponent sigma
+    (E.extendGenericSemilinearMap A I.sourceComponent sigma I.sourceComponent_smooth
       (I.genericSemilinearMap sigma)
       (I.genericSemilinearMap_over sigma)).exists
 
@@ -5447,7 +5493,7 @@ theorem extendedSemilinearMap_eq_sourceModelBaseChangeAction
       I.genericSemilinearMap sigma := by
     exact K.genericSemilinearMap_eq sigma
   have hEq : I.extendedSemilinearMap A sigma = candidate :=
-    (E.extendGenericSemilinearMap A I.sourceComponent sigma
+    (E.extendGenericSemilinearMap A I.sourceComponent sigma I.sourceComponent_smooth
       (I.genericSemilinearMap sigma)
       (I.genericSemilinearMap_over sigma)).unique hChosen hCandidate
   exact congrArg Subtype.val hEq
@@ -5477,7 +5523,8 @@ theorem extendedSemilinearMap_range
   have hinter :
       (Set.range f.base ∩ Set.range I.sourceComponent.inclusion.base).Nonempty := by
     let z := Classical.choice
-      (E.twistedSourceComponent_genericFibre_nonempty I.sourceComponent sigma)
+      (E.twistedSourceComponent_genericFibre_nonempty I.sourceComponent sigma
+        I.sourceComponent_smooth)
     refine ⟨f.base
       (ICMGeometry.genericFibreProj
         (E.twistedSourceComponentStructure I.sourceComponent sigma) z),
@@ -5697,7 +5744,7 @@ theorem componentSemilinearMap_one
       I.genericSemilinearMap 1 :=
     I.extendedSemilinearMap_generic A 1
   have hEq : I.extendedSemilinearMap A 1 = candidate :=
-    (E.extendGenericSemilinearMap A I.sourceComponent 1
+    (E.extendGenericSemilinearMap A I.sourceComponent 1 I.sourceComponent_smooth
       (I.genericSemilinearMap 1)
       (I.genericSemilinearMap_over 1)).unique hChosen hCandidate
   apply (cancel_mono I.sourceComponent.inclusion).mp
@@ -5743,7 +5790,7 @@ theorem componentSemilinearMap_mul
       I.genericSemilinearMap (sigma * tau) :=
     I.extendedSemilinearMap_generic A (sigma * tau)
   have hEq : I.extendedSemilinearMap A (sigma * tau) = candidate :=
-    (E.extendGenericSemilinearMap A I.sourceComponent (sigma * tau)
+    (E.extendGenericSemilinearMap A I.sourceComponent (sigma * tau) I.sourceComponent_smooth
       (I.genericSemilinearMap (sigma * tau))
       (I.genericSemilinearMap_over (sigma * tau))).unique
         hChosen hCandidate
@@ -5847,12 +5894,12 @@ theorem componentAction_orbit_hasAffineOpen
   let q := I.sourceProjection
   letI : IsAffineHom q := I.sourceProjection_isAffineHom
   obtain ⟨V, hV, hxV, -⟩ := exists_isAffineOpen_mem_and_subset
-    (X := D.coverModel.carrier) (U := ⊤) (x := q.base x) (by simp)
+    (X := D.coverAllLevel.carrier) (U := ⊤) (x := q.base x) (by simp)
   refine ⟨q ⁻¹ᵁ V, hV.preimage q, ?_⟩
   intro sigma
   change q.base ((I.componentAction A sigma).toHom.base x) ∈ V
   have hPoint := congrArg
-    (fun f : I.sourceComponent.carrier ⟶ D.coverModel.carrier => f.base x)
+    (fun f : I.sourceComponent.carrier ⟶ D.coverAllLevel.carrier => f.base x)
     (I.componentAction_sourceProjection A K sigma)
   change q.base ((I.componentAction A sigma).toHom.base x) = q.base x at hPoint
   rw [hPoint]
@@ -5923,6 +5970,8 @@ structure Va3GaloisComponentDescentDatum
   orbit_hasAffineOpen : ∀ x : sourceComponent.carrier,
     ∃ U : sourceComponent.carrier.Opens, IsAffineOpen U ∧
       ∀ σ : E.group, (action σ).toHom.base x ∈ U
+  /-- The component is smooth of finite type (see `Va3SourceIntegralComponent.sourceComponent_smooth`). -/
+  sourceComponent_smooth : Smooth (E.sourceComponentStructure sourceComponent)
 
 namespace Va3SourceIntegralComponent
 
@@ -5942,6 +5991,7 @@ noncomputable def galoisComponentDescentDatum
   action := I.componentAction A
   semilinear := I.componentAction_semilinear A
   orbit_hasAffineOpen := I.componentAction_orbit_hasAffineOpen A K
+  sourceComponent_smooth := I.sourceComponent_smooth
 
 end Va3SourceIntegralComponent
 
@@ -6001,7 +6051,7 @@ theorem descendedComponent_smooth (A : Va3GaloisComponentDescentDatum D E)
     Q.descendedComponent.structureMorphism)
   rw [← Q.baseChangeIso_commutes]
   letI : Smooth (E.sourceComponentStructure A.sourceComponent) :=
-    E.sourceComponent_smooth A.sourceComponent
+    A.sourceComponent_smooth
   infer_instance
 
 end Va3EffectiveGaloisComponentDescent
@@ -8220,7 +8270,6 @@ end VasiuICM
 
 #print axioms VasiuICM.gst_8_2_4_preabelian_transfer
 #print axioms VasiuICM.CorrectedPreabelianTransferData.actual_content
-#print axioms VasiuICM.Va3CommonStrictHenselization.sourceModel_isICM
 #print axioms VasiuICM.SchemeConnectedComponentIsoOver.symm
 #print axioms VasiuICM.RepresentedPreabelianTransferModel.endpoint_holds
 #print axioms
