@@ -3608,7 +3608,7 @@ noncomputable def sourceModelToCoverModelOverTargetPrime
       D.coverAllLevel.structureMorphism)
     (E.sourceModel.structureMorphism ≫ E.base.baseMap)
     (by
-      rw [ICMBaseChange.baseChange_condition]
+      erw [ICMBaseChange.baseChange_condition]
       rfl)
 
 @[reassoc (attr := simp)]
@@ -5300,7 +5300,7 @@ theorem toCoverModelOverTargetPrime_comp_normalization
     rw [I.toCoverModelOverTargetPrime_fst,
       I.toTargetAmbientOverExtension_fst]
   · simp only [Category.assoc,
-      CorrectedPreabelianTransferData.coverNormalizationOverTargetPrime,
+      CorrectedPreabelianTransferData.coverAllLevelToBaseOverTargetPrime,
       Limits.pullback.lift_snd]
     change I.toCoverModelOverTargetPrime ≫
         D.coverAllLevelOverTargetPrime.structureMorphism =
@@ -7974,6 +7974,17 @@ noncomputable def data :
   coverGenericIso := ICMGeometry.idGenericIso _
   coverModel_isSmoothIntegralModel := (ICMGeometry.isIntegralCanonicalModel_id
     (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)).toIsSmoothIntegralModel
+  coverAllLevel := ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty
+    (ICMGeometry.isIntegralCanonicalModel_id
+      (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)).extensionProperty
+  coverAllLevel_healthy := by
+    change Smooth (𝟙 _ ≫ _)
+    rw [Category.id_comp]
+    exact (ICMGeometry.isIntegralCanonicalModel_id
+      (ICMGeometry.HealthyRegularTestClass.smoothTestClass _)).smooth
+  coverAllLevel_integral := by
+    change IsIntegralHom (𝟙 _)
+    infer_instance
 
 @[simp]
 theorem data_targetPrime : data.targetPrime = prime := by

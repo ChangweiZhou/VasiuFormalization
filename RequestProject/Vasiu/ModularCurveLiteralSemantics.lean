@@ -860,6 +860,16 @@ noncomputable def correctedPreabelianTransferData
   coverGenericIso := Classical.choose coverModel_isICM
   coverModel_isSmoothIntegralModel :=
     (Classical.choose_spec coverModel_isICM).toIsSmoothIntegralModel
+  coverAllLevel := ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty
+    (Classical.choose_spec coverModel_isICM).extensionProperty
+  coverAllLevel_healthy := by
+    refine ICMGeometry.HealthyRegularTestClass.healthy_of_smooth _ _ ?_
+    change Smooth (𝟙 _ ≫ _)
+    rw [Category.id_comp]
+    exact (Classical.choose_spec coverModel_isICM).smooth
+  coverAllLevel_integral := by
+    change IsIntegralHom (𝟙 _)
+    infer_instance
 
 end ModularCurveLiteralSemantics
 end VasiuICM
