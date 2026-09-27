@@ -384,7 +384,7 @@ theorem sourceProjection_eq :
     M.va3SourceIntegralComponentI.sourceProjection =
       𝟙 (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).carrier ≫
         ICMBaseChange.baseChangeProj (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.transferData.coverModel.structureMorphism := rfl
+          M.transferData.coverAllLevel.structureMorphism := rfl
 
 /-- Cancelling the identity component comparison. -/
 theorem comparison_iso_inv_comp {Z : Scheme.{0}}
@@ -403,7 +403,9 @@ theorem genericIso_hom_eq [IsIso M.va3ComponentComparisonC.coverComponent.inclus
           (𝟙 (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).carrier) rfl ≫
         ((ICMBaseChange.baseChangeGenericIso
             (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-            M.coverGenericIso M.coverGenericIso_over).hom ≫
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)).hom ≫
           (canonicalCoverComparison M.transferData).hom) ≫
         inv M.va3ComponentComparisonC.coverComponent.inclusion := rfl
 
@@ -473,7 +475,9 @@ with `CoverModelPresentation.factorization` — enters. -/
 theorem keyC :
     (ICMBaseChange.baseChangeGenericIso
           (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.coverGenericIso M.coverGenericIso_over).hom ≫
+          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)).hom ≫
         pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
           (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
         coverToBaseModelHom
@@ -482,42 +486,53 @@ theorem keyC :
       ICMGeometry.genericFibreProj
           (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).structureMorphism ≫
         ICMBaseChange.baseChangeProj (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.transferData.coverModel.structureMorphism ≫
-        M.transferData.coverNormalization := by
+          M.transferData.coverAllLevel.structureMorphism ≫
+        M.transferData.coverAllLevelToBase := by
   have hinv := baseChangeGenericIso_inv_proj
     (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-    M.coverGenericIso M.coverGenericIso_over
-  rw [M.coverGenericIso_factorization]
+    (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)
+  rw [M.coverGenericIso_factorization,
+    ← StandardModularVa3GenericBoundaryComponent.allLevelIso_inv_proj]
   calc (ICMBaseChange.baseChangeGenericIso
           (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.coverGenericIso M.coverGenericIso_over).hom ≫
+          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)).hom ≫
         pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
           (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
-        (M.coverGenericIso.inv ≫
-          ICMGeometry.genericFibreProj M.transferData.coverModel.structureMorphism ≫
-            M.transferData.coverNormalization)
+        ((StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso).inv ≫
+          ICMGeometry.genericFibreProj M.transferData.coverAllLevel.structureMorphism ≫
+            M.transferData.coverAllLevelToBase)
       = (ICMBaseChange.baseChangeGenericIso
           (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.coverGenericIso M.coverGenericIso_over).hom ≫
+          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)).hom ≫
         (pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
             (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
-          M.coverGenericIso.inv ≫
-            ICMGeometry.genericFibreProj M.transferData.coverModel.structureMorphism) ≫
-          M.transferData.coverNormalization := by
+          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso).inv ≫
+            ICMGeometry.genericFibreProj M.transferData.coverAllLevel.structureMorphism) ≫
+          M.transferData.coverAllLevelToBase := by
         simp only [Category.assoc]
     _ = (ICMBaseChange.baseChangeGenericIso
           (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.coverGenericIso M.coverGenericIso_over).hom ≫
+          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)).hom ≫
         ((ICMBaseChange.baseChangeGenericIso
             (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-            M.coverGenericIso M.coverGenericIso_over).inv ≫
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
+            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
+            M.coverGenericIso_over)).inv ≫
           ICMGeometry.genericFibreProj (ICMBaseChange.baseChangeStruct
               (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-              M.transferData.coverModel.structureMorphism) ≫
+              M.transferData.coverAllLevel.structureMorphism) ≫
             ICMBaseChange.baseChangeProj
               (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-              M.transferData.coverModel.structureMorphism) ≫
-          M.transferData.coverNormalization := by rw [hinv]
+              M.transferData.coverAllLevel.structureMorphism) ≫
+          M.transferData.coverAllLevelToBase := by rw [hinv]
     _ = _ := by
         simp only [Category.assoc, Iso.hom_inv_id_assoc]
         rfl
@@ -538,7 +553,7 @@ theorem va3WiringInputs_hproj :
               M.transferData).sourceComponentStructure
             M.va3SourceIntegralComponentI.sourceComponent) ≫
         M.va3SourceIntegralComponentI.sourceProjection ≫
-          M.transferData.coverNormalization =
+          M.transferData.coverAllLevelToBase =
       (M.va3SourceIntegralComponentI.genericIso.hom ≫
           M.va3ComponentComparisonC.comparison.iso.inv ≫
           M.va3ComponentComparisonC.targetComponent.inclusion ≫

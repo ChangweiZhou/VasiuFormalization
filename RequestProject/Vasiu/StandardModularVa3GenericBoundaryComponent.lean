@@ -440,6 +440,20 @@ theorem allLevelIso_over
   simp only [allLevelIso, Iso.trans_hom, Category.assoc, he]
   exact ICMGeometry.genericFibreMap_struct D.coverAllLevel.proj rfl
 
+omit [Fact p.Prime] in
+/-- The generic-to-model map through `𝓜₁ ⟶ M` agrees with the one through `M₁ ⟶ M`. -/
+theorem allLevelIso_inv_proj
+    (e : ICMGeometry.genericFibre D.coverModel.structureMorphism ≅
+      D.coverGenericShimuraVariety.carrier) :
+    (allLevelIso D e).inv ≫ ICMGeometry.genericFibreProj D.coverAllLevel.structureMorphism ≫
+        D.coverAllLevelToBase =
+      e.inv ≫ ICMGeometry.genericFibreProj D.coverModel.structureMorphism ≫
+        D.coverNormalization := by
+  simp only [allLevelIso, Iso.trans_inv, ICMGeometry.genericFibreMapIso, Category.assoc,
+    CorrectedPreabelianTransferData.coverAllLevelToBase]
+  rw [← Category.assoc (ICMGeometry.genericFibreMap _ _), ICMGeometry.genericFibreMap_proj]
+  simp
+
 def coverGenericIso :
     ICMGeometry.genericFibre D.coverAllLevel.structureMorphism ≅
       D.coverGenericShimuraVariety.carrier :=
