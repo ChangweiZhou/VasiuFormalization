@@ -1459,15 +1459,9 @@ theorem descendedTargetGenericComparison_toAmbient
     rw [← Category.assoc C.targetComponentBaseChangeIso.hom,
       C.targetComponentBaseChangeIso_commutes,
       E.targetComponentOverExtensionMap_fst]
-  change (Q.descendedGenericOverExtensionIso I A K).hom ≫
-      I.genericIso.hom ≫ C.comparison.iso.inv ≫
-      C.targetComponentBaseChangeIso.inv ≫
-      Limits.pullback.fst
-          (C.targetComponentOverBase.inclusion ≫
-            D.targetGenericShimuraVariety.structureMorphism)
-          E.base.genericMap ≫
-      C.targetComponentOverBase.inclusion ≫
-      (D.targetGenericToBaseChange D.targetGenericFunctoriality).hom = _
+  -- Syntactic unfolding; a `change` here cost ~40 s of kernel defeq checking.
+  simp only [descendedTargetGenericComparisonOverExtension, Iso.trans_hom, Iso.symm_hom,
+    Category.assoc]
   have hcomponentAmbient := congrArg (fun z => z ≫
     (D.targetGenericToBaseChange D.targetGenericFunctoriality).hom) hcomponent
   simp only [Category.assoc] at hcomponentAmbient ⊢

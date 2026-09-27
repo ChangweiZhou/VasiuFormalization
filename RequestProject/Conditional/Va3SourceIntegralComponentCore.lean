@@ -1662,9 +1662,12 @@ theorem componentSemilinearMap_mul
         E.sourceComponentStructure I.sourceComponent = _
     rw [Category.assoc, I.componentSemilinearMap_over,
       I.componentSemilinearMap_twisted_over]
-  let hOver : f ≫ I.sourceComponent.inclusion ≫
+  -- Stated with the bracketing of the subtype below: associativity of scheme composition is
+  -- not definitional, and letting the kernel check it by unfolding cost ~400 s.
+  have hOver : (f ≫ I.sourceComponent.inclusion) ≫
         E.sourceModel.structureMorphism =
       E.twistedSourceComponentStructure I.sourceComponent (sigma * tau) := by
+    rw [Category.assoc]
     exact hComponentOver
   let candidate : {g : I.sourceComponent.carrier ⟶ E.sourceModel.carrier //
       g ≫ E.sourceModel.structureMorphism =
