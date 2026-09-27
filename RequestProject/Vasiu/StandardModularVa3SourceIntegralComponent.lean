@@ -121,7 +121,7 @@ theorem coverGenericIso_over :
       ICMGeometry.genericFibreStruct D.coverAllLevel.structureMorphism := by
   simp only [coverGenericIso, Iso.trans_hom, Category.assoc,
     D.coverModel_isSmoothIntegralModel.genericIso_over]
-  exact ICMGeometry.genericFibreMap_struct _ _
+  exact ICMGeometry.genericFibreMap_struct D.coverAllLevel.proj rfl
 
 /-- The base change of the cover-model generic-fibre identification to Va3's
 Galois base. -/
