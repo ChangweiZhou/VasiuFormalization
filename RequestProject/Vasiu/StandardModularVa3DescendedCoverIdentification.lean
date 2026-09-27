@@ -108,6 +108,28 @@ theorem surjective_coverNormalizationOverTargetPrime :
     Surjective M.transferData.coverNormalizationOverTargetPrime :=
   M.transferData.coverNormalizationOverTargetPrime_surjective
 
+/-- `𝓜₁ ⟶ M` is étale: the all-level cover of the production datum is the identity. -/
+theorem etale_coverAllLevelToBase : Etale M.transferData.coverAllLevelToBase := by
+  haveI := M.etale_transferData_coverNormalization
+  change Etale (M.transferData.coverAllLevel.proj ≫ M.transferData.coverNormalization)
+  infer_instance
+
+/-- Its base change to the target reflex prime is étale. -/
+theorem etale_coverAllLevelToBaseOverTargetPrime :
+    Etale M.transferData.coverAllLevelToBaseOverTargetPrime :=
+  MorphismProperty.of_isPullback (P := @Etale)
+    M.transferData.coverAllLevelToBaseOverTargetPrime_isPullback
+    M.etale_coverAllLevelToBase
+
+/-- Its base change to the target reflex prime is surjective. -/
+theorem surjective_coverAllLevelToBaseOverTargetPrime :
+    Surjective M.transferData.coverAllLevelToBaseOverTargetPrime :=
+  MorphismProperty.of_isPullback (P := @Surjective)
+    M.transferData.coverAllLevelToBaseOverTargetPrime_isPullback (by
+      haveI := M.surjective_transferData_coverNormalization
+      change Surjective (M.transferData.coverAllLevel.proj ≫ M.transferData.coverNormalization)
+      infer_instance)
+
 /-! ## 2. The selected component is the base change of the cover model -/
 
 /-- Over the trivial reflex-generated Galois base, the comparison of the
@@ -167,7 +189,7 @@ theorem descendedToAmbient_eq
     (M.va3EffectiveGaloisComponentDescentQ K).descendedToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K =
       M.va3SourceIntegralComponentI.toCoverModelOverTargetPrime ≫
-        M.transferData.coverNormalizationOverTargetPrime := by
+        M.transferData.coverAllLevelToBaseOverTargetPrime := by
   rw [M.descendedToAmbient_eq_toTargetAmbient K,
     Va3SourceIntegralComponent.toCoverModelOverTargetPrime_comp_normalization]
 
@@ -178,8 +200,8 @@ theorem etale_descendedToAmbient
     Etale ((M.va3EffectiveGaloisComponentDescentQ K).descendedToAmbient
       M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K) := by
   haveI := M.isIso_toCoverModelOverTargetPrime
-  haveI : Etale M.transferData.coverNormalizationOverTargetPrime :=
-    M.etale_coverNormalizationOverTargetPrime
+  haveI : Etale M.transferData.coverAllLevelToBaseOverTargetPrime :=
+    M.etale_coverAllLevelToBaseOverTargetPrime
   rw [M.descendedToAmbient_eq K]
   infer_instance
 
@@ -190,8 +212,8 @@ theorem surjective_descendedToAmbient
     Surjective ((M.va3EffectiveGaloisComponentDescentQ K).descendedToAmbient
       M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K) := by
   haveI := M.isIso_toCoverModelOverTargetPrime
-  haveI : Surjective M.transferData.coverNormalizationOverTargetPrime :=
-    M.surjective_coverNormalizationOverTargetPrime
+  haveI : Surjective M.transferData.coverAllLevelToBaseOverTargetPrime :=
+    M.surjective_coverAllLevelToBaseOverTargetPrime
   rw [M.descendedToAmbient_eq K]
   infer_instance
 
@@ -237,9 +259,10 @@ def descendedComponentIsoCoverModel
   haveI := StandardModularVa3Arithmetic.arithmeticBaseMap_isIso M.transferData
   (asIso M.va3SourceIntegralComponentI.toCoverModelOverTargetPrime).trans
     ((StandardModularVa3K0Clause.pullbackIsoOfIsIsoRight
-        M.transferData.coverModel.structureMorphism
+        M.transferData.coverAllLevel.structureMorphism
         M.transferData.arithmeticBaseMap.baseMap).symm.trans
-      (Classical.choose M.coverPresentation.exists_iso_coverNormalizationModel))
+      ((asIso M.transferData.coverAllLevel.proj).trans
+        (Classical.choose M.coverPresentation.exists_iso_coverNormalizationModel)))
 
 /-- The identification of Step 1 is compatible with the two morphisms to the
 ambient model: composed with the actual cover morphism `ν₁` it is the descended
@@ -256,14 +279,14 @@ theorem descendedComponentIsoCoverModel_toBase
   have he := Classical.choose_spec M.coverPresentation.exists_iso_coverNormalizationModel
   have hhom : (M.descendedComponentIsoCoverModel K).hom =
       M.va3SourceIntegralComponentI.toCoverModelOverTargetPrime ≫
-        Limits.pullback.fst M.transferData.coverModel.structureMorphism
-          M.transferData.arithmeticBaseMap.baseMap ≫
+        Limits.pullback.fst M.transferData.coverAllLevel.structureMorphism
+          M.transferData.arithmeticBaseMap.baseMap ≫ M.transferData.coverAllLevel.proj ≫
         (Classical.choose M.coverPresentation.exists_iso_coverNormalizationModel).hom := by
     rfl
-  rw [hhom, M.descendedToAmbient_eq K, Category.assoc, Category.assoc, Category.assoc]
-  congr 1
-  rw [he]
-  exact M.transferData.coverNormalizationOverTargetPrime_isPullback.w
+  rw [hhom, M.descendedToAmbient_eq K]
+  simp only [Category.assoc, he]
+  exact congrArg (M.va3SourceIntegralComponentI.toCoverModelOverTargetPrime ≫ ·)
+    M.transferData.coverAllLevelToBaseOverTargetPrime_isPullback.w
 
 end ActualModularProductionInput
 
