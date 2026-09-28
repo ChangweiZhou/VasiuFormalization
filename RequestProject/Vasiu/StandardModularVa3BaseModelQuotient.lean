@@ -297,7 +297,7 @@ def va3TBase (hcov : DeckTorsorCovering M Y) :
   show ICMGeometry.HasExtensionProperty _ (baseModelQuotient M Y hcov).structMor
   rw [baseModelQuotient_structMor M Y hcov]
   exact M.transferData.baseModelOverTargetPrime_extensionProperty
-    M.va3AmbientData
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
 
 /-- **Va3 6.2.3's field `F` at the corrected compact open subgroup**, for the
 realization `va3RCorrected` actually used by the ledger: transported from the
