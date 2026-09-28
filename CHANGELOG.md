@@ -10,7 +10,8 @@
   `J` instead of the pair.
 * `ambientModel_isICM` removed; `Va3Remark3215CompactLevelOpenClosed` loses its unused ambient
   ICM index.
-* Actual production: `va3AmbientData`.  Removed the dead `transferData_coverEP`,
+* Actual production: `va3AmbientData`, and `va3AmbientICM` for the conditional Remark 3.2.15
+  derivation.  Removed the dead `transferData_coverEP`,
   `fixedModularTransferData_coverEP`, `heckeModularTransferData_coverEP`.
 * Build time: `CorrectedPreabelianTransferSourceData` split into a six-module chain;
   `componentSemilinearMap_mul` and `descendedTargetGenericComparison_toAmbient` kernel hotspots

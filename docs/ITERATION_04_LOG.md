@@ -207,8 +207,9 @@ Changes (`Conditional/Va3ComponentNormalization`, `Va3ComponentKernelInvariance`
   ambient ICM index.  The conditional derivation `va3Remark3215CompactLevelOpenClosed_of_icm`
   keeps an ambient ICM witness as its own explicit hypothesis.
 * Producers: the actual production supplies `M.va3AmbientData` (from its own old base ICM); the
-  fixed modular and Hecke producers pass `Va3AmbientIntegralData.ofFiniteLevelEP …`.  The three
-  `*_coverEP` lemmas of T1 became dead and were removed.
+  fixed modular and Hecke producers pass `Va3AmbientIntegralData.ofFiniteLevelEP …`.  For the
+  conditional Remark 3.2.15 derivation it supplies the old ambient witness `M.va3AmbientICM`
+  itself.  The three `*_coverEP` lemmas of T1 became dead and were removed.
 
 **Result.**  No declaration of the Va3 6.2.3 component chain (`Conditional/Va3*`) mentions
 `BaseFiniteLevelEP`, `CoverFiniteLevelEP` or `hrestrict` any more; the finite-level extension
