@@ -217,6 +217,9 @@ property of the base and cover models occurs only in the constructor `ofFiniteLe
 producers' own old inputs.  (The output side still has a finite-level EP input, the
 compact-quotient EP descent `T`; see the close below.)
 
+**Verification.**  Every module downstream of this cycle's changes (reverse-dependency closure,
+229 modules; `R6Regression`/`R7Regression` excluded as reserved) builds: `ALL OK`.
+
 ## Close
 
 Iteration 4 closed on 2026-09-28.  Roadmap gates: **0 / 17** (unchanged).
