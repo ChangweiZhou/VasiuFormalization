@@ -186,9 +186,7 @@ def va3SourceDataProducerCorrected
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HCorrected Y.va3RCorrected)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HCorrected Y.va3RCorrected
-      Y.va3PCorrected
-        M.va3AmbientData
-      Y.va3GCorrected
+      Y.va3PCorrected M.va3AmbientData Y.va3GCorrected
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K
         Y.va3HCorrected Y.va3RCorrected
@@ -219,9 +217,7 @@ def va3VCorrected (Y : Va3CorrectedHeckeInputs M)
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HCorrected Y.va3RCorrected) :
     Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q Y.va3HCorrected Y.va3RCorrected
-      Y.va3PCorrected
-        M.va3AmbientData
-      Y.va3GCorrected
+      Y.va3PCorrected M.va3AmbientData Y.va3GCorrected
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K
         Y.va3HCorrected Y.va3RCorrected
@@ -236,7 +232,7 @@ def va3VCorrected (Y : Va3CorrectedHeckeInputs M)
       M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K
       Y.va3HCorrected Y.va3RCorrected
       M.va3NormalFlatGenericClopenExtensionN M.va3SFF T)
-    (StandardModularVa3SourceFields.hp2 five_le_p)
+    M.va3AmbientICM (StandardModularVa3SourceFields.hp2 five_le_p)
 
 /-- **Va3 Lemma 6.2.3's source package at the corrected compact open subgroup,
 with fifteen of the seventeen fields supplied internally.**

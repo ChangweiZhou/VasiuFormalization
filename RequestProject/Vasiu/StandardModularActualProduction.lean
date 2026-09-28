@@ -490,6 +490,23 @@ noncomputable def va3AmbientData
   Va3AmbientIntegralData.ofFiniteLevelEP
     (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
 
+/-- The old integral-canonical-model witness of `M_{O_(v₂)}` at the actual production, from the
+production's own old base ICM input.  It feeds only the conditional derivation of Remark 3.2.15
+(`va3Remark3215CompactLevelOpenClosed_of_icm`), which asks for old ICM witnesses of both models;
+the Va3 6.2.3 chain itself no longer takes it. -/
+theorem va3AmbientICM :
+    ICMGeometry.IsIntegralCanonicalModel
+      M.transferData.targetGenericShimuraVariety.testClass
+      M.transferData.baseModelOverTargetPrime.structureMorphism
+      (ICMGeometry.genericFibreStruct
+        M.transferData.baseModelOverTargetPrime.structureMorphism)
+      (Iso.refl _) where
+  smooth := M.transferData.baseModelOverTargetPrime_smooth
+  surjective := M.transferData.baseModelOverTargetPrime_surjective
+  genericIso_over := by simp
+  extensionProperty := M.transferData.baseModelOverTargetPrime_extensionProperty
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
+
 /-- **Va3 Lemma 6.2.3's field `A` at the corrected production datum**: the
 healthy-base-change package at the trivial reflex-generated Galois base.  The
 boundary interprets healthy regularity by the smooth test class at every index,
