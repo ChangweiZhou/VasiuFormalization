@@ -265,8 +265,7 @@ theorem va3FullHecke_transfer_not_isIso_of_chi
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R P
-      M.va3AmbientData G hcompact
-      hambient hp2)
+      M.va3AmbientData G hcompact hp2)
     (Fpf : Va3CompactQuotientProFinite M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHFull chi htop hlc htd) R)
