@@ -118,21 +118,21 @@ def va3GCorrected_of_translate_isIso
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U)
+        M.va3AmbientData U)
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U))) :
+        M.va3AmbientData U))) :
     Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP :=
+      M.va3AmbientData :=
   letI := M.va3HCorrected_orbitComponent_subsingleton htop hlc htd
   Va3EffectiveGaloisComponentDescent.va3CompactLevelGenericClosedEmbedding_of_translate_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
     (M.va3EffectiveGaloisComponentDescentQ K)
     (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U hU
+    M.va3AmbientData U hU
 
 /-- **Va3 6.2.3's field `G` at the corrected level from the assembled generic
 isomorphism** — the preferred route `IsIso → IsOpenImmersion ∧
@@ -153,19 +153,19 @@ def va3GCorrected_of_isIso
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+        M.va3AmbientData)
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP))) :
+        M.va3AmbientData))) :
     Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP :=
+      M.va3AmbientData :=
   (M.va3EffectiveGaloisComponentDescentQ K).va3CompactLevelGenericClosedEmbedding_of_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
     (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP hiso
+    M.va3AmbientData hiso
 
 /-- The corrected compact-level generic map is an **open immersion**. -/
 theorem va3GCorrected_generic_isOpenImmersion
@@ -183,16 +183,16 @@ theorem va3GCorrected_generic_isOpenImmersion
     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP) :
+      M.va3AmbientData) :
     IsOpenImmersion (ICMGeometry.genericFibreMap
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+        M.va3AmbientData)
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)) :=
+        M.va3AmbientData)) :=
   G.generic_isOpenImmersion
 
 /-- The corrected compact-level generic map is a **closed immersion**. -/
@@ -211,16 +211,16 @@ theorem va3GCorrected_generic_isClosedImmersion
     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP) :
+      M.va3AmbientData) :
     IsClosedImmersion (ICMGeometry.genericFibreMap
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+        M.va3AmbientData)
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)) :=
+        M.va3AmbientData)) :=
   G.generic_isClosedImmersion
 
 /-- **The corrected compact-level generic map is injective** (a monomorphism):
@@ -241,16 +241,16 @@ theorem va3GCorrected_generic_mono
     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP) :
+      M.va3AmbientData) :
     Mono (ICMGeometry.genericFibreMap
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+        M.va3AmbientData)
       ((M.va3EffectiveGaloisComponentDescentQ K).componentInducedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)) := by
+        M.va3AmbientData)) := by
   haveI := G.generic_isOpenImmersion
   infer_instance
 
@@ -315,15 +315,15 @@ theorem va3GCorrected_not_isEmpty
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U)
+        M.va3AmbientData U)
       ((M.va3EffectiveGaloisComponentDescentQ K).translatedCompactQuotientToAmbient_over
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA K
         (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-        (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP U))) :
+        M.va3AmbientData U))) :
     ¬ IsEmpty (Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA K (M.va3EffectiveGaloisComponentDescentQ K)
       (M.va3TargetComponentStabilizerDataHCorrected htop hlc htd) R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP) := by
+      M.va3AmbientData) := by
   intro hempty
   exact hempty.elim (M.va3GCorrected_of_translate_isIso K htop hlc htd R P U hU)
 

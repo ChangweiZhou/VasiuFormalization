@@ -477,10 +477,18 @@ theorem transferData_baseEP : M.transferData.BaseFiniteLevelEP :=
   (actualModularBoundary (exactModularGenericPackage p hp five_le_p)).icm_extensionProperty
     M.baseModel_isICM
 
-/-- The old finite-level extension property of the production's cover model. -/
-theorem transferData_coverEP : M.transferData.CoverFiniteLevelEP :=
-  (actualModularBoundary (exactModularGenericPackage p hp five_le_p)).icm_extensionProperty
-    M.normalizationModel_isICM
+/-- **The ambient integral data of Va3 6.2.3 at the actual production** (iteration 4): the
+integral ambient action and uniqueness into `M_{O_(v₂)}`, derived from the production's own
+(old) integral-canonical-model input for the base model.  The Va3 6.2.3 chain itself only asks
+for `Va3AmbientIntegralData`, not for a finite-level extension property. -/
+noncomputable def va3AmbientData
+    {E : Va3FiniteGaloisBase M.transferData.targetPrime.localRing}
+    {C : Va3GenericComponentComparison M.transferData E}
+    {H : Va3TargetComponentStabilizerData M.transferData E C}
+    {P : Va3FiniteAdelicMapCompatibility M.transferData E C H} :
+    Va3AmbientIntegralData P :=
+  Va3AmbientIntegralData.ofFiniteLevelEP
+    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
 
 /-- **Va3 Lemma 6.2.3's field `A` at the corrected production datum**: the
 healthy-base-change package at the trivial reflex-generated Galois base.  The

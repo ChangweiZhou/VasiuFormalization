@@ -108,7 +108,7 @@ theorem descendedCoverMorphism_invariant :
   fun gamma hgamma =>
     M.va3Q.descendedToAmbient_compact_invariant M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K Y.va3HCorrected Y.va3PCorrected
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP ⟨gamma, hgamma⟩
+      M.va3AmbientData ⟨gamma, hgamma⟩
 
 theorem etale_descendedCoverMorphism : Etale (descendedCoverMorphism M) :=
   etale_descendedToAmbient M M.va3K
@@ -297,7 +297,7 @@ def va3TBase (hcov : DeckTorsorCovering M Y) :
   show ICMGeometry.HasExtensionProperty _ (baseModelQuotient M Y hcov).structMor
   rw [baseModelQuotient_structMor M Y hcov]
   exact M.transferData.baseModelOverTargetPrime_extensionProperty
-    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
+    M.va3AmbientData
 
 /-- **Va3 6.2.3's field `F` at the corrected compact open subgroup**, for the
 realization `va3RCorrected` actually used by the ledger: transported from the

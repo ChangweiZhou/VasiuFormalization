@@ -138,13 +138,6 @@ theorem heckeModularTransferData_baseEP :
   (boundaryOfGeneric p hp X.genericObject X.genericObject_testClass).icm_extensionProperty
     (X.heckeBoundary_baseModel_isICM X.model_smooth _ _ _)
 
-/-- The old finite-level extension property of the Hecke carrier's cover model. -/
-theorem heckeModularTransferData_coverEP :
-    (heckeModularTransferData X five_le_p).CoverFiniteLevelEP :=
-  (boundaryOfGeneric p hp X.genericObject X.genericObject_testClass).icm_extensionProperty
-    (coverNormalizationModel_isICM p hp X.genericObject
-      X.genericObject_testClass five_le_p X.model (X.heckeBoundary_baseModel_isICM X.model_smooth _ _ _) _ _ _)
-
 /-- The base model of the source-faithful carrier is the full prime-to-`p`
 model, not a finite-level scheme. -/
 theorem heckeModularTransferData_baseModel :

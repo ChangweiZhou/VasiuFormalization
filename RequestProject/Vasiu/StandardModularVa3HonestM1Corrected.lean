@@ -83,7 +83,7 @@ theorem hasNontrivialTransfer_va3SourceDataProducerCorrectedFinal :
   targetNormalizationCompactQuotientProjection_not_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K M.va3Q
     Y.va3HCorrected Y.va3RCorrected Y.va3PCorrected
-    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP
+    M.va3AmbientData
     (va3VFinal M Y) (va3FFinal M Y) Y.va3RCorrected_proj_not_isIso
 
 /-- **The honest modular M1 witness at the corrected compact open subgroup.**

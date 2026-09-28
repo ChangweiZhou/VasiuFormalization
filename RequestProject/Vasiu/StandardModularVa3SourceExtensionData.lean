@@ -125,11 +125,10 @@ def fixedModularVa3Lemma623SourceData
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
     (T : Va3CompactQuotientExtensionPropertyDescent I (modularVa3SourceExtensionData D) K Q H R)
     (G : Va3CompactLevelGenericClosedEmbedding I (modularVa3SourceExtensionData D) K Q H R P
-      (StandardModularVa3SourceFields.hrestrict D) hEP)
+      (Va3AmbientIntegralData.ofFiniteLevelEP (StandardModularVa3SourceFields.hrestrict D) hEP))
     (V : Va3Remark3215CompactLevelOpenClosed I (modularVa3SourceExtensionData D) K Q H R P
-      (StandardModularVa3SourceFields.hrestrict D) hEP G
+      (Va3AmbientIntegralData.ofFiniteLevelEP (StandardModularVa3SourceFields.hrestrict D) hEP) G
       (Q.componentInducedCompactQuotientModel_isICM I (modularVa3SourceExtensionData D) K H R N SFF T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict D) hEP)
       (StandardModularVa3SourceFields.hp2 five_le_p))
     (F : Va3CompactQuotientProFinite I (modularVa3SourceExtensionData D) K Q H R) :
     Va3Lemma623SourceData D :=

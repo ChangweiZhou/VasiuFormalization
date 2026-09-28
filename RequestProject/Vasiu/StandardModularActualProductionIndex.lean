@@ -339,14 +339,13 @@ constructed compact level.  No bundle of narrow source inputs is carried any
 more: `Va3WiringInputs` has been deleted. -/
 def va3SourceDataProducerFull     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+      M.va3AmbientData)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G
+      M.va3AmbientData G
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K M.va3H M.va3R
         M.va3NormalFlatGenericClopenExtensionN M.va3SFF M.va3T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     Va3Lemma623SourceData M.transferData :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData
@@ -363,14 +362,13 @@ the base compact-open tower and the nontriviality of the resulting transfer
 remain. -/
 def honestM1WitnessFull     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+      M.va3AmbientData)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G
+      M.va3AmbientData G
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K M.va3H M.va3R
         M.va3NormalFlatGenericClopenExtensionN M.va3SFF M.va3T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
       (StandardModularVa3SourceFields.hp2 five_le_p))
     (tower_nonconstant : M.transferData.baseTower.IsNonconstant)
     (transfer_nontrivial :
@@ -405,14 +403,13 @@ invertible.  Consequently the nontriviality clause required by
 caller fields `G` and `V` are. -/
 theorem not_hasNontrivialTransfer     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+      M.va3AmbientData)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q M.va3H M.va3R M.va3P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G
+      M.va3AmbientData G
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K M.va3H M.va3R
         M.va3NormalFlatGenericClopenExtensionN M.va3SFF M.va3T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     ¬ (M.va3SourceDataProducerFull G V).HasNontrivialTransfer := by
   letI := M.va3R_proj_isIso
@@ -420,7 +417,7 @@ theorem not_hasNontrivialTransfer     (G : Va3CompactLevelGenericClosedEmbedding
   exact h (targetNormalizationCompactQuotientProjection_isIso
     M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K M.va3Q
     M.va3H M.va3R M.va3P
-    (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP V M.va3F)
+    M.va3AmbientData V M.va3F)
 
 /-! ## 5. Accounting rollback: the banked producer -/
 
@@ -456,14 +453,13 @@ def va3SourceDataProducerBanked     (H : Va3TargetComponentStabilizerData M.tran
       M.va3SourceExtensionDataA M.va3K M.va3Q H R)
     (G : Va3CompactLevelGenericClosedEmbedding M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q H R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
+      M.va3AmbientData)
     (V : Va3Remark3215CompactLevelOpenClosed M.va3SourceIntegralComponentI
       M.va3SourceExtensionDataA M.va3K M.va3Q H R P
-      (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP G
+      M.va3AmbientData G
       (M.va3Q.componentInducedCompactQuotientModel_isICM
         M.va3SourceIntegralComponentI M.va3SourceExtensionDataA M.va3K H R
         M.va3NormalFlatGenericClopenExtensionN M.va3SFF T)
-      (ambientModel_isICM (StandardModularVa3SourceFields.hrestrict M.transferData) M.transferData_baseEP)
       (StandardModularVa3SourceFields.hp2 five_le_p)) :
     Va3Lemma623SourceData M.transferData :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData

@@ -147,10 +147,11 @@ def modularVa3Lemma623SourceData
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
     (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R)
-    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P (hrestrict D) hEP)
-    (V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P (hrestrict D) hEP G
-      (Q.componentInducedCompactQuotientModel_isICM I A K H R N SFF T)
-      (ambientModel_isICM (hrestrict D) hEP) (hp2 five_le_p))
+    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P
+      (Va3AmbientIntegralData.ofFiniteLevelEP (hrestrict D) hEP))
+    (V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P
+      (Va3AmbientIntegralData.ofFiniteLevelEP (hrestrict D) hEP) G
+      (Q.componentInducedCompactQuotientModel_isICM I A K H R N SFF T) (hp2 five_le_p))
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     Va3Lemma623SourceData D where
   E := StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D
@@ -162,8 +163,7 @@ def modularVa3Lemma623SourceData
   H := H
   R := R
   P := P
-  hrestrict := hrestrict D
-  hEP := hEP
+  J := Va3AmbientIntegralData.ofFiniteLevelEP (hrestrict D) hEP
   N := N
   SFF := SFF
   T := T

@@ -175,7 +175,7 @@ def HasNontrivialTransfer
     (X : Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData D) : Prop :=
   ¬ IsIso
     (X.Q.targetNormalizationCompactQuotientProjection
-      X.I X.A X.K X.H X.R X.P X.hrestrict X.hEP X.V X.F)
+      X.I X.A X.K X.H X.R X.P X.J X.V X.F)
 
 end Va3EffectiveGaloisComponentDescent.Va3Lemma623SourceData
 

@@ -113,18 +113,13 @@ theorem componentInducedToAmbient_over
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
-    (hrestrict : ∀ {Y : Scheme.{0}}
-      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
-      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
-        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap))
-    (hEP : D.BaseFiniteLevelEP) :
-    Q.componentInducedToAmbient I A K H P hrestrict hEP ≫
+    (J : Va3AmbientIntegralData P) :
+    Q.componentInducedToAmbient I A K H P J ≫
         D.baseModelOverTargetPrime.structureMorphism =
       (Q.componentInducedTargetModel I A K H).structureMorphism := by
-  rw [← Q.componentInducedCompactQuotient_factorization I A K H R P hrestrict hEP,
+  rw [← Q.componentInducedCompactQuotient_factorization I A K H R P J,
     Category.assoc,
-    Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict hEP,
+    Q.componentInducedCompactQuotientToAmbient_over I A K H R P J,
     Q.componentInducedCompactQuotientProjection_over I A K H R]
 
 /-- **The deck obstruction to Va3 6.2.3's field `G` at a collapsed compact
@@ -152,13 +147,8 @@ theorem va3CompactLevelGenericClosedEmbedding_deckAut_eq_id
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
-    (hrestrict : ∀ {Y : Scheme.{0}}
-      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
-      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
-        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap))
-    (hEP : D.BaseFiniteLevelEP)
-    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict hEP)
+    (J : Va3AmbientIntegralData P)
+    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P J)
     [IsIso R.quotient.proj]
     (sigma : D.targetGenericShimuraVariety.carrier ⟶
       D.targetGenericShimuraVariety.carrier)
@@ -169,18 +159,18 @@ theorem va3CompactLevelGenericClosedEmbedding_deckAut_eq_id
       (D.targetGenericToBaseChange D.targetGenericFunctoriality).hom) :
     sigma = 𝟙 _ := by
   have hfact :=
-    Q.componentInducedCompactQuotient_factorization I A K H R P hrestrict hEP
+    Q.componentInducedCompactQuotient_factorization I A K H R P J
   have hcq2a := Q.componentInducedCompactQuotientToAmbient_over
-    I A K H R P hrestrict hEP
+    I A K H R P J
   have hproj := Q.componentInducedCompactQuotientProjection_over I A K H R
-  have hu := Q.componentInducedToAmbient_over I A K H R P hrestrict hEP
+  have hu := Q.componentInducedToAmbient_over I A K H R P J
   have hsplit :
       ICMGeometry.genericFibreMap
-          (Q.componentInducedToAmbient I A K H P hrestrict hEP) hu =
+          (Q.componentInducedToAmbient I A K H P J) hu =
         ICMGeometry.genericFibreMap
             (Q.componentInducedCompactQuotientProjection I A K H R) hproj ≫
           ICMGeometry.genericFibreMap
-            (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
+            (Q.componentInducedCompactQuotientToAmbient I A K H R P J)
             hcq2a := by
     rw [← ICMGeometry.genericFibreMap_comp]
     exact ICMGeometry.genericFibreMap_congr _ _ hfact.symm
@@ -195,7 +185,7 @@ theorem va3CompactLevelGenericClosedEmbedding_deckAut_eq_id
     infer_instance
   haveI := G.generic_isOpenImmersion
   haveI : Mono (ICMGeometry.genericFibreMap
-      (Q.componentInducedToAmbient I A K H P hrestrict hEP) hu) := by
+      (Q.componentInducedToAmbient I A K H P J) hu) := by
     rw [hsplit]; infer_instance
   have hcmp_struct :
       (Q.componentInducedTargetGenericIso I A K H).hom ≫
@@ -209,13 +199,13 @@ theorem va3CompactLevelGenericClosedEmbedding_deckAut_eq_id
       D.targetGenericShimuraVariety.structureMorphism := by
     rw [← hcmp_struct, Iso.inv_hom_id_assoc]
   have hcmp_amb := Q.componentInducedTargetGenericIso_toAmbient
-    I A K H P hrestrict hEP
+    I A K H P J
   have hpsi : ((Q.componentInducedTargetGenericIso I A K H).hom ≫ sigma ≫
         (Q.componentInducedTargetGenericIso I A K H).inv) ≫
       ICMGeometry.genericFibreMap
-        (Q.componentInducedToAmbient I A K H P hrestrict hEP) hu =
+        (Q.componentInducedToAmbient I A K H P J) hu =
       ICMGeometry.genericFibreMap
-        (Q.componentInducedToAmbient I A K H P hrestrict hEP) hu := by
+        (Q.componentInducedToAmbient I A K H P J) hu := by
     apply ICMGeometry.genericFibre_hom_ext
     · rw [Category.assoc, ICMGeometry.genericFibreMap_proj, ← hcmp_amb]
       simp only [Category.assoc, Iso.inv_hom_id_assoc]
@@ -226,7 +216,7 @@ theorem va3CompactLevelGenericClosedEmbedding_deckAut_eq_id
   have hid : (Q.componentInducedTargetGenericIso I A K H).hom ≫ sigma ≫
       (Q.componentInducedTargetGenericIso I A K H).inv = 𝟙 _ := by
     rw [← Category.id_comp (ICMGeometry.genericFibreMap
-      (Q.componentInducedToAmbient I A K H P hrestrict hEP) hu)] at hpsi
+      (Q.componentInducedToAmbient I A K H P J) hu)] at hpsi
     exact (cancel_mono _).mp hpsi
   have hconj := congrArg (fun z => (Q.componentInducedTargetGenericIso I A K H).inv ≫
     z ≫ (Q.componentInducedTargetGenericIso I A K H).hom) hid
@@ -255,22 +245,17 @@ theorem isEmpty_va3CompactLevelGenericClosedEmbedding_of_ambient_deck
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
-    (hrestrict : ∀ {Y : Scheme.{0}}
-      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
-      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
-        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap))
-    (hEP : D.BaseFiniteLevelEP)
+    (J : Va3AmbientIntegralData P)
     [IsIso R.quotient.proj]
     (gamma : H.ambientGroup)
     (hact : H.ambientGenericAction gamma ≠ 1)
     (hbase : P.baseGenericAction (P.finiteAdelicMap gamma) = 1) :
-    IsEmpty (Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict hEP) := by
+    IsEmpty (Va3CompactLevelGenericClosedEmbedding I A K Q H R P J) := by
   refine ⟨fun G => hact ?_⟩
   apply FiniteLevel.AutOver.toHom_injective
   rw [FiniteLevel.AutOver.toHom_one]
   exact va3CompactLevelGenericClosedEmbedding_deckAut_eq_id I A K Q H R P
-    hrestrict hEP G _
+    J G _
     (FiniteLevel.AutOver.toHom_over (H.ambientGenericAction gamma))
     (P.ambientAction_targetGenericToBaseChange_invariant gamma hbase)
 
@@ -294,17 +279,12 @@ def va3CompactLevelGenericClosedEmbedding_of_isIso
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
-    (hrestrict : ∀ {Y : Scheme.{0}}
-      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
-      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
-        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap))
-    (hEP : D.BaseFiniteLevelEP)
+    (J : Va3AmbientIntegralData P)
     (hiso : IsIso (ICMGeometry.genericFibreMap
-      (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
+      (Q.componentInducedCompactQuotientToAmbient I A K H R P J)
       (Q.componentInducedCompactQuotientToAmbient_over
-        I A K H R P hrestrict hEP))) :
-    Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict hEP where
+        I A K H R P J))) :
+    Va3CompactLevelGenericClosedEmbedding I A K Q H R P J where
   generic_isOpenImmersion := by
     haveI := hiso
     infer_instance
@@ -413,27 +393,22 @@ theorem targetNormalizationCompactQuotientProjection_not_isIso
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
-    (hrestrict : ∀ {Y : Scheme.{0}}
-      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
-      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
-        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap))
-    (hEP : D.BaseFiniteLevelEP)
-    {G hcompact hambient hp2}
+    (J : Va3AmbientIntegralData P)
+    {G hcompact hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P hrestrict hEP G hcompact hambient hp2)
+      I A K Q H R P J G hcompact hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R)
     (hR : ¬ IsIso R.quotient.proj) :
     ¬ IsIso (Q.targetNormalizationCompactQuotientProjection
-      I A K H R P hrestrict hEP V F) := by
+      I A K H R P J V F) := by
   intro hiso
   refine hR ?_
   haveI : IsIso (Q.componentInducedCompactQuotientProjection I A K H R) := by
     haveI hcomp : IsIso ((Q.targetNormalizationComponentInducedIso
-        I A K H R P hrestrict hEP V F).hom ≫
+        I A K H R P J V F).hom ≫
       Q.componentInducedCompactQuotientProjection I A K H R) := hiso
     exact IsIso.of_isIso_comp_left
-      (Q.targetNormalizationComponentInducedIso I A K H R P hrestrict hEP V F).hom
+      (Q.targetNormalizationComponentInducedIso I A K H R P J V F).hom
       (Q.componentInducedCompactQuotientProjection I A K H R)
   exact Q.isIso_proj_of_componentInducedCompactQuotientProjection_isIso I A K H R
 

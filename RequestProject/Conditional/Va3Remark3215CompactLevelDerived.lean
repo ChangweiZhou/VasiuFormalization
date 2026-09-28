@@ -69,13 +69,8 @@ theorem va3Remark3215CompactLevelOpenClosed_of_icm
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
-    (hrestrict : ∀ {Y : Scheme.{0}}
-      (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
-      D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
-        D.baseGenericShimuraVariety.testClass.IsHealthyRegular
-          (fY ≫ D.arithmeticBaseMap.baseMap))
-    (hEP : D.BaseFiniteLevelEP)
-    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P hrestrict hEP)
+    (J : Va3AmbientIntegralData P)
+    (G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P J)
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (hcompact : ICMGeometry.IsIntegralCanonicalModel
@@ -91,23 +86,23 @@ theorem va3Remark3215CompactLevelOpenClosed_of_icm
         D.baseModelOverTargetPrime.structureMorphism)
       (Iso.refl _))
     (hp2 : p ≠ 2) :
-    Va3Remark3215CompactLevelOpenClosed I A K Q H R P hrestrict hEP G
-      hcompact hambient hp2 := by
+    Va3Remark3215CompactLevelOpenClosed I A K Q H R P J G
+      hcompact hp2 := by
   haveI := G.generic_isOpenImmersion
   haveI := G.generic_isClosedImmersion
   exact
     { integral_isOpenImmersion :=
         ICMGeometry.Remark3215.isOpenImmersion_of_generic_clopen
-          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
-          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict hEP)
+          (Q.componentInducedCompactQuotientToAmbient I A K H R P J)
+          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P J)
           N hambient.isHealthyRegular
           (fun fY hY => A.targetGenericFibre_dense fY hY)
           hcompact.isHealthyRegular
           hcompact.extensionProperty hambient.extensionProperty
       integral_isClosedImmersion :=
         ICMGeometry.Remark3215.isClosedImmersion_of_generic_clopen
-          (Q.componentInducedCompactQuotientToAmbient I A K H R P hrestrict hEP)
-          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P hrestrict hEP)
+          (Q.componentInducedCompactQuotientToAmbient I A K H R P J)
+          (Q.componentInducedCompactQuotientToAmbient_over I A K H R P J)
           N hambient.isHealthyRegular
           (fun fY hY => A.targetGenericFibre_dense fY hY)
           hcompact.isHealthyRegular
