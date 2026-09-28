@@ -1,6 +1,22 @@
 # Changelog
 
-## 2026-09-27 — Iteration 4 closed (T2a)
+## 2026-09-28 — Iteration 4 closed (T2b step 2, build time)
+
+* `Va3AmbientIntegralData` (in `Conditional/Va3ComponentNormalization`): the ambient input of the
+  Va3 6.2.3 chain — integral action with generic restriction, and uniqueness of maps into
+  `M_{O_(v₂)}`.  Constructors `ofFiniteLevelEP` (old derivation, producers), `ofIsSeparated`;
+  `hom_ext_of_isSeparated` (in `Va3ComponentKernelInvariance`).
+* `Va3Lemma623SourceData`: field `J` replaces `hrestrict`, `hEP`; every chain declaration takes
+  `J` instead of the pair.
+* `ambientModel_isICM` removed; `Va3Remark3215CompactLevelOpenClosed` loses its unused ambient
+  ICM index.
+* Actual production: `va3AmbientData`.  Removed the dead `transferData_coverEP`,
+  `fixedModularTransferData_coverEP`, `heckeModularTransferData_coverEP`.
+* Build time: `CorrectedPreabelianTransferSourceData` split into a six-module chain;
+  `componentSemilinearMap_mul` and `descendedTargetGenericComparison_toAmbient` kernel hotspots
+  fixed.
+
+## 2026-09-27 — Iteration 4 after T2a (premature close note; superseded by the entry above)
 
 * `Conditional/AllLevelHeckeSource`: `AllLevelHeckeSource` (all-level object, EP, generic
   action, level quotient); integral action derived from all-level EP; normalizer descent

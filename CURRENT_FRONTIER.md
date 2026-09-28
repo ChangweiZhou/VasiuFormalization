@@ -3,7 +3,45 @@
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 
-## Controlling Checkpoint: 2026-09-27 (iteration 4, closed: T1 + T2a)
+## Controlling Checkpoint: 2026-09-28 (iteration 4, closed)
+
+Roadmap gates closed: **0/17** (unchanged).  Details: `docs/ITERATION_04_LOG.md`.
+
+Iteration 4 removed the finite-level extension property of the base and cover models from the
+Va3 6.2.3 transfer path (the output side still uses one; item 3 below):
+
+* **T1** — `CorrectedPreabelianTransferData` no longer demands finite-level EP: the base carries
+  its generic isomorphism, finite-level smoothness and an all-level cover with EP; the cover's
+  all-level EP is derived by relative normalization (`TransferCoverFromBase`).
+* **T2a** — `Conditional/AllLevelHeckeSource`: the all-level ambient object with its genuine
+  action (derived from the all-level EP); the normalizer of the level acts on the finite model by
+  descent.
+* **T2b.1** — the Va3 6.2.3 source model is the base change of the all-level cover `𝓜₁`
+  (field `coverAllLevel`); `SourceExtensionData.sourceEP` is a theorem.
+* **T2b.2** — `Va3Lemma623SourceData.hEP` (with `hrestrict`) is replaced by
+  `J : Va3AmbientIntegralData P` (integral ambient action + uniqueness of maps into
+  `M_{O_(v₂)}`); uniqueness is proved from separatedness (`hom_ext_of_isSeparated`).  No
+  `Conditional/Va3*` declaration mentions `BaseFiniteLevelEP` except the producer-side
+  constructor `ofFiniteLevelEP`.
+* **Build time** — the core module is split into six modules; two kernel hotspots fixed; the
+  affected cone builds in about 33 minutes with three parallel jobs.
+
+Live frontier (iteration 5), the remaining wrong-level inputs of the chain:
+
+1. finite-level group actions: `P.baseGenericAction`, `J.action` (ambient) and
+   `H.ambientGenericAction` (target) — to be replaced by translations through the all-level
+   ambient `𝓜` (`AllLevelHeckeSource`, a map `𝓜₁ ⟶ 𝓜`, the descended component mapped into `𝓜`);
+2. finite type of the all-level component: `Va3SourceIntegralComponent.sourceComponent_smooth`
+   — its consumers move to the compact quotient `𝒞_p/ℋ₀` and to healthy regularity;
+3. output side: the compact-quotient EP input `Va3CompactQuotientExtensionPropertyDescent` and
+   the old-ICM conclusion of the transfer theorem — to be restated with `IsFiniteLevelOfICM`.
+
+Then: corrected Remark 3.2.15 at the all-level object, quasi-compactness, the Hecke action on the
+tower, and the `Sh_{K(3ⁿ)}` comparison (K-CERT).
+
+Estimate for smooth-class M1: about 11–22 substantial cycles.
+
+## Superseded frontier: 2026-09-27 (iteration 4 after T2a; premature close, superseded)
 
 Roadmap gates closed: **0/17** (unchanged).
 

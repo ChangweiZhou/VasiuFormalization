@@ -1,6 +1,21 @@
 # Persistent Task State
 
-## Controlling Checkpoint: 2026-09-27 (iteration 4 closed)
+## Controlling Checkpoint: 2026-09-28 (iteration 4 closed)
+
+* T1: transfer data retyped (no finite-level EP).
+* T2a: `Conditional/AllLevelHeckeSource` (all-level action, normalizer descent).
+* T2b.1: source model = base change of the all-level cover `𝓜₁`; `sourceEP` is a theorem.
+* T2b.2: `hEP`/`hrestrict` replaced by `Va3AmbientIntegralData` (action + uniqueness;
+  uniqueness from separatedness).  The Va3 chain no longer mentions `BaseFiniteLevelEP`.
+* Build time: core split into six modules, two kernel hotspots fixed; cone ~33 min (3 jobs).
+* Open residuals (iteration 5): finite-level group actions (`P.baseGenericAction`, `J.action`,
+  `H.ambientGenericAction`); `Va3SourceIntegralComponent.sourceComponent_smooth`; output-side
+  compact-quotient EP and old-ICM conclusion.
+* Iteration 5 plan: translations through the all-level ambient `𝓜`; finite-type consumers to
+  `𝒞_p/ℋ₀`; corrected conclusion predicate.  Then Remark 3.2.15, quasi-compactness, Hecke, `Sh`
+  comparison.
+
+## Historical Checkpoint: 2026-09-27 (iteration 4 after T2a; premature close, superseded)
 
 * T1: transfer data retyped (no finite-level EP); focused cone OK.
 * T2a: `Conditional/AllLevelHeckeSource` (all-level action, normalizer descent).

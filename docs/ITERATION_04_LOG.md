@@ -110,20 +110,19 @@ of the level acts.  So the field `P` is a third wrong-level input, alongside `hE
 therefore be built through `𝓜`: the component has to be taken in the all-level object, with the
 finite level reached as the quotient.  That is T2b.
 
-## Close
+### Plan after T2a
 
-Iteration 4 closed with T1 and T2a.  Roadmap gates: **0 / 17** (unchanged).
+(A close note was committed at this point by mistake, while the user had asked to continue; the
+cycle was continued and is closed at the end of this log.)
 
 Remaining wrong-level inputs of the Va3 6.2.3 chain: `hEP`, `sourceEP`, `P.baseGenericAction`.
-Iteration 5 (T2b) moves the component to the all-level object:
+T2b moves the component to the all-level object:
 
 1. `Va3FiniteGaloisBase.sourceModel` := base change of the all-level cover `𝓜₁`, so `sourceEP`
    follows from `sourceEP_of_coverEP` applied to the legitimate all-level EP;
 2. `descendedComponent_smooth` (18 uses) → healthy regularity; finite type only for `C_p/𝒽₀`;
 3. `P` and `hEP` → `AllLevelHeckeSource` on the ambient model; translated maps through `𝓜`;
    compact-kernel invariance by separatedness (`Va3ComponentKernelInvariance`).
-
-Estimate for smooth-class M1: about 11–23 substantial cycles (unchanged).
 
 ### T2b, step 1 — the source model is the all-level cover; `sourceEP` is a theorem
 
@@ -179,3 +178,86 @@ Core chain from scratch: ~3.5 min (parts 21–49 s).  Whole affected cone (170 m
 parallel jobs: 33 min wall (was ~67 min serial).  Remaining slow modules: the kernel `decide`
 checks of levels 9 and 27, and elaboration of `keyA`/`keyB` in
 `StandardModularActualProductionProjection` (~4 min).
+
+### T2b, step 2 — `hEP` leaves the Va3 6.2.3 chain
+
+The chain used the pair `hrestrict`, `hEP : D.BaseFiniteLevelEP` at exactly four places:
+
+1. `baseIntegralAction` — the integral ambient action, extended from `P.baseGenericAction` by the
+   finite-level EP;
+2. `baseIntegralAction_generic` — its generic restriction;
+3. `ambientModel_isICM` — an old ICM witness of `M_{O_(v₂)}`, used only as an *index* of
+   `Va3Remark3215CompactLevelOpenClosed` (none of its fields used it);
+4. `descendedToAmbient_compact_invariant` — **uniqueness** of maps into `M_{O_(v₂)}`.
+
+Changes (`Conditional/Va3ComponentNormalization`, `Va3ComponentKernelInvariance`):
+
+* **`Va3AmbientIntegralData P`**: exactly what the chain uses of the ambient model — `action`
+  (an integral action of `P.baseAmbientGroup` on `M_{O_(v₂)}`), `action_generic` (it restricts to
+  `P.baseGenericAction`), and `hom_ext` (maps from smooth test schemes into `M_{O_(v₂)}` are
+  determined by their generic fibres).
+* Constructors: `ofFiniteLevelEP` (the old derivation, for producers that carry the old
+  predicate); `hom_ext_of_isSeparated` (uniqueness from separatedness of the finite-level model
+  and the DVR base — true for real data, [Va3, 3.2.3.1 2)]); `ofIsSeparated` (the whole input from
+  an integral action alone).
+* Every `(hrestrict …) (hEP : D.BaseFiniteLevelEP)` binder pair of the chain became
+  `(J : Va3AmbientIntegralData P)`; `Va3Lemma623SourceData` has the field `J` instead of
+  `hrestrict`, `hEP`.
+* `ambientModel_isICM` is deleted and `Va3Remark3215CompactLevelOpenClosed` no longer takes the
+  ambient ICM index.  The conditional derivation `va3Remark3215CompactLevelOpenClosed_of_icm`
+  keeps an ambient ICM witness as its own explicit hypothesis.
+* Producers: the actual production supplies `M.va3AmbientData` (from its own old base ICM); the
+  fixed modular and Hecke producers pass `Va3AmbientIntegralData.ofFiniteLevelEP …`.  The three
+  `*_coverEP` lemmas of T1 became dead and were removed.
+
+**Result.**  No declaration of the Va3 6.2.3 component chain (`Conditional/Va3*`) mentions
+`BaseFiniteLevelEP`, `CoverFiniteLevelEP` or `hrestrict` any more; the finite-level extension
+property of the base and cover models occurs only in the constructor `ofFiniteLevelEP` and in the
+producers' own old inputs.  (The output side still has a finite-level EP input, the
+compact-quotient EP descent `T`; see the close below.)
+
+## Close
+
+Iteration 4 closed on 2026-09-28.  Roadmap gates: **0 / 17** (unchanged).
+
+Delivered:
+
+* **T1** — `CorrectedPreabelianTransferData` no longer demands finite-level EP; the base carries
+  the all-level EP, the cover's is derived by relative normalization.
+* **T2a** — `AllLevelHeckeSource`: all-level object with its genuine action; normalizer descent.
+* **T2b.1** — the Va3 6.2.3 source model is the base change of the all-level cover `𝓜₁`;
+  `sourceEP` is a theorem.
+* **T2b.2** — `hEP` replaced by `Va3AmbientIntegralData` (action + uniqueness); uniqueness is
+  honest from separatedness.
+* **Build time** — the 8000-line core split into six modules; two kernel hotspots fixed (about
+  440 s → under 1 s); the affected cone builds in about 33 minutes with three jobs.
+
+The review's success criterion for the round — `Va3Lemma623SourceData.hEP` and
+`SourceExtensionData.sourceEP` gone as finite-level EP assumptions — is met.
+
+**Remaining wrong-level inputs** (iteration 5):
+
+1. *Finite-level group actions*: `P.baseGenericAction` and `J.action` (the whole prime-to-`p`
+   group acting on the finite ambient model), and on the target side
+   `H.ambientGenericAction` (acting on the finite-level target Shimura variety).  Only the
+   normalizer of the level acts at finite level.  Fix: translations through the all-level
+   ambient `𝓜` (`AllLevelHeckeSource`), with a map `𝓜₁ ⟶ 𝓜` and the descended component mapped
+   into `𝓜`; the finite level reached by the quotient.
+2. *Finite type of the all-level component*: `Va3SourceIntegralComponent.sourceComponent_smooth`.
+   Fix: move its consumers (descended smoothness, `descendedToAmbient` finite type,
+   normalization-identity lemmas, stabilizer action via `extendGenericAction`) to the compact
+   quotient `𝒞_p/ℋ₀` and to healthy regularity.
+3. *Output side*: `Va3CompactQuotientExtensionPropertyDescent` (EP of the finite compact
+   quotient) and the old-ICM conclusion `targetNormalizationModel_isICM` of the transfer theorem.
+   Fix: state the conclusion with the corrected predicate (`IsFiniteLevelOfICM`), with the EP
+   carried by the all-level target.
+
+Also open: corrected Remark 3.2.15 at the all-level object, quasi-compactness in the finite-level
+predicate, the Hecke action on the tower, and the `Sh_{K(3ⁿ)}` comparison (K-CERT).
+
+**Estimate.**  For smooth-class M1, about **11–22 substantial cycles** (was 11–23): the transfer
+EP repair is done, but the three items above are one to three cycles of re-leveling, and the
+dominant uncertainties are unchanged — the full adelic Hecke action and quotient semantics, the
+identification of the explicit tower with the Shimura tower, and the smooth-class EP
+(Néron–Ogg–Šafarevič) route.
+
