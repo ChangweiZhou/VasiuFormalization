@@ -29,3 +29,17 @@ Then: corrected Remark 3.2.15 at the all-level object, quasi-compactness in the 
 predicate; later the Hecke action on the tower and the `Sh_{K(3ⁿ)}` comparison.
 
 ## Progress
+
+### S1 — the source side without component smoothness
+
+* `SourceExtensionData` gains two test-class facts: `healthy_twist` (healthiness is invariant
+  under the Galois twist of the base) and `healthy_of_clopen` (it passes to open-and-closed
+  pieces).  The smooth test class of the trivial Galois base supplies both.
+* New: `sourceModel_flat`, `sourceComponent_healthy`, `twistedSourceComponent_healthy`,
+  `twistedSourceComponent_flat`.
+* `extendGenericSemilinearMap` and `twistedSourceComponent_genericFibre_nonempty` no longer take
+  smoothness: the EP test scheme is healthy, and the generic point is reached by flatness
+  (`Flat.generalizingMap`).  `twistedSourceComponent_smooth` removed.
+* `sourceComponent_smooth` is now used only on the descent side (`descendedComponent_smooth`).
+
+Affected closure (minus R6/R7): `ALL OK`.
