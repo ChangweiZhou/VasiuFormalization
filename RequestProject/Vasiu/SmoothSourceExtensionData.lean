@@ -196,6 +196,18 @@ def trivialGaloisBase_sourceExtensionData
     exact inferInstanceAs (Smooth (𝟙 (ICMGeometry.baseScheme D.targetPrime.localRing)))
   genericFibre_dense := fun fY hY =>
     ICMGeometry.denseRange_genericFibreProj_of_smooth fY hY
+  healthy_twist := fun fY σ hY => by
+    haveI : Smooth fY := hY
+    letI : IsIso ((trivialGaloisBase D.targetPrime.localRing).action σ).toHom := by
+      change IsIso (FiniteLevel.AutOver.toIso
+        ((trivialGaloisBase D.targetPrime.localRing).action σ)).hom
+      infer_instance
+    change Smooth (fY ≫ _)
+    infer_instance
+  healthy_of_clopen := fun fY i _ _ hY => by
+    haveI : Smooth fY := hY
+    change Smooth (i ≫ fY)
+    infer_instance
   genericScalarExtensionTorsor := by
     intro X xK
     haveI : IsIso (trivialGaloisBase D.targetPrime.localRing).base.genericMap := by

@@ -1344,7 +1344,7 @@ noncomputable def extendedSemilinearMap
       f ≫ E.sourceModel.structureMorphism =
         E.twistedSourceComponentStructure I.sourceComponent sigma} :=
   Classical.choose
-    (E.extendGenericSemilinearMap A I.sourceComponent sigma I.sourceComponent_smooth
+    (E.extendGenericSemilinearMap A I.sourceComponent sigma
       (I.genericSemilinearMap sigma)
       (I.genericSemilinearMap_over sigma)).exists
 
@@ -1357,7 +1357,7 @@ theorem extendedSemilinearMap_generic
         (I.extendedSemilinearMap A sigma).2 =
       I.genericSemilinearMap sigma :=
   Classical.choose_spec
-    (E.extendGenericSemilinearMap A I.sourceComponent sigma I.sourceComponent_smooth
+    (E.extendGenericSemilinearMap A I.sourceComponent sigma
       (I.genericSemilinearMap sigma)
       (I.genericSemilinearMap_over sigma)).exists
 
@@ -1385,7 +1385,7 @@ theorem extendedSemilinearMap_eq_sourceModelBaseChangeAction
       I.genericSemilinearMap sigma := by
     exact K.genericSemilinearMap_eq sigma
   have hEq : I.extendedSemilinearMap A sigma = candidate :=
-    (E.extendGenericSemilinearMap A I.sourceComponent sigma I.sourceComponent_smooth
+    (E.extendGenericSemilinearMap A I.sourceComponent sigma
       (I.genericSemilinearMap sigma)
       (I.genericSemilinearMap_over sigma)).unique hChosen hCandidate
   exact congrArg Subtype.val hEq
@@ -1415,8 +1415,7 @@ theorem extendedSemilinearMap_range
   have hinter :
       (Set.range f.base ∩ Set.range I.sourceComponent.inclusion.base).Nonempty := by
     let z := Classical.choice
-      (E.twistedSourceComponent_genericFibre_nonempty I.sourceComponent sigma
-        I.sourceComponent_smooth)
+      (E.twistedSourceComponent_genericFibre_nonempty I.sourceComponent sigma)
     refine ⟨f.base
       (ICMGeometry.genericFibreProj
         (E.twistedSourceComponentStructure I.sourceComponent sigma) z),
@@ -1636,7 +1635,7 @@ theorem componentSemilinearMap_one
       I.genericSemilinearMap 1 :=
     I.extendedSemilinearMap_generic A 1
   have hEq : I.extendedSemilinearMap A 1 = candidate :=
-    (E.extendGenericSemilinearMap A I.sourceComponent 1 I.sourceComponent_smooth
+    (E.extendGenericSemilinearMap A I.sourceComponent 1
       (I.genericSemilinearMap 1)
       (I.genericSemilinearMap_over 1)).unique hChosen hCandidate
   apply (cancel_mono I.sourceComponent.inclusion).mp
@@ -1685,7 +1684,7 @@ theorem componentSemilinearMap_mul
       I.genericSemilinearMap (sigma * tau) :=
     I.extendedSemilinearMap_generic A (sigma * tau)
   have hEq : I.extendedSemilinearMap A (sigma * tau) = candidate :=
-    (E.extendGenericSemilinearMap A I.sourceComponent (sigma * tau) I.sourceComponent_smooth
+    (E.extendGenericSemilinearMap A I.sourceComponent (sigma * tau)
       (I.genericSemilinearMap (sigma * tau))
       (I.genericSemilinearMap_over (sigma * tau))).unique
         hChosen hCandidate

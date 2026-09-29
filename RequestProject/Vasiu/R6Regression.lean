@@ -151,7 +151,6 @@ theorem corrected_transfer_galois_generic_semilinear_map_extends_uniquely
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
     (A : E.SourceExtensionData)
     (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
-    (hC : Smooth (E.sourceComponentStructure C))
     (u : ICMGeometry.genericFibre
           (E.twistedSourceComponentStructure C σ) ⟶
         ICMGeometry.genericFibre E.sourceModel.structureMorphism)
@@ -163,7 +162,7 @@ theorem corrected_transfer_galois_generic_semilinear_map_extends_uniquely
         f ≫ E.sourceModel.structureMorphism =
           E.twistedSourceComponentStructure C σ},
       ICMGeometry.genericFibreMap f.1 f.2 = u :=
-  E.extendGenericSemilinearMap A C σ hC u hu
+  E.extendGenericSemilinearMap A C σ u hu
 
 theorem corrected_transfer_galois_source_component_has_actual_descent_datum
     {p : ℕ} {hp : p.Prime} {S : ShimuraDatumBoundary.{v}}

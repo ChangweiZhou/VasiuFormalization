@@ -546,6 +546,18 @@ structure SourceExtensionData
       FiniteGroupQuotient.IsGlobalFpqcTorsor
         (E.genericBaseChangeAction xK) ⊤
         (Limits.pullback.fst xK E.base.genericMap)
+  /-- Healthy regularity is invariant under the Galois twist of the base (iteration 5): a twist
+  is an automorphism of `Spec O_E`. -/
+  healthy_twist : ∀ {Y : Scheme.{0}}
+      (fY : Y ⟶ ICMGeometry.baseScheme E.extensionRing) (σ : E.group),
+      testClass.IsHealthyRegular fY →
+        testClass.IsHealthyRegular (fY ≫ (E.action σ).toHom)
+  /-- Healthy regularity passes to open-and-closed pieces (iteration 5): such a piece is a
+  disjoint summand. -/
+  healthy_of_clopen : ∀ {Y Y' : Scheme.{0}}
+      (fY : Y ⟶ ICMGeometry.baseScheme E.extensionRing) (i : Y' ⟶ Y) [IsOpenImmersion i],
+      IsClosed (Set.range i.base) → testClass.IsHealthyRegular fY →
+        testClass.IsHealthyRegular (i ≫ fY)
 
 /-- **The base-changed source model has the extension property** (iteration 4, T2b): the
 source model is the base change of the all-level cover `𝓜₁`, whose extension property is
@@ -906,6 +918,18 @@ theorem sourceModel_healthy
     A.testClass.IsHealthyRegular E.sourceModel.structureMorphism :=
   A.sourceHealthyBaseChange.ascend _ D.coverAllLevel_healthy
 
+/-- **The source model is flat** over the finite Galois base: base change of `𝓜₁ ⟶ Spec O_(v)`,
+which is a pro-étale cover of the smooth finite level followed by its structure morphism. -/
+theorem sourceModel_flat
+    (E : Va3FiniteGaloisBase D.targetPrime.localRing) :
+    Flat E.sourceModel.structureMorphism := by
+  haveI : Flat D.coverModel.structureMorphism := by
+    haveI := D.coverModel_isSmoothIntegralModel.smooth
+    infer_instance
+  haveI : Flat D.coverAllLevel.structureMorphism := D.coverAllLevel.flat
+  change Flat (Limits.pullback.snd D.coverAllLevel.structureMorphism E.sourceBase.baseMap)
+  infer_instance
+
 /-- The auxiliary integral model retains its actual extension property after
 passage to Va3's finite Galois base.  This is the deduction made immediately
 before the words "we have a natural Galois-descent datum" in the proof of
@@ -939,39 +963,52 @@ noncomputable def twistedSourceComponentStructure
     C.carrier ⟶ ICMGeometry.baseScheme E.extensionRing :=
   E.sourceComponentStructure C ≫ (E.action σ).toHom
 
-/-- Twisting the selected component by a Galois base automorphism preserves
-smoothness, hence gives a permitted healthy-regular test scheme. -/
-theorem twistedSourceComponent_smooth
+/-- **A selected component of the source model is a healthy regular test scheme**: it is an
+open-and-closed piece of the healthy regular source model (iteration 5; formerly smoothness). -/
+theorem sourceComponent_healthy
+    (E : Va3FiniteGaloisBase D.targetPrime.localRing) (A : E.SourceExtensionData)
+    (C : SchemeConnectedComponent E.sourceModel.carrier) :
+    A.testClass.IsHealthyRegular (E.sourceComponentStructure C) :=
+  A.healthy_of_clopen _ C.inclusion C.range_isClopen.1 (E.sourceModel_healthy A)
+
+/-- The Galois twist of a selected component is again a healthy regular test scheme. -/
+theorem twistedSourceComponent_healthy
+    (E : Va3FiniteGaloisBase D.targetPrime.localRing) (A : E.SourceExtensionData)
+    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group) :
+    A.testClass.IsHealthyRegular (E.twistedSourceComponentStructure C σ) :=
+  A.healthy_twist _ σ (E.sourceComponent_healthy A C)
+
+/-- The Galois twist of a selected component is flat over the Galois base. -/
+theorem twistedSourceComponent_flat
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
-    (hC : Smooth (E.sourceComponentStructure C)) :
-    Smooth (E.twistedSourceComponentStructure C σ) := by
-  letI : Smooth (E.sourceComponentStructure C) := hC
+    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group) :
+    Flat (E.twistedSourceComponentStructure C σ) := by
+  haveI := E.sourceModel_flat
   letI : IsIso (E.action σ).toHom := by
     change IsIso (FiniteLevel.AutOver.toIso (E.action σ)).hom
     infer_instance
-  change Smooth (E.sourceComponentStructure C ≫ (E.action σ).toHom)
+  change Flat ((C.inclusion ≫ E.sourceModel.structureMorphism) ≫ (E.action σ).toHom)
   infer_instance
 
-/-- A nonempty smooth connected component over the integral Galois base meets
-its generic fibre, also after a Galois twist.  Indeed, its image in the
-irreducible base is a nonempty open, hence contains the generic point. -/
+/-- A nonempty connected component over the integral Galois base meets its generic fibre, also
+after a Galois twist.  The twisted component is flat, and flat morphisms lift generizations, so
+the generic point of the irreducible base is in its image (iteration 5: flatness replaces
+smoothness). -/
 theorem twistedSourceComponent_genericFibre_nonempty
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
-    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
-    (hC : Smooth (E.sourceComponentStructure C)) :
+    (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group) :
     Nonempty (ICMGeometry.genericFibre
       (E.twistedSourceComponentStructure C σ)) := by
   let f := E.twistedSourceComponentStructure C σ
-  letI : Smooth f := E.twistedSourceComponent_smooth C σ hC
-  letI : UniversallyOpen f := inferInstance
+  haveI : Flat f := E.twistedSourceComponent_flat C σ
   letI : IrreducibleSpace (ICMGeometry.baseScheme E.extensionRing) := by
     change IrreducibleSpace (PrimeSpectrum E.extensionRing)
     infer_instance
-  have hopen : IsOpen (Set.range f.base) := f.isOpenMap.isOpen_range
   have hgeneric : genericPoint (ICMGeometry.baseScheme E.extensionRing) ∈
-      Set.range f.base :=
-    (genericPoint_specializes (f.base C.point)).mem_open hopen ⟨C.point, rfl⟩
+      Set.range f.base := by
+    obtain ⟨x, -, hx⟩ := (Flat.generalizingMap f)
+      (genericPoint_specializes (f.base C.point))
+    exact ⟨x, hx⟩
   obtain ⟨x, hx⟩ := hgeneric
   let y : ICMGeometry.genericBase E.extensionRing :=
     (⊥ : PrimeSpectrum (FractionRing E.extensionRing))
@@ -1080,7 +1117,6 @@ theorem extendGenericSemilinearMap
     (E : Va3FiniteGaloisBase D.targetPrime.localRing)
     (A : E.SourceExtensionData)
     (C : SchemeConnectedComponent E.sourceModel.carrier) (σ : E.group)
-    (hC : Smooth (E.sourceComponentStructure C))
     (u : ICMGeometry.genericFibre
           (E.twistedSourceComponentStructure C σ) ⟶
         ICMGeometry.genericFibre E.sourceModel.structureMorphism)
@@ -1094,8 +1130,7 @@ theorem extendGenericSemilinearMap
       ICMGeometry.genericFibreMap f.1 f.2 = u := by
   exact E.sourceModel_extensionProperty A
     (E.twistedSourceComponentStructure C σ)
-    (A.testClass.healthy_of_smooth _
-      (E.twistedSourceComponent_smooth C σ hC)) u hu
+    (E.twistedSourceComponent_healthy A C σ) u hu
 
 /-- The target generic Shimura variety after extension to the fraction field
 of Va3's finite Galois base. -/
