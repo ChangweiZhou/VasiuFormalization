@@ -1,5 +1,37 @@
 # Persistent Task State
 
+## Recovery checkpoint: 2026-10-01 21:35 UTC
+
+The execution environment was reset during focused verification. All five changed source/document
+files were recovered byte-for-byte against recorded SHA-256 hashes. The two helper modules and
+twelve axiom closures had passed before the reset; the integration remained unchecked. The old
+import cone reached 90/129 passes with no failures, but its compiled outputs and local logs were
+lost. Those are historical results, not currently available cache entries. A fresh focused
+verification is being prepared from the same pinned Lean/Mathlib baseline. No roadmap gate closed.
+
+The user now requests regular GitHub checkpoints. This checkpoint includes the explicitly
+**pending** integration for durability; it does not certify it. See
+`docs/ITERATION_05_RECOVERY_2026-10-01.md` for source hashes and verification scope.
+
+## Pre-reset scoped proof checkpoint: 2026-10-01 (iteration 5, S2 prerequisites)
+
+* Checked `FlatFpqcDescent`: faithful-flat module descent gives scheme-level fpqc descent of
+  flatness, with no finite-presentation hypothesis.
+* Checked `HealthyCoverGenericActionExtension`: extend generic endomorphisms using EP on a
+  healthy faithfully flat quotient cover, then descend invariant maps and prove the action
+  laws and generic restriction. Quotient smoothness and healthiness descent are not inputs.
+* Both actual modules and named oleans pass Lean 4.28.0; all twelve public declarations have
+  only `propext`, `Classical.choice`, and `Quot.sound` as axioms.
+* Integration into `Va3GaloisComponentDescentCore`, including descended flatness and density,
+  is written but not yet checked. The dependency-closed focused checks are continuing from
+  cached successful outputs. No global audit/report or R6/R7 run was started.
+* The legacy component smoothness field, finite-type/normalization consumers, all-level
+  ambient translations, compact quotient, and output-side correction remain open. This is a
+  supporting proof step, not closure of S2, K-CERT, M1, or Target M. Count stays 0/17.
+* Next: finish the named import prerequisites and check `Va3GaloisComponentDescentCore`,
+  `CorrectedPreabelianTransferSourceData`, and `Va3ComponentNormalization`. Publication now uses
+  clearly labelled checkpoints under the user’s latest instruction; proof checks remain required. See `docs/ITERATION_05_LOG.md` for the precise verification scope.
+
 ## Controlling Checkpoint: 2026-09-28 (iteration 4 closed)
 
 * T1: transfer data retyped (no finite-level EP).

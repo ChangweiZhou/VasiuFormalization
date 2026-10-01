@@ -1,4 +1,6 @@
 import RequestProject.Conditional.Va3SourceIntegralComponentCore
+import RequestProject.Conditional.HealthyCoverGenericActionExtension
+import RequestProject.Foundations.FlatFpqcDescent
 
 /-!
 Va3 Lemma 6.2.3: the Galois component descent datum, its effective descent and the descended maps (split out of `CorrectedPreabelianTransferSourceData`).
@@ -148,10 +150,10 @@ variable {B : ModelGeometryBoundary.{v} S}
   {D : CorrectedPreabelianTransferData p hp S Lb B}
   {E : Va3FiniteGaloisBase D.targetPrime.localRing}
 
-/-- **The Mumford-descended component is smooth over the target reflex
-ring.**  Its pullback to the finite etale Galois cover is the selected smooth
-component `C''_p`; smoothness therefore descends along that fppf cover.  This
-is the formal-smoothness assertion for `C_p` in Va3, Lemma 6.2.3. -/
+/-- **The legacy smooth-component hypothesis descends to the target reflex
+ring.** This finite-presentation consequence is retained for the remaining
+finite-type consumers. It is stronger than the regular formal smoothness of
+the all-level `C_p` in Va3, Lemma 6.2.3. -/
 theorem descendedComponent_smooth (A : Va3GaloisComponentDescentDatum D E)
     (Q : Va3EffectiveGaloisComponentDescent A) :
     Smooth Q.descendedComponent.structureMorphism := by
@@ -162,6 +164,25 @@ theorem descendedComponent_smooth (A : Va3GaloisComponentDescentDatum D E)
   rw [← Q.baseChangeIso_commutes]
   letI : Smooth (E.sourceComponentStructure A.sourceComponent) :=
     A.sourceComponent_smooth
+  infer_instance
+
+/-- **The Mumford-descended component is flat without component smoothness.**
+
+Upstairs it is an open-and-closed piece of the flat all-level source model.
+Flatness descends along the finite etale Galois cover. In particular, this
+argument does not use `sourceComponent_smooth` or impose finite presentation
+on the all-level component. -/
+theorem descendedComponent_flat (A : Va3GaloisComponentDescentDatum D E)
+    (Q : Va3EffectiveGaloisComponentDescent A) :
+    Flat Q.descendedComponent.structureMorphism := by
+  apply MorphismProperty.of_pullback_snd_of_descendsAlong
+    (P := @Flat) (Q := @Surjective ⊓ @Flat ⊓ @QuasiCompact)
+    (f := Q.descendedComponent.structureMorphism) (g := E.base.baseMap)
+    ⟨⟨inferInstance, inferInstance⟩, inferInstance⟩
+  change Flat (ICMBaseChange.baseChangeStruct E.base
+    Q.descendedComponent.structureMorphism)
+  rw [← Q.baseChangeIso_commutes]
+  haveI := E.sourceModel_flat
   infer_instance
 
 end Va3EffectiveGaloisComponentDescent
@@ -405,6 +426,42 @@ theorem projection_surjective
   exact MorphismProperty.of_isPullback (P := @Surjective)
     (Q.projection_isPullback I A K).flip
       (inferInstance : Surjective E.base.baseMap)
+
+/-- The descended component has dense generic fibre without smoothness.
+Density on the healthy source component descends through the surjective
+Galois quotient; cartesianness of the arithmetic generic square supplies
+the factorization through the target generic fibre. -/
+theorem descendedComponent_genericFibre_dense
+    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
+    (K : I.BaseChangeCompatibility)
+    (Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K)) :
+    DenseRange (ICMGeometry.genericFibreProj
+      Q.descendedComponent.structureMorphism).base := by
+  let s := E.sourceComponentStructure I.sourceComponent
+  have hdense : DenseRange (ICMGeometry.genericFibreProj s).base :=
+    A.genericFibre_dense s (E.sourceComponent_healthy A I.sourceComponent)
+  have hp : Function.Surjective Q.projection.base :=
+    (Q.projection_surjective I A K).1
+  have hdenseComp : DenseRange
+      (Q.projection.base ∘ (ICMGeometry.genericFibreProj s).base) :=
+    hp.denseRange.comp hdense Q.projection.continuous
+  have hprojection : Q.projection ≫ Q.descendedComponent.structureMorphism =
+      s ≫ E.base.baseMap := by
+    simpa only [s, Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+      Q.projection_over
+  let k := (ICMBaseChange.genericFibreOverBase E.base A.targetCartesian s).hom ≫
+    ICMGeometry.genericFibreMap Q.projection hprojection
+  have hk : k ≫ ICMGeometry.genericFibreProj
+        Q.descendedComponent.structureMorphism =
+      ICMGeometry.genericFibreProj s ≫ Q.projection := by
+    simp [k, s]
+  have hdenseComp' : DenseRange
+      (ICMGeometry.genericFibreProj s ≫ Q.projection).base := by
+    simpa only [Scheme.Hom.comp_base] using hdenseComp
+  rw [← hk] at hdenseComp'
+  exact DenseRange.of_comp (by
+    simpa only [Scheme.Hom.comp_base] using hdenseComp')
 
 /-- The actual base change of the descended ambient map is the integral map
 constructed upstairs on the selected Galois component, transported across the
@@ -1246,10 +1303,11 @@ theorem descendedGenericStabilizerAction_toHom
 
 /-- **The target component stabilizer acts on `C_p`.**
 
-Smoothness makes `C_p` an allowed healthy test object, and its newly proved
-extension property extends every generic Hecke automorphism uniquely.  EP
-uniqueness supplies the identity, multiplication, and inverse laws through
-`ICMGeometry.extendGenericAction`; no integral action law is assumed. -/
+The source component is healthy over the target base by restriction of its
+known healthiness. Extend each generic action element after precomposition
+with the finite etale Galois quotient, then descend the invariant extension.
+EP uniqueness on that healthy cover supplies all action laws. Neither
+smoothness nor a new healthiness-descent assumption for `C_p` is used. -/
 noncomputable def descendedStabilizerAction
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
@@ -1257,12 +1315,20 @@ noncomputable def descendedStabilizerAction
       (I.galoisComponentDescentDatum A K))
     (H : Va3TargetComponentStabilizerData D E C) :
     FiniteLevel.HeckeAction H.stabilizer
-      Q.descendedComponent.structureMorphism :=
-  ICMGeometry.extendGenericAction
+      Q.descendedComponent.structureMorphism := by
+  haveI := Q.projection_etale I A K
+  haveI := Q.projection_surjective I A K
+  exact ICMGeometry.extendGenericActionOfHealthyQuotient
     D.targetGenericShimuraVariety.testClass
     Q.descendedComponent.structureMorphism
-    (Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K))
+    (E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap)
+    (A.targetHealthyBaseChange.restrict _
+      (E.sourceComponent_healthy A I.sourceComponent))
     (I.descendedComponent_extensionProperty A K Q)
+    Q.projection (by
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+        Q.projection_over)
+    (I.componentAction A) Q.projection_isQuotient
     (Q.descendedGenericStabilizerAction I A K H)
 
 /-- On generic fibres, the integral stabilizer action is the transported
@@ -1278,11 +1344,19 @@ theorem descendedStabilizerAction_generic
         (FiniteLevel.AutOver.toHom_over
           (Q.descendedStabilizerAction I A K H gamma)) =
       (Q.descendedGenericStabilizerAction I A K H gamma).toHom := by
-  exact ICMGeometry.extendGenericAction_generic
+  haveI := Q.projection_etale I A K
+  haveI := Q.projection_surjective I A K
+  exact ICMGeometry.extendGenericActionOfHealthyQuotient_generic
     D.targetGenericShimuraVariety.testClass
     Q.descendedComponent.structureMorphism
-    (Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K))
+    (E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap)
+    (A.targetHealthyBaseChange.restrict _
+      (E.sourceComponent_healthy A I.sourceComponent))
     (I.descendedComponent_extensionProperty A K Q)
+    Q.projection (by
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+        Q.projection_over)
+    (I.componentAction A) Q.projection_isQuotient
     (Q.descendedGenericStabilizerAction I A K H) gamma
 
 /-- **Va3's compact-open quotient of the descended component.**
