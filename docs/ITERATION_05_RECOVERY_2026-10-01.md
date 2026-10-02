@@ -2,19 +2,23 @@
 
 ## Current fresh verification
 
-As of 2026-10-02T00:42:04Z, the restored environment has checked **35/129 required project
+As of 2026-10-02T01:24:26Z, the restored environment has checked **43/129 required project
 prerequisites**, **1/2 helper modules**, and **0/3 integration modules**. There are
 no failed checks. These are fresh post-reset checks, separate from the historical 90/129 count.
 
-All 36 successful receipts were checked against the actual source and compiled-output hashes.
+All 44 successful receipts were checked against the actual source and compiled-output hashes.
 The two-worker focused verification is running from these retained artifacts, without recompiling
-completed modules. A brief diagnostic pause let already-active checks finish before new work
-resumed; the interval does not establish a cause for earlier compiler delays.
+completed modules. Compiled objects and receipts are privately backed up after small batches.
+
+Future checks now use a hash-verified, byte-identical copy of the exported Mathlib artifacts
+on a memory filesystem, with unchanged private artifact parts and pinned compiler.
+Import resolution was checked before dispatch. Memory and free-space floors pause new
+dispatch if reached; active checks finish first. This changes artifact storage only, not
+proof sources or hypotheses. No controlled speedup claim is made.
 
 The fresh helper pass is `FlatFpqcDescent`. The action helper's fresh check, integration
 checks and fresh public axiom-closure probes remain pending. The same two workers prioritize
-the longest remaining dependency chains. Compiled objects and receipts are backed up
-privately after small batches; the exact compiler receipts are summarized below.
+the longest remaining dependency chains; exact compiler receipts are summarized below.
 
 Lean 4.28.0 and all pinned package revisions remain unchanged. No source hypothesis or import
 was altered to speed verification, and no global build or semantic audit ran. This is
@@ -71,16 +75,16 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
 
 ```json
 {
-  "as_of_utc": "2026-10-02T00:42:04Z",
+  "as_of_utc": "2026-10-02T01:24:26Z",
   "scope": "Only the required import cone of Va3GaloisComponentDescentCore, CorrectedPreabelianTransferSourceData and Va3ComponentNormalization",
   "lean": "4.28.0",
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
-  "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>",
+  "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>; future imports may resolve through byte-identical artifact cache",
   "counts": {
     "named_prerequisites": {
-      "pending": 92,
+      "pending": 84,
       "running": 2,
-      "passed": 35,
+      "passed": 43,
       "failed": 0,
       "blocked": 0
     },
@@ -422,6 +426,78 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:37:44Z",
       "completed_utc": "2026-10-02T00:39:29Z",
       "seconds": 104.7,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.AffineGroupProperties",
+      "source_sha256": "e00260d10342c91532d8aa7a0d62c97027362d259a8505a8fbcbf8239198043b",
+      "olean_sha256": "cb20e50e5ef39d8426a6b5d80214e39f5380c83aa429f968ac935c2ae3365707",
+      "started_utc": "2026-10-02T00:39:29Z",
+      "completed_utc": "2026-10-02T00:46:37Z",
+      "seconds": 428.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.Sl2StringPositionRecovery",
+      "source_sha256": "bed857e15908d160e80f9c1265971be2c853c25b344f56ad6a9bd3cb7395469d",
+      "olean_sha256": "09e89b1b1404760273d0f071b3faeae56fdad233dc1e0a4e2b71c4e67fab301a",
+      "started_utc": "2026-10-02T00:39:27Z",
+      "completed_utc": "2026-10-02T00:47:05Z",
+      "seconds": 458.4,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.AE3PiLocalizationBase",
+      "source_sha256": "e2d0c252568c670d76e281095e46f0637d43eb3042b346626d25985fd21eb88b",
+      "olean_sha256": "cb1f34e3e50571ae13fc9066b1e16390ac04babdc2b6923ec1c81db57047fd7f",
+      "started_utc": "2026-10-02T00:47:36Z",
+      "completed_utc": "2026-10-02T00:54:56Z",
+      "seconds": 440.1,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.AE3NormalizedRootRecovery",
+      "source_sha256": "b86cec1bf5b8d3972a07973032e8a37ff29cb3c70eff97a723ca81ee4aaf2409",
+      "olean_sha256": "15c9c43321f4b4bb7f99f689f6febc1a1ab3c4c5e278cb231dd7828fd2d0332f",
+      "started_utc": "2026-10-02T00:47:36Z",
+      "completed_utc": "2026-10-02T00:55:00Z",
+      "seconds": 444.7,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.Sl2StringSumRecovery",
+      "source_sha256": "923aa65000bf06dfc7284c8a856e5fbfc5488d57fb47cba968d27cf5007e2a00",
+      "olean_sha256": "35be4ec616cf0e4306551309ec7913919143de640a2b4cb8755d2147f9bc5871",
+      "started_utc": "2026-10-02T00:55:00Z",
+      "completed_utc": "2026-10-02T01:11:13Z",
+      "seconds": 973.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.PLieRecoverableTorus",
+      "source_sha256": "72d5cc3176a6b9add067e363558534a63c54059b98cb9dde29574a1fd350fd80",
+      "olean_sha256": "df197232152478936e53284cd45cde0865ab8e3c06501d7d85f7ba6ba47733bb",
+      "started_utc": "2026-10-02T00:54:56Z",
+      "completed_utc": "2026-10-02T01:11:14Z",
+      "seconds": 978.1,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.AffineGroupTransport",
+      "source_sha256": "418a2abdabaff0f5ca2de83093c1310a19dd7328eeb7b577d0f55f81e3e26f30",
+      "olean_sha256": "28a507ba2efe7b40a1febcd11a3fba96b75adac120a8e6de1727734a9dd5abdd",
+      "started_utc": "2026-10-02T01:11:13Z",
+      "completed_utc": "2026-10-02T01:22:05Z",
+      "seconds": 651.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.GeneralLinearBaseChange",
+      "source_sha256": "ca4ca8cd2c94a95eaa63583420d94e4cb55477435950200fcab79d40dca8001e",
+      "olean_sha256": "2b63dba9144cff158ef5164d0f9dd35a305c65be5d1a4d63d9a66f8e74a1518a",
+      "started_utc": "2026-10-02T01:11:14Z",
+      "completed_utc": "2026-10-02T01:22:39Z",
+      "seconds": 685.4,
       "exit_code": 0
     }
   ]
