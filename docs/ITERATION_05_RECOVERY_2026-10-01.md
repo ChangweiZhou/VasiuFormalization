@@ -2,14 +2,14 @@
 
 ## Current fresh verification
 
-As of 2026-10-02T00:21:34Z, the restored environment has checked **30/129 required project
+As of 2026-10-02T00:42:04Z, the restored environment has checked **35/129 required project
 prerequisites**, **1/2 helper modules**, and **0/3 integration modules**. There are
 no failed checks. These are fresh post-reset checks, separate from the historical 90/129 count.
 
-A stopped supervisor was recovered at 00:18 UTC on October 2. The source files, compiler
-outputs and receipts were still present. All 31 completed checks matched their source and
-output hashes before reuse; none was recompiled. Only the two interrupted checks restarted.
-The cause of the supervisor interruption is not known.
+All 36 successful receipts were checked against the actual source and compiled-output hashes.
+The two-worker focused verification is running from these retained artifacts, without recompiling
+completed modules. A brief diagnostic pause let already-active checks finish before new work
+resumed; the interval does not establish a cause for earlier compiler delays.
 
 The fresh helper pass is `FlatFpqcDescent`. The action helper's fresh check, integration
 checks and fresh public axiom-closure probes remain pending. The same two workers prioritize
@@ -71,16 +71,16 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
 
 ```json
 {
-  "as_of_utc": "2026-10-02T00:21:34Z",
+  "as_of_utc": "2026-10-02T00:42:04Z",
   "scope": "Only the required import cone of Va3GaloisComponentDescentCore, CorrectedPreabelianTransferSourceData and Va3ComponentNormalization",
   "lean": "4.28.0",
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
   "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>",
   "counts": {
     "named_prerequisites": {
-      "pending": 97,
+      "pending": 92,
       "running": 2,
-      "passed": 30,
+      "passed": 35,
       "failed": 0,
       "blocked": 0
     },
@@ -101,30 +101,12 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
   },
   "receipts": [
     {
-      "module": "RequestProject.Conditional.HodgeCoverTheory",
-      "source_sha256": "50dec973597edb3349a45f96adda7998c1f74792c60bdc1d15ac6a936acb6976",
-      "olean_sha256": "5425c069ceb74078e93d76812a16cc54121ab6d108eae328721c771153f35485",
-      "started_utc": "2026-10-01T22:16:44Z",
-      "completed_utc": "2026-10-01T22:24:10Z",
-      "seconds": 446.1,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Concrete.GoodLattice",
-      "source_sha256": "1d39746401d5492d4c8fe1c265bed674b251f6fc0e27f4a2868a87f59f9d93c2",
-      "olean_sha256": "8de8be38aa9eaad1c587045f343da13d565f018ff0c451555e12e83c7e0e51f7",
-      "started_utc": "2026-10-01T22:12:18Z",
-      "completed_utc": "2026-10-01T22:16:44Z",
-      "seconds": 265.8,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Concrete.LocalizedIntegers",
-      "source_sha256": "1c90c858d3d31911887e673ab9359ae78df35d9591e51f9936d45b7a5775e5b1",
-      "olean_sha256": "1b40f774518f8a40209973ece03fd4b8995b6da023fc8929b888edd6e8c21a22",
+      "module": "RequestProject.Foundations.FlatFpqcDescent",
+      "source_sha256": "b2b0dc49887ff4b6e60d299211b2e6a87d79bc2ae4672581bd83db07caa74776",
+      "olean_sha256": "befa5d13f749ac3206ad923f9f84836d9adfb4b861cd59d283595602f5d9365c",
       "started_utc": "2026-10-01T22:00:23Z",
-      "completed_utc": "2026-10-01T22:03:46Z",
-      "seconds": 203.5,
+      "completed_utc": "2026-10-01T22:00:42Z",
+      "seconds": 19.2,
       "exit_code": 0
     },
     {
@@ -137,12 +119,12 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Concrete.PerfectAlternating",
-      "source_sha256": "c418f5d8e8a6088cdb7c018c4d59b6a3eeb48e62deef91d18f4527aa927a9703",
-      "olean_sha256": "39927302223019fddf22ae3683fc70dd7bcaf39479b1b3d4a0a0933abac521dc",
-      "started_utc": "2026-10-01T22:08:03Z",
-      "completed_utc": "2026-10-01T22:12:18Z",
-      "seconds": 255.2,
+      "module": "RequestProject.Concrete.LocalizedIntegers",
+      "source_sha256": "1c90c858d3d31911887e673ab9359ae78df35d9591e51f9936d45b7a5775e5b1",
+      "olean_sha256": "1b40f774518f8a40209973ece03fd4b8995b6da023fc8929b888edd6e8c21a22",
+      "started_utc": "2026-10-01T22:00:23Z",
+      "completed_utc": "2026-10-01T22:03:46Z",
+      "seconds": 203.5,
       "exit_code": 0
     },
     {
@@ -173,39 +155,12 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Concrete.AffineGroupBaseChange",
-      "source_sha256": "81fbb36eb8894f55dd48e9b3282c817a7fb95f1de4456057166be18a344cd1de",
-      "olean_sha256": "89ae53382466314e03e9def8a7250e7efbaff1108768f25cbf427e8319e77d79",
-      "started_utc": "2026-10-01T22:35:02Z",
-      "completed_utc": "2026-10-01T22:47:08Z",
-      "seconds": 725.7,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Concrete.AffineClosedSubgroup",
-      "source_sha256": "316042cb36869643a52966d24bb4e9e9742058c30c46ecd354552073866cd263",
-      "olean_sha256": "58ab8cf02a162acd89027e07b160ebf8ca569cc093f3fb725a6bd6bfac859447",
-      "started_utc": "2026-10-01T22:29:26Z",
-      "completed_utc": "2026-10-01T22:35:01Z",
-      "seconds": 334.8,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Concrete.HopfIdeal",
-      "source_sha256": "322679f3471bc3181a13a9f1d28777cd5ecc9df6b21dd9fcbcfc8efebd95d152",
-      "olean_sha256": "b3bf6a9215251b68eed145751e4e2fea183dabcb454372a762b0afbea330ec38",
-      "started_utc": "2026-10-01T22:23:52Z",
-      "completed_utc": "2026-10-01T22:29:26Z",
-      "seconds": 334.5,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Concrete.AffineGroupPoints",
-      "source_sha256": "11940151d200c0c0097e49cc047ce39bc7dded0fd7360eb01a42c68f52f244fc",
-      "olean_sha256": "a7cf997157dd8bc1dc822316fc26c42b8feb563ab7562c2e03706e089e83ecf2",
-      "started_utc": "2026-10-01T22:16:21Z",
-      "completed_utc": "2026-10-01T22:23:51Z",
-      "seconds": 450.2,
+      "module": "RequestProject.Concrete.PerfectAlternating",
+      "source_sha256": "c418f5d8e8a6088cdb7c018c4d59b6a3eeb48e62deef91d18f4527aa927a9703",
+      "olean_sha256": "39927302223019fddf22ae3683fc70dd7bcaf39479b1b3d4a0a0933abac521dc",
+      "started_utc": "2026-10-01T22:08:03Z",
+      "completed_utc": "2026-10-01T22:12:18Z",
+      "seconds": 255.2,
       "exit_code": 0
     },
     {
@@ -218,6 +173,33 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
+      "module": "RequestProject.Concrete.GoodLattice",
+      "source_sha256": "1d39746401d5492d4c8fe1c265bed674b251f6fc0e27f4a2868a87f59f9d93c2",
+      "olean_sha256": "8de8be38aa9eaad1c587045f343da13d565f018ff0c451555e12e83c7e0e51f7",
+      "started_utc": "2026-10-01T22:12:18Z",
+      "completed_utc": "2026-10-01T22:16:44Z",
+      "seconds": 265.8,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.AffineGroupPoints",
+      "source_sha256": "11940151d200c0c0097e49cc047ce39bc7dded0fd7360eb01a42c68f52f244fc",
+      "olean_sha256": "a7cf997157dd8bc1dc822316fc26c42b8feb563ab7562c2e03706e089e83ecf2",
+      "started_utc": "2026-10-01T22:16:21Z",
+      "completed_utc": "2026-10-01T22:23:51Z",
+      "seconds": 450.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.HodgeCoverTheory",
+      "source_sha256": "50dec973597edb3349a45f96adda7998c1f74792c60bdc1d15ac6a936acb6976",
+      "olean_sha256": "5425c069ceb74078e93d76812a16cc54121ab6d108eae328721c771153f35485",
+      "started_utc": "2026-10-01T22:16:44Z",
+      "completed_utc": "2026-10-01T22:24:10Z",
+      "seconds": 446.1,
+      "exit_code": 0
+    },
+    {
       "module": "RequestProject.Concrete.LaurentPowerMap",
       "source_sha256": "acadda30ef41b09fd0e4e15426a977f90cf7ea199c8fe882607a9fc2639cac6d",
       "olean_sha256": "8e0f20492c463bde159589ae99d423ac92d2eae78749595528e3fab7449cef34",
@@ -227,12 +209,30 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Concrete.AffineGroupDirectProduct",
-      "source_sha256": "dcf70a2d99a847d29a65a8f28590f23f27c129bb61c09cd543443be986d1186a",
-      "olean_sha256": "71b5c6e3d228bc4c1cf537658978a52eb51b5c297690f4e89e85e88cd8332dba",
-      "started_utc": "2026-10-01T22:41:06Z",
-      "completed_utc": "2026-10-01T22:48:51Z",
-      "seconds": 465.4,
+      "module": "RequestProject.Concrete.HopfIdeal",
+      "source_sha256": "322679f3471bc3181a13a9f1d28777cd5ecc9df6b21dd9fcbcfc8efebd95d152",
+      "olean_sha256": "b3bf6a9215251b68eed145751e4e2fea183dabcb454372a762b0afbea330ec38",
+      "started_utc": "2026-10-01T22:23:52Z",
+      "completed_utc": "2026-10-01T22:29:26Z",
+      "seconds": 334.5,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.AffineGroupProduct",
+      "source_sha256": "6be56860c1e41d01ab2e7a0a312330948f828c214da7ad74eeeba605442cc414",
+      "olean_sha256": "3e50087203a42d85d9127061e2f0767fcabb86082d6d3ed94427ae42abbd302a",
+      "started_utc": "2026-10-01T22:28:19Z",
+      "completed_utc": "2026-10-01T22:34:08Z",
+      "seconds": 348.7,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.AffineClosedSubgroup",
+      "source_sha256": "316042cb36869643a52966d24bb4e9e9742058c30c46ecd354552073866cd263",
+      "olean_sha256": "58ab8cf02a162acd89027e07b160ebf8ca569cc093f3fb725a6bd6bfac859447",
+      "started_utc": "2026-10-01T22:29:26Z",
+      "completed_utc": "2026-10-01T22:35:01Z",
+      "seconds": 334.8,
       "exit_code": 0
     },
     {
@@ -245,12 +245,57 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Concrete.AffineGroupProduct",
-      "source_sha256": "6be56860c1e41d01ab2e7a0a312330948f828c214da7ad74eeeba605442cc414",
-      "olean_sha256": "3e50087203a42d85d9127061e2f0767fcabb86082d6d3ed94427ae42abbd302a",
-      "started_utc": "2026-10-01T22:28:19Z",
-      "completed_utc": "2026-10-01T22:34:08Z",
-      "seconds": 348.7,
+      "module": "RequestProject.Concrete.AffineGroupBaseChange",
+      "source_sha256": "81fbb36eb8894f55dd48e9b3282c817a7fb95f1de4456057166be18a344cd1de",
+      "olean_sha256": "89ae53382466314e03e9def8a7250e7efbaff1108768f25cbf427e8319e77d79",
+      "started_utc": "2026-10-01T22:35:02Z",
+      "completed_utc": "2026-10-01T22:47:08Z",
+      "seconds": 725.7,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.AffineGroupDirectProduct",
+      "source_sha256": "dcf70a2d99a847d29a65a8f28590f23f27c129bb61c09cd543443be986d1186a",
+      "olean_sha256": "71b5c6e3d228bc4c1cf537658978a52eb51b5c297690f4e89e85e88cd8332dba",
+      "started_utc": "2026-10-01T22:41:06Z",
+      "completed_utc": "2026-10-01T22:48:51Z",
+      "seconds": 465.4,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.FactorialUnitBinomial",
+      "source_sha256": "0e7b1b9cea88ff9fb3eda975423f7cd38695ba1af7f53e4847b675250fb0d618",
+      "olean_sha256": "944868b90aca135157636db9b84d25215d8f2ebc8b1577054aa4a0f91b23fe87",
+      "started_utc": "2026-10-01T22:49:20Z",
+      "completed_utc": "2026-10-01T22:49:39Z",
+      "seconds": 19.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.TruncatedExponential",
+      "source_sha256": "e5b0a46fbe4c969d696b9c96c6719220044274d9a9fa06dd4a85c613298ec67c",
+      "olean_sha256": "a7850ac5267bd76837bc6f0d86e96fe5abe04c233b0eb516896518f264781f01",
+      "started_utc": "2026-10-01T22:49:39Z",
+      "completed_utc": "2026-10-01T22:50:26Z",
+      "seconds": 47.1,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.GeneralLinearCoordinate",
+      "source_sha256": "7fff0d2d2a7a4c895f2a29a62260819453662514bd73936bb83b698d84e19d70",
+      "olean_sha256": "7b458639a66c4916e85465024b508b1cf0a52214c10955e93723281835b72c6a",
+      "started_utc": "2026-10-01T22:49:20Z",
+      "completed_utc": "2026-10-01T22:56:17Z",
+      "seconds": 416.9,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.RootMatrixOneParameter",
+      "source_sha256": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
+      "olean_sha256": "41ba739a4e8b68f47914684f2446f4e4b99ec0f08d884fd59c1b7bec8f33fc2c",
+      "started_utc": "2026-10-01T22:50:26Z",
+      "completed_utc": "2026-10-01T23:00:43Z",
+      "seconds": 617.3,
       "exit_code": 0
     },
     {
@@ -272,24 +317,6 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Concrete.GeneralLinearCoordinate",
-      "source_sha256": "7fff0d2d2a7a4c895f2a29a62260819453662514bd73936bb83b698d84e19d70",
-      "olean_sha256": "7b458639a66c4916e85465024b508b1cf0a52214c10955e93723281835b72c6a",
-      "started_utc": "2026-10-01T22:49:20Z",
-      "completed_utc": "2026-10-01T22:56:17Z",
-      "seconds": 416.9,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Conditional.PolynomiallyRepresentedRootFamily",
-      "source_sha256": "3a078aad48a1fa4e3d5c7d7537a7ba0d0a0b0fde56ac0b896618f731e60cdbf0",
-      "olean_sha256": "8ecf83a492f8a1b948a6fccbfe06a4639c40e31c037472468b454b44a01b2e72",
-      "started_utc": "2026-10-01T23:16:31Z",
-      "completed_utc": "2026-10-01T23:31:27Z",
-      "seconds": 896.2,
-      "exit_code": 0
-    },
-    {
       "module": "RequestProject.Verified.BoundedAdditiveMatrixFamily",
       "source_sha256": "3ada529f2fd2c366e00c07d9633b2b1ec8d098598b2c1cb6931b465e9c5e25eb",
       "olean_sha256": "7a98946b413d4f9f4ca8a7ad651d6acb5f783b617e7bb5e6352edefd2bf9df5c",
@@ -299,39 +326,21 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Verified.RootMatrixOneParameter",
-      "source_sha256": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
-      "olean_sha256": "41ba739a4e8b68f47914684f2446f4e4b99ec0f08d884fd59c1b7bec8f33fc2c",
-      "started_utc": "2026-10-01T22:50:26Z",
-      "completed_utc": "2026-10-01T23:00:43Z",
-      "seconds": 617.3,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Verified.TruncatedExponential",
-      "source_sha256": "e5b0a46fbe4c969d696b9c96c6719220044274d9a9fa06dd4a85c613298ec67c",
-      "olean_sha256": "a7850ac5267bd76837bc6f0d86e96fe5abe04c233b0eb516896518f264781f01",
-      "started_utc": "2026-10-01T22:49:39Z",
-      "completed_utc": "2026-10-01T22:50:26Z",
-      "seconds": 47.1,
-      "exit_code": 0
-    },
-    {
-      "module": "RequestProject.Verified.FactorialUnitBinomial",
-      "source_sha256": "0e7b1b9cea88ff9fb3eda975423f7cd38695ba1af7f53e4847b675250fb0d618",
-      "olean_sha256": "944868b90aca135157636db9b84d25215d8f2ebc8b1577054aa4a0f91b23fe87",
-      "started_utc": "2026-10-01T22:49:20Z",
-      "completed_utc": "2026-10-01T22:49:39Z",
-      "seconds": 19.2,
-      "exit_code": 0
-    },
-    {
       "module": "RequestProject.Concrete.GeneralLinearRootSubgroup",
       "source_sha256": "f647a6d8285e1dbd7787a7ecfe5410fecac478f4bd8c0aa3da926f83d07e24d5",
       "olean_sha256": "73abc2f73aa40cd02ed6d178718b31b1ededfccc224055aa3c97437d9d94aecc",
       "started_utc": "2026-10-01T23:12:17Z",
       "completed_utc": "2026-10-01T23:26:11Z",
       "seconds": 834.1,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.PolynomiallyRepresentedRootFamily",
+      "source_sha256": "3a078aad48a1fa4e3d5c7d7537a7ba0d0a0b0fde56ac0b896618f731e60cdbf0",
+      "olean_sha256": "8ecf83a492f8a1b948a6fccbfe06a4639c40e31c037472468b454b44a01b2e72",
+      "started_utc": "2026-10-01T23:16:31Z",
+      "completed_utc": "2026-10-01T23:31:27Z",
+      "seconds": 896.2,
       "exit_code": 0
     },
     {
@@ -353,15 +362,6 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Verified.SeparatedSpectrumProjectors",
-      "source_sha256": "b71629bad65c91d23c44911008c2f9d5237677983d0dd098894f1087fda2b4a1",
-      "olean_sha256": "50d39b4f431078df846fcff618abe7ad9c9b367e7caa93b2ef00c20f3586cf10",
-      "started_utc": "2026-10-01T23:42:38Z",
-      "completed_utc": "2026-10-02T00:00:49Z",
-      "seconds": 1090.8,
-      "exit_code": 0
-    },
-    {
       "module": "RequestProject.Verified.EndomorphismNilpotenceDescent",
       "source_sha256": "0184b85cd59cbe41bdac4b60cf862008b21c760d05f9ff48cc58c709afebc9bb",
       "olean_sha256": "77866569c7a16376b7b9c27adfd0238548b4630cfb247c1a94cd952a008c51d7",
@@ -371,12 +371,57 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
-      "module": "RequestProject.Foundations.FlatFpqcDescent",
-      "source_sha256": "b2b0dc49887ff4b6e60d299211b2e6a87d79bc2ae4672581bd83db07caa74776",
-      "olean_sha256": "befa5d13f749ac3206ad923f9f84836d9adfb4b861cd59d283595602f5d9365c",
-      "started_utc": "2026-10-01T22:00:23Z",
-      "completed_utc": "2026-10-01T22:00:42Z",
-      "seconds": 19.2,
+      "module": "RequestProject.Verified.SeparatedSpectrumProjectors",
+      "source_sha256": "b71629bad65c91d23c44911008c2f9d5237677983d0dd098894f1087fda2b4a1",
+      "olean_sha256": "50d39b4f431078df846fcff618abe7ad9c9b367e7caa93b2ef00c20f3586cf10",
+      "started_utc": "2026-10-01T23:42:38Z",
+      "completed_utc": "2026-10-02T00:00:49Z",
+      "seconds": 1090.8,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.IntegralChevalleyRootStrings",
+      "source_sha256": "cf5c2356e34851ddac6bbbb89871f18aa5d4744bd38ef0c73cc38de3a5fe8e29",
+      "olean_sha256": "fbd788d1d1a664d61f5fc6d372af8f0070c2fba15590458752436b06565f83d2",
+      "started_utc": "2026-10-02T00:17:53Z",
+      "completed_utc": "2026-10-02T00:21:47Z",
+      "seconds": 234.4,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.QuotientBaseGeometry",
+      "source_sha256": "ae193da5a6ecded28670a61299a3618db2e78926f13b66f56efbf3d1ccc47039",
+      "olean_sha256": "753b57a9de286528aae103a28c7210921fca8d93b030f0df3ecc00a8c5fc1340",
+      "started_utc": "2026-10-02T00:17:53Z",
+      "completed_utc": "2026-10-02T00:27:27Z",
+      "seconds": 573.6,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.ElementaryPLieRecoverable",
+      "source_sha256": "4da673118e152e8b048d6c0f34ba0a083bfce887334b9567b1eedd939285795f",
+      "olean_sha256": "249369d387139feb1e2a009e0a3619325c139c0ef2daaa9f4a7e22ff094fb61b",
+      "started_utc": "2026-10-02T00:21:47Z",
+      "completed_utc": "2026-10-02T00:36:21Z",
+      "seconds": 873.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.FiniteOrthogonalIdempotents",
+      "source_sha256": "41e453e5b0ac375758c9864b36ecd3c169190de707ba90b488c68e5a5792470d",
+      "olean_sha256": "562e7bf0f4f29ca667711862ac4de06979ddb003b46625704bbf7a398e9d0a6f",
+      "started_utc": "2026-10-02T00:37:44Z",
+      "completed_utc": "2026-10-02T00:39:27Z",
+      "seconds": 102.4,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.CommutingPolynomialProjectors",
+      "source_sha256": "b47b8fc3e620d24fac98e169a69789beec8abe790b990f23f3352e76e545953a",
+      "olean_sha256": "c52378fe9c6e9724c0451ebd072394940ca2eb8246b99155281ef9f2bb869708",
+      "started_utc": "2026-10-02T00:37:44Z",
+      "completed_utc": "2026-10-02T00:39:29Z",
+      "seconds": 104.7,
       "exit_code": 0
     }
   ]
