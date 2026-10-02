@@ -2,20 +2,23 @@
 
 ## Current fresh verification
 
-As of 2026-10-01T22:57:02Z, the restored environment has checked **20/129 required project
+As of 2026-10-02T00:21:34Z, the restored environment has checked **30/129 required project
 prerequisites**, **1/2 helper modules**, and **0/3 integration modules**. There are
-no failed checks. These counts are fresh post-reset results, separate from the historical
-90/129 count below.
+no failed checks. These are fresh post-reset checks, separate from the historical 90/129 count.
 
-The fresh helper pass is `FlatFpqcDescent`. The action helper's fresh check, all integration
-checks, and fresh public axiom-closure probes are still pending. Two compiler workers now
-prioritize the longest remaining dependency chains. Previously completed matching artifacts
-are retained, and checked objects/receipts are backed up privately in small batches.
+A stopped supervisor was recovered at 00:18 UTC on October 2. The source files, compiler
+outputs and receipts were still present. All 31 completed checks matched their source and
+output hashes before reuse; none was recompiled. Only the two interrupted checks restarted.
+The cause of the supervisor interruption is not known.
 
-Lean 4.28.0 and all pinned package revisions were verified before rebuilding. The exact
-source hashes are recorded below; the scoped receipt manifest records compiler exit codes,
-source hashes, output hashes and actual check times. No global build or semantic audit ran.
-This is verification progress, not a mathematical gate closure; **0/17 remains unchanged**.
+The fresh helper pass is `FlatFpqcDescent`. The action helper's fresh check, integration
+checks and fresh public axiom-closure probes remain pending. The same two workers prioritize
+the longest remaining dependency chains. Compiled objects and receipts are backed up
+privately after small batches; the exact compiler receipts are summarized below.
+
+Lean 4.28.0 and all pinned package revisions remain unchanged. No source hypothesis or import
+was altered to speed verification, and no global build or semantic audit ran. This is
+verification progress, not a mathematical gate closure; **0/17 remains unchanged**.
 
 ## Historical recovery record
 
@@ -68,16 +71,16 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
 
 ```json
 {
-  "as_of_utc": "2026-10-01T22:57:02Z",
+  "as_of_utc": "2026-10-02T00:21:34Z",
   "scope": "Only the required import cone of Va3GaloisComponentDescentCore, CorrectedPreabelianTransferSourceData and Va3ComponentNormalization",
   "lean": "4.28.0",
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
   "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>",
   "counts": {
     "named_prerequisites": {
-      "pending": 107,
+      "pending": 97,
       "running": 2,
-      "passed": 20,
+      "passed": 30,
       "failed": 0,
       "blocked": 0
     },
@@ -251,12 +254,57 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "exit_code": 0
     },
     {
+      "module": "RequestProject.Concrete.AdditiveGroupHopf",
+      "source_sha256": "e69249068342a34830a322412de3eee06fc824c518e392a798f362c3e2f67a57",
+      "olean_sha256": "f3f27cd3c5f482720430de44fca2a3a1715b10d168c2e9d00f701099055020b9",
+      "started_utc": "2026-10-01T22:56:17Z",
+      "completed_utc": "2026-10-01T23:04:45Z",
+      "seconds": 508.7,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.GeneralLinearHopf",
+      "source_sha256": "267106aacbad49956694faba50965b4cfcfbbb512c140703095f5e57f20a6dd4",
+      "olean_sha256": "cc2f54b2b181bef27066299eef424f53de618d86ff64a7301a2f20c9f40b3f55",
+      "started_utc": "2026-10-01T23:00:43Z",
+      "completed_utc": "2026-10-01T23:12:17Z",
+      "seconds": 693.2,
+      "exit_code": 0
+    },
+    {
       "module": "RequestProject.Concrete.GeneralLinearCoordinate",
       "source_sha256": "7fff0d2d2a7a4c895f2a29a62260819453662514bd73936bb83b698d84e19d70",
       "olean_sha256": "7b458639a66c4916e85465024b508b1cf0a52214c10955e93723281835b72c6a",
       "started_utc": "2026-10-01T22:49:20Z",
       "completed_utc": "2026-10-01T22:56:17Z",
       "seconds": 416.9,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.PolynomiallyRepresentedRootFamily",
+      "source_sha256": "3a078aad48a1fa4e3d5c7d7537a7ba0d0a0b0fde56ac0b896618f731e60cdbf0",
+      "olean_sha256": "8ecf83a492f8a1b948a6fccbfe06a4639c40e31c037472468b454b44a01b2e72",
+      "started_utc": "2026-10-01T23:16:31Z",
+      "completed_utc": "2026-10-01T23:31:27Z",
+      "seconds": 896.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.BoundedAdditiveMatrixFamily",
+      "source_sha256": "3ada529f2fd2c366e00c07d9633b2b1ec8d098598b2c1cb6931b465e9c5e25eb",
+      "olean_sha256": "7a98946b413d4f9f4ca8a7ad651d6acb5f783b617e7bb5e6352edefd2bf9df5c",
+      "started_utc": "2026-10-01T23:04:47Z",
+      "completed_utc": "2026-10-01T23:16:31Z",
+      "seconds": 703.8,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.RootMatrixOneParameter",
+      "source_sha256": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
+      "olean_sha256": "41ba739a4e8b68f47914684f2446f4e4b99ec0f08d884fd59c1b7bec8f33fc2c",
+      "started_utc": "2026-10-01T22:50:26Z",
+      "completed_utc": "2026-10-01T23:00:43Z",
+      "seconds": 617.3,
       "exit_code": 0
     },
     {
@@ -275,6 +323,51 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:49:20Z",
       "completed_utc": "2026-10-01T22:49:39Z",
       "seconds": 19.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Concrete.GeneralLinearRootSubgroup",
+      "source_sha256": "f647a6d8285e1dbd7787a7ecfe5410fecac478f4bd8c0aa3da926f83d07e24d5",
+      "olean_sha256": "73abc2f73aa40cd02ed6d178718b31b1ededfccc224055aa3c97437d9d94aecc",
+      "started_utc": "2026-10-01T23:12:17Z",
+      "completed_utc": "2026-10-01T23:26:11Z",
+      "seconds": 834.1,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.RootStringPrimitiveCoordinate",
+      "source_sha256": "9e6ae56748b39c74f4bd475c38cc2f3c538abbc280118cf62341c4ac14fea40a",
+      "olean_sha256": "82098b08f19c55df4d63b554754de4a2d7ad0e2acbe93aa08599e278dbef7b55",
+      "started_utc": "2026-10-01T23:26:11Z",
+      "completed_utc": "2026-10-01T23:42:37Z",
+      "seconds": 986.2,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.OneDimensionalTorusCharacters",
+      "source_sha256": "2911630b91d9b0c9bdb74bf1cc682036e8a199da86b99d926cd15ec71927de82",
+      "olean_sha256": "254225c32bb3e6c2b6e92d0f9ec9b080722306ad80c346266d78355fd8b5a6e3",
+      "started_utc": "2026-10-01T23:31:27Z",
+      "completed_utc": "2026-10-01T23:56:10Z",
+      "seconds": 1483,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.SeparatedSpectrumProjectors",
+      "source_sha256": "b71629bad65c91d23c44911008c2f9d5237677983d0dd098894f1087fda2b4a1",
+      "olean_sha256": "50d39b4f431078df846fcff618abe7ad9c9b367e7caa93b2ef00c20f3586cf10",
+      "started_utc": "2026-10-01T23:42:38Z",
+      "completed_utc": "2026-10-02T00:00:49Z",
+      "seconds": 1090.8,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Verified.EndomorphismNilpotenceDescent",
+      "source_sha256": "0184b85cd59cbe41bdac4b60cf862008b21c760d05f9ff48cc58c709afebc9bb",
+      "olean_sha256": "77866569c7a16376b7b9c27adfd0238548b4630cfb247c1a94cd952a008c51d7",
+      "started_utc": "2026-10-01T23:56:10Z",
+      "completed_utc": "2026-10-01T23:58:49Z",
+      "seconds": 158.7,
       "exit_code": 0
     },
     {
