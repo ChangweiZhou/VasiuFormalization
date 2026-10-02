@@ -2,11 +2,11 @@
 
 ## Current fresh verification
 
-As of 2026-10-02T04:30:07Z, the restored environment has checked **90/129 required project
+As of 2026-10-02T05:09:12Z, the restored environment has checked **100/129 required project
 prerequisites**, **1/2 helper modules**, and **0/3 integration modules**. There are
 no failed checks. These are fresh post-reset checks, separate from the historical 90/129 count.
 
-All 91 successful receipts were checked against the actual source and compiled-output hashes.
+All 101 successful receipts were checked against the actual source and compiled-output hashes.
 The two-worker focused verification is running from these retained artifacts, without recompiling
 completed modules. Compiled objects and receipts are privately backed up after small batches.
 
@@ -75,16 +75,16 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
 
 ```json
 {
-  "as_of_utc": "2026-10-02T04:30:07Z",
+  "as_of_utc": "2026-10-02T05:09:12Z",
   "scope": "Only the required import cone of Va3GaloisComponentDescentCore, CorrectedPreabelianTransferSourceData and Va3ComponentNormalization",
   "lean": "4.28.0",
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
   "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>; future imports may resolve through byte-identical artifact cache",
   "counts": {
     "named_prerequisites": {
-      "pending": 38,
+      "pending": 28,
       "running": 1,
-      "passed": 90,
+      "passed": 100,
       "failed": 0,
       "blocked": 0
     },
@@ -1057,6 +1057,116 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T04:22:06Z",
       "completed_utc": "2026-10-02T04:30:07Z",
       "seconds": 481.3,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3RepresentedQuotientAmalgam",
+      "source_sha256": "f1fa00fdc74fce3284bdcd8d6b20157844a28200165036fc285af382fa55cc6e",
+      "olean_sha256": "69d6afcaf140d227aa4dff697015d3c770f4f1957cfab3ffa1cd2fdb3a9d41ec",
+      "started_utc": "2026-10-02T04:26:04Z",
+      "completed_utc": "2026-10-02T04:35:08Z",
+      "seconds": 543.3,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3TensorEqualizerHopfDescent",
+      "source_sha256": "30a37e72b46ad1ca9a6942936bba465583057becfc1b37519684f0657eaa83b1",
+      "olean_sha256": "e7cd064dc61e10e2dd6f893aaa24495d7839de898a5ac81faca2dca88c5664fc",
+      "started_utc": "2026-10-02T04:30:11Z",
+      "completed_utc": "2026-10-02T04:39:32Z",
+      "seconds": 560.7,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.AffineNormalization",
+      "source_sha256": "4eb27dc30790af899cf3fbe9e19a4df3401ff53217238a61d6eb75403f1ba558",
+      "olean_sha256": "a8d5dc1c2251dfee0d48d0466b3bb5b5b05a92a7565fee6ebae09d7b76de9aa7",
+      "started_utc": "2026-10-02T04:39:32Z",
+      "completed_utc": "2026-10-02T04:42:16Z",
+      "seconds": 164.2,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.GroupAlgebraPrimitives",
+      "source_sha256": "7812a5af843aef1eccec434d074c545e548d1e5bb6f7bb2d95c7be2cec0bc4b0",
+      "olean_sha256": "e176f21cfd0edc11a1f6957efc84919498b6add36fbacc992a46962e4b001f84",
+      "started_utc": "2026-10-02T04:35:08Z",
+      "completed_utc": "2026-10-02T04:43:44Z",
+      "seconds": 516.7,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Verified.FpqcMorphismDescent",
+      "source_sha256": "809e328d7c620e7b08db9d8fefe5e3cc854692a2a476bdb34eb4b88be1cc627b",
+      "olean_sha256": "63d714c8f341047c636f45878c9432381761e7a14f4aee2934a9b2aa6859783d",
+      "started_utc": "2026-10-02T04:42:16Z",
+      "completed_utc": "2026-10-02T04:49:23Z",
+      "seconds": 426.7,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.FiniteGroupQuotientTorsor",
+      "source_sha256": "c8956d1cc5636b3945515f578fe90e089ff910f471b77de7d8de5c7486d54e48",
+      "olean_sha256": "fe227b4b36e24ead72e5cf053c37543ee4e6085334e6f92c2b0c2c484df2e29e",
+      "started_utc": "2026-10-02T04:43:44Z",
+      "completed_utc": "2026-10-02T04:50:12Z",
+      "seconds": 387.9,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Vasiu.GL2AdjointGroup",
+      "source_sha256": "10cc121c70451e3d2ae7f657a9cd4afebc7220fc89a630caec355d93ad1057e7",
+      "olean_sha256": "49b3d346154f0a0e953e79326a0f7bd8fb94d2fb30815adc43a28427f686d744",
+      "started_utc": "2026-10-02T04:49:29Z",
+      "completed_utc": "2026-10-02T05:00:10Z",
+      "seconds": 641.1,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3RepresentedQuotientTensorDescent",
+      "source_sha256": "d328f694ac128f978d630fcaed563710d4f2c275c23880bed3e047d710666d78",
+      "olean_sha256": "5480d5f15977786d0c35cce8ee2b10cce0e1b812dc557e7bdbbcec6b7b3addec",
+      "started_utc": "2026-10-02T04:50:12Z",
+      "completed_utc": "2026-10-02T05:04:41Z",
+      "seconds": 868.3,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.SchemeNormalization",
+      "source_sha256": "f9b02b2ec11a2686545eddbad5d4d2ebbe666c2991e4e05d8df6846dc2e6c43d",
+      "olean_sha256": "dbcd6fee244942417ac7e220faf6d8fa916eef4a33922fecd9f4d41eff98f9d1",
+      "started_utc": "2026-10-02T05:04:41Z",
+      "completed_utc": "2026-10-02T05:07:51Z",
+      "seconds": 190.1,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.ReductiveGroupScheme",
+      "source_sha256": "68bc1387dab0c4259929b6ececa98b5d53cc880ff143093b96d2894cc2cd926d",
+      "olean_sha256": "0a1bfc9b6e82429f3a285193211c8aa021d63b9c422746915df1e659627dd40c",
+      "started_utc": "2026-10-02T05:00:10Z",
+      "completed_utc": "2026-10-02T05:09:12Z",
+      "seconds": 541.3,
       "exit_code": 0,
       "import_cache_used": true,
       "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
