@@ -2,11 +2,11 @@
 
 ## Current fresh verification
 
-As of 2026-10-02T01:24:26Z, the restored environment has checked **43/129 required project
+As of 2026-10-02T01:41:21Z, the restored environment has checked **49/129 required project
 prerequisites**, **1/2 helper modules**, and **0/3 integration modules**. There are
 no failed checks. These are fresh post-reset checks, separate from the historical 90/129 count.
 
-All 44 successful receipts were checked against the actual source and compiled-output hashes.
+All 50 successful receipts were checked against the actual source and compiled-output hashes.
 The two-worker focused verification is running from these retained artifacts, without recompiling
 completed modules. Compiled objects and receipts are privately backed up after small batches.
 
@@ -75,16 +75,16 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
 
 ```json
 {
-  "as_of_utc": "2026-10-02T01:24:26Z",
+  "as_of_utc": "2026-10-02T01:41:21Z",
   "scope": "Only the required import cone of Va3GaloisComponentDescentCore, CorrectedPreabelianTransferSourceData and Va3ComponentNormalization",
   "lean": "4.28.0",
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
   "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>; future imports may resolve through byte-identical artifact cache",
   "counts": {
     "named_prerequisites": {
-      "pending": 84,
+      "pending": 78,
       "running": 2,
-      "passed": 43,
+      "passed": 49,
       "failed": 0,
       "blocked": 0
     },
@@ -499,6 +499,72 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "completed_utc": "2026-10-02T01:22:39Z",
       "seconds": 685.4,
       "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Conditional.AE3ModuleBaseChange",
+      "source_sha256": "0948bcb810fd87705083515980fde1a9c69e19fcd046c8c83df3c8386c2e1416",
+      "olean_sha256": "f0ee1a0d1cac202a0d5ced1bcce31e139398a6782eaa5b48eab3d3a6e25b7a1e",
+      "started_utc": "2026-10-02T01:23:11Z",
+      "completed_utc": "2026-10-02T01:27:30Z",
+      "seconds": 259.2,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.GenericFibreLocalization",
+      "source_sha256": "22774983eaa73ef222d4f095dcb3877c93275458a25b26fd305bbc44538c9ee4",
+      "olean_sha256": "f9986702c49fe0332a2ac989727342e692631b14428561297eddddf71ce70bd1",
+      "started_utc": "2026-10-02T01:23:11Z",
+      "completed_utc": "2026-10-02T01:27:35Z",
+      "seconds": 263.4,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Verified.NilpotentConjugationLinearization",
+      "source_sha256": "48aa3c46df81774c05f5a8630816dd212c4ad95573879728e316a657afaed87b",
+      "olean_sha256": "6a02be70640565300a5fd0c62ea7ac6358d0069eea430f92f2e1cdd00f591237",
+      "started_utc": "2026-10-02T01:27:35Z",
+      "completed_utc": "2026-10-02T01:31:58Z",
+      "seconds": 263.7,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.PiLocalizedFibre",
+      "source_sha256": "5020476b17ac8cce67023aa46d17ccc9d7b69dd45facb8e55f825d16adfb30ba",
+      "olean_sha256": "7709a89f8cb8f5aac1e603edfe554d11e27e6f195e42d1eec93d8cc9d10b83dc",
+      "started_utc": "2026-10-02T01:27:30Z",
+      "completed_utc": "2026-10-02T01:32:06Z",
+      "seconds": 275.6,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.SGA3CommonAmbientBigCell",
+      "source_sha256": "a7df82711b9c2b73eb6cc22cc06eb5028ab1255dfe7b9111baad8b1859f2d7b5",
+      "olean_sha256": "2c1549d66e1c09461a606ec963b47d5b71426084e8e3cef76c03f11bab11541a",
+      "started_utc": "2026-10-02T01:31:58Z",
+      "completed_utc": "2026-10-02T01:36:29Z",
+      "seconds": 270.3,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.SGA3RepresentedBigCell",
+      "source_sha256": "d215c9cdabaa4c4b8535e28b78c23fc649fc884992046c5e4dfffe4accd2787c",
+      "olean_sha256": "6a5957527dff2fb7954d1e953e86dae4d97439428f2b4fa2900dd64d7e795b5d",
+      "started_utc": "2026-10-02T01:32:06Z",
+      "completed_utc": "2026-10-02T01:36:50Z",
+      "seconds": 284.1,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
     }
   ]
 }
