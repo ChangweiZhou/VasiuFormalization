@@ -1,6 +1,9 @@
 import RequestProject.Conditional.Va3SourceIntegralComponentCore
 import RequestProject.Conditional.HealthyCoverGenericActionExtension
 import RequestProject.Foundations.FlatFpqcDescent
+import RequestProject.Foundations.AffineFlatDescent
+import RequestProject.Conditional.FiniteTransitionCoverNormalization
+import RequestProject.Foundations.RelativeNormalizationDescent
 
 /-!
 Va3 Lemma 6.2.3: the Galois component descent datum, its effective descent and the descended maps (split out of `CorrectedPreabelianTransferSourceData`).
@@ -535,7 +538,7 @@ theorem descendedToAmbient_universallyClosed
     Q.baseChangeMap_descendedToAmbient_integral I A K
   infer_instance
 
-/-- The descended component map is locally of finite type.  Its composite
+/-- Legacy finite-type consequence using the component-smoothness field. Its composite
 with the ambient structure morphism is the smooth structure morphism of the
 descended component, and local finite type is right cancellative. -/
 theorem descendedToAmbient_locallyOfFiniteType
@@ -596,7 +599,7 @@ theorem descendedToAmbient_separated
   exact ⟨IsClosedImmersion.of_isPreimmersion (Limits.pullback.diagonal g)
     (Limits.pullback.diagonal g).isClosedMap.isClosed_range⟩
 
-/-- The descended component map is locally quasi-finite.  Its scalar
+/-- Legacy quasi-finiteness consequence using the component-smoothness field. Its scalar
 extension is finite because it is both integral and locally of finite type.
 For a point downstairs, choose a point above it in the finite etale target
 cover.  The cartesian square then maps the finite upstairs fibre onto the
@@ -651,7 +654,7 @@ theorem descendedToAmbient_locallyQuasiFinite
     exact hzsnd
   exact ⟨y', hy'g, hy'p⟩
 
-/-- The descended component map is finite.  It is proper by separatedness,
+/-- Legacy finiteness consequence using the component-smoothness field. It is proper by separatedness,
 universal closedness and local finite type, and it is locally quasi-finite by
 the finite-fibre argument above. -/
 theorem descendedToAmbient_isFinite
@@ -670,17 +673,39 @@ theorem descendedToAmbient_isFinite
 
 /-- **The Mumford-descended component maps integrally to the target ambient
 model.**  This is the normalization universal property's missing hypothesis;
-it is derived from finite Galois descent and not stored in the effectivity
-output. -/
+it now follows directly by fpqc descent from the actual integral base change.
+No component smoothness, local finite type, quasi-finiteness, or finiteness
+argument enters this proof. The legacy smoothness field remains in the source
+records for other consumers. -/
 theorem descendedToAmbient_integral
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
     (Q : Va3EffectiveGaloisComponentDescent
       (I.galoisComponentDescentDatum A K)) :
     IsIntegralHom (Q.descendedToAmbient I A K) := by
-  letI : IsFinite (Q.descendedToAmbient I A K) :=
-    Q.descendedToAmbient_isFinite I A K
-  infer_instance
+  have hpb := ICMBaseChange.isPullback_baseChangeMap E.base
+    (Q.descendedToAmbient I A K) (Q.descendedToAmbient_over I A K)
+  have hcover :
+      (@Surjective ⊓ @Flat ⊓ @QuasiCompact : MorphismProperty Scheme.{0})
+        (ICMBaseChange.baseChangeProj E.base
+          D.baseModelOverTargetPrime.structureMorphism) := by
+    refine ⟨⟨?_, ?_⟩, ?_⟩
+    · change Surjective
+        (Limits.pullback.fst D.baseModelOverTargetPrime.structureMorphism
+          E.base.baseMap)
+      infer_instance
+    · change Flat
+        (Limits.pullback.fst D.baseModelOverTargetPrime.structureMorphism
+          E.base.baseMap)
+      infer_instance
+    · change QuasiCompact
+        (Limits.pullback.fst D.baseModelOverTargetPrime.structureMorphism
+          E.base.baseMap)
+      infer_instance
+  exact MorphismProperty.of_isPullback_of_descendsAlong
+    (P := @IsIntegralHom)
+    (Q := @Surjective ⊓ @Flat ⊓ @QuasiCompact) hpb.flip hcover
+    (Q.baseChangeMap_descendedToAmbient_integral I A K)
 
 /-! ### The descended generic component after the Galois extension
 
@@ -1642,8 +1667,9 @@ theorem descendedGenericComponent_inclusion_toAmbient
 
 The preceding integrality theorem and generic-factorization equation now put
 `C_p` under Mathlib's universal property of relative normalization.  The
-resulting morphism is the canonical finite birational comparison whose
-isomorphism is the remaining regularity/normality step in Va3's argument. -/
+resulting morphism is the canonical integral comparison. The following
+finite-transition limit argument supplies relative normality without
+component smoothness. -/
 
 /-- The normalization datum for the selected target generic component.  Its
 generic object is literally the generic fibre of `C_p`, mapped into the
@@ -1661,9 +1687,94 @@ noncomputable def descendedGenericComponentNormalizationData
   genericToModel := (Q.descendedGenericComponent I A K).inclusion ≫
     (D.targetGenericToBaseChange D.targetGenericFunctoriality).hom
 
-/-- **The Mumford-descended smooth component is the relative normalization of
-the ambient target model in its selected generic component.**  Smoothness
-identifies `C_p` with its normalization in its own generic fibre, and the
+/-- The actual descended component is relatively normal in its generic
+fibre over the target DVR. Finite-transition limit geometry supplies
+normalization upstairs; smooth base change and fpqc descent supply the
+component and quotient steps. No component-smoothness proof is used. -/
+theorem descendedComponent_genericFibre_isNormalization
+    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
+    (K : I.BaseChangeCompatibility)
+    (Q : Va3EffectiveGaloisComponentDescent
+      (I.galoisComponentDescentDatum A K)) :
+    letI : QuasiCompact (ICMGeometry.genericFibreProj
+        Q.descendedComponent.structureMorphism) := by
+      change QuasiCompact (Limits.pullback.fst _ (ICMGeometry.genericInclusion _))
+      infer_instance
+    letI : QuasiSeparated (ICMGeometry.genericFibreProj
+        Q.descendedComponent.structureMorphism) := by
+      change QuasiSeparated (Limits.pullback.fst _ (ICMGeometry.genericInclusion _))
+      infer_instance
+    SchemeNormalization.IsNormalizationOfIn
+      (ICMGeometry.genericFibreProj Q.descendedComponent.structureMorphism)
+      (𝟙 Q.descendedComponent.carrier) := by
+  let Bm := D.arithmeticBaseMap
+  let fM := D.coverModel.structureMorphism
+  let fM' := ICMBaseChange.baseChangeStruct Bm fM
+  have hπ := D.coverAllLevel.projPresentation.of_isPullback
+    (ICMBaseChange.isPullback_baseChangeMap Bm D.coverAllLevel.proj
+      (show D.coverAllLevel.proj ≫ fM = D.coverAllLevel.structureMorphism from rfl))
+  have hfM' : Smooth fM' :=
+    ICMBaseChange.baseChange_smooth Bm fM D.coverModel_isSmoothIntegralModel.smooth
+  have htop := hπ.genericFibreProj_isNormalization_id fM' hfM'
+  dsimp only [fM'] at htop
+  rw [ICMBaseChange.baseChangeMap_struct] at htop
+  haveI : QuasiCompact (ICMGeometry.genericFibreProj
+      D.coverAllLevelOverTargetPrime.structureMorphism) := by
+    change QuasiCompact (Limits.pullback.fst _ (ICMGeometry.genericInclusion _))
+    infer_instance
+  haveI : QuasiSeparated (ICMGeometry.genericFibreProj
+      D.coverAllLevelOverTargetPrime.structureMorphism) := by
+    change QuasiSeparated (Limits.pullback.fst _ (ICMGeometry.genericInclusion _))
+    infer_instance
+  change SchemeNormalization.IsNormalizationOfIn
+    (ICMGeometry.genericFibreProj D.coverAllLevelOverTargetPrime.structureMorphism)
+    (𝟙 D.coverAllLevelOverTargetPrime.carrier) at htop
+  have hEetale : Etale E.sourceModelToCoverModelOverTargetPrime :=
+    MorphismProperty.of_isPullback (P := @Etale)
+      E.sourceModelToCoverModelOverTargetPrime_isPullback.flip
+      (inferInstance : Etale E.base.baseMap)
+  letI := hEetale
+  have hsourceModel :=
+    GenericFibreNormalization.genericFibreProj_isNormalization_id_of_smooth
+      E.sourceModelToCoverModelOverTargetPrime
+      E.sourceModelToCoverModelOverTargetPrime_struct
+      (inferInstance : Smooth E.sourceModelToCoverModelOverTargetPrime) htop
+  let rC := E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap
+  have hinc : I.sourceComponent.inclusion ≫
+      (E.sourceModel.structureMorphism ≫ E.base.baseMap) = rC := by
+    simp only [rC, Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc]
+  have hcomponent :=
+    GenericFibreNormalization.genericFibreProj_isNormalization_id_of_smooth
+      I.sourceComponent.inclusion hinc
+      (inferInstance : Smooth I.sourceComponent.inclusion) hsourceModel
+  let r := Q.descendedComponent.structureMorphism
+  let j := ICMGeometry.genericFibreProj r
+  let jC := ICMGeometry.genericFibreProj rC
+  haveI : QuasiCompact j := by dsimp [j, ICMGeometry.genericFibreProj]; infer_instance
+  haveI : QuasiSeparated j := by dsimp [j, ICMGeometry.genericFibreProj]; infer_instance
+  haveI : QuasiCompact jC := by dsimp [jC, ICMGeometry.genericFibreProj]; infer_instance
+  haveI : QuasiSeparated jC := by dsimp [jC, ICMGeometry.genericFibreProj]; infer_instance
+  have hq : Q.projection ≫ r = rC := by
+    simpa only [r, rC, Va3FiniteGaloisBase.sourceComponentStructure,
+      Category.assoc] using Q.projection_over
+  have hpb := GenericFibreNormalization.isPullback_genericFibreMap Q.projection hq
+  have hcomp : hpb.isoPullback.inv ≫ jC = Limits.pullback.snd j Q.projection :=
+    hpb.isoPullback_inv_snd
+  have hnormalized : SchemeNormalization.IsNormalizationOfIn
+      (Limits.pullback.snd j Q.projection) (𝟙 I.sourceComponent.carrier) := by
+    have h := SchemeNormalization.IsNormalizationOfIn.generic_precompose_iso
+      jC hcomponent hpb.isoPullback.symm
+    convert h using 1
+    exact hcomp.symm
+  letI : IsFinite Q.projection := Q.projection_isFinite I A K
+  letI : Etale Q.projection := Q.projection_etale I A K
+  letI : Surjective Q.projection := Q.projection_surjective I A K
+  exact SchemeNormalization.isNormalizationOfIn_id_of_smooth_surjective_baseChange
+    j Q.projection hnormalized
+
+/-- **The Mumford-descended component is the relative normalization of
+the ambient target model in its selected generic component.** Finite-transition
+limit geometry and fpqc descent identify its own generic-fibre normalization, and the
 proved integrality of `C_p ⟶ M_{O_(v₂)}` then gives the claim by
 transitivity of relative normalization. -/
 theorem descendedToAmbient_isNormalization
@@ -1693,8 +1804,7 @@ theorem descendedToAmbient_isNormalization
     infer_instance
   have hj : SchemeNormalization.IsNormalizationOfIn j
       (𝟙 Q.descendedComponent.carrier) :=
-    smooth_genericFibreProj_isNormalization_id r
-      (Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K))
+    Q.descendedComponent_genericFibre_isNormalization I A K
   letI : IsIntegralHom q := Q.descendedToAmbient_integral I A K
   have h := SchemeNormalization.IsNormalizationOfIn.comp_integral_id j q hj
   convert h using 1
@@ -1755,7 +1865,7 @@ theorem toNormalization_normalizationToDescendedComponent
     (Q.descendedGenericComponent_inclusion_toAmbient I A K)
 
 /-- The canonical normalization comparison is an isomorphism.  This is the
-precise scheme-theoretic form of the smooth-normal component identification
+precise scheme-theoretic form of the relatively normal component identification
 in Va3 Lemma 6.2.3. -/
 theorem normalizationToDescendedComponent_isIso
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
@@ -1776,8 +1886,7 @@ theorem normalizationToDescendedComponent_isIso
     infer_instance
   have hj : SchemeNormalization.IsNormalizationOfIn j
       (𝟙 Q.descendedComponent.carrier) :=
-    smooth_genericFibreProj_isNormalization_id r
-      (Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K))
+    Q.descendedComponent_genericFibre_isNormalization I A K
   letI : IsIntegralHom q := Q.descendedToAmbient_integral I A K
   change IsIso
     (((Q.descendedGenericComponentNormalizationData I A K).genericToModel
@@ -1789,3 +1898,7 @@ theorem normalizationToDescendedComponent_isIso
 
 end Va3EffectiveGaloisComponentDescent
 end VasiuICM
+
+#print axioms VasiuICM.Va3EffectiveGaloisComponentDescent.descendedToAmbient_integral
+
+#print axioms VasiuICM.Va3EffectiveGaloisComponentDescent.descendedComponent_genericFibre_isNormalization

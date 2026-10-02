@@ -1,0 +1,30 @@
+RequestProject/Conditional/Va3ComponentNormalization.lean:434:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Conditional/Va3ComponentNormalization.lean:1124:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Conditional/Va3ComponentNormalization.lean:1127:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'VasiuICM.Va3EffectiveGaloisComponentDescent.Va3StrictHenselianCompactQuotientComponentComparison.baseChange_isOpenImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.componentInducedCompactQuotientToAmbient_isOpenImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.descendedComponentOverStrictIsoSourceComponent_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.descendedComponentOverStrictIsoSourceComponent_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.componentInducedGenericToModel_isNormalization_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.Va3CompactQuotientProFinite.projection_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.componentInducedToAmbient_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

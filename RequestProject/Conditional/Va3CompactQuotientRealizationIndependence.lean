@@ -75,13 +75,21 @@ theorem va3CompactQuotientProFinite_of_comparison
     (R₁ R₂ : Va3TargetComponentCompactQuotientData I A K Q H)
     (F : Va3CompactQuotientProFinite I A K Q H R₁) :
     Va3CompactQuotientProFinite I A K Q H R₂ := by
-  refine ⟨?_⟩
-  haveI : IsIntegralHom R₁.quotient.proj := F.projection_integral
-  haveI : IsIntegralHom (compactQuotientComparisonIso R₁ R₂).hom :=
-    inferInstance
-  have h : IsIntegralHom (R₁.quotient.proj ≫
-      (compactQuotientComparisonIso R₁ R₂).hom) := inferInstance
-  rwa [proj_compactQuotientComparisonIso] at h
+  rcases F.finitePresentation with ⟨P, hP⟩
+  let e := compactQuotientComparisonIso R₁ R₂
+  let P' : ProEtale.VasiuProEtaleCoverData R₂.quotient.proj :=
+    { tower := P.tower.postcompose e.hom inferInstance inferInstance
+      realization := P.realization.postcompose e.hom inferInstance inferInstance
+      iso := P.iso
+      iso_hom_structureMorphism := by
+        change P.iso.hom ≫ P.realization.structureMorphism ≫ e.hom = R₂.quotient.proj
+        rw [← Category.assoc, P.iso_hom_structureMorphism]
+        exact proj_compactQuotientComparisonIso R₁ R₂ }
+  refine ⟨⟨P', ?_⟩⟩
+  intro i
+  haveI := hP i
+  change IsFinite (P.tower.toBase i ≫ e.hom)
+  infer_instance
 
 /-- **Va3 6.2.3's extension-property descent clause `T` depends only on the
 compact open level** ([Va3, 3.2.3.1 6)]): the two realizations of the quotient

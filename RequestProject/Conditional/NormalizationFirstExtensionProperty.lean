@@ -1,7 +1,7 @@
 import RequestProject.Conditional.IntegralCanonicalModelGeometry
 import RequestProject.Conditional.SchemeNormalization
 import RequestProject.Conditional.FiniteLevelIntegralModels
-import RequestProject.Conditional.HealthyRegularGenericActionExtension
+import RequestProject.Foundations.HealthyRegularActionCore
 
 /-!
 # The extension property of a relative normalization, without finite levels

@@ -44,9 +44,9 @@ def AllLevelCoverWithEP.baseChange (Bm : ArithmeticBaseMap O O') (hB : IsCartesi
   carrier := baseChangeModel Bm (C.proj ≫ f)
   proj := pullback.map (C.proj ≫ f) Bm.baseMap f Bm.baseMap C.proj (𝟙 _) (𝟙 _)
     (by simp) (by simp)
-  proj_proEtale := by
-    refine ProEtale.IsVasiuProEtaleCover.of_isPullback (p := pullback.fst _ _)
-      (g := pullback.fst f Bm.baseMap) ?_ C.proj_proEtale
+  projPresentation := by
+    refine C.projPresentation.of_isPullback (p := pullback.fst _ _)
+      (g := pullback.fst f Bm.baseMap) ?_
     refine IsPullback.of_bot (v₂₁ := pullback.snd f Bm.baseMap) (v₂₂ := f)
       (h₃₁ := Bm.baseMap) ?_ (by simp) (IsPullback.of_hasPullback f Bm.baseMap)
     have h : pullback.map (C.proj ≫ f) Bm.baseMap f Bm.baseMap C.proj (𝟙 _) (𝟙 _)
@@ -77,3 +77,5 @@ end VasiuICM
 /-! ## Soundness check -/
 
 #print axioms VasiuICM.ICMGeometry.hasAllLevelCoverWithEP_baseChange
+
+#print axioms VasiuICM.ICMGeometry.AllLevelCoverWithEP.baseChange

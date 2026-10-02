@@ -1,4 +1,5 @@
 import RequestProject.Conditional.CofinalLevelLimit
+import RequestProject.Conditional.FiniteTransitionProEtaleCover
 import RequestProject.Conditional.HeckeEquivariantICM
 import RequestProject.Conditional.ThinLimitFlatness
 import Mathlib.AlgebraicGeometry.AffineTransitionLimit
@@ -185,6 +186,28 @@ theorem flat_proj (hD : IsSmoothLevelTower D H) (hlim : IsLimitOfLevels D) :
       change IsAffineHom (D.transition h)
       infer_instance)
     (levelCone D hD) (isLimitLevelCone D hD hlim)
+
+/-- Retain the actual finite-transition presentation, rather than erasing it
+into the existential weak pro-étale predicate. -/
+def finiteTransitionPresentation_proj (hD : IsSmoothLevelTower D H)
+    (hlim : IsLimitOfLevels D) : ProEtale.FiniteTransitionProEtaleCoverData (D H).proj where
+  tower := HeckeICM.finiteEtaleTowerBelow D hD
+  realization :=
+    { cone := levelCone D hD
+      isLimit := isLimitLevelCone D hD hlim
+      cover_surjective := surjective_proj D hD hlim
+      cover_flat := flat_proj D hD hlim }
+  iso := Iso.refl _
+  iso_hom_structureMorphism := Category.id_comp _
+  transition_finite := by
+    intro i j h
+    exact hD.finite h i.2
+
+/-- The same retained presentation at any level below the smooth base level. -/
+def finiteTransitionPresentation_proj_of_le (hD : IsSmoothLevelTower D H₀)
+    (hlim : IsLimitOfLevels D) (hH : H.toSubgroup ≤ H₀.toSubgroup) :
+    ProEtale.FiniteTransitionProEtaleCoverData (D H).proj :=
+  finiteTransitionPresentation_proj D (hD.mono D hH) hlim
 
 /-- **[Va3, 3.2.3 2)] as a theorem**: if `𝓜` is the limit of all its compact-open quotients
 and the tower below `H` is smooth, then `𝓜 → 𝓜/H` is a Vasiu pro-étale cover — the limit of

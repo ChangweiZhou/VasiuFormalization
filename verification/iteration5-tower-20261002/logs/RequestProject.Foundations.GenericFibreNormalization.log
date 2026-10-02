@@ -1,0 +1,9 @@
+'VasiuICM.GenericFibreNormalization.isPullback_genericFibreMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericFibreNormalization.genericInclusion_isNormalization_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericFibreNormalization.smooth_genericFibreProj_isNormalization_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+'VasiuICM.ProEtale.VasiuProEtaleCoverData.isReduced_appTop_over_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ProEtale.VasiuProEtaleCoverData.localization_isField_over_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ProEtale.FiniteTransitionProEtaleCoverData.fibre_localization_isField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ProEtale.FiniteTransitionProEtaleCoverData.fibre_stalk_isField' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

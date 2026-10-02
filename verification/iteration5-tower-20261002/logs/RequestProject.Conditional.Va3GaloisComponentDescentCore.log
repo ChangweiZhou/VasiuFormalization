@@ -1,0 +1,19 @@
+RequestProject/Conditional/Va3GaloisComponentDescentCore.lean:1136:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Conditional/Va3GaloisComponentDescentCore.lean:1214:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Conditional/Va3GaloisComponentDescentCore.lean:1745:19: warning: This simp argument is unused:
+  Va3FiniteGaloisBase.sourceComponentStructure
+
+Hint: Omit it from the simp argument list.
+  simp only [rC, V̵a̵3̵F̵i̵n̵i̵t̵e̵G̵a̵l̵o̵i̵s̵B̵a̵s̵e̵.̵s̵o̵u̵r̵c̵e̵C̵o̵m̵p̵o̵n̵e̵n̵t̵S̵t̵r̵u̵c̵t̵u̵r̵e̵,̵ ̵Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.Va3EffectiveGaloisComponentDescent.descendedToAmbient_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Va3EffectiveGaloisComponentDescent.descendedComponent_genericFibre_isNormalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

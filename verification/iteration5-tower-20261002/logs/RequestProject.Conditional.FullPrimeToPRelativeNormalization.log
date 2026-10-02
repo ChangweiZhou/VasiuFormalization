@@ -1,0 +1,6 @@
+RequestProject/Conditional/FullPrimeToPRelativeNormalization.lean:75:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'VasiuICM.FullHeckeICM.FullPrimeToPICM.model_isNormalizationInGenericFibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

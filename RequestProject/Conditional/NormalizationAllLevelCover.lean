@@ -119,9 +119,8 @@ def AllLevelCoverWithEP.ofNormalization {T : HealthyRegularTestClass O}
     AllLevelCoverWithEP T (ν ≫ fM) where
   carrier := pullback ν C.proj
   proj := pullback.fst ν C.proj
-  proj_proEtale :=
-    ProEtale.IsVasiuProEtaleCover.of_isPullback (IsPullback.of_hasPullback ν C.proj).flip
-      C.proj_proEtale
+  projPresentation :=
+    C.projPresentation.of_isPullback (IsPullback.of_hasPullback ν C.proj).flip
   extensionProperty :=
     hasExtensionProperty_pullback_normalization hT g hν C.proj C.extensionProperty
 

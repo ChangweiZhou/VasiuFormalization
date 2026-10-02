@@ -1,3 +1,5 @@
+import RequestProject.Foundations.RelativeNormalizationCoproduct
+import RequestProject.Conditional.ProFiniteProEtaleIntegral
 import RequestProject.Conditional.CorrectedPreabelianTransferSourceData
 
 namespace VasiuICM
@@ -3362,16 +3364,10 @@ theorem componentInducedCompactQuotientToAmbient_isOpenImmersion
 
 /-! ### Identification with the constructed target normalization -/
 
-/-- **Va3's compact quotient projection is pro-finite.**
-
-Va3 2.9 explicitly warns that the infinite-level morphism is not finite but
-is *pro-finite*, and 3.2.2(1), 3.2.14 describe it as the projective limit of
-finite etale levels.  In particular the actual compact-quotient projection is
-integral.  The repository's current `VasiuProEtaleCoverData` remembers the
-etale tower and its limit but does not retain finiteness of the levels, so this
-single source clause records precisely the missing pro-finite consequence on
-the already constructed quotient projection.  It contains no ambient map,
-normalization comparison, extension property, or ICM conclusion. -/
+/-- **Va3's compact quotient projection has an actual pro-finite etale
+presentation.** The data retains finite level-to-base morphisms in an actual
+etale tower with an actual limit realization. Integrality is derived below;
+it is not stored as the conclusion of a source-theorem field. -/
 structure Va3CompactQuotientProFinite
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
@@ -3379,16 +3375,52 @@ structure Va3CompactQuotientProFinite
       (I.galoisComponentDescentDatum A K))
     (H : Va3TargetComponentStabilizerData D E C)
     (R : Va3TargetComponentCompactQuotientData I A K Q H) : Prop where
-  projection_integral : IsIntegralHom R.quotient.proj
+  finitePresentation : ∃ P : ProEtale.VasiuProEtaleCoverData R.quotient.proj,
+    ∀ i, IsFinite (P.tower.toBase i)
 
-/-- **The pro-finiteness clause is unconditional when the compact-quotient
-projection is an isomorphism.**
+/-- Actual pro-finite etale geometry implies integrality by the proved
+cofiltered-limit theorem. -/
+theorem Va3CompactQuotientProFinite.projection_integral
+    {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
+    {K : I.BaseChangeCompatibility}
+    {Q : Va3EffectiveGaloisComponentDescent (I.galoisComponentDescentDatum A K)}
+    {H : Va3TargetComponentStabilizerData D E C}
+    {R : Va3TargetComponentCompactQuotientData I A K Q H}
+    (F : Va3CompactQuotientProFinite I A K Q H R) : IsIntegralHom R.quotient.proj := by
+  rcases F.finitePresentation with ⟨P, hP⟩
+  exact P.integral_of_finiteStages hP
 
-At an index where the chosen compact open subgroup `𝒽₀` acts trivially on the
-Mumford-descended component, the finite-level quotient `C_p/𝒽₀` is `C_p` itself
-and the projection is the identity: a finite étale stage of the tower, hence
-integral.  This is the "projective limit of finite étale levels" of
-[Va3, 2.9, 3.2.2 1)] in the case of a tower that is constant. -/
+/-- The retained actual presentation supplies the pro-finiteness input when
+its actual finite levels have been proved finite over the quotient. -/
+theorem va3CompactQuotientProFinite_of_finiteStages
+    {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
+    {K : I.BaseChangeCompatibility}
+    {Q : Va3EffectiveGaloisComponentDescent (I.galoisComponentDescentDatum A K)}
+    {H : Va3TargetComponentStabilizerData D E C}
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    (hfinite : ∀ i, IsFinite (R.realization.tower.toBase i)) :
+    Va3CompactQuotientProFinite I A K Q H R :=
+  ⟨⟨R.realization, hfinite⟩⟩
+
+/-- A finite-etale compact quotient projection has its genuine one-stage
+finite-etale presentation. Surjectivity is already supplied by the quotient
+cover. No limiting integrality is assumed. -/
+theorem va3CompactQuotientProFinite_of_finite_etale
+    {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
+    {K : I.BaseChangeCompatibility}
+    {Q : Va3EffectiveGaloisComponentDescent (I.galoisComponentDescentDatum A K)}
+    {H : Va3TargetComponentStabilizerData D E C}
+    (R : Va3TargetComponentCompactQuotientData I A K Q H)
+    [IsFinite R.quotient.proj] [Etale R.quotient.proj] :
+    Va3CompactQuotientProFinite I A K Q H R := by
+  let P := ProEtale.FiniteTransitionProEtaleCoverData.ofCover R.quotient.proj
+    (inferInstance : Etale R.quotient.proj) R.projection_surjective
+  refine ⟨⟨P.toVasiuProEtaleCoverData, ?_⟩⟩
+  intro i
+  change IsFinite R.quotient.proj
+  infer_instance
+
+/-- An isomorphism has its actual one-stage finite-etale presentation. -/
 theorem va3CompactQuotientProFinite_of_isIso
     {I : Va3SourceIntegralComponent D E C} {A : E.SourceExtensionData}
     {K : I.BaseChangeCompatibility}
@@ -3398,7 +3430,7 @@ theorem va3CompactQuotientProFinite_of_isIso
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     [IsIso R.quotient.proj] :
     Va3CompactQuotientProFinite I A K Q H R :=
-  ⟨inferInstance⟩
+  va3CompactQuotientProFinite_of_finite_etale R
 
 /-- Pro-finite integrality is preserved by the componentwise pullback used to
 assemble the global compact-quotient projection. -/
@@ -3516,8 +3548,9 @@ instance componentInducedGenericToModel_quasiSeparated
   infer_instance
 
 set_option maxHeartbeats 1000000 in
-/-- Smoothness proves that the component-induced integral model is already
-normal in its displayed full target generic fibre. -/
+/-- Relative normalization on the actual summands assembles over the
+component-induced coproduct, then transfers to its displayed generic fibre.
+No all-level smoothness or finite-presentation argument is used here. -/
 theorem componentInducedGenericToModel_isNormalization_id
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
@@ -3543,8 +3576,10 @@ theorem componentInducedGenericToModel_isNormalization_id
     change QuasiSeparated (Limits.pullback.fst r
       (ICMGeometry.genericInclusion D.targetPrime.localRing))
     infer_instance
-  have h := smooth_genericFibreProj_isNormalization_id r
-    (Q.componentInducedTargetModel_smooth I A K H)
+  have h := GenericFibreNormalization.genericFibreProj_sigmaDesc_isNormalization_id
+    (fun _ : H.OrbitComponent => Q.descendedComponent.carrier)
+    (fun _ : H.OrbitComponent => Q.descendedComponent.structureMorphism)
+    (fun _ => Q.descendedComponent_genericFibre_isNormalization I A K)
   letI : QuasiCompact (e.hom ≫ ICMGeometry.genericFibreProj r) := by
     dsimp only [e, r]
     exact Q.componentInducedGenericToModel_quasiCompact I A K H
@@ -3968,3 +4003,8 @@ end VasiuICM
   VasiuICM.Va3EffectiveGaloisComponentDescent.descendedComponentOverStrictIsoSourceComponent_over
 #print axioms
   VasiuICM.Va3EffectiveGaloisComponentDescent.descendedComponentOverStrictIsoSourceComponent_projection
+
+#print axioms VasiuICM.Va3EffectiveGaloisComponentDescent.componentInducedGenericToModel_isNormalization_id
+
+#print axioms VasiuICM.Va3EffectiveGaloisComponentDescent.Va3CompactQuotientProFinite.projection_integral
+#print axioms VasiuICM.Va3EffectiveGaloisComponentDescent.componentInducedToAmbient_integral

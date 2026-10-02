@@ -1,0 +1,15 @@
+RequestProject/Foundations/RelativeNormalizationAffineLimit.lean:44:59: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Foundations/RelativeNormalizationAffineLimit.lean:54:51: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Foundations/RelativeNormalizationAffineLimit.lean:138:43: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'VasiuICM.RelativeNormalizationAffineLimit.isLimitGenericCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.RelativeNormalizationAffineLimit.genericFibreProj_isNormalization_id_of_affine_isLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

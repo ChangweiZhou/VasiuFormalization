@@ -1,0 +1,7 @@
+'VasiuICM.ICMGeometry.existsUnique_genericMorphism_of_healthyQuotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ICMGeometry.extendGenericMorphismOfHealthyQuotient_equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ICMGeometry.quotientMapOfExtendedGenericMorphism' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,5 @@
 import RequestProject.Conditional.IntegralCanonicalModelGeometry
-import RequestProject.Conditional.VasiuProEtaleCover
+import RequestProject.Conditional.FiniteTransitionProEtaleCover
 
 /-!
 # Smooth finite-level models and all-level covers carrying the extension property
@@ -92,8 +92,9 @@ structure AllLevelCoverWithEP (T : HealthyRegularTestClass O) {M : Scheme.{u}}
   carrier : Scheme.{u}
   /-- The projection `𝓜 ⟶ M` to the finite level. -/
   proj : carrier ⟶ M
-  /-- `𝓜` is a pro-étale cover of the finite level ([Va3, 3.2.3 2)]). -/
-  proj_proEtale : ProEtale.IsVasiuProEtaleCover proj
+  /-- The actual pro-étale limit presentation, retaining the finite transition
+  morphisms of [Va3, 3.2.3 2)]. This is source geometry, not a normalization conclusion. -/
+  projPresentation : ProEtale.FiniteTransitionProEtaleCoverData proj
   /-- `𝓜` has the extension property over `Spec O` ([Va3, 3.2.3 3)]). -/
   extensionProperty : HasExtensionProperty T (proj ≫ f)
 
@@ -106,6 +107,10 @@ def HasAllLevelCoverWithEP (T : HealthyRegularTestClass O) {M : Scheme.{u}}
 namespace AllLevelCoverWithEP
 
 variable {T : HealthyRegularTestClass O} {M : Scheme.{u}} {f : M ⟶ baseScheme O}
+
+/-- Forgetting retained finite-transition geometry recovers the existing pro-étale predicate. -/
+theorem proj_proEtale (C : AllLevelCoverWithEP T f) :
+    ProEtale.IsVasiuProEtaleCover C.proj := C.projPresentation.proEtale
 
 /-- The structure morphism `𝓜 ⟶ Spec O`. -/
 def structureMorphism (C : AllLevelCoverWithEP T f) : C.carrier ⟶ baseScheme O :=
@@ -132,7 +137,7 @@ predicate embeds in the new one. -/
 def ofHasExtensionProperty (h : HasExtensionProperty T f) : AllLevelCoverWithEP T f where
   carrier := M
   proj := 𝟙 M
-  proj_proEtale := ProEtale.isVasiuProEtaleCover_id M
+  projPresentation := ProEtale.FiniteTransitionProEtaleCoverData.id M
   extensionProperty := by rw [Category.id_comp]; exact h
 
 end AllLevelCoverWithEP
@@ -140,3 +145,6 @@ end AllLevelCoverWithEP
 end ICMGeometry
 
 end VasiuICM
+
+#print axioms VasiuICM.ICMGeometry.AllLevelCoverWithEP.proj_proEtale
+#print axioms VasiuICM.ICMGeometry.AllLevelCoverWithEP.ofHasExtensionProperty

@@ -1,0 +1,4 @@
+'VasiuICM.ProEtale.VasiuProEtaleCoverData.integral_of_finiteStages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FiniteLevel.proj_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
