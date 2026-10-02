@@ -2,11 +2,11 @@
 
 ## Current fresh verification
 
-As of 2026-10-02T02:30:53Z, the restored environment has checked **61/129 required project
+As of 2026-10-02T03:16:58Z, the restored environment has checked **69/129 required project
 prerequisites**, **1/2 helper modules**, and **0/3 integration modules**. There are
 no failed checks. These are fresh post-reset checks, separate from the historical 90/129 count.
 
-All 62 successful receipts were checked against the actual source and compiled-output hashes.
+All 70 successful receipts were checked against the actual source and compiled-output hashes.
 The two-worker focused verification is running from these retained artifacts, without recompiling
 completed modules. Compiled objects and receipts are privately backed up after small batches.
 
@@ -75,16 +75,16 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
 
 ```json
 {
-  "as_of_utc": "2026-10-02T02:30:53Z",
+  "as_of_utc": "2026-10-02T03:16:58Z",
   "scope": "Only the required import cone of Va3GaloisComponentDescentCore, CorrectedPreabelianTransferSourceData and Va3ComponentNormalization",
   "lean": "4.28.0",
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
   "command_template": "lake env lean -j1 -o <scoped output.olean> <module.lean>; future imports may resolve through byte-identical artifact cache",
   "counts": {
     "named_prerequisites": {
-      "pending": 66,
+      "pending": 58,
       "running": 2,
-      "passed": 61,
+      "passed": 69,
       "failed": 0,
       "blocked": 0
     },
@@ -111,7 +111,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:00:23Z",
       "completed_utc": "2026-10-01T22:00:42Z",
       "seconds": 19.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.SymplecticSimilitude",
@@ -120,7 +121,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:00:42Z",
       "completed_utc": "2026-10-01T22:03:46Z",
       "seconds": 184.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.LocalizedIntegers",
@@ -129,7 +131,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:00:23Z",
       "completed_utc": "2026-10-01T22:03:46Z",
       "seconds": 203.5,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AlternatingPairing",
@@ -138,7 +141,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:03:46Z",
       "completed_utc": "2026-10-01T22:08:03Z",
       "seconds": 256.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.ReflexNumberField",
@@ -147,7 +151,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:03:46Z",
       "completed_utc": "2026-10-01T22:08:04Z",
       "seconds": 257.9,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.TotallyRealSourceField",
@@ -156,7 +161,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:08:05Z",
       "completed_utc": "2026-10-01T22:12:17Z",
       "seconds": 252.5,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.PerfectAlternating",
@@ -165,7 +171,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:08:03Z",
       "completed_utc": "2026-10-01T22:12:18Z",
       "seconds": 255.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupHopf",
@@ -174,7 +181,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:12:17Z",
       "completed_utc": "2026-10-01T22:16:21Z",
       "seconds": 243.9,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.GoodLattice",
@@ -183,7 +191,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:12:18Z",
       "completed_utc": "2026-10-01T22:16:44Z",
       "seconds": 265.8,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupPoints",
@@ -192,7 +201,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:16:21Z",
       "completed_utc": "2026-10-01T22:23:51Z",
       "seconds": 450.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.HodgeCoverTheory",
@@ -201,7 +211,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:16:44Z",
       "completed_utc": "2026-10-01T22:24:10Z",
       "seconds": 446.1,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.LaurentPowerMap",
@@ -210,7 +221,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:24:10Z",
       "completed_utc": "2026-10-01T22:28:19Z",
       "seconds": 249.1,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.HopfIdeal",
@@ -219,7 +231,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:23:52Z",
       "completed_utc": "2026-10-01T22:29:26Z",
       "seconds": 334.5,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupProduct",
@@ -228,7 +241,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:28:19Z",
       "completed_utc": "2026-10-01T22:34:08Z",
       "seconds": 348.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineClosedSubgroup",
@@ -237,7 +251,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:29:26Z",
       "completed_utc": "2026-10-01T22:35:01Z",
       "seconds": 334.8,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupSchemeMaps",
@@ -246,7 +261,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:34:08Z",
       "completed_utc": "2026-10-01T22:41:06Z",
       "seconds": 417.9,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupBaseChange",
@@ -255,7 +271,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:35:02Z",
       "completed_utc": "2026-10-01T22:47:08Z",
       "seconds": 725.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupDirectProduct",
@@ -264,7 +281,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:41:06Z",
       "completed_utc": "2026-10-01T22:48:51Z",
       "seconds": 465.4,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.FactorialUnitBinomial",
@@ -273,7 +291,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:49:20Z",
       "completed_utc": "2026-10-01T22:49:39Z",
       "seconds": 19.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.TruncatedExponential",
@@ -282,7 +301,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:49:39Z",
       "completed_utc": "2026-10-01T22:50:26Z",
       "seconds": 47.1,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.GeneralLinearCoordinate",
@@ -291,7 +311,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:49:20Z",
       "completed_utc": "2026-10-01T22:56:17Z",
       "seconds": 416.9,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.RootMatrixOneParameter",
@@ -300,7 +321,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:50:26Z",
       "completed_utc": "2026-10-01T23:00:43Z",
       "seconds": 617.3,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AdditiveGroupHopf",
@@ -309,7 +331,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T22:56:17Z",
       "completed_utc": "2026-10-01T23:04:45Z",
       "seconds": 508.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.GeneralLinearHopf",
@@ -318,7 +341,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:00:43Z",
       "completed_utc": "2026-10-01T23:12:17Z",
       "seconds": 693.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.BoundedAdditiveMatrixFamily",
@@ -327,7 +351,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:04:47Z",
       "completed_utc": "2026-10-01T23:16:31Z",
       "seconds": 703.8,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.GeneralLinearRootSubgroup",
@@ -336,7 +361,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:12:17Z",
       "completed_utc": "2026-10-01T23:26:11Z",
       "seconds": 834.1,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.PolynomiallyRepresentedRootFamily",
@@ -345,7 +371,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:16:31Z",
       "completed_utc": "2026-10-01T23:31:27Z",
       "seconds": 896.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.RootStringPrimitiveCoordinate",
@@ -354,7 +381,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:26:11Z",
       "completed_utc": "2026-10-01T23:42:37Z",
       "seconds": 986.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.OneDimensionalTorusCharacters",
@@ -362,8 +390,9 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "olean_sha256": "254225c32bb3e6c2b6e92d0f9ec9b080722306ad80c346266d78355fd8b5a6e3",
       "started_utc": "2026-10-01T23:31:27Z",
       "completed_utc": "2026-10-01T23:56:10Z",
-      "seconds": 1483,
-      "exit_code": 0
+      "seconds": 1483.0,
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.EndomorphismNilpotenceDescent",
@@ -372,7 +401,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:56:10Z",
       "completed_utc": "2026-10-01T23:58:49Z",
       "seconds": 158.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.SeparatedSpectrumProjectors",
@@ -381,7 +411,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-01T23:42:38Z",
       "completed_utc": "2026-10-02T00:00:49Z",
       "seconds": 1090.8,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.IntegralChevalleyRootStrings",
@@ -390,7 +421,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:17:53Z",
       "completed_utc": "2026-10-02T00:21:47Z",
       "seconds": 234.4,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.QuotientBaseGeometry",
@@ -399,7 +431,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:17:53Z",
       "completed_utc": "2026-10-02T00:27:27Z",
       "seconds": 573.6,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.ElementaryPLieRecoverable",
@@ -408,7 +441,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:21:47Z",
       "completed_utc": "2026-10-02T00:36:21Z",
       "seconds": 873.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.FiniteOrthogonalIdempotents",
@@ -417,7 +451,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:37:44Z",
       "completed_utc": "2026-10-02T00:39:27Z",
       "seconds": 102.4,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.CommutingPolynomialProjectors",
@@ -426,7 +461,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:37:44Z",
       "completed_utc": "2026-10-02T00:39:29Z",
       "seconds": 104.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupProperties",
@@ -435,7 +471,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:39:29Z",
       "completed_utc": "2026-10-02T00:46:37Z",
       "seconds": 428.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.Sl2StringPositionRecovery",
@@ -444,7 +481,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:39:27Z",
       "completed_utc": "2026-10-02T00:47:05Z",
       "seconds": 458.4,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.AE3PiLocalizationBase",
@@ -453,7 +491,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:47:36Z",
       "completed_utc": "2026-10-02T00:54:56Z",
       "seconds": 440.1,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.AE3NormalizedRootRecovery",
@@ -462,7 +501,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:47:36Z",
       "completed_utc": "2026-10-02T00:55:00Z",
       "seconds": 444.7,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Verified.Sl2StringSumRecovery",
@@ -471,7 +511,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:55:00Z",
       "completed_utc": "2026-10-02T01:11:13Z",
       "seconds": 973.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.PLieRecoverableTorus",
@@ -480,7 +521,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T00:54:56Z",
       "completed_utc": "2026-10-02T01:11:14Z",
       "seconds": 978.1,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.AffineGroupTransport",
@@ -489,7 +531,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T01:11:13Z",
       "completed_utc": "2026-10-02T01:22:05Z",
       "seconds": 651.2,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Concrete.GeneralLinearBaseChange",
@@ -498,7 +541,8 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T01:11:14Z",
       "completed_utc": "2026-10-02T01:22:39Z",
       "seconds": 685.4,
-      "exit_code": 0
+      "exit_code": 0,
+      "import_cache_used": false
     },
     {
       "module": "RequestProject.Conditional.AE3ModuleBaseChange",
@@ -694,6 +738,94 @@ S2, K-CERT, M1 and Target M remain open; roadmap count stays **0/17**.
       "started_utc": "2026-10-02T02:17:22Z",
       "completed_utc": "2026-10-02T02:29:23Z",
       "seconds": 720.5,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3ComponentGroups",
+      "source_sha256": "c6dcd9e2f928b8c7dd39c4b9c970758c6e9415292af5d7cbf9807a236efe9e0c",
+      "olean_sha256": "384f235bec8dadc344c044f6d70589673b2f03fdea1e174e3593920f9b7557de",
+      "started_utc": "2026-10-02T02:27:56Z",
+      "completed_utc": "2026-10-02T02:38:22Z",
+      "seconds": 625.9,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3ComponentPiRegularity",
+      "source_sha256": "0d52f8a70965d51725c5f8f9a2057ad0eaf13cb964d899f534a9b76d233ba298",
+      "olean_sha256": "6f7c560d075080656c92010b04c7762c6939a3f10942ef9e0473fa91e43d1c8a",
+      "started_utc": "2026-10-02T02:29:23Z",
+      "completed_utc": "2026-10-02T02:41:07Z",
+      "seconds": 704.6,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Concrete.AffineGroupBaseChangeTower",
+      "source_sha256": "37bd6b0840700539ca19d1f906a6148addbb5cb275fd041089fea37645df09a2",
+      "olean_sha256": "fb8158a844403a2dbcf51904d4e26281dea25d22f674fdd81eeeb277d86ce121",
+      "started_utc": "2026-10-02T02:38:22Z",
+      "completed_utc": "2026-10-02T02:50:33Z",
+      "seconds": 730.8,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3TorusLieCongruence",
+      "source_sha256": "064a6b1a0d553b797f59013ca7be6f2c0697316dadead00674aa2893baefff20",
+      "olean_sha256": "b7265b688e4e322a48b7677daf116bb330716b7d17c3d5b6258c5f4966f61bee",
+      "started_utc": "2026-10-02T02:57:48Z",
+      "completed_utc": "2026-10-02T03:00:30Z",
+      "seconds": 161.8,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AffineAmalgamatedGroup",
+      "source_sha256": "4c52a4f1fa4427b704a304540167ae86068592276a190ea8e018b4fed64643fa",
+      "olean_sha256": "c3fee2708ce9efbab08a7c82428ed79c8a48ac499b71a0bb228d7127d8238e1d",
+      "started_utc": "2026-10-02T02:57:48Z",
+      "completed_utc": "2026-10-02T03:00:30Z",
+      "seconds": 162.0,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3AUTssSpecialFibre",
+      "source_sha256": "4b23d7f5a5dda75510ab25bfd321bea8dd834e796adf79331f3fb8db4c8097ed",
+      "olean_sha256": "7aa3c11ca1fc301a69c14b6d249ec5b51a26eff58ba3f8c051bfc8c0368eba5b",
+      "started_utc": "2026-10-02T03:00:30Z",
+      "completed_utc": "2026-10-02T03:06:28Z",
+      "seconds": 357.6,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3RepresentedComponentPiClosure",
+      "source_sha256": "82531df4a696b6e39f8d916677d0fb1d2f2f63de0b8d97e6caee57c011d91c33",
+      "olean_sha256": "4d821859a555f73cd05fd080570f1d9ce424955460608b5e47053ea81b0409de",
+      "started_utc": "2026-10-02T03:00:30Z",
+      "completed_utc": "2026-10-02T03:07:02Z",
+      "seconds": 391.4,
+      "exit_code": 0,
+      "import_cache_used": true,
+      "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
+    },
+    {
+      "module": "RequestProject.Conditional.AE3GlobalReductiveClosure",
+      "source_sha256": "dc3f43a5d9c436aa955c6082408ec0c2d01c4b95984b35a6667ebeec7029ea96",
+      "olean_sha256": "29ec4e6727cd3e9512643bb2a2fdac89f1e595f38106d61558d0e0cbd483375e",
+      "started_utc": "2026-10-02T03:06:28Z",
+      "completed_utc": "2026-10-02T03:15:57Z",
+      "seconds": 569.8,
       "exit_code": 0,
       "import_cache_used": true,
       "import_cache_manifest_sha256": "1d2dc1bba22a82cc97dae97179355fa05d729857296267105f038ee1a9942199"
