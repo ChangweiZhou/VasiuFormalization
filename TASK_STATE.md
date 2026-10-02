@@ -1,5 +1,20 @@
 # Persistent Task State
 
+## Active continuation: 2026-10-02
+
+The recovered 134-module focused check is complete (129 prerequisites, two helpers,
+three endpoints); prior pending integration language below is historical.
+The user has requested continued end-to-end formalization.
+
+The new schematic-density uniqueness theorem has passed Lean. Its specialization
+to flat generic fibres and the compact-kernel invariance integration are written,
+with focused verification pending. This removes a use of wrong-level smoothness
+in the separatedness route; the legacy field and its other consumers remain.
+Continue the S2 proof work, then the all-level-action and output-correction lanes.
+No roadmap gate or milestone has closed. See
+`docs/ITERATION_05_CONTINUATION_2026-10-02.md` for exact scope and hashes.
+
+
 ## Recovery checkpoint: 2026-10-01 21:35 UTC
 
 The execution environment was reset during focused verification. All five changed source/document

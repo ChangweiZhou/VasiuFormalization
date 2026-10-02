@@ -1,30 +1,22 @@
 import RequestProject.Conditional.Va3ComponentNormalization
-import RequestProject.Conditional.SmoothTestClassFlatReduced
+import RequestProject.Conditional.GenericDominanceUniqueness
 
 /-!
-# Compact-kernel invariance without a finite-level extension property
+# Compact-kernel invariance without all-level smoothness
 
-Iteration 2, track A (see `docs/ITERATION_02_LOG.md`).
+The compact kernel must preserve the map from the all-level descended
+component to the separated finite-level ambient model. Its action is already
+constructed using the legitimate all-level extension property.
 
-`Va3EffectiveGaloisComponentDescent.descendedToAmbient_compact_invariant` proves that the
-compact kernel `𝒽₀` does not move the map from the descended component `C_p` to the ambient
-model `M_{O_(v₂)}`.  It uses the ambient model's extension property only for **uniqueness**, and
-that extension property is the finite-level one, false for real data.
+The descended component is flat by faithfully flat Galois descent, without
+using its legacy smoothness field. Over a domain, its generic fibre is
+schematically dense. Separatedness then gives uniqueness of the ambient map
+without reducedness, smoothness, or finite presentation of the component.
 
-Here the same conclusion is proved from uniqueness by separatedness
-(`GenericDominance.hom_ext_over_base`): `C_p` is smooth over the DVR `O_(v₂)`, hence reduced
-and flat with dense generic fibre, and two morphisms into a **separated** model that agree on
-generic fibres agree.  The hypotheses are true for real data: the target reflex local ring is a
-DVR at a nonzero prime, and finite-level quotients of an integral canonical model are separated
-([Va3, 3.2.3.1 2)]).  Neither `hrestrict` nor any extension property appears.
-
-Since iteration 4 the chain's uniqueness input is the field `Va3AmbientIntegralData.hom_ext`;
-`Va3AmbientIntegralData.hom_ext_of_isSeparated` supplies it from separatedness, and
-`Va3AmbientIntegralData.ofIsSeparated` builds the whole ambient input from an integral action.
-
-The stabilizer action on `C_p` itself (`descendedStabilizerAction`) is built through the
-extension property of `C_p`, which since iteration 4 is the legitimate all-level one (the
-source model is the base change of the all-level cover `𝓜₁`).
+`compactQuotientToAmbientOfIsSeparated` uses this proof directly. It is the
+same categorical quotient map as the existing compatibility route. This
+removes one use of the wrong-level smoothness hypothesis; it does not remove
+the remaining finite-type and normalization consumers elsewhere in the chain.
 -/
 
 noncomputable section
@@ -46,11 +38,10 @@ variable {B : ModelGeometryBoundary.{v} S}
   {C : Va3GenericComponentComparison D E}
   {H : Va3TargetComponentStabilizerData D E C}
 
-/-- **Uniqueness into the finite-level model from separatedness** (true for real data): a
-smooth scheme over the discrete valuation ring `O_(v₂)` is reduced with dense generic fibre, and
-two morphisms into a separated model that agree on generic fibres agree
-(`GenericDominance.hom_ext_over_base`).  No extension property is used. -/
-theorem hom_ext_of_isSeparated [IsDiscreteValuationRing D.targetPrime.localRing]
+/-- Uniqueness into a separated finite-level model. Smoothness here is only
+needed to supply the old ambient interface's test condition; the proof uses
+flatness alone and does not require reducedness or a DVR. -/
+theorem hom_ext_of_isSeparated [IsDomain D.targetPrime.localRing]
     [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     ⦃Y : Scheme.{0}⦄ ⦃fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing⦄
     (hY : Smooth fY) ⦃v w : Y ⟶ D.baseModelOverTargetPrime.carrier⦄
@@ -58,12 +49,11 @@ theorem hom_ext_of_isSeparated [IsDiscreteValuationRing D.targetPrime.localRing]
     (hw : w ≫ D.baseModelOverTargetPrime.structureMorphism = fY)
     (h : ICMGeometry.genericFibreMap v hv = ICMGeometry.genericFibreMap w hw) : v = w := by
   haveI := hY
-  haveI : IsReduced Y := isReduced_of_smooth_over_dvr fY
-  exact GenericDominance.hom_ext_over_base hv hw h
+  exact GenericDominance.hom_ext_over_base_of_flat hv hw h
 
 /-- **The ambient integral data from an integral action, for a separated finite-level
 model.**  Only the action is an input; uniqueness is `hom_ext_of_isSeparated`. -/
-def ofIsSeparated [IsDiscreteValuationRing D.targetPrime.localRing]
+def ofIsSeparated [IsDomain D.targetPrime.localRing]
     [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     {P : Va3FiniteAdelicMapCompatibility D E C H}
     (action : FiniteLevel.HeckeAction P.baseAmbientGroup
@@ -86,11 +76,11 @@ variable {B : ModelGeometryBoundary.{v} S}
   {E : Va3FiniteGaloisBase D.targetPrime.localRing}
   {C : Va3GenericComponentComparison D E}
 
-/-- **Compact-kernel invariance of the map to the ambient model, by separatedness.**  Same
-conclusion as `descendedToAmbient_compact_invariant`, with the ambient model's (finite-level)
-extension property replaced by its separatedness over the target reflex ring. -/
+/-- Compact-kernel invariance from separatedness and the proved flatness of
+the all-level component. Neither its legacy smoothness field nor any
+finite-level extension property enters this proof. -/
 theorem descendedToAmbient_compact_invariant_of_isSeparated
-    [IsDiscreteValuationRing D.targetPrime.localRing]
+    [IsDomain D.targetPrime.localRing]
     [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
@@ -102,12 +92,8 @@ theorem descendedToAmbient_compact_invariant_of_isSeparated
     (Q.descendedStabilizerAction I A K H gamma.1).toHom ≫
         Q.descendedToAmbient I A K =
       Q.descendedToAmbient I A K := by
-  haveI hsm : Smooth Q.descendedComponent.structureMorphism :=
-    Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K)
-  haveI : IsReduced Q.descendedComponent.carrier :=
-    isReduced_of_smooth_over_dvr Q.descendedComponent.structureMorphism
-  haveI : IsDominant (ICMGeometry.genericFibreProj Q.descendedComponent.structureMorphism) :=
-    inferInstance
+  haveI : Flat Q.descendedComponent.structureMorphism :=
+    Q.descendedComponent_flat (I.galoisComponentDescentDatum A K)
   have haOver : ((Q.descendedStabilizerAction I A K H gamma.1).toHom ≫
         Q.descendedToAmbient I A K) ≫
       D.baseModelOverTargetPrime.structureMorphism =
@@ -115,7 +101,7 @@ theorem descendedToAmbient_compact_invariant_of_isSeparated
     rw [Category.assoc, Q.descendedToAmbient_over I A K]
     exact FiniteLevel.AutOver.toHom_over
       (Q.descendedStabilizerAction I A K H gamma.1)
-  apply GenericDominance.hom_ext_over_base haOver (Q.descendedToAmbient_over I A K)
+  apply GenericDominance.hom_ext_over_base_of_flat haOver (Q.descendedToAmbient_over I A K)
   apply ICMGeometry.genericFibre_hom_ext
   · simp only [ICMGeometry.genericFibreMap_proj]
     exact Q.genericFibreProj_descendedCompactAction_toAmbient I A K H P gamma
@@ -124,7 +110,7 @@ theorem descendedToAmbient_compact_invariant_of_isSeparated
 /-- **The compact-quotient-to-ambient map, built without any extension property.**  The
 quotient universal property only needs the kernel invariance, supplied here by separatedness. -/
 noncomputable def compactQuotientToAmbientOfIsSeparated
-    [IsDiscreteValuationRing D.targetPrime.localRing]
+    [IsDomain D.targetPrime.localRing]
     [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
@@ -140,7 +126,7 @@ noncomputable def compactQuotientToAmbientOfIsSeparated
 /-- It is the existing `compactQuotientToAmbient`, so every consumer of that map can use the
 separatedness route. -/
 theorem compactQuotientToAmbientOfIsSeparated_eq
-    [IsDiscreteValuationRing D.targetPrime.localRing]
+    [IsDomain D.targetPrime.localRing]
     [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
@@ -160,3 +146,5 @@ end VasiuICM
 #print axioms
   VasiuICM.Va3EffectiveGaloisComponentDescent.descendedToAmbient_compact_invariant_of_isSeparated
 #print axioms VasiuICM.Va3AmbientIntegralData.hom_ext_of_isSeparated
+#print axioms VasiuICM.SchematicDominance.hom_ext_of_isSeparated
+#print axioms VasiuICM.GenericDominance.hom_ext_over_base_of_flat

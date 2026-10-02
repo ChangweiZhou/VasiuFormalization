@@ -1,3 +1,4 @@
+import RequestProject.Foundations.SchematicDominanceUniqueness
 import RequestProject.Conditional.IntegralCanonicalModelGeometry
 import RequestProject.Conditional.NormalizationFirstExtensionProperty
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
@@ -143,6 +144,18 @@ theorem hom_ext_over_base {M Y : Scheme.{u}} {f : M ⟶ baseScheme O}
     [IsSeparated f] {v₁ v₂ : Y ⟶ M} (h₁ : v₁ ≫ f = fY) (h₂ : v₂ ≫ f = fY)
     (h : genericFibreMap v₁ h₁ = genericFibreMap v₂ h₂) : v₁ = v₂ :=
   hom_ext_of_genericFibreMap_eq h₁ h₂ (by rw [h₁, h₂]) h
+
+/-- A flat scheme over a domain has schematically dense generic fibre, so
+maps into a separated model are determined generically without smoothness,
+finite presentation, or reducedness of the source. -/
+theorem hom_ext_over_base_of_flat [IsDomain O] {M Y : Scheme.{u}}
+    {f : M ⟶ baseScheme O} {fY : Y ⟶ baseScheme O}
+    [Flat fY] [IsSeparated f] {v₁ v₂ : Y ⟶ M}
+    (h₁ : v₁ ≫ f = fY) (h₂ : v₂ ≫ f = fY)
+    (h : genericFibreMap v₁ h₁ = genericFibreMap v₂ h₂) : v₁ = v₂ := by
+  apply SchematicDominance.hom_ext_of_isSeparated f (by rw [h₁, h₂])
+    (genericFibreProj fY)
+  rw [← genericFibreMap_proj v₁ h₁, ← genericFibreMap_proj v₂ h₂, h]
 
 /-! ## 3. The extension property reduces to existence -/
 
