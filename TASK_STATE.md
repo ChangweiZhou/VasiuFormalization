@@ -1,5 +1,24 @@
 # Persistent Task State
 
+## Current mathematical frontier: 2026-10-03
+
+The active route is the actual compact quotient, all-level extension property, and genuine finite generic-quotient comparison. Older next-step language below is historical; strict-henselization/Noetherianity drafts are paused.
+
+Published proof tranches on claude/vigilant-feynman-rglq6l:
+- 2dd18e7 contains the checked retained-tower integrality/normalization updates and exact source/import/artifact evidence.
+- 8edd8cb constructs actual compact-quotient all-level EP covers and the source-faithful finite-level conclusion conditional on its actual generic identification. It bypasses the old finite-quotient EP premise T locally.
+- 000e838 reconciles changed live proof dependencies and remaining final interfaces/actions.
+- 4e53251 proves localization of actual involution invariants under the explicit 2-unit condition, without domain or injectivity assumptions. Concrete integral deck substitution and the scheme-level generic-fibre square remain next.
+
+The narrow exact-definition dependency split and removal of nine isolated obsolete consumers are local continuation work. Some focused prerequisites passed, but full affected normalization/output checks remain pending; these are not yet a published accepted tranche.
+
+The live sourceComponent_smooth, fixed-finite-level P/J actions and final interface field T remain. Source-faithful carrier identification and production wiring remain open. No S2, K-CERT, output O, M1, Target M or source-field-removal gate is closed. No whole-repository build or GitHub CI run is claimed.
+
+Published limits and receipts: [dependency reconciliation](docs/VA3_DEPENDENCY_RECONCILIATION_2026-10-03.md), [compact-quotient report](docs/COMPACT_QUOTIENT_ALL_LEVEL_COVER_2026-10-03.md), and [localization report](docs/INVOLUTION_FIXED_LOCALIZATION_2026-10-03.md).
+
+The historical entries below are preserved without modification.
+
+
 ## Active continuation: 2026-10-02
 
 The recovered 134-module focused check is complete (129 prerequisites, two helpers,
