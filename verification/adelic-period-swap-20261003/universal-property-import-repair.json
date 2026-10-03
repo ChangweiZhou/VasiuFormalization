@@ -1,0 +1,9 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean",
+  "old_sha256": "fb59988398da5c4a41ca5205edc76c5510d83155580d93389d22ff21a3d715ae",
+  "new_sha256": "cea75a2691b277d8ce4b5b7b90e360730aa1cf057416c61fc4a09575cc114e42",
+  "change": "Add direct import of already checked CanonicalShimuraModelComplexPoints; all declaration and proof bytes retained unchanged.",
+  "new_project_modules_in_target_closure": [],
+  "reason": "RationalScheme abbreviation used at line 228 was not in the prior import scope. Its exact definition is Over (Spec (CommRingCat.of \u211a)).",
+  "repaired_at_utc": "2026-10-03T09:08:11.189034+00:00"
+}

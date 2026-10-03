@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.CanonicalShimuraModelComplexPoints
 import RequestProject.Vasiu.StandardModularFieldClassifierUniqueness
 import RequestProject.Vasiu.StandardModularFineLevelThreeExactOrder
 
