@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.StandardModularReflexPrimeBase
 import RequestProject.Vasiu.StandardModularIntegralComponentBase
 import RequestProject.Concrete.GlobalFpqcTorsorQuotient
 import RequestProject.Vasiu.ModularCurveLiteralSemantics
@@ -207,25 +208,6 @@ end VasiuICM.StandardModularIntegralComponentBase
 
 namespace VasiuICM.StandardModularIntegralComponentBase
 open ModularCurveLiteralSemantics
-
-def modularBasePrimeRingEquiv (p : ℕ) (hp : p.Prime) :
-    (basePrime p hp).localRing ≃+* IntLocalizedAt p hp := by
-  let v : ReflexPrimeDatum ReflexNumberField.rat :=
-    ⟨Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp),
-      (intPrimeIdeal_isPrime p hp).comap ratReflexRingEquiv.toRingHom⟩
-  have hlocal (F : ReflexNumberField) (e : F = ReflexNumberField.rat) :
-      (Eq.mpr (congrArg ReflexPrimeDatum e) v).localRing ≃+* IntLocalizedAt p hp := by
-    subst F
-    change Localization.AtPrime
-      (Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)) ≃+* IntLocalizedAt p hp
-    refine IsLocalization.ringEquivOfRingEquiv
-      (M := (Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)).primeCompl)
-      (T := intPrimeCompl p hp) _ _ ratReflexRingEquiv ?_
-    rw [intPrimeCompl_eq_primeCompl]
-    change ((intPrimeIdeal p hp).primeCompl.comap ratReflexRingEquiv.toMonoidHom).map
-      ratReflexRingEquiv.toMonoidHom = (intPrimeIdeal p hp).primeCompl
-    exact Submonoid.map_comap_eq_of_surjective ratReflexRingEquiv.surjective _
-  exact hlocal _ (reflexField_eq_rat .adjoint)
 
 def modularExtensionRingEquiv (p : ℕ) (hp : p.Prime) :
     Extension (basePrime p hp).localRing ≃+* Extension (IntLocalizedAt p hp) :=

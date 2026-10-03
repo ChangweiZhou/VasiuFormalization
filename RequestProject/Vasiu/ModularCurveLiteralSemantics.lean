@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.StandardModularReflexPrimeBase
 import RequestProject.Concrete.GeneralLinearBaseChange
 import RequestProject.Concrete.SplitTorusBaseChange
 import RequestProject.Vasiu.ModularCurveAdjointDatum
@@ -307,27 +308,6 @@ noncomputable def actualAdjointDatum : ActualShimuraDatum where
 theorem reflexField_eq_rat (X : Datum) :
     boundary.reflexField X = ReflexNumberField.rat :=
   ModularCurveShimura.adjointReflexField_eq_rat
-
-/-- The ring of integers of the actual modular reflex field `ℚ`, identified
-with `ℤ`.  The first equivalence identifies the bottom intermediate field of
-the fixed algebraic closure with `ℚ`; the second is the standard computation
-`𝓞_ℚ = ℤ`. -/
-noncomputable def ratReflexRingEquiv :
-    NumberField.RingOfIntegers ReflexNumberField.rat.field ≃+* ℤ :=
-  (NumberField.RingOfIntegers.mapRingEquiv
-      (IntermediateField.botEquiv ℚ (AlgebraicClosure ℚ)).toRingEquiv).trans
-    Rat.ringOfIntegersEquiv
-
-/-- The actual prime of the modular reflex field above the rational prime
-`p`.  It is the pullback of `(p) ⊂ ℤ` under `𝓞_ℚ ≃ ℤ`, transported along the
-proved equality `E(G^ad,X^ad) = ℚ`. -/
-noncomputable def basePrime (p : ℕ) (hp : p.Prime) :
-    ReflexPrimeDatum (boundary.reflexField (.adjoint)) := by
-  rw [reflexField_eq_rat]
-  exact
-    { prime := Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)
-      isPrime :=
-        (intPrimeIdeal_isPrime p hp).comap ratReflexRingEquiv.toRingHom }
 
 /-- The modular specialization of the public Target-M residual boundary.  Its
 Shimura semantics are the fixed construction above; callers choose only the

@@ -1,0 +1,48 @@
+{
+  "scope": "Scoped extraction preserving original declaration names and all original imports. Broad consumers have not been recompiled. New leaf passed with the inherited noncomputable section restored; final source/after copy match its receipt.",
+  "new_leaf": "RequestProject/Vasiu/StandardModularReflexPrimeBase.lean",
+  "new_leaf_sha256": "a0a439fdb0f8e2af4b67d8c404589d1c3630f60f5cfc8f65a07269d98604d2aa",
+  "existing_consumers": [
+    {
+      "path": "RequestProject/Vasiu/ModularCurveLiteralSemantics.lean",
+      "before_sha256": "534e9610bf0b116d9ebd647f6255588be749373bc728c740d0ce9d0220e23215",
+      "after_sha256": "9d92654f197bbe1508b4f807d69123f9b74d00bb29e1b3301fb329dd7c8f3848",
+      "compiled_after_edit": false,
+      "all_original_imports_preserved": true
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularIntegralComponentTorsor.lean",
+      "before_sha256": "7fd3cc7534aeaa827fda36e361e2a08d20eef942cbeb04a0114fc8be0178f1ee",
+      "after_sha256": "9ebea612084e3ab69428fda260456fe45e796d10920efd65dc967c07c1a1d65d",
+      "compiled_after_edit": false,
+      "all_original_imports_preserved": true
+    }
+  ],
+  "blocks": [
+    {
+      "name": "prime-definitions",
+      "before_sha256": "964023267464707d6b26e5ffe84bd1bc292eabf9ad69942c20a155e33a9dd837",
+      "after_sha256": "61ddfb6a529b204dea926dab71b1d7bd68acddfae1e386edbcb84d690ba330d1",
+      "before_text": "/-- The ring of integers of the actual modular reflex field `ℚ`, identified\nwith `ℤ`.  The first equivalence identifies the bottom intermediate field of\nthe fixed algebraic closure with `ℚ`; the second is the standard computation\n`𝓞_ℚ = ℤ`. -/\nnoncomputable def ratReflexRingEquiv :\n    NumberField.RingOfIntegers ReflexNumberField.rat.field ≃+* ℤ :=\n  (NumberField.RingOfIntegers.mapRingEquiv\n      (IntermediateField.botEquiv ℚ (AlgebraicClosure ℚ)).toRingEquiv).trans\n    Rat.ringOfIntegersEquiv\n\n/-- The actual prime of the modular reflex field above the rational prime\n`p`.  It is the pullback of `(p) ⊂ ℤ` under `𝓞_ℚ ≃ ℤ`, transported along the\nproved equality `E(G^ad,X^ad) = ℚ`. -/\nnoncomputable def basePrime (p : ℕ) (hp : p.Prime) :\n    ReflexPrimeDatum (boundary.reflexField (.adjoint)) := by\n  rw [reflexField_eq_rat]\n  exact\n    { prime := Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)\n      isPrime :=\n        (intPrimeIdeal_isPrime p hp).comap ratReflexRingEquiv.toRingHom }\n\n",
+      "after_text": "/-- The ring of integers of the actual modular reflex field `ℚ`, identified\nwith `ℤ`.  The first equivalence identifies the bottom intermediate field of\nthe fixed algebraic closure with `ℚ`; the second is the standard computation\n`𝓞_ℚ = ℤ`. -/\nnoncomputable def ratReflexRingEquiv :\n    NumberField.RingOfIntegers ReflexNumberField.rat.field ≃+* ℤ :=\n  (NumberField.RingOfIntegers.mapRingEquiv\n      (IntermediateField.botEquiv ℚ (AlgebraicClosure ℚ)).toRingEquiv).trans\n    Rat.ringOfIntegersEquiv\n\n/-- The actual prime of the modular reflex field above the rational prime\n`p`.  It is the pullback of `(p) ⊂ ℤ` under `𝓞_ℚ ≃ ℤ`, transported along the\nproved equality `E(G^ad,X^ad) = ℚ`. -/\nnoncomputable def basePrime (p : ℕ) (hp : p.Prime) :\n    ReflexPrimeDatum ModularCurveShimura.adjointReflexField := by\n  rw [ModularCurveShimura.adjointReflexField_eq_rat]\n  exact\n    { prime := Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)\n      isPrime :=\n        (intPrimeIdeal_isPrime p hp).comap ratReflexRingEquiv.toRingHom }\n\n"
+    },
+    {
+      "name": "local-ring-equivalence",
+      "before_sha256": "6dab0540dc3dbf91a3d5270dc5aff5d60d07e9760782236a05378b65537b8bfe",
+      "after_sha256": "69ae6898244e6dca463a527d4bb743441fe49365763a5075642f4fc592c57a40",
+      "before_text": "def modularBasePrimeRingEquiv (p : ℕ) (hp : p.Prime) :\n    (basePrime p hp).localRing ≃+* IntLocalizedAt p hp := by\n  let v : ReflexPrimeDatum ReflexNumberField.rat :=\n    ⟨Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp),\n      (intPrimeIdeal_isPrime p hp).comap ratReflexRingEquiv.toRingHom⟩\n  have hlocal (F : ReflexNumberField) (e : F = ReflexNumberField.rat) :\n      (Eq.mpr (congrArg ReflexPrimeDatum e) v).localRing ≃+* IntLocalizedAt p hp := by\n    subst F\n    change Localization.AtPrime\n      (Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)) ≃+* IntLocalizedAt p hp\n    refine IsLocalization.ringEquivOfRingEquiv\n      (M := (Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)).primeCompl)\n      (T := intPrimeCompl p hp) _ _ ratReflexRingEquiv ?_\n    rw [intPrimeCompl_eq_primeCompl]\n    change ((intPrimeIdeal p hp).primeCompl.comap ratReflexRingEquiv.toMonoidHom).map\n      ratReflexRingEquiv.toMonoidHom = (intPrimeIdeal p hp).primeCompl\n    exact Submonoid.map_comap_eq_of_surjective ratReflexRingEquiv.surjective _\n  exact hlocal _ (reflexField_eq_rat .adjoint)\n\n",
+      "after_text": "def modularBasePrimeRingEquiv (p : ℕ) (hp : p.Prime) :\n    (basePrime p hp).localRing ≃+* IntLocalizedAt p hp := by\n  let v : ReflexPrimeDatum ReflexNumberField.rat :=\n    ⟨Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp),\n      (intPrimeIdeal_isPrime p hp).comap ratReflexRingEquiv.toRingHom⟩\n  have hlocal (F : ReflexNumberField) (e : F = ReflexNumberField.rat) :\n      (Eq.mpr (congrArg ReflexPrimeDatum e) v).localRing ≃+* IntLocalizedAt p hp := by\n    subst F\n    change Localization.AtPrime\n      (Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)) ≃+* IntLocalizedAt p hp\n    refine IsLocalization.ringEquivOfRingEquiv\n      (M := (Ideal.comap ratReflexRingEquiv.toRingHom (intPrimeIdeal p hp)).primeCompl)\n      (T := intPrimeCompl p hp) _ _ ratReflexRingEquiv ?_\n    rw [intPrimeCompl_eq_primeCompl]\n    change ((intPrimeIdeal p hp).primeCompl.comap ratReflexRingEquiv.toMonoidHom).map\n      ratReflexRingEquiv.toMonoidHom = (intPrimeIdeal p hp).primeCompl\n    exact Submonoid.map_comap_eq_of_surjective ratReflexRingEquiv.surjective _\n  exact hlocal _ ModularCurveShimura.adjointReflexField_eq_rat\n\n"
+    }
+  ],
+  "ratReflexRingEquiv_block_byte_identical": true,
+  "definitional_type_evidence": "Unchanged old boundary.reflexField = reflexField = ModularCurveShimura.adjointReflexField by their definition bodies. basePrime displayed type is definitionally identical. The old reflexField_eq_rat body is ModularCurveShimura.adjointReflexField_eq_rat. basePrime_eq_transport checks proof-independent transport.",
+  "changes": [
+    "Move three declarations under their existing names.",
+    "Replace the displayed basePrime reflex-field expression by its definitionally equal computed field.",
+    "Name the same field-equality proof directly in two proofs.",
+    "Add a direct import to each old consumer; preserve every original import and remaining declaration body."
+  ],
+  "checked_receipt": "verification/reflex-prime-quotient-20261003/StandardModularReflexPrimeBase.receipt.json",
+  "moved_block_context": "The source ComponentTorsor declared noncomputable section; the new leaf retains that context. The moved declaration body itself is unchanged except its final equality-proof name.",
+  "broad_consumers_status": "Both changed original modules retain all original imports and remaining declaration bodies. They have NOT been recompiled after extraction; their existing missing cones contain 47 and 50 modules. No cheap affected existing consumer was available. The new actual reflex-prime quotient consumer passed against the extracted API."
+}
