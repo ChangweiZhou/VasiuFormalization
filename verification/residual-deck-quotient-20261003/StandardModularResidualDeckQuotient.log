@@ -1,0 +1,21 @@
+RequestProject/Vasiu/StandardModularResidualDeckQuotient.lean:47:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+RequestProject/Vasiu/StandardModularResidualDeckQuotient.lean:47:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+RequestProject/Vasiu/StandardModularResidualDeckQuotient.lean:47:14: warning: 'ext a' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Vasiu/StandardModularResidualDeckQuotient.lean:47:24: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'VasiuICM.StandardModularResidualDeckQuotient.fixedProjection_isFiniteLevelQuotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularResidualDeckQuotient.arithmeticFixedQuotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularResidualDeckQuotient.arithmeticFixedQuotient_genericComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

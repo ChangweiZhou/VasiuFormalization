@@ -1,0 +1,7 @@
+'VasiuICM.StandardModularIntegralDeckQuotient.deckBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularIntegralDeckQuotient.isFiniteGroupTorsor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularIntegralDeckQuotient.isFiniteLevelQuotient_deckQuotientProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
