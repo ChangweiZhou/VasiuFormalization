@@ -1,0 +1,54 @@
+RequestProject/Vasiu/WeierstrassCubicTriplingInfinity.lean:99:78: warning: This simp argument is unused:
+  curve
+
+Hint: Omit it from the simp argument list.
+  simp [yPolynomial, yDehomogenize, WeierstrassCurve.Projective.polynomial,̵ ̵c̵u̵r̵v̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicTriplingInfinity.lean:101:13: warning: This simp argument is unused:
+  Polynomial.C_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.C_m̵u̵l̵,̵ ̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵C̵_̵pow,
+  ̵  ̵ ̵ ̵RingHom.map_add, RingHom.map_mul, RingHom.map_sub,
+      map_pow (yQuotientMap (curve a1 a3))] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicTriplingInfinity.lean:102:4: warning: This simp argument is unused:
+  RingHom.map_add
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.C_mul, Polynomial.C_pow,
+  ̵  ̵ ̵ ̵RingHom.map_a̵d̵d̵,̵ ̵R̵i̵n̵g̵H̵o̵m.̵m̵a̵p̵_̵m̵ul, RingHom.map_sub,
+      map_pow (yQuotientMap (curve a1 a3))] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicTriplingInfinity.lean:102:38: warning: This simp argument is unused:
+  RingHom.map_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.C_mul, Polynomial.C_pow,
+  ̵  ̵ ̵ ̵RingHom.map_add, RingHom.map_mul, ̵R̵i̵n̵g̵H̵o̵m̵.̵m̵a̵p̵_̵s̵u̵b̵,̵
+      map_pow (yQuotientMap (curve a1 a3))] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicTriplingInfinity.lean:103:4: warning: This simp argument is unused:
+  map_pow (yQuotientMap (curve a1 a3))
+
+Hint: Omit it from the simp argument list.
+  simp only [Polynomial.C_mul, Polynomial.C_pow, RingHom.map_add, RingHom.map_mul,
+  ̲  ̲ ̲ ̲R̵i̵n̵g̵H̵o̵m̵.̵m̵a̵p̵_̵s̵u̵b̵,̵
+  ̵ ̵ ̵ ̵ ̵m̵a̵p̵_̵p̵o̵w̵ ̵(̵y̵Q̵u̵o̵t̵i̵e̵n̵t̵M̵a̵p̵ ̵(̵c̵u̵r̵v̵e̵ ̵a̵1̵ ̵a̵3̵)̵)̵]̵R̲i̲n̲g̲H̲o̲m̲.̲m̲a̲p̲_̲s̲u̲b̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicTriplingInfinity.lean:158:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'VasiuICM.WeierstrassCubic.Tripling.hz_eq_v_mul' depends on axioms: [propext]
+'VasiuICM.WeierstrassCubic.Tripling.zeroYFibreV_Q_span_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.Tripling.triplingInfinityRingEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.Tripling.zeroYFibre_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
