@@ -1,0 +1,41 @@
+{
+  "module": "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+  "source": "RequestProject/Vasiu/WeierstrassCubicChartInverse.lean",
+  "source_sha256": "706c506795b51cd1b2af2edbe9922c2ceee3f6ffac9af497d86ff8f973b9040f",
+  "input_sha256": "6fcc85e1d367cbd340cf68132d2c9d90b82443a5552de9284d30c3e41c988076",
+  "input_hash_algorithm": "sha256(sorted-json(project-recursive-source-and-toolchain-manifest-hashes))",
+  "project_import_source_hashes": {
+    "RequestProject/Vasiu/WeierstrassCubicChartInverse.lean": "706c506795b51cd1b2af2edbe9922c2ceee3f6ffac9af497d86ff8f973b9040f",
+    "RequestProject/Vasiu/WeierstrassCubicChartAlgebra.lean": "1059d4e678396ef8926c0235de4e5b6994055cbd7f93569822ce158574d388f8",
+    "RequestProject/Vasiu/WeierstrassCubicBase.lean": "60e32035cbfc6a58f6e6d7065a44746ac65d1d1e9ac664f4bf187035bbdc454b",
+    "RequestProject/Vasiu/WeierstrassCubicGrading.lean": "9173f2e55f517f9da436a8cb12b85b62e223e90398011275042ef06ca88d5bc7",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "lake-manifest.json": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+    "lakefile.toml": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a"
+  },
+  "exit_code": 0,
+  "source_unchanged": true,
+  "inputs_unchanged": true,
+  "started_at_utc": "2026-10-03T13:22:58.396506+00:00",
+  "completed_at_utc": "2026-10-03T13:23:08.398268+00:00",
+  "elapsed_seconds": 10.001818418502808,
+  "artifact_sha256": {
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartInverse.olean": "ba2a7a89e9c4633c8026604001abad8baa3c6902ad965141770682fe03f6417a",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartInverse.ilean": "e089672e16a1cc561c8b17c5ef51ada416658ca780500a56b0d1377a40b5d83e"
+  },
+  "log": "verification/universal-tripling-20261003/WeierstrassCubicChartInverse.log",
+  "log_sha256": "8ce04b7c5ee753a82cfe249917b74d05f7702c0b140ac4cf4e0e16dcd3b1a771",
+  "verification_method": "Focused pinned Lean4.28.0 check, one compiler thread; executor-local process paths omitted.",
+  "standard_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.affinePolynomialToChart_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.zChartRingEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

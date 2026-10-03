@@ -1,0 +1,65 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularUniversalPointedCurve",
+  "source": "RequestProject/Vasiu/StandardModularUniversalPointedCurve.lean",
+  "source_sha256": "faf36b08b5b470abfc856cbcc529bedbbbc237a6e4577ca78dd349a72ee179ec",
+  "input_sha256": "55e7f6475bf31953bc14d7c74bf03a1b19d3907fae1cd4c57f2c57baadf81223",
+  "input_hash_algorithm": "sha256(sorted-json(project-recursive-source-and-toolchain-manifest-hashes))",
+  "project_import_source_hashes": {
+    "RequestProject/Vasiu/StandardModularUniversalPointedCurve.lean": "faf36b08b5b470abfc856cbcc529bedbbbc237a6e4577ca78dd349a72ee179ec",
+    "RequestProject/Vasiu/WeierstrassCubicZeroNegationChart.lean": "b476bf353ffcd5d7178782674be6fa2985575193b69a696a13cf9b2a7c6a43b2",
+    "RequestProject/Vasiu/WeierstrassCubicNegationLocalization.lean": "711ef24718650eb1307e86718016369ab34c33ae4473d6d7ecd73e81e79f4c43",
+    "RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.lean": "0d351b0f77f4e1b3b74d360114ba93f4083bccd54a5cf90902406dc267ee8259",
+    "RequestProject/Vasiu/WeierstrassCubicChartCover.lean": "dfc439d77c12e6325696455a0a465074dce6f4dfc3d7b6591ac86baa0befa7b0",
+    "RequestProject/Vasiu/StandardModularUniversalYChart.lean": "114490529aa8dd991bfa703f564bced6ec0d8dbceb34f7354f144a7c1305c787",
+    "RequestProject/Vasiu/StandardModularUniversalProjectiveCurve.lean": "921a64887ad63cae869d4f3c7f807ef3930211b686837d8c4af7d87b25befa70",
+    "RequestProject/Vasiu/StandardModularIntegralUniversalCurve.lean": "fb09ec8fb7db95a9ad6c57413708117c2362708e75f7733eef674513c19d1410",
+    "RequestProject/Vasiu/StandardModularIntegralLevelThreeAlgebra.lean": "de5588333228af9cbde08bf4fb577a2dcc61640aabdbf560c345c171c14fdde3",
+    "RequestProject/Vasiu/StandardModularFineLevelThreeScheme.lean": "736835f8df14f58d774446f49a180117666a1487c636e77b6e9a74da89678a38",
+    "RequestProject/Vasiu/WeierstrassCubicChartInverse.lean": "706c506795b51cd1b2af2edbe9922c2ceee3f6ffac9af497d86ff8f973b9040f",
+    "RequestProject/Vasiu/WeierstrassCubicChartAlgebra.lean": "1059d4e678396ef8926c0235de4e5b6994055cbd7f93569822ce158574d388f8",
+    "RequestProject/Vasiu/WeierstrassCubicBase.lean": "60e32035cbfc6a58f6e6d7065a44746ac65d1d1e9ac664f4bf187035bbdc454b",
+    "RequestProject/Vasiu/WeierstrassCubicGrading.lean": "9173f2e55f517f9da436a8cb12b85b62e223e90398011275042ef06ca88d5bc7",
+    "RequestProject/Vasiu/WeierstrassCubicNegationCover.lean": "adc6e4bb85d7a3470c24062e908326437276e8698187d550247608cb8bb36784",
+    "RequestProject/Vasiu/WeierstrassCubicZeroSection.lean": "99d12f28e8e096f57b6ef62704a49584a17520071532aed17c10f7ecf0da6623",
+    "RequestProject/Vasiu/StandardModularUniversalYChartInverse.lean": "fdc171b300fa506b18198713f6005e49e12b643282a08dac7fcfd50d001302a2",
+    "RequestProject/Vasiu/WeierstrassCubicNegationScheme.lean": "ed5a53184c3469d99915ecba2028096ae24ad3bb6400988fded1b26242740d65",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "lake-manifest.json": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+    "lakefile.toml": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a"
+  },
+  "exit_code": 0,
+  "source_unchanged": true,
+  "inputs_unchanged": true,
+  "started_at_utc": "2026-10-03T14:46:53.391958+00:00",
+  "completed_at_utc": "2026-10-03T14:47:03.396704+00:00",
+  "elapsed_seconds": 10.004807710647583,
+  "artifact_sha256": {
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalPointedCurve.ilean": "fac62c564d276d9e32611b9c01d72b243cced4a26b949b528b320936e815ccdc",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalPointedCurve.olean": "1554c99cc4b30bd06f465e2a215e6dae69de73d40e25ee54d428428a9a030c35"
+  },
+  "log": "verification/universal-tripling-20261003/StandardModularUniversalPointedCurve.log",
+  "log_sha256": "e82d6f658e636e14271960416d9a69fe57e08d35d383a6dab81b9f48dd961be0",
+  "verification_method": "Focused pinned Lean4.28.0 check, one compiler thread; executor-local process paths omitted.",
+  "standard_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.zChartInclusion_projectiveNegation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularUniversalProjectiveCurve.negationIso_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularUniversalProjectiveCurve.negationIso_involutive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularUniversalProjectiveCurve.zeroSection_negationIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
