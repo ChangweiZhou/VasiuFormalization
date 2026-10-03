@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularTargetHodgeOrbit.deck_finitePresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.reflexCoverStructure_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.reflexFixedIntegralModel_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.reflexFixedQuotientProjection_finite_etale_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
