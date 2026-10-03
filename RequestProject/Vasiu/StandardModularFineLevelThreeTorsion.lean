@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.StandardModularFieldClassifierUniqueness
 import RequestProject.Vasiu.StandardModularFineLevelThreeScheme
 
 /-!
@@ -223,36 +224,9 @@ theorem one_add_a1_sub_c_sub_c : 1 + a1 - c - c = c := by
 
 /-! ## The fibre of the universal curve over a field-valued point -/
 
-instance universalCurve_isElliptic_inst : universalCurve.IsElliptic :=
-  universalCurve_isElliptic
-
 section Fibre
 
 variable {K : Type*} [Field K] (phi : CoordinateRing →+* K)
-
-/-- The fibre of the universal level-three Weierstrass curve at a field-valued
-point `phi` of the fine-level coordinate ring. -/
-def fibreCurve : WeierstrassCurve K := universalCurve.map phi
-
-instance fibreCurve_isElliptic : (fibreCurve phi).IsElliptic := by
-  unfold fibreCurve; infer_instance
-
-@[simp] theorem fibreCurve_a₁ : (fibreCurve phi).a₁ = phi a1 := rfl
-
-@[simp] theorem fibreCurve_a₂ : (fibreCurve phi).a₂ = 0 := by
-  simp [fibreCurve, universalCurve]
-
-@[simp] theorem fibreCurve_a₃ : (fibreCurve phi).a₃ = phi a3 := rfl
-
-@[simp] theorem fibreCurve_a₄ : (fibreCurve phi).a₄ = 0 := by
-  simp [fibreCurve, universalCurve]
-
-@[simp] theorem fibreCurve_a₆ : (fibreCurve phi).a₆ = 0 := by
-  simp [fibreCurve, universalCurve]
-
-theorem fibre_a3_ne_zero : phi a3 ≠ 0 := (a3_isUnit.map phi).ne_zero
-
-theorem fibre_c_ne_zero : phi c ≠ 0 := (c_isUnit.map phi).ne_zero
 
 theorem fibre_tangentDenominator_ne_zero : phi tangentDenominator ≠ 0 :=
   (tangentDenominator_isUnit.map phi).ne_zero
@@ -429,13 +403,6 @@ end FibreGroup
 section Parameters
 
 variable {K : Type*} [Field K] [CharZero K] (beta gamma : K)
-
-/-- The value of `a₃` at a parameter pair. -/
-def paramA3 : K := -3 * gamma ^ 2 - beta - 3 * beta * gamma
-
-/-- The value of the smoothness factor `a₁³ - 27a₃` at a parameter pair. -/
-def paramSmoothFactor : K :=
-  (3 * gamma - 1) ^ 3 - 27 * paramA3 beta gamma
 
 /-- Evaluation of the ambient polynomial ring at a parameter pair. -/
 def paramPolynomialEval : PolynomialRing →ₐ[ℚ] K :=

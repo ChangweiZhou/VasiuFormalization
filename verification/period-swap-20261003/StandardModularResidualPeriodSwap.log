@@ -1,0 +1,15 @@
+RequestProject/Vasiu/StandardModularResidualPeriodSwap.lean:33:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+RequestProject/Vasiu/StandardModularResidualPeriodSwap.lean:33:14: warning: 'simp [residualBasisChange_apply, residualSwapMatrix]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Vasiu/StandardModularResidualPeriodSwap.lean:39:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+RequestProject/Vasiu/StandardModularResidualPeriodSwap.lean:39:14: warning: 'simp [residualBasisChange_apply, residualSwapMatrix]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'VasiuICM.StandardModularPeriodUniformization.residualPeriodClassifyingMap_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

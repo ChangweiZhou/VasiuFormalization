@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularResidualDeckQuotient.finitePresentation_deck' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularResidualDeckQuotient.finiteEtaleSurjective_fixedProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularResidualDeckQuotient.arithmeticFixedQuotient_finiteEtaleSurjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

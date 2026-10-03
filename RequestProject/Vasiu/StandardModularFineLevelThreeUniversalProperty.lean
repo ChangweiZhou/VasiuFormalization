@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.StandardModularFieldClassifierUniqueness
 import RequestProject.Vasiu.StandardModularFineLevelThreeExactOrder
 
 open CategoryTheory
@@ -22,29 +23,6 @@ namespace VasiuICM
 namespace StandardModularFineLevelThreeScheme
 
 noncomputable section
-
-/-- A morphism out of the fixed fine-level-three coordinate ring is uniquely
-determined by the images of its two universal level parameters.  The proof
-uses, in order, the universal extensionality principles for the localization,
-the defining quotient, and the two-variable polynomial ring. -/
-theorem coordinateRing_ringHom_ext
-    {R : Type*} [CommRing R]
-    (f g : CoordinateRing →+* R)
-    (hb : f b = g b) (hc : f c = g c) :
-    f = g := by
-  apply IsLocalization.ringHom_ext (M := Submonoid.powers denominatorBase)
-  apply Ideal.Quotient.ringHom_ext
-  apply MvPolynomial.ringHom_ext
-  · intro q
-    have hq :
-        f.comp (algebraMap ℚ CoordinateRing) =
-          g.comp (algebraMap ℚ CoordinateRing) :=
-      Subsingleton.elim _ _
-    simpa using DFunLike.congr_fun hq q
-  · intro i
-    fin_cases i
-    · simpa [b, bBase] using hb
-    · simpa [c, cBase] using hc
 
 /-- Evaluation of the two universal level parameters in a target ring. -/
 def parameterEval
