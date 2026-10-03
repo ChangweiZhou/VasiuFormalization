@@ -1,0 +1,15 @@
+'VasiuICM.StandardModularTargetHodgeOrbit.representativesEquiv_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.representedQuotientEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.representedFixedPointEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.representedFixedPointEquiv_mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularTargetHodgeOrbit.representedQuotientEquiv_rightTranslate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

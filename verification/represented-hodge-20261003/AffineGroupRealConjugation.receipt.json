@@ -1,0 +1,59 @@
+{
+  "module": "RequestProject.Concrete.AffineGroupRealConjugation",
+  "source": "RequestProject/Concrete/AffineGroupRealConjugation.lean",
+  "source_sha256": "424ee051305ab6555f327b3a0191815bb46e32cb976d49b89307a1cbe2906e2e",
+  "input_sha256": "e551366fc9bf0f8bf9ff3b027b79d8ebd7a0bdef2df9bb0a9e5100f33a2cc7a9",
+  "input_hash_algorithm": "sha256(sorted-json(project-recursive-source-and-toolchain-manifest-hashes))",
+  "project_import_source_hashes": {
+    "RequestProject/Concrete/AffineGroupRealConjugation.lean": "424ee051305ab6555f327b3a0191815bb46e32cb976d49b89307a1cbe2906e2e",
+    "RequestProject/Concrete/AffineGroupPoints.lean": "11940151d200c0c0097e49cc047ce39bc7dded0fd7360eb01a42c68f52f244fc",
+    "RequestProject/Concrete/AffineGroupHopf.lean": "30b722079879dbeb377fcb611b5cf016643e0f4db23208fcdbc51a4953363302",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "lake-manifest.json": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+    "lakefile.toml": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a"
+  },
+  "started_at_utc": "2026-10-03T10:48:35.770582+00:00",
+  "terminal": true,
+  "exit_code": 0,
+  "source_unchanged": true,
+  "inputs_unchanged": true,
+  "completed_at_utc": "2026-10-03T10:48:45.789055+00:00",
+  "artifact_sha256": {
+    ".lake/build/lib/lean/RequestProject/Concrete/AffineGroupRealConjugation.olean": "ba4f2a0a6316c59ce94749875d3c2abdf62495cbd84b8c077acdab954458eeea",
+    ".lake/build/lib/lean/RequestProject/Concrete/AffineGroupRealConjugation.ilean": "fa2904b9c318878190480303a7921921087ac8d11c7c0d0cea314ee306a50807"
+  },
+  "olean_sha256": "ba4f2a0a6316c59ce94749875d3c2abdf62495cbd84b8c077acdab954458eeea",
+  "scope": "Focused consumer check, no full build or CI.",
+  "compiler": "Lean 4.28.0, -j1, LEAN_NUM_THREADS=1",
+  "original_receipt": "AffineGroupRealConjugation-20261003T104835.json",
+  "original_receipt_sha256": "eb0d81ebbd6d07c055be282d977daca921898c132caa977e388df5e368580f9c",
+  "log": "verification/represented-hodge-20261003/AffineGroupRealConjugation.log",
+  "log_sha256": "f125626a27c36a59f8cdd6cc540ee9e2b24bee5cf4ee2ba167a32c5423c8478c",
+  "warning_count": 0,
+  "printed_axiom_closures": [
+    {
+      "declaration": "VasiuICM.AffineGroupHopf.Hom.realConjugate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "VasiuICM.AffineGroupHopf.Hom.realConjugate_pointsMap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "VasiuICM.AffineGroupHopf.Hom.ext_of_pointsMap_universal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

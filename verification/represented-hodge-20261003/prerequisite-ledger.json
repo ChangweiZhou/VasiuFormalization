@@ -1,0 +1,20 @@
+{
+  "scope": "One unchanged existing prerequisite needed for the actual target rational base-change comparison. Full local receipt retained; no broad build.",
+  "prerequisites": [
+    {
+      "module": "RequestProject.Vasiu.ModularCurveToricTargetHodgeCompatibility",
+      "source": "RequestProject/Vasiu/ModularCurveToricTargetHodgeCompatibility.lean",
+      "source_sha256": "4dbc14ac3f221965f8902b44e52f30c3a6dfee6927b69bbc5dbb4649e2c7029e",
+      "input_sha256": "4368462e04a57cffe48e271eacf1efcd8ccc8b9d4c3e310dde63f8bb0c791750",
+      "artifact_sha256": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/ModularCurveToricTargetHodgeCompatibility.ilean": "567f1a34df2160f0339554d36114cdcb925c95134279f7e3af8d7f947a8b0417",
+        ".lake/build/lib/lean/RequestProject/Vasiu/ModularCurveToricTargetHodgeCompatibility.olean": "a66e3c4b4adb30c7b75e975eca9973188ade1b7f6e6c5838f66f4af83bbab4c8"
+      },
+      "completed_at_utc": "2026-10-03T10:59:49.598134+00:00",
+      "exit_code": 0,
+      "original_receipt": "ModularCurveToricTargetHodgeCompatibility-20261003T105939.json",
+      "original_receipt_sha256": "a6707281d7a164334687be57ce9368a514eb8d6c1608614b70c4cf805df3ea44",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

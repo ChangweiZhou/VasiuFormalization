@@ -1,0 +1,109 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularTargetHodgeOrbit",
+  "source": "RequestProject/Vasiu/StandardModularTargetHodgeOrbit.lean",
+  "source_sha256": "e085ccb1b6ff417b9f6868af71c577fb4bf10557091f876850ee22dd0c1e04ba",
+  "input_sha256": "860e78122c3a650b2ae320a30ccac49448488667c48e3296e5e95df4f2d646d7",
+  "input_hash_algorithm": "sha256(sorted-json(project-recursive-source-and-toolchain-manifest-hashes))",
+  "project_import_source_hashes": {
+    "RequestProject/Vasiu/StandardModularTargetHodgeOrbit.lean": "e085ccb1b6ff417b9f6868af71c577fb4bf10557091f876850ee22dd0c1e04ba",
+    "RequestProject/Vasiu/ModularCurveComplexUniformization.lean": "762aadb1b168c03bbd4604aa19ceba5a5a1454c3393c186911a593f14641157c",
+    "RequestProject/Vasiu/ModularCurveConjugacyClass.lean": "1e8380598b191f737e70131a111d7b1ea0294544b281c2dd8369561ce5813824",
+    "RequestProject/Vasiu/ModularCurveShimuraDatum.lean": "d52d30ad770a3b311a063c78c11fa200d61d7f1f1f8dd30178209b97a7d9ea57",
+    "RequestProject/Vasiu/GL2DeligneAxioms.lean": "058092eeefccf690b39d0a1b73eb07109828de61d70f35cce0d7c327b708c2a4",
+    "RequestProject/Concrete/PerfectAlternating.lean": "c418f5d8e8a6088cdb7c018c4d59b6a3eeb48e62deef91d18f4527aa927a9703",
+    "RequestProject/Concrete/AlternatingPairing.lean": "c2146292ae6c11d30ded93c6a2d13fc85c2c7ccf30f3e14d5c98d21f340049d0",
+    "RequestProject/Vasiu/ActualHodgeTypeDatum.lean": "10f5e8b96b66d955b4290918f46db2d999e50ff8e4a0f586118e5ee168a190b0",
+    "RequestProject/Vasiu/GL2SplitReductive.lean": "eac2b6fc9a1d7c557b9238f17c9d6612ce1942be1779a1de8e54c82c4e4e62bc",
+    "RequestProject/Vasiu/StandardModularGroupModels.lean": "bcf2906cbe6a185f21b549338a028e66f121bc327668c670fea0e845d92b519f",
+    "RequestProject/Concrete/GeneralLinearHopf.lean": "267106aacbad49956694faba50965b4cfcfbbb512c140703095f5e57f20a6dd4",
+    "RequestProject/Concrete/AffineGroupPoints.lean": "11940151d200c0c0097e49cc047ce39bc7dded0fd7360eb01a42c68f52f244fc",
+    "RequestProject/Concrete/AffineGroupHopf.lean": "30b722079879dbeb377fcb611b5cf016643e0f4db23208fcdbc51a4953363302",
+    "RequestProject/Concrete/GeneralLinearCoordinate.lean": "7fff0d2d2a7a4c895f2a29a62260819453662514bd73936bb83b698d84e19d70",
+    "RequestProject/Concrete/AffineGroupDirectProduct.lean": "dcf70a2d99a847d29a65a8f28590f23f27c129bb61c09cd543443be986d1186a",
+    "RequestProject/Concrete/AffineClosedSubgroup.lean": "316042cb36869643a52966d24bb4e9e9742058c30c46ecd354552073866cd263",
+    "RequestProject/Concrete/HopfIdeal.lean": "322679f3471bc3181a13a9f1d28777cd5ecc9df6b21dd9fcbcfc8efebd95d152",
+    "RequestProject/Concrete/GeneralLinearRootSubgroup.lean": "f647a6d8285e1dbd7787a7ecfe5410fecac478f4bd8c0aa3da926f83d07e24d5",
+    "RequestProject/Verified/RootMatrixOneParameter.lean": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
+    "RequestProject/Verified/TruncatedExponential.lean": "e5b0a46fbe4c969d696b9c96c6719220044274d9a9fa06dd4a85c613298ec67c",
+    "RequestProject/Verified/FactorialUnitBinomial.lean": "0e7b1b9cea88ff9fb3eda975423f7cd38695ba1af7f53e4847b675250fb0d618",
+    "RequestProject/Concrete/AdditiveGroupHopf.lean": "e69249068342a34830a322412de3eee06fc824c518e392a798f362c3e2f67a57",
+    "RequestProject/Concrete/ReductiveGroupScheme.lean": "68bc1387dab0c4259929b6ececa98b5d53cc880ff143093b96d2894cc2cd926d",
+    "RequestProject/Concrete/AffineGroupMorphismProperties.lean": "8da6392ea2fc5a3e61b6acdd7f3d4fea9d5869472694db84599a87ead9830519",
+    "RequestProject/Concrete/AffineGroupTransport.lean": "418a2abdabaff0f5ca2de83093c1310a19dd7328eeb7b577d0f55f81e3e26f30",
+    "RequestProject/Concrete/AffineGroupProperties.lean": "e00260d10342c91532d8aa7a0d62c97027362d259a8505a8fbcbf8239198043b",
+    "RequestProject/Concrete/LaurentPowerMap.lean": "acadda30ef41b09fd0e4e15426a977f90cf7ea199c8fe882607a9fc2639cac6d",
+    "RequestProject/Concrete/AffineGroupBaseChange.lean": "81fbb36eb8894f55dd48e9b3282c817a7fb95f1de4456057166be18a344cd1de",
+    "RequestProject/Concrete/GroupAlgebraPrimitives.lean": "7812a5af843aef1eccec434d074c545e548d1e5bb6f7bb2d95c7be2cec0bc4b0",
+    "RequestProject/Concrete/AffineGroupSchemeMaps.lean": "f90d83e066143950cd30a08188955c6090ab835d45dcc77988b2973365438571",
+    "RequestProject/Concrete/AffineGroupProduct.lean": "6be56860c1e41d01ab2e7a0a312330948f828c214da7ad74eeeba605442cc414",
+    "RequestProject/Vasiu/ModularCurveHodgeMorphism.lean": "a82d6b29ac0678b0f173580930b08b1b6af3e9ba86b44560ec0d79e5842dda79",
+    "RequestProject/Concrete/GeneralLinearBaseChange.lean": "ca4ca8cd2c94a95eaa63583420d94e4cb55477435950200fcab79d40dca8001e",
+    "RequestProject/Vasiu/DeligneTorusHopfIdeal.lean": "a0cbd8215ed54f3b8bdc86b3cc67978eb7b8fafb9b9f9ada01d09ee3174bd74a",
+    "RequestProject/Vasiu/DeligneTorusMatrix.lean": "dc38f0d3ea50341fb00ff9ac4ae38e68d5bab51b54d0f0e4772d294242c1ae8c",
+    "RequestProject/Vasiu/ModularCurveToricTargetHodgeCompatibility.lean": "4dbc14ac3f221965f8902b44e52f30c3a6dfee6927b69bbc5dbb4649e2c7029e",
+    "RequestProject/Vasiu/ModularCurveToricTarget.lean": "292059b2c05af73b784a0f1ad382128150e8960ada0022fe0ee832b983238278",
+    "RequestProject/Vasiu/ModularCurveDerivedGroup.lean": "ff65743b7b1a6702a8dcea8ee21596646f419279374e9a9d1dd77f7630f433b4",
+    "RequestProject/Vasiu/ModularCurveAdjointDatum.lean": "8e1dd36b34f4788d7c045a8505f053bb390f96b0fb251ff93dc514a9399b6098",
+    "RequestProject/Vasiu/GL2AdjointFppfSurjective.lean": "17b7857273c963ae197787824f7d2545a8013af131c180df7a69d24dfcf9775d",
+    "RequestProject/Vasiu/GL2AdjointFppfChartV.lean": "5cc2c9cbab32d6bde09aa7584c35af13bec5923affa958eeb7b21f5908a8ecc4",
+    "RequestProject/Vasiu/GL2AdjointFppfCharts.lean": "e6e4224860dab80717fa9947c78ff7903b7ad9bb242f5d077acb2671fac9166c",
+    "RequestProject/Verified/FlatCoverDescent.lean": "0e812df5b4b50dfb01cc9c76fe0589e2c7c82d356781821f40f9b50bb0614c40",
+    "RequestProject/Vasiu/GL2AdjointFppf.lean": "1032729f0d82ddd4220b6fe4f365d28a4d75acded1feafd2e06d6091fc632e2f",
+    "RequestProject/Vasiu/GL2AdjointGroup.lean": "10cc121c70451e3d2ae7f657a9cd4afebc7220fc89a630caec355d93ad1057e7",
+    "RequestProject/Vasiu/ModularCurveHodgeCocharacter.lean": "0c6f9a58d8bef362a63efc10193d9797484b0507f693540eaa0092f2601a37e6",
+    "RequestProject/Concrete/SplitTorusBaseChange.lean": "6d0fcf3e471a68a5a4d49e2eaf50e2213ff245ae12fa785f03989c1376549ac4",
+    "RequestProject/Vasiu/ModularCurveCocharacter.lean": "24d218b7cccbfd7a22c663af54498a710d1d79b576403f31153a2aa9919055f2",
+    "RequestProject/Concrete/ReflexNumberField.lean": "c6cf56d205dbc430a70a3a86c84801975b8f1788646a38217c7bcf60d4bc3e7d",
+    "RequestProject/Vasiu/ModularCurveAdjointReductivity.lean": "bfc8a42ebdf9cd05e724cf1657f28a4bdfdab0ad996563309ad0a667f062d0f5",
+    "RequestProject/Vasiu/GL2AdjointSplitReductive.lean": "62cd922e39362c09a34a805e5013065155de7ec6033511812cac7836201a1a6f",
+    "RequestProject/Vasiu/StandardModularHodgeConjugacyDetermination.lean": "4d413c42809f5bc7d9d4ade92fa93d0d3710063f5a6e0bda2b7166ab02ba5f0d",
+    "RequestProject/Concrete/AffineGroupRealConjugation.lean": "424ee051305ab6555f327b3a0191815bb46e32cb976d49b89307a1cbe2906e2e",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "lake-manifest.json": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+    "lakefile.toml": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a"
+  },
+  "started_at_utc": "2026-10-03T11:10:01.865636+00:00",
+  "terminal": true,
+  "exit_code": 0,
+  "source_unchanged": true,
+  "inputs_unchanged": true,
+  "completed_at_utc": "2026-10-03T11:10:21.881964+00:00",
+  "artifact_sha256": {
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularTargetHodgeOrbit.ilean": "21ca8fde766c2f6554b7e559ddb6b00e25aad06c2555d77f6c2d17888a79b52a",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularTargetHodgeOrbit.olean": "778bf6c5b32c66c813a004cccb787205583e2e5f6cd647be7d16664496151d3d"
+  },
+  "olean_sha256": "778bf6c5b32c66c813a004cccb787205583e2e5f6cd647be7d16664496151d3d",
+  "scope": "Focused consumer check, no full build or CI.",
+  "compiler": "Lean 4.28.0, -j1, LEAN_NUM_THREADS=1",
+  "original_receipt": "StandardModularTargetHodgeOrbit-20261003T111001.json",
+  "original_receipt_sha256": "e2f18e4bba96e17b7f7f07d193410b86f18163da40a82aeaaeef68f9b9e81020",
+  "log": "verification/represented-hodge-20261003/StandardModularTargetHodgeOrbit.log",
+  "log_sha256": "db0e28f29c12a78d5fc78fa4aacac2599c6b0384f0d0b650da5be27f758cc61f",
+  "warning_count": 0,
+  "printed_axiom_closures": [
+    {
+      "declaration": "VasiuICM.StandardModularTargetHodgeOrbit.targetConjugate_eq_of_matrix_conj_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "VasiuICM.StandardModularTargetHodgeOrbit.hodgeDomainEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "VasiuICM.StandardModularTargetHodgeOrbit.toHodgeDomain_conjugate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}
