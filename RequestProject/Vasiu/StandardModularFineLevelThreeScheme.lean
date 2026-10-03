@@ -1,4 +1,4 @@
-import RequestProject.Vasiu.StandardModularCanonicalModelIndex
+import Mathlib
 import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
@@ -34,7 +34,6 @@ namespace VasiuICM
 namespace StandardModularFineLevelThreeScheme
 
 open CategoryTheory AlgebraicGeometry
-open CanonicalShimuraModel
 
 noncomputable section
 
@@ -88,7 +87,7 @@ theorem coordinate_relation : b ^ 3 = (b + c) ^ 3 := by
 
 /-- The fixed rational affine scheme defined by the explicit level-three
 coordinate ring. -/
-noncomputable def scheme : RationalScheme :=
+noncomputable def scheme : Over (Spec (CommRingCat.of ℚ)) :=
   Over.mk (Spec.map (CommRingCat.ofHom (algebraMap ℚ CoordinateRing)))
 
 /-- The universal Weierstrass equation over the explicit fine-level ring. -/

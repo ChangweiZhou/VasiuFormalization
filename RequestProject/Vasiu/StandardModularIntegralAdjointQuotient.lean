@@ -1,4 +1,4 @@
-import RequestProject.Vasiu.StandardModularIntegralDeckInvolution
+import RequestProject.Vasiu.StandardModularIntegralAdjointAlgebra
 import RequestProject.Vasiu.StandardModularAdjointGenericObject
 
 /-!
@@ -46,38 +46,6 @@ open StandardModularIntegralDeckInvolution
 section Base
 
 variable (R : Type) [CommRing R]
-
-/-- The integral deck involution as an `R`-algebra homomorphism. -/
-def sigmaAlg : CoordinateRing R →ₐ[R] CoordinateRing R where
-  toRingHom := sigmaRingHom R
-  commutes' := by
-    intro r
-    have h1 : algebraMap R (CoordinateRing R) r =
-        algebraMap (AffineRing R) (CoordinateRing R) (algebraMap R (AffineRing R) r) :=
-      IsScalarTower.algebraMap_apply R (AffineRing R) (CoordinateRing R) r
-    have h2 : sigmaAffine R (algebraMap R (AffineRing R) r) = algebraMap R (AffineRing R) r := by
-      show sigmaAffine R (Ideal.Quotient.mk (levelIdeal R) (MvPolynomial.C r)) = _
-      rw [sigmaAffine_mk]
-      have hC : sigmaPoly R (MvPolynomial.C r) = MvPolynomial.C r := by
-        rw [← MvPolynomial.algebraMap_eq]
-        exact (sigmaPoly R).commutes r
-      rw [hC]
-      rfl
-    show sigmaRingHom R (algebraMap R (CoordinateRing R) r) = _
-    rw [h1, sigmaRingHom_algebraMap]
-    show algebraMap (AffineRing R) (CoordinateRing R) (sigmaAffine R _) = _
-    rw [h2, ← h1]
-
-@[simp] theorem sigmaAlg_apply (x : CoordinateRing R) : sigmaAlg R x = sigmaRingHom R x := rfl
-
-/-- **The adjoint coordinate ring over `R`**: the invariants of the integral
-deck involution. -/
-def adjointSubalgebra : Subalgebra R (CoordinateRing R) :=
-  AlgHom.equalizer (sigmaAlg R) (AlgHom.id R (CoordinateRing R))
-
-theorem mem_adjointSubalgebra_iff (x : CoordinateRing R) :
-    x ∈ adjointSubalgebra R ↔ sigmaRingHom R x = x :=
-  AlgHom.mem_equalizer _ _ x
 
 /-- The inverse of the coordinate `C`. -/
 def cInv : CoordinateRing R := ↑((c_isUnit R).unit⁻¹)
