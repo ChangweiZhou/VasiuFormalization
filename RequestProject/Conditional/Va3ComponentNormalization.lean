@@ -2499,56 +2499,6 @@ instance sourceComponentOverStrictToSourceModel_isClosedImmersion
   change IsClosedImmersion (j ≫ F.sourceModelIso.hom)
   infer_instance
 
-/-- The selected finite-Galois source component remains locally Noetherian
-after passage to the common strict henselization. -/
-theorem sourceComponentOverStrict_isLocallyNoetherian
-    (I : Va3SourceIntegralComponent D E C)
-    (Sh : Va3CommonStrictHenselization D)
-    (F : E.StrictHenselizationFactorization Sh) :
-    IsLocallyNoetherian (sourceComponentOverStrict I Sh F).carrier := by
-  letI : Smooth (sourceComponentOverStrict I Sh F).structureMorphism :=
-    ICMBaseChange.baseChange_smooth F.toStrict
-      (E.sourceComponentStructure I.sourceComponent)
-      I.sourceComponent_smooth
-  exact LocallyOfFiniteType.isLocallyNoetherian
-    (sourceComponentOverStrict I Sh F).structureMorphism
-
-/-- The selected strict-base-changed source component is locally connected. -/
-theorem sourceComponentOverStrict_locallyConnectedSpace
-    (I : Va3SourceIntegralComponent D E C)
-    (Sh : Va3CommonStrictHenselization D)
-    (F : E.StrictHenselizationFactorization Sh) :
-    LocallyConnectedSpace (sourceComponentOverStrict I Sh F).carrier := by
-  letI : IsLocallyNoetherian (sourceComponentOverStrict I Sh F).carrier :=
-    sourceComponentOverStrict_isLocallyNoetherian I Sh F
-  exact ICMGeometry.isLocallyNoetherian_locallyConnectedSpace _
-
-/-- The actual represented family of connected components after strict base
-change of the selected source component. -/
-noncomputable def sourceComponentOverStrictComponents
-    (I : Va3SourceIntegralComponent D E C)
-    (Sh : Va3CommonStrictHenselization D)
-    (F : E.StrictHenselizationFactorization Sh)
-    (c : _root_.ConnectedComponents
-      (sourceComponentOverStrict I Sh F).carrier) :
-    SchemeConnectedComponent (sourceComponentOverStrict I Sh F).carrier := by
-  letI : LocallyConnectedSpace (sourceComponentOverStrict I Sh F).carrier :=
-    sourceComponentOverStrict_locallyConnectedSpace I Sh F
-  exact ICMGeometry.representedConnectedComponents _ c
-
-/-- The actual represented strict-source components cover the scalar-extended
-selected component. -/
-theorem sourceComponentOverStrictComponents_cover
-    (I : Va3SourceIntegralComponent D E C)
-    (Sh : Va3CommonStrictHenselization D)
-    (F : E.StrictHenselizationFactorization Sh) :
-    (⋃ c, Set.range
-      (sourceComponentOverStrictComponents I Sh F c).inclusion.base) =
-        Set.univ := by
-  letI : LocallyConnectedSpace (sourceComponentOverStrict I Sh F).carrier :=
-    sourceComponentOverStrict_locallyConnectedSpace I Sh F
-  exact ICMGeometry.representedConnectedComponents_cover _
-
 section StrictGaloisComponent
 
 variable (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
@@ -2697,36 +2647,6 @@ theorem descendedComponentOverStrictIsoSourceComponent_projection
     (descendedComponentPastingIso I A K Q Sh F).hom).mp
   simp [descendedComponentOverStrictIsoSourceComponent,
     baseChangeIsoOverStrict, Q.baseChangeIso_projection]
-
-/-- The actual connected-component family transported from the selected
-source component to Mumford's descended component over the strict base. -/
-noncomputable def descendedComponentOverStrictComponents
-    (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum A K))
-    (Sh : Va3CommonStrictHenselization D)
-    (F : E.StrictHenselizationFactorization Sh)
-    (c : _root_.ConnectedComponents
-      (sourceComponentOverStrict I Sh F).carrier) :
-    SchemeConnectedComponent
-      (descendedComponentOverStrict I A K Q Sh).carrier :=
-  ICMGeometry.SchemeConnectedComponent.mapIso
-    (sourceComponentOverStrictComponents I Sh F c)
-    (descendedComponentOverStrictIsoSourceComponent I A K Q Sh F).symm
-
-/-- The transported represented components cover the strict base change of
-Mumford's descended component. -/
-theorem descendedComponentOverStrictComponents_cover
-    (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum A K))
-    (Sh : Va3CommonStrictHenselization D)
-    (F : E.StrictHenselizationFactorization Sh) :
-    (⋃ c, Set.range
-      (descendedComponentOverStrictComponents I A K Q Sh F c).inclusion.base) =
-        Set.univ := by
-  exact ICMGeometry.SchemeConnectedComponent.mapIso_cover
-    (sourceComponentOverStrictComponents I Sh F)
-    (descendedComponentOverStrictIsoSourceComponent I A K Q Sh F).symm
-    (sourceComponentOverStrictComponents_cover I Sh F)
 
 end StrictGaloisComponent
 

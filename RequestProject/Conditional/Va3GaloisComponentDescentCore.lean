@@ -538,25 +538,6 @@ theorem descendedToAmbient_universallyClosed
     Q.baseChangeMap_descendedToAmbient_integral I A K
   infer_instance
 
-/-- Legacy finite-type consequence using the component-smoothness field. Its composite
-with the ambient structure morphism is the smooth structure morphism of the
-descended component, and local finite type is right cancellative. -/
-theorem descendedToAmbient_locallyOfFiniteType
-    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
-    (K : I.BaseChangeCompatibility)
-    (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum A K)) :
-    LocallyOfFiniteType (Q.descendedToAmbient I A K) := by
-  letI : Smooth Q.descendedComponent.structureMorphism :=
-    Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K)
-  haveI : LocallyOfFiniteType
-      (Q.descendedToAmbient I A K ≫
-        D.baseModelOverTargetPrime.structureMorphism) := by
-    rw [Q.descendedToAmbient_over I A K]
-    infer_instance
-  exact locallyOfFiniteType_of_comp (Q.descendedToAmbient I A K)
-    D.baseModelOverTargetPrime.structureMorphism
-
 /-- The descended component map is separated.  After the finite etale base
 change it is integral, so its diagonal is universally closed.  Universally
 closed morphisms descend fpqc, as do their diagonals; the diagonal downstairs
@@ -598,78 +579,6 @@ theorem descendedToAmbient_separated
   letI : UniversallyClosed (Limits.pullback.diagonal g) := hdiag
   exact ⟨IsClosedImmersion.of_isPreimmersion (Limits.pullback.diagonal g)
     (Limits.pullback.diagonal g).isClosedMap.isClosed_range⟩
-
-/-- Legacy quasi-finiteness consequence using the component-smoothness field. Its scalar
-extension is finite because it is both integral and locally of finite type.
-For a point downstairs, choose a point above it in the finite etale target
-cover.  The cartesian square then maps the finite upstairs fibre onto the
-downstairs fibre, proving that every downstairs fibre is finite. -/
-theorem descendedToAmbient_locallyQuasiFinite
-    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
-    (K : I.BaseChangeCompatibility)
-    (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum A K)) :
-    LocallyQuasiFinite (Q.descendedToAmbient I A K) := by
-  let g := Q.descendedToAmbient I A K
-  let g' := ICMBaseChange.baseChangeMap E.base g
-    (Q.descendedToAmbient_over I A K)
-  let pM := ICMBaseChange.baseChangeProj E.base
-    Q.descendedComponent.structureMorphism
-  let pN := ICMBaseChange.baseChangeProj E.base
-    D.baseModelOverTargetPrime.structureMorphism
-  have hpb := ICMBaseChange.isPullback_baseChangeMap E.base g
-    (Q.descendedToAmbient_over I A K)
-  letI : LocallyOfFiniteType g := Q.descendedToAmbient_locallyOfFiniteType I A K
-  letI : IsIntegralHom g' := by
-    dsimp [g']
-    exact Q.baseChangeMap_descendedToAmbient_integral I A K
-  haveI : LocallyOfFiniteType g' := by
-    exact MorphismProperty.of_isPullback (P := @LocallyOfFiniteType)
-      hpb (inferInstance : LocallyOfFiniteType g)
-  letI : IsFinite g' :=
-    (IsFinite.iff_isIntegralHom_and_locallyOfFiniteType g').mpr
-      ⟨inferInstance, inferInstance⟩
-  apply LocallyQuasiFinite.of_finite_preimage_singleton g
-  intro x
-  have hpN : Surjective pN := by
-    change Surjective (Limits.pullback.fst
-      D.baseModelOverTargetPrime.structureMorphism E.base.baseMap)
-    infer_instance
-  obtain ⟨x', hx'⟩ := hpN.surj x
-  have hfinite : (g' ⁻¹' {x'}).Finite := g'.finite_preimage_singleton x'
-  refine (hfinite.image pM.base).subset ?_
-  intro y hy
-  have hgy : g.base y = x := hy
-  have heq : pN.base x' = g.base y := by rw [hx', hgy]
-  obtain ⟨z, hzfst, hzsnd⟩ :=
-    Scheme.Pullback.exists_preimage_pullback x' y heq
-  let y' := hpb.flip.isoPullback.inv.base z
-  have hy'g : g'.base y' = x' := by
-    change (hpb.flip.isoPullback.inv ≫ g').base z = x'
-    rw [hpb.flip.isoPullback_inv_fst]
-    exact hzfst
-  have hy'p : pM.base y' = y := by
-    change (hpb.flip.isoPullback.inv ≫ pM).base z = y
-    rw [hpb.flip.isoPullback_inv_snd]
-    exact hzsnd
-  exact ⟨y', hy'g, hy'p⟩
-
-/-- Legacy finiteness consequence using the component-smoothness field. It is proper by separatedness,
-universal closedness and local finite type, and it is locally quasi-finite by
-the finite-fibre argument above. -/
-theorem descendedToAmbient_isFinite
-    (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
-    (K : I.BaseChangeCompatibility)
-    (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum A K)) :
-    IsFinite (Q.descendedToAmbient I A K) := by
-  let g := Q.descendedToAmbient I A K
-  letI : LocallyOfFiniteType g := Q.descendedToAmbient_locallyOfFiniteType I A K
-  letI : IsSeparated g := Q.descendedToAmbient_separated I A K
-  letI : UniversallyClosed g := Q.descendedToAmbient_universallyClosed I A K
-  letI : IsProper g := ⟨⟩
-  letI : LocallyQuasiFinite g := Q.descendedToAmbient_locallyQuasiFinite I A K
-  exact IsFinite.of_isProper_of_locallyQuasiFinite g
 
 /-- **The Mumford-descended component maps integrally to the target ambient
 model.**  This is the normalization universal property's missing hypothesis;
