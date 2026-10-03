@@ -1,0 +1,14 @@
+RequestProject/Vasiu/UniformTrisectionCoordinateRecovery.lean:14:19: warning: unused variable `w`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/UniformTrisectionCoordinateRecovery.lean:17:16: warning: unused variable `al`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/UniformTrisectionCoordinateRecovery.lean:23:19: warning: unused variable `w`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.UniformTrisection.recoveryDet_factor' depends on axioms: [propext, Quot.sound]
+'VasiuICM.UniformTrisection.recoveryDet_isUnit' depends on axioms: [propext, Quot.sound]
+'VasiuICM.UniformTrisection.recoveryU_numerator' depends on axioms: [propext, Quot.sound]
+'VasiuICM.UniformTrisection.recoveryV_numerator' depends on axioms: [propext, Quot.sound]
+'VasiuICM.UniformTrisection.recoveryU_cube' depends on axioms: [propext, Quot.sound]

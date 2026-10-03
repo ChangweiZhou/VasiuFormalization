@@ -1,0 +1,22 @@
+RequestProject/Vasiu/UniformTrisectionFibreAlgebraEquiv.lean:34:44: warning: This simp argument is unused:
+  ← IsScalarTower.algebraMap_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [← Polynomial.C_mul_X_pow_eq_monomial, map_mul, map_pow, AdjoinRoot.mk_C,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲A̵d̵j̵o̵i̵n̵R̵o̵o̵t̵.̵m̵k̵_̵X̵,̵ ̵←̵ ̵I̵s̵S̵c̵a̵l̵a̵r̵T̵o̵w̵e̵r̵.̵a̵l̵g̵e̵b̵r̵a̵M̵a̵p̵_̵a̵p̵p̵l̵y̵]̵A̲d̲j̲o̲i̲n̲R̲o̲o̲t̲.̲m̲k̲_̲X̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.UniformTrisection.TowerLevel.fibreToTrisection_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.UniformTrisection.TowerLevel.fibreToTrisectionEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.UniformTrisection.TowerLevel.fibreToTrisectionEquiv_inverse_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.UniformTrisection.TowerLevel.fibreToTrisectionEquiv_inverse_v' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

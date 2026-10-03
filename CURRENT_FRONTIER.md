@@ -1,5 +1,34 @@
 # Current Frontier
 
+## Current mathematical frontier: 2026-10-03, completed trisection-fibre round
+
+The selected one-step and two-marking whole-fibre comparisons are checked. For every existing `UniformTrisection.TowerLevel L`, `VasiuICM.UniformTrisection.TowerLevel.trisectionFibreOverIso` identifies Spec(L.T) with the whole scheme-theoretic fibre of the constructed projective morphism above its marked P section, over Spec(L.S). `twoMarkingFibreOverIso` identifies Spec(L.T2) with the product of the P and Q lift fibres over that same base. The actual coefficient/scaling maps, both projections and all four next-level coordinates are preserved. Discriminant-unit premises are derived from existing level data.
+
+This is the current controlling summary. The historical text below is retained verbatim and does not supersede it.
+
+| Dependency | Current status |
+| --- | --- |
+| Actual universal projective cubic, properness, smoothness, zero and negation | Checked in the preceding published rounds |
+| Actual projective tripling-formula morphism | Checked; identification as multiplication in an ambient group is open |
+| Fixed-rational-base underlying zero fibre | Checked at c66f082, over its original base |
+| One-step marked fibre and two-marking product | Checked in this round, with actual projection and next-level coordinate laws |
+| Ambient group, categorical group kernel and full intrinsic basis | Open |
+| General prime-to-p cofinal tower, actual all-level source and quotient comparison | Open |
+| Actual Artin/reflex-norm special-point reciprocity and canonical descent | Open |
+| Extension property/healthiness and final Target M output | Open |
+
+Evidence: 29 focused passing checks, 62 matched project/configuration inputs, 61 printed declaration closures using only `propext`, `Classical.choice` and `Quot.sound`; seven earlier linter/deprecation warnings are retained. No whole-project build or CI acceptance is claimed. The source pin remains Lean 4.28.0 / Mathlib 8f9d9cff6bd728b17a24e163c9402775d9e6a365.
+
+See [the exact endpoint report](docs/UNIFORM_TRISECTION_FIBRES_2026-10-03.md) and [the verification index](verification/uniform-trisection-fibres-20261003/INDEX.json). Proof expansion stops at this completed bounded endpoint.
+
+---
+
+## Historical published record
+
+The following content is the previously published record, preserved exactly as historical context.
+
+# Current Frontier
+
 Only this first section is current.  Every later top-level section is a superseded
 frontier, kept as history and headed "Superseded frontier" (audit N13).
 

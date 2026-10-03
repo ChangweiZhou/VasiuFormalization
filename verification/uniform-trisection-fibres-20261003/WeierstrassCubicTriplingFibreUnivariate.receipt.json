@@ -1,0 +1,52 @@
+{
+  "module": "RequestProject.Vasiu.WeierstrassCubicTriplingFibreUnivariate",
+  "source": "RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.lean",
+  "source_sha256": "4764f3b3da6afeb0a8f9e91487bf5ea5c92bd1f2f784c9b9375f1578094aa74d",
+  "input_sha256": "21eb962fa94a2fb0e11f02e69ede877c0cb3eb66e01eb0baf3201cffe70c169c",
+  "input_hash_algorithm": "sha256(sorted-json(project-recursive-source-and-toolchain-manifest-hashes))",
+  "project_import_source_hashes": {
+    "RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.lean": "4764f3b3da6afeb0a8f9e91487bf5ea5c92bd1f2f784c9b9375f1578094aa74d",
+    "RequestProject/Vasiu/WeierstrassCubicTriplingFibrePolynomial.lean": "35b7c5c4c93b30ac3477d680e72883e52448317cea48f6ed121ed39839cd1587",
+    "RequestProject/Vasiu/WeierstrassCubicTriplingCoprime.lean": "2fedcf9be72ef84178facd93a6e20c54c267545231a20d8c77b9354ad955d72d",
+    "RequestProject/Foundations/TripleFormulaChecks.lean": "f48fc7fe3fe68040222310c73092dc9b967957394538c1a27e624c622578cc5b",
+    "RequestProject/Foundations/PolyNormalForm.lean": "8a6db09b8c8c292705847429a7b8013527f745b799f08abac92189ba01cd8654",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "lake-manifest.json": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+    "lakefile.toml": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a"
+  },
+  "exit_code": 0,
+  "source_unchanged": true,
+  "inputs_unchanged": true,
+  "started_at_utc": "2026-10-03T20:01:16.939985+00:00",
+  "completed_at_utc": "2026-10-03T20:01:36.943277+00:00",
+  "elapsed_seconds": 20.00334644317627,
+  "artifact_sha256": {
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.ilean": "01921328ad9fb4467bda8bbd2299d5af43a38e3dd1c144ef3e6892f9581588cb",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.olean": "3ee0cc78c491dd383bc0f2a7f08d691bdbf021a76954c7ba2fcfe617e3aa1053"
+  },
+  "log": "verification/uniform-trisection-fibres-20261003/WeierstrassCubicTriplingFibreUnivariate.log",
+  "log_sha256": "395b705298114d10947bb805418a6546fb41e0461c87a3ef85670ca476122acf",
+  "verification_method": "Focused pinned Lean 4.28.0 check; executor-local process metadata omitted.",
+  "standard_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.Tripling.fibreXPolynomial_monic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.Tripling.fibreRoot_K_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.Tripling.fibreY_omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.Tripling.fibreY_curve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
