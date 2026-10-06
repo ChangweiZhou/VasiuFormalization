@@ -1,0 +1,81 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularLevelNineStructure",
+  "source": "RequestProject/Vasiu/StandardModularLevelNineStructure.lean",
+  "source_sha256": "d99f2d383ca1ed042278dfb1099db9c0bfc95c077dd3d4134204d0bec235ec62",
+  "input_sha256": "793f7b1ae9e2c2e6b3c638538c97ea21ad29a508f1c4f7535e214ac38373c23a",
+  "input_hash_algorithm": "sha256(sorted-json(project-recursive-source-and-toolchain-manifest-hashes))",
+  "project_import_source_hashes": {
+    "RequestProject/Vasiu/StandardModularLevelNineStructure.lean": "d99f2d383ca1ed042278dfb1099db9c0bfc95c077dd3d4134204d0bec235ec62",
+    "RequestProject/Vasiu/EllipticCurveThreeTorsionBound.lean": "c65a1328b86d97459fad037bb34cc5e7173e187c3a0be73bc9000946c9d00bb8",
+    "RequestProject/Vasiu/StandardModularLevelNineFibre.lean": "ac96494f36160a80bd3ef018ac82262e3666e81fedf6f4aa9fac13e9a079f31e",
+    "RequestProject/Vasiu/StandardModularLevelNineChecksQ.lean": "f840b4f0faace41f12fa12dac177579ecd04fb7f5884391362af90a88c04a118",
+    "RequestProject/Vasiu/StandardModularLevelNineData.lean": "5ff44f0e257f292d6a7a8740e145d89c8b71f08cc9b94aa42de6e56034e18558",
+    "RequestProject/Foundations/KummerNormalForm.lean": "1804eec94f820f03c050c3bb8c22e6fde30e19781260e5f7688b0b6d602178d7",
+    "RequestProject/Vasiu/StandardModularLevelNineChecksP.lean": "31eb77f55b4dc1a36c1c922e3ca41124f0d0a5c0dea8a01441ba1e1906753b49",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+    "lake-manifest.json": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+    "lakefile.toml": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a"
+  },
+  "command": [
+    "/workspace/scratch/cbb599bc73b9/math-recovery-20261003T0743/toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/successor-work-20261005/vasiu/project/verification/focused-runs/artifact-staging/StandardModularLevelNineStructure-20261006T002613/StandardModularLevelNineStructure.olean",
+    "-i",
+    "/workspace/scratch/cbb599bc73b9/successor-work-20261005/vasiu/project/verification/focused-runs/artifact-staging/StandardModularLevelNineStructure-20261006T002613/StandardModularLevelNineStructure.ilean",
+    "RequestProject/Vasiu/StandardModularLevelNineStructure.lean"
+  ],
+  "pid": 9,
+  "log": "verification/focused-runs/StandardModularLevelNineStructure-20261006T002613.log",
+  "started_at_utc": "2026-10-06T00:26:13.540975+00:00",
+  "terminal": true,
+  "compiler_slot": 1,
+  "cached_lake_env_sha256": "102d0147dbcaf4e1e832273f6984d6b6468bcf6838a3ffbec2e2b64518a92c94",
+  "exported_cache_manifest_sha256": null,
+  "admission_profile": "single-compiler",
+  "admission_measurement": null,
+  "admission_mem_available_bytes": 8968409088,
+  "admission_required_bytes": 2684354560,
+  "heartbeat_at_utc": "2026-10-06T00:26:13.540990+00:00",
+  "elapsed_seconds": 10.005426168441772,
+  "log_bytes": 0,
+  "mem_available_bytes": 8968409088,
+  "process_samples": [
+    {
+      "pid": 9,
+      "comm": "lean",
+      "state": "R",
+      "cpu_user_seconds": 0.0,
+      "cpu_system_seconds": 0.0,
+      "rss_bytes": 131072,
+      "minor_faults": 56,
+      "major_faults": 0,
+      "io": {
+        "rchar": 1468,
+        "wchar": 0,
+        "syscr": 5,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      }
+    }
+  ],
+  "child_usage": {
+    "user_seconds": 8.352136,
+    "system_seconds": 1.316388,
+    "peak_rss_bytes": 2811691008,
+    "major_faults": 25,
+    "minor_faults": 70431
+  },
+  "exit_code": 0,
+  "interruption_signal": null,
+  "source_unchanged": true,
+  "inputs_unchanged": true,
+  "completed_at_utc": "2026-10-06T00:26:23.546220+00:00",
+  "artifact_sha256": {
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineStructure.olean": "8d0ad24a492958a0a21e36aa2f5355c3700e82050b53969474272b1ce4f3dd94",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineStructure.ilean": "644c9a179c770bf5585fe3374dfc6747a47619531419d32c31cf01f4f063af67"
+  },
+  "olean_sha256": "8d0ad24a492958a0a21e36aa2f5355c3700e82050b53969474272b1ce4f3dd94"
+}

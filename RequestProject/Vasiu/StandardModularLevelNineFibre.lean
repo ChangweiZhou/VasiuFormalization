@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import Mathlib.Tactic.FieldSimp
 import RequestProject.Vasiu.StandardModularLevelNineChecksP
 import RequestProject.Vasiu.StandardModularLevelNineChecksQ
 

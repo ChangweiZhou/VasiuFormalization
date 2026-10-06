@@ -1,0 +1,1464 @@
+{
+  "verified_at_utc": "2026-10-06T00:56:50.248645+00:00",
+  "base_commit": "feaea102f90e9e4c88cb3cb05322aef73cd52281",
+  "scope": "Recursive whole marked-tripling-lift tower and level-nine specialization, over original level-three and arithmetic bases.",
+  "target": "RequestProject/Vasiu/StandardModularMarkedLiftTower.lean",
+  "dependency_closed_modules": 72,
+  "fresh_accepted_modules": 11,
+  "exact_reused_modules_in_current_closure": 61,
+  "previously_restored_reusable_modules": 63,
+  "new_public_named_axiom_closures": 42,
+  "named_closures": {
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftStage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso_transition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftPSection_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftQSection_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftStage_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftPointP_tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftPointQ_tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso_liftP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateMarkedLiftSchemeIso_liftQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftCurveToStage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftPSection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftQSection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftTransition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftPointP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftPointQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateBaseMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftToBase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateBaseMap_a1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateBaseMap_a3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterateBaseMap_lambda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLiftCurveToStage_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.markedLift_tau_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterate_next_markedPx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterate_next_markedPy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterate_next_markedQx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.UniformTrisection.TowerLevel.iterate_next_markedQy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftStage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso_transition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso_over_moduliBase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso_over_arithmeticBase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftSchemeIso_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.tower_next_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularLevelNine.towerMarkedLiftToBase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "cohort_warnings": {
+    "UniformTrisectionMarkedLiftTower": 2,
+    "UniformTrisectionMarkedLiftCoordinates": 0,
+    "StandardModularMarkedLiftTower": 0
+  },
+  "records": [
+    {
+      "module": "RequestProject.Foundations.PolyNormalForm",
+      "source": "RequestProject/Foundations/PolyNormalForm.lean",
+      "source_sha256": "8a6db09b8c8c292705847429a7b8013527f745b799f08abac92189ba01cd8654",
+      "input_sha256": "a58fc8d4dd8cc4102c8928f07827a1876593b9b5f28b6f56de146fd3b2710188",
+      "receipt_sha256": "9ef694b5c6906d8f560df74693329891462aafa20a2dc9c91cdcd0505b03f491",
+      "log_sha256": "f871509c959f6949b6ef7e9e32d273a1490d82462a95ccc01f69672919a62311",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Foundations/PolyNormalForm.olean": "630bdd5f942cdb5c5d6b305ba64fe8e4ba07e56297e462243669e7fc537e1b4b",
+        ".lake/build/lib/lean/RequestProject/Foundations/PolyNormalForm.ilean": "aa28addf5b75325cd5f4a97b4169402625ebd339f5698dfa3870763c529a5da8"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:00:05.431465+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Foundations.PolyNormalForm.json",
+      "log_original_path": "verification/restored-logs/PolyNormalForm-20261003T145955.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionData",
+      "source": "RequestProject/Vasiu/UniformTrisectionData.lean",
+      "source_sha256": "90bd0b96437c31f47f7e90dd7ba548a48f2eb8c8ac1ff71623ded3fc4a60ae2f",
+      "input_sha256": "a05e568f8cc17e0d5a87c16681e23b1594856df23f10de18266d3f9150fc1104",
+      "receipt_sha256": "f5edc68d437717f91cb6c5168336471a582a16cfa0d8a3b43443deb5c5a53372",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionData.olean": "034dba22a99258cd471ac6b1f09f4f3655a53f815605b770434e13a6cde5aba1",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionData.ilean": "0c5d705cabb398628fce679edcdfeee32bba9f0369e7d7bb82db32f64dd1cd81"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:20:25.523831+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionData.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionData-20261003T191955.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionIsogenyChecks",
+      "source": "RequestProject/Vasiu/UniformTrisectionIsogenyChecks.lean",
+      "source_sha256": "aaa33c92ec86087e8928cfbe9c66efa468dab6d8e61ed653db160a7b99e18fad",
+      "input_sha256": "54643e0e3361da7501135de0af259627be82c9fdc37f7bdb5daf030ff45d35c3",
+      "receipt_sha256": "95df0697a73d6f819ab9210b6ba8c11132bea60322806d40fbdc9e9d7f43cb24",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionIsogenyChecks.olean": "080e11622e806f04e3353770bbf256173aa49bf92730a9b761354f0596ed6c61",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionIsogenyChecks.ilean": "bc67c9b25826791e82c534a44bcf173bcb9a9553bfaf0783dd988e003862f4a2"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:42:34.250498+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionIsogenyChecks.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionIsogenyChecks-20261003T194134.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionSlopeCheck",
+      "source": "RequestProject/Vasiu/UniformTrisectionSlopeCheck.lean",
+      "source_sha256": "df7d87b00305eb32f1a160e444766093b125db8cb0c150d2adaa904dfbc273ed",
+      "input_sha256": "8329b0efe6dfcbcc113069494d5881a889da7797816f80bd28ee1e67a5259a98",
+      "receipt_sha256": "4948a38e5eab10ca5333d12e3ef92247305571cd24233371078cce559c37a34e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionSlopeCheck.olean": "9d5cd570ba7d5b71e8729effdc3c7672ab2a537c2f9ab43ca81563d9bc80cbf0",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionSlopeCheck.ilean": "acdb6d13cd07375afa3567bcb938a13deaeaa8ea596bab9bfbe82248b11db910"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:47:40.822993+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionSlopeCheck.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionSlopeCheck-20261003T194720.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Foundations.TripleFormulaChecks",
+      "source": "RequestProject/Foundations/TripleFormulaChecks.lean",
+      "source_sha256": "f48fc7fe3fe68040222310c73092dc9b967957394538c1a27e624c622578cc5b",
+      "input_sha256": "44aff3060868a180032ac261797cac29f61b6f329bfe4f6209ced3269a8b4826",
+      "receipt_sha256": "872e1532b43dbb856d06c3526d57a4e63de9ec1d40c4537ea8929d64f077ce5f",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Foundations/TripleFormulaChecks.olean": "6637bd2d961af25496a1daff341bf1c8534e3c5f455e9c346e3e52c9c938bf08",
+        ".lake/build/lib/lean/RequestProject/Foundations/TripleFormulaChecks.ilean": "b5358106bd91c083170b6d7470447e4edf080e30bfbf9b61a0eb65ef38cf6ed6"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:00:45.580284+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Foundations.TripleFormulaChecks.json",
+      "log_original_path": "verification/restored-logs/TripleFormulaChecks-20261003T150005.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Foundations.TripleFormula",
+      "source": "RequestProject/Foundations/TripleFormula.lean",
+      "source_sha256": "ca690a091d0275cabb5d1cc30d65019d14ec7496b198763e6a3c22340203b760",
+      "input_sha256": "1c3533f28debbf302e6b1c3dc2049cb9d5b87dec61d686bd548711e16a86f20e",
+      "receipt_sha256": "a54869ddbed000509fb4be8a3c48be3b9b7b42739b8b020564b2ddc99009add9",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Foundations/TripleFormula.olean": "88be92fb493048c1d471221a28c906b7227168858cc1cf8afae527db4e6b269c",
+        ".lake/build/lib/lean/RequestProject/Foundations/TripleFormula.ilean": "fbe52d0aa7c3049405b0a30bd2d7c46d49856e1d25dd5877062805826faca17a"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:48:00.867726+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Foundations.TripleFormula.json",
+      "log_original_path": "verification/restored-logs/TripleFormula-20261003T194740.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionGeneric",
+      "source": "RequestProject/Vasiu/UniformTrisectionGeneric.lean",
+      "source_sha256": "084eeb28fc607d4df28f611046f01cd16f3996c1ecb7150766622080aa54b3bd",
+      "input_sha256": "afc76a6dec2e38aa00ab8c823c1950021bdb4e9cf24b1e838dbed05a14eb53e8",
+      "receipt_sha256": "1ee0ae6ff0e5f8f412dea92f4af329d8b60f15aa017fed23ab9bdb404e35f58b",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionGeneric.ilean": "3a6a7ad1dd5ec4fed697af3f9579e87096b9c81fff8b7c34421797fe0ec8c898",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionGeneric.olean": "0494a9dfff6fee2798ea4e502e8db024ab4f976a5c43f0dc724645917f2d1be9"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:53:40.528101+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionGeneric.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionGeneric-20261003T195300.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisection",
+      "source": "RequestProject/Vasiu/UniformTrisection.lean",
+      "source_sha256": "5e5911218a56fc5e71e38cea060a0b8ac4c78ef2bac52513802a1397a56e93d4",
+      "input_sha256": "1fdbf8d0eeaa2d4cd8bfcf2ac65433bd1845e13cc727e3509990820a93645ad5",
+      "receipt_sha256": "966ee7ee88d14c45aa9078e4795cfcd8160e28f4749f9426e4370a2cf48db21d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisection.ilean": "783517796f5fa8dc3511388d2283c263fbcaa7f1cc9a70f6b1ff82874dfbd7ba",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisection.olean": "dfafa13f888d1d63e1f8458820370556ebe4c776d8b9efed24fae6dc4ecc2799"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:54:00.595030+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisection.json",
+      "log_original_path": "verification/restored-logs/UniformTrisection-20261003T195340.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Foundations.CubeRootExtension",
+      "source": "RequestProject/Foundations/CubeRootExtension.lean",
+      "source_sha256": "1fd91ede033bd9ba5085f819910f8d489c6c4390efa9c5bd6c7571f97d6a3e72",
+      "input_sha256": "e5577081040328f0077a458b340b589357dbe8e5230c720b2d8029d27447fd80",
+      "receipt_sha256": "72f3c7861c26141b1fe32efbb3dad1d9d8140586aea1937d32e56ebbcb232ae4",
+      "log_sha256": "706a8a9c2f1b93610b1f14e626129dc45aa2a3f6f6a18e924a0736a957c68def",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Foundations/CubeRootExtension.olean": "3fb59ddc7c06bed083b9a52ebdc297bd9e174b8944942f4ba0e7ebd5748185c6",
+        ".lake/build/lib/lean/RequestProject/Foundations/CubeRootExtension.ilean": "3161d7ac70b558c323bc774c0da9346a07449d478b9416d10761cc28cad0ab85"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:54:53.606882+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Foundations.CubeRootExtension.json",
+      "log_original_path": "verification/restored-logs/CubeRootExtension-20261003T195443.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionStep",
+      "source": "RequestProject/Vasiu/UniformTrisectionStep.lean",
+      "source_sha256": "006933f54818fb38a3a17592060e2bd10e94c5db9a959f6fc862ce08b372c79f",
+      "input_sha256": "b173dff29b71e9eca03528ff9ecad95c34711485997c27a5f27863cb102b5e38",
+      "receipt_sha256": "8c1738ea88e661176dc2ed518185d038654121d70de815df28b71a4d72b74df8",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionStep.ilean": "a035de5accc2fd567f9048a08e909966986666e9693ac3858e532fdb8d445239",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionStep.olean": "8038ce8984f210d6c68ea70ec24b9d342bf3c5b534a46c6344c83b2969cbacc5"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:55:13.654369+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionStep.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionStep-20261003T195453.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Foundations.IndependenceLift",
+      "source": "RequestProject/Foundations/IndependenceLift.lean",
+      "source_sha256": "e64531e64d262701a45605165100ea1a87ea2aea94054e96663c0454a34283e8",
+      "input_sha256": "7e1c8c0e8225aa2c7d5707bbf5eaad5a09a27c6c0a95e5ff155715a172731f79",
+      "receipt_sha256": "27aad7bf005792875b6b78de200037671f2d4d68c04e69f0fc2e4781a68b225c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Foundations/IndependenceLift.ilean": "952d73571598321dbd9937890088da99c22091ccbab6849b57e459b4ce7707ab",
+        ".lake/build/lib/lean/RequestProject/Foundations/IndependenceLift.olean": "5585f2e7410b253f0bb3ffefd590c573fe2ff4c534e7a09d808b06660641e46b"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:56:21.853644+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Foundations.IndependenceLift.json",
+      "log_original_path": "verification/restored-logs/IndependenceLift-20261003T195611.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionTower",
+      "source": "RequestProject/Vasiu/UniformTrisectionTower.lean",
+      "source_sha256": "bf5fd640fdf0ca587e15b39fb5805e399588a1d3ec9beac241b5473180ba0c98",
+      "input_sha256": "54ceaedb6b7b2b5cbc8e454f10b18d29ff7965018a7dbd924895f352f7c5f8ef",
+      "receipt_sha256": "f081a115e72447ed3986e89f5850e5dbe2b94cd22b0075b357c009567f321569",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionTower.olean": "632d89286ed5dbfa7ec6e3aa8655588215345450b08dc5c86a01b79f92786eaf",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionTower.ilean": "dee58a821cc51ad034340dead3dd8498c69b3e6b9bef346d8eccde2f24e7b510"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:56:41.897731+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionTower.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionTower-20261003T195621.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingCoordinates",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingCoordinates.lean",
+      "source_sha256": "dc277ecb6f6be2c32a432443690b6b5a94f6a96e872617083377c8bdbd6f6da6",
+      "input_sha256": "5637bf3b65da29b1a44f1c3c68a9cdca4ba4a31e9fde371860947e86704faae4",
+      "receipt_sha256": "c9727043362f413c69314d14924cb2adb87cd2014dc54c12837bcb59612dba6b",
+      "log_sha256": "a3336a6d976d406131e30de10b508bc42ae26ca9a8b554c655887f3cd2848cc8",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCoordinates.ilean": "f844e2b89285941dbef611e1fd09edfc5b645cbe5d19b22e09a796cd5d633ee0",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCoordinates.olean": "f55f42ba0fbad05a5682c215c57e1465f3a6e8b026456e5aa396d3b2b5e9b4bd"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:37:37.495481+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingCoordinates.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingCoordinates-20261003T153537.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingUnitZ",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingUnitZ.lean",
+      "source_sha256": "bcc037785a59edc4194b36776eb56c4f3084257fcff6cc1fbdedbbfc2ac04ccb",
+      "input_sha256": "27eeee537917fefef4b8e031b454bc4d72baed6d8ba8b451d1c1f939a59c12df",
+      "receipt_sha256": "7442bef2e72bedc96f30376b13e946135a4a416005a932ca193166d73bdb46fc",
+      "log_sha256": "9ac775994a0682291badba99e7d32dd39ecd52fcb506801dc3fc6bc4f5089406",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingUnitZ.ilean": "80728783a859650c7b9a9d66d7fe0a9cdcc5edac8de6482f04ff171db2a0cfa8",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingUnitZ.olean": "49a9bf9b82bb702485ca93acb52ad443349f156c9e83f22bd32107bc9abbd34e"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:48:00.649055+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingUnitZ.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingUnitZ-20261003T154750.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicGrading",
+      "source": "RequestProject/Vasiu/WeierstrassCubicGrading.lean",
+      "source_sha256": "9173f2e55f517f9da436a8cb12b85b62e223e90398011275042ef06ca88d5bc7",
+      "input_sha256": "f6e2149c467ca3eb6db55fb40db89ea54d101f5c106e081a67a4999a2d0f0541",
+      "receipt_sha256": "a2dfafdf8c7cbaf960c0470b839865d22e918902bec2c2cbc61e1d67548b0280",
+      "log_sha256": "faaecec1ca77d9f7b23b89acd6757a18e966a7d79903a761fe9b5b941aee3f75",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicGrading.ilean": "a8b674908f2af85586aa83b75476d74deaaaba181824f5c7ee108fdd2bcb1e98",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicGrading.olean": "28099dc6141ddf463e0f9d8b28b476b3ae0dccf8a9f28f1be0ac0ef82d86d0eb"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:02:15.474557+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicGrading.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicGrading-20261003T130205.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+      "source": "RequestProject/Vasiu/WeierstrassCubicZRegularity.lean",
+      "source_sha256": "289d044e479ad2cfc82972fbb5920ae3cce3d32aad577ba15c69ab78dafdb9c9",
+      "input_sha256": "0aed8169fb56ac901be6d01e3f1c402d77981c30fc74522c59394dfdec7e66c7",
+      "receipt_sha256": "7c53e5e0c4ac4c11756d715c19220643943df55608ef44e9dbd6e98f9dfbfb11",
+      "log_sha256": "316afaf26754fa1e04c139a918f605c3516ca7467026d53ce3cf28af052fa78f",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicZRegularity.ilean": "fb6532bef2857757658da6773c13a698e83665d3a94824d5359f306157ba1cba",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicZRegularity.olean": "ce1c6a71f5c2e61d24b5f296efc1e4d58851ac9d6e6c16a1abad1f18c5d2d78c"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:59:05.943680+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicZRegularity.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicZRegularity-20261003T155855.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingTarget",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingTarget.lean",
+      "source_sha256": "b35d81d0179313e09a715dd89ecd9c465c6b236e3245741f4043bf536732f7f0",
+      "input_sha256": "9a80e488c1d3a33f3a42c7bf1a79c90eb3a3109d5ff0dd3c093faca6432fab01",
+      "receipt_sha256": "7db83d3e611f602df88de0b65089c47c8856d6ed3925bd1494cb86a25c9d7e7a",
+      "log_sha256": "fd757d808bf62295c7f42b8e8257706e574df2a7b7945ea72f6ab22e65d667e4",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingTarget.ilean": "9b2f7da14bb018eefba2c8df644d5ccd8586036ac6a4b1e953e4d8e6ced1a503",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingTarget.olean": "b8b034a0aaf5f7e871c7a10845cda36bd6412ff8e443ffaaa54f57d0b9e8e79d"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T16:00:03.200615+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingTarget.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingTarget-20261003T155953.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingPolynomials",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingPolynomials.lean",
+      "source_sha256": "7fd3049779ca5f8825d2f550934bae318c62bc0272c3f3f8d0c29cc7d01ef665",
+      "input_sha256": "c02fd3f2753d53a932b7a1cfb1fa3043ff2e77e9ee9f7c756631ea3dd9c65f4d",
+      "receipt_sha256": "55fac073ebeae11ce9bd662b2864a498a1595a7adba89d5d0d806e05c915addd",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingPolynomials.ilean": "c048f2fe8b460eb3c92b8304c08a5ff7064328c2d4c73b0eef3d39e7470afaf9",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingPolynomials.olean": "631668d9f4ee13e92b6c2d615c7281ccfcf118203dc61a7ba9f0d1f8011c910d"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T16:01:03.474429+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingPolynomials.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingPolynomials-20261003T160053.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicBase",
+      "source": "RequestProject/Vasiu/WeierstrassCubicBase.lean",
+      "source_sha256": "60e32035cbfc6a58f6e6d7065a44746ac65d1d1e9ac664f4bf187035bbdc454b",
+      "input_sha256": "73cac76269c6ca6318940d9e49abd320f95f51ed4dde4bdc1913fe97488214b6",
+      "receipt_sha256": "4dc93fc0f3cb35d80eff788e92a6deac230939a88977fb56a6f84777aa999cb0",
+      "log_sha256": "aef9d0527ad4ab1b6a3dd1a3291b8ed6f5793b84ed8783e8446ea50d1b628695",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicBase.olean": "4e971097be548753648255201eaa2b67816e812931362dee3a018175eec8f972",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicBase.ilean": "40dfb82f95641ae68f811899dac494ae6a528c9a3fb2b22c1cfda87e7be51825"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:06:16.273890+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicBase.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicBase-20261003T130606.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+      "source": "RequestProject/Vasiu/WeierstrassCubicChartAlgebra.lean",
+      "source_sha256": "1059d4e678396ef8926c0235de4e5b6994055cbd7f93569822ce158574d388f8",
+      "input_sha256": "576a08a10939e634b9da4ac7c755167d16539a9a27149d25c9afe6893b6151e6",
+      "receipt_sha256": "794add020e448c5b607c4d12435d5e7fadb8c161b57762457aa7322e928b0a04",
+      "log_sha256": "a0fa64edca541ac159bf8429533e0464b60673c812a0f4824951809addb0f114",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartAlgebra.ilean": "98c94b72feb511c79e949ed348609f96b0a8bcf042cdb59031600114aecb04fd",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartAlgebra.olean": "1f1a266ae54aebdebda4ea89de1ad086c7a36f57efd6a7be73df8d9ca010e495"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:18:45.983528+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicChartAlgebra.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicChartAlgebra-20261003T131835.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+      "source": "RequestProject/Vasiu/WeierstrassCubicChartInverse.lean",
+      "source_sha256": "706c506795b51cd1b2af2edbe9922c2ceee3f6ffac9af497d86ff8f973b9040f",
+      "input_sha256": "6fcc85e1d367cbd340cf68132d2c9d90b82443a5552de9284d30c3e41c988076",
+      "receipt_sha256": "14623ca7ce657081d26f7bd902de6befdd580e06ad7b11159da00a6ceae92048",
+      "log_sha256": "8ce04b7c5ee753a82cfe249917b74d05f7702c0b140ac4cf4e0e16dcd3b1a771",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartInverse.olean": "ba2a7a89e9c4633c8026604001abad8baa3c6902ad965141770682fe03f6417a",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartInverse.ilean": "e089672e16a1cc561c8b17c5ef51ada416658ca780500a56b0d1377a40b5d83e"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:23:08.398268+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicChartInverse.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicChartInverse-20261003T132258.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeScheme.lean",
+      "source_sha256": "736835f8df14f58d774446f49a180117666a1487c636e77b6e9a74da89678a38",
+      "input_sha256": "24420b612934bee2e1fb914d909435f05cec7d5489e8f929c41c30aaa83475a6",
+      "receipt_sha256": "dd46dd861cdabd4c2d2892ded2c1360453acf695dd7bfa3239b199d415cf09fc",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularFineLevelThreeScheme.olean": "671efc0f5f2c773ef7f9a1106187d8327601eecb5b13c23b68c2a3e622c05b8c",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularFineLevelThreeScheme.ilean": "98e04d7a68b01a0b4064b1df4b4338e9b6891884145f0d37e7c93492a86a3039"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T00:52:49.492713+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.StandardModularFineLevelThreeScheme.json",
+      "log_original_path": "verification/restored-logs/StandardModularFineLevelThreeScheme-20261003T004859.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+      "source": "RequestProject/Vasiu/StandardModularIntegralLevelThreeAlgebra.lean",
+      "source_sha256": "de5588333228af9cbde08bf4fb577a2dcc61640aabdbf560c345c171c14fdde3",
+      "input_sha256": "5a665906de300405e068c7239b01632793231cc83fb73722af225ac404fe989b",
+      "receipt_sha256": "6a7c85e9c338dac85e0c716caa1968a45af7c5bea24ed1d5e9e1d90c0b744665",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralLevelThreeAlgebra.olean": "322010bc9802def9bfd758ba53114ea660d48931adff146bd6a55a3525bd9c2c",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralLevelThreeAlgebra.ilean": "80449eefe5436647991de31f0ed2a0959124fd5e086fbbfed63815c7d52463c0"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T01:23:54.051680+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra.json",
+      "log_original_path": "verification/restored-logs/StandardModularIntegralLevelThreeAlgebra-20261003T012043.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+      "source": "RequestProject/Vasiu/StandardModularIntegralUniversalCurve.lean",
+      "source_sha256": "fb09ec8fb7db95a9ad6c57413708117c2362708e75f7733eef674513c19d1410",
+      "input_sha256": "7fa5d0a52497624c3bd9a71e1a6f2da0ec2eb8867f177f91c472b8d9f533934d",
+      "receipt_sha256": "7e7425560bc6316426ff02531e1a7c7ecd867c27bbda24e33b95bb1f4f21fa0e",
+      "log_sha256": "91f04590d593ab8ab27df1c09925a5ac702061ec046681bf21157140ac8ef073",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralUniversalCurve.ilean": "cbc60b13a914ebf9b0dc2138b1eff077fac4648b749ec8de7c4faf2980c3f5b8",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralUniversalCurve.olean": "76b3e3f849e2f6dee64984f408eaa1991fa647d71afccebdd8ee14f9b83904a5"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:25:45.538700+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.StandardModularIntegralUniversalCurve.json",
+      "log_original_path": "verification/restored-logs/StandardModularIntegralUniversalCurve-20261003T132445.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+      "source": "RequestProject/Vasiu/StandardModularUniversalProjectiveCurve.lean",
+      "source_sha256": "921a64887ad63cae869d4f3c7f807ef3930211b686837d8c4af7d87b25befa70",
+      "input_sha256": "527c089f4722da54047ff5336d63edf647d812df9f54ffbcf37bfddfac33c603",
+      "receipt_sha256": "63348e77bafba99475fbd073e534daac72b4a054d7ff3207ffacf57503a8bb69",
+      "log_sha256": "9137e4b23a3a5f4bbdd96e9db12ec801a957fed8e024ea3137726c6e16f92cc6",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalProjectiveCurve.ilean": "3738d8a2c554f5c85964cd6a0d641d6666501e42f084bc3aeb34461cab4968e7",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalProjectiveCurve.olean": "2ae046c17db3fae579874191d4e12836a0ebb62c6e7b2cd4d6f77b27357d3ac5"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:26:11.751501+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.StandardModularUniversalProjectiveCurve.json",
+      "log_original_path": "verification/restored-logs/StandardModularUniversalProjectiveCurve-20261003T132601.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularUniversalYChart",
+      "source": "RequestProject/Vasiu/StandardModularUniversalYChart.lean",
+      "source_sha256": "114490529aa8dd991bfa703f564bced6ec0d8dbceb34f7354f144a7c1305c787",
+      "input_sha256": "de34d4643f48599d3bed90458ddf4e986d77a93bd33a6b81e671514acd0c98bb",
+      "receipt_sha256": "31b86f6924e3ec9dbe89bc469ee6181ca708201369043bec9486f065dea35fdd",
+      "log_sha256": "3fd7082822a5f3ed8badd350c8a82aca37a6a68f8c1b5092ef99fe1ea40c3a96",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalYChart.ilean": "b68ea46bf9720077415f2df02b8002fea4da7e53dedc0eae04a2d6456946c02f",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalYChart.olean": "86ba0f9554b1580324608d6552e866b3863e95787bde2cc36df4d5cf4c90d1df"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:52:03.430682+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.StandardModularUniversalYChart.json",
+      "log_original_path": "verification/restored-logs/StandardModularUniversalYChart-20261003T135143.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+      "source": "RequestProject/Vasiu/StandardModularUniversalYChartInverse.lean",
+      "source_sha256": "fdc171b300fa506b18198713f6005e49e12b643282a08dac7fcfd50d001302a2",
+      "input_sha256": "db76f292e011df4c8ad044e178856b96e4e6d5b6823d5b278b4cfe99b74109dc",
+      "receipt_sha256": "7fdad50a3b5e074008583c4d6d0419c40254bcea8ff1d28384c46e932f7d0df9",
+      "log_sha256": "ed0cf168c4bf466767f40b9427827b95ae5c033b8d8a3a4b0057f06876a3a292",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalYChartInverse.ilean": "7be256196cab3008a332a8b856ca3e79933ccbc4bc9c01250ee69a07a13ba036",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalYChartInverse.olean": "54e684f032daad6a2080d8c5f1b5267944ab526fbdfc09e8000b09b842d508e5"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T13:59:56.159419+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.StandardModularUniversalYChartInverse.json",
+      "log_original_path": "verification/restored-logs/StandardModularUniversalYChartInverse-20261003T135936.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicZeroSection",
+      "source": "RequestProject/Vasiu/WeierstrassCubicZeroSection.lean",
+      "source_sha256": "99d12f28e8e096f57b6ef62704a49584a17520071532aed17c10f7ecf0da6623",
+      "input_sha256": "1049899d95c2e90df5b00f894a907c996e28d8382aaf3be75a4e17f2972cc0d0",
+      "receipt_sha256": "c82ec5e73d8ca97d04b1e928c1104a29b264d4234defab5ad8ac9beb8cf72c45",
+      "log_sha256": "18dede683121dcae1f68ac92247468259a14814f95543a5375dc79b810265133",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicZeroSection.olean": "7b6c1bf27dda17804fe864d3eab7e104b85d0eb2ccfb056a0d23f9c4e478a1d4",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicZeroSection.ilean": "8913d3b60d3e25e8b503306b2af1b9b94f8428b07dc7ba485a9984e6e720f352"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T14:30:36.530270+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicZeroSection.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicZeroSection-20261003T143026.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicChartCover",
+      "source": "RequestProject/Vasiu/WeierstrassCubicChartCover.lean",
+      "source_sha256": "dfc439d77c12e6325696455a0a465074dce6f4dfc3d7b6591ac86baa0befa7b0",
+      "input_sha256": "1e2c8793bb3375cb22eeec0967008344482c05cb2b84b7090ce25b6835a4fb8e",
+      "receipt_sha256": "ba72c34b2e2be647a9d661f00b4c730f47b9f69e91480325b56ac651d8f23ed2",
+      "log_sha256": "55f3688fa4333477ae7ed54d6e7282e03b6d04bd16a88b9839d2e115cc4db41e",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartCover.ilean": "2f5a21f651e0c2936a9ca11287c7b8df9d38069f23a3de4e9c6fc7b723ebc5fa",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicChartCover.olean": "96351cf1c81f74b125c6f5893a2265c89a02820647f2102292c2d9fb4baaf5f4"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T14:02:41.532735+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicChartCover.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicChartCover-20261003T140231.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNegationAlgebra",
+      "source": "RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.lean",
+      "source_sha256": "0d351b0f77f4e1b3b74d360114ba93f4083bccd54a5cf90902406dc267ee8259",
+      "input_sha256": "16991ef26223ca6ad0831bbfdfcea52b92097bf882b98bf50c2e84a23b170240",
+      "receipt_sha256": "893d7a02a1821d23d15e4fdb8128530a67d99718fefb2241dd0cc7975f803523",
+      "log_sha256": "e80edff008aeb4e2a5bee5d703fded2880eee17278d0f0213e9855d1d5a64e68",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.olean": "02e3a83c95b7ef49d984ceec5f7ec57c655dceacf84f904036524a7a335d263c",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.ilean": "5724f7cea16fe4afada7b03f92494ebed759e4444ce00fac0488053392edabe1"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T14:32:22.358816+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicNegationAlgebra.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicNegationAlgebra-20261003T143212.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNegationCover",
+      "source": "RequestProject/Vasiu/WeierstrassCubicNegationCover.lean",
+      "source_sha256": "adc6e4bb85d7a3470c24062e908326437276e8698187d550247608cb8bb36784",
+      "input_sha256": "9e3d102946c21d74ff5e468612facecfbedb166bed2b1ab4d61f8673afbc39fa",
+      "receipt_sha256": "dee41bff85ccf58b88a0dc9096471437be0872fe734e54f057ddba13248c5f1a",
+      "log_sha256": "940fff04d49e6b0644d3824f5290354e3d7381e62d73354f6c2809a75821964c",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationCover.olean": "a25986af2413a366ed7e574f7290c238f98619737d9a2a42185288fde400e99c",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationCover.ilean": "c7c4365fbe70562fa6c88b42896ce81da98e39abc9a6bdae96cffd9d73627efc"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T14:39:10.658294+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicNegationCover.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicNegationCover-20261003T143850.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNegationLocalization",
+      "source": "RequestProject/Vasiu/WeierstrassCubicNegationLocalization.lean",
+      "source_sha256": "711ef24718650eb1307e86718016369ab34c33ae4473d6d7ecd73e81e79f4c43",
+      "input_sha256": "5150c53c2aa3a56a0bd7cd05c94e018837b5b1c632c5f2b5e1104af6261af571",
+      "receipt_sha256": "f057b9fef4abd67ca00b2798974da0d9c1710b17996decd526b4e467493477f3",
+      "log_sha256": "85a59c028ae88eda4d36c83fdd7ca74477e7a5de29ede7fd50acb54a667300a1",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationLocalization.olean": "032e5dd9ac64f4270a3450eeb0ec9ca062bb025334817efbab2812a3b87195f1",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationLocalization.ilean": "41d012d4f5017e349bf32d7a9f450e78b2278337513ba9a7b101c37cc012dbdd"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T14:36:26.935119+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicNegationLocalization.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicNegationLocalization-20261003T143606.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicZeroNegationChart",
+      "source": "RequestProject/Vasiu/WeierstrassCubicZeroNegationChart.lean",
+      "source_sha256": "b476bf353ffcd5d7178782674be6fa2985575193b69a696a13cf9b2a7c6a43b2",
+      "input_sha256": "b2918d5ddc38b5d6cd976ee267fee84da4e54889471d563fdac643c8fb7e01be",
+      "receipt_sha256": "2a8199e5f079bf7c993b167b49408b72dfd748b29d6edc03e3baf671ae9defd2",
+      "log_sha256": "6e0a01eef61b1cf827f5cc3dcc54b8fe4cdfe89b5f53801de72e651b94b36e34",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicZeroNegationChart.olean": "b6ff61af04097f6e80b18c2fda4d9e36ee5de2a73bc6407d87b9b549c52deec2",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicZeroNegationChart.ilean": "434e5727cdfa6e6b594ee71f31ca212bbe6dd5e6a652202b53c26041b5a1d6ff"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T14:46:25.514043+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicZeroNegationChart.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicZeroNegationChart-20261003T144605.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingCoordinateMap",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingCoordinateMap.lean",
+      "source_sha256": "875a64473f85284ab6e810e697f85493f67577a9ef031134ba4cd953a2b041ac",
+      "input_sha256": "cc68f8fc076bd0fd32433c06fb5d886e2a81b77eade4421fb681aa225f52e1b9",
+      "receipt_sha256": "0119a8985f32ae83a800c5cb8d9d2982ed81586edf380b5c28af290eac6ce7be",
+      "log_sha256": "2fe6aad6cb6a409cd51168a799dd4d8d434b938e444b96abfb59d26b88eb1662",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCoordinateMap.olean": "ee88e324b9f8d92c3aefc2801f18d2f09f6c7020df53abb79e5788f11a17909b",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCoordinateMap.ilean": "250e51f63e1a4a33ff79c253703070940f1f281fc8afceda3d35da129238e4e9"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T16:04:29.901030+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingCoordinateMap.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingCoordinateMap-20261003T160409.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingCoprime",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingCoprime.lean",
+      "source_sha256": "2fedcf9be72ef84178facd93a6e20c54c267545231a20d8c77b9354ad955d72d",
+      "input_sha256": "883c41424789511d6a2c0b0eb9ac31be158291492ad3cd9e9ee2272103f87a1a",
+      "receipt_sha256": "b940fa048ff84dcb65f66a8f227bc46cc56efb90f66e02a02e88d371f90ff1bb",
+      "log_sha256": "9786f559cfdef0c84bc4c15368e554768c6e9436387db0f2f0e4fe6b8fa8ae62",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCoprime.olean": "67756e324a1ae5e500ea512aedbdcc06c2ca692248e04900f5c4212514bbcfa5",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCoprime.ilean": "4864f6f8ae0da717da57c6cdc1c6bf488f7c05cb1220d2a4bd2c845fe3cd3f5a"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:04:00.042583+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingCoprime.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingCoprime-20261003T150350.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingNoBasePoint",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingNoBasePoint.lean",
+      "source_sha256": "0426b81c329683672b104c2d7f8db8646be46a65041ae93e1f81c831c2db20e0",
+      "input_sha256": "8868636f61be834ef12be2650006f698b64a53b31c0163db70c7d8b95edd412f",
+      "receipt_sha256": "49e528945b5f6ab3bd9c068ebb35bad773bb728d23cabb4727a005b0d661f651",
+      "log_sha256": "1721e2480b5eb387a625df7b4aeb3e28efa63611c54e9be450602772dd75fc2f",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingNoBasePoint.ilean": "22f6aff3cce6ac1125f729a627b2934a889f11694cd8f5238b451f54db8ccbe4",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingNoBasePoint.olean": "c231c821ca7da8e2c51af6e0b68f9aef6deaf2ec4ee1e25b85cb7563d5fcf9c8"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:44:09.351388+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingNoBasePoint.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingNoBasePoint-20261003T154359.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingCover",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingCover.lean",
+      "source_sha256": "ad79ffb67e6e9062f3b8b9976a39ac060392ff79a1b21fe51fb17c9c20a3447a",
+      "input_sha256": "259000dd52029a8cbf91b8ffa09d23765814c3a7d5e70ce0eae718b96b775c80",
+      "receipt_sha256": "71011a077e9ba267d4856c6c20d7cfdd4036465b28e575fe5d452e2a56d1342b",
+      "log_sha256": "f0f20193fa539cb9a94d27504c6812c71e54c25f55aebc0b97499261abf7f9bb",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCover.ilean": "fcd106503662a381587b647276c32b66ff391c475a0e7fa5fcb97b298d1b6dfd",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingCover.olean": "b17a8059387323e1cca7aa6d93e0be5500d333851895d092158c1f0548342fb4"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T16:06:12.191505+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingCover.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingCover-20261003T160602.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingLocalization",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingLocalization.lean",
+      "source_sha256": "f4ae5be2043df690ce93bc2f3bbfa2e40af579378532cf864b02ed8a9281ea28",
+      "input_sha256": "68f9f76e95b378227ab193f331eee8aa81dd5e6fb073dcfe148b77e2bf8eb4a8",
+      "receipt_sha256": "dbfa41b44b688d4fb587bc8bb5e77fb7e445dad84600e16f66d0a09599cc809c",
+      "log_sha256": "952651dc13d754fa932c5a9884830c0936dbbc001882056d08aecc15b874d69d",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingLocalization.ilean": "41c1928a271c913fe765536f3d7e3f08cad8395c1eb52ce22081e5711cdcccdb",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingLocalization.olean": "a8285e06ed43e31f7849362edda60109c5cd196970cd766439dd6c00f7d4a3db"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T15:24:59.804760+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingLocalization.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingLocalization-20261003T152449.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingScheme",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingScheme.lean",
+      "source_sha256": "093535a8ce09bd019575daa7e0cd0c2ccfad07554745c890ce167080b2cd4f70",
+      "input_sha256": "ff0ddaf4148ea3507c5e904e4083019365df5bba02c826d50d5522bbbf8bfe90",
+      "receipt_sha256": "e42c20b700f26936cd21744bf25d742bb28faa71149bcf5a49d4e99e7856b911",
+      "log_sha256": "53f55ccea3da5a28c7731a099c5ee6ea78ccee68ef37decb611a97b141be9f2e",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingScheme.olean": "72740be265de94b7837385f5a7797185c10427245862f2cd415774653cfb38fb",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingScheme.ilean": "57e76f9649413dc8c94a9d0095b37d4752c9772d4b9646ab793a6af8f4f2f58d"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T16:12:02.182532+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingScheme.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingScheme-20261003T161142.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionProjectiveCurve",
+      "source": "RequestProject/Vasiu/UniformTrisectionProjectiveCurve.lean",
+      "source_sha256": "f158da9b7648a805f803ac32ad7b1b30c27465a024876e97d00551912742199c",
+      "input_sha256": "44adcd9588f11617d028768de91e9d2e1923770a5ea1e46f8aadaba669109f53",
+      "receipt_sha256": "715d44175df24689abe02c6bef480228938164c96910d194c65ede091a0596fc",
+      "log_sha256": "df1e8ef9e43b204ec59edbd59a6f7f6920c85aaa470dcad6b56839fe9ccf1895",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProjectiveCurve.olean": "8c9fb6af916d09fb1d69aaa55b427b1603c5956aa1f19c12d83591df47f0b6ea",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProjectiveCurve.ilean": "fb503d10faf2f8e4383f58464a611b2f9cfae290f427a322e69e0afb92f53925"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:01:16.891420+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionProjectiveCurve.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionProjectiveCurve-20261003T200046.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionRingTrisect",
+      "source": "RequestProject/Vasiu/UniformTrisectionRingTrisect.lean",
+      "source_sha256": "642e1ad887c0b614490297b2d04887f80b6574b7fae17c42fc983ce8e65744a3",
+      "input_sha256": "6cc407b71a1c8382b6da398357f7c59c746492451119d69b9dac6159981cdda2",
+      "receipt_sha256": "773301b567c44547ac763a2f4a43f4b631cc8f4cf10fc755c1e2fe101d6c8e23",
+      "log_sha256": "e9f7debb4bcdd27f0b080e346c57b2edc59918d2e0a355c6278e94940959ae34",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionRingTrisect.olean": "a6faefdb4439ab8d9f5e443044bce017486dd10ac8e632ad3fa2317515790e06",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionRingTrisect.ilean": "0583ee45bb0d883cdb9c9eaced2253fba7576649033302b40682d5de67697db0"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:09:29.221696+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionRingTrisect.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionRingTrisect-20261003T200909.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingFibrePolynomial",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingFibrePolynomial.lean",
+      "source_sha256": "35b7c5c4c93b30ac3477d680e72883e52448317cea48f6ed121ed39839cd1587",
+      "input_sha256": "a6c4322e23031cab69e3b526a84fc79640e5027b090994653c1a005b58cfeba6",
+      "receipt_sha256": "a3384ba6552e01a6fcb733a8cbad6c7509c978da601eeaec527ddd88177c3427",
+      "log_sha256": "843dc4e7fd8c6086fa4c9cac66d5d7393ebe3419c0c51090cdcd79134182bec8",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibrePolynomial.olean": "0f1280f018d3859a3c523b11b44499736f514dfb1b451f3c25fed05d3cdce22c",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibrePolynomial.ilean": "21832bb583b6ffc1e63e692110d8a672e019b967565b662a72c5a8a04ad705ad"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T19:36:12.264148+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingFibrePolynomial.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingFibrePolynomial-20261003T193602.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingFibreUnivariate",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.lean",
+      "source_sha256": "4764f3b3da6afeb0a8f9e91487bf5ea5c92bd1f2f784c9b9375f1578094aa74d",
+      "input_sha256": "21eb962fa94a2fb0e11f02e69ede877c0cb3eb66e01eb0baf3201cffe70c169c",
+      "receipt_sha256": "f936c4245d410b66ec4e448fb35fce2a75cad2f9dbffa2db5860cb5ae03a9c37",
+      "log_sha256": "395b705298114d10947bb805418a6546fb41e0461c87a3ef85670ca476122acf",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.ilean": "01921328ad9fb4467bda8bbd2299d5af43a38e3dd1c144ef3e6892f9581588cb",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibreUnivariate.olean": "3ee0cc78c491dd383bc0f2a7f08d691bdbf021a76954c7ba2fcfe617e3aa1053"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:01:36.943277+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingFibreUnivariate.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingFibreUnivariate-20261003T200116.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionLiftCoordinates",
+      "source": "RequestProject/Vasiu/UniformTrisectionLiftCoordinates.lean",
+      "source_sha256": "41dbe6706220dbbcdc1ca9a483d7f5102eb2b2b89cf94aa8d44b7ec02a624362",
+      "input_sha256": "ce39b54aa8fe856accedac91848b08eee1113ff6c232237ae353b4d20eb1a985",
+      "receipt_sha256": "fe50d92c50b395f0c3a362b8da485b3b20fc542ff2e34b4f38601efbbe04479c",
+      "log_sha256": "f95b9e0ccf8d1f41ec2f5a741dac824ab07eb1e17d3d21d9c528d739aec613a5",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionLiftCoordinates.ilean": "224003d98545bf85392dc20cc2b759a4e9907d5d3167005c24fffcb3733d20f3",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionLiftCoordinates.olean": "c82af98a6a38f808e31ae039b2ab9dc74b79e068eaf5a6727172c6181ef91de8"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:14:16.191478+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionLiftCoordinates.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionLiftCoordinates-20261003T201406.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionCoordinateRecovery",
+      "source": "RequestProject/Vasiu/UniformTrisectionCoordinateRecovery.lean",
+      "source_sha256": "afbd5ec3ed1dbd1e38d7bbef7a7f22cede6e847a2e41d8ba44db3b41c91a8a23",
+      "input_sha256": "493ff3736dcccac037b31ccc755f1dc86d9b44d87ab14875ce45decb74b07562",
+      "receipt_sha256": "dfdb1425be5c3da71143894c2b96003bed75ee64558e1acbc14c2cc7f7b4361a",
+      "log_sha256": "84372f7a5c32d9a49c86cfd87537f4fabfe6da35043fcd439c1ad4182e325bec",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionCoordinateRecovery.olean": "7402c57299354d2d99ae887b2c33bec5220b779b003482465c1a39a9807dda67",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionCoordinateRecovery.ilean": "561a3f5e578b02d84e9149db65db8be2784ce985753ffe14805e650c1977b520"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:03:13.957309+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionCoordinateRecovery.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionCoordinateRecovery-20261003T200253.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionRecoveredParameters",
+      "source": "RequestProject/Vasiu/UniformTrisectionRecoveredParameters.lean",
+      "source_sha256": "94182bfa55fc4d6f9f82f3fcaa4d4dacd78cc09445fd4e5ca7f7f54c304d4ad2",
+      "input_sha256": "164eb0433cbf71c4a9f28267dd2f52247ea2f5864670fa57a91f455e2a9b884a",
+      "receipt_sha256": "ff5b06ae285e3f91b0d6171971aa78ca4ff1c8d92b35bd9c401a303d6cb009ba",
+      "log_sha256": "1b1b48215a0bf3d9faf2e9669577091b7a7ff74ba8d364d103f7116a491df16b",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionRecoveredParameters.olean": "3eb5a168408ca9170c69afab5b458345a67ea553ebfe66d2bc95eb57409b45be",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionRecoveredParameters.ilean": "ce3d6636f93a5c758e27d98619614d796e9372c8ba591d523c044e54af8a67aa"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:23:26.227824+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionRecoveredParameters.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionRecoveredParameters-20261003T202316.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionRecoveredGenerators",
+      "source": "RequestProject/Vasiu/UniformTrisectionRecoveredGenerators.lean",
+      "source_sha256": "7306a48516b52641acce9d5e180bc319d4aa6b579b838b73e4234ca29e58f707",
+      "input_sha256": "c54ee185d7fb1be47c7c1389387afd668e5658916894b1c6d9f6e32191254d81",
+      "receipt_sha256": "f008cda6aeb6fd347379443d13be305a0273f31dc18784ce2d26b4031cfb3621",
+      "log_sha256": "4a956fd6c27521ceaf4e2d0d0f9b23bf12983f21df31f86639e15c41852ed522",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionRecoveredGenerators.ilean": "280e81ed345b2f03b0924901d5a7135aef523df8f1a9009af92d096e35f51062",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionRecoveredGenerators.olean": "acfc4bc8c4ae68bd27b0092c55d58140c221dda33a7a9cac44b7863129a281b6"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:27:43.510988+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionRecoveredGenerators.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionRecoveredGenerators-20261003T202733.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionFibreAlgebraEquiv",
+      "source": "RequestProject/Vasiu/UniformTrisectionFibreAlgebraEquiv.lean",
+      "source_sha256": "67daef625de0eac04e091b24c47312c446b3334862c84dad4ed00bb412338b20",
+      "input_sha256": "e51759268f4df696e5fd8b42f974ebd13769d6c2b653704a00b9113ed1736a33",
+      "receipt_sha256": "c65ddbca1378d711911ff9c8a9afa8fcff2f6bb9069cc18266df83055f4e69cb",
+      "log_sha256": "6fb45f11fb865f8247f5906225a3158a6925a37f7f355c4cff1985bc1f536bc2",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionFibreAlgebraEquiv.olean": "737abf332a823aa9dd77662bfcec17d351f2cc5ee0ca716ee3cb704914ffb935",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionFibreAlgebraEquiv.ilean": "3d681d2c23259d911bac409a3a915eabf22776b043fa7a325186abe4c520d0c5"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T20:32:50.633956+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionFibreAlgebraEquiv.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionFibreAlgebraEquiv-20261003T203240.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingPreimageOpen",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingPreimageOpen.lean",
+      "source_sha256": "17878da0b797f31384bdd3573cfa72ea99a9ba35a252a685ada45305662a348e",
+      "input_sha256": "9810fa00a6567242eb0f3823e313f5bd53171011e761dff8cecd1c755e0459f1",
+      "receipt_sha256": "e4ba652ad865d89e990fbec3ae9a3d3919e2a8e4598a0ae3078d6e1f5a28503f",
+      "log_sha256": "dd9fe957bcf630de43df428f7defcc6ad289bd05d9d221cf2245f0ae3980828c",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingPreimageOpen.olean": "929b3db69386c591b59abafb0af143c7714a6c9f62a11f8ddd67b6169638c151",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingPreimageOpen.ilean": "69d6725bf6276fd0f0d91640bdebd32532fe382fcbc47e538f50ae08d0913b39"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:11:18.310569+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingPreimageOpen.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingPreimageOpen-20261003T211108.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingAffineFormula",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingAffineFormula.lean",
+      "source_sha256": "11dcf52df4babeb985905b8281e71fc386461c71520d682ecaa8805e08c36ed6",
+      "input_sha256": "a320e846af57081f87851176e1169ff1f1ac0a8fbcbbd2ebe4e68253ea285f78",
+      "receipt_sha256": "8cc9c9802ed69c023b68e9665f433b4724abd9888fb697e1f8dfd479ad6034a9",
+      "log_sha256": "d47a8effe6cb588b9a9ac4fd76e5a608edab0b895e524a4b725151a12956a13d",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingAffineFormula.ilean": "8c617919c05a30b5f552b0545ed6b80f5e9be9688e0d99c3ceb4003aec4e9ec8",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingAffineFormula.olean": "dd04e6ee4bd7770a9de5b35ac84fdfe408e1bca5342c73228a56d6c93edda965"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T16:17:29.847296+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingAffineFormula.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingAffineFormula-20261003T161659.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingAffineSupport",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingAffineSupport.lean",
+      "source_sha256": "289278f73bd96ffbcc15f9ffdd13ac8d538622995b3bb0121e8a408953a1a619",
+      "input_sha256": "9745089c5225a7ca85d796f4f3709c9de5a72667412c47430cbfba711cf07886",
+      "receipt_sha256": "a22cbd91c3fd5204bd11135781afa28d60c667383289a24be5607624a9940c73",
+      "log_sha256": "7a57af9dcac03635bb6cd2bfa5980abf6231b87e944fa3c223751cf56129b8f6",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingAffineSupport.olean": "9fc7ba250771ce1242fa8918fc82cf6f9be5eb7f2d84b11d4e15569089d00112",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingAffineSupport.ilean": "351ba830ee9e7f78161f7b6447f4e79446c7016ca20eecc40be83269867dd4a4"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:24:28.932639+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingAffineSupport.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingAffineSupport-20261003T212418.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingMarkedAffineMaps",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingMarkedAffineMaps.lean",
+      "source_sha256": "bda4934eae9f237b27af53bfb3a2fbdd31e793d5d7b54daab201f35acd557112",
+      "input_sha256": "5b0aad6156a21c4795d804a51015b45667f5abb5356834ecbd6cc913e74b2d1c",
+      "receipt_sha256": "3144166808f9feddce61f592cb0870ecb44099ca9d25247da6e2ef6bbb6adead",
+      "log_sha256": "f2de99b535e6d61e827436eb3b8d17fe39c254dd2c9b3c5c5069e0d3ec1ad41d",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingMarkedAffineMaps.olean": "3d96373cfc3d400e8e78f48d8ebf7947b1fc6b81aa66b6385e887279d9308e6a",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingMarkedAffineMaps.ilean": "8de5874faf75b5a3e1e8c6efe467a2ffb1e8372092dc3ebc49e7de12055dce84"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:26:28.953019+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingMarkedAffineMaps.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingMarkedAffineMaps-20261003T212608.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingMarkedFibrePushout",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingMarkedFibrePushout.lean",
+      "source_sha256": "89d83596023812006ba567fd34c4ca4bb490da17d98c6d6b5b19ea076ab19de4",
+      "input_sha256": "6a81695c6324c8006d595c15e05760c32f9ac9be863166b1b05add8a7f2d06e5",
+      "receipt_sha256": "71664965b2d1cef36e0378107a3bc01f5a0ca848de45fb5bb692f5269d141458",
+      "log_sha256": "0f6b3a7b85a4efcf90621c9601fed9c9bb515e1e7b1e32c1b8b8d5779821eb7d",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingMarkedFibrePushout.ilean": "bb1ea2c573df750caf944654f6d315c28ea8937870710a0e6ee92a01e7fbbeb1",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingMarkedFibrePushout.olean": "15ed89c103abe808347b3f0803292373e8384feaaaaac268cc9f26c5c556b1e6"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:29:43.151410+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingMarkedFibrePushout.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingMarkedFibrePushout-20261003T212923.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingMarkedFibreScheme",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingMarkedFibreScheme.lean",
+      "source_sha256": "388a5334451ef460d2c94c51fe544864a617bbb0416ad59e8f90edd655a31550",
+      "input_sha256": "91134e6307e04ed88b446e527206241109fb2d78e41013511bd278a4cd29c25b",
+      "receipt_sha256": "eb6ec0dfe7157b1aa1c610c48500654733d3fedb32893e848fb20b2eb7515470",
+      "log_sha256": "e68f6b1527dda7c8b069c8c4a158d031dc7c1a758507fab38eaacaaf8829acd4",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingMarkedFibreScheme.olean": "668739547e1a35c204422a6d17bc327be9509ffcb18f27af08ec8d3d7e766ea1",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingMarkedFibreScheme.ilean": "c832110370080d7993e02454f80987914d600a7c630db31df10385af64df4149"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:30:23.409961+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingMarkedFibreScheme.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingMarkedFibreScheme-20261003T213013.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionFibreSchemeIso",
+      "source": "RequestProject/Vasiu/UniformTrisectionFibreSchemeIso.lean",
+      "source_sha256": "4d5b7dd550b71cf71c9188452706d5ff56d7d64caa3c866284d11d32579e7aa2",
+      "input_sha256": "cbe564ec3bf5b1508cfc6db8d034a1cd411c1cd5f4eb6a44ef2ca6a3bc53bbd2",
+      "receipt_sha256": "514aa4e5780efd9c30e13efdd996333c1b46714e8a8960806f4d1fbb5ca19fd6",
+      "log_sha256": "21db84d3127ee4130ec3b0e554f3e6acccc107438bab273cd43feceebb988f51",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionFibreSchemeIso.ilean": "fa13ffe3505bdb82a8f0d8d55c523a0b81573931ec42ecc3529d602cad91dc77",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionFibreSchemeIso.olean": "69afc322dc8215fec00305d5b46b2c58a0ae7d8d38e87e94284543a9a77556ed"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:31:54.315999+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionFibreSchemeIso.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionFibreSchemeIso-20261003T213144.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionProductLevelData",
+      "source": "RequestProject/Vasiu/UniformTrisectionProductLevelData.lean",
+      "source_sha256": "6670d61c67218dc2696845275ccc0613d96560adc00195584d8fdef4c3469deb",
+      "input_sha256": "7fdcb24d711a331d99e660a318bf722938c9f5971ffc75893e615a7dbf81a5ec",
+      "receipt_sha256": "4dbdc0402be65dbe8bc1b791d535314a83097d41154531d35b4fbcc96a8321a6",
+      "log_sha256": "5e55923171bc1e7bf1b55fba9ee064671c46db4145541960eb63820835e6b4ef",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProductLevelData.ilean": "6c463fa7349f2a96684da1ea0138632d5268b4e09e917c9821785d3d5ce41194",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProductLevelData.olean": "90e08552738021bae8c3ec350da243f8accd401458410bc1559385c74200e1ee"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:37:46.200084+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionProductLevelData.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionProductLevelData-20261003T213736.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicTriplingFibreCoefficientPushout",
+      "source": "RequestProject/Vasiu/WeierstrassCubicTriplingFibreCoefficientPushout.lean",
+      "source_sha256": "f9152d289042b4325e5848e8f3460827a1150e91e3d08c58dbca6386f06d07e6",
+      "input_sha256": "5fad73ebd018d285125916a689eefafd5a2c860725baf7e6405f469419ed8cd0",
+      "receipt_sha256": "ce48b77f8b99e219e1a6af5755edeb80563d4ff4a31139287d5f0671308b573e",
+      "log_sha256": "24fddf0861307e9a61380bc9cc916a27c5b543830d39f4317379d2f6ab370572",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibreCoefficientPushout.ilean": "3c4d715172e1e5df78c0132b207849ea05bde10b17a19200f699fa75a501576c",
+        ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTriplingFibreCoefficientPushout.olean": "b1516355c849b352fb8a3e9a3339785fd7618e71d542178c82c3a5f9b8501bb2"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T21:41:00.535839+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.WeierstrassCubicTriplingFibreCoefficientPushout.json",
+      "log_original_path": "verification/restored-logs/WeierstrassCubicTriplingFibreCoefficientPushout-20261003T214050.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionProductAlgebra",
+      "source": "RequestProject/Vasiu/UniformTrisectionProductAlgebra.lean",
+      "source_sha256": "b9ff7a622986a19ba4cff05d89558b7d447966577cad807560ca4025d7beeba6",
+      "input_sha256": "c504e7323d6038dbc14730c1069eb1d00476ba2c4223a0d134507e31c39c74e4",
+      "receipt_sha256": "4cfef3bef72482935602c0c9d02bc90c17fe71bbad123ea2f5995adef6de32e5",
+      "log_sha256": "351221dec34e53fb3aa95d6b4cadb80de01315ef4e6a11d4221d855414973c43",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProductAlgebra.ilean": "d07c9bdea8b152dc28a183a74d83c66e770927bc36e53f8ad5251dec0488c6ec",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProductAlgebra.olean": "ac7520fc8a6214184664480981bf4c4baf4070a3b681b535a5cf80228ec3d4ba"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T22:29:05.231904+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionProductAlgebra.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionProductAlgebra-20261003T222845.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionProductSchemeIso",
+      "source": "RequestProject/Vasiu/UniformTrisectionProductSchemeIso.lean",
+      "source_sha256": "2f53f2d9b9ac35b5664fb00e2bedce4628c646b8dd6fa8623c23e9dc2761069b",
+      "input_sha256": "10860e311599b6a00b72967de76df4a206e59d9875837e689aead97e1495815d",
+      "receipt_sha256": "69167e51427c386f966554e4858c840acb5976d65b5f670dae20032d45e9e09c",
+      "log_sha256": "f67cb1102c45cf29806eed2a2869b66d703c4f9ab577ead6c97473e5ddd3be8b",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProductSchemeIso.ilean": "f4290b5d68419183203e988aaaca93fa17100a479193c304fbcf589bd55e3dd3",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionProductSchemeIso.olean": "3f1446d3f73baa8d974ac55bbca432c51a1ac4b1c1f8127672033372acaa2f11"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T22:29:25.290477+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.UniformTrisectionProductSchemeIso.json",
+      "log_original_path": "verification/restored-logs/UniformTrisectionProductSchemeIso-20261003T222905.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionMarkedLiftTower",
+      "source": "RequestProject/Vasiu/UniformTrisectionMarkedLiftTower.lean",
+      "source_sha256": "2ddaa6d7e30c205bf20ea35a860456590783e880372584e09daa791c40a21600",
+      "input_sha256": "da4312cde882d91e8707ba6af106131c612347a1d86e7a136e1548f13323f9d9",
+      "receipt": "verification/recursive-marked-lifts-20261006/UniformTrisectionMarkedLiftTower.receipt.json",
+      "receipt_sha256": "e90ff3014f1baefa77859610f2a15961d1df5184257405c3f96f6d35c1f95ce4",
+      "log": "verification/recursive-marked-lifts-20261006/UniformTrisectionMarkedLiftTower.log",
+      "log_sha256": "76c4a1b7032211bbaa8f45c19e1320e9c72550d8f62fb43e170bf68da9aacd7f",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionMarkedLiftTower.olean": "622c873908c579010c49a7ffa176d66874c5311cdf119325729022196a3e5935",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionMarkedLiftTower.ilean": "31cf00f17fd0d542818a7ab1a20d5b57a488356c632e49514c025c5f1fdb7b4d"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-04T15:12:38.602270+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.UniformTrisectionMarkedLiftCoordinates",
+      "source": "RequestProject/Vasiu/UniformTrisectionMarkedLiftCoordinates.lean",
+      "source_sha256": "2b662df5b241d4290c6c56429fc812ac3cfcadbd61848ce8a9f9a00790b85b6f",
+      "input_sha256": "68f515fd4b7836ca8e2e30e0982611de85b45aac7ef0ce9224e3b712a6a50cba",
+      "receipt": "verification/recursive-marked-lifts-20261006/UniformTrisectionMarkedLiftCoordinates.receipt.json",
+      "receipt_sha256": "523188bdc957c55753dd1cf480a4b88268c45c904868012589d1db9c95aa3ab9",
+      "log": "verification/recursive-marked-lifts-20261006/UniformTrisectionMarkedLiftCoordinates.log",
+      "log_sha256": "50f9b6bb2d46845d077b83c29b8aa470dd41044aec6a75e6bedba9bbfcc929b4",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionMarkedLiftCoordinates.ilean": "7b9edc16325ca4ede83dec263b748b893156cfe325ac795f1a22589f44106b6b",
+        ".lake/build/lib/lean/RequestProject/Vasiu/UniformTrisectionMarkedLiftCoordinates.olean": "c9b351c09484e41a7654965610f7af269ae1214352351bbbd46839a81a504ac4"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-05T23:52:32.153608+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Foundations.KummerNormalForm",
+      "source": "RequestProject/Foundations/KummerNormalForm.lean",
+      "source_sha256": "1804eec94f820f03c050c3bb8c22e6fde30e19781260e5f7688b0b6d602178d7",
+      "input_sha256": "30f1ce92472502ca04ec1277b642b9b0ac8b8b4d0ac13926261347908b95ebd2",
+      "receipt": "verification/recursive-marked-lifts-20261006/KummerNormalForm.receipt.json",
+      "receipt_sha256": "f81ef86bd3524281ae3e9fda7db4d3f74160e54486da7b8eab06591c1392c393",
+      "log": "verification/recursive-marked-lifts-20261006/KummerNormalForm.log",
+      "log_sha256": "16ab689fecf99e9a5d5b1e1ab74d971506bfb81ece18b9b7f272da86d9d21b45",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Foundations/KummerNormalForm.olean": "70b4ad0eb804c48942d372c67fa465cd2201af851c53458a22f8e4e692ebde77",
+        ".lake/build/lib/lean/RequestProject/Foundations/KummerNormalForm.ilean": "9bb4c8559542799ebef7d9a2332f06954446261dec90962d3b01a3633acc7c7b"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-05T23:55:10.766166+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelNineData",
+      "source": "RequestProject/Vasiu/StandardModularLevelNineData.lean",
+      "source_sha256": "5ff44f0e257f292d6a7a8740e145d89c8b71f08cc9b94aa42de6e56034e18558",
+      "input_sha256": "a3713de2d76ceee2000e8fe296d419082065b63835d1e4f7de35d06e7d97ae54",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineData.receipt.json",
+      "receipt_sha256": "25e63fc7099e548c6eea93adfe51144b254d8bb35e5776ad1117f737efa7a860",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineData.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineData.ilean": "44ed0adb5056c2929b3f90dbb2ede018cb3a639f7c03cbcee51ae3bdacd58036",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineData.olean": "3e4c3948c227e0ca593bbf08387d40bf9e8a1400a702d9f13caf4b8949c66e05"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-05T23:55:20.919466+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelNineChecksP",
+      "source": "RequestProject/Vasiu/StandardModularLevelNineChecksP.lean",
+      "source_sha256": "31eb77f55b4dc1a36c1c922e3ca41124f0d0a5c0dea8a01441ba1e1906753b49",
+      "input_sha256": "b93b4324d4ecbeedeaca6e56f9120cd652276f232c0422e470053f9e8dd26646",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineChecksP.receipt.json",
+      "receipt_sha256": "ed8c316dea8a024ecb65589216be60455a06ec73e1a7a1f333854e83cef7c43a",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineChecksP.log",
+      "log_sha256": "beceb01a363a031b0c4a1042f6dc9dbe2a78789e921ecfff3f6a07b6f3c2c87a",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineChecksP.ilean": "0863bfe908a341e40f6f8b7f00fcb05a5f393b84aa0ecb6533f58036fc200b08",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineChecksP.olean": "868f66d4f6c91fb6bff5b73de3b84aeb8d59f018c1cb01b2a6a183a222134654"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:05:09.968035+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelNineChecksQ",
+      "source": "RequestProject/Vasiu/StandardModularLevelNineChecksQ.lean",
+      "source_sha256": "f840b4f0faace41f12fa12dac177579ecd04fb7f5884391362af90a88c04a118",
+      "input_sha256": "5382ea577d2cd1e98dbb10321874e2d04349f26f599080fe2f429f0666b5c1c4",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineChecksQ.receipt.json",
+      "receipt_sha256": "f50feb4505b98018eb0420f68a2d417793825139c020a69d2af992c38c35a11e",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineChecksQ.log",
+      "log_sha256": "1db81e48831d5c19a49c26c53d7b5f08b4ea71988f6cd2d97fb7cffa8211dd91",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineChecksQ.ilean": "111bb311fdf630de4be33448b92d9b9c7cf820f1295b9e401f325615730dcd08",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineChecksQ.olean": "5f0906377d0e353ae35e144008b33331cbe0d93f815dd752d9e76751b2cba826"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:12:36.586228+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelNineFibre",
+      "source": "RequestProject/Vasiu/StandardModularLevelNineFibre.lean",
+      "source_sha256": "ac96494f36160a80bd3ef018ac82262e3666e81fedf6f4aa9fac13e9a079f31e",
+      "input_sha256": "c1bf1b46c1eaf2833b195f81b5aef47af4f8a835ea298fc10088d420604e0c85",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineFibre.receipt.json",
+      "receipt_sha256": "c8a875f8c030b7dee3b4dcdfb8811011df5c69b18d38786a4c5132112e8d7170",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineFibre.log",
+      "log_sha256": "a084929e045f3092c19c4dab522b1f005a00969662def3124ea9ab52c8b856eb",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineFibre.olean": "256673273b613e09a821161e45726f1cdff71e7575659e63fba458c0d0e64c29",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineFibre.ilean": "f33a15d30c7a0aa94bb09793351642a32509001362aae62a9126b680018e5ac0"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:16:14.998615+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.EllipticCurveThreeTorsionBound",
+      "source": "RequestProject/Vasiu/EllipticCurveThreeTorsionBound.lean",
+      "source_sha256": "c65a1328b86d97459fad037bb34cc5e7173e187c3a0be73bc9000946c9d00bb8",
+      "input_sha256": "c7aab2e4b3b179b1ab202b571535eab5015996388698d400e8551b871f9025b0",
+      "receipt_sha256": "b86474eafb367263b9a3cf1149b5cecf1fd477142d275d777dc44d1d764fac68",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/EllipticCurveThreeTorsionBound.olean": "bebd102087a102d0900764a2b5df785a7ca69a0f2cffb6feb52d257f7ba7ce70",
+        ".lake/build/lib/lean/RequestProject/Vasiu/EllipticCurveThreeTorsionBound.ilean": "c1e121522703f2d5b1b8221b5c37b51a1cb9e609d66e31dfe7a88d54bc5d85c1"
+      },
+      "reused": true,
+      "completed_at_utc": "2026-10-03T08:48:20.182943+00:00",
+      "receipt_original_path": "verification/restored-receipts/RequestProject.Vasiu.EllipticCurveThreeTorsionBound.json",
+      "log_original_path": "verification/restored-logs/EllipticCurveThreeTorsionBound-20261003T084810.log",
+      "evidence_scope": "exact-source/import/artifact tuple from retained private v105 recovery anchor; not rerun"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelNineStructure",
+      "source": "RequestProject/Vasiu/StandardModularLevelNineStructure.lean",
+      "source_sha256": "d99f2d383ca1ed042278dfb1099db9c0bfc95c077dd3d4134204d0bec235ec62",
+      "input_sha256": "793f7b1ae9e2c2e6b3c638538c97ea21ad29a508f1c4f7535e214ac38373c23a",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineStructure.receipt.json",
+      "receipt_sha256": "1a986704797a1de4dee7aa46ce211a1d5b58f9e2afcb34cdb34cdaf12090deed",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularLevelNineStructure.log",
+      "log_sha256": "7fad66287233c0e53e1aebf1b18534dfa8bb79efe59e042de58ecf2932205404",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineStructure.olean": "8d0ad24a492958a0a21e36aa2f5355c3700e82050b53969474272b1ce4f3dd94",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelNineStructure.ilean": "644c9a179c770bf5585fe3374dfc6747a47619531419d32c31cf01f4f063af67"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:26:23.546220+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularIntegralLevelNine",
+      "source": "RequestProject/Vasiu/StandardModularIntegralLevelNine.lean",
+      "source_sha256": "5ac36318bca3fc5076e0d15671e1ed19e7e2158f5c6b4ed6221786fa23ef4eb4",
+      "input_sha256": "ae393a57aaa6abc86ab524b57c3ff1c1ea0b79b91bf8b39bb1791591925359e7",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularIntegralLevelNine.receipt.json",
+      "receipt_sha256": "683d2a3182c51913247027bb8af75afaf9714d0ceedfdb5bef311b58086ddd45",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularIntegralLevelNine.log",
+      "log_sha256": "289590d0a9d72c7380a867e9ad64cefed703b27c1bfea8399d9c41b11ab1392c",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralLevelNine.olean": "e58d84dc2e1019c828c8340205c84bca83d8ccc38abf5c2332acbda3c121d7bc",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralLevelNine.ilean": "041d6024c21d1149ec0b99891555899b3bef78d19b680354ca8179846b403b25"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:41:26.298825+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularIntegralLevelTwentySeven",
+      "source": "RequestProject/Vasiu/StandardModularIntegralLevelTwentySeven.lean",
+      "source_sha256": "52d53900c0ff8f18ffa0b354e082a6509b6885a455bcfa3ff98385fed3f0aa6d",
+      "input_sha256": "d405c2683b9f1ee874bd0431a79c637ec72e258ee42839ec7b3088a362a4a7ba",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularIntegralLevelTwentySeven.receipt.json",
+      "receipt_sha256": "1a9185db043768ef5e16ac2e8f9dbf570dc55d55f61a0b39b545ee98ee976b51",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularIntegralLevelTwentySeven.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralLevelTwentySeven.olean": "8ebc16900ab35b0d2fc1d121c6cd0fabe6d00d7fd11d017561b6d2058176389a",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralLevelTwentySeven.ilean": "85497b8b0642b4f5f98a51e4fdd53568b15d9bed51eb8eef6cb04206284e555e"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:49:01.307831+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularIntegralTower",
+      "source": "RequestProject/Vasiu/StandardModularIntegralTower.lean",
+      "source_sha256": "875460a5e42835268699f39d9ea6e6d071425a6228e08a694637bc5f76d45984",
+      "input_sha256": "5f0185504f4dd2114ab0d98107b73b1729a8ac73a90a7346db0934f3d6f189fd",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularIntegralTower.receipt.json",
+      "receipt_sha256": "33897f04928227dd29d884ec9e181bbf9243c88761386e184fb371a8665f712c",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularIntegralTower.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralTower.ilean": "b966f0d8bc7343fc6c8beee4c5c783b5f2ca90f867aa82ef7b6412272591f56b",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralTower.olean": "3d5573e7d3ea2b67e7fa207fe8dae6bc85433dbc6579de0f671b5f6d6a838431"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:50:31.583951+00:00",
+      "evidence_scope": "published with this focused cohort"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularMarkedLiftTower",
+      "source": "RequestProject/Vasiu/StandardModularMarkedLiftTower.lean",
+      "source_sha256": "5aba9ab12424ba8e5200854b53355d90ce350937856bcf4190d4f108df0174fb",
+      "input_sha256": "cf5f68ae80fc727cd3ea76ebde00f91a706e3939e9aaff7c74e532f226aa8f5b",
+      "receipt": "verification/recursive-marked-lifts-20261006/StandardModularMarkedLiftTower.receipt.json",
+      "receipt_sha256": "bea542445f3979ff5e772e56bf65698d23dd44427e03c0e6fa82053d4919d008",
+      "log": "verification/recursive-marked-lifts-20261006/StandardModularMarkedLiftTower.log",
+      "log_sha256": "861992a9f435e60af69a5bae927d7659720124b9a5e6eac1131b2245ed9c9bce",
+      "artifacts": {
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularMarkedLiftTower.ilean": "19e6f4b2e5658996079e7b3ec15c14a25dde535e28b883d4805a7efbe40981b3",
+        ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularMarkedLiftTower.olean": "ae1ad9f528bdfa77a764b062062591804bb2c66fa04380ab306a28e3c4f9f85a"
+      },
+      "reused": false,
+      "completed_at_utc": "2026-10-06T00:53:33.441736+00:00",
+      "evidence_scope": "published with this focused cohort"
+    }
+  ],
+  "full_project_build": false,
+  "CI_claimed": false,
+  "ambient_group_or_intrinsic_kernel_claimed": false,
+  "final_preabelian_model_claimed": false,
+  "failed_attempts": "Retained separately and excluded from acceptance.",
+  "recovery_anchor_sha256": {
+    "v105": "b0c04fe86847ddd919f612ad78dfbff2fb67221b3255fd89467eb376235f5d95",
+    "recursive_v2": "d1e5842de32bf095d23edf10d215225cd50d45ec50c5ba7379f9019c742c6247"
+  },
+  "published_tuple_count": 12
+}
