@@ -1,0 +1,26 @@
+'VasiuICM.WeierstrassCubic.zChartCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.zChartCoefficientMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.zChartCoefficientMap_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.zChartCoefficientMap_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.zChartCoefficientMap_toAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yChartCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yChartCoefficientMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yChartCoefficientMap_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yChartCoefficientMap_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yChartCoefficientMap_toAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+'VasiuICM.WeierstrassCubic.projectiveCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.zAwayι_projectiveCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.zAwayι_projectiveCoefficientMap_assoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.yAwayι_projectiveCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.yAwayι_projectiveCoefficientMap_assoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveCoefficientMap_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveCoefficientMap_over_assoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
