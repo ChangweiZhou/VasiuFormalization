@@ -1,0 +1,84 @@
+{
+  "schema": "focused-cubic-domain-verification-v1",
+  "status": "PASS",
+  "accepted_at_utc": "2026-10-06T18:55:02.652642+00:00",
+  "base_commit": "3853e61cb3f282a84374c9f199c13f5e56219b19",
+  "module": "RequestProject.Vasiu.WeierstrassCubicIrreducible",
+  "source_sha256": "736f871c45b7dbdb1a96474358fbeb3ac7d9e626db0c20f85f33c530a1b77155",
+  "artifacts": {
+    ".olean": {
+      "bytes": 275928,
+      "sha256": "f89e0bda051431c1348d7795ca9bf255f0090aef1f54c0ad43c749cd4250a9bb"
+    },
+    ".ilean": {
+      "bytes": 18852,
+      "sha256": "8a1326aa36c1b4d16a5ac98d58615958237aa3c2d6ae49954db1d0908963ef88"
+    }
+  },
+  "new_named_module_passes": 1,
+  "reused_prerequisite_tuples": [
+    "WeierstrassCubicGrading",
+    "WeierstrassCubicBase",
+    "WeierstrassCubicChartAlgebra",
+    "WeierstrassCubicChartInverse",
+    "WeierstrassCubicZRegularity"
+  ],
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.dehomCubic_eq_zero_of_homogeneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.coordinateRing_isDomain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.genericPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.closure_genericPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.projectiveScheme_irreducible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "external_input_qualification": {
+    "recursive_modules": 4338,
+    "selected_package_cache_modules": 2464,
+    "verified_files": 40812,
+    "available_artifacts": 36474,
+    "bytes_hashed": 3804101411,
+    "input_tuple_sha256": "729894ccb32defd7d90c2562374d93cd4238c4c4a82fb5124a4abd543650ad24",
+    "pre_post_bytes_and_identities_equal": true
+  },
+  "accepted_guard_receipt_sha256": "00066f40264da22d38205d9005bc991b4b6707c979e1948bf2282bd714a9c9ae",
+  "elapsed_seconds_including_input_checks": 36.983270221000566,
+  "peak_rss_bytes": 3351859200,
+  "child_exit_code": 0,
+  "owned_group_drained": true,
+  "resource_guard_trips": 0,
+  "earlier_rejected_elaboration_attempts": 3,
+  "failed_history_preserved_separately": true,
+  "whole_project_build": false,
+  "ci_acceptance_claimed": false,
+  "all_level_producer_complete": false,
+  "preabelian_integral_model_complete": false,
+  "private_continuation_checkpoint": {
+    "filename": "vasiu-cubic-domain-accepted-checkpoint-20261006.tar.gz",
+    "bytes": 1724932,
+    "sha256": "07dae164fa69136cc165049686700d3d74bfaa5fd0037d83b607a99a1f8d0840",
+    "archive_members_verified": 99,
+    "payload_files_verified": 98,
+    "independent_readback_passed": true
+  }
+}
