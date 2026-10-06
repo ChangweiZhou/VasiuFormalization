@@ -1,0 +1,90 @@
+{
+  "schema": "focused-ychart-coefficient-base-change-v1",
+  "status": "PASS",
+  "base_commit": "66c889dc8a390d2836b4257ca6edc2d7d8929a96",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "new_named_module_passes": 1,
+  "first_attempt_successes": 1,
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubicYChart.map_yPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap_U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubicYChart.yAffineCoefficient_isPushout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "module": "RequestProject.Vasiu.WeierstrassCubicYAffineBaseChange",
+  "source_sha256": "48d7d42db00cc45123214c3fc2afd4e17eaaf1e4d75fd774dd29f5a50a2f814c",
+  "accepted_at_utc": "2026-10-06T20:42:34.504220+00:00",
+  "receipt_sha256": "24a502a4cdd8a2a2b00975f16ca7480c029d5606690558d4b8072dec5b113e8a",
+  "input_pins_sha256": "2d7ac504dc8ed81e426c7f9a826359c6a5089b673e94b6b5be38c193d700e266",
+  "artifacts": {
+    "olean": {
+      "bytes": 217680,
+      "sha256": "ecf05b79cc68753194de3dfa29a0ca9c44c60380a685ff2b371526575ed9dda1"
+    },
+    "ilean": {
+      "bytes": 15073,
+      "sha256": "b410b33410ed6b8c5156958c1ed0e5e10526ebb58e54df6f74ee5ed183e86fdc"
+    }
+  },
+  "elapsed_seconds_including_input_checks": 133.30654106300062,
+  "child_peak_rss_bytes": 5610913792,
+  "external_input_qualification": {
+    "recursive_modules": 9980,
+    "verified_files": 107940,
+    "available_artifacts": 97960,
+    "bytes_hashed": 7766501532,
+    "input_tuple_sha256": "f3cd7e9e54b6f3d2e00b8d37d0dfa9d34b744f6ac4c8560ddcaf6b3a03545fc8",
+    "pre_post_bytes_and_identities_equal": true
+  },
+  "historical_prerequisite_tuples_reused": 10,
+  "additional_historical_tuples_restored": 5,
+  "accepted_helper_module": "RequestProject.Foundations.AdjoinRootCoefficientPushout",
+  "child_exit_code": 0,
+  "owned_group_drained": true,
+  "resource_guard_trips": 0,
+  "whole_project_build": false,
+  "ci_acceptance_claimed": false,
+  "projective_base_change_complete": false,
+  "all_level_producer_complete": false,
+  "preabelian_integral_model_complete": false,
+  "private_continuation_checkpoint": {
+    "filename": "vasiu-ychart-coefficient-pushout-accepted-checkpoint-20261006.tar.gz",
+    "bytes": 2276829,
+    "sha256": "83b9f66530982c6af4aa86c5837288d66ad28f3a00bcef84094327cb3491497a",
+    "archive_members_verified": 65,
+    "payload_files_verified": 64,
+    "new_payload_bytes": 11034000,
+    "exact_inherited_affine_cubic_files": 108,
+    "manifest_sha256": "e5ae005f9d9f23b1598906f85b4110906f9abda82564c958de56b4c2055a3913",
+    "independent_readback_passed": true,
+    "readback_receipt_sha256": "a2234dd963e8f8d63610f503168353206aae01a3836a0ae92cfdb76feef96d05",
+    "base_archive_sha256": "98a59d88cc302b41f6b118c4d29bcc4b7d4c895f75eb7dd6977f395caf14ccbb"
+  }
+}

@@ -1,0 +1,8 @@
+'VasiuICM.WeierstrassCubicYChart.map_yPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yAffineCoefficientMap_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubicYChart.yAffineCoefficient_isPushout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
