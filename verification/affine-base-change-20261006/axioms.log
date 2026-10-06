@@ -1,0 +1,8 @@
+'VasiuICM.AlgebraicBaseChange.adjoinRoot_coefficient_isPushout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.affineCoefficientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affineCoefficientMap_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affineCoefficientMap_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affineCoefficientMap_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affineCoefficient_isPushout' depends on axioms: [propext, Classical.choice, Quot.sound]

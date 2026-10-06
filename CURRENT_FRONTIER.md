@@ -1,15 +1,15 @@
-# Current checked frontier: 2026-10-06 actual cubic irreducibility
+# Current checked frontier: 2026-10-06 affine coefficient pushout
 
-The actual Weierstrass homogeneous quotient is now a domain over any coefficient domain. Its zero homogeneous prime is proved relevant, its generic point is dense, and the constructed projective cubic is irreducible. No discriminant-unit or assumed geometric-conclusion hypothesis is used.
+The actual affine Weierstrass coordinate ring now commutes with arbitrary coefficient base change: its canonical coefficient square is a pushout in CommRingCat. The quotient map preserves the original coefficients and both coordinate generators. A generic AdjoinRoot coefficient pushout was proved explicitly and applied to the concrete Weierstrass polynomial.
 
-The new module passed at 18:55:02 UTC: one fresh focused named check, five exact reused prerequisite tuples, and five named axiom closures containing only propext, Classical.choice and Quot.sound. See the [exact endpoint report](docs/PROJECTIVE_CUBIC_IRREDUCIBILITY_2026-10-06.md) and [focused evidence](verification/cubic-domain-20261006/INDEX.json).
+Two new focused named modules passed, with six named axiom closures exactly propext, Classical.choice and Quot.sound. They require only arbitrary commutative coefficient rings and a ring map; no domain, smoothness or supplied pushout assumption is needed. See the [endpoint report](docs/AFFINE_COEFFICIENT_BASE_CHANGE_2026-10-06.md) and [focused evidence](verification/affine-base-change-20261006/INDEX.json).
 
-The earlier recursive whole P/Q marked-tripling tower remains checked at the preceding checkpoint. Its 42 named closures and 72-module accepted cohort remain historical evidence; they were not rerun or counted as new mathematics here.
+The earlier domain and irreducibility theorems for the actual projective cubic remain checked, as does the recursive whole P/Q marked-tripling tower. Their accepted checks were not rerun or counted as new mathematics here.
 
-The next construction is actual coefficient base change, beginning with the affine ring pushout, followed by chart compatibility and a projective pullback comparison. Geometric integrality/connectedness, the relative group/torsion/full-basis interpretation, arbitrary prime-to-p levels, and the actual all-level producer remain open. Pure 3-power levels are not cofinal among prime-to-p levels. The final pre-abelian integral model is not complete.
+Next: actual Y-chart coefficient transport, overlap compatibility and the glued projective pullback. Actual geometric-fibre integrality/connectedness, relative group/multiplication/torsion/full-basis constructions, arbitrary prime-to-p levels and the actual all-level producer remain unfinished. Pure 3-power levels are not cofinal among prime-to-p levels. The final pre-abelian integral model is not complete.
 
 End-to-end work continues after this checkpoint. No full-project build, CM-reciprocity detour or Va3-interface weakening is claimed.
 
 ## Historical text
 
-The entire previous CURRENT_FRONTIER is [retained verbatim here](docs/archive/CURRENT_FRONTIER_before_cubic_domain_20261006.md), Git blob `ba3a20c756cee71dad94e1b22b53244ee43a48b0`. It is historical and does not supersede this summary. Earlier TASK_STATE history remains linked from [TASK_STATE.md](TASK_STATE.md).
+The preceding cubic-domain frontier is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_affine_base_change_20261006.md), Git blob `0737d9b4dab3335f01a7aee63a41f1bd4bad7a1e`. Its links retain the complete older frontier. Historical task records remain linked from [TASK_STATE.md](TASK_STATE.md).

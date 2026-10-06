@@ -1,0 +1,112 @@
+{
+  "schema": "focused-affine-coefficient-base-change-v1",
+  "status": "PASS",
+  "base_commit": "2ca9803c0d1b0ccab061e23bbae5cee49d223927",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "new_named_module_passes": 2,
+  "first_attempt_successes": 2,
+  "public_axiom_closures": {
+    "VasiuICM.AlgebraicBaseChange.adjoinRoot_coefficient_isPushout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineCoefficientMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineCoefficientMap_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineCoefficientMap_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineCoefficientMap_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineCoefficient_isPushout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": [
+    {
+      "module": "RequestProject.Foundations.AdjoinRootCoefficientPushout",
+      "source_sha256": "121a26c32c9a49023249addc53cbd367421f64830d8ecde17c2a81bddf021994",
+      "accepted_at_utc": "2026-10-06T19:47:34.352052+00:00",
+      "receipt_sha256": "195305f16d04cace63173c8f8286f0ff3a128539bace689214cfca77c3df6daf",
+      "input_pins_sha256": "6d0d8b9d945a6c722844cf19c964dfe2e4fa9bce62ad985c48c577f3bb65cd97",
+      "artifacts": {
+        "olean": {
+          "bytes": 163920,
+          "sha256": "566489f458f7bcfac5a991861b20aa9532a85e353f9dbdb080a6c1f84252f002"
+        },
+        "ilean": {
+          "bytes": 12254,
+          "sha256": "8a237963c7acd8639348276d77ab55deeffe90bb1560fcca11dadf4cdab6a5e5"
+        }
+      },
+      "elapsed_seconds_including_input_checks": 30.117452902999503,
+      "child_peak_rss_bytes": 2861158400
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineBaseChange",
+      "source_sha256": "d491dcac148646c50134f6639fe433b8f77467ce1cf44453ed190957c2dbd1eb",
+      "accepted_at_utc": "2026-10-06T20:02:24.252086+00:00",
+      "receipt_sha256": "ebb46c54bc9c59d686f1e88b657ea594dd217fcd3c178c571a877d7d2cbea8e0",
+      "input_pins_sha256": "117c77e13fa63ce3f99da19fd1abb66d69cb2fa7828aa382b3ad9bf7970930a3",
+      "artifacts": {
+        "olean": {
+          "bytes": 118144,
+          "sha256": "7503ac223025eaf49caf49a3ae28f9ed38d43f1bb659d0a0c2ae14fac18294cf"
+        },
+        "ilean": {
+          "bytes": 14337,
+          "sha256": "a9046d88e2dea693118e6d76e6c7717a96f5cd158a0c94b3315476e409abc0d1"
+        }
+      },
+      "elapsed_seconds_including_input_checks": 31.276566378001007,
+      "child_peak_rss_bytes": 3283243008
+    }
+  ],
+  "external_input_qualification": {
+    "conservative_superset_modules": 4338,
+    "package_cache_modules": 2464,
+    "input_tuple_sha256": "729894ccb32defd7d90c2562374d93cd4238c4c4a82fb5124a4abd543650ad24",
+    "pre_post_bytes_and_identities_equal": true
+  },
+  "historical_prerequisite_tuples_reused": 5,
+  "child_exit_codes": [
+    0,
+    0
+  ],
+  "owned_groups_drained": true,
+  "resource_guard_trips": 0,
+  "whole_project_build": false,
+  "ci_acceptance_claimed": false,
+  "projective_base_change_complete": false,
+  "all_level_producer_complete": false,
+  "preabelian_integral_model_complete": false,
+  "private_continuation_checkpoint": {
+    "filename": "vasiu-affine-coefficient-pushout-accepted-checkpoint-20261006.tar.gz",
+    "bytes": 201200,
+    "sha256": "98a59d88cc302b41f6b118c4d29bcc4b7d4c895f75eb7dd6977f395caf14ccbb",
+    "archive_members_verified": 42,
+    "payload_files_verified": 41,
+    "new_payload_bytes": 884631,
+    "exact_inherited_cubic_files": 67,
+    "independent_readback_passed": true,
+    "readback_verified_at_utc": "2026-10-06T20:20:07.504189+00:00",
+    "base_archive_sha256": "07dae164fa69136cc165049686700d3d74bfaa5fd0037d83b607a99a1f8d0840",
+    "readback_receipt_sha256": "6f7d6212822c1bd2a17248485e9c5b3fd6c0d52f4861b3fc04efa59d0cea6321"
+  }
+}
