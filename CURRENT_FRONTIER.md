@@ -1,11 +1,7 @@
-# Current checked frontier: 2026-10-07 pointed coefficient base change
+# Current checked frontier
 
-The actual coefficient morphism of the projective Weierstrass cubic now preserves its original zero section over arbitrary commutative coefficient rings. This builds on the checked cartesian coefficient square and geometric integrality/connectedness.
+The actual secant-open addition morphism for an arbitrary Weierstrass cubic is checked, including its open immersion into the actual relative square and its identity over the coefficient scheme. See [the secant report](docs/ACTUAL_SECANT_CHART_2026-10-07.md) for the 37 exact public endpoints, hypotheses, axiom closures, and verification scope.
 
-One new focused module passed with one standard-only public closure. The historical zero definition, section law and proof artifacts were reused unchanged. See the [checked report](docs/ZERO_COEFFICIENT_COMPATIBILITY_2026-10-07.md) and [focused evidence](verification/zero-coefficient-20261007/INDEX.json).
+The previous coefficient base-change, geometric integrality/connectedness, and zero-section compatibility results remain checked. Their detailed history is preserved in [the prior frontier](docs/archive/CURRENT_FRONTIER_before_secant_20261007.md).
 
-Next: construct the actual secant-open addition morphism inside the relative product. Global same-x/tangent/infinity coverage, overlap gluing, group identities, intrinsic torsion/full-basis schemes and arbitrary prime-to-p all-level production remain unfinished. The final pre-abelian integral model is open, and work continues. No whole-project build or CI acceptance is claimed.
-
-## Historical text
-
-The preceding geometric-integrality frontier is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_zero_coefficient_20261007.md), Git blob `0f20c4ae36f3a8036b4a0026ed647992f21a2bd4`.
+Next: construct a tangent-neighborhood chart, prove agreement on the secant overlap, then handle complementary same-X/infinity neighborhoods and glue. Global multiplication and its group laws remain open. Arbitrary prime-to-p levels, the actual all-level producer, and the full pre-abelian integral model remain open. A completed checkpoint is not a stopping point for the project.

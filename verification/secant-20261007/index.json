@@ -1,0 +1,648 @@
+{
+  "schema": "vasiu-actual-secant-focused-check-v1",
+  "status": "CHECKED_AND_INDEPENDENTLY_PRESERVED",
+  "repository": "ChangweiZhou/VasiuFormalization",
+  "base_commit": "3a03ecd61f23a8c129c7057135b0ac4dc37d6063",
+  "module": "RequestProject.Vasiu.WeierstrassCubicSecant",
+  "source_sha256": "2c2d686d7eb816bfb68ec0b202322077071da9acb6d88e901685af2efba9c944",
+  "source_bytes": 20610,
+  "focused_verification": {
+    "accepted_modules": 1,
+    "main_source_attempts": 5,
+    "rejected_main_attempts": 4,
+    "separate_rejected_type_diagnostics": 1,
+    "public_axiom_queries": 37,
+    "whole_repository_build": false
+  },
+  "public_endpoints": [
+    "VasiuICM.WeierstrassCubic.SecantPairRing",
+    "VasiuICM.WeierstrassCubic.secantDifference",
+    "VasiuICM.WeierstrassCubic.SecantRing",
+    "VasiuICM.WeierstrassCubic.secantBaseMap",
+    "VasiuICM.WeierstrassCubic.secantLeft",
+    "VasiuICM.WeierstrassCubic.secantRight",
+    "VasiuICM.WeierstrassCubic.secantLeft_base",
+    "VasiuICM.WeierstrassCubic.secantRight_base",
+    "VasiuICM.WeierstrassCubic.secantInverse",
+    "VasiuICM.WeierstrassCubic.secantInverse_mul_difference",
+    "VasiuICM.WeierstrassCubic.secantSlope",
+    "VasiuICM.WeierstrassCubic.secantSumX",
+    "VasiuICM.WeierstrassCubic.secantSumY",
+    "VasiuICM.WeierstrassCubic.secantSum_equation",
+    "VasiuICM.WeierstrassCubic.secantSumRingHom",
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_X",
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_Y",
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_base",
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_X_formula",
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_Y_formula",
+    "VasiuICM.WeierstrassCubic.affineChartInclusion",
+    "VasiuICM.WeierstrassCubic.affineChartInclusion_isOpenImmersion",
+    "VasiuICM.WeierstrassCubic.affineChartInclusion_over",
+    "VasiuICM.WeierstrassCubic.secantScheme",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_isOpenImmersion",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_fst",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_snd",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_over",
+    "VasiuICM.WeierstrassCubic.secantSum",
+    "VasiuICM.WeierstrassCubic.secantSum_through_chart",
+    "VasiuICM.WeierstrassCubic.secantSum_over",
+    "VasiuICM.WeierstrassCubic.affineChartInclusion_over_assoc",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_fst_assoc",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_snd_assoc",
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_over_assoc",
+    "VasiuICM.WeierstrassCubic.secantSum_over_assoc"
+  ],
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.SecantPairRing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.SecantRing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartInclusion_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartInclusion_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartInclusion_over_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantBaseMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantDifference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantInverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantInverse_mul_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantLeft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantLeft_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_fst_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_over_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantOpenInclusion_snd_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantRight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantRight_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantScheme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumRingHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_X_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_Y_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumRingHom_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSumY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSum_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSum_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSum_over_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.secantSum_through_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "accepted_receipt_sha256": "06c0b0e4d47874dbe838f4b3beb48b60c72f379fdd27c73bc00b1e584dfd4e78",
+  "source_input_artifact_tuple": {
+    "command_input_pins_sha256": "ed8693769a5b06ac08881c89d07e7384dd04998e4e04160299033252053c90a8",
+    "module": "RequestProject.Vasiu.WeierstrassCubicSecant",
+    "note": "Genuine named outputs and their complete observed companion set; this tuple is usable only in a successful terminal receipt.",
+    "output_artifacts": {
+      "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecant.ilean": {
+        "device": 27,
+        "inode": 205989,
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecant.ilean",
+        "resolved_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecant.ilean",
+        "sha256": "f246d6ba8838c75929bf991fed2f1d0b75e3e5cbb33a223247595ecb9a1f0507",
+        "size": 74447
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecant.olean": {
+        "device": 27,
+        "inode": 205988,
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecant.olean",
+        "resolved_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecant.olean",
+        "sha256": "4aa6fe55310cdcfaf6dd7c6e2a6114e56f06b6b3c2fc1e72d2931c2ccfc490a9",
+        "size": 1170936
+      }
+    },
+    "source": {
+      "device": 27,
+      "inode": 205975,
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/RequestProject/Vasiu/WeierstrassCubicSecant.lean",
+      "resolved_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/RequestProject/Vasiu/WeierstrassCubicSecant.lean",
+      "sha256": "2c2d686d7eb816bfb68ec0b202322077071da9acb6d88e901685af2efba9c944",
+      "size": 20610
+    }
+  },
+  "actual_project_import_cone": {
+    "accepted_current_count": 0,
+    "count": 4,
+    "historical_count": 4,
+    "modules": [
+      "RequestProject.Vasiu.WeierstrassCubicBase",
+      "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+      "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicGrading"
+    ]
+  },
+  "checked_project_superset": {
+    "accepted_current_count": 0,
+    "count": 13,
+    "exact_extra_modules": [
+      "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+      "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+      "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+      "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+      "RequestProject.Vasiu.StandardModularUniversalYChart",
+      "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicChartCover",
+      "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+      "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+    ],
+    "historical_count": 13,
+    "modules": [
+      "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+      "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+      "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+      "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+      "RequestProject.Vasiu.StandardModularUniversalYChart",
+      "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicBase",
+      "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+      "RequestProject.Vasiu.WeierstrassCubicChartCover",
+      "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicGrading",
+      "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+      "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+    ]
+  },
+  "external_import_pre_post": [
+    {
+      "accepted_binding_schema_views": {},
+      "accepted_project_tuples": {},
+      "actual_project_import_cone": {
+        "accepted_current_count": 0,
+        "count": 4,
+        "historical_count": 4,
+        "modules": [
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicGrading"
+        ]
+      },
+      "available_artifact_count": 97960,
+      "bytes_hashed": 7766501532,
+      "check": "generic_imports",
+      "checked_project_superset": {
+        "accepted_current_count": 0,
+        "count": 13,
+        "exact_extra_modules": [
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicChartCover",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+          "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+        ],
+        "historical_count": 13,
+        "modules": [
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartCover",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicGrading",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+          "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+        ]
+      },
+      "direct_imports_checked": {
+        "external": [
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula",
+          "Mathlib.AlgebraicGeometry.Pullbacks",
+          "Mathlib.RingTheory.AdjoinRoot",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "ordered": [
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula",
+          "Mathlib.AlgebraicGeometry.Pullbacks",
+          "Mathlib.RingTheory.AdjoinRoot",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "project": [
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse"
+        ]
+      },
+      "elapsed_seconds": 56.690429194997705,
+      "external_selection_note": "Full 9980-module external Y-chart cone including implicit Init and transitive package/toolchain modules; current exact pre/post qualification.",
+      "file_table_sha256": "553bd36acefc7c438867c7f32bf0bdd495227bd1ac6ae416fd7875da324f3fd7",
+      "graph_sha256": "f0e48ac038ab1c8bc6ead8f31a1c40408b74061ed5ec426625e84a3a105e48ea",
+      "historical_project_tuple_note": "Four actual historical imports within thirteen exact checked historical tuples; zero accepted current project producers. The exact nine unused historical names are recorded. No new acceptance inferred from restoration.",
+      "historical_project_tuples": {
+        "historical_project_file_count": 69,
+        "historical_project_tuples_checked": 13,
+        "note": "Thirteen exact historical source, recursive project input, receipt, log and artifact tuples; not thirteen new proof checks.",
+        "project_first_roots_and_companions_sha256": "5f747d285df1df69096c372bbe820be553d24fe40c81d2c3e2102bf146636d90",
+        "project_imports": {
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme": [
+            "Mathlib",
+            "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic",
+            "Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic",
+            "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
+            "Mathlib.RingTheory.Localization.Away.Basic"
+          ],
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra": [
+            "RequestProject.Vasiu.StandardModularFineLevelThreeScheme"
+          ],
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve": [
+            "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra"
+          ],
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve": [
+            "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+            "RequestProject.Vasiu.StandardModularIntegralUniversalCurve"
+          ],
+          "RequestProject.Vasiu.StandardModularUniversalYChart": [
+            "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+            "Mathlib.Tactic.Ring"
+          ],
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse": [
+            "RequestProject.Vasiu.StandardModularUniversalYChart",
+            "Mathlib.Tactic.FinCases"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicBase": [
+            "RequestProject.Vasiu.WeierstrassCubicGrading"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra": [
+            "RequestProject.Vasiu.WeierstrassCubicBase",
+            "Mathlib.Tactic.Ring"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicChartCover": [
+            "RequestProject.Vasiu.StandardModularUniversalYChart",
+            "Mathlib.Tactic.FinCases"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse": [
+            "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+            "Mathlib.Tactic.FinCases"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicGrading": [
+            "Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Basic",
+            "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic",
+            "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+            "Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal",
+            "Mathlib.RingTheory.Ideal.Quotient.Operations"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity": [
+            "RequestProject.Vasiu.WeierstrassCubicGrading",
+            "Mathlib.Algebra.Polynomial.Div",
+            "Mathlib.RingTheory.Localization.Away.Basic"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicZeroSection": [
+            "RequestProject.Vasiu.StandardModularUniversalYChartInverse"
+          ]
+        }
+      },
+      "input_tuple_sha256": "f3cd7e9e54b6f3d2e00b8d37d0dfa9d34b744f6ac4c8560ddcaf6b3a03545fc8",
+      "input_verifier_sha256": "ca45d38a72a4a251b491ed359d6b66ab62781c70434246f0f980c9f9c1e85869",
+      "manifest_view_sha256": "b5b5dcd0ab139eb2d4916f5825fadb3aa3920c7208a80c176f9c43b0fac434fa",
+      "mode": "selected external closure, exact bytes and first source/artifact roots; preserved verifier unchanged",
+      "observed_identity_sha256": "75cda3c4eb84715a2685860588d5974815ef832741618ffedbfb7129569f58a6",
+      "passed": true,
+      "recursive_module_count": 9980,
+      "runtime_binary_count": 2,
+      "runtime_binary_identities_sha256": "7865405a1ba1b54ae73f813bed2c6b6ab14009980dab537af3829151fcc5b3e3",
+      "selected_index_sha256": "c8af726d7356bedac7d8b744cd394f079f1ee61a7da91fe4d9e1762bb42d61bf",
+      "unique_byte_streams_hashed": 107940,
+      "verified_file_count": 107940
+    },
+    {
+      "accepted_binding_schema_views": {},
+      "accepted_project_tuples": {},
+      "actual_project_import_cone": {
+        "accepted_current_count": 0,
+        "count": 4,
+        "historical_count": 4,
+        "modules": [
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicGrading"
+        ]
+      },
+      "available_artifact_count": 97960,
+      "bytes_hashed": 7766501532,
+      "check": "generic_imports",
+      "checked_project_superset": {
+        "accepted_current_count": 0,
+        "count": 13,
+        "exact_extra_modules": [
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicChartCover",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+          "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+        ],
+        "historical_count": 13,
+        "modules": [
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartCover",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicGrading",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+          "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+        ]
+      },
+      "direct_imports_checked": {
+        "external": [
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula",
+          "Mathlib.AlgebraicGeometry.Pullbacks",
+          "Mathlib.RingTheory.AdjoinRoot",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "ordered": [
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Formula",
+          "Mathlib.AlgebraicGeometry.Pullbacks",
+          "Mathlib.RingTheory.AdjoinRoot",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "project": [
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse"
+        ]
+      },
+      "elapsed_seconds": 41.80006019800203,
+      "external_selection_note": "Full 9980-module external Y-chart cone including implicit Init and transitive package/toolchain modules; current exact pre/post qualification.",
+      "file_table_sha256": "553bd36acefc7c438867c7f32bf0bdd495227bd1ac6ae416fd7875da324f3fd7",
+      "graph_sha256": "f0e48ac038ab1c8bc6ead8f31a1c40408b74061ed5ec426625e84a3a105e48ea",
+      "historical_project_tuple_note": "Four actual historical imports within thirteen exact checked historical tuples; zero accepted current project producers. The exact nine unused historical names are recorded. No new acceptance inferred from restoration.",
+      "historical_project_tuples": {
+        "historical_project_file_count": 69,
+        "historical_project_tuples_checked": 13,
+        "note": "Thirteen exact historical source, recursive project input, receipt, log and artifact tuples; not thirteen new proof checks.",
+        "project_first_roots_and_companions_sha256": "5f747d285df1df69096c372bbe820be553d24fe40c81d2c3e2102bf146636d90",
+        "project_imports": {
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme": [
+            "Mathlib",
+            "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic",
+            "Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic",
+            "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
+            "Mathlib.RingTheory.Localization.Away.Basic"
+          ],
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra": [
+            "RequestProject.Vasiu.StandardModularFineLevelThreeScheme"
+          ],
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve": [
+            "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra"
+          ],
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve": [
+            "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+            "RequestProject.Vasiu.StandardModularIntegralUniversalCurve"
+          ],
+          "RequestProject.Vasiu.StandardModularUniversalYChart": [
+            "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+            "Mathlib.Tactic.Ring"
+          ],
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse": [
+            "RequestProject.Vasiu.StandardModularUniversalYChart",
+            "Mathlib.Tactic.FinCases"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicBase": [
+            "RequestProject.Vasiu.WeierstrassCubicGrading"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra": [
+            "RequestProject.Vasiu.WeierstrassCubicBase",
+            "Mathlib.Tactic.Ring"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicChartCover": [
+            "RequestProject.Vasiu.StandardModularUniversalYChart",
+            "Mathlib.Tactic.FinCases"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse": [
+            "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+            "Mathlib.Tactic.FinCases"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicGrading": [
+            "Mathlib.AlgebraicGeometry.EllipticCurve.Projective.Basic",
+            "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic",
+            "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+            "Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal",
+            "Mathlib.RingTheory.Ideal.Quotient.Operations"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity": [
+            "RequestProject.Vasiu.WeierstrassCubicGrading",
+            "Mathlib.Algebra.Polynomial.Div",
+            "Mathlib.RingTheory.Localization.Away.Basic"
+          ],
+          "RequestProject.Vasiu.WeierstrassCubicZeroSection": [
+            "RequestProject.Vasiu.StandardModularUniversalYChartInverse"
+          ]
+        }
+      },
+      "input_tuple_sha256": "f3cd7e9e54b6f3d2e00b8d37d0dfa9d34b744f6ac4c8560ddcaf6b3a03545fc8",
+      "input_verifier_sha256": "ca45d38a72a4a251b491ed359d6b66ab62781c70434246f0f980c9f9c1e85869",
+      "manifest_view_sha256": "b5b5dcd0ab139eb2d4916f5825fadb3aa3920c7208a80c176f9c43b0fac434fa",
+      "mode": "selected external closure, exact bytes and first source/artifact roots; preserved verifier unchanged",
+      "observed_identity_sha256": "75cda3c4eb84715a2685860588d5974815ef832741618ffedbfb7129569f58a6",
+      "passed": true,
+      "recursive_module_count": 9980,
+      "runtime_binary_count": 2,
+      "runtime_binary_identities_sha256": "7865405a1ba1b54ae73f813bed2c6b6ab14009980dab537af3829151fcc5b3e3",
+      "selected_index_sha256": "c8af726d7356bedac7d8b744cd394f079f1ee61a7da91fe4d9e1762bb42d61bf",
+      "unique_byte_streams_hashed": 107940,
+      "verified_file_count": 107940
+    }
+  ],
+  "profile": {
+    "rss_limit_bytes": 4831838208,
+    "admission_bytes": 8589934592,
+    "live_reserve_bytes": 3489660928,
+    "wall_seconds": 180,
+    "output_reservation_bytes": 16777216
+  },
+  "run": {
+    "finished_at_utc": "2026-10-07T03:05:34.437259+00:00",
+    "elapsed_seconds": 138.57872654999665,
+    "peak_sampled_rss_bytes": 3291381760,
+    "exit_code": 0,
+    "strict_owned_group_empty": true
+  },
+  "controls": {
+    "authorization_sha256": "34eecdab22d750a68caee5fd68ed67a7b8bf25078cfef2493a612eab4222972c",
+    "guard_sha256": "d12a5c2003f361cf4f60256304d90cba91525f07c32c6c98065f3b79841058d5",
+    "source_binding_sha256": "f65007d670def5435e9a058b402d2023a37ebf03f53ca7df5fe66069dd17c311",
+    "supervision_core_sha256": "692a63a030c4011746107f2d5c3f8e648c92a1544c88943ab59bce70e9315cbb"
+  },
+  "private_checkpoint": {
+    "library_file_id": "libfile_34ebc95a13ac819198b0507a7e019f77",
+    "version": 0,
+    "backing_file_id": "file_00000000a5bc81f5a0a4eecf1a07b9ed",
+    "filename": "vasiu-secant-chart-accepted-checkpoint-20261007.tar.gz",
+    "archive_bytes": 1122309,
+    "archive_sha256": "6d3ccb676a45300fb9b9399cf580ba434850df4b54a52446645ab4f3e01a62eb",
+    "manifest_sha256": "ffdf954ac07c87995a9c1cbe84058f36af7dfed8fa1593500f671444ce98f43e",
+    "independent_readback_receipt_sha256": "697410a606aad42550a48c4c5349062844e56bec9b4612baff493fe55f6b92bf",
+    "selected_file_count": 884,
+    "new_payload_file_count": 199,
+    "exact_historical_extra_count": 29,
+    "accepted_catalog_tuples": 15
+  },
+  "scope": "Actual secant-open inclusion and addition morphism over the coefficient scheme; global multiplication, complementary coverage, group laws and arbitrary-prime-to-p all-level construction remain open."
+}
