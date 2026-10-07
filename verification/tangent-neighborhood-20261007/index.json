@@ -1,0 +1,546 @@
+{
+  "schema": "vasiu-focused-accepted-verification-v1",
+  "status": "ACCEPTED_WITH_INDEPENDENT_PRIVATE_RESTORE",
+  "module": "RequestProject.Vasiu.WeierstrassCubicTangentNeighborhood",
+  "source": {
+    "path": "RequestProject/Vasiu/WeierstrassCubicTangentNeighborhood.lean",
+    "sha256": "f8f45d26b179060c8445dc2da508cc99e61a06ea6167d6a26b60ffbeaa2fb238",
+    "bytes": 43775
+  },
+  "command_input_pins_sha256": "ed3fcff0a672f646ceba14582a764c75774e748cc7383fe6cc470ab295e14d73",
+  "artifacts": {
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTangentNeighborhood.ilean": {
+      "bytes": 144201,
+      "sha256": "e3a7e2423efbbf0b936a5ba1238499f27338965a8f464f8ba564e8b821094a38"
+    },
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTangentNeighborhood.olean": {
+      "bytes": 3763808,
+      "sha256": "bf3ca50d9a472ceb11776e4c5f7be297cafc796bcf496fe2128c4e0b8c99c848"
+    }
+  },
+  "receipt": {
+    "sha256": "248820450090666e08436817d3c12d5e0a2748e7ec9fbb5897dd1c5f61c53831",
+    "finished_at_utc": "2026-10-07T04:52:05.577940+00:00",
+    "success": true,
+    "exit_code": 0,
+    "strict_owned_group_empty": true,
+    "live_owned_members_remaining": [],
+    "remaining_zombies": [],
+    "errors": [],
+    "elapsed_seconds": 164.86624280099932,
+    "peak_sampled_rss_bytes": 3407368192
+  },
+  "log": {
+    "path": "verification/tangent-neighborhood-20261007/axioms.log",
+    "sha256": "40a46c11f4dbfcfb865ca61452537833b15f10a79af35c3bb6bc6962d0646bd6"
+  },
+  "focused_new_module_count": 1,
+  "public_declarations": 67,
+  "generated_reassociation_queries": 7,
+  "query_count": 74,
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.TangentNeighborhoodRing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.TangentSecantOverlapRing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentDenominator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentDenominator_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodBaseMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodInverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodInverse_mul_denominator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodLeft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodLeft_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_fst_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_over_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodOpenInclusion_snd_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodRight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodRight_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodScheme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSlope_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSlope_mul_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSumRingHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSumRingHom_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSumRingHom_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSumRingHom_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSumX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSumY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum_agrees_secantSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum_agrees_secantSum_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum_equation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum_over_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNeighborhoodSum_through_chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentNumerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairDiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairDiagonal_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairDiagonal_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairDiagonal_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairLeft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairLeft_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairRight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPairRight_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentPair_divided_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapBaseMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromSecant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromSecant_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromSecant_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromSecant_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromSecant_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromTangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromTangent_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromTangent_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromTangent_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapFromTangent_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapLeft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapOpenInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapOpenInclusion_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapRight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapScheme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToSecant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToSecant_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToSecant_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToSecant_open_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToTangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToTangent_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToTangent_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlapToTangent_open_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlap_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlap_sumRingHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlap_sumX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.tangentSecantOverlap_sumY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "whole_repository_build": false,
+  "actual_project_import_cone": {
+    "accepted_current_count": 1,
+    "count": 5,
+    "historical_count": 4,
+    "modules": [
+      "RequestProject.Vasiu.WeierstrassCubicBase",
+      "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+      "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicGrading",
+      "RequestProject.Vasiu.WeierstrassCubicSecant"
+    ]
+  },
+  "checked_project_superset": {
+    "accepted_current_count": 1,
+    "count": 14,
+    "exact_extra_modules": [
+      "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+      "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+      "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+      "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+      "RequestProject.Vasiu.StandardModularUniversalYChart",
+      "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicChartCover",
+      "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+      "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+    ],
+    "historical_count": 13,
+    "modules": [
+      "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+      "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+      "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+      "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+      "RequestProject.Vasiu.StandardModularUniversalYChart",
+      "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicBase",
+      "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+      "RequestProject.Vasiu.WeierstrassCubicChartCover",
+      "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+      "RequestProject.Vasiu.WeierstrassCubicGrading",
+      "RequestProject.Vasiu.WeierstrassCubicSecant",
+      "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+      "RequestProject.Vasiu.WeierstrassCubicZeroSection"
+    ]
+  },
+  "external_import_pre_post": [
+    {
+      "passed": true,
+      "recursive_module_count": 9980,
+      "verified_file_count": 107940,
+      "available_artifact_count": 97960,
+      "bytes_hashed": 7766501532,
+      "input_tuple_sha256": "f3cd7e9e54b6f3d2e00b8d37d0dfa9d34b744f6ac4c8560ddcaf6b3a03545fc8",
+      "observed_identity_sha256": "75cda3c4eb84715a2685860588d5974815ef832741618ffedbfb7129569f58a6",
+      "selected_index_sha256": "c8af726d7356bedac7d8b744cd394f079f1ee61a7da91fe4d9e1762bb42d61bf",
+      "file_table_sha256": "553bd36acefc7c438867c7f32bf0bdd495227bd1ac6ae416fd7875da324f3fd7",
+      "graph_sha256": "f0e48ac038ab1c8bc6ead8f31a1c40408b74061ed5ec426625e84a3a105e48ea",
+      "input_verifier_sha256": "ca45d38a72a4a251b491ed359d6b66ab62781c70434246f0f980c9f9c1e85869",
+      "runtime_binary_identities_sha256": "7865405a1ba1b54ae73f813bed2c6b6ab14009980dab537af3829151fcc5b3e3"
+    },
+    {
+      "passed": true,
+      "recursive_module_count": 9980,
+      "verified_file_count": 107940,
+      "available_artifact_count": 97960,
+      "bytes_hashed": 7766501532,
+      "input_tuple_sha256": "f3cd7e9e54b6f3d2e00b8d37d0dfa9d34b744f6ac4c8560ddcaf6b3a03545fc8",
+      "observed_identity_sha256": "75cda3c4eb84715a2685860588d5974815ef832741618ffedbfb7129569f58a6",
+      "selected_index_sha256": "c8af726d7356bedac7d8b744cd394f079f1ee61a7da91fe4d9e1762bb42d61bf",
+      "file_table_sha256": "553bd36acefc7c438867c7f32bf0bdd495227bd1ac6ae416fd7875da324f3fd7",
+      "graph_sha256": "f0e48ac038ab1c8bc6ead8f31a1c40408b74061ed5ec426625e84a3a105e48ea",
+      "input_verifier_sha256": "ca45d38a72a4a251b491ed359d6b66ab62781c70434246f0f980c9f9c1e85869",
+      "runtime_binary_identities_sha256": "7865405a1ba1b54ae73f813bed2c6b6ab14009980dab537af3829151fcc5b3e3"
+    }
+  ],
+  "toolchain": {
+    "lean": "4.28.0",
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
+  },
+  "profile": {
+    "rss_limit_bytes": 4831838208,
+    "admission_bytes": 8589934592,
+    "live_memavailable_reserve_bytes": 3489660928,
+    "wall_limit_seconds": 180,
+    "output_reservation_bytes": 16777216,
+    "real_disk_free_floor_bytes": 3221225472,
+    "exclusive_locks": 4
+  },
+  "pins": {
+    "authorization_sha256": "f49d3886493a88a693bc64ddc575c12a7356d1502698584ba43d280b7f578bd8",
+    "guard_sha256": "9d1dbbbc35bc6918953a85b27b3a5977bf34e2eb0ed2b931c1eb42266607a171",
+    "registry_sha256": "fd9538921bbdab53175585c32425be5a5088b1af973c0e94d6628abf09ba40d6",
+    "source_binding_sha256": "87ef9b5ac149f352dd9b215e5c35a0a97edd50b8a009b78ab10fa535b6dc3930"
+  },
+  "rejected_attempts": [
+    {
+      "source_sha256": "1488de5138c96b83f077dedb6a600502b82bd5823d4af9b65120acfe37fc9c5f",
+      "receipt_sha256": "06c2a6556925da2cf06f3ef461153c0a4a73c7161508c6416d59e638ada5bfc6",
+      "log_sha256": "0065877b8b30e462e7637d1121d5652956b9f192d4a2b96004cdc3fcc1b18475",
+      "accepted": false,
+      "reason": "Six typeclass-budget simplification errors and one unexpanded overlap definition; no accepted artifacts."
+    },
+    {
+      "source_sha256": "279bc28df99a07a4b90b9f261817471dcb37302bfe3e01308c77663fc01ccb0a",
+      "receipt_sha256": "90b528198941b05e25d1fa6dc585eb1d55c8247fd7e8c397c5cb3de8a54849be",
+      "log_sha256": "9284558a1e430142e0c8a2f6aea542f55a2620b315290df14bfca474f9e1a3d8",
+      "accepted": false,
+      "reason": "One diagonal coefficient-field unfolding obligation; no accepted artifacts."
+    }
+  ],
+  "private_checkpoint": {
+    "library_file_id": "libfile_1c6f99e242ec81918daafc88d1908174",
+    "version": 0,
+    "backing_file_id": "file_00000000877881f5912f6ce186657896",
+    "archive_bytes": 2010300,
+    "archive_sha256": "dd054a0af1b761e742056fa13cc7973108cdb1712a933afc7002d32703110784",
+    "manifest_sha256": "40e14bc60db908ed7d8e148ae2763c66b4b1ab403c29cbcb6aa664eff2f535af",
+    "independent_readback_sha256": "defa4cf7a28ef82e0e9a5fc0b89c6e1369ad80ad8adc652e15f40157d567a42c",
+    "status": "INDEPENDENT_LIBRARY_READBACK_VERIFIED",
+    "all_members_verified": 159,
+    "new_selected_files": 158,
+    "inherited_selected_files": 884,
+    "total_selected_files": 1042,
+    "historical_extras": 29,
+    "historical_promotions": 0,
+    "prior_layers": 15,
+    "accepted_catalog_tuples": 16,
+    "finished_at_utc": "2026-10-07T05:07:00.640993+00:00",
+    "preceding_secant_library_file_id": "libfile_34ebc95a13ac819198b0507a7e019f77",
+    "preceding_secant_archive_sha256": "6d3ccb676a45300fb9b9399cf580ba434850df4b54a52446645ab4f3e01a62eb"
+  },
+  "mathematical_scope": "Actual D-localized chart, cubic-valued morphism over arbitrary coefficient ring, diagonal denominator identity and actual secant agreement on explicit product localization.",
+  "remaining": "Categorical intersection; gluing on union; complementary vertical/infinity coverage; global multiplication and group laws; arbitrary prime-to-p torsion/full bases and actual compatible all-level producer; end-to-end pre-abelian integral model."
+}

@@ -1,7 +1,9 @@
-# Current task state
+# Task state — checked tangent-neighborhood continuation
 
-Continue the end-to-end Vasiu pre-abelian model formalization. The latest checked step constructs the actual secant-open addition morphism and its map into the existing projective cubic over the base. All 37 public axiom queries have standard-only closures; one module passed focused verification. See [the report](docs/ACTUAL_SECANT_CHART_2026-10-07.md).
+The end-to-end Vasiu pre-abelian integral-model project remains active.
 
-Next is tangent-neighborhood coverage and overlap agreement, followed by the remaining infinity/same-X coverage, global gluing and group laws. The arbitrary prime-to-p all-level construction remains unfinished. Keep the pinned Lean 4.28.0/Mathlib revision and preserve each checked step before continuing.
+Accepted on 2026-10-07: one new named TangentNeighborhood module, with 74 closures exactly `propext`, `Classical.choice`, and `Quot.sound`. It constructs the intrinsic `D`-localized actual open chart and cubic-valued morphism over an arbitrary commutative coefficient ring, proves its diagonal denominator identity, and proves actual morphism agreement with the accepted secant map on the explicit product localization. See [the report](docs/ACTUAL_TANGENT_NEIGHBORHOOD_2026-10-07.md) and [the exact verification index](verification/tangent-neighborhood-20261007/index.json).
 
-Older task-state material is retained verbatim in [the historical task state](docs/archive/TASK_STATE_before_secant_20261007.md). Failed elaboration attempts are preserved separately from the successful tuple; no whole-project build is claimed.
+The next genuine proof step is the categorical pullback/intersection theorem for those two actual chart restrictions, followed by gluing on their union. Complementary same-x/vertical and infinity charts, total coverage, and the global group laws are still required. Arbitrary prime-to-p torsion/full bases and the compatible all-level producer remain unfinished, so the final pre-abelian model is not yet complete.
+
+Two rejected Tangent attempts and the successful receipt/artifacts are preserved separately. Valid historical tuples were reused; no whole-repository build is claimed. [All prior task-state text is retained as historical](docs/archive/TASK_STATE_before_tangent_20261007.md).
