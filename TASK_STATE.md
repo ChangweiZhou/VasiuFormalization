@@ -1,15 +1,15 @@
-# Current task state: 2026-10-06 actual projective coefficient base change checked
+# Current task state: 2026-10-07 geometric fibres checked
 
 The end-to-end pre-abelian-model task remains active.
 
-The actual global coefficient square is now a categorical pullback. Three new named modules prove the homogeneous-chart ring pushouts, actual coordinate-open preimages and global cartesianness, with six standard-only axiom closures. One failed elaboration attempt and its one-line finite-index repair are preserved separately. See the [checked report](docs/PROJECTIVE_COEFFICIENT_BASE_CHANGE_2026-10-06.md) and [focused index](verification/projective-base-change-20261006/INDEX.json).
+The actual projective cubic is now proved reduced/integral over domains, and its actual structure morphism is geometrically integral and connected over every commutative coefficient ring. The proof uses the actual cartesian coefficient square and actual Proj stalks, with no supplied geometric conclusion. Two new modules passed on their first checks; all four public closures are standard-only. See the [checked report](docs/CUBIC_GEOMETRIC_INTEGRALITY_2026-10-07.md).
 
-A subsequent focused check has accepted actual cubic reducedness/integrality over domains; its separate preservation/publication is in progress. Next: geometric-fibre integrality/connectedness. Relative group/multiplication/torsion/full-basis constructions, arbitrary prime-to-p levels and the actual all-level producer remain open. The integral source and evidence are excluded from this three-module published tranche. The final integral model is unfinished.
+Historical properness, smoothness, zero, negation, tripling and recursive marked-lift results remain valid. Next is zero-section coefficient compatibility, then the proved genus-one/relative group or equivalent multiplication construction, intrinsic torsion/full-basis schemes and forgetting maps. Arbitrary prime-to-p all-level production, K-CERT and the final integral model remain open. Pure 3-power levels are not cofinal.
 
-Earlier affine/coefficient constructions, actual domain/irreducibility and recursive marked 3-power tower results remain valid. The 3-power tower is not prime-to-p cofinal. No caller-supplied mathematical conclusion, CM detour or Va3-interface weakening is introduced. No full-repository build or CI acceptance is claimed.
+No CM detour, Va3-interface weakening, caller-supplied conclusion, whole-project build or CI acceptance is claimed.
 
 ## Historical records
 
-- The preceding TASK_STATE is [preserved verbatim](docs/archive/TASK_STATE_before_projective_base_change_20261006.md), Git blob `969b9e81b0e15a7ae611a570357f0901334bc16d`.
-- Its links retain earlier task history.
-- The preceding CURRENT_FRONTIER is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_projective_base_change_20261006.md).
+- The preceding TASK_STATE is [preserved verbatim](docs/archive/TASK_STATE_before_geometric_integrality_20261007.md), Git blob `3c9a3cb883b907bc35eaed4c869335a931e2ec24`.
+- The preceding CURRENT_FRONTIER is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_geometric_integrality_20261007.md).
+- Those records retain prior checked-frontier history.

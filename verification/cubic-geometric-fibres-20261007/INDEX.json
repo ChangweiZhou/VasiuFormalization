@@ -1,0 +1,216 @@
+{
+  "schema": "focused-cubic-geometric-integrality-v1",
+  "status": "PASS",
+  "base_commit": "4d3679ab810be2f6f8458515f877025e65134328",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "new_named_module_passes": 2,
+  "focused_attempts": 2,
+  "rejected_proof_attempts": 0,
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.projectiveScheme_isIntegral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.projectiveScheme_isReduced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.structureMorphism_geometricallyConnected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.structureMorphism_geometricallyIntegral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntegral",
+      "source_sha256": "0776b02d31a3bbf657074e184e1000ccd71d06e40f4996c7096ccaab9c8be916",
+      "input_pins_sha256": "d777b5011b2f9edf0eee769c212964cbc2b110ca733d3247abfbf179e6e65cec",
+      "receipt_sha256": "fc094ba8d2f14303d68bef7ce09e3bad1501cc0421b5ddc51079528675c19f6f",
+      "artifacts": {
+        "ilean": {
+          "bytes": 10955,
+          "sha256": "f4937865857b024cd372a6e76f60383ba393ff1e7e29938effabb41051000cce"
+        },
+        "olean": {
+          "bytes": 90008,
+          "sha256": "8ec35077b481d76f102e0e02f3dd6e69d864fcfaa71aaedd472e58911c4c25c5"
+        }
+      },
+      "accepted_at_utc": "2026-10-06T23:54:50.568135+00:00",
+      "elapsed_seconds_including_input_checks": 102.53930551899975,
+      "child_peak_rss_bytes": 3235319808,
+      "actual_project_import_cone": {
+        "accepted_cubic_count": 1,
+        "count": 6,
+        "excludes_cartesian_workflow_barrier": true,
+        "historical_count": 5,
+        "modules": [
+          "RequestProject.Vasiu.WeierstrassCubicGrading",
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+          "RequestProject.Vasiu.WeierstrassCubicIrreducible"
+        ]
+      },
+      "checked_project_superset": {
+        "accepted_cubic_count": 1,
+        "count": 11,
+        "historical_count": 10,
+        "modules": [
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicGrading",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity",
+          "RequestProject.Vasiu.WeierstrassCubicIrreducible"
+        ],
+        "unused_historical_modules": [
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart"
+        ]
+      },
+      "qualified_external_modules": 9980
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicGeometricFibres",
+      "source_sha256": "ccb12f79a3dc8feafac2a415cd3158a35f36736529aa6db4f43012e17d60c29f",
+      "input_pins_sha256": "572c8bf65b88e10dcb7ef4b69e9129a938b60ac6cf8054a40045f3aa40ef327a",
+      "receipt_sha256": "2b8d79a1d461bc22c5f9b6c6834866cf2c4a07ed57bb5899f38ac1b575536d96",
+      "artifacts": {
+        "ilean": {
+          "bytes": 6011,
+          "sha256": "4bb407a036e661443bce4ef7a855bb893c19932df4d8ab22a3cb5ed1326f35ee"
+        },
+        "olean": {
+          "bytes": 70624,
+          "sha256": "121c7fd70014437028ec27bb8e0e2c4944ef240e86e6bc366b74f70258217a47"
+        }
+      },
+      "accepted_at_utc": "2026-10-07T00:14:49.980617+00:00",
+      "elapsed_seconds_including_input_checks": 118.19690556500063,
+      "child_peak_rss_bytes": 6219755520,
+      "actual_project_import_cone": {
+        "accepted_current_count": 13,
+        "count": 25,
+        "historical_count": 12,
+        "modules": [
+          "RequestProject.Foundations.AdjoinRootCoefficientPushout",
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicAffineBaseChange",
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartCoefficientMaps",
+          "RequestProject.Vasiu.WeierstrassCubicChartCoefficientPushout",
+          "RequestProject.Vasiu.WeierstrassCubicChartCover",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientLocalization",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientMap",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientNaturality",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientOpenPreimages",
+          "RequestProject.Vasiu.WeierstrassCubicGrading",
+          "RequestProject.Vasiu.WeierstrassCubicIntegral",
+          "RequestProject.Vasiu.WeierstrassCubicIrreducible",
+          "RequestProject.Vasiu.WeierstrassCubicProjectiveBaseChange",
+          "RequestProject.Vasiu.WeierstrassCubicProjectiveCoefficientMap",
+          "RequestProject.Vasiu.WeierstrassCubicYAffineBaseChange",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity"
+        ]
+      },
+      "checked_project_superset": {
+        "accepted_current_count": 13,
+        "count": 25,
+        "historical_count": 12,
+        "modules": [
+          "RequestProject.Foundations.AdjoinRootCoefficientPushout",
+          "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+          "RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra",
+          "RequestProject.Vasiu.StandardModularIntegralUniversalCurve",
+          "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+          "RequestProject.Vasiu.StandardModularUniversalYChart",
+          "RequestProject.Vasiu.StandardModularUniversalYChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicAffineBaseChange",
+          "RequestProject.Vasiu.WeierstrassCubicBase",
+          "RequestProject.Vasiu.WeierstrassCubicChartAlgebra",
+          "RequestProject.Vasiu.WeierstrassCubicChartCoefficientMaps",
+          "RequestProject.Vasiu.WeierstrassCubicChartCoefficientPushout",
+          "RequestProject.Vasiu.WeierstrassCubicChartCover",
+          "RequestProject.Vasiu.WeierstrassCubicChartInverse",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientLocalization",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientMap",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientNaturality",
+          "RequestProject.Vasiu.WeierstrassCubicCoefficientOpenPreimages",
+          "RequestProject.Vasiu.WeierstrassCubicGrading",
+          "RequestProject.Vasiu.WeierstrassCubicIntegral",
+          "RequestProject.Vasiu.WeierstrassCubicIrreducible",
+          "RequestProject.Vasiu.WeierstrassCubicProjectiveBaseChange",
+          "RequestProject.Vasiu.WeierstrassCubicProjectiveCoefficientMap",
+          "RequestProject.Vasiu.WeierstrassCubicYAffineBaseChange",
+          "RequestProject.Vasiu.WeierstrassCubicZRegularity"
+        ],
+        "unused_historical_modules": []
+      },
+      "qualified_external_modules": 9980
+    }
+  ],
+  "source_artifact_identity_and_resolution_pre_post_checks": true,
+  "owned_groups_drained": true,
+  "resource_guard_trips": 0,
+  "whole_project_build": false,
+  "ci_acceptance_claimed": false,
+  "integrality_over_domains_complete": true,
+  "geometric_integrality_and_connectedness_complete": true,
+  "relative_group_law_complete": false,
+  "all_level_producer_complete": false,
+  "preabelian_integral_model_complete": false,
+  "private_preservation_status": "INDEPENDENTLY_READBACK_AND_RESTORE_VERIFIED",
+  "private_checkpoints": [
+    {
+      "kind": "integral",
+      "library_file_id": "libfile_8a43c0e294848191bc148d68aa81db91",
+      "version": 0,
+      "bytes": 309499,
+      "sha256": "d9eaec1f1b7292eee919edca80084beb354d68bc305cf8eeed28ae9dec8ff15c",
+      "manifest_sha256": "09a71678ce9ac78b5d89ca90a3ef643dce97dfffd4ff46caacf15e757db6fb33",
+      "readback_receipt_sha256": "05046c34a5a54f314770958a6757a10b4eea8d8f77738cb0af32f7f63de767b6",
+      "correction_supplement": {
+        "library_file_id": "libfile_95e5df0f79c081918c565f2cc098f68a",
+        "version": 0,
+        "bytes": 74144,
+        "sha256": "481a8a6ed2bba188321fdd8790cb64e1771d87281a12af6f3a571bdba098c0da",
+        "verification_receipt_sha256": "5046877365b1252856f44accc5f6e8beaeddf98b52884d10d250974949661eae"
+      }
+    },
+    {
+      "kind": "geometric_fibres",
+      "library_file_id": "libfile_b82e6d157038819193225baeada3311a",
+      "version": 0,
+      "bytes": 341688,
+      "sha256": "edbc6d3a31db42b653fbcc62bbde76ae59030c1c9b4831be0f221bde4b160bd3",
+      "manifest_sha256": "2c9460eb7718d66b94294ed15bc8cc6dcf20a14330773ee165f3a7c3f3bb81c1",
+      "readback_receipt_sha256": "392052062eaf4a234a75a2f9167b54f284a7042886e73a36e6d2190fcdfa403f"
+    }
+  ]
+}
