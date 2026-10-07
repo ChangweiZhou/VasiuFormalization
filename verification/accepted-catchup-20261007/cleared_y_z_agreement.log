@@ -1,0 +1,30 @@
+/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/RequestProject/Vasiu/WeierstrassCubicClearedYZAgreement.lean:68:22: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [map_mul, m̵a̵p̵_̵p̵o̵w̵,̵ ̵pow_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/RequestProject/Vasiu/WeierstrassCubicClearedYZAgreement.lean:76:22: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [map_mul, m̵a̵p̵_̵p̵o̵w̵,̵ ̵pow_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.WeierstrassCubic.ClearedSecantYZOverlapRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.ClearedTangentYZOverlapRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromSecant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlapFromY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlapFromTangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlapScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapToY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapToSecant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlapToY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlapToTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
