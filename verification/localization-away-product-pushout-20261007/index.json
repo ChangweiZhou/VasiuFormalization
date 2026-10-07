@@ -1,0 +1,342 @@
+{
+  "actual_geometry_frontier": "WeierstrassCubicClearedYZAgreement; unchanged",
+  "actual_project_import_cone": [],
+  "actual_six_cleared_YZ_intersection_endpoints_accepted": false,
+  "all_axiom_closures_exactly": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_queried_endpoints": [
+    "VasiuICM.WeierstrassCubic.clearedYZIntersectionAwayProduct_isPushout"
+  ],
+  "axiom_log": {
+    "bytes": 132,
+    "path": "localization-away-product-pushout-controls-prepared/records/20261007T182702.450124Z-bc73eed8ad0a46319b3924713a108c16-localization_away_product_pushout.log",
+    "repository_path": "verification/localization-away-product-pushout-20261007/localization_away_product_pushout.log",
+    "sha256": "ad119545583e099a9e020a68e172962e23d9806c68cc24e98be4fa689f4c7721"
+  },
+  "canonical_failed_intersection_source": {
+    "accepted": false,
+    "bytes": 10771,
+    "changed_by_this_checkpoint": false,
+    "path": "project/RequestProject/Vasiu/WeierstrassCubicClearedYZIntersection.lean",
+    "sha256": "d6e172d9c659916da939a9136f64662ce687d444a31d1fffaf6d4ce9c396da1b"
+  },
+  "checked_project_superset": [],
+  "classification": "STANDALONE_GENERIC_FOUNDATION_ONLY",
+  "command_id": "localization_away_product_pushout",
+  "command_input_pins_sha256": "f4e11b134547e071183673ef129b5eaf4958a35eb2b155148cc01d3b69a6e0fe",
+  "control_pins": {
+    "MINIMAL_EXTERNAL_FILE_TABLE.json": {
+      "bytes": 3441679,
+      "path": "localization-away-product-pushout-controls-prepared/MINIMAL_EXTERNAL_FILE_TABLE.json",
+      "sha256": "c8bbf606ac79e772bb9a4194fdaa0833b718bc95aba02ceba38672ff3bc192d5"
+    },
+    "MINIMAL_EXTERNAL_INDEX.json": {
+      "bytes": 2104324,
+      "path": "localization-away-product-pushout-controls-prepared/MINIMAL_EXTERNAL_INDEX.json",
+      "sha256": "83d575989f1d789fabbbc4b0737242ea694b6e77ad470c9826dfdafb79290f7b"
+    },
+    "PREPARATION_PINS.json": {
+      "bytes": 3200,
+      "path": "localization-away-product-pushout-controls-prepared/PREPARATION_PINS.json",
+      "sha256": "b31daa4a213333ff2572c2ef34bff2f13b008b7f87d7db798e8438998a7ad232"
+    },
+    "SOURCE_HOLD.json": {
+      "bytes": 167,
+      "path": "localization-away-product-pushout-controls-prepared/SOURCE_HOLD.json",
+      "sha256": "c0deecc72cefbc998ce2a495446896e7b2ba986b0938023a290e80dfbc24a428"
+    },
+    "source_authorization.json": {
+      "bytes": 1888,
+      "path": "localization-away-product-pushout-controls-prepared/source_authorization.json",
+      "sha256": "1de45c8f0d6418325acc421425b09019cda3a37f9dc9ce68e8482c3ca1bcf453"
+    },
+    "source_binding.json": {
+      "bytes": 23943,
+      "path": "localization-away-product-pushout-controls-prepared/source_binding.json",
+      "sha256": "d0c16ff8534663e2ac9a33a5c4fdc8799197e1c141e10092978bc4938fc9f43b"
+    },
+    "source_guard.py": {
+      "bytes": 20707,
+      "path": "localization-away-product-pushout-controls-prepared/source_guard.py",
+      "sha256": "c38cae109cf8601fb3502469da3e0deb7c5a652bfbb6e48ab892b3a4727cde05"
+    },
+    "source_registry.json": {
+      "bytes": 7878,
+      "path": "localization-away-product-pushout-controls-prepared/source_registry.json",
+      "sha256": "a0f866688eea6abc5a00fb9f6e316de1f3fe52ef55f09441deb93d2b3bf93ebe"
+    }
+  },
+  "direct_imports": {
+    "external": [
+      "Mathlib.Algebra.Category.Ring.Basic",
+      "Mathlib.RingTheory.Localization.Away.Basic",
+      "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs"
+    ],
+    "ordered": [
+      "Mathlib.Algebra.Category.Ring.Basic",
+      "Mathlib.RingTheory.Localization.Away.Basic",
+      "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs"
+    ],
+    "project": []
+  },
+  "excluded_payloads": [
+    "Unaccepted cleared-Y/Z intersection sources and consumers",
+    "Tangent-only unrun proposal",
+    "Compatibility and six-endpoint audit",
+    "Compiled output bytes",
+    "Compiler/runtime/package caches",
+    "Archive payloads",
+    "Credentials or unrelated data"
+  ],
+  "existing_geometry_catalog_tuple_count": 21,
+  "expected_parent_head": "f96d0df0a0734c813be5c9d69bf13afe134f757a",
+  "failure_interpretation": "Combined and typed intersection attempts and the phase diagnostic remain failed or stopped evidence. Their cause remains unknown. Partitioning is a hypothesis test, not an established diagnosis.",
+  "failure_preservation": {
+    "archive_bytes": 118395,
+    "archive_sha256": "7120549275afdb7d95871a5022f0cb29f139173a11a512d609c24ed105d333ab",
+    "backing_file_id": "file_000000001cbc81f584eb6a2f658b8cf0",
+    "classification": "FAILED/NO_ACCEPTED_ARTIFACTS",
+    "filename": "vasiu-cleared-y-z-intersection-typed-failure-20261007.tar.gz",
+    "library_file_id": "libfile_8a0f5ba8dc2c819187860c42126191b5",
+    "native_barrier_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/cleared-y-z-intersection-typed-failure-archive-prepared-20261007/LIBRARY_READBACK_VERIFIED.json",
+    "native_barrier_sha256": "5b368b95ff8f8cad0658c953c02cd5ba0f58a6f415750d36b82cfecdb54280c9",
+    "version": 0
+  },
+  "geometry_catalog_changed": false,
+  "global_semantic_audit": false,
+  "input_brackets": [
+    {
+      "available_artifact_count": 24594,
+      "bytes_hashed": 2857057134,
+      "check": "generic_imports",
+      "direct_imports_checked": {
+        "external": [
+          "Mathlib.Algebra.Category.Ring.Basic",
+          "Mathlib.RingTheory.Localization.Away.Basic",
+          "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs"
+        ],
+        "ordered": [
+          "Mathlib.Algebra.Category.Ring.Basic",
+          "Mathlib.RingTheory.Localization.Away.Basic",
+          "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs"
+        ],
+        "project": []
+      },
+      "elapsed_seconds": 12.795869597001001,
+      "file_table_sha256": "c8bbf606ac79e772bb9a4194fdaa0833b718bc95aba02ceba38672ff3bc192d5",
+      "graph_sha256": "83d575989f1d789fabbbc4b0737242ea694b6e77ad470c9826dfdafb79290f7b",
+      "input_tuple_sha256": "883cbdc9cd96f730f77ed0995706899d95026fde417f663e6370d778012153a2",
+      "input_verifier_sha256": "ca45d38a72a4a251b491ed359d6b66ab62781c70434246f0f980c9f9c1e85869",
+      "manifest_view_sha256": "f83bdafee41d578e3b13330c2a374b51bdc29e37ec43a85999edd0846863fec4",
+      "mode": "Exact minimal external bytes and companions, first source/artifact roots, unchanged preserved verifier",
+      "observed_identity_sha256": "52a14c4a8c20f8387ac39cc138e0d45687e6cc62b08fb273a9968b073c41f99c",
+      "package_module_count": 1384,
+      "passed": true,
+      "project_module_count": 0,
+      "recursive_module_count": 3258,
+      "runtime_binary_count": 2,
+      "runtime_binary_identities_sha256": "7865405a1ba1b54ae73f813bed2c6b6ab14009980dab537af3829151fcc5b3e3",
+      "selected_index_sha256": "83d575989f1d789fabbbc4b0737242ea694b6e77ad470c9826dfdafb79290f7b",
+      "unique_byte_streams_hashed": 27852,
+      "verified_file_count": 27852
+    },
+    {
+      "available_artifact_count": 24594,
+      "bytes_hashed": 2857057134,
+      "check": "generic_imports",
+      "direct_imports_checked": {
+        "external": [
+          "Mathlib.Algebra.Category.Ring.Basic",
+          "Mathlib.RingTheory.Localization.Away.Basic",
+          "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs"
+        ],
+        "ordered": [
+          "Mathlib.Algebra.Category.Ring.Basic",
+          "Mathlib.RingTheory.Localization.Away.Basic",
+          "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs"
+        ],
+        "project": []
+      },
+      "elapsed_seconds": 9.834327188989846,
+      "file_table_sha256": "c8bbf606ac79e772bb9a4194fdaa0833b718bc95aba02ceba38672ff3bc192d5",
+      "graph_sha256": "83d575989f1d789fabbbc4b0737242ea694b6e77ad470c9826dfdafb79290f7b",
+      "input_tuple_sha256": "883cbdc9cd96f730f77ed0995706899d95026fde417f663e6370d778012153a2",
+      "input_verifier_sha256": "ca45d38a72a4a251b491ed359d6b66ab62781c70434246f0f980c9f9c1e85869",
+      "manifest_view_sha256": "f83bdafee41d578e3b13330c2a374b51bdc29e37ec43a85999edd0846863fec4",
+      "mode": "Exact minimal external bytes and companions, first source/artifact roots, unchanged preserved verifier",
+      "observed_identity_sha256": "52a14c4a8c20f8387ac39cc138e0d45687e6cc62b08fb273a9968b073c41f99c",
+      "package_module_count": 1384,
+      "passed": true,
+      "project_module_count": 0,
+      "recursive_module_count": 3258,
+      "runtime_binary_count": 2,
+      "runtime_binary_identities_sha256": "7865405a1ba1b54ae73f813bed2c6b6ab14009980dab537af3829151fcc5b3e3",
+      "selected_index_sha256": "83d575989f1d789fabbbc4b0737242ea694b6e77ad470c9826dfdafb79290f7b",
+      "unique_byte_streams_hashed": 27852,
+      "verified_file_count": 27852
+    }
+  ],
+  "latest_geometry_checkpoint": {
+    "accepted_receipt_sha256": "9f2d148b23dbc393e267b6e1861cc20c151195fff852c6c5373f07357571af58",
+    "accepted_source_sha256": "0d8d503c72ed0b66a4988c669fc881eefc6b16460f927fc0e44f59745fd69f1c",
+    "archive_bytes": 2281808,
+    "archive_sha256": "ecc9ccf0dbd67b297f258d3c69e61811dc989daa77874ca50eace4fd02aecf84",
+    "backing_file_id": "file_0000000016b481f5a96525bd524195fb",
+    "catalog_tuple_count": 21,
+    "filename": "vasiu-cleared-y-z-agreement-accepted-checkpoint-20261007.tar.gz",
+    "library_file_id": "libfile_ed5c90a2cf14819192e77a0380565d89",
+    "mathematical_scope": "For arbitrary CommRing A and WeierstrassCurve A, the two actual cleared-Y sum morphisms agree with their accepted affine sums on the simultaneous Y/denominator principal localizations. No categorical intersection identification, cross-pair compatibility, total coverage, global gluing or group law is claimed.",
+    "module": "RequestProject.Vasiu.WeierstrassCubicClearedYZAgreement",
+    "native_barrier_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/cleared-y-z-agreement-checkpoint-v2-20261007/LIBRARY_READBACK_VERIFIED.json",
+    "native_barrier_sha256": "323cc2cbc78936c5071f1103a0d6f3bd7fcf89142d2692e9a639bcc91a6efc01",
+    "standard_axiom_closure_count": 14,
+    "version": 1
+  },
+  "lean_version": "4.28.0",
+  "mathematical_statement": "For any commutative ring R and x,y in R, the canonical maps from R to Localization.Away x and Localization.Away y, followed by their canonical maps to Localization.Away (x*y), form a categorical pushout in CommRingCat.",
+  "mathlib_revision": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "module": "RequestProject.Vasiu.LocalizationAwayProductPushout",
+  "module_count": 1,
+  "named_query_count": 1,
+  "named_source_input_artifact_tuple": {
+    "command_input_pins_sha256": "f4e11b134547e071183673ef129b5eaf4958a35eb2b155148cc01d3b69a6e0fe",
+    "module": "RequestProject.Vasiu.LocalizationAwayProductPushout",
+    "note": "Genuine named outputs and their complete observed companion set; this tuple is usable only in a successful terminal receipt.",
+    "output_artifacts": {
+      "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.ilean": {
+        "device": 27,
+        "inode": 206112,
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.ilean",
+        "resolved_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.ilean",
+        "sha256": "112495666d247579b968207e16c1100fb7995a182ce94d0331fbe33f8c100756",
+        "size": 17687
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.olean": {
+        "device": 27,
+        "inode": 206111,
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.olean",
+        "resolved_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.olean",
+        "sha256": "77288da5f1eface142bcbb307137d5c8756f4766776fd99103640396796baa26",
+        "size": 205696
+      }
+    },
+    "source": {
+      "device": 27,
+      "inode": 206106,
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/RequestProject/Vasiu/LocalizationAwayProductPushout.lean",
+      "resolved_path": "/workspace/scratch/cbb599bc73b9/vasiu-project-restart-20261006T1712/project/RequestProject/Vasiu/LocalizationAwayProductPushout.lean",
+      "sha256": "fe9f988b3ab76d49ffb289f9ea01f813ba72c2d29ba5e80116ed55537bc1604c",
+      "size": 5002
+    }
+  },
+  "new_standalone_generic_tuple_count": 1,
+  "obligation_removed": "Construction and uniqueness of the generic product-localization pushout cocone, available for a later geometric consumer.",
+  "outputs": {
+    ".ilean": {
+      "bytes": 17687,
+      "device": 27,
+      "inode": 206112,
+      "path": "project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.ilean",
+      "sha256": "112495666d247579b968207e16c1100fb7995a182ce94d0331fbe33f8c100756"
+    },
+    ".olean": {
+      "bytes": 205696,
+      "device": 27,
+      "inode": 206111,
+      "path": "project/.lake/build/lib/lean/RequestProject/Vasiu/LocalizationAwayProductPushout.olean",
+      "sha256": "77288da5f1eface142bcbb307137d5c8756f4766776fd99103640396796baa26"
+    }
+  },
+  "private_restoration": {
+    "all_members_verified": 80,
+    "all_payload_bytes_verified": 6476955,
+    "archive_bytes": 2009989,
+    "archive_sha256": "82ac205924976d9a837f0e4d38bd3172fe92eb7951fd01668021d4faecdc58d4",
+    "backing_file_id": "file_00000000374081f5ba5da14afc299b1d",
+    "classification": "STANDALONE_GENERIC_FOUNDATION_ONLY",
+    "complete_strict_receipt_sha256": "f28839a3bc8f5dd8d57e244a5f9680fcdd16dcff373429fae31df5578a998b7b",
+    "control_pins_verified": 36,
+    "finished_at_utc": "2026-10-07T18:42:00.886454+00:00",
+    "independent_download_verified": true,
+    "library_file_id": "libfile_f3b533aebb408191b4b49655619a0990",
+    "library_version": 0,
+    "manifest_sha256": "1bdcee61d91a53bcb1dc4ca6f885c1c141e7acf69adf7aa82191690d93f4d079",
+    "readback_receipt": {
+      "bytes": 9126,
+      "path": "localization-away-product-pushout-result-archive-prepared-20261007/LIBRARY_READBACK_VERIFIED.json",
+      "sha256": "06022a8add3c338c46d802889dd2e980a21dddf7790efd7bc9956362339eb9f8"
+    },
+    "result_binding_sha256": "b008b967f973e8cbb6728d5a36aa0c11cb2c2f76169e6d028de6fc19bce00886",
+    "status": "INDEPENDENT_LIBRARY_READBACK_VERIFIED_STANDALONE_GENERIC_FOUNDATION"
+  },
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.clearedYZIntersectionAwayProduct_isPushout": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "receipt": {
+    "bytes": 92399,
+    "path": "localization-away-product-pushout-controls-prepared/records/20261007T182702.450124Z-bc73eed8ad0a46319b3924713a108c16-localization_away_product_pushout.json",
+    "sha256": "f28839a3bc8f5dd8d57e244a5f9680fcdd16dcff373429fae31df5578a998b7b"
+  },
+  "remaining_obligations": [
+    "Actual six cleared Y/Z categorical intersection endpoints",
+    "Cross-pair compatibility",
+    "Larger-union gluing",
+    "Complementary and input-infinity coverage",
+    "Global addition/multiplication and group laws",
+    "Arbitrary prime-to-p torsion and full bases",
+    "Compatible arbitrary-level cofinality",
+    "Actual all-level producer",
+    "Full source-faithful pre-abelian integral model"
+  ],
+  "result_binding": {
+    "bytes": 51168,
+    "path": "localization-away-product-pushout-result-archive-prepared-20261007/RESULT_BINDING.json",
+    "sha256": "b008b967f973e8cbb6728d5a36aa0c11cb2c2f76169e6d028de6fc19bce00886"
+  },
+  "schema": "vasiu-standalone-generic-foundation-verification-v1",
+  "scope_notes": [
+    "The checked generic source has zero project imports and proves only the generic ring-level pushout.",
+    "Private result preservation does not itself create mathematical acceptance or alter the 21-tuple geometry catalog.",
+    "Exact external-input brackets and terminal receipt are reused; publication preparation does not rerun Lean, qualification, or a whole-repository build.",
+    "The historical marked 3-power tower does not establish arbitrary prime-to-p cofinality.",
+    "Old reports and failed attempts retain their original status as historical evidence."
+  ],
+  "source": {
+    "bytes": 5002,
+    "path": "project/RequestProject/Vasiu/LocalizationAwayProductPushout.lean",
+    "repository_path": "RequestProject/Vasiu/LocalizationAwayProductPushout.lean",
+    "sha256": "fe9f988b3ab76d49ffb289f9ea01f813ba72c2d29ba5e80116ed55537bc1604c"
+  },
+  "source_and_command_input_hashes_equal_before_after": true,
+  "strict_terminal": {
+    "child_exit_code": 0,
+    "child_usage": {
+      "peak_rss_bytes": 2388447232,
+      "system_seconds": 0.488102,
+      "user_seconds": 2.658708
+    },
+    "elapsed_seconds": 26.17877798099653,
+    "errors": [],
+    "finished_at_utc": "2026-10-07T18:27:28.629079+00:00",
+    "leader_reaped": true,
+    "live_owned_members_remaining": [],
+    "locks_retained_through_terminal_scan": true,
+    "reason": null,
+    "remaining_zombies": [],
+    "rss_limit_bytes": 4831838208,
+    "started_at_utc": "2026-10-07T18:27:02.450228+00:00",
+    "strict_owned_group_empty": true,
+    "success": true,
+    "terminal": true,
+    "terminal_group_scan": [],
+    "wall_limit_seconds": 180.0
+  },
+  "whole_repository_build": false
+}
