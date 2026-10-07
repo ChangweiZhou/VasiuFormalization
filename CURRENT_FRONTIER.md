@@ -1,13 +1,13 @@
-# Current checked frontier: 2026-10-06 actual projective coefficient morphism
+# Current checked frontier: 2026-10-06 actual projective coefficient base change
 
-The actual Y/Z localization coefficient maps preserve original base maps and coordinate ratios and commute with the affine equation quotients. Their proved product-chart compatibility now glues to the actual projective coefficient morphism, with both concrete chart restrictions and the original Spec(f) base square.
+The constructed coefficient morphism of the actual projective Weierstrass cubic is now proved cartesian over the original coefficient map, for arbitrary commutative coefficient rings. The proof uses actual Y/Z chart-ring pushouts, exact coordinate-open inverse images and the proved chart cover.
 
-Two new focused named modules passed, with seventeen standard-only axiom closures. One rejected global-morphism elaboration attempt was repaired by removing a redundant final tactic; all public statements stayed unchanged. See the [endpoint report](docs/PROJECTIVE_COEFFICIENT_MORPHISM_2026-10-06.md) and [focused evidence](verification/projective-coefficient-morphism-20261006/INDEX.json).
+Three new focused named modules passed, with six standard-only axiom closures. One rejected elaboration attempt was repaired by making the private finite cover index explicit; the public theorem and imports stayed unchanged. See the [endpoint report](docs/PROJECTIVE_COEFFICIENT_BASE_CHANGE_2026-10-06.md) and [focused evidence](verification/projective-base-change-20261006/INDEX.json).
 
-Next: transport the affine pushouts to the actual homogeneous chart rings, prove the exact coordinate-open inverse images, and establish global cartesianness. These remain separate unchecked obligations at this checkpoint. Geometric-fibre integrality/connectedness, relative group/multiplication/torsion/full-basis constructions, arbitrary prime-to-p levels and the all-level producer remain unfinished. The 3-power tower is not prime-to-p cofinal; the final integral model is still open.
+The published frontier is this three-module cartesian tranche. A subsequent local focused check has accepted cubic reducedness/integrality over domains, pending its separate publication. Next: geometric-fibre integrality and connectedness using the proved coefficient pullback. Relative group/multiplication/torsion/full-basis constructions, arbitrary prime-to-p levels and the actual all-level producer remain unfinished. Pure 3-power levels are not prime-to-p cofinal. The final pre-abelian integral model remains open, and the end-to-end task continues.
 
-End-to-end work continues. Earlier valid proof/artifact tuples were reused. No full-project build, CM detour or Va3-interface weakening is claimed.
+Earlier valid source/artifact tuples were reused. No whole-project build, CM detour or Va3-interface weakening is claimed.
 
 ## Historical text
 
-The preceding frontier is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_projective_coefficient_morphism_20261006.md), Git blob `11bf2793b2ea266580c5f3848fe90499df0c86f0`. Its links retain older history.
+The preceding morphism-only frontier is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_projective_base_change_20261006.md), Git blob `ce111bda59dbd95562d9239727174aa5062f2c74`. Its links retain the older checked frontiers.
