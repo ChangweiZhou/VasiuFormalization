@@ -1,0 +1,90 @@
+{
+  "schema": "focused-zero-section-coefficient-compatibility-v1",
+  "status": "PASS",
+  "base_commit": "c4a8d8ead362027fa39f640ecaa10025000fdef0",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "new_named_module_passes": 1,
+  "focused_attempts": 1,
+  "public_axiom_closures": {
+    "VasiuICM.WeierstrassCubic.zeroSection_coefficientMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "module": "RequestProject.Vasiu.WeierstrassCubicZeroCoefficient",
+  "source_sha256": "b7b127cd14e16e5cb71626b25e894fbde37e58c3b4ee7bfd0abb21803b83b566",
+  "input_pins_sha256": "e921def40e13572b05aa83cbbb5acdd16f4e745876d6dbb187e05e4c32a84509",
+  "receipt_sha256": "b7d9384507bed01b9a633764f8f5ae0847368385d13619968112c119df2aebfb",
+  "accepted_at_utc": "2026-10-07T00:36:16.062272+00:00",
+  "elapsed_seconds_including_input_checks": 115.06837766900207,
+  "child_peak_rss_bytes": 6083678208,
+  "artifacts": {
+    "ilean": {
+      "bytes": 20814,
+      "sha256": "1d1cb4cbaac1ce205f5b8abda39ebd2cbb5528c530f9606da1d31ee20140a9f8"
+    },
+    "olean": {
+      "bytes": 175752,
+      "sha256": "56001e7c03f137bd3dcf9cf6487bbdd0f09d734166d760a0563bc774105fefd1"
+    }
+  },
+  "qualified_external_modules": 9980,
+  "historical_project_tuples_validated": 13,
+  "current_accepted_project_producers_validated": 8,
+  "newly_restored_historical_module": {
+    "module": "RequestProject.Vasiu.WeierstrassCubicZeroSection",
+    "source_git_blob": "412269edb3372e059ec047605a2d6cdc770e6c84",
+    "source_sha256": "99d12f28e8e096f57b6ef62704a49584a17520071532aed17c10f7ecf0da6623",
+    "original_accepted_receipt_sha256": "c82ec5e73d8ca97d04b1e928c1104a29b264d4234defab5ad8ac9beb8cf72c45",
+    "restore_receipt_sha256": "edd5fcefb9ff2d1714491c0e7a6e127866c57e4325e41fb168808795ac5c7a61",
+    "new_compilation": false
+  },
+  "workflow_barrier": {
+    "kind": "private_preservation_only_not_a_mathematical_import",
+    "module": "RequestProject.Vasiu.WeierstrassCubicGeometricFibres",
+    "readback_receipt_sha256": "392052062eaf4a234a75a2f9167b54f284a7042886e73a36e6d2190fcdfa403f"
+  },
+  "full_source_artifact_runtime_identity_pre_post_checks": true,
+  "owned_group_drained": true,
+  "resource_guard_trips": 0,
+  "whole_project_build": false,
+  "global_multiplication_complete": false,
+  "all_level_producer_complete": false,
+  "preabelian_integral_model_complete": false,
+  "private_preservation_status": "INDEPENDENTLY_READBACK_AND_RESTORE_VERIFIED",
+  "rejected_proof_attempts": 0,
+  "actual_project_import_cone": {
+    "historical_count": 12,
+    "accepted_current_count": 8,
+    "total": 20
+  },
+  "checked_project_superset": {
+    "historical_count": 13,
+    "accepted_current_count": 8,
+    "total": 21,
+    "unused_historical_modules": [
+      "RequestProject.Vasiu.WeierstrassCubicZRegularity"
+    ]
+  },
+  "preservation_accounting_repair": {
+    "proof_unchanged": true,
+    "failed_initial_pack_preserved": true,
+    "correction": "Require exact checked-minus-reachable singleton WeierstrassCubicZRegularity; retain all21 original tuple validations.",
+    "status": "CORRECTED_EXACT_PARTITION_INDEPENDENTLY_VERIFIED"
+  },
+  "private_checkpoint": {
+    "library_file_id": "libfile_003d761b545081919781561b063b5cf4",
+    "version": 0,
+    "bytes": 440592,
+    "sha256": "fd4d4c8fefe448b74698c3c4e7af82b8e4fe05baf802d6bc5b2522e89887f835",
+    "manifest_sha256": "bd52b843db3e7fef97fa6a668466ae714c6459defb7aa36d0ce94b9a070e22a7",
+    "readback_receipt_sha256": "822185eaf94dbafc73584b124327f56e4a64c0ca6a51b6ea57ce8a2f91ab7065",
+    "new_selected_files": 74,
+    "inherited_selected_files": 611,
+    "total_selected_files": 685,
+    "historical_extra_files_retained": 29,
+    "promotions_from_historical_extras": 0
+  }
+}

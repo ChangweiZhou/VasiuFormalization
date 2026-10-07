@@ -1,11 +1,11 @@
-# Current checked frontier: 2026-10-07 actual cubic geometric integrality
+# Current checked frontier: 2026-10-07 pointed coefficient base change
 
-The actual projective Weierstrass cubic is reduced and integral over domains. Over any commutative coefficient ring, its structure morphism is now proved geometrically integral and geometrically connected, using the actual coefficient-change pullback. No smoothness or discriminant hypothesis is needed for these conclusions.
+The actual coefficient morphism of the projective Weierstrass cubic now preserves its original zero section over arbitrary commutative coefficient rings. This builds on the checked cartesian coefficient square and geometric integrality/connectedness.
 
-Two new focused modules passed with four standard-only axiom closures. See the [checked report](docs/CUBIC_GEOMETRIC_INTEGRALITY_2026-10-07.md) and [focused evidence](verification/cubic-geometric-fibres-20261007/INDEX.json). Accepted historical proofs and artifacts were reused; no whole-project build is claimed.
+One new focused module passed with one standard-only public closure. The historical zero definition, section law and proof artifacts were reused unchanged. See the [checked report](docs/ZERO_COEFFICIENT_COMPATIBILITY_2026-10-07.md) and [focused evidence](verification/zero-coefficient-20261007/INDEX.json).
 
-Next: compatibility of the existing zero section with the new coefficient morphism, followed by the genuine relative group/multiplication and torsion/full-basis construction. The historical universal model already has properness, smoothness and a section. The genus-one/relative group argument, arbitrary prime-to-p cofinal all-level producer and final pre-abelian integral model remain open. A pure 3-power tower is not prime-to-p cofinal. End-to-end work continues.
+Next: construct the actual secant-open addition morphism inside the relative product. Global same-x/tangent/infinity coverage, overlap gluing, group identities, intrinsic torsion/full-basis schemes and arbitrary prime-to-p all-level production remain unfinished. The final pre-abelian integral model is open, and work continues. No whole-project build or CI acceptance is claimed.
 
 ## Historical text
 
-The preceding cartesian-base-change frontier is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_geometric_integrality_20261007.md), Git blob `6aafc2435771f73bea4ea0240c3a06c3f4a94115`. Its links preserve earlier frontiers.
+The preceding geometric-integrality frontier is [preserved verbatim](docs/archive/CURRENT_FRONTIER_before_zero_coefficient_20261007.md), Git blob `0f20c4ae36f3a8036b4a0026ed647992f21a2bd4`.
