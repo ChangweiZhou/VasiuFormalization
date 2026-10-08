@@ -1,0 +1,17 @@
+'VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlapInvSecant_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlapFromSecantYZ_comp_Y' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlapFromSecantYZ_comp_Secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlapFromDenominators_comp_Secant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlapFromDenominators_comp_Tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 3.934 seconds; user 3.401; system 0.501

@@ -1,0 +1,11 @@
+import RequestProject.Vasiu.WeierstrassCubicClearedYYAgreement
+
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlapFromSecant_pair
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlapFromTangent_pair
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_U
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_V
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_sumRingHom
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_sum
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_isPushout
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_isPullback_affine
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantTangentYYOverlap_isPullback
