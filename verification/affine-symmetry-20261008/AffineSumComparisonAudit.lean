@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.WeierstrassCubicAffineSumComparison
+#check VasiuICM.WeierstrassCubic.affinePairSum_compare_Y
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_compare_normalized
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_compare_Y

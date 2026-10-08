@@ -1,0 +1,445 @@
+{
+  "parent": "2520345560a583ff3764efeb0d09fc1aa4b07377",
+  "lean": "4.28.0",
+  "focused_query_count": 39,
+  "queries": [
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.canonicalLineData",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.binary_factorization",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.infinity_cube",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.infinity_firstCoefficient",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.infinity_secondCoefficient",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.mixed_linearCoefficient",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.mixed_denominator",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.mixed_cross_relation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.mixed_coordinates_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.affine_direction",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.affine_coordinates_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.affine_secant_line",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.affine_tangent_line",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.mixed_coordinates_cross",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.affine_coordinates_cross",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/BothInfinityOverlapAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.normalizedYY_compare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/NormalizedComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.normalizedZZ_compare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/NormalizedComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.normalizedYZ_compare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/NormalizedComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.clearedAdditionPolynomialTriple_swap_points",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/ClearedSymmetryAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.clearedAdditionPolynomialTriple_neg_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/ClearedSymmetryAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.clearedAdditionPolynomialTriple_cross_swapped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/ClearedSymmetryAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSwap_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffinePairSwapAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSwap_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffinePairSwapAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSwap_right",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffinePairSwapAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSwapRingHom_clearedSecantCoordinates",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffinePairSwapAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineAdditionTriple_cross_swap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffinePairSwapAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.additionChart_compare_swap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffineCommutativityAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.additionChart_scheme_compare_swap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffineCommutativityAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSwap_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffineCommutativityAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSum_compare_normalized",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffineSumComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSum_compare_Y",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/AffineSumComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.secondProjectiveAdditionOpen_eq_firstAffine",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairToSecondProjective_toFirst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveAdditionDomains_inf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjective_preimage_second",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveAdditionDomains_isPullback",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.secondProjectiveAdditionSum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.secondProjectiveAdditionSum_ZZ_swapped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.secondProjectiveAdditionSum_over",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/affine-symmetry-20261008/SecondProjectiveAdditionAudit.log"
+    }
+  ],
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicBothInfinityOverlapAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicBothInfinityOverlapAlgebra.lean",
+      "source_sha256": "5c6db18919166578603a06cfeb42c5527fd6f374d57e63ba3d1619468a6bcda1",
+      "olean_sha256": "d97a32799742370f27883f7617b065623a09bba482f6cbbc56b983f64935efd3",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicBothInfinityOverlapAlgebra.log",
+      "log_sha256": "4a82d5a018f4904d1d1c8ad50d7dd0ddcf1216ccb544d4c636a0a83cb9993612"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNormalizedComparison",
+      "path": "RequestProject/Vasiu/WeierstrassCubicNormalizedComparison.lean",
+      "source_sha256": "29de4da28f9aa3deb3ca56842e2b3fa0a8a0ea1df3832be9fdd15c593cfdfc85",
+      "olean_sha256": "cc8b3842b02f7fdf5784af827597dbb3761ca12790f47133cd4638aeb0b38b01",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicNormalizedComparison.log",
+      "log_sha256": "e301456e1826e59cd61282a140d9ead0b4b339f9a7a800310ed528b6401be065"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedSymmetryAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicClearedSymmetryAlgebra.lean",
+      "source_sha256": "e87e57f5e3ce2e1f95a60b5397691b755a0f6de168498d88af6027ea12d6432d",
+      "olean_sha256": "edb347e950ceb634c652037f5fa5829215442ad06d72e24b27bd68f18937dee7",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicClearedSymmetryAlgebra.log",
+      "log_sha256": "3b3c356d548d23230017731a6494790d9afeab5d2b9db53ab2b4d893695a7b54"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffinePairSwap",
+      "path": "RequestProject/Vasiu/WeierstrassCubicAffinePairSwap.lean",
+      "source_sha256": "a0a1db966612f84c44c227329c71e7a722d38a4952cbfbb1bfd6d5fec3579dfd",
+      "olean_sha256": "2f970cafd02a6c25e7e22fe337e41e6558652c53796e4f60d80fa42b0ec230bc",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicAffinePairSwap.log",
+      "log_sha256": "282c5df49f1f44fbbaaf5ace080b1ae86d52aa34cdcac1a4cad65d4aa8c84822"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNormalizedChartData",
+      "path": "RequestProject/Vasiu/WeierstrassCubicNormalizedChartData.lean",
+      "source_sha256": "92c8d77bb858a8d91912ddc864b24e0ff522f8ba46a93324c34c3e7a1d380fb4",
+      "olean_sha256": "3b9a34b51c49031258a6bd633383b07cdb0183ce731d2cd3bf1b62a0be98b6ad",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicNormalizedChartData.log",
+      "log_sha256": "ae4fe40f48302f411a2f07aba1d487ad71c388261266ad16edb9a9d983eb2929"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAdditionChartData",
+      "path": "RequestProject/Vasiu/WeierstrassCubicAdditionChartData.lean",
+      "source_sha256": "25afaf71ece6ff87af7544b0ad6d29ccb95d0629ce54ed4ea08294cd71c8c462",
+      "olean_sha256": "daa1ff6ee56027ce0067bdd1420a846556cc337ed9b766b7e6e8846c97256a63",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicAdditionChartData.log",
+      "log_sha256": "f93a530c530203b4615c5d70089a16496b7428c0356a06005495ef11ec9eacde"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineCommutativity",
+      "path": "RequestProject/Vasiu/WeierstrassCubicAffineCommutativity.lean",
+      "source_sha256": "76b0acf4d534a99d1d5d08ee169123cd86596d3a389661cb1fffe0a68992006b",
+      "olean_sha256": "ae7fff51804e5543136ed6ea1b26af623cffbf9871d47332a605fc016ed4377c",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicAffineCommutativity.log",
+      "log_sha256": "8d5354e39a19bdcef0a12a1abff0a468557ac082652a030710457760bb48683d"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineSumComparison",
+      "path": "RequestProject/Vasiu/WeierstrassCubicAffineSumComparison.lean",
+      "source_sha256": "122365f4d12b177714150aceb36989981c3f43596105a84a9c039b61a453765e",
+      "olean_sha256": "a82bed1be34fbd90e8162600b8ca3902775181f94182613d202b2ae2cdf5a3c9",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicAffineSumComparison.log",
+      "log_sha256": "129e06ed9fce34342cc43f15f9f4e0f67486991194d22db0028a846697bfeb8d"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicSecondProjectiveAddition",
+      "path": "RequestProject/Vasiu/WeierstrassCubicSecondProjectiveAddition.lean",
+      "source_sha256": "6788df5aac35be1bb06c520eff8621f40f88f2e2352dd37381a8414e9da4bfe1",
+      "olean_sha256": "30611c328e9645164288ee40eae4b92618cf73b03ae6f60d32612d7fd1d8f18b",
+      "producer_log": "verification/affine-symmetry-20261008/WeierstrassCubicSecondProjectiveAddition.log",
+      "log_sha256": "5e75fd9b1a16028e031b4e89a65165a463886c0b317bde3d56c661910ad18717"
+    }
+  ],
+  "warnings": [
+    "RequestProject/Vasiu/WeierstrassCubicNormalizedChartData.lean:68:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "RequestProject/Vasiu/WeierstrassCubicAffineCommutativity.lean:92:6: warning: This simp argument is unused:"
+  ],
+  "actual_recent_sessions": [
+    {
+      "session": 97467,
+      "exit_code": 0,
+      "scope": "Opposite first-affine addition domain and eight-query audit"
+    },
+    {
+      "session": 67620,
+      "exit_code": 1,
+      "accepted_prefix": "Affine commutativity producer and signature/three-query audit passed; later convenience adapter failed and was repaired separately"
+    },
+    {
+      "session": 98706,
+      "exit_code": 0,
+      "scope": "Normalized affine-sum comparison adapter and two-query audit"
+    }
+  ],
+  "validation": "Nine new producers and seven plain-import audits checked. Raw successful per-module logs are retained. Some earlier multi-module batches stopped at a later module; no whole-batch success is inferred for them. Lean -j1 -M6500,180s per module. No old unaffected audit or whole-repository build claimed.",
+  "remaining": "Glue the two opposite domains, specialize both-infinite overlap identities and glue globally, prove global group laws, and construct the arbitrary-prime-to-p all-level pre-abelian model."
+}

@@ -1,0 +1,17 @@
+'VasiuICM.WeierstrassCubic.secondProjectiveAdditionOpen_eq_firstAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairToSecondProjective_toFirst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveAdditionDomains_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjective_preimage_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveAdditionDomains_isPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.secondProjectiveAdditionSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.secondProjectiveAdditionSum_ZZ_swapped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.secondProjectiveAdditionSum_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 11.478 seconds; user 10.998; system 0.468

@@ -1,0 +1,8 @@
+'VasiuICM.WeierstrassCubic.affinePairSwap_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSwap_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSwap_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSwapRingHom_clearedSecantCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.affineAdditionTriple_cross_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 3.845 seconds; user 3.337; system 0.507

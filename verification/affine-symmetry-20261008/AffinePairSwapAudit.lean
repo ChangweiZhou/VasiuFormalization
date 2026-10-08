@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.WeierstrassCubicAffinePairSwap
+#print axioms VasiuICM.WeierstrassCubic.affinePairSwap_involutive
+#print axioms VasiuICM.WeierstrassCubic.affinePairSwap_left
+#print axioms VasiuICM.WeierstrassCubic.affinePairSwap_right
+#print axioms VasiuICM.WeierstrassCubic.affinePairSwapRingHom_clearedSecantCoordinates
+#print axioms VasiuICM.WeierstrassCubic.affineAdditionTriple_cross_swap
