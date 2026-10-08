@@ -1,4 +1,5 @@
 import RequestProject.Vasiu.StandardModularFineLevelThreeScheme
+import Mathlib.RingTheory.MvPolynomial.Localization
 
 /-!
 # The fine level-three coordinate algebra over an arbitrary base ring

@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.AlgebraicGeometry.Scheme
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.Real.Sqrt
 import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Basic
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass

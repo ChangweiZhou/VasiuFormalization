@@ -1,0 +1,11 @@
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_isPullback_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_isPullback_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_isPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_isPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 7.221 seconds; user 6.649; system 0.567

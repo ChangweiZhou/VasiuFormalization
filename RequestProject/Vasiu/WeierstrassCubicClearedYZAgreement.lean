@@ -1,4 +1,5 @@
 import RequestProject.Vasiu.WeierstrassCubicClearedYCharts
+import RequestProject.Vasiu.LocalizationAwayChosenProductPushout
 
 /-! SOURCE-ONLY DRAFT: not compiled or qualified.
 
@@ -238,6 +239,31 @@ private theorem clearedOverlapFromD_pair (P : Fin 3 → SecantPairRing W)
     clearedOverlapFromD W P d (algebraMap (SecantPairRing W) (Localization.Away d) a) =
       algebraMap (SecantPairRing W) (clearedOverlapRing W P d) a :=
   IsLocalization.Away.awayToAwayLeft_eq d (P 1) a
+
+/-- The two canonical restrictions to the chosen overlap form a pushout.
+The coordinate triple and denominator stay abstract in this bridge. -/
+theorem clearedOverlap_isPushout (P : Fin 3 → SecantPairRing W)
+    (d : SecantPairRing W) :
+    IsPushout
+      (CommRingCat.ofHom
+        (algebraMap (SecantPairRing W) (Localization.Away (P 1))))
+      (CommRingCat.ofHom
+        (algebraMap (SecantPairRing W) (Localization.Away d)))
+      (CommRingCat.ofHom (clearedOverlapFromY W P d))
+      (CommRingCat.ofHom (clearedOverlapFromD W P d)) :=
+  chosenLocalizationAwayProduct_isPushout
+    (R := SecantPairRing W)
+    (Sx := Localization.Away (P 1))
+    (Sy := Localization.Away d)
+    (P := clearedOverlapRing W P d)
+    (x := P 1) (y := d)
+    (locX := Localization.isLocalization)
+    (locY := Localization.isLocalization)
+    (locP := Localization.isLocalization)
+    (ix := clearedOverlapFromY W P d)
+    (iy := clearedOverlapFromD W P d)
+    (hix := clearedOverlapFromY_pair W P d)
+    (hiy := clearedOverlapFromD_pair W P d)
 
 private def clearedOverlapInvY (P : Fin 3 → SecantPairRing W) (d : SecantPairRing W) :
     clearedOverlapRing W P d :=
@@ -568,6 +594,34 @@ def clearedTangentYZOverlapFromTangent :
     TangentNeighborhoodRing W →+* ClearedTangentYZOverlapRing W :=
   clearedOverlapFromD W (clearedTangentCoordinates W) (tangentDenominator W)
 
+/-- The named secant Y restriction agrees with the overlap's base map. -/
+theorem clearedSecantYZOverlapFromY_pair (r : SecantPairRing W) :
+    clearedSecantYZOverlapFromY W
+        (algebraMap (SecantPairRing W) (ClearedSecantYRing W) r) =
+      algebraMap (SecantPairRing W) (ClearedSecantYZOverlapRing W) r :=
+  clearedOverlapFromY_pair W (clearedSecantCoordinates W) (secantDifference W) r
+
+/-- The named secant restriction agrees with the overlap's base map. -/
+theorem clearedSecantYZOverlapFromSecant_pair (r : SecantPairRing W) :
+    clearedSecantYZOverlapFromSecant W
+        (algebraMap (SecantPairRing W) (SecantRing W) r) =
+      algebraMap (SecantPairRing W) (ClearedSecantYZOverlapRing W) r :=
+  clearedOverlapFromD_pair W (clearedSecantCoordinates W) (secantDifference W) r
+
+/-- The named tangent Y restriction agrees with the overlap's base map. -/
+theorem clearedTangentYZOverlapFromY_pair (r : SecantPairRing W) :
+    clearedTangentYZOverlapFromY W
+        (algebraMap (SecantPairRing W) (ClearedTangentYRing W) r) =
+      algebraMap (SecantPairRing W) (ClearedTangentYZOverlapRing W) r :=
+  clearedOverlapFromY_pair W (clearedTangentCoordinates W) (tangentDenominator W) r
+
+/-- The named tangent restriction agrees with the overlap's base map. -/
+theorem clearedTangentYZOverlapFromTangent_pair (r : SecantPairRing W) :
+    clearedTangentYZOverlapFromTangent W
+        (algebraMap (SecantPairRing W) (TangentNeighborhoodRing W) r) =
+      algebraMap (SecantPairRing W) (ClearedTangentYZOverlapRing W) r :=
+  clearedOverlapFromD_pair W (clearedTangentCoordinates W) (tangentDenominator W) r
+
 def clearedSecantYZOverlapScheme : Scheme := Spec (CommRingCat.of (ClearedSecantYZOverlapRing W))
 
 def clearedTangentYZOverlapScheme : Scheme := Spec (CommRingCat.of (ClearedTangentYZOverlapRing W))
@@ -661,17 +715,4 @@ theorem clearedTangentYZOverlap_sum :
 
 end VasiuICM.WeierstrassCubic
 
-#print axioms VasiuICM.WeierstrassCubic.ClearedSecantYZOverlapRing
-#print axioms VasiuICM.WeierstrassCubic.ClearedTangentYZOverlapRing
-#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromY
-#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromSecant
-#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZOverlapFromY
-#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZOverlapFromTangent
-#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZOverlapScheme
-#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZOverlapScheme
-#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZOverlapToY
-#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZOverlapToSecant
-#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZOverlapToY
-#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZOverlapToTangent
-#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_sum
-#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_sum
+

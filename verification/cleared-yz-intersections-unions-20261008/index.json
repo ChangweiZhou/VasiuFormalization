@@ -1,0 +1,153 @@
+{
+  "status": "COMPILED_AND_AXIOMS_CHECKED",
+  "date_utc": "2026-10-08",
+  "parent_checkpoint": "692eca7760ba7db729364a449daec24f298e3f91",
+  "lean_version": "4.28.0",
+  "focused_verification_count": 27,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedYZTangentChosenPushout",
+      "source": {
+        "bytes": 2123,
+        "sha256": "f3ca1536d1436ee7b8b6b62e1cae6e0261bee4c6905d035e45d38cb7b89ac056"
+      },
+      "log": "verification/cleared-yz-intersections-unions-20261008/WeierstrassCubicClearedYZTangentChosenPushout.log",
+      "log_sha256": "4ef4c8ee17bb17b6d5ee9de87f0b50c740c37483c60ef5b0a422a47807451822",
+      "actual_exit_code": 0,
+      "queries": [
+        "VasiuICM.WeierstrassCubic.clearedTangentYZOverlapFromY_base",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZOverlapFromTangent_base",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_isPushout"
+      ]
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedYZSecantChosenPushout",
+      "source": {
+        "bytes": 2056,
+        "sha256": "04f52eb58d09c07a97bd48dcdfe82d1f8db46523ef37fba4b01fb034c96ec7ac"
+      },
+      "log": "verification/cleared-yz-intersections-unions-20261008/WeierstrassCubicClearedYZSecantChosenPushout.log",
+      "log_sha256": "708c20e4ddc2fdd9951a12fc1e9fea1a441201119e8f9a8b8cf1d58bf1fd2660",
+      "actual_exit_code": 0,
+      "queries": [
+        "VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromY_base",
+        "VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromSecant_base",
+        "VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_isPushout"
+      ]
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedYZChosenIntersections",
+      "source": {
+        "bytes": 5595,
+        "sha256": "116aef0c7451a0f7603db48441a0ffcad3d9d480c5cb373e788046365a579e66"
+      },
+      "log": "verification/cleared-yz-intersections-unions-20261008/WeierstrassCubicClearedYZChosenIntersections.log",
+      "log_sha256": "def37e4d3508952d24fc3c109bde9032369bdf4ea5ae90726222200fbc0509a1",
+      "actual_exit_code": 0,
+      "queries": [
+        "VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_isPullback_affine",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_isPullback_affine",
+        "VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_isPullback",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZOverlap_isPullback"
+      ]
+    },
+    {
+      "module": "RequestProject.Vasiu.TwoOpenUnionGluing",
+      "source": {
+        "bytes": 6408,
+        "sha256": "6bd3744245489d5274e10158965d908e823a4c8d9066c98c31cfc1f489dd2817"
+      },
+      "log": "verification/cleared-yz-intersections-unions-20261008/TwoOpenUnionGluing.log",
+      "log_sha256": "e07feae2099f7117252195a06a820308dfce51d0b3049011034a2d5d89bf59ec",
+      "actual_exit_code": 0,
+      "queries": [
+        "VasiuICM.TwoOpenUnion.cover",
+        "VasiuICM.TwoOpenUnion.agreement",
+        "VasiuICM.TwoOpenUnion.glue",
+        "VasiuICM.TwoOpenUnion.inl_glue",
+        "VasiuICM.TwoOpenUnion.inr_glue",
+        "VasiuICM.TwoOpenUnion.glue_unique",
+        "VasiuICM.TwoOpenUnion.glue_over"
+      ]
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedYZUnion",
+      "source": {
+        "bytes": 8246,
+        "sha256": "20440c8c98232dcce1d1780424ac3cda3340400f18259561c8c922b1ea7167e7"
+      },
+      "log": "verification/cleared-yz-intersections-unions-20261008/WeierstrassCubicClearedYZUnion.log",
+      "log_sha256": "9d33281b962a53fe8c8f56a59d9f9027b3865c9a905ad9955cf26a8d3e26d192",
+      "actual_exit_code": 0,
+      "queries": [
+        "VasiuICM.WeierstrassCubic.clearedSecantYZUnionSum",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZUnionSum",
+        "VasiuICM.WeierstrassCubic.clearedSecantYToYZUnion_sum",
+        "VasiuICM.WeierstrassCubic.secantToClearedYZUnion_sum",
+        "VasiuICM.WeierstrassCubic.clearedTangentYToYZUnion_sum",
+        "VasiuICM.WeierstrassCubic.tangentToClearedYZUnion_sum",
+        "VasiuICM.WeierstrassCubic.clearedSecantYZUnionSum_over",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZUnionSum_over",
+        "VasiuICM.WeierstrassCubic.clearedSecantYZUnionSum_unique",
+        "VasiuICM.WeierstrassCubic.clearedTangentYZUnionSum_unique"
+      ]
+    }
+  ],
+  "source_files": {
+    "StandardModularFineLevelThreeScheme": {
+      "bytes": 10512,
+      "sha256": "9b9a66cceca925726ca7b9663180045767897e3c58ec5f9a9e52261d002079eb"
+    },
+    "StandardModularIntegralLevelThreeAlgebra": {
+      "bytes": 18711,
+      "sha256": "3302fd7cef6779ed59be4a6e55225b5e9e77c13f5e285b312f39ac4b5a817dee"
+    },
+    "WeierstrassCubicClearedYZAgreement": {
+      "bytes": 40214,
+      "sha256": "7e483c2f7b2e941cc178b3309d24cd74d8a45342a8a735627100ada4e4f6812e"
+    },
+    "WeierstrassCubicClearedYZTangentChosenPushout": {
+      "bytes": 2123,
+      "sha256": "f3ca1536d1436ee7b8b6b62e1cae6e0261bee4c6905d035e45d38cb7b89ac056"
+    },
+    "WeierstrassCubicClearedYZSecantChosenPushout": {
+      "bytes": 2056,
+      "sha256": "04f52eb58d09c07a97bd48dcdfe82d1f8db46523ef37fba4b01fb034c96ec7ac"
+    },
+    "WeierstrassCubicClearedYZChosenIntersections": {
+      "bytes": 5595,
+      "sha256": "116aef0c7451a0f7603db48441a0ffcad3d9d480c5cb373e788046365a579e66"
+    },
+    "TwoOpenUnionGluing": {
+      "bytes": 6408,
+      "sha256": "6bd3744245489d5274e10158965d908e823a4c8d9066c98c31cfc1f489dd2817"
+    },
+    "WeierstrassCubicClearedYZUnion": {
+      "bytes": 8246,
+      "sha256": "20440c8c98232dcce1d1780424ac3cda3340400f18259561c8c922b1ea7167e7"
+    }
+  },
+  "execution": {
+    "ring_sequence": {
+      "owned_session": 28370,
+      "terminal_chunk": "7ce30d",
+      "exit_code": 0
+    },
+    "scheme_and_union_sequence": {
+      "owned_session": 14817,
+      "terminal_chunk": "778876",
+      "exit_code": 0
+    },
+    "limits": "One Lean thread, Lean -M6500, 180-second timeout per focused module.",
+    "method": "Focused named olean builds required by downstream imports; no repository-wide build or global audit."
+  },
+  "mathematical_obligation_removed": "Actual secant/tangent Y/Z intersection universal properties and actual addition morphisms on their respective Y/Z unions, with restrictions, uniqueness and base compatibility.",
+  "remaining": "Cross-pair compatibility and larger-union gluing; complementary/input-infinity coverage; global multiplication/group laws; intrinsic prime-to-p torsion/full bases, arbitrary-level cofinality, and the actual all-level pre-abelian producer.",
+  "earlier_failures": "Original kernel-memory failures and phase probes remain unaccepted and locally preserved. No failed declaration or failed axiom closure is counted.",
+  "report": "docs/CLEARED_YZ_INTERSECTIONS_AND_UNIONS_2026-10-08.md"
+}
