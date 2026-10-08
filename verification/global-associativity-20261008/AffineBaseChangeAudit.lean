@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.WeierstrassCubicAffineTensorBaseChange
+#print axioms VasiuICM.WeierstrassCubic.affineBaseChangeRingEquiv
+#print axioms VasiuICM.WeierstrassCubic.affineBaseChangeBackward_forward
+#print axioms VasiuICM.WeierstrassCubic.affineBaseChangeForward_backward
+#print axioms VasiuICM.WeierstrassCubic.affineBaseChangeX_sub_isRegular
+#print axioms VasiuICM.WeierstrassCubic.affineBaseChangeX_sub_localization_injective

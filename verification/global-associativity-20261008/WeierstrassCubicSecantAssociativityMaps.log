@@ -1,0 +1,17 @@
+RequestProject/Vasiu/WeierstrassCubicSecantAssociativityMaps.lean:31:45: warning: This simp argument is unused:
+  secantSumX
+
+Hint: Omit it from the simp argument list.
+  simp only [secantSumRingHom_Y, secantSumY, s̵e̵c̵a̵n̵t̵S̵u̵m̵X̵,̵
+  ̵ ̵ ̵ ̵ ̵WeierstrassCurve.Affine.addY,
+  ̲  ̲ ̲ ̲WeierstrassCurve.Affine.negY,
+  ̵  ̵ ̵ ̵WeierstrassCurve.Affine.negAddY, WeierstrassCurve.Affine.addX,
+      WeierstrassCurve.map, RingHom.comp_apply,
+  ̵  ̵ ̵ ̵RingHom.map_add (α := SecantRing W) (β := R) f,
+      RingHom.map_sub (α := SecantRing W) (β := R) f,
+  ̵  ̵ ̵ ̵RingHom.map_mul (α := SecantRing W) (β := R) f,
+      RingHom.map_pow (α := SecantRing W) (β := R) f,
+  ̵  ̵ ̵ ̵RingHom.map_neg (α := SecantRing W) (β := R) f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 9.996 seconds; user 9.510; system 0.487

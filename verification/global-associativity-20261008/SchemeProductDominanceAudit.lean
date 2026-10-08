@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.SchemeProductDominance
+
+#print axioms VasiuICM.schemeTheoreticallyDominant_pullback_map_left
+#print axioms VasiuICM.schemeTheoreticallyDominant_pullback_map_right
+#print axioms VasiuICM.schemeTheoreticallyDominant_pullback_map
+#print axioms VasiuICM.schemeTheoreticallyDominant_open_intersection

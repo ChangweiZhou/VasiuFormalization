@@ -1,0 +1,10 @@
+'VasiuICM.WeierstrassCubic.secantOpenInclusion_isSchemeTheoreticallyDominant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.doubleSecantTripleInclusion_isSchemeTheoreticallyDominant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.doubleSecantTripleInclusion_leftAssociated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 5.797 seconds; user 5.326; system 0.465

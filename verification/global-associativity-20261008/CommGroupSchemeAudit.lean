@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.WeierstrassCubicCommGroupScheme
+#print axioms VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+#print axioms VasiuICM.WeierstrassCubic.projectiveCommGroupScheme_carrier
+#print axioms VasiuICM.WeierstrassCubic.projectiveCommGroupScheme_mul
+#print axioms VasiuICM.WeierstrassCubic.projectiveCommGroupScheme_inv

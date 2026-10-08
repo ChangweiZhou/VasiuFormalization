@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.WeierstrassCubicGlobalAdditionAssociativity
+#print axioms VasiuICM.WeierstrassCubic.associativitySecantInclusion_isSchemeTheoreticallyDominant
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_associativity_on_secants
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_associative

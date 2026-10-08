@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.WeierstrassCubicSecantAssociativityMaps
+#print axioms VasiuICM.WeierstrassCubic.secantRingMaps_associativity
