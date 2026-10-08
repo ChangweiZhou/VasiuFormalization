@@ -1,0 +1,8 @@
+import RequestProject.Vasiu.WeierstrassCubicProjectiveNegationOrigin
+
+#print axioms VasiuICM.WeierstrassCubic.negationOriginRingHom
+#print axioms VasiuICM.WeierstrassCubic.negationOriginRingHom_output
+#print axioms VasiuICM.WeierstrassCubic.negationOriginRingHom_end
+#print axioms VasiuICM.WeierstrassCubic.negationOriginLift_factor
+#print axioms VasiuICM.WeierstrassCubic.negationOriginLift_negation
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_origin

@@ -1,0 +1,16 @@
+import RequestProject.Vasiu.WeierstrassCubicProjectiveNegation
+
+#print axioms VasiuICM.WeierstrassCubic.affineNegationRingHom
+#print axioms VasiuICM.WeierstrassCubic.affineNegationRingHom_involutive
+#print axioms VasiuICM.WeierstrassCubic.negationY_cover_span
+#print axioms VasiuICM.WeierstrassCubic.negationYEnd_involutive
+#print axioms VasiuICM.WeierstrassCubic.negationOverlap_isPullback
+#print axioms VasiuICM.WeierstrassCubic.negationOverlap_agreement
+#print axioms VasiuICM.WeierstrassCubic.negationDomains_sup_eq_top
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_affine
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_y
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_over
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_involutive
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegationIso
+#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_unique

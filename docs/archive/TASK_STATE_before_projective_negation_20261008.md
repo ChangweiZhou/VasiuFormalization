@@ -1,0 +1,5 @@
+# Task state — genuine global addition constructed
+
+The end-to-end Vasiu task remains active. `projectiveAddition` is a checked scheme morphism on the complete original relative square, over an arbitrary commutative base with `[W.IsElliptic]`. Both local output equations, actual intersections, coverage, gluing, restrictions, base compatibility, uniqueness and (O,O) specialization are proved. Forty-nine new focused queries have exact standard-axiom closures; [report](docs/GLOBAL_ADDITION_2026-10-08.md), [evidence](verification/global-addition-20261008/index.json).
+
+Global commutativity is checked by `projectivePairSwap_addition`; the actual negation construction is being repaired. Associativity, general unit and inverse laws, intrinsic arbitrary prime-to-p torsion/full bases, arbitrary-level cofinality and the actual all-level pre-abelian model producer remain open. A complete global group structure is not yet asserted. Existing accepted results are reused. [Prior state](docs/archive/TASK_STATE_before_global_addition_20261008.md) is retained unchanged.

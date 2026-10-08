@@ -1,89 +1,228 @@
-import RequestProject.Vasiu.WeierstrassCubicChartCover
+import RequestProject.Vasiu.WeierstrassCubicNormalizedChartData
+import RequestProject.Vasiu.WeierstrassCubicInputCover
 
-/-! # The actual homogeneous negation of the Weierstrass cubic
+/-! # Literal negation on the two invariant affine domains
 
-The linear substitution (X,Y,Z) ↦ (X,-Y-a1*X-a3*Z,Z) preserves the full
-Weierstrass equation, is involutive, and preserves each homogeneous degree.
-This leaf constructs the actual coordinate algebra automorphism, not yet a
-scheme morphism or a group law.
+The second domain is D(-1-a₁u-a₃v) in the actual Y chart. Together with the
+Z chart it covers the cubic, over any commutative ring. All maps descend
+through the original quotient equations.
 -/
-
 noncomputable section
 namespace VasiuICM.WeierstrassCubic
-
-open MvPolynomial
-
+open AlgebraicGeometry CategoryTheory WeierstrassCubicYChart
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
-def negVariables : Fin 3 → PolynomialRing (A := A) :=
-  ![X 0, -X 1 - C W.a₁ * X 0 - C W.a₃ * X 2, X 2]
+section Constructors
+variable {R : Type u} [CommRing R] (b : A →+* R) (x y : R)
+variable (h : (W.map b).toAffine.Equation x y)
+include h in
+private theorem negationAffine_relation :
+    W.toAffine.polynomial.eval₂ (Polynomial.eval₂RingHom b x) y = 0 := by
+  rw [Polynomial.eval₂_eval₂RingHom_apply, ← WeierstrassCurve.Affine.map_polynomial]
+  exact h
 
-def negPolynomial : PolynomialRing (A := A) →ₐ[A] PolynomialRing (A := A) :=
-  MvPolynomial.aeval (negVariables W)
+def negationAffineLift : AffineCoordinateRing W →+* R :=
+  AdjoinRoot.lift (Polynomial.eval₂RingHom b x) y (negationAffine_relation W b x y h)
 
-theorem negPolynomial_cubic :
-    negPolynomial W W.toProjective.polynomial = W.toProjective.polynomial := by
-  simp [negPolynomial, negVariables, WeierstrassCurve.Projective.polynomial]
-  ring
+@[simp] theorem negationAffineLift_X : negationAffineLift W b x y h (affineX W) = x := by
+  change AdjoinRoot.lift _ _ _ (AdjoinRoot.of W.toAffine.polynomial Polynomial.X) = x
+  rw [AdjoinRoot.lift_of]
+  exact Polynomial.eval₂_X _ _
+@[simp] theorem negationAffineLift_Y : negationAffineLift W b x y h (affineY W) = y := by
+  exact AdjoinRoot.lift_root _
+@[simp] theorem negationAffineLift_base (a : A) :
+    negationAffineLift W b x y h (algebraMap A (AffineCoordinateRing W) a) = b a := by
+  change AdjoinRoot.lift _ _ _ (AdjoinRoot.of W.toAffine.polynomial (Polynomial.C a)) = _
+  rw [AdjoinRoot.lift_of]
+  exact Polynomial.eval₂_C _ _
 
-theorem negPolynomial_involutive : Function.Involutive (negPolynomial W) := by
-  have h : (negPolynomial W).comp (negPolynomial W) =
-      AlgHom.id A (PolynomialRing (A := A)) := by
-    apply MvPolynomial.algHom_ext
-    intro i
-    fin_cases i <;> simp [negPolynomial, negVariables] <;> ring
-  intro p
-  exact DFunLike.congr_fun h p
+variable (hy : (W.map b).toProjective.Equation ![x, 1, y])
+include hy in
+private theorem negationY_relation :
+    (yPolynomial W).eval₂ (Polynomial.eval₂RingHom b x) y = 0 := by
+  rw [WeierstrassCurve.Projective.equation_iff] at hy
+  simpa [Polynomial.eval₂_pow, yPolynomial, yDehomogenize,
+    WeierstrassCurve.Projective.polynomial, WeierstrassCurve.map,
+    WeierstrassCurve.Projective.fin3_def_ext] using hy
 
-def negCoordinateHom : CoordinateRing W →ₐ[A] CoordinateRing W :=
-  Ideal.Quotient.liftₐ (cubicIdeal W) ((quotientMap W).comp (negPolynomial W)) (by
-    have h : cubicIdeal W ≤ RingHom.ker
-        (((quotientMap W).comp (negPolynomial W)).toRingHom) := by
-      change Ideal.span {W.toProjective.polynomial} ≤ _
-      rw [Ideal.span_le]
-      intro p hp
-      rcases Set.mem_singleton_iff.mp hp with rfl
-      change quotientMap W (negPolynomial W W.toProjective.polynomial) = 0
-      rw [negPolynomial_cubic]
-      exact Ideal.Quotient.eq_zero_iff_mem.mpr
-        (Ideal.subset_span (Set.mem_singleton _))
-    exact fun _ hp => h hp)
+def negationYLift : YAffineRing W →+* R :=
+  AdjoinRoot.lift (Polynomial.eval₂RingHom b x) y (negationY_relation W b x y hy)
+@[simp] theorem negationYLift_U : negationYLift W b x y hy (affineU W) = x := by
+  change AdjoinRoot.lift _ _ _ (AdjoinRoot.of (yPolynomial W) Polynomial.X) = x
+  rw [AdjoinRoot.lift_of]
+  exact Polynomial.eval₂_X _ _
+@[simp] theorem negationYLift_V : negationYLift W b x y hy (affineV W) = y := by
+  exact AdjoinRoot.lift_root _
+@[simp] theorem negationYLift_base (a : A) :
+    negationYLift W b x y hy (algebraMap A (YAffineRing W) a) = b a := by
+  change AdjoinRoot.lift _ _ _ (AdjoinRoot.of (yPolynomial W) (Polynomial.C a)) = _
+  rw [AdjoinRoot.lift_of]
+  exact Polynomial.eval₂_C _ _
+end Constructors
 
-@[simp] theorem negCoordinateHom_quotientMap (p : PolynomialRing (A := A)) :
-    negCoordinateHom W (quotientMap W p) = quotientMap W (negPolynomial W p) := rfl
+/-- Negation in the original affine coordinate quotient. -/
+def affineNegationRingHom : AffineCoordinateRing W →+* AffineCoordinateRing W :=
+  negationAffineLift W (algebraMap A (AffineCoordinateRing W)) (affineX W)
+    (-affineY W - algebraMap A (AffineCoordinateRing W) W.a₁ * affineX W -
+      algebraMap A (AffineCoordinateRing W) W.a₃) (by
+    apply (WeierstrassCurve.Affine.equation_neg _ _).mpr
+    simpa using affineCoordinateRing_equation_map W (RingHom.id _))
 
-theorem negCoordinateHom_involutive : Function.Involutive (negCoordinateHom W) := by
-  intro a
-  obtain ⟨p, rfl⟩ := Ideal.Quotient.mk_surjective a
-  change negCoordinateHom W (negCoordinateHom W (quotientMap W p)) = quotientMap W p
-  rw [negCoordinateHom_quotientMap, negCoordinateHom_quotientMap,
-    negPolynomial_involutive]
+@[simp] theorem affineNegationRingHom_X : affineNegationRingHom W (affineX W) = affineX W :=
+  negationAffineLift_X ..
+@[simp] theorem affineNegationRingHom_Y : affineNegationRingHom W (affineY W) =
+    -affineY W - algebraMap A (AffineCoordinateRing W) W.a₁ * affineX W -
+      algebraMap A (AffineCoordinateRing W) W.a₃ := negationAffineLift_Y ..
+@[simp] theorem affineNegationRingHom_base (a : A) :
+    affineNegationRingHom W (algebraMap A (AffineCoordinateRing W) a) =
+      algebraMap A (AffineCoordinateRing W) a := negationAffineLift_base ..
 
-/-- The involution of the actual homogeneous quotient fixes the original coefficients. -/
-def negCoordinateEquiv : CoordinateRing W ≃ₐ[A] CoordinateRing W :=
-  { negCoordinateHom W with
-    invFun := negCoordinateHom W
-    left_inv := negCoordinateHom_involutive W
-    right_inv := negCoordinateHom_involutive W }
+theorem affineNegationRingHom_involutive :
+    (affineNegationRingHom W).comp (affineNegationRingHom W) = RingHom.id _ := by
+  apply AdjoinRoot.ringHom_ext
+  · apply Polynomial.ringHom_ext
+    · intro a
+      change affineNegationRingHom W (affineNegationRingHom W
+        (algebraMap A (AffineCoordinateRing W) a)) = algebraMap A (AffineCoordinateRing W) a
+      simp only [affineNegationRingHom_base]
+    · change affineNegationRingHom W (affineNegationRingHom W (affineX W)) = affineX W
+      simp only [affineNegationRingHom_X]
+  · change affineNegationRingHom W (affineNegationRingHom W (affineY W)) = affineY W
+    simp only [affineNegationRingHom_Y, map_sub, map_neg, map_mul,
+      affineNegationRingHom_X, affineNegationRingHom_base]
+    ring
 
-theorem negVariables_homogeneous (i : Fin 3) : (negVariables W i).IsHomogeneous 1 := by
-  have h (j : Fin 3) := MvPolynomial.isHomogeneous_X A j
-  fin_cases i
-  · exact h 0
-  · exact ((h 1).neg.sub ((h 0).C_mul W.a₁)).sub ((h 2).C_mul W.a₃)
-  · exact h 2
+/-- The Y-coordinate of the negated normalized Y-chart point. -/
+def negationYDenominator : YAffineRing W :=
+  -1 - algebraMap A (YAffineRing W) W.a₁ * affineU W -
+    algebraMap A (YAffineRing W) W.a₃ * affineV W
 
-theorem negPolynomial_homogeneous {p : PolynomialRing (A := A)} {n : ℕ}
-    (hp : p.IsHomogeneous n) : (negPolynomial W p).IsHomogeneous n := by
-  simpa only [negPolynomial, one_mul] using hp.aeval (negVariables W) (negVariables_homogeneous W)
+theorem negationY_cover_span :
+    Ideal.span ({affineV W, negationYDenominator W} : Set (YAffineRing W)) = ⊤ := by
+  apply (Ideal.eq_top_iff_one _).mpr
+  let I := Ideal.span ({affineV W, negationYDenominator W} : Set (YAffineRing W))
+  have hv : affineV W ∈ I := Ideal.subset_span (by simp)
+  have hn : negationYDenominator W ∈ I := Ideal.subset_span (by simp)
+  let a := algebraMap A (YAffineRing W)
+  let u := affineU W
+  let v := affineV W
+  let e := 1 - a W.a₁ * u + (a W.a₁)^2 * u^2
+  let q := 1 + a W.a₁*u + a W.a₃*v - a W.a₂*u^2 - a W.a₄*u*v - a W.a₆*v^2
+  have hu : u^3 = v*q := by
+    have h := yCoordinateRing_equation_map W (RingHom.id _)
+    rw [WeierstrassCurve.Projective.equation_iff] at h
+    dsimp only [q, u, v, a]
+    simp only [RingHom.comp_id, RingHom.id_comp, RingHom.id_apply,
+      WeierstrassCurve.map, WeierstrassCurve.Projective.fin3_def_ext] at h
+    linear_combination -h
+  have he : 1 = -(negationYDenominator W) * e - v*((a W.a₁)^3*q + a W.a₃*e) := by
+    dsimp only [negationYDenominator, e, a, u, v] at *
+    linear_combination -(algebraMap A (YAffineRing W) W.a₁)^3 * hu
+  rw [he]
+  exact I.sub_mem (I.mul_mem_right e (I.neg_mem hn))
+    (I.mul_mem_right _ hv)
 
-theorem negCoordinate_mem_degree (n : ℕ) (a : CoordinateRing W) (ha : a ∈ degree W n) :
-    negCoordinateEquiv W a ∈ degree W n := by
-  obtain ⟨p, hp, rfl⟩ := Submodule.mem_map.mp ha
-  exact Submodule.mem_map.mpr ⟨negPolynomial W p, negPolynomial_homogeneous W hp, rfl⟩
+abbrev NegationYRing := Localization.Away (negationYDenominator W)
+private instance negationYRing_commRing : CommRing (NegationYRing W) :=
+  inferInstanceAs (CommRing (Localization.Away (negationYDenominator W)))
+def negationYMap : YAffineRing W →+* NegationYRing W := algebraMap _ _
+def negationYBase : A →+* NegationYRing W :=
+  (negationYMap W).comp (algebraMap A (YAffineRing W))
+def negationYU : NegationYRing W := negationYMap W (affineU W)
+def negationYV : NegationYRing W := negationYMap W (affineV W)
+def negationYN : NegationYRing W := negationYMap W (negationYDenominator W)
+def negationYInv : NegationYRing W :=
+  IsLocalization.Away.invSelf (S := NegationYRing W) (negationYDenominator W)
+
+theorem negationYInv_spec : negationYN W * negationYInv W = 1 :=
+  IsLocalization.Away.mul_invSelf (S := NegationYRing W) (negationYDenominator W)
+
+theorem negationYN_formula : negationYN W =
+    -1 - negationYBase W W.a₁ * negationYU W - negationYBase W W.a₃ * negationYV W := by
+  simp only [negationYN, negationYDenominator,
+    RingHom.map_sub (α := YAffineRing W) (β := NegationYRing W) (negationYMap W), RingHom.map_neg (α := YAffineRing W) (β := NegationYRing W) (negationYMap W),
+    RingHom.map_one (α := YAffineRing W) (β := NegationYRing W) (negationYMap W), RingHom.map_mul (α := YAffineRing W) (β := NegationYRing W) (negationYMap W)]
+  rfl
+
+theorem negationY_output_equation : (W.map (negationYBase W)).toProjective.Equation
+    ![negationYU W * negationYInv W, 1, negationYV W * negationYInv W] := by
+  have h := yCoordinateRing_equation_map W (negationYMap W)
+  change (W.map (negationYBase W)).toProjective.Equation ![negationYU W, 1, negationYV W] at h
+  have hn : (W.map (negationYBase W)).toProjective.Equation
+      ![negationYU W, negationYN W, negationYV W] := by
+    rw [WeierstrassCurve.Projective.equation_iff] at h ⊢
+    rw [negationYN_formula]
+    simp only [WeierstrassCurve.map, WeierstrassCurve.Projective.fin3_def_ext] at h ⊢
+    linear_combination h
+  have hs : (W.map (negationYBase W)).toProjective.Equation
+      (fun i => (![negationYU W, negationYN W, negationYV W] : Fin 3 → NegationYRing W) i * negationYInv W) := by
+    rw [WeierstrassCurve.Projective.equation_iff] at hn ⊢
+    linear_combination negationYInv W ^ 3 * hn
+  have hc : (fun i => (![negationYU W, negationYN W, negationYV W] : Fin 3 → NegationYRing W) i * negationYInv W) =
+      ![negationYU W * negationYInv W, 1, negationYV W * negationYInv W] := by
+    ext i
+    fin_cases i <;> first | rfl | exact negationYInv_spec W
+  rwa [hc] at hs
+
+def negationYOutput : YAffineRing W →+* NegationYRing W :=
+  negationYLift W (negationYBase W) (negationYU W * negationYInv W)
+    (negationYV W * negationYInv W) (negationY_output_equation W)
+@[simp] theorem negationYOutput_U : negationYOutput W (affineU W) = negationYU W * negationYInv W :=
+  negationYLift_U ..
+@[simp] theorem negationYOutput_V : negationYOutput W (affineV W) = negationYV W * negationYInv W :=
+  negationYLift_V ..
+@[simp] theorem negationYOutput_base (a : A) :
+    negationYOutput W (algebraMap A (YAffineRing W) a) = negationYBase W a :=
+  negationYLift_base ..
+
+theorem negationYOutput_N : negationYOutput W (negationYDenominator W) = negationYInv W := by
+  simp only [negationYDenominator,
+    RingHom.map_sub (α := YAffineRing W) (β := NegationYRing W) (negationYOutput W), RingHom.map_neg (α := YAffineRing W) (β := NegationYRing W) (negationYOutput W),
+    RingHom.map_one (α := YAffineRing W) (β := NegationYRing W) (negationYOutput W), RingHom.map_mul (α := YAffineRing W) (β := NegationYRing W) (negationYOutput W),
+    negationYOutput_U, negationYOutput_V, negationYOutput_base]
+  have hn := negationYInv_spec W
+  rw [negationYN_formula] at hn
+  linear_combination hn
+
+def negationYEnd : NegationYRing W →+* NegationYRing W :=
+  Localization.awayLift (negationYOutput W) (negationYDenominator W) (by
+    rw [negationYOutput_N]
+    refine ⟨⟨negationYInv W, negationYN W, ?_, negationYInv_spec W⟩, rfl⟩
+    rw [mul_comm, negationYInv_spec])
+
+@[simp] theorem negationYEnd_map (r : YAffineRing W) :
+    negationYEnd W (negationYMap W r) = negationYOutput W r := by
+  unfold negationYEnd negationYMap
+  exact IsLocalization.Away.lift_eq _ _ _
+
+@[simp] theorem negationYEnd_inv : negationYEnd W (negationYInv W) = negationYN W := by
+  have h := congrArg (negationYEnd W) (negationYInv_spec W)
+  simp only [map_mul, map_one, negationYN, negationYEnd_map, negationYOutput_N] at h
+  calc
+    negationYEnd W (negationYInv W) =
+        (negationYN W * negationYInv W) * negationYEnd W (negationYInv W) := by rw [negationYInv_spec, one_mul]
+    _ = negationYN W := by rw [mul_assoc, h, mul_one]
+
+theorem negationYEnd_involutive : (negationYEnd W).comp (negationYEnd W) = RingHom.id _ := by
+  apply IsLocalization.ringHom_ext (Submonoid.powers (negationYDenominator W))
+  apply AdjoinRoot.ringHom_ext
+  · apply Polynomial.ringHom_ext
+    · intro a
+      change negationYEnd W (negationYEnd W (negationYMap W
+        (algebraMap A (YAffineRing W) a))) = negationYBase W a
+      simp only [negationYEnd_map, negationYOutput_base]
+      change negationYEnd W (negationYMap W (algebraMap A (YAffineRing W) a)) = _
+      rw [negationYEnd_map, negationYOutput_base]
+    · change negationYEnd W (negationYEnd W (negationYMap W (affineU W))) = negationYU W
+      rw [negationYEnd_map, negationYOutput_U, map_mul, negationYEnd_inv]
+      change negationYEnd W (negationYMap W (affineU W)) * _ = _
+      rw [negationYEnd_map, negationYOutput_U]
+      rw [mul_assoc, mul_comm (negationYInv W), negationYInv_spec, mul_one]
+  · change negationYEnd W (negationYEnd W (negationYMap W (affineV W))) = negationYV W
+    rw [negationYEnd_map, negationYOutput_V, map_mul, negationYEnd_inv]
+    change negationYEnd W (negationYMap W (affineV W)) * _ = _
+    rw [negationYEnd_map, negationYOutput_V]
+    rw [mul_assoc, mul_comm (negationYInv W), negationYInv_spec, mul_one]
 
 end VasiuICM.WeierstrassCubic
-
-#print axioms VasiuICM.WeierstrassCubic.negCoordinateEquiv
-#print axioms VasiuICM.WeierstrassCubic.negCoordinate_mem_degree

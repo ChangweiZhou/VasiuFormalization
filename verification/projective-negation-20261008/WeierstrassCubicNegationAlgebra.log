@@ -1,0 +1,9 @@
+RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.lean:116:15: warning: This simp argument is unused:
+  RingHom.comp_id
+
+Hint: Omit it from the simp argument list.
+  simp only [̵R̵i̵n̵g̵H̵o̵m̵.̵c̵o̵m̵p̵_̵i̵d̵,̵ ̵R̵i̵n̵g̵H̵o̵m̵.̵i̵d̵_̵c̵o̵m̵p̵,̵[̲R̲i̲n̲g̲H̲o̲m̲.̲i̲d̲_̲c̲o̲m̲p̲,̲ RingHom.id_apply, WeierstrassCurve.map,
+  ̲  ̲ ̲ ̲ ̲ ̲WeierstrassCurve.Projective.fin3_def_ext] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 20.304 seconds; user 19.746; system 0.550

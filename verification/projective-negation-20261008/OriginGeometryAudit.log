@@ -1,0 +1,10 @@
+'VasiuICM.WeierstrassCubic.yOriginSection_preimage_affine_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.isEmpty_of_origin_eq_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.origin_affine_hom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.leftOriginPair_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.leftOriginPair_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.rightOriginPair_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.rightOriginPair_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 7.955 seconds; user 7.401; system 0.546

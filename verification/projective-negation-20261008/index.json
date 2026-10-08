@@ -1,0 +1,411 @@
+{
+  "parent": "8ffe5793665d82a455de8535cc0cc84339134f2e",
+  "lean": "4.28.0",
+  "focused_query_count": 37,
+  "distinct_endpoint_count": 33,
+  "repeated_query_note": "Four algebra declarations also appear in the new global-consumer audit; all raw queries are retained and the distinct endpoint count is 33.",
+  "queries": [
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationAffineLift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationYLift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineNegationRingHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineNegationRingHom_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationY_cover_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationY_output_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationYOutput",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationYOutput_N",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationYEnd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationYEnd_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineNegationRingHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineNegationRingHom_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationY_cover_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationYEnd_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOverlap_isPullback",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOverlap_agreement",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationDomains_sup_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_affine",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_y",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_over",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegationIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOriginRingHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOriginAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOriginRingHom_output",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOriginAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOriginRingHom_end",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOriginAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOriginLift_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOriginAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.negationOriginLift_negation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOriginAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_origin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOriginAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.yOriginSection_preimage_affine_eq_bot",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.isEmpty_of_origin_eq_affine",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.origin_affine_hom_ext",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.leftOriginPair_fst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.leftOriginPair_snd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.rightOriginPair_fst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.rightOriginPair_snd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-negation-20261008/OriginGeometryAudit.log"
+    }
+  ],
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNegationAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.lean",
+      "source_sha256": "4237af941073947455a8dc08e2454229f753c4774ec2a899a6ec09ab636bebfa",
+      "olean_sha256": "c8e255832dede3e1d82010bd2d5f772fd86293e2904e4ce3d90b7ab46c8e43e7",
+      "producer_log": "verification/projective-negation-20261008/WeierstrassCubicNegationAlgebra.log",
+      "log_sha256": "dc683cbc5ea87c682cc5fc2c114270904c29d47f800588c9897d7ed2ee7e5c87"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicNegationOverlap",
+      "path": "RequestProject/Vasiu/WeierstrassCubicNegationOverlap.lean",
+      "source_sha256": "c9965e69450b5a8e271b218ca8f1779436c4f6c47b652a2bcc6660ad0dad9d60",
+      "olean_sha256": "dea5102ad4e92253a6c2cc660f0b8b7c63b8de0175b0edecbdecfea91d79e30f",
+      "producer_log": "verification/projective-negation-20261008/WeierstrassCubicNegationOverlap.log",
+      "log_sha256": "145254853ea19215196fde8c7f45e0daf94b1a3ea7d689025d5fa13a1c186003"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicProjectiveNegation",
+      "path": "RequestProject/Vasiu/WeierstrassCubicProjectiveNegation.lean",
+      "source_sha256": "b9103f59b3cfe70952cc6b99850d2b31c9c5422083893e445b9915b5a69bc6fa",
+      "olean_sha256": "d876c62bc8f6a0088fd60952166be8e349cb5c3db441c8b026171a008bc4bb9c",
+      "producer_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegation.log",
+      "log_sha256": "1ee3ded8e38b9415d7501b5bd0268b4a523b0e64baa489e599cf8b87b9798114"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicProjectiveNegationOrigin",
+      "path": "RequestProject/Vasiu/WeierstrassCubicProjectiveNegationOrigin.lean",
+      "source_sha256": "333494b2c947ba0f2210344650715ad58118b3064e597d8b76709f544648cb87",
+      "olean_sha256": "5491f9bbec62754249199cf37b31aa572d3c6010c6469506df8d8b3a51ba60bb",
+      "producer_log": "verification/projective-negation-20261008/WeierstrassCubicProjectiveNegationOrigin.log",
+      "log_sha256": "6b70c9b388990362831e03457bde3f66c42ab3fd9fbfacb0f3d5ebf5b4cb093c"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginGeometry",
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginGeometry.lean",
+      "source_sha256": "f93ea833ecf5b2035430b65b34664a4c520d0e5c9eb5e94d04803ffb24f8ca07",
+      "olean_sha256": "c93066558b458c16777b859b39e92a2f52abf9eba61a18e938229fc59062083a",
+      "producer_log": "verification/projective-negation-20261008/WeierstrassCubicOriginGeometry.log",
+      "log_sha256": "64437f7401f96bb04bcb5c36eccb759b851ff719dd7e37b5914bbc698b868ba2"
+    }
+  ],
+  "warnings": [
+    "RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.lean:116:15: warning: This simp argument is unused:"
+  ],
+  "actual_sessions": [
+    {
+      "session": 59232,
+      "exit_code": 1,
+      "accepted_prefix": "NegationAlgebra and10 queries passed; later overlap failure excluded and repaired"
+    },
+    {
+      "session": 89504,
+      "exit_code": 1,
+      "accepted_prefix": "NegationOverlap passed; later global consumer failure excluded and repaired"
+    },
+    {
+      "session": 66797,
+      "exit_code": 1,
+      "accepted_prefix": "ProjectiveNegation and14 queries passed; later unrelated origin-line helper failed and is excluded"
+    },
+    {
+      "session": 69012,
+      "exit_code": 0,
+      "scope": "Origin-input geometry and negation fixes origin,13 queries"
+    }
+  ],
+  "validation": "Five new producers and four plain-import audits checked. Successful raw module logs, exact hashes and actual accepted-prefix boundaries retained. Lean -j1 -M6500,180s per module; no old unaffected audit or full-repository build claimed.",
+  "remaining": "General unit and addition-inverse laws, associativity, intrinsic arbitrary-prime-to-p torsion/full bases, arbitrary-level cofinality and the actual all-level pre-abelian producer."
+}
