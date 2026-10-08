@@ -1,0 +1,8 @@
+import RequestProject.Vasiu.WeierstrassCubicBothInfinityAlgebra
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.difference_identity
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.line_through_inputs
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.third_equation
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.coordinates_equation
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.differenceDenominator_zero
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.leadingDenominator_zero
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityAlgebra.coordinates_zero

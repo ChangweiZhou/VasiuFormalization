@@ -1,0 +1,275 @@
+{
+  "parent": "3ef3c71362fd91861ef9a076bb2720a6db143d78",
+  "lean": "4.28.0",
+  "focused_query_count": 26,
+  "queries": [
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.InputInfinityAlgebra.denominator_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.InputInfinityAlgebra.coordinates_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinitySumRingHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinitySum_over",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityDenominator_map_eq_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityCoordinates_map_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityCoverGenerators_span_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityDifference_isUnit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.InputInfinityAlgebra.normalize_secant_x",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.InputInfinityAlgebra.normalize_secant_y",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.coord_adjoin_degreeZero_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.iSup_coord_basicOpen_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.coordinateRing_cubic_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.coord_zero_mem_of_y_z_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.y_z_basicOpen_sup_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputProjectiveOpenCover",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputYChartInclusion_opensRange",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineChartInclusion_opensRange",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputChartInclusions_sup_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.difference_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.line_through_inputs",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.third_equation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.coordinates_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.differenceDenominator_zero",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.leadingDenominator_zero",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityAlgebra.coordinates_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInputInfinityAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInputInfinityAlgebra.lean",
+      "source_sha256": "b891be3fce6188d839ca8a0a4ceaa5e78d53657ce4d3ce7fdc81c8a44b62d954",
+      "olean_sha256": "d9b308c73e34021478da7c1b016c9fd3e86f8323a3662c3753e557bd08ceb474",
+      "producer_log": "verification/input-infinity-charts-20261008/WeierstrassCubicInputInfinityAlgebra.log",
+      "log_sha256": "74962f39f19d8609375fc47492265b49d39e97db8766bb8d54b860a3f59f2192"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInputInfinityChart",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInputInfinityChart.lean",
+      "source_sha256": "43581318e89b5c25d362d44c1ffdc60e56041adf7261eb669acc627475c008a6",
+      "olean_sha256": "faac11ee766c9776712f922d285eef8da3fe7cfa1260867786f1eb910074422b",
+      "producer_log": "verification/input-infinity-charts-20261008/WeierstrassCubicInputInfinityChart.log",
+      "log_sha256": "8ef5adcaba2d93da33e9efd6aca0c623e19f33001a83a7158c3c26d76e905d31"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInputInfinitySecantAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInputInfinitySecantAlgebra.lean",
+      "source_sha256": "f6c7bcdcf28e293185d9992f9575eab618bf0ebe32d031528b0e7431b6a9d091",
+      "olean_sha256": "e6042191e4cf183d006b2f68813ecb53f38ca3dbcba18ec5d881bb2619c6d61f",
+      "producer_log": "verification/input-infinity-charts-20261008/WeierstrassCubicInputInfinitySecantAlgebra.log",
+      "log_sha256": "54b722431be77866eefd0edacba87f0bd2cf31cc45cd2c7ce7500a0e89dfee67"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInputCover",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInputCover.lean",
+      "source_sha256": "4823e79f41205b7de63e29145165c3f4cbc854681d8189b770cf490ad4771d47",
+      "olean_sha256": "73117df0b29e65f8cb6cbecea0af73310f1e504643277b382115aacf3172ad8f",
+      "producer_log": "verification/input-infinity-charts-20261008/WeierstrassCubicInputCover.log",
+      "log_sha256": "54de7976aa512f7682dd75560c994eca3df4843633eda66fabf2271198cc9165"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicBothInfinityAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicBothInfinityAlgebra.lean",
+      "source_sha256": "8d30ed5364970e926856c2ec69b8a6d6f3db69afb577b0fb2a326f727169c72e",
+      "olean_sha256": "3ed5eab4abea07a675931ca95abb89a7c4fa55bf75699dd875daae079f4564df",
+      "producer_log": "verification/input-infinity-charts-20261008/WeierstrassCubicBothInfinityAlgebra.log",
+      "log_sha256": "5c216f69ab012f81ae4ab2b310d0151da15f191194eadf9251444ba381b26831"
+    }
+  ],
+  "actual_sessions": [
+    {
+      "session": 3633,
+      "exit_code": 0,
+      "scope": "Actual O\u00d7affine chart and eight-query audit"
+    },
+    {
+      "session": 13096,
+      "exit_code": 0,
+      "scope": "Secant normalization algebra and two-query audit"
+    },
+    {
+      "session": 95591,
+      "exit_code": 1,
+      "scope": "Input cover producer and nine-query audit passed before a later separate both-infinity source failed"
+    },
+    {
+      "session": 78754,
+      "exit_code": 0,
+      "scope": "Corrected both-infinity algebra and seven-query audit"
+    }
+  ],
+  "validation": "Ordinary focused Lean checks -j1 -M6500, 180s per source; no new axioms or sorryAx. Smaller exact closures are reported rather than padded to three.",
+  "warnings": [
+    "BothInfinityAlgebra coordinates has one unused v argument; retained unchanged."
+  ],
+  "remaining": "Actual Y\u00d7Z overlap/gluing, opposite mixed input extension, actual both-infinity chart and its coverage/overlap, full-projective multiplication/group laws and all-level pre-abelian construction."
+}

@@ -1,0 +1,17 @@
+'VasiuICM.WeierstrassCubic.InputInfinityAlgebra.denominator_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.InputInfinityAlgebra.coordinates_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinitySumRingHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinitySum_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityDenominator_map_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityCoordinates_map_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityCoverGenerators_span_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityDifference_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 4.298 seconds; user 3.783; system 0.511

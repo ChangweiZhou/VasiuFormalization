@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.WeierstrassCubicInputInfinitySecantAlgebra
+
+#print axioms VasiuICM.WeierstrassCubic.InputInfinityAlgebra.normalize_secant_x
+#print axioms VasiuICM.WeierstrassCubic.InputInfinityAlgebra.normalize_secant_y

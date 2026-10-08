@@ -1,0 +1,12 @@
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.difference_identity' depends on axioms: [propext, Quot.sound]
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.line_through_inputs' depends on axioms: [propext, Quot.sound]
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.third_equation' depends on axioms: [propext, Quot.sound]
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.coordinates_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.differenceDenominator_zero' depends on axioms: [propext]
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.leadingDenominator_zero' depends on axioms: [propext]
+'VasiuICM.WeierstrassCubic.BothInfinityAlgebra.coordinates_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 2.240 seconds; user 1.752; system 0.487
