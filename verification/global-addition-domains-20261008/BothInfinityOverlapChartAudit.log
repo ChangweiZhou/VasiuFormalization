@@ -1,0 +1,19 @@
+'VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityLineData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityLineData_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityCoordinates_map_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineInvT_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineToMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineToMixed_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineYInv_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineOutput_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineOutput_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinitySecondAffineInclusion_isOpenImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 4.635 seconds; user 4.135; system 0.490

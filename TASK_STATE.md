@@ -1,7 +1,5 @@
-# Task state — affine commutativity checked
+# Task state — global input coverage and second-affine attachment checked
 
-The Vasiu end-to-end construction remains active. The actual affine addition morphism is invariant under the actual factor swap. The opposite first-affine addition extension and its genuine intersection with the second-affine domain are checked. The missing equality on that intersection is now supplied by actual affine commutativity. Union gluing is source-ready; actual both-infinite overlap specialization is being checked.
+The end-to-end Vasiu task remains active. Actual one-affine-domain addition, its symmetry, full coverage by that domain and the both-infinite chart, and the genuine second-affine both-infinite overlap agreement are checked. Fifty-one focused queries use only standard axioms; [report](docs/GLOBAL_ADDITION_DOMAINS_2026-10-08.md), [evidence](verification/global-addition-domains-20261008/index.json).
 
-Thirty-nine new focused queries have closures inside the standard three; [report](docs/AFFINE_SYMMETRY_2026-10-08.md), [evidence](verification/affine-symmetry-20261008/index.json). Earlier accepted proofs are reused. Global operation/group laws, arbitrary prime-to-p torsion/full bases and cofinality, and the actual all-level pre-abelian producer remain required. No global group structure or arbitrary-level result is claimed.
-
-[Prior state](docs/archive/TASK_STATE_before_affine_symmetry_20261008.md) is preserved unchanged.
+The mirrored first-affine overlap is being checked and the final global-gluing consumer is source-written. Global addition/group laws and the arbitrary-prime-to-p all-level construction remain unfinished. Accepted old results are reused without repeat audits. [Prior state](docs/archive/TASK_STATE_before_global_domains_20261008.md) is preserved.

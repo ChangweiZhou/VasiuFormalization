@@ -1,0 +1,11 @@
+# Global input coverage and the first both-infinite attachment
+
+`atLeastOneAffineAdditionSum` now glues the two opposite addition domains on their genuine affine-square pullback, using the checked actual affine commutativity theorem. Its domain is exactly the locus where at least one input is affine. Both restrictions, the original affine-square restriction, base compatibility and uniqueness are proved. The induced `atLeastOneAffineSwapIso` is the actual restriction of projective input transposition; its involutivity and invariance of this sum are checked.
+
+`globalAdditionDomains_sup_eq_top` proves that this one-affine domain and the genuine both-infinite neighborhood cover the entire original relative projective square. The proof transports the checked YY three-open coverage through the actual four projective input-product charts. It requires no ellipticity or output-agreement hypothesis.
+
+The actual D(t) overlap of the both-infinite neighborhood, where the second input is affine, is now fully compared with the prior addition. Its explicit localization/tensor maps, normalized projective input square, and genuine categorical pullbacks against both the mixed Y×Z chart and the whole second-affine domain are checked. The mapped mixed/secant/tangent cross minors imply `bothInfinitySecondAffine_sum` on that entire overlap, by its actual D(v)/D(E) cover. No input difference is cancelled and no output-map equality is assumed.
+
+Seven producers and seven audits give 51 focused queries. The [index](index.json) records the exact public endpoints, per-query axiom closures, source/artifact hashes and raw successful module logs. All closures are subsets of propext, Classical.choice and Quot.sound. The current source is checked only in this focused scope.
+
+The mirrored first-affine both-infinite attachment is still being checked. Global gluing is written behind those concrete dependencies; this checkpoint does not yet assert a global addition morphism or group laws. Intrinsic arbitrary prime-to-p torsion/full bases, compatible arbitrary-level cofinality and the actual all-level pre-abelian producer remain required. The historical 3-power tower is not arbitrary prime-to-p cofinality.

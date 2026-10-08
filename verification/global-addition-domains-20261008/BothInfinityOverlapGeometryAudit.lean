@@ -1,0 +1,8 @@
+import RequestProject.Vasiu.WeierstrassCubicBothInfinityOverlapGeometry
+
+#print axioms VasiuICM.WeierstrassCubic.bothInfinitySecondAffine_second_projective
+#print axioms VasiuICM.WeierstrassCubic.bothInfinitySecondAffine_square
+#print axioms VasiuICM.WeierstrassCubic.bothInfinity_preimage_mixed
+#print axioms VasiuICM.WeierstrassCubic.bothInfinitySecondAffine_isPullback_mixed
+#print axioms VasiuICM.WeierstrassCubic.bothInfinity_preimage_firstProjective
+#print axioms VasiuICM.WeierstrassCubic.bothInfinitySecondAffine_isPullback_firstProjective
