@@ -1,0 +1,18 @@
+'VasiuICM.WeierstrassCubic.inputYChartInclusion_preimage_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityPair_preimage_affinePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityAffine_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityAffine_isPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityAffine_attachment_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjectiveAdditionOpen_eq_secondAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_YZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_ZZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 14.225 seconds; user 13.728; system 0.487

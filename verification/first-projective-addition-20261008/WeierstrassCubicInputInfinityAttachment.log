@@ -1,0 +1,33 @@
+RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:111:52: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [attachmentAffinePairMap, pullback.map, C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵pullback.lift_fst,
+      pullbackSpecIso_inv_fst_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:120:52: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [attachmentAffinePairMap, pullback.map, C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵pullback.lift_snd,
+      pullbackSpecIso_inv_snd_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:129:51: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [attachmentMixedPairMap, pullback.map, C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵
+  ̵ ̵ ̵ ̵ ̵pullback.lift_fst, pullbackSpecIso_inv_fst_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:138:51: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [attachmentMixedPairMap, pullback.map, C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵
+  ̵ ̵ ̵ ̵ ̵pullback.lift_snd, pullbackSpecIso_inv_snd_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 19.578 seconds; user 18.995; system 0.583

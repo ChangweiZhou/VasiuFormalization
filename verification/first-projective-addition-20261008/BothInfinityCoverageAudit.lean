@@ -1,0 +1,10 @@
+import RequestProject.Vasiu.WeierstrassCubicBothInfinityCoverage
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityOriginRingHom_toRing
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityOpenToPair_isOpenImmersion
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityOpenToPair_inclusion
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityOriginPairRingHom_universal
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityPrime_lift_of_inputs_at_infinity
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityPair_three_cases
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityPairCover_sup_eq_top
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityPairCoverOpen_iSup_eq_top
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityPairOpenCover

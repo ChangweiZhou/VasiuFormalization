@@ -1,0 +1,13 @@
+import RequestProject.Vasiu.WeierstrassCubicFirstProjectiveAddition
+
+#print axioms VasiuICM.WeierstrassCubic.inputYChartInclusion_preimage_z
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityPair_preimage_affinePair
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityAffine_square
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityAffine_isPullback
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityAffine_attachment_sum
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionOpen_eq_secondAffine
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_YZ
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_ZZ
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_over
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_unique

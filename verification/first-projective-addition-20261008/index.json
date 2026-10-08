@@ -1,0 +1,213 @@
+{
+  "parent": "fc302ee438a3404720d190049db6188d384fa321",
+  "lean": "4.28.0",
+  "focused_query_count": 20,
+  "queries": [
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityOriginRingHom_toRing",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityOpenToPair_isOpenImmersion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityOpenToPair_inclusion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityOriginPairRingHom_universal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityPrime_lift_of_inputs_at_infinity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityPair_three_cases",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityPairCover_sup_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityPairCoverOpen_iSup_eq_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinityPairOpenCover",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputYChartInclusion_preimage_z",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityPair_preimage_affinePair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityAffine_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityAffine_isPullback",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityAffine_attachment_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionOpen_eq_secondAffine",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_YZ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_ZZ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_over",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicBothInfinityCoverage",
+      "path": "RequestProject/Vasiu/WeierstrassCubicBothInfinityCoverage.lean",
+      "source_sha256": "d97b55460807ad9db26795f52995c1f307440dbaddd5677bf2a7143fe84dcfd2",
+      "olean_sha256": "404d314c93faa80e6559e2a99f4f2a3a8d2dc0749f91e462c4f0efcef3b5ef2c",
+      "producer_log": "verification/first-projective-addition-20261008/WeierstrassCubicBothInfinityCoverage.log",
+      "log_sha256": "67f20523d270613c3431b812db2d10ba6e181c067f242ce2e63a3db4d7ca3478"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInputInfinityAttachment",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean",
+      "source_sha256": "98b562b8da954c16f64853189d5e200238d6a8f2499e4ec421bb9843ef4090b9",
+      "olean_sha256": "6f7d90ce5ed2b706964b1bc15f481018d9ab1681622a78f7ee77edf8abd64f99",
+      "producer_log": "verification/first-projective-addition-20261008/WeierstrassCubicInputInfinityAttachment.log",
+      "log_sha256": "eb8469dcfdccd3777a11947fd8f90cb2f9f370d88b8673ced0080aca0b829b57"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicFirstProjectiveAddition",
+      "path": "RequestProject/Vasiu/WeierstrassCubicFirstProjectiveAddition.lean",
+      "source_sha256": "c9e8eda5f11c0d76257375917c50ddc407a55080e7698f493452409946e60df3",
+      "olean_sha256": "98e1418ac41e89a35c6c636a277d9c8654d3d9924342b19092120eba7266ff77",
+      "producer_log": "verification/first-projective-addition-20261008/WeierstrassCubicFirstProjectiveAddition.log",
+      "log_sha256": "6d77858a99542d333d7fae0952c18ae46c36dc72b1964e1db8975b08573c629a"
+    }
+  ],
+  "warnings": [
+    "RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:111:52: warning: This simp argument is unused:",
+    "RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:120:52: warning: This simp argument is unused:",
+    "RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:129:51: warning: This simp argument is unused:",
+    "RequestProject/Vasiu/WeierstrassCubicInputInfinityAttachment.lean:138:51: warning: This simp argument is unused:"
+  ],
+  "actual_sessions": [
+    {
+      "session": 37434,
+      "exit_code": 0,
+      "scope": "Actual YY three-open coverage and nine-query audit"
+    },
+    {
+      "session": 50255,
+      "exit_code": 0,
+      "scope": "Genuine affine/mixed attachment, first-projective addition and eleven-query audit"
+    }
+  ],
+  "validation": "Focused Lean checks -j1 -M6500,180s per source. Raw successful producer/audit logs retained. No sorryAx or new axioms.",
+  "remaining": "Affine commutativity, opposite mixed extension, both-infinite overlap comparisons, global gluing/group laws and all-level pre-abelian construction."
+}

@@ -1,0 +1,18 @@
+'VasiuICM.WeierstrassCubic.bothInfinityOriginRingHom_toRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityOpenToPair_isOpenImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityOpenToPair_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityOriginPairRingHom_universal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityPrime_lift_of_inputs_at_infinity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityPair_three_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityPairCover_sup_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityPairCoverOpen_iSup_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinityPairOpenCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 5.982 seconds; user 5.499; system 0.480
