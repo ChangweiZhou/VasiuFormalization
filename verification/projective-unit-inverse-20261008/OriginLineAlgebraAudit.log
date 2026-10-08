@@ -1,0 +1,5 @@
+'VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.origin_intercept' depends on axioms: [propext]
+'VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.origin_coordinates_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 2.082 seconds; user 1.567; system 0.509

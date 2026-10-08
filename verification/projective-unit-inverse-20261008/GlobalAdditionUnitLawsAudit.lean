@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.WeierstrassCubicGlobalAdditionUnitLaws
+#print axioms VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_origin_left
+#print axioms VasiuICM.WeierstrassCubic.atLeastOneAffineAdditionSum_origin_left
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_origin_left
+#print axioms VasiuICM.WeierstrassCubic.leftOriginPair_addition
+#print axioms VasiuICM.WeierstrassCubic.rightOriginPair_addition

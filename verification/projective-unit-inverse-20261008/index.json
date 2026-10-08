@@ -1,0 +1,416 @@
+{
+  "parent": "6d053e430953050dd8ff748bc74d4bed0039faeb",
+  "lean": "4.28.0",
+  "focused_query_count": 32,
+  "queries": [
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.origin_intercept",
+      "axioms": [
+        "propext"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginLineAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.origin_coordinates_cross",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginLineAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinity_origin_output_ringHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityPairSum_origin_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inputInfinityPairSum_scheme_origin_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinity_origin_output_ringHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginBothInfinityComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinitySum_origin_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/OriginBothInfinityComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.firstProjectiveAdditionSum_origin_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/GlobalAdditionUnitLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.atLeastOneAffineAdditionSum_origin_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/GlobalAdditionUnitLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveAddition_origin_left",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/GlobalAdditionUnitLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.leftOriginPair_addition",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/GlobalAdditionUnitLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.rightOriginPair_addition",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/GlobalAdditionUnitLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.inverse_intercept",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseLineAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.inverse_third_zero",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseLineAlgebraAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affineInverse_denominator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.additionChart_inverse_compare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.additionChart_scheme_inverse_compare",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.affinePairSum_inverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseAffineComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinity_inverse_output_ringHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseBothInfinityComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.bothInfinitySum_inverse",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseBothInfinityComparisonAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveInversePair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveInversePair_fst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveInversePair_snd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveNegation_mem_affine_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveInversePair_mem_affinePair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.inversePair_oneAffine_first_affine",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometryAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveInversePair_addition_of_affine_range",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveInversePair_addition",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveOppositeInversePair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_fst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_snd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLawsAudit.log"
+    },
+    {
+      "endpoint": "VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_addition",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audit_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLawsAudit.log"
+    }
+  ],
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginLineAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginLineAlgebra.lean",
+      "source_sha256": "5962e389064296daa2b1c85d0496362c3a2d88648f33d38916b414f815e889f1",
+      "olean_sha256": "82799b39b916151df928ee7c1e4d93ee23f426a02b27381692ef412146bdf7bf",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicOriginLineAlgebra.log",
+      "log_sha256": "e884b941290e64d4cf4f967c8d48d0bbfcfdb8d5bfe28a8e9b0ef85090ca48ee"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginAffineComparison",
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginAffineComparison.lean",
+      "source_sha256": "1fdad93ef6dcb14eeef036a8f8c008b7dff24400816b554eb1dc91bc68699e63",
+      "olean_sha256": "81706a9e1c2dc53a04420a2d0f366dd73ae47ffc696876f717636ebcecb3237e",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicOriginAffineComparison.log",
+      "log_sha256": "70b12e4a60c00a2b0301ae92faf7018c9fdb6202d14168866c0e07aec1be51c2"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginBothInfinityComparison",
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginBothInfinityComparison.lean",
+      "source_sha256": "6b9602f19c35dfe9ac396d42a0bae5b2851dd37ca9a75e5e347e16cb2075e3cc",
+      "olean_sha256": "b5eb63117d881a59ab06eace69bd592e6046746731fe8523804bfeab746b8ee4",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicOriginBothInfinityComparison.log",
+      "log_sha256": "183f22b0686dd8ef060b62cde258817314149d9edb9116c95bdcb222a66c34c5"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicGlobalAdditionUnitLaws",
+      "path": "RequestProject/Vasiu/WeierstrassCubicGlobalAdditionUnitLaws.lean",
+      "source_sha256": "352c106975a5f6936015aa5d8473368c4e82faf4eff31b25c86005ac1596e177",
+      "olean_sha256": "c325f53030b9d74c7fa9e8728c2b71764ee9d1d3be7df8e706786443d8bb8960",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionUnitLaws.log",
+      "log_sha256": "c4fe9f6509ef91c0e6530cd8737952b385221bda198306823bc18d9b7f61ea3e"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInverseLineAlgebra",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInverseLineAlgebra.lean",
+      "source_sha256": "eea2624129c6f04dd6254c5fab2f3ae67188721119fe4fe8b26102b34893f5e6",
+      "olean_sha256": "705569c414831928fb3ad16e0c098545310bd0af4de75d157fef3cef8efddc4c",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseLineAlgebra.log",
+      "log_sha256": "4314df127174553e83cf39191c368912bd757625714566810567c24b9294c4c9"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInverseAffineComparison",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInverseAffineComparison.lean",
+      "source_sha256": "9eccef5579b0a87c1701b7be02fe9f3ac75095c8c4338b2faddf81265511db31",
+      "olean_sha256": "d5db5b555e24802438b41160da21bf2d8621d726ebab13de325897412d13127b",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseAffineComparison.log",
+      "log_sha256": "9090781960ae5c542bf3d580b841ce8743813e1a802e468a8ac50fce1e3fca8f"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInverseBothInfinityComparison",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInverseBothInfinityComparison.lean",
+      "source_sha256": "61047fb3f84db59539f2b87f821730a1c8bea4b00db5495f704def0f6aec27dd",
+      "olean_sha256": "fbbf4740b65f3ecb6b3058e9a668ffcd3872da69a8814f3e477bb8e5ad74d241",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseBothInfinityComparison.log",
+      "log_sha256": "2e277e34b86fb4742cf823575ce3376fdd1cc06db7f0c185f231e946e1e667e9"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicInverseGeometry",
+      "path": "RequestProject/Vasiu/WeierstrassCubicInverseGeometry.lean",
+      "source_sha256": "5c0f52c1e94c226afb7f45e4fb5570dbc5a6d63a5cd79c12f410b235a4dc7edc",
+      "olean_sha256": "b125975fcd859d27222f346990b37dcb6c3c3539fdf1943860565069b7c2461b",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicInverseGeometry.log",
+      "log_sha256": "caa1619e056d0d448184659472b23e07533cc9af27574d969b34e15f46b5465e"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicGlobalAdditionInverseLaws",
+      "path": "RequestProject/Vasiu/WeierstrassCubicGlobalAdditionInverseLaws.lean",
+      "source_sha256": "9e930d42d3e9edc642a4cc93ff795d0655fb7d5858224dfb0b99ba50065d2833",
+      "olean_sha256": "a8d89b38e464e7541d9bd46edae4ce5e90d850f041c51aa9d0284d4e36ec5221",
+      "producer_log": "verification/projective-unit-inverse-20261008/WeierstrassCubicGlobalAdditionInverseLaws.log",
+      "log_sha256": "28b6d006900ffbf37c0363fe23b88293365c6375b0693ba39dba9bac1f63d4c3"
+    }
+  ],
+  "warnings": [
+    "RequestProject/Vasiu/WeierstrassCubicGlobalAdditionInverseLaws.lean:35:68: warning: This simp argument is unused:",
+    "RequestProject/Vasiu/WeierstrassCubicGlobalAdditionInverseLaws.lean:110:26: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_fst`:",
+    "RequestProject/Vasiu/WeierstrassCubicGlobalAdditionInverseLaws.lean:116:26: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_snd`:"
+  ],
+  "actual_sessions": [
+    {
+      "session": 15605,
+      "exit_code": 1,
+      "accepted_prefix": "OriginLineAlgebra and2 queries; later mixed helper failed and was repaired"
+    },
+    {
+      "session": 15601,
+      "exit_code": 1,
+      "accepted_prefix": "OriginAffineComparison and3 queries; later OO helper failed and was repaired"
+    },
+    {
+      "session": 91333,
+      "exit_code": 1,
+      "accepted_prefix": "OriginBothInfinityComparison and2 queries; later unit consumer failed and was repaired"
+    },
+    {
+      "session": 83273,
+      "exit_code": 1,
+      "accepted_prefix": "Global unit laws and5 queries; later separate AffineRegularity failed and is excluded"
+    },
+    {
+      "session": 28188,
+      "exit_code": 1,
+      "accepted_prefix": "InverseLineAlgebra and2 queries; later affine inverse helper failed and was repaired"
+    },
+    {
+      "session": 3459,
+      "exit_code": 1,
+      "accepted_prefix": "InverseAffineComparison and4 queries; later OO inverse helper failed and was repaired"
+    },
+    {
+      "session": 38762,
+      "exit_code": 0,
+      "scope": "OO inverse comparison and actual inverse-pair geometry,8 queries"
+    },
+    {
+      "session": 31974,
+      "scope": "Global inverse laws producer and six-query audit passed",
+      "exit_code": 0,
+      "producer_seconds": 3.153,
+      "audit_seconds": 8.347
+    }
+  ],
+  "validation": "Nine new producers and nine plain-import audits checked. Raw successful per-module logs, exact endpoint closures and accepted-prefix boundaries retained. Lean -j1 -M6500,180s per module. No old unaffected audit or whole-repository build claimed.",
+  "remaining": "Associativity of the actual global operation, complete group-scheme packaging, intrinsic arbitrary-prime-to-p torsion/full bases, arbitrary-level cofinality and the actual all-level pre-abelian producer."
+}

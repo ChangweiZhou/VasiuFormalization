@@ -1,0 +1,11 @@
+'VasiuICM.WeierstrassCubic.projectiveInversePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveInversePair_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveInversePair_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveNegation_mem_affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveInversePair_mem_affinePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.inversePair_oneAffine_first_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 7.611 seconds; user 7.110; system 0.497

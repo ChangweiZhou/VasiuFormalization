@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.WeierstrassCubicInverseLineAlgebra
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.inverse_intercept
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.inverse_third_zero
