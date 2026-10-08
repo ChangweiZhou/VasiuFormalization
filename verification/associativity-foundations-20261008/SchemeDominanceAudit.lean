@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.SchemeDominance
+
+#print axioms VasiuICM.schemeTheoreticallyDominant_of_appTop_injective
+#print axioms VasiuICM.schemeTheoreticallyDominant_Spec_map
+#print axioms VasiuICM.schemeTheoreticallyDominant_of_affineOpenCover_app_injective
+#print axioms VasiuICM.schemeTheoreticallyDominant_of_openCover_factors

@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.SchemeSeparatedEquality
+
+#print axioms VasiuICM.schemeMorphisms_eq_of_schemeTheoreticallyDominant

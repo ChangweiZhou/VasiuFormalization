@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.WeierstrassCubicYFlatness
+#print axioms VasiuICM.WeierstrassCubic.ySwappedPolynomial_monic
+#print axioms VasiuICM.WeierstrassCubic.ySwappedToOriginal_left_inv
+#print axioms VasiuICM.WeierstrassCubic.ySwappedToOriginal_right_inv
+#print axioms VasiuICM.WeierstrassCubic.ySwappedRingEquiv
+#print axioms VasiuICM.WeierstrassCubic.yAffineRing_flat_over_base

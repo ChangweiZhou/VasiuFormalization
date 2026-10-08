@@ -1,0 +1,13 @@
+'VasiuICM.WeierstrassCubic.projectiveAdditionLeftAssociated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveAdditionRightAssociated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveAdditionLeftAssociated_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveAdditionRightAssociated_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveTripleRotateIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveTripleRotate_rightAssociated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 9.047 seconds; user 8.560; system 0.484

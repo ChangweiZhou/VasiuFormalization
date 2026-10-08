@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.WeierstrassCubicTripleProduct
+#print axioms VasiuICM.WeierstrassCubic.projectiveAdditionLeftAssociated
+#print axioms VasiuICM.WeierstrassCubic.projectiveAdditionRightAssociated
+#print axioms VasiuICM.WeierstrassCubic.projectiveAdditionLeftAssociated_over
+#print axioms VasiuICM.WeierstrassCubic.projectiveAdditionRightAssociated_over
+#print axioms VasiuICM.WeierstrassCubic.projectiveTripleRotateIso
+#print axioms VasiuICM.WeierstrassCubic.projectiveTripleRotate_rightAssociated

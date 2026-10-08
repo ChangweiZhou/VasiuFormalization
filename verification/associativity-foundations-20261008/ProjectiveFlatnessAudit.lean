@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.WeierstrassCubicProjectiveFlatness
+#check VasiuICM.WeierstrassCubic.projectiveScheme_structure_flat
+#print axioms VasiuICM.WeierstrassCubic.projectiveScheme_structure_flat
