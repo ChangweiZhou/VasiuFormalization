@@ -1,0 +1,23 @@
+{
+  "actual_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "date_utc": "2026-10-08",
+  "elapsed_seconds": 2.064,
+  "endpoint": "VasiuICM.WeierstrassCubic.chosenLocalizationAwayProduct_isPushout",
+  "focused_verification_count": 1,
+  "lean_version": "4.28.0",
+  "log_sha256": "50afdba075872b2f58654869688589bc775395724ccbd0a41a78aecfff07ea37",
+  "method": "Focused direct Lean invocation against the restored official Lean/Mathlib artifacts; one thread, 180-second timeout, 6.5 GiB address-space ceiling. No repository-wide build or prior-proof audit.",
+  "module": "RequestProject.Vasiu.LocalizationAwayChosenProductPushout",
+  "olean_sha256": "f5f9577213c07b05270379856444f924f33414514d129e7b936f2c032ae9c286",
+  "publication_only_edit": "Removed the obsolete SOURCE-ONLY CANDIDATE comment; all Lean commands and proof bodies are byte-identical.",
+  "remaining": "Actual tangent/secant chart specializations and their compatibility; cover/global addition/group laws; intrinsic torsion and arbitrary prime-to-p levels; the actual all-level pre-abelian producer.",
+  "scope": "Pushout for supplied commutative-ring localizations away from x, y and x*y, with explicit base compatibility equations for the supplied maps.",
+  "source_checked_sha256": "6c9cf9b9c14f9d492c15c4c255a2bc4bfda07c7df8476fd9dc231c6ebbadd631",
+  "source_published_sha256": "417bc62e334fbe8f9d94d2630dc05a0037208b19410c7c202a6dc83457edaee1",
+  "status": "COMPILED_AND_AXIOMS_CHECKED"
+}
