@@ -1,0 +1,8 @@
+import RequestProject.Vasiu.WeierstrassCubicClearedMixedIntersections
+
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_isPushout
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_isPullback_affine
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_isPullback
+#print axioms VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_isPushout
+#print axioms VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_isPullback_affine
+#print axioms VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_isPullback

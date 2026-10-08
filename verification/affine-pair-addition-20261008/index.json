@@ -1,0 +1,158 @@
+{
+  "parent": "c8e781464eb54acac9b310f74d08b30f7ae7dc27",
+  "lean": "4.28.0",
+  "focused_query_count": 40,
+  "axiom_closure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "endpoints": [
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlapInvTangent_spec",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlapFromTangentYZ_comp_Y",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlapFromTangentYZ_comp_Tangent",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlapFromDenominators_comp_Secant",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlapFromDenominators_comp_Tangent",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_sum",
+    "VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_isPushout",
+    "VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_isPullback_affine",
+    "VasiuICM.WeierstrassCubic.clearedSecantYTangentZOverlap_isPullback",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_isPushout",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_isPullback_affine",
+    "VasiuICM.WeierstrassCubic.clearedTangentYSecantZOverlap_isPullback",
+    "VasiuICM.WeierstrassCubic.clearedAdditionOpen_eq",
+    "VasiuICM.WeierstrassCubic.clearedAdditionOpen_eq_four",
+    "VasiuICM.WeierstrassCubic.clearedAdditionSum",
+    "VasiuICM.WeierstrassCubic.clearedSecantYZToAddition_sum",
+    "VasiuICM.WeierstrassCubic.clearedTangentYZToAddition_sum",
+    "VasiuICM.WeierstrassCubic.clearedSecantYToAddition_sum",
+    "VasiuICM.WeierstrassCubic.secantToClearedAddition_sum",
+    "VasiuICM.WeierstrassCubic.clearedTangentYToAddition_sum",
+    "VasiuICM.WeierstrassCubic.tangentToClearedAddition_sum",
+    "VasiuICM.WeierstrassCubic.clearedAdditionSum_over",
+    "VasiuICM.WeierstrassCubic.clearedAdditionSum_unique",
+    "VasiuICM.WeierstrassCubic.clearedAdditionSum_unique_charts",
+    "VasiuICM.WeierstrassCubic.affinePairOpenInclusion",
+    "VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_zero",
+    "VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_one",
+    "VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_two",
+    "VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_three",
+    "VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_iSup_range",
+    "VasiuICM.WeierstrassCubic.clearedAdditionOpen_eq_affinePair",
+    "VasiuICM.WeierstrassCubic.affinePairToClearedAddition_inclusion",
+    "VasiuICM.WeierstrassCubic.affinePairSum",
+    "VasiuICM.WeierstrassCubic.affinePairSum_over",
+    "VasiuICM.WeierstrassCubic.affinePairSum_secant",
+    "VasiuICM.WeierstrassCubic.affinePairSum_tangent",
+    "VasiuICM.WeierstrassCubic.affinePairSum_clearedSecantY",
+    "VasiuICM.WeierstrassCubic.affinePairSum_clearedTangentY",
+    "VasiuICM.WeierstrassCubic.affinePairSum_unique",
+    "VasiuICM.WeierstrassCubic.clearedYZUnions_agree"
+  ],
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedTangentYSecantZBasic",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedTangentYSecantZBasic.lean",
+      "checked_sha256": "17f63875a6c30b368e0a0441e1b55ca84df8397bf1e3a44bdd998c85c12f67ba",
+      "published_sha256": "17f63875a6c30b368e0a0441e1b55ca84df8397bf1e3a44bdd998c85c12f67ba",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedTangentYSecantZBasic.log",
+      "producer_log_sha256": "379a66b357af657103c2ed06f0d7e3b54cb94ed1dfe42df75b69b4b5e27f3293",
+      "olean_sha256": "1de292467764010a8e93bfc356fcc151fefee615b38c8c7a448459c5fff3dc22"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedTangentYSecantZAgreement",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedTangentYSecantZAgreement.lean",
+      "checked_sha256": "d24fec650a661da08818fdf3a0327d6ecc0f8d5a8e57fab70e649a881a57b9b0",
+      "published_sha256": "d24fec650a661da08818fdf3a0327d6ecc0f8d5a8e57fab70e649a881a57b9b0",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedTangentYSecantZAgreement.log",
+      "producer_log_sha256": "ab2aebabe703707267634efc67eb4f9a16d4d7d7c4cd9ae793e7b8254545d18a",
+      "olean_sha256": "4171cacebd5b80e42cd22fd4e2c2450e6c7184128cad0e36b659d46cf9bdb29f"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedMixedAgreement",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedMixedAgreement.lean",
+      "checked_sha256": "0a8ce378330a95e65c7a56926a1cdef2f9ef1c179a1d4a2afa1fe76173f283e6",
+      "published_sha256": "0a8ce378330a95e65c7a56926a1cdef2f9ef1c179a1d4a2afa1fe76173f283e6",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedMixedAgreement.log",
+      "producer_log_sha256": "2c43a683450a57a8c77d835c551d2a076e26cbdf41027de87fb858fe75e7e548",
+      "olean_sha256": "f83cc5efd233d625b40d9d1a5f1d0baed7221a5686fea79d58b923be4025e375"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedMixedIntersections",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedMixedIntersections.lean",
+      "checked_sha256": "566c76b82da2129752ebc2d44344b6541724b639a24b2557359e36ef0d0f50ef",
+      "published_sha256": "566c76b82da2129752ebc2d44344b6541724b639a24b2557359e36ef0d0f50ef",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedMixedIntersections.log",
+      "producer_log_sha256": "30a37a29e214a82a0db7021deb240bbd503e7d186598fa600ee252e36b46f601",
+      "olean_sha256": "b607b090836eb2679245a60257a466abd3359f0e0c6bf93f0430c1710fa00308"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedUnionAgreement",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedUnionAgreement.lean",
+      "checked_sha256": "255b7f1bb89fa7f2198a986ecc2a02d40ab556461f251b7f0e6fd9d2f04dcdc2",
+      "published_sha256": "255b7f1bb89fa7f2198a986ecc2a02d40ab556461f251b7f0e6fd9d2f04dcdc2",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedUnionAgreement.log",
+      "producer_log_sha256": "07c197d528084954a0d66d29cd4f7f9a678a38c3a9f135934ee4bf28c25bea1c",
+      "olean_sha256": "2d0c775a81f81612eb564b6b534e3c48adfd0759255b52592f5d7d0332dc8634"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedUnionAddition",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedUnionAddition.lean",
+      "checked_sha256": "77c04d4b01d860e8a2fef37ee6d3edbb526e1ece77a77b0c5738aab0ca62bf9a",
+      "published_sha256": "60b04f26f7e9630e1a5acc529c543174f042f0a049a429b07fd27b198304260b",
+      "comment_only_projection": true,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedUnionAddition.log",
+      "producer_log_sha256": "081f8283ba5b886978e9c1b4548b0e59919fc04d1dd4ccaee16fa803b0e7b385",
+      "olean_sha256": "6db37a68ddfb6e6523808719fe50e7b6d230e2e54342fa39b6dbef3d00c1f3ab"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicClearedAffineCoverage",
+      "source": "RequestProject/Vasiu/WeierstrassCubicClearedAffineCoverage.lean",
+      "checked_sha256": "b291ad4d9bfe142c8b7d34e643759b333264f05f91fb6f18df7e348f255b1aef",
+      "published_sha256": "b291ad4d9bfe142c8b7d34e643759b333264f05f91fb6f18df7e348f255b1aef",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicClearedAffineCoverage.log",
+      "producer_log_sha256": "dcb72f7d256640aad3e35582975cce12ddeb6012422c747429baea3adaa25aaa",
+      "olean_sha256": "1087a54b377be4b26086d69f1e7aa941628a2d4549af23937213a4cd0d09539c"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineAddition",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineAddition.lean",
+      "checked_sha256": "9c4d3d8fe170f9699dd4ca2617d21ecd2ec9327c565976af812e6f26f3e1f24e",
+      "published_sha256": "9c4d3d8fe170f9699dd4ca2617d21ecd2ec9327c565976af812e6f26f3e1f24e",
+      "comment_only_projection": false,
+      "producer_log": "verification/affine-pair-addition-20261008/WeierstrassCubicAffineAddition.log",
+      "producer_log_sha256": "cab6e10118fc660ee78ac2d67f8b8a0a011b15c038d04799aa707a16408e021f",
+      "olean_sha256": "49dd097563be0d765a297be533e3eb6e109770185625389236c9349de2800fd6"
+    }
+  ],
+  "scope": "Actual mixed intersections, four-chart gluing, elliptic affine input-pair coverage and addition. No input-infinity extension, global group law or all-level producer is claimed.",
+  "validation": "Ordinary focused Lean checks, -j1 -M6500, 180-second timeout per source; successful producer/audit logs retained. Existing accepted prerequisites reused; one missing old intersection artifact rebuilt without repeating its old audit.",
+  "actual_sessions": [
+    {
+      "session": 36893,
+      "overall_exit": 1,
+      "scope": "Basic, opposite agreement, aggregate, both mixed intersections and their audit passed sequentially before the later first union-agreement source failed. Only the successful individual logs are included."
+    },
+    {
+      "session": 86671,
+      "overall_exit": 0,
+      "scope": "Corrected union agreement, union addition and twelve-query audit."
+    },
+    {
+      "session": 94195,
+      "overall_exit": 1,
+      "scope": "Geometric affine coverage and seven-query audit passed before the first affine transport source failed."
+    },
+    {
+      "session": 97230,
+      "overall_exit": 0,
+      "scope": "Corrected affine transport, eight-query audit, and six-query opposite audit against final imports."
+    }
+  ]
+}

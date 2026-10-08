@@ -1,0 +1,11 @@
+'VasiuICM.WeierstrassCubic.affinePairToClearedAddition_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum_clearedSecantY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum_clearedTangentY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairSum_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 10.377 seconds; user 9.812; system 0.559

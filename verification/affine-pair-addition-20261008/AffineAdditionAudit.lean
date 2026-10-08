@@ -1,0 +1,9 @@
+import RequestProject.Vasiu.WeierstrassCubicAffineAddition
+#print axioms VasiuICM.WeierstrassCubic.affinePairToClearedAddition_inclusion
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_over
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_secant
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_tangent
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_clearedSecantY
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_clearedTangentY
+#print axioms VasiuICM.WeierstrassCubic.affinePairSum_unique

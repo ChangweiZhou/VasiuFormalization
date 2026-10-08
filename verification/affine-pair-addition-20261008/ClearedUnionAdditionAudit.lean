@@ -1,0 +1,14 @@
+import RequestProject.Vasiu.WeierstrassCubicClearedUnionAddition
+
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionOpen_eq
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionOpen_eq_four
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionSum
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantYZToAddition_sum
+#print axioms VasiuICM.WeierstrassCubic.clearedTangentYZToAddition_sum
+#print axioms VasiuICM.WeierstrassCubic.clearedSecantYToAddition_sum
+#print axioms VasiuICM.WeierstrassCubic.secantToClearedAddition_sum
+#print axioms VasiuICM.WeierstrassCubic.clearedTangentYToAddition_sum
+#print axioms VasiuICM.WeierstrassCubic.tangentToClearedAddition_sum
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionSum_over
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionSum_unique
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionSum_unique_charts

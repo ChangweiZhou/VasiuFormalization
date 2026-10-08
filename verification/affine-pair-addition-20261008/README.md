@@ -1,0 +1,11 @@
+# Addition on every affine input pair
+
+The actual cleared secant and tangent charts now glue to one morphism `VasiuICM.WeierstrassCubic.clearedAdditionSum`. The domain is exactly the union of the four named chart images. Both mixed categorical intersections and their sum equalities are proved for the actual maps; no overlap-compatibility hypothesis is supplied by a caller.
+
+Over an arbitrary commutative ring with `[W.IsElliptic]`, `clearedAdditionOpen_eq_affinePair` identifies that union with the entire affine-pair image. The unit-ideal argument was checked in the preceding checkpoint `c8e781464eb54acac9b310f74d08b30f7ae7dc27`. The new `affinePairSum` is a morphism from `Spec (SecantPairRing W)` to the original projective cubic, with literal secant, tangent and two cleared-Y restrictions, compatibility with the base morphism, and uniqueness. Its projective target includes sums equal to infinity.
+
+The four-chart gluing itself uses only `CommRing A` and a Weierstrass curve. Ellipticity is used for full affine input coverage. No domain, reducedness, characteristic restriction or nontrivial-base assumption is introduced.
+
+There are 40 focused axiom queries, all exactly `propext`, `Classical.choice` and `Quot.sound`. The [index](index.json) lists every endpoint, checked/published source hash, artifact hash and successful producer log. The plain-import audit sources and raw logs are alongside it. One draft-status sentence is removed from the published UnionAddition comment; proof commands are identical. Some successful modules were checked earlier in a batch that subsequently failed on a different module; the actual per-module successful logs and subsequent audits are retained, and the batch exit is disclosed in the index. No failed declaration or failed artifact is accepted.
+
+The mathematical obligations removed are the remaining mixed equality/intersection, cross-pair gluing, and extension of addition across the full affine input pair. Input-infinity neighborhoods and their overlap comparisons, full projective multiplication, global group laws, intrinsic arbitrary prime-to-p torsion/full bases, compatible arbitrary-level cofinality and the actual all-level pre-abelian model producer remain unfinished. The 3-power tower does not establish arbitrary prime-to-p cofinality. No whole-repository build or global audit is claimed.

@@ -1,0 +1,9 @@
+import RequestProject.Vasiu.WeierstrassCubicClearedAffineCoverage
+
+#print axioms VasiuICM.WeierstrassCubic.affinePairOpenInclusion
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_zero
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_one
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_two
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_three
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover_iSup_range
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionOpen_eq_affinePair
