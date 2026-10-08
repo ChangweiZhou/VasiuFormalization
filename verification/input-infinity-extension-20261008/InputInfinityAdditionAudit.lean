@@ -1,0 +1,12 @@
+import RequestProject.Vasiu.WeierstrassCubicInputInfinityAddition
+
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityAffinePair
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityOverlapFromV_affinePair
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityAffineSum_overlap
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityDVE_isPullback
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityUnionOpen_eq_top
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum_affine
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum_new
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum_over
+#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum_unique

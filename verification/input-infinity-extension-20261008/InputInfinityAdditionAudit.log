@@ -1,0 +1,13 @@
+'VasiuICM.WeierstrassCubic.inputInfinityAffinePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityOverlapFromV_affinePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityAffineSum_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityDVE_isPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityUnionOpen_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityPairSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityPairSum_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityPairSum_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityPairSum_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.inputInfinityPairSum_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 10.679 seconds; user 10.072; system 0.603
