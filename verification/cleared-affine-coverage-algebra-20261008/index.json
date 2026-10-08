@@ -1,0 +1,38 @@
+{
+  "audit": {
+    "elapsed_seconds": 4.063,
+    "exit_code": 0,
+    "log": "verification/cleared-affine-coverage-algebra-20261008/axioms.log"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "date_utc": "2026-10-08",
+  "endpoints": [
+    "VasiuICM.WeierstrassCubic.clearedAdditionCoordinates_Y_map_of_denominator_zero",
+    "VasiuICM.WeierstrassCubic.affineCoordinateRing_equation_map",
+    "VasiuICM.WeierstrassCubic.affinePairLeft_equation_map",
+    "VasiuICM.WeierstrassCubic.clearedAdditionGenerators_not_all_zero",
+    "VasiuICM.WeierstrassCubic.clearedAdditionGenerators_span_eq_top",
+    "VasiuICM.WeierstrassCubic.clearedAdditionCoverGenerators_span_range",
+    "VasiuICM.WeierstrassCubic.clearedAddition_basicOpen_iSup",
+    "VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover"
+  ],
+  "focused_verification_count": 8,
+  "hypotheses": "Arbitrary CommRing A and WeierstrassCurve A; the coverage conclusions assume W.IsElliptic, equivalently invertibility of the discriminant. No Nontrivial A, domain or reducedness assumption.",
+  "lean_version": "4.28.0",
+  "module": "RequestProject.Vasiu.WeierstrassCubicClearedCoverageAlgebra",
+  "producer": {
+    "elapsed_seconds": 11.402,
+    "exit_code": 0,
+    "log": "verification/cleared-affine-coverage-algebra-20261008/producer.log"
+  },
+  "remaining": "Transport this cover to the larger-union addition domain once the remaining mixed comparison is checked. Input-infinity coverage and global group laws are not proved here.",
+  "repair": "Only four ambiguous map simplifications were replaced by explicit typed RingHom.map_* operations. No heartbeat/resource increase.",
+  "scope": "The four actual affine chart generators span the unit ideal; their basic opens cover Spec(SecantPairRing W), with an actual Fin4 Scheme.OpenCover.",
+  "source_bytes": 9868,
+  "source_sha256": "dfac2d6d4e370e40a882a80ba46e8bb0296c0ebcf0e6f75050025ea57455aa7c",
+  "status": "COMPILED_AND_AXIOMS_CHECKED"
+}

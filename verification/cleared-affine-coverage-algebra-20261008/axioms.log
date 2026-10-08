@@ -1,0 +1,17 @@
+'VasiuICM.WeierstrassCubic.clearedAdditionCoordinates_Y_map_of_denominator_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.affineCoordinateRing_equation_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.affinePairLeft_equation_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedAdditionGenerators_not_all_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedAdditionGenerators_span_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedAdditionCoverGenerators_span_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedAddition_basicOpen_iSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 4.063 seconds; user 3.532; system 0.520

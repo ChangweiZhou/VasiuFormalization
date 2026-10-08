@@ -1,0 +1,4 @@
+RequestProject/Vasiu/WeierstrassCubicClearedCoverageAlgebra.lean:68:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+elapsed 11.402 seconds; user 10.813; system 0.560

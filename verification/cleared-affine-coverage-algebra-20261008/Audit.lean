@@ -1,0 +1,10 @@
+import RequestProject.Vasiu.WeierstrassCubicClearedCoverageAlgebra
+
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionCoordinates_Y_map_of_denominator_zero
+#print axioms VasiuICM.WeierstrassCubic.affineCoordinateRing_equation_map
+#print axioms VasiuICM.WeierstrassCubic.affinePairLeft_equation_map
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionGenerators_not_all_zero
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionGenerators_span_eq_top
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionCoverGenerators_span_range
+#print axioms VasiuICM.WeierstrassCubic.clearedAddition_basicOpen_iSup
+#print axioms VasiuICM.WeierstrassCubic.clearedAdditionAffinePairCover
