@@ -1,0 +1,11 @@
+import RequestProject.Vasiu.WeierstrassCubicBothInfinityFirstOverlapChart
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstLineData_map
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityCoordinates_map_form
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineInvT_spec
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineSecond
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineToMixed
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineToMixed_base
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineYInv_spec
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineOutput_U
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineOutput_V
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineInclusion_isOpenImmersion

@@ -1,0 +1,8 @@
+import RequestProject.Vasiu.WeierstrassCubicBothInfinityFirstOverlapAgreement
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstVFromAffine
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstEFromNew
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstVInv_spec
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstEInv_spec
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstCover_span
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstOpenCover
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffine_sum

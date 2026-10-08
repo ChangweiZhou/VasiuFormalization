@@ -1,0 +1,6 @@
+'VasiuICM.WeierstrassCubic.bothInfinitySumRingHom_compare_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.bothInfinity_scheme_compare_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectivePairSwap_addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 4.580 seconds; user 4.003; system 0.574

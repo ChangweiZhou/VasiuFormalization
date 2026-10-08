@@ -1,0 +1,8 @@
+'VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.swap' depends on axioms: [propext, Quot.sound]
+'VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.reversed_mixed_coordinates_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.reversed_affine_coordinates_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 2.122 seconds; user 1.601; system 0.519

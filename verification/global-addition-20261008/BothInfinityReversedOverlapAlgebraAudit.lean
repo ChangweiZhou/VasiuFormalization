@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.WeierstrassCubicBothInfinityReversedOverlapAlgebra
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.swap
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.reversed_mixed_coordinates_cross
+#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.reversed_affine_coordinates_cross

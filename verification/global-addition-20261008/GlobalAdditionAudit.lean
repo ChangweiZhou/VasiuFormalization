@@ -1,0 +1,15 @@
+import RequestProject.Vasiu.WeierstrassCubicGlobalAddition
+#check VasiuICM.WeierstrassCubic.projectiveAddition
+#print axioms VasiuICM.WeierstrassCubic.globalAdditionOpenCover
+#print axioms VasiuICM.WeierstrassCubic.bothInfinitySecondAffine_firstProjective_sum
+#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffine_secondProjective_sum
+#print axioms VasiuICM.WeierstrassCubic.oneAffine_bothInfinity_agreement
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_oneAffine
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_bothInfinity
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_over
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_unique
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_first
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_second
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_affine
+#print axioms VasiuICM.WeierstrassCubic.projectiveAddition_origin
