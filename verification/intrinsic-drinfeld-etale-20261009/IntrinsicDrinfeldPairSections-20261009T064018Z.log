@@ -1,0 +1,13 @@
+RequestProject/Crystalline/IntrinsicDrinfeldPairSections.lean:22:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.CommGroupSchemeOver.torsionPairLeft_pow`:
+  [IsSeparated G.hom]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsSeparated G.hom] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Crystalline/IntrinsicDrinfeldPairSections.lean:29:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.CommGroupSchemeOver.torsionPairRight_pow`:
+  [IsSeparated G.hom]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsSeparated G.hom] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elapsed 4.665 seconds; user 3.596; system 1.066

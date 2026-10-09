@@ -1,0 +1,129 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisScheme",
+      "session": 11234,
+      "tag": "20261009T064018Z",
+      "elapsed_seconds": 4.966,
+      "source_sha256": "27bb83860e3be1e65dd3f62444294dd045ad14e95ae4e5e88adce5ab48b372c5",
+      "log": "logs/IntrinsicDrinfeldBasisScheme-20261009T064018Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisScheme.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldBasisScheme-20261009T064018Z.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldPairSections",
+      "session": 11234,
+      "tag": "20261009T064018Z",
+      "elapsed_seconds": 4.665,
+      "source_sha256": "fb15540fa36d78251532eb6041ee1c508e2ab0bfa0b035f498dd7e1de02557ba",
+      "log": "logs/IntrinsicDrinfeldPairSections-20261009T064018Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldPairSections.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldPairSections-20261009T064018Z.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldPairBaseChange",
+      "session": 80229,
+      "tag": "20261009T064720Z",
+      "elapsed_seconds": 4.797,
+      "source_sha256": "96dbea1fc0ad8145e1bee84256db5c2e6ef9042ef1bc049bd41f213fc4748e46",
+      "log": "logs/IntrinsicDrinfeldPairBaseChange-20261009T064720Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldPairBaseChange.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldPairBaseChange-20261009T064720Z.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisCoverCriterion",
+      "session": 62335,
+      "tag": "20261009T065400Z",
+      "elapsed_seconds": 5.491,
+      "source_sha256": "193673cc7c4998b0c5a752fef9092cba0f8776ae8aba3d793f635b3697dd0a4e",
+      "log": "logs/IntrinsicDrinfeldBasisCoverCriterion-20261009T065400Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisCoverCriterion.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldBasisCoverCriterion-20261009T065400Z.log"
+    },
+    {
+      "module": "Crystalline/EtaleSectionBasisLocus",
+      "session": 95322,
+      "tag": "explicit-scheme",
+      "elapsed_seconds": 3.326,
+      "source_sha256": "787a590b59959492f8afb2ab1542bc16e0bf47060ac96d6cc5859aee2b05fd7f",
+      "log": "logs/EtaleSectionBasisLocus-explicit-scheme.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/EtaleSectionBasisLocus.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/EtaleSectionBasisLocus-explicit-scheme.log"
+    },
+    {
+      "module": "Crystalline/EtaleSectionBasisBaseChange",
+      "session": 95322,
+      "tag": "first-real",
+      "elapsed_seconds": 2.644,
+      "source_sha256": "f69a9cd95e5be7ee133aa5160980b43920b1faf804a9fdb7b00bf98d5f270a93",
+      "log": "logs/EtaleSectionBasisBaseChange-first-real.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/EtaleSectionBasisBaseChange.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/EtaleSectionBasisBaseChange-first-real.log"
+    },
+    {
+      "module": "Crystalline/ClosedIdealOpenLocus",
+      "session": 95322,
+      "tag": "inverse-law",
+      "elapsed_seconds": 2.718,
+      "source_sha256": "d626b38bc9a85a3b6951a9c926506065ac4fdbcd7a876f89c77f412af2132b53",
+      "log": "logs/ClosedIdealOpenLocus-inverse-law.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/ClosedIdealOpenLocus.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/ClosedIdealOpenLocus-inverse-law.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisEtale",
+      "session": 62335,
+      "tag": "20261009T065400Z",
+      "elapsed_seconds": 4.482,
+      "source_sha256": "4ccfcc2672e645056f7dc09d5e1815dde3219502eae3b75d589d01fac36092ac",
+      "log": "logs/IntrinsicDrinfeldBasisEtale-20261009T065400Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisEtale.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldBasisEtale-20261009T065400Z.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisEtaleRepresentation",
+      "session": 19765,
+      "tag": "20261009T065800Z",
+      "elapsed_seconds": 6.814,
+      "source_sha256": "434b191250671c29a7766d6027951af54f0fbdf929dc8dd02efe251e6b9d30bd",
+      "log": "logs/IntrinsicDrinfeldBasisEtaleRepresentation-20261009T065800Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisEtaleRepresentation.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldBasisEtaleRepresentation-20261009T065800Z.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldEtaleModuliPackage",
+      "session": 19765,
+      "tag": "20261009T065800Z",
+      "elapsed_seconds": 4.606,
+      "source_sha256": "c509106158e2329ae2c9dd863f7e735736740db725dfcbba6cda7976cebd6c55",
+      "log": "logs/IntrinsicDrinfeldEtaleModuliPackage-20261009T065800Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldEtaleModuliPackage.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/IntrinsicDrinfeldEtaleModuliPackage-20261009T065800Z.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalDrinfeldEtaleTower",
+      "session": 19765,
+      "tag": "20261009T065800Z",
+      "elapsed_seconds": 4.74,
+      "source_sha256": "499bbf83b6d7d86006a69fd457e0e33149873b47969e334b566360b61ccadc2c",
+      "log": "logs/StandardModularUniversalDrinfeldEtaleTower-20261009T065800Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/StandardModularUniversalDrinfeldEtaleTower.lean",
+      "published_log": "verification/intrinsic-drinfeld-etale-20261009/StandardModularUniversalDrinfeldEtaleTower-20261009T065800Z.log"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Current checked frontier — 2026-10-09
 
+The original represented invertible-level Drinfeld tower is now finite étale and flat at each level, and its genuine level-forgetting transitions are finite étale and flat. This uses the proved clopen identification of the literal basis scheme and transfers through uniqueness to the original chosen packages. [Construction and exact scope](docs/INTRINSIC_DRINFELD_ETALE_TOWER_2026-10-09.md).
+
 The original universal curve now has its actual represented invertible-level Drinfeld tower, with genuine level-forgetting maps, finite transition morphisms and a constructed inverse-limit scheme with the proved universal property. [Tower construction and precise scope](docs/INTRINSIC_DRINFELD_TOWER_2026-10-09.md).
 
 A genuine intrinsic Drinfeld basis now splits the literal étale torsion kernel into its n² indexed sections, with an explicit affine product-algebra presentation and exact section arithmetic. No splitting or graph disjointness is assumed. [Kernel splitting and scope](docs/INTRINSIC_BASIS_SPLITTING_2026-10-09.md).
@@ -18,4 +20,4 @@ The universal rational level-three basis now gives an actual group-object isomor
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Next: identify the actual basis functor with an open-and-closed locus in the finite étale torsion-pair scheme, then derive representer étaleness and flatness. Nonemptiness, general intrinsic kernel rank, pairings, nonunit torsion and healthy-regular extension remain separate open obligations.
+Next: connect the checked rational level-three section table to an actual basis point of the represented functor. General level nonemptiness/surjectivity, intrinsic kernel rank, pairings, nonunit torsion and healthy-regular extension remain open.
