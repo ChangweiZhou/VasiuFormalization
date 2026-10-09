@@ -1,0 +1,17 @@
+RequestProject/Vasiu/StandardModularIntrinsicLevelThreeSections.lean:90:69: warning: This simp argument is unused:
+  Category.id_comp
+
+Hint: Omit it from the simp argument list.
+  simp only [universalProjectiveSectionPair, pullback.lift_fst, Category.assoc,
+           ̵ ̵leftOriginPair_fst, universalProjectiveSection_over_assoc,̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵i̵d̵_̵c̵o̵m̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/StandardModularIntrinsicLevelThreeSections.lean:106:72: warning: This simp argument is unused:
+  Category.id_comp
+
+Hint: Omit it from the simp argument list.
+  simp only [universalProjectiveSectionPair, pullback.lift_snd, Category.assoc,
+             ̵ ̵rightOriginPair_snd, universalProjectiveSection_over_assoc,̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵i̵d̵_̵c̵o̵m̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 20.117 seconds; user 19.053; system 1.048

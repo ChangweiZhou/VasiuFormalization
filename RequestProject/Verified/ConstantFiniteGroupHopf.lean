@@ -1,4 +1,10 @@
-import Mathlib
+import Mathlib.RingTheory.HopfAlgebra.Basic
+import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.RingTheory.Finiteness.Basic
+import Mathlib.RingTheory.FiniteType
+import Mathlib.Algebra.Algebra.Pi
+import Mathlib.Algebra.BigOperators.Group.Finset.Pi
+import Mathlib.Tactic.Abel
 
 /-!
 # The constant finite group scheme, as a Hopf algebra
@@ -121,7 +127,7 @@ def evalL (g : G) : Coord R G →ₗ[R] R where
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 
-@[simp] theorem evalL_apply (g : G) (f : Coord R G) : evalL g f = f g := rfl
+@[simp] theorem evalL_apply (g : G) (f : Coord R G) : evalL (R := R) g f = f g := rfl
 
 /-- The comultiplication `Δ f = ∑_{g,h} f (g + h) · δ_g ⊗ δ_h`: the group law of
 `G`. -/
@@ -138,11 +144,11 @@ def antipodeL : Coord R G →ₗ[R] Coord R G where
   map_smul' _ _ := rfl
 
 theorem comulL_apply (f : Coord R G) :
-    comulL f = ∑ g : G, ∑ h : G, f (g + h) • (delta g ⊗ₜ[R] delta h) := by
+    comulL (R := R) f = ∑ g : G, ∑ h : G, f (g + h) • (delta g ⊗ₜ[R] delta h) := by
   simp [comulL]
 
 theorem comulL_delta (a : G) :
-    comulL (delta (R := R) a) = ∑ g : G, (delta g ⊗ₜ[R] delta (a - g)) := by
+    comulL (R := R) (delta (R := R) a) = ∑ g : G, (delta g ⊗ₜ[R] delta (a - g)) := by
   rw [comulL_apply]
   refine Finset.sum_congr rfl fun g _ => ?_
   rw [Finset.sum_eq_single (a - g)]
@@ -154,13 +160,13 @@ theorem comulL_delta (a : G) :
     exact absurd (Finset.mem_univ _) h
 
 @[simp] theorem counitL_delta (a : G) :
-    counitL (delta (R := R) a) = if a = 0 then 1 else 0 := by
+    counitL (R := R) (delta (R := R) a) = if a = 0 then 1 else 0 := by
   show (delta (R := R) a) 0 = _
   rw [delta_apply]
   by_cases h : a = 0 <;> simp [h, eq_comm]
 
 @[simp] theorem antipodeL_delta (a : G) :
-    antipodeL (delta (R := R) a) = delta (-a) := by
+    antipodeL (R := R) (delta (R := R) a) = delta (-a) := by
   funext g
   show (delta (R := R) a) (-g) = _
   rw [delta_apply, delta_apply]
@@ -180,8 +186,8 @@ noncomputable instance instCoalgebraStruct : CoalgebraStruct R (Coord R G) where
 
 theorem coassoc_delta (a : G) :
     (TensorProduct.assoc R (Coord R G) (Coord R G) (Coord R G))
-        (LinearMap.rTensor (Coord R G) comulL (comulL (delta (R := R) a)))
-      = LinearMap.lTensor (Coord R G) comulL (comulL (delta (R := R) a)) := by
+        (LinearMap.rTensor (Coord R G) comulL (comulL (R := R) (delta (R := R) a)))
+      = LinearMap.lTensor (Coord R G) comulL (comulL (R := R) (delta (R := R) a)) := by
   rw [comulL_delta]
   rw [map_sum, map_sum, map_sum]
   have hl : ∀ g : G,
@@ -211,7 +217,7 @@ noncomputable instance instCoalgebra : Coalgebra R (Coord R G) where
     exact coassoc_delta a
   rTensor_counit_comp_comul := by
     refine linear_ext fun a => ?_
-    show LinearMap.rTensor (Coord R G) counitL (comulL (delta a)) = _
+    show LinearMap.rTensor (Coord R G) counitL (comulL (R := R) (delta a)) = _
     rw [comulL_delta, map_sum]
     rw [Finset.sum_eq_single (0 : G)]
     · rw [LinearMap.rTensor_tmul, counitL_delta, if_pos rfl, sub_zero]
@@ -222,7 +228,7 @@ noncomputable instance instCoalgebra : Coalgebra R (Coord R G) where
       exact absurd (Finset.mem_univ _) h
   lTensor_counit_comp_comul := by
     refine linear_ext fun a => ?_
-    show LinearMap.lTensor (Coord R G) counitL (comulL (delta a)) = _
+    show LinearMap.lTensor (Coord R G) counitL (comulL (R := R) (delta a)) = _
     rw [comulL_delta, map_sum]
     rw [Finset.sum_eq_single a]
     · rw [LinearMap.lTensor_tmul, sub_self, counitL_delta, if_pos rfl]
@@ -233,7 +239,7 @@ noncomputable instance instCoalgebra : Coalgebra R (Coord R G) where
     · intro h
       exact absurd (Finset.mem_univ _) h
 
-theorem comulL_one : comulL (1 : Coord R G) = 1 := by
+theorem comulL_one : comulL (R := R) (1 : Coord R G) = 1 := by
   have e : ∀ g : G,
       (∑ h : G, (1 : Coord R G) (g + h) •
         ((delta (R := R) g) ⊗ₜ[R] (delta (R := R) h)))
@@ -259,7 +265,7 @@ theorem comulL_one : comulL (1 : Coord R G) = 1 := by
   rw [hs, sum_delta]
   rfl
 
-theorem comulL_mul (f f' : Coord R G) : comulL (f * f') = comulL f * comulL f' := by
+theorem comulL_mul (f f' : Coord R G) : comulL (R := R) (f * f') = comulL (R := R) f * comulL (R := R) f' := by
   have hterm : ∀ a b g h : G,
       ((delta g ⊗ₜ[R] delta (a - g) : Coord R G ⊗[R] Coord R G) *
           (delta h ⊗ₜ[R] delta (b - h) : Coord R G ⊗[R] Coord R G))
@@ -297,7 +303,7 @@ theorem comulL_mul (f f' : Coord R G) : comulL (f * f') = comulL f * comulL f' :
   have key : (LinearMap.mul R (Coord R G)).compr₂ comulL
       = (LinearMap.mul R (Coord R G ⊗[R] Coord R G)).compl₁₂ comulL comulL := by
     refine bilinear_ext fun a b => ?_
-    show comulL ((delta (R := R) a) * delta b) = comulL (delta a) * comulL (delta b)
+    show comulL (R := R) ((delta (R := R) a) * delta b) = comulL (R := R) (delta a) * comulL (R := R) (delta b)
     rw [delta_mul, comulL_delta, comulL_delta, Finset.sum_mul_sum,
       Finset.sum_congr rfl fun g _ => Finset.sum_congr rfl fun h _ => hterm a b g h,
       Finset.sum_congr rfl fun g _ => hinner a b g]
@@ -315,8 +321,8 @@ noncomputable instance instBialgebra : Bialgebra R (Coord R G) :=
 
 theorem antipode_rTensor_delta (a : G) :
     LinearMap.mul' R (Coord R G)
-        (LinearMap.rTensor (Coord R G) antipodeL (comulL (delta (R := R) a)))
-      = Algebra.linearMap R (Coord R G) (counitL (delta (R := R) a)) := by
+        (LinearMap.rTensor (Coord R G) antipodeL (comulL (R := R) (delta (R := R) a)))
+      = Algebra.linearMap R (Coord R G) (counitL (R := R) (delta (R := R) a)) := by
   rw [comulL_delta, map_sum, map_sum]
   have hterm : ∀ g : G,
       LinearMap.mul' R (Coord R G)
@@ -346,8 +352,8 @@ theorem antipode_rTensor_delta (a : G) :
 
 theorem antipode_lTensor_delta (a : G) :
     LinearMap.mul' R (Coord R G)
-        (LinearMap.lTensor (Coord R G) antipodeL (comulL (delta (R := R) a)))
-      = Algebra.linearMap R (Coord R G) (counitL (delta (R := R) a)) := by
+        (LinearMap.lTensor (Coord R G) antipodeL (comulL (R := R) (delta (R := R) a)))
+      = Algebra.linearMap R (Coord R G) (counitL (R := R) (delta (R := R) a)) := by
   rw [comulL_delta, map_sum, map_sum]
   have hterm : ∀ g : G,
       LinearMap.mul' R (Coord R G)
@@ -429,20 +435,20 @@ def congrAlg (e : G ≃+ H) : Coord R H ≃ₐ[R] Coord R G where
     exact h (by rw [← hc, e.symm_apply_apply])
 
 theorem congrAlg_counit (e : G ≃+ H) (f : Coord R H) :
-    counitL (congrAlg (R := R) e f) = counitL f := by
+    counitL (R := R) (congrAlg (R := R) e f) = counitL (R := R) f := by
   show f (e 0) = f 0
   rw [map_zero]
 
 theorem congrAlg_comul (e : G ≃+ H) (f : Coord R H) :
     TensorProduct.map (congrAlg (R := R) e).toLinearMap (congrAlg (R := R) e).toLinearMap
-        (comulL f)
-      = comulL (congrAlg (R := R) e f) := by
+        (comulL (R := R) f)
+      = comulL (R := R) (congrAlg (R := R) e f) := by
   have key : (TensorProduct.map (congrAlg (R := R) e).toLinearMap
         (congrAlg (R := R) e).toLinearMap).comp comulL
       = comulL.comp (congrAlg (R := R) e).toLinearMap := by
     refine linear_ext fun a => ?_
-    show TensorProduct.map _ _ (comulL (delta (R := R) a))
-      = comulL (congrAlg (R := R) e (delta a))
+    show TensorProduct.map _ _ (comulL (R := R) (delta (R := R) a))
+      = comulL (R := R) (congrAlg (R := R) e (delta a))
     rw [comulL_delta, congrAlg_delta, comulL_delta, map_sum]
     refine (Fintype.sum_equiv e.toEquiv _ _ fun g => ?_).symm
     show (delta (R := R) g) ⊗ₜ[R] delta (e.symm a - g)
@@ -479,3 +485,4 @@ end Congr
 
 end ConstantGroupHopf
 end VasiuICM
+

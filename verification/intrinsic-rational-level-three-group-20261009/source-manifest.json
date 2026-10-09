@@ -1,0 +1,82 @@
+{
+  "scope": "Actual intrinsic rational level-three group isomorphism over the original moduli base, with independent identification of multiplication with the existing constant finite Hopf multiplication.",
+  "lean": "4.28.0",
+  "modules": [
+    {
+      "module": "RequestProject/Verified/ConstantFiniteGroupHopf.lean",
+      "source_sha256": "bd757a2adfd804403bd57513f2a41eb5e22eefd4dc0a84f7421bc524c637df25",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/ConstantFiniteGroupHopf-20261009T0249.log",
+      "actual_exit_code": 0,
+      "actual_session": 50952,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Crystalline/TorsionSchemeInclusion.lean",
+      "source_sha256": "46a21b85579bb4685d1761d53585103654c09c45d2039ad93b3c400c5444212c",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/TorsionSchemeInclusion-20261009T0249.log",
+      "actual_exit_code": 0,
+      "actual_session": 50952,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/ConstantFiniteGroupSchemeOperations.lean",
+      "source_sha256": "f4b3ffa137ee8c326c6f0a79c074351976be50c731ca0654bfb82e48d5fd7bfa",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/ConstantFiniteGroupSchemeOperations-20261009T0254.log",
+      "actual_exit_code": 0,
+      "actual_session": 25323,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/FiniteSplitSchemeComparison.lean",
+      "source_sha256": "69c2e67da9710162bcff6cdacd95b784c9a4785c506cd30481693311fa58b18e",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/FiniteSplitSchemeComparison-20261009T0243.log",
+      "actual_exit_code": 0,
+      "actual_session": 46754,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/StandardModularIntrinsicLevelThreeSectionDefinitions.lean",
+      "source_sha256": "0f71108eea0a4a33df638ca033d3baa6f33c52bb0600ba3aba4b9b34e996fbeb",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/StandardModularIntrinsicLevelThreeSectionDefinitions-20261009T0254.log",
+      "actual_exit_code": 0,
+      "actual_session": 25323,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/StandardModularIntrinsicLevelThreeSections.lean",
+      "source_sha256": "91b5e632ba647592bb7126812ba943221d26f89e250e7505a439a802c9decb47",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/StandardModularIntrinsicLevelThreeSections-20261009T0302.log",
+      "actual_exit_code": 0,
+      "actual_session": 98756,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/WeierstrassCubicTriplingZeroFibreEmbedding.lean",
+      "source_sha256": "a7a24549f2834cb5a97c7a8d20301fbb348324e6857c1362960596ea6e980d85",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/WeierstrassCubicTriplingZeroFibreEmbedding-20261009T0248.log",
+      "actual_exit_code": 0,
+      "actual_session": 18338,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/StandardModularIntrinsicLevelThreeEmbedding.lean",
+      "source_sha256": "dc2465eafe9f7f58d73199183055bd62b597cc2a93e4003eb6b62847118ceed9",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/StandardModularIntrinsicLevelThreeEmbedding-20261009T0300.log",
+      "actual_exit_code": 0,
+      "actual_session": 47363,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    },
+    {
+      "module": "RequestProject/Vasiu/StandardModularIntrinsicLevelThreeGroup.lean",
+      "source_sha256": "d139c99fb27fa90bd6937761ac7c0c7094d4c24c324c21db37fa14bd2663d1ef",
+      "compiler_log": "verification/intrinsic-rational-level-three-group-20261009/StandardModularIntrinsicLevelThreeGroup-20261009T0307.log",
+      "actual_exit_code": 0,
+      "actual_session": 12765,
+      "scope": "accepted producer; later independent producers in the same invocation may have separate results"
+    }
+  ],
+  "final_actual_session": 12765,
+  "final_exit_code": 0,
+  "final_elapsed_seconds": 6.169,
+  "validation": "Only required new/import-adapted producers compiled. Accepted old results reused, no separate audits."
+}
