@@ -1,0 +1,21 @@
+{
+  "checked_sources": [
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineDilatationDefectDrop",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean",
+      "sha256": "bb1c8057fad126e440d16fcb62ae5d0e5fc1eac29dfc780d9322d89459124975",
+      "exit_code": 0,
+      "session": 82900,
+      "elapsed_seconds": 142.597,
+      "tag": "required-imports-20261009T113507Z",
+      "log": "verification/affine-defect-decrease-20261009/AnthropicAffineDilatationDefectDrop-required-imports-20261009T113507Z.log",
+      "lean_version": "4.28.0",
+      "threads": 1,
+      "memory_mb": 6500,
+      "timeout_seconds": 180,
+      "purpose": "Current reconstructed source materialized as a necessary input to the geometric decrease proof; original accepted terminal 90362 retained separately."
+    }
+  ],
+  "accepted_dependency_checkpoint": "559deb74a5f73deb848b4e5d700f3d428e8d4190",
+  "scope": "Actual affine defect decrease only; later geometric and smoothening sources are not included."
+}

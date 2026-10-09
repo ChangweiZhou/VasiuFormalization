@@ -1,0 +1,39 @@
+RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean:46:22: warning: unused variable `hgen`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean:374:18: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [F̵i̵n̵s̵u̵p̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵Prod.smul_mk, Pi.smul_apply, smul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean:374:40: warning: This simp argument is unused:
+  Prod.smul_mk
+
+Hint: Omit it from the simp argument list.
+  simp [Finsupp.single_apply, Pr̵o̵d̵.̵s̵m̵u̵l̵_̵m̵k̵,̵ ̵P̵i.smul_apply, smul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean:374:69: warning: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  simp [Finsupp.single_apply, Prod.smul_mk, Pi.smul_apply,̵ ̵s̵m̵u̵l̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean:383:69: warning: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  simp [Finsupp.single_apply, Prod.smul_mk, Pi.smul_apply,̵ ̵s̵m̵u̵l̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicAffineDilatationDefectDrop.lean:385:69: warning: This simp argument is unused:
+  smul_ite
+
+Hint: Omit it from the simp argument list.
+  simp [Finsupp.single_apply, Prod.smul_mk, Pi.smul_apply,̵ ̵s̵m̵u̵l̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 142.597 seconds; user 141.627; system 0.941
