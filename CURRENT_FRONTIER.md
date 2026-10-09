@@ -1,9 +1,7 @@
 # Current frontier
 
-The original full-level inverse limit now has surjective projections onto every genuine finite level, a surjective arithmetic structure map when the index is nonempty, and a nontrivial chosen colimit ring over a nontrivial original coefficient ring. [Proof and exact scope](docs/INTRINSIC_LIMIT_SURJECTIVITY_2026-10-09.md).
+The original colimit-ring points now classify compatible genuine intrinsic divisor bases at every invertible level. Both marked sections scale by the exact quotient under every genuine transition. [Construction and exact scope](docs/INTRINSIC_LIMIT_POINTS_2026-10-09.md).
 
-Accepted original constructions: universal abelian scheme and genuine group laws; intrinsic multiplication and torsion; finite étaleness and constant rank n² at invertible n; exact full-level divisor-basis representability; finite étale surjective covers and genuine level-forgetting transitions; faithfully-flat classifying rings; the represented tower and literal inverse-limit universal property and surjectivity.
+Previously accepted: the actual universal abelian scheme; intrinsic torsion finite étale of constant rank n² at invertible n; genuine full-level basis representability; surjective finite étale covers and level-forgetting transitions; faithfully-flat classifying rings; the literal inverse limit, its universal property, surjective projections, and nontrivial colimit ring over a nontrivial base.
 
-The rational level-three section remains a global section over CoordinateRing ℚ. General invertible levels and their transitions have geometric lifting and surjectivity proofs without an assertion of global basis sections.
-
-Next: connect the actual tower to the remaining canonical-model consumers and identify the precise healthy-regular extension requirement. Pairings and noninvertible torsion remain separate obligations.
+Next arithmetic bridge: full compatible prime-to-p marking to good reduction at vertical DVRs, extension of the markings, integral normalized level-three coordinates, then codimension-one extension and gluing. Existing finite-level EP is refuted; it is not a premise to restore. Full healthy-regular semantics and actual all-level action/quotient identification remain separate from the torsion tower.
