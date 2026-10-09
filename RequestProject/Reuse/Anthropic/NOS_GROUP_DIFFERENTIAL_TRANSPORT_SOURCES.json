@@ -1,0 +1,157 @@
+{
+  "prepared_utc": "2026-10-09T12:21:00Z",
+  "status": "Source preparation only. The parent owns a later separate compiler turn and may repair these files; the recorded hashes identify the frozen pre-check source.",
+  "upstream_repository": "anthropics/fermats-last-theorem",
+  "upstream_commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "retained_legal_files": [
+    "RequestProject/Reuse/Anthropic/LICENSE",
+    "RequestProject/Reuse/Anthropic/NOTICE",
+    "RequestProject/Reuse/Anthropic/UPSTREAM_ATTRIBUTION.md"
+  ],
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "upstream_producers_used_by_import": [
+    {
+      "local_module": "AnthropicKaehlerPullback",
+      "upstream_path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_hom_pullback_topDifferentials_map_pullbackLocalSection_topToSections_eq.lean",
+      "upstream_blob": "5958b511676b7d15a0d751ae6e431281f6b39ddf",
+      "role": "Exact canonical Kähler map, sheafification generator formula, and adjunction formula."
+    },
+    {
+      "local_module": "AnthropicRelativeGroupLawPullback",
+      "upstream_path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isPullback_mul_fst.lean",
+      "upstream_blob": "41c7f74a72915b2e925b28afba61bd0ac2763ebb",
+      "role": "Actual shear pullback square on the original group scheme."
+    },
+    {
+      "local_module": "AnthropicKaehlerBaseChange",
+      "upstream_path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIso_of_map_pullbackLocalSection_topToSections_eq_of_isPullback_of_smoothOfRelativeDimension.lean",
+      "upstream_blob": "ecb347f1db7adcf5483ff0c1262037421ecd2ca1",
+      "role": "Separate rank-one construction of invertibility of that exact canonical map; source has its own full provenance."
+    }
+  ],
+  "new_proof_bodies": "All proof bodies in these two new modules are newly assembled from the stated local producer APIs and pinned Mathlib APIs; no additional donor proof body is copied.",
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerComposition.lean",
+      "sha256_at_preparation_freeze": "31a64f9bf4a81d502278569692b1ee61a04bc9b8cd712657fd100e57354afa6a",
+      "line_count_at_preparation_freeze": 183,
+      "direct_imports": [
+        "RequestProject.Reuse.AnthropicKaehlerPullback"
+      ],
+      "proof_placeholders_found": [],
+      "sha256_at_second_preparation_freeze": "c228d55ff108a9471e05deedf13d742111960511fc6db52d9ac88a36185a71f1",
+      "line_count_at_second_preparation_freeze": 185,
+      "sha256_at_third_preparation_freeze": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff",
+      "line_count_at_third_preparation_freeze": 190,
+      "compiled": true,
+      "checked_sha256": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerComposition-kaehler-composition-repair-20261009T1224.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupDifferential.lean",
+      "sha256_at_preparation_freeze": "d1f4a552527c67cdd37d12cbf1884417116b8fc563a5350e0ab4c78b6333234e",
+      "line_count_at_preparation_freeze": 137,
+      "direct_imports": [
+        "RequestProject.Reuse.AnthropicKaehlerBaseChange",
+        "RequestProject.Reuse.AnthropicRelativeGroupLawPullback"
+      ],
+      "proof_placeholders_found": [],
+      "sha256_at_second_preparation_freeze": "d1f4a552527c67cdd37d12cbf1884417116b8fc563a5350e0ab4c78b6333234e",
+      "line_count_at_second_preparation_freeze": 137,
+      "sha256_at_third_preparation_freeze": "9c59e67d496dc16ccdf3610a327d9cc3cbebf26996bb47ecfa9fbe9105fbdfd1",
+      "line_count_at_third_preparation_freeze": 138,
+      "compiled": true,
+      "checked_sha256": "3b5bcd09f9889be57411ab3e8120808f52c17e2c3b0231d6a03fdd883a49f0d1",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicRelativeGroupDifferential-group-differential-final-20261009T1225.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    }
+  ],
+  "composition_hypotheses": [
+    "CommRing A, B, C",
+    "Algebra A B, Algebra B C, Algebra A C",
+    "IsScalarTower A B C",
+    "Schemes X, Y, Z and their structure maps to Spec C, Spec B, Spec A",
+    "Commutativity of the two input squares; composite-square commutativity is proved"
+  ],
+  "group_transport_hypotheses": [
+    "CommRing R and B",
+    "Algebra R B",
+    "Original scheme G with structure map g : G → Spec R",
+    "RelativeGroupLaw R g",
+    "Actual point a : SchemeHomOver (Spec.map (algebraMap R B)) g",
+    "SmoothOfRelativeDimension 1 g for the differential isomorphism only"
+  ],
+  "not_assumed": [
+    "Differential frame",
+    "Unspecified differential isomorphism",
+    "Kähler composition law",
+    "Group cocycle",
+    "Global invariant section",
+    "Replacement group carrier"
+  ],
+  "source_only_checks": [
+    "Read selected accepted local producers and pinned Mathlib API source",
+    "Checked direct imports have source",
+    "Checked retained Apache legal files exist",
+    "Scanned new sources for sorry/admit/axiom/opaque tokens; none found"
+  ],
+  "not_performed": [
+    "Lean compilation",
+    "Kernel axiom inspection",
+    "Publication",
+    "Editing another worker’s base-change package"
+  ],
+  "remaining": [
+    "Elaborate both new modules in the parent-owned bounded turn",
+    "Derive the affine-chart overlap and threefold group cocycle from canonical composition and group associativity",
+    "Glue the chart isomorphisms and pull back to the identity to construct a global invariant frame"
+  ],
+  "parent_first_check": {
+    "module": "AnthropicKaehlerComposition",
+    "log": "logs/AnthropicKaehlerComposition-kaehler-composition-first-20261009T1221.log",
+    "exit_code": 1,
+    "issues": [
+      "Composite-square proof needed explicit inclusion of the two input-square hypotheses",
+      "Conjugacy rewrite needed Functor.comp_obj normalization"
+    ],
+    "source_repairs_frozen_utc": "2026-10-09T12:22:44Z",
+    "later_verification": "Not asserted by this preparation record."
+  },
+  "parent_second_checks": [
+    {
+      "module": "AnthropicKaehlerBaseChange",
+      "reported_status": "accepted",
+      "parent_cell": "15200",
+      "seconds": 8.969
+    },
+    {
+      "module": "AnthropicKaehlerComposition",
+      "log": "logs/AnthropicKaehlerComposition-kaehler-composition-repair-20261009T1223.log",
+      "exit_code": 1,
+      "issues": [
+        "include command placement after a documentation comment",
+        "Equiv.trans coercion needed explicit nested homEquiv normalization"
+      ]
+    },
+    {
+      "module": "AnthropicRelativeGroupDifferential",
+      "log": "logs/AnthropicRelativeGroupDifferential-group-differential-first-20261009T1223.log",
+      "exit_code": 1,
+      "issues": [
+        "Broad simp unfolded canonical iso hom before inverse cancellation"
+      ],
+      "scope": "All preceding geometry and differential isomorphism declarations elaborated in this failed whole-file check."
+    }
+  ],
+  "latest_source_repairs_frozen_utc": "2026-10-09T12:24:20Z",
+  "checkpoint_status": "Included Lean sources passed the current ordinary compiler; source-manifest.json has exact hashes and successful logs. Original preparation-time fields are historical.",
+  "current_compatibility_changes": [
+    "Use Mathlib 4.28 .val sheaf projections and the existing imageSieve_mem local-surjectivity API.",
+    "Make ring, function, scheme-module presheaf and morphism arguments explicit.",
+    "Split the exterior-power naturality argument without increasing resource limits.",
+    "Construct the pullback-unit isomorphism in SheafOfModules, then transfer its explicit inverse identities to Scheme.Modules.",
+    "Normalize actual appLE/app algebra instances when applying the affine pushout theorem."
+  ]
+}

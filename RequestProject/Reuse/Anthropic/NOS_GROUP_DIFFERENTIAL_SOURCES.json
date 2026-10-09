@@ -1,0 +1,100 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "retained_notices": [
+    "LICENSE",
+    "NOTICE",
+    "UPSTREAM_ATTRIBUTION.md"
+  ],
+  "pinned_notice_byte_record": "NOS_DIFFERENTIALS_ONE_PINNED_NOTICES.json",
+  "verification": "Source-only byte/provenance/import-path checks. No Lean invocation, runtime restoration, publication, or active geometric/smoothening source edit.",
+  "new_source_module_count": 2,
+  "separate_local_mathematical_closure_module_count": 6,
+  "donor_theorem_import_count": 0,
+  "import_order": [
+    "RequestProject.Reuse.AnthropicPresheafExteriorPower",
+    "RequestProject.Reuse.AnthropicModuleExteriorPower",
+    "RequestProject.Reuse.AnthropicKaehlerModule",
+    "RequestProject.Reuse.AnthropicKaehlerPullback",
+    "RequestProject.Reuse.AnthropicRelativeGroupLaw",
+    "RequestProject.Reuse.AnthropicRelativeGroupLawPullback"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerPullback.lean",
+      "sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5",
+      "lines": 197,
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_hom_pullback_topDifferentials_map_pullbackLocalSection_topToSections_eq.lean",
+      "upstream_blob": "5958b511676b7d15a0d751ae6e431281f6b39ddf",
+      "upstream_blob_verified_from_fetched_bytes": true,
+      "selection": [
+        275,
+        397
+      ],
+      "selected_definitions_and_proof_bodies_unchanged": false,
+      "imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerModule",
+          "source_exists": true,
+          "compiled_import_exists_at_check": false,
+          "source": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicKaehlerModule.lean"
+        }
+      ],
+      "has_sorry_axiom_admit": false,
+      "compiled": true,
+      "checked_sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerPullback-kaehler-pullback-repair-20261009T1211.log"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupLawPullback.lean",
+      "sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1",
+      "lines": 97,
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isPullback_mul_fst.lean",
+      "upstream_blob": "41c7f74a72915b2e925b28afba61bd0ac2763ebb",
+      "upstream_blob_verified_from_fetched_bytes": true,
+      "selection": "Full producer excluding imports and P2M wrapper; endpoint renamed.",
+      "selected_definitions_and_proof_bodies_unchanged": false,
+      "imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicRelativeGroupLaw",
+          "source_exists": true,
+          "compiled_import_exists_at_check": true,
+          "source": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicRelativeGroupLaw.lean"
+        },
+        {
+          "module": "Mathlib.AlgebraicGeometry.Pullbacks",
+          "source_exists": true,
+          "compiled_import_exists_at_check": true,
+          "source": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/Pullbacks.lean"
+        },
+        {
+          "module": "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic",
+          "source_exists": true,
+          "compiled_import_exists_at_check": true,
+          "source": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean"
+        }
+      ],
+      "has_sorry_axiom_admit": false,
+      "compiled": true,
+      "checked_sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicRelativeGroupLawPullback-group-pullback-repair-20261009T1147.log"
+    }
+  ],
+  "not_claimed": [
+    "Lean elaboration or kernel checking",
+    "Cartesian Kähler base-change isomorphism",
+    "Composition compatibility and group cocycle",
+    "Invariant frame",
+    "Degree-one top-form section comparison",
+    "End-to-end NOS closure"
+  ],
+  "checkpoint_status": "Included Lean sources passed the current ordinary compiler; source-manifest.json has exact hashes and successful logs. Original preparation-time fields are historical.",
+  "current_compatibility_changes": [
+    "Use Mathlib 4.28 .val sheaf projections and the existing imageSieve_mem local-surjectivity API.",
+    "Make ring, function, scheme-module presheaf and morphism arguments explicit.",
+    "Split the exterior-power naturality argument without increasing resource limits.",
+    "Construct the pullback-unit isomorphism in SheafOfModules, then transfer its explicit inverse identities to Scheme.Modules.",
+    "Normalize actual appLE/app algebra instances when applying the affine pushout theorem."
+  ]
+}

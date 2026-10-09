@@ -1,0 +1,448 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "status": "Source-only; no compiler, axiom check, runtime restore, active source edits, or publication.",
+  "new_source_count": 11,
+  "files": [
+    {
+      "src": "P2M/Sol/S_IsLocalizedModule_existsUnique_forall_eq_of_span_range_eq_top.lean",
+      "out": "RequestProject/Reuse/AnthropicModuleLocalizationGlue.lean",
+      "blob": "6dd405b2df6cbd526ef20e90c9d9473b3e3e8c97",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7",
+      "prepared_lines": 138,
+      "upstream_lines": 127,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "Mathlib.Algebra.Module.LocalizedModule.Basic",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/Algebra/Module/LocalizedModule/Basic.lean",
+          "sha256": "21db4d8a61fd63f2ad59ce16a93509a1ec7eca06bf8f7c091e2cb66e8aa38f53"
+        },
+        {
+          "module": "Mathlib.RingTheory.Ideal.Basic",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/Ideal/Basic.lean",
+          "sha256": "0284225250134f3305484e27d337f18abc7cf886c9ad178072715efa1421a0ea"
+        },
+        {
+          "module": "Mathlib.RingTheory.Ideal.Operations",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/Ideal/Operations.lean",
+          "sha256": "5c167a048ec863ac1dcb96d240fea9ca54480d706355b8107befd9a8aaf91b28"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/Tactic/Ring.lean",
+          "sha256": "1e849bf79141f242dd92d5a39c69b715b6db24737b88c1c8bf139d28c5c56457"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicModuleLocalizationGlue-kaehler-affine-prefix-20261009T1203.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_kaehlerToSections_bijective_of_isAffineOpen.lean",
+      "out": "RequestProject/Reuse/AnthropicKaehlerAffineSections.lean",
+      "blob": "3e0fe545311159740c5c8a6321483980e81bbe54",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained. Follow-up 2026-10-09: preserve parent .val compatibility edits and replace the TopCat local-surjectivity wrapper by CategoryTheory.Presheaf.imageSieve_mem; explicitly use the inclusion’s .le.",
+      "prepared_sha256": "b81609d49b81597d6b8ef13ba3e0c755ebb68ab4f59501b30a3cf994974c8aea",
+      "prepared_lines": 253,
+      "upstream_lines": 243,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerModule",
+          "path": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+          "sha256": "e175226a37769f6c1580e67635c91e43b08f8c3f2f9554be3292383ae9b51f1b"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicModuleLocalizationGlue",
+          "path": "RequestProject/Reuse/AnthropicModuleLocalizationGlue.lean",
+          "sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7"
+        },
+        {
+          "module": "Mathlib.AlgebraicGeometry.AffineScheme",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/AffineScheme.lean",
+          "sha256": "c4ed352a6a7c06ab9c65d98c917c7fea892f57131087d792b41eab670fb03884"
+        },
+        {
+          "module": "Mathlib.RingTheory.Etale.Kaehler",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/Etale/Kaehler.lean",
+          "sha256": "22316129cab833f831c05cfe96dc99f1e104c9679965a11d72a0181fcfa5dbce"
+        }
+      ],
+      "elaboration_status": "Initial parent check failed on unimported TopCat wrapper identifiers; repaired source saved, not recompiled by this worker.",
+      "unsupported_backward_option_removed": true,
+      "diagnostic_log": "logs/AnthropicKaehlerAffineSections-kaehler-affine-prefix-20261009T1203.log",
+      "compiled": true,
+      "checked_sha256": "b81609d49b81597d6b8ef13ba3e0c755ebb68ab4f59501b30a3cf994974c8aea",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerAffineSections-kaehler-affine-repair-20261009T1211.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_basis_kaehler_of_isAffineOpen_of_smoothOfRelativeDimension.lean",
+      "out": "RequestProject/Reuse/AnthropicKaehlerSmoothBasis.lean",
+      "blob": "4d0a183486bf18cbf60ca5546704dde4f4a81257",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "cd4e65a0e4e56540311f927e18c589d95d0207b9b68a9410b812c521a84ac4f5",
+      "prepared_lines": 142,
+      "upstream_lines": 135,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerAffineSections",
+          "path": "RequestProject/Reuse/AnthropicKaehlerAffineSections.lean",
+          "sha256": "8892b302764f594549ce65dcd248199d2e8a9d0f1456c636c8148022aa6b9472"
+        },
+        {
+          "module": "Mathlib.AlgebraicGeometry.Morphisms.Smooth",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/Smooth.lean",
+          "sha256": "632774780ef498b2b6477a34dd68ea9909934b75764be34002fe4f5791401161"
+        },
+        {
+          "module": "Mathlib.AlgebraicGeometry.Morphisms.Etale",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/Etale.lean",
+          "sha256": "aca04e8dfa58f0d35074201dfbd3e0faf2ab7c93d66830db49c4808ed658ba12"
+        },
+        {
+          "module": "Mathlib.RingTheory.TensorProduct.Free",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/TensorProduct/Free.lean",
+          "sha256": "8442921f4564c81a6fe0da4afa477a3f4c0852478b3b0ffd1be45b9ae1a50a4d"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "cd4e65a0e4e56540311f927e18c589d95d0207b9b68a9410b812c521a84ac4f5",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerSmoothBasis-kaehler-affine-repair-20261009T1211.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_forall_exists_basis_map_eq_of_forall_isAffineOpen.lean",
+      "out": "RequestProject/Reuse/AnthropicAffineSectionBases.lean",
+      "blob": "261d605a314c8471f5320fd6867aa8e08fdf75a1",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "prepared_lines": 147,
+      "upstream_lines": 138,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "Mathlib.AlgebraicGeometry.Modules.Sheaf",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/Modules/Sheaf.lean",
+          "sha256": "d78e6885ac4966bf7de50f706332680ca14e4c9bf0126526a12395a693d245ed"
+        },
+        {
+          "module": "Mathlib.AlgebraicGeometry.AffineScheme",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/AffineScheme.lean",
+          "sha256": "c4ed352a6a7c06ab9c65d98c917c7fea892f57131087d792b41eab670fb03884"
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Basis.Defs",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/LinearAlgebra/Basis/Defs.lean",
+          "sha256": "416181336d31c63df8acbf2fa1b2554bab0df14d0837d1b3f41ebb9bfedc1857"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicAffineSectionBases-kaehler-affine-repair-20261009T1211.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback.lean",
+      "out": "RequestProject/Reuse/AnthropicKaehlerAffinePullback.lean",
+      "blob": "e750e6b2ef4b05e30db20ba2afa85671586278af",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20",
+      "prepared_lines": 77,
+      "upstream_lines": 70,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerModule",
+          "path": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+          "sha256": "e175226a37769f6c1580e67635c91e43b08f8c3f2f9554be3292383ae9b51f1b"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicAffineCompat",
+          "path": "RequestProject/Reuse/AnthropicAffineCompat.lean",
+          "sha256": "17ac7495ce20753a5b21d9e0e232de548e3e2d571b6510d6450e8744a9c55ad5"
+        },
+        {
+          "module": "Mathlib.Algebra.Category.Ring.Constructions",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/Algebra/Category/Ring/Constructions.lean",
+          "sha256": "6ec3bad6fe6dcaf04d2594de38825f172e1c0e6fbe3f399d8296e274c97565b8"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerAffinePullback-kaehler-basechange-middle-20261009T1213.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_basis_kaehlerDifferential_map_of_isAffineOpen_le.lean",
+      "out": "RequestProject/Reuse/AnthropicKaehlerAffineRestriction.lean",
+      "blob": "e24eb0e04cba613b5a8ed4636090661034ecf6ad",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8",
+      "prepared_lines": 43,
+      "upstream_lines": 33,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerModule",
+          "path": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+          "sha256": "e175226a37769f6c1580e67635c91e43b08f8c3f2f9554be3292383ae9b51f1b"
+        },
+        {
+          "module": "Mathlib.AlgebraicGeometry.Morphisms.Etale",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/Morphisms/Etale.lean",
+          "sha256": "aca04e8dfa58f0d35074201dfbd3e0faf2ab7c93d66830db49c4808ed658ba12"
+        },
+        {
+          "module": "Mathlib.RingTheory.Etale.Kaehler",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/Etale/Kaehler.lean",
+          "sha256": "22316129cab833f831c05cfe96dc99f1e104c9679965a11d72a0181fcfa5dbce"
+        },
+        {
+          "module": "Mathlib.RingTheory.TensorProduct.Free",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/TensorProduct/Free.lean",
+          "sha256": "8442921f4564c81a6fe0da4afa477a3f4c0852478b3b0ffd1be45b9ae1a50a4d"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerAffineRestriction-kaehler-basechange-middle-20261009T1213.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "Definitions/Def_AlgebraicGeometry_ModulesPullbackLocalSection.lean",
+      "out": "RequestProject/Reuse/AnthropicModulesPullbackLocalSection.lean",
+      "blob": "90abe59a47b487ce11c5e8e7efac2f097c9cfa44",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619",
+      "prepared_lines": 117,
+      "upstream_lines": 108,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "Mathlib.AlgebraicGeometry.Modules.Sheaf",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/AlgebraicGeometry/Modules/Sheaf.lean",
+          "sha256": "d78e6885ac4966bf7de50f706332680ca14e4c9bf0126526a12395a693d245ed"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicModulesPullbackLocalSection-kaehler-basechange-middle-20261009T1213.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top.lean",
+      "out": "RequestProject/Reuse/AnthropicModuleFrameIsomorphism.lean",
+      "blob": "3e5770c2c9c668ed30804a0af76c5313fbab4bab",
+      "transformation": "P2M packaging removed, imports narrowed, helper/public theorem renamed; proof bodies retained.",
+      "prepared_sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2",
+      "prepared_lines": 106,
+      "upstream_lines": 99,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicModuleFrames",
+          "path": "RequestProject/Reuse/AnthropicModuleFrames.lean",
+          "sha256": "36e17f3fcd0deb26b3acf59bb7fb0601a87e961f907028544ae4ae0f2baae541"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicModuleFrameIsomorphism-kaehler-basechange-final-20261009T1217.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "Definitions/Def_AlgebraicGeometry_ModulesSectionsTensor.lean",
+      "out": "RequestProject/Reuse/AnthropicModuleFrames.lean",
+      "blob": "b8bca2121579625bb6b374ca59c43785c51a8c7f",
+      "transformation": "Selected unit-section and Frame declarations, substituted direct SheafOfModules.unit, added proved affine rank-one criterion. Follow-up 2026-10-09: explicitly type direct SheafOfModules.unit objects as the relevant Scheme.Modules, so the pinned scheme presheaf/morphism field APIs resolve.",
+      "prepared_sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "prepared_lines": 144,
+      "upstream_lines": 253,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicAffineSectionBases",
+          "path": "RequestProject/Reuse/AnthropicAffineSectionBases.lean",
+          "sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72"
+        },
+        {
+          "module": "Mathlib.LinearAlgebra.Basis.Defs",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/LinearAlgebra/Basis/Defs.lean",
+          "sha256": "416181336d31c63df8acbf2fa1b2554bab0df14d0837d1b3f41ebb9bfedc1857"
+        }
+      ],
+      "elaboration_status": "Source type-annotation repair saved; not recompiled by this worker.",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicModuleFrames-kaehler-basechange-final-20261009T1217.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection.lean",
+      "out": "RequestProject/Reuse/AnthropicModuleFramePullback.lean",
+      "blob": "918a981753a3132a4fd8ffb62224a846053da9cf",
+      "transformation": "Replaced monoidal tensor-unit isomorphism/formula by direct Mathlib pullbackObjUnitToUnit and proved finality of opens map. Donor remaining local-frame pullback proof retained, helper names changed. Follow-up 2026-10-09: explicitly type direct SheafOfModules.unit objects as the relevant Scheme.Modules, so the pinned scheme presheaf/morphism field APIs resolve.",
+      "prepared_sha256": "fed55b843afdbffe76766341e5f30fa5788cb6a27cfb23be473fd01b1ce813a6",
+      "prepared_lines": 349,
+      "upstream_lines": 303,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicModulesPullbackLocalSection",
+          "path": "RequestProject/Reuse/AnthropicModulesPullbackLocalSection.lean",
+          "sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicModuleFrameIsomorphism",
+          "path": "RequestProject/Reuse/AnthropicModuleFrameIsomorphism.lean",
+          "sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2"
+        },
+        {
+          "module": "Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/Algebra/Category/ModuleCat/Sheaf/PullbackFree.lean",
+          "sha256": "4dff8677c701b66494e1cbcd266eb83e222e80047f8c76305293af322cf9c8d2"
+        },
+        {
+          "module": "Mathlib.CategoryTheory.Limits.IsConnected",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/CategoryTheory/Limits/IsConnected.lean",
+          "sha256": "e2118228f97dd978dbc7ff675b1595816ce4c2ebccf3998772714b749b3b8055"
+        }
+      ],
+      "elaboration_status": "Source type-annotation repair saved; not recompiled by this worker.",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "fed55b843afdbffe76766341e5f30fa5788cb6a27cfb23be473fd01b1ce813a6",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicModuleFramePullback-kaehler-basechange-unit-syntax-20261009T1221.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIso_of_map_pullbackLocalSection_topToSections_eq_of_isPullback_of_smoothOfRelativeDimension.lean",
+      "out": "RequestProject/Reuse/AnthropicKaehlerBaseChange.lean",
+      "blob": "ecb347f1db7adcf5483ff0c1262037421ecd2ca1",
+      "transformation": "Retained OmegaPullBCGC7 helper proofs. Replaced general determinant/topDifferentials frame proof by constructed rank-one Kähler frames and the saved actual map; added concrete isomorphism and forward-map identity.",
+      "prepared_sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5",
+      "prepared_lines": 196,
+      "upstream_lines": 157,
+      "verified_upstream_git_blob": true,
+      "direct_imports": [
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerPullback",
+          "path": "RequestProject/Reuse/AnthropicKaehlerPullback.lean",
+          "sha256": "4bc8e1cb574460830d7d4f05c26f9d2768fc4a6b614ddf1bf3f7f42333bd3998"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerSmoothBasis",
+          "path": "RequestProject/Reuse/AnthropicKaehlerSmoothBasis.lean",
+          "sha256": "5d1ef04e71d8dba6841f3fcf7032f1a1e89310aa132337e6812f038122281705"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerAffinePullback",
+          "path": "RequestProject/Reuse/AnthropicKaehlerAffinePullback.lean",
+          "sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicKaehlerAffineRestriction",
+          "path": "RequestProject/Reuse/AnthropicKaehlerAffineRestriction.lean",
+          "sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8"
+        },
+        {
+          "module": "RequestProject.Reuse.AnthropicModuleFramePullback",
+          "path": "RequestProject/Reuse/AnthropicModuleFramePullback.lean",
+          "sha256": "aa873e07bf2137dcf42392ef8e820d8d04ccc79043acf221ac3efea9ad0064a9"
+        },
+        {
+          "module": "Mathlib.RingTheory.Kaehler.TensorProduct",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/Kaehler/TensorProduct.lean",
+          "sha256": "1769a807dc72e6d85601b8028f918759fe39882625227dc420cda977c31755f8"
+        },
+        {
+          "module": "Mathlib.RingTheory.Etale.Kaehler",
+          "path": "/workspace/shared/proof-runtime-20261009T1105/packages/mathlib/Mathlib/RingTheory/Etale/Kaehler.lean",
+          "sha256": "22316129cab833f831c05cfe96dc99f1e104c9679965a11d72a0181fcfa5dbce"
+        }
+      ],
+      "elaboration_status": "Not run",
+      "unsupported_backward_option_removed": true,
+      "compiled": true,
+      "checked_sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerBaseChange-kaehler-basechange-pushout-20261009T1223.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    }
+  ],
+  "upstream_snapshot_file": "RequestProject/Reuse/Anthropic/NOS_KAEHLER_BASE_CHANGE_UPSTREAM.json",
+  "hypotheses": [
+    "CommRing A",
+    "CommRing B",
+    "Algebra A B",
+    "gY : Y ⟶ Spec A",
+    "gX : X ⟶ Spec B",
+    "φ : X ⟶ Y",
+    "IsPullback φ gX gY (Spec.map (algebraMap A B))",
+    "SmoothOfRelativeDimension 1 gY"
+  ],
+  "endpoint": "AlgebraicGeometry.Scheme.Hom.kaehlerPullbackIsoOfSmoothDimensionOne",
+  "forward_map": "AlgebraicGeometry.Scheme.Hom.kaehlerPullbackMap gY gX φ hφ.w",
+  "hypotheses_not_added": [
+    "global frame",
+    "assumed differential isomorphism",
+    "translation invariance",
+    "group cocycle"
+  ],
+  "general_determinant_producers_added": 0,
+  "known_source_compatibility_changes": [
+    "Remove unrecognized backward.isDefEq.respectTransparency options",
+    "Use retained AnthropicAffineCompat for donor appTop pullback and resLE_app_top lemmas",
+    "Use actual Mathlib SheafOfModules.pullbackObjUnitToUnit instead of donor monoidal tensor-unit producer"
+  ],
+  "new_source_order": [
+    "RequestProject.Reuse.AnthropicModuleLocalizationGlue",
+    "RequestProject.Reuse.AnthropicKaehlerAffineSections",
+    "RequestProject.Reuse.AnthropicKaehlerSmoothBasis",
+    "RequestProject.Reuse.AnthropicAffineSectionBases",
+    "RequestProject.Reuse.AnthropicKaehlerAffinePullback",
+    "RequestProject.Reuse.AnthropicKaehlerAffineRestriction",
+    "RequestProject.Reuse.AnthropicModulesPullbackLocalSection",
+    "RequestProject.Reuse.AnthropicModuleFrames",
+    "RequestProject.Reuse.AnthropicModuleFrameIsomorphism",
+    "RequestProject.Reuse.AnthropicModuleFramePullback",
+    "RequestProject.Reuse.AnthropicKaehlerBaseChange"
+  ],
+  "existing_project_prerequisites": [
+    "RequestProject.Reuse.AnthropicPresheafExteriorPower",
+    "RequestProject.Reuse.AnthropicModuleExteriorPower",
+    "RequestProject.Reuse.AnthropicKaehlerModule",
+    "RequestProject.Reuse.AnthropicKaehlerPullback",
+    "RequestProject.Reuse.AnthropicAffineCompat"
+  ],
+  "project_source_closure_count": 16,
+  "checkpoint_status": "Included Lean sources passed the current ordinary compiler; source-manifest.json has exact hashes and successful logs. Original preparation-time fields are historical.",
+  "current_compatibility_changes": [
+    "Use Mathlib 4.28 .val sheaf projections and the existing imageSieve_mem local-surjectivity API.",
+    "Make ring, function, scheme-module presheaf and morphism arguments explicit.",
+    "Split the exterior-power naturality argument without increasing resource limits.",
+    "Construct the pullback-unit isomorphism in SheafOfModules, then transfer its explicit inverse identities to Scheme.Modules.",
+    "Normalize actual appLE/app algebra instances when applying the affine pushout theorem."
+  ]
+}

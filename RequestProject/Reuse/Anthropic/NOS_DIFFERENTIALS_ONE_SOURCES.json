@@ -1,0 +1,457 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "status": "Prepared source only. No Lean compilation, broad closure build, or publication performed.",
+  "license": "Apache-2.0",
+  "license_files": {
+    "LICENSE": "6f101c9faa913e222f966b68c5ce9890fe50344f",
+    "NOTICE": "5411679f5f1878e72d1622a88c54b8fbb3f29282",
+    "UPSTREAM_ATTRIBUTION": "ac80b9de81c8132d3bccc57f13463b293a340422"
+  },
+  "prepared_source_module_count": 4,
+  "non_mathlib_mathematical_dependency_module_count": 4,
+  "donor_theorem_import_count": 0,
+  "excluded_packaging": "P2M.Util, P2MW wrapper namespace, p2m_export; no theorem hypothesis or proof body removed.",
+  "files": [
+    {
+      "src": "Definitions/Def_PresheafOfModules_ExteriorPower.lean",
+      "out": "RequestProject/Reuse/AnthropicPresheafExteriorPower.lean",
+      "imports": "import Mathlib.Algebra.Category.ModuleCat.Presheaf\nimport Mathlib.LinearAlgebra.ExteriorPower.Basic",
+      "blob": "01739614d64dc080865bb002f8dcc9bfc87095d6",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_PresheafOfModules_ExteriorPower.lean",
+      "upstream_lines": 199,
+      "prepared_lines": 208,
+      "prepared_sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba",
+      "compiled": true,
+      "checked_sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicPresheafExteriorPower-differentials-one-chain-20261009T1158.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "Definitions/Def_AlgebraicGeometry_ModulesDet.lean",
+      "out": "RequestProject/Reuse/AnthropicModuleExteriorPower.lean",
+      "imports": "import RequestProject.Reuse.AnthropicPresheafExteriorPower\nimport Mathlib.AlgebraicGeometry.Modules.Sheaf\nimport Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification",
+      "blob": "7b27ea33b176eb2fb41789c6636758cdfb2dfb89",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_AlgebraicGeometry_ModulesDet.lean",
+      "upstream_lines": 31,
+      "prepared_lines": 40,
+      "prepared_sha256": "16aa59b039d485691dfc138467729e17ca0627699221cdd23319272348bdf5bc",
+      "compiled": true,
+      "checked_sha256": "16aa59b039d485691dfc138467729e17ca0627699221cdd23319272348bdf5bc",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicModuleExteriorPower-differentials-one-chain-20261009T1201.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "Definitions/Def_AlgebraicGeometry_KaehlerModule.lean",
+      "out": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+      "imports": "import RequestProject.Reuse.AnthropicModuleExteriorPower\nimport Mathlib.Algebra.Category.ModuleCat.Differentials.Presheaf\nimport Mathlib.RingTheory.Kaehler.Polynomial",
+      "blob": "ffbc98ebe82fb22f61f8757bcbf6c6ab1849f51c",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_AlgebraicGeometry_KaehlerModule.lean",
+      "upstream_lines": 109,
+      "prepared_lines": 117,
+      "prepared_sha256": "eecd08aae0c3b4b76a5131cd7f8901da20dfc4316a52891550c84b8768b33d50",
+      "compiled": true,
+      "checked_sha256": "eecd08aae0c3b4b76a5131cd7f8901da20dfc4316a52891550c84b8768b33d50",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicKaehlerModule-differentials-one-chain-20261009T1201.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    },
+    {
+      "src": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_one_iso_id.lean",
+      "out": "RequestProject/Reuse/AnthropicDifferentialsOne.lean",
+      "imports": "import RequestProject.Reuse.AnthropicKaehlerModule",
+      "blob": "0eca481d780083679f43dde0a989fed64777142c",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_nonempty_exteriorPower_one_iso_id.lean",
+      "upstream_lines": 82,
+      "prepared_lines": 94,
+      "prepared_sha256": "da149ab4440b53e638441ae9c4e818e7b492c1d235baa73a6e939442fd8971db",
+      "compiled": true,
+      "checked_sha256": "da149ab4440b53e638441ae9c4e818e7b492c1d235baa73a6e939442fd8971db",
+      "successful_log": "verification/kaehler-base-change-20261009/AnthropicDifferentialsOne-diff-one-final-20261009T1203.log",
+      "selected_definitions_and_proof_bodies_unchanged": false
+    }
+  ],
+  "exposed_comparison": "AlgebraicGeometry.Scheme.Hom.topDifferentialsOneIso",
+  "comparison_statement": "For any commutative ring A and f : X → Spec A, f.topDifferentials 1 ≅ f.kaehler.",
+  "endpoint": {
+    "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isFrameOn_topDifferentials_forall_topFormMap_mul_eq.lean",
+    "blob": "b760ded1d8e021cafab0274e8526c6f7a6d52f77",
+    "direct_producer_import_count": 2,
+    "direct_producers": [
+      "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isFrameOn_topDifferentials_forall_topFormMap_appLE_mul_eq.lean",
+      "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_topFormMap_mul_eq_of_forall_topFormMap_appLE_mul_eq.lean"
+    ],
+    "hypotheses": [
+      "Field K",
+      "g : G → Spec K",
+      "Smooth g",
+      "RelativeGroupLaw K g",
+      "d : ℕ",
+      "SmoothOfRelativeDimension d g"
+    ]
+  },
+  "constructed_frame": {
+    "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_isFrameOn_topDifferentials_forall_topFormMap_appLE_mul_eq.lean",
+    "blob": "21d858752d0ae9f64852dd9fd6951d34dadeaeac",
+    "lines": 2185,
+    "direct_theorem_import_count": 20,
+    "direct_definition_modules": [
+      "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+      "Definitions.Def_AlgebraicGeometry_RelativeGroupLaw",
+      "Definitions.Def_PresheafOfModules_ExteriorPower",
+      "Definitions.Def_AlgebraicGeometry_ModulesDet",
+      "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+      "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+      "Definitions.Def_NeronModelInfra_TopFormOrder"
+    ],
+    "direct_dependencies": [
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv.lean",
+        "blob": "54bff5de3cf8ff2989a91c8576062cae5dfe0754",
+        "imports": [
+          "Mathlib.AlgebraicGeometry.Modules.Sheaf",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_bijective_smul_topFormMap_of_isFrameOn_of_isPullback",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_bijective_smul_topFormMap_of_isFrameOn_of_isPullback.lean",
+        "blob": "0e24fa1c3f6a880cc852194e6aac26e601cc28e9",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Definitions.Def_NeronModelInfra_TopFormOrder",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_exists_hom_pullback_topDifferentials_map_pullbackLocalSection_topToSections_eq",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_isIso_of_map_pullbackLocalSection_topToSections_eq_of_isPullback_of_smoothOfRelativeDimension",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_topToSections_bijective_of_isAffineOpen",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_exists_hom_pullback_topDifferentials_map_pullbackLocalSection_topToSections_eq",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_hom_pullback_topDifferentials_map_pullbackLocalSection_topToSections_eq.lean",
+        "blob": "5958b511676b7d15a0d751ae6e431281f6b39ddf",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Definitions.Def_NeronModelInfra_TopFormOrder",
+          "Theorems.Thm_NeronModelInfra_TopFormOrder_topFormMap_topFormMap",
+          "P2M.Util"
+        ],
+        "full_source_inspected": true
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_eq_of_map_pullbackLocalSection_topToSections_eq",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_eq_of_map_pullbackLocalSection_topToSections_eq.lean",
+        "blob": "fb6f50e7a92c3a9895bb8988f82fe3ad4815ee14",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Definitions.Def_NeronModelInfra_TopFormOrder",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_topToSections_bijective_of_isAffineOpen",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_isPullback_mul_fst",
+        "producer": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_isPullback_mul_fst.lean",
+        "blob": "41c7f74a72915b2e925b28afba61bd0ac2763ebb",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_RelativeGroupLaw",
+          "P2M.Util"
+        ],
+        "full_source_inspected": true
+      },
+      {
+        "theorem_module": "Theorems.Thm_NeronModelInfra_TopFormOrder_topFormMap_topFormMap",
+        "producer": "P2M/Sol/S_NeronModelInfra_TopFormOrder_topFormMap_topFormMap.lean",
+        "blob": "dd738d02b2efca7895a6843a75d7e02366aabdcd",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_NeronModelInfra_TopFormOrder",
+          "P2M.Util"
+        ],
+        "full_source_inspected": true
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_isLocallyFreeOfRank_kaehler_and_topDifferentials_of_smoothOfRelativeDimension",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isLocallyFreeOfRank_kaehler_and_topDifferentials_of_smoothOfRelativeDimension.lean",
+        "blob": "a5cf3d54f45560946e73b9f0fb82692901eb2924",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_ModulesLocallyFreeOfRank",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_isInvertible_det_of_isLocallyFreeOfRank",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_one_iff_isInvertible",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_forall_exists_basis_map_eq_of_forall_isAffineOpen",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_nonempty_pullback_iso_free_of_forall_exists_basis",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_exists_basis_kaehler_of_isAffineOpen_of_smoothOfRelativeDimension",
+          "P2M.Util"
+        ],
+        "full_source_inspected": true
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_one_iff_isInvertible",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_isLocallyFreeOfRank_one_iff_isInvertible.lean",
+        "blob": "ecb1374515948ed355db6a5221b3628d10db8bda",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesLocallyFreeOfRank",
+          "Definitions.Def_AlgebraicGeometry_RelativePicardFunctor",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsInvertible_exists_isFrameOn.lean",
+        "blob": "c917f2cedae2c1ac9996d11588b4902012aa411e",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_RelativePicardFunctor",
+          "Definitions.Def_PresheafOfModules_InternalHom",
+          "Theorems.Thm_PresheafOfModules_isMonoidal_inverseImage_W_toPresheaf",
+          "Definitions.Def_SheafOfModules_Monoidal",
+          "Definitions.Def_AlgebraicGeometry_ModulesTensorPow",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "P2M.Util"
+        ],
+        "full_source_inspected": true
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_pullback",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_pullback.lean",
+        "blob": "62b8708b20509d2cddbc6061dea8d738e7227065",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesLocallyFreeOfRank",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection.lean",
+        "blob": "918a981753a3132a4fd8ffb62224a846053da9cf",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_pullbackTensorUnitObjIso_hom_app_pullbackLocalSection_unitSection",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackMonoidal",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_exists_isUnit_smul_eq",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_exists_isUnit_smul_eq.lean",
+        "blob": "2c66017a48bc2b82132dadd1cc56738123daf89a",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_IsFrameOn_of_iSup.lean",
+        "blob": "b316d3171cab487468ad9b2fbef829fdaa0fb121",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_eq_pullbackComp_inv_app_comp_map_comp_of_map_pullbackLocalSection_topToSections_eq",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_eq_pullbackComp_inv_app_comp_map_comp_of_map_pullbackLocalSection_topToSections_eq.lean",
+        "blob": "4fdf39ea770f62f21b24b9778e68e530cdeff7da",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Definitions.Def_NeronModelInfra_TopFormOrder",
+          "Theorems.Thm_NeronModelInfra_TopFormOrder_topFormMap_topFormMap",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_eq_of_map_pullbackLocalSection_topToSections_eq",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_unit_app_comp_pullbackComp_inv",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_existsUnique_forall_map_eq_of_forall_affineOpens",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_existsUnique_forall_map_eq_of_forall_affineOpens.lean",
+        "blob": "93b41e2f351f4ace22edec17ae3c8d2e3cda2961",
+        "imports": [
+          "Mathlib",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_bijective_pullbackLocalSection_opensInclusion_and_isFrameOn_iff",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_bijective_pullbackLocalSection_opensInclusion_and_isFrameOn_iff.lean",
+        "blob": "c53f540aa48417685558ee27f9348a7b198d5602",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_bijective_unit_app_of_le_opensRange",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_existsUnique_hom_app_eq_of_iSup_eq_top",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_existsUnique_hom_app_eq_of_iSup_eq_top.lean",
+        "blob": "7771e8808baec7d532e3c92bf6c176bed59d5485",
+        "imports": [
+          "Mathlib",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_existsUnique_iso_forall_pullback_mapIso_eq_of_iSup_eq_top",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Modules_existsUnique_iso_forall_pullback_mapIso_eq_of_iSup_eq_top.lean",
+        "blob": "b8375e36218711ab758feb632029d6a660bd7a36",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_existsUnique_hom_app_eq_of_iSup_eq_top",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_isIso_of_map_pullbackLocalSection_topToSections_eq_of_isPullback_of_smoothOfRelativeDimension",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isIso_of_map_pullbackLocalSection_topToSections_eq_of_isPullback_of_smoothOfRelativeDimension.lean",
+        "blob": "ecb347f1db7adcf5483ff0c1262037421ecd2ca1",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Definitions.Def_AlgebraicGeometry_ModulesPullbackLocalSection",
+          "Definitions.Def_NeronModelInfra_TopFormOrder",
+          "Definitions.Def_AlgebraicGeometry_ModulesSectionsTensor",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_IsFrameOn_pullbackLocalSection",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Modules_isIso_of_isFrameOn_of_iSup_eq_top",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_exists_basis_kaehler_of_isAffineOpen_of_smoothOfRelativeDimension",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_kaehlerToSections_bijective_of_isAffineOpen",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_isAffineOpen_preimage_and_isPushout_of_isPullback",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_exists_basis_kaehlerDifferential_map_of_isAffineOpen_le",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_isFrameOn_topToSections_iotaMulti_of_forall_exists_basis",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      },
+      {
+        "theorem_module": "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_topToSections_bijective_of_isAffineOpen",
+        "producer": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_topToSections_bijective_of_isAffineOpen.lean",
+        "blob": "34e9eb3b8ca9f15f9f5a46771c7175c6dcf61bb1",
+        "imports": [
+          "Mathlib",
+          "Definitions.Def_PresheafOfModules_ExteriorPower",
+          "Definitions.Def_AlgebraicGeometry_ModulesDet",
+          "Definitions.Def_AlgebraicGeometry_KaehlerModule",
+          "Theorems.Thm_IsLocalizedModule_existsUnique_forall_eq_of_span_range_eq_top",
+          "Theorems.Thm_IsLocalizedModule_of_forall_apply_iotaMulti_eq",
+          "Theorems.Thm_AlgebraicGeometry_Scheme_Hom_kaehlerToSections_bijective_of_isAffineOpen",
+          "P2M.Util"
+        ],
+        "full_source_inspected": false
+      }
+    ],
+    "transitive_closure_count": "Not computed; direct count is not a transitive build count."
+  },
+  "next_selected_extraction": {
+    "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_exists_hom_pullback_topDifferentials_map_pullbackLocalSection_topToSections_eq.lean",
+    "blob": "5958b511676b7d15a0d751ae6e431281f6b39ddf",
+    "lines": [
+      275,
+      397
+    ],
+    "declarations": "OmegaPull.fac through OmegaPull.map_k1h; key producer OmegaPull.k1",
+    "donor_theorem_dependencies_for_selected_slice": 0,
+    "scope": "Only the Kähler map before the exterior-power lift. Add its adjoint pullback map; do not port the remaining top-power proof yet."
+  },
+  "source_only_checks": [
+    {
+      "path": "RequestProject/Reuse/AnthropicPresheafExteriorPower.lean",
+      "missing_direct_imports": [],
+      "has_sorry_or_axiom": false
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleExteriorPower.lean",
+      "missing_direct_imports": [],
+      "has_sorry_or_axiom": false
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+      "missing_direct_imports": [],
+      "has_sorry_or_axiom": false
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDifferentialsOne.lean",
+      "missing_direct_imports": [],
+      "has_sorry_or_axiom": false
+    },
+    {
+      "notice": "LICENSE",
+      "blob": "998102c91c741d3ba6fb7a129ff86b93c186becf",
+      "matches_pinned": false,
+      "identical_except_one_extra_final_newline": true,
+      "upstream_bytes_saved_in": "NOS_DIFFERENTIALS_ONE_PINNED_NOTICES.json",
+      "upstream_fetched_blob_verified": true
+    },
+    {
+      "notice": "NOTICE",
+      "blob": "91a5e5215117e45d255606a09cf677ed6a268a35",
+      "matches_pinned": false,
+      "identical_except_one_extra_final_newline": true,
+      "upstream_bytes_saved_in": "NOS_DIFFERENTIALS_ONE_PINNED_NOTICES.json",
+      "upstream_fetched_blob_verified": true
+    },
+    {
+      "notice": "UPSTREAM_ATTRIBUTION.md",
+      "blob": "9721827b1bfb875398afad70fb8b93d08ff880c6",
+      "matches_pinned": false,
+      "identical_except_one_extra_final_newline": true,
+      "upstream_bytes_saved_in": "NOS_DIFFERENTIALS_ONE_PINNED_NOTICES.json",
+      "upstream_fetched_blob_verified": true
+    }
+  ],
+  "checkpoint_status": "Included Lean sources passed the current ordinary compiler; source-manifest.json has exact hashes and successful logs. Original preparation-time fields are historical.",
+  "current_compatibility_changes": [
+    "Use Mathlib 4.28 .val sheaf projections and the existing imageSieve_mem local-surjectivity API.",
+    "Make ring, function, scheme-module presheaf and morphism arguments explicit.",
+    "Split the exterior-power naturality argument without increasing resource limits.",
+    "Construct the pullback-unit isomorphism in SheafOfModules, then transfer its explicit inverse identities to Scheme.Modules.",
+    "Normalize actual appLE/app algebra instances when applying the affine pushout theorem."
+  ]
+}
