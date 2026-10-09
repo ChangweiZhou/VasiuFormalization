@@ -1,5 +1,7 @@
 # Task state — intrinsic finite Drinfeld-basis representation checked
 
+The original universal curve now has its actual represented invertible-level Drinfeld tower, with genuine level-forgetting maps, finite transition morphisms and a constructed inverse-limit scheme with the proved universal property. [Tower construction and precise scope](docs/INTRINSIC_DRINFELD_TOWER_2026-10-09.md).
+
 A genuine intrinsic Drinfeld basis now splits the literal étale torsion kernel into its n² indexed sections, with an explicit affine product-algebra presentation and exact section arithmetic. No splitting or graph disjointness is assumed. [Kernel splitting and scope](docs/INTRINSIC_BASIS_SPLITTING_2026-10-09.md).
 
 The genuine intrinsic basis functor and its constructed finite representing algebra now instantiate the existing fixed-level moduli package, with proved base-change functoriality and the actual universal j-invariant. [Fixed-level package integration](docs/INTRINSIC_LEVEL_MODULI_PACKAGE_2026-10-09.md).
@@ -16,4 +18,4 @@ The universal rational level-three basis now gives an actual group-object isomor
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Next: prove genuine level-forgetting preservation of the divisor condition under m dividing n, then use the existing tower transition and inverse-limit machinery. Flatness/étaleness/nonemptiness of the representing algebra, general intrinsic kernel rank, pairings, nonunit torsion, and healthy-regular extension remain open.
+Next: identify the actual basis functor with an open-and-closed locus in the finite étale torsion-pair scheme, then derive representer étaleness and flatness. Nonemptiness, general intrinsic kernel rank, pairings, nonunit torsion and healthy-regular extension remain separate open obligations.

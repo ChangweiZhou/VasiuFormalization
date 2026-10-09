@@ -1,0 +1,8 @@
+RequestProject/Crystalline/IntrinsicDrinfeldLevelForget.lean:23:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.CommGroupSchemeOver.drinfeld_nsmul_nsmul`:
+  [IsSeparated G.hom]
+  [SmoothOfRelativeDimension 1 G.hom]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsSeparated G.hom] [SmoothOfRelativeDimension 1 G.hom] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elapsed 4.455 seconds; user 3.404; system 1.049
