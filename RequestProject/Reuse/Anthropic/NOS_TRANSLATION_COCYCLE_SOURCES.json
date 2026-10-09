@@ -1,0 +1,230 @@
+{
+  "prepared_utc": "2026-10-09T12:33:00Z",
+  "status": "Source preparation only; parent owns later Lean elaboration and kernel checks.",
+  "upstream_repository": "anthropics/fermats-last-theorem",
+  "upstream_commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "retained_legal_files": [
+    {
+      "path": "RequestProject/Reuse/Anthropic/LICENSE",
+      "exists": true,
+      "sha256": "a3ac5554ca2c979886e5e706a4913c850c6a90f58c38adb6a59a9025499241b9"
+    },
+    {
+      "path": "RequestProject/Reuse/Anthropic/NOTICE",
+      "exists": true,
+      "sha256": "899fc51c581e9f718d4d2f64a84e2a8514ae7a51002bc6527f9c259ea03e552c"
+    },
+    {
+      "path": "RequestProject/Reuse/Anthropic/UPSTREAM_ATTRIBUTION.md",
+      "exists": true,
+      "sha256": "f79b60d3bf5231c975f5caf9bd22ba3e81ecb7cd86a4be56e821ee94f638f246"
+    }
+  ],
+  "accepted_inputs_observed": [
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerPullback.lean",
+      "sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerBaseChange.lean",
+      "sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerComposition.lean",
+      "sha256": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupDifferential.lean",
+      "sha256": "3b5bcd09f9889be57411ab3e8120808f52c17e2c3b0231d6a03fdd883a49f0d1"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupLaw.lean",
+      "sha256": "a9719de8d83ce4eccb4cd6d26703c462b3c5f24ff406b7d9c12f1a8b9e645dfb"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupLawPullback.lean",
+      "sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1"
+    }
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerComparison.lean",
+      "sha256_at_preparation_freeze": "c0128a6910d269ba2cd0fa4d2d965e5e81449d035beb54f31cd1ab3f1e027b92",
+      "line_count": 145,
+      "direct_imports": [
+        "RequestProject.Reuse.AnthropicKaehlerBaseChange",
+        "RequestProject.Reuse.AnthropicKaehlerComposition"
+      ],
+      "direct_source_imports_exist": true,
+      "proof_placeholders_found": [],
+      "sha256_at_current_freeze": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c",
+      "line_count_at_current_freeze": 145
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicTranslationDifferentialRestriction.lean",
+      "sha256_at_preparation_freeze": "069c7983339c3626689673dff6ca5d31b8bedddbfb63ddc6ab36baebe8dfc577",
+      "line_count": 158,
+      "direct_imports": [
+        "RequestProject.Reuse.AnthropicKaehlerComparison",
+        "RequestProject.Reuse.AnthropicRelativeGroupDifferential"
+      ],
+      "direct_source_imports_exist": true,
+      "proof_placeholders_found": [],
+      "sha256_at_current_freeze": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070",
+      "line_count_at_current_freeze": 168
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeTranslationCocycle.lean",
+      "sha256_at_preparation_freeze": "7cdf733a244335d9eb7add1267e83965286c81db03e541b7328ab7534fb4901b",
+      "line_count": 177,
+      "direct_imports": [
+        "RequestProject.Reuse.AnthropicTranslationDifferentialRestriction"
+      ],
+      "direct_source_imports_exist": true,
+      "proof_placeholders_found": [],
+      "sha256_at_current_freeze": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492",
+      "line_count_at_current_freeze": 184
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicTranslationDifferentialComparison.lean",
+      "sha256_at_preparation_freeze": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+      "line_count": 67,
+      "direct_imports": [
+        "RequestProject.Reuse.AnthropicRelativeTranslationCocycle"
+      ],
+      "direct_source_imports_exist": true,
+      "proof_placeholders_found": [],
+      "sha256_at_current_freeze": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+      "line_count_at_current_freeze": 67
+    }
+  ],
+  "new_proof_bodies": "All four modules newly assemble accepted local canonical-map and group-law APIs. No further donor source was copied.",
+  "canonical_map_provenance": {
+    "source": "RequestProject/Reuse/Anthropic/NOS_GROUP_DIFFERENTIAL_TRANSPORT_SOURCES.json",
+    "upstream_canonical_map_blob": "5958b511676b7d15a0d751ae6e431281f6b39ddf",
+    "upstream_shear_blob": "41c7f74a72915b2e925b28afba61bd0ac2763ebb",
+    "upstream_rank_one_basis_argument_blob": "ecb347f1db7adcf5483ff0c1262037421ecd2ca1"
+  },
+  "hypotheses": [
+    "CommRing bases, actual algebra structures and IsScalarTower R B C for refinements",
+    "Original carrier G and original RelativeGroupLaw R g",
+    "Actual affine parameter points Spec B to G over Spec R",
+    "Actual cartesian squares; composite and translation-refinement squares are proved",
+    "SmoothOfRelativeDimension 1 g only for canonical comparison isomorphisms; the endomorphism/canonical-map cocycle itself needs no smoothness"
+  ],
+  "not_assumed": [
+    "Differential frame",
+    "Unspecified differential isomorphism",
+    "Compatibility on refinements",
+    "Group cocycle",
+    "Global invariant section",
+    "Replacement group carrier"
+  ],
+  "preparation_checks": [
+    "Read exact accepted local producers and their provenance",
+    "Read pinned Mathlib IsPullback paste/cancellation, pullbackCongr and pullbackComp APIs",
+    "Checked direct source imports, retained legal files and source placeholder tokens",
+    "Retained accepted source files unchanged"
+  ],
+  "not_performed": [
+    "Lean compiler invocation by preparation worker",
+    "Kernel axiom inspection by preparation worker",
+    "Publication",
+    "Global sheaf gluing or invariant-frame completion"
+  ],
+  "parent_check_observed": {
+    "log": "logs/AnthropicKaehlerComparison-kaehler-comparison-first-20261009T1230.log",
+    "exit_code": 1,
+    "issues": [
+      "Two canonical-composition rewrites left the middle scalar-tower ring underdetermined"
+    ],
+    "repairs": "Both rewrites now supply full structure maps, morphisms and commuting-square proofs.",
+    "later_acceptance": "Not asserted by this record."
+  },
+  "remaining": [
+    "Parent-owned elaboration and exact public endpoint axiom checks",
+    "Use the now-prepared theta_q bridge plus actual pullback associativity coherence to transport the endomorphism cocycle to the chartwise translation comparison.",
+    "Implement global sheaf gluing and its cocycle on the original product",
+    "Specialize to the actual generic field K, pull the glued map back along x to (x,e), construct the identity-fibre basis from smooth relative dimension one, and obtain the invariant frame. No freeness over arbitrary R is asserted."
+  ],
+  "latest_source_repairs_frozen_utc": "2026-10-09T12:38:13Z",
+  "parent_second_check_observed": {
+    "log": "logs/AnthropicKaehlerComparison-translation-restriction-first-20261009T1233.log",
+    "reported_exit_code": 1,
+    "reported_issue": "NatIso.hom_inv_id_app is not the current declaration namespace.",
+    "repair": "Read pinned Mathlib CategoryTheory/NatIso.lean; declaration is Iso.hom_inv_id_app, now used.",
+    "reported_scope": "All other comparison declarations elaborated in the failed parent check. Restriction and cocycle were skipped."
+  },
+  "parent_check_1235": {
+    "comparison_status": "Accepted in parent cell 5411, reported 3.047 seconds; accepted source left unchanged.",
+    "restriction_status": "One remaining underdetermined middle ring in the final naturality rewrite; all preceding declarations elaborated.",
+    "restriction_repair": "The final naturality rewrite now supplies all structure maps, morphisms and cartesian proofs.",
+    "later_acceptance": "Not yet asserted."
+  },
+  "parent_check_1237": {
+    "translation_restriction_status": "Accepted in parent cell 5847; reported 3.529 seconds. Accepted source left unchanged.",
+    "cocycle_log": "logs/AnthropicRelativeTranslationCocycle-translation-cocycle-first-20261009T1237.log",
+    "cocycle_status": "The implicit application lift_comp_multiplication _ _ _ exhausted the 200000-heartbeat limit. All other bodies elaborated except the reported cascade.",
+    "repair": "Explicitly named the base projection, structure map and typed relative points, changed to the concrete lift equation, and applied the producer with those arguments. No resource limit changed.",
+    "theta_q_bridge_status": "Unattempted."
+  },
+  "checkpoint_status": "Comparison, TranslationRestriction, RelativeTranslationCocycle and TranslationDifferentialComparison passed current Lean; preparation-time fields are historical.",
+  "current_successful_receipts": [
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerComparison",
+      "source": "RequestProject/Reuse/AnthropicKaehlerComparison.lean",
+      "sha256": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c",
+      "started_at": "2026-10-09T12:35:05.040727+00:00",
+      "elapsed_seconds": 3.047,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicKaehlerComparison-translation-restriction-repair-20261009T1235.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicTranslationDifferentialRestriction",
+      "source": "RequestProject/Reuse/AnthropicTranslationDifferentialRestriction.lean",
+      "sha256": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070",
+      "started_at": "2026-10-09T12:37:04.022667+00:00",
+      "elapsed_seconds": 3.529,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicTranslationDifferentialRestriction-translation-cocycle-first-20261009T1237.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeTranslationCocycle",
+      "source": "RequestProject/Reuse/AnthropicRelativeTranslationCocycle.lean",
+      "sha256": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492",
+      "started_at": "2026-10-09T12:38:33.583720+00:00",
+      "elapsed_seconds": 3.59,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicRelativeTranslationCocycle-translation-cocycle-repair-20261009T1238.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicTranslationDifferentialComparison",
+      "source": "RequestProject/Reuse/AnthropicTranslationDifferentialComparison.lean",
+      "sha256": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+      "started_at": "2026-10-09T12:38:37.173680+00:00",
+      "elapsed_seconds": 3.016,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicTranslationDifferentialComparison-translation-cocycle-repair-20261009T1238.log"
+    }
+  ],
+  "current_repairs": [
+    "Explicit intermediate scalar ring and all geometric arguments in composition rewrites.",
+    "Use pinned Iso.hom_inv_id_app namespace.",
+    "Split translatedProjection_eq_mul into typed p,t,x,y before the actual multiplication lemma, without changing heartbeat limits."
+  ],
+  "new_section_comparison": {
+    "path": "RequestProject/Reuse/AnthropicDifferentialsOneSections.lean",
+    "proof": "New adjunction-unit naturality and triangle calculation, followed by exteriorPower.oneEquiv_naturality.",
+    "receipt": {
+      "module": "RequestProject.Reuse.AnthropicDifferentialsOneSections",
+      "source": "RequestProject/Reuse/AnthropicDifferentialsOneSections.lean",
+      "sha256": "2a162506e8d5e97fbebbbdf328ffa969e47624d2de4099da3f8efe45131b5f4f",
+      "started_at": "2026-10-09T12:37:22.256512+00:00",
+      "elapsed_seconds": 4.107,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicDifferentialsOneSections-differentials-one-sections-identity-20261009T1237.log"
+    }
+  }
+}

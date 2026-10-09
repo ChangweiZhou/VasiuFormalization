@@ -1,0 +1,60 @@
+{
+  "status": "Five included current source byte sequences passed ordinary Lean compilation.",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "threads": 1,
+  "memory_mb": 6500,
+  "seconds_per_file": 180,
+  "records": [
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerComparison",
+      "source": "RequestProject/Reuse/AnthropicKaehlerComparison.lean",
+      "sha256": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c",
+      "started_at": "2026-10-09T12:35:05.040727+00:00",
+      "elapsed_seconds": 3.047,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicKaehlerComparison-translation-restriction-repair-20261009T1235.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicTranslationDifferentialRestriction",
+      "source": "RequestProject/Reuse/AnthropicTranslationDifferentialRestriction.lean",
+      "sha256": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070",
+      "started_at": "2026-10-09T12:37:04.022667+00:00",
+      "elapsed_seconds": 3.529,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicTranslationDifferentialRestriction-translation-cocycle-first-20261009T1237.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeTranslationCocycle",
+      "source": "RequestProject/Reuse/AnthropicRelativeTranslationCocycle.lean",
+      "sha256": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492",
+      "started_at": "2026-10-09T12:38:33.583720+00:00",
+      "elapsed_seconds": 3.59,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicRelativeTranslationCocycle-translation-cocycle-repair-20261009T1238.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicTranslationDifferentialComparison",
+      "source": "RequestProject/Reuse/AnthropicTranslationDifferentialComparison.lean",
+      "sha256": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+      "started_at": "2026-10-09T12:38:37.173680+00:00",
+      "elapsed_seconds": 3.016,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicTranslationDifferentialComparison-translation-cocycle-repair-20261009T1238.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicDifferentialsOneSections",
+      "source": "RequestProject/Reuse/AnthropicDifferentialsOneSections.lean",
+      "sha256": "2a162506e8d5e97fbebbbdf328ffa969e47624d2de4099da3f8efe45131b5f4f",
+      "started_at": "2026-10-09T12:37:22.256512+00:00",
+      "elapsed_seconds": 4.107,
+      "exit_code": 0,
+      "log": "verification/translation-differentials-20261009/AnthropicDifferentialsOneSections-differentials-one-sections-identity-20261009T1237.log"
+    }
+  ],
+  "open_mathematics": [
+    "Identity evaluation and affine gluing of the original differential frame",
+    "Actual field identity-fibre generator and global invariance",
+    "Neron model assembly and full-tower extension"
+  ]
+}
