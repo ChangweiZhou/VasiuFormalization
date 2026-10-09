@@ -2,7 +2,7 @@
   "repository": "https://github.com/anthropics/fermats-last-theorem",
   "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
   "license": "Apache-2.0",
-  "status": "partially_checked",
+  "status": "passed",
   "modules": [
     {
       "module": "AnthropicSmoothSurjectionKernel",
@@ -45,15 +45,18 @@
         "Mathlib.Tactic.LinearCombination"
       ],
       "conclusion": "For a smooth source and smooth quotient point satisfying the cotangent-rank inequality, a principal-open neighborhood kills the actual relation ideal.",
-      "status": "compatibility_repair_saved",
+      "status": "passed",
       "blob": "5530ce0e2906400feebad19f95d0551d82a60173",
       "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_exists_notMem_map_ker_eq_bot_of_surjective_of_isSmoothAt_of_finrank_le.lean",
       "check": {
-        "session": 26707,
-        "exit_code": 1,
-        "elapsed_seconds": 8.697,
-        "tag": "nos-chart-input-corrections-20261009T1040",
-        "diagnosis": "Only Submonoid.coe_finsetProd is absent; replaced by generic map_prod on the same subtype monoid hom."
+        "module": "RequestProject.Reuse.AnthropicLocalizedSmoothKernel",
+        "source": "RequestProject/Reuse/AnthropicLocalizedSmoothKernel.lean",
+        "status": "passed",
+        "session": 29469,
+        "tag": "nos-smooth-chart-foundations-20261009T1041",
+        "elapsed_seconds": 8.819,
+        "log": "logs/AnthropicLocalizedSmoothKernel-nos-smooth-chart-foundations-20261009T1041.log",
+        "sha256": "0aad91d9f2f9c70e4af8ffe1fae04065aaddac9a5dd16629f92d1c0fae2803e2"
       }
     }
   ],

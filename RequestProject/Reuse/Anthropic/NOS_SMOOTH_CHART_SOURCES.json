@@ -1,0 +1,179 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_Algebra_exists_smooth_surjective_localizationAway_basis_kaehlerDifferential_comap_eq_span.lean",
+  "blob": "ea5d63c725d50b880d4ad8dedc0bf5f2b2a9bd0e",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_exists_smooth_surjective_localizationAway_basis_kaehlerDifferential_comap_eq_span.lean",
+  "license": "Apache-2.0",
+  "status": "passed",
+  "modules": [
+    {
+      "module": "RequestProject.Reuse.AnthropicSmoothChartResidueBasis",
+      "donor_lines": [
+        14,
+        211
+      ],
+      "imports": [
+        "Mathlib.RingTheory.Kaehler.Basic",
+        "Mathlib.RingTheory.Kaehler.TensorProduct",
+        "Mathlib.LinearAlgebra.TensorProduct.RightExactness",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Ideal",
+        "Mathlib.RingTheory.Localization.AtPrime.Extension",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
+        "Mathlib.LinearAlgebra.Basis.VectorSpace",
+        "Mathlib.RingTheory.Finiteness.Basic",
+        "Lean.Elab.Tactic.Omega",
+        "Mathlib.RingTheory.TensorProduct.Free"
+      ],
+      "conclusion": "Select a residue-field differential basis adapted to the center ideal and compute the center cotangent rank.",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothChartResidueBasis",
+        "source": "RequestProject/Reuse/AnthropicSmoothChartResidueBasis.lean",
+        "status": "passed",
+        "session": 75338,
+        "tag": "nos-smooth-chart-assembly-20261009T1043",
+        "elapsed_seconds": 16.073,
+        "log": "logs/AnthropicSmoothChartResidueBasis-nos-smooth-chart-assembly-20261009T1043.log",
+        "sha256": "27da05e39b38d6cb1919b32c2999292dcbaa43191c947dfefcf9f22e118eba83"
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSmoothChartLifting",
+      "donor_lines": [
+        213,
+        314
+      ],
+      "imports": [
+        "Mathlib.RingTheory.Etale.Kaehler",
+        "Mathlib.RingTheory.Smooth.Locus",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Ideal",
+        "Mathlib.RingTheory.Localization.Module",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.RingTheory.TensorProduct.Free"
+      ],
+      "conclusion": "Transport actual localized differential-basis independence and smooth-center cotangent rank under principal localization.",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothChartLifting",
+        "source": "RequestProject/Reuse/AnthropicSmoothChartLifting.lean",
+        "status": "passed",
+        "session": 75338,
+        "tag": "nos-smooth-chart-assembly-20261009T1043",
+        "elapsed_seconds": 7.166,
+        "log": "logs/AnthropicSmoothChartLifting-nos-smooth-chart-assembly-20261009T1043.log",
+        "sha256": "97cc50165bab40ac348ce35d0813e21bd60ff43ab6602a0b28e912ef51da33e6"
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSmoothChartQuotientSmooth",
+      "donor_lines": [
+        316,
+        479
+      ],
+      "imports": [
+        "Mathlib.RingTheory.Smooth.StandardSmooth",
+        "Mathlib.RingTheory.Smooth.Basic",
+        "Mathlib.RingTheory.DiscreteValuationRing.Basic",
+        "Mathlib.RingTheory.TensorProduct.Basic",
+        "Mathlib.RingTheory.Smooth.StandardSmoothCotangent"
+      ],
+      "conclusion": "Prove formal smoothness of the coordinate quotient and smoothness of the corresponding residue-field center.",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothChartQuotientSmooth",
+        "source": "RequestProject/Reuse/AnthropicSmoothChartQuotientSmooth.lean",
+        "status": "passed",
+        "session": 92938,
+        "tag": "nos-smooth-chart-final-20261009T1045",
+        "elapsed_seconds": 5.116,
+        "log": "logs/AnthropicSmoothChartQuotientSmooth-nos-smooth-chart-final-20261009T1045.log",
+        "sha256": "13348a06451dee137d4876598ea8bd9e7f6677dd2ba3001f9e181fde259b42f0"
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSmoothChartQuotientRank",
+      "donor_lines": [
+        527,
+        600
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicSmoothChartQuotientSmooth",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Ideal"
+      ],
+      "conclusion": "Bound the actual residue-field cotangent rank of the coordinate quotient.",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothChartQuotientRank",
+        "source": "RequestProject/Reuse/AnthropicSmoothChartQuotientRank.lean",
+        "status": "passed",
+        "session": 61132,
+        "tag": "nos-affine-defect-drop-chain-20261009T1047",
+        "elapsed_seconds": 4.132,
+        "log": "logs/AnthropicSmoothChartQuotientRank-nos-affine-defect-drop-chain-20261009T1047.log",
+        "sha256": "5731a4eb08343bd1d77603f2e20682c9a4fa6ff0ce5d919175cf5196248b8fb7"
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSmoothChartTransport",
+      "donor_lines": [
+        617,
+        812
+      ],
+      "imports": [
+        "Mathlib.RingTheory.Smooth.StandardSmooth",
+        "Mathlib.RingTheory.Etale.Kaehler",
+        "Mathlib.RingTheory.DiscreteValuationRing.Basic",
+        "Mathlib.RingTheory.Localization.Away.Basic",
+        "Mathlib.RingTheory.TensorProduct.Basic",
+        "Mathlib.RingTheory.Smooth.StandardSmoothCotangent"
+      ],
+      "conclusion": "Transport the smooth ambient algebra, basis and exact center ideal to one principal-open chart.",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothChartTransport",
+        "source": "RequestProject/Reuse/AnthropicSmoothChartTransport.lean",
+        "status": "passed",
+        "session": 92938,
+        "tag": "nos-smooth-chart-final-20261009T1045",
+        "elapsed_seconds": 23.311,
+        "log": "logs/AnthropicSmoothChartTransport-nos-smooth-chart-final-20261009T1045.log",
+        "sha256": "f02cc67251967054099190c998b28b24766ed1c47ed1ee9a326acadb02ed5951"
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSmoothChart",
+      "donor_lines": [
+        814,
+        1008
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicSmoothChartResidueBasis",
+        "RequestProject.Reuse.AnthropicSmoothChartLifting",
+        "RequestProject.Reuse.AnthropicSmoothChartQuotientRank",
+        "RequestProject.Reuse.AnthropicSmoothChartTransport",
+        "RequestProject.Reuse.AnthropicSmoothResidueBasisChart",
+        "RequestProject.Reuse.AnthropicLocalizedSmoothKernel",
+        "RequestProject.Reuse.AnthropicLocalizedModuleBasis",
+        "Mathlib.Tactic.Ring"
+      ],
+      "conclusion": "Construct an actual smooth ambient algebra surjecting to a principal-open neighborhood, with a differential basis and exact center ideal generated by the uniformizer and last coordinates.",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothChart",
+        "source": "RequestProject/Reuse/AnthropicSmoothChart.lean",
+        "status": "passed",
+        "session": 61132,
+        "tag": "nos-affine-defect-drop-chain-20261009T1047",
+        "elapsed_seconds": 9.552,
+        "log": "logs/AnthropicSmoothChart-nos-affine-defect-drop-chain-20261009T1047.log",
+        "sha256": "41691408e50ebb208265e1574ad42fddfefbdcf7ea538a009ca9a8b181f68c6e"
+      }
+    }
+  ],
+  "adaptation": "Split the 1008-line actual ambient-chart proof at natural declarations. Rename helper namespaces, omit alias-only donor wrappers, replace p2m export machinery with ordinary declarations, select current Mathlib imports and localization/order APIs. Preserve all mathematical hypotheses and conclusions.",
+  "scope": "The final theorem is a genuine constructive smooth ambient chart with exact ideal generation. It is the last direct chart prerequisite of affine defect decrease, not a completed Neron existence or NOS theorem."
+}

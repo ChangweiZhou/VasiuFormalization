@@ -1,0 +1,68 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_smoothnessDefect_affineDilatation_add_one_le_of_isSmoothAt_of_mem_freeLocus.lean",
+  "blob": "59db418ca3c62f8f41b5a8a960d977aa96664b94",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_smoothnessDefect_affineDilatation_add_one_le_of_isSmoothAt_of_mem_freeLocus.lean",
+  "license": "Apache-2.0",
+  "status": "partially_checked",
+  "modules": [
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineDefectDropSupport",
+      "donor_lines": [
+        127,
+        211
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicUniformSmoothnessDefect",
+        "Mathlib.LinearAlgebra.TensorProduct.Quotient"
+      ],
+      "status": "passed",
+      "conclusion": "Actual Spec-point defect equals torsion length; formally etale base change preserves the length; quotienting by a torsion-related larger submodule decreases torsion length.",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicAffineDefectDropSupport",
+        "source": "RequestProject/Reuse/AnthropicAffineDefectDropSupport.lean",
+        "status": "passed",
+        "session": 92938,
+        "tag": "nos-smooth-chart-final-20261009T1045",
+        "elapsed_seconds": 4.071,
+        "log": "logs/AnthropicAffineDefectDropSupport-nos-smooth-chart-final-20261009T1045.log",
+        "sha256": "2a13313f805c5c10124e2f391d6a19fba230097885ff9789b8eaaed24ce49f15"
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineDilatationDefectDrop",
+      "donor_lines": [
+        217,
+        671
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicAffineDefectDropSupport",
+        "RequestProject.Reuse.AnthropicAffineDilatationLocalization",
+        "RequestProject.Reuse.AnthropicLatticeDefectDrop",
+        "RequestProject.Reuse.AnthropicDifferentialQuotient",
+        "RequestProject.Reuse.AnthropicSmoothChart",
+        "RequestProject.Reuse.AnthropicIndexOneSquareRelations",
+        "RequestProject.Reuse.AnthropicAffineDilatationDifferentialBasis",
+        "RequestProject.Reuse.AnthropicAffineDilatationQuotient",
+        "Mathlib.RingTheory.Smooth.Flat",
+        "Mathlib.Tactic.Ring"
+      ],
+      "status": "compatibility_repair_saved",
+      "conclusion": "For the actual lifted index-one point on the affine dilatation, new defect plus one is at most max one old defect, under the original smooth-center, free-locus, generic-smoothness and index-one closure hypotheses.",
+      "check": {
+        "session": 61132,
+        "exit_code": 1,
+        "elapsed_seconds": 144.873,
+        "tag": "nos-affine-defect-drop-chain-20261009T1047",
+        "diagnosis": "Pinned the already-defined C-prime to B algebraMap surjectivity before applying the quotient differential equivalence. All later arguments elaborated."
+      }
+    }
+  ],
+  "reused_donor_lines": [
+    28,
+    125
+  ],
+  "reuse": "The duplicated globalAlgebra, globalPointAlgebra, global torsion formula and algebra-map compatibility already live in the checked AnthropicNeronSmootheningBound namespace.",
+  "remaining": "All direct theorem dependencies are checked. The actual affine defect-decrease correction still awaits its singleton check; no Neron or NOS completion is claimed."
+}

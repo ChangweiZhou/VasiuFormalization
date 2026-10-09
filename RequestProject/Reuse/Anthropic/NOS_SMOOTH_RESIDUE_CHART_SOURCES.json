@@ -2,7 +2,7 @@
   "repository": "https://github.com/anthropics/fermats-last-theorem",
   "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
   "license": "Apache-2.0",
-  "status": "partially_checked",
+  "status": "passed",
   "modules": [
     {
       "module": "AnthropicJacobianMinorSelection",
@@ -86,7 +86,17 @@
       "conclusion": "On a principal-open neighborhood, construct a surjective standard-smooth ambient algebra with a basis lifting the prescribed residue-field differential basis.",
       "blob": "45640ee40317ab62a841765979ca0512c83988cf",
       "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_exists_isStandardSmooth_surjective_localizationAway_basis_kaehlerDifferential_of_basis_residueField.lean",
-      "status": "source_prepared_not_compiled"
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicSmoothResidueBasisChart",
+        "source": "RequestProject/Reuse/AnthropicSmoothResidueBasisChart.lean",
+        "status": "passed",
+        "session": 29469,
+        "tag": "nos-smooth-chart-foundations-20261009T1041",
+        "elapsed_seconds": 3.653,
+        "log": "logs/AnthropicSmoothResidueBasisChart-nos-smooth-chart-foundations-20261009T1041.log",
+        "sha256": "e5894b4c7abe94c532cd36948d630b130e5b15f190e563e138f7313961215dd1"
+      }
     }
   ],
   "source_closure": "The two independent Jacobian producers import only current Mathlib. The residue-basis chart producer depends exactly on those two."
