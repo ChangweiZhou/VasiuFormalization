@@ -1,0 +1,64 @@
+{
+  "repository": "https://github.com/leanprover-community/mathlib4",
+  "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "license": "Apache-2.0; existing Mathlib and Anthropic license/notice retained",
+  "sources": [
+    {
+      "path": "Mathlib/RingTheory/IsTensorProduct.lean",
+      "sha": "108f9bb12ac6820e96fad4c2663901f55dc69d38",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/IsTensorProduct.lean"
+    },
+    {
+      "path": "Mathlib/Algebra/Module/TransferInstance.lean",
+      "sha": "11c1737f4af53367103ab963ad2faed7cd79ea78",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/Algebra/Module/TransferInstance.lean"
+    },
+    {
+      "path": "Mathlib/RingTheory/Ideal/Cotangent.lean",
+      "sha": "ddfebb5eaabca9d9bed166ad749fed24629b1a15",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/Ideal/Cotangent.lean"
+    },
+    {
+      "path": "Mathlib/RingTheory/Ideal/CotangentBaseChange.lean",
+      "sha": "f7481be783eb095d19895adef0f29a8e3ba67ca6",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/Ideal/CotangentBaseChange.lean"
+    },
+    {
+      "path": "Mathlib/RingTheory/Extension/Basic.lean",
+      "sha": "9d6bafbb761322eb71f9ee5a6ea9f5816a86d6d6",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/Extension/Basic.lean"
+    },
+    {
+      "path": "Mathlib/RingTheory/Extension/Cotangent/Basic.lean",
+      "sha": "fee707ff864d3d4b07316f7fd0707543a0746bce",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/Extension/Cotangent/Basic.lean"
+    },
+    {
+      "path": "Mathlib/RingTheory/Extension/Generators.lean",
+      "sha": "d36312d80dfd2af961ed920b09a5c088e57713ae",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/Extension/Generators.lean"
+    },
+    {
+      "path": "Mathlib/RingTheory/Extension/Cotangent/BaseChange.lean",
+      "sha": "a173e7618d6da436786ef11cd03f002cb0bc17b7",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/Extension/Cotangent/BaseChange.lean"
+    }
+  ],
+  "local_modules": [
+    "MathlibTensorAssocBaseChange",
+    "MathlibIdealCotangentBaseChange",
+    "MathlibExtensionBaseChangeSupport",
+    "MathlibFlatCotangentBaseChange"
+  ],
+  "changes": [
+    "Extract only absent supporting definitions and proofs for flat cotangent base change.",
+    "Use 4.28 APIs and explicit transferred-module coercions.",
+    "Rename flatTensorCotangentSpace to coexist with the older etale-only API.",
+    "Remove donor build packaging and newer elaborator options; retain mathematical assumptions.",
+    "Use the existing ideal mapCotangent for the canonical map.",
+    "Prove injectivity with the existing module tensor-quotient equivalence and ideal image formula, avoiding the newer algebra tensor-quotient wrapper.",
+    "Explicit local scalar-tower instances normalize the older cotangent module structures.",
+    "Use the available convert tactic and retain the original exactness/five-lemma argument."
+  ],
+  "status": "All four selected Mathlib compatibility producers passed ordinary Lean 4.28 compilation."
+}

@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_smoothLocus_le_preimage_of_isPullback.lean",
+  "blob": "0ad34956553e6aabc727dd8874f24aabd0e445aa",
+  "license": "Apache-2.0; existing LICENSE,NOTICE retained",
+  "modules": [
+    "AnthropicSmoothLocusModuleDescent",
+    "AnthropicSmoothLocusAlgebraDescent",
+    "AnthropicSmoothLocusFlatDescent"
+  ],
+  "status": "All three module, algebra and scheme producers passed ordinary Lean 4.28 compilation.",
+  "purpose": "Flat base-change descent of smooth loci required by the actual Neron smoothening assembly.",
+  "changes": [
+    "Split the donor theorem into module, algebra and scheme producers.",
+    "Use the selected licensed Mathlib flat-cotangent slice, without rebuilding donor dependencies.",
+    "Use current localization and pullback isomorphism APIs; mathematical hypotheses are unchanged."
+  ]
+}
