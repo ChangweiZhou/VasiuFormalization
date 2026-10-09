@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_neronModelPropertyBundle_genericFibre_iso_of_abelianSchemePropertyBundle_of_henselianLocalRing.lean",
+  "blob": "6a2b446e682b9396cda01796aab7f43926d4e7ea",
+  "license": "Apache-2.0",
+  "module": "RequestProject.Reuse.AnthropicSmoothModelFamily",
+  "status": "passed",
+  "adaptation": "Select only the finite smooth-model-family construction, reusing the proved generic-fibre map and its identities from AnthropicNeronSmoothening. The local composition helper is the existing NeronModelInfra.modelPointComp.",
+  "remaining": "Smooth models catching index-one points are inputs to Neron group construction; its group structure and mapping property are not included.",
+  "check": {
+    "module": "RequestProject.Reuse.AnthropicSmoothModelFamily",
+    "source": "RequestProject/Reuse/AnthropicSmoothModelFamily.lean",
+    "sha256": "44cd26ebaf91f4ffbef0f0804b64eb14e9f2d75dfb1f91e80f37201c2d2e1490",
+    "started_at": "2026-10-09T11:47:38.877887+00:00",
+    "elapsed_seconds": 3.058,
+    "exit_code": 0,
+    "log": "verification/neron-smoothening-20261009/AnthropicSmoothModelFamily-smooth-family-repair-20261009T1147.log",
+    "status": "passed",
+    "lean_version": "4.28.0",
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_exists_smooth_hom_isIso_genericFibre_lift_of_isIndexOneExtension.lean",
+  "blob": "65c4dc51f01efce732e22dfd0491ffdc66ce5f8f",
+  "license": "Apache-2.0",
+  "module": "RequestProject.Reuse.AnthropicNeronSmoothening",
+  "status": "passed",
+  "adaptation": "Selected imports, local finite-presentation instance, renamed helper namespace; original defect induction and all index-one point lifting retained.",
+  "remaining": "This constructs smooth modifications. It does not construct the group law, Neron property or good reduction.",
+  "check": {
+    "module": "RequestProject.Reuse.AnthropicNeronSmoothening",
+    "source": "RequestProject/Reuse/AnthropicNeronSmoothening.lean",
+    "sha256": "b1a9d7f588fd9727b3183fe2609c7a3433556e860e6b4f5b51905f7bc389d289",
+    "started_at": "2026-10-09T11:45:15.568319+00:00",
+    "elapsed_seconds": 4.912,
+    "exit_code": 0,
+    "log": "verification/neron-smoothening-20261009/AnthropicNeronSmoothening-smoothening-chain-20261009T1145.log",
+    "status": "passed",
+    "lean_version": "4.28.0",
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180
+  }
+}

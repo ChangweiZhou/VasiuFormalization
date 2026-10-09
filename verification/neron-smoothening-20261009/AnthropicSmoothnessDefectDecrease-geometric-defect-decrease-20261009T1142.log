@@ -1,0 +1,15 @@
+RequestProject/Reuse/AnthropicSmoothnessDefectDecrease.lean:144:29: warning: 'simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using
+  this' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicSmoothnessDefectDecrease.lean:154:29: warning: 'simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using
+  this' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicSmoothnessDefectDecrease.lean:144:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+RequestProject/Reuse/AnthropicSmoothnessDefectDecrease.lean:154:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+elapsed 10.217 seconds; user 9.636; system 0.578

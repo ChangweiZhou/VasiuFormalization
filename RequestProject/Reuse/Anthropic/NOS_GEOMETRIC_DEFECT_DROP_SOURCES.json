@@ -4,7 +4,7 @@
   "path": "P2M/Sol/S_NeronModelInfra_exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_pullback_snd.lean",
   "blob": "9d55a20d8952473fef80def4347ec1aa2d6c7ea0",
   "license": "Apache-2.0",
-  "status": "Geometric invariance support passed; final defect-decrease assembly awaits the exact affine chart and defect producer.",
+  "status": "passed",
   "modules": [
     "AnthropicSmoothnessDefectInvariance",
     "AnthropicSmoothnessDefectDecrease"
@@ -18,5 +18,21 @@
     "source_sha256": "eb6e21c46528804926f1ee8573b0af715126e5ebe2f309c77dcc52b63e52a192",
     "log": "logs/AnthropicSmoothnessDefectInvariance-defect-invariance-repair-20261009T1041.log",
     "exit_code": 0
-  }
+  },
+  "repair": "Two definitionally equal affine chart composites are closed by rfl after the existing rewrites.",
+  "check": {
+    "module": "RequestProject.Reuse.AnthropicSmoothnessDefectDecrease",
+    "source": "RequestProject/Reuse/AnthropicSmoothnessDefectDecrease.lean",
+    "sha256": "5f48d1c635edac86cb7b76da78594dd0b763a5a47ab00e733c91e5cd91d1e7d9",
+    "started_at": "2026-10-09T11:43:00.621511+00:00",
+    "elapsed_seconds": 10.223,
+    "exit_code": 0,
+    "log": "verification/neron-smoothening-20261009/AnthropicSmoothnessDefectDecrease-geometric-defect-decrease-20261009T1142.log",
+    "status": "passed",
+    "lean_version": "4.28.0",
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180
+  },
+  "remaining": "The actual geometric defect decrease is accepted. Smoothening and smooth-family assembly are checked in this same tranche; Neron group model, mapping property and good reduction remain separate."
 }

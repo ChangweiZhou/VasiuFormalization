@@ -1,9 +1,11 @@
 # Current frontier
 
-The actual affine-dilatation smoothness-defect inequality is now proved. For the lifted index-one DVR point, the new cotangent torsion-length defect plus one is at most the maximum of one and the old defect. The original smooth-center, free-cotangent-locus, generic-smoothness and full index-one-point closure hypotheses are retained.
+The actual geometric defect-decrease construction, its terminating smoothening induction, and finite smooth-model-family assembly are now proved.
 
-This closes the affine inequality needed by the already constructed finite-stratum modification. The geometric defect-decrease assembly and the saved smoothening induction have not yet passed. Neron group-model assembly, good reduction and the full healthy-regular extension theorem remain open; the finite-level extension-property counterexample is preserved.
+For a finite-type quasi-compact model over a DVR with smooth generic fibre, the construction yields a smooth quasi-compact modification with the same generic fibre and lifts every point over every index-one DVR extension. Applying this to a finite separated model family preserves the property of catching all index-one points and yields a finite family of smooth separated models.
 
-The exact current source passed ordinary Lean 4.28 compilation in 142.597 seconds under the existing one-thread, 6500 MB, 180-second bound. The source hash, full successful log and pinned Apache-licensed provenance are included. Missing prerequisite artifacts were materialized only because the workspace became unavailable; no separate audit jobs were run.
+The original universal-curve application is saved but not yet compiled: it needs the additional previously published curve/group-law import artifacts. Its bounded-model-family input is already accepted. The generic smoothening theorems introduce no extra frame, smooth-model, or extension assumption.
 
-The intrinsic full-level tower, full-marking Galois fixation, bounded original model family, uniform defect bound, actual finite stratification and smooth local charts remain accepted.
+Neron group-law assembly and mapping property, good reduction, extension of the full marking, and the healthy-regular end-to-end extension theorem remain open. The finite-level extension-property counterexample is preserved.
+
+All three included proof producers passed ordinary Lean 4.28 compilation under the existing one-thread, 6500 MB, 180-second-per-file bounds. Exact source hashes, successful logs and pinned Apache-licensed provenance are included. Their accepted dependencies were reused; no separate audit jobs were run.
