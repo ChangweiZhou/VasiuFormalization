@@ -1,7 +1,9 @@
 # Current checked frontier — 2026-10-09
 
-The original projective cubic is an actual commutative group scheme, with all group laws checked. Its multiplication-by-n and intrinsic torsion kernel are constructed for every n, including the kernel's closed immersion into the original curve.
+The original projective cubic is an actual commutative group scheme, with all group laws checked. Multiplication-by-n and its intrinsic torsion kernel are constructed for every n, including the closed inclusion into the original curve.
 
-A selective licensed Anthropic port now proves actual affine n-torsion cardinality n² over algebraically closed fields when n is nonzero in the field, including cardinality9 for E[3]. It also proves odd-n division-polynomial torsion detection and separability over arbitrary commutative rings when n times the discriminant is a unit. [Report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md), [compiled source manifest](verification/anthropic-division-torsion-20261009/source-manifest.json).
+Intrinsic multiplication by three now equals the earlier explicit degree-nine map over arbitrary commutative bases with discriminant and 3 invertible. The intrinsic kernel is isomorphic to its actual explicit zero fibre, preserving the coefficient base and the inclusion. This is a scheme-theoretic comparison, including over nonreduced bases. [Proof report](docs/INTRINSIC_TRIPLING_2026-10-09.md).
 
-The next blocking comparison is intrinsic multiplication-by3 versus the already constructed explicit tripling map, so that the existing zero-fibre algebra can be reused. Its actual faithful localization/dominance is checked; tangent/secant scheme-map integration is in progress. Scheme-level finite-flat rank, full level bases, the actual full-level moduli/tower and the required healthy-regular extension remain separate obligations. No field-point argument is being substituted for equality of schemes over nonreduced bases.
+The licensed Anthropic slice also supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability with the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
+
+Next: transport the existing zero-fibre algebra into finite-flat rank-nine intrinsic three-torsion, then the actual level-three presentation and its group-law compatibility. Full intrinsic level moduli/towers and healthy-regular extension remain separate obligations.

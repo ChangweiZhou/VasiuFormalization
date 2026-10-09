@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.WeierstrassCubicHomogeneousNegationAlgebra
 import RequestProject.Vasiu.WeierstrassCubicNormalizedChartData
 import RequestProject.Vasiu.WeierstrassCubicInputCover
 
