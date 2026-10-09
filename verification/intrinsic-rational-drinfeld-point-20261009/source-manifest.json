@@ -1,0 +1,27 @@
+{
+  "lean": "4.28.0",
+  "modules": [
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisOfGlobalSections",
+      "session": 91282,
+      "tag": "20261009T070221Z",
+      "elapsed_seconds": 4.44,
+      "source_sha256": "5a5031aa48318fd21c16995e927fbe4853ebf2a958a151eb0d8a15de227a0622",
+      "log": "logs/IntrinsicDrinfeldBasisOfGlobalSections-20261009T070221Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisOfGlobalSections.lean",
+      "published_log": "verification/intrinsic-rational-drinfeld-point-20261009/IntrinsicDrinfeldBasisOfGlobalSections-20261009T070221Z.log"
+    },
+    {
+      "module": "Vasiu/StandardModularRationalDrinfeldLevelThree",
+      "session": 50922,
+      "tag": "20261009T070558Z",
+      "elapsed_seconds": 8.497,
+      "source_sha256": "5fbe25b75d219bfcd95634c9aebccde24100ffe283a3d8cd1577ea9073313a6f",
+      "log": "logs/StandardModularRationalDrinfeldLevelThree-20261009T070558Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/StandardModularRationalDrinfeldLevelThree.lean",
+      "published_log": "verification/intrinsic-rational-drinfeld-point-20261009/StandardModularRationalDrinfeldLevelThree-20261009T070558Z.log"
+    }
+  ]
+}
