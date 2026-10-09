@@ -1,0 +1,24 @@
+RequestProject/Reuse/AnthropicPullbackChain.lean:37:83: warning: This simp argument is unused:
+  eqToIso.inv
+
+Hint: Omit it from the simp argument list.
+  simp only [Scheme.Modules.pullbackCongr, eqToIso_refl, Iso.app_hom, Iso.app_inv, eqToI̵s̵o̵.̵i̵n̵v̵,̵ ̵e̵q̵T̵o̵Hom_app,
+      Iso.refl_hom, NatTrans.id_app, Category.id_comp, Functor.comp_obj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicPullbackChain.lean:37:96: warning: This simp argument is unused:
+  eqToHom_app
+
+Hint: Omit it from the simp argument list.
+  simp only [Scheme.Modules.pullbackCongr, eqToIso_refl, Iso.app_hom, Iso.app_inv, eqToIso.inv, ̵e̵q̵T̵o̵H̵o̵m̵_̵a̵p̵p̵,̵
+      Iso.refl_hom, NatTrans.id_app, Category.id_comp, Functor.comp_obj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicPullbackChain.lean:40:29: warning: This simp argument is unused:
+  eqToHom_trans_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Category.assoc, e̵q̵T̵o̵H̵o̵m̵_̵t̵r̵a̵n̵s̵_̵a̵s̵s̵o̵c̵,̵ ̵eqToHom_refl, Category.id_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 55.409 seconds; user 54.361; system 1.019

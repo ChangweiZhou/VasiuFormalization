@@ -1,0 +1,10 @@
+RequestProject/Reuse/AnthropicPullbackEvaluation.lean:62:30: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [evaluatedIso, Iso.trans_hom, Iso.symm_hom, Functor.mapIso_hom,
+  ̵  ̵ ̵ ̵Iso.app_inv,
+  ̲  ̲ ̲ ̲Iso.app_hom, C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵ ̵Iso.hom_inv_id_app_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 18.362 seconds; user 17.693; system 0.660
