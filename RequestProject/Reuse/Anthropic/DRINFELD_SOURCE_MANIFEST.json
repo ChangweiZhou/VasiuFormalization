@@ -1,0 +1,123 @@
+[
+  {
+    "module": "RequestProject.Reuse.AnthropicRelativeDivisor",
+    "sources": [
+      "Definitions/Def_AlgebraicGeometry_RelEffCartierDiv.lean",
+      "Definitions/Def_AlgebraicGeometry_RelEffCartierDivOfPoint.lean",
+      "Definitions/Def_AlgebraicGeometry_RelEffCartierDivSum.lean",
+      "Definitions/Def_AlgebraicCurve_RelCartier.lean"
+    ],
+    "changes": "extracted only relative divisors, graph products, base-change transport, and invertible ideals; omitted curve-model, symmetric-power, and ideal-hom interfaces."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicSectionCartier",
+    "sources": [
+      "P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_isInvertible_ker_of_comp_eq_id.lean"
+    ],
+    "changes": "removed P2M packaging and replaced the Mathlib umbrella import by explicit dependencies. Retraction-kernel and section-local-equation proofs retained."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicModuleLocalRank",
+    "sources": [
+      "P2M/Sol/S_Module_rankAtStalk_eq_of_forall_localizedModule_equiv.lean"
+    ],
+    "changes": "removed P2M packaging, renamed the helper namespace, and exposed the original theorem name."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicModuleFinitePresentation",
+    "sources": [
+      "P2M/Sol/S_Module_finitePresentation_of_rankAtStalk_eq.lean"
+    ],
+    "changes": "removed P2M packaging, renamed the helper namespace, and exposed the original theorem name."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDivisorProduct",
+    "sources": [
+      "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_mul.lean"
+    ],
+    "changes": "made invertibility of the first divisor an explicit Fact hypothesis. This avoids the general divisor-removal and faithfully-flat Cartier descent closure. Remaining proof bodies retained."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicIdealSheafComapMul",
+    "sources": [
+      "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_comap_mul.lean"
+    ],
+    "changes": "removed P2M packaging, using existing root Mathlib namespaces and the original final theorem name."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDrinfeldBasis",
+    "sources": [
+      "Definitions/Def_WeierstrassCurve_DrinfeldBasisRelative.lean"
+    ],
+    "changes": "generalized the actual section/divisor condition from the donor projective model to any existing relative group carrier; definitions unchanged."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDrinfeldBasisBaseChange",
+    "sources": [
+      "P2M/Sol/S_WeierstrassProjModel_RelativeGroupLaw_basisDivisorOver_comap_mapOnProdOver.lean"
+    ],
+    "changes": "generalized to the existing carrier, replacing model-specific separatedness by its explicit geometric instance."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDrinfeldBasisKernel",
+    "sources": [
+      "P2M/Sol/S_WeierstrassProjModel_RelativeGroupLaw_IsDrinfeldBasisOver_exists_comp_fst_schemeKer_eq.lean"
+    ],
+    "changes": "generalized section factorization to any separated relative group carrier; retained the q >= 2 divisor argument."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicIdealSheafEquality",
+    "sources": [
+      "P2M/Sol/S_AlgebraicGeometry_Scheme_IdealSheafData_eq_iff_comap_subschemeInclusion_eq_bot.lean"
+    ],
+    "changes": "removed P2M packaging and used the original theorem name with explicit import."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDrinfeldBasisEqualizer",
+    "sources": [
+      "P2M/Sol/S_WeierstrassProjModel_RelativeGroupLaw_exists_idealSheafData_comap_eq_bot_iff_isDrinfeldBasisOver.lean"
+    ],
+    "changes": "generalized to the actual relative-group carrier and replaced donor elliptic geometry by finite/flat/finite-presentation kernel hypotheses and smooth relative dimension one. The ideal-sheaf producer is retained."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDrinfeldBasisRepresentation",
+    "sources": [
+      "P2M/Sol/S_WeierstrassProjModel_RelativeGroupLaw_exists_moduleFinite_represents_isDrinfeldBasisOver_of_two_le.lean"
+    ],
+    "changes": "constructed the finite representing algebra on the actual relative-group carrier. Model-specific geometry is replaced by smooth dimension one and finite/flat/finite-presentation of the actual kernel; no assumed representability package is introduced."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicGraphDivisor",
+    "sources": [
+      "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_prodKerGraph.lean"
+    ],
+    "changes": "Induction places a section divisor first, discharging its explicit Cartier premise without general divisor inversion/removal/descent."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicRingFlatRank",
+    "sources": [
+      "Mathlib/RingTheory/Flat/Rank.lean"
+    ],
+    "repository": "leanprover-community/mathlib4",
+    "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "blob": "7d35764a596f6bccbb58315b4c82d0e99114bfe2",
+    "changes": "Retain only ring rank, pushout rank, and bijective compatibility. Right bijective compatibility uses a common universe."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicSchemeFlatRank",
+    "sources": [
+      "Mathlib/AlgebraicGeometry/Morphisms/FlatRank.lean"
+    ],
+    "repository": "leanprover-community/mathlib4",
+    "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "blob": "1a9a0a36dcdeeb3212c29d25a11d1df2d3ce0ecf",
+    "changes": "Retain only scheme rank, base change, and rank of isomorphisms. Prove missing affine Spec point, iterated pullback, appTop, and SpecMap compatibility from existing4.28 APIs."
+  },
+  {
+    "module": "RequestProject.Reuse.AnthropicDivisorProductAlgebra",
+    "sources": [
+      "P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_mul.lean"
+    ],
+    "changes": "Independent colon/split/projective algebra prerequisite extracted from the same original proof. P2M aliases removed and ideal spans made explicit."
+  }
+]

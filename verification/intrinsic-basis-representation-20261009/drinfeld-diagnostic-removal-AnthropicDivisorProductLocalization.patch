@@ -1,0 +1,95 @@
+--- RequestProject/Reuse/AnthropicDivisorProductLocalization.lean.instrumented
++++ RequestProject/Reuse/AnthropicDivisorProductLocalization.lean
+@@ -45,7 +45,6 @@
+   (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) ⁻¹ᵁ U.1)
+ 
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductLocalization.exists_basicOpen_localizedModule_equiv"
+ 
+ set_option maxHeartbeats 6400000 in
+ 
+@@ -60,7 +59,6 @@
+   haveI hCI𝔞 : IsClosedImmersion (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I)) :=
+     isClosedImmersion_inclusion (mul_le_fst D.I E.I)
+ 
+-  run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.chart_choice")
+   have hx : ((D.I * E.I).subschemeι.base z : ↥(pullback c t)) ∈
+       (pullback.snd c t) ⁻¹ᵁ (U.1 : T.Opens) := hz
+   obtain ⟨W, hxW, hWle, g, hgnzd, hgspan⟩ :=
+@@ -69,7 +67,6 @@
+   obtain ⟨h, hhle, hzh⟩ := (U.2.preimage ((D.I * E.I).subschemeι ≫ pullback.snd c t) :
+       IsAffineOpen _).exists_basicOpen_le
+     (V := (D.I * E.I).subschemeι ⁻¹ᵁ W.1) ⟨z, hxW⟩ hz
+-  run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.localization_instances")
+   have hgood : Nonempty (LocalizedModule (Submonoid.powers h)
+       Γ(E.I.subscheme,
+         (Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫
+@@ -174,7 +171,6 @@
+                   ((D.I * E.I).subschemeι ≫ pullback.snd c t)) ⁻¹ᵁ U.1) h))).toLinearMap :=
+       isLocalizedModule_iff_isLocalization.mpr hBloc'
+ 
+-    run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.middle_equivalence")
+     have middle : Nonempty (Γ(E.I.subscheme,
+           E.I.subscheme.basicOpen
+             (algebraMap Γ((D.I * E.I).subscheme, ((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1)
+@@ -212,7 +208,6 @@
+           (mul_le_snd D.I E.I)).appLE_congr _ rfl hopen.symm
+           (fun f => Function.Surjective f)).mp hs
+ 
+-      run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.restriction_square")
+       have hsq : (D.I * E.I).subscheme.presheaf.map (homOfLE
+             ((D.I * E.I).subscheme.basicOpen_le h)).op ≫
+           (Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I)).appLE
+@@ -252,7 +247,6 @@
+         with hπB'
+       have eQuot := Ideal.quotientKerAlgEquivOfSurjective (f := πB') hsurjB'
+ 
+-      run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.lift_basic_open")
+       have hWD : (D.I * E.I).subschemeι ⁻¹ᵁ W.1 ≤
+           ((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1 :=
+         Scheme.Hom.preimage_mono _ hWle
+@@ -292,7 +286,6 @@
+         ((D.I * E.I).subschemeObjIso Wt).inv.hom (Ideal.Quotient.mk ((D.I * E.I).ideal Wt) gt)
+       let ghat : Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h) := resh.hom gq
+ 
+-      run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.localized_kernel_span")
+       have h𝔟 : (RingHom.ker (πI D E U).toRingHom).localized'
+             Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h) (Submonoid.powers h)
+             (Algebra.linearMap
+@@ -341,7 +334,6 @@
+           rfl
+         exact e1.trans e3
+ 
+-      run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.restricted_quotient")
+       have hreshB : ∀ x' : Γ((D.I * E.I).subscheme, (D.I * E.I).subschemeι ⁻¹ᵁ Wt.1),
+           πB' (resh.hom x') = 0 ↔
+             ((Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I)).app
+@@ -366,7 +358,6 @@
+         exact (mul_mem_span_singleton_mul_iff hgtnzd (E.I.ideal Wt) y).symm
+       have hleWt : (D.I * E.I).ideal Wt ≤ E.I.ideal Wt :=
+         Scheme.IdealSheafData.le_def.mp (mul_le_snd D.I E.I) Wt
+-      run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.multiplication_kernel")
+       have hK : (RingHom.ker πB'.toRingHom : Ideal Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h)) =
+           LinearMap.ker (LinearMap.toSpanSingleton Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h)
+             Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h) ghat) := by
+@@ -381,7 +372,6 @@
+           ← map_mul, map_eq_zero_iff _ hreshinj, ← map_mul,
+           map_eq_zero_iff _ hisoIinj, ← map_mul, Ideal.Quotient.eq_zero_iff_mem]
+ 
+-      run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.quotient_equivalence")
+       exact ⟨eQuot.symm.toLinearEquiv ≪≫ₗ
+         ((Submodule.quotEquivOfEq _ _ hK ≪≫ₗ
+           (LinearMap.toSpanSingleton Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h)
+@@ -389,7 +379,6 @@
+           LinearEquiv.ofEq _ _ ((LinearMap.span_singleton_eq_range _ _ ghat).symm.trans
+             h𝔟.symm)).restrictScalars
+           Γ((D.I * E.I).subscheme, ((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1))⟩
+-    run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.assemble_localization")
+     have eB : LocalizedModule (Submonoid.powers h)
+         Γ(E.I.subscheme,
+           (Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫
+@@ -431,4 +420,3 @@
+ 
+ end AnthropicDivisorSum
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductLocalization.SOURCE_COMPLETE"

@@ -1,0 +1,58 @@
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:63:2: warning: 'run_tac
+  liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.chart_choice")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:72:2: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.localization_instances")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:177:4: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.middle_equivalence")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:215:6: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.restriction_square")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:255:6: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC localization.lift_basic_open")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:295:6: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.localized_kernel_span")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:344:6: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.restricted_quotient")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:369:6: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.multiplication_kernel")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:384:6: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.quotient_equivalence")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductLocalization.lean:392:4: warning: 'run_tac
+  liftM
+      (IO.FS.writeFile "reuse/drinfeld-progress.txt"
+        "PRODUCT_TACTIC localization.assemble_localization")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+elapsed 23.564 seconds; user 23.240; system 0.631

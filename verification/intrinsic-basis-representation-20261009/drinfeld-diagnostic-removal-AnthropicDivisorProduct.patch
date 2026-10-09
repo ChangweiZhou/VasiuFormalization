@@ -1,0 +1,108 @@
+--- RequestProject/Reuse/AnthropicDivisorProduct.lean.instrumented
++++ RequestProject/Reuse/AnthropicDivisorProduct.lean
+@@ -46,7 +46,6 @@
+   (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) ⁻¹ᵁ U.1)
+ 
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.span_setOf_localizedModule_equiv_eq_top"
+ 
+ theorem span_setOf_localizedModule_equiv_eq_top :
+     Ideal.span {h : Aᵤ | Nonempty (LocalizedModule (Submonoid.powers h) AJᵤ ≃ₗ[Aᵤ]
+@@ -57,7 +56,6 @@
+   obtain ⟨h, hzh, hgood⟩ := exists_basicOpen_localizedModule_equiv D E U z hz
+   exact TopologicalSpace.Opens.mem_iSup.mpr ⟨⟨h, hgood⟩, hzh⟩
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.flat_kerπI"
+ 
+ theorem flat_kerπI : Module.Flat Rᵤ (RingHom.ker (πI D E U).toRingHom) := by
+   letI : Algebra Rᵤ AJᵤ := algRJ D E U
+@@ -72,7 +70,6 @@
+     (H := fun h => flat_localizedModule_of_flat (R₀ := Rᵤ) (A := Aᵤ)
+       (M := AJᵤ) (Submonoid.powers h.1))
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.rankAtStalk_kerπI"
+ 
+ theorem rankAtStalk_kerπI (x : PrimeSpectrum Rᵤ) :
+     Module.rankAtStalk (R := Rᵤ) (RingHom.ker (πI D E U).toRingHom) x = s := by
+@@ -89,7 +86,6 @@
+   exact rankAtStalk_AJ D E U x
+ 
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.finitePresentation_kerπI"
+ 
+ theorem finitePresentation_kerπI :
+     Module.FinitePresentation Rᵤ (RingHom.ker (πI D E U).toRingHom) :=
+@@ -97,14 +93,12 @@
+   haveI := finite_kerπI D E U
+   Module.finitePresentation_of_rankAtStalk_eq _ s (rankAtStalk_kerπI D E U)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.projective_kerπI"
+ 
+ theorem projective_kerπI : Module.Projective Rᵤ (RingHom.ker (πI D E U).toRingHom) :=
+   haveI := flat_kerπI D E U
+   haveI := finitePresentation_kerπI D E U
+   Module.Flat.projective_of_finitePresentation
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.projective_A"
+ 
+ theorem projective_A : Module.Projective Rᵤ Aᵤ := by
+   haveI := projective_AI D E U
+@@ -113,13 +107,11 @@
+     Module.Projective.of_equiv (kerπIEquiv D E U)
+   exact projective_of_projective_ker (πI D E U).toLinearMap (πI_surjective D E U)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.flat_A"
+ 
+ theorem flat_A : Module.Flat Rᵤ Aᵤ :=
+   haveI := projective_A D E U
+   inferInstance
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.rankAtStalk_A"
+ 
+ theorem rankAtStalk_A (x : PrimeSpectrum Rᵤ) : Module.rankAtStalk (R := Rᵤ) Aᵤ x = r + s := by
+   haveI := finite_A D E U
+@@ -131,7 +123,6 @@
+     rankAtStalk_AI] at h
+   rw [h, add_comm]
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.finitePresentation_A"
+ 
+ theorem finitePresentation_A : Module.FinitePresentation Rᵤ Aᵤ :=
+   haveI := finite_A D E U
+@@ -140,7 +131,6 @@
+ 
+ end chartModules
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.flat_mul"
+ 
+ theorem flat_mul {r s : ℕ} (D : RelEffCartierDiv c r t) (E : RelEffCartierDiv c s t) [Fact D.I.IsInvertible] :
+     Flat ((D.I * E.I).subschemeι ≫ pullback.snd c t) := by
+@@ -152,7 +142,6 @@
+   refine (hom_predicate_seam _ _ (fun {R S} g => (CommRingCat.Hom.hom g).Flat)).mpr ?_
+   exact flat_A D E U
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.locallyOfFinitePresentation_mul"
+ 
+ theorem locallyOfFinitePresentation_mul {r s : ℕ} (D : RelEffCartierDiv c r t)
+     (E : RelEffCartierDiv c s t) [Fact D.I.IsInvertible] :
+@@ -169,7 +158,6 @@
+   exact (Algebra.FinitePresentation.of_finitePresentation _ _ :
+     Algebra.FinitePresentation Γ(T, U.1) Γ((D.I * E.I).subscheme, ((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1))
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.finrank_mul"
+ 
+ theorem finrank_mul {r s : ℕ} (D : RelEffCartierDiv c r t) (E : RelEffCartierDiv c s t) [Fact D.I.IsInvertible] (y : T) :
+     ((D.I * E.I).subschemeι ≫ pullback.snd c t).finrank y = r + s := by
+@@ -184,7 +172,6 @@
+ 
+ end AnthropicDivisorSum
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.AlgebraicGeometry.RelEffCartierDiv.exists_I_eq_mul_of_isInvertible"
+ 
+ theorem AlgebraicGeometry.RelEffCartierDiv.exists_I_eq_mul_of_isInvertible
+     {𝒞 S : Scheme.{u}} {f : 𝒞 ⟶ S} [IsSeparated f] [SmoothOfRelativeDimension 1 f]
+@@ -198,4 +185,3 @@
+      finrank_eq := AnthropicDivisorSum.finrank_mul D E }, rfl⟩
+ 
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProduct.SOURCE_COMPLETE"
