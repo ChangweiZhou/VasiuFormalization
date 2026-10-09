@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0; existing LICENSE, NOTICE, UPSTREAM_ATTRIBUTION.md retained",
+  "files": [
+    {
+      "path": "Definitions/Def_NeronModelInfra_WeakNeronModel.lean",
+      "sha256": "d19439c5be29690e865d10a08551c9c62eddf6512e078da2705303610c4f60df",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_NeronModelInfra_WeakNeronModel.lean"
+    },
+    {
+      "path": "Definitions/Def_AlgebraicGeometry_NeronModelPropertyBundleCarrier.lean",
+      "sha256": "87637c9c6026780c6c09a803f7577a83ce5cff2b01bba8b0d9734472eeccb559",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_AlgebraicGeometry_NeronModelPropertyBundleCarrier.lean"
+    },
+    {
+      "path": "Definitions/Def_AlgebraicGeometry_NeronModelEndomorphismExtension.lean",
+      "sha256": "0db462bd659836fe7ed9d789eefb2802141cbedb773bbfd7822e635e646fceb0",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_AlgebraicGeometry_NeronModelEndomorphismExtension.lean"
+    },
+    {
+      "path": "P2M/Sol/S_NeronModelInfra_exists_modelFamily_finite_catchesIndexOnePoints_of_isProper.lean",
+      "sha256": "0fc5ca25145570c491b6072d25dc0b7e7ba30ea71bd0ef4e080ec19287150a20",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_exists_modelFamily_finite_catchesIndexOnePoints_of_isProper.lean"
+    }
+  ],
+  "local_modules": [
+    "AnthropicBoundedModelAlgebra",
+    "AnthropicWeakModelFamily",
+    "AnthropicBoundedModelFamily"
+  ],
+  "changes": [
+    "Split independent algebra and minimal model definitions from geometric assembly.",
+    "Reuse original SchemeHomOver; name two-argument composition modelPointComp to avoid the existing point-restriction name.",
+    "Remove donor packaging and unused gates; narrow imports and activate local coordinate instances explicitly."
+  ],
+  "status": "All three new model-family producers passed Lean 4.28 first check33523. Properness/denominator dependency passed39964."
+}

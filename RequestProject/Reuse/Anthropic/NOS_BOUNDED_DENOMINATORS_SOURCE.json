@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_AlgebraicGeometry_exists_ne_zero_forall_exists_mul_appLE_mem_range_algebraMap_of_isProper.lean",
+  "blob_sha": "8114f05b9d03e60077062270edc0997e69487498",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AlgebraicGeometry_exists_ne_zero_forall_exists_mul_appLE_mem_range_algebraMap_of_isProper.lean",
+  "license": "Apache-2.0",
+  "upstream_direct_imports": [
+    "Mathlib",
+    "P2M.Util"
+  ],
+  "ported_file": "RequestProject/Reuse/AnthropicProperBoundedDenominators.lean",
+  "status": "passed_Lean_4_28_0",
+  "validation": {"session_id": 39964, "exit_code": 0, "elapsed_seconds": 9.011, "tag": "nos-bounded-denominators-compat-20261009T0906", "no_donor_build_or_audits": true}
+}
