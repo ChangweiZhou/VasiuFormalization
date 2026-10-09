@@ -1,4 +1,6 @@
-# Task state — actual intrinsic field torsion cardinality
+# Task state — original intrinsic torsion geometric fibre rank
+
+Every actual geometric fibre of the original universal intrinsic n-torsion kernel now has coordinate-algebra rank n² when n is invertible, including even n. The proof supplies the literal kernel coefficient-change cartesian square and derives the fibre dimension from the original field sections. [Construction and exact scope](docs/INTRINSIC_GEOMETRIC_RANK_2026-10-09.md).
 
 The literal intrinsic n-torsion kernel of an elliptic Weierstrass curve over an algebraically closed field now has exactly n² field-valued sections whenever n is nonzero in the field, including even n. This uses a proved equivalence with the existing affine point group and its actual projective addition. A separate finite étale algebra theorem identifies rank with the number of geometric algebra maps. [Construction and exact scope](docs/INTRINSIC_FIELD_TORSION_2026-10-09.md).
 
@@ -24,4 +26,4 @@ The universal rational level-three basis now gives an actual group-object isomor
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Next: transport the actual coefficient base-change map through the original group law and intrinsic kernel, then apply the geometric rank bridge. A (Z/n)² basis requires its separate group-structure proof. General nonemptiness, pairings, nonunit torsion and healthy-regular extension remain open.
+Next: reuse the pinned generic group-structure theorem with all divisor-torsion counts to construct an actual (Z/n)² basis, then realize it in the original represented full-level functor and prove nonemptiness/surjectivity. Pairings, nonunit torsion and healthy-regular extension remain open.
