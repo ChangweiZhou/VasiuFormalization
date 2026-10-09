@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/leanprover-community/mathlib4",
+  "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "path": "Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "blob": "70c655827665ef8489b94d7c4eca1fd74ca54f79",
+  "url": "https://github.com/leanprover-community/mathlib4/blob/db584cd6d46c92f209a44c0f1c829460d327499d/Mathlib/RingTheory/DiscreteValuationRing/Basic.lean",
+  "license": "Apache-2.0",
+  "copyright": "2020 Kevin Buzzard",
+  "module": "RequestProject.Reuse.MathlibDVRQuotientLength",
+  "status": "passed",
+  "selected_declarations": [
+    "addVal_eq_iff_associated",
+    "idealOrderIsoENat",
+    "idealOrderIsoENat_symm_apply_coe",
+    "idealOrderIsoENat_symm_apply_coe_of_irreducible",
+    "coheight_pow_maximalIdeal",
+    "length_quotient_pow_maximalIdeal"
+  ],
+  "changes": [
+    "selected imports and namespace section only",
+    "removed unavailable backward.isDefEq.respectTransparency.types option",
+    "Use 4.28 ENat.coe_inj and recTopCoe_coe names.",
+    "Explicit natural-to-ENat-to-OrderDual coercions.",
+    "Expand zero ideal generator proof and replace newer using! with explicit simpa only."
+  ],
+  "attempt": {
+    "session": 13586,
+    "tag": "nos-uniform-defect-quotient_length-20261009T0926",
+    "exit_code": 1,
+    "seconds": 2.411
+  },
+  "latest_attempt": {
+    "session": 65490,
+    "exit_code": 1,
+    "seconds": 2.051,
+    "saved_repair": "Explicit ENat.recTopCoe_top before the zero generator rewrite"
+  },
+  "verification": {
+    "session": 29914,
+    "tag": "nos-uniform-defect-quotient-length-final-20261009T0945",
+    "seconds": 2.131
+  }
+}

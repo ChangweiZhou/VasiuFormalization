@@ -1,0 +1,80 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_exists_forall_smoothnessDefect_le_of_smooth_pullback_snd.lean",
+  "blob": "7cdb680330196dc9c452d3d7b15ee1c79fac583b",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_exists_forall_smoothnessDefect_le_of_smooth_pullback_snd.lean",
+  "license": "Apache-2.0",
+  "status": "All three uniform-bound foundations/producers and the original model-family consumer passed on Lean 4.28.",
+  "modules": [
+    {
+      "module": "RequestProject.Reuse.AnthropicBoundedCotangentTorsion",
+      "imports": [
+        "RequestProject.Reuse.MathlibDVRQuotientLength",
+        "Mathlib.RingTheory.Kaehler.Basic",
+        "Mathlib.RingTheory.Finiteness.ModuleFinitePresentation",
+        "Mathlib.Algebra.Module.Projective",
+        "Mathlib.Algebra.Module.Torsion.Basic",
+        "Mathlib.LinearAlgebra.TensorProduct.RightExactness",
+        "Mathlib.RingTheory.TensorProduct.Free",
+        "Mathlib.LinearAlgebra.TensorProduct.Pi",
+        "Mathlib.RingTheory.Localization.Integer",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "conclusion": "Uniform bound on torsion length of base-changed Kahler differentials from generic projectivity",
+      "status": "passed",
+      "attempt": {
+        "session": 29914,
+        "tag": "nos-uniform-defect-cotangent_torsion-20261009T0926",
+        "seconds": 9.474
+      },
+      "compatibility_change": "Annotate Pi.single as Fin n \u2192 S in finite basis sum.",
+      "verification": {
+        "session": 73830,
+        "tag": "nos-uniform-defect-cotangent-torsion-retry-20261009T0949",
+        "seconds": 9.611
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicUniformSmoothnessDefect",
+      "imports": [
+        "RequestProject.Reuse.AnthropicSmoothnessDefect",
+        "RequestProject.Reuse.AnthropicWeakModelFamily",
+        "RequestProject.Reuse.AnthropicBoundedCotangentTorsion",
+        "Mathlib.AlgebraicGeometry.Morphisms.Smooth",
+        "Mathlib.RingTheory.Etale.Kaehler",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.RingTheory.Kaehler.TensorProduct"
+      ],
+      "conclusion": "Uniform smoothness-defect bound on all DVR-valued points in index-one extensions, from smooth generic fibre",
+      "status": "passed",
+      "attempt": {
+        "session": 73830,
+        "tag": "nos-uniform-defect-scheme_uniform_bound-20261009T0926",
+        "seconds": 7.567
+      },
+      "compatibility_change": "Explicit CommRingCat-to-Type coercion for affine global-section ring.",
+      "latest_attempt": {
+        "session": 70532,
+        "tag": "nos-uniform-defect-scheme-retry-20261009T0951",
+        "seconds": 8.924,
+        "saved_repair": "existing Mathlib.RingTheory.Kaehler.TensorProduct import"
+      },
+      "verification": {
+        "session": 86231,
+        "tag": "nos-uniform-defect-scheme-final-20261009T0953",
+        "seconds": 11.044
+      }
+    }
+  ],
+  "additional_foundation": "RequestProject.Reuse.MathlibDVRQuotientLength; exact Mathlib attribution and source at ../MathlibDVRLength/SOURCE.json",
+  "carriers": "Existing NeronModelInfra.SchemeHomOver, specGenericFibreInclusion and actual smoothnessDefect reused",
+  "status_caveat": "Uniform defect bounds are proved on the actual constructed model family; defect-reducing modifications and a Neron model have not yet been constructed.",
+  "original_consumer": {
+    "module": "RequestProject.Vasiu.StandardModularUniversalDrinfeldModelDefect",
+    "session": 86231,
+    "tag": "original-uniform-defect-20261009T0954",
+    "seconds": 5.624,
+    "status": "passed"
+  }
+}

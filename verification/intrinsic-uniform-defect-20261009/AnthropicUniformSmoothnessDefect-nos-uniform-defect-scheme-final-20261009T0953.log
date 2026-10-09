@@ -1,0 +1,15 @@
+RequestProject/Reuse/AnthropicUniformSmoothnessDefect.lean:121:15: warning: This simp argument is unused:
+  CommRingCat.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [CommRingCat.c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵ ̵C̵o̵m̵m̵R̵i̵n̵g̵C̵a̵t̵.̵hom_ofHom] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/AnthropicUniformSmoothnessDefect.lean:121:39: warning: This simp argument is unused:
+  CommRingCat.hom_ofHom
+
+Hint: Omit it from the simp argument list.
+  simp only [CommRingCat.comp_apply,̵ ̵C̵o̵m̵m̵R̵i̵n̵g̵C̵a̵t̵.̵h̵o̵m̵_̵o̵f̵H̵o̵m̵] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 11.044 seconds; user 10.363; system 0.686
