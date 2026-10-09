@@ -1,6 +1,6 @@
 # Current checked frontier — 2026-10-09
 
-The original projective cubic is an actual commutative group scheme, with all group laws checked. Multiplication-by-n and its intrinsic torsion kernel are constructed for every n.
+The original universal projective curve is now an actual abelian scheme: its constructed commutative group law, smooth proper structure map and geometrically connected fibres are supplied by proofs. Its torsion agrees with the intrinsic multiplication kernel for every n. [Universal abelian-scheme construction](docs/UNIVERSAL_ABELIAN_SCHEME_2026-10-09.md).
 
 For the sparse elliptic family, intrinsic multiplication by three equals the earlier explicit degree-nine map over arbitrary commutative bases with discriminant and 3 invertible. The genuine kernel is finite and flat and has an over-base spectrum presentation by an algebra with an explicit nine-element free basis. [Finite-flat proof](docs/INTRINSIC_THREE_TORSION_FINITE_FLAT_2026-10-09.md).
 
@@ -8,4 +8,4 @@ The universal rational level-three basis now gives an actual group-object isomor
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Remaining: general intrinsic full-level moduli/towers, intrinsic pairing compatibility where required, and the healthy-regular extension/canonical-model obligations. These are not claimed complete by the level-three result.
+Next: reuse the licensed relative-group isogeny argument for actual multiplication-by-n on this universal abelian scheme. General intrinsic full-level moduli/towers, pairing compatibility where required, and the healthy-regular extension/canonical-model obligations remain open.
