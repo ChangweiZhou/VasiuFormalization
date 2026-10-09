@@ -1,0 +1,89 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisGalois",
+      "exit_code": 0,
+      "session": 85068,
+      "source_sha256": "d83e8a143fd31ba9cac7aba47b289149c276027193be0c1d0a54979e8fdb32db",
+      "log": "logs/IntrinsicDrinfeldBasisGalois-basis-galois-20261009T0852.log",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisGalois.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/IntrinsicDrinfeldBasisGalois-basis-galois-20261009T0852.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalDrinfeldInertia",
+      "exit_code": 0,
+      "session": 85068,
+      "source_sha256": "96a52c2b7900febe7ab55b62e36b7cfc7d6d35aac7409f7a74d25b9e39fa2140",
+      "log": "logs/StandardModularUniversalDrinfeldInertia-basis-galois-20261009T0852.log",
+      "source": "RequestProject/Vasiu/StandardModularUniversalDrinfeldInertia.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/StandardModularUniversalDrinfeldInertia-basis-galois-20261009T0852.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisGaloisBaseChange",
+      "exit_code": 0,
+      "session": 4143,
+      "source_sha256": "605f81507df3c22419d57f4257832049e01a4cb29f15ab6ddda20ae8f0a644b6",
+      "log": "logs/IntrinsicDrinfeldBasisGaloisBaseChange-generic-inertia-20261009T0855.log",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisGaloisBaseChange.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/IntrinsicDrinfeldBasisGaloisBaseChange-generic-inertia-20261009T0855.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalDrinfeldGenericInertia",
+      "exit_code": 0,
+      "session": 4143,
+      "source_sha256": "2a8a029654117be808787b7b6c5160d4d918f82c9ec9f8836411480e14b4369b",
+      "log": "logs/StandardModularUniversalDrinfeldGenericInertia-generic-inertia-20261009T0855.log",
+      "source": "RequestProject/Vasiu/StandardModularUniversalDrinfeldGenericInertia.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/StandardModularUniversalDrinfeldGenericInertia-generic-inertia-20261009T0855.log"
+    },
+    {
+      "module": "Crystalline/AbelianSchemeBaseChange",
+      "exit_code": 0,
+      "session": 5606,
+      "source_sha256": "b4ace78b35826f7b294782805b2883f7c7da30cc64c5fc97cdbdb686160f3918",
+      "log": "logs/AbelianSchemeBaseChange-generic-abelian-20261009T0901.log",
+      "source": "RequestProject/Crystalline/AbelianSchemeBaseChange.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/AbelianSchemeBaseChange-generic-abelian-20261009T0901.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalDrinfeldGenericAbelian",
+      "exit_code": 0,
+      "session": 5606,
+      "source_sha256": "cc0d2f0d8c0098dc50bbde7a2a2319942c23a520527160981e3528b5512cc76e",
+      "log": "logs/StandardModularUniversalDrinfeldGenericAbelian-generic-abelian-20261009T0901.log",
+      "source": "RequestProject/Vasiu/StandardModularUniversalDrinfeldGenericAbelian.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/StandardModularUniversalDrinfeldGenericAbelian-generic-abelian-20261009T0901.log"
+    },
+    {
+      "module": "Reuse/AnthropicUnramifiedRigidity",
+      "exit_code": 0,
+      "session": 97259,
+      "source_sha256": "dda06e465a15ef7e40bb879cb7ade2fc417681ecb06d6db5f337d80272368dcd",
+      "log": "logs/AnthropicUnramifiedRigidity-nos-local-torsion-20261009T0857.log",
+      "source": "RequestProject/Reuse/AnthropicUnramifiedRigidity.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/AnthropicUnramifiedRigidity-nos-local-torsion-20261009T0857.log"
+    },
+    {
+      "module": "Reuse/AnthropicLocalTorsionRigidity",
+      "exit_code": 0,
+      "session": 97259,
+      "source_sha256": "bc2f91f25a42e3735cef1625842c32bbe0142c9d78375fcfcbfced597275a35d",
+      "log": "logs/AnthropicLocalTorsionRigidity-nos-local-torsion-20261009T0857.log",
+      "source": "RequestProject/Reuse/AnthropicLocalTorsionRigidity.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/AnthropicLocalTorsionRigidity-nos-local-torsion-20261009T0857.log"
+    },
+    {
+      "module": "Crystalline/LocalTorsionSpecialization",
+      "exit_code": 0,
+      "session": 78267,
+      "source_sha256": "f80b745bf9d36fc56555878240b3c22e91c7c15624ef54a13e24d9ad90d10b49",
+      "log": "logs/LocalTorsionSpecialization-nos-local-torsion-wrapper-20261009T0900.log",
+      "source": "RequestProject/Crystalline/LocalTorsionSpecialization.lean",
+      "published_log": "verification/intrinsic-nos-input-20261009/LocalTorsionSpecialization-nos-local-torsion-wrapper-20261009T0900.log"
+    }
+  ]
+}

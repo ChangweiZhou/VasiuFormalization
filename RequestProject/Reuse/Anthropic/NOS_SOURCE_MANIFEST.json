@@ -1,0 +1,179 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "date": "2026-10-09",
+  "status": "Targeted source snapshots, not an import closure. All three focused port producers checked in Lean 4.28; no donor build or separate audit job.",
+  "port_validation": [
+    {
+      "module": "RequestProject.Reuse.AnthropicUnramifiedRigidity",
+      "session_id": 97259,
+      "tag": "nos-local-torsion-20261009T0857",
+      "elapsed_seconds": 2.666,
+      "result": "passed"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicLocalTorsionRigidity",
+      "session_id": 97259,
+      "tag": "nos-local-torsion-20261009T0857",
+      "elapsed_seconds": 2.706,
+      "result": "passed"
+    },
+    {
+      "module": "RequestProject.Crystalline.LocalTorsionSpecialization",
+      "session_id": 78267,
+      "tag": "nos-local-torsion-wrapper-20261009T0900",
+      "elapsed_seconds": 5.082,
+      "result": "passed"
+    }
+  ],
+  "files": [
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_abelianSchemePropertyBundle_isPullback_of_forall_specMap_comp_eq_self_of_henselianLocalRing.lean",
+      "blob_sha": "2ebb0fad459769e07cf4e8ca2f290695ebd9fba6",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_abelianSchemePropertyBundle_isPullback_of_forall_specMap_comp_eq_self_of_henselianLocalRing.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_JacJ1Iface",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange",
+        "import Definitions.Def_FLTPrelim_Ramification",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_neronModelPropertyBundle_genericFibre_iso_of_abelianSchemePropertyBundle_of_henselianLocalRing",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_abelianSchemePropertyBundle_of_neronModelPropertyBundle_of_forall_specMap_comp_eq_self",
+        "import Theorems.Thm_ValuationSubring_mem_inertiaSubgroupIn_of_valuation_sub_lt_one",
+        "import Theorems.Thm_ValuationSubring_valuation_sub_lt_one_of_mem_inertiaSubgroupIn",
+        "import P2M.Util"
+      ],
+      "lines": 306
+    },
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_injective_specialize_isTorsionPoint_of_smooth.lean",
+      "blob_sha": "e26259a8b1c20e455b610cab4253a775baa566c8",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_injective_specialize_isTorsionPoint_of_smooth.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_JacJ1Iface",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawKernel",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_eq_of_isTorsionPoint_of_comp_eq",
+        "import P2M.Util"
+      ],
+      "lines": 308
+    },
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_neronModelPropertyBundle_genericFibre_iso_of_abelianSchemePropertyBundle_of_henselianLocalRing.lean",
+      "blob_sha": "6a2b446e682b9396cda01796aab7f43926d4e7ea",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_neronModelPropertyBundle_genericFibre_iso_of_abelianSchemePropertyBundle_of_henselianLocalRing.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_JacJ1Iface",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange",
+        "import Definitions.Def_AlgebraicGeometry_NeronModelEndomorphismExtension",
+        "import Definitions.Def_NeronModelInfra_WeakNeronModel",
+        "import Theorems.Thm_NeronModelInfra_exists_modelFamily_finite_catchesIndexOnePoints_of_isProper",
+        "import Theorems.Thm_NeronModelInfra_exists_smooth_hom_isIso_genericFibre_lift_of_isIndexOneExtension",
+        "import Theorems.Thm_NeronModelInfra_exists_relativeGroupLaw_genericFibre_iso_nhds_twist_extension_of_catchesIndexOnePoints_of_henselianLocalRing_of_isCommutative",
+        "import Theorems.Thm_NeronModelInfra_neronModelPropertyBundle_of_forall_nhds_twist_extension",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_isCommutative_of_isCommutative_genericFibre",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_isCommutative_of_isProper_of_geometricallyIntegral",
+        "import Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_geometricallyIntegral",
+        "import P2M.Util"
+      ],
+      "lines": 157
+    },
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_eq_of_isTorsionPoint_of_comp_eq.lean",
+      "blob_sha": "fa7a39b3971d92234f474d21ec2282f8219f31c4",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_eq_of_isTorsionPoint_of_comp_eq.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawKernel",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_formallyUnramified_schemeNsmul_of_isUnit_of_isLocalRing",
+        "import Theorems.Thm_AlgebraicGeometry_eq_of_comp_eq_of_formallyUnramified_of_preconnectedSpace",
+        "import P2M.Util"
+      ],
+      "lines": 120
+    },
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_abelianSchemePropertyBundle_of_neronModelPropertyBundle_of_forall_specMap_comp_eq_self.lean",
+      "blob_sha": "f6e62ee59f8f99f9407e908e7ae01fc6ca185d09",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_abelianSchemePropertyBundle_of_neronModelPropertyBundle_of_forall_specMap_comp_eq_self.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_JacJ1Iface",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange",
+        "import Definitions.Def_FLTPrelim_Ramification",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_smoothOfRelativeDimension_of_smooth_of_isLocalRing",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_forall_isProper_or_exists_natCard_isTorsionPoint_le_mul_pow",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_abelianSchemePropertyBundle_of_neronModelPropertyBundle_of_forall_isProper",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_injective_isTorsionPoint_of_neronModelPropertyBundle_of_forall_specMap_comp_eq_self",
+        "import P2M.Util"
+      ],
+      "lines": 182
+    },
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_formallyUnramified_schemeNsmul_of_isUnit_of_isLocalRing.lean",
+      "blob_sha": "1cf4067d323c9694e1cab29e109a4a92fdee2e55",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_formallyUnramified_schemeNsmul_of_isUnit_of_isLocalRing.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawKernel",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_formallyUnramified_schemeNsmul_of_forall_sqZero",
+        "import P2M.Util"
+      ],
+      "lines": 766
+    },
+    {
+      "path": "P2M/Sol/S_AlgebraicGeometry_eq_of_comp_eq_of_formallyUnramified_of_preconnectedSpace.lean",
+      "blob_sha": "59c3499570f87037f0ec0ea2322d164f6411b480",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AlgebraicGeometry_eq_of_comp_eq_of_formallyUnramified_of_preconnectedSpace.lean",
+      "imports": [
+        "import Mathlib",
+        "import P2M.Util"
+      ],
+      "lines": 81
+    },
+    {
+      "path": "P2M/Sol/S_NeronModelInfra_exists_modelFamily_finite_catchesIndexOnePoints_of_isProper.lean",
+      "blob_sha": "a4d6d2d1c5bc86af95e8dde9e0ebfadb12e9371d",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_exists_modelFamily_finite_catchesIndexOnePoints_of_isProper.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_NeronModelInfra_WeakNeronModel",
+        "import Theorems.Thm_AlgebraicGeometry_exists_ne_zero_forall_exists_mul_appLE_mem_range_algebraMap_of_isProper",
+        "import P2M.Util"
+      ],
+      "lines": 414
+    },
+    {
+      "path": "P2M/Sol/S_NeronModelInfra_exists_smooth_hom_isIso_genericFibre_lift_of_isIndexOneExtension.lean",
+      "blob_sha": "65c4dc51f01efce732e22dfd0491ffdc66ce5f8f",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_exists_smooth_hom_isIso_genericFibre_lift_of_isIndexOneExtension.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_AlgebraicGeometry_NeronModelPropertyBundleCarrier",
+        "import Definitions.Def_NeronModelInfra_WeakNeronModel",
+        "import Definitions.Def_NeronModelInfra_SmoothnessDefect",
+        "import Theorems.Thm_NeronModelInfra_smoothnessDefect_eq_zero_iff_apply_closedPoint_mem_smoothLocus",
+        "import Theorems.Thm_NeronModelInfra_exists_forall_smoothnessDefect_le_of_smooth_pullback_snd",
+        "import Theorems.Thm_NeronModelInfra_exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_pullback_snd",
+        "import Theorems.Thm_AlgebraicGeometry_Scheme_Hom_smoothLocus_le_preimage_of_isPullback",
+        "import P2M.Util"
+      ],
+      "lines": 308
+    },
+    {
+      "path": "P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_forall_isProper_or_exists_natCard_isTorsionPoint_le_mul_pow.lean",
+      "blob_sha": "bd06bd2827226ac87a166e77e8d53e9bb4400539",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_forall_isProper_or_exists_natCard_isTorsionPoint_le_mul_pow.lean",
+      "imports": [
+        "import Mathlib",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawKernel",
+        "import Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_isProper_or_natCard_isTorsionPoint_le_pow_sub_one",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex",
+        "import Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent",
+        "import P2M.Util"
+      ],
+      "lines": 310
+    }
+  ]
+}
