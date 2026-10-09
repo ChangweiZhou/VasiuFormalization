@@ -1,0 +1,7 @@
+RequestProject/Reuse/AnthropicJacobianMinorSelection.lean:33:0: warning: automatically included section variable(s) unused in theorem `AnthropicJacobianSelection.exists_derivation_of_surjective`:
+  [IsScalarTower R S M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsScalarTower R S M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elapsed 8.691 seconds; user 8.209; system 0.486

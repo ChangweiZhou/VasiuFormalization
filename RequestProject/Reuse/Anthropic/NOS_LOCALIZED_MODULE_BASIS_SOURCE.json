@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_Module_FinitePresentation_exists_notMem_basis_localizedModule_of_basis_residueField_tensor.lean",
+  "blob": "efdc1de24e49403b091490b7da59ef54e7bc9cc0",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Module_FinitePresentation_exists_notMem_basis_localizedModule_of_basis_residueField_tensor.lean",
+  "license": "Apache-2.0",
+  "module": "RequestProject.Reuse.AnthropicLocalizedModuleBasis",
+  "imports": [
+    "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+    "Mathlib.RingTheory.LocalRing.Module",
+    "Mathlib.Algebra.Module.FinitePresentation",
+    "Mathlib.RingTheory.Localization.Module",
+    "Mathlib.RingTheory.Flat.Basic"
+  ],
+  "status": "passed",
+  "conclusion": "A chosen residue-field basis coming from module elements at a point of the free locus becomes an actual basis on a principal-open neighborhood of that point.",
+  "source_closure": "No further donor theorem; this is the smallest direct prerequisite of the smooth chart/basis/ideal-span construction.",
+  "check": {
+    "module": "RequestProject.Reuse.AnthropicLocalizedModuleBasis",
+    "source": "RequestProject/Reuse/AnthropicLocalizedModuleBasis.lean",
+    "status": "passed",
+    "session": 32668,
+    "tag": "nos-localized-module-basis-20261009T1034",
+    "elapsed_seconds": 6.951,
+    "log": "logs/AnthropicLocalizedModuleBasis-nos-localized-module-basis-20261009T1034.log",
+    "sha256": "928820bbf3d9746f0f8b943465fe9c78a3b5e14cb6129ae55ac96504f7c35e99"
+  },
+  "adaptation": "Selected Mathlib imports, ordinary theorem wrapper, explicit final transport equality hE."
+}

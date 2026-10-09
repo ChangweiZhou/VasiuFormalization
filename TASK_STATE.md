@@ -1,11 +1,11 @@
-# Task state — actual dilatation differential basis
+# Task state — actual finite index-one stratification
 
-The actual affine dilatation now carries the constructed differential basis required by the local smoothness-defect calculation. The proof uses the checked polynomial and flat-base-change equivalences, formal etale base change, and literal quotient presentation. The square-relations theorem retains its all-index-one-point hypothesis.
+For a quasi-compact, locally finite-type scheme over a DVR with smooth generic fibre, the required finite descending chain of closed special-fibre strata is now constructed from the actual index-one DVR points. It terminates at the empty set, avoids the original smooth locus, and contains every nonsmooth index-one specialization.
 
-Actual index-one DVR points are converted to affine algebra homomorphisms with the correct closed prime. The all-point vanishing condition implies vanishing on their closure, and the required smooth/free-locus condition is compatible with basic-open localization.
+Each stratum supplies actual affine neighborhoods with the required smooth residue quotient, free differential module and all-index-one-point vanishing condition. The generic-smoothness argument includes positive characteristic and does not add a perfect-residue-field assumption. These are the literal hypotheses required by the previously checked finite-stratum dilatation construction.
 
-The selection of the complete finite closed stratification and the smooth-chart presentation remain in progress. The affine and geometric defect-decrease theorems, smoothening, Neron-model assembly, good reduction and the full healthy-regular extension theorem are not claimed here. The finite-level extension-property counterexample remains valid.
+The local smooth-presentation proof and affine torsion-length calculation remain in progress. Geometric defect decrease, smoothening, Neron-model assembly, good reduction and the full healthy-regular extension theorem remain unproved. The finite-level extension-property counterexample is preserved.
 
-Only new producers were checked with ordinary bounded Lean 4.28 compilation; accepted dependencies were reused. Exact source hashes, successful logs and pinned Apache-licensed provenance are included.
+New local presentation prerequisites included in the manifest are checked results only. Every included source passed ordinary bounded Lean 4.28 compilation; accepted dependencies were reused without separate audit jobs. Pinned Apache-licensed provenance and successful logs are included.
 
-The finite-stratum modification with unique index-one lifts is already proved, given its explicit strata inputs. The original finite model family has a constructed uniform smoothness-defect bound and the zero-defect criterion. Earlier intrinsic full-level tower and Galois-fixation results remain accepted.
+The actual finite-stratum modification, affine-dilatation differential basis, constructed uniform defect bound and zero-defect criterion are already proved. The intrinsic full-level tower and full-marking Galois fixation remain accepted.

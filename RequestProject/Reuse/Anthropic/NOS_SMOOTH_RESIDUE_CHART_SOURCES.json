@@ -1,0 +1,93 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "status": "partially_checked",
+  "modules": [
+    {
+      "module": "AnthropicJacobianMinorSelection",
+      "path": "P2M/Sol/S_Algebra_FinitePresentation_exists_surjective_aeval_det_pderiv_not_mem_of_basis_residueField.lean",
+      "name": "Algebra.FinitePresentation.exists_surjective_aeval_det_pderiv_not_mem_of_basis_residueField",
+      "imports": [
+        "Mathlib.RingTheory.FinitePresentation",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Ideal",
+        "Mathlib.RingTheory.Kaehler.Polynomial",
+        "Mathlib.LinearAlgebra.Dual.Lemmas",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+        "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition"
+      ],
+      "renames": [
+        [
+          "JacobiSelect",
+          "AnthropicJacobianSelection"
+        ]
+      ],
+      "conclusion": "Choose a finite polynomial presentation with a Jacobian determinant outside the given prime, while retaining the chosen residue-field differential coordinates.",
+      "blob": "a26a2a41c66bd12a61674b4a006e2cbed57b3f40",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_FinitePresentation_exists_surjective_aeval_det_pderiv_not_mem_of_basis_residueField.lean",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicJacobianMinorSelection",
+        "source": "RequestProject/Reuse/AnthropicJacobianMinorSelection.lean",
+        "status": "passed",
+        "session": 26707,
+        "tag": "nos-chart-input-corrections-20261009T1040",
+        "elapsed_seconds": 8.691,
+        "log": "logs/AnthropicJacobianMinorSelection-nos-chart-input-corrections-20261009T1040.log",
+        "sha256": "0a803f0475f330a7d1a73f6d459a1421e836c950520ebe455eb8c64462b3a7d2"
+      }
+    },
+    {
+      "module": "AnthropicStandardSmoothJacobianChart",
+      "path": "P2M/Sol/S_MvPolynomial_exists_isStandardSmooth_algHom_isUnit_det_pderiv_basis_kaehlerDifferential.lean",
+      "name": "MvPolynomial.exists_isStandardSmooth_algHom_isUnit_det_pderiv_basis_kaehlerDifferential",
+      "imports": [
+        "Mathlib.RingTheory.Smooth.StandardSmoothCotangent",
+        "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+        "Mathlib.Algebra.MvPolynomial.PDeriv"
+      ],
+      "renames": [
+        [
+          "SubmersiveQuotient",
+          "AnthropicSubmersiveJacobianChart"
+        ]
+      ],
+      "conclusion": "Construct an actual standard-smooth quotient inverting the chosen Jacobian determinant, with its universal property and explicit Kahler basis.",
+      "blob": "abef9a0b023bd56879d51e6b19a11c38c01d0309",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_MvPolynomial_exists_isStandardSmooth_algHom_isUnit_det_pderiv_basis_kaehlerDifferential.lean",
+      "status": "passed",
+      "check": {
+        "module": "RequestProject.Reuse.AnthropicStandardSmoothJacobianChart",
+        "source": "RequestProject/Reuse/AnthropicStandardSmoothJacobianChart.lean",
+        "status": "passed",
+        "session": 44703,
+        "tag": "nos-smooth-chart-inputs-20261009T1035",
+        "elapsed_seconds": 4.608,
+        "log": "logs/AnthropicStandardSmoothJacobianChart-nos-smooth-chart-inputs-20261009T1035.log",
+        "sha256": "d7442a7a0ce00f256616fda2f61c45604c4f2a346be7e1ad0d0dd10345602732"
+      }
+    },
+    {
+      "module": "AnthropicSmoothResidueBasisChart",
+      "path": "P2M/Sol/S_Algebra_exists_isStandardSmooth_surjective_localizationAway_basis_kaehlerDifferential_of_basis_residueField.lean",
+      "name": "Algebra.exists_isStandardSmooth_surjective_localizationAway_basis_kaehlerDifferential_of_basis_residueField",
+      "imports": [
+        "RequestProject.Reuse.AnthropicJacobianMinorSelection",
+        "RequestProject.Reuse.AnthropicStandardSmoothJacobianChart",
+        "Mathlib.RingTheory.Localization.Away.Basic"
+      ],
+      "renames": [
+        [
+          "MinimalAmbient",
+          "AnthropicResidueBasisChart"
+        ]
+      ],
+      "conclusion": "On a principal-open neighborhood, construct a surjective standard-smooth ambient algebra with a basis lifting the prescribed residue-field differential basis.",
+      "blob": "45640ee40317ab62a841765979ca0512c83988cf",
+      "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_exists_isStandardSmooth_surjective_localizationAway_basis_kaehlerDifferential_of_basis_residueField.lean",
+      "status": "source_prepared_not_compiled"
+    }
+  ],
+  "source_closure": "The two independent Jacobian producers import only current Mathlib. The residue-basis chart producer depends exactly on those two."
+}

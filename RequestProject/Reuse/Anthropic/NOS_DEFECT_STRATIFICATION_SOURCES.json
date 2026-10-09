@@ -2,7 +2,7 @@
   "repository": "https://github.com/anthropics/fermats-last-theorem",
   "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
   "license": "Apache-2.0",
-  "status": "Selected sources in progress; each accepted module has its exact ordinary compilation receipt.",
+  "status": "All ten selected finite-stratification producers passed ordinary Lean compilation.",
   "modules": [
     {
       "module": "AnthropicNonPowerDifferential",
@@ -88,7 +88,16 @@
         "Mathlib.FieldTheory.SeparablyGenerated",
         "Mathlib.Tactic.Convert"
       ],
-      "status": "source prepared; not yet accepted"
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicDenseGenericSmoothness",
+        "session": 14428,
+        "tag": "defect-stratification-chain-20261009T1033",
+        "elapsed_seconds": 3.006,
+        "source_sha256": "c7bdf78ff3faef8db8e734f63ed6751da335cf2ed5f5213085ca76fdc9ab5252",
+        "log": "logs/AnthropicDenseGenericSmoothness-defect-stratification-chain-20261009T1033.log",
+        "exit_code": 0
+      }
     },
     {
       "module": "AnthropicGenericSmoothFreeLocus",
@@ -100,7 +109,16 @@
         "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
         "Mathlib.RingTheory.Smooth.Locus"
       ],
-      "status": "source prepared; not yet accepted"
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicGenericSmoothFreeLocus",
+        "session": 14428,
+        "tag": "defect-stratification-chain-20261009T1033",
+        "elapsed_seconds": 2.707,
+        "source_sha256": "2ce1abcf6e863f7a4da321951aa6dbd39a001600c51ee949cf2be9f587fc944e",
+        "log": "logs/AnthropicGenericSmoothFreeLocus-defect-stratification-chain-20261009T1033.log",
+        "exit_code": 0
+      }
     },
     {
       "module": "AnthropicIndexOneSmoothStratum",
@@ -114,7 +132,16 @@
         "Mathlib.AlgebraicGeometry.IdealSheaf.Basic",
         "Mathlib.AlgebraicGeometry.Noetherian"
       ],
-      "status": "source prepared; not yet accepted"
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicIndexOneSmoothStratum",
+        "session": 14428,
+        "tag": "defect-stratification-chain-20261009T1033",
+        "elapsed_seconds": 6.636,
+        "source_sha256": "e39cc4c0df284c52266cb840ae78d31335df64f4f96be8169303b7122b353e70",
+        "log": "logs/AnthropicIndexOneSmoothStratum-defect-stratification-chain-20261009T1033.log",
+        "exit_code": 0
+      }
     },
     {
       "module": "AnthropicDefectStratification",
@@ -127,7 +154,16 @@
         "RequestProject.Reuse.AnthropicIndexOneSmoothStratum",
         "Mathlib.AlgebraicGeometry.Noetherian"
       ],
-      "status": "source prepared; not yet accepted"
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicDefectStratification",
+        "session": 76089,
+        "tag": "defect-stratification-repair-20261009T1038",
+        "elapsed_seconds": 5.422,
+        "source_sha256": "0ceb3eb18a7aad5f3cce77208d839b6d558d56b1f1940904b7fc3bc02e9d3544",
+        "log": "logs/AnthropicDefectStratification-defect-stratification-repair-20261009T1038.log",
+        "exit_code": 0
+      }
     },
     {
       "module": "AnthropicIndexOneChartPoint",

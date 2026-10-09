@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_pullback_snd.lean",
+  "blob": "9d55a20d8952473fef80def4347ec1aa2d6c7ea0",
+  "license": "Apache-2.0",
+  "status": "Geometric invariance support passed; final defect-decrease assembly awaits the exact affine chart and defect producer.",
+  "modules": [
+    "AnthropicSmoothnessDefectInvariance",
+    "AnthropicSmoothnessDefectDecrease"
+  ],
+  "adaptation": "Split ordinary chart and invariance prerequisites from actual geometric defect decrease; selected imports; no mathematical hypotheses changed.",
+  "invariance_receipt": {
+    "module": "Reuse/AnthropicSmoothnessDefectInvariance",
+    "session": 14616,
+    "tag": "defect-invariance-repair-20261009T1041",
+    "elapsed_seconds": 5.226,
+    "source_sha256": "eb6e21c46528804926f1ee8573b0af715126e5ebe2f309c77dcc52b63e52a192",
+    "log": "logs/AnthropicSmoothnessDefectInvariance-defect-invariance-repair-20261009T1041.log",
+    "exit_code": 0
+  }
+}
