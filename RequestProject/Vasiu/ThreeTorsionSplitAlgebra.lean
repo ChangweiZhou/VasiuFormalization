@@ -1,4 +1,15 @@
-import Mathlib
+import Mathlib.Algebra.MvPolynomial.Eval
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Algebra.Ring.Pi
+import Mathlib.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ext
 
 /-!
 # Splitting of a totally split three-torsion algebra

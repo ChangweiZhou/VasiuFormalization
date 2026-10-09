@@ -1,0 +1,46 @@
+{
+  "lean": "4.28.0",
+  "modules": [
+    {
+      "module": "RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean",
+      "source_sha256": "48b8aef34a387044b8b8acc05b7823a63731f5cbf05e242cd7445fa879ab11ab",
+      "compiler_log": "verification/intrinsic-rational-level-three-20261009/ThreeTorsionSplitAlgebra-20261009T0231.log",
+      "actual_exit_code": 0,
+      "actual_session": 37329,
+      "scope": "accepted module; later modules in a shared invocation may have separate outcomes"
+    },
+    {
+      "module": "RequestProject/Vasiu/WeierstrassCubicAffineSectionAddition.lean",
+      "source_sha256": "9f1a28cf4e7adae6f3dff7d9cc2e9664d887efd2a98cdb8a335acdcefb00b466",
+      "compiler_log": "verification/intrinsic-rational-level-three-20261009/WeierstrassCubicAffineSectionAddition-20261009T0226.log",
+      "actual_exit_code": 0,
+      "actual_session": 33860,
+      "scope": "accepted module; later modules in a shared invocation may have separate outcomes"
+    },
+    {
+      "module": "RequestProject/Vasiu/WeierstrassCubicAffineSectionTangent.lean",
+      "source_sha256": "68d12de1333b24e2e0dace64187450ef0dbbd2cee2f5d444d99d9050fe4fc6b7",
+      "compiler_log": "verification/intrinsic-rational-level-three-20261009/WeierstrassCubicAffineSectionTangent-tangent-coefficients-20261009T0237.log",
+      "actual_exit_code": 0,
+      "actual_session": 41168,
+      "scope": "accepted module; later modules in a shared invocation may have separate outcomes"
+    },
+    {
+      "module": "RequestProject/Vasiu/StandardModularTriplingAffineDivisionCoordinates.lean",
+      "source_sha256": "7f49c00a4559a29cbc7eb095b7a9df7ac30595ecebe31bb04d9f7d0f1291f167",
+      "compiler_log": "verification/intrinsic-rational-level-three-20261009/StandardModularTriplingAffineDivisionCoordinates-20261009T0234.log",
+      "actual_exit_code": 0,
+      "actual_session": 1702,
+      "scope": "accepted module; later modules in a shared invocation may have separate outcomes"
+    },
+    {
+      "module": "RequestProject/Vasiu/StandardModularIntrinsicThreeTorsion.lean",
+      "source_sha256": "e5849721b49ae85edeb181c4a7bdd6cc59068883bef6f2f0b31e4b5cd3a27ab5",
+      "compiler_log": "verification/intrinsic-rational-level-three-20261009/StandardModularIntrinsicThreeTorsion-20261009T0238.log",
+      "actual_exit_code": 0,
+      "actual_session": 75935,
+      "scope": "accepted module; later modules in a shared invocation may have separate outcomes"
+    }
+  ],
+  "validation": "New or import-changed producers compiled; no separate audits. Previously checked results are reused."
+}

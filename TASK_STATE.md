@@ -1,4 +1,4 @@
-# Task state — finite flat intrinsic three-torsion checked
+# Task state — rational intrinsic level-three scheme comparison checked
 
 The original projective cubic is an actual commutative group scheme, with all group laws checked. Multiplication-by-n and its intrinsic torsion kernel are constructed for every n.
 
@@ -6,4 +6,6 @@ For the sparse elliptic family, intrinsic multiplication by three equals the ear
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Next: identify the actual rational full level-three group scheme using the existing section-addition table. General intrinsic full-level moduli/towers and the required healthy-regular extension remain open.
+The rational level-three presentation is now identified with the genuine intrinsic kernel as a scheme over its original base. Generic secant, tangent and opposite-section addition adapters are checked. [Rational comparison](docs/INTRINSIC_RATIONAL_LEVEL_THREE_2026-10-09.md).
+
+Next: prove this rational level-three identification respects the actual group multiplication, reusing the existing coefficient-ring addition table. General intrinsic full-level moduli/towers and the required healthy-regular extension remain open.

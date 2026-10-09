@@ -1,0 +1,47 @@
+RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean:421:49: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  simp only [SetLike.mem_coe, RingHom.mem_ker, eqPoly, map_add, map_sub,
+  ̵  ̵ ̵ ̵ ̵ ̵map_mul, map_pow,
+  ̲  ̲ ̲ ̲eval₂Hom_X', eval₂Hom_C, RingHom.id_apply,
+  ̵  ̵ ̵ ̵ ̵ ̵Matrix.cons_val_zero, Matrix.cons_val_one,̵ ̵M̵a̵t̵r̵i̵x̵.̵h̵e̵a̵d̵_̵c̵o̵n̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean:495:8: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [ysgn, Bool.not_false, Bool.not_true, Prod.mk.injEq, a̵n̵d̵_̵s̵e̵l̵f̵,̵ ̵and_true, if_true, if_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲sub_self, zero_mul, Bool.false_eq_true, and_false, ite_false, ite_true, reduceCtorEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean:495:18: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  simp only [ysgn, Bool.not_false, Bool.not_true, Prod.mk.injEq, and_self, a̵n̵d̵_̵t̵r̵u̵e̵,̵ ̵if_true, if_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲sub_self, zero_mul, Bool.false_eq_true, and_false, ite_false, ite_true, reduceCtorEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean:496:39: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  simp only [ysgn, Bool.not_false, Bool.not_true, Prod.mk.injEq,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵and_self, and_true, if_true,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲if_false, sub_self, zero_mul,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵Bool.false_eq_true, and_false, ite_f̵a̵l̵s̵e̵,̵ ̵i̵te̵_̵t̵rue, reduceCtorEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean:496:50: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  simp only [ysgn, Bool.not_false, Bool.not_true, Prod.mk.injEq,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵and_self, and_true, if_true,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲if_false, sub_self, zero_mul,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵Bool.false_eq_true, and_false, ite_false, i̵t̵e̵_̵t̵ru̵e,̵ ̵r̵e̵duceCtorEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 16.417 seconds; user 15.871; system 0.549
