@@ -1,0 +1,7 @@
+RequestProject/Crystalline/DrinfeldLinearEquivLifting.lean:24:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.DrinfeldIndex.toLinearEquiv_finTwoProd_apply`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elapsed 2.246 seconds; user 1.780; system 0.464

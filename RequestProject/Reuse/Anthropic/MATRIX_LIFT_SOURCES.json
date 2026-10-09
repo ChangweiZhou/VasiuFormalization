@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "source": "P2M/Sol/S_ModularCurve_surjective_specialLinearGroup_map_zmod.lean",
+  "upstream_sha256": "ba2c820361123a8bdc806192e75f8344505061f41a7d82710ed3f5fccd0b4620",
+  "license": "Apache-2.0; LICENSE, NOTICE and ATTRIBUTION.md retained in this directory",
+  "local_source": "RequestProject/Reuse/AnthropicZModMatrixLift.lean",
+  "changes": [
+    "Remove P2M packaging and broad imports.",
+    "Expose the four-entry determinant-one lifting lemma.",
+    "Rename the local namespace and adapt the prime-product lemma name."
+  ],
+  "additional_reuse": "Determinant-unit lifting is Mathlib ZMod.unitsMap_surjective. No quotient-coprimality hypothesis is introduced."
+}

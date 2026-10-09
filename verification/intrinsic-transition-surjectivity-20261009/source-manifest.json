@@ -1,0 +1,118 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "Reuse/AnthropicZModMatrixLift",
+      "session": 56493,
+      "tag": "matrix-lift-20261009T0817",
+      "elapsed_seconds": 2.662,
+      "source_sha256": "a14e38d5febe6574604f6bc9fe775f28c1eacee5848d89eb8096be684586b0e8",
+      "log": "logs/AnthropicZModMatrixLift-matrix-lift-20261009T0817.log",
+      "exit_code": 0,
+      "source": "RequestProject/Reuse/AnthropicZModMatrixLift.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/AnthropicZModMatrixLift-matrix-lift-20261009T0817.log"
+    },
+    {
+      "module": "Crystalline/DrinfeldMatrixLifting",
+      "session": 57609,
+      "tag": "matrix-lift-20261009T0823",
+      "elapsed_seconds": 2.542,
+      "source_sha256": "d785684f60687f98a526e772578cf66b49348305a766e06ccf0ca5f16ec63a88",
+      "log": "logs/DrinfeldMatrixLifting-matrix-lift-20261009T0823.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/DrinfeldMatrixLifting.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/DrinfeldMatrixLifting-matrix-lift-20261009T0823.log"
+    },
+    {
+      "module": "Crystalline/DrinfeldLinearEquivLifting",
+      "session": 49597,
+      "tag": "linear-lift-20261009T0828",
+      "elapsed_seconds": 2.246,
+      "source_sha256": "a50c9a5776fed78cd0624b6418f59e9f60dfcee45f632d23c4ba523c3bef1789",
+      "log": "logs/DrinfeldLinearEquivLifting-linear-lift-20261009T0828.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/DrinfeldLinearEquivLifting.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/DrinfeldLinearEquivLifting-linear-lift-20261009T0828.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisCoordinates",
+      "session": 81153,
+      "tag": "basis-coordinates-20261009T0823",
+      "elapsed_seconds": 5.153,
+      "source_sha256": "fc95dec06fa8e2b7c1fcf07e6178e9ef7dafd1c1d0f2beb3755852e745f8fbc8",
+      "log": "logs/IntrinsicDrinfeldBasisCoordinates-basis-coordinates-20261009T0823.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisCoordinates.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/IntrinsicDrinfeldBasisCoordinates-basis-coordinates-20261009T0823.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisChange",
+      "session": 97460,
+      "tag": "basis-change-20261009T0826",
+      "elapsed_seconds": 5.81,
+      "source_sha256": "c391a946864cfe1ca32aaa0da26da0900f577661f669dde6ca28dcdf24dcfbea",
+      "log": "logs/IntrinsicDrinfeldBasisChange-basis-change-20261009T0826.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisChange.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/IntrinsicDrinfeldBasisChange-basis-change-20261009T0826.log"
+    },
+    {
+      "module": "Vasiu/WeierstrassCubicGeometricBasisCombinations",
+      "session": 81153,
+      "tag": "basis-combinations-20261009T0823",
+      "elapsed_seconds": 5.285,
+      "source_sha256": "bd44bb663ed7ae9fcb574a85b87a7b133d7cf985ca10809507f7332357bdcf0c",
+      "log": "logs/WeierstrassCubicGeometricBasisCombinations-basis-combinations-20261009T0823.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/WeierstrassCubicGeometricBasisCombinations.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/WeierstrassCubicGeometricBasisCombinations-basis-combinations-20261009T0823.log"
+    },
+    {
+      "module": "Vasiu/WeierstrassCubicGeometricBasisLifting",
+      "session": 49597,
+      "tag": "geometric-lift-20261009T0828",
+      "elapsed_seconds": 5.876,
+      "source_sha256": "94f170c098910051dc9629dc99e32dfbb11c1d9e77a45ea9d55bb73cea984ca9",
+      "log": "logs/WeierstrassCubicGeometricBasisLifting-geometric-lift-20261009T0828.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/WeierstrassCubicGeometricBasisLifting.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/WeierstrassCubicGeometricBasisLifting-geometric-lift-20261009T0828.log"
+    },
+    {
+      "module": "Concrete/LevelModuliGeometricSurjectivity",
+      "session": 76959,
+      "tag": "geometric-forget-20261009T0831",
+      "elapsed_seconds": 2.367,
+      "source_sha256": "5f60fc016065fb14353732be595e9546de10492c95e2a74e9eeb24acda3058f7",
+      "log": "logs/LevelModuliGeometricSurjectivity-geometric-forget-20261009T0831.log",
+      "exit_code": 0,
+      "source": "RequestProject/Concrete/LevelModuliGeometricSurjectivity.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/LevelModuliGeometricSurjectivity-geometric-forget-20261009T0831.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalDrinfeldTransitionSurjective",
+      "session": 76959,
+      "tag": "transition-surjective-20261009T0831",
+      "elapsed_seconds": 5.164,
+      "source_sha256": "0687114dafb66f58f1604f61b025146b05e960ea8fe383bc8f7ec3111a3a9f45",
+      "log": "logs/StandardModularUniversalDrinfeldTransitionSurjective-transition-surjective-20261009T0831.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/StandardModularUniversalDrinfeldTransitionSurjective.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/StandardModularUniversalDrinfeldTransitionSurjective-transition-surjective-20261009T0831.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalTorsionConstantRank",
+      "session": 80568,
+      "tag": "constant-rank-20261009T0818",
+      "elapsed_seconds": 4.675,
+      "source_sha256": "fb268c289bd3a2163db8695f00f79a991c19e643f49e1d6958321cb6a6a9b2f7",
+      "log": "logs/StandardModularUniversalTorsionConstantRank-constant-rank-20261009T0818.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/StandardModularUniversalTorsionConstantRank.lean",
+      "published_log": "verification/intrinsic-transition-surjectivity-20261009/StandardModularUniversalTorsionConstantRank-constant-rank-20261009T0818.log"
+    }
+  ]
+}
