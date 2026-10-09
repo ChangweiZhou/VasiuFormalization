@@ -1,5 +1,7 @@
 import RequestProject.Vasiu.StandardModularUniversalYChart
 import Mathlib.RingTheory.RingHom.Smooth
+import Mathlib.RingTheory.RingHom.StandardSmooth
+import Mathlib.RingTheory.RingHom.Locally
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.Tactic.FinCases
@@ -225,6 +227,41 @@ theorem universal_yAffineRing_smooth (R : Type) [CommRing R] :
       (YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) := by
   letI := StandardModularIntegralLevelThree.universalCurve_isElliptic R
   exact yAffineRing_smooth _
+
+/-- Each derivative localization has two original variables and one original relation,
+so the actual chart is standard smooth of relative dimension one there. -/
+theorem yPartial_standardSmoothOfRelativeDimension (i : Fin 2) :
+    Algebra.IsStandardSmoothOfRelativeDimension 1 A (Localization.Away (yPartial W i)) := by
+  let P := yPrePresentation W i
+  let d := yPartial W i
+  have hd : P.jacobian = d := yPrePresentation_jacobian W i
+  have hu : IsUnit (algebraMap (YAffineRing W) (Localization.Away d) d) :=
+    IsLocalization.Away.algebraMap_isUnit _
+  let Q : Algebra.SubmersivePresentation A (Localization.Away d) _ _ :=
+    { toPreSubmersivePresentation :=
+        .comp (.localizationAway (Localization.Away d) d) P
+      jacobian_isUnit := by
+        rw [Algebra.PreSubmersivePresentation.comp_jacobian_eq_jacobian_smul_jacobian,
+          Algebra.PreSubmersivePresentation.localizationAway_jacobian, Algebra.smul_def, hd]
+        exact hu.mul hu }
+  exact Q.isStandardSmoothOfRelativeDimension (by simp [Algebra.Presentation.dimension])
+
+/-- The derivative opens certify relative dimension one for the genuine chart. -/
+theorem yAffineRing_locally_standardSmoothOfRelativeDimension [W.IsElliptic] :
+    RingHom.Locally (RingHom.IsStandardSmoothOfRelativeDimension 1)
+      (algebraMap A (YAffineRing W)) := by
+  refine ⟨{yPartial W 0, yPartial W 1}, yPartials_span_eq_top W, ?_⟩
+  intro r hr
+  simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr
+  rcases hr with rfl | rfl
+  · change RingHom.IsStandardSmoothOfRelativeDimension 1
+      (algebraMap A (Localization.Away (yPartial W 0)))
+    exact (RingHom.isStandardSmoothOfRelativeDimension_algebraMap 1).mpr
+      (yPartial_standardSmoothOfRelativeDimension W 0)
+  · change RingHom.IsStandardSmoothOfRelativeDimension 1
+      (algebraMap A (Localization.Away (yPartial W 1)))
+    exact (RingHom.isStandardSmoothOfRelativeDimension_algebraMap 1).mpr
+      (yPartial_standardSmoothOfRelativeDimension W 1)
 
 end VasiuICM.WeierstrassCubicYChart
 

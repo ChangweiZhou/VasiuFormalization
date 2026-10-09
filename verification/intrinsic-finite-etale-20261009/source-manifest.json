@@ -1,0 +1,56 @@
+{
+  "lean": "4.28.0",
+  "sources": [
+    {
+      "path": "RequestProject/Reuse/AnthropicEtaleCriterion.lean",
+      "source_sha256": "573216fd4edef72c8b92006c9e2445920a570b61c43cb3e538ba717a0815cdf4",
+      "successful_tag": "20261009T035847Z",
+      "session": 29362,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/AnthropicEtaleCriterion-20261009T035847Z.log"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicEtaleAffineUnitNeighborhood.lean",
+      "source_sha256": "dc0047a129f654567dadc82cd647c60e33fa301163139b2e5646ae5ba6ccf72c",
+      "successful_tag": "20261009T035847Z",
+      "session": 29362,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/AnthropicEtaleAffineUnitNeighborhood-20261009T035847Z.log"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicAffineSmooth.lean",
+      "source_sha256": "6cdb6caae7ffbf7c1dc17adf82f13d2986ea71b62144e205a2eea715d082f770",
+      "successful_tag": "20261009T040130Z",
+      "session": 22215,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/WeierstrassCubicAffineSmooth-20261009T040130Z.log"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularUniversalYChartSmooth.lean",
+      "source_sha256": "f07a3b8d7ca919bb0f6aa9e746523427a58a34afd73fe277963ba35ede23f7ad",
+      "successful_tag": "20261009T040130Z",
+      "session": 91647,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/StandardModularUniversalYChartSmooth-20261009T040130Z.log"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularUniversalProjectiveRelativeDimension.lean",
+      "source_sha256": "aee11ea476b9951270aa583436e35cc5d1a43a31389cfee57dabe6a5f293c02c",
+      "successful_tag": "20261009T040130Z",
+      "session": 19090,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/StandardModularUniversalProjectiveRelativeDimension-20261009T040130Z.log"
+    },
+    {
+      "path": "RequestProject/Crystalline/InvertibleMultiplicationEtale.lean",
+      "source_sha256": "e72df4567a61dd0a2be12eeacd0468c106949f4b14872b77298479d3cc7cef9d",
+      "successful_tag": "20261009T040130Z",
+      "session": 96083,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/InvertibleMultiplicationEtale-20261009T040130Z.log"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularUniversalMultiplicationEtale.lean",
+      "source_sha256": "62ef293d14dfbd148bc2092c9216cebbf55f9ede5e3d67bad8c7347a7873dc6a",
+      "successful_tag": "20261009T040345Z",
+      "session": 59398,
+      "compiler_log": "verification/intrinsic-finite-etale-20261009/StandardModularUniversalMultiplicationEtale-20261009T040345Z.log"
+    }
+  ],
+  "scope": "Actual relative dimension1; unit multiplication etale/flat; actual finite etale torsion and finite-locally-free prime-power boundary. No separate audits.",
+  "hypotheses": "CommRing R; multiplier invertible in CoordinateRing R; no Noetherian or assumed-isogeny premise."
+}

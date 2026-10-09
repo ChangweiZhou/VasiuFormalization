@@ -1,0 +1,13 @@
+# Finite étale intrinsic torsion
+
+For the actual constructed universal abelian scheme over CoordinateRing R, every intrinsic multiplier [n] is étale when n is invertible in that coordinate ring. Together with the previous finiteness proof, its actual kernel is finite étale over the original moduli base. Consequently that kernel is finite locally free: finite, flat, and locally of finite presentation in the project's existing carrier.
+
+The proof has no Noetherian assumption and supplies all geometry rather than assuming an isogeny. Both genuine affine-chart submersive presentations have relative dimension one; the established Y/Z cover gives relative dimension one of the original projective curve. Its actual global identity section factors through the Y-chart. The licensed infinitesimal rigidity and differential criterion therefore apply to the constructed intrinsic multiplication itself. The kernel is its literal pullback, so étaleness transfers by base change.
+
+`universalAbelianScheme_torsion_finiteEtale` and `universalAbelianScheme_torsion_finiteLocallyFree` are the concrete endpoints. `universalAbelianScheme_primePowerTorsion_finiteLocallyFree` discharges the existing AbelianSchemeTorsionFiniteFlatTheorem boundary whenever p is invertible, by applying the result to every p-power. `rationalUniversalAbelianScheme_torsion_finiteEtale` specializes to every positive n over the rational model.
+
+Seven producer modules compiled under Lean4.28.0. The final concrete consumer passed first try in session59398,5.328 seconds. Successful logs and source identities are retained under verification/intrinsic-finite-etale-20261009/. Existing chart proofs were preserved and strengthened with appended relative-dimension lemmas. No separate audit modules were run.
+
+The donor differential and affine-identity-neighborhood arguments are selectively extracted from anthropics/fermats-last-theorem at6e837e75355538c7f80bab5b956861e86c4eacc2 under Apache2.0. Exact adaptation details are in RequestProject/Reuse/Anthropic/ETALE_EXTRACTION.md; the previously retained LICENSE and NOTICE apply.
+
+This covers invertible multipliers, including all positive n over the rational model. It does not prove the noninvertible residue-characteristic case, rank n² of the general intrinsic kernel, general full-level representability/towers, pairing compatibility, or healthy-regular canonical-model extension. The actual rational level-three group isomorphism and explicit finite-flat rank-nine kernel remain available. Next work selectively ports the genuine intrinsic Drinfeld-basis representing construction.
