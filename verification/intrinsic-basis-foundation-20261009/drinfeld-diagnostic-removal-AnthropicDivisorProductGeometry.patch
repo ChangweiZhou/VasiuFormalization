@@ -1,0 +1,145 @@
+--- RequestProject/Reuse/AnthropicDivisorProductGeometry.lean.instrumented
++++ RequestProject/Reuse/AnthropicDivisorProductGeometry.lean
+@@ -3,7 +3,7 @@
+ Released under Apache-2.0; see RequestProject/Reuse/Anthropic/LICENSE and NOTICE.
+ Adapted from P2M/Sol/S_AlgebraicGeometry_RelEffCartierDiv_exists_I_eq_mul.lean
+ at upstream commit 6e837e75355538c7f80bab5b956861e86c4eacc2.
+-Modified 2026-10-09: made invertibility of the first divisor an explicit Fact hypothesis. This avoids the general divisor-removal and faithfully-flat Cartier descent closure. Remaining proof bodies retained; proof-preserving module split isolates geometry, chart modules, localization, and the final product.
++Modified 2026-10-09: made invertibility of the first divisor an explicit Fact hypothesis. This avoids the general divisor-removal and faithfully-flat Cartier descent closure. Interfaces and comparison proofs adapted for Lean 4.28 using explicit generic/category lemmas, while preserving the divisor construction; modules separate the basic comparisons, geometry, chart modules, localization, and final product.
+ -/
+ import RequestProject.Reuse.AnthropicDivisorProductBasics
+ 
+@@ -20,7 +20,6 @@
+ 
+ open AlgebraicGeometry.Scheme
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.eval_five_comp"
+ 
+ theorem eval_five_comp {A B C D E F : CommRingCat.{u}}
+     (a : A ⟶ B) (b : B ⟶ C) (c : C ⟶ D) (d : D ⟶ E) (e : E ⟶ F) (f : A ⟶ F)
+@@ -28,7 +27,6 @@
+     (d ≫ e).hom (c.hom (b.hom (a.hom x))) = f.hom x :=
+   congrArg (fun g : A ⟶ F => g.hom x) h
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.inclusion_preimage_eq"
+ 
+ theorem inclusion_preimage_eq {X : Scheme.{u}} {I J : X.IdealSheafData} (h : I ≤ J)
+     (W : X.affineOpens) : J.subschemeι ⁻¹ᵁ W.1 =
+@@ -36,7 +34,6 @@
+   rw [← Scheme.IdealSheafData.inclusion_subschemeι h]
+   rfl
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.inclusionToQuotient"
+ 
+ noncomputable def inclusionToQuotient {X : Scheme.{u}} {I J : X.IdealSheafData} (h : I ≤ J)
+     (W : X.affineOpens) :
+@@ -45,7 +42,6 @@
+   J.subscheme.presheaf.map (eqToHom (inclusion_preimage_eq h W)).op ≫
+     (J.subschemeObjIso W).hom
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.inclusionToQuotient_apply_mk"
+ 
+ theorem inclusionToQuotient_apply_mk {X : Scheme.{u}} {I J : X.IdealSheafData} (h : I ≤ J)
+     (W : X.affineOpens) (y : Γ(X, W.1)) :
+@@ -53,7 +49,6 @@
+       (((Scheme.IdealSheafData.inclusion h).app (I.subschemeι ⁻¹ᵁ W.1)).hom
+         ((I.subschemeObjIso W).inv.hom (Ideal.Quotient.mk (I.ideal W) y))) =
+       Ideal.Quotient.mk (J.ideal W) y := by
+-  run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC apply_mk.before_evaluation")
+   have result : (inclusionToQuotient h W).hom
+       (((Scheme.IdealSheafData.inclusion h).app (I.subschemeι ⁻¹ᵁ W.1)).hom
+         ((I.subschemeObjIso W).inv.hom (Ideal.Quotient.mk (I.ideal W) y))) =
+@@ -64,10 +59,8 @@
+       (J.subscheme.presheaf.map (eqToHom (inclusion_preimage_eq h W)).op)
+       (J.subschemeObjIso W).hom (CommRingCat.ofHom (Ideal.Quotient.mk (J.ideal W)))
+       (mk_subschemeObjIso_inclusion_appLE h W) y
+-  run_tac liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC apply_mk.result_built")
+   exact result
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.inclusionToQuotient_injective"
+ 
+ theorem inclusionToQuotient_injective {X : Scheme.{u}} {I J : X.IdealSheafData} (h : I ≤ J)
+     (W : X.affineOpens) : Function.Injective (inclusionToQuotient h W).hom := by
+@@ -77,7 +70,6 @@
+     (presheaf_map_injective_of_eq (inclusion_preimage_eq h W)
+       (eqToHom (inclusion_preimage_eq h W)).op)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.inclusion_app_mk_eq_zero_iff"
+ 
+ theorem inclusion_app_mk_eq_zero_iff {X : Scheme.{u}} {I J : X.IdealSheafData} (h : I ≤ J)
+     (W : X.affineOpens) (y : Γ(X, W.1)) :
+@@ -87,7 +79,6 @@
+   eq_zero_iff_mem_of_injective (J.ideal W) (inclusionToQuotient h W).hom
+     (inclusionToQuotient_injective h W) _ y (inclusionToQuotient_apply_mk h W y)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.subschemeObjIso_inv_mk_surjective"
+ 
+ theorem subschemeObjIso_inv_mk_surjective {X : Scheme.{u}} (I : X.IdealSheafData)
+     (W : X.affineOpens) :
+@@ -96,7 +87,6 @@
+   (ConcreteCategory.bijective_of_isIso (I.subschemeObjIso W).inv).2.comp
+     Ideal.Quotient.mk_surjective
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.forall_finrank_eq_iff_of_isAffine"
+ 
+ theorem forall_finrank_eq_iff_of_isAffine {X Y : Scheme.{u}} [IsAffine X] [IsAffine Y]
+     (g : X ⟶ Y) [Flat g] [IsFinite g] (n : ℕ) :
+@@ -115,7 +105,6 @@
+   exact (Y.isoSpec.hom.homeomorph.surjective.forall
+     (p := fun x => g.appTop.hom.finrank x = n)).symm
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.forall_mem_finrank_eq_iff"
+ 
+ theorem forall_mem_finrank_eq_iff {Z Y : Scheme.{u}} (q : Z ⟶ Y) [Flat q] [IsFinite q]
+     (U : Y.affineOpens) (n : ℕ) :
+@@ -134,21 +123,18 @@
+     (hom_predicate_seam q U.1
+       (fun {R S} φ => ∀ x : PrimeSpectrum R, (CommRingCat.Hom.hom φ).finrank x = n)))
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.mul_le_fst"
+ 
+ theorem mul_le_fst {X : Scheme.{u}} (I J : X.IdealSheafData) : I * J ≤ I :=
+   Scheme.IdealSheafData.le_def.mpr fun U => by
+     rw [Scheme.IdealSheafData.ideal_mul, Pi.mul_apply]
+     exact Ideal.mul_le_right (I := I.ideal U) (J := J.ideal U)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.mul_le_snd"
+ 
+ theorem mul_le_snd {X : Scheme.{u}} (I J : X.IdealSheafData) : I * J ≤ J :=
+   Scheme.IdealSheafData.le_def.mpr fun U => by
+     rw [Scheme.IdealSheafData.ideal_mul, Pi.mul_apply]
+     exact Ideal.mul_le_left (I := I.ideal U) (J := J.ideal U)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.map_mem_nonZeroDivisors_basicOpen"
+ 
+ theorem map_mem_nonZeroDivisors_basicOpen {X : Scheme.{u}} (V : X.affineOpens) (f : Γ(X, V.1))
+     {g : Γ(X, V.1)} (hg : g ∈ nonZeroDivisors Γ(X, V.1)) :
+@@ -167,7 +153,6 @@
+   [IsSeparated c] [SmoothOfRelativeDimension 1 c]
+   {T : Scheme.{u}} {t : T ⟶ S₀}
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.exists_affineOpen_eq_span_nonZeroDivisor"
+ 
+ theorem exists_affineOpen_eq_span_nonZeroDivisor {r : ℕ} (D : RelEffCartierDiv c r t) [Fact D.I.IsInvertible]
+     (x : ↥(pullback c t)) :
+@@ -176,7 +161,6 @@
+   obtain ⟨U, u, hxu, g, hg, hU⟩ := (Fact.out : D.I.IsInvertible) x
+   exact ⟨(pullback c t).affineBasicOpen u, hxu, g, hg, hU⟩
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.exists_affineOpen_le_span_nonZeroDivisor"
+ 
+ theorem exists_affineOpen_le_span_nonZeroDivisor {r : ℕ} (D : RelEffCartierDiv c r t) [Fact D.I.IsInvertible]
+     {V₀ : TopologicalSpace.Opens ↥(pullback c t)} {x : ↥(pullback c t)} (hx : x ∈ V₀) :
+@@ -216,7 +200,6 @@
+       Set.image_singleton]
+     rfl
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.isFinite_mul"
+ 
+ theorem isFinite_mul {r s : ℕ} (D : RelEffCartierDiv c r t) (E : RelEffCartierDiv c s t) :
+     IsFinite ((D.I * E.I).subschemeι ≫ pullback.snd c t) := by
+@@ -282,4 +265,3 @@
+ 
+ end AnthropicDivisorSum
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductGeometry.SOURCE_COMPLETE"

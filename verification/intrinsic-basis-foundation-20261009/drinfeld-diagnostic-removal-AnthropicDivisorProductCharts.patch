@@ -1,0 +1,195 @@
+--- RequestProject/Reuse/AnthropicDivisorProductCharts.lean.instrumented
++++ RequestProject/Reuse/AnthropicDivisorProductCharts.lean
+@@ -44,25 +44,21 @@
+ local notation "AIᵤ" => Γ(D.I.subscheme,
+   (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) ⁻¹ᵁ U.1)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.algRA"
+ 
+ noncomputable scoped instance algRA : Algebra Rᵤ Aᵤ :=
+   (((D.I * E.I).subschemeι ≫ pullback.snd c t).appLE U.1
+     (((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1) le_rfl).hom.toAlgebra
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.algAJ"
+ 
+ noncomputable scoped instance algAJ : Algebra Aᵤ AJᵤ :=
+   ((Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I)).appLE
+     (((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1) _ le_rfl).hom.toAlgebra
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.algRJ"
+ 
+ noncomputable scoped instance algRJ : Algebra Rᵤ AJᵤ :=
+   ((Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫
+     ((D.I * E.I).subschemeι ≫ pullback.snd c t)).app U.1).hom.toAlgebra
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.towerRAJ"
+ 
+ scoped instance towerRAJ : IsScalarTower Rᵤ Aᵤ AJᵤ :=
+   IsScalarTower.of_algebraMap_eq' (by
+@@ -75,17 +71,14 @@
+     rw [Scheme.Hom.comp_app, Scheme.Hom.app_eq_appLE, Scheme.Hom.app_eq_appLE]
+     rfl)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.isFinite_subschemeι_comp_snd"
+ 
+ scoped instance isFinite_subschemeι_comp_snd : IsFinite ((D.I * E.I).subschemeι ≫ pullback.snd c t) := isFinite_mul D E
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.algRI"
+ 
+ noncomputable scoped instance algRI : Algebra Rᵤ AIᵤ :=
+   ((Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫
+     ((D.I * E.I).subschemeι ≫ pullback.snd c t)).app U.1).hom.toAlgebra
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.finite_A"
+ 
+ theorem finite_A : Module.Finite Rᵤ Aᵤ := by
+   haveI : IsAffine (U.1 : T.Opens) := U.2
+@@ -95,21 +88,18 @@
+     ((HasAffineProperty.iff_of_isAffine (P := @IsFinite)).mp
+       (IsZariskiLocalAtTarget.restrict (isFinite_mul D E) U.1)).2
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.inclusion_comp_eq_subschemeι_J"
+ 
+ theorem inclusion_comp_eq_subschemeι_J :
+     Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t) =
+       E.I.subschemeι ≫ pullback.snd c t := by
+   rw [← Category.assoc, Scheme.IdealSheafData.inclusion_subschemeι]
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.isFinite_inclusion_comp_J"
+ 
+ scoped instance isFinite_inclusion_comp_J :
+     IsFinite (Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) := by
+   rw [inclusion_comp_eq_subschemeι_J]
+   exact E.isFinite
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.flat_inclusion_comp_J"
+ 
+ scoped instance flat_inclusion_comp_J :
+     Flat (Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) := by
+@@ -123,7 +113,6 @@
+ noncomputable local instance exactModuleRJ : Module Rᵤ AJᵤ :=
+   @Algebra.toModule Rᵤ AJᵤ _ _ (exactAlgRJ D E U)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.finite_AJ"
+ 
+ theorem finite_AJ : Module.Finite Rᵤ AJᵤ := by
+   haveI : IsAffine (U.1 : T.Opens) := U.2
+@@ -138,7 +127,6 @@
+   rw [← Scheme.Hom.app_eq_appLE] at h
+   exact h
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.flat_AJ"
+ 
+ theorem flat_AJ : Module.Flat Rᵤ AJᵤ := by
+   haveI : IsAffine (U.1 : T.Opens) := U.2
+@@ -153,7 +141,6 @@
+   rw [← Scheme.Hom.app_eq_appLE] at h
+   exact h
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.rankAtStalk_AJ"
+ 
+ theorem rankAtStalk_AJ (x : PrimeSpectrum Rᵤ) : Module.rankAtStalk (R := Rᵤ) AJᵤ x = s := by
+   have h := (forall_mem_finrank_eq_iff (Scheme.IdealSheafData.inclusion (mul_le_snd D.I E.I) ≫
+@@ -164,28 +151,24 @@
+ 
+ end exactJAction
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.inclusion_comp_eq_subschemeι_I"
+ 
+ theorem inclusion_comp_eq_subschemeι_I :
+     Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t) =
+       D.I.subschemeι ≫ pullback.snd c t := by
+   rw [← Category.assoc, Scheme.IdealSheafData.inclusion_subschemeι]
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.isFinite_inclusion_comp_I"
+ 
+ scoped instance isFinite_inclusion_comp_I :
+     IsFinite (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) := by
+   rw [inclusion_comp_eq_subschemeι_I]
+   exact D.isFinite
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.flat_inclusion_comp_I"
+ 
+ scoped instance flat_inclusion_comp_I :
+     Flat (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫ ((D.I * E.I).subschemeι ≫ pullback.snd c t)) := by
+   rw [inclusion_comp_eq_subschemeι_I]
+   exact D.flat
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.finite_AI"
+ 
+ theorem finite_AI : Module.Finite Rᵤ AIᵤ := by
+   haveI : IsAffine (U.1 : T.Opens) := U.2
+@@ -200,7 +183,6 @@
+   rw [← Scheme.Hom.app_eq_appLE] at h
+   exact h
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.flat_AI"
+ 
+ theorem flat_AI : Module.Flat Rᵤ AIᵤ := by
+   haveI : IsAffine (U.1 : T.Opens) := U.2
+@@ -215,7 +197,6 @@
+   rw [← Scheme.Hom.app_eq_appLE] at h
+   exact h
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.rankAtStalk_AI"
+ 
+ theorem rankAtStalk_AI (x : PrimeSpectrum Rᵤ) : Module.rankAtStalk (R := Rᵤ) AIᵤ x = r := by
+   have h := (forall_mem_finrank_eq_iff (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I) ≫
+@@ -224,21 +205,18 @@
+   rw [← Scheme.Hom.app_eq_appLE] at h
+   exact h
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.finitePresentation_AI"
+ 
+ theorem finitePresentation_AI : Module.FinitePresentation Rᵤ AIᵤ :=
+   haveI := finite_AI D E U
+   haveI := flat_AI D E U
+   Module.finitePresentation_of_rankAtStalk_eq AIᵤ r (rankAtStalk_AI D E U)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.projective_AI"
+ 
+ theorem projective_AI : Module.Projective Rᵤ AIᵤ :=
+   haveI := flat_AI D E U
+   haveI := finitePresentation_AI D E U
+   Module.Flat.projective_of_finitePresentation
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.inclusion_app_comp_algebraMap"
+ 
+ theorem inclusion_app_comp_algebraMap :
+     ((Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I)).app
+@@ -248,7 +226,6 @@
+     ← Scheme.Hom.app_eq_appLE]
+   rfl
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.πI"
+ 
+ noncomputable def πI : Aᵤ →ₐ[Rᵤ] AIᵤ :=
+   AlgHom.mk' ((Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I)).app
+@@ -257,14 +234,12 @@
+       rw [Algebra.smul_def, map_mul, Algebra.smul_def]
+       exact congrArg (· * _) (DFunLike.congr_fun (inclusion_app_comp_algebraMap D E U) cc))
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.πI_surjective"
+ 
+ theorem πI_surjective : Function.Surjective (πI D E U) :=
+   haveI : IsClosedImmersion (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I)) :=
+     isClosedImmersion_inclusion (mul_le_fst D.I E.I)
+   (Scheme.IdealSheafData.inclusion (mul_le_fst D.I E.I)).app_surjective _ (U.2.preimage _)
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.kerπIEquiv"
+ 
+ noncomputable def kerπIEquiv : (RingHom.ker (πI D E U).toRingHom) ≃ₗ[Rᵤ]
+     ↥(LinearMap.ker (πI D E U).toLinearMap) :=
+@@ -275,7 +250,6 @@
+     left_inv := fun _ => rfl
+     right_inv := fun _ => rfl }
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.finite_kerπI"
+ 
+ theorem finite_kerπI : Module.Finite Rᵤ (RingHom.ker (πI D E U).toRingHom) :=
+   haveI := finite_A D E U
+@@ -290,4 +264,3 @@
+ 
+ end AnthropicDivisorSum
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductCharts.SOURCE_COMPLETE"

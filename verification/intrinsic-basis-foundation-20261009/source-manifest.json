@@ -1,0 +1,203 @@
+{
+  "scope": "Nineteen observed-passed new producers; intrinsic representability remains pending.",
+  "base_head": "f0ad022aa99289d12621bbd687e5aaff48b55b93",
+  "modules": [
+    {
+      "module": "Reuse/AnthropicFiniteFlatContent",
+      "session": 4211,
+      "tag": "20261009T040648Z",
+      "path": "RequestProject/Reuse/AnthropicFiniteFlatContent.lean",
+      "utf8_bytes": 23155,
+      "sha256": "14bdc750950d2183c1e8474c127f6b57fc576b336de2b13b5ef74c31e50e9a1e",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicFiniteFlatContent-20261009T040648Z.log",
+      "log_sha256": "6b1f17aa117d6acb01bf18d3e786419ed9019c786d77c195b3b1b13372032401"
+    },
+    {
+      "module": "Reuse/AnthropicAffineCompat",
+      "session": 16633,
+      "tag": "20261009T042445Z",
+      "path": "RequestProject/Reuse/AnthropicAffineCompat.lean",
+      "utf8_bytes": 1639,
+      "sha256": "bc4e7c7df63ac6f7ae667a20edeeda317ca86f5d37461925d4e54023fbab4699",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicAffineCompat-20261009T042445Z.log",
+      "log_sha256": "286150af061b5c6fb54528e64115449f4ad580365d985b344361c71ff84f1b3b"
+    },
+    {
+      "module": "Reuse/AnthropicIdealSheafComapMul",
+      "session": 16633,
+      "tag": "20261009T042445Z",
+      "path": "RequestProject/Reuse/AnthropicIdealSheafComapMul.lean",
+      "utf8_bytes": 6894,
+      "sha256": "9dd026ab61a67ae0d83997cb55c61b9f5127155496810a353855004a86d9546c",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicIdealSheafComapMul-20261009T042445Z.log",
+      "log_sha256": "d36a4f9518041a16b927dd43c912fedbeff6333d000524abd441754404c76ee5"
+    },
+    {
+      "module": "Reuse/AnthropicModuleFinitePresentation",
+      "session": 23871,
+      "tag": "20261009T042545Z",
+      "path": "RequestProject/Reuse/AnthropicModuleFinitePresentation.lean",
+      "utf8_bytes": 9571,
+      "sha256": "0aec0112fcbf3c0b29487be8f3311651d5eb1dd7a650a65e77cc0c37dfd28cd7",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicModuleFinitePresentation-20261009T042545Z.log",
+      "log_sha256": "7bf403ff29eb547f537c8c39e7ac49f1d74bc13ab0c44b4d3b6f0d3397e6db3e"
+    },
+    {
+      "module": "Reuse/AnthropicRingFlatRank",
+      "session": 23311,
+      "tag": "20261009T042632Z",
+      "path": "RequestProject/Reuse/AnthropicRingFlatRank.lean",
+      "utf8_bytes": 3987,
+      "sha256": "931cfe5800a9121d6643f0205c0db8a30e3110f6e8c68f78c163c51e8f3709c0",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicRingFlatRank-20261009T042632Z.log",
+      "log_sha256": "d52ac14ab44d334fa115123a7c556e982c227fb8630cba6aa9c0d027d0aa4868"
+    },
+    {
+      "module": "Reuse/AnthropicModuleLocalRank",
+      "session": 95444,
+      "tag": "20261009T042805Z",
+      "path": "RequestProject/Reuse/AnthropicModuleLocalRank.lean",
+      "utf8_bytes": 7243,
+      "sha256": "fb34dfcabcd6b95ad8a0bbf06497e9dcf13b4d3bc6a4d82ec1a31d3b5279e29a",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicModuleLocalRank-20261009T042805Z.log",
+      "log_sha256": "1eeb26f5ab6e74e5944f754119173ed6026d397b96998bacca89ea0eced4281f"
+    },
+    {
+      "module": "Reuse/AnthropicSchemeFlatRank",
+      "session": 38457,
+      "tag": "20261009T043045Z",
+      "path": "RequestProject/Reuse/AnthropicSchemeFlatRank.lean",
+      "utf8_bytes": 9420,
+      "sha256": "9bf4dc10354c6431db31ea69416628a3fda5f8df2fcf3944db523dff8fa11665",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicSchemeFlatRank-20261009T043045Z.log",
+      "log_sha256": "9ea8e2a9260891d43e28907f88c0c5c82375d96a317768fbb7bbc52f78348849"
+    },
+    {
+      "module": "Reuse/AnthropicRelativeDivisor",
+      "session": 38457,
+      "tag": "20261009T043045Z",
+      "path": "RequestProject/Reuse/AnthropicRelativeDivisor.lean",
+      "utf8_bytes": 15631,
+      "sha256": "c4839b8ac8e93ea376979f955a42fec3d627961e8f27582f9249a74f1aef25a4",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicRelativeDivisor-20261009T043045Z.log",
+      "log_sha256": "37ab80aa429490ebae55e17719296966173244488c1ec086f65675eec0b704fd"
+    },
+    {
+      "module": "Reuse/AnthropicGraphBaseChange",
+      "session": 38457,
+      "tag": "20261009T043045Z",
+      "path": "RequestProject/Reuse/AnthropicGraphBaseChange.lean",
+      "utf8_bytes": 4111,
+      "sha256": "df74c37a9d41b6bedae69dca7ec9bc3ab0720ad54150fccbf036ba6dba66635e",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicGraphBaseChange-20261009T043045Z.log",
+      "log_sha256": "5f3776843a38465cb05d3f98dd15e24ddc4f734385e7e097e92279cb57d174dc"
+    },
+    {
+      "module": "Reuse/AnthropicDrinfeldBasis",
+      "session": 91104,
+      "tag": "20261009T043430Z",
+      "path": "RequestProject/Reuse/AnthropicDrinfeldBasis.lean",
+      "utf8_bytes": 2313,
+      "sha256": "cc7a567ac573c22c4940194497b84afe79a1b41d9f96e1461a286b32cb8e69b9",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDrinfeldBasis-20261009T043430Z.log",
+      "log_sha256": "bd772d6cf116d6e40d2e8857d25846a5f059d717219a10fe1ca2aa5388095a5b"
+    },
+    {
+      "module": "Reuse/AnthropicSectionCartier",
+      "session": 46433,
+      "tag": "20261009T044004Z",
+      "path": "RequestProject/Reuse/AnthropicSectionCartier.lean",
+      "utf8_bytes": 20077,
+      "sha256": "ffb89ef8f1d0d77afb1fab7c9c2cb3c3fe3d1f8032a5124f22dfe7992f23ba5a",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicSectionCartier-20261009T044004Z.log",
+      "log_sha256": "37f92a030d619fe9f47681e1918ed3edb50ae471af13016ba8b0cb5cf51b71b9"
+    },
+    {
+      "module": "Reuse/AnthropicDivisorProductAlgebra",
+      "session": 46433,
+      "tag": "20261009T044004Z",
+      "path": "RequestProject/Reuse/AnthropicDivisorProductAlgebra.lean",
+      "utf8_bytes": 7645,
+      "sha256": "36004edb781ddc5fec8d628978cf5369f9cc4799eafe8a430d496b2779e1976c",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDivisorProductAlgebra-20261009T044004Z.log",
+      "log_sha256": "a7f86fd7f0538b434ba70cf8afe566c56305087dbc8374f1e0926e82e9e54f75"
+    },
+    {
+      "module": "Reuse/AnthropicDrinfeldBasisBaseChange",
+      "session": 46433,
+      "tag": "20261009T044004Z",
+      "path": "RequestProject/Reuse/AnthropicDrinfeldBasisBaseChange.lean",
+      "utf8_bytes": 2001,
+      "sha256": "340264481e16a9d169ea5095910ea49a6bee0a7772b406321c3621ab96492e4f",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDrinfeldBasisBaseChange-20261009T044004Z.log",
+      "log_sha256": "482c6b7cdf716cbe8fe5c3de8ec0fee063db2c23c6b523e59453558d1a443948"
+    },
+    {
+      "module": "Reuse/AnthropicDrinfeldBasisKernel",
+      "session": 46433,
+      "tag": "20261009T044004Z",
+      "path": "RequestProject/Reuse/AnthropicDrinfeldBasisKernel.lean",
+      "utf8_bytes": 3921,
+      "sha256": "35d945b8e46a475a018f20711f6bf849b7933b06437a62979c027ee38bd4e5dd",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDrinfeldBasisKernel-20261009T044004Z.log",
+      "log_sha256": "a52639ff252b35a21ccf70466c9b7e826e581cadbc3dc5622246a872a1ac731c"
+    },
+    {
+      "module": "Reuse/AnthropicIdealSheafEquality",
+      "session": 84908,
+      "tag": "20261009T044230Z",
+      "path": "RequestProject/Reuse/AnthropicIdealSheafEquality.lean",
+      "utf8_bytes": 1058,
+      "sha256": "c7688c283ef2df73654cf787eb2b6cf554e67fca9635c5dc27269e008cc300a1",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicIdealSheafEquality-20261009T044230Z.log",
+      "log_sha256": "3156afc77320d66fe92d346d56d2b1760202efd5719207f0b3086941119a7a36"
+    },
+    {
+      "module": "Reuse/AnthropicDivisorProductBasics",
+      "session": 31519,
+      "tag": "20261009T050337Z",
+      "path": "RequestProject/Reuse/AnthropicDivisorProductBasics.lean",
+      "utf8_bytes": 5744,
+      "sha256": "73fb06445a3674ed630d308c9213566d42451058622471cf5583f0cfa1e04561",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDivisorProductBasics-20261009T050337Z.log",
+      "log_sha256": "cdb179be4e07fe6396e01a87dfdef9e3c89862cb67364d8e47e4d57faa71194e"
+    },
+    {
+      "module": "Reuse/AnthropicDivisorProductGeometry",
+      "session": 83754,
+      "tag": "20261009T051450Z",
+      "path": "RequestProject/Reuse/AnthropicDivisorProductGeometry.lean",
+      "utf8_bytes": 13150,
+      "sha256": "a2ebbeaba41cb5cab0c2456555a2aa5485e97385aa40cf4c887437e1d3f51750",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDivisorProductGeometry-20261009T051450Z.log",
+      "log_sha256": "3eb632daadb8530846b2243a5a37c7ec8c71e0e04ac9637c8602474bd0d54644"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasis",
+      "session": 83754,
+      "tag": "20261009T051450Z",
+      "path": "RequestProject/Crystalline/IntrinsicDrinfeldBasis.lean",
+      "utf8_bytes": 2937,
+      "sha256": "e4e8923551360d7ea5764006e633f15038ec090d72d5b5bc1f662f26eec17cd2",
+      "log": "verification/intrinsic-basis-foundation-20261009/IntrinsicDrinfeldBasis-20261009T051450Z.log",
+      "log_sha256": "c8db0c1e9960343cde5f60efe164a595f52b95353901e392b7de3f09cfd804cc"
+    },
+    {
+      "module": "Reuse/AnthropicDivisorProductCharts",
+      "session": 81863,
+      "tag": "20261009T052158Z",
+      "note": "Charts stage observed successful before transport disconnect; whole batch terminal unavailable.",
+      "path": "RequestProject/Reuse/AnthropicDivisorProductCharts.lean",
+      "utf8_bytes": 11130,
+      "sha256": "c7c92067ed8edb4671495fb0e3a8efdf289f32cf3a46f4e92f3739c173a529d5",
+      "log": "verification/intrinsic-basis-foundation-20261009/AnthropicDivisorProductCharts-20261009T052158Z.log",
+      "log_sha256": "8e92a431d93f265fce1a34169dba2a020a7ba11c4d67b05f05d8d0a1c5ad2d9c"
+    }
+  ],
+  "uncertain_batch": {
+    "session": 81863,
+    "state": "Tool terminal unavailable after transient exec-server disconnect. Current source/log readback and free compiler lock confirmed.",
+    "localization": "Completed23.491s log/artifact; preserve but rerun once for a captured terminal because this new stage remained uncertain.",
+    "product": "Completed33.092s error log; unaccepted. Graph absent."
+  }
+}

@@ -1,5 +1,7 @@
 # Task state — actual intrinsic finite étale torsion checked
 
+The actual intrinsic Drinfeld basis condition is now connected to the literal multiplication-kernel ideal, with finite-flat content and section-divisor prerequisites checked. The final finite representing algebra is still pending. [Checked foundation and precise boundary](docs/INTRINSIC_BASIS_FOUNDATION_2026-10-09.md).
+
 Intrinsic multiplication by every unit n is now finite etale on this actual universal abelian scheme; its actual n-torsion kernel is finite etale and finite locally free. This covers every positive n over the rational model, and discharges the existing prime-power finite-flat boundary for invertible p. Actual relative dimension one and the global identity chart are proved, with no Noetherian or assumed-isogeny premise. [Finite-etale proof](docs/INTRINSIC_FINITE_ETALE_TORSION_2026-10-09.md).
 
 The original universal projective curve is now an actual abelian scheme: its constructed commutative group law, smooth proper structure map and geometrically connected fibres are supplied by proofs. Its torsion agrees with the intrinsic multiplication kernel for every n. [Universal abelian-scheme construction](docs/UNIVERSAL_ABELIAN_SCHEME_2026-10-09.md).

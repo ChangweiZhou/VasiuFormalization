@@ -1,0 +1,9 @@
+RequestProject/Reuse/AnthropicDivisorProductGeometry.lean:56:2: warning: 'run_tac
+  liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC apply_mk.before_evaluation")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/AnthropicDivisorProductGeometry.lean:67:2: warning: 'run_tac
+  liftM (IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_TACTIC apply_mk.result_built")' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+elapsed 13.124 seconds; user 12.543; system 0.620

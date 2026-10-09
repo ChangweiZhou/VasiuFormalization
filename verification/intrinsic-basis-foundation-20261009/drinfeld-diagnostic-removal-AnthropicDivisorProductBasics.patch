@@ -1,0 +1,55 @@
+--- RequestProject/Reuse/AnthropicDivisorProductBasics.lean.instrumented
++++ RequestProject/Reuse/AnthropicDivisorProductBasics.lean
+@@ -31,7 +31,6 @@
+ 
+ open AlgebraicGeometry.Scheme
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.eq_zero_iff_mem_of_injective"
+ 
+ universe v in
+ theorem eq_zero_iff_mem_of_injective {R A : Type v} [CommRing R] [CommRing A]
+@@ -46,7 +45,6 @@
+     have hq : Ideal.Quotient.mk I y = 0 := Ideal.Quotient.eq_zero_iff_mem.mpr hy
+     exact hφinj (h.trans (hq.trans (map_zero φ).symm))
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.isClosedImmersion_inclusion"
+ 
+ theorem isClosedImmersion_inclusion {X : Scheme.{u}} {I J : X.IdealSheafData} (h : I ≤ J) :
+     IsClosedImmersion (Scheme.IdealSheafData.inclusion h) := by
+@@ -54,7 +52,6 @@
+     rw [Scheme.IdealSheafData.inclusion_subschemeι]; infer_instance
+   exact IsClosedImmersion.of_comp_isClosedImmersion _ I.subschemeι
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.flat_localizedModule_of_flat"
+ 
+ universe v in
+ 
+@@ -78,7 +75,6 @@
+   rw [IsLocalizedModule.map_lTensor, IsLocalizedModule.map_lTensor] at key
+   simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using key
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.hom_predicate_seam"
+ 
+ theorem hom_predicate_seam {Z Y : Scheme.{u}} (q : Z ⟶ Y) (U : Y.Opens)
+     (P : ∀ {R S : CommRingCat.{u}}, (R ⟶ S) → Prop) :
+@@ -90,7 +86,6 @@
+       rw [TopologicalSpace.Opens.map_top, Scheme.Opens.ι_image_top]) P).symm
+ 
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.mk_subschemeObjIso_inclusion_appLE"
+ 
+ theorem mk_subschemeObjIso_inclusion_appLE {X : Scheme.{u}} {I J : X.IdealSheafData}
+     (h : I ≤ J) (W : X.affineOpens) :
+@@ -110,7 +105,6 @@
+     op_id, CategoryTheory.Functor.map_id, Category.comp_id,
+     Scheme.IdealSheafData.subschemeι_app, Iso.inv_hom_id]
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.presheaf_map_injective_of_eq"
+ 
+ theorem presheaf_map_injective_of_eq {X : Scheme.{u}} {U V : X.Opens} (hUV : U = V)
+     (i : Opposite.op V ⟶ Opposite.op U) : Function.Injective (X.presheaf.map i).hom := by
+@@ -124,4 +118,3 @@
+ 
+ end AnthropicDivisorSum
+ 
+-#eval IO.FS.writeFile "reuse/drinfeld-progress.txt" "PRODUCT_PROGRESS AnthropicDivisorProductBasics.SOURCE_COMPLETE"
