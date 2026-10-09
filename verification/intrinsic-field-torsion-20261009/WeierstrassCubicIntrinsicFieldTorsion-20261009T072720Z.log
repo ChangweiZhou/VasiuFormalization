@@ -1,0 +1,4 @@
+RequestProject/Vasiu/WeierstrassCubicIntrinsicFieldTorsion.lean:102:4: warning: 'change n • P = 0 ↔ P ∈ Submodule.torsionBy ℤ W.toAffine.Point (n : ℤ)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+elapsed 4.908 seconds; user 3.993; system 0.916

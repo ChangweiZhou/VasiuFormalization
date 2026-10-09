@@ -1,0 +1,13 @@
+RequestProject/Vasiu/WeierstrassCubicFieldPointAddition.lean:17:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.affinePointToSection_zero_eq`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Vasiu/WeierstrassCubicFieldPointAddition.lean:35:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+RequestProject/Vasiu/WeierstrassCubicFieldPointAddition.lean:41:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+elapsed 6.744 seconds; user 5.584; system 1.154

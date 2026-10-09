@@ -1,4 +1,6 @@
-# Task state — original intrinsic Drinfeld tower finite étale
+# Task state — actual intrinsic field torsion cardinality
+
+The literal intrinsic n-torsion kernel of an elliptic Weierstrass curve over an algebraically closed field now has exactly n² field-valued sections whenever n is nonzero in the field, including even n. This uses a proved equivalence with the existing affine point group and its actual projective addition. A separate finite étale algebra theorem identifies rank with the number of geometric algebra maps. [Construction and exact scope](docs/INTRINSIC_FIELD_TORSION_2026-10-09.md).
 
 The original rational level-three package now has an actual divisor-basis point and a proved section of its structure morphism. Its structure map is surjective and its representing algebra is nontrivial. This is specifically over the existing rational coefficient ring. [Rational point and exact scope](docs/INTRINSIC_RATIONAL_DRINFELD_POINT_2026-10-09.md).
 
@@ -22,4 +24,4 @@ The universal rational level-three basis now gives an actual group-object isomor
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Next: compare intrinsic geometric fibres with the already accepted affine Weierstrass point group, reusing all-n torsion cardinality and retaining the separate group-structure/basis argument. General level nonemptiness/surjectivity, intrinsic kernel rank, pairings, nonunit torsion and healthy-regular extension remain open.
+Next: transport the actual coefficient base-change map through the original group law and intrinsic kernel, then apply the geometric rank bridge. A (Z/n)² basis requires its separate group-structure proof. General nonemptiness, pairings, nonunit torsion and healthy-regular extension remain open.
