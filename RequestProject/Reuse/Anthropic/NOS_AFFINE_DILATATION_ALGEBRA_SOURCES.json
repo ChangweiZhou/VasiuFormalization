@@ -1,0 +1,102 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "prepared_at": "2026-10-09T10:02:00Z",
+  "status": "All three shared affine-dilatation algebra producers passed on Lean 4.28.",
+  "carrier": "The checked AnthropicAffineDilatation actual subalgebra; no carrier definitions duplicated.",
+  "modules": [
+    {
+      "module": "AnthropicAffineDilatationUniversalProperty",
+      "paths": [
+        "P2M/Sol/S_AffineDilatation_nonempty_algHom_and_subsingleton_of_isSMulRegular.lean"
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicAffineDilatation"
+      ],
+      "theorems": [
+        "AffineDilatation.nonempty_algHom_and_subsingleton_of_isSMulRegular"
+      ],
+      "conclusion": "The actual dilatation algebra has a unique A-algebra map to any A-algebra where a acts regularly and the ideal becomes divisible by a.",
+      "sources": [
+        {
+          "path": "P2M/Sol/S_AffineDilatation_nonempty_algHom_and_subsingleton_of_isSMulRegular.lean",
+          "blob": "ee4973864d77f2a8c3d176e82940f90f4094d4c5",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_nonempty_algHom_and_subsingleton_of_isSMulRegular.lean"
+        }
+      ],
+      "status": "passed",
+      "verification": {
+        "session": 12129,
+        "tag": "nos-dilatation-algebra-20261009T1002",
+        "seconds": 3.844,
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "AnthropicAffineDilatationFiniteType",
+      "paths": [
+        "P2M/Sol/S_AffineDilatation_finiteType_of_fg.lean"
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicAffineDilatation",
+        "Mathlib.RingTheory.FiniteType"
+      ],
+      "theorems": [
+        "AffineDilatation.finiteType_of_fg"
+      ],
+      "conclusion": "A finitely generated center yields a finite-type dilatation algebra over the existing finite-type base algebra.",
+      "sources": [
+        {
+          "path": "P2M/Sol/S_AffineDilatation_finiteType_of_fg.lean",
+          "blob": "caee59ded8d2625fb8fcd29828d8b3e288c469d9",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_finiteType_of_fg.lean"
+        }
+      ],
+      "status": "passed",
+      "verification": {
+        "session": 27590,
+        "tag": "nos-dilatation-algebra-20261009T1002",
+        "seconds": 2.262,
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "AnthropicAffineDilatationLocalization",
+      "paths": [
+        "P2M/Sol/S_AffineDilatation_mem_subalgebra_iff_exists_mem_pow.lean",
+        "P2M/Sol/S_AffineDilatation_exists_algHom_isLocalization_map.lean"
+      ],
+      "imports": [
+        "RequestProject.Reuse.AnthropicAffineDilatationUniversalProperty",
+        "Mathlib.RingTheory.Localization.Ideal",
+        "Mathlib.RingTheory.Ideal.Operations",
+        "Mathlib.Tactic.Ring"
+      ],
+      "theorems": [
+        "AffineDilatation.mem_subalgebra_iff_exists_mem_pow",
+        "AffineDilatation.exists_algHom_isLocalization_map"
+      ],
+      "conclusion": "Dilatation elements are fractions g/a^n with g in I^n; localization of A induces the localization of its actual dilatation algebra.",
+      "sources": [
+        {
+          "path": "P2M/Sol/S_AffineDilatation_mem_subalgebra_iff_exists_mem_pow.lean",
+          "blob": "c12387a81e3ffa3e09faa8daddb1f2816dffbf14",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_mem_subalgebra_iff_exists_mem_pow.lean"
+        },
+        {
+          "path": "P2M/Sol/S_AffineDilatation_exists_algHom_isLocalization_map.lean",
+          "blob": "79b90425d4962084ac83f5be5442c1ff4825f6b4",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_exists_algHom_isLocalization_map.lean"
+        }
+      ],
+      "status": "passed",
+      "verification": {
+        "session": 27590,
+        "tag": "nos-dilatation-algebra-20261009T1002",
+        "seconds": 9.189,
+        "exit_code": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_KaehlerDifferential_nonempty_baseChange_linearEquiv_quotient_span_tmul_D_of_surjective.lean",
+  "blob": "30b3e11b72cd9917b6600c94df0627200bb66a4b",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_KaehlerDifferential_nonempty_baseChange_linearEquiv_quotient_span_tmul_D_of_surjective.lean",
+  "license": "Apache-2.0",
+  "module": "RequestProject.Reuse.AnthropicDifferentialQuotient",
+  "imports": [
+    "Mathlib.RingTheory.Kaehler.Basic",
+    "Mathlib.LinearAlgebra.TensorProduct.RightExactness"
+  ],
+  "status": "passed",
+  "conclusion": "For a surjection C\u2192A, the base-changed differential module \u03a9[A/R] is actually linearly equivalent to base-changed \u03a9[C/R] modulo the span of differentials of kernel elements.",
+  "source_closure": "No further donor theorem; tensor right exactness and the conormal sequence are already in current Mathlib.",
+  "verification": {
+    "session": 76877,
+    "tag": "nos-differential-quotient-20261009T1006",
+    "seconds": 8.287,
+    "exit_code": 0
+  }
+}

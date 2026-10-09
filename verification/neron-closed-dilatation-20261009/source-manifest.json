@@ -1,0 +1,112 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "Reuse/AnthropicAffineDilatation",
+      "exit_code": 0,
+      "session": 15609,
+      "seconds": 3.622,
+      "tag": "nos-affine-dilatation-basic-20261009T0957",
+      "source_sha256": "db3f701d2e1752a125df018f2aa0bf2772e15e73e92c9bc61616f449cf4a8850",
+      "log": "logs/AnthropicAffineDilatation-nos-affine-dilatation-basic-20261009T0957.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatation.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicAffineDilatation-nos-affine-dilatation-basic-20261009T0957.log"
+    },
+    {
+      "module": "Reuse/AnthropicAffineDilatationUniversalProperty",
+      "exit_code": 0,
+      "session": 12129,
+      "seconds": 3.844,
+      "tag": "nos-dilatation-algebra-20261009T1002",
+      "source_sha256": "45ab4e4884f73bf79a81e5f1e7fa50738fa23732070bc9910cd3cdcf416f4acb",
+      "log": "logs/AnthropicAffineDilatationUniversalProperty-nos-dilatation-algebra-20261009T1002.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationUniversalProperty.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicAffineDilatationUniversalProperty-nos-dilatation-algebra-20261009T1002.log"
+    },
+    {
+      "module": "Reuse/AnthropicAffineDilatationFiniteType",
+      "exit_code": 0,
+      "session": 27590,
+      "seconds": 2.262,
+      "tag": "nos-dilatation-algebra-20261009T1002",
+      "source_sha256": "1562d5f7c11c7be3c2c6ff48b4d3edcf33d9dc45271192717adafdd37bb6ca4d",
+      "log": "logs/AnthropicAffineDilatationFiniteType-nos-dilatation-algebra-20261009T1002.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationFiniteType.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicAffineDilatationFiniteType-nos-dilatation-algebra-20261009T1002.log"
+    },
+    {
+      "module": "Reuse/AnthropicAffineDilatationLocalization",
+      "exit_code": 0,
+      "session": 27590,
+      "seconds": 9.189,
+      "tag": "nos-dilatation-algebra-20261009T1002",
+      "source_sha256": "8e05af80711a45563f36a5b29ec144d50b8f39d1f29fda88411577458cdeeae9",
+      "log": "logs/AnthropicAffineDilatationLocalization-nos-dilatation-algebra-20261009T1002.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationLocalization.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicAffineDilatationLocalization-nos-dilatation-algebra-20261009T1002.log"
+    },
+    {
+      "module": "Reuse/AnthropicLatticeDefectDrop",
+      "exit_code": 0,
+      "session": 12129,
+      "seconds": 16.878,
+      "tag": "nos-lattice-defect-drop-retry-20261009T1000",
+      "source_sha256": "20645a7806926e23b0d97d921603e13015793ba53d076434c967707cfcfd6d0e",
+      "log": "logs/AnthropicLatticeDefectDrop-nos-lattice-defect-drop-retry-20261009T1000.log",
+      "source": "RequestProject/Reuse/AnthropicLatticeDefectDrop.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicLatticeDefectDrop-nos-lattice-defect-drop-retry-20261009T1000.log"
+    },
+    {
+      "module": "Reuse/AnthropicDilatationGeometricSupport",
+      "session": 6407,
+      "exit_code": 0,
+      "source_sha256": "ef6f19afc53800051e410bc9b8922fbceca73eb75cba6e793f9e5e8e3cc9577b",
+      "log": "logs/AnthropicDilatationGeometricSupport-closed-dilatation-geometric-support-20261009T1001.log",
+      "source": "RequestProject/Reuse/AnthropicDilatationGeometricSupport.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicDilatationGeometricSupport-closed-dilatation-geometric-support-20261009T1001.log"
+    },
+    {
+      "module": "Reuse/AnthropicDilatationRingSupport",
+      "session": 62692,
+      "exit_code": 0,
+      "source_sha256": "c1baa1e3705d87ced2c249a15dcb315c25049b020a097bf1006515f08a813318",
+      "log": "logs/AnthropicDilatationRingSupport-closed-dilatation-ring-support-20261009T1005.log",
+      "source": "RequestProject/Reuse/AnthropicDilatationRingSupport.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicDilatationRingSupport-closed-dilatation-ring-support-20261009T1005.log"
+    },
+    {
+      "module": "Reuse/AnthropicClosedDilatation",
+      "session": 82235,
+      "exit_code": 0,
+      "source_sha256": "2e498fddb158f383d5aadab68ce61a7ee62191c689fe2b9f23b3055722b3785d",
+      "log": "logs/AnthropicClosedDilatation-closed-dilatation-retry-20261009T1008.log",
+      "source": "RequestProject/Reuse/AnthropicClosedDilatation.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicClosedDilatation-closed-dilatation-retry-20261009T1008.log"
+    },
+    {
+      "module": "Reuse/AnthropicAffineDilatationQuotient",
+      "exit_code": 0,
+      "session": 76877,
+      "seconds": 7.98,
+      "tag": "nos-dilatation-quotient-20261009T1004",
+      "source_sha256": "34dadfab1dd478214a039b4d924f06aeb2e18265b38f0b55902830473b7179af",
+      "log": "logs/AnthropicAffineDilatationQuotient-nos-dilatation-quotient-20261009T1004.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationQuotient.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicAffineDilatationQuotient-nos-dilatation-quotient-20261009T1004.log"
+    },
+    {
+      "module": "Reuse/AnthropicDifferentialQuotient",
+      "exit_code": 0,
+      "session": 76877,
+      "seconds": 8.287,
+      "tag": "nos-differential-quotient-20261009T1006",
+      "source_sha256": "fdfe3f85cb3c4ef51ffffb635d367e8fe53a0b563b5bbc05ab9bbb6813bbb950",
+      "log": "logs/AnthropicDifferentialQuotient-nos-differential-quotient-20261009T1006.log",
+      "source": "RequestProject/Reuse/AnthropicDifferentialQuotient.lean",
+      "published_log": "verification/neron-closed-dilatation-20261009/AnthropicDifferentialQuotient-nos-differential-quotient-20261009T1006.log"
+    }
+  ]
+}

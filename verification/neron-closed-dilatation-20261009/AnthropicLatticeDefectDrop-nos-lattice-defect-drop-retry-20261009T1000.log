@@ -1,0 +1,19 @@
+RequestProject/Reuse/AnthropicLatticeDefectDrop.lean:91:51: warning: unused variable `hPF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/AnthropicLatticeDefectDrop.lean:133:0: warning: automatically included section variable(s) unused in theorem `AnthropicLatticeDrop.length_torsion_quot_top`:
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/AnthropicLatticeDefectDrop.lean:153:0: warning: automatically included section variable(s) unused in theorem `AnthropicLatticeDrop.sat_smul_eq`:
+  [NoZeroSMulDivisors R M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NoZeroSMulDivisors R M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/AnthropicLatticeDefectDrop.lean:165:67: warning: unused variable `hAB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elapsed 16.878 seconds; user 16.409; system 0.467

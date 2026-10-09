@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_exists_isAffineHom_isIso_morphismRestrict_iso_affineDilatation_of_isClosed.lean",
+  "blob": "fd90f3f09de1fabc2eb08fe31dcaaf103a3a514c",
+  "license": "Apache-2.0",
+  "modules": [
+    "AnthropicDilatationRingSupport",
+    "AnthropicDilatationGeometricSupport",
+    "AnthropicClosedDilatation"
+  ],
+  "status": "All three ring, geometric support and actual closed-stratum scheme producers passed ordinary Lean 4.28 compilation.",
+  "purpose": "Construct the actual scheme dilatation along a closed special-fibre locus; affine and locally of finite type, with literal affine chart algebras and unchanged complement.",
+  "changes": [
+    "Use explicit localization base ring in the algebra equivalence.",
+    "Import the existing Noetherian geometry API and activate the local geometric instances at the final constructor."
+  ]
+}

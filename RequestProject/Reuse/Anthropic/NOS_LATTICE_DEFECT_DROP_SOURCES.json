@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "status": "passed",
+  "module": "RequestProject.Reuse.AnthropicLatticeDefectDrop",
+  "path": "P2M/Sol/S_IsDiscreteValuationRing_length_torsion_quotient_add_finrank_le_of_sq_smul_le_prod.lean",
+  "blob": "fdbfe404050c46e61758646155740defbba6a9a7",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_IsDiscreteValuationRing_length_torsion_quotient_add_finrank_le_of_sq_smul_le_prod.lean",
+  "imports": [
+    "RequestProject.Reuse.MathlibDVRQuotientLength",
+    "Mathlib.RingTheory.Length",
+    "Mathlib.RingTheory.SimpleModule.Basic",
+    "Mathlib.LinearAlgebra.FreeModule.PID",
+    "Mathlib.LinearAlgebra.Quotient.Pi",
+    "Mathlib.LinearAlgebra.Dimension.Finite",
+    "Mathlib.LinearAlgebra.Dimension.Torsion.Finite",
+    "Mathlib.Tactic.GCongr",
+    "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition",
+    "Mathlib.LinearAlgebra.Dimension.Localization"
+  ],
+  "conclusion": "Under \u03c0\u00b2N \u2264 R^r \u00d7 \u03c0R^n, the torsion length of the modified quotient is at least the original torsion length plus rank N.",
+  "mathematical_method": "Saturate the relation lattice; compare quotient lengths in a three-step filtration; inject \u03c0L/\u03c0\u00b2L and identify its length with rank L.",
+  "source_closure": "No further donor theorem. Imports the accepted DVR length foundation; the auxiliary length-one quotient argument retains the original more general hypotheses.",
+  "downstream": {
+    "path": "P2M/Sol/S_NeronModelInfra_smoothnessDefect_affineDilatation_add_one_le_of_isSmoothAt_of_mem_freeLocus.lean",
+    "blob": "59db418ca3c62f8f41b5a8a960d977aa96664b94",
+    "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_smoothnessDefect_affineDilatation_add_one_le_of_isSmoothAt_of_mem_freeLocus.lean",
+    "lines": 672,
+    "theorem_dependencies": [
+      "Theorems.Thm_AffineDilatation_exists_algHom_isLocalization_map",
+      "Theorems.Thm_AffineDilatation_isSMulRegular_and_map_eq_span_singleton",
+      "Theorems.Thm_IsDiscreteValuationRing_length_torsion_quotient_add_finrank_le_of_sq_smul_le_prod",
+      "Theorems.Thm_KaehlerDifferential_nonempty_baseChange_linearEquiv_quotient_span_tmul_D_of_surjective",
+      "Theorems.Thm_Algebra_exists_smooth_surjective_localizationAway_basis_kaehlerDifferential_comap_eq_span",
+      "Theorems.Thm_NeronModelInfra_le_sq_of_linearIndependent_tmul_D_of_forall_indexOne",
+      "Theorems.Thm_AffineDilatation_exists_basis_kaehlerDifferential_of_smooth_of_basis",
+      "Theorems.Thm_AffineDilatation_exists_algHom_surjective_ker_iff_of_surjective"
+    ],
+    "additional_definition": "Definitions.Def_RingTheory_AffineDilatation",
+    "status": "Inspection only: affine-dilatation defect reduction still requires the other seven theorem dependencies plus actual dilatation definitions. No completed smoothening or Neron model claimed."
+  },
+  "attempt": {
+    "session": 15609,
+    "tag": "nos-lattice-defect-drop-20261009T0954",
+    "seconds": 16.818,
+    "exit_code": 1
+  },
+  "verification": {
+    "session": 12129,
+    "tag": "nos-lattice-defect-drop-retry-20261009T1000",
+    "seconds": 16.878,
+    "exit_code": 0
+  }
+}

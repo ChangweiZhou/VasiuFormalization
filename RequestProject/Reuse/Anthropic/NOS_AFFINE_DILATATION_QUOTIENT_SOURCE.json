@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_AffineDilatation_exists_algHom_surjective_ker_iff_of_surjective.lean",
+  "blob": "fcabd6627deb026f28ebaf22cd6b843a0b87500a",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_exists_algHom_surjective_ker_iff_of_surjective.lean",
+  "license": "Apache-2.0",
+  "module": "RequestProject.Reuse.AnthropicAffineDilatationQuotient",
+  "status": "passed",
+  "imports": [
+    "RequestProject.Reuse.AnthropicAffineDilatation"
+  ],
+  "conclusion": "A surjective C\u2192A induces an actual surjective map between their dilatation algebras. Its kernel consists exactly of elements sent into the extended original kernel after multiplication by some power of the chosen base element.",
+  "source_closure": "No further donor theorem.",
+  "priority": "The shared finite-type/localization inputs to the parent's scheme construction remain first.",
+  "verification": {
+    "session": 76877,
+    "tag": "nos-dilatation-quotient-20261009T1004",
+    "seconds": 7.98,
+    "exit_code": 0
+  }
+}
