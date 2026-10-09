@@ -1,5 +1,7 @@
 # Current checked frontier — 2026-10-09
 
+A genuine intrinsic Drinfeld basis now splits the literal étale torsion kernel into its n² indexed sections, with an explicit affine product-algebra presentation and exact section arithmetic. No splitting or graph disjointness is assumed. [Kernel splitting and scope](docs/INTRINSIC_BASIS_SPLITTING_2026-10-09.md).
+
 The genuine intrinsic basis functor and its constructed finite representing algebra now instantiate the existing fixed-level moduli package, with proved base-change functoriality and the actual universal j-invariant. [Fixed-level package integration](docs/INTRINSIC_LEVEL_MODULI_PACKAGE_2026-10-09.md).
 
 For every n ≥ 2 invertible in the original coefficient ring, a finite algebra now represents genuine intrinsic Drinfeld bases of the actual universal abelian scheme. Its universal pair classifies all basis pairs by a unique algebra map, with no assumed representer. [Finite representability and precise scope](docs/INTRINSIC_DRINFELD_REPRESENTATION_2026-10-09.md).
