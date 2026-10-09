@@ -1,0 +1,38 @@
+{
+  "upstream_commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0; original LICENSE, NOTICE, and ATTRIBUTION.md retained in RequestProject/External/FLT/DivisionPolynomialTorsion",
+  "verification": "All three new mathematical source modules compiled with Lean 4.28.0 on 2026-10-09 in terminal session 22634 (exit 0), using lean-check.sh under the shared compiler lock with -j1, -M6500, and a 180-second per-module timeout. The accepted TorsionCardinality.olean was reused; no donor rebuild or separate audit was run.",
+  "hypotheses": "The generic structure theorem requires Nat.card(A[d]) = d^2 for every positive divisor d of n (as formalized for all d dividing n with n nonzero), not merely for d = n. The elliptic-curve endpoint supplies each divisor cardinality from the accepted cardinality theorem.",
+  "modules": [
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructurePrimePower",
+      "upstream": "P2M/Sol/S_AddCommGroup_nonempty_zmod_prod_addEquiv_torsionBy_of_card_torsionBy_eq_sq.lean",
+      "source_lines": "12-234",
+      "source_sha256": "377ad580b94c67008f78044270b1e7154bb1f671f450d0415fbf6e3186c38fa9",
+      "local_sha256": "8b9574c1bb7d3077ef7195add4cdcb7b8e8260caaa010db1bb7a39575d0cc8cf",
+      "accepted_log": "logs/TorsionStructurePrimePower-basis-port02.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructure",
+      "upstream": "P2M/Sol/S_AddCommGroup_nonempty_zmod_prod_addEquiv_torsionBy_of_card_torsionBy_eq_sq.lean",
+      "source_lines": "238-378",
+      "source_sha256": "377ad580b94c67008f78044270b1e7154bb1f671f450d0415fbf6e3186c38fa9",
+      "local_sha256": "4aef1b4d7444d006ff328d6a2e8f4d8d375df288fae61c2603eb43e4781cc8ed",
+      "accepted_log": "logs/TorsionStructure-basis-port02.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionBasis",
+      "upstream": "P2M/Sol/S_WeierstrassCurve_nonempty_torsionBy_addEquiv_zmod_prod_of_isAlgClosed.lean",
+      "source_lines": "13-23",
+      "source_sha256": "0f2a8199dff87a11ff1bbe7697b6b95dd44460969d1624bd0d7045b7c605c30c",
+      "local_sha256": "a8440c4423b5691e3975e172e98ee02846137e1e71d44ee28e30d404d39798dd",
+      "accepted_log": "logs/TorsionBasis-basis-port02.log"
+    }
+  ],
+  "port_changes": [
+    "Split the generic upstream proof into the prime-power engine and coprime splitting/induction modules.",
+    "Replace broad Mathlib and P2M imports with named Mathlib modules and accepted local proof modules.",
+    "Import Mathlib.Algebra.Field.ZMod explicitly for the existing prime-field instance.",
+    "Rename only wrapper namespaces and the upstream solution declarations; preserve all mathematical hypotheses and proof arguments."
+  ]
+}

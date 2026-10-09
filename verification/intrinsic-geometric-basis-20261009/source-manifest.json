@@ -1,0 +1,107 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "External/FLT/DivisionPolynomialTorsion/TorsionStructurePrimePower",
+      "session": 22634,
+      "tag": "basis-port02",
+      "elapsed_seconds": 3.683,
+      "source_sha256": "8b9574c1bb7d3077ef7195add4cdcb7b8e8260caaa010db1bb7a39575d0cc8cf",
+      "log": "logs/TorsionStructurePrimePower-basis-port02.log",
+      "exit_code": 0,
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/TorsionStructurePrimePower.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/TorsionStructurePrimePower-basis-port02.log"
+    },
+    {
+      "module": "External/FLT/DivisionPolynomialTorsion/TorsionStructure",
+      "session": 22634,
+      "tag": "basis-port02",
+      "elapsed_seconds": 3.136,
+      "source_sha256": "4aef1b4d7444d006ff328d6a2e8f4d8d375df288fae61c2603eb43e4781cc8ed",
+      "log": "logs/TorsionStructure-basis-port02.log",
+      "exit_code": 0,
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/TorsionStructure.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/TorsionStructure-basis-port02.log"
+    },
+    {
+      "module": "External/FLT/DivisionPolynomialTorsion/TorsionBasis",
+      "session": 22634,
+      "tag": "basis-port02",
+      "elapsed_seconds": 1.681,
+      "source_sha256": "a8440c4423b5691e3975e172e98ee02846137e1e71d44ee28e30d404d39798dd",
+      "log": "logs/TorsionBasis-basis-port02.log",
+      "exit_code": 0,
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/TorsionBasis.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/TorsionBasis-basis-port02.log"
+    },
+    {
+      "module": "Crystalline/FiniteEtaleGeometricSectionCover",
+      "session": 10000,
+      "tag": "20261009T075927Z",
+      "elapsed_seconds": 4.792,
+      "source_sha256": "3db364f96b4abbbbfb68469ccc64d14ce8e1e73dc61651f620f44bd96803239e",
+      "log": "logs/FiniteEtaleGeometricSectionCover-20261009T075927Z.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/FiniteEtaleGeometricSectionCover.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/FiniteEtaleGeometricSectionCover-20261009T075927Z.log"
+    },
+    {
+      "module": "Vasiu/WeierstrassCubicGeometricBasisSections",
+      "session": 73373,
+      "tag": "geometric-basis-20261009T0800",
+      "elapsed_seconds": 6.457,
+      "source_sha256": "fbce119ec7ed28e8743e4b8121a4ac7be5ca3c9dcfe990b8ea18481918e5f70d",
+      "log": "logs/WeierstrassCubicGeometricBasisSections-geometric-basis-20261009T0800.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/WeierstrassCubicGeometricBasisSections.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/WeierstrassCubicGeometricBasisSections-geometric-basis-20261009T0800.log"
+    },
+    {
+      "module": "Crystalline/IntrinsicDrinfeldBasisOfKernelBaseChange",
+      "session": 51315,
+      "tag": "geometric-basis-20261009T0803",
+      "elapsed_seconds": 4.502,
+      "source_sha256": "7964f10db9f092bdb490dcda883cbd6ec951082b71d8eebd47790b9455962e54",
+      "log": "logs/IntrinsicDrinfeldBasisOfKernelBaseChange-geometric-basis-20261009T0803.log",
+      "exit_code": 0,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisOfKernelBaseChange.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/IntrinsicDrinfeldBasisOfKernelBaseChange-geometric-basis-20261009T0803.log"
+    },
+    {
+      "module": "Vasiu/WeierstrassCubicCoefficientSections",
+      "session": 85805,
+      "tag": "geometric-basis-20261009T0808",
+      "elapsed_seconds": 6.092,
+      "source_sha256": "32e62081d36cb664ce120d5609914835f56bf83b3b9ead29ea8a3cd72fc4b694",
+      "log": "logs/WeierstrassCubicCoefficientSections-geometric-basis-20261009T0808.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/WeierstrassCubicCoefficientSections.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/WeierstrassCubicCoefficientSections-geometric-basis-20261009T0808.log"
+    },
+    {
+      "module": "Vasiu/WeierstrassCubicGeometricDrinfeldBasis",
+      "session": 85805,
+      "tag": "geometric-basis-20261009T0808",
+      "elapsed_seconds": 5.237,
+      "source_sha256": "aa52fd3f0c7b98fe33f3bf2483b1e419765b8c562ad2860e16943144a43a1665",
+      "log": "logs/WeierstrassCubicGeometricDrinfeldBasis-geometric-basis-20261009T0808.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/WeierstrassCubicGeometricDrinfeldBasis.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/WeierstrassCubicGeometricDrinfeldBasis-geometric-basis-20261009T0808.log"
+    },
+    {
+      "module": "Vasiu/StandardModularUniversalDrinfeldGeometricPoints",
+      "session": 84468,
+      "tag": "geometric-points-20261009T0809",
+      "elapsed_seconds": 6.339,
+      "source_sha256": "bdfa3d70a908f5364565aea2dc3babc9b36a0abae84f101655eb889fb0087b1b",
+      "log": "logs/StandardModularUniversalDrinfeldGeometricPoints-geometric-points-20261009T0809.log",
+      "exit_code": 0,
+      "source": "RequestProject/Vasiu/StandardModularUniversalDrinfeldGeometricPoints.lean",
+      "published_log": "verification/intrinsic-geometric-basis-20261009/StandardModularUniversalDrinfeldGeometricPoints-geometric-points-20261009T0809.log"
+    }
+  ]
+}
