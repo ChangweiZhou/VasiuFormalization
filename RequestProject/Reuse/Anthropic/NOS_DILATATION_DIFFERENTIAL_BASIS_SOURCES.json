@@ -2,7 +2,7 @@
   "repository": "https://github.com/anthropics/fermats-last-theorem",
   "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
   "license": "Apache-2.0",
-  "status": "Polynomial and flat-base-change equivalences passed; etale differential-basis prerequisite and final basis source still unchecked.",
+  "status": "All four modules passed on Lean 4.28, including the actual differential basis on the affine dilatation.",
   "prepared_at": "2026-10-09T10:09:00Z",
   "modules": [
     {
@@ -32,8 +32,25 @@
           "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_Etale_of_basis_eq_D.lean"
         }
       ],
-      "status": "source_prepared_not_compiled",
-      "conclusion": "A finite differential basis on a smooth algebra gives an actual etale map from the polynomial algebra in those basis coordinates."
+      "status": "passed",
+      "conclusion": "A finite differential basis on a smooth algebra gives an actual etale map from the polynomial algebra in those basis coordinates.",
+      "attempt": {
+        "session": 79208,
+        "tag": "nos-dilatation-differentials-20261009T1009",
+        "seconds": 3.341,
+        "exit_code": 1
+      },
+      "changes": [
+        "Explicit current Orzech injectivity theorem plus supplied surjectivity.",
+        "Explicit aeval identity and PEmpty relation-span normalization.",
+        "Root-qualified eq_top_iff to avoid Algebra.eq_top_iff shadowing."
+      ],
+      "verification": {
+        "session": 24031,
+        "tag": "nos-etale-differential-basis-retry-20261009T1017",
+        "seconds": 3.759,
+        "exit_code": 0
+      }
     },
     {
       "module": "RequestProject.Reuse.AnthropicAffineDilatationPolynomial",
@@ -92,7 +109,8 @@
         "RequestProject.Reuse.AnthropicAffineDilatationFlatBaseChange",
         "RequestProject.Reuse.MathlibDVRQuotientLength",
         "Mathlib.RingTheory.Etale.Kaehler",
-        "Mathlib.RingTheory.Kaehler.Polynomial"
+        "Mathlib.RingTheory.Kaehler.Polynomial",
+        "Mathlib.RingTheory.Smooth.Flat"
       ],
       "sources": [
         {
@@ -101,8 +119,14 @@
           "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_exists_basis_kaehlerDifferential_of_smooth_of_basis.lean"
         }
       ],
-      "status": "source_prepared_not_compiled",
-      "conclusion": "Construct a basis of differentials on the actual affine dilatation, with the center-coordinate differentials divided by the uniformizer."
+      "status": "passed",
+      "conclusion": "Construct a basis of differentials on the actual affine dilatation, with the center-coordinate differentials divided by the uniformizer.",
+      "verification": {
+        "session": 19895,
+        "tag": "nos-dilatation-actual-differential-basis-retry-20261009T1020",
+        "seconds": 13.356,
+        "exit_code": 0
+      }
     }
   ],
   "scope": "The exact three prerequisites of the affine differential-basis producer, with the two standalone etale prerequisites included. No further source closure is fetched or assumed."

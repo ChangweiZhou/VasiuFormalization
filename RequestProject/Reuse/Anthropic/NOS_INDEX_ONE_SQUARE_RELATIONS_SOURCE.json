@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_le_sq_of_linearIndependent_tmul_D_of_forall_indexOne.lean",
+  "blob": "7e049f52ac223cf307bf9f11ee5a20427ada099e",
+  "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_le_sq_of_linearIndependent_tmul_D_of_forall_indexOne.lean",
+  "license": "Apache-2.0",
+  "module": "RequestProject.Reuse.AnthropicIndexOneSquareRelations",
+  "imports": [
+    "RequestProject.Reuse.AnthropicWeakModelFamily",
+    "RequestProject.Reuse.MathlibDVRQuotientLength",
+    "Mathlib.RingTheory.Kaehler.Basic",
+    "Mathlib.LinearAlgebra.LinearIndependent.Basic",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "status": "passed",
+  "conclusion": "The kernel of a surjection C\u2192A lies in J\u00b2 when J=(\u03c0,z), the dz are independent modulo J, and J is closed under the donor's exact all-index-one-valued-point criterion.",
+  "hypotheses": "All donor hypotheses retained explicitly. The point-closure property must later be supplied by geometric strata; it is not assumed for the original modular curve here.",
+  "source_closure": "No further donor theorem.",
+  "verification": {
+    "session": 24031,
+    "tag": "nos-index-one-square-relations-20261009T1011",
+    "seconds": 4.488,
+    "exit_code": 0
+  }
+}

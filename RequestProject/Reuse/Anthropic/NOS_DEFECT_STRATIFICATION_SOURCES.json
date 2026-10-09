@@ -1,0 +1,195 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "status": "Selected sources in progress; each accepted module has its exact ordinary compilation receipt.",
+  "modules": [
+    {
+      "module": "AnthropicNonPowerDifferential",
+      "path": "P2M/Sol/S_KaehlerDifferential_D_ne_zero_of_forall_pow_ne.lean",
+      "blob": "e4d90e26ab520eceb30072223f9fa807d1984304",
+      "lines": 152,
+      "imports": [
+        "Mathlib.FieldTheory.KummerPolynomial",
+        "Mathlib.FieldTheory.IntermediateField.Algebraic",
+        "Mathlib.RingTheory.Etale.Field",
+        "Mathlib.Order.Zorn"
+      ],
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicNonPowerDifferential",
+        "session": 65099,
+        "tag": "defect-strata-nonpower-20261009T1022",
+        "elapsed_seconds": 5.09,
+        "source_sha256": "cf06fd8ad2220ec49f5f9646de4805b4d78d1716deee10a64b35d2640250cbf2",
+        "log": "logs/AnthropicNonPowerDifferential-defect-strata-nonpower-20261009T1022.log",
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "AnthropicSmoothFieldFrobenius",
+      "path": "P2M/Sol/S_Algebra_FormallySmooth_linearIndepOn_pow_of_linearIndepOn_id.lean",
+      "blob": "d82e8151ce2a1a7237d046fc7b7990bfc160e718",
+      "lines": 130,
+      "imports": [
+        "RequestProject.Reuse.AnthropicNonPowerDifferential",
+        "Mathlib.RingTheory.Kaehler.JacobiZariski",
+        "Mathlib.RingTheory.Smooth.Field",
+        "Mathlib.LinearAlgebra.TensorProduct.Basis",
+        "Mathlib.Tactic.Push",
+        "Mathlib.Tactic.Choose"
+      ],
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicSmoothFieldFrobenius",
+        "session": 2805,
+        "tag": "defect-strata-smooth-frobenius-repair-20261009T1028",
+        "elapsed_seconds": 6.57,
+        "source_sha256": "9e59974107731d0c021d39e4f289ffc1bfed949353af8e353864fea8a1073f3d",
+        "log": "logs/AnthropicSmoothFieldFrobenius-defect-strata-smooth-frobenius-repair-20261009T1028.log",
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "AnthropicDenseFrobeniusLocalization",
+      "path": "P2M/Sol/S_Algebra_linearIndepOn_pow_localization_atPrime_of_mem_minimalPrimes_of_dense.lean",
+      "blob": "3ca6f6249eb436ca8899710b9f8bbeed5717a067",
+      "lines": 236,
+      "imports": [
+        "Mathlib.RingTheory.KrullDimension.Zero",
+        "Mathlib.RingTheory.Localization.Integer",
+        "Mathlib.LinearAlgebra.Basis.VectorSpace",
+        "Mathlib.Algebra.CharP.Lemmas",
+        "Mathlib.Algebra.CharP.Algebra",
+        "Mathlib.RingTheory.LocalProperties.Reduced",
+        "Mathlib.LinearAlgebra.LinearIndependent.Defs"
+      ],
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicDenseFrobeniusLocalization",
+        "session": 2805,
+        "tag": "defect-strata-dense-frobenius-repair-20261009T1028",
+        "elapsed_seconds": 5.7,
+        "source_sha256": "4753b507f16ccfc0a8f4e756c503d8420f86ee6151fd0e359a01e116967ee418",
+        "log": "logs/AnthropicDenseFrobeniusLocalization-defect-strata-dense-frobenius-repair-20261009T1028.log",
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "AnthropicDenseGenericSmoothness",
+      "path": "P2M/Sol/S_Algebra_isSmoothAt_of_mem_minimalPrimes_of_dense_of_formallySmooth_residueField.lean",
+      "blob": "9bc18a37575df1f30cb6e4a2025dd1b4e45114a6",
+      "lines": 72,
+      "imports": [
+        "RequestProject.Reuse.AnthropicSmoothFieldFrobenius",
+        "RequestProject.Reuse.AnthropicDenseFrobeniusLocalization",
+        "Mathlib.RingTheory.Smooth.Field",
+        "Mathlib.RingTheory.Smooth.Locus",
+        "Mathlib.FieldTheory.SeparablyGenerated",
+        "Mathlib.Tactic.Convert"
+      ],
+      "status": "source prepared; not yet accepted"
+    },
+    {
+      "module": "AnthropicGenericSmoothFreeLocus",
+      "path": "P2M/Sol/S_Algebra_isOpen_setOf_isSmoothAt_and_mem_freeLocus_and_minimalPrimes_subset.lean",
+      "blob": "66d5a4cbd916f9553a3dab49fd02b38c2e6efdeb",
+      "lines": 49,
+      "imports": [
+        "RequestProject.Reuse.AnthropicDenseGenericSmoothness",
+        "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+        "Mathlib.RingTheory.Smooth.Locus"
+      ],
+      "status": "source prepared; not yet accepted"
+    },
+    {
+      "module": "AnthropicIndexOneSmoothStratum",
+      "path": "P2M/Sol/S_NeronModelInfra_exists_opens_inter_closure_eq_setOf_isSmoothAt_and_mem_freeLocus.lean",
+      "blob": "25b12035b12efed2970cb85ef8c03d73f523c086",
+      "lines": 280,
+      "imports": [
+        "RequestProject.Reuse.AnthropicIndexOneChartPoint",
+        "RequestProject.Reuse.AnthropicGenericSmoothFreeLocus",
+        "RequestProject.Reuse.AnthropicUniformSmoothnessDefect",
+        "Mathlib.AlgebraicGeometry.IdealSheaf.Basic",
+        "Mathlib.AlgebraicGeometry.Noetherian"
+      ],
+      "status": "source prepared; not yet accepted"
+    },
+    {
+      "module": "AnthropicDefectStratification",
+      "path": "P2M/Sol/S_NeronModelInfra_exists_antitone_isClosed_forall_indexOne_chart_of_smooth_pullback_snd.lean",
+      "blob": "1f448923ce46e1987c2f92125d66080e9190c6fb",
+      "lines": 249,
+      "imports": [
+        "RequestProject.Reuse.AnthropicIndexOneVanishingIdeal",
+        "RequestProject.Reuse.AnthropicDefectStratumLocalization",
+        "RequestProject.Reuse.AnthropicIndexOneSmoothStratum",
+        "Mathlib.AlgebraicGeometry.Noetherian"
+      ],
+      "status": "source prepared; not yet accepted"
+    },
+    {
+      "module": "AnthropicIndexOneChartPoint",
+      "path": "P2M/Sol/S_NeronModelInfra_exists_algHom_comap_maximalIdeal_eq_primeIdealOf_of_apply_closedPoint_mem.lean",
+      "blob": "b989e484507d1f7005400b313fadaa5a1ae0bb81",
+      "imports": [
+        "RequestProject.Reuse.AnthropicWeakModelFamily",
+        "RequestProject.Reuse.AnthropicSmoothnessDefect",
+        "Mathlib.AlgebraicGeometry.Stalk"
+      ],
+      "lines": 92,
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicIndexOneChartPoint",
+        "session": 62369,
+        "exit_code": 0,
+        "source_sha256": "142826a73e2fab5ac3bbda014cef3b63933364ca117ce77d40eeef590955e178",
+        "log": "logs/AnthropicIndexOneChartPoint-index-one-chart-point-20261009T1016.log"
+      }
+    },
+    {
+      "module": "AnthropicIndexOneVanishingIdeal",
+      "path": "P2M/Sol/S_NeronModelInfra_mem_vanishingIdeal_closure_of_forall_indexOne_algHom.lean",
+      "blob": "e787e25d5972dbf2414e8d3d17970d88b0c25405",
+      "imports": [
+        "RequestProject.Reuse.AnthropicIndexOneChartPoint",
+        "RequestProject.Reuse.AnthropicUniformSmoothnessDefect",
+        "Mathlib.AlgebraicGeometry.IdealSheaf.Basic"
+      ],
+      "lines": 78,
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicIndexOneVanishingIdeal",
+        "session": 62369,
+        "exit_code": 0,
+        "source_sha256": "27f20a83d050e57547ca5d5d77f311a0f48c6d8a987bba9ed0e3ad12e308fe3e",
+        "log": "logs/AnthropicIndexOneVanishingIdeal-index-one-vanishing-ideal-20261009T1016.log"
+      }
+    },
+    {
+      "module": "AnthropicDefectStratumLocalization",
+      "path": "P2M/Sol/S_NeronModelInfra_isSmoothAt_and_mem_freeLocus_basicOpen_of_isSmoothAt_of_mem_freeLocus.lean",
+      "blob": "57b4aedce8c0615646a13fb8b44f0f00ef6309a5",
+      "imports": [
+        "RequestProject.Reuse.AnthropicWeakModelFamily",
+        "RequestProject.Reuse.AnthropicSmoothnessDefect",
+        "Mathlib.RingTheory.Smooth.Locus",
+        "Mathlib.RingTheory.Spectrum.Prime.FreeLocus",
+        "Mathlib.RingTheory.Etale.Kaehler",
+        "Mathlib.RingTheory.Localization.Ideal",
+        "Mathlib.AlgebraicGeometry.IdealSheaf.Basic"
+      ],
+      "lines": 277,
+      "status": "ordinary Lean compilation passed",
+      "receipt": {
+        "module": "Reuse/AnthropicDefectStratumLocalization",
+        "session": 62369,
+        "exit_code": 0,
+        "source_sha256": "fbb6f6e7176e01215baa114bd897152a38ac7b2a149211fcd4f779bcb9004c54",
+        "log": "logs/AnthropicDefectStratumLocalization-defect-stratum-localization-20261009T1016.log"
+      }
+    }
+  ],
+  "conclusion": "Construct finite closed strata from the actual index-one points, with original smooth/free-locus and all-point vanishing conditions."
+}
