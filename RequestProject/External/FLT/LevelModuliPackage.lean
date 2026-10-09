@@ -1,4 +1,4 @@
-import Mathlib
+import Mathlib.Algebra.Algebra.Hom
 
 /-!
 # Level moduli data and their affine representing packages
@@ -17,7 +17,8 @@ upstream work.  The donor files are the two-module minimal dependency closure of
 `ModularCurve.LevelModuliPackageAbs` (169 lines upstream, `import Mathlib`
 only); they are reproduced here with the donor's genuine representability
 property, adapted to this project's Lean 4.28 / Mathlib v4.28.0 toolchain and
-placed in this project's namespace.  Only the level-moduli core is ported: the
+placed in this project's namespace.  Modified 2026-10-09: narrowed the Mathlib import to the algebra-hom interface; definitions and proofs retained.
+Only the level-moduli core is ported: the
 semilinear twist apparatus of the donor file, which this project does not use,
 is omitted.
 
@@ -145,3 +146,4 @@ end LevelModuliPackageAbs
 
 end LevelModuli
 end VasiuICM
+

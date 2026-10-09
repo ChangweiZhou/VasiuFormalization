@@ -1,5 +1,7 @@
 # Task state — intrinsic finite Drinfeld-basis representation checked
 
+The genuine intrinsic basis functor and its constructed finite representing algebra now instantiate the existing fixed-level moduli package, with proved base-change functoriality and the actual universal j-invariant. [Fixed-level package integration](docs/INTRINSIC_LEVEL_MODULI_PACKAGE_2026-10-09.md).
+
 For every n ≥ 2 invertible in the original coefficient ring, a finite algebra now represents genuine intrinsic Drinfeld bases of the actual universal abelian scheme. Its universal pair classifies all basis pairs by a unique algebra map, with no assumed representer. [Finite representability and precise scope](docs/INTRINSIC_DRINFELD_REPRESENTATION_2026-10-09.md).
 
 Intrinsic multiplication by every unit n is now finite etale on this actual universal abelian scheme; its actual n-torsion kernel is finite etale and finite locally free. This covers every positive n over the rational model, and discharges the existing prime-power finite-flat boundary for invertible p. Actual relative dimension one and the global identity chart are proved, with no Noetherian or assumed-isogeny premise. [Finite-etale proof](docs/INTRINSIC_FINITE_ETALE_TORSION_2026-10-09.md).
@@ -12,4 +14,4 @@ The universal rational level-three basis now gives an actual group-object isomor
 
 The licensed Anthropic slice supplies actual field-valued torsion cardinalities, odd division-polynomial torsion detection, and arbitrary-ring separability under the stated unit hypotheses. [Port report](docs/ANTHROPIC_DIVISION_TORSION_2026-10-09.md).
 
-Next: connect the actual basis functor and its finite representing algebra to the existing level-moduli and tower interfaces. Flatness/étaleness/nonemptiness of the representing algebra, general intrinsic kernel rank, full-level towers/pairings, nonunit torsion, and healthy-regular extension remain open.
+Next: prove genuine level-forgetting preservation of the divisor condition under m dividing n, then use the existing tower transition and inverse-limit machinery. Flatness/étaleness/nonemptiness of the representing algebra, general intrinsic kernel rank, pairings, nonunit torsion, and healthy-regular extension remain open.
