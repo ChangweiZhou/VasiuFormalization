@@ -1,0 +1,109 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "status": "Polynomial and flat-base-change equivalences passed; etale differential-basis prerequisite and final basis source still unchecked.",
+  "prepared_at": "2026-10-09T10:09:00Z",
+  "modules": [
+    {
+      "module": "RequestProject.Reuse.AnthropicEtaleDifferentialBasis",
+      "imports": [
+        "Mathlib.RingTheory.Etale.Basic",
+        "Mathlib.RingTheory.Kaehler.JacobiZariski",
+        "Mathlib.RingTheory.Smooth.StandardSmoothOfFree",
+        "Mathlib.RingTheory.Smooth.StandardSmoothCotangent",
+        "Mathlib.LinearAlgebra.Dimension.Free",
+        "Mathlib.LinearAlgebra.FreeModule.StrongRankCondition"
+      ],
+      "sources": [
+        {
+          "path": "P2M/Sol/S_Algebra_Etale_of_formallyUnramified_of_isStandardSmoothOfRelativeDimension.lean",
+          "blob": "993f3567d1bfbe93cdedf4d04cbc17c862e19b07",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_Etale_of_formallyUnramified_of_isStandardSmoothOfRelativeDimension.lean"
+        },
+        {
+          "path": "P2M/Sol/S_MvPolynomial_isStandardSmoothOfRelativeDimension_natCard.lean",
+          "blob": "2aea2b40ccf77874eb7a2d33d258979eee9440fa",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_MvPolynomial_isStandardSmoothOfRelativeDimension_natCard.lean"
+        },
+        {
+          "path": "P2M/Sol/S_Algebra_Etale_of_basis_eq_D.lean",
+          "blob": "c2a9393e5fb24f42c50ba6250252a8102391dd8a",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_Etale_of_basis_eq_D.lean"
+        }
+      ],
+      "status": "source_prepared_not_compiled",
+      "conclusion": "A finite differential basis on a smooth algebra gives an actual etale map from the polynomial algebra in those basis coordinates."
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineDilatationPolynomial",
+      "imports": [
+        "RequestProject.Reuse.AnthropicAffineDilatation",
+        "Mathlib.Algebra.MvPolynomial.CommRing"
+      ],
+      "sources": [
+        {
+          "path": "P2M/Sol/S_AffineDilatation_nonempty_algEquiv_mvPolynomial_sum.lean",
+          "blob": "911541d801e3a0295ee54486eb4f05861fb1691a",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_nonempty_algEquiv_mvPolynomial_sum.lean"
+        }
+      ],
+      "status": "passed",
+      "conclusion": "The dilatation of polynomial space along the coordinate center (\u03c0,Z) is explicitly polynomial space with the Z coordinates divided by \u03c0.",
+      "verification": {
+        "session": 27069,
+        "tag": "nos-dilatation-differentials-retry-20261009T1013",
+        "seconds": 7.961,
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineDilatationFlatBaseChange",
+      "imports": [
+        "RequestProject.Reuse.AnthropicAffineDilatationUniversalProperty",
+        "Mathlib.RingTheory.Flat.Tensor",
+        "Mathlib.RingTheory.TensorProduct.Basic"
+      ],
+      "sources": [
+        {
+          "path": "P2M/Sol/S_AffineDilatation_nonempty_algEquiv_tensorProduct_of_flat_of_map_eq.lean",
+          "blob": "7098819084423ae7f4aa1124090c6544954961f1",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_nonempty_algEquiv_tensorProduct_of_flat_of_map_eq.lean"
+        }
+      ],
+      "status": "passed",
+      "conclusion": "Dilatation commutes with flat base change by an actual algebra equivalence, with the divided ideal generators tracked.",
+      "changes": [
+        "Replace a broad inverse-map rewrite chain by explicit tensor-generator equalities.",
+        "Set maxHeartbeats 400000 for this theorem only; the exclusive runner remains -j1/-M6500/180s."
+      ],
+      "verification": {
+        "session": 27069,
+        "tag": "nos-dilatation-differentials-retry-20261009T1013",
+        "seconds": 18.336,
+        "exit_code": 0
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineDilatationDifferentialBasis",
+      "imports": [
+        "RequestProject.Reuse.AnthropicEtaleDifferentialBasis",
+        "RequestProject.Reuse.AnthropicAffineDilatationPolynomial",
+        "RequestProject.Reuse.AnthropicAffineDilatationFlatBaseChange",
+        "RequestProject.Reuse.MathlibDVRQuotientLength",
+        "Mathlib.RingTheory.Etale.Kaehler",
+        "Mathlib.RingTheory.Kaehler.Polynomial"
+      ],
+      "sources": [
+        {
+          "path": "P2M/Sol/S_AffineDilatation_exists_basis_kaehlerDifferential_of_smooth_of_basis.lean",
+          "blob": "bc90ceca9a5debffe203ad300fffadd0f0cd1287",
+          "url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_AffineDilatation_exists_basis_kaehlerDifferential_of_smooth_of_basis.lean"
+        }
+      ],
+      "status": "source_prepared_not_compiled",
+      "conclusion": "Construct a basis of differentials on the actual affine dilatation, with the center-coordinate differentials divided by the uniformizer."
+    }
+  ],
+  "scope": "The exact three prerequisites of the affine differential-basis producer, with the two standalone etale prerequisites included. No further source closure is fetched or assumed."
+}

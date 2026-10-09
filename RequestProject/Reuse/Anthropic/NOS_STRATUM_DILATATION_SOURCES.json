@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "path": "P2M/Sol/S_NeronModelInfra_exists_hom_isIso_morphismRestrict_compl_iso_affineDilatation_of_antitone_isClosed.lean",
+  "blob": "93ac2db6a18dde5f7ca0fcc93332d5a0638ca9ce",
+  "license": "Apache-2.0",
+  "modules": [
+    "AnthropicStratumDilatationSupport",
+    "AnthropicStratumDilatationInduction",
+    "AnthropicStratumDilatation"
+  ],
+  "status": "All three support, finite-stratum induction and actual modification producers passed ordinary Lean 4.28 compilation.",
+  "purpose": "Construct a separated finite-type quasi-compact modification from finitely many closed special-fibre strata, with unchanged generic fibre, unique index-one lifts and actual affine-dilatation charts.",
+  "changes": [
+    "Use the current pullback_map name and Dedekind-domain import.",
+    "Recover the whole-point open-inclusion formula from the existing subtype projection theorem.",
+    "Activate scoped instances at the final construction."
+  ]
+}

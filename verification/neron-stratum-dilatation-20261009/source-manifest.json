@@ -1,0 +1,57 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "Reuse/AnthropicStratumDilatationSupport",
+      "session": 2969,
+      "exit_code": 0,
+      "source_sha256": "18c46a1f3b599c553a3c7c7f8009a3af8a5c9400c9595a7db31454810f36deb6",
+      "log": "logs/AnthropicStratumDilatationSupport-stratum-support-retry-20261009T1011.log",
+      "source": "RequestProject/Reuse/AnthropicStratumDilatationSupport.lean",
+      "published_log": "verification/neron-stratum-dilatation-20261009/AnthropicStratumDilatationSupport-stratum-support-retry-20261009T1011.log"
+    },
+    {
+      "module": "Reuse/AnthropicStratumDilatationInduction",
+      "session": 57009,
+      "exit_code": 0,
+      "source_sha256": "8e0be37f87073700c1fd476f66b3cba011bd48f29936c6a9610e224fceea222d",
+      "log": "logs/AnthropicStratumDilatationInduction-stratum-dilatation-induction-repair-20261009T1013.log",
+      "source": "RequestProject/Reuse/AnthropicStratumDilatationInduction.lean",
+      "published_log": "verification/neron-stratum-dilatation-20261009/AnthropicStratumDilatationInduction-stratum-dilatation-induction-repair-20261009T1013.log"
+    },
+    {
+      "module": "Reuse/AnthropicStratumDilatation",
+      "session": 57009,
+      "exit_code": 0,
+      "source_sha256": "10758b5e5cb94b764d394c670b8759adf913f02791f900d4dbbd23e1427f0831",
+      "log": "logs/AnthropicStratumDilatation-stratum-dilatation-final-20261009T1013.log",
+      "source": "RequestProject/Reuse/AnthropicStratumDilatation.lean",
+      "published_log": "verification/neron-stratum-dilatation-20261009/AnthropicStratumDilatation-stratum-dilatation-final-20261009T1013.log"
+    },
+    {
+      "module": "Reuse/AnthropicAffineDilatationPolynomial",
+      "exit_code": 0,
+      "session": 27069,
+      "seconds": 7.961,
+      "tag": "nos-dilatation-differentials-retry-20261009T1013",
+      "source_sha256": "c6aa3ae3d7172996dc440c833d093db53999d1e5144914fe3562e9ee9e252ef2",
+      "log": "logs/AnthropicAffineDilatationPolynomial-nos-dilatation-differentials-retry-20261009T1013.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationPolynomial.lean",
+      "published_log": "verification/neron-stratum-dilatation-20261009/AnthropicAffineDilatationPolynomial-nos-dilatation-differentials-retry-20261009T1013.log"
+    },
+    {
+      "module": "Reuse/AnthropicAffineDilatationFlatBaseChange",
+      "exit_code": 0,
+      "session": 27069,
+      "seconds": 18.336,
+      "tag": "nos-dilatation-differentials-retry-20261009T1013",
+      "source_sha256": "54df744fe667dcbdbacb3ed6f454307e369e1cf61a8a340d5380b2b26cb1b3aa",
+      "log": "logs/AnthropicAffineDilatationFlatBaseChange-nos-dilatation-differentials-retry-20261009T1013.log",
+      "source": "RequestProject/Reuse/AnthropicAffineDilatationFlatBaseChange.lean",
+      "published_log": "verification/neron-stratum-dilatation-20261009/AnthropicAffineDilatationFlatBaseChange-nos-dilatation-differentials-retry-20261009T1013.log"
+    }
+  ]
+}
