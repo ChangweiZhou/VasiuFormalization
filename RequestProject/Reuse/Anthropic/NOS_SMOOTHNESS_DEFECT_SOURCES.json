@@ -1,0 +1,127 @@
+{
+  "repository": "https://github.com/anthropics/fermats-last-theorem",
+  "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "license": "Apache-2.0",
+  "prepared_at": "2026-10-09T09:13:00Z",
+  "status": "All five defect foundations and geometry producers passed on Lean 4.28.",
+  "modules": [
+    {
+      "upstream_path": "P2M/Sol/S_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+      "upstream_blob_sha": "f9ef98209ed98f5cb7a3ea34e59c281f1bfa317f",
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_Etale_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+      "module": "RequestProject.Reuse.AnthropicEtaleLocalNormal",
+      "theorem": "Algebra.Etale.isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime",
+      "imports": [
+        "Mathlib.RingTheory.Smooth.IntegralClosure",
+        "Mathlib.RingTheory.Etale.Field",
+        "Mathlib.Tactic.Push"
+      ],
+      "status": "passed",
+      "verification": {
+        "session": 70410,
+        "tag": "nos-defect-foundations-retry-20261009T0922",
+        "seconds": 11.262
+      }
+    },
+    {
+      "upstream_path": "P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+      "upstream_blob_sha": "7ebfa163dd51cc50caaef0dc892258b4352bbe99",
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_Smooth_isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime.lean",
+      "module": "RequestProject.Reuse.AnthropicSmoothLocalNormal",
+      "theorem": "Algebra.Smooth.isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime",
+      "imports": [
+        "RequestProject.Reuse.AnthropicEtaleLocalNormal",
+        "Mathlib.RingTheory.RingHom.StandardSmooth",
+        "Mathlib.RingTheory.Smooth.StandardSmoothOfFree",
+        "Mathlib.RingTheory.Polynomial.UniqueFactorization",
+        "Mathlib.RingTheory.Polynomial.RationalRoot"
+      ],
+      "status": "passed",
+      "verification": {
+        "session": 32788,
+        "tag": "nos-defect-foundations-final-20261009T0924",
+        "seconds": 4.042
+      }
+    },
+    {
+      "upstream_path": "P2M/Sol/S_Algebra_isSmoothAt_of_le_of_finrank_tensorProduct_kaehlerDifferential_eq.lean",
+      "upstream_blob_sha": "c59ac80e1454781ff45453724cf972546a24f5ee",
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_Algebra_isSmoothAt_of_le_of_finrank_tensorProduct_kaehlerDifferential_eq.lean",
+      "module": "RequestProject.Reuse.AnthropicCotangentRankSmoothness",
+      "theorem": "Algebra.isSmoothAt_of_le_of_finrank_tensorProduct_kaehlerDifferential_eq",
+      "imports": [
+        "RequestProject.Reuse.AnthropicSmoothLocalNormal",
+        "Mathlib.RingTheory.Smooth.Fiber",
+        "Mathlib.RingTheory.DiscreteValuationRing.Basic",
+        "Mathlib.RingTheory.Kaehler.Polynomial",
+        "Mathlib.LinearAlgebra.Dimension.Free",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+        "Mathlib.Tactic.Convert",
+        "Lean.Elab.Tactic.Omega"
+      ],
+      "status": "passed",
+      "compatibility_changes": [
+        "Use current IsLocalization.comap_map_of_isPrime_disjoint for the donor under_map theorem.",
+        "Remove three trailing rfl tactics after rewrite already closes the goal.",
+        "Rewrite Ideal.submodule_span_eq before Ideal.map_span."
+      ],
+      "attempt": {
+        "session": 73365,
+        "tag": "nos-defect-zero-20261009T0914",
+        "seconds": 37.89,
+        "exit_code": 1
+      },
+      "verification": {
+        "session": 93407,
+        "tag": "nos-defect-zero-retry-20261009T0934",
+        "seconds": 42.939
+      }
+    },
+    {
+      "upstream_path": "Definitions/Def_NeronModelInfra_SmoothnessDefect.lean",
+      "upstream_blob_sha": "e1164a93748dce52bc1d57ff5c6406153967b45e",
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/Definitions/Def_NeronModelInfra_SmoothnessDefect.lean",
+      "module": "RequestProject.Reuse.AnthropicSmoothnessDefect",
+      "theorem": "NeronModelInfra.smoothnessDefect",
+      "imports": [
+        "Mathlib.AlgebraicGeometry.Stalk",
+        "Mathlib.RingTheory.Length",
+        "Mathlib.RingTheory.Kaehler.Basic",
+        "Mathlib.Algebra.Module.Torsion.Basic"
+      ],
+      "status": "passed",
+      "verification": {
+        "session": 32788,
+        "tag": "nos-defect-foundations-final-20261009T0924",
+        "seconds": 2.56
+      }
+    },
+    {
+      "upstream_path": "P2M/Sol/S_NeronModelInfra_smoothnessDefect_eq_zero_iff_apply_closedPoint_mem_smoothLocus.lean",
+      "upstream_blob_sha": "9b7d90963d9468deb7ff6bfb2f7c4c9b1c297ef3",
+      "upstream_url": "https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_NeronModelInfra_smoothnessDefect_eq_zero_iff_apply_closedPoint_mem_smoothLocus.lean",
+      "module": "RequestProject.Reuse.AnthropicSmoothnessDefectZero",
+      "theorem": "NeronModelInfra.smoothnessDefect_eq_zero_iff_apply_closedPoint_mem_smoothLocus",
+      "imports": [
+        "RequestProject.Reuse.AnthropicSmoothnessDefect",
+        "RequestProject.Reuse.AnthropicCotangentRankSmoothness",
+        "Mathlib.AlgebraicGeometry.Morphisms.Smooth",
+        "Mathlib.RingTheory.Etale.Kaehler",
+        "Mathlib.RingTheory.Flat.TorsionFree",
+        "Mathlib.LinearAlgebra.FreeModule.PID",
+        "Mathlib.AlgebraicGeometry.Noetherian"
+      ],
+      "status": "passed",
+      "compatibility_changes": [
+        "Explicit vector-space freeness for residue-field tensor module.",
+        "Derive scheme finite presentation from existing Noetherian-base and finite-type assumptions, using affine sections.",
+        "Use Module.Flat.torsion_eq_bot directly: current Mathlib lacks automatic Flat-to-IsTorsionFree registration."
+      ],
+      "verification": {
+        "session": 13586,
+        "tag": "nos-defect-zero-consumer-final-20261009T0941",
+        "seconds": 8.355
+      }
+    }
+  ]
+}

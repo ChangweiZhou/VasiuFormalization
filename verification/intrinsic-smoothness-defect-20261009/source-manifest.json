@@ -1,0 +1,53 @@
+{
+  "lean": "4.28.0",
+  "memory_mb": 6500,
+  "jobs": 1,
+  "timeout_seconds_per_module": 180,
+  "modules": [
+    {
+      "module": "Reuse/AnthropicEtaleLocalNormal",
+      "exit_code": 0,
+      "session": 70410,
+      "source_sha256": "bba361a53178c33e2cf4896473f593eb87f8e601fcb309a3198d3810afb20772",
+      "log": "logs/AnthropicEtaleLocalNormal-nos-defect-foundations-retry-20261009T0922.log",
+      "source": "RequestProject/Reuse/AnthropicEtaleLocalNormal.lean",
+      "published_log": "verification/intrinsic-smoothness-defect-20261009/AnthropicEtaleLocalNormal-nos-defect-foundations-retry-20261009T0922.log"
+    },
+    {
+      "module": "Reuse/AnthropicSmoothLocalNormal",
+      "exit_code": 0,
+      "session": 32788,
+      "source_sha256": "dedb7a3c573267086789bfc1de9b71413f2768dae1412f9f6311344f06837b12",
+      "log": "logs/AnthropicSmoothLocalNormal-nos-defect-foundations-final-20261009T0924.log",
+      "source": "RequestProject/Reuse/AnthropicSmoothLocalNormal.lean",
+      "published_log": "verification/intrinsic-smoothness-defect-20261009/AnthropicSmoothLocalNormal-nos-defect-foundations-final-20261009T0924.log"
+    },
+    {
+      "module": "Reuse/AnthropicSmoothnessDefect",
+      "exit_code": 0,
+      "session": 32788,
+      "source_sha256": "b9a6f47acf534e71ce3276d15663014ca23c9d97f8150b299a244fe786cd1989",
+      "log": "logs/AnthropicSmoothnessDefect-nos-defect-foundations-final-20261009T0924.log",
+      "source": "RequestProject/Reuse/AnthropicSmoothnessDefect.lean",
+      "published_log": "verification/intrinsic-smoothness-defect-20261009/AnthropicSmoothnessDefect-nos-defect-foundations-final-20261009T0924.log"
+    },
+    {
+      "module": "Reuse/AnthropicCotangentRankSmoothness",
+      "session": 93407,
+      "exit_code": 0,
+      "source_sha256": "04aa20057b6a77f0e8a10712733dc1a6d5aa2279c2a538b42316c00758d725f9",
+      "log": "logs/AnthropicCotangentRankSmoothness-nos-defect-zero-retry-20261009T0934.log",
+      "source": "RequestProject/Reuse/AnthropicCotangentRankSmoothness.lean",
+      "published_log": "verification/intrinsic-smoothness-defect-20261009/AnthropicCotangentRankSmoothness-nos-defect-zero-retry-20261009T0934.log"
+    },
+    {
+      "module": "Reuse/AnthropicSmoothnessDefectZero",
+      "session": 13586,
+      "exit_code": 0,
+      "source_sha256": "bc3f56512354fc0ac5d5be31946971ced0103e49567895253c00d772d107db39",
+      "log": "logs/AnthropicSmoothnessDefectZero-nos-defect-zero-consumer-final-20261009T0941.log",
+      "source": "RequestProject/Reuse/AnthropicSmoothnessDefectZero.lean",
+      "published_log": "verification/intrinsic-smoothness-defect-20261009/AnthropicSmoothnessDefectZero-nos-defect-zero-consumer-final-20261009T0941.log"
+    }
+  ]
+}
