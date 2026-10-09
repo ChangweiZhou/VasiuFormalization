@@ -1,0 +1,10 @@
+'VasiuICM.WeierstrassCubic.projectiveMultiplicationBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveTorsionScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveTorsionScheme_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveTorsionInclusion_multiplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.projectiveTorsionInclusion_isClosedImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 12.638 seconds; user 11.635; system 0.991

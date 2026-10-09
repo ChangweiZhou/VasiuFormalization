@@ -1,9 +1,7 @@
-# Task state — actual global associativity checked
+# Task state — intrinsic torsion constructed
 
-The actual global projective addition now satisfies associativity, commutativity, both unit laws and both inverse laws over every commutative coefficient ring with W.IsElliptic. All are equalities of actual scheme morphisms on the original projective cubic and its relative products.
+The original projective cubic is an actual commutative group scheme over every commutative coefficient ring with W.IsElliptic: associativity, commutativity, both unit laws and both inverse laws are checked.
 
-Associativity is extended from the genuine common iterated-secant open by faithful localization, proved scheme-theoretic dominance and a separated-target equalizer. No Noetherian, field, reducedness or characteristic-exclusion premise is added. See the [report](docs/GLOBAL_ASSOCIATIVITY_2026-10-08.md) and [exact evidence](verification/global-associativity-20261008/index.json).
+Its multiplication-by-n and intrinsic n-torsion kernel are now constructed for every n. The kernel is the actual pullback with the origin and has a proved closed immersion into the original cubic. [Report](docs/INTRINSIC_TORSION_2026-10-09.md), [existing check records](verification/intrinsic-torsion-20261008/index.json).
 
-Next is intrinsic torsion/full-level moduli construction and the actual all-level pre-abelian model, reusing the project's existing group-object/kernel APIs and proved principal-congruence cofinality/limit transfer. A licensed minimal division-polynomial torsion port from the official larger Anthropic FLT project is in progress. Finite-flat torsion, full bases, the actual tower and required extension-property clauses are still separate completion obligations.
-
-The actual `projectiveCommGroupScheme` interface is now constructed and checked.
+The next bridge compares intrinsic multiplication-by3 with the previously constructed explicit tripling map, reusing existing polynomial identities and the existing split zero-fibre isomorphism. The selective licensed Anthropic EDS/division-polynomial port is also underway. Finite-flat rank, full bases, the actual full-level moduli/tower and the required healthy-regular extension remain separate obligations. Existing accepted results, intrinsic kernel APIs and principal-congruence cofinality are reused.
