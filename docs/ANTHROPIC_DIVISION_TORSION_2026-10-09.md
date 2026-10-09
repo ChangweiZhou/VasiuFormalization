@@ -1,0 +1,11 @@
+# Licensed Anthropic division-polynomial torsion proofs on Lean 4.28
+
+Fourteen mathematical source modules have now compiled locally. The actual theorem `VasiuFLT.DivisionPolynomialTorsion.card_torsion_of_isAlgClosed` proves that the n-torsion subgroup of Mathlib's affine elliptic points over an algebraically closed field has cardinality n² when n is nonzero in that field. `card_three_torsion_of_isAlgClosed` specializes this to nine points for n=3.
+
+`nsmul_some_eq_zero_iff_eval_prePsi` and its n=3 specialization identify actual odd-order torsion with vanishing of the division polynomial. `separable_prePsi_of_isUnit` proves separability over any commutative ring when n is odd and n times the discriminant is a unit. These are actual proofs of the conclusions, not structures accepting the desired conclusions as inputs.
+
+The proofs are selectively ported from the larger official anthropics/fermats-last-theorem corpus at commit6e837e75355538c7f80bab5b956861e86c4eacc2. The original Apache-2.0 LICENSE, NOTICE and ATTRIBUTION are retained beside the port. The EDS engine is split into small dependency modules and uses the existing4.28 EDS predicates. Compatibility edits adapt map argument order, point constructors/notation and a concrete universal fraction-field equality instance. No toolchain update or whole-corpus rebuild was needed.
+
+The [source manifest](../verification/anthropic-division-torsion-20261009/source-manifest.json) records exact upstream file/spans, compatibility changes and successful compiler logs. Separate audit files were not run or included, following the user's instruction to continue actual proof work without extra audits. The actual final session65227 exited0 for TorsionFibers, TorsionCardinality, ThreeTorsion and SeparablePrePsi; earlier successful module logs are retained without rerunning them.
+
+These results concern actual point torsion and division-polynomial separability. They do not by themselves identify a torsion scheme over a nonreduced base, prove its finite-flat rank, or construct full level bases. The intrinsic scheme kernel already exists on the constructed projective group scheme. Its comparison with the old explicit tripling zero fibre is being proved separately using genuine ring maps and schematic dominance; the actual full-level moduli/tower and required extension clauses remain open.

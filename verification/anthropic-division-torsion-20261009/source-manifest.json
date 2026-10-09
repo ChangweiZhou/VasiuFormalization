@@ -1,0 +1,127 @@
+{
+  "upstream_commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+  "verification": "All fourteen mathematical source modules compiled with Lean 4.28.0. Separate audit modules were not run, per user direction.",
+  "modules": [
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSRelations",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "30-481",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "d606b78f78aa86760186816dd869014fe3b98857ed297ba292e7c43f90b78c53",
+      "accepted_log": "logs/EDSRelations-port05.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSComplements",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "483-713",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "9b4621e84f43fc93b1d60f7844e3d11ddf37f1c2dff5172fbb103ea85a20b229",
+      "accepted_log": "logs/EDSComplements-port03.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSCore",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "715-998",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "db3436856170947fb41a0a427afeebe8ddbef1dfabd84dd79a3ed389e066b590",
+      "accepted_log": "logs/EDSCore-port04.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.UniversalCurve",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "1000-1180",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "f23874da421faa748dc42ae1a79755a1a1d3aae6468babe6ca661ead9c7f5798",
+      "accepted_log": "logs/UniversalCurve-port05.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.DivisionPolynomials",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "1182-1271",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "cd63b866a3d5eff803a90a8f800693941e75ed113a40a16ad268c04524e2b032",
+      "accepted_log": "logs/DivisionPolynomials-port05.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.SmulFormula",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "1273-1804",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "f57b6e6e95b18a8c206d86b1f5da42cf40e7aeaa3a865b0c4ff9fdc6c8bc4d26",
+      "accepted_log": "logs/SmulFormula-port06.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSEngine",
+      "upstream": "Definitions/Def_WeierstrassCurve_EDSEngine.lean",
+      "source_lines": "1806-1869",
+      "source_sha256": "4947ab0923d7c6b1b3a82cc971e843c10edbb3acb2df2791234dae8289b572d2",
+      "local_sha256": "fa9055581a3b5cb06b1d5a9710c8011786d470570912bde15f1df77c03471e17",
+      "accepted_log": "logs/EDSEngine-port06.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFormula",
+      "upstream": "P2M/Sol/S_WeierstrassCurve_card_torsion_of_isAlgClosed.lean",
+      "source_lines": "32-294",
+      "source_sha256": "216d04eddd1f7c7ea3b67fb8d1c6bd4fcf2d2b6c1f3a7ea362fc89548cadadf1",
+      "local_sha256": "88b17f2e7021acdd15ed07e73ba8cc1819258964084f991297b2df9880d346d3",
+      "accepted_log": "logs/TorsionFormula-port06.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFibers",
+      "upstream": "P2M/Sol/S_WeierstrassCurve_card_torsion_of_isAlgClosed.lean",
+      "source_lines": "296-935",
+      "source_sha256": "216d04eddd1f7c7ea3b67fb8d1c6bd4fcf2d2b6c1f3a7ea362fc89548cadadf1",
+      "local_sha256": "7ccfb0b62500df8dac754672255b1b524e559a2172519c3927159e93262d918f",
+      "accepted_log": "logs/TorsionFibers-port07.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionCardinality",
+      "upstream": "P2M/Sol/S_WeierstrassCurve_card_torsion_of_isAlgClosed.lean",
+      "source_lines": "937-1335",
+      "source_sha256": "216d04eddd1f7c7ea3b67fb8d1c6bd4fcf2d2b6c1f3a7ea362fc89548cadadf1",
+      "local_sha256": "dd0b5323306dbef33ad748fbcd7925ea98ce891ae2732c92197137f72b5c8290",
+      "accepted_log": "logs/TorsionCardinality-port07.log"
+    }
+  ],
+  "additional_modules": [
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.Compat",
+      "local_sha256": "2fd95251d189f063f8f8b7e7fcd0fadad692f57d5cfedfc682b49431639bbde7",
+      "accepted_log": "logs/Compat-port01.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionCriterion",
+      "local_sha256": "cef1ce70750c0f1dd4a8fd6eea61d823e42d8bf736f17edda13eb50db0a4f30a",
+      "accepted_log": "logs/TorsionCriterion-port06.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.ThreeTorsion",
+      "local_sha256": "da0453a1b63cc975a094e6d7731babcb19de12390a8416880fcd808f1c7279ef",
+      "accepted_log": "logs/ThreeTorsion-port07.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.SeparablePrePsi",
+      "upstream": "P2M/Sol/S_WeierstrassCurve_separable_prePsi_of_isUnit.lean",
+      "source_sha256": "d1033ff278c714ebf048c1a9de3d4d4608e6179efcfd9eaa5599950f17fdec29",
+      "local_sha256": "a126ebd3e933e372348297db0d6c3ad494e58b9957a107a2d3dd53b2556bca73",
+      "accepted_log": "logs/SeparablePrePsi-port07.log"
+    }
+  ],
+  "audit_file": "DivisionPolynomialTorsionAudit.lean",
+  "source_audit": {
+    "cross_module_private_references": [],
+    "forbidden_proof_markers": [],
+    "all_direct_mathlib_artifacts_present": true
+  },
+  "completed_utc": "2026-10-09T01:35:00Z",
+  "audit_file_status": "Not run; exclude audit files from checked publication.",
+  "compatibility_changes": [
+    "Alias existing 4.28 EDS predicates; explicitly name alias-projection lemmas.",
+    "Adapt EDS map theorem argument order and coerce RingHomClass maps to actual RingHom.",
+    "Use existing 4.28 point notation, WeierstrassCurve.baseChange, and map-polynomial API.",
+    "Pass implicit affine Point.some coordinates by name and explicitly bind them in constructor patterns.",
+    "Add only a local Classical.decEq instance for the concrete universal fraction field.",
+    "Use actual base-changed affine Point types instead of unavailable donor curve notation.",
+    "Remove donor P2M pipeline utilities and replace whole-Mathlib import in separability by named dependencies."
+  ]
+}
