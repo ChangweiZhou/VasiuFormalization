@@ -1,5 +1,32 @@
 # Active task state
 
+## Actual coefficient change preserves intrinsic Drinfeld bases (2026-10-10)
+
+The actual intrinsic Drinfeld-basis predicate is now preserved and reflected
+under every coefficient-ring map, at every natural level, on every test scheme.
+This includes nonreduced test schemes. The proof constructs the section
+bijection and the test-carrier pullback isomorphism, then transports the literal
+indexed graph-product and torsion ideals. The coefficient map itself need not
+be an isomorphism. No geometric comparison is supplied as an extra hypothesis.
+
+Six new proof files and a focused signature/axiom check passed under unchanged
+Lean 4.28 bounds. All five endpoint axiom reports contain only propext,
+Classical.choice, and Quot.sound. Exact hashes and captured receipts are in
+verification/coefficient-basis-base-change-20261010.
+
+The next concrete gate constructs the natural actual point equivalence and
+the tensor-product representing package. Its scheme pullback comparison must
+then retain the original distinguished marking and nested-level transitions.
+The separate attachment to the unique original marked-family classifier is
+still being checked; it is not claimed complete in this checkpoint.
+
+The canonical generic Shimura tower and prescribed action/reciprocity,
+arbitrary-family presentations/descent, and healthy-regular EP for the full
+inverse limit remain open. Finite quotients retain smooth finite-type geometry
+and only the specified extensible-pair extension property; full EP belongs to
+the inverse limit. Counterexample guards remain unchanged. No M1 or Target M
+completion is claimed.
+
 ## Actual finite-level and prescribed-marking comparisons (2026-10-10)
 
 The established carrier-induced natural equivalence of actual Drinfeld points

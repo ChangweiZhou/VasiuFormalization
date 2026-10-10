@@ -1,0 +1,16 @@
+import RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldBasis
+
+/-! Focused signatures and axiom reports for the new actual coefficient
+base-change comparison. This file does not recheck accepted auxiliary proofs. -/
+
+#check @VasiuICM.WeierstrassCubic.coefficientSectionEquiv
+#check @VasiuICM.WeierstrassCubic.projectiveCoefficientTestIso
+#check @VasiuICM.WeierstrassCubic.torsionIdealOver_comap_projectiveCoefficient
+#check @VasiuICM.WeierstrassCubic.basisDivisorOver_comap_projectiveCoefficient
+#check @VasiuICM.WeierstrassCubic.isDrinfeldBasisOver_projectiveCoefficient_iff
+
+#print axioms VasiuICM.WeierstrassCubic.coefficientSectionEquiv
+#print axioms VasiuICM.WeierstrassCubic.projectiveCoefficientTestIso
+#print axioms VasiuICM.WeierstrassCubic.torsionIdealOver_comap_projectiveCoefficient
+#print axioms VasiuICM.WeierstrassCubic.basisDivisorOver_comap_projectiveCoefficient
+#print axioms VasiuICM.WeierstrassCubic.isDrinfeldBasisOver_projectiveCoefficient_iff

@@ -1,0 +1,144 @@
+{
+  "checked_at_utc": "2026-10-10T10:35:40Z",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "heartbeats": "default"
+  },
+  "sources": [
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientSectionEquiv.lean",
+      "sha256": "faed5f4573c10eb1d775499b70638fa863c105e3e8e1179020fbac1aa3554bac",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientSectionEquiv",
+        "source_sha256": "faed5f4573c10eb1d775499b70638fa863c105e3e8e1179020fbac1aa3554bac",
+        "exit_code": 0,
+        "seconds": 2.6768312269996386,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientSectionEquiv-coefficient-section-frontier-first01-20261010T1017.log",
+        "finished_at_utc": "2026-10-10T10:17:53.444211+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/WeierstrassCubicCoefficientSectionEquiv.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientTestPullback.lean",
+      "sha256": "f8526a817acba636ab480991ebce2c4ee383267c14ee6ff3253ab2ab010dc925",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientTestPullback",
+        "source_sha256": "f8526a817acba636ab480991ebce2c4ee383267c14ee6ff3253ab2ab010dc925",
+        "exit_code": 0,
+        "seconds": 2.270557774001645,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientTestPullback-coefficient-test-pullback-first01-20261010T1020.log",
+        "finished_at_utc": "2026-10-10T10:20:30.210404+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/WeierstrassCubicCoefficientTestPullback.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientSectionArithmetic.lean",
+      "sha256": "bfcbe8540793dac472a42082d46e82f2439c5aa684ba45b2bcff82bba34580f4",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientSectionArithmetic",
+        "source_sha256": "bfcbe8540793dac472a42082d46e82f2439c5aa684ba45b2bcff82bba34580f4",
+        "exit_code": 0,
+        "seconds": 5.080711218000943,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientSectionArithmetic-coefficient-section-arithmetic-projection02-20261010T1026.log",
+        "finished_at_utc": "2026-10-10T10:26:16.292354+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/WeierstrassCubicCoefficientSectionArithmetic.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientGraphTransport.lean",
+      "sha256": "6e2b3643be2cef54300a20437263608498f71da443ebde0528b26e39a5291766",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientGraphTransport",
+        "source_sha256": "6e2b3643be2cef54300a20437263608498f71da443ebde0528b26e39a5291766",
+        "exit_code": 0,
+        "seconds": 2.373359838000397,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientGraphTransport-coefficient-graph-transport-separated02-20261010T1031.log",
+        "finished_at_utc": "2026-10-10T10:31:08.820582+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/WeierstrassCubicCoefficientGraphTransport.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientTorsionIdeal.lean",
+      "sha256": "4be7e59271a67c3406757fec57972bfe5a7e87fb5013a4d4e937493a8cac9688",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientTorsionIdeal",
+        "source_sha256": "4be7e59271a67c3406757fec57972bfe5a7e87fb5013a4d4e937493a8cac9688",
+        "exit_code": 0,
+        "seconds": 4.5273956729997735,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientTorsionIdeal-coefficient-torsion-ideal-projection02-20261010T1031.log",
+        "finished_at_utc": "2026-10-10T10:31:24.781096+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/WeierstrassCubicCoefficientTorsionIdeal.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldBasis.lean",
+      "sha256": "a7b7b6609985cec33e07599a49b517d019bebc85c547d8cf6e01d4dde255b7d5",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldBasis",
+        "source_sha256": "a7b7b6609985cec33e07599a49b517d019bebc85c547d8cf6e01d4dde255b7d5",
+        "exit_code": 0,
+        "seconds": 4.828933935999885,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldBasis-coefficient-basis-iff-first01-20261010T1031.log",
+        "finished_at_utc": "2026-10-10T10:31:38.115787+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/WeierstrassCubicCoefficientDrinfeldBasis.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Verification/CoefficientDrinfeldBasis.lean",
+      "sha256": "3f3af751788f064bfaafaaaa7ef542665b34df1dda15478a9398f72117d727a6",
+      "receipt": {
+        "module": "Verification.CoefficientDrinfeldBasis",
+        "source_sha256": "3f3af751788f064bfaafaaaa7ef542665b34df1dda15478a9398f72117d727a6",
+        "exit_code": 0,
+        "seconds": 11.447379118999379,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/CoefficientDrinfeldBasis-coefficient-basis-endpoints-20261010T1035.log",
+        "finished_at_utc": "2026-10-10T10:35:40.176443+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-basis-base-change-20261010/CoefficientDrinfeldBasis.log",
+      "compiler_log_sha256": "147d7511bd98cca25926282f64f65bab94d01f7e18aeda048b741ee547c0df2f"
+    }
+  ],
+  "endpoint_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual intrinsic basis preservation and reflection under arbitrary coefficient change on all test schemes; finite representing base change and classifier attachment remain open."
+}
