@@ -1,7 +1,8 @@
 # Active task state
 
 2026-10-10: user prioritizes Vasiu only and correction of the full-model versus
-finite-level specification before more Néron work. Arithmetic queues are paused.
+finite-level specification before more Néron work. Vasiu remains the main proof priority; DRR resumed under the same exclusive
+compiler lane after its separately authorized Muse integration.
 
 Current correction:
 - FullPrimeToPSourceConclusion retains actual inverse-limit identification
@@ -68,8 +69,11 @@ normalized coefficient data, published at
 7d65ca06d025f04d08c0aed89007186e7916d7ab. Unique normalization of arbitrary
 globally presented marked Weierstrass equations has now passed, with its
 direct unique-classifying-map application. The independently defined normal
-algebra and explicit comparison also passed. The next steps preserve this
-classifier under presentation changes and connect the intrinsic marking;
+algebra and explicit comparison also passed. This tranche is published at
+4f3164c7e15054346aabc9fe9cd359e67797c2ba. The subsequent focused checks now
+prove the actual orbit quotient classification, its arbitrary-base-change
+naturality, and the original universal coordinate marking with identity
+classifier. The next geometry connects the intrinsic Drinfeld marking;
 arbitrary elliptic-family presentation/descent remains open.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing

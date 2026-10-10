@@ -131,8 +131,19 @@ predicate and IsUnit(3*Δ). The actual classification consumer constructs its
 unique normalization and unique classifying algebra map from the original
 ring. An independent normalized quotient-localization and its explicit
 algebra isomorphism to the original presentation are also checked.
-The arbitrary-family presentation and descent needed for the fine-moduli
-universal property remain separate obligations. See
+The actual orbit relation is now constructed on globally presented marked
+Weierstrass equations: two presentations are equivalent exactly when an
+admissible variable change transports the equation and all four marking
+coordinates. Their computed normal parameters are a complete invariant.
+Consequently the original coefficient ring naturally represents these
+actual quotient classes on every base algebra. Both directions commute
+with arbitrary algebra maps. The original universal pair P=(0,0),
+Q=(C,B+C) satisfies the full coordinate predicate, and its classifying map
+is the identity of the original coefficient ring.
+
+This closes classification modulo changes of global Weierstrass coordinates.
+The intrinsic Drinfeld comparison and the local presentations/descent of
+arbitrary elliptic families are the next geometric obligations. See
 [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
 
 The canonical-model identification, exact level indexing, prescribed Hecke

@@ -99,9 +99,21 @@ Unique normalization of arbitrary globally presented marked equations and
 their unique original-ring classifying maps are now proved, with the exact
 coordinate level predicate and IsUnit(3*Δ). The independent normal algebra
 has a constructed algebra isomorphism and scheme comparison over the base,
-with actual classifying-point compatibility. Arbitrary-family local
-presentations/descent and the intrinsic marking comparison are still
-required. The precise reuse scope and remaining family-descent obligation are recorded
+with actual classifying-point compatibility.
+
+The actual orbit relation is now constructed on globally presented marked
+Weierstrass equations: two presentations are equivalent exactly when an
+admissible variable change transports the equation and all four marking
+coordinates. Their computed normal parameters are a complete invariant.
+Consequently the original coefficient ring naturally represents these
+actual quotient classes on every base algebra. Both directions commute
+with arbitrary algebra maps. The original universal pair P=(0,0),
+Q=(C,B+C) satisfies the full coordinate predicate, and its classifying map
+is the identity of the original coefficient ring.
+
+This closes classification modulo changes of global Weierstrass coordinates.
+The intrinsic Drinfeld comparison and the local presentations/descent of
+arbitrary elliptic families are the next geometric obligations. The precise reuse scope and remaining family-descent obligation are recorded
 in [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
 
 Exchanging the two independent basis sections preserves the auxiliary

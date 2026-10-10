@@ -64,7 +64,10 @@ algebra-map bijection and both inverse identities. Unique normalization for
 arbitrary globally presented coordinate-marked Weierstrass equations is now
 checked, and its direct consumer constructs the unique original-ring
 classifying map. The independent normalized algebra and actual algebra
-isomorphism are constructed. Next preserve the classifier under changes of
-Weierstrass presentation and connect the actual intrinsic marking. Arbitrary
+isomorphism are constructed. The classifier is now proved invariant under presentation changes and
+arbitrary base change, and the actual orbit quotient is naturally
+represented by the original ring. Its original universal marking satisfies
+the full coordinate predicate and has identity classifier. Next connect
+that coordinate marking to the actual intrinsic Drinfeld marking. Arbitrary
 elliptic-family descent and the canonical generic comparison remain open.
 M1 and Target M remain open.

@@ -1,0 +1,76 @@
+{
+  "base_commit": "4f3164c7e15054346aabc9fe9cd359e67797c2ba",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeClassifyingMap",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeClassifyingMap.lean",
+      "sha256": "8b8dafafe8a9cdf9ce1b693c4bc6bef4297afd27bef4f43ef90d0c96a458e9b4",
+      "started_at": "2026-10-10T03:17:18.099105+00:00",
+      "elapsed_seconds": 2.766,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/StandardModularLevelThreeClassifyingMap-marked-classifying-map-20261010T0317.log"
+    },
+    {
+      "module": "RequestProject.External.FLT.LevelThreeNormalForm.NormalizationBaseChange",
+      "source": "RequestProject/External/FLT/LevelThreeNormalForm/NormalizationBaseChange.lean",
+      "sha256": "efcc270471a272f3283e0bc7484f0d0be85c51a6605f25cf0644b29488e75769",
+      "started_at": "2026-10-10T03:17:57.229975+00:00",
+      "elapsed_seconds": 2.253,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/NormalizationBaseChange-normalization-base-change-20261010T0318.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeClassifyingMapBaseChange",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeClassifyingMapBaseChange.lean",
+      "sha256": "eb09d1a05e7697379fa24c38196cbaca6fd51bcee4c6f85092e260e5dbada1e2",
+      "started_at": "2026-10-10T03:18:29.127737+00:00",
+      "elapsed_seconds": 2.318,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/StandardModularLevelThreeClassifyingMapBaseChange-marked-classifying-base-change-20261010T0318.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularUniversalCoordinateMarking",
+      "source": "RequestProject/Vasiu/StandardModularUniversalCoordinateMarking.lean",
+      "sha256": "0e503d009910b9d64020a074bbeac7369f1162549576efcdcfc49e78841662b8",
+      "started_at": "2026-10-10T03:21:25.352689+00:00",
+      "elapsed_seconds": 4.808,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/StandardModularUniversalCoordinateMarking-universal-coordinate-marking-20261010T0321b.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedPresentationData",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedPresentationData.lean",
+      "sha256": "6d28f917345ad67407fb7eb866cc725d3dfac4f2a1c03530a7652e8501ad780b",
+      "started_at": "2026-10-10T03:24:51.812243+00:00",
+      "elapsed_seconds": 2.683,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/StandardModularLevelThreeMarkedPresentationData-marked-presentation-quotient-20261010T0324.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedPresentationQuotient",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedPresentationQuotient.lean",
+      "sha256": "23c688899c4f20aa1f10d8deb44417bea803a57e53355d11c612af9cffe11a6f",
+      "started_at": "2026-10-10T03:25:39.272695+00:00",
+      "elapsed_seconds": 3.202,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/StandardModularLevelThreeMarkedPresentationQuotient-marked-presentation-quotient-20261010T0325.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedPresentationBaseChange",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedPresentationBaseChange.lean",
+      "sha256": "bb4f750a4f2b88cc08e3f5dbb12b65b88d5d31ee5802d94ac210d5619ae82c49",
+      "started_at": "2026-10-10T03:25:42.475301+00:00",
+      "elapsed_seconds": 2.708,
+      "exit_code": 0,
+      "log": "verification/level-three-marked-quotient-20261010/StandardModularLevelThreeMarkedPresentationBaseChange-marked-presentation-quotient-20261010T0325.log"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}

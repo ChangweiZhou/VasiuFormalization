@@ -100,6 +100,22 @@ localization of R[A,D]/(F) at D*b*(A³-27b), where b=D(D-A-1). Its universal
 property and explicit mutually inverse maps to the original B,C algebra are
 proved, preserving the normalized curve and marked coordinate.
 
+## Actual quotient classification and naturality
+
+The actual orbit relation is now constructed on globally presented marked
+Weierstrass equations: two presentations are equivalent exactly when an
+admissible variable change transports the equation and all four marking
+coordinates. Their computed normal parameters are a complete invariant.
+Consequently the original coefficient ring naturally represents these
+actual quotient classes on every base algebra. Both directions commute
+with arbitrary algebra maps. The original universal pair P=(0,0),
+Q=(C,B+C) satisfies the full coordinate predicate, and its classifying map
+is the identity of the original coefficient ring.
+
+This closes classification modulo changes of global Weierstrass coordinates.
+The intrinsic Drinfeld comparison and the local presentations/descent of
+arbitrary elliptic families are the next geometric obligations.
+
 ## Reusing the distinguished original-group basis inputs
 
 The published sources already provide the genuine affine section constructor

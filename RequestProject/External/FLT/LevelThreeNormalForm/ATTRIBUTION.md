@@ -61,3 +61,10 @@ predicate. The theorem concerns a global Weierstrass presentation. Arbitrary
 elliptic-family local presentations, descent, and the original
 Drinfeld-to-coordinate compatibility remain distinct obligations.
 
+
+## Naturality extension
+
+NormalizationBaseChange is a new direct consequence of the preserved unique
+normalization theorem: the normalizing change and the complete normalized
+marked data commute with every ring map. It retains all the hypotheses
+above and does not assume a comparison map, flatness or injectivity.
