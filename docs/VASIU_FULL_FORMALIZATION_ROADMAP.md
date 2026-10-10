@@ -181,3 +181,26 @@ Use focused checks of changed producers and their immediate consumers.
 Regenerate an unchanged artifact only when the new consumer needs it.
 Reuse accepted proofs; retain the exclusive compiler, one thread, 6500 MB
 and 180 seconds per file. Preserve source hashes and captured terminals.
+
+## Original universal family and local classifier gluing
+
+The actual original B,C family now satisfies the full universal property for
+globally presented coordinate-marked equations: there is a unique algebra
+map and a unique admissible change carrying its pullback to the input marked
+equation. The proof identifies the inverse representing map with that actual
+original family, rather than an abstract normalized representative.
+
+The ordered marking removes every coordinate stabilizer. Pairwise changes
+between matching marked presentations are unique and therefore obey the
+cocycle equation. The classifier itself now glues uniquely over an affine
+open cover: on arbitrary affine covers of the actual pairwise overlaps,
+coordinate equivalence forces equality of the restricted classifiers. The
+glued morphism is over the given base. Overlaps need not be affine, and
+neither equality of local classifiers nor a global comparison is assumed.
+
+The gluing input still includes genuine local marked Weierstrass
+presentations and actual restriction maps. Constructing those presentations
+for arbitrary elliptic schemes, identifying the intrinsic Drinfeld marking,
+and realizing/gluing the family isomorphisms remain necessary. This is not
+yet arbitrary elliptic-family representability or the canonical Shimura
+comparison.

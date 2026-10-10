@@ -1,0 +1,40 @@
+{
+  "base_commit": "e8e3849f0b4c310eb515efd96c52f9eb3a39e18a",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedRigidity",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedRigidity.lean",
+      "sha256": "de603567ef0d97974422a9b9643955258ba4c7004ded6a81929ce14161cb027b",
+      "started_at": "2026-10-10T03:29:13.539449+00:00",
+      "elapsed_seconds": 2.393,
+      "exit_code": 0,
+      "log": "verification/level-three-universal-gluing-20261010/StandardModularLevelThreeMarkedRigidity-marked-rigidity-gluing-20261010T0329.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeLocalClassifyingGluing",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeLocalClassifyingGluing.lean",
+      "sha256": "dc9c138e227c6a575cddcca6531fd9c779ddd4530e42732f48fa755a75d7bae9",
+      "started_at": "2026-10-10T03:34:21.208400+00:00",
+      "elapsed_seconds": 4.883,
+      "exit_code": 0,
+      "log": "verification/level-three-universal-gluing-20261010/StandardModularLevelThreeLocalClassifyingGluing-local-classifier-universal-family-20261010T0333.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeUniversalMarkedFamily",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeUniversalMarkedFamily.lean",
+      "sha256": "9d399465e130b213d3da4da205d2ebff5aac26af0f8cdc58c48fb769c3ae915c",
+      "started_at": "2026-10-10T03:34:26.091823+00:00",
+      "elapsed_seconds": 2.547,
+      "exit_code": 0,
+      "log": "verification/level-three-universal-gluing-20261010/StandardModularLevelThreeUniversalMarkedFamily-local-classifier-universal-family-20261010T0333.log"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}
