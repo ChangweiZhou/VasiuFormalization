@@ -1,0 +1,82 @@
+{
+  "base_commit": "97800931d33065d2d4af463708e794c42af9ae9d",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "maxHeartbeats": "default 200000"
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodMarked",
+      "source_sha256": "7c294e0e81115591664fc4bf0463f74d1364ad090f7ea43beeb22146e800f648",
+      "exit_code": 0,
+      "seconds": 8.690243718996499,
+      "log": "verification/weierstrass-geometric-overlap-gluing-20261010/WeierstrassCubicOriginIsoNeighborhoodMarked-actual-marked-projective-recognition-first01-20261010T1355.log",
+      "finished_at_utc": "2026-10-10T13:55:55.221471+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodMarked.lean",
+      "log_sha256": "bf2507a2f72c23e3f2de7f87c3b3306cb2cd39e34e39b7933e8a2477461eba09"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeGeometricOverlapGluing",
+      "source_sha256": "ba5ff6197fd3a0546ef4d66b6b38a23a42596193042bb608c08901708e2a12e4",
+      "exit_code": 0,
+      "seconds": 10.145743430999573,
+      "log": "verification/weierstrass-geometric-overlap-gluing-20261010/StandardModularLevelThreeGeometricOverlapGluing-actual-geometric-overlap-gluing-first01-20261010T1356.log",
+      "finished_at_utc": "2026-10-10T13:57:01.226328+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeGeometricOverlapGluing.lean",
+      "log_sha256": "49e6f005ce955e7cac87d802bb1c3d3e46d526519b331f4cbf5e70f7d2af5ab0"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeLocalClassifyingGluing",
+      "source_sha256": "dc9c138e227c6a575cddcca6531fd9c779ddd4530e42732f48fa755a75d7bae9",
+      "exit_code": 0,
+      "seconds": 5.783375117000105,
+      "log": "verification/weierstrass-geometric-overlap-gluing-20261010/StandardModularLevelThreeLocalClassifyingGluing-actual-geometric-overlap-input-first01-20261010T1354.log",
+      "finished_at_utc": "2026-10-10T13:54:58.422927+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeLocalClassifyingGluing.lean",
+      "log_sha256": "02d9d4ae8383c96fd92869c741472edfa98444ed9c2a27ff37f161dc52fa002b"
+    }
+  ],
+  "axiom_reports": {
+    "VasiuICM.WeierstrassCubic.affineEquationSection_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation.isEquivalent_of_marked_projectiveIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation.existsUnique_variableChange_of_marked_projectiveIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularIntegralLevelThree.existsUnique_localMarkedClassifier_of_projective_overlaps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.StandardModularIntegralLevelThree.existsUnique_localMarkedClassifier_over_of_projective_overlaps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "validation_scope": "Two new marked-recognition/geometric-gluing sources plus one exact necessary missing published artifact. Present accepted inputs not rerun."
+}

@@ -1,7 +1,7 @@
 # Remaining geometric input for the canonical modular comparison
 
-Status after recognition of original Weierstrass isomorphisms (2026-10-10),
-built on pole-pullback checkpoint `62196ed025d77f8134cc9061221df8acd7c073ab`.
+Status after geometric marked-overlap gluing (2026-10-10),
+built on isomorphism-recognition checkpoint `97800931d33065d2d4af463708e794c42af9ae9d`.
 
 ## What is already constructed
 
@@ -16,7 +16,7 @@ shear acts on their points, schemes, diagram, and existing inverse limit.
 identifies the integral level-three generic fibre with the fixed rational
 level-three scheme. This comparison must be reused, not reconstructed.
 
-## Remaining local presentation and overlap attachment
+## Remaining local presentation existence
 
 `existsUnique_localMarkedClassifier` glues classifiers from supplied local
 Weierstrass equations and supplied admissible changes on their overlaps.
@@ -27,8 +27,13 @@ constructs that change, proves the transformed coefficient identity, and
 identifies the supplied original projective map with the existing constructor.
 It uses only the original origin and base squares, over every commutative ring.
 `admissibleCoordinates_injective` gives uniqueness of its affine parameters.
-The narrow interface attachment to the local marked classifier remains to be
-checked; it must reuse the original overlap maps and original marked sections.
+The exact marked attachment now compares the original marking sections and
+produces IsEquivalent, with a unique admissible marked change. The new
+`existsUnique_localMarkedClassifier_of_projective_overlaps` theorem and its
+over-base variant consume actual overlap isomorphisms and derive the unique
+global classifier. No supplied admissible-change or classifier-compatibility
+hypothesis remains in this interface. Local equations and actual affine
+overlap covers are still supplied.
 
 The recognition proof constructs an actual principal neighbourhood mapping
 into the target origin chart, derives the parameter unit from augmentation
