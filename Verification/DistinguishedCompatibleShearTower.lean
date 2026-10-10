@@ -1,0 +1,15 @@
+import RequestProject.Vasiu.StandardModularDistinguishedCompatibleShearTower
+
+/-! Focused checks of the literal coefficient-three action on the original tower. -/
+
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeEquiv_first
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeEquiv_symm_first
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeEquiv_map
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeIso_over
+#check VasiuICM.StandardModularDistinguishedCompatible.pointEquiv_shearThree
+#check VasiuICM.StandardModularDistinguishedCompatible.lower_shearThreeEquiv
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeIso_transition
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeDiagramIso
+
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldPointLower_shear_comm
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldCompatibleLevelShearIso_transition

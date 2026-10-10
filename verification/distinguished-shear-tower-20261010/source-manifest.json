@@ -1,0 +1,91 @@
+{
+  "base_commit": "f7f8d7e14c683895543d52a23656e8ae5226e72e",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "maxHeartbeats": "default 200000"
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldShearLowering",
+      "source_sha256": "25dec0e15c7f5bc85871f6ca033070966d3a9be5f07293ef17f3a44407c786cf",
+      "exit_code": 0,
+      "seconds": 4.778359400999761,
+      "log": "verification/distinguished-shear-tower-20261010/IntrinsicDrinfeldShearLowering-compatible-shear-transitions-first01-20261010T1221.log",
+      "finished_at_utc": "2026-10-10T12:21:22.488705+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldShearLowering.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldCompatibleShearTransitions",
+      "source_sha256": "5418eb56ee8039b5d90a050c85b11edcb56d37ea688db18c35f32768109ae130",
+      "exit_code": 0,
+      "seconds": 4.627522143999158,
+      "log": "verification/distinguished-shear-tower-20261010/IntrinsicDrinfeldCompatibleShearTransitions-compatible-shear-transitions-mapfix02-20261010T1224.log",
+      "finished_at_utc": "2026-10-10T12:24:25.204920+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldCompatibleShearTransitions.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleShear",
+      "source_sha256": "d705786dbd2162023ea8a90f0b2097dcfb0c2e3076add04b7f4e911b0b8ede3d",
+      "exit_code": 0,
+      "seconds": 5.280659074000141,
+      "log": "verification/distinguished-shear-tower-20261010/StandardModularDistinguishedCompatibleShear-distinguished-shear-first01-20261010T1224.log",
+      "finished_at_utc": "2026-10-10T12:24:30.521434+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleShear.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleShearTower",
+      "source_sha256": "ebebb527c9cdc3cacdf6eb8437b67967df51a04319075ba8bd89455188ec3417",
+      "exit_code": 0,
+      "seconds": 5.030667639999592,
+      "log": "verification/distinguished-shear-tower-20261010/StandardModularDistinguishedCompatibleShearTower-distinguished-shear-tower-first01-20261010T1224.log",
+      "finished_at_utc": "2026-10-10T12:24:35.589994+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleShearTower.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Verification.DistinguishedCompatibleShearTower",
+      "source_sha256": "c65fac96a638e230bca41c998c7b7f00e357567d616088522b0d79d0ef19d5be",
+      "exit_code": 0,
+      "seconds": 9.291213540000172,
+      "log": "verification/distinguished-shear-tower-20261010/DistinguishedCompatibleShearTower-distinguished-shear-tower-endpoints-first01-20261010T1224.log",
+      "finished_at_utc": "2026-10-10T12:24:44.918672+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "Verification/DistinguishedCompatibleShearTower.lean",
+      "log_sha256": "073f0e06fce53180702612440fbb13ba56d1a2d79ee3e6788fc60065707a76f8"
+    }
+  ],
+  "axiom_reports": {
+    "VasiuICM.CommGroupSchemeOver.drinfeldPointLower_shear_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.CommGroupSchemeOver.drinfeldCompatibleLevelShearIso_transition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "validation_scope": "Four new proof sources and one focused verification only; all accepted imports reused. Concrete original endpoints are signature and proof checks, not new transitive axiom reports."
+}
