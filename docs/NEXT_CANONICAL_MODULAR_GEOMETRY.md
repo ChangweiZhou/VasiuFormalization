@@ -1,7 +1,7 @@
 # Remaining geometric input for the canonical modular comparison
 
-Status after the original inverse-limit shear checkpoint
-`02a07aa362854efcdb7730ad4a3fdf5ef0b17536` (2026-10-10).
+Status after the actual origin pole-coordinate tranche (2026-10-10),
+built on origin-geometry checkpoint `2229e8653fc5a8c91931e9e7eec456aa68c9efea`.
 
 ## What is already constructed
 
@@ -32,9 +32,14 @@ curves. On the actual principal neighbourhood D(d) of the origin, it also
 identifies the augmentation kernel with (u), proves u regular, and proves the
 full equation v*d=u^3 with d restricting to 1 at the origin. These are concrete
 inputs to recovering changes of variables; they do not yet prove that the
-affine isomorphism has the admissible Weierstrass form. The next local consumer
-identifies the original affine coordinates as d/u^2 and d/u^3 on the punctured
-origin neighbourhood, before the required pole-order filtration argument.
+affine isomorphism has the admissible Weierstrass form. The actual original affine coordinates are now identified as d/u^2 and
+d/u^3 on the punctured neighbourhood, and this map is attached to the original
+projective cubic through its actual chart transition. Their strict pole bounds
+2 and 3, including coefficient-sensitive obstructions over nonreduced rings,
+are proved. The existing monic basis supplies the unique p(x)+q(x)y form.
+The remaining filtration calculation must show that every function of bound
+2 is a+b*x and every function of bound 3 is a+b*x+c*y, then connect this
+filtration to pullback along arbitrary origin-preserving geometric isomorphisms.
 
 A genuine geometric producer must prove that every relative-dimension-one
 `AbelianSchemeCore` admits affine-local elliptic Weierstrass presentations by
