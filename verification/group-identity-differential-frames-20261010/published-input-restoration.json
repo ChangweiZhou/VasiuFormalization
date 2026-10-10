@@ -1,0 +1,428 @@
+{
+  "purpose": "Missing byte-exact published inputs for actual identity differential comparison and original group attachment",
+  "published_catalog_tree": "a383c4cde40dd3979cd80158be8ebdd1ac79bcff",
+  "present_accepted_inputs_skipped": [
+    "RequestProject.Reuse.AnthropicAffineCompat",
+    "RequestProject.Reuse.AnthropicRelativeGroupLaw",
+    "RequestProject.Crystalline.GroupSchemeOver",
+    "RequestProject.Crystalline.MultiplicationByN",
+    "RequestProject.Reuse.AnthropicRelativeGroupLawKernel",
+    "RequestProject.Crystalline.AnthropicRelativeGroupLawBridge"
+  ],
+  "restored_exact_inputs": [
+    {
+      "module": "RequestProject.Reuse.AnthropicPresheafExteriorPower",
+      "source_sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba",
+      "git_blob_sha": "83154f532fc799acda2713cb0d88b64a0f1b963c",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicPresheafExteriorPower",
+        "source_sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba",
+        "exit_code": 0,
+        "seconds": 33.817058026997984,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicPresheafExteriorPower-identity-differential-imports-20261010T141503-1.log",
+        "finished_at_utc": "2026-10-10T14:15:36.872971+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleExteriorPower",
+      "source_sha256": "16aa59b039d485691dfc138467729e17ca0627699221cdd23319272348bdf5bc",
+      "git_blob_sha": "9ff4b792af32266d918b5552ff7636beb6739a49",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicModuleExteriorPower",
+        "source_sha256": "16aa59b039d485691dfc138467729e17ca0627699221cdd23319272348bdf5bc",
+        "exit_code": 0,
+        "seconds": 2.822757156998705,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicModuleExteriorPower-identity-differential-imports-20261010T141503-2.log",
+        "finished_at_utc": "2026-10-10T14:15:39.730732+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerModule",
+      "source_sha256": "eecd08aae0c3b4b76a5131cd7f8901da20dfc4316a52891550c84b8768b33d50",
+      "git_blob_sha": "5618604202c42bb6bcd12cd9919c6ca820b2183a",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerModule",
+        "source_sha256": "eecd08aae0c3b4b76a5131cd7f8901da20dfc4316a52891550c84b8768b33d50",
+        "exit_code": 0,
+        "seconds": 6.282872877000045,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerModule-identity-differential-imports-20261010T141503-3.log",
+        "finished_at_utc": "2026-10-10T14:15:46.052252+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerPullback",
+      "source_sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5",
+      "git_blob_sha": "7d79c7e42deceb2e5cd44659b4dd1e86a0c01b3e",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerPullback",
+        "source_sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5",
+        "exit_code": 0,
+        "seconds": 9.944400396001583,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerPullback-identity-differential-imports-20261010T141503-4.log",
+        "finished_at_utc": "2026-10-10T14:15:56.032063+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicKaehlerPullback.lean:62:0: warning: automatically included section variable(s) unused in theorem `AnthropicKaehlerPullback.OmegaPull.unit1_apply`:\n  [CommRing A]\n  [Algebra A B]\n  h\u03c6\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [CommRing A] [Algebra A B] h\u03c6 in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n",
+      "log_sha256": "e101c3173363c113a4c15ece61bccf1556c7ea023d26c6912aa346edd59e46f9"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleLocalizationGlue",
+      "source_sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7",
+      "git_blob_sha": "b32795213d021d9d9c3e77b6f124a009cdb9ec6a",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicModuleLocalizationGlue",
+        "source_sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7",
+        "exit_code": 0,
+        "seconds": 3.1736918710012105,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicModuleLocalizationGlue-identity-differential-imports-20261010T141503-5.log",
+        "finished_at_utc": "2026-10-10T14:15:59.239486+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerAffineSections",
+      "source_sha256": "b81609d49b81597d6b8ef13ba3e0c755ebb68ab4f59501b30a3cf994974c8aea",
+      "git_blob_sha": "63aa1d4d121ac655e34006f2a395bfdf39fda14f",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerAffineSections",
+        "source_sha256": "b81609d49b81597d6b8ef13ba3e0c755ebb68ab4f59501b30a3cf994974c8aea",
+        "exit_code": 0,
+        "seconds": 15.312953139997262,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerAffineSections-identity-differential-imports-20261010T141503-6.log",
+        "finished_at_utc": "2026-10-10T14:16:14.587536+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerSmoothBasis",
+      "source_sha256": "cd4e65a0e4e56540311f927e18c589d95d0207b9b68a9410b812c521a84ac4f5",
+      "git_blob_sha": "12c480366d15086f7d36eb33e4a15b988ed5115f",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerSmoothBasis",
+        "source_sha256": "cd4e65a0e4e56540311f927e18c589d95d0207b9b68a9410b812c521a84ac4f5",
+        "exit_code": 0,
+        "seconds": 6.78929685500043,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerSmoothBasis-identity-differential-imports-20261010T141802-1.log",
+        "finished_at_utc": "2026-10-10T14:18:09.695448+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerAffinePullback",
+      "source_sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20",
+      "git_blob_sha": "b25a5331eb73792b5e2edaf1be04cd8d9aae5172",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerAffinePullback",
+        "source_sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20",
+        "exit_code": 0,
+        "seconds": 3.6246979540010216,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerAffinePullback-identity-differential-imports-20261010T141802-2.log",
+        "finished_at_utc": "2026-10-10T14:18:13.357975+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerAffineRestriction",
+      "source_sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8",
+      "git_blob_sha": "06b5b3f0b9461ca2f7654807d69441895071fdb0",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerAffineRestriction",
+        "source_sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8",
+        "exit_code": 0,
+        "seconds": 3.8262250019979547,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerAffineRestriction-identity-differential-imports-20261010T141802-3.log",
+        "finished_at_utc": "2026-10-10T14:18:17.222190+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModulesPullbackLocalSection",
+      "source_sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619",
+      "git_blob_sha": "987cd46158394d4e9e525d4434732d4eb2764117",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicModulesPullbackLocalSection",
+        "source_sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619",
+        "exit_code": 0,
+        "seconds": 3.9257588910004415,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicModulesPullbackLocalSection-identity-differential-imports-20261010T141802-4.log",
+        "finished_at_utc": "2026-10-10T14:18:21.189051+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineSectionBases",
+      "source_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "git_blob_sha": "4f06a6d66c9a48a6ced0ce14c4829e6963018903",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicAffineSectionBases",
+        "source_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+        "exit_code": 0,
+        "seconds": 4.480133967001166,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicAffineSectionBases-identity-differential-imports-20261010T141802-5.log",
+        "finished_at_utc": "2026-10-10T14:18:25.704236+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleFrames",
+      "source_sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "git_blob_sha": "62292f91170eacbffbbf337c05f8578aeeecf72e",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicModuleFrames",
+        "source_sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+        "exit_code": 0,
+        "seconds": 4.6786578799983545,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicModuleFrames-identity-differential-imports-20261010T141802-6.log",
+        "finished_at_utc": "2026-10-10T14:18:30.413202+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleFrameIsomorphism",
+      "source_sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2",
+      "git_blob_sha": "67a66250521ef56613bb9120022ccaa8a72b169a",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicModuleFrameIsomorphism",
+        "source_sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2",
+        "exit_code": 0,
+        "seconds": 3.625697384002706,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicModuleFrameIsomorphism-identity-differential-imports-20261010T142101-1.log",
+        "finished_at_utc": "2026-10-10T14:21:05.560018+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleFramePullback",
+      "source_sha256": "fed55b843afdbffe76766341e5f30fa5788cb6a27cfb23be473fd01b1ce813a6",
+      "git_blob_sha": "d87bc2c383b80a328c7cc1523e9031de575669de",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicModuleFramePullback",
+        "source_sha256": "fed55b843afdbffe76766341e5f30fa5788cb6a27cfb23be473fd01b1ce813a6",
+        "exit_code": 0,
+        "seconds": 9.412314459998015,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicModuleFramePullback-identity-differential-imports-20261010T142101-2.log",
+        "finished_at_utc": "2026-10-10T14:21:15.011355+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicModuleFramePullback.lean:100:48: warning: This simp argument is unused:\n  Scheme.Modules.Hom.id_app\n\nHint: Omit it from the simp argument list.\n  simp only [Scheme.Modules.Hom.comp_app, CategoryTheory.comp_apply, Adjunction.comp_unit_app,\n      Scheme.Modules.pushforward_map_app, Functor.comp_obj,\n      Scheme.Modules.pushforwardComp_hom_app_app, S\u0335c\u0335h\u0335e\u0335m\u0335e\u0335.\u0335M\u0335o\u0335d\u0335u\u0335l\u0335e\u0335s\u0335.\u0335H\u0335o\u0335m\u0335.\u0335i\u0335d\u0335_\u0335a\u0335p\u0335p\u0335,\u0335 \u0335CategoryTheory.id_apply] at h'\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicModuleFramePullback.lean:100:75: warning: This simp argument is unused:\n  CategoryTheory.id_apply\n\nHint: Omit it from the simp argument list.\n  simp only [Scheme.Modules.Hom.comp_app, CategoryTheory.comp_apply, Adjunction.comp_unit_app,\n      Scheme.Modules.pushforward_map_app, Functor.comp_obj,\n      Scheme.Modules.pushforwardComp_hom_app_app, Scheme.Modules.Hom.id_app,\u0335 \u0335C\u0335a\u0335t\u0335e\u0335g\u0335o\u0335r\u0335y\u0335T\u0335h\u0335e\u0335o\u0335r\u0335y\u0335.\u0335i\u0335d\u0335_\u0335a\u0335p\u0335p\u0335l\u0335y\u0335] at h'\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicModuleFramePullback.lean:206:4: warning: 'all_goals try rfl' tactic does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n",
+      "log_sha256": "1d7881b15d57c5e599fa7440fec5ecb683df510010fdf6729ddc563a2960bf94"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerBaseChange",
+      "source_sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5",
+      "git_blob_sha": "885a94524bf5713b37c145ad40a69b48656814e9",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerBaseChange",
+        "source_sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5",
+        "exit_code": 0,
+        "seconds": 9.894272473000456,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerBaseChange-identity-differential-imports-20261010T142101-3.log",
+        "finished_at_utc": "2026-10-10T14:21:24.940942+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicKaehlerBaseChange.lean:145:41: warning: This simp argument is unused:\n  algAU\n\nHint: Omit it from the simp argument list.\n  simp only [algA\u0335U\u0335,\u0335 \u0335a\u0335l\u0335g\u0335BV, algUV, Scheme.Hom.appLE_eq_app]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicKaehlerBaseChange.lean:145:48: warning: This simp argument is unused:\n  algBV\n\nHint: Omit it from the simp argument list.\n  simp only [algAU, algB\u0335V\u0335,\u0335 \u0335a\u0335l\u0335g\u0335UV, Scheme.Hom.appLE_eq_app]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicKaehlerBaseChange.lean:145:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n",
+      "log_sha256": "615fe310834e19df0999d9b025f334631a3eb6abb5538a83dc7810881d14fa26"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerComposition",
+      "source_sha256": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff",
+      "git_blob_sha": "5fcb2e2d9f18fccc2beb66f397ae32ecb8d8b4cc",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerComposition",
+        "source_sha256": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff",
+        "exit_code": 0,
+        "seconds": 3.575504620999709,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerComposition-identity-differential-imports-20261010T142101-4.log",
+        "finished_at_utc": "2026-10-10T14:21:28.556238+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicKaehlerComparison",
+      "source_sha256": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c",
+      "git_blob_sha": "9d99b3357cb5d323a9671fb239c8db767472692e",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicKaehlerComparison",
+        "source_sha256": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c",
+        "exit_code": 0,
+        "seconds": 2.974586422002176,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicKaehlerComparison-identity-differential-imports-20261010T142101-5.log",
+        "finished_at_utc": "2026-10-10T14:21:31.567745+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeGroupLawPullback",
+      "source_sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1",
+      "git_blob_sha": "388841b6bbdb639aef2e3d93f85ba6d295b17e1e",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicRelativeGroupLawPullback",
+        "source_sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1",
+        "exit_code": 0,
+        "seconds": 2.823287449999043,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicRelativeGroupLawPullback-identity-differential-imports-20261010T142101-6.log",
+        "finished_at_utc": "2026-10-10T14:21:34.438468+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeGroupDifferential",
+      "source_sha256": "3b5bcd09f9889be57411ab3e8120808f52c17e2c3b0231d6a03fdd883a49f0d1",
+      "git_blob_sha": "e14eb32a33117e2ed2fa3cbccfa5f598593809c2",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicRelativeGroupDifferential",
+        "source_sha256": "3b5bcd09f9889be57411ab3e8120808f52c17e2c3b0231d6a03fdd883a49f0d1",
+        "exit_code": 0,
+        "seconds": 3.123735803997988,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicRelativeGroupDifferential-identity-differential-imports-20261010T142330-1.log",
+        "finished_at_utc": "2026-10-10T14:23:33.313214+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicTranslationDifferentialRestriction",
+      "source_sha256": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070",
+      "git_blob_sha": "8ad967857f86ad7ad07394cf14f48ad6640ecb5a",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicTranslationDifferentialRestriction",
+        "source_sha256": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070",
+        "exit_code": 0,
+        "seconds": 3.223715018997609,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicTranslationDifferentialRestriction-identity-differential-imports-20261010T142330-2.log",
+        "finished_at_utc": "2026-10-10T14:23:36.570384+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeTranslationCocycle",
+      "source_sha256": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492",
+      "git_blob_sha": "1482d7576f688192707bc60898603cc42510e98d",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicRelativeTranslationCocycle",
+        "source_sha256": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492",
+        "exit_code": 0,
+        "seconds": 3.3267829029973655,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicRelativeTranslationCocycle-identity-differential-imports-20261010T142330-3.log",
+        "finished_at_utc": "2026-10-10T14:23:39.935697+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Reuse/AnthropicRelativeTranslationCocycle.lean:149:2: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n",
+      "log_sha256": "0dae9cdb5337f8ab95fc430c2314d394a5d98d3d37a319ea62a18bacc50bbe7b"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicTranslationDifferentialComparison",
+      "source_sha256": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+      "git_blob_sha": "872e57b567a94299dfe90cfda852583dda1e05b8",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicTranslationDifferentialComparison",
+        "source_sha256": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+        "exit_code": 0,
+        "seconds": 2.8730877160014643,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicTranslationDifferentialComparison-identity-differential-imports-20261010T142330-4.log",
+        "finished_at_utc": "2026-10-10T14:23:42.845126+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicIdentityDifferentialComparison",
+      "source_sha256": "1bbd4da1b8120243e62815a64e41ab540d7283c8807af7583406d534dee5fe9f",
+      "git_blob_sha": "6e7c7d87a6cbb60324b60862d74c3ec38da05d72",
+      "receipt": {
+        "module": "RequestProject.Reuse.AnthropicIdentityDifferentialComparison",
+        "source_sha256": "1bbd4da1b8120243e62815a64e41ab540d7283c8807af7583406d534dee5fe9f",
+        "exit_code": 0,
+        "seconds": 72.21927134200087,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AnthropicIdentityDifferentialComparison-identity-differential-imports-20261010T142330-5.log",
+        "finished_at_utc": "2026-10-10T14:24:55.098694+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_text": "",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

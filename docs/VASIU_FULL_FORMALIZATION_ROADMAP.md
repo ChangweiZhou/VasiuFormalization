@@ -1,5 +1,32 @@
 # Vasiu formalization roadmap
 
+## Actual base-local identity differential frames (2026-10-10)
+
+For the original smooth relative-dimension-one group over Spec R, the new
+exists_identityDifferentialLocalFrame theorem constructs a neighbourhood of
+each base point and a frame of the actual identity differential sheaf.
+It works over every commutative coefficient ring; the smooth Kähler basis at
+the original identity supplies the frame. No field, frame, or desired
+differential isomorphism is assumed.
+
+The original affine-chart points, their refinement, and the canonical
+identity comparison between pullbacks of two fixed carrier sheaves are
+also constructed. Generic affine module descent and canonical pullback-square
+coherence are checked as the support for the next global attachment.
+Six exact new sources passed with eight distinct standard-only axiom reports;
+their source-matched receipts are in
+verification/group-identity-differential-frames-20261010.
+Twenty-three byte-exact missing published inputs were materialized once,
+while six present group artifacts were reused.
+
+The global carrier comparison and the frame on the full inverse image of a
+base neighbourhood remain unaccepted downstream work at this checkpoint.
+Relative Riemann-Roch, section/base-change theorems for powers of the actual
+identity divisor, and local Weierstrass presentation existence remain open.
+These are distinct from the already published recognition and marked-overlap
+gluing results. M1 and Target M remain incomplete. Finite quotients retain
+smooth finite-type geometry; full EP belongs to the inverse limit.
+
 ## Global classifier from original marked overlap isomorphisms (2026-10-10)
 
 The exact original marked projective curves now produce admissible-equivalence

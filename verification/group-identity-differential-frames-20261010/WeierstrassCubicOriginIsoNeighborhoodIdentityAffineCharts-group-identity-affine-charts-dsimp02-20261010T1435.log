@@ -1,0 +1,4 @@
+'GoodReductionJacobian.RelativeGroupLaw.affine_fromSpec_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoodReductionJacobian.RelativeGroupLaw.identityAffineComparisonIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
