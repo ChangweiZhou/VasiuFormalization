@@ -1,0 +1,49 @@
+{
+  "scope": "Only these three source-matched successful checks; pending concrete comparison and fibre consumers are excluded.",
+  "lean_version": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "results": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeDrinfeldBasis",
+      "source_sha256": "2e68bb95b215246146680aff636216bc6cec3c9428546980cd115943803a8790",
+      "exit_code": 0,
+      "seconds": 4.779414342000564,
+      "log": "verification/carrier-basis-points-20261010/WeierstrassCubicVariableChangeDrinfeldBasis.log",
+      "finished_at_utc": "2026-10-10T09:20:44.553030+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "actual_session": 30793,
+      "source_path": "RequestProject/Vasiu/WeierstrassCubicVariableChangeDrinfeldBasis.lean",
+      "source_hash_verified": true
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeDrinfeldPoints",
+      "source_sha256": "aa6546925596a728c057de1909bf61df12079586dc7b88e4138ceb3b0ceb0b7f",
+      "exit_code": 0,
+      "seconds": 4.676787799000522,
+      "log": "verification/carrier-basis-points-20261010/WeierstrassCubicVariableChangeDrinfeldPoints.log",
+      "finished_at_utc": "2026-10-10T09:21:40.550781+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "actual_session": 82794,
+      "source_path": "RequestProject/Vasiu/WeierstrassCubicVariableChangeDrinfeldPoints.lean",
+      "source_hash_verified": true
+    },
+    {
+      "module": "RequestProject.Concrete.LevelModuliNaturalEquiv",
+      "source_sha256": "354ea714d701476f3fe3dd395a17304466397da1f6f57f1c01e8a13649667c6f",
+      "exit_code": 0,
+      "seconds": 1.8741828520005583,
+      "log": "verification/carrier-basis-points-20261010/LevelModuliNaturalEquiv.log",
+      "finished_at_utc": "2026-10-10T09:34:55.954799+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "actual_session": 44006,
+      "source_path": "RequestProject/Concrete/LevelModuliNaturalEquiv.lean",
+      "source_hash_verified": true
+    }
+  ]
+}

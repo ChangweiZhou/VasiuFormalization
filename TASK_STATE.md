@@ -1,29 +1,36 @@
 # Active task state
 
-## Checked carrier-transport foundations (2026-10-10)
+## Actual Drinfeld-basis and level-point transport (2026-10-10)
 
-The actual general variable change now gives an isomorphism on every original
-multiplication-kernel torsion scheme, preserving inclusion, base and divisibility
-maps. Exact graph-product ideal transport along the base-changed carrier
-isomorphism is proved over arbitrary schemes. The original section group
-operations and indexed basis tuples also commute with the variable change.
-These three new sources passed focused Lean checks under the unchanged limits.
-Their exact source hashes and captured successful receipts are recorded in
-verification/carrier-transport-foundations-20261010/captured-receipts.json.
+The constructed general Weierstrass carrier isomorphism now preserves the
+literal intrinsic Drinfeld-basis condition in both directions, for every
+level and every test scheme over an arbitrary commutative coefficient ring.
+The proof transports the actual torsion ideal and indexed graph-product
+ideal. It adds no reducedness or level-invertibility assumption.
 
-The final Drinfeld-basis iff check was interrupted by execution-service
-disconnection and has no verified terminal result. Its point, representing-ring
-and prescribed-marking fibre consumers remain pending verification. The saved
-finite comparison classifies the transported universal bases and derives the
-inverse laws; it does not assume a comparison isomorphism. Its target compatible
-fibre retains the original prescribed marking.
+The resulting equivalence on original level points is also proved natural
+under test-algebra maps. It uses literal section postcomposition and the
+inverse of the same original projective isomorphism. These results reuse the
+checked torsion, graph-ideal and basis-tuple transport foundations.
 
-This remains the carrier-change comparison for globally presented elliptic
-equations. The independent canonical generic Shimura tower/action, arbitrary
-elliptic-family presentations and descent, and healthy-regular EP for the full
-tower remain open. Finite quotients retain smooth finite-type geometry and only
-the specified extensible-pair extension property; full EP belongs to the inverse
-limit. No M1 or Target M completion is claimed.
+A generic construction from a natural point equivalence now derives the
+inverse classifying maps and an isomorphism of representing algebras. The
+concrete actual-carrier specialization still requires focused elaboration
+normalization under the existing limits. Its prescribed-marking fibre and
+transition consumers remain pending; this checkpoint does not assume or
+claim those concrete comparisons. The initial disconnected run is superseded
+only by the successful source-matched checks recorded in
+verification/carrier-basis-points-20261010/check-results.json.
+
+The next concrete gate is to specialize the checked representing construction
+using the actual point equivalence, then prove its forgetting square and the
+isomorphism of the literal fibres over the original prescribed marking.
+The independent canonical generic Shimura tower with prescribed action and
+reciprocity, arbitrary elliptic-family presentations/descent, and
+healthy-regular EP for the full tower remain open. Finite quotients retain
+smooth finite-type geometry and only the specified extensible-pair extension
+property; full EP belongs to the inverse limit. The counterexample guards
+are preserved. No M1 or Target M completion is claimed.
 
 ## Actual group-family comparison from the intrinsic basis (2026-10-10)
 
