@@ -1,0 +1,74 @@
+VasiuICM.WeierstrassCubic.exists_originNeighborhoodRingHom_parameter_unit_of_originPreservingIso.{u} {A : Type u}
+  [CommRing A] (W W' : WeierstrassCurve A)
+  (e : VasiuICM.WeierstrassCubic.projectiveScheme W ≅ VasiuICM.WeierstrassCubic.projectiveScheme W')
+  (hO :
+    CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.yOriginSection W) e.hom =
+      VasiuICM.WeierstrassCubic.yOriginSection W') :
+  ∃ s,
+    (VasiuICM.WeierstrassCubic.originParameterAugmentation W) s = 1 ∧
+      ∃ f,
+        CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Spec.map (CommRingCat.ofHom f))
+              (VasiuICM.WeierstrassCubic.originParameterInclusion W') =
+            CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.originNeighborhoodInclusion W s) e.hom ∧
+          CategoryTheory.Epi (CommRingCat.ofHom f) ∧
+            (∀ (hs : IsUnit ((VasiuICM.WeierstrassCubic.originParameterAugmentation W) s)),
+                (VasiuICM.WeierstrassCubic.originNeighborhoodAugmentation W s hs).comp f =
+                  VasiuICM.WeierstrassCubic.originParameterAugmentation W') ∧
+              ∃ a,
+                f (VasiuICM.WeierstrassCubic.originParameterU W') =
+                  VasiuICM.WeierstrassCubic.originNeighborhoodParameter W s * ↑a
+VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom_epi.{u} {A : Type u} [CommRing A] (W W' : WeierstrassCurve A)
+  (e : VasiuICM.WeierstrassCubic.projectiveScheme W ≅ VasiuICM.WeierstrassCubic.projectiveScheme W')
+  (s : VasiuICM.WeierstrassCubic.OriginParameterRing W)
+  (g :
+    AlgebraicGeometry.Spec
+        { carrier := VasiuICM.WeierstrassCubic.OriginNeighborhoodRing W s, commRing := OreLocalization.instCommRing } ⟶
+      AlgebraicGeometry.Spec
+        { carrier := VasiuICM.WeierstrassCubic.OriginParameterRing W',
+          commRing := VasiuICM.WeierstrassCubic.originParameterRing_commRing✝ W' })
+  (hg :
+    CategoryTheory.CategoryStruct.comp g (VasiuICM.WeierstrassCubic.originParameterInclusion W') =
+      CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.originNeighborhoodInclusion W s) e.hom) :
+  CategoryTheory.Epi (CommRingCat.ofHom (VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom W W' s g))
+VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom_augmentation.{u} {A : Type u} [CommRing A]
+  (W W' : WeierstrassCurve A)
+  (e : VasiuICM.WeierstrassCubic.projectiveScheme W ≅ VasiuICM.WeierstrassCubic.projectiveScheme W')
+  (hO :
+    CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.yOriginSection W) e.hom =
+      VasiuICM.WeierstrassCubic.yOriginSection W')
+  (s : VasiuICM.WeierstrassCubic.OriginParameterRing W)
+  (hs : IsUnit ((VasiuICM.WeierstrassCubic.originParameterAugmentation W) s))
+  (g :
+    AlgebraicGeometry.Spec
+        { carrier := VasiuICM.WeierstrassCubic.OriginNeighborhoodRing W s, commRing := OreLocalization.instCommRing } ⟶
+      AlgebraicGeometry.Spec
+        { carrier := VasiuICM.WeierstrassCubic.OriginParameterRing W',
+          commRing := VasiuICM.WeierstrassCubic.originParameterRing_commRing✝ W' })
+  (hg :
+    CategoryTheory.CategoryStruct.comp g (VasiuICM.WeierstrassCubic.originParameterInclusion W') =
+      CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.originNeighborhoodInclusion W s) e.hom) :
+  (VasiuICM.WeierstrassCubic.originNeighborhoodAugmentation W s hs).comp
+      (VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom W W' s g) =
+    VasiuICM.WeierstrassCubic.originParameterAugmentation W'
+VasiuICM.WeierstrassCubic.originNeighborhoodAugmentation_ker.{u} {A : Type u} [CommRing A] (W : WeierstrassCurve A)
+  (s : VasiuICM.WeierstrassCubic.OriginParameterRing W)
+  (hs : IsUnit ((VasiuICM.WeierstrassCubic.originParameterAugmentation W) s)) :
+  RingHom.ker (VasiuICM.WeierstrassCubic.originNeighborhoodAugmentation W s hs) =
+    Ideal.span {VasiuICM.WeierstrassCubic.originNeighborhoodParameter W s}
+VasiuICM.WeierstrassCubic.hasOriginPoleNear_of_localized_numerator.{u} {A : Type u} [CommRing A]
+  (W : WeierstrassCurve A) (s : VasiuICM.WeierstrassCubic.OriginParameterRing W)
+  (hs : IsUnit ((VasiuICM.WeierstrassCubic.originParameterAugmentation W) s))
+  (f : VasiuICM.WeierstrassCubic.AffineCoordinateRing W) (n : ℕ)
+  (b : VasiuICM.WeierstrassCubic.OriginNeighborhoodRing W s)
+  (hb :
+    (VasiuICM.WeierstrassCubic.originPuncturedNeighborhoodMap W s)
+        ((VasiuICM.WeierstrassCubic.puncturedOriginAffine W) f * VasiuICM.WeierstrassCubic.puncturedOriginU W ^ n) =
+      (VasiuICM.WeierstrassCubic.originNeighborhoodPuncture W s) b) :
+  VasiuICM.WeierstrassCubic.HasOriginPoleNear W f n
+'VasiuICM.WeierstrassCubic.originNeighborhoodAugmentation_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ker_eq_map_ker_of_split_augmentation_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.hasOriginPoleNear_of_localized_numerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

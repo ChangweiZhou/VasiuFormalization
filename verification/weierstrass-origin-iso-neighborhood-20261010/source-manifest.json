@@ -1,0 +1,195 @@
+{
+  "base_commit": "d3d444056154708870f76b98f845177490e2d190",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "maxHeartbeats": "default 200000"
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffine",
+      "source_sha256": "d9cd3eccec3dfae035213b4e9c58ad4239d0c036baccb0655fadc5375b34b371",
+      "exit_code": 0,
+      "seconds": 2.0711609899990435,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassCubicOriginIsoNeighborhoodAffine-actual-origin-iso-neighborhood-namespace02-20261010T1321.log",
+      "finished_at_utc": "2026-10-10T13:21:43.884429+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffine.lean",
+      "log_sha256": "a6e039b7dedf2b0f023cd3c7300f5be41d8f34e138b78a73b9e27fb63647ad2c"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhood",
+      "source_sha256": "45d8c83cfbc1cb0bcf47afa21cc243e0b1764bfd84ca8ae82812012d2b21b4b4",
+      "exit_code": 0,
+      "seconds": 6.133194843001547,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassCubicOriginIsoNeighborhood-actual-origin-iso-neighborhood-setfix03-20261010T1324.log",
+      "finished_at_utc": "2026-10-10T13:24:15.908781+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhood.lean",
+      "log_sha256": "0344555f42e81fce0116fb83eb19eed25fcb8d4f5b850d881803e40dbd0d40dd"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginNeighborhoodIdeal",
+      "source_sha256": "7abdae5c6c3d77c137129ddbc9f9fa6571fd52c08c6bb28431ddf8010d05c40e",
+      "exit_code": 0,
+      "seconds": 5.631818124002166,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassCubicOriginNeighborhoodIdeal-actual-origin-neighborhood-ideal-first01-20261010T1320.log",
+      "finished_at_utc": "2026-10-10T13:20:05.437410+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginNeighborhoodIdeal.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Vasiu.SplitAugmentationKernel",
+      "source_sha256": "08c2ee37f7efebeeffd744f12cb22e6922399fcacc705c4b5c7264758b152c31",
+      "exit_code": 0,
+      "seconds": 1.8695179440001084,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/SplitAugmentationKernel-split-augmentation-kernel-first01-20261010T1324.log",
+      "finished_at_utc": "2026-10-10T13:24:23.879728+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/SplitAugmentationKernel.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodRing",
+      "source_sha256": "a4685791a3c6b1b829ec1c8c8200e36072ccda513c12373291d52d2a6061f15c",
+      "exit_code": 0,
+      "seconds": 6.284695510999882,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassCubicOriginIsoNeighborhoodRing-actual-origin-neighborhood-ring-first01-20261010T1325.log",
+      "finished_at_utc": "2026-10-10T13:25:38.007981+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodRing.lean",
+      "log_sha256": "cfa858c785ad33fb7dfb25a72b1a210e640dce367154d98109a2a7138a87bd38"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodParameter",
+      "source_sha256": "fc9c8a1a9c262218514dfdea49925bbb8fd3d97c018c5d8edea4afebb39b751d",
+      "exit_code": 0,
+      "seconds": 5.581113464999362,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassCubicOriginIsoNeighborhoodParameter-actual-origin-iso-parameter-first01-20261010T1327.log",
+      "finished_at_utc": "2026-10-10T13:27:18.794540+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodParameter.lean",
+      "log_sha256": "bebb8ca8633b869499a013424cf945ecb032ec4772e8d75e493c2b3ffaad6af4"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginPoleLocalization",
+      "source_sha256": "8101781f897266ce3cf8828df05022fa58a840bd286295ccb9a7c90a001e96c8",
+      "exit_code": 0,
+      "seconds": 7.336266514001181,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassCubicOriginPoleLocalization-actual-origin-pole-localization-first01-20261010T1327.log",
+      "finished_at_utc": "2026-10-10T13:27:26.166094+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginPoleLocalization.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "Verification.WeierstrassOriginIsoNeighborhood",
+      "source_sha256": "789312f377e655f8240e56da51e13943d2e78ed398edd233e2bce00013c41ab9",
+      "exit_code": 0,
+      "seconds": 2.5722279799992975,
+      "log": "verification/weierstrass-origin-iso-neighborhood-20261010/WeierstrassOriginIsoNeighborhood-actual-origin-iso-neighborhood-endpoints-first01-20261010T1328.log",
+      "finished_at_utc": "2026-10-10T13:28:28.071054+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "Verification/WeierstrassOriginIsoNeighborhood.lean",
+      "log_sha256": "8cd486479a30d2037f21db2c87179863ee9f20efa6bb0a12ed3714d2740a695e"
+    }
+  ],
+  "axiom_reports": {
+    "VasiuICM.WeierstrassCubic.exists_augmentation_eq_one_basicOpen_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.exists_originNeighborhoodMap_of_originPreservingIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodMap_origin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.exists_originNeighborhoodMap_and_origin_of_originPreservingIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodMap_isOpenImmersion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom_epi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom_augmentation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.exists_originNeighborhoodRingHom_of_originPreservingIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhood_parameter_span_of_augmented_epi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhood_parameter_unit_of_augmented_epi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodMapRingHom_parameter_unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.exists_originNeighborhoodRingHom_parameter_unit_of_originPreservingIso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodAugmentation_ker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.ker_eq_map_ker_of_split_augmentation_epi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.hasOriginPoleNear_of_localized_numerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "validation_scope": "Seven new proof sources and one focused verification. No accepted producer reruns; failed and unused alternative drafts excluded."
+}

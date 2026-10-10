@@ -1,0 +1,7 @@
+'VasiuICM.WeierstrassCubic.exists_originNeighborhoodMap_of_originPreservingIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.originNeighborhoodMap_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.exists_originNeighborhoodMap_and_origin_of_originPreservingIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

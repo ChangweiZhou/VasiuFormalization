@@ -1,7 +1,7 @@
 # Remaining geometric input for the canonical modular comparison
 
-Status after the actual low-pole filtration tranche (2026-10-10),
-built on origin-coordinate checkpoint `01807f7c73fd25e93c5172a55ac5111e7c7a8696`.
+Status after the actual origin-isomorphism neighbourhood tranche (2026-10-10),
+built on pole-filtration checkpoint `d3d444056154708870f76b98f845177490e2d190`.
 
 ## What is already constructed
 
@@ -40,10 +40,14 @@ are proved. The existing monic basis supplies the unique p(x)+q(x)y form.
 The full affine-function calculation now proves that every function of bound
 2 is a+b*x and every function of bound 3 is a+b*x+c*y. This remains true after
 shrinking by a denominator invertible along the actual origin; corresponding
-open embeddings and origin-section factorizations are constructed. The next
-geometric producer must derive preservation of this filtration by pullback
-along the actual origin-preserving projective isomorphism. Supplying pole
-preservation as input would not remove the overlap-presentation hypothesis.
+open embeddings and origin-section factorizations are constructed. For an arbitrary actual origin-preserving projective isomorphism, a principal
+source neighbourhood mapping into the target parameter chart is now
+constructed. Its ring epimorphism preserves augmentations and carries the
+target origin ideal onto the source ideal, giving an actual unit relating the
+parameters. The next attachment compares the induced maps on the punctured
+intersection with the actual affine restriction, then transfers the original
+x/y pole equations. Pole preservation is still to be derived from these maps;
+supplying it as input would not remove the overlap-presentation hypothesis.
 
 A genuine geometric producer must prove that every relative-dimension-one
 `AbelianSchemeCore` admits affine-local elliptic Weierstrass presentations by
