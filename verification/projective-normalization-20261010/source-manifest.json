@@ -1,0 +1,67 @@
+{
+  "base_commit": "3d98e56c2a683f66020684d68a31118ab2ac7362",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAlgebra",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAlgebra.lean",
+      "sha256": "bf33c3dc2c0e93a943400d0ab9590fe3a1e8a03661ebc100f4bbf98ef737b9af",
+      "started_at": "2026-10-10T03:55:26.087660+00:00",
+      "elapsed_seconds": 4.714,
+      "exit_code": 0,
+      "log": "verification/projective-normalization-20261010/WeierstrassCubicScalingAlgebra-actual-scaling-algebra-20261010T0355.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingLocalizationCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingLocalizationCore.lean",
+      "sha256": "b936bb2fd9184128a6509944607b81fd5e458e0e6e96029d32eaaa7675aab98f",
+      "started_at": "2026-10-10T04:08:06.064885+00:00",
+      "elapsed_seconds": 2.489,
+      "exit_code": 0,
+      "log": "verification/projective-normalization-20261010/WeierstrassCubicScalingLocalizationCore-actual-scaling-core-20261010T0408.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingLocalization",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingLocalization.lean",
+      "sha256": "8ea8f2e70d5159e8d94f740b88c891070a503ed5bcb352cc49419eea2f17183d",
+      "started_at": "2026-10-10T04:08:08.553863+00:00",
+      "elapsed_seconds": 4.781,
+      "exit_code": 0,
+      "log": "verification/projective-normalization-20261010/WeierstrassCubicScalingLocalization-actual-scaling-core-20261010T0408.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingProjective",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingProjective.lean",
+      "sha256": "cf1b647a41dc39389f4835a5691f1102236cb946404a664c319eb2904f4b7b8c",
+      "started_at": "2026-10-10T04:13:57.236553+00:00",
+      "elapsed_seconds": 12.383,
+      "exit_code": 0,
+      "log": "verification/projective-normalization-20261010/WeierstrassCubicScalingProjective-actual-scaling-projective-20261010T0413.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularProjectiveNormalization",
+      "source": "RequestProject/Vasiu/StandardModularProjectiveNormalization.lean",
+      "sha256": "984aeacba14f88a89b30b96af792c03d130cbd88c609e457b22e0493a3100fdd",
+      "started_at": "2026-10-10T04:14:09.619375+00:00",
+      "elapsed_seconds": 6.265,
+      "exit_code": 0,
+      "log": "verification/projective-normalization-20261010/StandardModularProjectiveNormalization-actual-scaling-projective-20261010T0413.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.GeometricSectionCoverDescent",
+      "source": "RequestProject/Crystalline/GeometricSectionCoverDescent.lean",
+      "sha256": "a8f21ebd69a10c75adbd7c25706f123f4be2d76f94d1dd7a237a6285f8b8cf9a",
+      "started_at": "2026-10-10T04:12:42.960523+00:00",
+      "elapsed_seconds": 4.692,
+      "exit_code": 0,
+      "log": "verification/projective-normalization-20261010/GeometricSectionCoverDescent-geometric-section-cover-20261010T0412.log"
+    }
+  ],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json",
+  "validation_scope": "Six new source modules only; accepted auxiliary proofs reused. Necessary published artifacts restored solely for current new consumers."
+}
