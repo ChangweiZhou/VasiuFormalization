@@ -1,5 +1,33 @@
 # Active task state
 
+## Actual coefficient base change of prescribed-marking fibres (2026-10-10)
+
+The coefficient classifying maps now commute with actual level forgetting.
+Their squares are proved cartesian from the constructed finite-level scheme
+comparisons. The original lower basis is pulled back to the changed curve,
+and its actual classifying section is proved compatible with that map.
+
+These results construct a base-change isomorphism for the existing
+prescribed-marking fibre and prove that the coefficient maps commute with
+the nested-level transitions. No comparison map or replacement marking is
+assumed. The explicit etale-torsion and existing represented-level inputs
+remain in the statements.
+
+Twelve new proof sources and the focused endpoint verification passed under
+the unchanged bounds. The fibre isomorphism and transition endpoint axiom
+reports contain only propext, Classical.choice and Quot.sound. Exact source
+hashes, captured receipts and logs are in
+verification/coefficient-compatible-fibre-20261010.
+
+The next concrete gate is to attach this fibre comparison to the already
+proved unique original marked-family classifier, yielding the pullback of
+the original universal compatible fibre for each globally presented input.
+The independent canonical generic Shimura comparison and prescribed
+action/reciprocity, arbitrary-family presentations/descent, and
+healthy-regular full-tower EP remain open. Finite quotients carry smooth
+finite-type geometry and the specified extensible-pair extension; full EP
+belongs to the inverse limit. M1 and Target M are not claimed complete.
+
 ## Original classifier retains the actual intrinsic marking (2026-10-10)
 
 For a globally presented elliptic Weierstrass equation with invertible three
