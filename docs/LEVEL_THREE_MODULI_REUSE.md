@@ -1,5 +1,33 @@
 # Reusing the level-three normal-form theorem
 
+## Actual original-family comparison from the intrinsic basis (2026-10-10)
+
+The intrinsic classifier now yields an actual projective scheme isomorphism
+with the coefficient pullback of the original universal B,C family. It
+carries both original input basis sections to the corresponding original
+universal marking, lies over the original coefficient base, and proves the
+resulting square with the original universal family cartesian. The algebra
+map and marked admissible variable change remain unique. No arbitrary
+scheme-isomorphism uniqueness is asserted.
+
+This uses a genuine general variable-change construction, not only pure
+scaling. Its homogeneous coordinate equivalence is proved over arbitrary
+commutative rings. The actual image denominators cover the transformed
+cubic, their localization maps glue, and local inverses give both global
+inverse laws. Exact affine X/Y formulas preserve the ordered marking.
+The two final consumers are existsUnique_originalMarkedFamilyIso and
+existsUnique_originalIntrinsicMarkedFamilyIso.
+
+General origin-section transport is a separate current check. Compatibility
+of this isomorphism with the entire scheme group law has not been proved.
+Existence and descent of local Weierstrass presentations for arbitrary
+elliptic families, independent canonical generic Shimura comparisons with
+prescribed action/reciprocity, and healthy-regular full-tower EP remain open.
+The finite quotients retain smooth finite-type geometry and only the specified
+extensible-pair extension property; the full inverse limit carries EP. All
+counterexample guards are preserved. No M1 or Target M completion is claimed.
+
+
 ## Intrinsic three-bases supply the coordinate marking (2026-10-10)
 
 For an arbitrary elliptic Weierstrass equation over a commutative ring with
