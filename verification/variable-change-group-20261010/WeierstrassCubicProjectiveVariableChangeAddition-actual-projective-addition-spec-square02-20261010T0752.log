@@ -1,0 +1,9 @@
+RequestProject/Vasiu/WeierstrassCubicProjectiveVariableChangeAddition.lean:104:6: warning: This simp argument is unused:
+  projectiveAddition_over_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Category.assoc, projectiveVariableChange_over, p̵r̵o̵j̵e̵c̵t̵i̵v̵e̵A̵d̵d̵i̵t̵i̵o̵n̵_̵o̵v̵e̵r̵_̵a̵s̵s̵o̵c̵,̵ ̵projectiveAddition_over,
+        projectiveSquareVariableChange_fst_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+elapsed 5.897 seconds; user 4.899; system 1.030

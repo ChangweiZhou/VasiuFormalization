@@ -1,0 +1,139 @@
+{
+  "base_commit": "24df14fe86fe1364869a18dfcafdcf8df42f0c00",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.CommutativeTensorSquareMap",
+      "source": "RequestProject/Vasiu/CommutativeTensorSquareMap.lean",
+      "sha256": "8054309e357fc4a4057ddce784c9997972e6d6177b3adc40b7c629597684aa15",
+      "started_at": "2026-10-10T07:45:00.822287+00:00",
+      "elapsed_seconds": 2.071,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/CommutativeTensorSquareMap-actual-secant-fully-abstract-tensor05-20261010T0744.log",
+      "session": 96759
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicSecantAffineMapCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicSecantAffineMapCore.lean",
+      "sha256": "5242400ffc8166658ff108e4f40129fc12e9cadd713eae0098755843af13b671",
+      "started_at": "2026-10-10T07:47:58.172532+00:00",
+      "elapsed_seconds": 10.708,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicSecantAffineMapCore-actual-secant-unique-instance-names07-20261010T0747.log",
+      "session": 14272
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeSecantMap",
+      "source": "RequestProject/Vasiu/WeierstrassCubicVariableChangeSecantMap.lean",
+      "sha256": "81dba597d30af1c3e228656bd7b2692fe19019992f1a5e704dde913f2a2b69a6",
+      "started_at": "2026-10-10T07:48:08.880450+00:00",
+      "elapsed_seconds": 5.131,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicVariableChangeSecantMap-actual-secant-unique-instance-names07-20261010T0747.log",
+      "session": 14272
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeSecantCoefficients",
+      "source": "RequestProject/Vasiu/WeierstrassCubicVariableChangeSecantCoefficients.lean",
+      "sha256": "3f11f5ccefc326fbcc0c205e2da0174e7c69be657ab06e71b5fcfbe81c64180d",
+      "started_at": "2026-10-10T07:30:23.881626+00:00",
+      "elapsed_seconds": 1.848,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicVariableChangeSecantCoefficients-actual-variable-change-secant-coefficients-first01-20261010T0730.log",
+      "session": 63500
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeSecantFormulas",
+      "source": "RequestProject/Vasiu/WeierstrassCubicVariableChangeSecantFormulas.lean",
+      "sha256": "ba69accebee95a050c79be42b347f944ac88d0c2573a2ec4186e1ae5a3a4dfc5",
+      "started_at": "2026-10-10T07:51:01.067941+00:00",
+      "elapsed_seconds": 14.319,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicVariableChangeSecantFormulas-actual-secant-formulas-typed-laws02-20261010T0750.log",
+      "session": 63061
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicProjectiveVariableChangeAddition",
+      "source": "RequestProject/Vasiu/WeierstrassCubicProjectiveVariableChangeAddition.lean",
+      "sha256": "1a34463a753c8f6d9d0247c8f334bf20767960bc05079401f7cf6b6308c83f69",
+      "started_at": "2026-10-10T07:53:00.486447+00:00",
+      "elapsed_seconds": 5.902,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicProjectiveVariableChangeAddition-actual-projective-addition-spec-square02-20261010T0752.log",
+      "session": 69266
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeGroupOrigin",
+      "source": "RequestProject/Vasiu/WeierstrassCubicVariableChangeGroupOrigin.lean",
+      "sha256": "814c4f3906d09f415d04d51a9342382d1dae443d624f81b3ce03249174e74ab5",
+      "started_at": "2026-10-10T07:56:36.603417+00:00",
+      "elapsed_seconds": 4.631,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicVariableChangeGroupOrigin-actual-group-origin-projections02-20261010T0756.log",
+      "session": 46433
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeMultiplication",
+      "source": "RequestProject/Vasiu/WeierstrassCubicVariableChangeMultiplication.lean",
+      "sha256": "1eb0d38ceadd0bf5e02c50e83e0cf3cff628fdb57e58fa844cb7315dc33dff67",
+      "started_at": "2026-10-10T07:56:41.234291+00:00",
+      "elapsed_seconds": 4.263,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/WeierstrassCubicVariableChangeMultiplication-actual-group-origin-projections02-20261010T0756.log",
+      "session": 46433
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedGroupIsomorphism",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedGroupIsomorphism.lean",
+      "sha256": "af0d5bd9530991487d5ad9e5e7a78b8a73f2eea6ecd2422b6f1508185d61d1e2",
+      "started_at": "2026-10-10T07:56:45.497718+00:00",
+      "elapsed_seconds": 4.19,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/StandardModularLevelThreeMarkedGroupIsomorphism-actual-group-origin-projections02-20261010T0756.log",
+      "session": 46433
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedGroupSquare",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedGroupSquare.lean",
+      "sha256": "a6a7a052a4ff411c01ed1773c411457b350dc061ad827c9c3db616cf513d08c4",
+      "started_at": "2026-10-10T07:58:21.288986+00:00",
+      "elapsed_seconds": 4.429,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/StandardModularLevelThreeMarkedGroupSquare-actual-marked-group-family-finish02-20261010T0758.log",
+      "session": 84659
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedGroupFamily",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeMarkedGroupFamily.lean",
+      "sha256": "06da953d4abd049452a3fa0b8dfccd4ab7228082e1f928d3a78eeb4a0a844e29",
+      "started_at": "2026-10-10T07:58:25.718303+00:00",
+      "elapsed_seconds": 4.346,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/StandardModularLevelThreeMarkedGroupFamily-actual-marked-group-family-finish02-20261010T0758.log",
+      "session": 84659
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeIntrinsicGroupFamily",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeIntrinsicGroupFamily.lean",
+      "sha256": "2aa5628770e59b45154b8df61165b0494e88145850831be80988335302546617",
+      "started_at": "2026-10-10T07:58:30.065061+00:00",
+      "elapsed_seconds": 4.848,
+      "exit_code": 0,
+      "log": "verification/variable-change-group-20261010/StandardModularLevelThreeIntrinsicGroupFamily-actual-marked-group-family-finish02-20261010T0758.log",
+      "session": 84659
+    }
+  ],
+  "validation_scope": "Focused new-source checks; exact published prerequisites reused. No auxiliary proof audit or altered resource bounds.",
+  "necessary_published_import_receipts": "../general-variable-change-20261010/source-manifest.json",
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json",
+  "remaining_obligations": [
+    "Arbitrary elliptic-family local Weierstrass presentations and descent",
+    "Independent canonical generic Shimura tower, compatible finite comparisons and prescribed action/reciprocity",
+    "Healthy-regular extension property for the full tower"
+  ]
+}

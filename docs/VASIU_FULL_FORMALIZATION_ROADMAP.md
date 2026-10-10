@@ -1,5 +1,41 @@
 # Vasiu formalization roadmap
 
+## Actual group-family comparison from the intrinsic basis (2026-10-10)
+
+The constructed general variable-change isomorphism now preserves the
+actual global projective addition, identity section, and every original
+multiplication-by-n morphism over an arbitrary commutative ring. No group-law
+comparison is supplied as a hypothesis. The proof transports the actual
+secant localization and both sum coordinates, extends equality along the
+already proved schematically dominant secant open, and derives identity
+preservation by cancellation in the actual represented section group.
+
+The final theorem existsUnique_originalIntrinsicMarkedGroupFamilyIso now
+constructs the unique original B,C classifier and unique marked admissible
+change together with an actual isomorphism of the original families. It
+retains both input basis sections, the identity, the literal addition square,
+all multiplication maps, and the cartesian square with the original universal
+family. Uniqueness concerns the classifier and admissible marked change;
+uniqueness among arbitrary scheme isomorphisms is not asserted.
+
+This closes group-law compatibility for globally presented elliptic
+Weierstrass equations. Existence and descent of suitable local presentations
+for arbitrary elliptic families, the independent canonical generic Shimura
+tower with compatible finite comparisons and prescribed action/reciprocity,
+and healthy-regular EP for the full tower remain genuine open obligations.
+The unrestricted basis cover remains auxiliary; the principal compatible
+tower retains the distinguished level-three marking.
+
+The corrected final target continues to impose smooth finite-type geometry
+on finite quotients and EP on the full inverse limit. Finite quotients retain
+only the specified extensible-pair extension property. The counterexample
+guards are preserved; no arbitrary pro-etale EP descent, M1 completion, or
+Target M completion is claimed. Twelve new proof files passed focused Lean
+4.28 checks under the unchanged one-thread, 6500 MB, 180-second bounds;
+accepted prerequisites were reused. Receipts and exact source hashes are in
+verification/variable-change-group-20261010/source-manifest.json.
+
+
 ## Actual original-family comparison from the intrinsic basis (2026-10-10)
 
 The intrinsic classifier now yields an actual projective scheme isomorphism
@@ -18,8 +54,8 @@ inverse laws. Exact affine X/Y formulas preserve the ordered marking.
 The two final consumers are existsUnique_originalMarkedFamilyIso and
 existsUnique_originalIntrinsicMarkedFamilyIso.
 
-General origin-section transport is a separate current check. Compatibility
-of this isomorphism with the entire scheme group law has not been proved.
+General origin-section transport and compatibility with the entire scheme
+group law have now been proved in the newer group-family milestone above.
 Existence and descent of local Weierstrass presentations for arbitrary
 elliptic families, independent canonical generic Shimura comparisons with
 prescribed action/reciprocity, and healthy-regular full-tower EP remain open.
@@ -56,10 +92,11 @@ original intrinsic basis. No affine factorization or coordinate predicate
 is supplied by the caller.
 
 This classifies intrinsically marked globally presented equations. Actual
-scheme realization of general variable changes, arbitrary elliptic-family
-local Weierstrass presentations and descent, the independent canonical
-generic tower with prescribed action/reciprocity, and healthy-regular
-extension for the full tower remain open.
+scheme realization and group-law compatibility of general variable changes
+are proved in the newer milestones above. Arbitrary elliptic-family local
+Weierstrass presentations and descent, the independent canonical generic
+tower with prescribed action/reciprocity, and healthy-regular extension for
+the full tower remain open.
 
 The corrected target continues to put smooth finite-type geometry on finite
 quotients and EP on the full inverse limit. Finite quotients have only the
