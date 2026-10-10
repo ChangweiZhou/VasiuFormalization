@@ -1,5 +1,44 @@
 # Active task state
 
+## Intrinsic three-bases supply the coordinate marking (2026-10-10)
+
+For an arbitrary elliptic Weierstrass equation over a commutative ring with
+3 invertible, an intrinsic Drinfeld three-basis given by actual affine
+sections now supplies all six coordinate level conditions. Both division
+polynomial equations and both coordinate-independence units are derived.
+No reducedness, supplied coordinate predicate, or unit tangent denominator
+is assumed. Relative dimension one and invertible-torsion etaleness are
+proved from the original Y/Z chart geometry of that same equation.
+
+The division equations come from the literal scheme doubling law and its
+actual tangent chart. Field tests are used only to detect units and open
+containment, so no field-only equality is promoted to an equality over a
+nonreduced ring. The pinned FLT polynomial identities and the already proved
+original group-law and graph-cover infrastructure are reused.
+
+General original basis sections are now proved to factor through the actual
+affine chart: the complement of that chart is contained in the original
+origin section, and intrinsic basis disjointness excludes it. The resulting
+affine evaluation maps are identified exactly with the input sections.
+The final theorem existsUnique_originalMarkedPullback_of_intrinsicThreeBasis
+then constructs the unique algebra map from the original B,C coordinate ring
+and the unique marked change of variables. Its inputs are only the globally
+presented elliptic equation, invertible 3 times its discriminant, and the
+original intrinsic basis. No affine factorization or coordinate predicate
+is supplied by the caller.
+
+This classifies intrinsically marked globally presented equations. Actual
+scheme realization of general variable changes, arbitrary elliptic-family
+local Weierstrass presentations and descent, the independent canonical
+generic tower with prescribed action/reciprocity, and healthy-regular
+extension for the full tower remain open.
+
+The corrected target continues to put smooth finite-type geometry on finite
+quotients and EP on the full inverse limit. Finite quotients have only the
+specified extensible-pair extension property. The regression guards remain
+preserved; neither M1 nor Target M is claimed complete.
+
+
 ## Checked actual pro-etale cover realization (2026-10-10)
 
 The prescribed-marking tower now has proved finite etale surjective

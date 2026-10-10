@@ -1,0 +1,4 @@
+VasiuICM.WeierstrassCubic.projectiveCommGroupScheme_torsion_etale.{u} {A : Type u} [CommRing A] (W : WeierstrassCurve A)
+  [W.IsElliptic] (n : ℕ) (hn : IsUnit ↑n) :
+  AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion n).hom
+elapsed 5.047 seconds; user 4.042; system 1.004

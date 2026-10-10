@@ -1,0 +1,140 @@
+{
+  "base_commit": "2ea51e77dee94a15e35de71fb7ea941c69a8e1b0",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Crystalline.GeometricUnitCriterion",
+      "source": "RequestProject/Crystalline/GeometricUnitCriterion.lean",
+      "sha256": "1e47f37f3276e09cac6c94b3ec9d5a5d8e2b678162862e38c683e266da8edbc1",
+      "started_at": "2026-10-10T06:39:04.886259+00:00",
+      "elapsed_seconds": 1.356,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/GeometricUnitCriterion-geometric-coordinate-unit-implicationfix02-20261010T0639.log",
+      "session": 79588
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineTangentConverse",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineTangentConverse.lean",
+      "sha256": "856e818912864268db4f690ec7897e15b15b818e95c7bf23f2276c6cd09cfcc4",
+      "started_at": "2026-10-10T06:38:11.132528+00:00",
+      "elapsed_seconds": 12.563,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicAffineTangentConverse-actual-affine-tangent-converse-first01-20261010T0638.log",
+      "session": 64015
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineThreeDivision",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineThreeDivision.lean",
+      "sha256": "8378435966b3d2e5924b92e441855d4d2315df8905d346848569b1fc6694a5a2",
+      "started_at": "2026-10-10T06:42:38.319844+00:00",
+      "elapsed_seconds": 4.545,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicAffineThreeDivision-actual-affine-three-division-numeralfix02-20261010T0642.log",
+      "session": 71593
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisConsequences",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeBasisConsequences.lean",
+      "sha256": "fe4aefa79494e5997827e2c129ed12e4abfb96d098b8022bbf9503da7d611a5e",
+      "started_at": "2026-10-10T06:42:42.925720+00:00",
+      "elapsed_seconds": 4.567,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicIntrinsicThreeBasisConsequences-actual-intrinsic-three-basis-sectionfix02-20261010T0642.log",
+      "session": 71593
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineTangentUnit",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineTangentUnit.lean",
+      "sha256": "37a7b803bd1f9e1058d428e61023edd5d4a7cbc39ea5dba96014c025c74ccd6e",
+      "started_at": "2026-10-10T06:50:20.035873+00:00",
+      "elapsed_seconds": 5.52,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicAffineTangentUnit-actual-affine-tangent-unit-selfmapfix02-20261010T0650.log",
+      "session": 19022
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisDisjoint",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeBasisDisjoint.lean",
+      "sha256": "44c3aa41268bf4def7a7f182b33b31e686b5cc4eff388f1672551b1c25c5c3d9",
+      "started_at": "2026-10-10T06:50:25.609143+00:00",
+      "elapsed_seconds": 4.757,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicIntrinsicThreeBasisDisjoint-actual-intrinsic-three-basis-disjoint-first01-20261010T0650.log",
+      "session": 19022
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineIndependenceUnit",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineIndependenceUnit.lean",
+      "sha256": "06b43ca6424103dfdc593399f849b434fcbef7d9ae29fe552b39ecbe0378f273",
+      "started_at": "2026-10-10T06:51:20.873582+00:00",
+      "elapsed_seconds": 6.116,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicAffineIndependenceUnit-actual-affine-independence-unit-first01-20261010T0651.log",
+      "session": 83833
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicProjectiveRelativeDimension",
+      "source": "RequestProject/Vasiu/WeierstrassCubicProjectiveRelativeDimension.lean",
+      "sha256": "9929b375ea6ce1a09992e399c2f69daa02e34a215a101fbea34c8027375127e7",
+      "started_at": "2026-10-10T06:51:27.041163+00:00",
+      "elapsed_seconds": 5.052,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicProjectiveRelativeDimension-actual-projective-relative-dimension-first01-20261010T0651.log",
+      "session": 83833
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeAffineMarking",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeAffineMarking.lean",
+      "sha256": "349d1b942f309fe0f54dc04add3dafd29e99481e574f5681cfa964330a7ad5d0",
+      "started_at": "2026-10-10T06:51:32.144470+00:00",
+      "elapsed_seconds": 4.442,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicIntrinsicThreeAffineMarking-actual-intrinsic-three-affine-marking-first01-20261010T0651.log",
+      "session": 83833
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginComplement",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginComplement.lean",
+      "sha256": "c72899b5c09ca1fdd2a3149b76587dd3f34c0f8809b17bac9578f31a3ff2ae9c",
+      "started_at": "2026-10-10T06:53:55.261144+00:00",
+      "elapsed_seconds": 6.236,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicOriginComplement-actual-intrinsic-three-classifier-first01-20261010T0653.log",
+      "session": 94906
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeMarking.lean",
+      "sha256": "e73de13e4b9c0a5fa993f8612b36bc524deeed18672b135b49e0cfbb14d1ea8c",
+      "started_at": "2026-10-10T06:55:09.743586+00:00",
+      "elapsed_seconds": 4.52,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/WeierstrassCubicIntrinsicThreeMarking-actual-intrinsic-three-classifier-originfix02-20261010T0655.log",
+      "session": 28780
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeIntrinsicMarkedClassification",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeIntrinsicMarkedClassification.lean",
+      "sha256": "f761a2046615c9daae6c0b1bc41990297650a8fb4958ffdd24641406580a8041",
+      "started_at": "2026-10-10T06:55:14.263964+00:00",
+      "elapsed_seconds": 4.386,
+      "exit_code": 0,
+      "log": "verification/intrinsic-three-coordinate-20261010/StandardModularLevelThreeIntrinsicMarkedClassification-actual-intrinsic-three-classifier-originfix02-20261010T0655.log",
+      "session": 28780
+    }
+  ],
+  "validation_scope": "Focused new-source checks; exact published prerequisites reused. No auxiliary proof audit or altered resource bounds.",
+  "necessary_published_import_receipts": "polynomial-import-identity.json",
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json",
+  "remaining_obligations": [
+    "General marked variable changes realized as original scheme family isomorphisms",
+    "Arbitrary elliptic-family local Weierstrass presentations and descent",
+    "Independent canonical generic Shimura tower, compatible finite comparisons and prescribed action/reciprocity",
+    "Healthy-regular extension property for the full tower"
+  ]
+}
