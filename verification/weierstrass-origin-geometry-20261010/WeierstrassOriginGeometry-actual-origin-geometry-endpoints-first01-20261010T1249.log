@@ -1,0 +1,43 @@
+VasiuICM.WeierstrassCubic.existsUnique_affineChartIso_of_originPreserving.{u} {A : Type u} [CommRing A]
+  (W W' : WeierstrassCurve A)
+  (e : VasiuICM.WeierstrassCubic.projectiveScheme W ≅ VasiuICM.WeierstrassCubic.projectiveScheme W')
+  (hO :
+    CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.yOriginSection W) e.hom =
+      VasiuICM.WeierstrassCubic.yOriginSection W') :
+  ∃! eAff,
+    CategoryTheory.CategoryStruct.comp eAff.hom (VasiuICM.WeierstrassCubic.affineChartInclusion W') =
+      CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.affineChartInclusion W) e.hom
+VasiuICM.WeierstrassCubic.affineChartIsoOfOriginPreservingIso_over.{u} {A : Type u} [CommRing A]
+  (W W' : WeierstrassCurve A)
+  (e : VasiuICM.WeierstrassCubic.projectiveScheme W ≅ VasiuICM.WeierstrassCubic.projectiveScheme W')
+  (hO :
+    CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.yOriginSection W) e.hom =
+      VasiuICM.WeierstrassCubic.yOriginSection W')
+  (he :
+    CategoryTheory.CategoryStruct.comp e.hom (VasiuICM.WeierstrassCubic.structureMorphism W') =
+      VasiuICM.WeierstrassCubic.structureMorphism W) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.affineChartIsoOfOriginPreservingIso W W' e hO).hom
+      (AlgebraicGeometry.Spec.map
+        (CommRingCat.ofHom (algebraMap A (VasiuICM.WeierstrassCubic.AffineCoordinateRing W')))) =
+    AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (VasiuICM.WeierstrassCubic.AffineCoordinateRing W)))
+VasiuICM.WeierstrassCubic.affineV_mul_originParameterDenominator.{u} {A : Type u} [CommRing A]
+  (W : WeierstrassCurve A) :
+  VasiuICM.WeierstrassCubicYChart.affineV W * VasiuICM.WeierstrassCubic.originParameterDenominator W =
+    VasiuICM.WeierstrassCubicYChart.affineU W ^ 3
+VasiuICM.WeierstrassCubic.yAugmentation_originParameterDenominator.{u} {A : Type u} [CommRing A]
+  (W : WeierstrassCurve A) :
+  (VasiuICM.WeierstrassCubicYChart.yAugmentation W) (VasiuICM.WeierstrassCubic.originParameterDenominator W) = 1
+VasiuICM.WeierstrassCubic.originParameterU_isRegular.{u} {A : Type u} [CommRing A] (W : WeierstrassCurve A) :
+  IsRegular (VasiuICM.WeierstrassCubic.originParameterU W)
+VasiuICM.WeierstrassCubic.yAugmentation_ker.{u} {A : Type u} [CommRing A] (W : WeierstrassCurve A) :
+  RingHom.ker (VasiuICM.WeierstrassCubicYChart.yAugmentation W) =
+    Ideal.span {VasiuICM.WeierstrassCubicYChart.affineU W, VasiuICM.WeierstrassCubicYChart.affineV W}
+VasiuICM.WeierstrassCubic.originParameter_originIdeal_generated_by_regular.{u} {A : Type u} [CommRing A]
+  (W : WeierstrassCurve A) :
+  RingHom.ker (VasiuICM.WeierstrassCubic.originParameterAugmentation W) =
+      Ideal.span {VasiuICM.WeierstrassCubic.originParameterU W} ∧
+    IsRegular (VasiuICM.WeierstrassCubic.originParameterU W)
+'VasiuICM.WeierstrassCubic.yAugmentation_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.originParameter_originIdeal_generated_by_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

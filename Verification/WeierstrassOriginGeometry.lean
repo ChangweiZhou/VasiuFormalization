@@ -1,0 +1,15 @@
+import RequestProject.Vasiu.WeierstrassCubicOriginPreservingAffineRestriction
+import RequestProject.Vasiu.WeierstrassCubicOriginIdeal
+
+/-! Focused signatures and generic axiom reports for the actual origin geometry. -/
+
+#check VasiuICM.WeierstrassCubic.existsUnique_affineChartIso_of_originPreserving
+#check VasiuICM.WeierstrassCubic.affineChartIsoOfOriginPreservingIso_over
+#check VasiuICM.WeierstrassCubic.affineV_mul_originParameterDenominator
+#check VasiuICM.WeierstrassCubic.yAugmentation_originParameterDenominator
+#check VasiuICM.WeierstrassCubic.originParameterU_isRegular
+#check VasiuICM.WeierstrassCubic.yAugmentation_ker
+#check VasiuICM.WeierstrassCubic.originParameter_originIdeal_generated_by_regular
+
+#print axioms VasiuICM.WeierstrassCubic.yAugmentation_ker
+#print axioms VasiuICM.WeierstrassCubic.originParameter_originIdeal_generated_by_regular

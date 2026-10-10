@@ -1,0 +1,77 @@
+# Remaining geometric input for the canonical modular comparison
+
+Status after the original inverse-limit shear checkpoint
+`02a07aa362854efcdb7730ad4a3fdf5ef0b17536` (2026-10-10).
+
+## What is already constructed
+
+For a globally presented elliptic Weierstrass curve with an intrinsic ordered
+level-three basis, `existsUnique_originalIntrinsicMarkedGroupFamilyIso`
+constructs the original marked projective pullback, with its origin, addition,
+and multiplication compatibility. The constructed compatible fibres and their
+actual transitions are finite étale and surjective. The coefficient-three
+shear acts on their points, schemes, diagram, and existing inverse limit.
+
+`StandardModularIntegralLevelThreeProduction.genericFibreIsoFixed` already
+identifies the integral level-three generic fibre with the fixed rational
+level-three scheme. This comparison must be reused, not reconstructed.
+
+## First remaining presentation hypotheses
+
+`existsUnique_localMarkedClassifier` glues classifiers from supplied local
+Weierstrass equations and supplied admissible changes of coordinates on their
+overlaps. It does not construct such presentations for an arbitrary elliptic
+scheme or recover the coordinate changes from arbitrary overlap isomorphisms.
+The older `moduliFunctorNatIso` classifies coordinate `MarkedLevelThree` data;
+its input should not be read as an arbitrary relative-dimension-one abelian
+scheme.
+
+The new origin-geometry tranche constructs the unique affine-chart restriction
+of any origin-preserving isomorphism of the actual projective Weierstrass
+curves. On the actual principal neighbourhood D(d) of the origin, it also
+identifies the augmentation kernel with (u), proves u regular, and proves the
+full equation v*d=u^3 with d restricting to 1 at the origin. These are concrete
+inputs to recovering changes of variables; they do not yet prove that the
+affine isomorphism has the admissible Weierstrass form. The next local consumer
+identifies the original affine coordinates as d/u^2 and d/u^3 on the punctured
+origin neighbourhood, before the required pole-order filtration argument.
+
+A genuine geometric producer must prove that every relative-dimension-one
+`AbelianSchemeCore` admits affine-local elliptic Weierstrass presentations by
+actual origin- and group-preserving isomorphisms. On suitable affine refinements
+of overlaps, the induced isomorphisms must be shown to arise from admissible
+Weierstrass changes of variables. Relative Riemann–Roch for the zero section
+and the associated pole-order filtration are the mathematical inputs: the
+sections of the third multiple of the origin construct the plane cubic, and
+the filtration controls the changes of Weierstrass coordinates. The precise
+existing API and smallest missing actual-curve lemma are being identified
+before adding any new source interface.
+
+## Independent canonical-model obligation
+
+The target comparison is stronger than either this presentation result or a
+complex-point bijection. At every admissible principal level N, the independently
+constructed canonical rational modular model must represent actual elliptic
+schemes with intrinsic ordered full N-level structure, with canonical level
+transitions corresponding to forgetting the marking. Natural representability
+on both sides would then construct the finite generic comparisons by Yoneda.
+The desired comparison cannot itself be supplied as a hypothesis of that
+producer, and the independent model cannot be defined to be the integral
+generic fibre.
+
+`StandardModularLevelThreeGenericScheme` supplies the fixed rational scheme
+and a complex-point uniformization; its documented scope excludes a full
+canonical-model theorem. `CanonicalShimuraModelHecke.HeckeCompatibleModelTower`
+is input data, not a construction. `ModularCurveCMReciprocity` supplies the
+actual CM adelic quotient and multiplication geometry but does not supply the
+Artin/reflex-norm reciprocity theorem. Thus the prescribed full Hecke action,
+canonical arithmetic descent, and reciprocity remain additional mathematical
+obligations after family classification.
+
+`TargetMFromGenericTower.ofGenericLimit` correctly retains an independent full
+generic object, compatible finite projections, their limit property, and
+prescribed action equivariance as explicit input. No result above discharges
+all those inputs. Healthy-regular extension remains a further geometric
+obligation. Smooth finite-type geometry is imposed on finite quotients, while
+the extension property belongs to the full inverse limit. M1 and Target M are
+not complete.
