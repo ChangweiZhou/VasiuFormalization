@@ -1,0 +1,8 @@
+'VasiuICM.ICMGeometry.SourceFaithfulFiniteLevelTransferData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ICMGeometry.SourceFaithfulFiniteLevelTransferData.transferGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ICMGeometry.SourceFaithfulFiniteLevelTransferData.finite_extensiblePairExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed 4.966 seconds; user 4.339; system 0.629

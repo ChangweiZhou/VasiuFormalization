@@ -1,4 +1,5 @@
 import RequestProject.Conditional.FullPrimeToPCanonicalModel
+import RequestProject.Conditional.AllLevelCoverWithEP
 
 /-!
 # The full prime-to-`p` source conclusion, separated from the finite-level one
@@ -27,11 +28,17 @@ full-object candidate and a finite-level conclusion have distinct types:
   `Smooth` legitimately appears: on the **finite** quotients, not on the full
   object.
 
-**What remains unproved.** The structure contains no projective-limit or
-pro-etale realization clause. Existence of categorical quotients alone is not
-a proof of their inverse-limit identification with `model`; this module does
-not prove that its fields imply Deligne continuity. Its name must therefore
-not be read as certification of every clause of [Va3, 3.2.3].
+The full model is explicitly the inverse limit of its actual compact-open
+quotients. Each sufficiently small quotient retains a finite-transition
+pro-etale presentation of its projection from that same full model. These
+clauses prevent an arbitrary EP cover from being substituted for the model.
+
+The constructor below derives the full EP from the existing levelwise
+extension theorem. Constructing the required tower and its geometric generic
+identification for the intended Shimura datum remains a mathematical task;
+this conditional interface is not an unconditional Target-M proof. The exact
+Deligne-continuity interpretation and the intended healthy-regular test class
+must likewise be certified at the actual Shimura objects.
 
 It does not assert Mathlib
 `Smooth` of `structureMorphism`; the repository has already shown that this is
@@ -54,9 +61,10 @@ universe u
 
 variable {O : Type u} [CommRing O]
 
-/-- Full-object data for part of the prime-to-`p` source conclusion.
+/-- Full-object data for the prime-to-`p` source conclusion.
 
-This does not supply a projective-limit identification or a continuity theorem.
+The actual inverse-limit identification and finite-transition presentations
+are retained separately from finite-level smoothness and full-model EP.
 In particular the generic
 object `generic` is supplied as an independent scheme with its own `K`-structure
 morphism: it is *not* defined to be the generic fibre of `model`, which would
@@ -94,6 +102,18 @@ structure FullPrimeToPSourceConclusion (Γ : Type u) [Group Γ] [TopologicalSpac
   /-- [Va3, 3.2.3 2)]: below `H₀` the quotients are smooth of finite type and the
   transitions are finite étale surjective. -/
   smoothTower : IsSmoothLevelTower levels baseLevel
+  /-- Actual presentations of the projections from this full model to its
+  sufficiently small finite quotients, retaining finite transitions. -/
+  levelPresentation : ∀ {H : CompactOpenSubgroup Γ},
+    H.toSubgroup ≤ baseLevel.toSubgroup →
+      ProEtale.FiniteTransitionProEtaleCoverData (levels H).proj
+  /-- The actual full model is the inverse limit of its compact-open quotients.
+  This is an equality of universal properties, not an identification with any
+  single finite-level scheme. -/
+  isLimitOfLevels : ∀ ⦃Z : Scheme.{u}⦄ (g : ∀ H : CompactOpenSubgroup Γ, Z ⟶ (levels H).Q),
+    (∀ ⦃H₁ H₂ : CompactOpenSubgroup Γ⦄ (h : H₁.toSubgroup ≤ H₂.toSubgroup),
+      g H₁ ≫ levels.transition h = g H₂) →
+    ∃! v : Z ⟶ model, ∀ H, v ≫ (levels H).proj = g H
 
 namespace FullPrimeToPSourceConclusion
 
@@ -153,6 +173,58 @@ theorem transition_etale {H₁ H₂ : CompactOpenSubgroup Γ}
     Etale (C.levels.transition h) :=
   C.smoothTower.etale h hH₂
 
+/-- The all-level EP cover of a finite quotient uses exactly the full model
+and exactly the actual level projection. No EP is asserted of the quotient. -/
+def allLevelCover {H : CompactOpenSubgroup Γ}
+    (hH : H.toSubgroup ≤ C.baseLevel.toSubgroup) :
+    AllLevelCoverWithEP T (C.levels H).structMor where
+  carrier := C.model
+  proj := (C.levels H).proj
+  projPresentation := C.levelPresentation hH
+  extensionProperty := by
+    rw [(C.levels H).proj_structMor]
+    exact C.extensionProperty
+
+/-- Every actual quotient is surjective over the base, by factorization of the
+surjective full-model structure morphism. -/
+theorem surjective_quotient (H : CompactOpenSubgroup Γ) :
+    Surjective (C.levels H).structMor := by
+  haveI : Surjective ((C.levels H).proj ≫ (C.levels H).structMor) := by
+    rw [(C.levels H).proj_structMor]
+    exact C.surjective
+  exact Surjective.of_comp (f := (C.levels H).proj) _
+
+/-- Construct the corrected full conclusion from a full tower and its exact
+independent generic identification. EP is derived from levelwise extension;
+no Mathlib smoothness of the full model or EP of a finite quotient occurs. -/
+def ofFullPrimeToPICM {Γ : Type} [Group Γ] [TopologicalSpace Γ]
+    [IsTopologicalGroup Γ] {O : Type} [CommRing O] {T : HealthyRegularTestClass O}
+    (X : FullHeckeICM.FullPrimeToPICM Γ O T) (V : Scheme.{0})
+    (v : V ⟶ genericBase O) (e : genericFibre X.modelStructure ≅ V)
+    (he : e.hom ≫ v = genericFibreStruct X.modelStructure)
+    (genericAction : Γ →* AutOver v)
+    (equivariant : ∀ γ : Γ,
+      genericFibreMap (X.action γ).toHom (AutOver.toHom_over (X.action γ)) ≫ e.hom =
+        e.hom ≫ (genericAction γ).toHom)
+    (presentations : ∀ {H : CompactOpenSubgroup Γ},
+      H.toSubgroup ≤ X.baseLevel.toSubgroup →
+        ProEtale.FiniteTransitionProEtaleCoverData (X.levels H).proj) :
+    FullPrimeToPSourceConclusion Γ T where
+  model := X.model
+  structureMorphism := X.modelStructure
+  generic := V
+  genericStruct := v
+  genericIso := e
+  core := X.isFullPrimeToPCanonicalModel v e he
+  action := X.action
+  genericAction := genericAction
+  genericIso_equivariant := equivariant
+  levels := X.levels
+  baseLevel := X.baseLevel
+  smoothTower := X.isSmoothTower
+  levelPresentation := presentations
+  isLimitOfLevels := X.isLimitOfLevels
+
 end FullPrimeToPSourceConclusion
 
 end ICMGeometry
@@ -161,3 +233,4 @@ end VasiuICM
 #print axioms VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
 #print axioms VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion.smooth_quotient
 #print axioms VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion.extensionProperty
+

@@ -1,11 +1,37 @@
-# Task state — constructed identity-fibre differential frame
+# Active task state
 
-Evaluation of the actual group-translation comparison at the identity now constructs the isomorphism between the pullback of the original Kähler sheaf along each affine parameter point and the base pullback of its actual identity-fibre sheaf. The evaluation formula uses the original multiplication and unit laws.
+2026-10-10: user prioritizes Vasiu only and correction of the full-model versus
+finite-level specification before more Néron work. Arithmetic queues are paused.
 
-Over the actual generic field K, the proof takes a local smooth rank-one basis near the identity, uses the singleton spectrum of K, and pulls back that local basis to construct a genuine global frame of the identity-fibre sheaf. Transport through the constructed comparison gives a proved frame on every affine parameter pullback. No frame or freeness is a hypothesis. Over a general commutative base, only the comparison is claimed; the field assumption is retained for the frame.
+Current correction:
+- FullPrimeToPSourceConclusion retains actual inverse-limit identification
+  and finite-transition presentations of its own quotient projections.
+- TargetMSourceFaithful is independent of the legacy spine. Full and finite
+  generic objects are distinct; EP belongs to the full model and smooth
+  finite type to finite quotients.
+- SourceFaithfulFiniteLevelTransferData retains actual finite generic and
+  ambient comparisons. Finite extension is only for extensible pairs and
+  remains conditional on the relevant descent theorem.
+- The old conversion is archived as text, outside the corrected import path.
 
-The actual identity-evaluation maps commute with affine refinement. The required pullback-compositor identities and the generic naturality of evaluated comparisons are also proved. The original-group application of this final coherence statement and descent of the compatible local sections into a global invariant frame remain in progress.
+Remaining migration: remove full-level sourceComponent_smooth; replace T by
+actual all-level cover and extensible-pair geometry; remove hcompact from
+the corrected comparison; identify the finite quotient with its own target
+normalization; prove exact generic, Hecke and reciprocity compatibility.
+A conditional specification repair is not an unconditional M1 proof.
 
-All five included source files passed Lean 4.28 under the unchanged one-thread, 6500 MB and 180-second-per-file bounds. Exact current source hashes and successful logs are in verification/identity-differentials-20261009/source-manifest.json. Provenance identifies the selected 19-line pinned Apache-licensed compositor helper and the new proof assemblies. Accepted prerequisites were reused; no separate accepted-proof audit was run.
+Preserved resumption receipts:
+- 89262: original overlap exit124 at180.11s; affine frame descent exit0
+  at7.556s, recovered from durable receipts.
+- 62313: isolated identity-evaluation formula exit0 at3.759s.
+- 55148: original overlap exit1 at14.371s, default heartbeat limit;
+  dependents skipped. Bounds unchanged.
+The saved frame-gluing and Néron sources are frozen.
 
-The previous canonical rank-one base-change, degree-one section comparison, affine-refinement compatibility and genuine translation differential cocycle remain accepted. Global invariant-frame construction, Néron group assembly and mapping property, good reduction, full-marking extension and healthy-regular extension remain open. The finite-level extension-property counterexample is preserved. The original smooth-model-family wrapper still needs its exact published dependency artifacts.
+Last verified publication before this correction:
+483a03ca89563386e56758d7c931de50d331d983, branch
+claude/vigilant-feynman-rglq6l. Publish the checked specification tranche
+with expected-head nonforce update and verify the resulting remote head.
+
+Use narrow new checks only. Accepted auxiliary mathematics and existing
+negative regression theorems remain unchanged. See the updated roadmap.
