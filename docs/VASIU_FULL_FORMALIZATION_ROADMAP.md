@@ -24,6 +24,15 @@ SourceFaithfulFiniteLevelTransferData keeps a separate finite generic
 identification, a compatible full-to-finite generic projection and an actual
 finite-to-ambient comparison.
 
+Checked follow-on constructions now derive full flatness and surjectivity
+from the actual tower and a surjective finite-model comparison. They package
+the full carrier without assuming those derived full-model fields.
+GenericLevelLimit proves base change of the actual inverse limit to the
+generic base; GenericLevelComparison constructs the unique isomorphism with
+an independently supplied full generic limit. TargetMFromGenericTower feeds
+that comparison into the corrected endpoint. The prescribed-action
+equivariance and the independent canonical generic tower remain inputs.
+
 This is a conditional specification and interface repair. It does not
 construct the required Shimura geometry or discharge the actual
 healthy-regular extension input. The former conversion through the legacy
@@ -105,6 +114,12 @@ the integral model and any one finite generic quotient.
 The current source interface is parameterized by a test class and acting
 group. Certifying these as the actual source objects is an application
 obligation. A caller-selected certificate does not close it.
+
+The exact current application boundary, including the finite projection
+mistaken for a full generic isomorphism in the legacy production, is recorded
+in [SOURCE_FAITHFUL_ACTUAL_BOUNDARY.md](SOURCE_FAITHFUL_ACTUAL_BOUNDARY.md).
+The generic universal-property comparison is now proved; its independent
+canonical tower and compatible finite-level identifications are not.
 
 ## 6. Completion gates
 

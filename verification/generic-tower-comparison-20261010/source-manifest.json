@@ -1,0 +1,58 @@
+{
+  "base_commit": "86d0db3f4e6ad603126528bd7deaea1c6daa81cf",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Conditional.FullPrimeToPTowerGeometry",
+      "source": "RequestProject/Conditional/FullPrimeToPTowerGeometry.lean",
+      "sha256": "cdc7a9f3b0679fdc11a82adfb42cf0511091a9249a663e379614ef66530a0596",
+      "started_at": "2026-10-10T02:22:16.632693+00:00",
+      "elapsed_seconds": 2.394,
+      "exit_code": 0,
+      "log": "verification/generic-tower-comparison-20261010/FullPrimeToPTowerGeometry-tower-finite-comparison-20261010T0222.log"
+    },
+    {
+      "module": "RequestProject.Conditional.FullPrimeToPFromFiniteQuotient",
+      "source": "RequestProject/Conditional/FullPrimeToPFromFiniteQuotient.lean",
+      "sha256": "dd40d9231effaa9685c898493eaf21a14fc6f3555dcec55040b5c1f8a8b565bd",
+      "started_at": "2026-10-10T02:23:02.277450+00:00",
+      "elapsed_seconds": 2.388,
+      "exit_code": 0,
+      "log": "verification/generic-tower-comparison-20261010/FullPrimeToPFromFiniteQuotient-carrier-finite-comparison-20261010T0223.log"
+    },
+    {
+      "module": "RequestProject.Conditional.GenericLevelLimit",
+      "source": "RequestProject/Conditional/GenericLevelLimit.lean",
+      "sha256": "b5a8b7f11f2db9cb6f710c69dd635536b0362ecf74763157f3636bab9af36a7b",
+      "started_at": "2026-10-10T02:23:49.670494+00:00",
+      "elapsed_seconds": 2.61,
+      "exit_code": 0,
+      "log": "verification/generic-tower-comparison-20261010/GenericLevelLimit-generic-level-limit-20261010T0224.log"
+    },
+    {
+      "module": "RequestProject.Conditional.GenericLevelComparison",
+      "source": "RequestProject/Conditional/GenericLevelComparison.lean",
+      "sha256": "381a9a7ec05129edbfed87a146d9c1cb2f4277deb1cbb495b9fd19d160cf6b05",
+      "started_at": "2026-10-10T02:25:26.181595+00:00",
+      "elapsed_seconds": 2.626,
+      "exit_code": 0,
+      "log": "verification/generic-tower-comparison-20261010/GenericLevelComparison-generic-level-comparison-20261010T0225.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.TargetMFromGenericTower",
+      "source": "RequestProject/Vasiu/TargetMFromGenericTower.lean",
+      "sha256": "b66a14d3c24ecec3ca94567ea8586479d353d43c15a59807dc70c0df22747745",
+      "started_at": "2026-10-10T02:26:15.246506+00:00",
+      "elapsed_seconds": 2.496,
+      "exit_code": 0,
+      "log": "verification/generic-tower-comparison-20261010/TargetMFromGenericTower-target-generic-tower-20261010T0226.log"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}

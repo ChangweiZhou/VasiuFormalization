@@ -39,6 +39,7 @@ This does not establish a fatal flaw in the main theorem.
 
 - [Current frontier](CURRENT_FRONTIER.md)
 - [Authoritative roadmap](docs/VASIU_FULL_FORMALIZATION_ROADMAP.md)
+- [Actual application boundary](docs/SOURCE_FAITHFUL_ACTUAL_BOUNDARY.md)
 - [Continuation state](TASK_STATE.md)
 - [Source ledger](docs/SOURCE_LEDGER.md)
 

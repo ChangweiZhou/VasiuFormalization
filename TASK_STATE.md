@@ -18,6 +18,18 @@ Current correction:
   remains conditional on the relevant descent theorem.
 - The old conversion is archived as text, outside the corrected import path.
 
+Next checked tranche:
+- FullPrimeToPTowerGeometry and FullPrimeToPFromFiniteQuotient derive full
+  flatness, surjectivity and the pro-etale base projection from tower and
+  finite-model geometry, before constructing the full carrier.
+- GenericLevelLimit proves the actual generic fibre is the generic-base
+  limit of its finite generic fibres.
+- GenericLevelComparison constructs the unique comparison with an
+  independently supplied generic limit, and TargetMFromGenericTower consumes
+  it in the public endpoint with prescribed-action equivariance explicit.
+- All five sources passed focused checks. No new missing artifact closure
+  or accepted auxiliary audit was needed for them.
+
 Remaining migration: remove full-level sourceComponent_smooth; replace T by
 actual all-level cover and extensible-pair geometry; remove hcompact from
 the corrected comparison; identify the finite quotient with its own target
@@ -32,11 +44,12 @@ Preserved resumption receipts:
   dependents skipped. Bounds unchanged.
 The saved frame-gluing and Néron sources are frozen.
 
-Published specification correction:
-87733303b3140dbcc98fff98b54077cbdad5bcd6, branch
-claude/vigilant-feynman-rglq6l. The next checked tranche removes the
-presentation hypothesis, retaining the independent full generic comparison
-and the healthy-regular extension obligation.
+Published specification correction: 87733303b3140dbcc98fff98b54077cbdad5bcd6.
+Published quotient-presentation construction:
+86d0db3f4e6ad603126528bd7deaea1c6daa81cf, branch
+claude/vigilant-feynman-rglq6l. The next checked tranche constructs the
+generic-limit comparison but retains the independently constructed canonical
+tower, actual action compatibility and healthy-regular extension obligations.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing
 negative regression theorems remain unchanged. See the updated roadmap.

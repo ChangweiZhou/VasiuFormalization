@@ -12,6 +12,15 @@ that hypothesis from the public input. Full EP is derived from levelwise
 extension. Smoothness of
 finite type is asserted only for sufficiently small finite quotients.
 
+The next checked construction derives full flatness and surjectivity from
+the actual tower and a surjective finite-quotient comparison, then builds the
+full carrier while retaining levelwise extension as an explicit hypothesis.
+GenericLevelLimit proves base change of the tower's limit property.
+GenericLevelComparison constructs the unique isomorphism to an independent
+full generic limit, and TargetMFromGenericTower applies the corrected public
+endpoint to it. This does not construct the intended canonical generic tower
+or its Hecke compatibility.
+
 SourceFaithfulFiniteLevelTransferData retains a separate finite generic
 identification, the prescribed full-to-finite generic projection and actual
 finite-to-ambient morphism. Finite extension concerns extensible pairs only,
@@ -35,7 +44,10 @@ the isolated identity-evaluation formula passed; the original overlap
 consumer remains unaccepted at the default heartbeat limit. Its dependent
 global-frame and Néron work is paused for the specification correction.
 
-Next are genuine Va3 component/finite-quotient migration, invariant
-differentials and Néron assembly, good reduction and full-marking extension,
-healthy-regular extension and the exact Shimura/Hecke/reciprocity comparison.
+The exact next application obligations are documented in
+docs/SOURCE_FAITHFUL_ACTUAL_BOUNDARY.md: the independently constructed full
+generic tower with its levelwise comparisons and prescribed action, the
+healthy-regular extension input, and the genuine finite normalization/ambient
+comparison. The modular surjectivity field has a precise finite-level
+derivation, but migration of the old actual-source API is not yet checked.
 M1 and Target M remain open.
