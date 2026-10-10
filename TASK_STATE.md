@@ -53,12 +53,15 @@ full-tower geometry are published at
 constructed canonical tower, actual action compatibility and healthy-regular
 extension obligations.
 
-The next checked geometric tranche constructs the compatible-marking
+The geometric tranche published at e4a0628aa673156082d5ac8197543bcb9a3b7669
+constructs the compatible-marking
 subfunctor, its actual representing fibre, nested transitions and their
 section-scaling point formula. The accepted basis swap is preserved only as
 an auxiliary-cover result: it generally changes the prescribed lower marking.
 The actual modular marking specialization and fine-moduli universal property
-are the next geometry, with an explicit normal-coordinate bridge preparing.
+are the next geometry. The explicit normal-coordinate bridge and its natural
+base-change theorem now passed sessions 34928 and 86761. A direct inverse
+ring comparison is preparing, with no arbitrary-family representation claim.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing
 negative regression theorems remain unchanged. See the updated roadmap.

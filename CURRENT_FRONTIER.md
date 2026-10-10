@@ -57,6 +57,8 @@ base marking, and literal section-scaling on the transition points. The
 unconstrained basis tower remains auxiliary. Next connect the compatible
 construction to the distinguished modular marking and reuse the pinned FLT
 normalization and Drinfeld-coordinate comparison. The current concrete
-bridge normalizes this repository's explicit universal curve; arbitrary
+bridge now normalizes this repository's explicit universal curve and proves
+that the normalization commutes with coefficient base change. The converse
+normalized-coordinate ring comparison is being formalized. Arbitrary
 elliptic-family descent and the canonical generic comparison remain open.
 M1 and Target M remain open.

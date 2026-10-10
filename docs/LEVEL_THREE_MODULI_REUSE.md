@@ -46,9 +46,22 @@ sends P to (0,0), Q to (d,d), where d = C^3/(B+C)^2, and gives
 
 a1' = (3C-1) C/(B+C), a3' = a3 C^3/(B+C)^3.
 
-The new coordinate bridge is being checked separately. These identities
-connect the explicit presentation to the normalization theorem's convention;
-they do not assert arbitrary-family representability.
+`StandardModularLevelThreeNormalCoordinates` now proves these identities on
+the original coefficient ring, together with invertibility of C and B+C,
+the actual change of variables, normalized marked-point equations and
+ellipticity. `StandardModularLevelThreeNormalBaseChange` proves that this
+unit, change of variables, curve and marked coordinate commute with the
+existing coefficient-ring base-change map. Both sources passed focused
+kernel checks. They connect the explicit presentation to the normalization
+theorem's convention; they do not assert arbitrary-family representability.
+
+The next algebraic comparison is the converse: normalized coefficients
+a,b and the marked coordinate d satisfy b=d(d-a-1) and
+a²-3ad+3a+3d²-3d+3=0. From the latter relation,
+a³-27b=3(d+1)²(2a-3d+3). Nondegeneracy makes 3 and d+1 units,
+so the proposed inverse uses u=(a+3)/(3(d+1)), C=u²d and B=(u-1)C.
+This converse and the algebra-map universal property are being formalized;
+they are not yet claimed as checked results.
 
 ## Remaining geometry
 
