@@ -1,0 +1,84 @@
+{
+  "base_commit": "b7b06baef41f3ed67656e5a01b12ffab07ffdfa7",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "maxHeartbeats": "default 200000"
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Crystalline.DrinfeldShearArithmetic",
+      "source_sha256": "f6420088296e5e768ff83c1c84ba2570ee0caf5264a771e7febf50471a91fd91",
+      "exit_code": 0,
+      "seconds": 4.727410121000503,
+      "log": "verification/compatible-drinfeld-shear-20261010/DrinfeldShearArithmetic-compatible-shear-arithmetic-first01-20261010T1208.log",
+      "finished_at_utc": "2026-10-10T12:08:44.740235+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Crystalline/DrinfeldShearArithmetic.lean"
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldBasisShear",
+      "source_sha256": "f4c267f02232135477c6d8fd5e9ee286ea89bce9028445697515ada17b9c20f5",
+      "exit_code": 0,
+      "seconds": 5.083816241000022,
+      "log": "verification/compatible-drinfeld-shear-20261010/IntrinsicDrinfeldBasisShear-compatible-shear-consumers-first01-20261010T1209.log",
+      "finished_at_utc": "2026-10-10T12:09:55.386304+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisShear.lean"
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldCompatibleShear",
+      "source_sha256": "baf67da0bcc79bc68ee36625763982f208a9bce2531a97b0ae2ff3e628f1f18c",
+      "exit_code": 0,
+      "seconds": 5.180659107998508,
+      "log": "verification/compatible-drinfeld-shear-20261010/IntrinsicDrinfeldCompatibleShear-compatible-shear-consumers-first01-20261010T1209.log",
+      "finished_at_utc": "2026-10-10T12:10:00.567531+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldCompatibleShear.lean"
+    },
+    {
+      "module": "Verification.CompatibleDrinfeldShear",
+      "source_sha256": "96fa29d8b8102498cebf879aef42cf96030ea82d20247deb7ca40e9fee4079be",
+      "exit_code": 0,
+      "seconds": 11.399321627999598,
+      "log": "verification/compatible-drinfeld-shear-20261010/CompatibleDrinfeldShear-compatible-shear-consumers-first01-20261010T1209.log",
+      "finished_at_utc": "2026-10-10T12:10:11.967521+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "Verification/CompatibleDrinfeldShear.lean"
+    }
+  ],
+  "axiom_reports": {
+    "basisDivisorOver_shear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IsDrinfeldBasisOver.shear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "drinfeldPointLower_shear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "existsUnique_compatibleDrinfeldPoint_shearThree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "validation_scope": "Only three new proof modules and focused endpoint verification; all direct prerequisites already accepted and reused."
+}
