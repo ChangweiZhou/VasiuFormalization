@@ -1,5 +1,30 @@
 # Active task state
 
+## Checked carrier-transport foundations (2026-10-10)
+
+The actual general variable change now gives an isomorphism on every original
+multiplication-kernel torsion scheme, preserving inclusion, base and divisibility
+maps. Exact graph-product ideal transport along the base-changed carrier
+isomorphism is proved over arbitrary schemes. The original section group
+operations and indexed basis tuples also commute with the variable change.
+These three new sources passed focused Lean checks under the unchanged limits.
+Their exact source hashes and captured successful receipts are recorded in
+verification/carrier-transport-foundations-20261010/captured-receipts.json.
+
+The final Drinfeld-basis iff check was interrupted by execution-service
+disconnection and has no verified terminal result. Its point, representing-ring
+and prescribed-marking fibre consumers remain pending verification. The saved
+finite comparison classifies the transported universal bases and derives the
+inverse laws; it does not assume a comparison isomorphism. Its target compatible
+fibre retains the original prescribed marking.
+
+This remains the carrier-change comparison for globally presented elliptic
+equations. The independent canonical generic Shimura tower/action, arbitrary
+elliptic-family presentations and descent, and healthy-regular EP for the full
+tower remain open. Finite quotients retain smooth finite-type geometry and only
+the specified extensible-pair extension property; full EP belongs to the inverse
+limit. No M1 or Target M completion is claimed.
+
 ## Actual group-family comparison from the intrinsic basis (2026-10-10)
 
 The constructed general variable-change isomorphism now preserves the
