@@ -1,7 +1,7 @@
 # Remaining geometric input for the canonical modular comparison
 
-Status after the actual origin pole-coordinate tranche (2026-10-10),
-built on origin-geometry checkpoint `2229e8653fc5a8c91931e9e7eec456aa68c9efea`.
+Status after the actual low-pole filtration tranche (2026-10-10),
+built on origin-coordinate checkpoint `01807f7c73fd25e93c5172a55ac5111e7c7a8696`.
 
 ## What is already constructed
 
@@ -37,9 +37,13 @@ d/u^3 on the punctured neighbourhood, and this map is attached to the original
 projective cubic through its actual chart transition. Their strict pole bounds
 2 and 3, including coefficient-sensitive obstructions over nonreduced rings,
 are proved. The existing monic basis supplies the unique p(x)+q(x)y form.
-The remaining filtration calculation must show that every function of bound
-2 is a+b*x and every function of bound 3 is a+b*x+c*y, then connect this
-filtration to pullback along arbitrary origin-preserving geometric isomorphisms.
+The full affine-function calculation now proves that every function of bound
+2 is a+b*x and every function of bound 3 is a+b*x+c*y. This remains true after
+shrinking by a denominator invertible along the actual origin; corresponding
+open embeddings and origin-section factorizations are constructed. The next
+geometric producer must derive preservation of this filtration by pullback
+along the actual origin-preserving projective isomorphism. Supplying pole
+preservation as input would not remove the overlap-presentation hypothesis.
 
 A genuine geometric producer must prove that every relative-dimension-one
 `AbelianSchemeCore` admits affine-local elliptic Weierstrass presentations by
