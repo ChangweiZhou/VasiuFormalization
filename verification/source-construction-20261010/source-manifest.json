@@ -1,0 +1,68 @@
+{
+  "base_commit": "87733303b3140dbcc98fff98b54077cbdad5bcd6",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Conditional.FullPrimeToPSourceConstruction",
+      "source": "RequestProject/Conditional/FullPrimeToPSourceConstruction.lean",
+      "sha256": "0a372387519ec14d6868795e5a6fdb7a94644fcbbc43882b9a22f85f5af95303",
+      "started_at": "2026-10-10T02:17:16.301812+00:00",
+      "elapsed_seconds": 2.408,
+      "exit_code": 0,
+      "log": "verification/source-construction-20261010/FullPrimeToPSourceConstruction-source-construction-20261010T0217.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.TargetMSourceFaithful",
+      "source": "RequestProject/Vasiu/TargetMSourceFaithful.lean",
+      "sha256": "ce026d04da128c04c20ab0349ceff1382a4fffee9143ad6e8d9a468cb5e6b393",
+      "started_at": "2026-10-10T02:17:18.709834+00:00",
+      "elapsed_seconds": 2.787,
+      "exit_code": 0,
+      "log": "verification/source-construction-20261010/TargetMSourceFaithful-source-construction-20261010T0217.log"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [
+    {
+      "module": "RequestProject.Conditional.CofinalLevelLimit",
+      "source": "RequestProject/Conditional/CofinalLevelLimit.lean",
+      "sha256": "ed3d532377f1b9c39b7456c46c43e6cff4a867bfd752147858431c68256419ed",
+      "started_at": "2026-10-10T02:14:18.183676+00:00",
+      "elapsed_seconds": 2.504,
+      "exit_code": 0,
+      "log": "logs/CofinalLevelLimit-actual-level-projection-inputs-20261010T0214.log"
+    },
+    {
+      "module": "RequestProject.Foundations.DirectedSystemFlatness",
+      "source": "RequestProject/Foundations/DirectedSystemFlatness.lean",
+      "sha256": "6ee4200e3f1e40328b8b59659b4933f4165900cc4ddaee0cb9dce9c57e0ab0e5",
+      "started_at": "2026-10-10T02:14:20.688142+00:00",
+      "elapsed_seconds": 2.986,
+      "exit_code": 0,
+      "log": "logs/DirectedSystemFlatness-actual-level-projection-inputs-20261010T0214.log"
+    },
+    {
+      "module": "RequestProject.Conditional.ThinLimitFlatness",
+      "source": "RequestProject/Conditional/ThinLimitFlatness.lean",
+      "sha256": "906282016516fb26d713c1452a53b428b0da0973627937c67d73ae619673059f",
+      "started_at": "2026-10-10T02:14:23.674131+00:00",
+      "elapsed_seconds": 3.691,
+      "exit_code": 0,
+      "log": "logs/ThinLimitFlatness-actual-level-projection-inputs-20261010T0214.log"
+    },
+    {
+      "module": "RequestProject.Conditional.LevelProjectionProEtale",
+      "source": "RequestProject/Conditional/LevelProjectionProEtale.lean",
+      "sha256": "ecd9939004cbad0ed25474bac8ff6056b4c58615d67366d86f08555dbb2a6ab2",
+      "started_at": "2026-10-10T02:14:27.365053+00:00",
+      "elapsed_seconds": 3.078,
+      "exit_code": 0,
+      "log": "logs/LevelProjectionProEtale-actual-level-projection-inputs-20261010T0214.log"
+    }
+  ],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}

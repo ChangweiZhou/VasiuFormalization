@@ -9,9 +9,11 @@ quotients M/K^p. Smoothness of finite type belongs to sufficiently small
 quotients. The extension property belongs to M.
 
 The corrected public import is RequestProject.Vasiu.TargetMSourceFaithful.
-TargetMSourceFaithfulInput retains a full tower, an independently specified
-full generic object with equivariant identification, and actual
-finite-transition presentations of its quotient projections.
+TargetMSourceFaithfulInput retains a full tower and an independently specified
+full generic object with equivariant identification. The checked
+FullPrimeToPSourceConstruction derives finite-transition presentations of
+its actual quotient projections from the smooth tower and inverse-limit
+universal property; these are no longer hypotheses supplied by the caller.
 TargetMConclusionSourceFaithful assembles full-model EP, the inverse-limit
 universal property and smooth finite-type geometry at finite levels.
 

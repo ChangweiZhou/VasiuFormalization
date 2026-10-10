@@ -10,6 +10,10 @@ identification. Smoothness of finite type belongs to the finite quotients.
 Their extension statement is restricted to extensible pairs and remains
 conditional on the appropriate descent theorem.
 
+Finite-transition presentations of the actual quotient projections are
+constructed from the tower and inverse-limit property, using the existing
+geometric projection theorem.
+
 The 2026-10-10 interface correction removes the legacy spine from that
 public path. It is a conditional specification repair, not a construction
 of the missing integral canonical model or a completed Vasiu theorem.

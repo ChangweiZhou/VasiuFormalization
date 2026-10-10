@@ -9,6 +9,10 @@ Current correction:
 - TargetMSourceFaithful is independent of the legacy spine. Full and finite
   generic objects are distinct; EP belongs to the full model and smooth
   finite type to finite quotients.
+- FullPrimeToPSourceConstruction derives the finite-transition quotient
+  presentations from the actual smooth tower and inverse-limit property.
+  The public input no longer assumes them. Both changed sources passed
+  session 1313, with four necessary existing artifacts reused after recovery.
 - SourceFaithfulFiniteLevelTransferData retains actual finite generic and
   ambient comparisons. Finite extension is only for extensible pairs and
   remains conditional on the relevant descent theorem.
@@ -28,10 +32,11 @@ Preserved resumption receipts:
   dependents skipped. Bounds unchanged.
 The saved frame-gluing and Néron sources are frozen.
 
-Last verified publication before this correction:
-483a03ca89563386e56758d7c931de50d331d983, branch
-claude/vigilant-feynman-rglq6l. Publish the checked specification tranche
-with expected-head nonforce update and verify the resulting remote head.
+Published specification correction:
+87733303b3140dbcc98fff98b54077cbdad5bcd6, branch
+claude/vigilant-feynman-rglq6l. The next checked tranche removes the
+presentation hypothesis, retaining the independent full generic comparison
+and the healthy-regular extension obligation.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing
 negative regression theorems remain unchanged. See the updated roadmap.

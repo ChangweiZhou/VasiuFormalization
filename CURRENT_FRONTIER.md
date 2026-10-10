@@ -6,7 +6,10 @@ specification, before further Néron expansion.
 The corrected TargetMSourceFaithful public input keeps the full inverse-limit
 model and an independent full generic object separate from finite quotients.
 FullPrimeToPSourceConclusion retains actual inverse-limit and quotient
-presentations. Full EP is derived from levelwise extension. Smoothness of
+presentations. FullPrimeToPSourceConstruction now constructs those
+presentations using the existing actual level-projection theorem, removing
+that hypothesis from the public input. Full EP is derived from levelwise
+extension. Smoothness of
 finite type is asserted only for sufficiently small finite quotients.
 
 SourceFaithfulFiniteLevelTransferData retains a separate finite generic

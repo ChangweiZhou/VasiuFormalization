@@ -1,4 +1,4 @@
-import RequestProject.Conditional.FullPrimeToPSourceConclusion
+import RequestProject.Conditional.FullPrimeToPSourceConstruction
 import RequestProject.Conditional.ExtensiblePairExtension
 import RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer
 
@@ -7,7 +7,8 @@ import RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer
 
 Va3 3.2.3(1)--(3),(6) puts the extension property on the full prime-to-p
 model, and smooth finite-type geometry on its finite quotients. This public
-interface retains the actual inverse-limit presentation and an independently
+interface derives the actual finite-transition presentations from the quotient tower
+and its inverse-limit universal property, and retains an independently
 specified FULL generic object. It never identifies the full generic fibre
 with a chosen finite-level Shimura variety.
 
@@ -44,9 +45,6 @@ structure TargetMSourceFaithfulInput (Γ : Type) [Group Γ] [TopologicalSpace Γ
     genericFibreMap (fullTower.action γ).toHom
         (AutOver.toHom_over (fullTower.action γ)) ≫ genericIso.hom =
       genericIso.hom ≫ (genericAction γ).toHom
-  levelPresentation : ∀ {H : CompactOpenSubgroup Γ},
-    H.toSubgroup ≤ fullTower.baseLevel.toSubgroup →
-      ProEtale.FiniteTransitionProEtaleCoverData (fullTower.levels H).proj
 
 namespace TargetMSourceFaithfulInput
 variable {Γ : Type} [Group Γ] [TopologicalSpace Γ] [IsTopologicalGroup Γ]
@@ -55,10 +53,11 @@ variable {Γ : Type} [Group Γ] [TopologicalSpace Γ] [IsTopologicalGroup Γ]
   (I : TargetMSourceFaithfulInput Γ O T V v)
 
 /-- The full source conclusion is constructed from the actual tower, exact
-full generic comparison and retained finite-transition presentations. -/
+full generic comparison. Finite-transition presentations are derived from
+the actual quotient tower and its inverse-limit universal property. -/
 def fullConclusion : FullPrimeToPSourceConclusion Γ T :=
-  FullPrimeToPSourceConclusion.ofFullPrimeToPICM I.fullTower V v I.genericIso
-    I.genericIso_over I.genericAction I.genericIso_equivariant I.levelPresentation
+  I.fullTower.sourceConclusion V v I.genericIso
+    I.genericIso_over I.genericAction I.genericIso_equivariant
 
 @[simp] theorem fullConclusion_model : I.fullConclusion.model = I.fullTower.model := rfl
 @[simp] theorem fullConclusion_generic : I.fullConclusion.generic = V := rfl
