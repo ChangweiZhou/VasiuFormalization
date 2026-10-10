@@ -121,8 +121,12 @@ set-valued complex uniformization do not establish it. Construct the finite
 generic comparisons and prove compatibility with actual forgetting maps.
 
 Reuse the pinned FLT unique-normalization and natural Drinfeld-coordinate
-theorems before rebuilding their algebra. The first concrete bridge is the
-explicit change of variables on this repository's coefficient presentation.
+theorems before rebuilding their algebra. The explicit change of variables
+on this repository's coefficient presentation, its naturality and its global
+inverse are now checked. The original coefficient ring is proved to represent
+all nondegenerate normalized level-three parameter data, naturally on base
+algebras. The next concrete step is unique normalization of an arbitrary
+marked Weierstrass equation, retaining the pinned theorem's exact hypotheses.
 The arbitrary-family presentation and descent needed for the fine-moduli
 universal property remain separate obligations. See
 [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).

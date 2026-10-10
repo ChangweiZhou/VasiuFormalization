@@ -55,13 +55,45 @@ existing coefficient-ring base-change map. Both sources passed focused
 kernel checks. They connect the explicit presentation to the normalization
 theorem's convention; they do not assert arbitrary-family representability.
 
-The next algebraic comparison is the converse: normalized coefficients
+The converse algebraic comparison is now checked: normalized coefficients
 a,b and the marked coordinate d satisfy b=d(d-a-1) and
 a²-3ad+3a+3d²-3d+3=0. From the latter relation,
 a³-27b=3(d+1)²(2a-3d+3). Nondegeneracy makes 3 and d+1 units,
 so the proposed inverse uses u=(a+3)/(3(d+1)), C=u²d and B=(u-1)C.
-This converse and the algebra-map universal property are being formalized;
-they are not yet claimed as checked results.
+`StandardModularLevelThreeNormalInverse` proves these identities, the cubic
+relation and invertible original denominator, and uniqueness of the inverse.
+`StandardModularLevelThreeCoordinatePoints` constructs the actual polynomial,
+quotient and localization evaluation, with uniqueness and naturality.
+`StandardModularLevelThreeNormalParameters` proves that the original family
+satisfies the exact normalized relations and is recovered by the inverse.
+`StandardModularLevelThreeNormalParameterMap` proves the inverse is natural.
+`StandardModularLevelThreeNormalRepresentation` combines them into a natural
+bijection between algebra maps from the original coordinate ring and all
+nondegenerate normalized parameters. These are proved comparisons, with no
+comparison isomorphism or representing functor supplied as an assumption.
+
+`StandardModularLevelThreeNormalFamily` makes the family statement explicit:
+every such normalized equation is elliptic and is the pullback of the actual
+normalized universal equation by a unique algebra map preserving the second
+marked coordinate. This is the universal property for explicit normalized
+equations, not yet for arbitrary elliptic schemes modulo isomorphism.
+
+## Reusing the distinguished original-group basis inputs
+
+The published sources already provide the genuine affine section constructor
+and its original-group compatibility (`WeierstrassCubicAffinePointSections`,
+`WeierstrassCubicIntrinsicFieldTorsion`), the distinguished rational-fibre
+basis (`StandardModularFineLevelThreeFibreBasis`), and independent all-level
+intrinsic kernel cardinality (`StandardModularUniversalTorsionGeometricRank`).
+These must be reused rather than inferred absent from a minimal local cache.
+
+The remaining distinguished-basis adapter is global: prove original [3]
+annihilation of the actual two sections, generalize the existing rational
+coordinate independence identities to the integral coefficient presentation,
+and obtain the actual nine-graph cover of the intrinsic torsion subscheme.
+Then the existing etale graph-product theorem gives the intrinsic Drinfeld
+basis needed by the compatible-marking fibre. Equality on geometric points
+alone cannot establish annihilation over a nonreduced base.
 
 ## Remaining geometry
 
@@ -73,8 +105,10 @@ the needed modular comparison, the application still requires:
 1. Local Weierstrass presentations for arbitrary elliptic families with the
    relevant marking, and compatibility with the original group-scheme data.
 2. Descent and gluing of the normalized presentations and their isomorphisms.
-3. Identification of the resulting representing ring with this repository's
-   B,C presentation and its chosen universal marking.
+3. Apply the checked identification of normalized parameter data with this
+   repository's B,C presentation after constructing normalization of the
+   actual marked family. The chosen coordinate marking must still be
+   identified with the genuine original-group Drinfeld marking.
 4. Specialization of the compatible-marking fibres to that family-moduli
    equivalence, with the actual level-forgetting maps.
 

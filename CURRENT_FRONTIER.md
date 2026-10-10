@@ -59,6 +59,8 @@ construction to the distinguished modular marking and reuse the pinned FLT
 normalization and Drinfeld-coordinate comparison. The current concrete
 bridge now normalizes this repository's explicit universal curve and proves
 that the normalization commutes with coefficient base change. The converse
-normalized-coordinate ring comparison is being formalized. Arbitrary
+normalized-coordinate ring comparison is now checked, including its natural
+algebra-map bijection and both inverse identities. Unique normalization for
+arbitrary marked Weierstrass equations is the next pinned reuse step. Arbitrary
 elliptic-family descent and the canonical generic comparison remain open.
 M1 and Target M remain open.

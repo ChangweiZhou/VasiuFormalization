@@ -92,7 +92,11 @@ isomorphism over the generic base, compatible with the actual forgetting maps.
 
 The immediate reuse route is the pinned FLT unique Weierstrass normalization
 and natural Drinfeld-to-coordinate comparison, with their full hypotheses.
-Their precise scope and the remaining family-descent obligation are recorded
+The original coefficient ring now represents nondegenerate normalized
+level-three parameters, with an explicit inverse, naturality and a unique
+classifying map for normalized equations preserving the marked coordinate.
+Normalization of arbitrary marked equations and family descent are still
+required. The precise reuse scope and remaining family-descent obligation are recorded
 in [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
 
 Exchanging the two independent basis sections preserves the auxiliary

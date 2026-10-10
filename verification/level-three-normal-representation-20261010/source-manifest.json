@@ -1,0 +1,67 @@
+{
+  "base_commit": "7239532ee325d4597cbebecc81298d6d137c0562",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeNormalInverse",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeNormalInverse.lean",
+      "sha256": "a65d230b7b442374214f26dd2040825844212f6c09ffbaa5e269c2ef5d48c218",
+      "started_at": "2026-10-10T02:57:01.249471+00:00",
+      "elapsed_seconds": 4.122,
+      "exit_code": 0,
+      "log": "verification/level-three-normal-representation-20261010/StandardModularLevelThreeNormalInverse-normal-inverse-20261010T0257.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeNormalParameters",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeNormalParameters.lean",
+      "sha256": "25436d73e479344230c2e78135fc80f0e366cd4135cf90fcf9976b8b5bf47b51",
+      "started_at": "2026-10-10T02:58:08.768893+00:00",
+      "elapsed_seconds": 7.448,
+      "exit_code": 0,
+      "log": "verification/level-three-normal-representation-20261010/StandardModularLevelThreeNormalParameters-normal-parameters-20261010T0258.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeCoordinatePoints",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeCoordinatePoints.lean",
+      "sha256": "f93d1196b8ec4031f1f81b7549df53315e505054716218a46953c12c14e2297d",
+      "started_at": "2026-10-10T02:58:20.686782+00:00",
+      "elapsed_seconds": 6.975,
+      "exit_code": 0,
+      "log": "verification/level-three-normal-representation-20261010/StandardModularLevelThreeCoordinatePoints-normal-comparison-inputs-20261010T0258.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeNormalParameterMap",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeNormalParameterMap.lean",
+      "sha256": "6a830b14f303171959ab8e2de316b88badf29087843bbce074972ee7e443e84c",
+      "started_at": "2026-10-10T02:58:27.661599+00:00",
+      "elapsed_seconds": 2.889,
+      "exit_code": 0,
+      "log": "verification/level-three-normal-representation-20261010/StandardModularLevelThreeNormalParameterMap-normal-comparison-inputs-20261010T0258.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeNormalRepresentation",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeNormalRepresentation.lean",
+      "sha256": "25dbbd77cbd915626ccad7867a46746bf746db44cd9be2ee856557ba198332ca",
+      "started_at": "2026-10-10T02:59:48.551921+00:00",
+      "elapsed_seconds": 4.68,
+      "exit_code": 0,
+      "log": "verification/level-three-normal-representation-20261010/StandardModularLevelThreeNormalRepresentation-normal-representation-20261010T0300.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLevelThreeNormalFamily",
+      "source": "RequestProject/Vasiu/StandardModularLevelThreeNormalFamily.lean",
+      "sha256": "6ceff44894f873f4623bbf4618edff9259ea660a43cf06f74ad66e4cab13b0f2",
+      "started_at": "2026-10-10T03:02:14.595775+00:00",
+      "elapsed_seconds": 2.947,
+      "exit_code": 0,
+      "log": "verification/level-three-normal-representation-20261010/StandardModularLevelThreeNormalFamily-normal-family-20261010T0302.log"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}

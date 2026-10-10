@@ -60,8 +60,12 @@ section-scaling point formula. The accepted basis swap is preserved only as
 an auxiliary-cover result: it generally changes the prescribed lower marking.
 The actual modular marking specialization and fine-moduli universal property
 are the next geometry. The explicit normal-coordinate bridge and its natural
-base-change theorem now passed sessions 34928 and 86761. A direct inverse
-ring comparison is preparing, with no arbitrary-family representation claim.
+base-change theorem passed sessions 34928 and 86761 and are published at
+7239532ee325d4597cbebecc81298d6d137c0562. The direct inverse ring comparison
+now passed, with no arbitrary-family representation claim: actual algebra
+maps of the original ring are naturally equivalent to all nondegenerate
+normalized coefficient data. Unique normalization of arbitrary marked
+Weierstrass equations is the next pinned reuse step.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing
 negative regression theorems remain unchanged. See the updated roadmap.
