@@ -1,0 +1,23 @@
+VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso (R : Type) [CommRing R] :
+  VasiuICM.StandardModularDistinguishedCompatible.inverseLimit R ≅
+    VasiuICM.StandardModularDistinguishedCompatible.inverseLimit R
+VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_proj (R : Type) [CommRing R]
+  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso R).hom
+      (VasiuICM.StandardModularDistinguishedCompatible.proj R i) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularDistinguishedCompatible.proj R i)
+      (VasiuICM.StandardModularDistinguishedCompatible.shearThreeIso R i).hom
+VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_inv_proj (R : Type) [CommRing R]
+  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso R).inv
+      (VasiuICM.StandardModularDistinguishedCompatible.proj R i) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularDistinguishedCompatible.proj R i)
+      (VasiuICM.StandardModularDistinguishedCompatible.shearThreeIso R i).inv
+VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_over (R : Type) [CommRing R] :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso R).hom
+      (VasiuICM.StandardModularDistinguishedCompatible.limitStruct R) =
+    VasiuICM.StandardModularDistinguishedCompatible.limitStruct R
+VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_inv_over (R : Type) [CommRing R] :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso R).inv
+      (VasiuICM.StandardModularDistinguishedCompatible.limitStruct R) =
+    VasiuICM.StandardModularDistinguishedCompatible.limitStruct R

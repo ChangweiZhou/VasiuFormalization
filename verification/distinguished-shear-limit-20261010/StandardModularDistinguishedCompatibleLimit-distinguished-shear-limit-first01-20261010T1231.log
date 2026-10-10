@@ -1,0 +1,8 @@
+VasiuICM.StandardModularDistinguishedCompatible.diagram_hasLimit (R : Type) [CommRing R] : HasLimit (diagram R)
+VasiuICM.StandardModularDistinguishedCompatible.proj_transition (R : Type) [CommRing R] {i j : Level R} (hij : i ≤ j) :
+  proj R j ≫ transition R hij = proj R i
+VasiuICM.StandardModularDistinguishedCompatible.proj_struct (R : Type) [CommRing R] (i : Level R) :
+  proj R i ≫ struct R i = limitStruct R
+VasiuICM.StandardModularDistinguishedCompatible.inverseLimit_existsUnique_lift (R : Type) [CommRing R] {Z : Scheme}
+  (g : (i : Level R) → Z ⟶ fibre R i) (hg : ∀ {i j : Level R} (hij : i ≤ j), g j ≫ transition R hij = g i) :
+  ∃! f, ∀ (i : Level R), f ≫ proj R i = g i

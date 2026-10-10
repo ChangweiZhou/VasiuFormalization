@@ -1,0 +1,9 @@
+import RequestProject.Vasiu.StandardModularDistinguishedCompatibleShearLimit
+
+/-! Focused signatures on the original actual inverse limit and its original projections. -/
+
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_proj
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_inv_proj
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_over
+#check VasiuICM.StandardModularDistinguishedCompatible.shearThreeLimitIso_inv_over

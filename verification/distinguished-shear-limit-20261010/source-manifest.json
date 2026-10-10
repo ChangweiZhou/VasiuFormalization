@@ -1,0 +1,75 @@
+{
+  "base_commit": "ed0b0a6a057be745cd4f5b5d7d3552eebeabe590",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "new_source_maxHeartbeats": "default 200000"
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleAffine",
+      "source_sha256": "265e9ea8444ce1c2a2cf9fafd3be9faded27a99cf5e807aae89614c9f82bbac7",
+      "exit_code": 0,
+      "seconds": 4.225954679001006,
+      "log": "verification/distinguished-shear-limit-20261010/StandardModularDistinguishedCompatibleAffine-distinguished-shear-limit-first01-20261010T1231.log",
+      "finished_at_utc": "2026-10-10T12:31:25.486075+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleAffine.lean",
+      "log_sha256": "4c9a0e20f1a0ab59be6c6ec0e68ca19fb0c6325b8bb652f7be92b36abc1fbf49",
+      "published_original_source": true,
+      "git_blob": "3a22e7d20baaa2127e9cfcf46546715b17de600e"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleLimit",
+      "source_sha256": "363c560ecfe9d275b1cc6c7ddbe5138754b46f7d7da5f7164ae5e6457e5532db",
+      "exit_code": 0,
+      "seconds": 4.677537539000696,
+      "log": "verification/distinguished-shear-limit-20261010/StandardModularDistinguishedCompatibleLimit-distinguished-shear-limit-first01-20261010T1231.log",
+      "finished_at_utc": "2026-10-10T12:31:30.164200+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleLimit.lean",
+      "log_sha256": "b99f7a11985a53342b2885d6cf1b12cea5c29f604cfce9404db800cc2e27e2e8",
+      "published_original_source": true,
+      "git_blob": "e08b87ba8c86976a8260ca0a5960ec559a3734e6"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleShearLimit",
+      "source_sha256": "f38ba7cdc82e678d0d673aeac6eb785cb3eee04f74a9e37ea03190193ec5f7f4",
+      "exit_code": 0,
+      "seconds": 4.527791992000857,
+      "log": "verification/distinguished-shear-limit-20261010/StandardModularDistinguishedCompatibleShearLimit-distinguished-shear-limit-first01-20261010T1231.log",
+      "finished_at_utc": "2026-10-10T12:31:34.692522+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleShearLimit.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_original_source": false,
+      "git_blob": "7142ee1c0e758f79ebdb32e63be08cb52488f9fa"
+    },
+    {
+      "module": "Verification.DistinguishedCompatibleShearLimit",
+      "source_sha256": "1f374df33dd7d8d9cf7e150f710725ab46b667cb1f10639b26c6825d96cd9bbc",
+      "exit_code": 0,
+      "seconds": 4.227521025000897,
+      "log": "verification/distinguished-shear-limit-20261010/DistinguishedCompatibleShearLimit-distinguished-shear-limit-first01-20261010T1231.log",
+      "finished_at_utc": "2026-10-10T12:31:38.920553+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "Verification/DistinguishedCompatibleShearLimit.lean",
+      "log_sha256": "e4deb4d55eab634ef421be1cbf1bc1adc2a656105aa7afb6556bb59ba8afc1a9",
+      "published_original_source": false,
+      "git_blob": "20942f925109688943621f9c2e4aaff6ca350885"
+    }
+  ],
+  "axiom_reports": {},
+  "validation_scope": "One new proof leaf and signature verification; two byte-exact missing published input artifacts restored. No accepted present artifact rerun and no concrete transitive axiom-report claim."
+}

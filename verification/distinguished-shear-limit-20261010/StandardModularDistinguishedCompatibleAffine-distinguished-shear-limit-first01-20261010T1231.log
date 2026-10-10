@@ -1,0 +1,3 @@
+VasiuICM.StandardModularDistinguishedCompatible.fibre_affine (R : Type) [CommRing R]
+  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) :
+  IsAffine (VasiuICM.StandardModularDistinguishedCompatible.fibre R i)
