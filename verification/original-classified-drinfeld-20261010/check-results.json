@@ -1,0 +1,123 @@
+{
+  "checked_at_utc": "2026-10-10T10:51:16Z",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "heartbeats": "default"
+  },
+  "sources": [
+    {
+      "path": "RequestProject/Vasiu/StandardModularLevelThreeMarkedDrinfeldComparison.lean",
+      "sha256": "c2e4a357e37de09ba55f92e3138aa4fde8c50f882b56a64b11ded7eb639ac4c4",
+      "receipt": {
+        "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedDrinfeldComparison",
+        "source_sha256": "c2e4a357e37de09ba55f92e3138aa4fde8c50f882b56a64b11ded7eb639ac4c4",
+        "exit_code": 0,
+        "seconds": 4.727170605000538,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/StandardModularLevelThreeMarkedDrinfeldComparison-classified-marking-frontier-first01-20261010T1015.log",
+        "finished_at_utc": "2026-10-10T10:15:50.074621+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/original-classified-drinfeld-20261010/StandardModularLevelThreeMarkedDrinfeldComparison.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLevelThreeDrinfeldPointBase.lean",
+      "sha256": "de80815531dd32109a826c8b82313971234680dc51c435ff270d58b9c4f2cae2",
+      "receipt": {
+        "module": "RequestProject.Vasiu.StandardModularLevelThreeDrinfeldPointBase",
+        "source_sha256": "de80815531dd32109a826c8b82313971234680dc51c435ff270d58b9c4f2cae2",
+        "exit_code": 0,
+        "seconds": 4.778938853,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/StandardModularLevelThreeDrinfeldPointBase-classifier-point-base-generic03-20261010T1051.log",
+        "finished_at_utc": "2026-10-10T10:51:06.273291+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/original-classified-drinfeld-20261010/StandardModularLevelThreeDrinfeldPointBase.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLevelThreeClassifiedMarkedPoint.lean",
+      "sha256": "1c0b6ad343cfab7964ee279169b5281ef0cdedd6fa8eb9dc01acdcb47f74f690",
+      "receipt": {
+        "module": "RequestProject.Vasiu.StandardModularLevelThreeClassifiedMarkedPoint",
+        "source_sha256": "1c0b6ad343cfab7964ee279169b5281ef0cdedd6fa8eb9dc01acdcb47f74f690",
+        "exit_code": 0,
+        "seconds": 4.77806620299998,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/StandardModularLevelThreeClassifiedMarkedPoint-classified-marked-point-first01-20261010T1038.log",
+        "finished_at_utc": "2026-10-10T10:38:46.673916+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/original-classified-drinfeld-20261010/StandardModularLevelThreeClassifiedMarkedPoint.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLevelThreeClassifiedAffinePoint.lean",
+      "sha256": "122ddbcb3468a174859989f0800f2c74056fa7e500b070f7d2396f0fa73c1d16",
+      "receipt": {
+        "module": "RequestProject.Vasiu.StandardModularLevelThreeClassifiedAffinePoint",
+        "source_sha256": "122ddbcb3468a174859989f0800f2c74056fa7e500b070f7d2396f0fa73c1d16",
+        "exit_code": 0,
+        "seconds": 5.432503607000399,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/StandardModularLevelThreeClassifiedAffinePoint-classified-affine-point-first01-20261010T1042.log",
+        "finished_at_utc": "2026-10-10T10:42:27.668411+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/original-classified-drinfeld-20261010/StandardModularLevelThreeClassifiedAffinePoint.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLevelThreeDrinfeldPointCoordinates.lean",
+      "sha256": "c0f233616e45c7feb5401bedd3347825206de2d49316770c9f68128b3659229a",
+      "receipt": {
+        "module": "RequestProject.Vasiu.StandardModularLevelThreeDrinfeldPointCoordinates",
+        "source_sha256": "c0f233616e45c7feb5401bedd3347825206de2d49316770c9f68128b3659229a",
+        "exit_code": 0,
+        "seconds": 4.943931256000724,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/StandardModularLevelThreeDrinfeldPointCoordinates-classifier-point-base-generic03-20261010T1051.log",
+        "finished_at_utc": "2026-10-10T10:51:11.217902+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/original-classified-drinfeld-20261010/StandardModularLevelThreeDrinfeldPointCoordinates.log",
+      "compiler_log_sha256": "1f62bc4dc78a8f5e02efbd5b63ece8cf8a212a9a457a6bd9c73fd5713c17e4b6"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLevelThreeClassifiedDrinfeldComparison.lean",
+      "sha256": "d62a5ed815b5d3687564e779d52a19b8f7548c71845de4b3f7ed41fe3509418d",
+      "receipt": {
+        "module": "RequestProject.Vasiu.StandardModularLevelThreeClassifiedDrinfeldComparison",
+        "source_sha256": "d62a5ed815b5d3687564e779d52a19b8f7548c71845de4b3f7ed41fe3509418d",
+        "exit_code": 0,
+        "seconds": 5.030396621999898,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/StandardModularLevelThreeClassifiedDrinfeldComparison-classifier-point-base-generic03-20261010T1051.log",
+        "finished_at_utc": "2026-10-10T10:51:16.249058+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/original-classified-drinfeld-20261010/StandardModularLevelThreeClassifiedDrinfeldComparison.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "proof_hole_diagnostics_in_new_sources": false,
+  "optional_transitive_axiom_report": {
+    "status": "resource limit; no result claimed",
+    "exit_code": -6,
+    "seconds": 7.637509063000834,
+    "log": "verification/original-classified-drinfeld-20261010/optional-axiom-report-resource-limit.log"
+  },
+  "scope": "Unique original classifier and marked variable change retain the actual ordered intrinsic three-point for globally presented elliptic Weierstrass families."
+}

@@ -1,5 +1,32 @@
 # Active task state
 
+## Original classifier retains the actual intrinsic marking (2026-10-10)
+
+For a globally presented elliptic Weierstrass equation with invertible three
+times the discriminant, an actual intrinsic Drinfeld three-point now yields
+the unique original coordinate-ring classifier and unique marked admissible
+variable change. The constructed natural point equivalence sends the same
+input point to the original universal-family pullback's ordered marking.
+The affine coordinate sections are extracted and identified with the input
+sections; neither a coordinate predicate nor a target basis is supplied as an
+extra hypothesis. The complete uniqueness and marking conclusion is named
+OriginalMarkedDrinfeldClassification.
+
+Six exact new sources passed Lean kernel checks under the unchanged bounds,
+with no proof-hole diagnostics. An optional separate transitive axiom-report
+traversal exceeded the same memory bound; no successful report is claimed for
+this endpoint. Both successful source receipts and the unsuccessful reporting
+log are recorded in verification/original-classified-drinfeld-20261010.
+
+The coefficient-change comparison of represented finite levels is already
+proved in the preceding milestone. Its compatibility with forgetting and
+prescribed-marking fibres is the next geometric attachment. The canonical
+generic Shimura comparison and prescribed action/reciprocity, arbitrary-family
+presentations/descent, and healthy-regular full-tower EP remain open.
+Finite quotients retain smooth finite-type geometry and only the specified
+extensible-pair extension property; full EP belongs to the inverse limit.
+Counterexample guards remain unchanged. No M1 or Target M completion is claimed.
+
 ## Actual finite-level coefficient base change (2026-10-10)
 
 The coefficient-basis equivalence now gives a natural equivalence on actual
