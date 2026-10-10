@@ -1,0 +1,541 @@
+{
+  "generated_at_utc": "2026-10-10T05:46:45.138777+00:00",
+  "purpose": "Source-only checkpoint inventory for accepted actual scaling origin and saved universal marked-section consumer.",
+  "validation_scope": "Current source SHA-256 hashes matched to existing exit-zero receipts; successful logs copied locally and checked for sorryAx/error output. No Lean reruns, artifact regeneration, or remote writes.",
+  "endpoints": [
+    "RequestProject.Vasiu.WeierstrassCubicScalingOrigin",
+    "RequestProject.Vasiu.WeierstrassCubicScalingUniversalSections"
+  ],
+  "origin_new_source_dependency_order": [
+    "RequestProject.Vasiu.WeierstrassCubicScalingAlgebra",
+    "RequestProject.Vasiu.WeierstrassCubicScalingLocalizationCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingLocalization",
+    "RequestProject.Vasiu.WeierstrassCubicScalingProjective",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartRestrictionCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartGeometry",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayOne",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartRescaleCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleOne",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCoefficient",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartMapDirectCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartFractionFormula",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartCoefficientFormula",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChart",
+    "RequestProject.Vasiu.WeierstrassCubicScalingOrigin"
+  ],
+  "marked_consumer_new_source_dependency_order": [
+    "RequestProject.Vasiu.WeierstrassCubicScalingAlgebra",
+    "RequestProject.Vasiu.WeierstrassCubicScalingLocalizationCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingLocalization",
+    "RequestProject.Vasiu.WeierstrassCubicScalingProjective",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartRestrictionCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartGeometry",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayOne",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartRescaleCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleOne",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCoefficient",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartMapDirectCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartFractionFormula",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartCoefficientFormula",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChart",
+    "RequestProject.Vasiu.WeierstrassCubicScalingOrigin",
+    "RequestProject.Vasiu.WeierstrassCubicScalingZChartFractionFormula",
+    "RequestProject.Vasiu.WeierstrassCubicScalingZChartCoefficientFormula",
+    "RequestProject.Vasiu.WeierstrassCubicScalingRingCompositionCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingBase",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingX",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingY",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAffineRing",
+    "RequestProject.Vasiu.WeierstrassCubicScalingAffineSections",
+    "RequestProject.Vasiu.StandardModularProjectiveNormalization",
+    "RequestProject.Vasiu.WeierstrassCubicScalingUniversalSections"
+  ],
+  "accepted_current_sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAlgebra",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAlgebra.lean",
+      "sha256": "bf33c3dc2c0e93a943400d0ab9590fe3a1e8a03661ebc100f4bbf98ef737b9af",
+      "direct_new_dependencies": [],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.WeierstrassCubicBase",
+        "Mathlib.AlgebraicGeometry.EllipticCurve.VariableChange",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-algebra-20261010T0355-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAlgebra-actual-scaling-algebra-20261010T0355.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAlgebra-actual-scaling-algebra-20261010T0355.log",
+      "payload_log_sha256": "ed072b1bdd1d5cbb69cc9537f4bca1cc6f8962b8a8bb21d6bc34cc6499732ee9",
+      "started_at": "2026-10-10T03:55:26.087660+00:00",
+      "elapsed_seconds": 4.714,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingLocalizationCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingLocalizationCore.lean",
+      "sha256": "b936bb2fd9184128a6509944607b81fd5e458e0e6e96029d32eaaa7675aab98f",
+      "direct_new_dependencies": [],
+      "direct_existing_imports": [
+        "Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-core-20261010T0408-results.json",
+      "success_log": "logs/WeierstrassCubicScalingLocalizationCore-actual-scaling-core-20261010T0408.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingLocalizationCore-actual-scaling-core-20261010T0408.log",
+      "payload_log_sha256": "ee9920f04641fb63b663b6b5b5b866acd72dbec6c47297befab414df90e6a458",
+      "started_at": "2026-10-10T04:08:06.064885+00:00",
+      "elapsed_seconds": 2.489,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingLocalization",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingLocalization.lean",
+      "sha256": "8ea8f2e70d5159e8d94f740b88c891070a503ed5bcb352cc49419eea2f17183d",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAlgebra",
+        "RequestProject.Vasiu.WeierstrassCubicScalingLocalizationCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-core-20261010T0408-results.json",
+      "success_log": "logs/WeierstrassCubicScalingLocalization-actual-scaling-core-20261010T0408.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingLocalization-actual-scaling-core-20261010T0408.log",
+      "payload_log_sha256": "81c5464afa6c458d3f7fdacb604908f5048a3dea807fc27180d87c86d6df0cb9",
+      "started_at": "2026-10-10T04:08:08.553863+00:00",
+      "elapsed_seconds": 4.781,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingProjective",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingProjective.lean",
+      "sha256": "cf1b647a41dc39389f4835a5691f1102236cb946404a664c319eb2904f4b7b8c",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingLocalization"
+      ],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.WeierstrassCubicChartCover",
+        "Mathlib.AlgebraicGeometry.Gluing"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-projective-20261010T0413-results.json",
+      "success_log": "logs/WeierstrassCubicScalingProjective-actual-scaling-projective-20261010T0413.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingProjective-actual-scaling-projective-20261010T0413.log",
+      "payload_log_sha256": "783946df69bbb797a6c2c9f00e440ce886345cd981c2b0e520b503873dfb630f",
+      "started_at": "2026-10-10T04:13:57.236553+00:00",
+      "elapsed_seconds": 12.383,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChartRestrictionCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChartRestrictionCore.lean",
+      "sha256": "5a10ca2b07afdf4a75653f023066d706ed661eb216dcfedcc3d61bbe64ea41ed",
+      "direct_new_dependencies": [],
+      "direct_existing_imports": [
+        "Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-origin-restriction-20261010T0437-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChartRestrictionCore-actual-scaling-origin-restriction-20261010T0437.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChartRestrictionCore-actual-scaling-origin-restriction-20261010T0437.log",
+      "payload_log_sha256": "6bed9d52cd55fa9fe39fbdba662aa5a33c2a97f4c4545d1c231eaaec15e8d3f2",
+      "started_at": "2026-10-10T04:37:26.075242+00:00",
+      "elapsed_seconds": 2.521,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChartGeometry",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChartGeometry.lean",
+      "sha256": "6fff749f4411ac5d978d2e8b7b1fe2e4fc8091d724e58ed7b302316bee9a1ab5",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingProjective",
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartRestrictionCore"
+      ],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.StandardModularUniversalYChartInverse"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-origin-restriction-20261010T0437-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChartGeometry-actual-scaling-origin-restriction-20261010T0437.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChartGeometry-actual-scaling-origin-restriction-20261010T0437.log",
+      "payload_log_sha256": "ee0f310b3e8aedbb092b9658a698016056ad5c01106e4828e566f9fc450efc09",
+      "started_at": "2026-10-10T04:37:28.596874+00:00",
+      "elapsed_seconds": 4.813,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAwayOne",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAwayOne.lean",
+      "sha256": "9536f9dcb7494ac7dae1ccd4f3bd4166fdb5f006b25771ed1961a61905cb3bf1",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingLocalization"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-away-one-20261010T0506-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAwayOne-actual-scaling-away-one-20261010T0506.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAwayOne-actual-scaling-away-one-20261010T0506.log",
+      "payload_log_sha256": "bd3b0131ce2597ab7264c4fd574de62b5b8ca6527d7053a2e79d68e303acfe8d",
+      "started_at": "2026-10-10T05:06:35.100332+00:00",
+      "elapsed_seconds": 2.289,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChartRescaleCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChartRescaleCore.lean",
+      "sha256": "eed7da62e3d342ebd8cba7836331ca19cc673f4f8a5bfb00610eba4c2224c6a5",
+      "direct_new_dependencies": [],
+      "direct_existing_imports": [
+        "Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-rescale-core-20261010T0456-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChartRescaleCore-actual-scaling-rescale-core-20261010T0456.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChartRescaleCore-actual-scaling-rescale-core-20261010T0456.log",
+      "payload_log_sha256": "3ef64e6846fbf8f13ee6b8be875dcb7a0ad2bcd7adcc2753cc63dfa2442cd26f",
+      "started_at": "2026-10-10T04:57:33.705184+00:00",
+      "elapsed_seconds": 1.718,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAwayRescaleCore.lean",
+      "sha256": "2d9b033edda7ae03fd95ff3214ce04d3f957f570a94a25e1cabb578c0fd6eb21",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartRescaleCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-away-rescale-core-20261010T0518-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAwayRescaleCore-actual-scaling-away-rescale-core-20261010T0518.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAwayRescaleCore-actual-scaling-away-rescale-core-20261010T0518.log",
+      "payload_log_sha256": "20fc9144b3ce7e3278badaeaac799c95bbe8aab18ac1d1c1b249f9ca1a0e4c0b",
+      "started_at": "2026-10-10T05:19:12.208098+00:00",
+      "elapsed_seconds": 2.119,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleOne",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAwayRescaleOne.lean",
+      "sha256": "a59459695e8baa2bad1d4bc632792c5d769be77f9c79d0d31203c522facd1aad",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAwayOne",
+        "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-away-rescale-one-20261010T0520-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAwayRescaleOne-actual-scaling-away-rescale-one-20261010T0520.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAwayRescaleOne-actual-scaling-away-rescale-one-20261010T0520.log",
+      "payload_log_sha256": "27880a453a1fd9671d4a7f3126cba10f18d6ca485b167ec2a58a6c81e67a706f",
+      "started_at": "2026-10-10T05:20:53.925915+00:00",
+      "elapsed_seconds": 2.414,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCoefficient",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAwayRescaleCoefficient.lean",
+      "sha256": "31e05ce048f40b2c193533969969e472374edb47e9344b6d03a0dc8ba4ee313f",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingLocalization",
+        "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-away-rescale-coefficient-20261010T0520-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAwayRescaleCoefficient-actual-scaling-away-rescale-coefficient-20261010T0520.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAwayRescaleCoefficient-actual-scaling-away-rescale-coefficient-20261010T0520.log",
+      "payload_log_sha256": "e6c6d25e473d0d6e8902f2fc8ab8fd541aa02bd47f060921ff3589d939226534",
+      "started_at": "2026-10-10T05:20:56.396361+00:00",
+      "elapsed_seconds": 2.502,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChartMapDirectCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChartMapDirectCore.lean",
+      "sha256": "87b738183d015c18b7957fe39e756fdbae4b5589f7d8f0178fe0f5d0443f21c6",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleOne",
+        "RequestProject.Vasiu.WeierstrassCubicScalingAwayRescaleCoefficient"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-y-direct-20261010T0522-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChartMapDirectCore-actual-scaling-y-direct-20261010T0522.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChartMapDirectCore-actual-scaling-y-direct-20261010T0522.log",
+      "payload_log_sha256": "d1807298e1f1538b300deded8785600ee67046bd021d9b27d5723f53a856a22c",
+      "started_at": "2026-10-10T05:22:51.337816+00:00",
+      "elapsed_seconds": 3.379,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChartFractionFormula",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChartFractionFormula.lean",
+      "sha256": "49ca4a2a606435034578e35fdce604e774380c7f08056396b0b5570f97aebc60",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartGeometry",
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartMapDirectCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-y-direct-20261010T0522-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChartFractionFormula-actual-scaling-y-direct-20261010T0522.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChartFractionFormula-actual-scaling-y-direct-20261010T0522.log",
+      "payload_log_sha256": "5cae27b7c35d4292c1169814dd49e4aeb774527b8820f6deddbf5c89bf65c269",
+      "started_at": "2026-10-10T05:22:54.716985+00:00",
+      "elapsed_seconds": 2.384,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChartCoefficientFormula",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChartCoefficientFormula.lean",
+      "sha256": "248eaab6ad9293e4aa1e1756a8bd6afe4587d34ba83d6a8d3903843ffdc2cebe",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartGeometry",
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartMapDirectCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-y-origin-finish-20261010T0523-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChartCoefficientFormula-actual-scaling-y-origin-finish-20261010T0523.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChartCoefficientFormula-actual-scaling-y-origin-finish-20261010T0523.log",
+      "payload_log_sha256": "ef22de98e04d382a21425cd4bd1c4745aeebcff6051353b43f72e343dced6798",
+      "started_at": "2026-10-10T05:24:01.877407+00:00",
+      "elapsed_seconds": 2.313,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingYChart",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingYChart.lean",
+      "sha256": "ff4ebc41fe82b89314c98c8a28967fe91f086a5584045f17a3bdb99b3ae2dbcb",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartFractionFormula",
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChartCoefficientFormula"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-y-origin-20261010T0526-results.json",
+      "success_log": "logs/WeierstrassCubicScalingYChart-actual-scaling-y-origin-20261010T0526.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingYChart-actual-scaling-y-origin-20261010T0526.log",
+      "payload_log_sha256": "6f0ed83dbf77eb8c0fe7d7167c5712156e001331e0904bbbda08e9686073127d",
+      "started_at": "2026-10-10T05:26:23.723375+00:00",
+      "elapsed_seconds": 5.139,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingOrigin",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingOrigin.lean",
+      "sha256": "8821fb7a692e059b919494044760751af4009f2b9d5fe1d388cde5f857099767",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingYChart"
+      ],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.WeierstrassCubicBothInfinityChart"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-y-origin-20261010T0526-results.json",
+      "success_log": "logs/WeierstrassCubicScalingOrigin-actual-scaling-y-origin-20261010T0526.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingOrigin-actual-scaling-y-origin-20261010T0526.log",
+      "payload_log_sha256": "efbe217884771d0736527205e3c477cd11a6ce5e0791bcb3c77872712cb94d67",
+      "started_at": "2026-10-10T05:26:28.862389+00:00",
+      "elapsed_seconds": 5.912,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingZChartFractionFormula",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingZChartFractionFormula.lean",
+      "sha256": "4ec71b0f02125818aa4f86bf4c734f81ae4b0e0bd645d76ba6d08459c4a5eaa3",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingProjective"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-z-fraction-20261010T0532-results.json",
+      "success_log": "logs/WeierstrassCubicScalingZChartFractionFormula-actual-scaling-z-fraction-20261010T0532.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingZChartFractionFormula-actual-scaling-z-fraction-20261010T0532.log",
+      "payload_log_sha256": "0970a03f063493d8e055228d3f5a151c086a7b0b27106d0f3cecf47ff1a71917",
+      "started_at": "2026-10-10T05:32:29.039955+00:00",
+      "elapsed_seconds": 2.381,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingZChartCoefficientFormula",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingZChartCoefficientFormula.lean",
+      "sha256": "48315078ef5c2e1236bd2a70db5e1f76531971deccf7f1b1e88ac3c4b5edea44",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingProjective"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-z-coefficient-20261010T0532-results.json",
+      "success_log": "logs/WeierstrassCubicScalingZChartCoefficientFormula-actual-scaling-z-coefficient-20261010T0532.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingZChartCoefficientFormula-actual-scaling-z-coefficient-20261010T0532.log",
+      "payload_log_sha256": "75f5ddef12fc476d82265d2597408a1dd305f2335460c6c77d9482458ad1a366",
+      "started_at": "2026-10-10T05:32:31.476889+00:00",
+      "elapsed_seconds": 2.346,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingRingCompositionCore",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingRingCompositionCore.lean",
+      "sha256": "1c50ae7f6fe0257aa0dd18d49823be3e0e50d7ea8c9fbb3112bf35b31fea5eb3",
+      "direct_new_dependencies": [],
+      "direct_existing_imports": [
+        "Mathlib.Algebra.Ring.Hom.Defs"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-affine-composition-20261010T0541-results.json",
+      "success_log": "logs/WeierstrassCubicScalingRingCompositionCore-actual-scaling-affine-composition-20261010T0541.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingRingCompositionCore-actual-scaling-affine-composition-20261010T0541.log",
+      "payload_log_sha256": "0f4e2e15484674fbfd5a1797b85ed5d6331356b68d7411c7a56700cda4495f4e",
+      "started_at": "2026-10-10T05:41:55.349844+00:00",
+      "elapsed_seconds": 0.942,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingBase",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAffineRingBase.lean",
+      "sha256": "5daca625ddcc20f5aed03cb72bac42aa74276c3772a76ee6fca4395010434998",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingZChartFractionFormula",
+        "RequestProject.Vasiu.WeierstrassCubicScalingZChartCoefficientFormula",
+        "RequestProject.Vasiu.WeierstrassCubicScalingRingCompositionCore"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-affine-composition-20261010T0541-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAffineRingBase-actual-scaling-affine-composition-20261010T0541.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAffineRingBase-actual-scaling-affine-composition-20261010T0541.log",
+      "payload_log_sha256": "ed66bc0716ac48e91a20f8209423799571442f37e7936703b73c4c30068cae1c",
+      "started_at": "2026-10-10T05:41:56.292631+00:00",
+      "elapsed_seconds": 2.939,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingX",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAffineRingX.lean",
+      "sha256": "a2a777ea7fc2a1980bcd90ad8724e60199727b3ddb0949536907029702089777",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingBase"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-affine-coordinate-x-20261010T0541-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAffineRingX-actual-scaling-affine-coordinate-x-20261010T0541.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAffineRingX-actual-scaling-affine-coordinate-x-20261010T0541.log",
+      "payload_log_sha256": "3dbce94de94ab33663b8979445394b51ac1ea490e5834842b9f8c2f5a39378fc",
+      "started_at": "2026-10-10T05:41:59.284725+00:00",
+      "elapsed_seconds": 2.705,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingY",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAffineRingY.lean",
+      "sha256": "0a794888e374a1fd6fd95b04149a5d4182eb71897669e1c3ddc58301fc24e4d4",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingBase"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-affine-coordinate-y-20261010T0541-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAffineRingY-actual-scaling-affine-coordinate-y-20261010T0541.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAffineRingY-actual-scaling-affine-coordinate-y-20261010T0541.log",
+      "payload_log_sha256": "58f673e3a26eab765edba48a12ae6f994a667f87cfaddf8fd7a8d59a9e3934f6",
+      "started_at": "2026-10-10T05:42:02.041230+00:00",
+      "elapsed_seconds": 2.75,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAffineRing",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAffineRing.lean",
+      "sha256": "a64bde6caf770992ae8706e803d74df6cf3c6797432c823d7198a48afa44914b",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingX",
+        "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingY"
+      ],
+      "direct_existing_imports": [],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-marked-sections-20261010T0542-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAffineRing-actual-scaling-marked-sections-20261010T0542.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAffineRing-actual-scaling-marked-sections-20261010T0542.log",
+      "payload_log_sha256": "bc2cf631e6216d8b700c2c6a558aca193a7c6fa1694228553734fe8e12e11abb",
+      "started_at": "2026-10-10T05:42:54.243612+00:00",
+      "elapsed_seconds": 2.554,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingAffineSections",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingAffineSections.lean",
+      "sha256": "12d407f81fa15b714cb92da3d202316dfbd567518334a908cba1569bc34f6522",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingAffineRing"
+      ],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.WeierstrassCubicAffineSectionAddition"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-marked-sections-20261010T0542-results.json",
+      "success_log": "logs/WeierstrassCubicScalingAffineSections-actual-scaling-marked-sections-20261010T0542.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingAffineSections-actual-scaling-marked-sections-20261010T0542.log",
+      "payload_log_sha256": "14b3172561f6bd5c2075598ac96f4c5be9c57e92e47d7a79168bb519ad5905d0",
+      "started_at": "2026-10-10T05:42:56.797798+00:00",
+      "elapsed_seconds": 8.11,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularProjectiveNormalization",
+      "source": "RequestProject/Vasiu/StandardModularProjectiveNormalization.lean",
+      "sha256": "984aeacba14f88a89b30b96af792c03d130cbd88c609e457b22e0493a3100fdd",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingProjective"
+      ],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.StandardModularLevelThreeNormalCoordinates"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-scaling-projective-20261010T0413-results.json",
+      "success_log": "logs/StandardModularProjectiveNormalization-actual-scaling-projective-20261010T0413.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/StandardModularProjectiveNormalization-actual-scaling-projective-20261010T0413.log",
+      "payload_log_sha256": "1ee4d5266851e6570f15c9d6f45a82003ec98acbf30023bbd1b2278c796a5d7c",
+      "started_at": "2026-10-10T04:14:09.619375+00:00",
+      "elapsed_seconds": 6.265,
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicScalingUniversalSections",
+      "source": "RequestProject/Vasiu/WeierstrassCubicScalingUniversalSections.lean",
+      "sha256": "114716f5244011739ecfeb8d1c109810d6823e5aac1061989395edf2de25bd22",
+      "direct_new_dependencies": [
+        "RequestProject.Vasiu.WeierstrassCubicScalingOrigin",
+        "RequestProject.Vasiu.WeierstrassCubicScalingAffineSections",
+        "RequestProject.Vasiu.StandardModularProjectiveNormalization"
+      ],
+      "direct_existing_imports": [
+        "RequestProject.Vasiu.StandardModularDistinguishedThreeAnnihilation"
+      ],
+      "status": "accepted_current_source",
+      "success_receipt": "logs/actual-normalized-marking-aliasfix-20261010T0544-results.json",
+      "success_log": "logs/WeierstrassCubicScalingUniversalSections-actual-normalized-marking-aliasfix-20261010T0544.log",
+      "payload_log": "verification/scaling-marked-sections-20261010/WeierstrassCubicScalingUniversalSections-actual-normalized-marking-aliasfix-20261010T0544.log",
+      "payload_log_sha256": "09f7b87119335db26b02bac0095f271f6bb8903be054baf19dab5ea2b88e4f58",
+      "started_at": "2026-10-10T05:45:14.811975+00:00",
+      "elapsed_seconds": 8.607,
+      "exit_code": 0
+    }
+  ],
+  "pending_current_sources": [],
+  "excluded_unused_experimental_modules": [
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartEquivCore",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartFractions",
+    "RequestProject.Vasiu.WeierstrassCubicScalingYChartMapCore"
+  ],
+  "all_endpoints_accepted": true,
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  }
+}

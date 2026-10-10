@@ -1,0 +1,53 @@
+{
+  "base_commit": "8ad18a2f0cbcdaa2d884e65bf509d8eacbf92f8d",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "actual_basis_sources": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedGeometricBasis",
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedGeometricBasis.lean",
+      "sha256": "cafa608fbe438fde74afa5b309b006efd4857e81867f434539b20babbaee4ec2",
+      "started_at": "2026-10-10T05:41:09.845978+00:00",
+      "elapsed_seconds": 13.915,
+      "exit_code": 0,
+      "log": "verification/original-marked-basis-20261010/StandardModularDistinguishedGeometricBasis-original-distinguished-basis-projectionfix-20261010T0541.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedDrinfeldBasis",
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedDrinfeldBasis.lean",
+      "sha256": "0f9ff934e94efa3d8949614ea426cd171de733e6a281f161d035ffaa54e428b9",
+      "started_at": "2026-10-10T05:44:57.110745+00:00",
+      "elapsed_seconds": 8.358,
+      "exit_code": 0,
+      "log": "verification/original-marked-basis-20261010/StandardModularDistinguishedDrinfeldBasis-original-distinguished-basis-genericpow-20261010T0544.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedDrinfeldPoint",
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedDrinfeldPoint.lean",
+      "sha256": "958b2a6ff930c46f19b781f7e147fb1dbdecd9188da4fc567dc0df2f78afb48d",
+      "started_at": "2026-10-10T05:46:48.922286+00:00",
+      "elapsed_seconds": 4.495,
+      "exit_code": 0,
+      "log": "verification/original-marked-basis-20261010/StandardModularDistinguishedDrinfeldPoint-original-distinguished-point-transportfix-20261010T0546.log"
+    }
+  ],
+  "marked_normalization_manifest": "../scaling-marked-sections-20261010/dependency-manifest.json",
+  "published_scaling_dependencies": {
+    "commit": "62a368774e9b08306cf097e90efd99cef239c2d1",
+    "modules": [
+      "StandardModularProjectiveNormalization",
+      "WeierstrassCubicScalingAlgebra",
+      "WeierstrassCubicScalingLocalization",
+      "WeierstrassCubicScalingLocalizationCore",
+      "WeierstrassCubicScalingProjective"
+    ]
+  },
+  "new_scaling_sources": 21,
+  "new_sources_total": 24,
+  "validation_scope": "Focused checks of new sources with saved exact successful source hashes. Existing accepted auxiliary proofs reused; only necessary published import artifacts were materialized. No broad audit or altered resource bounds.",
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}
