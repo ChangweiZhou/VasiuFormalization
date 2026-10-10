@@ -10,12 +10,12 @@ for the existing graph-product ideal criterion without assuming a global basis.
 -/
 
 noncomputable section
-universe u
+universe u v
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 
 namespace VasiuICM
 
-variable {S X : Scheme.{u}} (f : X ⟶ S) {ι : Type u}
+variable {S X : Scheme.{u}} (f : X ⟶ S) {ι : Type v}
   (s : ι → SchemeHomOver (𝟙 S) f)
 
 /-- Evaluate the given global sections at a geometric point of the base. -/
