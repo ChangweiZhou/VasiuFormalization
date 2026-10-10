@@ -1,0 +1,18 @@
+import RequestProject.Crystalline.IntrinsicDrinfeldCompatibleShearScheme
+
+/-! Focused endpoint and axiom checks for the actual fixed-marking automorphism. -/
+
+#check VasiuICM.CommGroupSchemeOver.drinfeldPointShear_sub_shear
+#check VasiuICM.CommGroupSchemeOver.drinfeldPointShear_shear_sub
+#check VasiuICM.CommGroupSchemeOver.compatibleDrinfeldPointShearEquiv_map
+#check VasiuICM.CommGroupSchemeOver.drinfeldLevelShearSchemeIso_forget
+#check VasiuICM.CommGroupSchemeOver.drinfeldCompatibleLevelShearIso
+#check VasiuICM.CommGroupSchemeOver.drinfeldCompatibleLevelShearIso_over
+#check VasiuICM.CommGroupSchemeOver.compatibleDrinfeldPointToFibre_shear
+
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldPointShearEquiv
+#print axioms VasiuICM.CommGroupSchemeOver.compatibleDrinfeldPointShearEquiv
+#print axioms VasiuICM.CommGroupSchemeOver.compatibleDrinfeldPointShearEquiv_map
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldLevelShearSchemeIso_forget
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldCompatibleLevelShearIso
+#print axioms VasiuICM.CommGroupSchemeOver.compatibleDrinfeldPointToFibre_shear
