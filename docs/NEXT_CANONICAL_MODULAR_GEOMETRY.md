@@ -1,7 +1,7 @@
 # Remaining geometric input for the canonical modular comparison
 
-Status after actual origin-preserving pole pullback (2026-10-10),
-built on neighbourhood checkpoint `7977032f257395fd287e1e82fca3c2d1591e3934`.
+Status after recognition of original Weierstrass isomorphisms (2026-10-10),
+built on pole-pullback checkpoint `62196ed025d77f8134cc9061221df8acd7c073ab`.
 
 ## What is already constructed
 
@@ -16,51 +16,37 @@ shear acts on their points, schemes, diagram, and existing inverse limit.
 identifies the integral level-three generic fibre with the fixed rational
 level-three scheme. This comparison must be reused, not reconstructed.
 
-## First remaining presentation hypotheses
+## Remaining local presentation and overlap attachment
 
 `existsUnique_localMarkedClassifier` glues classifiers from supplied local
-Weierstrass equations and supplied admissible changes of coordinates on their
-overlaps. It does not construct such presentations for an arbitrary elliptic
-scheme or recover the coordinate changes from arbitrary overlap isomorphisms.
-The older `moduliFunctorNatIso` classifies coordinate `MarkedLevelThree` data;
-its input should not be read as an arbitrary relative-dimension-one abelian
-scheme.
+Weierstrass equations and supplied admissible changes on their overlaps.
+The recognition theorem now removes the mathematical need to assume the
+coordinate form of an actual origin-preserving overlap isomorphism over a
+common affine coefficient base: `exists_variableChange_of_originPreserving_projectiveIso`
+constructs that change, proves the transformed coefficient identity, and
+identifies the supplied original projective map with the existing constructor.
+It uses only the original origin and base squares, over every commutative ring.
+`admissibleCoordinates_injective` gives uniqueness of its affine parameters.
+The narrow interface attachment to the local marked classifier remains to be
+checked; it must reuse the original overlap maps and original marked sections.
 
-The new origin-geometry tranche constructs the unique affine-chart restriction
-of any origin-preserving isomorphism of the actual projective Weierstrass
-curves. On the actual principal neighbourhood D(d) of the origin, it also
-identifies the augmentation kernel with (u), proves u regular, and proves the
-full equation v*d=u^3 with d restricting to 1 at the origin. These are concrete
-inputs to recovering changes of variables; they do not yet prove that the
-affine isomorphism has the admissible Weierstrass form. The actual original affine coordinates are now identified as d/u^2 and
-d/u^3 on the punctured neighbourhood, and this map is attached to the original
-projective cubic through its actual chart transition. Their strict pole bounds
-2 and 3, including coefficient-sensitive obstructions over nonreduced rings,
-are proved. The existing monic basis supplies the unique p(x)+q(x)y form.
-The full affine-function calculation now proves that every function of bound
-2 is a+b*x and every function of bound 3 is a+b*x+c*y. This remains true after
-shrinking by a denominator invertible along the actual origin; corresponding
-open embeddings and origin-section factorizations are constructed. For an arbitrary actual origin-preserving projective isomorphism, a principal
-source neighbourhood mapping into the target parameter chart is now
-constructed. Its ring epimorphism preserves augmentations and carries the
-target origin ideal onto the source ideal, giving an actual unit relating the
-parameters. The induced punctured map is now proved to agree with the actual affine
-restriction. It transports every finite pole bound; denominator clearing and
-the full filtration therefore derive x'=r+b*x and y'=s+t*x+c*y for the actual
-affine pullback. The next steps are coefficient units from the inverse map
-over Spec A, and the original cubic coefficient equations that identify the
-map with an admissible change of variables.
+The recognition proof constructs an actual principal neighbourhood mapping
+into the target origin chart, derives the parameter unit from augmentation
+ideals, compares the punctured map with the actual affine restriction, and
+transports every finite pole bound. The full low-pole filtration yields the
+triangular formulas; the inverse gives unit coefficients, the actual cubic
+relation gives the admissible parameters and all transformed coefficients,
+and scheme-theoretic density identifies the original projective morphism.
+No pole-preservation or desired comparison is supplied as an input.
 
-A genuine geometric producer must prove that every relative-dimension-one
-`AbelianSchemeCore` admits affine-local elliptic Weierstrass presentations by
-actual origin- and group-preserving isomorphisms. On suitable affine refinements
-of overlaps, the induced isomorphisms must be shown to arise from admissible
-Weierstrass changes of variables. Relative Riemann–Roch for the zero section
-and the associated pole-order filtration are the mathematical inputs: the
-sections of the third multiple of the origin construct the plane cubic, and
-the filtration controls the changes of Weierstrass coordinates. The precise
-existing API and smallest missing actual-curve lemma are being identified
-before adding any new source interface.
+A distinct geometric producer must still prove that an arbitrary
+relative-dimension-one `AbelianSchemeCore` admits affine-local elliptic
+Weierstrass presentations by actual origin- and group-preserving isomorphisms.
+Relative Riemann-Roch for the zero section and its third multiple is the
+remaining existence input. The coordinate `moduliFunctorNatIso` does not
+already classify arbitrary such abelian schemes. This local-presentation
+existence problem must not be confused with the now checked recognition of
+isomorphisms between already presented original Weierstrass cubics.
 
 ## Independent canonical-model obligation
 
