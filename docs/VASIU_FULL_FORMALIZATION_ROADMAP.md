@@ -1,5 +1,35 @@
 # Vasiu formalization roadmap
 
+## Actual finite-level coefficient base change (2026-10-10)
+
+The coefficient-basis equivalence now gives a natural equivalence on actual
+Drinfeld points over every test algebra. The coefficient-changed level functor
+is represented by the literal tensor algebra B ⊗[A] P.B₀, with its actual
+transported universal basis and proved unique classifiers. Finite-module base
+change preserves finiteness of the original representing algebra.
+
+Representing uniqueness constructs the algebra equivalence with any original
+package for the coefficient-changed equation. Its spectrum is then identified
+with the scheme-theoretic base change of the original representing scheme.
+Both the base projection and the projection to the original level scheme are
+proved explicitly. No algebra or scheme comparison is assumed.
+
+Six new proof sources and two focused signature/axiom checks passed. All eight
+new endpoint axiom reports contain only propext, Classical.choice, and
+Quot.sound. Exact source hashes and captured compiler receipts are in
+verification/coefficient-level-base-change-20261010.
+
+The next gate proves that these coefficient comparisons commute with actual
+level forgetting and preserve the original prescribed-marking fibres and
+nested-level transitions. The separate unique marked-classifier attachment
+is still being normalized within the existing compiler bounds.
+The canonical generic Shimura comparison and prescribed action/reciprocity,
+arbitrary-family presentations/descent, and healthy-regular full-tower EP
+remain open. Finite quotients retain smooth finite-type geometry and only the
+specified extensible-pair extension property; full EP belongs to the inverse
+limit. Counterexample guards remain unchanged. No M1 or Target M completion
+is claimed.
+
 ## Actual coefficient change preserves intrinsic Drinfeld bases (2026-10-10)
 
 The actual intrinsic Drinfeld-basis predicate is now preserved and reflected

@@ -1,0 +1,49 @@
+@VasiuICM.WeierstrassCubic.coefficientDrinfeldPointsEquiv : {A B : Type u_1} →
+  [inst : CommRing A] →
+    [inst_1 : CommRing B] →
+      (W : WeierstrassCurve A) →
+        [inst_2 : W.IsElliptic] →
+          (f : A →+* B) →
+            (n : ℕ) →
+              (C : Type u_1) →
+                [inst_3 : CommRing C] →
+                  [inst_4 : Algebra B C] →
+                    (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (W.map f)).DrinfeldPoints n C ≃
+                      (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).DrinfeldPoints n C
+@VasiuICM.WeierstrassCubic.coefficientDrinfeldPointsEquiv_map : ∀ {A B : Type u_1} [inst : CommRing A]
+  [inst_1 : CommRing B] (W : WeierstrassCurve A) [inst_2 : W.IsElliptic] (f : A →+* B) (n : ℕ) {C D : Type u_1}
+  [inst_3 : CommRing C] [inst_4 : Algebra B C] [inst_5 : CommRing D] [inst_6 : Algebra B D] (φ : C →ₐ[B] D)
+  (x : (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (W.map f)).DrinfeldPoints n C),
+  (VasiuICM.WeierstrassCubic.coefficientDrinfeldPointsEquiv W f n D)
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (W.map f)).drinfeldPointMap n φ x) =
+    (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldPointMap n
+      (VasiuICM.WeierstrassCubic.coefficientDrinfeldTestAlgHom f φ)
+      ((VasiuICM.WeierstrassCubic.coefficientDrinfeldPointsEquiv W f n C) x)
+@VasiuICM.WeierstrassCubic.coefficientDrinfeldTensorPackage : {A B : Type u_1} →
+  [inst : CommRing A] →
+    [inst_1 : CommRing B] →
+      [inst_2 : Algebra A B] →
+        (W : WeierstrassCurve A) →
+          [inst_3 : W.IsElliptic] →
+            (n : ℕ) →
+              (j₀ : A) →
+                VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                    ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldLevelModuliDatum n j₀) →
+                  VasiuICM.LevelModuli.LevelModuliPackageAbs B
+                    ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+                          (W.map (algebraMap A B))).drinfeldLevelModuliDatum
+                      n ((algebraMap A B) j₀))
+@VasiuICM.WeierstrassCubic.coefficientDrinfeldTensorPackage_finite : ∀ {A B : Type u_1} [inst : CommRing A]
+  [inst_1 : CommRing B] [inst_2 : Algebra A B] (W : WeierstrassCurve A) [inst_3 : W.IsElliptic] (n : ℕ) (j₀ : A)
+  (P :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldLevelModuliDatum n j₀))
+  [Module.Finite A P.B₀], Module.Finite B (VasiuICM.WeierstrassCubic.coefficientDrinfeldTensorPackage W n j₀ P).B₀
+'VasiuICM.WeierstrassCubic.coefficientDrinfeldPointsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.coefficientDrinfeldPointsEquiv_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.coefficientDrinfeldTensorPackage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.coefficientDrinfeldTensorPackage_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

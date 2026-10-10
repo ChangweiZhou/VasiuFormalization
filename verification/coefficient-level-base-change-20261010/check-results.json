@@ -1,0 +1,155 @@
+{
+  "checked_at_utc": "2026-10-10T10:44:53Z",
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "heartbeats": "default"
+  },
+  "sources": [
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldPoints.lean",
+      "sha256": "40f8ab86ed4b6261b5884407dbf607eb13f4a8039c368d30ccac003390296a1e",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldPoints",
+        "source_sha256": "40f8ab86ed4b6261b5884407dbf607eb13f4a8039c368d30ccac003390296a1e",
+        "exit_code": 0,
+        "seconds": 5.731454651000604,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldPoints-coefficient-points-explicit02-20261010T1039.log",
+        "finished_at_utc": "2026-10-10T10:39:00.522182+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/WeierstrassCubicCoefficientDrinfeldPoints.log",
+      "compiler_log_sha256": "8a84da69dd861d7997d6c2cfd4340813bf9e2cd1198b78de7f0cda8f9bf5d262"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldTensorAlgebra.lean",
+      "sha256": "9ab6921d3c5dfb9de998c51febb7920dbf0be763db8fdf659b8ce5909461aaf7",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldTensorAlgebra",
+        "source_sha256": "9ab6921d3c5dfb9de998c51febb7920dbf0be763db8fdf659b8ce5909461aaf7",
+        "exit_code": 0,
+        "seconds": 2.2206301680016622,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldTensorAlgebra-coefficient-tensor-algebra-first01-20261010T1038.log",
+        "finished_at_utc": "2026-10-10T10:38:11.168836+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/WeierstrassCubicCoefficientDrinfeldTensorAlgebra.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldTensorClassifiers.lean",
+      "sha256": "f1fa8f5884e76c96fae57edef24c579dfbcf91ac7f00d0ae28c0b5b95f3ac23b",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldTensorClassifiers",
+        "source_sha256": "f1fa8f5884e76c96fae57edef24c579dfbcf91ac7f00d0ae28c0b5b95f3ac23b",
+        "exit_code": 0,
+        "seconds": 7.186894222999399,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldTensorClassifiers-coefficient-tensor-package-first01-20261010T1040.log",
+        "finished_at_utc": "2026-10-10T10:40:21.895475+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/WeierstrassCubicCoefficientDrinfeldTensorClassifiers.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldTensorPackage.lean",
+      "sha256": "be9fb0489e74cf0cd7cc5aab963da80624464489fb1564e20181a7864560c522",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldTensorPackage",
+        "source_sha256": "be9fb0489e74cf0cd7cc5aab963da80624464489fb1564e20181a7864560c522",
+        "exit_code": 0,
+        "seconds": 4.82827614100097,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldTensorPackage-coefficient-tensor-package-first01-20261010T1040.log",
+        "finished_at_utc": "2026-10-10T10:40:26.724263+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/WeierstrassCubicCoefficientDrinfeldTensorPackage.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldLevelAlgebra.lean",
+      "sha256": "746e2602e934d3ed0a254a7d41c5b7bebd087b12ded38e4f801d2850e5ecc444",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldLevelAlgebra",
+        "source_sha256": "746e2602e934d3ed0a254a7d41c5b7bebd087b12ded38e4f801d2850e5ecc444",
+        "exit_code": 0,
+        "seconds": 4.883167190999302,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldLevelAlgebra-coefficient-level-algebra-first01-20261010T1042.log",
+        "finished_at_utc": "2026-10-10T10:42:09.329163+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/WeierstrassCubicCoefficientDrinfeldLevelAlgebra.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldLevelScheme.lean",
+      "sha256": "0c5e230cdaa169e65780cbc4fad998b2e6d5adc41a75d534e2298e0662041a36",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldLevelScheme",
+        "source_sha256": "0c5e230cdaa169e65780cbc4fad998b2e6d5adc41a75d534e2298e0662041a36",
+        "exit_code": 0,
+        "seconds": 6.032736508999733,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicCoefficientDrinfeldLevelScheme-coefficient-level-scheme-first01-20261010T1044.log",
+        "finished_at_utc": "2026-10-10T10:44:06.916962+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/WeierstrassCubicCoefficientDrinfeldLevelScheme.log",
+      "compiler_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "Verification/CoefficientDrinfeldRepresentability.lean",
+      "sha256": "1638941c7e9516eeb597740a17f7fe021a5d1688ff3c8ff5752026e0df2bf7a3",
+      "receipt": {
+        "module": "Verification.CoefficientDrinfeldRepresentability",
+        "source_sha256": "1638941c7e9516eeb597740a17f7fe021a5d1688ff3c8ff5752026e0df2bf7a3",
+        "exit_code": 0,
+        "seconds": 11.653511139998955,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/CoefficientDrinfeldRepresentability-coefficient-representability-endpoints-20261010T1042.log",
+        "finished_at_utc": "2026-10-10T10:42:50.447522+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/CoefficientDrinfeldRepresentability.log",
+      "compiler_log_sha256": "b007f4694585ccb9c8a09198d839e6b76f7e8efe4d6a969cb02e3d5cf75c0cd6"
+    },
+    {
+      "path": "Verification/CoefficientDrinfeldLevelScheme.lean",
+      "sha256": "1dbe1d71421d0a04322053d89bbe9c1cc0768081a0dae91ea5597b015bc8969e",
+      "receipt": {
+        "module": "Verification.CoefficientDrinfeldLevelScheme",
+        "source_sha256": "1dbe1d71421d0a04322053d89bbe9c1cc0768081a0dae91ea5597b015bc8969e",
+        "exit_code": 0,
+        "seconds": 12.200113803000932,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/CoefficientDrinfeldLevelScheme-coefficient-level-scheme-endpoints-20261010T1044.log",
+        "finished_at_utc": "2026-10-10T10:44:53.124657+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "compiler_log": "verification/coefficient-level-base-change-20261010/CoefficientDrinfeldLevelScheme.log",
+      "compiler_log_sha256": "4bc65bf3bb27046def34e24130d54e33be2ce80a3cf2b0a4d5c17da366a2da97"
+    }
+  ],
+  "endpoint_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual natural Drinfeld point equivalence, tensor representing package, and represented finite-level scheme pullback with both projection formulas. Forgetting and prescribed-marking compatibility under coefficient change remain open."
+}
