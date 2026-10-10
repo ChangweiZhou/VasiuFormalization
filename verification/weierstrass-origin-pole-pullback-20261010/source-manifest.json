@@ -1,0 +1,141 @@
+{
+  "base_commit": "7977032f257395fd287e1e82fca3c2d1591e3934",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds_per_file": 180,
+    "maxHeartbeats": "default 200000"
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodPuncture",
+      "source_sha256": "0b05dbcb54171ab148ebfa2df97014f40ca51cb20b458a610b77d76c85993745",
+      "exit_code": 0,
+      "seconds": 10.094278438999027,
+      "log": "verification/weierstrass-origin-pole-pullback-20261010/WeierstrassCubicOriginIsoNeighborhoodPuncture-actual-origin-iso-puncture-first01-20261010T1328.log",
+      "finished_at_utc": "2026-10-10T13:28:38.200073+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodPuncture.lean",
+      "log_sha256": "f4bfb6fac821d52c4720c0d3c243aa955310a949a7d655ab7c17b2cf443608e1"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodPunctureGeometry",
+      "source_sha256": "ddc3b067a935739206aaff19059955cf40f03f9b7e2af9671ebde2a813e3168f",
+      "exit_code": 0,
+      "seconds": 6.687864395000361,
+      "log": "verification/weierstrass-origin-pole-pullback-20261010/WeierstrassCubicOriginIsoNeighborhoodPunctureGeometry-actual-origin-puncture-pole-transfer-repair02-20261010T1334.log",
+      "finished_at_utc": "2026-10-10T13:34:37.703761+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodPunctureGeometry.lean",
+      "log_sha256": "a6cbe24286b3cfc4fbb244127e8e6a5c3951a1e74e14eb22995857157ad29d8b"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodComparison",
+      "source_sha256": "505b58ec7fd007c0e424380ad1f725f5df3e3d885f6cd555babb48bef0b66d7b",
+      "exit_code": 0,
+      "seconds": 11.448992674999317,
+      "log": "verification/weierstrass-origin-pole-pullback-20261010/WeierstrassCubicOriginIsoNeighborhoodComparison-actual-origin-puncture-pole-transfer-repair02-20261010T1334.log",
+      "finished_at_utc": "2026-10-10T13:34:49.153572+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodComparison.lean",
+      "log_sha256": "2963ee5590571ba12c032cea5a63435318f8009476f86d834be4fab2129173df"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodPoleTransfer",
+      "source_sha256": "da3890b1658b4efcd4f3d66b3480664075a7551d1c2919f6a0ce7e72041104e6",
+      "exit_code": 0,
+      "seconds": 11.402231669002504,
+      "log": "verification/weierstrass-origin-pole-pullback-20261010/WeierstrassCubicOriginIsoNeighborhoodPoleTransfer-actual-origin-pole-inverse-unitnorm03-20261010T1337.log",
+      "finished_at_utc": "2026-10-10T13:38:05.444376+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodPoleTransfer.lean",
+      "log_sha256": "300a85dcf9ba24ce8369ad57ce39e19b1e1f07f0fae6b37bbb930804a0ab710f"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodPoleBounds",
+      "source_sha256": "077bb9c28c8dd0806f153b97c6cc00d1b367d15a442cb238121240a58f5da77e",
+      "exit_code": 0,
+      "seconds": 8.892427585997211,
+      "log": "verification/weierstrass-origin-pole-pullback-20261010/WeierstrassCubicOriginIsoNeighborhoodPoleBounds-actual-origin-pole-inverse-unitnorm03-20261010T1337.log",
+      "finished_at_utc": "2026-10-10T13:38:14.337370+00:00",
+      "memory_mb": 6500,
+      "threads": 1,
+      "timeout_seconds": 180,
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodPoleBounds.lean",
+      "log_sha256": "875ef25a9222420ccafdd7550c72ef640260738fd7f2b0fc559db2f9c7c16858"
+    }
+  ],
+  "axiom_reports": {
+    "VasiuICM.WeierstrassCubic.originIsoPuncturedMap_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originIsoPuncturedMap_spec_parameter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.puncturedOriginMap_parameterInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originNeighborhoodPuncture_projective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originIsoPuncturedMap_affine_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originIsoPuncturedMap_affine_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.originIsoPuncturedMap_transfers_pole": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartRingHomOfOriginPreservingIso_preserves_pole": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartRingHomOfOriginPreservingIso_preserves_poleAtMost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartRingHomOfOriginPreservingIso_X_hasOriginPoleNear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartRingHomOfOriginPreservingIso_Y_hasOriginPoleNear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "VasiuICM.WeierstrassCubic.affineChartRingHomOfOriginPreservingIso_coordinates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "validation_scope": "Five new actual puncture and pole-pullback sources. No accepted producer reruns; failed inverse and equation drafts excluded."
+}

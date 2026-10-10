@@ -1,7 +1,7 @@
 # Remaining geometric input for the canonical modular comparison
 
-Status after the actual origin-isomorphism neighbourhood tranche (2026-10-10),
-built on pole-filtration checkpoint `d3d444056154708870f76b98f845177490e2d190`.
+Status after actual origin-preserving pole pullback (2026-10-10),
+built on neighbourhood checkpoint `7977032f257395fd287e1e82fca3c2d1591e3934`.
 
 ## What is already constructed
 
@@ -44,10 +44,12 @@ open embeddings and origin-section factorizations are constructed. For an arbitr
 source neighbourhood mapping into the target parameter chart is now
 constructed. Its ring epimorphism preserves augmentations and carries the
 target origin ideal onto the source ideal, giving an actual unit relating the
-parameters. The next attachment compares the induced maps on the punctured
-intersection with the actual affine restriction, then transfers the original
-x/y pole equations. Pole preservation is still to be derived from these maps;
-supplying it as input would not remove the overlap-presentation hypothesis.
+parameters. The induced punctured map is now proved to agree with the actual affine
+restriction. It transports every finite pole bound; denominator clearing and
+the full filtration therefore derive x'=r+b*x and y'=s+t*x+c*y for the actual
+affine pullback. The next steps are coefficient units from the inverse map
+over Spec A, and the original cubic coefficient equations that identify the
+map with an admissible change of variables.
 
 A genuine geometric producer must prove that every relative-dimension-one
 `AbelianSchemeCore` admits affine-local elliptic Weierstrass presentations by
