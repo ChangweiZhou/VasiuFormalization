@@ -1,0 +1,33 @@
+VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleFibreStruct_finite_etale_surjective (R : Type)
+  [CommRing R] {T : Type} [CommRing T] [Algebra R T]
+  (M : VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation T)
+  (b : (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme M.curve).DrinfeldPoints 3 T)
+  (hfirst : ↑(↑b).1 = M.firstSection) (hsecond : ↑(↑b).2 = M.secondSection)
+  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) :
+  AlgebraicGeometry.IsFinite (VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleFibreStruct R M b i) ∧
+    AlgebraicGeometry.Etale (VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleFibreStruct R M b i) ∧
+      AlgebraicGeometry.Surjective
+        (VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleFibreStruct R M b i)
+VasiuICM.StandardModularIntegralLevelThree.classifiedOriginalPullbackTransition_isPullback (R : Type) [CommRing R]
+  {T : Type} [CommRing T] [Algebra R T] (M : VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation T)
+  {i j : VasiuICM.StandardModularDistinguishedCompatible.Level R} (hij : i ≤ j) :
+  CategoryTheory.IsPullback
+    (CategoryTheory.Limits.pullback.fst (VasiuICM.StandardModularDistinguishedCompatible.struct R j)
+      (AlgebraicGeometry.Spec.map
+        (CommRingCat.ofHom (VasiuICM.StandardModularIntegralLevelThree.originalMarkedClassifier R M).toRingHom)))
+    (VasiuICM.StandardModularIntegralLevelThree.classifiedOriginalPullbackTransition R M hij)
+    (VasiuICM.StandardModularDistinguishedCompatible.transition R hij)
+    (CategoryTheory.Limits.pullback.fst (VasiuICM.StandardModularDistinguishedCompatible.struct R i)
+      (AlgebraicGeometry.Spec.map
+        (CommRingCat.ofHom (VasiuICM.StandardModularIntegralLevelThree.originalMarkedClassifier R M).toRingHom)))
+VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleTransition_finite_etale_surjective (R : Type)
+  [CommRing R] {T : Type} [CommRing T] [Algebra R T]
+  (M : VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation T)
+  (b : (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme M.curve).DrinfeldPoints 3 T)
+  (hfirst : ↑(↑b).1 = M.firstSection) (hsecond : ↑(↑b).2 = M.secondSection)
+  {i j : VasiuICM.StandardModularDistinguishedCompatible.Level R} (hij : i ≤ j) :
+  AlgebraicGeometry.IsFinite
+      (VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleTransition R M b hij) ∧
+    AlgebraicGeometry.Etale (VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleTransition R M b hij) ∧
+      AlgebraicGeometry.Surjective
+        (VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleTransition R M b hij)
