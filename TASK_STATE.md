@@ -64,8 +64,13 @@ base-change theorem passed sessions 34928 and 86761 and are published at
 7239532ee325d4597cbebecc81298d6d137c0562. The direct inverse ring comparison
 now passed, with no arbitrary-family representation claim: actual algebra
 maps of the original ring are naturally equivalent to all nondegenerate
-normalized coefficient data. Unique normalization of arbitrary marked
-Weierstrass equations is the next pinned reuse step.
+normalized coefficient data, published at
+7d65ca06d025f04d08c0aed89007186e7916d7ab. Unique normalization of arbitrary
+globally presented marked Weierstrass equations has now passed, with its
+direct unique-classifying-map application. The independently defined normal
+algebra and explicit comparison also passed. The next steps preserve this
+classifier under presentation changes and connect the intrinsic marking;
+arbitrary elliptic-family presentation/descent remains open.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing
 negative regression theorems remain unchanged. See the updated roadmap.

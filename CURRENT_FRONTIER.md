@@ -61,6 +61,10 @@ bridge now normalizes this repository's explicit universal curve and proves
 that the normalization commutes with coefficient base change. The converse
 normalized-coordinate ring comparison is now checked, including its natural
 algebra-map bijection and both inverse identities. Unique normalization for
-arbitrary marked Weierstrass equations is the next pinned reuse step. Arbitrary
+arbitrary globally presented coordinate-marked Weierstrass equations is now
+checked, and its direct consumer constructs the unique original-ring
+classifying map. The independent normalized algebra and actual algebra
+isomorphism are constructed. Next preserve the classifier under changes of
+Weierstrass presentation and connect the actual intrinsic marking. Arbitrary
 elliptic-family descent and the canonical generic comparison remain open.
 M1 and Target M remain open.

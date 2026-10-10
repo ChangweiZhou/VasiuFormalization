@@ -10,9 +10,10 @@ does not by itself prove that family-moduli theorem.
 
 The reuse source is Anthropic's FLT repository at commit
 `6e837e75355538c7f80bab5b956861e86c4eacc2`, under Apache-2.0 with the
-repository's Copyright 2026 Anthropic PBC notice. The following source bodies
-were inspected, but have not yet been ported or kernel-checked here as a full
-transitive closure.
+repository's Copyright 2026 Anthropic PBC notice. The level-three branch of
+the unique-normalization proof is now ported and kernel-checked here. The
+general-prime proof and natural Drinfeld-coordinate bridge remain source
+reuse targets; they are not claimed as fully checked local ports.
 
 - [Unique normal form](https://github.com/anthropics/fermats-last-theorem/blob/6e837e75355538c7f80bab5b956861e86c4eacc2/P2M/Sol/S_ModularCurve_IsLevelPStructure_existsUnique_variableChange_isNormalForm.lean):
   `ModularCurve.IsLevelPStructure.existsUnique_variableChange_isNormalForm`.
@@ -28,10 +29,19 @@ transitive closure.
   actual section-compatible base-change transport. It constructs the natural
   equivalence; these hypotheses must be retained in any port.
 
-The normal-form proof depends on genuine division-polynomial and torsion
-criteria. The Drinfeld-coordinate bridge includes substantial coordinate
-existence, independence and converse proofs. Neither is merely a declaration
-that can be imported as a new axiom.
+For level three, the port replaces the sole heavy general-prime dependency
+by an elementary discriminant identity over commutative rings. After moving
+the first point to the origin, its equation and division relation give
+a6=b8=0, and the identity makes its tangent denominator a unit. The actual
+existence and uniqueness proof then applies, retaining IsUnit(3*Δ) and all
+six fields of the coordinate level predicate. CoordinateTransport proves
+preservation of that full predicate under variable changes. Attribution,
+upstream pins and the exact retained raw proof are under
+RequestProject/External/FLT/LevelThreeNormalForm and third_party.
+
+The Drinfeld-coordinate bridge includes substantial coordinate existence,
+independence and converse proofs. Its original-group compatibility
+hypotheses remain actual application obligations.
 
 ## Immediate explicit-coordinate bridge
 
@@ -77,6 +87,18 @@ every such normalized equation is elliptic and is the pullback of the actual
 normalized universal equation by a unique algebra map preserving the second
 marked coordinate. This is the universal property for explicit normalized
 equations, not yet for arbitrary elliptic schemes modulo isomorphism.
+
+`StandardModularLevelThreeMarkedClassification` now applies the proved unique
+normalization to arbitrary globally presented Weierstrass equations carrying
+the full coordinate level-three predicate and invertible 3*Δ. It constructs
+the unique normalizing variable change and the unique algebra map from the
+original B,C ring with exact equation and marked-coordinate compatibility.
+No normalization or classifying comparison is supplied as an input.
+
+The independent normalized algebra is also constructed directly as the
+localization of R[A,D]/(F) at D*b*(A³-27b), where b=D(D-A-1). Its universal
+property and explicit mutually inverse maps to the original B,C algebra are
+proved, preserving the normalized curve and marked coordinate.
 
 ## Reusing the distinguished original-group basis inputs
 

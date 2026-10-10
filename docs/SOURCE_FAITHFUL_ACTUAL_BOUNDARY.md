@@ -95,7 +95,12 @@ and natural Drinfeld-to-coordinate comparison, with their full hypotheses.
 The original coefficient ring now represents nondegenerate normalized
 level-three parameters, with an explicit inverse, naturality and a unique
 classifying map for normalized equations preserving the marked coordinate.
-Normalization of arbitrary marked equations and family descent are still
+Unique normalization of arbitrary globally presented marked equations and
+their unique original-ring classifying maps are now proved, with the exact
+coordinate level predicate and IsUnit(3*Δ). The independent normal algebra
+has a constructed algebra isomorphism and scheme comparison over the base,
+with actual classifying-point compatibility. Arbitrary-family local
+presentations/descent and the intrinsic marking comparison are still
 required. The precise reuse scope and remaining family-descent obligation are recorded
 in [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
 

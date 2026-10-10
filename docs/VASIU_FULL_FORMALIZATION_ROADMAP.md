@@ -125,8 +125,12 @@ theorems before rebuilding their algebra. The explicit change of variables
 on this repository's coefficient presentation, its naturality and its global
 inverse are now checked. The original coefficient ring is proved to represent
 all nondegenerate normalized level-three parameter data, naturally on base
-algebras. The next concrete step is unique normalization of an arbitrary
-marked Weierstrass equation, retaining the pinned theorem's exact hypotheses.
+algebras. Unique normalization of an arbitrary marked Weierstrass equation
+is now checked, retaining the pinned theorem's exact six-field coordinate
+predicate and IsUnit(3*Δ). The actual classification consumer constructs its
+unique normalization and unique classifying algebra map from the original
+ring. An independent normalized quotient-localization and its explicit
+algebra isomorphism to the original presentation are also checked.
 The arbitrary-family presentation and descent needed for the fine-moduli
 universal property remain separate obligations. See
 [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
