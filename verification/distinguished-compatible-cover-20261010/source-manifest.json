@@ -1,0 +1,50 @@
+{
+  "base_commit": "8f37556a8d9690956c7352762a1aa77ec300f222",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "sources": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleTransitionGeometry",
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleTransitionGeometry.lean",
+      "sha256": "e6166381509d4933f74c42e50a92cd10f19c46c30561074ae8a92508e6ce96ad",
+      "started_at": "2026-10-10T06:22:42.176227+00:00",
+      "elapsed_seconds": 4.217,
+      "exit_code": 0,
+      "log": "verification/distinguished-compatible-cover-20261010/StandardModularDistinguishedCompatibleTransitionGeometry-original-compatible-transition-pullback-first01-20261010T0622.log",
+      "session": 2773
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleFiniteEtaleTower",
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleFiniteEtaleTower.lean",
+      "sha256": "73d45021d18d343dbbc84db833ea7c5b6e56ef49f805b06c6cea72de4a56540e",
+      "started_at": "2026-10-10T06:28:20.721614+00:00",
+      "elapsed_seconds": 4.192,
+      "exit_code": 0,
+      "log": "verification/distinguished-compatible-cover-20261010/StandardModularDistinguishedCompatibleFiniteEtaleTower-original-compatible-realization-refinementfix02-20261010T0628.log",
+      "session": 30603
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularDistinguishedCompatibleRealization",
+      "source": "RequestProject/Vasiu/StandardModularDistinguishedCompatibleRealization.lean",
+      "sha256": "1fe4001f1b6571ebefde3ec39e75d8ddbcb5216fb50e813048169b0ffc01e9b4",
+      "started_at": "2026-10-10T06:28:24.913687+00:00",
+      "elapsed_seconds": 4.461,
+      "exit_code": 0,
+      "log": "verification/distinguished-compatible-cover-20261010/StandardModularDistinguishedCompatibleRealization-original-compatible-realization-refinementfix02-20261010T0628.log",
+      "session": 30603
+    }
+  ],
+  "validation_scope": "Focused new-source checks; exact published prerequisites reused. No auxiliary proof audit or altered resource bounds.",
+  "necessary_published_import_receipts": "../distinguished-compatible-realization-20261010/import-batches.json",
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json",
+  "remaining_obligations": [
+    "Independent canonical generic Shimura tower and compatible finite scheme comparisons",
+    "Prescribed action and reciprocity compatibility",
+    "Arbitrary-family local presentations, descent and fine-moduli universal property",
+    "Healthy-regular extension property for the full tower"
+  ]
+}
