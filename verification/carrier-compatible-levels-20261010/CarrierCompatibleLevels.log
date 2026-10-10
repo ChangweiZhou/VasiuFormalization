@@ -1,0 +1,136 @@
+@VasiuICM.WeierstrassCubic.variableChangeDrinfeldLevelSchemeIso : {A : Type u_1} →
+  [instA : CommRing A] →
+    (W : WeierstrassCurve A) →
+      [hW : W.IsElliptic] →
+        (v : WeierstrassCurve.VariableChange A) →
+          (n : ℕ) →
+            (j₀ : A) →
+              (Pv :
+                  VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                    ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).drinfeldLevelModuliDatum n j₀)) →
+                (P :
+                    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldLevelModuliDatum n j₀)) →
+                  AlgebraicGeometry.Spec { carrier := Pv.B₀, commRing := Pv.instCommRing } ≅
+                    AlgebraicGeometry.Spec { carrier := P.B₀, commRing := P.instCommRing }
+@VasiuICM.WeierstrassCubic.variableChangeCompatibleDrinfeldPointsEquiv : {A : Type u_1} →
+  [inst : CommRing A] →
+    (W : WeierstrassCurve A) →
+      [inst_1 : W.IsElliptic] →
+        (v : WeierstrassCurve.VariableChange A) →
+          {m n : ℕ} →
+            [inst_2 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion m).hom] →
+              [inst_3 :
+                  AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion n).hom] →
+                [inst_4 :
+                    AlgebraicGeometry.Etale
+                      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion m).hom] →
+                  [inst_5 :
+                      AlgebraicGeometry.Etale
+                        ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion n).hom] →
+                    (hm : 2 ≤ m) →
+                      (hn : 2 ≤ n) →
+                        (hmn : m ∣ n) →
+                          (b : (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).DrinfeldPoints m A) →
+                            (B : Type u_1) →
+                              [inst_6 : CommRing B] →
+                                [inst_7 : Algebra A B] →
+                                  (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).CompatibleDrinfeldPoints
+                                      hm hn hmn b B ≃
+                                    (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).CompatibleDrinfeldPoints hm
+                                      hn hmn ((VasiuICM.WeierstrassCubic.variableChangeDrinfeldPointsEquiv W v m A) b) B
+@VasiuICM.WeierstrassCubic.variableChangeDrinfeldCompatibleLevelIso : {A : Type u_1} →
+  [inst : CommRing A] →
+    (W : WeierstrassCurve A) →
+      [inst_1 : W.IsElliptic] →
+        (v : WeierstrassCurve.VariableChange A) →
+          {m n : ℕ} →
+            [inst_2 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion m).hom] →
+              [inst_3 :
+                  AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion n).hom] →
+                [inst_4 :
+                    AlgebraicGeometry.Etale
+                      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion m).hom] →
+                  [inst_5 :
+                      AlgebraicGeometry.Etale
+                        ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion n).hom] →
+                    (hm : 2 ≤ m) →
+                      (hn : 2 ≤ n) →
+                        (hmn : m ∣ n) →
+                          (b : (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).DrinfeldPoints m A) →
+                            (j₀ : A) →
+                              (Pvm :
+                                  VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                                    ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+                                          (v • W)).drinfeldLevelModuliDatum
+                                      m j₀)) →
+                                (Pvn :
+                                    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                                      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+                                            (v • W)).drinfeldLevelModuliDatum
+                                        n j₀)) →
+                                  (Pm :
+                                      VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                                        ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+                                              W).drinfeldLevelModuliDatum
+                                          m j₀)) →
+                                    (Pn :
+                                        VasiuICM.LevelModuli.LevelModuliPackageAbs A
+                                          ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+                                                W).drinfeldLevelModuliDatum
+                                            n j₀)) →
+                                      (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme
+                                              (v • W)).DrinfeldCompatibleLevel
+                                          hm hn hmn
+                                          ((VasiuICM.WeierstrassCubic.variableChangeDrinfeldPointsEquiv W v m A).symm b)
+                                          j₀ Pvm Pvn ≅
+                                        (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).DrinfeldCompatibleLevel
+                                          hm hn hmn b j₀ Pm Pn
+@VasiuICM.WeierstrassCubic.drinfeldCompatibleLevelTransition_variableChange : ∀ {A : Type u_1} [inst : CommRing A]
+  (W : WeierstrassCurve A) [inst_1 : W.IsElliptic] (v : WeierstrassCurve.VariableChange A) {r m n : ℕ}
+  [inst_2 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion r).hom]
+  [inst_3 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion m).hom]
+  [inst_4 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).torsion n).hom]
+  [inst_5 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion r).hom]
+  [inst_6 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion m).hom]
+  [inst_7 : AlgebraicGeometry.Etale ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).torsion n).hom]
+  (hr : 2 ≤ r) (hm : 2 ≤ m) (hn : 2 ≤ n) (hrm : r ∣ m) (hmn : m ∣ n)
+  (b : (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).DrinfeldPoints r A) (j₀ : A)
+  (Pvr :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).drinfeldLevelModuliDatum r j₀))
+  (Pvm :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).drinfeldLevelModuliDatum m j₀))
+  (Pvn :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).drinfeldLevelModuliDatum n j₀))
+  (Pr :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldLevelModuliDatum r j₀))
+  (Pm :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldLevelModuliDatum m j₀))
+  (Pn :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs A
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldLevelModuliDatum n j₀)),
+  CategoryTheory.CategoryStruct.comp
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme (v • W)).drinfeldCompatibleLevelTransition hr hm hn hrm hmn
+        ((VasiuICM.WeierstrassCubic.variableChangeDrinfeldPointsEquiv W v r A).symm b) j₀ Pvr Pvm Pvn)
+      (VasiuICM.WeierstrassCubic.variableChangeDrinfeldCompatibleLevelIso W v hr hm hrm b j₀ Pvr Pvm Pr Pm).hom =
+    CategoryTheory.CategoryStruct.comp
+      (VasiuICM.WeierstrassCubic.variableChangeDrinfeldCompatibleLevelIso W v hr hn ⋯ b j₀ Pvr Pvn Pr Pn).hom
+      ((VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).drinfeldCompatibleLevelTransition hr hm hn hrm hmn b j₀
+        Pr Pm Pn)
+'VasiuICM.WeierstrassCubic.variableChangeDrinfeldLevelSchemeIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.variableChangeCompatibleDrinfeldPointsEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.variableChangeDrinfeldCompatibleLevelIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.drinfeldCompatibleLevelTransition_variableChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

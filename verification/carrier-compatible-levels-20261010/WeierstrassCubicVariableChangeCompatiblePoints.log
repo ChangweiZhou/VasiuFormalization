@@ -1,0 +1,24 @@
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 28, num: 2):
+    [reduction] Quiver.Hom ↦ 28
+    [reduction] NonUnitalNonAssocSemiring.toMul ↦ 27
+  [reduction] unfolded reducible declarations (max: 98, num: 3):
+    [reduction] outParam ↦ 98
+    [reduction] CommGroupSchemeOver.DrinfeldPoints ↦ 72
+    [reduction] CommGroupSchemeOver.toGroupSchemeOver ↦ 68
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters
+[diag] Diagnostics
+  [reduction] unfolded declarations (max: 40, num: 7):
+    [reduction] Quiver.Hom ↦ 40
+    [reduction] NonUnitalNonAssocSemiring.toMul ↦ 39
+    [reduction] HMul.hMul ↦ 26
+    [reduction] HSMul.hSMul ↦ 26
+    [reduction] NonUnitalNonAssocRing.toMul ↦ 26
+    [reduction] SMul.smul ↦ 26
+    [reduction] LE.le ↦ 24
+  [reduction] unfolded reducible declarations (max: 124, num: 4):
+    [reduction] CommGroupSchemeOver.toGroupSchemeOver ↦ 124
+    [reduction] outParam ↦ 108
+    [reduction] CommGroupSchemeOver.DrinfeldPoints ↦ 95
+    [reduction] GroupSchemeOver.hom ↦ 36
+  use `set_option diagnostics.threshold <num>` to control threshold for reporting counters

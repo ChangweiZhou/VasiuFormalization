@@ -1,0 +1,14 @@
+import RequestProject.Vasiu.WeierstrassCubicVariableChangeCompatiblePoints
+import RequestProject.Vasiu.WeierstrassCubicVariableChangeCompatibleTransitions
+
+/-! Focused endpoint checks for the newly constructed carrier and prescribed-fibre comparisons. -/
+
+#check @VasiuICM.WeierstrassCubic.variableChangeDrinfeldLevelSchemeIso
+#check @VasiuICM.WeierstrassCubic.variableChangeCompatibleDrinfeldPointsEquiv
+#check @VasiuICM.WeierstrassCubic.variableChangeDrinfeldCompatibleLevelIso
+#check @VasiuICM.WeierstrassCubic.drinfeldCompatibleLevelTransition_variableChange
+
+#print axioms VasiuICM.WeierstrassCubic.variableChangeDrinfeldLevelSchemeIso
+#print axioms VasiuICM.WeierstrassCubic.variableChangeCompatibleDrinfeldPointsEquiv
+#print axioms VasiuICM.WeierstrassCubic.variableChangeDrinfeldCompatibleLevelIso
+#print axioms VasiuICM.WeierstrassCubic.drinfeldCompatibleLevelTransition_variableChange

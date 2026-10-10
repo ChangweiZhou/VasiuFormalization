@@ -1,5 +1,37 @@
 # Vasiu formalization roadmap
 
+## Actual finite-level and prescribed-marking comparisons (2026-10-10)
+
+The established carrier-induced natural equivalence of actual Drinfeld points
+now constructs inverse classifying algebra maps and an isomorphism of the
+original representing schemes over the coefficient base. The maps are derived
+from the universal bases and their representing property.
+
+Actual level lowering commutes with this equivalence, including the endpoint
+that supplies étale torsion from invertible levels. The represented forgetting
+square is proved. The resulting pullback map is an isomorphism of the literal
+prescribed-marking fibres: the target retains the original lower basis b and
+the source uses its inverse transported basis. These fibre comparisons commute
+with the original nested-level transition maps, retaining the same b throughout.
+No reducedness hypothesis is used; compatible levels retain the existing
+étale-torsion hypotheses.
+
+Seven new proof files and a focused endpoint-signature/axiom check passed under
+the unchanged Lean 4.28 bounds. The four new endpoint axiom reports contain only
+propext, Classical.choice, and Quot.sound. Exact accepted source hashes and
+compiler receipts are in verification/carrier-compatible-levels-20261010.
+
+The next geometric gate attaches these comparisons to the unique original
+intrinsic marked-family classifier, with its actual distinguished marking.
+A further base-change comparison must identify the represented fibre of the
+original-pullback equation with the base change of the original modular fibre.
+The independent canonical generic Shimura tower with prescribed action and
+reciprocity, arbitrary-family presentations/descent, and healthy-regular EP for
+the full inverse limit remain open. Finite quotients retain smooth finite-type
+geometry and only the specified extensible-pair extension property. Full EP
+belongs to the inverse limit. Counterexample guards remain unchanged; no M1 or
+Target M completion is claimed.
+
 ## Actual Drinfeld-basis and level-point transport (2026-10-10)
 
 The constructed general Weierstrass carrier isomorphism now preserves the
@@ -13,18 +45,12 @@ under test-algebra maps. It uses literal section postcomposition and the
 inverse of the same original projective isomorphism. These results reuse the
 checked torsion, graph-ideal and basis-tuple transport foundations.
 
-A generic construction from a natural point equivalence now derives the
-inverse classifying maps and an isomorphism of representing algebras. The
-concrete actual-carrier specialization still requires focused elaboration
-normalization under the existing limits. Its prescribed-marking fibre and
-transition consumers remain pending; this checkpoint does not assume or
-claim those concrete comparisons. The initial disconnected run is superseded
-only by the successful source-matched checks recorded in
+The generic representing-algebra construction from this milestone is now
+specialized to the actual carriers, with the concrete forgetting, prescribed
+fibre, and transition comparisons proved in the newer milestone above.
+The original basis/point receipts remain recorded in
 verification/carrier-basis-points-20261010/check-results.json.
 
-The next concrete gate is to specialize the checked representing construction
-using the actual point equivalence, then prove its forgetting square and the
-isomorphism of the literal fibres over the original prescribed marking.
 The independent canonical generic Shimura tower with prescribed action and
 reciprocity, arbitrary elliptic-family presentations/descent, and
 healthy-regular EP for the full tower remain open. Finite quotients retain
