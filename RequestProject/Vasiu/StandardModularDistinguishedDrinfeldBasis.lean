@@ -120,4 +120,3 @@ theorem distinguishedSections_isDrinfeldBasis :
 
 end VasiuICM.StandardModularIntegralLevelThree
 
-#print axioms VasiuICM.StandardModularIntegralLevelThree.distinguishedSections_isDrinfeldBasis
