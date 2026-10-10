@@ -50,4 +50,13 @@ generic tower with its levelwise comparisons and prescribed action, the
 healthy-regular extension input, and the genuine finite normalization/ambient
 comparison. The modular surjectivity field has a precise finite-level
 derivation, but migration of the old actual-source API is not yet checked.
+
+The compatible-marking fibre and nested transitions are now checked,
+including natural representation on all base algebras, the unique prescribed
+base marking, and literal section-scaling on the transition points. The
+unconstrained basis tower remains auxiliary. Next connect the compatible
+construction to the distinguished modular marking and reuse the pinned FLT
+normalization and Drinfeld-coordinate comparison. The current concrete
+bridge normalizes this repository's explicit universal curve; arbitrary
+elliptic-family descent and the canonical generic comparison remain open.
 M1 and Target M remain open.

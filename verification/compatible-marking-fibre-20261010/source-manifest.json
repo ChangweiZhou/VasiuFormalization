@@ -1,0 +1,49 @@
+{
+  "base_commit": "2f51f4f25da3d14ccb7ba1f68bfd625d1d5ff766",
+  "lean": "4.28.0",
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "wall_seconds_per_file": 180
+  },
+  "changed_sources": [
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldBasisSwap",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisSwap.lean",
+      "sha256": "7054ba4e744db19172e9133d49815fcdfda9d190a052f0d3b389e5c004873597",
+      "started_at": "2026-10-10T02:34:54.099281+00:00",
+      "elapsed_seconds": 5.019,
+      "exit_code": 0,
+      "log": "verification/compatible-marking-fibre-20261010/IntrinsicDrinfeldBasisSwap-intrinsic-basis-swap-20261010T0234.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldCompatibleLevel",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldCompatibleLevel.lean",
+      "sha256": "c1030e8c2e510513efec9713a48c843101e8f0131e78608aa3c9cd27ac8ab805",
+      "started_at": "2026-10-10T02:42:00.131393+00:00",
+      "elapsed_seconds": 6.128,
+      "exit_code": 0,
+      "log": "verification/compatible-marking-fibre-20261010/IntrinsicDrinfeldCompatibleLevel-compatible-marking-fibre-20261010T0242.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldCompatibleTower",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldCompatibleTower.lean",
+      "sha256": "818494b8913aee0ef2c28ee132bac4ef98edb7aee46a0ace6def0170dab724e3",
+      "started_at": "2026-10-10T02:42:06.259219+00:00",
+      "elapsed_seconds": 5.971,
+      "exit_code": 0,
+      "log": "verification/compatible-marking-fibre-20261010/IntrinsicDrinfeldCompatibleTower-compatible-marking-fibre-20261010T0242.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldCompatibleTransitionPoints",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldCompatibleTransitionPoints.lean",
+      "sha256": "96bdc424e35fdd32b90e7696dff679a01ab2029c7aa1853c065f64c36639e543",
+      "started_at": "2026-10-10T02:44:19.824468+00:00",
+      "elapsed_seconds": 4.939,
+      "exit_code": 0,
+      "log": "verification/compatible-marking-fibre-20261010/IntrinsicDrinfeldCompatibleTransitionPoints-compatible-transition-points-20261010T0244.log"
+    }
+  ],
+  "necessary_unchanged_artifact_receipts": [],
+  "preserved_regression_guards": "../source-faithful-interface-20261010/preserved-regression-guards.json"
+}

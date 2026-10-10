@@ -106,10 +106,32 @@ Do not replace step 4 by unrestricted finite-level EP.
 
 ## 5. Identify the exact Shimura tower
 
-The intrinsic tower still needs the intended algebraic canonical-model
-identification, exact level indexing, Hecke compatibility and continuity,
-reciprocity and uniqueness. Full generic data must be independent of both
-the integral model and any one finite generic quotient.
+The existing unconstrained full basis tower is auxiliary: an arbitrary
+n-basis need not reduce to the base's distinguished level-three marking.
+The compatible-marking correction is now checked. Its functor is represented
+by the actual level-forgetting fibre over the prescribed section. Its nested
+scheme transitions satisfy identity and composition and induce the original
+section-scaling maps. The base-level compatible marking is unique. Connect
+this construction to the distinguished marking of the actual modular family.
+
+Then identify the compatible finite schemes with the intended modular
+moduli schemes. The explicit universal curve still lacks the genuine
+fine-moduli universal property for families; coefficient identities and a
+set-valued complex uniformization do not establish it. Construct the finite
+generic comparisons and prove compatibility with actual forgetting maps.
+
+Reuse the pinned FLT unique-normalization and natural Drinfeld-coordinate
+theorems before rebuilding their algebra. The first concrete bridge is the
+explicit change of variables on this repository's coefficient presentation.
+The arbitrary-family presentation and descent needed for the fine-moduli
+universal property remain separate obligations. See
+[LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
+
+The canonical-model identification, exact level indexing, prescribed Hecke
+compatibility and continuity, reciprocity and uniqueness remain required.
+Full generic data must be independent of both the integral model and any one
+finite generic quotient. A supplied HeckeCompatibleModelTower is not a
+construction of those objects.
 
 The current source interface is parameterized by a test class and acting
 group. Certifying these as the actual source objects is an application

@@ -54,6 +54,51 @@ adjoint generic object; it is not an isomorphism. The legacy
 It cannot supply the corrected endpoint. Those hypotheses must be removed
 by migration, not proved for the intended objects.
 
+## The intrinsic basis cover is auxiliary
+
+`universalDrinfeldLevelModuliDatum` classifies an arbitrary n-basis on the
+fixed explicit universal curve over its coefficient ring. It does not impose
+that reduction to level three equals the distinguished marking of that base.
+Consequently the existing full basis cover can retain an extra independent
+level-three marking. It is an auxiliary represented cover, not yet the
+canonical nested principal-level modular tower.
+
+`IntrinsicDrinfeldCompatibleLevel` now constructs the subfunctor of n-bases
+whose actual section-scaling reduction equals a prescribed lower basis. It
+proves that the actual scheme-theoretic fibre of the level-forgetting map
+over that basis represents this functor, naturally on all base algebras.
+`IntrinsicDrinfeldCompatibleTower` constructs the nested fibre transitions,
+proves their identity and composition laws, and proves that the base-level
+compatible marking is uniquely the prescribed one.
+`IntrinsicDrinfeldCompatibleTransitionPoints` identifies those scheme maps
+with literal lowering of the original sections. The specialization to the
+distinguished modular level-three marking remains to be connected to the
+actual universal-family producer; no canonical Shimura identification is
+assumed in these constructions.
+
+This construction still needs the genuine fine-moduli universal property:
+families of elliptic curves with the relevant full level marking, modulo
+isomorphism, must be represented by the explicit modular scheme. The current
+`StandardModularIntegralUniversalCurve` explicitly does not prove that
+property. Its coefficient base-change and explicit sections alone do not
+identify the compatible-marking fibre with a canonical Shimura variety.
+
+The available `fineLevelThreeComplexUniformization` is a point-valued
+fixed-level result. Its source explicitly leaves scheme-level Hecke
+compatibility, reciprocity and the family moduli characterization open. A
+set equivalence of complex points alone cannot discharge the missing scheme
+comparison. The required finite comparison at all principal levels is an
+isomorphism over the generic base, compatible with the actual forgetting maps.
+
+The immediate reuse route is the pinned FLT unique Weierstrass normalization
+and natural Drinfeld-to-coordinate comparison, with their full hypotheses.
+Their precise scope and the remaining family-descent obligation are recorded
+in [LEVEL_THREE_MODULI_REUSE.md](LEVEL_THREE_MODULI_REUSE.md).
+
+Exchanging the two independent basis sections preserves the auxiliary
+divisor-basis cover. It generally changes the prescribed lower marking and
+therefore is not asserted to act on a fixed compatible-marking fibre.
+
 ## Healthy-regular extension
 
 `ActualModularPrimeToPSource.levelwiseExtension` and

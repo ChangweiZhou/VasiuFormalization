@@ -18,7 +18,7 @@ Current correction:
   remains conditional on the relevant descent theorem.
 - The old conversion is archived as text, outside the corrected import path.
 
-Next checked tranche:
+Published generic-tower tranche:
 - FullPrimeToPTowerGeometry and FullPrimeToPFromFiniteQuotient derive full
   flatness, surjectivity and the pro-etale base projection from tower and
   finite-model geometry, before constructing the full carrier.
@@ -47,9 +47,18 @@ The saved frame-gluing and Néron sources are frozen.
 Published specification correction: 87733303b3140dbcc98fff98b54077cbdad5bcd6.
 Published quotient-presentation construction:
 86d0db3f4e6ad603126528bd7deaea1c6daa81cf, branch
-claude/vigilant-feynman-rglq6l. The next checked tranche constructs the
-generic-limit comparison but retains the independently constructed canonical
-tower, actual action compatibility and healthy-regular extension obligations.
+claude/vigilant-feynman-rglq6l. The generic-limit comparison and unbundled
+full-tower geometry are published at
+2f51f4f25da3d14ccb7ba1f68bfd625d1d5ff766. They retain the independently
+constructed canonical tower, actual action compatibility and healthy-regular
+extension obligations.
+
+The next checked geometric tranche constructs the compatible-marking
+subfunctor, its actual representing fibre, nested transitions and their
+section-scaling point formula. The accepted basis swap is preserved only as
+an auxiliary-cover result: it generally changes the prescribed lower marking.
+The actual modular marking specialization and fine-moduli universal property
+are the next geometry, with an explicit normal-coordinate bridge preparing.
 
 Use narrow new checks only. Accepted auxiliary mathematics and existing
 negative regression theorems remain unchanged. See the updated roadmap.
