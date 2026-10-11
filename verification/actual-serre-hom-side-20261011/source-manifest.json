@@ -1,0 +1,130 @@
+{
+  "base_published_head": "80a998e3c974e046e65d93c8916a559f4ba38fd1",
+  "checked_sources": [
+    {
+      "path": "RequestProject/Vasiu/ModuleBidualEvaluation.lean",
+      "sha256": "a92a3851dcccc1dc02725fe06a729e086fd610fb24aef44cfcd2dcf6bf05772d",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleBidualEvaluation",
+        "source_sha256": "a92a3851dcccc1dc02725fe06a729e086fd610fb24aef44cfcd2dcf6bf05772d",
+        "exit_code": 0,
+        "seconds": 5.329235033990699,
+        "log": "verification/actual-serre-hom-side-20261011/ModuleBidualEvaluation-actual-bidual-identity03-20261011T1325-ModuleBidualEvaluation.log",
+        "finished_at_utc": "2026-10-11T13:35:55.060483+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "caf3c5d2d93576abad2d0e1360ccc780ffe28e7646f453a52feda3fc21be5ffb"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleBidualFrames.lean",
+      "sha256": "0f982a34182066dfb400b5729b082bafd8b4cced847419d54ceb6edaec5110ef",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleBidualFrames",
+        "source_sha256": "0f982a34182066dfb400b5729b082bafd8b4cced847419d54ceb6edaec5110ef",
+        "exit_code": 0,
+        "seconds": 3.975979550014017,
+        "log": "verification/actual-serre-hom-side-20261011/ModuleBidualFrames-actual-bidual-identity03-20261011T1325-ModuleBidualFrames.log",
+        "finished_at_utc": "2026-10-11T13:35:59.070385+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "d8ea4daa88d42f99d2cb62c80468566308a7a30b96d227a1575006e9dfd34950"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorBidual.lean",
+      "sha256": "bab00618eb0152ad82cb3cadeccef6bbb109277e3311c8f2e1bd93f23d3d44a0",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorBidual",
+        "source_sha256": "bab00618eb0152ad82cb3cadeccef6bbb109277e3311c8f2e1bd93f23d3d44a0",
+        "exit_code": 0,
+        "seconds": 10.196924878997379,
+        "log": "verification/actual-serre-hom-side-20261011/IdentityDivisorBidual-actual-serre-dual-trace04-20261011T1338-IdentityDivisorBidual.log",
+        "finished_at_utc": "2026-10-11T13:44:44.313877+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "35ecafb7c0c32048dfb68413d3c8de7ae85944c4db1d6d17db4984ad67db747e"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomPostcompose.lean",
+      "sha256": "dee1eff6b498609dcecd517142e269679831e2bb2ca3654a1ad6cf4afb4af567",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHomPostcompose",
+        "source_sha256": "dee1eff6b498609dcecd517142e269679831e2bb2ca3654a1ad6cf4afb4af567",
+        "exit_code": 0,
+        "seconds": 3.9751364499970805,
+        "log": "verification/actual-serre-hom-side-20261011/ModuleLocalHomPostcompose-actual-serre-dual-trace05-20261011T1345-ModuleLocalHomPostcompose.log",
+        "finished_at_utc": "2026-10-11T13:47:45.064243+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "3cbc156454ae42ccd924511c6380d058ee4234d63d5ddf98e49fe57d6973e82f"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianCurveSerreDualTwist.lean",
+      "sha256": "c5aac2b4a6625a5762ef4ed0575c2b9e06ccabdffdf8865af7cd4791b5d3388a",
+      "receipt": {
+        "module": "RequestProject.Vasiu.AbelianCurveSerreDualTwist",
+        "source_sha256": "c5aac2b4a6625a5762ef4ed0575c2b9e06ccabdffdf8865af7cd4791b5d3388a",
+        "exit_code": 0,
+        "seconds": 12.806128199998057,
+        "log": "verification/actual-serre-hom-side-20261011/AbelianCurveSerreDualTwist-actual-serre-dual-trace05-20261011T1345-AbelianCurveSerreDualTwist.log",
+        "finished_at_utc": "2026-10-11T13:47:57.906556+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "63b3127e727299b227ac78c27d5c9de4876536d5c3f1e25f63b99f620e4dd140"
+    }
+  ],
+  "standard_axiom_reports": 11,
+  "reported_declarations": [
+    "AlgebraicGeometry.Scheme.Modules.bidualSection_frame",
+    "AlgebraicGeometry.Scheme.Modules.localHomCovariant",
+    "AlgebraicGeometry.Scheme.Modules.localHomEval_restrict",
+    "AlgebraicGeometry.Scheme.Modules.localHomPostcompose",
+    "AlgebraicGeometry.Scheme.Modules.toBidual",
+    "AlgebraicGeometry.Scheme.Modules.toBidual_isIso_of_localFrames",
+    "VasiuICM.AbelianSchemeCore.identityDivisorDifferentialDualIso",
+    "VasiuICM.AbelianSchemeCore.identityDivisorDualIsoNegative",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_differential_dual_globalSection_eq_zero",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_dual_globalSection_eq_zero",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_hom_differential_eq_zero"
+  ],
+  "reused_parent_dependencies": [
+    {
+      "path": "RequestProject/Vasiu/ModuleDualFrames.lean",
+      "git_blob_sha": "48ecf9a59997d8632522afbf380a3bd2abb481cf"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFrameIsomorphism.lean",
+      "git_blob_sha": "67a66250521ef56613bb9120022ccaa8a72b169a"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealDivisorModuleMap.lean",
+      "git_blob_sha": "d31cc630570db67483b368ebf7a485e5517d65a8"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorModules.lean",
+      "git_blob_sha": "4a85c1c90a7c339bfecc4056dfce3e7b9219a71a"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityNegativeDivisorGlobalSections.lean",
+      "git_blob_sha": "fd682dc72edb82461ee8b0d22d5c83a90ba94de8"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomFromMorphism.lean",
+      "git_blob_sha": "8a64ba3ce98e81bdb11b4665919cbd04a90cbf43"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianCurveNegativeDifferentialTwist.lean",
+      "git_blob_sha": "dff57c0b544979553c09786e44a8ed7d95bde46b"
+    }
+  ],
+  "checks": "Focused exact-source checks only. No hosted CI or global audit run."
+}
