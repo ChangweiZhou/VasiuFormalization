@@ -1,0 +1,5 @@
+'VasiuICM.AbelianSchemeCore.globalSections_eq_identity_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.globalSections_scalarMap_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.globalSectionsRingEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

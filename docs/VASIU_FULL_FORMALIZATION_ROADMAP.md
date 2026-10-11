@@ -1,5 +1,17 @@
 # Vasiu formalization roadmap
 
+## Actual original-family global functions over a field (2026-10-11)
+
+For the original AbelianSchemeCore over every field K, the structural scalar map K to the actual global sections of its carrier is bijective, with inverse given by evaluation at the original identity. A canonical ring equivalence is constructed. Reducedness is derived from smoothness over the integral base Spec K; connectedness is descended from the stored geometric-connectedness condition after algebraic-closure base change; properness supplies integrality of actual global functions.
+
+Eight exact local checks and fifteen standard-only axiom reports establish
+the reducedness foundation, original field connectedness, actual global-section
+spectrum adapter, integral-algebra constants theorem, proper pointed-scheme
+bridge, and original abelian-scheme endpoint. Receipts are recorded in
+verification/actual-original-field-global-functions-20261011.
+
+This establishes actual original-family H0(O) over a field without assuming source integrality or the desired global-section conclusion. Relative H0 and base change over general bases, positive identity-divisor section dimensions, relative Riemann-Roch, and arbitrary-family local Weierstrass presentation existence remain open. Field results alone do not establish those relative conclusions. M1 and Target M remain incomplete. Full EP belongs to the inverse limit, while finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate.
+
 ## Actual dual sheaves and positive identity-divisor frames (2026-10-11)
 
 The canonical sheaf of local O_X-linear maps is now constructed as an actual Scheme.Modules object, with its sheaf property, additive structure, structure-sheaf scalars, restrictions and evaluation all proved. Its specialization to the target O_X defines the actual dual module. For an original AbelianSchemeCore of smooth relative dimension one over any base scheme, the dual of the literal nth identity-ideal module defines O_X(n[e]) for every n including zero. Every point of the original carrier has constructed positive and negative local frames that pair to one, with the negative frame mapping to the original Cartier equation t^n.

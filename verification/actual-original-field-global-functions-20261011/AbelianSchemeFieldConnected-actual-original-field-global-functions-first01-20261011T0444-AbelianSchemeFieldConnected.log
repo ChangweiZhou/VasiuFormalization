@@ -1,0 +1,5 @@
+'VasiuICM.HasGeometricallyConnectedFibres.connectedSpace_of_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.carrier_connectedSpace_of_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.carrier_isReduced_of_field' depends on axioms: [propext, Classical.choice, Quot.sound]
