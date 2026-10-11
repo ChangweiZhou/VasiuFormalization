@@ -1,0 +1,90 @@
+{
+  "base_published_head": "877bb6d79507e47e6a4c493fbd01f1bc837d589c",
+  "checked_sources": [
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationDivisionRules.lean",
+      "sha256": "105ff9748561fc45b3cc392361d7a83a28c3fdc3ec21515a304f92bc207906f3",
+      "receipt": {
+        "module": "RequestProject.Vasiu.PrincipalAugmentationDivisionRules",
+        "source_sha256": "105ff9748561fc45b3cc392361d7a83a28c3fdc3ec21515a304f92bc207906f3",
+        "exit_code": 0,
+        "seconds": 2.37335342100414,
+        "log": "verification/actual-identity-stalk-taylor-20261011/PrincipalAugmentationDivisionRules-actual-taylor-map05-20261011T1444-PrincipalAugmentationDivisionRules.log",
+        "finished_at_utc": "2026-10-11T14:45:34.025813+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "debf5b3a0105499d5e7952c84de92d49534d69c09a5408388b52643aa01b7a04"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylor.lean",
+      "sha256": "94e1e194de551ab1b93b48c6256f5171365ec329435737a1734a0491d107993c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.PrincipalAugmentationTaylor",
+        "source_sha256": "94e1e194de551ab1b93b48c6256f5171365ec329435737a1734a0491d107993c",
+        "exit_code": 0,
+        "seconds": 3.073324440003489,
+        "log": "verification/actual-identity-stalk-taylor-20261011/PrincipalAugmentationTaylor-actual-original-stalk-taylor07-20261011T1448-PrincipalAugmentationTaylor.log",
+        "finished_at_utc": "2026-10-11T14:52:00.346544+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "35b200a0cd514ab0c5225742a63baa26eea133ec754a4e2197cf40ef96fd214e"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorSeparated.lean",
+      "sha256": "34c377f9e65643b854d9ea613b7669cd9ce796ee25193015a3931236cbd47c5a",
+      "receipt": {
+        "module": "RequestProject.Vasiu.PrincipalAugmentationTaylorSeparated",
+        "source_sha256": "34c377f9e65643b854d9ea613b7669cd9ce796ee25193015a3931236cbd47c5a",
+        "exit_code": 0,
+        "seconds": 2.6736113389924867,
+        "log": "verification/actual-identity-stalk-taylor-20261011/PrincipalAugmentationTaylorSeparated-actual-original-stalk-taylor07-20261011T1448-PrincipalAugmentationTaylorSeparated.log",
+        "finished_at_utc": "2026-10-11T14:52:03.055719+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "87333468a2eec8f91ea6fb2c8110412220ec1190571edab121c7df582bd47b55"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityStalkTaylor.lean",
+      "sha256": "374c12ad0ba804bc7e7f814dfe011fcf30e6e049297c55bc17bc3f2ba0c8543b",
+      "receipt": {
+        "module": "RequestProject.Vasiu.AbelianIdentityStalkTaylor",
+        "source_sha256": "374c12ad0ba804bc7e7f814dfe011fcf30e6e049297c55bc17bc3f2ba0c8543b",
+        "exit_code": 0,
+        "seconds": 9.446029573999112,
+        "log": "verification/actual-identity-stalk-taylor-20261011/AbelianIdentityStalkTaylor-actual-original-stalk-taylor07-20261011T1448-AbelianIdentityStalkTaylor.log",
+        "finished_at_utc": "2026-10-11T14:52:12.535291+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e5ba11f32981a08d1f1ae16a59fc2454615ec1fd71673202a076599ad80c595a"
+    }
+  ],
+  "standard_axiom_reports": 7,
+  "reported_declarations": [
+    "VasiuICM.AbelianSchemeCore.exists_identity_stalk_taylor_embedding",
+    "VasiuICM.principalAugmentationDividedRemainder_mul",
+    "VasiuICM.principalAugmentationDividedRemainder_parameter_mul",
+    "VasiuICM.principalAugmentationTaylor",
+    "VasiuICM.principalAugmentationTaylorCoefficient_mul",
+    "VasiuICM.principalAugmentationTaylor_injective",
+    "VasiuICM.principalAugmentationTaylor_parameter"
+  ],
+  "reused_parent_dependencies": [
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationDivision.lean",
+      "git_blob_sha": "4d41c692f652e42c30e2d0cf3b3f30f56d0e42e0"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityStalkAugmentation.lean",
+      "git_blob_sha": "eaf0815a652df797ec89bd047efd1d878ac50294"
+    }
+  ],
+  "checks": "Focused exact-source checks only. No hosted CI or global audit run."
+}
