@@ -1,0 +1,16 @@
+/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Vasiu/RegularPrincipalPrimeLocalization.lean:19:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.regularPrincipalPrimeLocalization_maximalIdeal`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/RequestProject/Vasiu/RegularPrincipalPrimeLocalization.lean:30:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.regularPrincipalPrimeLocalization_parameter_regular`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.regularPrincipalPrimeLocalization_isDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPrincipalPrimeLocalization_isDiscreteValuationRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
