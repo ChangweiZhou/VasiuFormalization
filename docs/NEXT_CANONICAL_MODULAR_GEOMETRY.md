@@ -53,6 +53,18 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Actual divisor short exact sequence and negative H0 vanishing (2026-10-11)
+
+On an original abelian scheme of relative dimension one, the literal canonical map O_A to O_A(n[e]) is injective on every open and is a monomorphism of module sheaves. The actual categorical cokernel P_n therefore gives the short exact sequence 0 to O_A to O_A(n[e]) to P_n to 0 over any base. For n greater than zero, the actual global sections of O_A(-n[e]) vanish when the original carrier is reduced, in particular over integral bases and reduced locally noetherian bases.
+
+Six exact local checks and thirteen standard-only reports are in
+verification/actual-identity-divisor-exact-negative-h0-20261011. The source
+proofs derive monicity from regular local equations and global negative
+vanishing from the original identity pullback, rather than cohomology
+assumptions.
+
+The sheaf cokernel P_n is now constructed and the sequence is short exact. The previous evaluated principal-parts quotient still needs an explicit comparison with sections of P_n; evaluating a sheaf cokernel is not automatically right exact. Global principal-parts liftability, H1(O_A), positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Canonical identity-divisor map and actual local principal parts (2026-10-11)
 
 The actual inclusion of the nth original identity-ideal module into the structure sheaf induces the canonical map O_A to O_A(n[e]). On produced original Cartier charts, its value at one is t^n times the produced positive-divisor frame. The cokernel of the evaluated section map is explicitly the local ring modulo (t^n). On one produced original identity chart over an affine base, all powers have exactly n base-ring coefficients, with inverse given by the actual truncated polynomial times that positive frame.

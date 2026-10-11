@@ -1,0 +1,143 @@
+{
+  "parent_commit": "26b95affce005426ddd6a3f267366fa9ce9f63e4",
+  "new_sources": [
+    {
+      "module": "RequestProject.Vasiu.FrameRegularMapInjective",
+      "source": "RequestProject/Vasiu/FrameRegularMapInjective.lean",
+      "source_sha256": "b5b3265e1641337854f6194ec112f369c01a14aa806bc717a468678127b34d34",
+      "receipt": {
+        "module": "RequestProject.Vasiu.FrameRegularMapInjective",
+        "source_sha256": "b5b3265e1641337854f6194ec112f369c01a14aa806bc717a468678127b34d34",
+        "exit_code": 0,
+        "seconds": 1.5176478719949955,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/FrameRegularMapInjective-actual-original-principal-parts-mono-first01-20261011T0532-FrameRegularMapInjective.log",
+        "finished_at_utc": "2026-10-11T05:38:54.985137+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-divisor-exact-negative-h0-20261011/FrameRegularMapInjective-actual-original-principal-parts-mono-first01-20261011T0532-FrameRegularMapInjective.log",
+      "log_sha256": "1f7fe055732879dc0ee76907ad03e497a3d843d7402081e2b277624da6b2ee1a"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealDivisorMapInjective",
+      "source": "RequestProject/Vasiu/IdealDivisorMapInjective.lean",
+      "source_sha256": "4aa3e18da2a2bd84363be5992d4bb90597642399987033752cd29f09e4768adb",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdealDivisorMapInjective",
+        "source_sha256": "4aa3e18da2a2bd84363be5992d4bb90597642399987033752cd29f09e4768adb",
+        "exit_code": 0,
+        "seconds": 8.286978037009249,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdealDivisorMapInjective-actual-original-principal-parts-mono-first01-20261011T0532-IdealDivisorMapInjective.log",
+        "finished_at_utc": "2026-10-11T05:39:03.303377+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-divisor-exact-negative-h0-20261011/IdealDivisorMapInjective-actual-original-principal-parts-mono-first01-20261011T0532-IdealDivisorMapInjective.log",
+      "log_sha256": "3d73b518729ef1eb9df0e4d3c118d25550eb13bf5576ff4f93f9d8704b664517"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorMono",
+      "source": "RequestProject/Vasiu/IdentityDivisorMono.lean",
+      "source_sha256": "d3313edbe6a81caa11fe55e666eda8c620e039b5f10abe79598c8f72d8bba6e9",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorMono",
+        "source_sha256": "d3313edbe6a81caa11fe55e666eda8c620e039b5f10abe79598c8f72d8bba6e9",
+        "exit_code": 0,
+        "seconds": 8.63711718400009,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityDivisorMono-actual-original-principal-parts-mono-first01-20261011T0532-IdentityDivisorMono.log",
+        "finished_at_utc": "2026-10-11T05:39:11.972348+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-divisor-exact-negative-h0-20261011/IdentityDivisorMono-actual-original-principal-parts-mono-first01-20261011T0532-IdentityDivisorMono.log",
+      "log_sha256": "4847e8569044bc165dec02501874b4ea7e3d8c4f483b3c7ef69dfb918203b1ed"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorExactSequence",
+      "source": "RequestProject/Vasiu/IdentityDivisorExactSequence.lean",
+      "source_sha256": "15da8e0d182d72e1f6570653539a8bed53751c681d242543f0aa63e63c09501e",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorExactSequence",
+        "source_sha256": "15da8e0d182d72e1f6570653539a8bed53751c681d242543f0aa63e63c09501e",
+        "exit_code": 0,
+        "seconds": 8.643563929988886,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityDivisorExactSequence-actual-original-divisor-exact-negative-h0-first01-20261011T0537-IdentityDivisorExactSequence.log",
+        "finished_at_utc": "2026-10-11T05:43:00.875462+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-divisor-exact-negative-h0-20261011/IdentityDivisorExactSequence-actual-original-divisor-exact-negative-h0-first01-20261011T0537-IdentityDivisorExactSequence.log",
+      "log_sha256": "dc9b0bb4baab6a09ee944977f486b3d0af84002dd18eae294368d6f3751c39eb"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealModuleVanishingPullback",
+      "source": "RequestProject/Vasiu/IdealModuleVanishingPullback.lean",
+      "source_sha256": "f7ebad27207ca89b159971abd2d0fe86cb50afc81b220dd6f6692e50c5a033ec",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdealModuleVanishingPullback",
+        "source_sha256": "f7ebad27207ca89b159971abd2d0fe86cb50afc81b220dd6f6692e50c5a033ec",
+        "exit_code": 0,
+        "seconds": 4.426872031006496,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdealModuleVanishingPullback-actual-original-negative-h0-independent-affine04-20261011T0552-negative-h0-IdealModuleVanishingPullback.log",
+        "finished_at_utc": "2026-10-11T05:55:18.647618+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-divisor-exact-negative-h0-20261011/IdealModuleVanishingPullback-actual-original-negative-h0-independent-affine04-20261011T0552-negative-h0-IdealModuleVanishingPullback.log",
+      "log_sha256": "261683890194ee194918eff98317be328c4d9940a7aa8d8c50f2f8d61ca62ced"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityNegativeDivisorGlobalSections",
+      "source": "RequestProject/Vasiu/IdentityNegativeDivisorGlobalSections.lean",
+      "source_sha256": "4b328e3a47b51420692c89addd28edd21ec1f4ffad7608976e317e4147bd182a",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityNegativeDivisorGlobalSections",
+        "source_sha256": "4b328e3a47b51420692c89addd28edd21ec1f4ffad7608976e317e4147bd182a",
+        "exit_code": 0,
+        "seconds": 11.344857213000068,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityNegativeDivisorGlobalSections-actual-original-negative-h0-independent-affine04-20261011T0552-negative-h0-IdentityNegativeDivisorGlobalSections.log",
+        "finished_at_utc": "2026-10-11T05:55:30.025604+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-divisor-exact-negative-h0-20261011/IdentityNegativeDivisorGlobalSections-actual-original-negative-h0-independent-affine04-20261011T0552-negative-h0-IdentityNegativeDivisorGlobalSections.log",
+      "log_sha256": "40ebe70e539fea82cd56e1010af5e39271b1148e10ad3d62d6effb4c54b61046"
+    }
+  ],
+  "completed_at_utc": "2026-10-11T05:55:30.025604+00:00",
+  "distinct_standard_axiom_reports": [
+    "AlgebraicGeometry.Scheme.IdealSheafData.appTop_toModules\u03b9_eq_zero",
+    "AlgebraicGeometry.Scheme.IdealSheafData.toModules\u03b9_app_injective",
+    "AlgebraicGeometry.Scheme.IdealSheafData.unitToDualModules_affine_injective",
+    "AlgebraicGeometry.Scheme.IdealSheafData.unitToDualModules_app_injective_of_locally_regular",
+    "AlgebraicGeometry.Scheme.IdealSheafData.unitToDualModules_mono_of_locally_regular",
+    "VasiuICM.AbelianSchemeCore.identityDivisorShortComplex_shortExact",
+    "VasiuICM.AbelianSchemeCore.identityPrincipalPartsModule",
+    "VasiuICM.AbelianSchemeCore.identity_negative_divisor_globalSection_eq_zero",
+    "VasiuICM.AbelianSchemeCore.identity_negative_divisor_globalSection_eq_zero_of_integral_base",
+    "VasiuICM.AbelianSchemeCore.identity_negative_divisor_globalSection_eq_zero_of_reduced_locallyNoetherian_base",
+    "VasiuICM.AbelianSchemeCore.unitToIdentityDivisor_app_injective",
+    "VasiuICM.AbelianSchemeCore.unitToIdentityDivisor_mono",
+    "VasiuICM.frameMap_injective_of_regular"
+  ],
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180,
+    "heartbeats": "default",
+    "synth_instance_heartbeats": "default"
+  },
+  "scope": "On an original abelian scheme of relative dimension one, the literal canonical map O_A to O_A(n[e]) is injective on every open and is a monomorphism of module sheaves. The actual categorical cokernel P_n therefore gives the short exact sequence 0 to O_A to O_A(n[e]) to P_n to 0 over any base. For n greater than zero, the actual global sections of O_A(-n[e]) vanish when the original carrier is reduced, in particular over integral bases and reduced locally noetherian bases.",
+  "remaining_obligations": "The sheaf cokernel P_n is now constructed and the sequence is short exact. The previous evaluated principal-parts quotient still needs an explicit comparison with sections of P_n; evaluating a sheaf cokernel is not automatically right exact. Global principal-parts liftability, H1(O_A), positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.",
+  "verification": "Six exact local checks and thirteen standard-only axiom reports; accepted inputs reused and no hosted CI.",
+  "reused_checkpoints": [
+    "26b95affce005426ddd6a3f267366fa9ce9f63e4",
+    "176092afd5d8f9d00941ae35cd3ed4531fd0da7b"
+  ]
+}
