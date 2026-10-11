@@ -53,6 +53,18 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Actual affine principal-parts sheaf sections (2026-10-11)
+
+The actual categorical principal-parts sheaf P_n now has literal sections C/(t^n) on produced original affine Cartier charts. The comparison is linear over the original coordinate ring and sends the original sheaf projection of a frame multiple to its residue coefficient. The evaluated original sequence is exact on these charts and the projection is surjective there. On a produced original identity chart over a base affine open, actual sections of P_n have exactly n base-ring coefficients, with inverse given by the original sheaf projection of the truncated polynomial times its positive-divisor frame.
+
+Eleven exact local checks and twenty standard-only reports are recorded in
+verification/actual-affine-principal-parts-sheaf-20261011. Exactness of
+evaluation is derived on the original affine frame charts through the
+tilde adjunction and the actual chart isomorphism; it is not an extra
+cohomology assumption.
+
+This proves affine local liftability and the actual sheaf-section comparison; global principal-parts liftability is not asserted. H1(O_A), positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual divisor short exact sequence and negative H0 vanishing (2026-10-11)
 
 On an original abelian scheme of relative dimension one, the literal canonical map O_A to O_A(n[e]) is injective on every open and is a monomorphism of module sheaves. The actual categorical cokernel P_n therefore gives the short exact sequence 0 to O_A to O_A(n[e]) to P_n to 0 over any base. For n greater than zero, the actual global sections of O_A(-n[e]) vanish when the original carrier is reduced, in particular over integral bases and reduced locally noetherian bases.
