@@ -1,0 +1,59 @@
+{
+  "base_published_head": "9d2917eaba8e6daa2555178931fc3388a9e6003d",
+  "checked_sources": [
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFieldDimensionBounds.lean",
+      "sha256": "ddb379b0fddaae193271a11fd803558bb78d5b614b19f8a6d21b3385fb968de6",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorFieldDimensionBounds",
+        "source_sha256": "ddb379b0fddaae193271a11fd803558bb78d5b614b19f8a6d21b3385fb968de6",
+        "exit_code": 0,
+        "seconds": 16.675908094010083,
+        "log": "verification/actual-obstruction-image-bounds-20261011/IdentityDivisorFieldDimensionBounds-actual-obstruction-image-bounds01-20261011T1229-bounds-IdentityDivisorFieldDimensionBounds.log",
+        "finished_at_utc": "2026-10-11T12:33:45.130331+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "1738d529c1f8bf55e86bd4a663251a414db3a7bde19f99e17785be74140e93f8"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsFiniteDerivedImage.lean",
+      "sha256": "8a1b59ddc99f7cce10d774186cee9989ea7c632ba57ccda38d2d85da540bcff3",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityPrincipalPartsFiniteDerivedImage",
+        "source_sha256": "8a1b59ddc99f7cce10d774186cee9989ea7c632ba57ccda38d2d85da540bcff3",
+        "exit_code": 0,
+        "seconds": 8.490622380995774,
+        "log": "verification/actual-obstruction-image-bounds-20261011/IdentityPrincipalPartsFiniteDerivedImage-actual-obstruction-image-bounds01-20261011T1229-presentation-IdentityPrincipalPartsFiniteDerivedImage.log",
+        "finished_at_utc": "2026-10-11T12:33:28.387149+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "5db4270a404cad5a485d0fcc3e89363bad9ba191e613dfaa0cc4df07c9d71b96"
+    }
+  ],
+  "standard_axiom_reports": 4,
+  "reported_declarations": [
+    "VasiuICM.AbelianSchemeCore.exists_identityPrincipalParts_finitelyPresented_derivedImage",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_field_finrank_bounds",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_field_finrank_eq_iff_obstruction_image",
+    "VasiuICM.AbelianSchemeCore.identityPrincipalParts_field_image_finrank_le"
+  ],
+  "reused_parent_dependencies": [
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFieldFinrankDefect.lean",
+      "git_blob_sha": "bffaa0b711707065a7e11d10340684288474a8e6"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsBaseDerivedLinear.lean",
+      "git_blob_sha": "3db3a31f53478bc927db93063d79a6776686d733"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsPushforwardBasis.lean",
+      "git_blob_sha": "04b6bc82729e27bfaee2c3ed89a6811d00fae267"
+    }
+  ],
+  "checks": "Focused exact-source checks only. No hosted CI or global audit run."
+}
