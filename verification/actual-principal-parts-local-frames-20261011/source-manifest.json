@@ -1,0 +1,195 @@
+{
+  "parent_commit": "51a67fdcedde43457c3c5028b6531cb1555a05bb",
+  "new_sources": [
+    {
+      "module": "RequestProject.Vasiu.AffineIdentityChartRefinement",
+      "source": "RequestProject/Vasiu/AffineIdentityChartRefinement.lean",
+      "source_sha256": "2eb31f5eb8bd65f94ca68fc1cb4418cf09057fe2ee9d7618263c50bd6d601b4c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.AffineIdentityChartRefinement",
+        "source_sha256": "2eb31f5eb8bd65f94ca68fc1cb4418cf09057fe2ee9d7618263c50bd6d601b4c",
+        "exit_code": 0,
+        "seconds": 3.676054486000794,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/AffineIdentityChartRefinement-actual-principal-parts-base-subopen-refinement-first01-20261011T0743-AffineIdentityChartRefinement.log",
+        "finished_at_utc": "2026-10-11T07:48:08.676737+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/AffineIdentityChartRefinement-actual-principal-parts-base-subopen-refinement-first01-20261011T0743-AffineIdentityChartRefinement.log",
+      "log_sha256": "f366416c7b3904660ae8b99d0d6ec5331623ef1c89db4dc071753c61fea8f190"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleFrameCoefficientRestriction",
+      "source": "RequestProject/Vasiu/ModuleFrameCoefficientRestriction.lean",
+      "source_sha256": "5551a03737a43de8b87a6fca49d9cb5b19607cbb597bb96e5f1e8e05c2018751",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleFrameCoefficientRestriction",
+        "source_sha256": "5551a03737a43de8b87a6fca49d9cb5b19607cbb597bb96e5f1e8e05c2018751",
+        "exit_code": 0,
+        "seconds": 2.7718578780040843,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleFrameCoefficientRestriction-actual-principal-parts-base-subopen-refinement-first01-20261011T0743-ModuleFrameCoefficientRestriction.log",
+        "finished_at_utc": "2026-10-11T07:48:11.480105+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/ModuleFrameCoefficientRestriction-actual-principal-parts-base-subopen-refinement-first01-20261011T0743-ModuleFrameCoefficientRestriction.log",
+      "log_sha256": "65d912027dc3957af3c25ad0aa98689dfd7493ff7501118dd91bc699de735bbe"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityChartPrincipalPartsCoefficients",
+      "source": "RequestProject/Vasiu/IdentityChartPrincipalPartsCoefficients.lean",
+      "source_sha256": "c833ea9d8115fe127d6b22a2bbabd3802d91f7c994ea2826cdca73fc29bb7e56",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityChartPrincipalPartsCoefficients",
+        "source_sha256": "c833ea9d8115fe127d6b22a2bbabd3802d91f7c994ea2826cdca73fc29bb7e56",
+        "exit_code": 0,
+        "seconds": 9.641819851996843,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityChartPrincipalPartsCoefficients-actual-base-subopen-coefficients-aliasfix02-20261011T0749-IdentityChartPrincipalPartsCoefficients.log",
+        "finished_at_utc": "2026-10-11T07:51:29.836118+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/IdentityChartPrincipalPartsCoefficients-actual-base-subopen-coefficients-aliasfix02-20261011T0749-IdentityChartPrincipalPartsCoefficients.log",
+      "log_sha256": "89fedaeeee06c58252a2582c4f013b94d7aef0a5c506486851e10209d1442b08"
+    },
+    {
+      "module": "RequestProject.Vasiu.ChartPolynomialRestriction",
+      "source": "RequestProject/Vasiu/ChartPolynomialRestriction.lean",
+      "source_sha256": "bb20022d35d8f314f2469201b8715d29252555e272c9060d82a2e1812acba3d0",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ChartPolynomialRestriction",
+        "source_sha256": "bb20022d35d8f314f2469201b8715d29252555e272c9060d82a2e1812acba3d0",
+        "exit_code": 0,
+        "seconds": 2.8718564540031366,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ChartPolynomialRestriction-actual-base-subopen-polynomial-first01-20261011T0749-ChartPolynomialRestriction.log",
+        "finished_at_utc": "2026-10-11T07:51:32.769826+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/ChartPolynomialRestriction-actual-base-subopen-polynomial-first01-20261011T0749-ChartPolynomialRestriction.log",
+      "log_sha256": "1ba95ace6012f2fc65923deb64b71c19a42ad5fdfb4938cbc9e0c1fb7c663c3e"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityPrincipalPartsChartRestriction",
+      "source": "RequestProject/Vasiu/IdentityPrincipalPartsChartRestriction.lean",
+      "source_sha256": "5c7d894f50afe1716d41a140ea0477ca0c32b74285456426e9eb931132432097",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityPrincipalPartsChartRestriction",
+        "source_sha256": "5c7d894f50afe1716d41a140ea0477ca0c32b74285456426e9eb931132432097",
+        "exit_code": 0,
+        "seconds": 6.583148514997447,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityPrincipalPartsChartRestriction-actual-base-subopen-chart-first01-20261011T0749-IdentityPrincipalPartsChartRestriction.log",
+        "finished_at_utc": "2026-10-11T07:51:39.429347+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/IdentityPrincipalPartsChartRestriction-actual-base-subopen-chart-first01-20261011T0749-IdentityPrincipalPartsChartRestriction.log",
+      "log_sha256": "c74cf9520554b5bf4102671d4b223ec5f2c28bbf970f878bbea7acbdac3d1fb4"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityChartPushforwardCoefficients",
+      "source": "RequestProject/Vasiu/IdentityChartPushforwardCoefficients.lean",
+      "source_sha256": "6b49757251a8129a1bf04ae0a34f85cb5f8bcf2190af1fccd756d676ed8d0270",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityChartPushforwardCoefficients",
+        "source_sha256": "6b49757251a8129a1bf04ae0a34f85cb5f8bcf2190af1fccd756d676ed8d0270",
+        "exit_code": 0,
+        "seconds": 7.592250378002063,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityChartPushforwardCoefficients-actual-principal-parts-compatible-base-frames-first01-20261011T0753-IdentityChartPushforwardCoefficients.log",
+        "finished_at_utc": "2026-10-11T07:54:28.852056+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/IdentityChartPushforwardCoefficients-actual-principal-parts-compatible-base-frames-first01-20261011T0753-IdentityChartPushforwardCoefficients.log",
+      "log_sha256": "719ddd552f577a51c7e08f5c04054fdc266b892f5db83b77b6f5f9f418fd702b"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityPrincipalPartsPolynomialRestriction",
+      "source": "RequestProject/Vasiu/IdentityPrincipalPartsPolynomialRestriction.lean",
+      "source_sha256": "4f0bbff20479ced5b61d82dd1bfcf94ca84f49cd8dd85bfc321019b7da3b7fb7",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityPrincipalPartsPolynomialRestriction",
+        "source_sha256": "4f0bbff20479ced5b61d82dd1bfcf94ca84f49cd8dd85bfc321019b7da3b7fb7",
+        "exit_code": 0,
+        "seconds": 6.232682059999206,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityPrincipalPartsPolynomialRestriction-actual-principal-parts-compatible-base-frames-first01-20261011T0753-IdentityPrincipalPartsPolynomialRestriction.log",
+        "finished_at_utc": "2026-10-11T07:54:35.122665+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/IdentityPrincipalPartsPolynomialRestriction-actual-principal-parts-compatible-base-frames-first01-20261011T0753-IdentityPrincipalPartsPolynomialRestriction.log",
+      "log_sha256": "a825211ff0c72f9b2acaf8f469c5f32615b7e9193e1808aa894c4e144243bf19"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityPrincipalPartsPushforwardCompatibleBasis",
+      "source": "RequestProject/Vasiu/IdentityPrincipalPartsPushforwardCompatibleBasis.lean",
+      "source_sha256": "87f62a600a05b4319bb845cdc2d924b901f24817bbccd6c1ea0426679f5d0562",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityPrincipalPartsPushforwardCompatibleBasis",
+        "source_sha256": "87f62a600a05b4319bb845cdc2d924b901f24817bbccd6c1ea0426679f5d0562",
+        "exit_code": 0,
+        "seconds": 7.986992515012389,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityPrincipalPartsPushforwardCompatibleBasis-actual-principal-parts-compatible-base-frames-singletype02-20261011T0755-IdentityPrincipalPartsPushforwardCompatibleBasis.log",
+        "finished_at_utc": "2026-10-11T07:58:43.472210+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/IdentityPrincipalPartsPushforwardCompatibleBasis-actual-principal-parts-compatible-base-frames-singletype02-20261011T0755-IdentityPrincipalPartsPushforwardCompatibleBasis.log",
+      "log_sha256": "1ade1fd194e0aa8dc3fb7471678e6ae3b7b67b4f7d56f8fd0f354ea49c437d4b"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityPrincipalPartsPushforwardLocalFrames",
+      "source": "RequestProject/Vasiu/IdentityPrincipalPartsPushforwardLocalFrames.lean",
+      "source_sha256": "2124da6eeb0dba558d428297406f610ed7e17bdb7e25ba4d07494910e568f8a6",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityPrincipalPartsPushforwardLocalFrames",
+        "source_sha256": "2124da6eeb0dba558d428297406f610ed7e17bdb7e25ba4d07494910e568f8a6",
+        "exit_code": 0,
+        "seconds": 8.13712709399988,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityPrincipalPartsPushforwardLocalFrames-actual-principal-parts-compatible-base-frames-singletype02-20261011T0755-IdentityPrincipalPartsPushforwardLocalFrames.log",
+        "finished_at_utc": "2026-10-11T07:58:51.644899+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-principal-parts-local-frames-20261011/IdentityPrincipalPartsPushforwardLocalFrames-actual-principal-parts-compatible-base-frames-singletype02-20261011T0755-IdentityPrincipalPartsPushforwardLocalFrames.log",
+      "log_sha256": "2888f12e8bc4bb1023329472d7df8fd6d134fcdb47aac9c4b95c0722414d9c6c"
+    }
+  ],
+  "completed_at_utc": "2026-10-11T07:58:51.644899+00:00",
+  "distinct_standard_axiom_reports": [
+    "AlgebraicGeometry.Scheme.Modules.unitMap_frame_coefficient_restrict",
+    "VasiuICM.AbelianSchemeCore.exists_identity_principal_parts_pushforward_local_frames",
+    "VasiuICM.AbelianSchemeCore.identityPrincipalParts_projected_polynomial_restrict",
+    "VasiuICM.AbelianSchemeCore.identity_principal_parts_chart_restriction",
+    "VasiuICM.AbelianSchemeCore.identity_principal_parts_coefficients_on_chart",
+    "VasiuICM.AbelianSchemeCore.identity_principal_parts_pushforward_coefficients_on_chart",
+    "VasiuICM.AbelianSchemeCore.identity_principal_parts_pushforward_compatible_basis_on_chart",
+    "VasiuICM.IdentityChart.exists_affine_identity_refinement",
+    "VasiuICM.IdentityChart.isAffineOpen_inf_preimage",
+    "VasiuICM.IdentityChart.truncatedPolynomial_restrict"
+  ],
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180,
+    "heartbeats": "default",
+    "synth_instance_heartbeats": "default"
+  },
+  "scope": "The pushforward of the actual principal-parts module P_n is finite locally free of rank n. For every point of the original affine base, one produced affine neighborhood works for all n: there are n original pushforward sections whose restrictions form a basis on every smaller base open. The proof refines the original identity chart over each affine base subopen, restricts the same regular identity parameter and positive-divisor frame, and identifies the inverse coefficient map with the literal projection of the truncated polynomial. Original restriction maps preserve these polynomials coefficientwise. The existing module-sheaf gluing theorem extends the compatible affine bases to arbitrary subopens.",
+  "remaining_obligations": "This closes compatible base-subopen frames for the actual principal-parts pushforward. It does not prove global lifting of principal parts into O_A(n[e]), nor finite locally free positive-divisor pushforward of its expected rank. H1(O_A), the actual connecting map, positive-divisor cohomology and base change, relative Riemann-Roch, and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.",
+  "verification": "Nine source-matched local checks and ten standard-only axiom reports. Accepted artifacts reused; no hosted CI.",
+  "reused_checkpoints": [
+    "51a67fdcedde43457c3c5028b6531cb1555a05bb",
+    "58f4f4a892bd711f459e266b0affdce3b8cd91e3"
+  ],
+  "lint_note": "Exact logs retained; proof holes, errors, panics and nonstandard axioms excluded."
+}
