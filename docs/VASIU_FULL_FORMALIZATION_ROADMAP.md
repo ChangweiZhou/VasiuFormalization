@@ -1,5 +1,22 @@
 # Vasiu formalization roadmap
 
+## Actual successive identity-ideal layers and their parameter changes (2026-10-11)
+
+An actual smooth relative-dimension-one AbelianSchemeCore over Spec R has, near each base point, one constructed identity chart with a regular parameter whose original differential is a frame. On that same chart every successive layer of the literal original identity ideal is identified with the actual base section ring, sending one to the literal class of the nth parameter power. These layers are kernels of the actual quotient transitions. A constructed unit comparing two regular parameters acts on the nth layer by the nth power of its augmentation. R is an arbitrary commutative ring.
+
+Three exact new sources and seven standard-only reports are recorded in
+verification/actual-identity-power-layers-20261011. The actual parameter frame
+and finite-flat identity thickenings are reused from the preceding checkpoints.
+
+The next existence work has distinct steps: construct the full local truncated
+jet basis; attach the ideal and its inverse powers to the actual divisor
+sheaves; prove the global-section and base-change statements from the original
+proper smooth family; then use the resulting pole sections to construct its
+local Weierstrass presentation. No later step is supplied as an assumption to
+the current endpoint.
+
+The complete truncated-jet coordinate basis is the next local algebra step. Global H0 and base change for O(n[e]), relative Riemann-Roch, and arbitrary-family local Weierstrass presentation existence remain open. Infinitesimal-layer bases do not supply global pole sections. M1 and Target M remain incomplete; finite quotients have smooth finite-type geometry, while full EP belongs to the inverse limit. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate obligations.
+
 ## Literal identity-ideal powers are finite flat of their expected rank (2026-10-11)
 
 For every original AbelianSchemeCore of smooth relative dimension one over an arbitrary scheme S, the closed subscheme defined by the literal nth power of the original identity ideal is finite, flat, and locally of finite presentation over S, with fibre rank exactly n, including n = 0. The more general theorem applies to any section of a separated smooth curve.
