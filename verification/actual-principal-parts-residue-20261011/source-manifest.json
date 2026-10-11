@@ -1,0 +1,169 @@
+{
+  "base_published_head": "ba4d42ec8f4733fe4bd9ae380ce8121d2c620335",
+  "checked_sources": [
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityStalkAlignedParameter.lean",
+      "sha256": "28f29890ad756a37cc9ce7508c04af8cc241d8767adf9564e31f0aaefd0ae088",
+      "receipt": {
+        "module": "RequestProject.Vasiu.AbelianIdentityStalkAlignedParameter",
+        "source_sha256": "28f29890ad756a37cc9ce7508c04af8cc241d8767adf9564e31f0aaefd0ae088",
+        "exit_code": 0,
+        "seconds": 11.599344082991593,
+        "log": "verification/actual-principal-parts-residue-20261011/AbelianIdentityStalkAlignedParameter-actual-aligned-taylor-naturality14-20261011T1523-AbelianIdentityStalkAlignedParameter.log",
+        "finished_at_utc": "2026-10-11T15:24:38.358159+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "4f59dd221262ee3082423b6081424ea4ea3c288601f49cb4cb7b356a4559d6f8"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorNaturality.lean",
+      "sha256": "54aa4c983418ba52ebfb45278d7e36326c8540516d522e3d5b8f571f0200e492",
+      "receipt": {
+        "module": "RequestProject.Vasiu.PrincipalAugmentationTaylorNaturality",
+        "source_sha256": "54aa4c983418ba52ebfb45278d7e36326c8540516d522e3d5b8f571f0200e492",
+        "exit_code": 0,
+        "seconds": 3.1240228270035004,
+        "log": "verification/actual-principal-parts-residue-20261011/PrincipalAugmentationTaylorNaturality-actual-aligned-taylor-naturality14-20261011T1523-PrincipalAugmentationTaylorNaturality.log",
+        "finished_at_utc": "2026-10-11T15:24:41.517158+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "7761f0bf502883d9b4238336e9fde48ac01cb487857a01a8045d2cb89a337c49"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationWeightedResidue.lean",
+      "sha256": "2fa828cf2ef10516c8a4baf4730a00aef88f963ff7194ac00245b249a1b42e84",
+      "receipt": {
+        "module": "RequestProject.Vasiu.PrincipalAugmentationWeightedResidue",
+        "source_sha256": "2fa828cf2ef10516c8a4baf4730a00aef88f963ff7194ac00245b249a1b42e84",
+        "exit_code": 0,
+        "seconds": 4.277852141996846,
+        "log": "verification/actual-principal-parts-residue-20261011/PrincipalAugmentationWeightedResidue-actual-invariant-jet-residue17-20261011T1531-PrincipalAugmentationWeightedResidue.log",
+        "finished_at_utc": "2026-10-11T15:35:51.100365+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "c765687625605f887bc08089d4ecdf12e7d561fbe75c339841a5119d865e6b7b"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityPrincipalJetResidue.lean",
+      "sha256": "e281315b8c16b104100a67a5f3de45df0277820d8b49da297355885db294f32d",
+      "receipt": {
+        "module": "RequestProject.Vasiu.AbelianIdentityPrincipalJetResidue",
+        "source_sha256": "e281315b8c16b104100a67a5f3de45df0277820d8b49da297355885db294f32d",
+        "exit_code": 0,
+        "seconds": 17.07154762200662,
+        "log": "verification/actual-principal-parts-residue-20261011/AbelianIdentityPrincipalJetResidue-actual-invariant-residue-quotient18-20261011T1537-chain1-AbelianIdentityPrincipalJetResidue.log",
+        "finished_at_utc": "2026-10-11T15:43:40.476093+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "9a6742f86f2e429f6f69c440e322a5a36d6340acdfb719382debd9529091c657"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartPrincipalPartsQuotient.lean",
+      "sha256": "4a2de3ad346ac7a34a7dd2be6f16e4381362b92a83934fba8808a777f1123451",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityChartPrincipalPartsQuotient",
+        "source_sha256": "4a2de3ad346ac7a34a7dd2be6f16e4381362b92a83934fba8808a777f1123451",
+        "exit_code": 0,
+        "seconds": 12.459921401998145,
+        "log": "verification/actual-principal-parts-residue-20261011/IdentityChartPrincipalPartsQuotient-actual-principal-parts-residue19-20261011T1545-IdentityChartPrincipalPartsQuotient.log",
+        "finished_at_utc": "2026-10-11T15:53:11.999928+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "8bd418189ace83f8c8545094411fbddb5a67b3c58be905d5d8eaf2a6ddd98264"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartWeightedPrincipalPartsResidue.lean",
+      "sha256": "080ca2f25f39c8e08314c59dd59847252d694fcf3fe96ae4504efef4e1c11bd8",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityChartWeightedPrincipalPartsResidue",
+        "source_sha256": "080ca2f25f39c8e08314c59dd59847252d694fcf3fe96ae4504efef4e1c11bd8",
+        "exit_code": 0,
+        "seconds": 13.506912065990036,
+        "log": "verification/actual-principal-parts-residue-20261011/IdentityChartWeightedPrincipalPartsResidue-actual-principal-parts-residue21-20261011T1559-IdentityChartWeightedPrincipalPartsResidue.log",
+        "finished_at_utc": "2026-10-11T16:04:05.155191+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "0d4158622861d2b9804d4313f65962c8338c60d5a9b7d26d5050c09c26c76a74"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityPrincipalPartsResidue.lean",
+      "sha256": "f14026477a96cac2ec41e765ae5277bfb417b79a5fbd7541c546c7504e9c7a5c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.AbelianIdentityPrincipalPartsResidue",
+        "source_sha256": "f14026477a96cac2ec41e765ae5277bfb417b79a5fbd7541c546c7504e9c7a5c",
+        "exit_code": 0,
+        "seconds": 19.478781466998043,
+        "log": "verification/actual-principal-parts-residue-20261011/AbelianIdentityPrincipalPartsResidue-actual-principal-parts-residue21-20261011T1559-AbelianIdentityPrincipalPartsResidue.log",
+        "finished_at_utc": "2026-10-11T16:04:24.667937+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "d8603f7df53a8d018d1044e6f76799231d7bc7ba71b4dfb586232652dcc441a2"
+    }
+  ],
+  "standard_axiom_reports": 10,
+  "reported_declarations": [
+    "VasiuICM.AbelianSchemeCore.exists_identity_invariant_principal_jet_residue",
+    "VasiuICM.AbelianSchemeCore.exists_identity_invariant_principal_parts_residue",
+    "VasiuICM.AbelianSchemeCore.exists_identity_stalk_aligned_regular_augmentation",
+    "VasiuICM.AbelianSchemeCore.exists_identity_stalk_split_augmentation_on_regular_chart",
+    "VasiuICM.AbelianSchemeCore.identity_principal_parts_pushforward_quotient_on_chart",
+    "VasiuICM.AbelianSchemeCore.identity_principal_parts_weighted_residue_on_chart",
+    "VasiuICM.principalAugmentationDividedRemainder_naturality",
+    "VasiuICM.principalAugmentationTaylor_naturality",
+    "VasiuICM.principalAugmentationWeightedJetResidue_mk_eq_laurent",
+    "VasiuICM.principalAugmentationWeightedJetResidue_surjective"
+  ],
+  "reused_parent_dependencies": [
+    {
+      "path": "RequestProject/Vasiu/LocalizedSplitAugmentation.lean",
+      "git_blob_sha": "2dc231e8e4615f2dc90ff5ee02c0e26bf0c17697"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityLocalDVR.lean",
+      "git_blob_sha": "fff245d27803974e9b9bd3889b76d26e542f8c9e"
+    },
+    {
+      "path": "RequestProject/Vasiu/FieldSectionPointPrime.lean",
+      "git_blob_sha": "17f522062ec21b18d3aaed613eaf787f795fef24"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorJets.lean",
+      "git_blob_sha": "181820e75a7fbe6fa4e4356350d136e478f04808"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationLaurentResidue.lean",
+      "git_blob_sha": "c4dcd061b5662c270b7326b6422ab09f62a7ef2e"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorSeparated.lean",
+      "git_blob_sha": "14568d31bd2febb9010f5135e24d56296c6c7e6f"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityStalkDifferentialFrame.lean",
+      "git_blob_sha": "b94294fded62d583ae16a031c49132e9de9f5546"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorDifferential.lean",
+      "git_blob_sha": "8f58dbba7bc102cf81daa4a4d14517082da611ec"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartPushforwardCoefficients.lean",
+      "git_blob_sha": "096cf3282dc40c85aa5f7206b8a64d4b8ac26b2f"
+    }
+  ],
+  "checks": "Focused exact-source checks only. No hosted CI or global audit run."
+}
