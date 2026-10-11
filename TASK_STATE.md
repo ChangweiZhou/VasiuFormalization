@@ -1,5 +1,14 @@
 # Active task state
 
+## Actual identity-thickening action on principal parts (2026-10-11)
+
+Every section of the actual nth identity ideal acts by zero, through its literal inclusion into the structure sheaf, on actual principal-parts sections over every original open. The proof is obtained from actual affine cokernel comparisons and sheaf separatedness. Consequently, on every original affine open, the actual principal-parts section module has the induced action of the original nth identity-thickening quotient ring. A residue class acts exactly as its original representative, and this action commutes with the literal affine section restrictions and the canonical quotient-ring restriction maps.
+
+Six exact local checks and nine standard-only reports are recorded in
+verification/actual-principal-parts-annihilator-20261011.
+
+This establishes annihilation on every open and the actual affine quotient-ring action. It does not assert global lifting to the positive-divisor module. A compatible local sheaf frame on all base subopens, H1(O_A), positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual principal-parts support and pushforward sections (2026-10-11)
 
 The original categorical principal-parts sheaf P_n vanishes on every open disjoint from the actual identity image. Its sections on the entire preimage of a base open restrict bijectively to any identity neighborhood containing that base identity. The restriction is linear over the actual base section ring. On a produced affine neighborhood of each base point, sections of the actual structural pushforward of P_n consequently have exactly n base coefficients. Restricting the inverse coefficient map to the original identity chart gives the actual sheaf projection of the truncated polynomial times the positive-divisor frame. The actual pushforward section module has a Fin n basis and is finite and free over that base section ring.
