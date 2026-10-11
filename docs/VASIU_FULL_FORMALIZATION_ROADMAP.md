@@ -1,5 +1,17 @@
 # Vasiu formalization roadmap
 
+## Actual identity ideal-module sheaves and local frames (2026-10-11)
+
+The literal ideal datum of a closed subscheme is now represented by an actual O_X-module sheaf, the kernel of O_X to the pushforward structure sheaf of that closed subscheme. Its affine sections are canonically the original affine ideals, compatibly with the inclusion into O_X. A regular local equation constructs a frame on every subopen. For an original AbelianSchemeCore of smooth relative dimension one over any base scheme, every point of its whole carrier has a constructed local frame of the actual sheaf O_X(-n[e]), for every n including zero, whose inclusion is t^n.
+
+The kernel construction, its literal affine-section comparison, the regular
+ideal-equation frame, and the original identity-power consumer were checked
+locally in four exact new sources with nine standard-only axiom reports.
+Receipts are recorded in verification/actual-identity-ideal-modules-20261011.
+The established Cartier equations and original parameter frames are reused.
+
+This supplies actual negative identity-divisor module sheaves and their local frames. The dual sheaves O_X(n[e]), their global H0 and base-change theorem, relative Riemann-Roch, and arbitrary-family local Weierstrass presentation existence remain open. The next step constructs the canonical sheaf of local O-linear maps and the dual frames. M1 and Target M remain incomplete; full EP belongs to the inverse limit, while finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate.
+
 ## Complete local coordinates for the original identity jets (2026-10-11)
 
 For an original AbelianSchemeCore over Spec R of smooth relative dimension one, each base point has a single constructed affine identity chart and regular parameter t on which every literal quotient by the nth power of the original identity ideal has unique n coefficients in the actual base-chart section ring B. The constructed B-linear equivalence with Fin n → B has inverse a ↦ [sum_i algebraMap(a_i) * t^i]. The same parameter retains its original differential frame. The result includes n = 0 and arbitrary commutative R.
