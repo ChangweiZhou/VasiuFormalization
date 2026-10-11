@@ -1,5 +1,14 @@
 # Active task state
 
+## Actual coefficient obstruction and section quotient (2026-10-11)
+
+The original global functions act centrally on original module sheaves by their literal restrictions. This constructs the actual linear category over that original ring. The section-to-unit-morphism equivalence is linear for the same action, and the existing derived connecting map is proved linear by genuine scalar compatibility of Yoneda composition. The action transports along the actual structural pullback and top-open ring isomorphism to the original base coefficient ring on each whole preimage. The accepted compatible principal-parts bases then construct a genuine linear obstruction on finite coefficient vectors on every base subopen, with exactly the original positive-divisor lift criterion. Over reduced locally noetherian bases, the actual positive-divisor section quotient by original structural base functions is linearly identified with that derived kernel, with forward map equal to the original principal-part projection. The positive-section finiteness theorem also extends simultaneously to every affine base subopen.
+
+Nine exact local checks and fourteen standard-only reports are recorded in
+verification/actual-principal-parts-linear-derived-20261011.
+
+The next missing geometry concerns the dimension and variation of the actual obstruction target and image. H1 rank, connecting-image rank, positive-divisor section local freeness and ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual positive-divisor section finiteness (2026-10-11)
 
 Over a reduced locally noetherian base, the actual structural pullback and original divisor projection form an exact base-linear section complex. The structural kernel is a copy of the base ring, and the image is a submodule of the actual finite principal-parts module. Noetherianity and exactness prove finite generation of the original positive-divisor sections. For each original base point, one produced affine neighborhood works for every nonnegative multiple of the identity divisor. No global principal-parts surjectivity, cohomology rank or cohomology vanishing is supplied.
