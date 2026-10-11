@@ -1,15 +1,18 @@
 # Active task state
 
-## Actual identity Cartier charts and first-jet bases (2026-10-11)
+## The actual identity parameter differential is a sheaf frame (2026-10-11)
 
-For an original AbelianSchemeCore over Spec R with smooth relative dimension one, every base point has affine identity charts with a produced regular parameter generating the actual identity ideal. The actual section map on rings is a split augmentation. Its conormal comparison sends [x] to 1 tensor dx, and the regular parameter induces a coefficient-linear equivalence from the base section ring to the identity pullback of affine differentials, sending one to 1 tensor dt. R is any commutative ring; no chart, augmentation, conormal isomorphism, or basis is supplied to the endpoint.
+For an original AbelianSchemeCore over Spec R with smooth relative dimension one, the produced regular identity parameter now gives a basis in the literal identity pullback of the original differential sheaf. Its differential is a frame on every subopen of the produced affine base neighborhood. Pullback along the original structure map and transport through the canonical global identity comparison give an invariant frame on the whole inverse image of that neighborhood. R is any commutative ring. The charts, regular parameter, augmentation, and frame are constructed; none are supplied to the endpoint.
 
-Seven exact new sources passed local focused checks, with 15 distinct
-standard-only axiom reports. Source-matched receipts and logs are preserved in
-verification/actual-identity-first-jet-20261011. The global differential comparison
-and whole-preimage relative frame from cf511b59 are reused unchanged.
+This closes the affine first-jet to original-sheaf presentation gap recorded at
+2d60e178. The coefficient-change map, actual pullback-adjunction unit, and literal
+parameter differential are retained. The regular-parameter transition is an
+actual unit over the coefficient ring. Nine exact new sources passed locally,
+with 19 distinct standard-only axiom reports; exact receipts and logs
+are in verification/actual-identity-parameter-sheaf-20261011. The earlier global
+comparison and first-jet sources are reused unchanged.
 
-This is an affine section-ring first-jet theorem. Its identification with the original identity differential sheaf's section presentation remains separate. Relative Riemann-Roch, global sections and base change for powers of the original identity divisor, and arbitrary-family local Weierstrass presentation existence remain open. Finite-thickening rank does not establish global H0. The independent canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension also remain open. M1 and Target M are incomplete; finite quotients retain smooth finite-type geometry and full EP belongs to the inverse limit.
+Relative Riemann-Roch, global sections and base change for powers of the original identity divisor, and arbitrary-family local Weierstrass presentation existence remain open. Finite-thickening rank does not establish global H0. The independent canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension also remain open. M1 and Target M are incomplete; finite quotients retain smooth finite-type geometry and full EP belongs to the inverse limit.
 
 ## Actual global identity differential comparison and relative frames (2026-10-11)
 
