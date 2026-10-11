@@ -1,0 +1,203 @@
+{
+  "parent_commit": "591c561c4254b334ba7b41c077fe6808b7bfdf66",
+  "new_sources": [
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomPresheaf",
+      "source": "RequestProject/Vasiu/ModuleLocalHomPresheaf.lean",
+      "source_sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHomPresheaf",
+        "source_sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6",
+        "exit_code": 0,
+        "seconds": 3.473615801995038,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleLocalHomPresheaf-canonical-local-hom-typed02-20261011T0404-ModuleLocalHomPresheaf.log",
+        "finished_at_utc": "2026-10-11T04:04:41.097432+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleLocalHomPresheaf-canonical-local-hom-typed02-20261011T0404-ModuleLocalHomPresheaf.log",
+      "log_sha256": "3226562f7f5702be481dea17476ec47e13ba1560f52dfe4e5582944db8d273fb"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealModuleFrameTransition",
+      "source": "RequestProject/Vasiu/IdealModuleFrameTransition.lean",
+      "source_sha256": "10a3893d409215e315a43da58794bf748f95032f1af3540dad368c34136e2f79",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdealModuleFrameTransition",
+        "source_sha256": "10a3893d409215e315a43da58794bf748f95032f1af3540dad368c34136e2f79",
+        "exit_code": 0,
+        "seconds": 4.375971486006165,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdealModuleFrameTransition-canonical-local-hom-frame-typed03-20261011T0407-IdealModuleFrameTransition.log",
+        "finished_at_utc": "2026-10-11T04:08:21.049521+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/IdealModuleFrameTransition-canonical-local-hom-frame-typed03-20261011T0407-IdealModuleFrameTransition.log",
+      "log_sha256": "6a57d694eea02b9468f99688b70dd0671989207bec092c300cf331343f04fde1"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomSheaf",
+      "source": "RequestProject/Vasiu/ModuleLocalHomSheaf.lean",
+      "source_sha256": "75c54d6611d5a30ce84a4df4cc96b30a344a8fe32991e14249617cb5285b0a4c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHomSheaf",
+        "source_sha256": "75c54d6611d5a30ce84a4df4cc96b30a344a8fe32991e14249617cb5285b0a4c",
+        "exit_code": 0,
+        "seconds": 2.8722290659934515,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleLocalHomSheaf-canonical-local-hom-frame-typed04-20261011T0409-ModuleLocalHomSheaf.log",
+        "finished_at_utc": "2026-10-11T04:09:59.824834+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleLocalHomSheaf-canonical-local-hom-frame-typed04-20261011T0409-ModuleLocalHomSheaf.log",
+      "log_sha256": "fef82ad1906206ec083256ad9629d74b33d1def6c4ef8d560fd1383538acd9a2"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomAdditive",
+      "source": "RequestProject/Vasiu/ModuleLocalHomAdditive.lean",
+      "source_sha256": "2cc3fb7d1767b732f747a7a825474e786a6808ab9a45a48365660c139ab1228e",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHomAdditive",
+        "source_sha256": "2cc3fb7d1767b732f747a7a825474e786a6808ab9a45a48365660c139ab1228e",
+        "exit_code": 0,
+        "seconds": 4.324656621000031,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleLocalHomAdditive-canonical-local-hom-frame-typed04-20261011T0409-ModuleLocalHomAdditive.log",
+        "finished_at_utc": "2026-10-11T04:10:04.207558+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleLocalHomAdditive-canonical-local-hom-frame-typed04-20261011T0409-ModuleLocalHomAdditive.log",
+      "log_sha256": "5d6f48a220e69378b054adfb69456c55a7da66b8e55bd5e5ae3cecc4ed97a8d9"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomFrame",
+      "source": "RequestProject/Vasiu/ModuleLocalHomFrame.lean",
+      "source_sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHomFrame",
+        "source_sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848",
+        "exit_code": 0,
+        "seconds": 4.626866918988526,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleLocalHomFrame-local-hom-frame-naturality07-20261011T0418-ModuleLocalHomFrame.log",
+        "finished_at_utc": "2026-10-11T04:18:00.413375+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleLocalHomFrame-local-hom-frame-naturality07-20261011T0418-ModuleLocalHomFrame.log",
+      "log_sha256": "12958a4e3be33dfc1a729760e2db4268a89657eb8c156851adf28e27dd02d9f3"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomScalars",
+      "source": "RequestProject/Vasiu/ModuleLocalHomScalars.lean",
+      "source_sha256": "85a4f8fbfd1c15d263ca0332260c5d07b6f21efba1f39b8de3309f7cf4d20c24",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHomScalars",
+        "source_sha256": "85a4f8fbfd1c15d263ca0332260c5d07b6f21efba1f39b8de3309f7cf4d20c24",
+        "exit_code": 0,
+        "seconds": 5.180283802998019,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleLocalHomScalars-canonical-dual-identity-modules-hsmul07-20261011T0419-ModuleLocalHomScalars.log",
+        "finished_at_utc": "2026-10-11T04:19:43.784021+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleLocalHomScalars-canonical-dual-identity-modules-hsmul07-20261011T0419-ModuleLocalHomScalars.log",
+      "log_sha256": "3cdb4daf4d784e9b9ab01fc0dd09bd26e4a3c1ab6921b1a4ab6c45ddf8ddee38"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHom",
+      "source": "RequestProject/Vasiu/ModuleLocalHom.lean",
+      "source_sha256": "c8ec3c03a917d1bda6c7e292898037aeb7fdba400590926a66343ea4bca23a47",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleLocalHom",
+        "source_sha256": "c8ec3c03a917d1bda6c7e292898037aeb7fdba400590926a66343ea4bca23a47",
+        "exit_code": 0,
+        "seconds": 3.5734891960019013,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleLocalHom-canonical-local-hom-evalid10-20261011T0427-ModuleLocalHom.log",
+        "finished_at_utc": "2026-10-11T04:27:13.917627+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleLocalHom-canonical-local-hom-evalid10-20261011T0427-ModuleLocalHom.log",
+      "log_sha256": "af5db697c1ff53258b0d54ae8a6df75b08e720adb76c7ffa31f737989aa4d675"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleDualFrames",
+      "source": "RequestProject/Vasiu/ModuleDualFrames.lean",
+      "source_sha256": "ceaa89c371edf597b64688f970eb131b8be59b49f8cd948bdfe99c25d9a3e32c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleDualFrames",
+        "source_sha256": "ceaa89c371edf597b64688f970eb131b8be59b49f8cd948bdfe99c25d9a3e32c",
+        "exit_code": 0,
+        "seconds": 4.828045816000667,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/ModuleDualFrames-actual-dual-frame-smooth-hmul13-20261011T0432-ModuleDualFrames.log",
+        "finished_at_utc": "2026-10-11T04:32:38.457355+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/ModuleDualFrames-actual-dual-frame-smooth-hmul13-20261011T0432-ModuleDualFrames.log",
+      "log_sha256": "41266bb8f7b417eacc15ab5d276cd7ddf9fdfed1ca5f3caa622c3b95a89fbf46"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorModules",
+      "source": "RequestProject/Vasiu/IdentityDivisorModules.lean",
+      "source_sha256": "475d1572d27aa0ce856adbc9c0de585426c21518afb514e7a48b0f292d83d6eb",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorModules",
+        "source_sha256": "475d1572d27aa0ce856adbc9c0de585426c21518afb514e7a48b0f292d83d6eb",
+        "exit_code": 0,
+        "seconds": 7.687579103003372,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/IdentityDivisorModules-actual-dual-frame-smooth-hmul13-20261011T0432-IdentityDivisorModules.log",
+        "finished_at_utc": "2026-10-11T04:32:46.176568+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/actual-identity-dual-modules-20261011/IdentityDivisorModules-actual-dual-frame-smooth-hmul13-20261011T0432-IdentityDivisorModules.log",
+      "log_sha256": "2cd09265dc34db5d172c15e3764bef95d3b4b1a80fe0e0b90357d3efec0affa1"
+    }
+  ],
+  "completed_at_utc": "2026-10-11T04:32:46.176568+00:00",
+  "distinct_standard_axiom_reports": [
+    "AlgebraicGeometry.Scheme.IdealSheafData.regularEquationSection_power_transition",
+    "AlgebraicGeometry.Scheme.IdealSheafData.regularEquationSection_smul",
+    "AlgebraicGeometry.Scheme.Modules.LocalLinearHom.app_naturality",
+    "AlgebraicGeometry.Scheme.Modules.LocalLinearHom.scalarMul",
+    "AlgebraicGeometry.Scheme.Modules.dual",
+    "AlgebraicGeometry.Scheme.Modules.dualFrame_eval_frame",
+    "AlgebraicGeometry.Scheme.Modules.frameCoordinates_naturality",
+    "AlgebraicGeometry.Scheme.Modules.frameLocalHom",
+    "AlgebraicGeometry.Scheme.Modules.frameLocalHom_app_smul",
+    "AlgebraicGeometry.Scheme.Modules.isFrameOn_dualFrame",
+    "AlgebraicGeometry.Scheme.Modules.localHom",
+    "AlgebraicGeometry.Scheme.Modules.localLinearHomAbPresheaf",
+    "AlgebraicGeometry.Scheme.Modules.localLinearHomAbPresheaf_map_smul",
+    "AlgebraicGeometry.Scheme.Modules.localLinearHomAddSubgroup",
+    "AlgebraicGeometry.Scheme.Modules.localLinearHomPresheaf_isSheaf",
+    "AlgebraicGeometry.Scheme.Modules.localLinearHomSubfunctor",
+    "VasiuICM.AbelianSchemeCore.identityDivisorModule",
+    "VasiuICM.AbelianSchemeCore.identity_divisor_module_localFrames"
+  ],
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180,
+    "heartbeats": "default",
+    "synth_instance_heartbeats": "default"
+  },
+  "scope": "The canonical sheaf of local O_X-linear maps is now constructed as an actual Scheme.Modules object, with its sheaf property, additive structure, structure-sheaf scalars, restrictions and evaluation all proved. Its specialization to the target O_X defines the actual dual module. For an original AbelianSchemeCore of smooth relative dimension one over any base scheme, the dual of the literal nth identity-ideal module defines O_X(n[e]) for every n including zero. Every point of the original carrier has constructed positive and negative local frames that pair to one, with the negative frame mapping to the original Cartier equation t^n.",
+  "remaining_obligations": "This constructs the positive and negative identity-divisor module sheaves and their paired local frames. A global tensor-inverse isomorphism has not yet been packaged. Global H0 and base change for O_X(n[e]), relative Riemann-Roch, and arbitrary-family local Weierstrass presentation existence remain open. The next field-fibre groundwork derives reducedness and connectedness from the original geometric hypotheses before establishing constant global functions; fibre calculations alone do not establish relative base change. M1 and Target M remain incomplete. Full EP belongs to the inverse limit, while finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate.",
+  "verification": "Nine source-matched local checks with eighteen standard-only axiom reports; no accepted source rerun or hosted CI.",
+  "reused_checkpoints": [
+    "591c561c4254b334ba7b41c077fe6808b7bfdf66",
+    "5957335271284824baf0d67b1097125ca8637312"
+  ],
+  "excluded": "Failed drafts and the separate unpublished field-reducedness prerequisites."
+}

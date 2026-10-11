@@ -1,5 +1,18 @@
 # Active task state
 
+## Actual dual sheaves and positive identity-divisor frames (2026-10-11)
+
+The canonical sheaf of local O_X-linear maps is now constructed as an actual Scheme.Modules object, with its sheaf property, additive structure, structure-sheaf scalars, restrictions and evaluation all proved. Its specialization to the target O_X defines the actual dual module. For an original AbelianSchemeCore of smooth relative dimension one over any base scheme, the dual of the literal nth identity-ideal module defines O_X(n[e]) for every n including zero. Every point of the original carrier has constructed positive and negative local frames that pair to one, with the negative frame mapping to the original Cartier equation t^n.
+
+Nine exact local checks and eighteen standard-only axiom reports establish
+the canonical local-linear-map sheaf, its actual module structure, explicit
+frame coordinates, dual frames, original positive-divisor endpoint, and
+the actual negative-frame parameter transition. Receipts are recorded in
+verification/actual-identity-dual-modules-20261011. Published negative ideal
+module sheaves and original Cartier equations are reused unchanged.
+
+This constructs the positive and negative identity-divisor module sheaves and their paired local frames. A global tensor-inverse isomorphism has not yet been packaged. Global H0 and base change for O_X(n[e]), relative Riemann-Roch, and arbitrary-family local Weierstrass presentation existence remain open. The next field-fibre groundwork derives reducedness and connectedness from the original geometric hypotheses before establishing constant global functions; fibre calculations alone do not establish relative base change. M1 and Target M remain incomplete. Full EP belongs to the inverse limit, while finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate.
+
 ## Actual identity ideal-module sheaves and local frames (2026-10-11)
 
 The literal ideal datum of a closed subscheme is now represented by an actual O_X-module sheaf, the kernel of O_X to the pushforward structure sheaf of that closed subscheme. Its affine sections are canonically the original affine ideals, compatibly with the inclusion into O_X. A regular local equation constructs a frame on every subopen. For an original AbelianSchemeCore of smooth relative dimension one over any base scheme, every point of its whole carrier has a constructed local frame of the actual sheaf O_X(-n[e]), for every n including zero, whose inclusion is t^n.
