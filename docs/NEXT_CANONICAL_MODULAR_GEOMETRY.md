@@ -53,6 +53,15 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Actual open and whole-preimage derived obstruction (2026-10-11)
+
+On every original open subscheme, the restricted actual identity-divisor sequence is short exact. The actual original principal-parts sections on that open define an additive derived Ext obstruction, whose vanishing is equivalent to an actual positive-divisor lift on the same original open. Over every base point, the constructed identity chart and its actual off-identity complement identify this derived obstruction on the whole base preimage with the literal Cech coboundary of the produced local lift. The target is the Ext group in module sheaves on that actual open, with coefficients in the literal restriction of the original unit sheaf.
+
+Four exact local checks and six standard-only reports are recorded in
+verification/actual-principal-parts-open-derived-20261011.
+
+Linearity over the actual coefficient ring is the next local step. No rank assertion for H1, no connecting-image rank, and no automatic global liftability are assumed or claimed. Positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual derived principal-parts lifting obstruction (2026-10-11)
 
 The original global sections of a module sheaf are additively and naturally identified with morphisms from the original unit sheaf. The actual short exact identity-divisor sequence constructs an additive connecting homomorphism from original global principal parts to Ext^1(O_A,O_A) in the original module-sheaf category. It is Yoneda composition with the extension class of that sequence. Its vanishing is proved equivalent to the existence of an original global positive-divisor lift. On an actual two-open cover with actual local lifts, the same vanishing is equivalent to the literal overlap difference being a coboundary of original regular functions. No cohomology rank or liftability premise is supplied.
