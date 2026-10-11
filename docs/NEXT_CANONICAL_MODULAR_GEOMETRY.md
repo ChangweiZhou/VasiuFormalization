@@ -53,6 +53,16 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Actual principal-parts support and pushforward sections (2026-10-11)
+
+The original categorical principal-parts sheaf P_n vanishes on every open disjoint from the actual identity image. Its sections on the entire preimage of a base open restrict bijectively to any identity neighborhood containing that base identity. The restriction is linear over the actual base section ring. On a produced affine neighborhood of each base point, sections of the actual structural pushforward of P_n consequently have exactly n base coefficients. Restricting the inverse coefficient map to the original identity chart gives the actual sheaf projection of the truncated polynomial times the positive-divisor frame. The actual pushforward section module has a Fin n basis and is finite and free over that base section ring.
+
+Nine exact local checks and eleven standard-only reports are recorded in
+verification/actual-principal-parts-pushforward-20261011. The extension
+across the complement uses actual sheaf gluing and local vanishing.
+
+This establishes the actual pushforward section comparison. It does not assert global lifting to the positive-divisor module. A compatible local sheaf frame on all base subopens, H1(O_A), positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual affine principal-parts sheaf sections (2026-10-11)
 
 The actual categorical principal-parts sheaf P_n now has literal sections C/(t^n) on produced original affine Cartier charts. The comparison is linear over the original coordinate ring and sends the original sheaf projection of a frame multiple to its residue coefficient. The evaluated original sequence is exact on these charts and the projection is surjective there. On a produced original identity chart over a base affine open, actual sections of P_n have exactly n base-ring coefficients, with inverse given by the original sheaf projection of the truncated polynomial times its positive-divisor frame.
