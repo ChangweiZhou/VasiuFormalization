@@ -53,6 +53,19 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Literal identity-ideal powers are finite flat of their expected rank (2026-10-11)
+
+For every original AbelianSchemeCore of smooth relative dimension one over an arbitrary scheme S, the closed subscheme defined by the literal nth power of the original identity ideal is finite, flat, and locally of finite presentation over S, with fibre rank exactly n, including n = 0. The more general theorem applies to any section of a separated smooth curve.
+
+This reuses the existing repeated-graph relative Cartier divisor. The new
+comparison retains the actual original identity ideal and subscheme, and
+transports all four properties through the identity base-change isomorphism.
+The two exact new sources and four standard-only reports are recorded in
+verification/actual-identity-powers-20261011. The parameter differential and
+whole-preimage sheaf frames published at 3c331d45 are reused unchanged.
+
+This finite-thickening rank result does not compute global sections of O(n[e]). Relative Riemann-Roch, global H0 and base change for the original identity-divisor powers, and arbitrary-family local Weierstrass presentation existence remain open. M1 and Target M remain incomplete; finite quotients retain smooth finite-type geometry, and full EP belongs to the inverse limit. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate obligations.
+
 ## The actual identity parameter differential is a sheaf frame (2026-10-11)
 
 For an original AbelianSchemeCore over Spec R with smooth relative dimension one, the produced regular identity parameter now gives a basis in the literal identity pullback of the original differential sheaf. Its differential is a frame on every subopen of the produced affine base neighborhood. Pullback along the original structure map and transport through the canonical global identity comparison give an invariant frame on the whole inverse image of that neighborhood. R is any commutative ring. The charts, regular parameter, augmentation, and frame are constructed; none are supplied to the endpoint.
