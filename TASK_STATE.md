@@ -1,5 +1,17 @@
 # Active task state
 
+## Complete local coordinates for the original identity jets (2026-10-11)
+
+For an original AbelianSchemeCore over Spec R of smooth relative dimension one, each base point has a single constructed affine identity chart and regular parameter t on which every literal quotient by the nth power of the original identity ideal has unique n coefficients in the actual base-chart section ring B. The constructed B-linear equivalence with Fin n → B has inverse a ↦ [sum_i algebraMap(a_i) * t^i]. The same parameter retains its original differential frame. The result includes n = 0 and arbitrary commutative R.
+
+The one-step constant-term splitting and the recursive coefficient map are
+constructed from the regular augmentation. Their inverse is the explicit
+truncated polynomial. Three exact new source checks and nine standard-only
+reports are recorded in verification/actual-identity-truncated-jets-20261011.
+The successive layers and parameter-change powers from 437da6f1 are reused.
+
+These are coordinates on local infinitesimal identity neighborhoods. Global pole sections of O(n[e]), their base-change theorem, relative Riemann-Roch, and arbitrary-family local Weierstrass presentation existence remain open. The next geometric stage must attach the actual divisor sheaves and prove their global-section assertions from the original proper smooth family. M1 and Target M remain incomplete; full EP belongs to the inverse limit, while finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate.
+
 ## Actual successive identity-ideal layers and their parameter changes (2026-10-11)
 
 An actual smooth relative-dimension-one AbelianSchemeCore over Spec R has, near each base point, one constructed identity chart with a regular parameter whose original differential is a frame. On that same chart every successive layer of the literal original identity ideal is identified with the actual base section ring, sending one to the literal class of the nth parameter power. These layers are kernels of the actual quotient transitions. A constructed unit comparing two regular parameters acts on the nth layer by the nth power of its augmentation. R is an arbitrary commutative ring.
