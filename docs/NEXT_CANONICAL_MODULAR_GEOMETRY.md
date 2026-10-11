@@ -53,6 +53,18 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Canonical identity-divisor map and actual local principal parts (2026-10-11)
+
+The actual inclusion of the nth original identity-ideal module into the structure sheaf induces the canonical map O_A to O_A(n[e]). On produced original Cartier charts, its value at one is t^n times the produced positive-divisor frame. The cokernel of the evaluated section map is explicitly the local ring modulo (t^n). On one produced original identity chart over an affine base, all powers have exactly n base-ring coefficients, with inverse given by the actual truncated polynomial times that positive frame.
+
+Seven exact local checks and fifteen standard-only axiom reports are in
+verification/actual-identity-principal-parts-20261011. The original section
+map, produced frame, base coefficient map and polynomial representatives
+are retained throughout. Scalar-instance declarations keep the original
+quotient type explicit under unchanged compiler limits.
+
+These are evaluated local principal parts. Identifying them with sections of the sheaf cokernel, global liftability, H1(O_A), positive-divisor section ranks, higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. Structural O_S to f_*O_A is already an isomorphism for integral bases and reduced locally noetherian bases; its remaining general-base extension is separate. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Reduced locally noetherian structural pushforward and compatibility (2026-10-11)
 
 For the original AbelianSchemeCore over any reduced locally noetherian base S, the literal structural map O_S to the pushforward of O_A is an isomorphism. Every actual open-section map is bijective, and global inverse is original identity restriction. Smooth geometric reducedness is derived rather than assumed. For morphisms between integral bases or between reduced locally noetherian bases, the canonical global-section identifications carry actual total-space pullback to the original base pullback.
