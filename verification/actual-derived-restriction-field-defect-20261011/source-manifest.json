@@ -1,0 +1,252 @@
+{
+  "base_published_head": "ab94de03a1061f41ba099bc447f0b255afe5ef76",
+  "checked_sources": [
+    {
+      "path": "RequestProject/Vasiu/LinearExactFinrankDefect.lean",
+      "sha256": "c927c5ae5d0d5946c9367f0c68903e81617fbd5cf4a8dc455dc3530754881d7f",
+      "receipt": {
+        "module": "RequestProject.Vasiu.LinearExactFinrankDefect",
+        "source_sha256": "c927c5ae5d0d5946c9367f0c68903e81617fbd5cf4a8dc455dc3530754881d7f",
+        "exit_code": 0,
+        "seconds": 2.1198977180029033,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/LinearExactFinrankDefect-actual-field-section-defect01-20261011T1223-LinearExactFinrankDefect.log",
+        "finished_at_utc": "2026-10-11T12:23:53.032724+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "f5d4ebbc3ee85fb1145181c79baa5a88a45459e179b242654bf57a1dd25b7bdf"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFinrankDefect.lean",
+      "sha256": "240cbf86b48585f4400e1959fcbf1923beafaccd14d1d5ff72231a696b78b236",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorFinrankDefect",
+        "source_sha256": "240cbf86b48585f4400e1959fcbf1923beafaccd14d1d5ff72231a696b78b236",
+        "exit_code": 0,
+        "seconds": 10.947110502995201,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/IdentityDivisorFinrankDefect-actual-field-section-defect01-20261011T1223-IdentityDivisorFinrankDefect.log",
+        "finished_at_utc": "2026-10-11T12:24:04.014840+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "bf325c84dc7468b1a0cb2698b2497a87df4ef4272b4fe56b08fc43490f1fa724"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFieldFinrankDefect.lean",
+      "sha256": "a7ccf83d3e27a3186130202ef46b4a432d7b564878f16187428ed8e820ad59d1",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorFieldFinrankDefect",
+        "source_sha256": "a7ccf83d3e27a3186130202ef46b4a432d7b564878f16187428ed8e820ad59d1",
+        "exit_code": 0,
+        "seconds": 11.847038708001492,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/IdentityDivisorFieldFinrankDefect-actual-field-section-defect01-20261011T1223-IdentityDivisorFieldFinrankDefect.log",
+        "finished_at_utc": "2026-10-11T12:24:15.892352+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "696b8cec55a37816f50ff65dc507aaec9afdbb2e39f0aeb568a04bf95c38c48b"
+    },
+    {
+      "path": "RequestProject/Vasiu/DerivedSingleConnectingUnique.lean",
+      "sha256": "fa6838f0ec61725de603cd77bc730b3bd41794be738832511ca1f8d2691215d1",
+      "receipt": {
+        "module": "RequestProject.Vasiu.DerivedSingleConnectingUnique",
+        "source_sha256": "fa6838f0ec61725de603cd77bc730b3bd41794be738832511ca1f8d2691215d1",
+        "exit_code": 0,
+        "seconds": 2.3201495690009324,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/DerivedSingleConnectingUnique-actual-derived-open-restriction05-20261011T1148-connecting-DerivedSingleConnectingUnique.log",
+        "finished_at_utc": "2026-10-11T11:52:17.939155+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "84e098be91dfc8a8e42f1173beb906e65d15f125405d29d6f413714cbee8e490"
+    },
+    {
+      "path": "RequestProject/Vasiu/DerivedExtClassExactFunctor.lean",
+      "sha256": "52a9a120de303c2b9fb0ab13528f7352b4daee9d59aac14396920bfea870d191",
+      "receipt": {
+        "module": "RequestProject.Vasiu.DerivedExtClassExactFunctor",
+        "source_sha256": "52a9a120de303c2b9fb0ab13528f7352b4daee9d59aac14396920bfea870d191",
+        "exit_code": 0,
+        "seconds": 2.6211656170053175,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/DerivedExtClassExactFunctor-actual-derived-open-obstruction08-20261011T1201-extension-DerivedExtClassExactFunctor.log",
+        "finished_at_utc": "2026-10-11T12:02:50.438725+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "3ced63806e74c2983ad1afbeed0158057c016152d786c7a845a39914fdde6292"
+    },
+    {
+      "path": "RequestProject/Vasiu/DerivedExtExactFunctorNaturality.lean",
+      "sha256": "f225bc12cfb24b2db17153904ef38d386e8cef2e2cf4aa255284550b76bc89d2",
+      "receipt": {
+        "module": "RequestProject.Vasiu.DerivedExtExactFunctorNaturality",
+        "source_sha256": "f225bc12cfb24b2db17153904ef38d386e8cef2e2cf4aa255284550b76bc89d2",
+        "exit_code": 0,
+        "seconds": 2.6745723229978466,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/DerivedExtExactFunctorNaturality-actual-derived-open-restriction03-20261011T1142-composition-DerivedExtExactFunctorNaturality.log",
+        "finished_at_utc": "2026-10-11T11:43:49.608287+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "7130a7e60cb9ea1ee6d79ff701d82b2b75ce2a571789607091c703fa566be8bc"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleRestrictionExact.lean",
+      "sha256": "983ae6f5edbeab9827ce4e5849d8110146f49de7f971791e792eb04269088f18",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleRestrictionExact",
+        "source_sha256": "983ae6f5edbeab9827ce4e5849d8110146f49de7f971791e792eb04269088f18",
+        "exit_code": 0,
+        "seconds": 3.9750405350059737,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/ModuleRestrictionExact-actual-derived-open-restriction06-20261011T1153-restrict-ModuleRestrictionExact.log",
+        "finished_at_utc": "2026-10-11T11:55:34.443512+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "daa23c9a99cc8fad8f961fdb3aaf7b58543acd378cce877808735856efaa97f8"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleDerivedRestriction.lean",
+      "sha256": "9b266f803b9e1cc5e9c5fb0ba33ad5729ee387faef4d4c4308439b711cc67f0c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleDerivedRestriction",
+        "source_sha256": "9b266f803b9e1cc5e9c5fb0ba33ad5729ee387faef4d4c4308439b711cc67f0c",
+        "exit_code": 0,
+        "seconds": 3.876546792991576,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/ModuleDerivedRestriction-actual-derived-open-restriction06-20261011T1153-restrict-ModuleDerivedRestriction.log",
+        "finished_at_utc": "2026-10-11T11:55:38.354504+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "2e7cf33e17e7bda2a745d4e2e9f744466fedf6cdd1ea9835134c63585be451d0"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleDerivedRestrictionNaturality.lean",
+      "sha256": "cbf127dd844ca104736a9b1480b2db790a5351ff2e8364cfad5bcb94769f85d4",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleDerivedRestrictionNaturality",
+        "source_sha256": "cbf127dd844ca104736a9b1480b2db790a5351ff2e8364cfad5bcb94769f85d4",
+        "exit_code": 0,
+        "seconds": 4.729744783995557,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/ModuleDerivedRestrictionNaturality-actual-derived-open-restriction06-20261011T1153-restrict-ModuleDerivedRestrictionNaturality.log",
+        "finished_at_utc": "2026-10-11T11:55:43.124028+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "ec7ecd37d59cb9efa0fd0f429082983c0664d2e9f7610b831a9573464dc8f547"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleDerivedRestrictionSections.lean",
+      "sha256": "c02a06e08d58c36159ee878b5cebe0d483afb6615ca93f630e38cc268799a426",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleDerivedRestrictionSections",
+        "source_sha256": "c02a06e08d58c36159ee878b5cebe0d483afb6615ca93f630e38cc268799a426",
+        "exit_code": 0,
+        "seconds": 6.883773157009273,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/ModuleDerivedRestrictionSections-actual-derived-open-obstruction09-20261011T1204-ModuleDerivedRestrictionSections.log",
+        "finished_at_utc": "2026-10-11T12:09:24.406671+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "b89afc3878c999e873d708f3b6b117acb55640d4968d816a74792b0a0d623a46"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleConnectingRestriction.lean",
+      "sha256": "b451397bf8bcc66e9026bd1c571c3ebe73f7afdd3c2d2b1ddad51e128451d893",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleConnectingRestriction",
+        "source_sha256": "b451397bf8bcc66e9026bd1c571c3ebe73f7afdd3c2d2b1ddad51e128451d893",
+        "exit_code": 0,
+        "seconds": 3.8248138500057394,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/ModuleConnectingRestriction-actual-derived-open-obstruction10-20261011T1210-ModuleConnectingRestriction.log",
+        "finished_at_utc": "2026-10-11T12:20:07.810375+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "049ecb13f6223b76f8607b7e3559477e514c40b5d4e44250a607eb12698a2b2a"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsDerivedRestriction.lean",
+      "sha256": "5fa66c04624034197fee644e1d356169bf8631991fb251970aa9dd6f0bbf38e0",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityPrincipalPartsDerivedRestriction",
+        "source_sha256": "5fa66c04624034197fee644e1d356169bf8631991fb251970aa9dd6f0bbf38e0",
+        "exit_code": 0,
+        "seconds": 8.188803254000959,
+        "log": "verification/actual-derived-restriction-field-defect-20261011/IdentityPrincipalPartsDerivedRestriction-actual-derived-open-obstruction11-20261011T1221-IdentityPrincipalPartsDerivedRestriction.log",
+        "finished_at_utc": "2026-10-11T12:23:50.850659+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "a290a014f1b708bb5e3070867f4ba9ca7241c40006b47cfdd9772e76633d840a"
+    }
+  ],
+  "standard_axiom_reports": 17,
+  "reported_declarations": [
+    "AlgebraicGeometry.Scheme.Modules.moduleDerivedRestriction",
+    "AlgebraicGeometry.Scheme.Modules.moduleDerivedRestriction_globalSection",
+    "AlgebraicGeometry.Scheme.Modules.moduleDerivedRestriction_mk\u2080",
+    "AlgebraicGeometry.Scheme.Modules.moduleDerivedRestriction_naturality",
+    "AlgebraicGeometry.Scheme.Modules.restrictFunctor_preservesFiniteLimits",
+    "AlgebraicGeometry.Scheme.Modules.sectionConnectingObstruction_restrict",
+    "AlgebraicGeometry.Scheme.Modules.shortExact_restrict",
+    "CategoryTheory.Abelian.Ext.mapExactFunctor_comp",
+    "CategoryTheory.Abelian.Ext.mapExactFunctor_mk\u2080",
+    "CategoryTheory.ShortComplex.ShortExact.extClass_mapExactFunctor",
+    "CategoryTheory.ShortComplex.ShortExact.single\u03b4_unique",
+    "LinearMap.finrank_defect_of_exact",
+    "VasiuICM.AbelianSchemeCore.identityDivisorBaseConstants_injective",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_field_finrank_defect",
+    "VasiuICM.AbelianSchemeCore.identityDivisor_finrank_defect_of_basis",
+    "VasiuICM.AbelianSchemeCore.identityPrincipalPartsDerivedObstruction_restrict",
+    "VasiuICM.AbelianSchemeCore.identityPrincipalParts_field_global_basis"
+  ],
+  "reused_parent_dependencies": [
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorDerivedKernelQuotient.lean",
+      "git_blob_sha": "971b01c9665cd6e2a35fbde06dbbaf82adda3b3d"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFiniteSections.lean",
+      "git_blob_sha": "1a3687f742089cb8a5d381ebae583bf878c469ad"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSheafDerivedExt.lean",
+      "git_blob_sha": "9be145dc53e6e8cc4dd01f04a88bb3b8975d0400"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFramePullback.lean",
+      "git_blob_sha": "d87bc2c383b80a328c7cc1523e9031de575669de"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleGlobalSectionHom.lean",
+      "git_blob_sha": "21ff1f2b604d96fd1e1b7ddc0a2d0c48752b32f4"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSectionConnectingMap.lean",
+      "git_blob_sha": "9c0764b566eebaf4840dd0cc3ee198b672414406"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsDerivedObstruction.lean",
+      "git_blob_sha": "6f3d3aa227554c45c27e94d2b17ccbb21e722b61"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsOpenDerivedObstruction.lean",
+      "git_blob_sha": "7ea45bf0f3f5560087c5d6c48fb9ead2aa1281a7"
+    }
+  ],
+  "checks": "Focused exact-source checks only. No hosted CI or global audit run."
+}

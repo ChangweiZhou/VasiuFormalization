@@ -1,0 +1,4 @@
+'AlgebraicGeometry.Scheme.Modules.restrictFunctor_preservesFiniteLimits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlgebraicGeometry.Scheme.Modules.shortExact_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
