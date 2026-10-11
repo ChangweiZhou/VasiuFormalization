@@ -1,0 +1,545 @@
+{
+  "parent_commit": "e680a322695aa90461f7c51e556fd55c802167f1",
+  "new_sources": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransport",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransport.lean",
+      "source_sha256": "ad04433ea2fe1b29f2340147b11d38c2a513bd4576ed16b5e7798606ef5a3845",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransport",
+        "source_sha256": "ad04433ea2fe1b29f2340147b11d38c2a513bd4576ed16b5e7798606ef5a3845",
+        "exit_code": 0,
+        "seconds": 1.2680961439982639,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodFunctorTransport-group-identity-refinement-transport02-20261010T1439.log",
+        "finished_at_utc": "2026-10-10T14:39:41.065357+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodFunctorTransport-group-identity-refinement-transport02-20261010T1439.log",
+      "log_sha256": "3151aacfae78ef5c2cc45e2d10a7ac40c8f2994b9c246383bd17399b7f6c14b6"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffineSections",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffineSections.lean",
+      "source_sha256": "2326cb4311ed3b8a88472e42197ee8623311050876910fac4d3acaf980ba9e2c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffineSections",
+        "source_sha256": "2326cb4311ed3b8a88472e42197ee8623311050876910fac4d3acaf980ba9e2c",
+        "exit_code": 0,
+        "seconds": 6.638403732998995,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodAffineSections-affine-module-sections-descent-exact04-20261010T1443.log",
+        "finished_at_utc": "2026-10-10T14:43:27.584405+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodAffineSections-affine-module-sections-descent-exact04-20261010T1443.log",
+      "log_sha256": "bf614868f71efa8f138fae5bab9e0aea92de8eae8286d16468d86e760d2c0143"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent.lean",
+      "source_sha256": "df89cc2d85e1252be54fe12a83c2f3708bfd22b91171596ef0073129aaf15386",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent",
+        "source_sha256": "df89cc2d85e1252be54fe12a83c2f3708bfd22b91171596ef0073129aaf15386",
+        "exit_code": 0,
+        "seconds": 22.187080127001536,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent-affine-pullback-descent-abstract07-20261010T1500.log",
+        "finished_at_utc": "2026-10-10T15:01:17.654742+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent-affine-pullback-descent-abstract07-20261010T1500.log",
+      "log_sha256": "e61e702d8d7b6adda20bf13de17bb3fb2204b17a19675efde7669c0685c713e4"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite.lean",
+      "source_sha256": "e71fd2b09dcff9fca60bc1b37be14993b429f1495ea765e78602fd68894df71e",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite",
+        "source_sha256": "e71fd2b09dcff9fca60bc1b37be14993b429f1495ea765e78602fd68894df71e",
+        "exit_code": 0,
+        "seconds": 2.2230759800004307,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite-group-identity-composite-endpoint04-20261010T1452.log",
+        "finished_at_utc": "2026-10-10T14:54:52.629395+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite-group-identity-composite-endpoint04-20261010T1452.log",
+      "log_sha256": "2040cfb8b9791045358f54d376c60975182cb75ceeb48e1686e9c0783409a084"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso.lean",
+      "source_sha256": "d619eef7ca2a929a4d81f589cf1a1d2ff7593603535a2fcb7b271257dfff03ab",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso",
+        "source_sha256": "d619eef7ca2a929a4d81f589cf1a1d2ff7593603535a2fcb7b271257dfff03ab",
+        "exit_code": 0,
+        "seconds": 1.1673908970005868,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso-group-identity-iso-evaluation05-20261010T1457.log",
+        "finished_at_utc": "2026-10-10T14:57:43.715820+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso-group-identity-iso-evaluation05-20261010T1457.log",
+      "log_sha256": "693b20a58aa5bf1d5e310ffeea8e332651e4926e939ac02f5a6581a8250a5004"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints.lean",
+      "source_sha256": "6aeeed4016c023d06fef7fa75630be90036877bc530c56640af8436fc42e90e9",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints",
+        "source_sha256": "6aeeed4016c023d06fef7fa75630be90036877bc530c56640af8436fc42e90e9",
+        "exit_code": 0,
+        "seconds": 1.2679717210012313,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints-group-identity-explicit-endpoints07-20261010T1507-WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints.log",
+        "finished_at_utc": "2026-10-10T15:07:40.533946+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints-group-identity-explicit-endpoints07-20261010T1507-WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints.log",
+      "log_sha256": "de2eb4148e2810419fe94a9ee85055df6c61a03078a7c7baeb71f05531c7aa5b"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility.lean",
+      "source_sha256": "198a8a79c7a8427926ae22ca9cfe764c90f75a5e896fa64204246b8960a36aab",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility",
+        "source_sha256": "198a8a79c7a8427926ae22ca9cfe764c90f75a5e896fa64204246b8960a36aab",
+        "exit_code": 0,
+        "seconds": 1.317830584001058,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility-group-identity-component-conversion09-20261010T1521.log",
+        "finished_at_utc": "2026-10-10T15:21:29.186836+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility-group-identity-component-conversion09-20261010T1521.log",
+      "log_sha256": "d13e2635c109c479b55a6b3247f8762f63178c16eb97264467627462e2a1a8d8"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData.lean",
+      "source_sha256": "1f2a6139b688a17b217c7bd95ec9228f66d3b0765f0a44d05cdd248937062c5d",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData",
+        "source_sha256": "1f2a6139b688a17b217c7bd95ec9228f66d3b0765f0a44d05cdd248937062c5d",
+        "exit_code": 0,
+        "seconds": 3.726357478000864,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData-group-identity-square-endpoints-first01-20261010T1505.log",
+        "finished_at_utc": "2026-10-10T15:06:01.452957+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData-group-identity-square-endpoints-first01-20261010T1505.log",
+      "log_sha256": "ecd74ea11fae15d61d34355d9a78fecbb0a32ac854d7c8d84bace4da67d2c329"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions.lean",
+      "source_sha256": "69d2fae9d6d9d3b7d0f9d84e1583c190cf80e19e4d315a2c3c7126e121a5794e",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions",
+        "source_sha256": "69d2fae9d6d9d3b7d0f9d84e1583c190cf80e19e4d315a2c3c7126e121a5794e",
+        "exit_code": 0,
+        "seconds": 5.6325980619985785,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions-group-identity-component-conversion09-20261010T1521.log",
+        "finished_at_utc": "2026-10-10T15:21:34.819998+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions-group-identity-component-conversion09-20261010T1521.log",
+      "log_sha256": "d18312e7798cf68c6351d467651ac6ebf9638877dc1b09a4be4ed02443a6569c"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement.lean",
+      "source_sha256": "f08aa107dc0dcc4bfd213b5a4a787bc0eb83d4236754290435796b42ba8267fa",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement",
+        "source_sha256": "f08aa107dc0dcc4bfd213b5a4a787bc0eb83d4236754290435796b42ba8267fa",
+        "exit_code": 0,
+        "seconds": 4.226638670999819,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement-group-identity-component-conversion09-20261010T1521.log",
+        "finished_at_utc": "2026-10-10T15:21:39.047202+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement-group-identity-component-conversion09-20261010T1521.log",
+      "log_sha256": "a3ae70ee6e15ddd0132c2ca0ac7ae9e3891f24fc3a85b1af4caa198e4f71a48a"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupDifferentialPullbackEndpointPresentation",
+      "source": "RequestProject/Vasiu/GroupDifferentialPullbackEndpointPresentation.lean",
+      "source_sha256": "0aa17712803c8211bfe8ec8cd57d6d1a2e44e5b86c2013928db2bba870c70f74",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupDifferentialPullbackEndpointPresentation",
+        "source_sha256": "0aa17712803c8211bfe8ec8cd57d6d1a2e44e5b86c2013928db2bba870c70f74",
+        "exit_code": 0,
+        "seconds": 3.2272526160013513,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupDifferentialPullbackEndpointPresentation-group-identity-endpoint-presentations03-20261010T1516.log",
+        "finished_at_utc": "2026-10-10T15:16:25.212148+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupDifferentialPullbackEndpointPresentation-group-identity-endpoint-presentations03-20261010T1516.log",
+      "log_sha256": "12cb26b1edfe8cec9185fb5501c355fe01c6da4971544834174d7fc12dc389a8"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialEndpointData",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointData.lean",
+      "source_sha256": "6560d334c4e0312e5050d9a6ba3b54e44ae40b8b04196b5abd0c7bf50c33e4fd",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialEndpointData",
+        "source_sha256": "6560d334c4e0312e5050d9a6ba3b54e44ae40b8b04196b5abd0c7bf50c33e4fd",
+        "exit_code": 0,
+        "seconds": 5.230760311002086,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialEndpointData-group-identity-endpoint-split04-20261010T1523.log",
+        "finished_at_utc": "2026-10-10T15:23:33.042864+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialEndpointData-group-identity-endpoint-split04-20261010T1523.log",
+      "log_sha256": "855b179d53addafde612223c462089d344434466c41b310dfaa27f7bb65014db"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialEndpointPresentations",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointPresentations.lean",
+      "source_sha256": "7f3b12f2ac120ce4302cfaeef930b60e5e48bf59c7c8103384acf88f65516f96",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialEndpointPresentations",
+        "source_sha256": "7f3b12f2ac120ce4302cfaeef930b60e5e48bf59c7c8103384acf88f65516f96",
+        "exit_code": 0,
+        "seconds": 4.732236203002685,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialEndpointPresentations-group-identity-endpoint-split04-20261010T1523.log",
+        "finished_at_utc": "2026-10-10T15:23:37.775698+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialEndpointPresentations-group-identity-endpoint-split04-20261010T1523.log",
+      "log_sha256": "c84ab25aeb89db8b7b2180a63988e74b3afbed454c8804dc00e120e789eb7bee"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialSourceEndpointRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialSourceEndpointRefinement.lean",
+      "source_sha256": "97717f16d94d50e6471bbb8d1560c6184dc76264a902b3697210d527aca10c65",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialSourceEndpointRefinement",
+        "source_sha256": "97717f16d94d50e6471bbb8d1560c6184dc76264a902b3697210d527aca10c65",
+        "exit_code": 0,
+        "seconds": 3.4750516019994393,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialSourceEndpointRefinement-group-identity-endpoint-split04-20261010T1523.log",
+        "finished_at_utc": "2026-10-10T15:23:41.292474+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialSourceEndpointRefinement-group-identity-endpoint-split04-20261010T1523.log",
+      "log_sha256": "c45fb36decddb3bcecdb5cfc6ade751b158cb1cc78e7cf3a8af28592e8b6f53a"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialRawTargetEndpointRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialRawTargetEndpointRefinement.lean",
+      "source_sha256": "00ae03d0d8aacd69b381ffce7631e72f0ada138805ddfd142317540c236d35ce",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialRawTargetEndpointRefinement",
+        "source_sha256": "00ae03d0d8aacd69b381ffce7631e72f0ada138805ddfd142317540c236d35ce",
+        "exit_code": 0,
+        "seconds": 3.5258543839991034,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialRawTargetEndpointRefinement-group-identity-endpoint-split04-20261010T1523.log",
+        "finished_at_utc": "2026-10-10T15:23:44.853558+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialRawTargetEndpointRefinement-group-identity-endpoint-split04-20261010T1523.log",
+      "log_sha256": "ac0309ca6180dad53bbbe4ea64f1d89c1c6bc87a8cb1ce612a22619d6415636f"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialEndpointRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointRefinement.lean",
+      "source_sha256": "e6d8524dba5cf53cf4f696883173c49d56e4bca1265a36755f38a623b546be0d",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialEndpointRefinement",
+        "source_sha256": "e6d8524dba5cf53cf4f696883173c49d56e4bca1265a36755f38a623b546be0d",
+        "exit_code": 0,
+        "seconds": 3.4748354790026497,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialEndpointRefinement-group-global-identity-frame-first01-20261010T1525.log",
+        "finished_at_utc": "2026-10-10T15:26:43.302513+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialEndpointRefinement-group-global-identity-frame-first01-20261010T1525.log",
+      "log_sha256": "d1b0e5bf0870be587e73e297c40847bd4a533f3c8943b2b7abed88f6bb04d4c6"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialNormalForm",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialNormalForm.lean",
+      "source_sha256": "dab23be00186e0223a33471dac0e8d42d1b9c341566a08b8482030d6c71df4d7",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialNormalForm",
+        "source_sha256": "dab23be00186e0223a33471dac0e8d42d1b9c341566a08b8482030d6c71df4d7",
+        "exit_code": 0,
+        "seconds": 31.313378754999576,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialNormalForm-group-identity-comparison-split02-20261010T1533-GroupIdentityDifferentialNormalForm.log",
+        "finished_at_utc": "2026-10-10T15:34:12.866817+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialNormalForm-group-identity-comparison-split02-20261010T1533-GroupIdentityDifferentialNormalForm.log",
+      "log_sha256": "9f75110332a29aff834d0ab7acf7ac61332ffb1830c0ef047fb540cb1a7b1a62"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialComparisonRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialComparisonRefinement.lean",
+      "source_sha256": "26f01752e0d5053fabb57afbda6b0a794df7f487f52caf5de105644bb9ffe5c3",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialComparisonRefinement",
+        "source_sha256": "26f01752e0d5053fabb57afbda6b0a794df7f487f52caf5de105644bb9ffe5c3",
+        "exit_code": 0,
+        "seconds": 4.5271095970019815,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialComparisonRefinement-group-identity-comparison-split02-20261010T1533-GroupIdentityDifferentialComparisonRefinement.log",
+        "finished_at_utc": "2026-10-10T15:34:17.429422+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialComparisonRefinement-group-identity-comparison-split02-20261010T1533-GroupIdentityDifferentialComparisonRefinement.log",
+      "log_sha256": "1cdd8cc34e160bc655fafcd309acc08c0b88315441e201d33506ed615f9fe18e"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialPullbackTargetRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialPullbackTargetRefinement.lean",
+      "source_sha256": "b7b7b0f5c333ca436c8f21899d4f9e16e156aeea29061947abe08f67533f5ac1",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialPullbackTargetRefinement",
+        "source_sha256": "b7b7b0f5c333ca436c8f21899d4f9e16e156aeea29061947abe08f67533f5ac1",
+        "exit_code": 0,
+        "seconds": 3.625789783000073,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialPullbackTargetRefinement-group-identity-comparison-split02-20261010T1533-GroupIdentityDifferentialPullbackTargetRefinement.log",
+        "finished_at_utc": "2026-10-10T15:34:21.093945+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialPullbackTargetRefinement-group-identity-comparison-split02-20261010T1533-GroupIdentityDifferentialPullbackTargetRefinement.log",
+      "log_sha256": "25f78e25e8b343f3016f942474153289f58908c9939cabff3758caaca2f9662a"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupDifferentialPostcomposition",
+      "source": "RequestProject/Vasiu/GroupDifferentialPostcomposition.lean",
+      "source_sha256": "5709aac8689a2eb43cf65737d051ae7b6e4f827cd506e4ac237364b55da506e4",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupDifferentialPostcomposition",
+        "source_sha256": "5709aac8689a2eb43cf65737d051ae7b6e4f827cd506e4ac237364b55da506e4",
+        "exit_code": 0,
+        "seconds": 2.0704665110024507,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupDifferentialPostcomposition-group-global-postcomposition-first01-20261010T1542.log",
+        "finished_at_utc": "2026-10-10T15:42:48.051205+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupDifferentialPostcomposition-group-global-postcomposition-first01-20261010T1542.log",
+      "log_sha256": "48e76bd7e8f05bf4bb0a692ea6c1309c74bdf5330776a3cc56099e51ad4521a0"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialPullbackPresentation",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialPullbackPresentation.lean",
+      "source_sha256": "9c4b204d8f7f28d3b23545e4f832349d75f09f48814186a946266e30e436d429",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialPullbackPresentation",
+        "source_sha256": "9c4b204d8f7f28d3b23545e4f832349d75f09f48814186a946266e30e436d429",
+        "exit_code": 0,
+        "seconds": 6.182742757999222,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialPullbackPresentation-group-global-postcomposition-first01-20261010T1542.log",
+        "finished_at_utc": "2026-10-10T15:42:54.234768+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialPullbackPresentation-group-global-postcomposition-first01-20261010T1542.log",
+      "log_sha256": "9cc18bd44d08fb8c012c4b15e3345b45b196d0b40c37788b10ce06903ed704bd"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialRefinement.lean",
+      "source_sha256": "3ae6d946243dc3b5c835bd3f574d4b1016465a23dbd5af1d92401cc372bb4589",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialRefinement",
+        "source_sha256": "3ae6d946243dc3b5c835bd3f574d4b1016465a23dbd5af1d92401cc372bb4589",
+        "exit_code": 0,
+        "seconds": 4.679337242996553,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialRefinement-group-global-postcomposition-first01-20261010T1542.log",
+        "finished_at_utc": "2026-10-10T15:42:58.914671+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialRefinement-group-global-postcomposition-first01-20261010T1542.log",
+      "log_sha256": "87725e9e2d5f7c76a990889f3d062786b6c2bd288e0f435810457e414dce571d"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupDifferentialComponentSquare",
+      "source": "RequestProject/Vasiu/GroupDifferentialComponentSquare.lean",
+      "source_sha256": "8f6ac021d4aec901c19a0a3ef9fde9b3434dcbfe252b1f1dfd81b473eeaad958",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupDifferentialComponentSquare",
+        "source_sha256": "8f6ac021d4aec901c19a0a3ef9fde9b3434dcbfe252b1f1dfd81b473eeaad958",
+        "exit_code": 0,
+        "seconds": 1.1686251149985765,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupDifferentialComponentSquare-group-global-affine-split02-20261010T1549-GroupDifferentialComponentSquare.log",
+        "finished_at_utc": "2026-10-10T15:49:18.135465+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupDifferentialComponentSquare-group-global-affine-split02-20261010T1549-GroupDifferentialComponentSquare.log",
+      "log_sha256": "9eeaf0fb9fe7ab5c7227e25b7d75b46aa398f828fd29d07ac7f78254a7b5bff4"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialPointRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialPointRefinement.lean",
+      "source_sha256": "2ce6c1ff8ab0d07eb7ca48d6831bccd2441af4fc8470d53ac22adf21214bbffc",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialPointRefinement",
+        "source_sha256": "2ce6c1ff8ab0d07eb7ca48d6831bccd2441af4fc8470d53ac22adf21214bbffc",
+        "exit_code": 0,
+        "seconds": 25.737545257998136,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialPointRefinement-group-global-affine-split02-20261010T1549-GroupIdentityDifferentialPointRefinement.log",
+        "finished_at_utc": "2026-10-10T15:49:43.905633+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialPointRefinement-group-global-affine-split02-20261010T1549-GroupIdentityDifferentialPointRefinement.log",
+      "log_sha256": "7cab58410af4fb8332edf08288c55ffb726a3b32f661592341bfb580de150d8f"
+    },
+    {
+      "module": "RequestProject.Vasiu.GroupIdentityDifferentialAffineRefinement",
+      "source": "RequestProject/Vasiu/GroupIdentityDifferentialAffineRefinement.lean",
+      "source_sha256": "c88ddbf2c3f2aad2dcc666064580dea8dea07235fce344b2a5c1b2e2dbc0cb7b",
+      "receipt": {
+        "module": "RequestProject.Vasiu.GroupIdentityDifferentialAffineRefinement",
+        "source_sha256": "c88ddbf2c3f2aad2dcc666064580dea8dea07235fce344b2a5c1b2e2dbc0cb7b",
+        "exit_code": 0,
+        "seconds": 4.9305488409991085,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/GroupIdentityDifferentialAffineRefinement-group-global-affine-split02-20261010T1549-GroupIdentityDifferentialAffineRefinement.log",
+        "finished_at_utc": "2026-10-10T15:49:48.877701+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/GroupIdentityDifferentialAffineRefinement-group-global-affine-split02-20261010T1549-GroupIdentityDifferentialAffineRefinement.log",
+      "log_sha256": "1742ddb1451d7fec7afae4b7018eb382d08da1e64221f21032723e123f2eb348"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential.lean",
+      "source_sha256": "3f509d086cbae2dca6893bd8872b0d6de99b09f928e72bdc40eab81b91e18ef2",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential",
+        "source_sha256": "3f509d086cbae2dca6893bd8872b0d6de99b09f928e72bdc40eab81b91e18ef2",
+        "exit_code": 0,
+        "seconds": 10.395068906000233,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential-group-global-affine-split02-20261010T1549-WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential.log",
+        "finished_at_utc": "2026-10-10T15:49:59.308274+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential-group-global-affine-split02-20261010T1549-WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential.log",
+      "log_sha256": "de095ee97ac2a7489cd4d86c391dac535bcb54ba1f3ceac99e846133e631624d"
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodRelativeFrame",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodRelativeFrame.lean",
+      "source_sha256": "ee34a2a2e18069848751a4f9990a7c2c99fe2ed9c3e5b41a87a6b6d734799fe9",
+      "receipt": {
+        "module": "RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodRelativeFrame",
+        "source_sha256": "ee34a2a2e18069848751a4f9990a7c2c99fe2ed9c3e5b41a87a6b6d734799fe9",
+        "exit_code": 0,
+        "seconds": 11.747741789004067,
+        "log": "/workspace/scratch/cbb599bc73b9/vasiu-recovery-20261008T0052/minimal-next-proof-20261009T1105/logs/WeierstrassCubicOriginIsoNeighborhoodRelativeFrame-group-relative-frame-includefix02-20261011T0205-WeierstrassCubicOriginIsoNeighborhoodRelativeFrame.log",
+        "finished_at_utc": "2026-10-11T02:05:27.827240+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log": "verification/global-identity-differential-20261011/WeierstrassCubicOriginIsoNeighborhoodRelativeFrame-group-relative-frame-includefix02-20261011T0205-WeierstrassCubicOriginIsoNeighborhoodRelativeFrame.log",
+      "log_sha256": "1667bc2a44d3ebb17fb3a188bd0971e1c9b9d5407c6cdd3816494843925b86b9"
+    }
+  ],
+  "completed_at_utc": "2026-10-11T02:05:27.827240+00:00",
+  "distinct_standard_axiom_reports": [
+    "GoodReductionJacobian.RelativeGroupLaw.evaluatedTranslationSourceRefinementIso_eq_composite",
+    "GoodReductionJacobian.RelativeGroupLaw.evaluatedTranslationTargetRefinementIso_eq_composite",
+    "GoodReductionJacobian.RelativeGroupLaw.evaluated_translationDifferentialIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.exists_differentialFrame_over_affineBaseOpen",
+    "GoodReductionJacobian.RelativeGroupLaw.globalIdentityDifferentialComparisonIso",
+    "GoodReductionJacobian.RelativeGroupLaw.identityAffineComparisonIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identityDifferentialComparisonIso_normalForm",
+    "GoodReductionJacobian.RelativeGroupLaw.identityDifferentialComparisonIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identityEvaluation_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identityPullbackComparisonIso_congr",
+    "GoodReductionJacobian.RelativeGroupLaw.identityPullbackComparisonIso_hom_presented",
+    "GoodReductionJacobian.RelativeGroupLaw.identityPullbackComparisonIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identityPullbackComparisonIso_refinement_presented",
+    "GoodReductionJacobian.RelativeGroupLaw.identityPullbackTarget_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identityPullbackTarget_refinement_hom",
+    "GoodReductionJacobian.RelativeGroupLaw.identityRawTargetEndpointIso",
+    "GoodReductionJacobian.RelativeGroupLaw.identityRawTargetEndpointIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identitySourceEndpointIso",
+    "GoodReductionJacobian.RelativeGroupLaw.identitySourceEndpointIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identitySourceTransport_presentation",
+    "GoodReductionJacobian.RelativeGroupLaw.identityTargetEndpointIso",
+    "GoodReductionJacobian.RelativeGroupLaw.identityTargetEndpointIso_refinement",
+    "GoodReductionJacobian.RelativeGroupLaw.identityTargetTransport_presentation",
+    "GoodReductionJacobian.RelativeGroupLaw.translation_refinement_compatibility_app",
+    "VasiuICM.AbelianSchemeCore.exists_differentialTrivialization_over_affineBaseOpen",
+    "VasiuICM.AbelianSchemeCore.identityDifferentialComparisonIso",
+    "VasiuICM.AffineModuleSections.affineIso",
+    "VasiuICM.AffineModuleSections.globalIso",
+    "VasiuICM.AffineModuleSections.toTop_comp",
+    "VasiuICM.CategoricalRefinement.component_squares_presented",
+    "VasiuICM.CategoricalRefinement.evaluated_transport",
+    "VasiuICM.CategoricalRefinement.evaluated_transport_composite",
+    "VasiuICM.CategoricalRefinement.evaluated_transport_composite_iso",
+    "VasiuICM.CategoricalRefinement.evaluated_transport_composite_iso_endpoints",
+    "VasiuICM.CategoricalRefinement.iso_app_compatibility",
+    "VasiuICM.CategoricalRefinement.postcompose_compatible_presented",
+    "VasiuICM.CategoricalRefinement.postcompose_symm_components_hom",
+    "VasiuICM.CommGroupSchemeOver.identityDifferentialComparisonIso",
+    "VasiuICM.ModulePullbackCoherence.square_endpoint_transport_presented"
+  ],
+  "bounds": {
+    "threads": 1,
+    "memory_mb": 6500,
+    "timeout_seconds": 180,
+    "heartbeats": "default",
+    "synth_instance_heartbeats": "default"
+  },
+  "scope": "The actual relative differential sheaf of an original smooth relative-dimension-one group over Spec R is isomorphic to the pullback of its identity differential sheaf. The identity section is the original group identity. For every base point an affine neighbourhood has a differential frame, and a unit-module trivialization, on its whole inverse image. The coefficient ring is any commutative ring. The actual AbelianSchemeCore endpoints retain the explicit smooth relative dimension one hypothesis. No differential comparison, frame, or Weierstrass presentation is supplied.",
+  "remaining_obligations": "Relative Riemann-Roch, global sections and base change for powers of the actual identity divisor, and local Weierstrass presentation existence remain open. Independent canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate. M1 and Target M are incomplete. Finite quotients retain smooth finite-type geometry; full EP belongs to the inverse limit.",
+  "verification": "Exact source-matched per-module checks and their existing axiom reports; no accepted producer rerun or broad audit.",
+  "reused_published_checkpoint": "e680a322695aa90461f7c51e556fd55c802167f1",
+  "excluded": "Every failed draft and source without a matching clean acceptance receipt."
+}
