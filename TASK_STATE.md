@@ -1,5 +1,14 @@
 # Active task state
 
+## Actual Cech lifting criterion for principal parts (2026-10-11)
+
+The actual divisor sequence is exact on original sections at its first two terms. Over a reduced locally noetherian base, every positive-divisor section with zero principal part comes from a unique original base function. Two original local lifts of the same principal part have a unique original regular overlap difference. For an actual two-open cover, a global positive-divisor lift exists if and only if this difference is the coboundary of original regular functions. The proof uses the original module-sheaf gluing axiom. Near every base point, the required cover and local lifts are produced from an affine identity chart and the zero lift off the original identity image, with no supplied global liftability premise.
+
+Six exact local checks and seven standard-only reports are recorded in
+verification/actual-principal-parts-cech-lifting-20261011.
+
+This establishes an actual lifting criterion, not surjectivity onto all principal parts. The comparison of the explicit Cech obstruction with derived H1(O_A), its rank and connecting-map image, positive-divisor section ranks and higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. For positive n the expected principal-parts image has rank n-1, with the structural functions forming the rank-one kernel of positive-divisor sections. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual principal-parts pushforward local frames (2026-10-11)
 
 The pushforward of the actual principal-parts module P_n is finite locally free of rank n. For every point of the original affine base, one produced affine neighborhood works for all n: there are n original pushforward sections whose restrictions form a basis on every smaller base open. The proof refines the original identity chart over each affine base subopen, restricts the same regular identity parameter and positive-divisor frame, and identifies the inverse coefficient map with the literal projection of the truncated polynomial. Original restriction maps preserve these polynomials coefficientwise. The existing module-sheaf gluing theorem extends the compatible affine bases to arbitrary subopens.
