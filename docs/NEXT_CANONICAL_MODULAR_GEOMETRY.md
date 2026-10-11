@@ -53,6 +53,15 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Actual derived principal-parts lifting obstruction (2026-10-11)
+
+The original global sections of a module sheaf are additively and naturally identified with morphisms from the original unit sheaf. The actual short exact identity-divisor sequence constructs an additive connecting homomorphism from original global principal parts to Ext^1(O_A,O_A) in the original module-sheaf category. It is Yoneda composition with the extension class of that sequence. Its vanishing is proved equivalent to the existence of an original global positive-divisor lift. On an actual two-open cover with actual local lifts, the same vanishing is equivalent to the literal overlap difference being a coboundary of original regular functions. No cohomology rank or liftability premise is supplied.
+
+Seven exact local checks and six standard-only reports are recorded in
+verification/actual-principal-parts-derived-obstruction-20261011.
+
+The constructed target is explicitly derived Ext in the original module-sheaf category. A separate comparison with any other packaged cohomology convention is not claimed. The actual-open/whole-base-preimage attachment is the next local step. H1 rank, connecting-map image rank, positive-divisor section ranks and higher-cohomology base change, relative Riemann-Roch and arbitrary-family Weierstrass presentation existence remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual Cech lifting criterion for principal parts (2026-10-11)
 
 The actual divisor sequence is exact on original sections at its first two terms. Over a reduced locally noetherian base, every positive-divisor section with zero principal part comes from a unique original base function. Two original local lifts of the same principal part have a unique original regular overlap difference. For an actual two-open cover, a global positive-divisor lift exists if and only if this difference is the coboundary of original regular functions. The proof uses the original module-sheaf gluing axiom. Near every base point, the required cover and local lifts are produced from an affine identity chart and the zero lift off the original identity image, with no supplied global liftability premise.
