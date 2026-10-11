@@ -1,0 +1,9 @@
+'VasiuICM.AbelianSchemeCore.structureMap_isIso_of_reduced_locallyNoetherian_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.reducedLocallyNoetherianStructurePushforwardIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.reducedLocallyNoetherianStructurePushforwardIso_hom_app' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -53,6 +53,17 @@ already classify arbitrary such abelian schemes. This local-presentation
 existence problem must not be confused with the now checked recognition of
 isomorphisms between already presented original Weierstrass cubics.
 
+## Reduced locally noetherian structural pushforward and compatibility (2026-10-11)
+
+For the original AbelianSchemeCore over any reduced locally noetherian base S, the literal structural map O_S to the pushforward of O_A is an isomorphism. Every actual open-section map is bijective, and global inverse is original identity restriction. Smooth geometric reducedness is derived rather than assumed. For morphisms between integral bases or between reduced locally noetherian bases, the canonical global-section identifications carry actual total-space pullback to the original base pullback.
+
+Five exact local checks and twelve standard-only axiom reports establish
+smooth geometric reducedness, actual global and open-section equivalences,
+the original structural pushforward, and actual base-change compatibility.
+Receipts are recorded in verification/actual-original-reduced-noetherian-pushforward-20261011.
+
+The established structural degree-zero results cover integral bases and reduced locally noetherian bases. Nonreduced bases and arbitrary nonnoetherian reduced bases outside the integral case remain open, as do higher-cohomology base change, positive identity-divisor section ranks, relative Riemann-Roch and arbitrary-family local Weierstrass presentation existence. The next positive-divisor step is the canonical O_A to O_A(n[e]) map and its actual principal parts; local principal parts alone do not prove their global lifting or section ranks. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity and healthy-regular extension remain separate.
+
 ## Actual structural pushforward over integral bases (2026-10-11)
 
 For the original AbelianSchemeCore over any integral base S, the actual structural map O_S to the pushforward of O_A is an isomorphism: its component on every open U is the original structural pullback from Gamma(S,U) to Gamma(A,f-inverse(U)). The global inverse is restriction along the original identity. For an arbitrary base, every actual field fibre has canonical global functions K, and field-change pullback is exactly the supplied field homomorphism under those canonical identifications.
