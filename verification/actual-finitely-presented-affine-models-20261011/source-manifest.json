@@ -1,0 +1,208 @@
+{
+  "base_published_head": "fe5680918dc365805ad72535daf00d4bdef9c95f",
+  "checked_sources": [
+    {
+      "path": "RequestProject/Vasiu/ModuleAffineRestrictionFinite.lean",
+      "sha256": "e24722c89963e57bdbbfb71a65e457673f8a5df838b3f219cee7a028f6223e32",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleAffineRestrictionFinite",
+        "source_sha256": "e24722c89963e57bdbbfb71a65e457673f8a5df838b3f219cee7a028f6223e32",
+        "exit_code": 0,
+        "seconds": 4.928629312009434,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/ModuleAffineRestrictionFinite-actual-affine-finite-models-rewritefix02-20261011T1122-ModuleAffineRestrictionFinite.log",
+        "finished_at_utc": "2026-10-11T11:23:28.957827+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "e9a0a9d89b5477174d79b2061b54999b5051bdb2ce5b27585e784d346a7658d0"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFiniteAffineChartClearing.lean",
+      "sha256": "a1eb362d22a6398d5d10f23ccc85c8fd5c687cd66fa8979bb3355e08a1b4d62b",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorFiniteAffineChartClearing",
+        "source_sha256": "a1eb362d22a6398d5d10f23ccc85c8fd5c687cd66fa8979bb3355e08a1b4d62b",
+        "exit_code": 0,
+        "seconds": 9.596810490998905,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/IdentityDivisorFiniteAffineChartClearing-actual-affine-finite-models-transportfix03-20261011T1125-IdentityDivisorFiniteAffineChartClearing.log",
+        "finished_at_utc": "2026-10-11T11:27:15.082578+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "b3f13a5535eaebabc3cdfc7d4069f2b26b22f50dd0a0b05ab6d7db7f76e864c4"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFiniteAffineModels.lean",
+      "sha256": "cd0274f4520b3ffe60dc704d19d00925a473dc3d98c1c1b65d2aeb3c0c9cc20c",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorFiniteAffineModels",
+        "source_sha256": "cd0274f4520b3ffe60dc704d19d00925a473dc3d98c1c1b65d2aeb3c0c9cc20c",
+        "exit_code": 0,
+        "seconds": 7.838990563002881,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/IdentityDivisorFiniteAffineModels-actual-affine-finite-models-transportfix03-20261011T1125-IdentityDivisorFiniteAffineModels.log",
+        "finished_at_utc": "2026-10-11T11:27:22.953960+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "ca33b1dc96e39fa1a5d55168ec500c0d97442d527d590fa03a29ca114349b8e7"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleClearingOfLocalization.lean",
+      "sha256": "a6257e7d112a12a0b1e9d93b587b536c099bfcd3d29736ca3455f074ee815687",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleClearingOfLocalization",
+        "source_sha256": "a6257e7d112a12a0b1e9d93b587b536c099bfcd3d29736ca3455f074ee815687",
+        "exit_code": 0,
+        "seconds": 3.0761155410000356,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/ModuleClearingOfLocalization-actual-original-affine-chart-clearing-first01-20261011T1108-ModuleClearingOfLocalization.log",
+        "finished_at_utc": "2026-10-11T11:09:41.232404+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "0770377287fa19408d76081d1d3a82e95ed7d4295d6bba17f2c73dbe56ec512a"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorAffineChartClearing.lean",
+      "sha256": "f5a99ed3d326246b1a73a8dc749697136df26d6ea9fab5d0aaff63913e7639e4",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorAffineChartClearing",
+        "source_sha256": "f5a99ed3d326246b1a73a8dc749697136df26d6ea9fab5d0aaff63913e7639e4",
+        "exit_code": 0,
+        "seconds": 6.8829330269945785,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/IdentityDivisorAffineChartClearing-actual-original-affine-chart-clearing-first01-20261011T1108-IdentityDivisorAffineChartClearing.log",
+        "finished_at_utc": "2026-10-11T11:09:48.151527+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "3a48b7e5344cd4b9fab71f6b0ea21ea16d1b468608a3fe7ab0b41ffd50005ed4"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleOpenImmersionBasicOpenClearing.lean",
+      "sha256": "0f86d2e800eea5979686ad72f4e6db2cc5b2492a674700ffd773be2553e207a9",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleOpenImmersionBasicOpenClearing",
+        "source_sha256": "0f86d2e800eea5979686ad72f4e6db2cc5b2492a674700ffd773be2553e207a9",
+        "exit_code": 0,
+        "seconds": 4.076482036005473,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/ModuleOpenImmersionBasicOpenClearing-actual-open-immersion-clearing-first01-20261011T1102-ModuleOpenImmersionBasicOpenClearing.log",
+        "finished_at_utc": "2026-10-11T11:05:22.778097+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "a0e37e9ba368c054b11c8ba5b7363968abae13b6874322774dead07f7b3f4647"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleAffineClearingLocalization.lean",
+      "sha256": "5ce87ce2d15805dca62c112e54654848c1a1af94b03c1f6709edc2b5a8dcbc87",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleAffineClearingLocalization",
+        "source_sha256": "5ce87ce2d15805dca62c112e54654848c1a1af94b03c1f6709edc2b5a8dcbc87",
+        "exit_code": 0,
+        "seconds": 5.430601530999411,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/ModuleAffineClearingLocalization-actual-original-affine-tilde-comparison-first01-20261011T1112-ModuleAffineClearingLocalization.log",
+        "finished_at_utc": "2026-10-11T11:14:56.993262+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "ebdeb61df28a6d510be703d3c0a23980c9e5ce92ac44d1c48ad65337c1a656dc"
+    },
+    {
+      "path": "RequestProject/Vasiu/SheafIsoOfBasis.lean",
+      "sha256": "8312f6243358dbbabc7eafd3b1bd3395a589dd7f2f3efd900463083afde08f3a",
+      "receipt": {
+        "module": "RequestProject.Vasiu.SheafIsoOfBasis",
+        "source_sha256": "8312f6243358dbbabc7eafd3b1bd3395a589dd7f2f3efd900463083afde08f3a",
+        "exit_code": 0,
+        "seconds": 1.618308637989685,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/SheafIsoOfBasis-actual-affine-tilde-localization-namespacefix02-20261011T1100-SheafIsoOfBasis.log",
+        "finished_at_utc": "2026-10-11T11:05:04.091462+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "fcf90541810e7bcc5248d21457724f29b3e4ee0545fe4e280474a8741d43eb68"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleTildeFromLocalizedSections.lean",
+      "sha256": "cac922230751dd933bfd065c6a70eca35ef4f0ecb60acca141162fcfe4accc19",
+      "receipt": {
+        "module": "RequestProject.Vasiu.ModuleTildeFromLocalizedSections",
+        "source_sha256": "cac922230751dd933bfd065c6a70eca35ef4f0ecb60acca141162fcfe4accc19",
+        "exit_code": 0,
+        "seconds": 5.729841858003056,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/ModuleTildeFromLocalizedSections-actual-affine-tilde-explicit-categories04-20261011T1118-ModuleTildeFromLocalizedSections.log",
+        "finished_at_utc": "2026-10-11T11:20:09.203819+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "b18f58457384c8becdd87a719248dd8b248d4831213b09d38759201435d6652e"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorAffineTildeComparison.lean",
+      "sha256": "17d1c3d3a756189fb9db8b2f6280963aebb2fb08d4263e7d21d5d9fe2269095e",
+      "receipt": {
+        "module": "RequestProject.Vasiu.IdentityDivisorAffineTildeComparison",
+        "source_sha256": "17d1c3d3a756189fb9db8b2f6280963aebb2fb08d4263e7d21d5d9fe2269095e",
+        "exit_code": 0,
+        "seconds": 7.434238418005407,
+        "log": "verification/actual-finitely-presented-affine-models-20261011/IdentityDivisorAffineTildeComparison-actual-original-affine-tilde-ringfix02-20261011T1122-IdentityDivisorAffineTildeComparison.log",
+        "finished_at_utc": "2026-10-11T11:23:23.964742+00:00",
+        "memory_mb": 6500,
+        "threads": 1,
+        "timeout_seconds": 180
+      },
+      "log_sha256": "6f7f35b981e3a8e958e763938a738ddddcc3c97308dbe596ccba3097f3f2265b"
+    }
+  ],
+  "standard_axiom_reports": 13,
+  "reported_declarations": [
+    "AlgebraicGeometry.Scheme.Modules.HasBasicOpenClearing.of_localized_restrictions",
+    "AlgebraicGeometry.Scheme.Modules.HasBasicOpenClearing.restrict",
+    "AlgebraicGeometry.Scheme.Modules.affineRestrictionSectionsSemilinear",
+    "AlgebraicGeometry.Scheme.Modules.affine_basicOpenRestriction_isLocalizedModule",
+    "AlgebraicGeometry.Scheme.Modules.isIso_fromTilde\u0393_basicOpen",
+    "AlgebraicGeometry.Scheme.Modules.isIso_fromTilde\u0393_of_localized_restrictions",
+    "AlgebraicGeometry.Scheme.Modules.moduleSpec\u0393_restrict_finite",
+    "AlgebraicGeometry.Scheme.Modules.moduleSpec\u0393_smul_eq",
+    "TopCat.Sheaf.isIso_of_basis_components",
+    "VasiuICM.AbelianSchemeCore.exists_identityDivisor_affine_chart_clearing",
+    "VasiuICM.AbelianSchemeCore.exists_identityDivisor_affine_tilde_comparison",
+    "VasiuICM.AbelianSchemeCore.exists_identityDivisor_finite_affine_chart_clearing",
+    "VasiuICM.AbelianSchemeCore.exists_identityDivisor_finitely_presented_affine_models"
+  ],
+  "reused_parent_dependencies": [
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFiniteSections.lean",
+      "git_blob_sha": "1a3687f742089cb8a5d381ebae583bf878c469ad"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorTwoFrameCover.lean",
+      "git_blob_sha": "f20318f1984b3925381b025532d2dcec6eab30b0"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModulePairFrameBasicOpenClearing.lean",
+      "git_blob_sha": "d6ef19c64f8c734f29b6784bcef389a10b3a7949"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModulePushforwardBasicOpenClearing.lean",
+      "git_blob_sha": "4deee36ad1b65ff61124d686129a38223399a8e0"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorPushforwardLocalization.lean",
+      "git_blob_sha": "b80ff216ce1b09a9176177b1777c81b97e3a7f44"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSectionBasicOpenLocalization.lean",
+      "git_blob_sha": "7c86626a77dcde06c6cf6af245a4610d0be7ef42"
+    }
+  ],
+  "checks": "Focused exact-source checks only. No hosted CI or global audit run."
+}
