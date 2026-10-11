@@ -1,0 +1,7 @@
+'VasiuICM.AbelianSchemeCore.structureMap_isIso_of_integral_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.integralStructurePushforwardIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.integralStructurePushforwardIso_hom_app' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

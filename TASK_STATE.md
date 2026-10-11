@@ -1,5 +1,17 @@
 # Active task state
 
+## Actual structural pushforward over integral bases (2026-10-11)
+
+For the original AbelianSchemeCore over any integral base S, the actual structural map O_S to the pushforward of O_A is an isomorphism: its component on every open U is the original structural pullback from Gamma(S,U) to Gamma(A,f-inverse(U)). The global inverse is restriction along the original identity. For an arbitrary base, every actual field fibre has canonical global functions K, and field-change pullback is exactly the supplied field homomorphism under those canonical identifications.
+
+Nine exact local checks and thirty standard-only axiom reports establish
+actual base change, field-fibre constants and field-change naturality,
+reduced-scheme point detection, global functions over integral bases, and
+the all-open structural pushforward isomorphism. Receipts are recorded in
+verification/actual-original-integral-pushforward-20261011.
+
+This closes degree-zero structural pushforward for integral bases and actual field-fibre compatibility. It does not establish structural pushforward over arbitrary nonreduced bases, higher-cohomology base change, positive identity-divisor section ranks, relative Riemann-Roch, or arbitrary-family local Weierstrass presentation existence. Those remain open. M1 and Target M remain incomplete. Full EP belongs to the inverse limit; finite quotients retain smooth finite-type geometry. Canonical-model comparison, full Hecke action, CM reciprocity, and healthy-regular extension remain separate.
+
 ## Actual original-family global functions over a field (2026-10-11)
 
 For the original AbelianSchemeCore over every field K, the structural scalar map K to the actual global sections of its carrier is bijective, with inverse given by evaluation at the original identity. A canonical ring equivalence is constructed. Reducedness is derived from smoothness over the integral base Spec K; connectedness is descended from the stored geometric-connectedness condition after algebraic-closure base change; properness supplies integrality of actual global functions.
