@@ -1,0 +1,12 @@
+/workspace/shared/vasiu-resume-20261017T2348/compat-imports/RequestProject/Vasiu/AbelianIdentityStalkAlignedParameter.lean:25:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.AbelianSchemeCore.exists_identity_stalk_split_augmentation_on_regular_chart`:
+  [SmoothOfRelativeDimension 1 A.hom]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SmoothOfRelativeDimension 1 A.hom] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.AbelianSchemeCore.exists_identity_stalk_split_augmentation_on_regular_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.exists_identity_stalk_aligned_regular_augmentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

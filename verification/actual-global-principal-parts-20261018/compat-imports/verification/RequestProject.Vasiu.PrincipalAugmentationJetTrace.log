@@ -1,0 +1,16 @@
+/workspace/shared/vasiu-resume-20261017T2348/RequestProject/Vasiu/PrincipalAugmentationJetTrace.lean:49:12: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hji, Ne.symm hji]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/shared/vasiu-resume-20261017T2348/RequestProject/Vasiu/PrincipalAugmentationJetTrace.lean:49:34: warning: This simp argument is unused:
+  Ne.symm hji
+
+Hint: Omit it from the simp argument list.
+  simp [Pi.single_apply, hji,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵i̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.principalAugmentationJetTopCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.principalAugmentationJetTracePairing_monomials' depends on axioms: [propext, Classical.choice, Quot.sound]

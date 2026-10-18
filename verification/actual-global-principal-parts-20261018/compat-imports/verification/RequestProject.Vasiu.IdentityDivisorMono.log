@@ -1,0 +1,4 @@
+'VasiuICM.AbelianSchemeCore.unitToIdentityDivisor_app_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.unitToIdentityDivisor_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

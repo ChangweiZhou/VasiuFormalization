@@ -1,0 +1,17 @@
+/workspace/shared/vasiu-resume-20261017T2348/compat-imports/RequestProject/Reuse/AnthropicKaehlerBaseChange.lean:145:41: warning: This simp argument is unused:
+  algAU
+
+Hint: Omit it from the simp argument list.
+  simp only [algA̵U̵,̵ ̵a̵l̵g̵BV, algUV, Scheme.Hom.appLE_eq_app]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/shared/vasiu-resume-20261017T2348/compat-imports/RequestProject/Reuse/AnthropicKaehlerBaseChange.lean:145:48: warning: This simp argument is unused:
+  algBV
+
+Hint: Omit it from the simp argument list.
+  simp only [algAU, algB̵V̵,̵ ̵a̵l̵g̵UV, Scheme.Hom.appLE_eq_app]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/shared/vasiu-resume-20261017T2348/compat-imports/RequestProject/Reuse/AnthropicKaehlerBaseChange.lean:145:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

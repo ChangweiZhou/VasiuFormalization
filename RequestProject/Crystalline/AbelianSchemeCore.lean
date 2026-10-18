@@ -1,3 +1,6 @@
+import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.FieldTheory.IsAlgClosed.Basic
 import RequestProject.Crystalline.TorsionScheme
 
 /-!

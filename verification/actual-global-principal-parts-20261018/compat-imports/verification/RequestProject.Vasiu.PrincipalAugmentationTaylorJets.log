@@ -1,0 +1,6 @@
+'VasiuICM.principalAugmentationJetCoefficientsEquiv_apply_mk_division' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.principalAugmentationJetTopCoefficient_eq_taylor_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

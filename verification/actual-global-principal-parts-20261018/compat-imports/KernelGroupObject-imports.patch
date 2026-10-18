@@ -1,0 +1,8 @@
+--- published/RequestProject/Crystalline/KernelGroupObject.lean
++++ compatibility/RequestProject/Crystalline/KernelGroupObject.lean
+@@ -1,4 +1,4 @@
+-import Mathlib
++import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp_
+ 
+ /-!
+ # Kernels of homomorphisms of group objects

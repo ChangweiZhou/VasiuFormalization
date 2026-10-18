@@ -1,0 +1,11 @@
+/workspace/shared/vasiu-resume-20261017T2348/compat-imports/RequestProject/Vasiu/GroupIdentityDifferentialNormalForm.lean:27:4: warning: This simp argument is unused:
+  CategoryTheory.Functor.mapIso_hom
+
+Hint: Omit it from the simp argument list.
+  simp only [identitySourceEndpointIso, identityTargetEndpointIso, identityRawTargetEndpointIso,
+  ̲  ̲ ̲ ̲endpoint, Iso.trans_hom, Iso.trans_inv, Iso.symm_hom, Iso.app_hom, Iso.app_inv, C̵a̵t̵e̵g̵o̵r̵y̵T̵h̵e̵o̵r̵y̵.̵F̵u̵n̵c̵t̵o̵r̵.̵m̵a̵p̵I̵s̵o̵_̵h̵o̵m̵,̵ ̵Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GoodReductionJacobian.RelativeGroupLaw.identityDifferentialComparisonIso_normalForm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

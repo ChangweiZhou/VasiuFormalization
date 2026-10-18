@@ -1,3 +1,4 @@
+import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import RequestProject.Crystalline.MultiplicationByN
 import RequestProject.Crystalline.KernelGroupObject
 

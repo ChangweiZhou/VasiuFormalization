@@ -1,0 +1,9 @@
+'VasiuICM.AbelianSchemeCore.globalSections_eq_identity_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.globalSections_identity_pullback_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.integralBaseGlobalSectionsRingEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

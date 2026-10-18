@@ -1,0 +1,6 @@
+/workspace/shared/vasiu-resume-20261017T2348/compat-imports/RequestProject/Vasiu/IdentityPrincipalPartsSheafCoefficients.lean:24:35: warning: unused variable `hpre`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.AbelianSchemeCore.exists_identity_principal_parts_sheaf_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

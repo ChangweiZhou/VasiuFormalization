@@ -625,3 +625,10 @@ actual isomorphism of group schemes; see
   constructible, but it is not done.
 * **Descent of finite presentation along a faithfully flat tower** (the
   algebraic layer of Stacks 02VM), unchanged from round 6N.
+
+
+## 2026-10-18: actual global principal-part residue boundary
+
+Six checked local milestones now identify actual global positive-divisor principal parts with literal identity-stalk fraction/Taylor residues and prove the normalized off-identity overlap equation. Four import-only compatibility changes support the 178-module focused closure. The global Kaehler frame is constructed; a separate translation-invariance theorem is not exported.
+
+Still OPEN: global residue vanishing, the proper smooth-curve trace on the original carrier, local-residue/connecting-map compatibility, and the residue-zero lifting (Mittag-Leffler) converse. No full-repository or CI pass is claimed. See [the checked source audit](verification/actual-global-principal-parts-20261018/README.md) and [the direct trace reduction](verification/actual-global-principal-parts-20261018/DIRECT_RESIDUE_REDUCTION.md).

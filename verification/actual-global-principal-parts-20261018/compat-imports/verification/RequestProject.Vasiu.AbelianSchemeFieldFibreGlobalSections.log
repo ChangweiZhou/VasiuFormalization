@@ -1,0 +1,15 @@
+'VasiuICM.AbelianSchemeCore.fieldFibreIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.fieldFibre_connectedSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.fieldFibre_isReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.fieldFibre_globalSections_eq_identity_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.fieldFibre_globalSections_scalarMap_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.fieldFibreGlobalSectionsRingEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.fieldFibreGlobalSectionsRingEquiv_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

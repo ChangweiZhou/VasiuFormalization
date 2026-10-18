@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.AlgebraicGeometry.Pullbacks
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp_
 
 /-!
 # Actual group schemes over a base scheme
