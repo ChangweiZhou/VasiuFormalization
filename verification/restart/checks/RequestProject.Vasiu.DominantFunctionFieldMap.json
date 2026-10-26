@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.DominantFunctionFieldMap",
+  "module": "RequestProject.Vasiu.DominantFunctionFieldMap",
+  "source_sha256": "815a1d41fbc1326c4bc9ac40b6fcbbfc2b903ea8ae13eaf4b382ed1208830f01",
+  "exit_code": 0,
+  "elapsed_seconds": 7.530600530999436,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DominantFunctionFieldMap.olean",
+    "RequestProject/Vasiu/DominantFunctionFieldMap.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.DominantFunctionFieldMap.log"
+}
