@@ -1,0 +1,20 @@
+{
+  "name": "OriginalIdentityStalkJetAlgebraEquivV2",
+  "source_sha256": "895352e5630b52eca49fa664262627b1d935bc596a245939255c3a6c8c865434",
+  "exit_code": 0,
+  "elapsed_seconds": 10.659266810998815,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalIdentityStalkJetAlgebraEquivV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

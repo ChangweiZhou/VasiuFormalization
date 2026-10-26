@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ChartPolynomialStalkScalar",
+  "module": "RequestProject.Vasiu.ChartPolynomialStalkScalar",
+  "source_sha256": "34ecd18cb692f95e869a05e2905bf4953ea14034d3466764ce1644e2ce7f9295",
+  "exit_code": 0,
+  "elapsed_seconds": 6.519352818999323,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ChartPolynomialStalkScalar.olean",
+    "RequestProject/Vasiu/ChartPolynomialStalkScalar.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ChartPolynomialStalkScalar.log"
+}
