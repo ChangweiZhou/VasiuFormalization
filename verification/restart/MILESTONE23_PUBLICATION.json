@@ -1,0 +1,31 @@
+{
+  "baseline": "92afd029feffc3f3eb2bb70e36e8a0a82b805f56",
+  "scope": "milestone23 rebuilt actual whole-chart function-field basis",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ActualChartFunctionFieldBasis.lean",
+      "original_sha256": "ffe418485fb01b95387559402e2db056acd062e7f4ee57add48feaf184d03bc1",
+      "published_sha256": "ffe418485fb01b95387559402e2db056acd062e7f4ee57add48feaf184d03bc1",
+      "git_blob": "4e18b4ab8f5de8ba0b29d6243940a33a01ab2b7c"
+    },
+    {
+      "path": "verification/restart/MILESTONE23.md",
+      "original_sha256": "aa7ddac11ab1b542338334a60f736c418c6e8ea31a47daefcb167ac2938c5578",
+      "published_sha256": "aa7ddac11ab1b542338334a60f736c418c6e8ea31a47daefcb167ac2938c5578",
+      "git_blob": "2aa20b4fe8b03483644f379521daee8ff6e80018"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualChartFunctionFieldBasis.json",
+      "original_sha256": "3acf4b8116728eaebf9dc3ba9d3523417544b29fe9c78cbe6af9ba34b29c1513",
+      "published_sha256": "fcd442ef6f37f1235eae11a92ee9af6ec1b31df374a955aa746ea3f4b83bcf52",
+      "git_blob": "72407364e6c0341b1f6fe00de428a8d447ecb2dc"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualChartFunctionFieldBasis.log",
+      "original_sha256": "bd084ceb89fbf98bf04a7723a592ee0fb4a4b0393521a23d72f45123c1e73ddb",
+      "published_sha256": "bd084ceb89fbf98bf04a7723a592ee0fb4a4b0393521a23d72f45123c1e73ddb",
+      "git_blob": "cfa7e3adb4515a8d42d75e955a023fe02c6d967d"
+    }
+  ]
+}
