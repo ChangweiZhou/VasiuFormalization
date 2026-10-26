@@ -1,0 +1,20 @@
+{
+  "name": "SelectedJetFactorExtraPropertyV2",
+  "source_sha256": "c7996caf97fd590df660c01c3abcbce620987f3a7af19d268a9ca86445e6c69d",
+  "exit_code": 0,
+  "elapsed_seconds": 22.313266683999245,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/SelectedJetFactorExtraPropertyV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

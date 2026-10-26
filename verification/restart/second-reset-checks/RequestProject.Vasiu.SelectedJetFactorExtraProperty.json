@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SelectedJetFactorExtraProperty",
+  "module": "RequestProject.Vasiu.SelectedJetFactorExtraProperty",
+  "source_sha256": "c7996caf97fd590df660c01c3abcbce620987f3a7af19d268a9ca86445e6c69d",
+  "exit_code": 0,
+  "elapsed_seconds": 8.889945636998164,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SelectedJetFactorExtraProperty.olean",
+    "RequestProject/Vasiu/SelectedJetFactorExtraProperty.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.SelectedJetFactorExtraProperty.log"
+}
