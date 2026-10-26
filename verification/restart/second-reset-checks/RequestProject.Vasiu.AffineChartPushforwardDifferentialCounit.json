@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AffineChartPushforwardDifferentialCounit",
+  "module": "RequestProject.Vasiu.AffineChartPushforwardDifferentialCounit",
+  "source_sha256": "9795d8fdd881ca135ab546bd3fd3b32e5637b403791dfa59eb4d396f6e44d666",
+  "exit_code": 0,
+  "elapsed_seconds": 7.981438084003457,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineChartPushforwardDifferentialCounit.olean",
+    "RequestProject/Vasiu/AffineChartPushforwardDifferentialCounit.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineChartPushforwardDifferentialCounit.log"
+}

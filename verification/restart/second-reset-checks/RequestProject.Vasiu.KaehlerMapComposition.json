@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.KaehlerMapComposition",
+  "module": "RequestProject.Vasiu.KaehlerMapComposition",
+  "source_sha256": "5c312d12cc71a71d9238acbe6d3be9f7c22a0f4c65221c98a9f4472acc8a61a6",
+  "exit_code": 0,
+  "elapsed_seconds": 8.51840105500014,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/KaehlerMapComposition.olean",
+    "RequestProject/Vasiu/KaehlerMapComposition.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.KaehlerMapComposition.log"
+}
