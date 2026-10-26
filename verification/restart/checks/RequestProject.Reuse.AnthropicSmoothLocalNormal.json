@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Reuse.AnthropicSmoothLocalNormal",
+  "module": "RequestProject.Reuse.AnthropicSmoothLocalNormal",
+  "source_sha256": "dedb7a3c573267086789bfc1de9b71413f2768dae1412f9f6311344f06837b12",
+  "exit_code": 0,
+  "elapsed_seconds": 13.332236167999781,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicSmoothLocalNormal.olean",
+    "RequestProject/Reuse/AnthropicSmoothLocalNormal.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Reuse.AnthropicSmoothLocalNormal.log"
+}
