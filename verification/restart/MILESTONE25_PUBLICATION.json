@@ -1,0 +1,85 @@
+{
+  "baseline": "6247a3701c292aaf9b9910709c7b720277d675e7",
+  "scope": "milestone25 regular finite-free differential trace",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE25.md",
+      "original_sha256": "c1629ab340205ed18ca526ff96050fad63073b7db5e1a80cbe29ffcc8fd0d624",
+      "published_sha256": "c1629ab340205ed18ca526ff96050fad63073b7db5e1a80cbe29ffcc8fd0d624",
+      "git_blob": "926de02c31ad75d372f466a0f93305b4babaf477"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoinducedHomModule.lean",
+      "original_sha256": "0f998861a68338c5a1a0b425b9de5dcc353e99d05b560abe484552a5c15126bf",
+      "published_sha256": "0f998861a68338c5a1a0b425b9de5dcc353e99d05b560abe484552a5c15126bf",
+      "git_blob": "8156bf17992d3eb2b75caeb81768a69cd8699a06"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.CoinducedHomModule.json",
+      "original_sha256": "633adfc8afc09ef5f1f2ea8f7c85768a94a95589fc083423e98832ab77c00f00",
+      "published_sha256": "28c33e07b166bf639bbde592ced3391d9630828d6cd3ea7b7f9b51a8c2cff083",
+      "git_blob": "3773daa5dd9876d7dafa001bb0fc402201abe789"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.CoinducedHomModule.log",
+      "original_sha256": "2bb4566abe00334b8ea5e9b1945e54a660bad1d66ad51909cc9c5c8d4a5bfdfa",
+      "published_sha256": "2bb4566abe00334b8ea5e9b1945e54a660bad1d66ad51909cc9c5c8d4a5bfdfa",
+      "git_blob": "c0fd95828269199b79028039ab89079f2b71f597"
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixDifferentialTraceKernel.lean",
+      "original_sha256": "38fd0e8175f900d2256f0e5436c844eb93f06bf094a6861bc54017f138664487",
+      "published_sha256": "38fd0e8175f900d2256f0e5436c844eb93f06bf094a6861bc54017f138664487",
+      "git_blob": "3586f97c701a3ede11c088727ce48b9651daf109"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.MatrixDifferentialTraceKernel.json",
+      "original_sha256": "7e25baf0068244416273428de6196c8ac8164015d21447787f83885878f52a47",
+      "published_sha256": "df9ec76a7e6c07050a93bfd38c4ccf98877e1247c62832371ed975299424482d",
+      "git_blob": "3ce1fde06a7532a26439986273ef42320b9e12df"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.MatrixDifferentialTraceKernel.log",
+      "original_sha256": "339e6bc3ec3a42b67acfec8f533ffe804aeb14a97b91b22b2a52a926be09fd98",
+      "published_sha256": "72a4511d0d9e12337c9831a51c3ae10c6076360bcf48d85fcdc3a7c1760b6420",
+      "git_blob": "79a0a92903481bf5fc7fdae4ec6cbebce6afd61e"
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixDifferentialTrace.lean",
+      "original_sha256": "c437423003f8dc4d2e77939f23465ee56d7847365df22cabc53545fa42b4efb4",
+      "published_sha256": "c437423003f8dc4d2e77939f23465ee56d7847365df22cabc53545fa42b4efb4",
+      "git_blob": "86117cacbafbc7235b24f6d560eeb9949cec07ae"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.MatrixDifferentialTrace.json",
+      "original_sha256": "b8bae3eea32a0c740b546547d5018f576e57dd55ff35330fdb5ce2a3709cbd1e",
+      "published_sha256": "8ba479e5be2c0b574f880a93946bfe9f2b8820dc718639f8e6ab97efd980019a",
+      "git_blob": "e8a9932c90e53e28603d2dd03a2aea2064b12578"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.MatrixDifferentialTrace.log",
+      "original_sha256": "2fe869052ba67a19767437438028c0a8c2156e21c70d3a001a56948f92555080",
+      "published_sha256": "2fe869052ba67a19767437438028c0a8c2156e21c70d3a001a56948f92555080",
+      "git_blob": "65bcecc3db41896bf1032e4633910607c2e4adf9"
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeChartLeftMulMatrix.lean",
+      "original_sha256": "95603db4b47bacfbc2f26a2e37b2051414d011921c08f3e9a9c6ec5e2a2c4baa",
+      "published_sha256": "95603db4b47bacfbc2f26a2e37b2051414d011921c08f3e9a9c6ec5e2a2c4baa",
+      "git_blob": "0d272186d43600f79d74fcb4621c79039c847894"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.WholeChartLeftMulMatrix.json",
+      "original_sha256": "6b438282c14a23c782301940c9b7a17076e2012e3e861c046399781d2c311f0b",
+      "published_sha256": "314460d93cb2a0f32efc3afb6533a1bd65fd7067272f5e408dbd3d409f12ea9a",
+      "git_blob": "da3a283761b820ea700a9d7c8556c72d4bbcd4fb"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.WholeChartLeftMulMatrix.log",
+      "original_sha256": "2b34f9bbcd24bd854975b222fa7d5221286a40bd9e6aa8ca8029ed5927deded8",
+      "published_sha256": "2b34f9bbcd24bd854975b222fa7d5221286a40bd9e6aa8ca8029ed5927deded8",
+      "git_blob": "0a51391f63ddf86bfb03951418af639404325c93"
+    }
+  ]
+}
