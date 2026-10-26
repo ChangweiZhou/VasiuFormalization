@@ -1,0 +1,49 @@
+{
+  "baseline": "449318c21ad17b5aea0ee36f728a1b208850e090",
+  "scope": "focused checked milestone 39",
+  "normalization": "Receipt paths made portable; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE39.md",
+      "original_sha256": "772167880bcb2126b817f5d0c9a6b8f9b6b97b8b78a1fa399ff1d3984f38d32a",
+      "published_sha256": "772167880bcb2126b817f5d0c9a6b8f9b6b97b8b78a1fa399ff1d3984f38d32a",
+      "git_blob": "afd5d0236e246a2b7ada783bfd1910653ca7bf34"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineLaurentOverlapRing.lean",
+      "original_sha256": "f5469534e98ede0b5c8bf796f28b98aa6cd7597ca0765205bf506f0708a5babc",
+      "published_sha256": "f5469534e98ede0b5c8bf796f28b98aa6cd7597ca0765205bf506f0708a5babc",
+      "git_blob": "d747607cbf8edf233864309db3d9b770616ddea8"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveLineLaurentOverlapRing.json",
+      "original_sha256": "137011c675cbc3bc42c7d0f0fb453d8e7880f6e68f63b33cf130ce34b4dffd58",
+      "published_sha256": "3c6bbe82f4444762fa803b5d20045da0ff0aa2f5f4d8768e60db5eaacd0a39b6",
+      "git_blob": "8b60c972359f033663dcb5c442da17ed8b2c2655"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveLineLaurentOverlapRing.log",
+      "original_sha256": "8532cf1a73af3df004e06ffe06316b078f04f7bbd7eae718851713e53bbd2574",
+      "published_sha256": "8532cf1a73af3df004e06ffe06316b078f04f7bbd7eae718851713e53bbd2574",
+      "git_blob": "bc5cd7ce546430597f77d12fe8445c050ded5d31"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineLaurentOverlapSections.lean",
+      "original_sha256": "9cbba7b19ae89d162beeea34fa80276859acee6c9568c975546189ba7090ab37",
+      "published_sha256": "9cbba7b19ae89d162beeea34fa80276859acee6c9568c975546189ba7090ab37",
+      "git_blob": "81928d58e44aa14baa50113be48ebe7b63308d6e"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveLineLaurentOverlapSections.json",
+      "original_sha256": "e27eea375f26e44ef6d76bd68670ff6f04d04150a4c897940ad37b8e19dec940",
+      "published_sha256": "509e0141bdf1f34cbed4e9f5a173206c381f8be362a270647156644df9f24e3d",
+      "git_blob": "0767f14501abdaeb59de843c12081d8826cdbbb7"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveLineLaurentOverlapSections.log",
+      "original_sha256": "f66cf97452635892694210d1d72fec154f2f94008295cec6aa5c1d5b4168bde5",
+      "published_sha256": "f66cf97452635892694210d1d72fec154f2f94008295cec6aa5c1d5b4168bde5",
+      "git_blob": "aca62d7f5b7c18804f0b20136ab5945ef0197da9"
+    }
+  ]
+}
