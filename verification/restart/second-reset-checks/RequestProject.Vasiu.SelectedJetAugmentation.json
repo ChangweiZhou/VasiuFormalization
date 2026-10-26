@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SelectedJetAugmentation",
+  "module": "RequestProject.Vasiu.SelectedJetAugmentation",
+  "source_sha256": "29695448f096d62331249b351e312528ad49a07e7700441593f5b2f27d77e921",
+  "exit_code": 0,
+  "elapsed_seconds": 7.6042328139992605,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SelectedJetAugmentation.olean",
+    "RequestProject/Vasiu/SelectedJetAugmentation.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.SelectedJetAugmentation.log"
+}

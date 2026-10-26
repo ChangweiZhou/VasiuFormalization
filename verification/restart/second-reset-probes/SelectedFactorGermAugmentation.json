@@ -1,0 +1,20 @@
+{
+  "name": "SelectedFactorGermAugmentation",
+  "source_sha256": "9b931bcc3252112d2de043e0ae2e075ae5c351688a2c75fe98f3e8e1cbb42f2f",
+  "exit_code": 0,
+  "elapsed_seconds": 5.479202357000759,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/SelectedFactorGermAugmentation.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

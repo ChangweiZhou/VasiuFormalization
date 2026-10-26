@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SelectedJetDifferentialAllForms",
+  "module": "RequestProject.Vasiu.SelectedJetDifferentialAllForms",
+  "source_sha256": "128db9ca7c8e92af7e0db56a75acbce10e87ab7e6efe21c1eb4fe3a6134dc238",
+  "exit_code": 0,
+  "elapsed_seconds": 10.432789754999249,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SelectedJetDifferentialAllForms.olean",
+    "RequestProject/Vasiu/SelectedJetDifferentialAllForms.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.SelectedJetDifferentialAllForms.log"
+}
