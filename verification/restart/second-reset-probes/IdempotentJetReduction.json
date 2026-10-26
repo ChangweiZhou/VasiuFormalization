@@ -1,0 +1,20 @@
+{
+  "name": "IdempotentJetReduction",
+  "source_sha256": "b946028a47b2ab89e046df30950e124189664fc30238190cbd2b8fd6631f1f2b",
+  "exit_code": 0,
+  "elapsed_seconds": 5.188492798999505,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/IdempotentJetReduction.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
