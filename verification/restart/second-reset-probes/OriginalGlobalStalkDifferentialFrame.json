@@ -1,0 +1,20 @@
+{
+  "name": "OriginalGlobalStalkDifferentialFrame",
+  "source_sha256": "50d358bca666e6227e4d3c2826c23ae3014e67f0467d70fe131d680edb232f33",
+  "exit_code": 0,
+  "elapsed_seconds": 7.309606377002638,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalGlobalStalkDifferentialFrame.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.FieldBaseOpenCoefficientEquiv",
+  "module": "RequestProject.Vasiu.FieldBaseOpenCoefficientEquiv",
+  "source_sha256": "ec05a08cf47e11b72e33528e52434df3c012fc80a7060172d1b689691e6cbcbc",
+  "exit_code": 0,
+  "elapsed_seconds": 5.955388229998789,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FieldBaseOpenCoefficientEquiv.olean",
+    "RequestProject/Vasiu/FieldBaseOpenCoefficientEquiv.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.FieldBaseOpenCoefficientEquiv.log"
+}
