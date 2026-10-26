@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.PrincipalPartsMVTraceLeftTerm",
+  "module": "RequestProject.Vasiu.PrincipalPartsMVTraceLeftTerm",
+  "source_sha256": "06af06b0d4ae10f20612f5bd1e817eadd0e17b5024258708ec89c86ed0bfea2e",
+  "exit_code": 0,
+  "elapsed_seconds": 31.987988987999415,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PrincipalPartsMVTraceLeftTerm.olean",
+    "RequestProject/Vasiu/PrincipalPartsMVTraceLeftTerm.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.PrincipalPartsMVTraceLeftTerm.log"
+}

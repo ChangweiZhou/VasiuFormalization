@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.PrincipalPartsMVOffIdentityDifference",
+  "module": "RequestProject.Vasiu.PrincipalPartsMVOffIdentityDifference",
+  "source_sha256": "dfad7ca4ca29d2f5caec470c57dfb152566ff5c202de6d46e550458dfe581060",
+  "exit_code": 0,
+  "elapsed_seconds": 11.746441694998794,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PrincipalPartsMVOffIdentityDifference.olean",
+    "RequestProject/Vasiu/PrincipalPartsMVOffIdentityDifference.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.PrincipalPartsMVOffIdentityDifference.log"
+}

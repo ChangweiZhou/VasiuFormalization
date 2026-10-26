@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.IdentityPrincipalPartsPairedPushforward",
+  "module": "RequestProject.Vasiu.IdentityPrincipalPartsPairedPushforward",
+  "source_sha256": "cf4041cf13526daf82a3d550523227fd754899a87f0a4f7e8ba8bcd976222475",
+  "exit_code": 0,
+  "elapsed_seconds": 16.044377030997566,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdentityPrincipalPartsPairedPushforward.olean",
+    "RequestProject/Vasiu/IdentityPrincipalPartsPairedPushforward.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.IdentityPrincipalPartsPairedPushforward.log"
+}
