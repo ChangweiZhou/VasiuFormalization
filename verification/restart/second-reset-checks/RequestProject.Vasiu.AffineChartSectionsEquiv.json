@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AffineChartSectionsEquiv",
+  "module": "RequestProject.Vasiu.AffineChartSectionsEquiv",
+  "source_sha256": "4f94f575c92a30ec70c03f7908974d33bbeac21afc7775a5396f2a34598fef78",
+  "exit_code": 0,
+  "elapsed_seconds": 16.891288026999973,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineChartSectionsEquiv.olean",
+    "RequestProject/Vasiu/AffineChartSectionsEquiv.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineChartSectionsEquiv.log"
+}

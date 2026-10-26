@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveAffineGenericDifferentialInjection",
+  "module": "RequestProject.Vasiu.ProjectiveAffineGenericDifferentialInjection",
+  "source_sha256": "5b95efe68d2c596019e3e490ecd194e3bffef85964af4e0e9ddbc0d9e6c1a80f",
+  "exit_code": 0,
+  "elapsed_seconds": 14.807372182000108,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveAffineGenericDifferentialInjection.olean",
+    "RequestProject/Vasiu/ProjectiveAffineGenericDifferentialInjection.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveAffineGenericDifferentialInjection.log"
+}
