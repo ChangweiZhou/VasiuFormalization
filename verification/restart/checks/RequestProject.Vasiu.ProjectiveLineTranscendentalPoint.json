@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveLineTranscendentalPoint",
+  "module": "RequestProject.Vasiu.ProjectiveLineTranscendentalPoint",
+  "source_sha256": "76639ab7c705986573de3546b52e41ca731c0445d755036399dfe64573eb9152",
+  "exit_code": 0,
+  "elapsed_seconds": 5.666542689999915,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveLineTranscendentalPoint.olean",
+    "RequestProject/Vasiu/ProjectiveLineTranscendentalPoint.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.ProjectiveLineTranscendentalPoint.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProperCurveFiniteMap",
+  "module": "RequestProject.Vasiu.ProperCurveFiniteMap",
+  "source_sha256": "8908f745b8784fb45560819e80e1c57707b90b52635921302cbad940cd9c70e1",
+  "exit_code": 0,
+  "elapsed_seconds": 15.940911968000364,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProperCurveFiniteMap.olean",
+    "RequestProject/Vasiu/ProperCurveFiniteMap.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.ProperCurveFiniteMap.log"
+}
