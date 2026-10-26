@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.MayerVietorisLocalLiftClass",
+  "module": "RequestProject.Vasiu.MayerVietorisLocalLiftClass",
+  "source_sha256": "7bfd480e38837b18da6dc6b84779266f8194c19b42bbcbc534ae93235ffc4b1a",
+  "exit_code": 0,
+  "elapsed_seconds": 20.941116055999373,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/MayerVietorisLocalLiftClass.olean",
+    "RequestProject/Vasiu/MayerVietorisLocalLiftClass.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.MayerVietorisLocalLiftClass.log"
+}
