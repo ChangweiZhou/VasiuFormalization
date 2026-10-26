@@ -1,0 +1,20 @@
+{
+  "base_commit": "cc62483c5e7d57e5b018d4d75d7e695eb1cf91c3",
+  "source": "RequestProject/Vasiu/AbelianCurveDifferentialDerivedObstruction.lean",
+  "source_sha256": "8cf2d6e4095f360eb87913453e3df89f044b9f9b701e6e3baa09254c8ba5ca40",
+  "exit_code": 0,
+  "elapsed_seconds": 15.740580246085301,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/shared/vasiu-differential-ext-20261026/RequestProject/Vasiu/AbelianCurveDifferentialDerivedObstruction.lean"
+  ],
+  "log": "verification/AbelianCurveDifferentialDerivedObstruction.log",
+  "no_named_olean_requested": true
+}

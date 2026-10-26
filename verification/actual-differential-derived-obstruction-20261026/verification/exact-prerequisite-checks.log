@@ -1,0 +1,21 @@
+4594aaff81fb2d2d34174310f6f9a3226445c59c3c91a88e00c1f26f148e6b4b  RequestProject/Vasiu/ModuleGlobalSectionHom.lean
+'AlgebraicGeometry.Scheme.Modules.globalSectionHomAddEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicGeometry.Scheme.Modules.globalSectionHomEquiv_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+6b5774669a334a8e13b4652cc864c1b3d1408de74466376c046d1a7fce4e4bbc  RequestProject/Vasiu/ModuleSheafDerivedExt.lean
+c0e112953a3a8df2814043326cd416ee3f32d5ba9cc8421961b1930c4db7cc9d  RequestProject/Vasiu/ModuleSectionConnectingMap.lean
+bae83b8ae5c2bc622ab42b53f597c38038fed44c9bad34c7ebad35638d6a2791  RequestProject/Vasiu/ModuleSectionConnectingObstruction.lean
+3d407b7e22d1514bbbcc82c6ac72b9438d9d69997a813707afaefb79aa527ba8  RequestProject/Vasiu/IdentityPrincipalPartsDerivedObstruction.lean
+6daafe819c918d417253be13ca8e6c46233a7fa54317c24a0184e179471b76d0  RequestProject/Vasiu/ModuleGlobalScalarCenter.lean
+'AlgebraicGeometry.Scheme.Modules.globalScalarCenterRingHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+728303640da3b867485422c9d40e6898181f17ae206d4d56e74946f0eae9d778  RequestProject/Vasiu/ModuleGlobalLinear.lean
+'AlgebraicGeometry.Scheme.Modules.globalSectionLinear_smul_app' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlgebraicGeometry.Scheme.Modules.globalSectionHomLinearEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+c03f50db4b868d0db696e76da4610b6923055dfe9629091287f3fe474bd51ef9  RequestProject/Vasiu/ModuleSectionConnectingLinear.lean
+'AlgebraicGeometry.Scheme.Modules.sectionConnectingLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicGeometry.Scheme.Modules.sectionConnectingLinear_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
