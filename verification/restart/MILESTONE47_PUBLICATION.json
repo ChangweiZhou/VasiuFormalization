@@ -1,0 +1,49 @@
+{
+  "baseline": "1c7d581a06eaec803d9d91b312cd738a1b2bb6f5",
+  "scope": "focused checked milestone 47",
+  "normalization": "Receipt paths made portable; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE47.md",
+      "original_sha256": "3b910d10b0990e88eb9e3860f2aff44d3a72d1423359b52082500060b107ed97",
+      "published_sha256": "3b910d10b0990e88eb9e3860f2aff44d3a72d1423359b52082500060b107ed97",
+      "git_blob": "e6c11e9f82e9ad91d88aec8eb877ff556caeb050"
+    },
+    {
+      "path": "RequestProject/Vasiu/FixedIdentitySeparatingParameter.lean",
+      "original_sha256": "dcb26718985c7f8f0dd9f2e03628ffcb9c14eee3ab0a9e856be9050335a928e2",
+      "published_sha256": "dcb26718985c7f8f0dd9f2e03628ffcb9c14eee3ab0a9e856be9050335a928e2",
+      "git_blob": "1780e265f72683a1d1192b25221d81218329b2ae"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.FixedIdentitySeparatingParameter.json",
+      "original_sha256": "da29e4fb944745089779190df337c2b501766b6d601910bb13e0aa0bd221d1e9",
+      "published_sha256": "8c337a8692870e0be8208ba514d2d4a1576e5df3f03a48c6fd1acf402edb50ea",
+      "git_blob": "30009553ca1c09b524321676c2be34968053bb98"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.FixedIdentitySeparatingParameter.log",
+      "original_sha256": "a71767fab80e8763583f0e3f4dff87ed3f3e24f13f07ea9339c877646008da23",
+      "published_sha256": "a71767fab80e8763583f0e3f4dff87ed3f3e24f13f07ea9339c877646008da23",
+      "git_blob": "0707968a326928b92ca0c1648449f760b998a7dd"
+    },
+    {
+      "path": "RequestProject/Vasiu/ArtinianSelectedIdempotent.lean",
+      "original_sha256": "d0b35f4db84f12651c0316c3dd27b1fe14fdd898b6edb1f19c651619e6308471",
+      "published_sha256": "d0b35f4db84f12651c0316c3dd27b1fe14fdd898b6edb1f19c651619e6308471",
+      "git_blob": "f4041294fe924287caa7a5971499a5376deb9dae"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ArtinianSelectedIdempotent.json",
+      "original_sha256": "a9a5a19319a543be92f62d64ec3932be2505a7d3368d14172f939617a0b756cb",
+      "published_sha256": "53f4ac77bdd72e91d18aec76e1208f8b20b40b34001de73042f9c4e3d5c674a2",
+      "git_blob": "899f944edfe62ba645c0352a4e997218504c93b9"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ArtinianSelectedIdempotent.log",
+      "original_sha256": "b6d09b9bdb185f880939ef0e870712158aeaf8f72079087cdbabba9522e9343d",
+      "published_sha256": "b6d09b9bdb185f880939ef0e870712158aeaf8f72079087cdbabba9522e9343d",
+      "git_blob": "52bb8e20e03e4bb62e467d7000a1f3f956d86408"
+    }
+  ]
+}

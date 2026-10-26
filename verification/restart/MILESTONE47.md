@@ -1,0 +1,7 @@
+# Rebuilt milestone 47 — retain the supplied identity parameter; select a nonreduced fibre
+
+The strengthened finite separating parameter producer starts from the SAME supplied identity stalk parameter t and its actual nonzero/maximal-ideal-generator data. It retains the literal generic parameter equation, FULL stalk alignment, actual origin image, over-base equation, finite/surjective map and actual generic finite/separable extension. Nonunit status is derived. It does not try to infer those omitted outputs from an earlier weaker existential or use uniformizer-change invariance. Numerical trace constructions can be specialized to this retained map without changing the structural K action.
+
+A separate small native algebra producer constructs an actual idempotent selecting one specified maximal residue fibre of a commutative Artinian ring. Nilpotents in all factors are retained; no reducedness or identification of the selected factor with K is assumed. This is a preparatory ingredient, not the geometric jet identification or differential trace/residue comparison.
+
+Both named modules passed fixed-cap focused Lean 4.28.0 checks with standard printed axioms. No global build or aggregate audit. The original supplied-global-differential boundary attachment is blocked temporarily by a fixed-timeout existing pullback-coherence dependency; that unfinished check is excluded. Original local residue equality and the Mittag–Leffler converse remain open.
