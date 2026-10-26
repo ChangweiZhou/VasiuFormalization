@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ParameterMapNumericalDifferentialTrace",
+  "module": "RequestProject.Vasiu.ParameterMapNumericalDifferentialTrace",
+  "source_sha256": "f751c47f0e8f289b562095f49631185dd3381b445af7acc534924b9cebd43237",
+  "exit_code": 0,
+  "elapsed_seconds": 26.16919084899928,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ParameterMapNumericalDifferentialTrace.olean",
+    "RequestProject/Vasiu/ParameterMapNumericalDifferentialTrace.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ParameterMapNumericalDifferentialTrace.log"
+}
