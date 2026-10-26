@@ -1,0 +1,9 @@
+# Milestone 76 — constructive finite-band representation and actual transition
+
+For a finite invertible Laurent transition matrix G with inverse H, the finite upper support of H produces a finite band for every K-linear functional annihilating the literal polynomial and G-times-inverse-polynomial lattices. A finite-support Laurent vector is constructed from its monomial moments; its residue pairing equals the functional on ALL Laurent vectors. The zero-chart condition produces an actual polynomial representative. No finite-band, representation, or perfectness premise is supplied. The infinity dual-lattice identity is still a separate next step.
+
+For the original whole chart sections, both actual restriction-coordinate formulas and the actual inverse transition matrices are constructed from localized bases. Equal index types are derived from basis index equivalence; no gluing matrix or restriction comparison is assumed. The original-K scalar compatibility and the functional attachment remain separate steps.
+
+Two additional algebra kernels are checked: the actual relative tensor product over K[X] is the quotient of B tensor_K B by the single balancing equation for the original image of X, with exact pure-tensor formula; and the actual algebra trace is the finite coinduced-dual sum of basis vectors times coordinate functionals. These require no monogenic whole-algebra presentation, separability, generic field, or trace-perfectness premise.
+
+Six source probes passed focused Lean 4.28 checks at the unchanged fixed limits (200000/20000 heartbeats, one thread, 6500 MB), with only propext, Classical.choice, Quot.sound. Needed named dependency checks are included. Harmless linter warnings retained. No aggregate build or CI pass claimed. Integral trace perfectness, actual dual-section gluing, numerical boundary detection, and the ML converse remain open.
