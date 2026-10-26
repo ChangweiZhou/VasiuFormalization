@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveOverlapLaurentAlgebra",
+  "module": "RequestProject.Vasiu.ProjectiveOverlapLaurentAlgebra",
+  "source_sha256": "b59f585ad2b893d190fbc62e0ce3b6960341c00fa901700d2e23c6a712c1b56a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.317293890999281,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveOverlapLaurentAlgebra.olean",
+    "RequestProject/Vasiu/ProjectiveOverlapLaurentAlgebra.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveOverlapLaurentAlgebra.log"
+}
