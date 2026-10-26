@@ -1,0 +1,20 @@
+{
+  "name": "OriginalParameterDifferentialTraceMV",
+  "source_sha256": "e5c4fc05b28b17e767a01ae83337c94d5433af9cfdfe53b41fa3432461748b05",
+  "exit_code": 0,
+  "elapsed_seconds": 23.14020789100323,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalParameterDifferentialTraceMV.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
