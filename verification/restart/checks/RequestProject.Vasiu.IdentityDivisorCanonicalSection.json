@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalPrincipalPartsAffineLift",
+  "module": "RequestProject.Vasiu.IdentityDivisorCanonicalSection",
+  "source_sha256": "a30311a41923b791554862f48b57a1995dc9effed5cbe98081a42b9d9d0f1155",
+  "exit_code": 0,
+  "elapsed_seconds": 13.420778484999573,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdentityDivisorCanonicalSection.olean",
+    "RequestProject/Vasiu/IdentityDivisorCanonicalSection.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorCanonicalSection.log"
+}

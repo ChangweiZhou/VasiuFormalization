@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalPrincipalPartsAffineLift",
+  "module": "RequestProject.Crystalline.KernelGroupObject",
+  "source_sha256": "22cde6cd2b7bceaa0ec6f46411a6798aa5c6d33ee4d5c7a32d3eceb6f726b937",
+  "exit_code": 0,
+  "elapsed_seconds": 4.802222969000468,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Crystalline/KernelGroupObject.olean",
+    "RequestProject/Crystalline/KernelGroupObject.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Crystalline.KernelGroupObject.log"
+}

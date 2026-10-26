@@ -1,0 +1,270 @@
+{
+  "scope": "exact transitive baseline prerequisites of original identityDivisorShortComplex, not repository audit",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "modules": [
+    {
+      "module": "RequestProject.Vasiu.FrameCokernelCoordinates",
+      "path": "RequestProject/Vasiu/FrameCokernelCoordinates.lean",
+      "blob": "2cf41bd8556c892fbc1f1d66feebf3218e42d08d",
+      "sha256": "3ce7dfd052c8ecdc6ad60ffc1627b53da60a48c667670bc53a512377b21e232a",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.FrameCokernelCoordinates.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.FrameCokernelCoordinates.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.FrameRegularMapInjective",
+      "path": "RequestProject/Vasiu/FrameRegularMapInjective.lean",
+      "blob": "8ec39cd86b03bda914e67c5e749b1856a529254d",
+      "sha256": "b5b3265e1641337854f6194ec112f369c01a14aa806bc717a468678127b34d34",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.FrameRegularMapInjective.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.FrameRegularMapInjective.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomPresheaf",
+      "path": "RequestProject/Vasiu/ModuleLocalHomPresheaf.lean",
+      "blob": "a0fa0175cb6e90fd53db20d855f4440a8669a0c3",
+      "sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomPresheaf.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomPresheaf.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineSectionBases",
+      "path": "RequestProject/Reuse/AnthropicAffineSectionBases.lean",
+      "blob": "4f06a6d66c9a48a6ced0ce14c4829e6963018903",
+      "sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicAffineSectionBases.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicAffineSectionBases.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleFrames",
+      "path": "RequestProject/Reuse/AnthropicModuleFrames.lean",
+      "blob": "62292f91170eacbffbbf337c05f8578aeeecf72e",
+      "sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicModuleFrames.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicModuleFrames.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomFrame",
+      "path": "RequestProject/Vasiu/ModuleLocalHomFrame.lean",
+      "blob": "fc03a21ea1c99d3d62ccde07af9d226ee4e9af4a",
+      "sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomFrame.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomFrame.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleFramePrincipalParts",
+      "path": "RequestProject/Vasiu/ModuleFramePrincipalParts.lean",
+      "blob": "f3ccc9d11b27a3a81a6f8575dd75a3272b48febb",
+      "sha256": "63447088e1b19e9038ae88650f0751813eee749dfe092a045a365d8edc7a8fc3",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleFramePrincipalParts.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleFramePrincipalParts.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomAdditive",
+      "path": "RequestProject/Vasiu/ModuleLocalHomAdditive.lean",
+      "blob": "fbc3e608d7a8ba808487eac3b295e8c00e774172",
+      "sha256": "2cc3fb7d1767b732f747a7a825474e786a6808ab9a45a48365660c139ab1228e",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomAdditive.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomAdditive.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomScalars",
+      "path": "RequestProject/Vasiu/ModuleLocalHomScalars.lean",
+      "blob": "ac4ce2973f694b6f8e64c35a2f1fb2c851586120",
+      "sha256": "85a4f8fbfd1c15d263ca0332260c5d07b6f21efba1f39b8de3309f7cf4d20c24",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomScalars.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomScalars.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomSheaf",
+      "path": "RequestProject/Vasiu/ModuleLocalHomSheaf.lean",
+      "blob": "08e07a19ce74d98851a3d250e712e36a4fb2b817",
+      "sha256": "75c54d6611d5a30ce84a4df4cc96b30a344a8fe32991e14249617cb5285b0a4c",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomSheaf.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomSheaf.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHom",
+      "path": "RequestProject/Vasiu/ModuleLocalHom.lean",
+      "blob": "15f1c1d110ca13aee493deadaef6eaee489fe06a",
+      "sha256": "c8ec3c03a917d1bda6c7e292898037aeb7fdba400590926a66343ea4bca23a47",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHom.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHom.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomFromMorphism",
+      "path": "RequestProject/Vasiu/ModuleLocalHomFromMorphism.lean",
+      "blob": "8a64ba3ce98e81bdb11b4665919cbd04a90cbf43",
+      "sha256": "87f6da658f1f81fc702baa96576093c494dd96c4ff48de05d102e7707953866a",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomFromMorphism.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomFromMorphism.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleDualFrames",
+      "path": "RequestProject/Vasiu/ModuleDualFrames.lean",
+      "blob": "48ecf9a59997d8632522afbf380a3bd2abb481cf",
+      "sha256": "ceaa89c371edf597b64688f970eb131b8be59b49f8cd948bdfe99c25d9a3e32c",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.ModuleDualFrames.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.ModuleDualFrames.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealSheafModules",
+      "path": "RequestProject/Vasiu/IdealSheafModules.lean",
+      "blob": "69d538815cb61d5a814802280a5c78d86f18b289",
+      "sha256": "4a5e8315a9e83b101a1361b1ea8598f2fd7bac12aa2554402ac99fb3ca726c17",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdealSheafModules.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdealSheafModules.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealDivisorModuleMap",
+      "path": "RequestProject/Vasiu/IdealDivisorModuleMap.lean",
+      "blob": "d31cc630570db67483b368ebf7a485e5517d65a8",
+      "sha256": "5bc6f6afb669b41aff344259319837d02416b1a40ada58172572ece35a97fb76",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdealDivisorModuleMap.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdealDivisorModuleMap.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealSheafModuleSections",
+      "path": "RequestProject/Vasiu/IdealSheafModuleSections.lean",
+      "blob": "ac668c579c6c8b8f12137a1546af5e1318747721",
+      "sha256": "9dd3ddc99cdf77fb842b256135f78dec84bca0a17e7a264ecccb0f20a5f60ffe",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdealSheafModuleSections.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdealSheafModuleSections.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealSheafModuleFrames",
+      "path": "RequestProject/Vasiu/IdealSheafModuleFrames.lean",
+      "blob": "fe0c084609a9416b15cee3cbfc547663548ce481",
+      "sha256": "ea70c746611cf0cbde9baef4394b50755841f55260b65782cae925ee008dacb3",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdealSheafModuleFrames.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdealSheafModuleFrames.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdealDivisorMapInjective",
+      "path": "RequestProject/Vasiu/IdealDivisorMapInjective.lean",
+      "blob": "58e8168e7b12c644c05197a3ab01f6289bf26233",
+      "sha256": "4aa3e18da2a2bd84363be5992d4bb90597642399987033752cd29f09e4768adb",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdealDivisorMapInjective.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdealDivisorMapInjective.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRingFlatRank",
+      "path": "RequestProject/Reuse/AnthropicRingFlatRank.lean",
+      "blob": "15eb193e2e888d26f22d337c6fdc1ef4f99f08b0",
+      "sha256": "931cfe5800a9121d6643f0205c0db8a30e3110f6e8c68f78c163c51e8f3709c0",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicRingFlatRank.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicRingFlatRank.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineCompat",
+      "path": "RequestProject/Reuse/AnthropicAffineCompat.lean",
+      "blob": "19bea7c426eaca9b63bc11b7e5dd02b1d41a4af0",
+      "sha256": "bc4e7c7df63ac6f7ae667a20edeeda317ca86f5d37461925d4e54023fbab4699",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicAffineCompat.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicAffineCompat.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSchemeFlatRank",
+      "path": "RequestProject/Reuse/AnthropicSchemeFlatRank.lean",
+      "blob": "20ae2298ec14e3c7e95ccdb11f6bfff692ac7b62",
+      "sha256": "9bf4dc10354c6431db31ea69416628a3fda5f8df2fcf3944db523dff8fa11665",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicSchemeFlatRank.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicSchemeFlatRank.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeDivisor",
+      "path": "RequestProject/Reuse/AnthropicRelativeDivisor.lean",
+      "blob": "39e3eecae10edbd919440c8299b56261f567cf69",
+      "sha256": "c4839b8ac8e93ea376979f955a42fec3d627961e8f27582f9249a74f1aef25a4",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicRelativeDivisor.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicRelativeDivisor.log"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicSectionCartier",
+      "path": "RequestProject/Reuse/AnthropicSectionCartier.lean",
+      "blob": "9fff1e23aa673386d19faff5c9cec5ad338b6cfa",
+      "sha256": "ffb89ef8f1d0d77afb1fab7c9c2cb3c3fe3d1f8032a5124f22dfe7992f23ba5a",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicSectionCartier.json",
+      "log": "verification/restart/checks/RequestProject.Reuse.AnthropicSectionCartier.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.GroupSchemeOver",
+      "path": "RequestProject/Crystalline/GroupSchemeOver.lean",
+      "blob": "cca60e6e314af797047ab832c01e5f279ed0ed58",
+      "sha256": "676ae1fe735200f008a5f07d5ad96c1a9c1de7018b3c0b8965e607bf6290af49",
+      "receipt": "verification/restart/checks/RequestProject.Crystalline.GroupSchemeOver.json",
+      "log": "verification/restart/checks/RequestProject.Crystalline.GroupSchemeOver.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.MultiplicationByN",
+      "path": "RequestProject/Crystalline/MultiplicationByN.lean",
+      "blob": "a8f6d7255ba47e54933c67f7b6c98ba4179ebd97",
+      "sha256": "440714b7c38af41fe98df8a3138cde3d3336823cab29cc5b30aec4fd0071e136",
+      "receipt": "verification/restart/checks/RequestProject.Crystalline.MultiplicationByN.json",
+      "log": "verification/restart/checks/RequestProject.Crystalline.MultiplicationByN.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.KernelGroupObject",
+      "path": "RequestProject/Crystalline/KernelGroupObject.lean",
+      "blob": "6fecd4b3031ff87d6c43f8a6ffda9df5d8ce94ae",
+      "sha256": "22cde6cd2b7bceaa0ec6f46411a6798aa5c6d33ee4d5c7a32d3eceb6f726b937",
+      "receipt": "verification/restart/checks/RequestProject.Crystalline.KernelGroupObject.json",
+      "log": "verification/restart/checks/RequestProject.Crystalline.KernelGroupObject.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.TorsionScheme",
+      "path": "RequestProject/Crystalline/TorsionScheme.lean",
+      "blob": "8a8e55ff835b26defc81a876a76891d34d80a060",
+      "sha256": "a997f6b289ef3574883c8b68be2b64010063fd1ce8f7affb26f60d90e2162fcb",
+      "receipt": "verification/restart/checks/RequestProject.Crystalline.TorsionScheme.json",
+      "log": "verification/restart/checks/RequestProject.Crystalline.TorsionScheme.log"
+    },
+    {
+      "module": "RequestProject.Crystalline.AbelianSchemeCore",
+      "path": "RequestProject/Crystalline/AbelianSchemeCore.lean",
+      "blob": "bd4ab51a9faaecbb9e1c6d475e48a9ca8cdd1b25",
+      "sha256": "3142fac8ab32ef3b7720a551db7a0f89bf7af8935bce2138a718e461ce289d7a",
+      "receipt": "verification/restart/checks/RequestProject.Crystalline.AbelianSchemeCore.json",
+      "log": "verification/restart/checks/RequestProject.Crystalline.AbelianSchemeCore.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityIdealModuleFrames",
+      "path": "RequestProject/Vasiu/IdentityIdealModuleFrames.lean",
+      "blob": "436eabc53dec475a27d705a77c07ad7b2f3df978",
+      "sha256": "f655bf4ab47fb016adbf8d0a2f7ee1d30dda98a1e18773ef835178a06868471b",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdentityIdealModuleFrames.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdentityIdealModuleFrames.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorModules",
+      "path": "RequestProject/Vasiu/IdentityDivisorModules.lean",
+      "blob": "4a85c1c90a7c339bfecc4056dfce3e7b9219a71a",
+      "sha256": "475d1572d27aa0ce856adbc9c0de585426c21518afb514e7a48b0f292d83d6eb",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorModules.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorModules.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorCanonicalSection",
+      "path": "RequestProject/Vasiu/IdentityDivisorCanonicalSection.lean",
+      "blob": "c7b79dc85220cda47b678474af0fd19f56850aee",
+      "sha256": "a30311a41923b791554862f48b57a1995dc9effed5cbe98081a42b9d9d0f1155",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorCanonicalSection.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorCanonicalSection.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorMono",
+      "path": "RequestProject/Vasiu/IdentityDivisorMono.lean",
+      "blob": "a877e61ace822ae1c770fd6968d8e038a5cf3fec",
+      "sha256": "d3313edbe6a81caa11fe55e666eda8c620e039b5f10abe79598c8f72d8bba6e9",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorMono.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorMono.log"
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityDivisorExactSequence",
+      "path": "RequestProject/Vasiu/IdentityDivisorExactSequence.lean",
+      "blob": "e575b5b20b4c7b61dabf1f29a0ca3df7985a2c5e",
+      "sha256": "15da8e0d182d72e1f6570653539a8bed53751c681d242543f0aa63e63c09501e",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorExactSequence.json",
+      "log": "verification/restart/checks/RequestProject.Vasiu.IdentityDivisorExactSequence.log"
+    }
+  ]
+}

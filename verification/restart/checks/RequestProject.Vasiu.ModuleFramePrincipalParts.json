@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalPrincipalPartsAffineLift",
+  "module": "RequestProject.Vasiu.ModuleFramePrincipalParts",
+  "source_sha256": "63447088e1b19e9038ae88650f0751813eee749dfe092a045a365d8edc7a8fc3",
+  "exit_code": 0,
+  "elapsed_seconds": 14.769537123999726,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModuleFramePrincipalParts.olean",
+    "RequestProject/Vasiu/ModuleFramePrincipalParts.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.ModuleFramePrincipalParts.log"
+}

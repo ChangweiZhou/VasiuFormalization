@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalPrincipalPartsAffineLift",
+  "module": "RequestProject.Vasiu.ModuleLocalHomAdditive",
+  "source_sha256": "2cc3fb7d1767b732f747a7a825474e786a6808ab9a45a48365660c139ab1228e",
+  "exit_code": 0,
+  "elapsed_seconds": 11.527326190000167,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModuleLocalHomAdditive.olean",
+    "RequestProject/Vasiu/ModuleLocalHomAdditive.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.ModuleLocalHomAdditive.log"
+}

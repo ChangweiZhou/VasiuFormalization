@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveLineTwoChartCover",
+  "module": "RequestProject.Vasiu.ProjectiveLineTwoChartCover",
+  "source_sha256": "6c724d0cc3bb90b2d2d3292a5af153695e42ac553d7725e41cf7d7077626f960",
+  "exit_code": 0,
+  "elapsed_seconds": 5.656963188999725,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveLineTwoChartCover.olean",
+    "RequestProject/Vasiu/ProjectiveLineTwoChartCover.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.ProjectiveLineTwoChartCover.log"
+}

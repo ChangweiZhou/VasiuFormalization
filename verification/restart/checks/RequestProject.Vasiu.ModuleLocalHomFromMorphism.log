@@ -1,0 +1,7 @@
+RequestProject/Vasiu/ModuleLocalHomFromMorphism.lean:21:8: warning: unused variable `V`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AlgebraicGeometry.Scheme.Modules.unitToLocalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicGeometry.Scheme.Modules.unitToLocalHom_app_one_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
