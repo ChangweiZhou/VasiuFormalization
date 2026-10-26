@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OpenModuleHomRestriction",
+  "module": "RequestProject.Vasiu.OpenModuleHomRestriction",
+  "source_sha256": "9911b4d720c6473c559ce613518ec9166fffe193a2fa70ec765c947b5f21fffe",
+  "exit_code": 0,
+  "elapsed_seconds": 12.726595134998206,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OpenModuleHomRestriction.olean",
+    "RequestProject/Vasiu/OpenModuleHomRestriction.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.OpenModuleHomRestriction.log"
+}

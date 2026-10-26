@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AffineOverlapModuleHomGluing",
+  "module": "RequestProject.Vasiu.AffineOverlapModuleHomGluing",
+  "source_sha256": "f8fbb925ac4c6498afd7ae1acdd5525c0f2370f70ef63249e2061cfd2a223181",
+  "exit_code": 0,
+  "elapsed_seconds": 6.701343905999238,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineOverlapModuleHomGluing.olean",
+    "RequestProject/Vasiu/AffineOverlapModuleHomGluing.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineOverlapModuleHomGluing.log"
+}
