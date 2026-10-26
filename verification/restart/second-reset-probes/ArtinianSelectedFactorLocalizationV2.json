@@ -1,0 +1,20 @@
+{
+  "name": "ArtinianSelectedFactorLocalizationV2",
+  "source_sha256": "b24d3e33160b926c12e82061b64ebf072a847571e9b8123a12179b59ef85f08b",
+  "exit_code": 0,
+  "elapsed_seconds": 6.9034771869992255,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/ArtinianSelectedFactorLocalizationV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

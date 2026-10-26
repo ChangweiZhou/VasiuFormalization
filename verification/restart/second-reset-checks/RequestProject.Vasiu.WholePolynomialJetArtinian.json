@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.WholePolynomialJetArtinian",
+  "module": "RequestProject.Vasiu.WholePolynomialJetArtinian",
+  "source_sha256": "51c965e8ac9e534824f2aae6f4071e96bdc6c1c41ec5e6f85633eedc016dd697",
+  "exit_code": 0,
+  "elapsed_seconds": 5.083134753000195,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WholePolynomialJetArtinian.olean",
+    "RequestProject/Vasiu/WholePolynomialJetArtinian.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.WholePolynomialJetArtinian.log"
+}

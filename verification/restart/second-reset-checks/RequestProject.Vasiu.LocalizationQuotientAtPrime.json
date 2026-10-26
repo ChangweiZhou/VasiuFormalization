@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.LocalizationQuotientAtPrime",
+  "module": "RequestProject.Vasiu.LocalizationQuotientAtPrime",
+  "source_sha256": "1cf3648fe9335df3c1cc14c3e8e0a9649558ca39001564d39e22a074930156c7",
+  "exit_code": 0,
+  "elapsed_seconds": 16.35738114599735,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/LocalizationQuotientAtPrime.olean",
+    "RequestProject/Vasiu/LocalizationQuotientAtPrime.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.LocalizationQuotientAtPrime.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ArtinianSelectedFactorLocalization",
+  "module": "RequestProject.Vasiu.ArtinianSelectedFactorLocalization",
+  "source_sha256": "b24d3e33160b926c12e82061b64ebf072a847571e9b8123a12179b59ef85f08b",
+  "exit_code": 0,
+  "elapsed_seconds": 5.047655967999162,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ArtinianSelectedFactorLocalization.olean",
+    "RequestProject/Vasiu/ArtinianSelectedFactorLocalization.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ArtinianSelectedFactorLocalization.log"
+}

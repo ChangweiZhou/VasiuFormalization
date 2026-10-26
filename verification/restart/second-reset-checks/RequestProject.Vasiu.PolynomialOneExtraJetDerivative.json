@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.PolynomialOneExtraJetDerivative",
+  "module": "RequestProject.Vasiu.PolynomialOneExtraJetDerivative",
+  "source_sha256": "1914e18e4976671d986c9f83d31d62d7231d9c463e3b3aec54a2a7276ef809ff",
+  "exit_code": 0,
+  "elapsed_seconds": 2.857394870999997,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialOneExtraJetDerivative.olean",
+    "RequestProject/Vasiu/PolynomialOneExtraJetDerivative.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialOneExtraJetDerivative.log"
+}
