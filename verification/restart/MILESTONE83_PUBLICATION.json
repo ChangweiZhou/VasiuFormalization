@@ -1,0 +1,104 @@
+{
+  "baseline": "65a28578849be0124fd06362c6abf47c2218bf5f",
+  "scope": "focused checked milestone 83",
+  "normalization": "Metadata paths made portable; Lean source bytes unchanged from checked packet",
+  "intentional_existing_source_updates": [],
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE83.md",
+      "original_sha256": "e04e7ebe4f3c32be31a2107d0130607a27cf960d8590ac79b587f175020783cd",
+      "published_sha256": "e04e7ebe4f3c32be31a2107d0130607a27cf960d8590ac79b587f175020783cd",
+      "git_blob": "ad6ae06caaf8833fda68da66c579415269444a34"
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveAffineNormal.lean",
+      "original_sha256": "0fa9f5d52d16fd499b49ddb138350d5d4c690dcc0a4db9397c40a65a79b72454",
+      "published_sha256": "0fa9f5d52d16fd499b49ddb138350d5d4c690dcc0a4db9397c40a65a79b72454",
+      "git_blob": "84106669cdac0e28a39e57dc28fbfa34ca06da3a"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/SmoothCurveAffineNormalV2.json",
+      "original_sha256": "139d522202aee3981e10546cc1fbd020644213821579e1c2f75af4a53705c7e1",
+      "published_sha256": "db969bbe2cf4b898e33b27406689f903eeeb31c375a81a44b64a68cd8a0eec6d",
+      "git_blob": "bb112404f69cb517eff2a08054caa441a724121a"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/SmoothCurveAffineNormalV2.log",
+      "original_sha256": "85fdc6630fbb68ad29b74eeec89a2ef2cc49381e8550745dda9202ca5c2a2cf9",
+      "published_sha256": "85fdc6630fbb68ad29b74eeec89a2ef2cc49381e8550745dda9202ca5c2a2cf9",
+      "git_blob": "eb062a3cd4f8d89d4d45c4801d8ea336976d4d2f"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedDiagonalConormalLinear.lean",
+      "original_sha256": "3580b1c7f994ea9b320a0279d2c6fe0ebd0ceaf989196e287ba3f7658bb3ed36",
+      "published_sha256": "3580b1c7f994ea9b320a0279d2c6fe0ebd0ceaf989196e287ba3f7658bb3ed36",
+      "git_blob": "05622bfe402a1681c21f22671ca99b814344f47b"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/LocalizedDiagonalConormalLinearV4.json",
+      "original_sha256": "7b5ae9aa94bd101ff58f6cdccc6467a8a3e6aca00a7573d742f8c241c6ce1e61",
+      "published_sha256": "82fc7f72baeaef54c012862712956ac74ab835ce54fdabbf2b269d997f804e32",
+      "git_blob": "1911d6a373110a937e994a2e2cf391eac0a706d9"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/LocalizedDiagonalConormalLinearV4.log",
+      "original_sha256": "2817e16fcc7339bc10e3e32b2849f7363b92a069f3a7442b8f8046388987a864",
+      "published_sha256": "2817e16fcc7339bc10e3e32b2849f7363b92a069f3a7442b8f8046388987a864",
+      "git_blob": "84cf307e771d7f0c5f2d06de062d34f4c65372c4"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedKaehlerCoordinate.lean",
+      "original_sha256": "06b8b3612a0e81da407662fe8d4f12b9e888ffb8aad8f09f06977ada17b01369",
+      "published_sha256": "06b8b3612a0e81da407662fe8d4f12b9e888ffb8aad8f09f06977ada17b01369",
+      "git_blob": "13b5bde8aa52639ade7f7543e91597ae33c294a1"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/LocalizedKaehlerCoordinateV2.json",
+      "original_sha256": "413d6e0cdbda9139ebe2dd9ac402b444b7be530baad48709b977228145535527",
+      "published_sha256": "92b4aa4c15184da1954adc8bf3ecf27377b53c58818cd12c16872b45ece06274",
+      "git_blob": "75ff2e17c1450138d7e7fc7f0e81c2da840c1712"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/LocalizedKaehlerCoordinateV2.log",
+      "original_sha256": "fb44073815964098d39433879aebd627157c6a843ad3f8e0a45470e925abd8d8",
+      "published_sha256": "fb44073815964098d39433879aebd627157c6a843ad3f8e0a45470e925abd8d8",
+      "git_blob": "61b8f067c8ac73e35ff75984f9f5513283e12d79"
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalConormalCoefficient.lean",
+      "original_sha256": "ad069e5699cd7a23bb672aed10e66e787980590465031604fedda05e203a64ad",
+      "published_sha256": "ad069e5699cd7a23bb672aed10e66e787980590465031604fedda05e203a64ad",
+      "git_blob": "d56dd9e6c4868c59b3199b3778f2eed2e034a933"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/PrincipalConormalCoefficient.json",
+      "original_sha256": "9c698694fab2911c86e2caa73308eec3e2b08682ecc10998323654f49be80402",
+      "published_sha256": "feed0032d7c6e98857b1278fdb1b6798eac47980cc98e2d49a6c800de35f0f4e",
+      "git_blob": "b665292f73dac2d5693a3af2edb25084ef20b12d"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/PrincipalConormalCoefficient.log",
+      "original_sha256": "f1cc27c4175c5ae80048d5e868baf218035ae963ef81c1d7327c57c96e3c6a58",
+      "published_sha256": "f1cc27c4175c5ae80048d5e868baf218035ae963ef81c1d7327c57c96e3c6a58",
+      "git_blob": "2261ab8f6b651063c1d15b6cc77d269c1de8d6b1"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoinducedFieldTraceRealization.lean",
+      "original_sha256": "00c39e76ab29b6d342e0b677780e80c6840d02020cbc871cc985f1471e01fb01",
+      "published_sha256": "00c39e76ab29b6d342e0b677780e80c6840d02020cbc871cc985f1471e01fb01",
+      "git_blob": "6d6c69fbe257d015550f63f96dd9b385cfa98b98"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/CoinducedFieldTraceRealization.json",
+      "original_sha256": "654c5415b4b1b495f0a6513724284b0fb5a799097ff4e85be3276b3aec5f1f28",
+      "published_sha256": "d948f84d1f1d1094f6428e64b5f10dddf1d1ebd8c23caca2428812c265d53450",
+      "git_blob": "fb46ffaf51cb10fbb451a1e9a8c1444d50a77de3"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/CoinducedFieldTraceRealization.log",
+      "original_sha256": "785e1ad5c47b09d9193d760150ec4e36eab0d645b8b88fe464bd435f1879b502",
+      "published_sha256": "785e1ad5c47b09d9193d760150ec4e36eab0d645b8b88fe464bd435f1879b502",
+      "git_blob": "b4061951be1f8f4adb4b43e24de1ded76fdd2e79"
+    }
+  ]
+}
