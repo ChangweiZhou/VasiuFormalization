@@ -1,0 +1,69 @@
+{
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "scope": "only named original Cartier chart/field section-prime dependency closure",
+  "sources": [
+    {
+      "path": "RequestProject/Vasiu/FieldSectionPointPrime.lean",
+      "gitblob": "17f522062ec21b18d3aaed613eaf787f795fef24",
+      "sha256": "cfa0d3fde8fe2b8467c7df5c6278b205d626dbc80663718c1f53992a286c650f",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.FieldSectionPointPrime.json"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartAugmentation.lean",
+      "gitblob": "1da2fefcde6da0f9e358b8e267600ae8a723bca1",
+      "sha256": "73dc93227d1734eba279783c76911ba3742ca884b5becff5d6181f76b781e403",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.IdentityChartAugmentation.json"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityCartierChart.lean",
+      "gitblob": "fabf974b285ea5daa03ab5c294e80f5d629fcd35",
+      "sha256": "5f109348b3622059a3b80d82800b919a936a2b272dc3521efc2bc7baa798792e",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.AbelianIdentityCartierChart.json"
+    },
+    {
+      "path": "RequestProject/Vasiu/SplitAugmentationConormal.lean",
+      "gitblob": "75c3aa96f7434736cb063770fd6d42de6fbd581f",
+      "sha256": "9f2d63e7065bcedab7b8c6abeaaf97ef4063c68a809457619cc216da57389fda",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Vasiu.SplitAugmentationConormal.json"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDivisorProductGeometry.lean",
+      "gitblob": "9e9056da35a8724b43f6f674c6e2027f27a984fa",
+      "sha256": "a2ebbeaba41cb5cab0c2456555a2aa5485e97385aa40cf4c887437e1d3f51750",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicDivisorProductGeometry.json"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDivisorProductBasics.lean",
+      "gitblob": "7c16ecfe0267e3769edc85fe988d637735f6a7ba",
+      "sha256": "73fb06445a3674ed630d308c9213566d42451058622471cf5583f0cfa1e04561",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicDivisorProductBasics.json"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDivisorProductAlgebra.lean",
+      "gitblob": "3c1cbe129bb2ce9826311af0e337da4d98187f7b",
+      "sha256": "36004edb781ddc5fec8d628978cf5369f9cc4799eafe8a430d496b2779e1976c",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicDivisorProductAlgebra.json"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleLocalRank.lean",
+      "gitblob": "92c1556ff5cac9857f7278d900d229ccffa54ea8",
+      "sha256": "fb34dfcabcd6b95ad8a0bbf06497e9dcf13b4d3bc6a4d82ec1a31d3b5279e29a",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicModuleLocalRank.json"
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFinitePresentation.lean",
+      "gitblob": "eece07bdd615ac17bb64fe39012f646245fc229a",
+      "sha256": "0aec0112fcbf3c0b29487be8f3311651d5eb1dd7a650a65e77cc0c37dfd28cd7",
+      "status": "exact baseline source focused checked",
+      "receipt": "verification/restart/checks/RequestProject.Reuse.AnthropicModuleFinitePresentation.json"
+    }
+  ]
+}

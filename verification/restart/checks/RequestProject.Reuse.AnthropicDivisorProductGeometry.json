@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AbelianIdentityCartierChart",
+  "module": "RequestProject.Reuse.AnthropicDivisorProductGeometry",
+  "source_sha256": "a2ebbeaba41cb5cab0c2456555a2aa5485e97385aa40cf4c887437e1d3f51750",
+  "exit_code": 0,
+  "elapsed_seconds": 18.09293737200096,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicDivisorProductGeometry.olean",
+    "RequestProject/Reuse/AnthropicDivisorProductGeometry.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Reuse.AnthropicDivisorProductGeometry.log"
+}

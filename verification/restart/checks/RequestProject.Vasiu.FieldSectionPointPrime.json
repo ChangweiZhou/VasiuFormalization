@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.FieldSectionPointPrime",
+  "module": "RequestProject.Vasiu.FieldSectionPointPrime",
+  "source_sha256": "cfa0d3fde8fe2b8467c7df5c6278b205d626dbc80663718c1f53992a286c650f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.130658347999997,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FieldSectionPointPrime.olean",
+    "RequestProject/Vasiu/FieldSectionPointPrime.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.FieldSectionPointPrime.log"
+}
