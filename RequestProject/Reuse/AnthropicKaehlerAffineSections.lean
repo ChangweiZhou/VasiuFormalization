@@ -1,3 +1,6 @@
+/- Rebuild adaptation 2026-10-26: removed only pre-existing local heartbeat
+limit overrides; all mathematical statements/proof bodies retained. Source
+base ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3; original attribution below. -/
 /-
 Copyright 2026 Anthropic, PBC. Released under Apache-2.0.
 Adapted from P2M/Sol/S_AlgebraicGeometry_Scheme_Hom_kaehlerToSections_bijective_of_isAffineOpen.lean
@@ -94,8 +97,6 @@ lemma le_left {W : X.Opens} (a b : Γ(X, W)) : X.basicOpen (a * b) ≤ X.basicOp
 lemma le_right {W : X.Opens} (a b : Γ(X, W)) : X.basicOpen (a * b) ≤ X.basicOpen b :=
   (X.basicOpen_mul a b).le.trans inf_le_right
 
-set_option maxHeartbeats 6400000 in
-set_option synthInstance.maxHeartbeats 1600000 in
 theorem glue {W : X.Opens} (hW : IsAffineOpen W) {ι : Type u} [Finite ι] (t : ι → Γ(X, W))
     (ht : Ideal.span (Set.range t) = ⊤)
     (m : ∀ i, (f.kaehlerPresheaf.obj (op (X.basicOpen (t i))) : Type u))
@@ -186,8 +187,6 @@ lemma exists_finite_family {W : X.Opens} (hW : IsAffineOpen W) (Q : Γ(X, W) →
   · obtain ⟨⟨x, hx⟩, hgx⟩ := hTsub s.2
     rw [← hgx]; exact hQ x hx
 
-set_option maxHeartbeats 12800000 in
-set_option synthInstance.maxHeartbeats 1600000 in
 theorem toSh_injective {W : X.Opens} (hW : IsAffineOpen W) : Function.Injective (f.kaehlerToSections W) := by
   classical
   intro w w' h
@@ -205,8 +204,6 @@ theorem toSh_injective {W : X.Opens} (hW : IsAffineOpen W) : Function.Injective 
   have e2 : w' = w₀ := huniq w' (fun i => (hTQ i).symm)
   rw [e1, e2]
 
-set_option maxHeartbeats 12800000 in
-set_option synthInstance.maxHeartbeats 1600000 in
 theorem toSh_surjective {U : X.Opens} (hU : IsAffineOpen U) : Function.Surjective (f.kaehlerToSections U) := by
   classical
   intro c
@@ -244,10 +241,11 @@ theorem toSh_surjective {U : X.Opens} (hU : IsAffineOpen U) : Function.Surjectiv
 
 end AnthropicKaehlerAffineSections
 
-set_option maxHeartbeats 3200000 in
 theorem AlgebraicGeometry.Scheme.Hom.kaehlerToSections_bijective_of_isAffineOpen
     {A : Type u} [CommRing A] {X : Scheme.{u}} (f : X ⟶ Spec (CommRingCat.of A))
     {U : X.Opens} (hU : IsAffineOpen U) :
     Function.Bijective (f.kaehlerToSections U) := by
   exact ⟨AnthropicKaehlerAffineSections.toSh_injective f hU, AnthropicKaehlerAffineSections.toSh_surjective f hU⟩
 
+
+#print axioms AlgebraicGeometry.Scheme.Hom.kaehlerToSections_bijective_of_isAffineOpen

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Reuse.AnthropicKaehlerAffineSections",
+  "module": "RequestProject.Reuse.AnthropicKaehlerAffineSections",
+  "source_sha256": "2ddc3b89859cd14b3d89f90998d4a85afa80f7b8ff4baa68f77e9fb1188f7c5f",
+  "exit_code": 0,
+  "elapsed_seconds": 25.952147175999926,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicKaehlerAffineSections.olean",
+    "RequestProject/Reuse/AnthropicKaehlerAffineSections.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Reuse.AnthropicKaehlerAffineSections.log"
+}

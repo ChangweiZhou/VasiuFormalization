@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.FiniteProjectiveChartFree",
+  "module": "RequestProject.Vasiu.FiniteProjectiveChartFree",
+  "source_sha256": "36caf59cec54b2dca9973e2b0a55be16f7edf0df3da5f2ee586057ade51f9bdc",
+  "exit_code": 0,
+  "elapsed_seconds": 21.77313493499969,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FiniteProjectiveChartFree.olean",
+    "RequestProject/Vasiu/FiniteProjectiveChartFree.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.FiniteProjectiveChartFree.log"
+}

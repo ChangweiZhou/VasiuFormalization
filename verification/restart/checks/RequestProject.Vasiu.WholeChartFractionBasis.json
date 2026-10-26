@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.WholeChartFractionBasis",
+  "module": "RequestProject.Vasiu.WholeChartFractionBasis",
+  "source_sha256": "269132406270d7079dcff973478509b1db67e698d36a6bfee9129a822fa525db",
+  "exit_code": 0,
+  "elapsed_seconds": 7.3700886919996265,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WholeChartFractionBasis.olean",
+    "RequestProject/Vasiu/WholeChartFractionBasis.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.WholeChartFractionBasis.log"
+}

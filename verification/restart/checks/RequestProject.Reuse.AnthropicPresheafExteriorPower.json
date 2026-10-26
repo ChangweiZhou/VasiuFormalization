@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Reuse.AnthropicKaehlerModule",
+  "module": "RequestProject.Reuse.AnthropicPresheafExteriorPower",
+  "source_sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba",
+  "exit_code": 0,
+  "elapsed_seconds": 54.765736460998596,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicPresheafExteriorPower.olean",
+    "RequestProject/Reuse/AnthropicPresheafExteriorPower.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Reuse.AnthropicPresheafExteriorPower.log"
+}

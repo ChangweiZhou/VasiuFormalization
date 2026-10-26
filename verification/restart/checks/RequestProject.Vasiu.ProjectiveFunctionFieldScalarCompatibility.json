@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveFunctionFieldScalarCompatibility",
+  "module": "RequestProject.Vasiu.ProjectiveFunctionFieldScalarCompatibility",
+  "source_sha256": "acf54ef5bc08a59cbc27bad3bf15a113e2d289e028b422ad0755afa7b67f402c",
+  "exit_code": 0,
+  "elapsed_seconds": 10.379641048999474,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveFunctionFieldScalarCompatibility.olean",
+    "RequestProject/Vasiu/ProjectiveFunctionFieldScalarCompatibility.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.ProjectiveFunctionFieldScalarCompatibility.log"
+}
