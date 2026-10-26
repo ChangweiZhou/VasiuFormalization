@@ -1,0 +1,31 @@
+{
+  "baseline": "8c8fc53e2e9093f769b9dcb040ef206daffbc0fd",
+  "scope": "focused checked milestone 48",
+  "normalization": "Receipt paths made portable; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE48.md",
+      "original_sha256": "a139348fbf5bbb4065f47ee186bd4d0e6dacbc4079b577a4981687c250006cc7",
+      "published_sha256": "a139348fbf5bbb4065f47ee186bd4d0e6dacbc4079b577a4981687c250006cc7",
+      "git_blob": "21ff8cc9b06501e715de7b951910c0e0099bb5d9"
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeAlgebraQuotientTrace.lean",
+      "original_sha256": "8f44ef5f32a414a98d1c6ca23e70128dec3bdf7a9048f179e0ec12d61e4b6f92",
+      "published_sha256": "8f44ef5f32a414a98d1c6ca23e70128dec3bdf7a9048f179e0ec12d61e4b6f92",
+      "git_blob": "88a04181c34668a558c9c1f0830e1bbcb062539d"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.WholeAlgebraQuotientTrace.json",
+      "original_sha256": "9525fc01ae315411e69e18cc805b833e990ea77bec3755c6dedaded361b1a707",
+      "published_sha256": "d73fe5921f11964242083362ea27001eb5414280d79890b3f8efda62b3bd5da9",
+      "git_blob": "f9560b5e0dc0ec3ecab5cc26e3d4af3d078f1f78"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.WholeAlgebraQuotientTrace.log",
+      "original_sha256": "67622f7ec281620199a0900df880236d90f70de16fd2c6fbad4cef589395bedd",
+      "published_sha256": "67622f7ec281620199a0900df880236d90f70de16fd2c6fbad4cef589395bedd",
+      "git_blob": "59d9b6b1ed6b1444bfc47f2546f8d42fc3de55a1"
+    }
+  ]
+}
