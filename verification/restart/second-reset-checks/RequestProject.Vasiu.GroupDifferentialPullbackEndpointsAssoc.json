@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.GroupDifferentialPullbackEndpointsAssoc",
+  "module": "RequestProject.Vasiu.GroupDifferentialPullbackEndpointsAssoc",
+  "source_sha256": "ecfed6cee1a0f39aaeeced70206fe6b7142c6ed0ee36f381f6470749015b0373",
+  "exit_code": 0,
+  "elapsed_seconds": 69.83453630999793,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/GroupDifferentialPullbackEndpointsAssoc.olean",
+    "RequestProject/Vasiu/GroupDifferentialPullbackEndpointsAssoc.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.GroupDifferentialPullbackEndpointsAssoc.log"
+}
