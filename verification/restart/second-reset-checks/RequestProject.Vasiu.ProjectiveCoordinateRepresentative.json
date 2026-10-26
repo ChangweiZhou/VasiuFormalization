@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveCoordinateRepresentative",
+  "module": "RequestProject.Vasiu.ProjectiveCoordinateRepresentative",
+  "source_sha256": "28e49f8fd3d62fb428337f1e871c83c571080a86503e5769c47286e1d576780f",
+  "exit_code": 0,
+  "elapsed_seconds": 8.779015626001637,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveCoordinateRepresentative.olean",
+    "RequestProject/Vasiu/ProjectiveCoordinateRepresentative.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveCoordinateRepresentative.log"
+}

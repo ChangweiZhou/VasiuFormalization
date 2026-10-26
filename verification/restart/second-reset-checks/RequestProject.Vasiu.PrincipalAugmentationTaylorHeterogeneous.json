@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.PrincipalAugmentationTaylorHeterogeneous",
+  "module": "RequestProject.Vasiu.PrincipalAugmentationTaylorHeterogeneous",
+  "source_sha256": "ab8cf144fa7a1aea474a755e93f1745af862ecc544f02c0aae6723ea11fad604",
+  "exit_code": 0,
+  "elapsed_seconds": 4.023270858000615,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PrincipalAugmentationTaylorHeterogeneous.olean",
+    "RequestProject/Vasiu/PrincipalAugmentationTaylorHeterogeneous.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.PrincipalAugmentationTaylorHeterogeneous.log"
+}

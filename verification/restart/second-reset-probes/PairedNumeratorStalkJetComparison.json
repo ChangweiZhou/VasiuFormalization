@@ -1,0 +1,20 @@
+{
+  "name": "PairedNumeratorStalkJetComparison",
+  "source_sha256": "602773176fd03de65b130c09911e9e0ca0f8040728c7bbda0b42787af00b0538",
+  "exit_code": 0,
+  "elapsed_seconds": 20.135691226001654,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/PairedNumeratorStalkJetComparison.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
