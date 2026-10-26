@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.IdentityDivisorChosenTracePole",
+  "module": "RequestProject.Vasiu.IdentityDivisorChosenTracePole",
+  "source_sha256": "7f0ab241c47b987db61247fb22d3b8b2840ad5ccda714ad0459e38ef0a71cbfe",
+  "exit_code": 0,
+  "elapsed_seconds": 13.391287556998577,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdentityDivisorChosenTracePole.olean",
+    "RequestProject/Vasiu/IdentityDivisorChosenTracePole.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.IdentityDivisorChosenTracePole.log"
+}
