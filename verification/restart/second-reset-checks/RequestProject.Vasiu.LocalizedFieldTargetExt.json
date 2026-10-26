@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.LocalizedFieldTargetExt",
+  "module": "RequestProject.Vasiu.LocalizedFieldTargetExt",
+  "source_sha256": "79fdcfd7cbddabd618c5a4263e6b210775c2bebd688d87747983cd49c58c8fd2",
+  "exit_code": 0,
+  "elapsed_seconds": 2.6217161410022527,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/LocalizedFieldTargetExt.olean",
+    "RequestProject/Vasiu/LocalizedFieldTargetExt.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.LocalizedFieldTargetExt.log"
+}
