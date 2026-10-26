@@ -1,0 +1,20 @@
+{
+  "name": "FiniteIdealAnnihilatorLocalizationV3",
+  "source_sha256": "4ba23c626536ccb75407ecc7691806cbb75ee94be2fee48a699931344e506e6a",
+  "exit_code": 0,
+  "elapsed_seconds": 3.790675566000573,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/FiniteIdealAnnihilatorLocalizationV3.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

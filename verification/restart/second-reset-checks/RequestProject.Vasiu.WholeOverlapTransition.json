@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.WholeOverlapTransition",
+  "module": "RequestProject.Vasiu.WholeOverlapTransition",
+  "source_sha256": "c979174a1a144263903f89b31a83734d7e404e17d344b725e810cdb948d2b4c5",
+  "exit_code": 0,
+  "elapsed_seconds": 10.954562741004338,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WholeOverlapTransition.olean",
+    "RequestProject/Vasiu/WholeOverlapTransition.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.WholeOverlapTransition.log"
+}
