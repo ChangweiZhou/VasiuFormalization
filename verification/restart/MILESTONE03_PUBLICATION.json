@@ -1,0 +1,43 @@
+{
+  "baseline": "cfee0898848da9752611f8a274a75fad3c5851ee",
+  "scope": "milestone03 actual original moduleExt\u2192native abelianH map, not inverse or trace",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ModuleExtToAbelianH.lean",
+      "original_sha256": "96f17eb394e9068cbecb96cf2144dfce9b1c3ee512c0a56820bde73eaa68e707",
+      "published_sha256": "96f17eb394e9068cbecb96cf2144dfce9b1c3ee512c0a56820bde73eaa68e707",
+      "git_blob": "a0ff571480f7e0f43153addd73ef6fda564e75dd"
+    },
+    {
+      "path": "verification/restart/MILESTONE03.md",
+      "original_sha256": "c7b50ea2f7a362181bef8728d47532e54ab2d92580f7965e0abab0f5e45fe218",
+      "published_sha256": "c7b50ea2f7a362181bef8728d47532e54ab2d92580f7965e0abab0f5e45fe218",
+      "git_blob": "b2ab512b52e098610cf3efb5a8578b5b77aeb0c3"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.ModuleExtToAbelianH.json",
+      "original_sha256": "8ef99a020eb3283ab1e6246b8f5b419a86b6ccc443f2a4f7070bc427c52c3156",
+      "published_sha256": "786292a2720797dc23aa4c4d32e889792fe8c17f3c64411d9b7c7af64bf95531",
+      "git_blob": "aa230a76abd3162fdaf7355e0b6123c1f1999fd0"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.ModuleExtToAbelianH.log",
+      "original_sha256": "89982ec36d68ea90813cdb625e2008c639646f78e639f72a1c081188dc1f16be",
+      "published_sha256": "89982ec36d68ea90813cdb625e2008c639646f78e639f72a1c081188dc1f16be",
+      "git_blob": "92add644f4e6e2d125b26a62c473c65bdd0d2eb9"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.ModuleSheafDerivedExt.json",
+      "original_sha256": "24ea2ecbe5834fccc9ceefa3c89ffacf6426c8e9378b05fb579bde20414632f9",
+      "published_sha256": "7f5f79b44b71267f47b9becaf59752b3f280bd3d7afada3b0088dbf2c434d15c",
+      "git_blob": "78c7130650d64b35d552f26ec218945f54cc5fbf"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.ModuleSheafDerivedExt.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ]
+}
