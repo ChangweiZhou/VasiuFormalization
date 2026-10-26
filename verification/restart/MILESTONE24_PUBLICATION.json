@@ -1,0 +1,49 @@
+{
+  "baseline": "8e4b1506531810840c5a0329be97ea2e7b2bcabc",
+  "scope": "milestone24 original affine differential equivalence and generic field differential trace",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE24.md",
+      "original_sha256": "631a2611f6792518019af5c213dccc407616c2c62477824219f96cb7fcfb94ee",
+      "published_sha256": "631a2611f6792518019af5c213dccc407616c2c62477824219f96cb7fcfb94ee",
+      "git_blob": "3117ed59fb1ce92269778807fef793e8be2c522a"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineDifferentialEquiv.lean",
+      "original_sha256": "4c7c401a9d1f964aa5b2fe6d1d9128b0ceda30036b61e489817d82cc24642685",
+      "published_sha256": "4c7c401a9d1f964aa5b2fe6d1d9128b0ceda30036b61e489817d82cc24642685",
+      "git_blob": "93014cd05d1d4f5617d6a551f753acb380b792a0"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalAffineDifferentialEquiv.json",
+      "original_sha256": "204477a68164682bc48b920cd70121c0a447c352ee4e1f88412919e18c69d00e",
+      "published_sha256": "2b4d7a4d0693c88b394113e6749d1144daf21130feeab604266358cc7b15ecdd",
+      "git_blob": "b3c523ea69013f425992095e3a006b1692a9c7e0"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalAffineDifferentialEquiv.log",
+      "original_sha256": "d8ffff3508e2e2b9e931a86c7c15774882e5df27a339418b6f467715cd63817d",
+      "published_sha256": "d8ffff3508e2e2b9e931a86c7c15774882e5df27a339418b6f467715cd63817d",
+      "git_blob": "0bdccbc185c2e3001e570efa75b78506ce566b7f"
+    },
+    {
+      "path": "RequestProject/Vasiu/FieldDifferentialTrace.lean",
+      "original_sha256": "18eaef25d19646b6252b9ae544dbe8ea6daf02664fc0a25c07e68dc0c7534400",
+      "published_sha256": "18eaef25d19646b6252b9ae544dbe8ea6daf02664fc0a25c07e68dc0c7534400",
+      "git_blob": "d31ea706a46fc95db78ee68c40a7f01cc17e14a4"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.FieldDifferentialTrace.json",
+      "original_sha256": "575e919cb0fb9a51bb39ce68b4f493f8c0126aa41865cb08990f0ef5e0aaae5d",
+      "published_sha256": "017e20dd1f508f9903e5fc14f26cc1db067ea78d9aefa689c3f8a355e22fc6ab",
+      "git_blob": "1849dd21837d0a8bb6d6ef8aba982d1784fc3901"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.FieldDifferentialTrace.log",
+      "original_sha256": "8b45d36bdeb30c0d024fdb506d300ea03d1236ab05b09f99b04d637a3d121412",
+      "published_sha256": "6712961edf5745a1c60103a1d9d979480d9e75badeeb383523330ff2f1f58f99",
+      "git_blob": "9ecece9875dff073b5355ec30cda082f628145f4"
+    }
+  ]
+}
