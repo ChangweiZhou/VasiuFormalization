@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SurjectiveScalarLocalization",
+  "module": "RequestProject.Vasiu.SurjectiveScalarLocalization",
+  "source_sha256": "05309dc5b50d875e65990305465d8747e540eef6ee04b681dbd622876765fa89",
+  "exit_code": 0,
+  "elapsed_seconds": 2.9767906639972352,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SurjectiveScalarLocalization.olean",
+    "RequestProject/Vasiu/SurjectiveScalarLocalization.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.SurjectiveScalarLocalization.log"
+}
