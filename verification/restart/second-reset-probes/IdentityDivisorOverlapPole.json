@@ -1,0 +1,20 @@
+{
+  "name": "IdentityDivisorOverlapPole",
+  "source_sha256": "8ac7e7f0df079de5b99ffd45f1b0bf18dd71b08f52534c98738ce151df29dd5e",
+  "exit_code": 0,
+  "elapsed_seconds": 13.992039625998586,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/IdentityDivisorOverlapPole.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

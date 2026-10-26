@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.IdentityDivisorOverlapPole",
+  "module": "RequestProject.Vasiu.IdentityDivisorOverlapPole",
+  "source_sha256": "8ac7e7f0df079de5b99ffd45f1b0bf18dd71b08f52534c98738ce151df29dd5e",
+  "exit_code": 0,
+  "elapsed_seconds": 13.689924726000754,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdentityDivisorOverlapPole.olean",
+    "RequestProject/Vasiu/IdentityDivisorOverlapPole.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.IdentityDivisorOverlapPole.log"
+}

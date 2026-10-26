@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SelectedTraceTaylorDifferential",
+  "module": "RequestProject.Vasiu.SelectedTraceTaylorDifferential",
+  "source_sha256": "930107437e6230f1b763dd0c91c6d8a9cc3091961fb6a1c93dd015030d01abeb",
+  "exit_code": 0,
+  "elapsed_seconds": 7.983092168000439,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SelectedTraceTaylorDifferential.olean",
+    "RequestProject/Vasiu/SelectedTraceTaylorDifferential.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.SelectedTraceTaylorDifferential.log"
+}
