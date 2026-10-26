@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "source": "verification/restart/ModuleForgetExactAxioms.lean",
+  "source_sha256": "67d96115e161d3e96c96095abbc92b7043564c0e779ee08f8649d43a34fb8e11",
+  "log": "verification/restart/ModuleForgetExactAxioms.log",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "focused single reconstructed theorem"
+}

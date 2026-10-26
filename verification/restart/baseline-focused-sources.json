@@ -1,0 +1,592 @@
+[
+  {
+    "path": "RequestProject/Vasiu/AbelianCurveDifferentialDerivedObstruction.lean",
+    "blob": "47a9cb3a52cf8d02fecede5fc036386f60258cb1",
+    "sha256": "8cf2d6e4095f360eb87913453e3df89f044b9f9b701e6e3baa09254c8ba5ca40"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdentityPrincipalPartsDerivedObstruction.lean",
+    "blob": "6f3d3aa227554c45c27e94d2b17ccbb21e722b61",
+    "sha256": "3d407b7e22d1514bbbcc82c6ac72b9438d9d69997a813707afaefb79aa527ba8"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianCurveGlobalDifferentialSections.lean",
+    "blob": "85788517b33258eb8a289b5a9132261021e367bc",
+    "sha256": "2409a2d64ff47e7429610b4fbd7be8594884e3b211fb622904bc3f0776853b93"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleSectionConnectingLinear.lean",
+    "blob": "d888aff87537a0ba7820db276fb73666bb7fca70",
+    "sha256": "c03f50db4b868d0db696e76da4610b6923055dfe9629091287f3fe474bd51ef9"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdentityDivisorExactSequence.lean",
+    "blob": "e575b5b20b4c7b61dabf1f29a0ca3df7985a2c5e",
+    "sha256": "15da8e0d182d72e1f6570653539a8bed53751c681d242543f0aa63e63c09501e"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleSectionConnectingObstruction.lean",
+    "blob": "67ee3619199893ae326f62a43a92096a5325becb",
+    "sha256": "bae83b8ae5c2bc622ab42b53f597c38038fed44c9bad34c7ebad35638d6a2791"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodRelativeFrame.lean",
+    "blob": "c4ef9ce011f667642fe7e638507cae8bb796595b",
+    "sha256": "ee34a2a2e18069848751a4f9990a7c2c99fe2ed9c3e5b41a87a6b6d734799fe9"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeReducedNoetherianSectionMaps.lean",
+    "blob": "f89f2e0a6c701468d020b201276ae5759551912b",
+    "sha256": "5399bfa851f057dc38f4000ea71c9f52ef582817e6b0835b02b14549f91e56a9"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleGlobalFrameIso.lean",
+    "blob": "5d2567388bad1bfcd135230babdfafb2e01df71d",
+    "sha256": "203928916a89d508ceca06f9b3e7590b020788dd95863e556f618e56fb4d60de"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleGlobalLinear.lean",
+    "blob": "484ac1440f68a38ad9e9edc52d2af3bf37ed1582",
+    "sha256": "728303640da3b867485422c9d40e6898181f17ae206d4d56e74946f0eae9d778"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdentityDivisorMono.lean",
+    "blob": "a877e61ace822ae1c770fd6968d8e038a5cf3fec",
+    "sha256": "d3313edbe6a81caa11fe55e666eda8c620e039b5f10abe79598c8f72d8bba6e9"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleSectionConnectingMap.lean",
+    "blob": "9c0764b566eebaf4840dd0cc3ee198b672414406",
+    "sha256": "c0e112953a3a8df2814043326cd416ee3f32d5ba9cc8421961b1930c4db7cc9d"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential.lean",
+    "blob": "10bc2c4673fe2675fa239997dada7d607ebad89d",
+    "sha256": "3f509d086cbae2dca6893bd8872b0d6de99b09f928e72bdc40eab81b91e18ef2"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialLocalFrame.lean",
+    "blob": "0459d9e21579e0929938b22d3b0e9908b127fef4",
+    "sha256": "0aa30e800adbd60fc4dac8d4a9b0b662c7d7e46b90ff29b8bcbc3ee04f5af36b"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeReducedNoetherianGlobalSections.lean",
+    "blob": "c1b66c0097b074b3e554a0ac712ba0eb952e08e9",
+    "sha256": "b56d1a42c7b982878fa81637152abfee579f1978323b73bb7be6437bff74fabf"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeIntegralSectionMaps.lean",
+    "blob": "a5dfdc7e5d5298d3a320469b5fd7ea1c2464979c",
+    "sha256": "1745eb6907d3e1656523512f7cbf5fa415f9a85f3292eaa7bdd5de580f2c4cc8"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHomFrame.lean",
+    "blob": "fc03a21ea1c99d3d62ccde07af9d226ee4e9af4a",
+    "sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleGlobalScalarCenter.lean",
+    "blob": "616112c83ca5067cad93630b38aba522c126c4c8",
+    "sha256": "6daafe819c918d417253be13ca8e6c46233a7fa54317c24a0184e179471b76d0"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleGlobalSectionHom.lean",
+    "blob": "21ff1f2b604d96fd1e1b7ddc0a2d0c48752b32f4",
+    "sha256": "4594aaff81fb2d2d34174310f6f9a3226445c59c3c91a88e00c1f26f148e6b4b"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdealDivisorMapInjective.lean",
+    "blob": "58e8168e7b12c644c05197a3ab01f6289bf26233",
+    "sha256": "4aa3e18da2a2bd84363be5992d4bb90597642399987033752cd29f09e4768adb"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdentityDivisorCanonicalSection.lean",
+    "blob": "c7b79dc85220cda47b678474af0fd19f56850aee",
+    "sha256": "a30311a41923b791554862f48b57a1995dc9effed5cbe98081a42b9d9d0f1155"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleSheafDerivedExt.lean",
+    "blob": "9be145dc53e6e8cc4dd01f04a88bb3b8975d0400",
+    "sha256": "6b5774669a334a8e13b4652cc864c1b3d1408de74466376c046d1a7fce4e4bbc"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialAffineRefinement.lean",
+    "blob": "13e4185837ff190252de173d8b318fa883cc0a55",
+    "sha256": "c88ddbf2c3f2aad2dcc666064580dea8dea07235fce344b2a5c1b2e2dbc0cb7b"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent.lean",
+    "blob": "912a42f07240ca1a15f5e922e95e853eaa4190cf",
+    "sha256": "df89cc2d85e1252be54fe12a83c2f3708bfd22b91171596ef0073129aaf15386"
+  },
+  {
+    "path": "RequestProject/Crystalline/AnthropicRelativeGroupLawBridge.lean",
+    "blob": "eb05a7518e059c858e64b028b404350f899bc7e7",
+    "sha256": "4c07bac954ef6aa51705a597c39f0dd693663d79749874c956c7a92c7c0d07e9"
+  },
+  {
+    "path": "RequestProject/Crystalline/AbelianSchemeCore.lean",
+    "blob": "bd4ab51a9faaecbb9e1c6d475e48a9ca8cdd1b25",
+    "sha256": "3142fac8ab32ef3b7720a551db7a0f89bf7af8935bce2138a718e461ce289d7a"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicIdentityDifferentialComparison.lean",
+    "blob": "6e7c7d87a6cbb60324b60862d74c3ec38da05d72",
+    "sha256": "1bbd4da1b8120243e62815a64e41ab540d7283c8807af7583406d534dee5fe9f"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeIntegralGlobalSections.lean",
+    "blob": "71908ab4abf821d89df808e01fa9b26471493ebc",
+    "sha256": "44f5b946b1ed348c85d5e35f5a66da59abbe2aab565a0954c347e927cf9b652b"
+  },
+  {
+    "path": "RequestProject/Vasiu/SmoothSchemeGeometricallyReduced.lean",
+    "blob": "028b42e0e6e1310257d17cf7989bc81e5b8c222f",
+    "sha256": "6271723fc83fd4451c6e6428de00d5aca0cd641ddfadb4134c0f5432cac6a1b3"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeBaseChange.lean",
+    "blob": "c9ebcc1901365ba5e591c15c2afac78848c2a4eb",
+    "sha256": "f71b971e4c8b83b593e47b054c050ad9c714b02b5ac68b73c03c2293e9a9d271"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHomPresheaf.lean",
+    "blob": "a0fa0175cb6e90fd53db20d855f4440a8669a0c3",
+    "sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicModuleFrames.lean",
+    "blob": "62292f91170eacbffbbf337c05f8578aeeecf72e",
+    "sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af"
+  },
+  {
+    "path": "RequestProject/Vasiu/FrameRegularMapInjective.lean",
+    "blob": "8ec39cd86b03bda914e67c5e749b1856a529254d",
+    "sha256": "b5b3265e1641337854f6194ec112f369c01a14aa806bc717a468678127b34d34"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleFramePrincipalParts.lean",
+    "blob": "f3ccc9d11b27a3a81a6f8575dd75a3272b48febb",
+    "sha256": "63447088e1b19e9038ae88650f0751813eee749dfe092a045a365d8edc7a8fc3"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdealDivisorModuleMap.lean",
+    "blob": "d31cc630570db67483b368ebf7a485e5517d65a8",
+    "sha256": "5bc6f6afb669b41aff344259319837d02416b1a40ada58172572ece35a97fb76"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdealSheafModuleFrames.lean",
+    "blob": "fe0c084609a9416b15cee3cbfc547663548ce481",
+    "sha256": "ea70c746611cf0cbde9baef4394b50755841f55260b65782cae925ee008dacb3"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdentityDivisorModules.lean",
+    "blob": "4a85c1c90a7c339bfecc4056dfce3e7b9219a71a",
+    "sha256": "475d1572d27aa0ce856adbc9c0de585426c21518afb514e7a48b0f292d83d6eb"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialPointRefinement.lean",
+    "blob": "1f1e58fe5d10ab5bb8ac0482e951dff8145819b5",
+    "sha256": "2ce6c1ff8ab0d07eb7ca48d6831bccd2441af4fc8470d53ac22adf21214bbffc"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodModuleDescent.lean",
+    "blob": "7dd92e6a3d0c67c3ec545062183a37fda88fdd87",
+    "sha256": "0929b16d5269a07d525f15e9a8c25e2bc85ebb45c62f20058586b5cc8dcc9ef7"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffineSections.lean",
+    "blob": "366ad0c4e61cfdfbef714be2bb2d263bedfd3a7d",
+    "sha256": "2326cb4311ed3b8a88472e42197ee8623311050876910fac4d3acaf980ba9e2c"
+  },
+  {
+    "path": "RequestProject/Crystalline/MultiplicationByN.lean",
+    "blob": "a8f6d7255ba47e54933c67f7b6c98ba4179ebd97",
+    "sha256": "440714b7c38af41fe98df8a3138cde3d3336823cab29cc5b30aec4fd0071e136"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRelativeGroupLawKernel.lean",
+    "blob": "83de01f2c46448764d2a43e249828119bb7b61a9",
+    "sha256": "30ac2dcaec772bc3e418ab63ab730360dea5d29ab9cb7359826ed2836e8ecb2f"
+  },
+  {
+    "path": "RequestProject/Crystalline/TorsionScheme.lean",
+    "blob": "8a8e55ff835b26defc81a876a76891d34d80a060",
+    "sha256": "a997f6b289ef3574883c8b68be2b64010063fd1ce8f7affb26f60d90e2162fcb"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicTranslationDifferentialComparison.lean",
+    "blob": "872e57b567a94299dfe90cfda852583dda1e05b8",
+    "sha256": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeFieldPointValues.lean",
+    "blob": "638993c5e8f3eb5e93129806ca8468c45d670b85",
+    "sha256": "841cd4a5a546d0063067f6b7aed5a39c59d7bad354a9bb5005b0b5968d94ba8b"
+  },
+  {
+    "path": "RequestProject/Vasiu/ReducedSchemePointDetection.lean",
+    "blob": "5f6c22fe4efc1fdee6188cd47a70c5299ee80240",
+    "sha256": "d96de85a6457775f5e7866163d0ef286cfaeab43ad4c1eceaef89824131592c6"
+  },
+  {
+    "path": "RequestProject/Vasiu/SmoothSchemeReduced.lean",
+    "blob": "090a38747066960f219bf00b3aba3ee5d46c072a",
+    "sha256": "02d9649b6889b54768de73702a92160f6d63cac091e6ec4abc5b823637516888"
+  },
+  {
+    "path": "RequestProject/Vasiu/GeometricallyConnectedBaseChange.lean",
+    "blob": "2f62a1bf29894560b3c7dbaff9f77398be7b0695",
+    "sha256": "7a2a3ec8e434cdf525b39c4d1de5feac6929e07769dc787cc4db90dc2dd97e5e"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicAffineSectionBases.lean",
+    "blob": "4f06a6d66c9a48a6ced0ce14c4829e6963018903",
+    "sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72"
+  },
+  {
+    "path": "RequestProject/Vasiu/FrameCokernelCoordinates.lean",
+    "blob": "2cf41bd8556c892fbc1f1d66feebf3218e42d08d",
+    "sha256": "3ce7dfd052c8ecdc6ad60ffc1627b53da60a48c667670bc53a512377b21e232a"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHomFromMorphism.lean",
+    "blob": "8a64ba3ce98e81bdb11b4665919cbd04a90cbf43",
+    "sha256": "87f6da658f1f81fc702baa96576093c494dd96c4ff48de05d102e7707953866a"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleDualFrames.lean",
+    "blob": "48ecf9a59997d8632522afbf380a3bd2abb481cf",
+    "sha256": "ceaa89c371edf597b64688f970eb131b8be59b49f8cd948bdfe99c25d9a3e32c"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdealSheafModules.lean",
+    "blob": "69d538815cb61d5a814802280a5c78d86f18b289",
+    "sha256": "4a5e8315a9e83b101a1361b1ea8598f2fd7bac12aa2554402ac99fb3ca726c17"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdealSheafModuleSections.lean",
+    "blob": "ac668c579c6c8b8f12137a1546af5e1318747721",
+    "sha256": "9dd3ddc99cdf77fb842b256135f78dec84bca0a17e7a264ecccb0f20a5f60ffe"
+  },
+  {
+    "path": "RequestProject/Vasiu/IdentityIdealModuleFrames.lean",
+    "blob": "436eabc53dec475a27d705a77c07ad7b2f3df978",
+    "sha256": "f655bf4ab47fb016adbf8d0a2f7ee1d30dda98a1e18773ef835178a06868471b"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupDifferentialComponentSquare.lean",
+    "blob": "a6979442e1d45a48cec6cf82059726243193948c",
+    "sha256": "8f6ac021d4aec901c19a0a3ef9fde9b3434dcbfe252b1f1dfd81b473eeaad958"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialRefinement.lean",
+    "blob": "42c4ccc759dc6973da73cd2318a07e3c7c4487b4",
+    "sha256": "3ae6d946243dc3b5c835bd3f574d4b1016465a23dbd5af1d92401cc372bb4589"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicModuleFramePullback.lean",
+    "blob": "d87bc2c383b80a328c7cc1523e9031de575669de",
+    "sha256": "fed55b843afdbffe76766341e5f30fa5788cb6a27cfb23be473fd01b1ce813a6"
+  },
+  {
+    "path": "RequestProject/Crystalline/GroupSchemeOver.lean",
+    "blob": "cca60e6e314af797047ab832c01e5f279ed0ed58",
+    "sha256": "676ae1fe735200f008a5f07d5ad96c1a9c1de7018b3c0b8965e607bf6290af49"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRelativeGroupLaw.lean",
+    "blob": "e6c2cf6bf3bffd97cb4d392334c94f869032e81b",
+    "sha256": "c7ff667cf8c579eeb83eccc184d708788210359d1a5ef3657641a4cb3cd63132"
+  },
+  {
+    "path": "RequestProject/Crystalline/KernelGroupObject.lean",
+    "blob": "6fecd4b3031ff87d6c43f8a6ffda9df5d8ce94ae",
+    "sha256": "22cde6cd2b7bceaa0ec6f46411a6798aa5c6d33ee4d5c7a32d3eceb6f726b937"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRelativeTranslationCocycle.lean",
+    "blob": "1482d7576f688192707bc60898603cc42510e98d",
+    "sha256": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeFieldFibreGlobalSections.lean",
+    "blob": "6ffd9c182be343a8ce92a9f1436446c8f5e868f5",
+    "sha256": "fc05b42bc67f7eca114fd87d19be71b3331a9326f2a74fa96f3f53a67b0bf313"
+  },
+  {
+    "path": "RequestProject/Vasiu/StandardSmoothReduced.lean",
+    "blob": "dcc92b9d79892dbc3d72f41a8edf3287dc5c63a0",
+    "sha256": "9c13708748bc9348fb918a6fb240a59bc86168fd7318aacd145dcfc64bdb3a08"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHom.lean",
+    "blob": "15f1c1d110ca13aee493deadaef6eaee489fe06a",
+    "sha256": "c8ec3c03a917d1bda6c7e292898037aeb7fdba400590926a66343ea4bca23a47"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicSectionCartier.lean",
+    "blob": "9fff1e23aa673386d19faff5c9cec5ad338b6cfa",
+    "sha256": "ffb89ef8f1d0d77afb1fab7c9c2cb3c3fe3d1f8032a5124f22dfe7992f23ba5a"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialComparisonRefinement.lean",
+    "blob": "e153f878eae88f30b72ce71f79259da1f4934366",
+    "sha256": "26f01752e0d5053fabb57afbda6b0a794df7f487f52caf5de105644bb9ffe5c3"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialPullbackPresentation.lean",
+    "blob": "a163f17c987a3cae71f842eefb9e4721b80c1f71",
+    "sha256": "9c4b204d8f7f28d3b23545e4f832349d75f09f48814186a946266e30e436d429"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicModulesPullbackLocalSection.lean",
+    "blob": "987cd46158394d4e9e525d4434732d4eb2764117",
+    "sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicModuleFrameIsomorphism.lean",
+    "blob": "67a66250521ef56613bb9120022ccaa8a72b169a",
+    "sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicTranslationDifferentialRestriction.lean",
+    "blob": "8ad967857f86ad7ad07394cf14f48ad6640ecb5a",
+    "sha256": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070"
+  },
+  {
+    "path": "RequestProject/Vasiu/AbelianSchemeFieldConnected.lean",
+    "blob": "14cc2557f37a247b8ccbdcb4fb701adc60929861",
+    "sha256": "b589f382e315fbb59f75d748590b054df9fc728b4114727643e937c0362d3c15"
+  },
+  {
+    "path": "RequestProject/Vasiu/ProperReducedConnectedGlobalSections.lean",
+    "blob": "7bbcd3c30530b3271136fce70dc9c6bdca883cf9",
+    "sha256": "ab177b2736c76fcafdad7423b2574570d078a260455fe6bce6c131b28d1eeb2a"
+  },
+  {
+    "path": "RequestProject/Vasiu/EtaleAlgebraReduced.lean",
+    "blob": "e5f43e6772881743692cffa5ced111dc778cbaa1",
+    "sha256": "54b7dd97c5f6d966affa47f00412d0cc6c0eaf9adf8549e5384220c319a85db0"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHomScalars.lean",
+    "blob": "ac4ce2973f694b6f8e64c35a2f1fb2c851586120",
+    "sha256": "85a4f8fbfd1c15d263ca0332260c5d07b6f21efba1f39b8de3309f7cf4d20c24"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHomSheaf.lean",
+    "blob": "08e07a19ce74d98851a3d250e712e36a4fb2b817",
+    "sha256": "75c54d6611d5a30ce84a4df4cc96b30a344a8fe32991e14249617cb5285b0a4c"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRelativeDivisor.lean",
+    "blob": "39e3eecae10edbd919440c8299b56261f567cf69",
+    "sha256": "c4839b8ac8e93ea376979f955a42fec3d627961e8f27582f9249a74f1aef25a4"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialNormalForm.lean",
+    "blob": "dd74832d9c267c575e6cfa88725e921271914bdc",
+    "sha256": "dab23be00186e0223a33471dac0e8d42d1b9c341566a08b8482030d6c71df4d7"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement.lean",
+    "blob": "dad8c524ecd6a592af3cf06a10826a4a0506fdce",
+    "sha256": "f08aa107dc0dcc4bfd213b5a4a787bc0eb83d4236754290435796b42ba8267fa"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupDifferentialNormalizedDiagram.lean",
+    "blob": "7fc720a9f0eaf3e803ee3cc04fb1c7c373cfa8f2",
+    "sha256": "a3ab9ff4eda74ef819b8871e922f62582a6b32b070bcdf21b335b5e1ff474baa"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupDifferentialPostcomposition.lean",
+    "blob": "d4139f6fde3b26d8163cd6b345534f096e2d91d3",
+    "sha256": "5709aac8689a2eb43cf65737d051ae7b6e4f827cd506e4ac237364b55da506e4"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialPullbackTargetRefinement.lean",
+    "blob": "38e766e2e78b7dcd454c3c6e1f4b6ab89772e46d",
+    "sha256": "b7b7b0f5c333ca436c8f21899d4f9e16e156aeea29061947abe08f67533f5ac1"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityAffineCharts.lean",
+    "blob": "225286a4645be50a798752344ff5113184a3fc71",
+    "sha256": "057770ba4e92c3e6d391df0790aeeee1b401e4ed3db2f2991983711a0bab4bff"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerComparison.lean",
+    "blob": "9d99b3357cb5d323a9671fb239c8db767472692e",
+    "sha256": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRelativeGroupDifferential.lean",
+    "blob": "e14eb32a33117e2ed2fa3cbccfa5f598593809c2",
+    "sha256": "3b5bcd09f9889be57411ab3e8120808f52c17e2c3b0231d6a03fdd883a49f0d1"
+  },
+  {
+    "path": "RequestProject/Vasiu/GlobalSectionsConnectedSpectrum.lean",
+    "blob": "67219245c64c36bddcc9b42c0834e156f233c15a",
+    "sha256": "cf6f69880c1449f7b36a0241396a8a872289da2130bceca7dee37ece4706a6c7"
+  },
+  {
+    "path": "RequestProject/Vasiu/ConnectedAlgebraConstants.lean",
+    "blob": "e17ef315ba721c1f447c37c0bb19ce65573e245d",
+    "sha256": "f623a2f57d38dd257e251161a60dcf0519d72d52a3dd0a6a5841d673014f33c8"
+  },
+  {
+    "path": "RequestProject/Vasiu/ModuleLocalHomAdditive.lean",
+    "blob": "fbc3e608d7a8ba808487eac3b295e8c00e774172",
+    "sha256": "2cc3fb7d1767b732f747a7a825474e786a6808ab9a45a48365660c139ab1228e"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicSchemeFlatRank.lean",
+    "blob": "20ae2298ec14e3c7e95ccdb11f6bfff692ac7b62",
+    "sha256": "9bf4dc10354c6431db31ea69416628a3fda5f8df2fcf3944db523dff8fa11665"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointRefinement.lean",
+    "blob": "142f4df6af2552187259d9634fff34d71e0385cc",
+    "sha256": "e6d8524dba5cf53cf4f696883173c49d56e4bca1265a36755f38a623b546be0d"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions.lean",
+    "blob": "5d0b1546dcc88fc891d2b847f3983d8e972dc599",
+    "sha256": "69d2fae9d6d9d3b7d0f9d84e1583c190cf80e19e4d315a2c3c7126e121a5794e"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints.lean",
+    "blob": "516ef019db9dfea6bc258e3f927aa33f2914f24c",
+    "sha256": "6aeeed4016c023d06fef7fa75630be90036877bc530c56640af8436fc42e90e9"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerBaseChange.lean",
+    "blob": "885a94524bf5713b37c145ad40a69b48656814e9",
+    "sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerComposition.lean",
+    "blob": "5fcb2e2d9f18fccc2beb66f397ae32ecb8d8b4cc",
+    "sha256": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRelativeGroupLawPullback.lean",
+    "blob": "388841b6bbdb639aef2e3d93f85ba6d295b17e1e",
+    "sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicRingFlatRank.lean",
+    "blob": "15eb193e2e888d26f22d337c6fdc1ef4f99f08b0",
+    "sha256": "931cfe5800a9121d6643f0205c0db8a30e3110f6e8c68f78c163c51e8f3709c0"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicAffineCompat.lean",
+    "blob": "19bea7c426eaca9b63bc11b7e5dd02b1d41a4af0",
+    "sha256": "bc4e7c7df63ac6f7ae667a20edeeda317ca86f5d37461925d4e54023fbab4699"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialSourceEndpointRefinement.lean",
+    "blob": "bdba728563908f58b3ff4b48f5d4c70bb4e7382d",
+    "sha256": "97717f16d94d50e6471bbb8d1560c6184dc76264a902b3697210d527aca10c65"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialRawTargetEndpointRefinement.lean",
+    "blob": "b55a18136f5900d2ce9389b3e9ad29ec7a866ea7",
+    "sha256": "00ae03d0d8aacd69b381ffce7631e72f0ada138805ddfd142317540c236d35ce"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData.lean",
+    "blob": "dd217856ec62163411c0d632618176e350bd66c8",
+    "sha256": "1f2a6139b688a17b217c7bd95ec9228f66d3b0765f0a44d05cdd248937062c5d"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility.lean",
+    "blob": "ca11ea77332d23c4743cc2baba29e4f083649c5f",
+    "sha256": "198a8a79c7a8427926ae22ca9cfe764c90f75a5e896fa64204246b8960a36aab"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso.lean",
+    "blob": "bc81a1c0b2716f98e900f5b3f1b1658e76712c40",
+    "sha256": "d619eef7ca2a929a4d81f589cf1a1d2ff7593603535a2fcb7b271257dfff03ab"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerPullback.lean",
+    "blob": "7d79c7e42deceb2e5cd44659b4dd1e86a0c01b3e",
+    "sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerSmoothBasis.lean",
+    "blob": "12c480366d15086f7d36eb33e4a15b988ed5115f",
+    "sha256": "cd4e65a0e4e56540311f927e18c589d95d0207b9b68a9410b812c521a84ac4f5"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerAffinePullback.lean",
+    "blob": "b25a5331eb73792b5e2edaf1be04cd8d9aae5172",
+    "sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerAffineRestriction.lean",
+    "blob": "06b5b3f0b9461ca2f7654807d69441895071fdb0",
+    "sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointPresentations.lean",
+    "blob": "0f42349550a3b27c05ad2cb16f195f3c414a4b4f",
+    "sha256": "7f3b12f2ac120ce4302cfaeef930b60e5e48bf59c7c8103384acf88f65516f96"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite.lean",
+    "blob": "c4e35dc334b10b8ade39f9fc0c8b8e690568a4be",
+    "sha256": "e71fd2b09dcff9fca60bc1b37be14993b429f1495ea765e78602fd68894df71e"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+    "blob": "5618604202c42bb6bcd12cd9919c6ca820b2183a",
+    "sha256": "eecd08aae0c3b4b76a5131cd7f8901da20dfc4316a52891550c84b8768b33d50"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicKaehlerAffineSections.lean",
+    "blob": "63aa1d4d121ac655e34006f2a395bfdf39fda14f",
+    "sha256": "b81609d49b81597d6b8ef13ba3e0c755ebb68ab4f59501b30a3cf994974c8aea"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointData.lean",
+    "blob": "0ff6e05439488e210bd4c7104215906ab98657d1",
+    "sha256": "6560d334c4e0312e5050d9a6ba3b54e44ae40b8b04196b5abd0c7bf50c33e4fd"
+  },
+  {
+    "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransport.lean",
+    "blob": "f39a22634866676ad3bb5df363e05c3d630c5042",
+    "sha256": "ad04433ea2fe1b29f2340147b11d38c2a513bd4576ed16b5e7798606ef5a3845"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicModuleExteriorPower.lean",
+    "blob": "9ff4b792af32266d918b5552ff7636beb6739a49",
+    "sha256": "16aa59b039d485691dfc138467729e17ca0627699221cdd23319272348bdf5bc"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicModuleLocalizationGlue.lean",
+    "blob": "b32795213d021d9d9c3e77b6f124a009cdb9ec6a",
+    "sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpointPresentation.lean",
+    "blob": "df87a87a6993aa5956f9e7239703cee729c08dcf",
+    "sha256": "0aa17712803c8211bfe8ec8cd57d6d1a2e44e5b86c2013928db2bba870c70f74"
+  },
+  {
+    "path": "RequestProject/Reuse/AnthropicPresheafExteriorPower.lean",
+    "blob": "83154f532fc799acda2713cb0d88b64a0f1b963c",
+    "sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpoints.lean",
+    "blob": "090e6b56ef7f6057e2b96f307aaf3029f63b79f1",
+    "sha256": "de3dd2cb92b9021bc8c7e2396874dc2a62a9df640cfb4dd38b1893e52ec3da6d"
+  },
+  {
+    "path": "RequestProject/Vasiu/GroupDifferentialPullbackCoherence.lean",
+    "blob": "b648a65af352f51757220ce424b6549d077e0434",
+    "sha256": "8e45c12363ae2bae0a6507c511918bb05f24d822ccff6e3e28ab0f42db8ade30"
+  }
+]

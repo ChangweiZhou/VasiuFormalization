@@ -1,0 +1,21 @@
+{
+  "status": "OFFICIAL_RUNTIME_DOWNLOADED_VERIFIED_EXTRACTED_NOT_EXECUTED",
+  "official_release": "https://github.com/leanprover/lean4/releases/tag/v4.28.0",
+  "archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "archive_bytes": 520948633,
+  "member_count": 13392,
+  "regular_logical_bytes": 2718724555,
+  "binaries": {
+    "lean": {
+      "path": "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+      "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+    },
+    "lake": {
+      "path": "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+      "sha256": "a608ff084d7e2af228b92a29d7c2fd083ba0580e46889175ec74a81678c98359"
+    }
+  },
+  "compiler_invoked": false,
+  "library_runtime_archive_found": false,
+  "historical_provenance": "<historical-recovery>/runtime-extraction-preparation/SOURCE_ONLY_PROPOSAL.json"
+}
