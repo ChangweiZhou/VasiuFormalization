@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalDifferentialSheafTraceExistence",
+  "module": "RequestProject.Vasiu.OriginalDifferentialSheafTraceExistence",
+  "source_sha256": "af7b2022630c8fb0185b3f759136efaa6caa6749e8df098aacd284c13ac77ec7",
+  "exit_code": 0,
+  "elapsed_seconds": 33.54914845800158,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalDifferentialSheafTraceExistence.olean",
+    "RequestProject/Vasiu/OriginalDifferentialSheafTraceExistence.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalDifferentialSheafTraceExistence.log"
+}

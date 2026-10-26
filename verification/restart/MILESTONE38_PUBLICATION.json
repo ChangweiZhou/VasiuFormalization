@@ -1,0 +1,49 @@
+{
+  "baseline": "453cfbdb20fbd0ad9de8f90199412d15b199a9b5",
+  "scope": "focused checked milestone 38",
+  "normalization": "Receipt paths made portable; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE38.md",
+      "original_sha256": "1383eeaf46fc548bfe016ad47e8d6431fcef5be41591ddaacde754be42056de0",
+      "published_sha256": "1383eeaf46fc548bfe016ad47e8d6431fcef5be41591ddaacde754be42056de0",
+      "git_blob": "3bd7730a85b2a724c0a02063f16f8c15fbdff3c0"
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardDifferentialHomGluing.lean",
+      "original_sha256": "730b487a3ad84c1a787aa4f3de3c28177b92e49cdc47fbce9c3c02c0c7a93fb9",
+      "published_sha256": "730b487a3ad84c1a787aa4f3de3c28177b92e49cdc47fbce9c3c02c0c7a93fb9",
+      "git_blob": "a6057cd92f70c52a670d526a4fa4f498875c6d64"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PushforwardDifferentialHomGluing.json",
+      "original_sha256": "286353b45c11e2871c2f4e0e4381748ba40c088cea89671b53194864c12a3cc3",
+      "published_sha256": "7fde7240622b094707e2c3d374a5cc770a13928d587af541d921665d3e4c91cf",
+      "git_blob": "0408e63adbe6db0d2c24a5c7ab15a6c8d144261d"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PushforwardDifferentialHomGluing.log",
+      "original_sha256": "b66939904307478338bf6a453e59bf2c471ceda3655502a4795af1f21f2d9610",
+      "published_sha256": "b66939904307478338bf6a453e59bf2c471ceda3655502a4795af1f21f2d9610",
+      "git_blob": "67b637328889e7b8f4cb1d2cb6e390ba9a500568"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialSheafTraceExistence.lean",
+      "original_sha256": "af7b2022630c8fb0185b3f759136efaa6caa6749e8df098aacd284c13ac77ec7",
+      "published_sha256": "af7b2022630c8fb0185b3f759136efaa6caa6749e8df098aacd284c13ac77ec7",
+      "git_blob": "ee72cb0c92be9743c6c047632a22a39b87b1959f"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalDifferentialSheafTraceExistence.json",
+      "original_sha256": "edfeaff5803397c53b8348213b27fbe17f8d4dc3b1c1827026238d523185ca46",
+      "published_sha256": "0b4a5bd2897208a13a98a0ef66b5ce2f8e58a749128f2f4aeaa358e620134bc1",
+      "git_blob": "10c75b76b9ba72555ea742cb58f7a95baa69f3bb"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalDifferentialSheafTraceExistence.log",
+      "original_sha256": "1945c7587cfe5d775fb0a2d9aad139fd5fec3b6e4f67fdfaa15cb1d764f042d3",
+      "published_sha256": "1945c7587cfe5d775fb0a2d9aad139fd5fec3b6e4f67fdfaa15cb1d764f042d3",
+      "git_blob": "e662eb10e1ecf9e2d62874b92aa5e528494cab5d"
+    }
+  ]
+}
