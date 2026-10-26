@@ -1,0 +1,20 @@
+{
+  "name": "OriginalBaseOpenDifferentialPresentation",
+  "source_sha256": "6dbf44393605288b997849864d9b42d2d81683183db50ec383ba9bd544234b73",
+  "exit_code": 0,
+  "elapsed_seconds": 11.496657650997804,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalBaseOpenDifferentialPresentation.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
