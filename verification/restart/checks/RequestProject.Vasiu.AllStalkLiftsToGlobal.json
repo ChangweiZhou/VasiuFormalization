@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AllStalkLiftsToGlobal",
+  "module": "RequestProject.Vasiu.AllStalkLiftsToGlobal",
+  "source_sha256": "801889104a48731fb2b08d3b588f531c57d7b68fc1852793d4e8c9d7d0e919d6",
+  "exit_code": 0,
+  "elapsed_seconds": 18.67857882499993,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AllStalkLiftsToGlobal.olean",
+    "RequestProject/Vasiu/AllStalkLiftsToGlobal.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.AllStalkLiftsToGlobal.log"
+}

@@ -1,0 +1,37 @@
+{
+  "baseline": "1058ae33303b1864e4936bfa16cbd5e5161d08ef",
+  "scope": "all-stalk extension intermediate, explicit lift hypothesis not discharged",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/AllStalkLiftsToGlobal.lean",
+      "original_sha256": "801889104a48731fb2b08d3b588f531c57d7b68fc1852793d4e8c9d7d0e919d6",
+      "published_sha256": "801889104a48731fb2b08d3b588f531c57d7b68fc1852793d4e8c9d7d0e919d6",
+      "git_blob": "97c45448fbdb08e860327dad99f1b7ccd68a51fb"
+    },
+    {
+      "path": "verification/restart/MILESTONE04.md",
+      "original_sha256": "eaa629a161e4551ea964fcd829135f1e2ed51933dff87bb4bd8300d7edee07b2",
+      "published_sha256": "eaa629a161e4551ea964fcd829135f1e2ed51933dff87bb4bd8300d7edee07b2",
+      "git_blob": "d107fb970b0f43f26e382395961e7d8fb89d649e"
+    },
+    {
+      "path": "verification/restart/AllStalkLiftsToGlobal-provenance.json",
+      "original_sha256": "961c6997a3394e3c129de6a0ac15890e2367ad605bcdd3ab07a3e25bc511b15f",
+      "published_sha256": "961c6997a3394e3c129de6a0ac15890e2367ad605bcdd3ab07a3e25bc511b15f",
+      "git_blob": "c6093e5d2ba3dc8cbda44571f86f134e66238b5e"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.AllStalkLiftsToGlobal.json",
+      "original_sha256": "02c2941e15fa35096bc957b4cc51fea30e870efe62e3b6be229b2dec8f6b90b2",
+      "published_sha256": "98932ddfc56494893996af695db65afdd810c372e385f1f27785e3e0ea3a1d66",
+      "git_blob": "a5f9c156c0565d378dad433099d98ded8d59c86b"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.AllStalkLiftsToGlobal.log",
+      "original_sha256": "3b1792e5b4d6e50074e91f341df0b2bcf1fbc47eb333ea8ecacc2da24e677512",
+      "published_sha256": "3b1792e5b4d6e50074e91f341df0b2bcf1fbc47eb333ea8ecacc2da24e677512",
+      "git_blob": "2ebbf488494d50571f756f29f4406d3321bc941c"
+    }
+  ]
+}
