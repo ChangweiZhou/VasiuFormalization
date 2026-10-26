@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.LaurentPoleCoefficient",
+  "module": "RequestProject.Vasiu.LaurentPoleCoefficient",
+  "source_sha256": "00871074be23cf3a399f559c2a568c5765554a5af8a399f68a7d6708ba9f0ddd",
+  "exit_code": 0,
+  "elapsed_seconds": 10.67109714599792,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/LaurentPoleCoefficient.olean",
+    "RequestProject/Vasiu/LaurentPoleCoefficient.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.LaurentPoleCoefficient.log"
+}

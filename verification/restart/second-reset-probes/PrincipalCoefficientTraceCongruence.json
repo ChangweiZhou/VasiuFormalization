@@ -1,0 +1,20 @@
+{
+  "name": "PrincipalCoefficientTraceCongruence",
+  "source_sha256": "fad2df0c0f15481a2070a92fec7f0cbb6216fad28165df780081880178271a8f",
+  "exit_code": 0,
+  "elapsed_seconds": 5.799072167999839,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/PrincipalCoefficientTraceCongruence.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

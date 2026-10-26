@@ -1,0 +1,20 @@
+{
+  "name": "JetAlgebraEquivTaylorPolynomial",
+  "source_sha256": "3ef7d0391e659683a63e7d3d81627aa16ba53dd184fc376c0760ca6ea0e07c23",
+  "exit_code": 0,
+  "elapsed_seconds": 8.988034799000161,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/JetAlgebraEquivTaylorPolynomial.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
