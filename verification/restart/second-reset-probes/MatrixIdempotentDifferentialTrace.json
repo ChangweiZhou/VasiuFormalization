@@ -1,0 +1,20 @@
+{
+  "name": "MatrixIdempotentDifferentialTrace",
+  "source_sha256": "9684dab12311832f9ffa3da87a25268b75300a5ec8a999efc14fdabac2caf79a",
+  "exit_code": 0,
+  "elapsed_seconds": 4.516662653000822,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/MatrixIdempotentDifferentialTrace.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
