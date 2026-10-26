@@ -1,0 +1,49 @@
+{
+  "baseline": "cfc30dd5802410052b5c2c321eadd0ad68dcbe9f",
+  "scope": "milestone30 actual affine pushforward counit isomorphism and section-map faithfulness",
+  "normalization": "Receipt paths made portable; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE30.md",
+      "original_sha256": "f85cb7ce43296c3f5f2d2b3eec05c397cac0f6e34140108a99d3159b6ba7ed98",
+      "published_sha256": "f85cb7ce43296c3f5f2d2b3eec05c397cac0f6e34140108a99d3159b6ba7ed98",
+      "git_blob": "42353904fb803035aa2d35f04fd016b0fd6df3fd"
+    },
+    {
+      "path": "RequestProject/Vasiu/SpecPushforwardDifferentialCounit.lean",
+      "original_sha256": "0366536d1d75af9ec845ee4129d544a229b9a65f0b6dd137ef9fd4f890417c67",
+      "published_sha256": "0366536d1d75af9ec845ee4129d544a229b9a65f0b6dd137ef9fd4f890417c67",
+      "git_blob": "817d386c5f61d3d5015798a9b353a469a1cc67c8"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SpecPushforwardDifferentialCounit.json",
+      "original_sha256": "b94d548c4d21a404efa2f41b1cf7df0f45cd6030ac8d44621079a9520be92077",
+      "published_sha256": "d8c414bb015d4bf1d28b1ae0832d458f7831ef258cd533c4881114d644e10959",
+      "git_blob": "56315f596f18e18413f3fca6499d5a88a2bd3c6a"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SpecPushforwardDifferentialCounit.log",
+      "original_sha256": "fb458f181a6e37f3928d25bf0317559baede8a4742c85b0c07cd38adaad2cc03",
+      "published_sha256": "fb458f181a6e37f3928d25bf0317559baede8a4742c85b0c07cd38adaad2cc03",
+      "git_blob": "dd9721ae0afbd6b6f3ba830a0dacc94d9852cb63"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineModuleGlobalSectionsFaithful.lean",
+      "original_sha256": "b795e479c3c5e0bc5cb7a0ed5ec5c05eddeb4db212c21494479f7383174a4d40",
+      "published_sha256": "b795e479c3c5e0bc5cb7a0ed5ec5c05eddeb4db212c21494479f7383174a4d40",
+      "git_blob": "479fcf46c40c98f52a0199fdbbef163cfd49e40b"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineModuleGlobalSectionsFaithful.json",
+      "original_sha256": "9c7594b899f2662480a5df041b19bc0bd831c089a0c2ecf81c9caaf4486f036e",
+      "published_sha256": "397b90b1294561191eec7f451700dca30f4a00a1d7d8ea6d89f77d7088bfb589",
+      "git_blob": "ab518cf63b9d079b317e9052393f398666a2920d"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineModuleGlobalSectionsFaithful.log",
+      "original_sha256": "d8112e763f4ffa6cb1a244c3d03c70e56fd59b6cc7d509b03be7930c91e9e97a",
+      "published_sha256": "d8112e763f4ffa6cb1a244c3d03c70e56fd59b6cc7d509b03be7930c91e9e97a",
+      "git_blob": "d5fd967bd214833e9d492558cf9164c0994ed54c"
+    }
+  ]
+}
