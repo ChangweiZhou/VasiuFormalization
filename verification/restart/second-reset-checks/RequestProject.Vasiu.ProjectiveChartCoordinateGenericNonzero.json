@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ProjectiveChartCoordinateGenericNonzero",
+  "module": "RequestProject.Vasiu.ProjectiveChartCoordinateGenericNonzero",
+  "source_sha256": "44aa27b44b97707b82cf94ecfa0e2f47705586a0812501aceedc22ff104d56a6",
+  "exit_code": 0,
+  "elapsed_seconds": 5.846936073001416,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveChartCoordinateGenericNonzero.olean",
+    "RequestProject/Vasiu/ProjectiveChartCoordinateGenericNonzero.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ProjectiveChartCoordinateGenericNonzero.log"
+}
