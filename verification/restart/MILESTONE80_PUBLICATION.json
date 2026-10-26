@@ -1,0 +1,116 @@
+{
+  "baseline": "40d77cac8715b6a6c37ec46210db3674c8cc6e68",
+  "scope": "focused checked milestone 80",
+  "normalization": "Metadata paths made portable; Lean source bytes unchanged from checked packet",
+  "intentional_existing_source_updates": [],
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE80.md",
+      "original_sha256": "87b54b760f25497941bb3e564c8c6c51dcbc857e483c42d5e8afcd2fc5bf9c92",
+      "published_sha256": "87b54b760f25497941bb3e564c8c6c51dcbc857e483c42d5e8afcd2fc5bf9c92",
+      "git_blob": "273c85fafc6155c1b1ac986fcd9cb66ed27f5481"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialFunctionalDualLattice.lean",
+      "original_sha256": "4e7011415f0e02eb2edc0e0ca7374a382605102b875739b6d8a3a1aa8a08dba0",
+      "published_sha256": "4e7011415f0e02eb2edc0e0ca7374a382605102b875739b6d8a3a1aa8a08dba0",
+      "git_blob": "cd3bc2653d109512ed092441a72ec80d803c3264"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalDifferentialFunctionalDualLattice.json",
+      "original_sha256": "c47aa3c12a9f1dc23b10e4f3b07312c356dabd1d7beb375dcd4418695399121a",
+      "published_sha256": "99e5ad00e7ce0b9ba72ac2b6bd5f72e4857f68d3dd4e1065ff160f3cc4b3bfd6",
+      "git_blob": "e342873d9a92506a22a8b90b9ccd78784639cf4f"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalDifferentialFunctionalDualLattice.log",
+      "original_sha256": "5b84dbce8d7477948f3a25ee388d2d93ecd3204f3fd1cfc999362c70a6b79a9a",
+      "published_sha256": "5b84dbce8d7477948f3a25ee388d2d93ecd3204f3fd1cfc999362c70a6b79a9a",
+      "git_blob": "fa0b5deca58f6a02cd8a544b246f8fa33aec041f"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualTensorDiagonalStalkEquation.lean",
+      "original_sha256": "787873e70d0296fe72294b2bf279030e12ca2708e81ba91e426d90fe8a0faad3",
+      "published_sha256": "787873e70d0296fe72294b2bf279030e12ca2708e81ba91e426d90fe8a0faad3",
+      "git_blob": "e1f3977556ea07f3980ce8ff8fbe15d18e9fa53a"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/ActualTensorDiagonalStalkEquationV1.json",
+      "original_sha256": "a0eb2c014e5b1af381665c489a446654abb8e7f7c3a52e92465584135af8a41c",
+      "published_sha256": "2520b9cf661ab7e71ba1e888c40f9e7d0f9b684dd7a4aff260daa259d41da2c6",
+      "git_blob": "641058a0ac55756746da9e34af89c0dde29cb607"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/ActualTensorDiagonalStalkEquationV1.log",
+      "original_sha256": "c2f173a635414aa741cb920c3371165778fc7cb74fdb617074b071b74d6f2415",
+      "published_sha256": "c2f173a635414aa741cb920c3371165778fc7cb74fdb617074b071b74d6f2415",
+      "git_blob": "3d0e8a400a30a1c32fbc7b562dfcbc9fc11ecace"
+    },
+    {
+      "path": "RequestProject/Vasiu/KaehlerTensorConormalAction.lean",
+      "original_sha256": "a9231b2dad2b8cb57f6d0efbb076f329ab999b4aaa32d50e812eee3ae1c9b679",
+      "published_sha256": "a9231b2dad2b8cb57f6d0efbb076f329ab999b4aaa32d50e812eee3ae1c9b679",
+      "git_blob": "75cb2616f9f4c1085fc42d89c6f1f2bf5e4bfa19"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/KaehlerTensorConormalAction.json",
+      "original_sha256": "d4f2b49da0655f552fd1dea71fd191637a1e8998a30b6ca8e108284026abcfff",
+      "published_sha256": "6e264a32a295dd03158b85d564640782000b7d8acb730f899f24e7469c245620",
+      "git_blob": "a2f083392168b32ec0773fdb13c44cf98112938a"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/KaehlerTensorConormalAction.log",
+      "original_sha256": "9125abdf7a38bb92318b16eede9ac655fc18f1887c5b60fb4ea219913583ddce",
+      "published_sha256": "9125abdf7a38bb92318b16eede9ac655fc18f1887c5b60fb4ea219913583ddce",
+      "git_blob": "f5ceb4406416f49af43ae7f20b9d42a009ebfccb"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalOverlapFunctionalDualLattice.json",
+      "original_sha256": "6e7b7fdad3daf1c272e2fc7d8e888c168f6808e6bd63d5ff8bca3f8482f8d1ce",
+      "published_sha256": "e81d6a3c280c29bdb9b11436ae46285241011ed25f4cc4fead67ad2bf692d776",
+      "git_blob": "d1982b8a768b611dac33781d34824e127618fc81"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalOverlapFunctionalDualLattice.log",
+      "original_sha256": "85b17a405a0332bbdb47717447de1aa66a3cfa3ddcaa3f4dff5b804894ab26c6",
+      "published_sha256": "85b17a405a0332bbdb47717447de1aa66a3cfa3ddcaa3f4dff5b804894ab26c6",
+      "git_blob": "cf28f718865809a0c88dd7bd3bd454abc1d409cb"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualTensorDiagonalCartier.json",
+      "original_sha256": "bcdce1ed8fa6559500dcc96d33b588bc52f6a77c0ad9ed7a864817cc70d02177",
+      "published_sha256": "e8f01e63d7357efbb32782e188afaecee0c50a03e8eb22cbf3229f5270ca6c79",
+      "git_blob": "980b1310785214657b5fc2e732ce0cf2c4d31954"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualTensorDiagonalCartier.log",
+      "original_sha256": "65e72bf445035d89795dee671f7bc0d7dea16ba69efcecc1fc02b1923ba8dafe",
+      "published_sha256": "65e72bf445035d89795dee671f7bc0d7dea16ba69efcecc1fc02b1923ba8dafe",
+      "git_blob": "b9a15ec9b7615757f170b80d02b070c051bf0cd0"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineCartierStalkTransport.json",
+      "original_sha256": "d4d620891a6042b3abb7e83214f613cde30afaafff44f10a9ab7583bbcf48315",
+      "published_sha256": "c42d58e94c0191c9a750b2cd4cf2f1480c6ce9767f9d6cdb9e8e51fc34b6bcd4",
+      "git_blob": "ec9efb5cbf329727c5c246e80a996b2f549e3397"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineCartierStalkTransport.log",
+      "original_sha256": "54215bcbe8a3911b0039ed8ba1ff4d87ecbab6977562bb7406004938214e2ecc",
+      "published_sha256": "54215bcbe8a3911b0039ed8ba1ff4d87ecbab6977562bb7406004938214e2ecc",
+      "git_blob": "03a1a2816249ff7d1f0ebf8bee6030c24af8f8e9"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SpecKernelGammaComparison.json",
+      "original_sha256": "e8b3e96524f269170dc62b26a99ce2ab37fc9821d80ce5d71cb00602b51a77e9",
+      "published_sha256": "c5a7b7c4de6017c2367110acfeff8d6f6774f957076e4e54e94dcf7390ef09af",
+      "git_blob": "3a8ad04f1a6b945eb67cbe8c1b30e1ea3d3bee59"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SpecKernelGammaComparison.log",
+      "original_sha256": "0268cacc74928d35edaaf9483705716841f5ed24a3ccc7323915483f8ea0863d",
+      "published_sha256": "0268cacc74928d35edaaf9483705716841f5ed24a3ccc7323915483f8ea0863d",
+      "git_blob": "175022201f3c7cc7f31bd9061a4d6d3e64755d2a"
+    }
+  ]
+}

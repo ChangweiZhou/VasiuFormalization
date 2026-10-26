@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ActualTensorDiagonalCartier",
+  "module": "RequestProject.Vasiu.ActualTensorDiagonalCartier",
+  "source_sha256": "a8bc534811284f1c324534ebaf3f2f7fcecd2a1e5418e7b7b1d32ed12753df48",
+  "exit_code": 0,
+  "elapsed_seconds": 9.697529919001681,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualTensorDiagonalCartier.olean",
+    "RequestProject/Vasiu/ActualTensorDiagonalCartier.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualTensorDiagonalCartier.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SpecKernelGammaComparison",
+  "module": "RequestProject.Vasiu.SpecKernelGammaComparison",
+  "source_sha256": "62da66817f6d6520c11a55062aa1759d9b4320cabbe8e0c4aa25941b3eb958d8",
+  "exit_code": 0,
+  "elapsed_seconds": 5.325490146999073,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SpecKernelGammaComparison.olean",
+    "RequestProject/Vasiu/SpecKernelGammaComparison.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.SpecKernelGammaComparison.log"
+}

@@ -1,0 +1,9 @@
+# Milestone 80 — SAME differential functional and literal diagonal conormal
+
+The actual dual-lattice representation now applies to a K-linear functional on the ORIGINAL differential overlap sections, using multiplication by the SAME supplied global differential omega. Both literal differential restriction vanishings produce the corresponding function-lattice vanishings. Evaluation holds on every original c times omega, with exact original K action and actual dual infinity sign. No new differential, transition, compatibility or trace-perfectness premise is introduced. A supplied global-frame proof will later extend this evaluation to all differentials; no such extension is silently assumed here.
+
+For every actual diagonal prime of an affine smooth curve, the literal tensor multiplication kernel has a regular principal image in the SAME native scheme stalk. The actual affine Cartier chart, GammaSpecIso kernel square and regular germ transport are composed, not supplied as comparison hypotheses. No tensor-domain or localization-injectivity assumption occurs.
+
+The native tensor action on Kahler differentials is proved to factor through literal multiplication, and the literal conormal quotient map is genuinely surjective with exact (1 tensor b - b tensor 1) mapping to db. No smoothness or conormal-perfection assumption is needed for this algebra kernel.
+
+Three source probes and required named dependency checks passed focused Lean 4.28 verification at unchanged 200000/20000 heartbeat limits, one thread, 6500 MB, with only propext, Classical.choice, Quot.sound. No aggregate build or CI pass claimed. Remaining: native localized conormal/source action attachment, actual different coefficient equality, integral trace perfectness, overlap trace separation and dual-function gluing, then original boundary detection/ML converse. The old lost415 overlap separation proof is NOT counted as rebuilt; this remains a genuine current obligation.
