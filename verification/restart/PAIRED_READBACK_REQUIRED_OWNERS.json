@@ -1,0 +1,26 @@
+{
+  "scope": "exact three existing owners for original PP restriction/readback, not global audit",
+  "owners": [
+    {
+      "module": "RequestProject.Vasiu.ModuleSectionsAcrossZeroOpen",
+      "source_sha256": "0925a1e019b65bd47d06686f4673be30e8c38f46c28e252adbab6fff10a0c0f4",
+      "receipt": "verification/restart/second-reset-checks/RequestProject.Vasiu.ModuleSectionsAcrossZeroOpen.json",
+      "exit_code": 0,
+      "elapsed_seconds": 5.238794651999342
+    },
+    {
+      "module": "RequestProject.Vasiu.IdentityPrincipalPartsWholePreimage",
+      "source_sha256": "8032b996b409a24f496d8ac6c1ffe297fe712bdca24b2a537a387175b0a073c5",
+      "receipt": "verification/restart/second-reset-checks/RequestProject.Vasiu.IdentityPrincipalPartsWholePreimage.json",
+      "exit_code": 0,
+      "elapsed_seconds": 6.448311432999617
+    },
+    {
+      "module": "RequestProject.Vasiu.ModulePushforwardChartRestriction",
+      "source_sha256": "ef4db7b8180860a25c8b9270c23500574a6a41337f4377694dc6562e2c3c324a",
+      "receipt": "verification/restart/second-reset-checks/RequestProject.Vasiu.ModulePushforwardChartRestriction.json",
+      "exit_code": 0,
+      "elapsed_seconds": 5.097932121003396
+    }
+  ]
+}

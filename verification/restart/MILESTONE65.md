@@ -1,0 +1,7 @@
+# Rebuilt milestone 65 — actual local lift trace is the supplied weighted residue
+
+For the ORIGINAL finite parameter map, SAME parameter and supplied global differential, the actual overlap trace-residue of a local divisor lift now equals the weighted residue of its actual stalk numerator jet. Origin, coordinate ideal membership, selected support, Taylor comparison, and coefficient readback are derived. The augmentation is produced once before positive orders; no frame/unit, augmentation, comparison, or branch-support premise is added. The weighted index is n−1 with its quotient exponent written explicitly as (n−1)+1.
+
+A separate original principal-parts local quotient receiver retains the genuine paired ideal-power/dual frames, including inclusion=τ^n, evaluation=1, and the canonical unit equation. It proves exact numerator readback for every original local lift, rather than inferring a hidden normalization from an existential quotient equivalence. This concerns the supplied actual Cartier chart only—not the entire inverse-image chart modulo b^n.
+
+Both new owners passed fixed-cap immutable probes and named checks with standard axioms. Three exact existing restriction owners needed by the next global PP attachment were also checked and are recorded narrowly. The original global weighted-functional/MV join and Mittag–Leffler detection remain open; no global or CI pass is claimed.
