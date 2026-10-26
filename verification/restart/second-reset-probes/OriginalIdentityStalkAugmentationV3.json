@@ -1,0 +1,20 @@
+{
+  "name": "OriginalIdentityStalkAugmentationV3",
+  "source_sha256": "5f124d35140ee276e29c3d67a482173be35d4c25aaf2248103c115211f2b377b",
+  "exit_code": 0,
+  "elapsed_seconds": 8.018249366999953,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalIdentityStalkAugmentationV3.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

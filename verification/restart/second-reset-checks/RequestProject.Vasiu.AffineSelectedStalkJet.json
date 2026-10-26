@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AffineSelectedStalkJet",
+  "module": "RequestProject.Vasiu.AffineSelectedStalkJet",
+  "source_sha256": "ac98cf6fa51c9b64a5145b9c169666bd2298a6ae9592e7a0f6fac0f1f1ee4701",
+  "exit_code": 0,
+  "elapsed_seconds": 6.352575193002849,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineSelectedStalkJet.olean",
+    "RequestProject/Vasiu/AffineSelectedStalkJet.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.AffineSelectedStalkJet.log"
+}
