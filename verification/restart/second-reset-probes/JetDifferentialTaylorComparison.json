@@ -1,0 +1,20 @@
+{
+  "name": "JetDifferentialTaylorComparison",
+  "source_sha256": "2802ce3142fd07ffcbd11a36f06be2da309cc0ceab6fe03d581a67a8f4b450f1",
+  "exit_code": 0,
+  "elapsed_seconds": 10.930842396002845,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/JetDifferentialTaylorComparison.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.PowerSeriesJetDerivative",
+  "module": "RequestProject.Vasiu.PowerSeriesJetDerivative",
+  "source_sha256": "6b72025c0eb503661de935f9d6d1e1dc3155949702c3ef61da932c4c8e9e792e",
+  "exit_code": 0,
+  "elapsed_seconds": 8.214119824999216,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PowerSeriesJetDerivative.olean",
+    "RequestProject/Vasiu/PowerSeriesJetDerivative.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.PowerSeriesJetDerivative.log"
+}
