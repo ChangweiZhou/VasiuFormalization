@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.StandardSmoothCurveValuation",
+  "module": "RequestProject.Vasiu.StandardSmoothCurveValuation",
+  "source_sha256": "f1537035247ff10107e06fc219a17fa8385b00b2c5f2ebcb1ce5862f8ca3ef1f",
+  "exit_code": 0,
+  "elapsed_seconds": 9.302896041000167,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardSmoothCurveValuation.olean",
+    "RequestProject/Vasiu/StandardSmoothCurveValuation.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.StandardSmoothCurveValuation.log"
+}

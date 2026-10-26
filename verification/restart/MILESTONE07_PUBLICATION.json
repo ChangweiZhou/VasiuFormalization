@@ -1,0 +1,49 @@
+{
+  "baseline": "79e37939093c9f7550be3df1de70c5c81602c979",
+  "scope": "actual standard-smooth1 prime-localization valuation producer and literal SES naturality",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE07.md",
+      "original_sha256": "1111d556b5ecf00f158f1a361ee2a29acd352aeaefe6f4c17c2908c03bec4f4b",
+      "published_sha256": "1111d556b5ecf00f158f1a361ee2a29acd352aeaefe6f4c17c2908c03bec4f4b",
+      "git_blob": "6d1b52e257bed9dbfddcfd2b8371f4b01aaea2e9"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardSmoothCurveValuation.lean",
+      "original_sha256": "f1537035247ff10107e06fc219a17fa8385b00b2c5f2ebcb1ce5862f8ca3ef1f",
+      "published_sha256": "f1537035247ff10107e06fc219a17fa8385b00b2c5f2ebcb1ce5862f8ca3ef1f",
+      "git_blob": "eb849b2b3abedeae25ef42a33fbda4a6b2a6313e"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.StandardSmoothCurveValuation.json",
+      "original_sha256": "0ea2471bbb55dd64343a62e0c1adc67901731eb4fdbcdb0be090e5d30296ecb3",
+      "published_sha256": "3fd33ebeb80e578edba788ef1a739ad42b650eba1fc7dfb07dc26800094a50ff",
+      "git_blob": "542d2fde7a0ab904ec4d00439e65736e01ae1a73"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.StandardSmoothCurveValuation.log",
+      "original_sha256": "c619e4bb222d90c8dd75f5fa74fa34898b27e0f04db3e2137ffe3c3da61e38d5",
+      "published_sha256": "c619e4bb222d90c8dd75f5fa74fa34898b27e0f04db3e2137ffe3c3da61e38d5",
+      "git_blob": "00ef6d46fc23c6b2f2fe428d254205b17bec3ed3"
+    },
+    {
+      "path": "RequestProject/Vasiu/ShortExactClassNaturality.lean",
+      "original_sha256": "9ebcc1723d0924816b307be86470688746643d8986ca38b939c09921a1732461",
+      "published_sha256": "9ebcc1723d0924816b307be86470688746643d8986ca38b939c09921a1732461",
+      "git_blob": "4aa98e9b76d87fd8ef2f5cc80472f22c940a7ce9"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.ShortExactClassNaturality.json",
+      "original_sha256": "f3f5a166740327409b9e64165f0d6aac187121484c541d1d5fc525407ac60eac",
+      "published_sha256": "96590d713d6a60776d92c452e063141a622ed0ef1b8f6ff92172106dfb12ab33",
+      "git_blob": "2f202a0639f2b5a0ac9e5bdb5f24c1763b4fb635"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.ShortExactClassNaturality.log",
+      "original_sha256": "f1e7aafd4483fe3166cf28491698635934e1c3f3ac873343417562704aff705f",
+      "published_sha256": "f1e7aafd4483fe3166cf28491698635934e1c3f3ac873343417562704aff705f",
+      "git_blob": "1ded6c6b11729b444e25a13841fba322ee195387"
+    }
+  ]
+}
