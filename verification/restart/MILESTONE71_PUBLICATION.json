@@ -1,0 +1,43 @@
+{
+  "baseline": "688af6799d592d9ed5e40fa8be04fa27836b245d",
+  "scope": "focused checked milestone 71 released from held packet",
+  "normalization": "Receipt paths made portable; checked Lean bytes unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE71.md",
+      "original_sha256": "757bbc218e7a1f228ab27617f73635551b54c58745252ae7ea624600b96d119d",
+      "published_sha256": "757bbc218e7a1f228ab27617f73635551b54c58745252ae7ea624600b96d119d",
+      "git_blob": "33658cf84a3ccc7bf27913662c7685569a470ac9"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalBoundaryPairedWeightedReadback.lean",
+      "original_sha256": "19ea0bcf1069d487a28f00396f1f4de93100a32c42e21346973e96ec2527f173",
+      "published_sha256": "19ea0bcf1069d487a28f00396f1f4de93100a32c42e21346973e96ec2527f173",
+      "git_blob": "d9b9d7ed5202d4090c9420bb6700b82589b358f9"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalBoundaryPairedWeightedReadback.json",
+      "original_sha256": "db15b806dda7a79cc505afb95a0287eefcfe72d36053f2cf2466852c7197f54a",
+      "published_sha256": "23c8de4eee90756dac92314477b5976322dcac72df65de627d8eee82cf57ffef",
+      "git_blob": "16fe5e2b71b8ba5d802fc3f89fcc1c2fbcac6f12"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalBoundaryPairedWeightedReadback.log",
+      "original_sha256": "2fd9c520f65ee01f65934b52ca74cd7220d814fcd2c04742c8cdf67e25d8c099",
+      "published_sha256": "2fd9c520f65ee01f65934b52ca74cd7220d814fcd2c04742c8cdf67e25d8c099",
+      "git_blob": "80fe9137c0682f568e65ebd9270c8408b5e234b6"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalBoundaryPairedWeightedReadback.json",
+      "original_sha256": "8a74ca4b5bb23ecb93a679d15eb118e5b0218a3fc2ee270359a7a5ac2693574c",
+      "published_sha256": "fc5e18271119873251185a5976d383ff5f7df6fa958e32fc7076608f1c1054a2",
+      "git_blob": "22e414633ebb2935c219dcf8d2a22179eb4ddb84"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalBoundaryPairedWeightedReadback.log",
+      "original_sha256": "2fd9c520f65ee01f65934b52ca74cd7220d814fcd2c04742c8cdf67e25d8c099",
+      "published_sha256": "2fd9c520f65ee01f65934b52ca74cd7220d814fcd2c04742c8cdf67e25d8c099",
+      "git_blob": "80fe9137c0682f568e65ebd9270c8408b5e234b6"
+    }
+  ]
+}

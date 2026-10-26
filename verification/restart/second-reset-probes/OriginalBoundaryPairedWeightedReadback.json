@@ -1,0 +1,20 @@
+{
+  "name": "OriginalBoundaryPairedWeightedReadback",
+  "source_sha256": "19ea0bcf1069d487a28f00396f1f4de93100a32c42e21346973e96ec2527f173",
+  "exit_code": 0,
+  "elapsed_seconds": 24.79625909400056,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalBoundaryPairedWeightedReadback.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
