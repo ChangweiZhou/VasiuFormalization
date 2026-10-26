@@ -1,0 +1,20 @@
+{
+  "name": "WholeOverlapLaurentBasisV2",
+  "source_sha256": "32fc66793eafadd14bdc8b3a0a2fff53068a83a05e37e02bb5da29e4cdbaa570",
+  "exit_code": 0,
+  "elapsed_seconds": 6.846910981999827,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/WholeOverlapLaurentBasisV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
