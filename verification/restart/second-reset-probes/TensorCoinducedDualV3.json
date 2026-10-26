@@ -1,0 +1,20 @@
+{
+  "name": "TensorCoinducedDualV3",
+  "source_sha256": "56d2b17bf6563ca1c7cbede97e37a8d20ed36e26c664aa14e24b01e0c9a2e703",
+  "exit_code": 0,
+  "elapsed_seconds": 5.890058261000377,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/TensorCoinducedDualV3.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
