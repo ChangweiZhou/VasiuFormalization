@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.FreeAbelianOpenNaturality",
+  "module": "RequestProject.Vasiu.FreeAbelianOpenNaturality",
+  "source_sha256": "118e49c142e435b216eb496f689fb00a1fdf7d084c45c727f3a408457218a58c",
+  "exit_code": 0,
+  "elapsed_seconds": 6.470972331000212,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FreeAbelianOpenNaturality.olean",
+    "RequestProject/Vasiu/FreeAbelianOpenNaturality.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.FreeAbelianOpenNaturality.log"
+}
