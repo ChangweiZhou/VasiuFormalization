@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AbelianIdentityFiniteParameter",
+  "module": "RequestProject.Vasiu.AbelianIdentityFiniteParameter",
+  "source_sha256": "521df523081219d3ac7abdd5baaf814aa59beef203216d57a7b592d9a29a336b",
+  "exit_code": 0,
+  "elapsed_seconds": 11.011688907999996,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AbelianIdentityFiniteParameter.olean",
+    "RequestProject/Vasiu/AbelianIdentityFiniteParameter.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.AbelianIdentityFiniteParameter.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AbelianCurveIntegral",
+  "module": "RequestProject.Vasiu.EtaleAlgebraReduced",
+  "source_sha256": "54b7dd97c5f6d966affa47f00412d0cc6c0eaf9adf8549e5384220c319a85db0",
+  "exit_code": 0,
+  "elapsed_seconds": 6.360776387000442,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/EtaleAlgebraReduced.olean",
+    "RequestProject/Vasiu/EtaleAlgebraReduced.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.EtaleAlgebraReduced.log"
+}
