@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AffineH1RingRestrictions",
+  "module": "RequestProject.Vasiu.AffineH1RingRestrictions",
+  "source_sha256": "7bfe65bccb137166d056fefcefffc8161bbf05955fe7ce6f38bdf0168dffcc77",
+  "exit_code": 0,
+  "elapsed_seconds": 6.6591058289996,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineH1RingRestrictions.olean",
+    "RequestProject/Vasiu/AffineH1RingRestrictions.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.AffineH1RingRestrictions.log"
+}

@@ -1,0 +1,37 @@
+{
+  "commit": "03b36f2e8cb87677f89b0db236195dbfa1380832",
+  "files": [
+    {
+      "path": "RequestProject/SheafCohomology/H0SectionsCore.lean",
+      "blob": "276fc2cbd6ea84ffb722113eda0079fc539c1246",
+      "probe": "<development-probe>/VasiuAffineH1SectionsCoreProbe.lean"
+    },
+    {
+      "path": "RequestProject/SheafCohomology/H1CriterionCore.lean",
+      "blob": "c7a240398f63bd0295b50a41d6055afd05f45877",
+      "probe": "<development-probe>/VasiuAffineH1CriterionCoreProbe.lean"
+    },
+    {
+      "path": "RequestProject/SheafCohomology/CechCriterionCore.lean",
+      "blob": "cc0f828fa9a20b2c12e75e3a7711c1d77454a187",
+      "probe": "<development-probe>/VasiuAffineH1CechCriterionProbe.lean"
+    },
+    {
+      "path": "RequestProject/Curves/ModuleAbSheaf.lean",
+      "blob": "4b3b9955168c4ec840b183ca345ec49c75f438aa",
+      "probe": "<development-probe>/VasiuAffineH1ModuleAbSheafProbe.lean"
+    },
+    {
+      "path": "RequestProject/Geometry/TwoChartGluing.lean",
+      "blob": "1aa7668d4c798247a1f558dc3a3329f4c8a704d4",
+      "probe": "<development-probe>/VasiuAffineH1RingRestrictionsProbe.lean"
+    },
+    {
+      "path": "RequestProject/Projective/QcohAffineH1.lean",
+      "blob": "08d6cf1479cc70ee89f41ce7c712b26b7599a941",
+      "probe": "<development-probe>/VasiuAffineH1LocalizesProbe.lean"
+    }
+  ],
+  "scope": "newly re-extracted H1-only donor dependency closure, not restored lost source",
+  "status": "all six extracted donors and actual unit receiver focused checked; see exact individual receipts"
+}
