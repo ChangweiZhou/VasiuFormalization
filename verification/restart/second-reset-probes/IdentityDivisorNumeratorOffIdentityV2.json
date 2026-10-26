@@ -1,0 +1,20 @@
+{
+  "name": "IdentityDivisorNumeratorOffIdentityV2",
+  "source_sha256": "2c547d2545440ca3edcd356ef78806315e9f1811f344ea3367947f3ed6866ef0",
+  "exit_code": 0,
+  "elapsed_seconds": 10.833020713002043,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/IdentityDivisorNumeratorOffIdentityV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
