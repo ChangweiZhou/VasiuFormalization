@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.RegularDiagonalQuotientAnnihilator",
+  "module": "RequestProject.Vasiu.RegularDiagonalQuotientAnnihilator",
+  "source_sha256": "d5fb270100f5ba4f17c75ff76ce73d6c0141a26954ad1894b83bfebfb1648089",
+  "exit_code": 0,
+  "elapsed_seconds": 3.4480226149971713,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RegularDiagonalQuotientAnnihilator.olean",
+    "RequestProject/Vasiu/RegularDiagonalQuotientAnnihilator.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.RegularDiagonalQuotientAnnihilator.log"
+}

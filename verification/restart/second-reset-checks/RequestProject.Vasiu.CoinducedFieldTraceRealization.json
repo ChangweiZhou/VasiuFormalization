@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.CoinducedFieldTraceRealization",
+  "module": "RequestProject.Vasiu.CoinducedFieldTraceRealization",
+  "source_sha256": "00c39e76ab29b6d342e0b677780e80c6840d02020cbc871cc985f1471e01fb01",
+  "exit_code": 0,
+  "elapsed_seconds": 7.64104357999895,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoinducedFieldTraceRealization.olean",
+    "RequestProject/Vasiu/CoinducedFieldTraceRealization.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.CoinducedFieldTraceRealization.log"
+}

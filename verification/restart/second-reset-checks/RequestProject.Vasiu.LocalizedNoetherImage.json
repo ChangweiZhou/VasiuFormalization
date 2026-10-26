@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.LocalizedNoetherImage",
+  "module": "RequestProject.Vasiu.LocalizedNoetherImage",
+  "source_sha256": "43108e7137b347e43d9c271359579ad3e69cf73b89cf445a36e099fd3aeb8211",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0462000369952875,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/LocalizedNoetherImage.olean",
+    "RequestProject/Vasiu/LocalizedNoetherImage.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.LocalizedNoetherImage.log"
+}
