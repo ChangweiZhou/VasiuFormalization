@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.AlignedFiniteStalkParameter",
+  "module": "RequestProject.Vasiu.AlignedFiniteStalkParameter",
+  "source_sha256": "7f2f6ae810ed462ae65b165d6a0c2b953f609b98cbd25ae8f8e705aec038f832",
+  "exit_code": 0,
+  "elapsed_seconds": 13.037471468000149,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AlignedFiniteStalkParameter.olean",
+    "RequestProject/Vasiu/AlignedFiniteStalkParameter.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.AlignedFiniteStalkParameter.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.StalkProjectiveParameterAlignment",
+  "module": "RequestProject.Vasiu.StalkProjectiveParameterAlignment",
+  "source_sha256": "cb89933a1f13a61fd4e952bcc3ae591b746040da874d5e3133337b9c795cc55e",
+  "exit_code": 0,
+  "elapsed_seconds": 8.4594559319994,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StalkProjectiveParameterAlignment.olean",
+    "RequestProject/Vasiu/StalkProjectiveParameterAlignment.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.StalkProjectiveParameterAlignment.log"
+}
