@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.NonunitParameterTranscendental",
+  "module": "RequestProject.Vasiu.NonunitParameterTranscendental",
+  "source_sha256": "c1df586b936713e4ac779d3757453b38dff91cc53be684e6cd56a28e1cf2c007",
+  "exit_code": 0,
+  "elapsed_seconds": 3.4762831650004955,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NonunitParameterTranscendental.olean",
+    "RequestProject/Vasiu/NonunitParameterTranscendental.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.NonunitParameterTranscendental.log"
+}

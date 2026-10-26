@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.SmoothCurveClosedPoints",
+  "module": "RequestProject.Vasiu.SmoothCurveClosedPoints",
+  "source_sha256": "dc152544b5fc894c168b4420a785b86b3ddf25f7b6174b76e4aa9b83b141e144",
+  "exit_code": 0,
+  "elapsed_seconds": 17.649488915999427,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SmoothCurveClosedPoints.olean",
+    "RequestProject/Vasiu/SmoothCurveClosedPoints.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.SmoothCurveClosedPoints.log"
+}

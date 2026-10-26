@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.CurveClosedSubsets",
+  "module": "RequestProject.Vasiu.CurveClosedSubsets",
+  "source_sha256": "7bb180a00faec199ffd6aa227b7a004870bf3f9ba78f8a70c838074c49acc9b8",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0346897359995637,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CurveClosedSubsets.olean",
+    "RequestProject/Vasiu/CurveClosedSubsets.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.CurveClosedSubsets.log"
+}

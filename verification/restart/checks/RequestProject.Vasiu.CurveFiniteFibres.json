@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.CurveFiniteFibres",
+  "module": "RequestProject.Vasiu.CurveFiniteFibres",
+  "source_sha256": "6857f50a1a6729661311a70fcd42a771f1c55ac729e3b98044d3ac07e29b4396",
+  "exit_code": 0,
+  "elapsed_seconds": 5.8970365880004465,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CurveFiniteFibres.olean",
+    "RequestProject/Vasiu/CurveFiniteFibres.lean"
+  ],
+  "log": "verification/restart/checks/RequestProject.Vasiu.CurveFiniteFibres.log"
+}

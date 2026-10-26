@@ -1,0 +1,103 @@
+{
+  "baseline": "9472ce4eb1d332f7280fd2ae8b4aed948dfcc88f",
+  "scope": "rebuilt actual smooth-curve closed points plus finite closed/fibre kernels and nonunit transcendence",
+  "normalization": "Metadata paths made portable; README clarified; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE11.md",
+      "original_sha256": "34ae8fd3f6cf17b129ae550542964f3f7dfa8fddce691be9daed6dec327a90f9",
+      "published_sha256": "34ae8fd3f6cf17b129ae550542964f3f7dfa8fddce691be9daed6dec327a90f9",
+      "git_blob": "bc2e240a2bd5e21d859f6d50639d11f54f83520a"
+    },
+    {
+      "path": "RequestProject/Vasiu/NonunitParameterTranscendental.lean",
+      "original_sha256": "c1df586b936713e4ac779d3757453b38dff91cc53be684e6cd56a28e1cf2c007",
+      "published_sha256": "c1df586b936713e4ac779d3757453b38dff91cc53be684e6cd56a28e1cf2c007",
+      "git_blob": "9d9e8a4d0ac6b9f837b3604e2e436afba384537c"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.NonunitParameterTranscendental.json",
+      "original_sha256": "77077c564cc48ce9498695508446d4bcf236b7ec80d057e40d68c1f6f6997cc0",
+      "published_sha256": "81f3e9af7a91c5d5e67dfbb7fa5fc19e1b864579917433d28b250802e248a2b9",
+      "git_blob": "93df779e26433bf14649d8eed4b2e4ff081ad690"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.NonunitParameterTranscendental.log",
+      "original_sha256": "775b38dbfca77e13ac527790106b802e54c15625488f39d40ad3086211cc3112",
+      "published_sha256": "775b38dbfca77e13ac527790106b802e54c15625488f39d40ad3086211cc3112",
+      "git_blob": "a1edb6f12d64475100069b00a6d2fbe4381a8105"
+    },
+    {
+      "path": "RequestProject/Vasiu/CurveClosedPoints.lean",
+      "original_sha256": "cd5228fb8e0e024edba1ce766602029c2d05efb8556124e065f4b1292354b17f",
+      "published_sha256": "cd5228fb8e0e024edba1ce766602029c2d05efb8556124e065f4b1292354b17f",
+      "git_blob": "4410a5e396736f29fb21527cc757bca34814bddc"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.CurveClosedPoints.json",
+      "original_sha256": "a23915e9b04cbd652b2143056f90e0e00c8ead56ae3d7b752fb3504eec84dcec",
+      "published_sha256": "efe0508faf4e8549e51c290a7689cd84b299a1ab642d6b2defea8d65291c65aa",
+      "git_blob": "6b3cbca61d95976fdb045a9d4d0a69d528aec825"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.CurveClosedPoints.log",
+      "original_sha256": "ebe863b9a5d6dc7a64d15ef1859744b4ae639835040b30af158e61dcde5d4d38",
+      "published_sha256": "ebe863b9a5d6dc7a64d15ef1859744b4ae639835040b30af158e61dcde5d4d38",
+      "git_blob": "92e3f31bf2ef3dee17a3edff1d75a1aa12cc54dc"
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveClosedPoints.lean",
+      "original_sha256": "dc152544b5fc894c168b4420a785b86b3ddf25f7b6174b76e4aa9b83b141e144",
+      "published_sha256": "dc152544b5fc894c168b4420a785b86b3ddf25f7b6174b76e4aa9b83b141e144",
+      "git_blob": "e3a693d650d923f23556263c569786c4f4f8b35c"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.SmoothCurveClosedPoints.json",
+      "original_sha256": "99dd619905315da223f2b931071c23cce1aa9c081ddbb99a5abd5a30d6fc60c0",
+      "published_sha256": "8e4d643fc3f04dde17808387e769abe14c026f84eb4cd839c8dea3643f857ca3",
+      "git_blob": "6dfdde611c065b682f48a788ae855b1f730c2b2a"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.SmoothCurveClosedPoints.log",
+      "original_sha256": "be6bf35c1073e1e0069556624af0282225682cdce63a88fe519830b4d36d3eec",
+      "published_sha256": "be6bf35c1073e1e0069556624af0282225682cdce63a88fe519830b4d36d3eec",
+      "git_blob": "9b1b8925146a2b9704b2a01f575b0d7dca5b77ce"
+    },
+    {
+      "path": "RequestProject/Vasiu/CurveClosedSubsets.lean",
+      "original_sha256": "7bb180a00faec199ffd6aa227b7a004870bf3f9ba78f8a70c838074c49acc9b8",
+      "published_sha256": "7bb180a00faec199ffd6aa227b7a004870bf3f9ba78f8a70c838074c49acc9b8",
+      "git_blob": "d5a59f8766dce110ad3155c15ed3de77e7c77a5d"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.CurveClosedSubsets.json",
+      "original_sha256": "3b8b8678a23e7e64caed0cd3a9073bc1b3c1b6f33de374ee36d10c1ef17aa090",
+      "published_sha256": "b1227336a21511482fff1879a6535bd44d34cfa1533304992929cfba07aa6297",
+      "git_blob": "9f3b5d38a79a47fde6791e8bbe48208ea29f7fa7"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.CurveClosedSubsets.log",
+      "original_sha256": "d2718b6a28ec5b69567d94ef241863a10e107adfdde36f04c823f187e3a4115d",
+      "published_sha256": "d2718b6a28ec5b69567d94ef241863a10e107adfdde36f04c823f187e3a4115d",
+      "git_blob": "1d9e9d405d1b1c3d02a3d8abeb2656f9d2d90ff4"
+    },
+    {
+      "path": "RequestProject/Vasiu/CurveFiniteFibres.lean",
+      "original_sha256": "6857f50a1a6729661311a70fcd42a771f1c55ac729e3b98044d3ac07e29b4396",
+      "published_sha256": "6857f50a1a6729661311a70fcd42a771f1c55ac729e3b98044d3ac07e29b4396",
+      "git_blob": "30ae8e962d070502c6e54e54f2e5b97a895a8dd0"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.CurveFiniteFibres.json",
+      "original_sha256": "10288a8a1792453224434a28da1978c81ebc4c2375e3d3b5196428149405ef73",
+      "published_sha256": "d3b1105353c62b437db660b14a88cde602fd069fa148a55ed20112a036dbeff7",
+      "git_blob": "4c4c29b6b738f45ddfc22ed57b5b6924e2d9ef28"
+    },
+    {
+      "path": "verification/restart/checks/RequestProject.Vasiu.CurveFiniteFibres.log",
+      "original_sha256": "a620e9eda1ad916bca6a4255d462efe3cfc2c077f0297e2763130a58a73e2cbf",
+      "published_sha256": "a620e9eda1ad916bca6a4255d462efe3cfc2c077f0297e2763130a58a73e2cbf",
+      "git_blob": "cf6279b5d2c8b1bac4433baae3538de9bd3fa280"
+    }
+  ]
+}
