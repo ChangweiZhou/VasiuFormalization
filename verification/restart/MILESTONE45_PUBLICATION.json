@@ -1,0 +1,73 @@
+{
+  "baseline": "a4035080cfcad2d95e75801d8a91ca96fd8dce2c",
+  "scope": "focused checked milestone 45",
+  "normalization": "Receipt paths made portable; Lean sources unchanged",
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE45.md",
+      "original_sha256": "59f2bcc25ef14cef969b444e3cab387a8c2a38adbe1f793f477719c408ed22fc",
+      "published_sha256": "59f2bcc25ef14cef969b444e3cab387a8c2a38adbe1f793f477719c408ed22fc",
+      "git_blob": "a39c0343fa85bc22250e98a8af3e85ddc9b11eb8"
+    },
+    {
+      "path": "verification/restart/IDENTITY_RESIDUE_OWNER_ASSESSMENT.md",
+      "original_sha256": "80ed9e69b514aa2847e45455d323d505fceaa1cc8abf75186f77e0f0478578a9",
+      "published_sha256": "80ed9e69b514aa2847e45455d323d505fceaa1cc8abf75186f77e0f0478578a9",
+      "git_blob": "45b5b3db9b2345235335d276a401d06c39aa8ae0"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleMayerVietorisCoefficientNaturality.lean",
+      "original_sha256": "38ef932e074c61713a51f1c0197bbd0b2cb153f84050c47251eeb0774ea24b98",
+      "published_sha256": "38ef932e074c61713a51f1c0197bbd0b2cb153f84050c47251eeb0774ea24b98",
+      "git_blob": "ff321b5a05b6ac10c176ea1330d63ca286215903"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ModuleMayerVietorisCoefficientNaturality.json",
+      "original_sha256": "deef1856356fdb6236024c8830bbe79bc5bec07605e82e41a95ca68dc553aa53",
+      "published_sha256": "eb2620f809ca49958aea3dd2fedd9dac36e2ce4920f0cea189a81cfa821b2f74",
+      "git_blob": "071d8153d262860c451dee09ba17dfec27d1c294"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ModuleMayerVietorisCoefficientNaturality.log",
+      "original_sha256": "d20523004791582da60ea0d8e542fba8fa14a8853fbc6769b922b208da851cff",
+      "published_sha256": "d20523004791582da60ea0d8e542fba8fa14a8853fbc6769b922b208da851cff",
+      "git_blob": "bf5c7055a9b270eb629876fbf01fd04468e41d7b"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalOverlapTraceResidue.lean",
+      "original_sha256": "cf950a614b56de6a548af4362c790ca8ed0a809dd9c3df140c153a7c71a236bd",
+      "published_sha256": "cf950a614b56de6a548af4362c790ca8ed0a809dd9c3df140c153a7c71a236bd",
+      "git_blob": "1115ac12b492db9adf226f3fea65f6969b4b60bc"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalOverlapTraceResidue.json",
+      "original_sha256": "90a159ddde1755722bade41530aba433d86058be933f20216c3cb0cec6d8948b",
+      "published_sha256": "75f12a5b16d121b2fe964ab2b3ba0c3a91162cd63b7bb3770ff07ab3330af2d2",
+      "git_blob": "949caf415c67346c73020e776bc164b10cfd673d"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalOverlapTraceResidue.log",
+      "original_sha256": "9ddf14f4de8ac371ab7d2bb11bb7d8c01e4a631e02c8677df71145481f8bce11",
+      "published_sha256": "9ddf14f4de8ac371ab7d2bb11bb7d8c01e4a631e02c8677df71145481f8bce11",
+      "git_blob": "084ee1771803f61a9416867d974dd4f15df2ddf5"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalNumericalDifferentialTrace.lean",
+      "original_sha256": "a9ad10a0889bfba21e44bc46051157c9d49703e976268c8f8b4774f07e802c21",
+      "published_sha256": "a9ad10a0889bfba21e44bc46051157c9d49703e976268c8f8b4774f07e802c21",
+      "git_blob": "1f0f36d5a29802d46b97c44f9eb21b1919660312"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalNumericalDifferentialTrace.json",
+      "original_sha256": "8aa7ce5628673c90fb9e4d97a1206bc87b8d8e6b10d4e0ff84faf8d0337be1c3",
+      "published_sha256": "5d6719e634efbb1307dd3009a630ba001aaafdebe10cb9661ab80d581492360f",
+      "git_blob": "18eb9b0511309a640dab586362130deda5f48b3f"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalNumericalDifferentialTrace.log",
+      "original_sha256": "117df7bbe70b331e5fe8a054b30ddfe2a88311438901bb3d007081452228c1e7",
+      "published_sha256": "117df7bbe70b331e5fe8a054b30ddfe2a88311438901bb3d007081452228c1e7",
+      "git_blob": "e0f3070b1cf1faceab9532140ea5fabd05e25f01"
+    }
+  ]
+}
