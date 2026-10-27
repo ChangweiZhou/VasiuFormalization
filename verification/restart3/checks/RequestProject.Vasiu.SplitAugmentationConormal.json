@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IdentityChartAugmentation",
+  "module": "RequestProject.Vasiu.SplitAugmentationConormal",
+  "source_sha256": "9f2d63e7065bcedab7b8c6abeaaf97ef4063c68a809457619cc216da57389fda",
+  "exit_code": 0,
+  "elapsed_seconds": 4.064207221000288,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SplitAugmentationConormal.olean",
+    "RequestProject/Vasiu/SplitAugmentationConormal.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SplitAugmentationConormal.log"
+}

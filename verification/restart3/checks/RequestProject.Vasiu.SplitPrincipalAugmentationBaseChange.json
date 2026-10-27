@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SplitPrincipalAugmentationBaseChange",
+  "module": "RequestProject.Vasiu.SplitPrincipalAugmentationBaseChange",
+  "source_sha256": "d5f91aed1dedf4f3bec84adb6dd69a1a8313737a61cc2768208055e90308889c",
+  "exit_code": 0,
+  "elapsed_seconds": 5.478765511000347,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SplitPrincipalAugmentationBaseChange.olean",
+    "RequestProject/Vasiu/SplitPrincipalAugmentationBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SplitPrincipalAugmentationBaseChange.log"
+}
