@@ -1,0 +1,83 @@
+{
+  "scope": "M100 initial checks versus final exact remote source materialization; no proof-body differences",
+  "files": [
+    {
+      "module": "RequestProject.Crystalline.AbelianSchemeCore",
+      "initial_checked_sha256": "3142fac8ab32ef3b7720a551db7a0f89bf7af8935bce2138a718e461ce289d7a",
+      "final_remote_exact_sha256": "3142fac8ab32ef3b7720a551db7a0f89bf7af8935bce2138a718e461ce289d7a",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Crystalline.GroupSchemeOver",
+      "initial_checked_sha256": "50f8c00d47a4d627246850a25dd47322e9ce849b6366c4533b93b01c05dfe24e",
+      "final_remote_exact_sha256": "676ae1fe735200f008a5f07d5ad96c1a9c1de7018b3c0b8965e607bf6290af49",
+      "difference": "one extra final newline in initial checked input"
+    },
+    {
+      "module": "RequestProject.Crystalline.KernelGroupObject",
+      "initial_checked_sha256": "dd4292dfd90154120a408c69f31af1f1ad69633ece487f0a17dcac64a6a426e5",
+      "final_remote_exact_sha256": "22cde6cd2b7bceaa0ec6f46411a6798aa5c6d33ee4d5c7a32d3eceb6f726b937",
+      "difference": "one extra final newline in initial checked input"
+    },
+    {
+      "module": "RequestProject.Crystalline.MultiplicationByN",
+      "initial_checked_sha256": "ea3c6f834f4f8501ec7484240240e446caf74bf7d5a9b94aa39970ee3e46eae3",
+      "final_remote_exact_sha256": "440714b7c38af41fe98df8a3138cde3d3336823cab29cc5b30aec4fd0071e136",
+      "difference": "one extra final newline in initial checked input"
+    },
+    {
+      "module": "RequestProject.Crystalline.TorsionScheme",
+      "initial_checked_sha256": "a997f6b289ef3574883c8b68be2b64010063fd1ce8f7affb26f60d90e2162fcb",
+      "final_remote_exact_sha256": "a997f6b289ef3574883c8b68be2b64010063fd1ce8f7affb26f60d90e2162fcb",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicAffineSectionBases",
+      "initial_checked_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "final_remote_exact_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicModuleFrames",
+      "initial_checked_sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "final_remote_exact_sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Vasiu.AbelianSchemeBaseChange",
+      "initial_checked_sha256": "f71b971e4c8b83b593e47b054c050ad9c714b02b5ac68b73c03c2293e9a9d271",
+      "final_remote_exact_sha256": "f71b971e4c8b83b593e47b054c050ad9c714b02b5ac68b73c03c2293e9a9d271",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Vasiu.GeometricallyConnectedBaseChange",
+      "initial_checked_sha256": "7a2a3ec8e434cdf525b39c4d1de5feac6929e07769dc787cc4db90dc2dd97e5e",
+      "final_remote_exact_sha256": "7a2a3ec8e434cdf525b39c4d1de5feac6929e07769dc787cc4db90dc2dd97e5e",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomFrame",
+      "initial_checked_sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848",
+      "final_remote_exact_sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Vasiu.ModuleLocalHomPresheaf",
+      "initial_checked_sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6",
+      "final_remote_exact_sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Vasiu.PrincipalAugmentationDivision",
+      "initial_checked_sha256": "214e9ee4de17632b5e1969532c738a83b0b72f4280178bc9475a03f569eb2d97",
+      "final_remote_exact_sha256": "214e9ee4de17632b5e1969532c738a83b0b72f4280178bc9475a03f569eb2d97",
+      "difference": "exact"
+    },
+    {
+      "module": "RequestProject.Vasiu.PrincipalAugmentationDivisionRules",
+      "initial_checked_sha256": "105ff9748561fc45b3cc392361d7a83a28c3fdc3ec21515a304f92bc207906f3",
+      "final_remote_exact_sha256": "105ff9748561fc45b3cc392361d7a83a28c3fdc3ec21515a304f92bc207906f3",
+      "difference": "exact"
+    }
+  ]
+}
