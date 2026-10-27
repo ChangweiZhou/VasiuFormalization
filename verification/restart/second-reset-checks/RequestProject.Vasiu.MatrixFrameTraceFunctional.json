@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.MatrixFrameTraceFunctional",
+  "module": "RequestProject.Vasiu.MatrixFrameTraceFunctional",
+  "source_sha256": "21f18011469fd95c515f308a12a25904403b13ce64cb9c9519b19a4c45355353",
+  "exit_code": 0,
+  "elapsed_seconds": 4.158251239001402,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/MatrixFrameTraceFunctional.olean",
+    "RequestProject/Vasiu/MatrixFrameTraceFunctional.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.MatrixFrameTraceFunctional.log"
+}

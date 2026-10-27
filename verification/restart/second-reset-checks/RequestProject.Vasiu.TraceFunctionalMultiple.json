@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.TraceFunctionalMultiple",
+  "module": "RequestProject.Vasiu.TraceFunctionalMultiple",
+  "source_sha256": "48325ee1cc3529a2a01d05fa4a749e9ad709c73fbb3f1cf430c662ec56183327",
+  "exit_code": 0,
+  "elapsed_seconds": 5.372561822994612,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/TraceFunctionalMultiple.olean",
+    "RequestProject/Vasiu/TraceFunctionalMultiple.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.TraceFunctionalMultiple.log"
+}

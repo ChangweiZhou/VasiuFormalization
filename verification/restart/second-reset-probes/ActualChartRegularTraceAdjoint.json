@@ -1,0 +1,20 @@
+{
+  "name": "ActualChartRegularTraceAdjoint",
+  "source_sha256": "b2688f20901ae374703c743aa5f8de8ba0b4d681bb0b4cc934c7e00d0fb1f1fe",
+  "exit_code": 0,
+  "elapsed_seconds": 16.002121544996044,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/ActualChartRegularTraceAdjoint.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
