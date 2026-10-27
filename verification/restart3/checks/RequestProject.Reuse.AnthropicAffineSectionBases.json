@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModuleLocalHomFrame",
+  "module": "RequestProject.Reuse.AnthropicAffineSectionBases",
+  "source_sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+  "exit_code": 0,
+  "elapsed_seconds": 6.387068373000147,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicAffineSectionBases.olean",
+    "RequestProject/Reuse/AnthropicAffineSectionBases.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicAffineSectionBases.log"
+}

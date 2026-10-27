@@ -1,0 +1,3142 @@
+{
+  "commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "roots": [
+    "RequestProject.Vasiu.OriginalPositiveDivisorFieldDimension",
+    "RequestProject.Vasiu.OriginalChartPairedWeightedMittagLeffler",
+    "RequestProject.Vasiu.AbelianSchemeBaseChange"
+  ],
+  "files": [
+    {
+      "path": "lean-toolchain",
+      "git_blob": "4c685fa085fa1c66103533e992fc82c014a12142",
+      "sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+      "bytes": 25
+    },
+    {
+      "path": "lakefile.toml",
+      "git_blob": "d1331e3725185586634d12846a2ef43f829fc639",
+      "sha256": "b1481968ce2912f2b85288fc18aa05fb22750e4083f9e03f49f59a8814ba268a",
+      "bytes": 234
+    },
+    {
+      "path": "lake-manifest.json",
+      "git_blob": "57bef473f4e93ba8f5d0387c29642e4327c08cda",
+      "sha256": "116c6ef00aa899fb38c08c5e4c92c0e434d0e7f9d574fcb5d4d42cc90ffb07cb",
+      "bytes": 3109
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "076d5a6f92b9bae3133ba4b53b4579b25d1655b2",
+      "sha256": "b9d5915a1ed7cc5d53eb97fdcd3ff3f54327cbfc63f4b6a786a721c73a51a4a3",
+      "bytes": 1851
+    },
+    {
+      "path": "verification/restart/check_focused.py",
+      "git_blob": "cb42cbf0a6ca955e9890faeeef27fe4f1aabf570",
+      "sha256": "9bd21deef6722b7806abe6ef75c5215a2427210600b8b8c995f643b10d68ffb4",
+      "bytes": 2605
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPositiveDivisorFieldDimension.lean",
+      "git_blob": "f376eb0eddbf2a574009c90a66331917df17a81a",
+      "sha256": "72c20c775617ab5bddf4487385ac2b4d7674219d950a79d2b7b2144cd2a8656f",
+      "bytes": 1684
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalChartPairedWeightedMittagLeffler.lean",
+      "git_blob": "bc9c47f4b6a1ccae8cee8ab381b4ad6d523513c3",
+      "sha256": "da23bb5a681e03c72e594fa4e29c559b53c4984bbe19dc356687a4e2bc533a46",
+      "bytes": 4838
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeBaseChange.lean",
+      "git_blob": "c9ebcc1901365ba5e591c15c2afac78848c2a4eb",
+      "sha256": "f71b971e4c8b83b593e47b054c050ad9c714b02b5ac68b73c03c2293e9a9d271",
+      "bytes": 1768
+    },
+    {
+      "path": "RequestProject/Vasiu/SuppliedChartObstructionRangeOne.lean",
+      "git_blob": "7385e1c5018109f358956d4311596327c1929106",
+      "sha256": "e6c9fe009936682e674d6b39519582e858c2c5f8335174417e5506304a77b0c6",
+      "bytes": 4722
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFieldDimensionBounds.lean",
+      "git_blob": "603ba6162f09dbbf97d1170409cc60a9af99980e",
+      "sha256": "ddb379b0fddaae193271a11fd803558bb78d5b614b19f8a6d21b3385fb968de6",
+      "bytes": 2539
+    },
+    {
+      "path": "RequestProject/Vasiu/SuppliedChartPairedWeightedMittagLeffler.lean",
+      "git_blob": "19e281e1fd4ecad7e905f6162287aa5e98887ced",
+      "sha256": "2201c28f38d3a68b5ccdacec4797044957a1de8121083300cebcae8c543b7270",
+      "bytes": 6139
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityCartierChart.lean",
+      "git_blob": "fabf974b285ea5daa03ab5c294e80f5d629fcd35",
+      "sha256": "5f109348b3622059a3b80d82800b919a936a2b272dc3521efc2bc7baa798792e",
+      "bytes": 3551
+    },
+    {
+      "path": "RequestProject/Vasiu/GeometricallyConnectedBaseChange.lean",
+      "git_blob": "2f62a1bf29894560b3c7dbaff9f77398be7b0695",
+      "sha256": "7a2a3ec8e434cdf525b39c4d1de5feac6929e07769dc787cc4db90dc2dd97e5e",
+      "bytes": 1231
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsBaseDerivedLinear.lean",
+      "git_blob": "3db3a31f53478bc927db93063d79a6776686d733",
+      "sha256": "4d0e8de95e907b127220c5cf7ddf8709e4d1a13029ac76d42dc863a93c22079e",
+      "bytes": 2944
+    },
+    {
+      "path": "RequestProject/Vasiu/RangeEquivFieldOfSameKernel.lean",
+      "git_blob": "717f844767e88beb430bd352cc75811ffda0d9c5",
+      "sha256": "ac03bd720a6d471755857e4581a0b8546c108c288f6e3e7b84bf5b399c8cbbed",
+      "bytes": 1713
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFieldFinrankDefect.lean",
+      "git_blob": "bffaa0b711707065a7e11d10340684288474a8e6",
+      "sha256": "a7ccf83d3e27a3186130202ef46b4a432d7b564878f16187428ed8e820ad59d1",
+      "bytes": 2325
+    },
+    {
+      "path": "RequestProject/Vasiu/SuppliedChartBoundaryPairedWeightedReadback.lean",
+      "git_blob": "4f5e8bbc9cb7c6cce1ce55176156f1e3ad783bba",
+      "sha256": "4b176993d884831eae20cf3591da0a443e3a07499afbeedb9efa1226098126a0",
+      "bytes": 5397
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrincipalPartsTraceCriterion.lean",
+      "git_blob": "b349e202349b287e69cd0715289f579d8d8c66ea",
+      "sha256": "aeee166ea8321a6196f361611018fc4bf9ae9750574bd15dfeca84228368ec0f",
+      "bytes": 2068
+    },
+    {
+      "path": "RequestProject/Vasiu/FixedIdentitySeparatingParameter.lean",
+      "git_blob": "1780e265f72683a1d1192b25221d81218329b2ae",
+      "sha256": "dcb26718985c7f8f0dd9f2e03628ffcb9c14eee3ab0a9e856be9050335a928e2",
+      "bytes": 3162
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicSectionCartier.lean",
+      "git_blob": "9fff1e23aa673386d19faff5c9cec5ad338b6cfa",
+      "sha256": "ffb89ef8f1d0d77afb1fab7c9c2cb3c3fe3d1f8032a5124f22dfe7992f23ba5a",
+      "bytes": 20077
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDivisorProductGeometry.lean",
+      "git_blob": "9e9056da35a8724b43f6f674c6e2027f27a984fa",
+      "sha256": "a2ebbeaba41cb5cab0c2456555a2aa5485e97385aa40cf4c887437e1d3f51750",
+      "bytes": 13150
+    },
+    {
+      "path": "RequestProject/Crystalline/AbelianSchemeCore.lean",
+      "git_blob": "bd4ab51a9faaecbb9e1c6d475e48a9ca8cdd1b25",
+      "sha256": "3142fac8ab32ef3b7720a551db7a0f89bf7af8935bce2138a718e461ce289d7a",
+      "bytes": 7299
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsOpenDerivedScalar.lean",
+      "git_blob": "d8bb14be3eaf0402781518c998b0d58231b2458c",
+      "sha256": "716e6829b0495e20b9b2ff4bbf0f98de94bebd5db8378aaebf1a694c302dbe26",
+      "bytes": 2360
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFinrankDefect.lean",
+      "git_blob": "9e05b8940a6d31879a89a37290985c1f74c83c68",
+      "sha256": "240cbf86b48585f4400e1959fcbf1923beafaccd14d1d5ff72231a696b78b236",
+      "bytes": 2441
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalBoundaryPairedWeightedReadback.lean",
+      "git_blob": "d9b9d7ed5202d4090c9420bb6700b82589b358f9",
+      "sha256": "19ea0bcf1069d487a28f00396f1f4de93100a32c42e21346973e96ec2527f173",
+      "bytes": 9255
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialH1TraceDetection.lean",
+      "git_blob": "a67983ab0436f07ab4160d6ab58bf112085e28fe",
+      "sha256": "8f902946c0cfd3cbf8e9715d5dbc2ea03e3c90c1260676a83bc16d146033cc4c",
+      "bytes": 2264
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDifferentialImageZeroLift.lean",
+      "git_blob": "fdc3826d2f8dd84c435287f9136eaebea2fef9d1",
+      "sha256": "035cca671469515b75388895c47e98d152810dfc3b8f7b7fddf255ded48e2e94",
+      "bytes": 3378
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityFiniteParameter.lean",
+      "git_blob": "5cd945c280834cc9711a315f5f00440bbb0062e7",
+      "sha256": "521df523081219d3ac7abdd5baaf814aa59beef203216d57a7b592d9a29a336b",
+      "bytes": 2414
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityParameterSeparable.lean",
+      "git_blob": "37e86f20729dc7e256bcb68c7a7ac336bdbcf9cf",
+      "sha256": "b2b0b0c8c95d04f9f2297d2b0e005023ce694a64bfb63e21c0961a90c933fc1a",
+      "bytes": 2394
+    },
+    {
+      "path": "RequestProject/Vasiu/DominantFunctionFieldFinite.lean",
+      "git_blob": "114e7da26b51d2b6e9c72e2222f5e31a7fc54102",
+      "sha256": "08f4fdb13d1cc331811bd6d1b92804c34e62d457994ef68f281bd07d57de884a",
+      "bytes": 1545
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeDivisor.lean",
+      "git_blob": "39e3eecae10edbd919440c8299b56261f567cf69",
+      "sha256": "c4839b8ac8e93ea376979f955a42fec3d627961e8f27582f9249a74f1aef25a4",
+      "bytes": 15631
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDivisorProductBasics.lean",
+      "git_blob": "7c16ecfe0267e3769edc85fe988d637735f6a7ba",
+      "sha256": "73fb06445a3674ed630d308c9213566d42451058622471cf5583f0cfa1e04561",
+      "bytes": 5744
+    },
+    {
+      "path": "RequestProject/Crystalline/TorsionScheme.lean",
+      "git_blob": "8a8e55ff835b26defc81a876a76891d34d80a060",
+      "sha256": "a997f6b289ef3574883c8b68be2b64010063fd1ce8f7affb26f60d90e2162fcb",
+      "bytes": 8367
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleOpenRestrictionScalar.lean",
+      "git_blob": "a80eaa4e541ddbc7b842d369ed14cc7fad0dfff0",
+      "sha256": "0ce296ebe206d5865825a2065cf7c3398079a5ba206e809f5d6acd71464cb7db",
+      "bytes": 905
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSectionConnectingLinear.lean",
+      "git_blob": "d888aff87537a0ba7820db276fb73666bb7fca70",
+      "sha256": "c03f50db4b868d0db696e76da4610b6923055dfe9629091287f3fe474bd51ef9",
+      "bytes": 1728
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsOpenDerivedObstruction.lean",
+      "git_blob": "7ea45bf0f3f5560087c5d6c48fb9ead2aa1281a7",
+      "sha256": "e9acba7a4baba390832e6522a2691674571a7658f70db9b911401580d99fd853",
+      "bytes": 2742
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorDerivedKernelQuotient.lean",
+      "git_blob": "971b01c9665cd6e2a35fbde06dbbaf82adda3b3d",
+      "sha256": "b2aa13ab5210f65b6901a42d890e1d3db05cd7d06b6a4d87f1d5bf61673f13bb",
+      "bytes": 2769
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorFiniteSections.lean",
+      "git_blob": "1a3687f742089cb8a5d381ebae583bf878c469ad",
+      "sha256": "a37d8d5ea52e8b81f68e01c3d19c905c831145fbc9955b226c1aaa915934a1c9",
+      "bytes": 2773
+    },
+    {
+      "path": "RequestProject/Vasiu/LinearExactFinrankDefect.lean",
+      "git_blob": "ddc4df567898c178459b415c0ce0299bdc8ab34f",
+      "sha256": "c927c5ae5d0d5946c9367f0c68903e81617fbd5cf4a8dc455dc3530754881d7f",
+      "bytes": 1046
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalBoundaryTraceWeightedResidue.lean",
+      "git_blob": "c6157a3a1727438f1bae3f2692c28984696ab686",
+      "sha256": "4a57fae8faa4dfd62e389d55a2559209215e859f5312c866293ecf108b060901",
+      "bytes": 4660
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsPairedWeightedStalkReadback.lean",
+      "git_blob": "2feea45a0c05496b6c01cb31a124176481327226",
+      "sha256": "6de5d848b2a8cdcd7df46459158d2c0d227dcccba8c4b66e286d96a709b26237",
+      "bytes": 9078
+    },
+    {
+      "path": "RequestProject/Vasiu/PairedNumeratorWeightedResidueComparison.lean",
+      "git_blob": "04e1da06762327f9a8d175d0dfe9e5c7cacc8abf",
+      "sha256": "a7ca711312656cd6d1e9ee21aadc69c8e147cc5c208dbef0186af9df92c5dabc",
+      "bytes": 3878
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityStalkRegularParameter.lean",
+      "git_blob": "56063efdaba74a11796fb8ad886fc0cdcaed4a04",
+      "sha256": "3f0290138bdc1252a2225daddebec9fdf5863c2d4e7dbc75eff06b088353d977",
+      "bytes": 3881
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalGlobalTaylorDifferentialUnit.lean",
+      "git_blob": "571087b17262f70c37d8809b84720915f7fffe22",
+      "sha256": "7ec5da776dcda6fc6a6eaaf9a3a4b211f54a5f0dee64ea89e93d25bb22545e44",
+      "bytes": 1502
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsImageZeroLift.lean",
+      "git_blob": "a7c533405371935dad08268be2d1f20c5a0b11ee",
+      "sha256": "78601d2250bc6f35c57948bf18056b62cb89874181188d4d370cd8981ab839f4",
+      "bytes": 1921
+    },
+    {
+      "path": "RequestProject/Vasiu/PowerSeriesUnitReflect.lean",
+      "git_blob": "c47481c5840242713772e0333cee8ce751ea71f7",
+      "sha256": "6d28e015916415d42b1d9a8dd94efa4532f89bd57487b36c59187bcee71a4cb1",
+      "bytes": 707
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleMayerVietorisCoefficientNaturality.lean",
+      "git_blob": "ff321b5a05b6ac10c176ea1330d63ca286215903",
+      "sha256": "38ef932e074c61713a51f1c0197bbd0b2cb153f84050c47251eeb0774ea24b98",
+      "bytes": 2858
+    },
+    {
+      "path": "RequestProject/Vasiu/AlignedFiniteStalkParameter.lean",
+      "git_blob": "b16d71dc98d73e79cdae88d3503f3a36d83b7a99",
+      "sha256": "7f2f6ae810ed462ae65b165d6a0c2b953f609b98cbd25ae8f8e705aec038f832",
+      "bytes": 1792
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteMapPrincipalPartsMayerVietoris.lean",
+      "git_blob": "80c79fec8ef4ae4541644e55897c31abf626e94e",
+      "sha256": "1139ee297c620c67f753146132cd74ed3b4b7b9733e4d54a54bf40a829cd35d1",
+      "bytes": 1115
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveParameterOrigin.lean",
+      "git_blob": "09db8016dffceee8c52a43249398c40aed91af2f",
+      "sha256": "7f0ff3b20321f06751f14b459f6068753d77375d0e2d9ecfbc20c8e410e28967",
+      "bytes": 3506
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalOverlapResidueDetection.lean",
+      "git_blob": "22a43c9b4eb06ca391830cd9c2978e0deac77490",
+      "sha256": "2591fa195030ce3648e3313463b9d388d07e018e0a5d5c276f94f66ab3268577",
+      "bytes": 3080
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianCurveIntegral.lean",
+      "git_blob": "c957dc4bad6f462a612726c7f941ca12150b10c8",
+      "sha256": "8dcbc40085e9e1fc219b9b096b9a308ba3f256f94af73995fa108cb219946a8b",
+      "bytes": 1314
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianCurveDifferentialDerivedObstruction.lean",
+      "git_blob": "47a9cb3a52cf8d02fecede5fc036386f60258cb1",
+      "sha256": "8cf2d6e4095f360eb87913453e3df89f044b9f9b701e6e3baa09254c8ba5ca40",
+      "bytes": 7594
+    },
+    {
+      "path": "RequestProject/Vasiu/ParameterMapNumericalDifferentialTrace.lean",
+      "git_blob": "edcef80da2847bc9f46bf3eb3c557c7260acb4d1",
+      "sha256": "f751c47f0e8f289b562095f49631185dd3381b445af7acc534924b9cebd43237",
+      "bytes": 3544
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicSchemeFlatRank.lean",
+      "git_blob": "20ae2298ec14e3c7e95ccdb11f6bfff692ac7b62",
+      "sha256": "9bf4dc10354c6431db31ea69416628a3fda5f8df2fcf3944db523dff8fa11665",
+      "bytes": 9420
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveStalkMaximalIdealMap.lean",
+      "git_blob": "5dbf5b677f873bc880e58381bf2584de2cb0352e",
+      "sha256": "9ea30464e8512abebb56b6aa9ecd85ee82ac07e8ee8b94667bc7b9f9fc272c13",
+      "bytes": 2175
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleLocalRank.lean",
+      "git_blob": "92c1556ff5cac9857f7278d900d229ccffa54ea8",
+      "sha256": "fb34dfcabcd6b95ad8a0bbf06497e9dcf13b4d3bc6a4d82ec1a31d3b5279e29a",
+      "bytes": 7243
+    },
+    {
+      "path": "RequestProject/Vasiu/DominantGenericSeparableCriterion.lean",
+      "git_blob": "38b510f22961cd74b57fa64a0dca3b906cc90541",
+      "sha256": "9d479ec62d8a531433d2d10296e732d30cce4a0507b8520cf7cc6fd689805ad1",
+      "bytes": 2730
+    },
+    {
+      "path": "RequestProject/Vasiu/DominantFunctionFieldMap.lean",
+      "git_blob": "5e12e38e6a1d9d75091c4c6013f9d67c5feac7b4",
+      "sha256": "815a1d41fbc1326c4bc9ac40b6fcbbfc2b903ea8ae13eaf4b382ed1208830f01",
+      "bytes": 1462
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineIntegral.lean",
+      "git_blob": "21899a5f2ec536e6b7f872ae3dd560c67aea3f6a",
+      "sha256": "0113c153aa91e915142df84ef5a736f177b7f2f96b2ba603c28af9e309a30aac",
+      "bytes": 1873
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFinitePresentation.lean",
+      "git_blob": "eece07bdd615ac17bb64fe39012f646245fc229a",
+      "sha256": "0aec0112fcbf3c0b29487be8f3311651d5eb1dd7a650a65e77cc0c37dfd28cd7",
+      "bytes": 9571
+    },
+    {
+      "path": "RequestProject/Crystalline/MultiplicationByN.lean",
+      "git_blob": "a8f6d7255ba47e54933c67f7b6c98ba4179ebd97",
+      "sha256": "440714b7c38af41fe98df8a3138cde3d3336823cab29cc5b30aec4fd0071e136",
+      "bytes": 5863
+    },
+    {
+      "path": "RequestProject/Vasiu/SectionResidueSeparable.lean",
+      "git_blob": "eb5fd5823758de30058b39861707ea6d7414aa73",
+      "sha256": "341b933c824451dda1893017f10956d5a313f0fd43f47d67f96e144678cb8b4d",
+      "bytes": 1731
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicDivisorProductAlgebra.lean",
+      "git_blob": "3c1cbe129bb2ce9826311af0e337da4d98187f7b",
+      "sha256": "36004edb781ddc5fec8d628978cf5369f9cc4799eafe8a430d496b2779e1976c",
+      "bytes": 7645
+    },
+    {
+      "path": "RequestProject/Crystalline/KernelGroupObject.lean",
+      "git_blob": "6fecd4b3031ff87d6c43f8a6ffda9df5d8ce94ae",
+      "sha256": "22cde6cd2b7bceaa0ec6f46411a6798aa5c6d33ee4d5c7a32d3eceb6f726b937",
+      "bytes": 7315
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalPartsMVTraceLeftTerm.lean",
+      "git_blob": "d15dfc628909905b44641c49646b3a4e1469b73a",
+      "sha256": "06af06b0d4ae10f20612f5bd1e817eadd0e17b5024258708ec89c86ed0bfea2e",
+      "bytes": 3462
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalLocalLiftTraceWeightedResidue.lean",
+      "git_blob": "9b5470b23e54f3ac60031514a66861ee7002f7db",
+      "sha256": "fa76d7a9d69fb94f9b5a6bf58632e7c662b9a0d0a8dad9fcb223f8d8efe93c4e",
+      "bytes": 5837
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsPairedPushforward.lean",
+      "git_blob": "0f0c916d8459958eb960a117c0efb61f49cef27e",
+      "sha256": "cf4041cf13526daf82a3d550523227fd754899a87f0a4f7e8ba8bcd976222475",
+      "bytes": 4036
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsPushforwardBasis.lean",
+      "git_blob": "04b6bc82729e27bfaee2c3ed89a6811d00fae267",
+      "sha256": "10c55e69139fcb494bd032e6ba33e2b8c021d7e4c0a53ba0205bf61405b0a694",
+      "bytes": 2447
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorOpenShortExact.lean",
+      "git_blob": "ef74a509217a4ae84182d879e924cb45511fbc6c",
+      "sha256": "7fd5295953c2a9fb5c26007e2141c6022d66d487aa75789f50c8c9282e846f3d",
+      "bytes": 2077
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSectionConnectingObstruction.lean",
+      "git_blob": "67ee3619199893ae326f62a43a92096a5325becb",
+      "sha256": "bae83b8ae5c2bc622ab42b53f597c38038fed44c9bad34c7ebad35638d6a2791",
+      "bytes": 1896
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleGlobalLinear.lean",
+      "git_blob": "484ac1440f68a38ad9e9edc52d2af3bf37ed1582",
+      "sha256": "728303640da3b867485422c9d40e6898181f17ae206d4d56e74946f0eae9d778",
+      "bytes": 2479
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleOpenRestrictionTop.lean",
+      "git_blob": "14427408a0da39ea9d1b75c457351e2a433bcc64",
+      "sha256": "45fa30bbd59db368638aa57a2ddc31ad86a1b6013429379e38ebaee40ad653da",
+      "bytes": 1276
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorBaseSectionComplex.lean",
+      "git_blob": "7e4f5e026b4ce8b762b609cd6d9a1e0b1128398b",
+      "sha256": "00fd05e8cfca8069c95e73a00721385465b29291e57ee09a244cdab63c3e181e",
+      "bytes": 2636
+    },
+    {
+      "path": "RequestProject/Vasiu/PairedNumeratorStalkJetComparison.lean",
+      "git_blob": "06f8228f4ec8cff8a4e3c88bd640607bb74b6a29",
+      "sha256": "602773176fd03de65b130c09911e9e0ca0f8040728c7bbda0b42787af00b0538",
+      "bytes": 4494
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationWeightedResidueHeterogeneous.lean",
+      "git_blob": "1949e4ac1323a2de787ae1d0669b354c1c09dd1d",
+      "sha256": "a504bbdca345312e4a1f13b7b0d50f19736afe2e0fedb5122246a09d16a4b8e0",
+      "bytes": 2476
+    },
+    {
+      "path": "RequestProject/Vasiu/WeightedJetTaylorDifferential.lean",
+      "git_blob": "f53d74832f9c95ae1e03dc43b7a5e73132413458",
+      "sha256": "6dcb820c1adb2e0b616f64ecfd2db827bdfacaa4ec7caa1eb904d22f30117832",
+      "bytes": 1224
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalGlobalStalkDifferentialIndependent.lean",
+      "git_blob": "48e8ebff3b751ff9053d8ae7f7e65db45972fa11",
+      "sha256": "908209ad98514e406788d4bce9bde625a2b443ad6d2ee84ae21ae682054e9442",
+      "bytes": 2724
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleConnectingImageZeroLift.lean",
+      "git_blob": "bf59b74eae2d611d8e21020634b10c35cfba1477",
+      "sha256": "bee6a88502542eae14b42f9eea9eea71c63e1136f72d0b397b513a6efbe263ef",
+      "bytes": 3645
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartRetainedStalkAugmentation.lean",
+      "git_blob": "a942f676bfdbd1bf7bac703f0a2f0d733268e0d4",
+      "sha256": "eca59637a717fa0647e9c9de13e01c0608929567d3ae10e12914ad3bffd68798",
+      "bytes": 3576
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorDifferential.lean",
+      "git_blob": "8f58dbba7bc102cf81daa4a4d14517082da611ec",
+      "sha256": "6e83f3a2d0e89759a8e1c6cfbc2d9f18773829a1d2533775b2258bd67e51c650",
+      "bytes": 6826
+    },
+    {
+      "path": "RequestProject/Vasiu/FieldSectionPointPrime.lean",
+      "git_blob": "17f522062ec21b18d3aaed613eaf787f795fef24",
+      "sha256": "cfa0d3fde8fe2b8467c7df5c6278b205d626dbc80663718c1f53992a286c650f",
+      "bytes": 1931
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalGlobalStalkDifferentialFrame.lean",
+      "git_blob": "1cc819b85c820268d4494cf4758e02116f769a50",
+      "sha256": "50d358bca666e6227e4d3c2826c23ae3014e67f0467d70fe131d680edb232f33",
+      "bytes": 3234
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalBaseOpenDifferentialPresentation.lean",
+      "git_blob": "8e17809f5713b064cc9fc0da79ad1473f17f2f0d",
+      "sha256": "6dbf44393605288b997849864d9b42d2d81683183db50ec383ba9bd544234b73",
+      "bytes": 5024
+    },
+    {
+      "path": "RequestProject/Vasiu/FreeAbelianOpenNaturality.lean",
+      "git_blob": "35348e87a4ff5a40f415b0e8eada433b023bb75b",
+      "sha256": "118e49c142e435b216eb496f689fb00a1fdf7d084c45c727f3a408457218a58c",
+      "bytes": 2522
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrincipalPartsMayerVietoris.lean",
+      "git_blob": "e79e99e24a297dfdff23e8780b4e35b11ac3ee8a",
+      "sha256": "72b180f249c63a280b9f75eb880e3af247480f9080b1458b0bed803e6270dfeb",
+      "bytes": 3258
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleExtToAbelianNaturality.lean",
+      "git_blob": "2adf758123a7b864f890b9937a763f41a6caea00",
+      "sha256": "5bc267a9a3484141916f27df08cf7ecae62655cc41d130ce2cabaabf04a0b6f6",
+      "bytes": 3824
+    },
+    {
+      "path": "RequestProject/Vasiu/StalkProjectiveParameterAlignment.lean",
+      "git_blob": "fb852abcba3087b6d6be187489ba8012777d297b",
+      "sha256": "cb89933a1f13a61fd4e952bcc3ae591b746040da874d5e3133337b9c795cc55e",
+      "bytes": 2403
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsDerivedObstruction.lean",
+      "git_blob": "6f3d3aa227554c45c27e94d2b17ccbb21e722b61",
+      "sha256": "3d407b7e22d1514bbbcc82c6ac72b9438d9d69997a813707afaefb79aa527ba8",
+      "bytes": 1705
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteSurjectiveStalkParameter.lean",
+      "git_blob": "9666c6f6a97a8a74daffe9729dea76665f676240",
+      "sha256": "344fe5c53c81bd2408d0e35ba4f4f97b7e1773bda29eb4ea7667b1504d790807",
+      "bytes": 1787
+    },
+    {
+      "path": "RequestProject/Vasiu/MayerVietorisSectionExact.lean",
+      "git_blob": "a2dac58b802d637f4ee7a4023a847887607bcae3",
+      "sha256": "9cd6413afe545fc96662986621378599219a2436adaf95cc997e01ebc6feff1e",
+      "bytes": 3441
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalResidueZeroDifference.lean",
+      "git_blob": "2c6c2032684b3d872244f72af1b2f07216700d82",
+      "sha256": "cbf2255e24dbe9fb5b1915edf08532fa6a7cc36409835e672b385f6cf7d76ff2",
+      "bytes": 2871
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineTwoChartCover.lean",
+      "git_blob": "28abd662b50e1feaf6fc9bb7d00a376285cfd401",
+      "sha256": "6c724d0cc3bb90b2d2d3292a5af153695e42ac553d7725e41cf7d7077626f960",
+      "bytes": 2437
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialMayerVietorisExact.lean",
+      "git_blob": "672e7adc89e00f569c3562cba94812bf4e3b8e1e",
+      "sha256": "936a11d8ce228113bb69a8590969bbac81bdb6bd2c51289d3a88e959b31d772c",
+      "bytes": 3306
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRingFlatRank.lean",
+      "git_blob": "15eb193e2e888d26f22d337c6fdc1ef4f99f08b0",
+      "sha256": "931cfe5800a9121d6643f0205c0db8a30e3110f6e8c68f78c163c51e8f3709c0",
+      "bytes": 3987
+    },
+    {
+      "path": "RequestProject/Vasiu/ChosenOriginalDifferentialSheafTrace.lean",
+      "git_blob": "1007dd45c44fff85bb88da9868541c01e5e2831b",
+      "sha256": "1cb2e2e32f450d78813026266980ea49a3f0ed094fead3eb7d06888b5dec7917",
+      "bytes": 3373
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveOriginStalkParameter.lean",
+      "git_blob": "21c7368561ec3374f3cbeae6cff316f9a0fce677",
+      "sha256": "0ea66eab83019bdcfb9ae9e80ed1a65d261679740130572ec9238014becc01f8",
+      "bytes": 3939
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalParameterGenericSeparable.lean",
+      "git_blob": "e2e1f75e1284dab9572d85d2a256e23984b37751",
+      "sha256": "63ed0437830aa1d2f69c630e980cdc83713754172fc49e51277af6e43557bcf7",
+      "bytes": 1861
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeFieldConnected.lean",
+      "git_blob": "14cc2557f37a247b8ccbdcb4fb701adc60929861",
+      "sha256": "b589f382e315fbb59f75d748590b054df9fc728b4114727643e937c0362d3c15",
+      "bytes": 2378
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalNumericalDifferentialTrace.lean",
+      "git_blob": "1f0f36d5a29802d46b97c44f9eb21b1919660312",
+      "sha256": "a9ad10a0889bfba21e44bc46051157c9d49703e976268c8f8b4774f07e802c21",
+      "bytes": 3208
+    },
+    {
+      "path": "RequestProject/Vasiu/ConnectedDomainStalks.lean",
+      "git_blob": "180c5780196b594374aca0df812eb09baef8b09d",
+      "sha256": "c93f55ddf754e0447421eb3d5e5d2cb4bf15ddf74658f992f34f7b36638c711c",
+      "bytes": 12382
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianCurveGlobalDifferentialSections.lean",
+      "git_blob": "85788517b33258eb8a289b5a9132261021e367bc",
+      "sha256": "2409a2d64ff47e7429610b4fbd7be8594884e3b211fb622904bc3f0776853b93",
+      "bytes": 3215
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveStalkDomain.lean",
+      "git_blob": "32a9daf044c72cbf7ad08a2f549c3fb0a87ada8f",
+      "sha256": "2aacc9dba7935e66ad675b3c0db9b428853b5190400997e95303556c0a89d3c0",
+      "bytes": 1753
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicAffineCompat.lean",
+      "git_blob": "19bea7c426eaca9b63bc11b7e5dd02b1d41a4af0",
+      "sha256": "bc4e7c7df63ac6f7ae667a20edeeda317ca86f5d37461925d4e54023fbab4699",
+      "bytes": 1639
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsPairedReadback.lean",
+      "git_blob": "b793081c64d2b52733e90dcd7a8b16f56c1e327e",
+      "sha256": "988ecaa4f6cdae6da58e9fd483bb184e565ad7eeb97ab64edf4c06fb6d445a1f",
+      "bytes": 4180
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityInfinityChartOffIdentity.lean",
+      "git_blob": "947eb8eaac7c60e9625efd82a558b9d5de98de7d",
+      "sha256": "89d63db2b0d3f8e381ec82ba631d5eb828024d90189e47057b7fca50d02c5b31",
+      "bytes": 2351
+    },
+    {
+      "path": "RequestProject/Vasiu/SectionResidueFieldIso.lean",
+      "git_blob": "e4027d0812219c84b4fd799294f86506148462fb",
+      "sha256": "553efd170447266b665edbd576d3d5ee5d4a5cc9aca5bbafef863c74b3e68125",
+      "bytes": 2302
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalParameterDifferentialTraceMV.lean",
+      "git_blob": "50e24897e24e4f803e5a6709771d389c6cc75fd5",
+      "sha256": "e5c4fc05b28b17e767a01ae83337c94d5433af9cfdfe53b41fa3432461748b05",
+      "bytes": 4596
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorChosenTracePole.lean",
+      "git_blob": "4e6038260cd079661613b273878558f6b71f3f9d",
+      "sha256": "7f0ab241c47b987db61247fb22d3b8b2840ad5ccda714ad0459e38ef0a71cbfe",
+      "bytes": 4976
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineDominance.lean",
+      "git_blob": "c15abddc4aecbd093c00fd0bd4be13b4db6616cc",
+      "sha256": "f7ac48c6667d0061a97f201523476972bee5b196c576d23ce440a99d6b5262ba",
+      "bytes": 3279
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialJetCoefficientReadback.lean",
+      "git_blob": "f8333b065d88bbcb04d9a2678811fbc1c0140587",
+      "sha256": "3628e0da751832eed78680dcc0239d6a7865e1582534b69fa70eb78582096f08",
+      "bytes": 1061
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalWholeChartDifferentialTaylor.lean",
+      "git_blob": "f3dc185550174a29a6dc409a36a4e13b3ee57799",
+      "sha256": "6b848e729b92991209587506d2248c9b81d7422db1317b20bf2279fcccd7e21c",
+      "bytes": 5387
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalPartsMVOffIdentityDifference.lean",
+      "git_blob": "0742223a4970c91804e6dbdb279966396ee9bddd",
+      "sha256": "dfad7ca4ca29d2f5caec470c57dfb152566ff5c202de6d46e550458dfe581060",
+      "bytes": 3125
+    },
+    {
+      "path": "RequestProject/Crystalline/GroupSchemeOver.lean",
+      "git_blob": "cca60e6e314af797047ab832c01e5f279ed0ed58",
+      "sha256": "676ae1fe735200f008a5f07d5ad96c1a9c1de7018b3c0b8965e607bf6290af49",
+      "bytes": 20278
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationWeightedResidue.lean",
+      "git_blob": "1e53ad5e2e648c4c18377618da7f23bef4294bbf",
+      "sha256": "2fa828cf2ef10516c8a4baf4730a00aef88f963ff7194ac00245b249a1b42e84",
+      "bytes": 5011
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsStructuralKernel.lean",
+      "git_blob": "1dcffaa47c2899ffdd49a5e47ca29a1b065fee82",
+      "sha256": "57df4295b889d1f7c855ac23e2550b31f8e6832bd68f1ef2764693c0d33aebd2",
+      "bytes": 1642
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleGlobalScalarCenter.lean",
+      "git_blob": "616112c83ca5067cad93630b38aba522c126c4c8",
+      "sha256": "6daafe819c918d417253be13ca8e6c46233a7fa54317c24a0184e179471b76d0",
+      "bytes": 4234
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsPushforwardCoefficients.lean",
+      "git_blob": "1a63636dc313df90837cec327d270ea6726c02e8",
+      "sha256": "243e198d00de4b27cdb1d32f1b3e2231c0c5934266f1a0474ebf1187a0aa8037",
+      "bytes": 3713
+    },
+    {
+      "path": "RequestProject/Vasiu/PairedNumeratorSectionCongruence.lean",
+      "git_blob": "3fe18916521706848233f5631dfd2c076e06a5e8",
+      "sha256": "c42ea646cce87a301b9c47c68a4526ee777b1b7f0f0c2d5375c929c3432b4311",
+      "bytes": 2968
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorExactSequence.lean",
+      "git_blob": "e575b5b20b4c7b61dabf1f29a0ca3df7985a2c5e",
+      "sha256": "15da8e0d182d72e1f6570653539a8bed53751c681d242543f0aa63e63c09501e",
+      "bytes": 1946
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleGlobalSectionHom.lean",
+      "git_blob": "21ff1f2b604d96fd1e1b7ddc0a2d0c48752b32f4",
+      "sha256": "4594aaff81fb2d2d34174310f6f9a3226445c59c3c91a88e00c1f26f148e6b4b",
+      "bytes": 3821
+    },
+    {
+      "path": "RequestProject/Vasiu/ModulePushforwardChartRestriction.lean",
+      "git_blob": "68689ee7fd19959768c706a696e093595eb91233",
+      "sha256": "ef4db7b8180860a25c8b9270c23500574a6a41337f4377694dc6562e2c3c324a",
+      "bytes": 1206
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSectionConnectingMap.lean",
+      "git_blob": "9c0764b566eebaf4840dd0cc3ee198b672414406",
+      "sha256": "c0e112953a3a8df2814043326cd416ee3f32d5ba9cc8421961b1930c4db7cc9d",
+      "bytes": 1258
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsWholePreimage.lean",
+      "git_blob": "9c42cfe85621b0dd7c74f476c02b68d9f718ab02",
+      "sha256": "8032b996b409a24f496d8ac6c1ffe297fe712bdca24b2a537a387175b0a073c5",
+      "bytes": 2017
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveCoordinateRepresentative.lean",
+      "git_blob": "b3924741d4b6336baab240e5bee6fdd317293670",
+      "sha256": "28e49f8fd3d62fb428337f1e871c83c571080a86503e5769c47286e1d576780f",
+      "bytes": 2253
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorDifferentialHeterogeneous.lean",
+      "git_blob": "daec622fe4e5ed23bb52c1c67cd431cfd774c8d8",
+      "sha256": "0dea68df09ac3259ea3fdf42b02d56bf711da6ed0ac78a8b78e3773bfefd4e6c",
+      "bytes": 5581
+    },
+    {
+      "path": "RequestProject/Vasiu/FieldBaseOpenCoefficientEquiv.lean",
+      "git_blob": "7f58d5030d31b31447bc87b9823dd8ccd6145e1e",
+      "sha256": "ec05a08cf47e11b72e33528e52434df3c012fc80a7060172d1b689691e6cbcbc",
+      "bytes": 2214
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartAugmentation.lean",
+      "git_blob": "1da2fefcde6da0f9e358b8e267600ae8a723bca1",
+      "sha256": "73dc93227d1734eba279783c76911ba3742ca884b5becff5d6181f76b781e403",
+      "bytes": 6630
+    },
+    {
+      "path": "RequestProject/Vasiu/FreeAbelianOpenSections.lean",
+      "git_blob": "eb8da7e1a880f422f4d672171358ad712eddafbb",
+      "sha256": "2840d5aa18b9433994467d72b3c4ddde42fb1557c8eec04735f49be481b75671",
+      "bytes": 2477
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrincipalPartsAffineLift.lean",
+      "git_blob": "726b97bde9b947bc3ce3761cb80af604ac604203",
+      "sha256": "a24e0f5169985f7eebbc7a31aec4d3064eed50054870bf39aa74f46d2c0b8c86",
+      "bytes": 1124
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorSeparated.lean",
+      "git_blob": "14568d31bd2febb9010f5135e24d56296c6c7e6f",
+      "sha256": "34c377f9e65643b854d9ea613b7669cd9ce796ee25193015a3931236cbd47c5a",
+      "bytes": 3417
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineStalkDifferential.lean",
+      "git_blob": "3aa2fa45e739ccfc1fdd4cbbfd8a975e297dd69a",
+      "sha256": "8bab2a4d77bcddd799d2272db50b75ee62b0f11dfc7803067c656d6cbd8a2622",
+      "bytes": 3876
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomFrame.lean",
+      "git_blob": "fc03a21ea1c99d3d62ccde07af9d226ee4e9af4a",
+      "sha256": "caebc6943fa88ce01f2b465e4429aa74357e0c70942c9140ca37bc18c2835848",
+      "bytes": 3898
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleAffineSectionsLift.lean",
+      "git_blob": "171fa4409693f50392b2e83d6a6ba28432758232",
+      "sha256": "182e7975c782404b0c30c19591eaef0ec3153974e87406fef110227c225b9ab0",
+      "bytes": 2081
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleExtToAbelianH.lean",
+      "git_blob": "a0ff571480f7e0f43153addd73ef6fda564e75dd",
+      "sha256": "96f17eb394e9068cbecb96cf2144dfce9b1c3ee512c0a56820bde73eaa68e707",
+      "bytes": 3596
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSectionsRestrictionLinear.lean",
+      "git_blob": "230f717e09a556ffa13c70a3cc40bf0aaba592ab",
+      "sha256": "929d158a8fabd346762779275dc0e52e94949363994b33b77eb9c6dd8ad68e1a",
+      "bytes": 1703
+    },
+    {
+      "path": "RequestProject/Vasiu/GenericRestrictionExt.lean",
+      "git_blob": "51bba60a7ac8c3be083c444b33df840f72c99460",
+      "sha256": "cf11adcb4abade1c5803b2bb12ee765f0e6d0b2c0ac81f930c0a7a50560ddbe5",
+      "bytes": 1569
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveParameterNaturality.lean",
+      "git_blob": "36d6602a2a6cca0ee21c839f15d9a13b6a64b26e",
+      "sha256": "4e0f4252981a5709be5ad7d55e57a5533a0dcfb0c451875957ab865c7591c336",
+      "bytes": 1233
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialFunctionalScalar.lean",
+      "git_blob": "29ecb3b391ad49838368429b99d47b4b5ac85953",
+      "sha256": "6298606cfc006069b6d6b3ddc52a1d389cd65b31338e5698a1d48da86f62d942",
+      "bytes": 4642
+    },
+    {
+      "path": "RequestProject/Vasiu/ExactFunctorExtNaturality.lean",
+      "git_blob": "a49c5af7938e0a0c4073cc1a135e29b646fed386",
+      "sha256": "39f61a506ce6c20be60ec07528cb96141ec2974eef4b3f76c00155b7bca4f21f",
+      "bytes": 4687
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStalkProjectiveParameter.lean",
+      "git_blob": "b0d3bb718435438da9d00b14f84e3d623b2a376d",
+      "sha256": "8bea070c1d4f1fdacb7fae4e80b5c18068c5be3f89761887a8560b18798e984d",
+      "bytes": 1387
+    },
+    {
+      "path": "RequestProject/Vasiu/StalkParameterScalarCompatibility.lean",
+      "git_blob": "ad612b295585d49d95caa63638091d9faeb35fb1",
+      "sha256": "8f11dc1f114d51844fdbe81856434a75e6a34617e7d99903ba5daf93b1fa9c14",
+      "bytes": 2983
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleMayerVietorisClass.lean",
+      "git_blob": "2ccd2cf190d672c02ef72ea06fcef88bb1aeeabc",
+      "sha256": "e999887e9618d29cbf68e0e85ab5f58d63f23a65ce3ba56b1013697af6a4cae6",
+      "bytes": 3925
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineH1SectionsCore.lean",
+      "git_blob": "1706320d7a80b2cf4f891a769ceaf7a505693340",
+      "sha256": "cf3b318c52887958ca442a27bf166983e9a4e3692d3263b0af194b8eca3d3df3",
+      "bytes": 5860
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalOverlapTraceResidue.lean",
+      "git_blob": "1115ac12b492db9adf226f3fea65f6969b4b60bc",
+      "sha256": "cf950a614b56de6a548af4362c790ca8ed0a809dd9c3df140c153a7c71a236bd",
+      "bytes": 5718
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothSchemeReduced.lean",
+      "git_blob": "090a38747066960f219bf00b3aba3ee5d46c072a",
+      "sha256": "02d9649b6889b54768de73702a92160f6d63cac091e6ec4abc5b823637516888",
+      "bytes": 1674
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialSheafTraceOutput.lean",
+      "git_blob": "086d49cc2b52d7e36213ff29d745bd40befb8f4f",
+      "sha256": "23530a35c492055957b517f303bf5856a53b86adc3808a9cbc0247ab06daf9f8",
+      "bytes": 3864
+    },
+    {
+      "path": "RequestProject/Vasiu/StalkProjectiveCoordinate.lean",
+      "git_blob": "9cac7b4677007744c446c78756a53f38863086f8",
+      "sha256": "53e1b8798cc4a71d1d20402e30b70e4aba7cbb0ea5fde24c90d0f4b223c4bbc3",
+      "bytes": 4931
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeReducedNoetherianSectionMaps.lean",
+      "git_blob": "f89f2e0a6c701468d020b201276ae5759551912b",
+      "sha256": "5399bfa851f057dc38f4000ea71c9f52ef582817e6b0835b02b14549f91e56a9",
+      "bytes": 2484
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodRelativeFrame.lean",
+      "git_blob": "c4ef9ce011f667642fe7e638507cae8bb796595b",
+      "sha256": "ee34a2a2e18069848751a4f9990a7c2c99fe2ed9c3e5b41a87a6b6d734799fe9",
+      "bytes": 3743
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineModel.lean",
+      "git_blob": "a6d038254a76f78675de1d5187c08e303f05fa11",
+      "sha256": "56fd8f8f176e770ce69b27a2515d6e91eb9e6f34fb1da193e8226909c6ab0153",
+      "bytes": 10748
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialH1Functional.lean",
+      "git_blob": "1bc408e94b26d21ea5e1a3da92e7c49944603f11",
+      "sha256": "39d2ac72c998f28bc69346921873d499734c91d911c974003a08c3d8507533af",
+      "bytes": 4500
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialAffineH1.lean",
+      "git_blob": "62683fa6c9cfab1ae49ca2070e9c67b5fe94ab13",
+      "sha256": "33c1a8085d41a042b598ab1126bfcf793799bdb24049bc38f1846a9fe2438617",
+      "bytes": 3470
+    },
+    {
+      "path": "RequestProject/Vasiu/ResidueKernelDifferenceLift.lean",
+      "git_blob": "a4faa24ba781a6b610c45985193279c55f36b4a6",
+      "sha256": "15397462100d5d277fbe3944a3fd12459ca908dec2d8ea0d2a4adac8b3beafea",
+      "bytes": 1566
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardSmoothCurveValuation.lean",
+      "git_blob": "eb849b2b3abedeae25ef42a33fbda4a6b2a6313e",
+      "sha256": "f1537035247ff10107e06fc219a17fa8385b00b2c5f2ebcb1ce5862f8ca3ef1f",
+      "bytes": 1994
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialPrincipalPartsMV.lean",
+      "git_blob": "1527dcd6088dec375263813c1b4057efbcb67037",
+      "sha256": "8fa76204ecf8ddfa2984b2f34937c2cf2be70b97c84fcbf80f23beb75bc4eb33",
+      "bytes": 2245
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveChartOverlapBasicOpen.lean",
+      "git_blob": "71de28284096543992413c08fb5289e969129ae4",
+      "sha256": "9e49481510efca2b7243815785fd3a6426de3d1eb11537782f9559ded17139a3",
+      "bytes": 4083
+    },
+    {
+      "path": "RequestProject/Vasiu/ChosenDifferentialTraceChart.lean",
+      "git_blob": "9653a49836e7c855dd80d8f134fb466a64680ffc",
+      "sha256": "67b9c104a2cf7c572d5a665fe6ffed0a0b18cbaaff814f3c9d709e9d2c778907",
+      "bytes": 3573
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorOverlapPole.lean",
+      "git_blob": "6e540556c725005cadeffda4000454f20ffc42eb",
+      "sha256": "8ac7e7f0df079de5b99ffd45f1b0bf18dd71b08f52534c98738ce151df29dd5e",
+      "bytes": 3940
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorOffIdentityFrame.lean",
+      "git_blob": "f6ebdcb1dc2eab14100c8308895a6729146a13f0",
+      "sha256": "467d42933829b49c0adeccbf40b4aa11806be8621784c32a86e68975548b9cc4",
+      "bytes": 2329
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFiniteSeparatingParameter.lean",
+      "git_blob": "71e1d554e3c100b9060d3aba1f31968aa34b85ca",
+      "sha256": "c201f0bc807027e8a38422e1bca4e0176115d970381d7fee68969864b1ac6cf6",
+      "bytes": 2700
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleGlobalFrameIso.lean",
+      "git_blob": "5d2567388bad1bfcd135230babdfafb2e01df71d",
+      "sha256": "203928916a89d508ceca06f9b3e7590b020788dd95863e556f618e56fb4d60de",
+      "bytes": 3225
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorNumerator.lean",
+      "git_blob": "bfcbb9c3b031302248a5eb28cb627c44b4e80cc9",
+      "sha256": "d4bc7ed0cb2e5637f15c82b789b92ad2756bccf137763f4a428912612de4c1fa",
+      "bytes": 3721
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineFrameSectionQuotient.lean",
+      "git_blob": "c08005587ae02b8f0fc24ef88ac25069a2699e5e",
+      "sha256": "c7142b79fb857a157d230f98b395fc534c4b1970c9e9adcb436a1f3c5c4b7819",
+      "bytes": 2892
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSheafDerivedExt.lean",
+      "git_blob": "9be145dc53e6e8cc4dd01f04a88bb3b8975d0400",
+      "sha256": "6b5774669a334a8e13b4652cc864c1b3d1408de74466376c046d1a7fce4e4bbc",
+      "bytes": 843
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalWholeChartTaylorDifferential.lean",
+      "git_blob": "dd77e851329793f9a77c62a0d98c738fe79f40ad",
+      "sha256": "9a115b326f4a615b5a9748f55c51c9ca2a000add1830606f11dd6b9204cd8516",
+      "bytes": 7303
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationLaurentResidue.lean",
+      "git_blob": "c4dcd061b5662c270b7326b6422ab09f62a7ef2e",
+      "sha256": "0b4a48be43a179be2230d62dde85744cbc4bbf6b0a03cf4916b01db5cb7fb6c5",
+      "bytes": 2538
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsSheafCoefficients.lean",
+      "git_blob": "73e8b59b1373ef91c38e1f8fc2cbf3f1cf48365e",
+      "sha256": "0bb5545d116bec9a8aff8c168d67c26a5db30cea76c2b02619f12d69f41d823c",
+      "bytes": 4245
+    },
+    {
+      "path": "RequestProject/Vasiu/ChartDifferentialPolynomialCoefficient.lean",
+      "git_blob": "39e33d8146ed5a59401c441eb351388e6086b0a3",
+      "sha256": "a3c64760aa4e2856a49ba00b4251992114a338c3ac2d18b65eb94c8bf779398d",
+      "bytes": 4346
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartDifferentialTrace.lean",
+      "git_blob": "acf3b2cf497497ca4f355c60feb963954c51c4cc",
+      "sha256": "93de5f85e1c6accca297c99ad7ad15e8f71af6bc3cdbf59931f9742e5f6631a5",
+      "bytes": 3583
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsSectionKernel.lean",
+      "git_blob": "b7296f30a5c84ea6316a1f3a0ac4772b19c7b3c1",
+      "sha256": "4488069738ca4cf8614471bc279c34ef841fcfd2ea19c92f1911f6504e402469",
+      "bytes": 1866
+    },
+    {
+      "path": "RequestProject/Vasiu/PowerSeriesJetDerivative.lean",
+      "git_blob": "f4f1ac991110093633511b25308dfb94924c8845",
+      "sha256": "6b72025c0eb503661de935f9d6d1e1dc3155949702c3ef61da932c4c8e9e792e",
+      "bytes": 3899
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorMono.lean",
+      "git_blob": "a877e61ace822ae1c770fd6968d8e038a5cf3fec",
+      "sha256": "d3313edbe6a81caa11fe55e666eda8c620e039b5f10abe79598c8f72d8bba6e9",
+      "bytes": 1784
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineGenericParameter.lean",
+      "git_blob": "ac9a19dff1b1e549b99eb1beb9039daf8c2858de",
+      "sha256": "c820db65a85b33028e723e17de7a1078d1ef341038810f7c241232734af34697",
+      "bytes": 1964
+    },
+    {
+      "path": "RequestProject/Vasiu/UnitModuleAffineH1.lean",
+      "git_blob": "98ea9bffa939b94d8161e65f2665a87902b9ef16",
+      "sha256": "365340f408ddccdd7a6f2076f44dc917907bad3e8cbca7871449cd90c5efb507",
+      "bytes": 2424
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleSectionsAcrossZeroOpen.lean",
+      "git_blob": "dab8d1edfd09c9c9f1d9b8bc0664b5a773420743",
+      "sha256": "0925a1e019b65bd47d06686f4673be30e8c38f46c28e252adbab6fff10a0c0f4",
+      "bytes": 2188
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsOffImage.lean",
+      "git_blob": "da6243794c65f9d7de43c0ae840a0e437641388f",
+      "sha256": "9557dc245b7f0bbaca62d77025793fd94e39835e2c91d854f5e53cc3e4d757c0",
+      "bytes": 3007
+    },
+    {
+      "path": "RequestProject/Vasiu/KaehlerMapComposition.lean",
+      "git_blob": "0133ab7b3c2a5dbc0b0bcf238bae5f0252bc032d",
+      "sha256": "5c312d12cc71a71d9238acbe6d3be9f7c22a0f4c65221c98a9f4472acc8a61a6",
+      "bytes": 1128
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomPresheaf.lean",
+      "git_blob": "a0fa0175cb6e90fd53db20d855f4440a8669a0c3",
+      "sha256": "0de68f602961d80928315377f25adc436b0845ddab82084dd0d9d2a3d037c6c6",
+      "bytes": 3190
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylor.lean",
+      "git_blob": "c806fbd13c478ec7d1c68a8a2ccdbc833a2863a9",
+      "sha256": "94e1e194de551ab1b93b48c6256f5171365ec329435737a1734a0491d107993c",
+      "bytes": 4659
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorHeterogeneous.lean",
+      "git_blob": "339961d9d3e0f86b8c02497b18f879c463de7ae7",
+      "sha256": "ab8cf144fa7a1aea474a755e93f1745af862ecc544f02c0aae6723ea11fad604",
+      "bytes": 3214
+    },
+    {
+      "path": "RequestProject/Vasiu/SplitAugmentationConormal.lean",
+      "git_blob": "75c3aa96f7434736cb063770fd6d42de6fbd581f",
+      "sha256": "9f2d63e7065bcedab7b8c6abeaaf97ef4063c68a809457619cc216da57389fda",
+      "bytes": 4251
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFrames.lean",
+      "git_blob": "62292f91170eacbffbbf337c05f8578aeeecf72e",
+      "sha256": "b9b748b60bfe0684057a3d26d12781fb5967283d0c8428a47f537fbda04670af",
+      "bytes": 5805
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalStalkScalarTower.lean",
+      "git_blob": "ce9b0b669c328cd55bb6834919726031e77492ab",
+      "sha256": "cce86e77b7a69a8b406455be30ed0732c19fc6d9f857cbebc3ba4d0b8a42b961",
+      "bytes": 1608
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSheafExt.lean",
+      "git_blob": "07e4a8613218461f5cfa1cfac959ed8a2262ddfa",
+      "sha256": "6ffb5774bfbb5d37afe9320d45fdc5904996a21ad46585ba1b64073f54ed024e",
+      "bytes": 2157
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualDualLatticeLocalFunctions.lean",
+      "git_blob": "ad7bdf6957c1dd7889d8d59a93ea3e0060d0e884",
+      "sha256": "c5206e2c80bd2f002ddda213588687bfc9ac404044d67d6e281e618b3d7d72e7",
+      "bytes": 4148
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerModule.lean",
+      "git_blob": "5618604202c42bb6bcd12cd9919c6ca820b2183a",
+      "sha256": "eecd08aae0c3b4b76a5131cd7f8901da20dfc4316a52891550c84b8768b33d50",
+      "bytes": 5440
+    },
+    {
+      "path": "RequestProject/Vasiu/NonunitParameterTranscendental.lean",
+      "git_blob": "9d9e8a4d0ac6b9f837b3604e2e436afba384537c",
+      "sha256": "c1df586b936713e4ac779d3757453b38dff91cc53be684e6cd56a28e1cf2c007",
+      "bytes": 1109
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleForgetExact.lean",
+      "git_blob": "1ed1e4a3df0fdb5edbfa844e21f6b51c8ee0c0f9",
+      "sha256": "47a48c6625fe0587ffb3d0857e66dd2d2118cd5f2d2ad36a060542d6cb87f47c",
+      "bytes": 2233
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalTraceCoefficientResidue.lean",
+      "git_blob": "4b19891640760932562381b18688c4bac572a03e",
+      "sha256": "c271a0803570e18662a4b72fb3a6e760c48d9d2865c8ea033e6a541c577f88a0",
+      "bytes": 1660
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteProjectiveParameter.lean",
+      "git_blob": "18a0fa0dda2fe69664d0a062acef3dadcf7b2c91",
+      "sha256": "b5e4d11b7e5e3330a8ab591da613a05600b9a230791cf17dc5a01a0512307a18",
+      "bytes": 1923
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFunctionalScalarTail.lean",
+      "git_blob": "a5303778a69b7ad1fc7b5ffab71712f6d2dfbb9a",
+      "sha256": "0fa709beb34e299948cf2efe56ef0de5a575260cde9d943f378ca5ec8278f6a0",
+      "bytes": 4152
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialFunctionalDualLattice.lean",
+      "git_blob": "cd3bc2653d109512ed092441a72ec80d803c3264",
+      "sha256": "4e7011415f0e02eb2edc0e0ca7374a382605102b875739b6d8a3a1aa8a08dba0",
+      "bytes": 3812
+    },
+    {
+      "path": "RequestProject/Vasiu/MayerVietorisLocalLiftExistence.lean",
+      "git_blob": "4f9f819e1bd6bd1436f6cdeb6b2238467768b849",
+      "sha256": "c8558d74eb8395349a16b4871394f1645f65e46488e845bb363739936b989c50",
+      "bytes": 2986
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodGlobalDifferential.lean",
+      "git_blob": "10bc2c4673fe2675fa239997dada7d607ebad89d",
+      "sha256": "3f509d086cbae2dca6893bd8872b0d6de99b09f928e72bdc40eab81b91e18ef2",
+      "bytes": 3292
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialLocalFrame.lean",
+      "git_blob": "0459d9e21579e0929938b22d3b0e9908b127fef4",
+      "sha256": "0aa30e800adbd60fc4dac8d4a9b0b662c7d7e46b90ff29b8bcbc3ee04f5af36b",
+      "bytes": 1502
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialLocalization.lean",
+      "git_blob": "f4a27809468d4abf88649c17920d1266bd685795",
+      "sha256": "6a9f8c9ad6f26a9fac1620a36363605bcb66f3e68bbb542fad773761ef5a3288",
+      "bytes": 3214
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardHomSectionKLinear.lean",
+      "git_blob": "823fc11e07319f5aa19c2e0da201245ae1388a41",
+      "sha256": "eb3e0d4339a145eb5aa10d6dee767a41a0c08b1ca8c328dcef13fc7b84dff15d",
+      "bytes": 2988
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeReducedNoetherianGlobalSections.lean",
+      "git_blob": "c1b66c0097b074b3e554a0ac712ba0eb952e08e9",
+      "sha256": "b56d1a42c7b982878fa81637152abfee579f1978323b73bb7be6437bff74fabf",
+      "bytes": 1991
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardSmoothReduced.lean",
+      "git_blob": "dcc92b9d79892dbc3d72f41a8edf3287dc5c63a0",
+      "sha256": "9c13708748bc9348fb918a6fb240a59bc86168fd7318aacd145dcfc64bdb3a08",
+      "bytes": 959
+    },
+    {
+      "path": "RequestProject/Vasiu/TargetOverlapResidueChartVanishing.lean",
+      "git_blob": "ef3dbc140017b00c5da2afddf5ce09de9dc35fc0",
+      "sha256": "e174dd043a8c714cd96792ae4ccbecfa2e5c1053cc88caaa9ecced4a1e427250",
+      "bytes": 2069
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeIntegralSectionMaps.lean",
+      "git_blob": "a5dfdc7e5d5298d3a320469b5fd7ea1c2464979c",
+      "sha256": "1745eb6907d3e1656523512f7cbf5fa415f9a85f3292eaa7bdd5de580f2c4cc8",
+      "bytes": 3586
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSectionsEqLinearEquiv.lean",
+      "git_blob": "1d2ac0f25364602499bba0835e279d3290bc57c1",
+      "sha256": "de4849f78e7f3614c05b7fa4a43143c792d5efb8e6304ae03132223ce545302b",
+      "bytes": 1216
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDifferentialSheafTraceExistence.lean",
+      "git_blob": "ee72cb0c92be9743c6c047632a22a39b87b1959f",
+      "sha256": "af7b2022630c8fb0185b3f759136efaa6caa6749e8df098aacd284c13ac77ec7",
+      "bytes": 6746
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardDifferentialLocalization.lean",
+      "git_blob": "70cf7b6896c78b91b411476e430c15e9e36f5c9d",
+      "sha256": "d917c2268de5f2dc30bed69df282717d076a7202d27b9a5b43f2e37d1db99c55",
+      "bytes": 8617
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveAffineGenericSectionInjection.lean",
+      "git_blob": "20f38f3ae8d8d7443784490f60e64a7e326b3cbd",
+      "sha256": "580e48077a6b9d2791fa3421060c7c34f41a1a81bc972832df7879dccabd57c6",
+      "bytes": 1318
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicSmoothLocalNormal.lean",
+      "git_blob": "9a18ee15f2c375d191e7c95f5907a58bc5975e13",
+      "sha256": "dedb7a3c573267086789bfc1de9b71413f2768dae1412f9f6311344f06837b12",
+      "bytes": 4184
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorNumeratorFrameCoefficient.lean",
+      "git_blob": "eacb7c5976a9cd9ff4bbd29a2f3828436e325a2f",
+      "sha256": "b4a738cd09709510c7ea9d5eae8537f2722d8e5edb19bc3a23dea7fce1fb876a",
+      "bytes": 2611
+    },
+    {
+      "path": "RequestProject/Vasiu/QuasiFiniteDimension.lean",
+      "git_blob": "c2f1fd1b9bff8968720f08bf29d812f4bfe2460a",
+      "sha256": "cd14250343db47016715b5322ebeff0c94bd36f3a4df0bff56f6490649abe929",
+      "bytes": 2027
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalOverlapPoleExtraction.lean",
+      "git_blob": "52601285c5394c934e7422249d07d764332a5901",
+      "sha256": "f9ff3e09e157bb7305386e92db32fd00089435b9b15171572675b3e50a8a9b45",
+      "bytes": 3305
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartTraceSectionsGeneric.lean",
+      "git_blob": "ff2b59591f07058efee6a5dca6174435c191651a",
+      "sha256": "199475dea1c7b13a7a6dca6927ce5445eaf9d750100a1c1249f91d367ee3cf2e",
+      "bytes": 5018
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveChartPolynomialAlgebra.lean",
+      "git_blob": "6399cf4ea10d851cc6faab466f47b98c4cf0b671",
+      "sha256": "77131941c9550d3e3c9da2764d94345d4f58a51332c42ac837ba6968ddb1e811",
+      "bytes": 1260
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineH1Localizes.lean",
+      "git_blob": "ceb348e91bd43cfc1c8a2c4b805fd2a9b071b177",
+      "sha256": "92cae0a351040f3d33c03f5da9a602fb4ce945b0306996165c06176181e4ecfd",
+      "bytes": 9908
+    },
+    {
+      "path": "RequestProject/Vasiu/ResidueKernelDualSeparation.lean",
+      "git_blob": "35100fb8d92a3cb1dcf4e0224324a2896283572f",
+      "sha256": "8d56835dce709042d53e817c62a0319b0338099c9aa943928d0db393d573306a",
+      "bytes": 1482
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalCoefficientTraceCongruence.lean",
+      "git_blob": "8dfd6e245d7deb6cabd1f12921fb5cb8992f616e",
+      "sha256": "fad2df0c0f15481a2070a92fec7f0cbb6216fad28165df780081880178271a8f",
+      "bytes": 3359
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalIdentityStalkAugmentation.lean",
+      "git_blob": "b49b5d9bfd7f8dc245500dec04e5a0eb3eb4e09b",
+      "sha256": "5f124d35140ee276e29c3d67a482173be35d4c25aaf2248103c115211f2b377b",
+      "bytes": 2948
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleFramePrincipalParts.lean",
+      "git_blob": "f3ccc9d11b27a3a81a6f8575dd75a3272b48febb",
+      "sha256": "63447088e1b19e9038ae88650f0751813eee749dfe092a045a365d8edc7a8fc3",
+      "bytes": 2927
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorCanonicalSection.lean",
+      "git_blob": "c7b79dc85220cda47b678474af0fd19f56850aee",
+      "sha256": "a30311a41923b791554862f48b57a1995dc9effed5cbe98081a42b9d9d0f1155",
+      "bytes": 2548
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineFrameSectionExact.lean",
+      "git_blob": "9a56b81144b4dcce5d7c2f36dba15b555e536f4e",
+      "sha256": "52d242b332c242a55e30f7cee7d7ab6851a5463845a1cfe7ee1493704635854e",
+      "bytes": 3214
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalChartScalarTower.lean",
+      "git_blob": "6a076d9a3179193b3c66d915b5c6b09b80d43d92",
+      "sha256": "d93e882dcab8c9bd4ebc4f25c85163f74a78a27358ffb7ab2d7e6581e99ec1b3",
+      "bytes": 1352
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSelectedHighJetNumeratorSupport.lean",
+      "git_blob": "afe9af6470dbc0e3b200505607dfabbd1edea645",
+      "sha256": "ccda4459b33e91db6c171eb780088ff130a648ef3a678694a2a545d249d3a85c",
+      "bytes": 4611
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealSheafModuleSections.lean",
+      "git_blob": "ac668c579c6c8b8f12137a1546af5e1318747721",
+      "sha256": "9dd3ddc99cdf77fb842b256135f78dec84bca0a17e7a264ecccb0f20a5f60ffe",
+      "bytes": 3891
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedTraceTaylorDifferential.lean",
+      "git_blob": "eeda77194d34ed9c287d5b0770bf85acdea9e083",
+      "sha256": "930107437e6230f1b763dd0c91c6d8a9cc3091961fb6a1c93dd015030d01abeb",
+      "bytes": 2987
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorJets.lean",
+      "git_blob": "181820e75a7fbe6fa4e4356350d136e478f04808",
+      "sha256": "324c50460d50a92d709b817e6db467b40ae9575096bac24f72130fc72b544e58",
+      "bytes": 3057
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixDifferentialTrace.lean",
+      "git_blob": "86117cacbafbc7235b24f6d560eeb9949cec07ae",
+      "sha256": "c437423003f8dc4d2e77939f23465ee56d7847365df22cabc53545fa42b4efb4",
+      "bytes": 3310
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealPrincipalPartsVanishing.lean",
+      "git_blob": "1564e8e9034a715b6b2ad19bca7357195b3a1606",
+      "sha256": "470a494c1496ceddcd2926aa342c45015f1019c27015d530ca83914bdd4189ed",
+      "bytes": 1479
+    },
+    {
+      "path": "RequestProject/Vasiu/ClosedImmersionIdealOffImage.lean",
+      "git_blob": "7481ec2b311deff50e3a14abad37f13bf90e7c78",
+      "sha256": "673c2d0c97a73e3964ef5635370af3cd305719bcd520a13a5078469f25347e92",
+      "bytes": 1202
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealDivisorMapInjective.lean",
+      "git_blob": "58e8168e7b12c644c05197a3ab01f6289bf26233",
+      "sha256": "4aa3e18da2a2bd84363be5992d4bb90597642399987033752cd29f09e4768adb",
+      "bytes": 4263
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsSheafSections.lean",
+      "git_blob": "4c145b070ef1b235b6c194a84b969311da7629ea",
+      "sha256": "81866bd27708f1da42ccde56b0a182e7fc5c4d92ccacc12b4de52b98d516b96c",
+      "bytes": 2533
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityPrincipalPartsCoefficients.lean",
+      "git_blob": "234ee2d03d28eb46c30b71c53b93f9438a7d6aae",
+      "sha256": "b74890b4f4c5b2328e22b38ce6b54e10787880e04a4e778e91c4e96711000ab1",
+      "bytes": 5680
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartDifferentialTraceSections.lean",
+      "git_blob": "2e968e506b06c9b7260791e67bf478403d45e159",
+      "sha256": "a866dc56984da0de84ae59dd63a89c4ea49a4ee706819cf4dea657b30923961f",
+      "bytes": 4013
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineDifferentialEquiv.lean",
+      "git_blob": "93014cd05d1d4f5617d6a551f753acb380b792a0",
+      "sha256": "4c7c401a9d1f964aa5b2fe6d1d9128b0ceda30036b61e489817d82cc24642685",
+      "bytes": 1536
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveChartDifferentialGenerator.lean",
+      "git_blob": "db9fd20d2e03761fe996eaf0b2bdc53bb779aae3",
+      "sha256": "a7cd8cbcf9f44668a684ee97bfcd23d736c6818003f8c75edb40027fa4366c9a",
+      "bytes": 2607
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialJetDerivation.lean",
+      "git_blob": "f199c3f2b22f9facb9d6b17e40beeaa7004bd893",
+      "sha256": "fa65597405121d88bee49ba8c238460c044809090636b94860aae7109a1f38ff",
+      "bytes": 3907
+    },
+    {
+      "path": "RequestProject/Vasiu/OverlapTraceFunctionCoefficient.lean",
+      "git_blob": "341f814b8192fd1253318f03437ec25899e2632b",
+      "sha256": "2dca1adf434bf0944dac145234082795dd06c2ade6234f0c9a80c4809e910f9a",
+      "bytes": 3742
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleExteriorPower.lean",
+      "git_blob": "9ff4b792af32266d918b5552ff7636beb6739a49",
+      "sha256": "16aa59b039d485691dfc138467729e17ca0627699221cdd23319272348bdf5bc",
+      "bytes": 1423
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentDualLatticePairing.lean",
+      "git_blob": "9303a7165577ea738f8dc73e6c050b1cafbdc7ae",
+      "sha256": "7fb7e5f7f4d4d7e92f2221de10b066b60c312979101a0cec790dcf50ab84b7d6",
+      "bytes": 1907
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicAffineSectionBases.lean",
+      "git_blob": "4f06a6d66c9a48a6ced0ce14c4829e6963018903",
+      "sha256": "b2c87311843db9d056ed5a6b6c21d979ea16183e6427e342a65421ec10a74b72",
+      "bytes": 6733
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualOverlapTraceSeparation.lean",
+      "git_blob": "36b221af6d2fa554825641c8e1566d30deca6108",
+      "sha256": "8acf287d13b2a0781fbd2a621c0cc9bc878d0255c9c253870b4283b619cd749c",
+      "bytes": 3589
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentVectorResidue.lean",
+      "git_blob": "c212546d6d9edcbaa1fc8c3c5819c8ca7e6335f5",
+      "sha256": "093416589c6fb147f387482277ed78a78a05251d18e8061d3f3e0688a0ee4c2b",
+      "bytes": 4086
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorBaseEquiv.lean",
+      "git_blob": "414842c114025b1dfbbf1f926862849f6307da6a",
+      "sha256": "01bf3491a9989f6edf75bc4b2cd303da37c63454d41dc9927b550b8fd89b43f5",
+      "bytes": 3165
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationDivisionRules.lean",
+      "git_blob": "80650684e5641223d5ab6740ef59c8c3fde58fd8",
+      "sha256": "105ff9748561fc45b3cc392361d7a83a28c3fdc3ec21515a304f92bc207906f3",
+      "bytes": 2827
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperCurveFiniteMap.lean",
+      "git_blob": "6b8dc746fd6a57d27711cae5397c003ae431aa31",
+      "sha256": "8908f745b8784fb45560819e80e1c57707b90b52635921302cbad940cd9c70e1",
+      "bytes": 1909
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveProjectiveParameter.lean",
+      "git_blob": "f1aaa1ad68c24e0ab682c3f53c2a2aa5f02914ea",
+      "sha256": "7aed6654c2b779918012ef4e3177150cbe37533b8ac7cb50ad171f17dba8a1a7",
+      "bytes": 1435
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalOverlapFunctionalDualLattice.lean",
+      "git_blob": "b9f94053fb0b870702186787a2e658dc137ddf83",
+      "sha256": "50d91bd48e2fd0cda5c7c65f8218674c8c0bafd28dd9858bfe64f3250c24c68a",
+      "bytes": 3948
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalGlobalFrameScalarSections.lean",
+      "git_blob": "921f7364d2017d510d428398822a4ae535d76aee",
+      "sha256": "6ce944eabe3a667435721f17db7b4f2aba47f0a7cc470d5ed052b6b48d7f43f9",
+      "bytes": 2096
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicIdentityDifferentialComparison.lean",
+      "git_blob": "6e7c7d87a6cbb60324b60862d74c3ec38da05d72",
+      "sha256": "1bbd4da1b8120243e62815a64e41ab540d7283c8807af7583406d534dee5fe9f",
+      "bytes": 6443
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialAffineRefinement.lean",
+      "git_blob": "13e4185837ff190252de173d8b318fa883cc0a55",
+      "sha256": "c88ddbf2c3f2aad2dcc666064580dea8dea07235fce344b2a5c1b2e2dbc0cb7b",
+      "bytes": 1964
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineTranscendentalPoint.lean",
+      "git_blob": "9a0a8a6ae017efdd2652f4e6ff71e6f9e0e4f426",
+      "sha256": "76639ab7c705986573de3546b52e41ca731c0445d755036399dfe64573eb9152",
+      "bytes": 2525
+    },
+    {
+      "path": "RequestProject/Crystalline/AnthropicRelativeGroupLawBridge.lean",
+      "git_blob": "eb05a7518e059c858e64b028b404350f899bc7e7",
+      "sha256": "4c07bac954ef6aa51705a597c39f0dd693663d79749874c956c7a92c7c0d07e9",
+      "bytes": 4036
+    },
+    {
+      "path": "RequestProject/Vasiu/MayerVietorisLocalLiftClass.lean",
+      "git_blob": "e973b4aa3f3d7c9358842cf8029ef9b3e551dbb1",
+      "sha256": "7bfd480e38837b18da6dc6b84779266f8194c19b42bbcbc534ae93235ffc4b1a",
+      "bytes": 3470
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffinePullbackDescent.lean",
+      "git_blob": "912a42f07240ca1a15f5e922e95e853eaa4190cf",
+      "sha256": "df89cc2d85e1252be54fe12a83c2f3708bfd22b91171596ef0073129aaf15386",
+      "bytes": 8999
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalTwoChartConstants.lean",
+      "git_blob": "0b37a9089aba1c1a11902da9b92a6df7e4748084",
+      "sha256": "3ad532d9f6e282e728faa4276c2911fe784593c2705613a9851d5f944d5d031c",
+      "bytes": 3252
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardHomSectionNaturality.lean",
+      "git_blob": "1bf782c683b2e701dbb695ed27f028c96c13fd84",
+      "sha256": "23ef46dd7d0296a470c97c5032d3e50fcf3469f8c03a64acd779f3fdfc1ba22a",
+      "bytes": 847
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothSchemeGeometricallyReduced.lean",
+      "git_blob": "028b42e0e6e1310257d17cf7989bc81e5b8c222f",
+      "sha256": "6271723fc83fd4451c6e6428de00d5aca0cd641ddfadb4134c0f5432cac6a1b3",
+      "bytes": 1795
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentChartResidueVanishing.lean",
+      "git_blob": "4ee5bfa5b1bc89d1f0093d8b3815d0b318bb38b0",
+      "sha256": "1d8b1ee0312741fcf7025a888c88012436ef704b914c93a44924da40b046d6d9",
+      "bytes": 1537
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineGenericDifferential.lean",
+      "git_blob": "6939564742211f068543248e79216240dc55021d",
+      "sha256": "94b0196c588665942e9e8074720e499c9a4ee0c2fc090a677c3ce15bf759ec77",
+      "bytes": 3436
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartTraceOverlapEquality.lean",
+      "git_blob": "d3912691d4be0224123e23df3d8c3e760cdd0b87",
+      "sha256": "8224bd79461f4944c54cccfa76e50ce8cf4edd1a618ca46da2f41fc6188bb660",
+      "bytes": 4827
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardDifferentialHomGluing.lean",
+      "git_blob": "a6057cd92f70c52a670d526a4fa4f498875c6d64",
+      "sha256": "730b487a3ad84c1a787aa4f3de3c28177b92e49cdc47fbce9c3c02c0c7a93fb9",
+      "bytes": 2467
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartTraceSectionsExistence.lean",
+      "git_blob": "892e0b986f504a0f54fd007f196ec8d967d0d989",
+      "sha256": "025af1de08aa9cec0bd15768a8e978be16f226c5ded03947ac32c2bfd966af10",
+      "bytes": 3765
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardHomSectionMap.lean",
+      "git_blob": "a22fa0950c5c968eb53f7331258eab186f1dcaa7",
+      "sha256": "897b3bfab20e36d85397147c60b331efaac8d7f4350b98d265863420081b4c69",
+      "bytes": 1150
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeIntegralGlobalSections.lean",
+      "git_blob": "71908ab4abf821d89df808e01fa9b26471493ebc",
+      "sha256": "44f5b946b1ed348c85d5e35f5a66da59abbe2aab565a0954c347e927cf9b652b",
+      "bytes": 2514
+    },
+    {
+      "path": "RequestProject/Vasiu/EtaleAlgebraReduced.lean",
+      "git_blob": "e5f43e6772881743692cffa5ced111dc778cbaa1",
+      "sha256": "54b7dd97c5f6d966affa47f00412d0cc6c0eaf9adf8549e5384220c319a85db0",
+      "bytes": 1259
+    },
+    {
+      "path": "RequestProject/Vasiu/TargetOverlapDifferentialRestrictionCoefficients.lean",
+      "git_blob": "4b4dce92bd814b573f6319faf6d4b9a8fdf6d4c6",
+      "sha256": "68b831da7075849084bc9bb6f25fe9e635e596f83fc78bfc84ac25120ce91187",
+      "bytes": 3229
+    },
+    {
+      "path": "RequestProject/Vasiu/FrameCokernelCoordinates.lean",
+      "git_blob": "2cf41bd8556c892fbc1f1d66feebf3218e42d08d",
+      "sha256": "3ce7dfd052c8ecdc6ad60ffc1627b53da60a48c667670bc53a512377b21e232a",
+      "bytes": 2314
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentPoleCoefficient.lean",
+      "git_blob": "d92faaabbe128440960b14b725152a7348857813",
+      "sha256": "00871074be23cf3a399f559c2a568c5765554a5af8a399f68a7d6708ba9f0ddd",
+      "bytes": 2625
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartDifferentialTraceGeneric.lean",
+      "git_blob": "6bbce0e72b517f7b5b7cc3414bee4e97a6fef52b",
+      "sha256": "00ebcf03174524cbb97c865849e6822b64a47fed57bf4d358366b1a1da77004e",
+      "bytes": 5453
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialDifferentialTraceCoefficient.lean",
+      "git_blob": "5d6d9403572eee0ab77e15db598a36cd91677cf6",
+      "sha256": "bf1de10c215832f828e07a0c94eeea389dcbcb4633338fa7321d9a77142140e7",
+      "bytes": 1244
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicEtaleLocalNormal.lean",
+      "git_blob": "f5e16803ba29151a3bec75deb20a7e4e2939e5bd",
+      "sha256": "bba361a53178c33e2cf4896473f593eb87f8e601fcb309a3198d3810afb20772",
+      "bytes": 10524
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveOverlapPulledCoordinate.lean",
+      "git_blob": "c344f61b6756f85f737ca87295af08a709753ee2",
+      "sha256": "e0aa7e287284dc41dfe4ff52d442943770147a6972d15cb9b0102582f1e13717",
+      "bytes": 1681
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineH1CechCriterion.lean",
+      "git_blob": "907a9090f5f34089bd06631d20210c9ce4d410b0",
+      "sha256": "52a4d00c422bf47ce2e313de7da8a5215e6647bb7ba5320ce369f98079af28f3",
+      "bytes": 9484
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineH1RingRestrictions.lean",
+      "git_blob": "0afe8a9f4f54daf146677bbb29d9413292a8f329",
+      "sha256": "7bfe65bccb137166d056fefcefffc8161bbf05955fe7ce6f38bdf0168dffcc77",
+      "bytes": 1566
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineH1ModuleAbSheaf.lean",
+      "git_blob": "1a3332b252b06e5babbbe419120d10972623da17",
+      "sha256": "e282e22d99bd9a76f787050ba8723d84e1aef66ac55e6e2d4b66da6491ba6142",
+      "bytes": 787
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveAffineGenericDifferentialInjection.lean",
+      "git_blob": "7b296e339c13ae16dfbf592dbd530fd581dd7c93",
+      "sha256": "5b95efe68d2c596019e3e490ecd194e3bffef85964af4e0e9ddbc0d9e6c1a80f",
+      "bytes": 5192
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealDivisorModuleMap.lean",
+      "git_blob": "d31cc630570db67483b368ebf7a485e5517d65a8",
+      "sha256": "5bc6f6afb669b41aff344259319837d02416b1a40ada58172572ece35a97fb76",
+      "bytes": 3653
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalIdentitySelectedJetBaseAlgebra.lean",
+      "git_blob": "5607d14ae0fff667de3b6d9c74048caaea7e34d8",
+      "sha256": "fd9227eeff4786e2d5212b8592de3b536a14306bd19add702650f13f2cf0b711",
+      "bytes": 3554
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealSheafModules.lean",
+      "git_blob": "69d538815cb61d5a814802280a5c78d86f18b289",
+      "sha256": "4a5e8315a9e83b101a1361b1ea8598f2fd7bac12aa2554402ac99fb3ca726c17",
+      "bytes": 2251
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedJetTaylorAugmentation.lean",
+      "git_blob": "1779e2c354f641c3b3c5ab8ae384cb4e7c5facee",
+      "sha256": "0b4cb65c2d79483f93abce96f1750a3cd6d8e8e5c5c9af5633ce0725076cdb48",
+      "bytes": 2916
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleOpenImmersionExact.lean",
+      "git_blob": "aa379f35bda0d225e41d940a131c1fdd68535305",
+      "sha256": "8dbe8aed9e5de601394ea7bbd25e0cb3ef835eb1002dbbd72a3034cdb1f30463",
+      "bytes": 1499
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedJetFactorExtraProperty.lean",
+      "git_blob": "e80deb031ad4d5bbc8167d2440ed305c66b0cca4",
+      "sha256": "c7996caf97fd590df660c01c3abcbce620987f3a7af19d268a9ca86445e6c69d",
+      "bytes": 2179
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityNumeratorHighJetSupport.lean",
+      "git_blob": "d18765e8cc6bcafbc903bbf20058485242e63623",
+      "sha256": "e8b11a332bb570482eba9b6fa7d4af8b96e7d179bcca9497d856a59721446f8d",
+      "bytes": 2100
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorModules.lean",
+      "git_blob": "4a85c1c90a7c339bfecc4056dfce3e7b9219a71a",
+      "sha256": "475d1572d27aa0ce856adbc9c0de585426c21518afb514e7a48b0f292d83d6eb",
+      "bytes": 2234
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveChartScalarCompatibility.lean",
+      "git_blob": "ef9b881d1d59f7063bf088ca1d6946de6d2b9d0d",
+      "sha256": "cf42a5b1a125e24f0f7fa63078aab5f57c5434aa47e6bde1a626b83e55148540",
+      "bytes": 3935
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineFrameCokernel.lean",
+      "git_blob": "39cde5379fc86495922b70e852c3091f930477ed",
+      "sha256": "9e36bb262814bc50e673c0cdefd0f1ced5c6d8152f4a9465033a85998251d9bc",
+      "bytes": 4735
+    },
+    {
+      "path": "RequestProject/Vasiu/FrameRegularMapInjective.lean",
+      "git_blob": "8ec39cd86b03bda914e67c5e749b1856a529254d",
+      "sha256": "b5b3265e1641337854f6194ec112f369c01a14aa806bc717a468678127b34d34",
+      "bytes": 1002
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineCokernelVanishing.lean",
+      "git_blob": "62a2a644679d68680a11e1306a8e24f7b3354341",
+      "sha256": "72eb5abd0ebed3ed27a9658abbbd5239658f6d13502084bbc7c237f8a634d019",
+      "bytes": 1296
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityJetCoordinates.lean",
+      "git_blob": "a2ca34e2aaabe6e834f2d12c70fa7f574cc3777b",
+      "sha256": "878ad36f581d912a366fa6a860d750835b1cb589e9344d266636fa3ddf9d01f5",
+      "bytes": 3399
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealSheafModuleFrames.lean",
+      "git_blob": "fe0c084609a9416b15cee3cbfc547663548ce481",
+      "sha256": "ea70c746611cf0cbde9baef4394b50755841f55260b65782cae925ee008dacb3",
+      "bytes": 6604
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedJetDifferentialAllForms.lean",
+      "git_blob": "85df2690ebe3f582dff94946829ba758978e2be8",
+      "sha256": "128db9ca7c8e92af7e0db56a75acbce10e87ab7e6efe21c1eb4fe3a6134dc238",
+      "bytes": 3150
+    },
+    {
+      "path": "RequestProject/Vasiu/CoinducedHomModule.lean",
+      "git_blob": "8156bf17992d3eb2b75caeb81768a69cd8699a06",
+      "sha256": "0f998861a68338c5a1a0b425b9de5dcc353e99d05b560abe484552a5c15126bf",
+      "bytes": 2746
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorLocalPrincipalParts.lean",
+      "git_blob": "c3e33ff94308f0c597b061bdd4fe5e897aa51da1",
+      "sha256": "cf1859e809de3f02018c4cb6568aab3e883bc552f9a93de33767c7ebaba59289",
+      "bytes": 2824
+    },
+    {
+      "path": "RequestProject/Vasiu/JetDifferentialTaylorComparison.lean",
+      "git_blob": "75a992213341971f8175f87f4b435c3153be1016",
+      "sha256": "2802ce3142fd07ffcbd11a36f06be2da309cc0ceab6fe03d581a67a8f4b450f1",
+      "bytes": 3213
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationJetTrace.lean",
+      "git_blob": "d891b5937baefa76cb03fcae4a1078772c0917e4",
+      "sha256": "b72a372776d08bd40696f4fa541cd37cfbcbf0155e4e501b762126178740415c",
+      "bytes": 3932
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixDifferentialTraceKernel.lean",
+      "git_blob": "3586f97c701a3ede11c088727ce48b9651daf109",
+      "sha256": "38fd0e8175f900d2256f0e5436c844eb93f06bf094a6861bc54017f138664487",
+      "bytes": 3257
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentDualLattice.lean",
+      "git_blob": "a95c27394db976047fd33d03eb99e87a8aa1d2f1",
+      "sha256": "5305717cbaaab76487b568a5676692a8d5c77ba9e49dd5184307fccadbeec771",
+      "bytes": 3791
+    },
+    {
+      "path": "RequestProject/Vasiu/EtalePolynomialDifferentialGenerator.lean",
+      "git_blob": "6e33f347900fe32880ce24f703abe26386b706c8",
+      "sha256": "dc713713a51192e64b19ca5da1847dbca16a737c345a6e77f311b46e51d79ec8",
+      "bytes": 861
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInverseTraceOverlapExpansion.lean",
+      "git_blob": "3d451fcc89c5d2ff216d439bca6dff1d85417999",
+      "sha256": "292bc6f7508fa8902193aa0b9acab7f54e92aa7c52df4d2448a9a354d6b9fd98",
+      "bytes": 3502
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeOverlapLaurentBasis.lean",
+      "git_blob": "db19e9a871572e410cf3efcaa9befe0d19cb5c6c",
+      "sha256": "32fc66793eafadd14bdc8b3a0a2fff53068a83a05e37e02bb5da29e4cdbaa570",
+      "bytes": 2068
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerAffineSections.lean",
+      "git_blob": "7ce35d340384c1390c886c92f31c97a9b7bfef59",
+      "sha256": "2ddc3b89859cd14b3d89f90998d4a85afa80f7b8ff4baa68f77e9fb1188f7c5f",
+      "bytes": 13971
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialOneExtraJetDerivative.lean",
+      "git_blob": "61c89a033ad44abfe4327cdeb7687c1912e2f32f",
+      "sha256": "1914e18e4976671d986c9f83d31d62d7231d9c463e3b3aec54a2a7276ef809ff",
+      "bytes": 1796
+    },
+    {
+      "path": "RequestProject/Vasiu/TargetOverlapTraceSumCoefficients.lean",
+      "git_blob": "b81282833b6c7bcc9b1edf5053883a9b95b1a333",
+      "sha256": "65ad751c96227a889b63aea9578822528b93caf5259e57cc233a247a1d561c2e",
+      "bytes": 1939
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicPresheafExteriorPower.lean",
+      "git_blob": "83154f532fc799acda2713cb0d88b64a0f1b963c",
+      "sha256": "6232c4d9135da1e3db18caa6ebd1d50185e0a58c42a45c504b69fbabc48f82ba",
+      "bytes": 9797
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationTaylorNaturality.lean",
+      "git_blob": "330f311887eabbb61b1169a7be4e596fda9bc225",
+      "sha256": "54aa4c983418ba52ebfb45278d7e36326c8540516d522e3d5b8f571f0200e492",
+      "bytes": 5923
+    },
+    {
+      "path": "RequestProject/Vasiu/LinearMapOverSurjectiveScalars.lean",
+      "git_blob": "f6f08d2f3ec0a9a7f575f71d90b0a5dc401eea04",
+      "sha256": "caaa3371fd38d37c308085fde7bfa0dba1324224d642172168f47b81c9f83ebe",
+      "bytes": 994
+    },
+    {
+      "path": "RequestProject/Vasiu/CurveFiniteFibres.lean",
+      "git_blob": "30ae8e962d070502c6e54e54f2e5b97a895a8dd0",
+      "sha256": "6857f50a1a6729661311a70fcd42a771f1c55ac729e3b98044d3ac07e29b4396",
+      "bytes": 1704
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationDivision.lean",
+      "git_blob": "4d41c692f652e42c30e2d0cf3b3f30f56d0e42e0",
+      "sha256": "214e9ee4de17632b5e1969532c738a83b0b72f4280178bc9475a03f569eb2d97",
+      "bytes": 4326
+    },
+    {
+      "path": "RequestProject/Vasiu/ShortExactClassNaturality.lean",
+      "git_blob": "4aa98e9b76d87fd8ef2f5cc80472f22c940a7ce9",
+      "sha256": "9ebcc1723d0924816b307be86470688746643d8986ca38b939c09921a1732461",
+      "bytes": 2019
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeOverlapTransition.lean",
+      "git_blob": "0d594c669fe53da7d4d945e8b6cdc3ae7c5a84b0",
+      "sha256": "c979174a1a144263903f89b31a83734d7e404e17d344b725e810cdb948d2b4c5",
+      "bytes": 3429
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialPointRefinement.lean",
+      "git_blob": "1f1e58fe5d10ab5bb8ac0482e951dff8145819b5",
+      "sha256": "2ce6c1ff8ab0d07eb7ca48d6831bccd2441af4fc8470d53ac22adf21214bbffc",
+      "bytes": 3432
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveClosedPoints.lean",
+      "git_blob": "e3a693d650d923f23556263c569786c4f4f8b35c",
+      "sha256": "dc152544b5fc894c168b4420a785b86b3ddf25f7b6174b76e4aa9b83b141e144",
+      "bytes": 2743
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicTranslationDifferentialComparison.lean",
+      "git_blob": "872e57b567a94299dfe90cfda852583dda1e05b8",
+      "sha256": "845d5b4d8c87eb074e50380302ea7d8bd639ccb815e9ed4e01a654d7de4be7a3",
+      "bytes": 3215
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupLawKernel.lean",
+      "git_blob": "83de01f2c46448764d2a43e249828119bb7b61a9",
+      "sha256": "30ac2dcaec772bc3e418ab63ab730360dea5d29ab9cb7359826ed2836e8ecb2f",
+      "bytes": 5496
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperTargetCurveExtension.lean",
+      "git_blob": "4bf2cd83ef6540d8f4449f7ec737d0c63151101d",
+      "sha256": "25d22d12af0fc2c54b6ac3267a70efddc98c5909fc1b1afdb1d7c0d773227416",
+      "bytes": 2184
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeOverlapLaurentOriginalK.lean",
+      "git_blob": "78448befa11fad2c45045e2df6d5af1cde567cef",
+      "sha256": "9e9323d8b6b965dd4d05c6d6c3c11529b4c5756ea843a881222d3758aad4fbc5",
+      "bytes": 1892
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalGenericScalarTowers.lean",
+      "git_blob": "d0347ba0b6167c4efaef2c96c465ef2dea790561",
+      "sha256": "d980dbbf61961e78222161fc2757adf03b8b3ce3bd3144f896e2f40e079bae51",
+      "bytes": 4244
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodModuleDescent.lean",
+      "git_blob": "7dd92e6a3d0c67c3ec545062183a37fda88fdd87",
+      "sha256": "0929b16d5269a07d525f15e9a8c25e2bc85ebb45c62f20058586b5cc8dcc9ef7",
+      "bytes": 4418
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineChartPushforwardDifferentialCounit.lean",
+      "git_blob": "cc16e26c047380627d2f62ade1d7209360b7a663",
+      "sha256": "9795d8fdd881ca135ab546bd3fd3b32e5637b403791dfa59eb4d396f6e44d666",
+      "bytes": 2488
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodAffineSections.lean",
+      "git_blob": "366ad0c4e61cfdfbef714be2bb2d263bedfd3a7d",
+      "sha256": "2326cb4311ed3b8a88472e42197ee8623311050876910fac4d3acaf980ba9e2c",
+      "bytes": 6059
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineOverlapModuleHomGluingTop.lean",
+      "git_blob": "52b8233fa092695db2f9f202128e24cc6ebb89e5",
+      "sha256": "71347912866a97e725bc78b6c467c701504fa8f9c174b9e7233ac306e3408636",
+      "bytes": 2037
+    },
+    {
+      "path": "RequestProject/Vasiu/ChartTraceHomOverlapGeneric.lean",
+      "git_blob": "33c9a90af48c04498670fb565b8ca0e90501d386",
+      "sha256": "0ddb4bffc66d1d40317bb45fbfa6c3c525e254dfcb745c97b5bfc5aebfea9328",
+      "bytes": 4022
+    },
+    {
+      "path": "RequestProject/Vasiu/PushforwardDifferentialSectionMapLift.lean",
+      "git_blob": "ee9574a20d67e1a89fe08d69176391f45deecf15",
+      "sha256": "26d0b31005fb18c560935fc2999bf9dcb984b1d25b757ccd0d6f8eca13275444",
+      "bytes": 4008
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomGluing.lean",
+      "git_blob": "ad00c0956f7461507a1c33b3f893f6e8d5a7f211",
+      "sha256": "8d67654ed3c16bb8f1c49145f8e2f5d38ea10282bde7251473f43f00112072fe",
+      "bytes": 9083
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFieldGlobalConstants.lean",
+      "git_blob": "326ebb0d60e21b4cd4800e8a85f7bed2cfbfbdd6",
+      "sha256": "be1c43027b9af3a15eb4b87058f337e1a8141b77fd05a7963faa481d79e521e4",
+      "bytes": 1977
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveChartOverlapAffine.lean",
+      "git_blob": "0ff290fa7c3a5e622618c9264ee212f0fc75db23",
+      "sha256": "886d85f6e37a0da64b2c7ef9dd999e39c495466af2c8cb4fc1c18faa72244c27",
+      "bytes": 2075
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeChartDifferentialTraceComparison.lean",
+      "git_blob": "894023ee7f3332dd12a642016023aa71d5560b86",
+      "sha256": "9fca8731ec082ea84bcf94aeb4c3ed4a6024711d47aa7302c61cd7a2a9e2d6b6",
+      "bytes": 3406
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialMatrixTraceJetCongruence.lean",
+      "git_blob": "e6fe94f5d357aeded685f6e8e6816ebed8359d3a",
+      "sha256": "5f839e6b76610b36fe1cb2b9781b7255dc563e6b9c05e6c11a90f30ea1d102b7",
+      "bytes": 1982
+    },
+    {
+      "path": "RequestProject/Vasiu/ReducedSchemePointDetection.lean",
+      "git_blob": "5f6c22fe4efc1fdee6188cd47a70c5299ee80240",
+      "sha256": "d96de85a6457775f5e7866163d0ef286cfaeab43ad4c1eceaef89824131592c6",
+      "bytes": 2779
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalIdentityWholeChartJet.lean",
+      "git_blob": "a21b6e7847444f91b997e29947af5074491ed58d",
+      "sha256": "c6979accd11ed538265f4f4b604f9952efc674bb1652c8aa87df74e9dac4f7c3",
+      "bytes": 4020
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleDualFrames.lean",
+      "git_blob": "48ecf9a59997d8632522afbf380a3bd2abb481cf",
+      "sha256": "ceaa89c371edf597b64688f970eb131b8be59b49f8cd948bdfe99c25d9a3e32c",
+      "bytes": 6238
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeFieldPointValues.lean",
+      "git_blob": "638993c5e8f3eb5e93129806ca8468c45d670b85",
+      "sha256": "841cd4a5a546d0063067f6b7aed5a39c59d7bad354a9bb5005b0b5968d94ba8b",
+      "bytes": 2814
+    },
+    {
+      "path": "RequestProject/Vasiu/EtalePolynomialDifferentialInjection.lean",
+      "git_blob": "064511f87de29d9784cd531d41285d806a428733",
+      "sha256": "a23d1b6035a6888bebf42431e562d0059508ab054f111e3ac0f2accc4f969630",
+      "bytes": 2111
+    },
+    {
+      "path": "RequestProject/Vasiu/TargetOverlapDifferentialGenerators.lean",
+      "git_blob": "8ed55d28f4952f0e5a56023dc8ded813662d9ab2",
+      "sha256": "cd3ec71c91eeec16c27fec4e4ef475fd2ccdbd56e8b7ceb45aedf409ee3d2ae7",
+      "bytes": 6371
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineH1CriterionCore.lean",
+      "git_blob": "dd71fa85b41393cf50327376e093e967e5806299",
+      "sha256": "129c651bdb15eaf3cd7ac77bb5804a1974deef846de6d70486d7f23792f4bf2b",
+      "bytes": 2399
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomFromMorphism.lean",
+      "git_blob": "8a64ba3ce98e81bdb11b4665919cbd04a90cbf43",
+      "sha256": "87f6da658f1f81fc702baa96576093c494dd96c4ff48de05d102e7707953866a",
+      "bytes": 2927
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalIdentityStalkJetAlgebraEquiv.lean",
+      "git_blob": "706319bdecb795aa3f5ac45849e98a39191ffb36",
+      "sha256": "895352e5630b52eca49fa664262627b1d935bc596a245939255c3a6c8c865434",
+      "bytes": 2577
+    },
+    {
+      "path": "RequestProject/Vasiu/IdempotentJetReduction.lean",
+      "git_blob": "1bc706942f21af2fb37eeaf6418b1a4f7e6fbb87",
+      "sha256": "b946028a47b2ab89e046df30950e124189664fc30238190cbd2b8fd6631f1f2b",
+      "bytes": 2534
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityIdealModuleFrames.lean",
+      "git_blob": "436eabc53dec475a27d705a77c07ad7b2f3df978",
+      "sha256": "f655bf4ab47fb016adbf8d0a2f7ee1d30dda98a1e18773ef835178a06868471b",
+      "bytes": 2724
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorNumeratorSelectedSupport.lean",
+      "git_blob": "9df11fa1a63f43963ee4b268caeb6424e4dfd9e8",
+      "sha256": "311ded00067be769e0388a120054422815ab08fd03d13d488dc888659adf8c8f",
+      "bytes": 4431
+    },
+    {
+      "path": "RequestProject/Vasiu/ChartPolynomialStalkScalar.lean",
+      "git_blob": "2574b586cee688fc31789a700bc63ac28d284e8f",
+      "sha256": "34ecd18cb692f95e869a05e2905bf4953ea14034d3466764ce1644e2ce7f9295",
+      "bytes": 3774
+    },
+    {
+      "path": "RequestProject/Vasiu/JetAlgebraEquivTaylorTruncation.lean",
+      "git_blob": "bc4ad3a4e89da0c3301626fd883c84cba847190f",
+      "sha256": "dc2b08b3ebbfb4395d0cb59098b2b48291422d3c0645300d9c2268f31090cdac",
+      "bytes": 2026
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedJetAugmentation.lean",
+      "git_blob": "2844e4a07ce1aa84ff79a7c575b8d75834ba20e3",
+      "sha256": "29695448f096d62331249b351e312528ad49a07e7700441593f5b2f27d77e921",
+      "bytes": 2219
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedFactorGermAugmentation.lean",
+      "git_blob": "302d81a694e78446481a04b7e5864cd0a11e2e74",
+      "sha256": "9b931bcc3252112d2de043e0ae2e075ae5c351688a2c75fe98f3e8e1cbb42f2f",
+      "bytes": 2877
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleOpenImmersionSections.lean",
+      "git_blob": "b2331ef0c62b4d24d385473d1c2d9f0a7ee41363",
+      "sha256": "9f3e293c173375e7d5a9cd695e09b38af534ca557568d7a942e08a118f1fd0ec",
+      "bytes": 2253
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedJetFactorBaseAlgebra.lean",
+      "git_blob": "7e1d9fd7cf05ce19bac5bc1c9d055a8652961375",
+      "sha256": "680b0431935eb01bc182958b5d47ea414e5ad4431ccaa12947ffaa712899e5de",
+      "bytes": 2447
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedJetDifferentialTrace.lean",
+      "git_blob": "ca9863fab17d2fc34f814b1c9562941945b904a3",
+      "sha256": "e6d35c024d14982b17666db1786471ae030b5618ea40809453842c234aeecd6e",
+      "bytes": 6020
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFramePullback.lean",
+      "git_blob": "d87bc2c383b80a328c7cc1523e9031de575669de",
+      "sha256": "fed55b843afdbffe76766341e5f30fa5788cb6a27cfb23be473fd01b1ce813a6",
+      "bytes": 18114
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationJetCoefficients.lean",
+      "git_blob": "c2c14e473c3ee9c72db54f87c6bb5a1b2d940054",
+      "sha256": "765ee500cb20cbb22e7eae018e59b453f566ced738f8b494334f9db50cfd3275",
+      "bytes": 3721
+    },
+    {
+      "path": "RequestProject/Vasiu/EtalePolynomialDifferentialCoefficient.lean",
+      "git_blob": "1fad9bd98725ffeebbac386cc909a7e6301a0f8c",
+      "sha256": "b8e0aa3a28e29c2c4be0c7561650ddf3cf09686da89d9ea9b1d8f7f57b42bb84",
+      "bytes": 1795
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityParameterFrame.lean",
+      "git_blob": "26a8a3371eb89000c563fad003f4da7f878c34bf",
+      "sha256": "1e7f85d0c08257c0b8ac9bc9d018b3d2f63a5339f6525380f81997b45b1e6c16",
+      "bytes": 4395
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentFiniteBandRepresentation.lean",
+      "git_blob": "e220eec8d7c2226f0276b854c3c9fdbc75aa133e",
+      "sha256": "52ba90c406a6425ca312c3dd440b25db4a508e6a10fc0807debf2ae1e237e818",
+      "bytes": 3522
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteProjectiveChartFree.lean",
+      "git_blob": "4f2582eff9b381e19d7e923dcae5ebc39fbda8cf",
+      "sha256": "36caf59cec54b2dca9973e2b0a55be16f7edf0df3da5f2ee586057ade51f9bdc",
+      "bytes": 3936
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualJetMatrixDifferentialTrace.lean",
+      "git_blob": "b9a7d4e042e345daec7b2bb74e1e022020e48816",
+      "sha256": "08b6812dae2f1cd0226204a4543d9f4434b6a6245cf816869689c641c6fec976",
+      "bytes": 2725
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineFramedCokernelSections.lean",
+      "git_blob": "dff4c51421537e8a6290de9bcd37a622fe9cdf85",
+      "sha256": "8397c86935dfb3587d7bdbff327dc235a9896cd08d0a638e927cb39be46baa1f",
+      "bytes": 3737
+    },
+    {
+      "path": "RequestProject/Vasiu/KaehlerScalarGeneratorExtension.lean",
+      "git_blob": "09aeba2756ee8e63a64787e2ed975db20d74302a",
+      "sha256": "57ed3785b504ee3d617023c6e0afdb1d7d5c70ad0e11e886f536811303dae082",
+      "bytes": 2635
+    },
+    {
+      "path": "RequestProject/Vasiu/CurveClosedSubsets.lean",
+      "git_blob": "d5a59f8766dce110ad3155c15ed3de77e7c77a5d",
+      "sha256": "7bb180a00faec199ffd6aa227b7a004870bf3f9ba78f8a70c838074c49acc9b8",
+      "bytes": 1466
+    },
+    {
+      "path": "RequestProject/Vasiu/CurveClosedPoints.lean",
+      "git_blob": "4410a5e396736f29fb21527cc757bca34814bddc",
+      "sha256": "cd5228fb8e0e024edba1ce766602029c2d05efb8556124e065f4b1292354b17f",
+      "bytes": 2239
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleLocalizationGlue.lean",
+      "git_blob": "b32795213d021d9d9c3e77b6f124a009cdb9ec6a",
+      "sha256": "452fb65300923e1c65416e62a04d2564544b7e374308da56907414997e7761c7",
+      "bytes": 7193
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeOverlapSectionBasis.lean",
+      "git_blob": "4fedd771ecad62f1483fa29adfe4b8a96bafdc3a",
+      "sha256": "7cb0bf6bc758bd5387aa81510f592a2b4afbcdcb79f2738c122bfb97f4e1dd78",
+      "bytes": 3383
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeChartTraceOverlapExpansion.lean",
+      "git_blob": "85b7bb675a5b83d4a007c13ecc24fbbfae939da1",
+      "sha256": "86e4e65797ca6e18b6f6bc60d99184c93aa0207d711a1683c1e2a56b8741d438",
+      "bytes": 4188
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartInverseTraceSections.lean",
+      "git_blob": "8c051fe8d081eaa6baa3802c2378f177e54599b5",
+      "sha256": "a76b22a603c45df6c44b3405c74d2f75d28d5e03a6b0a5429140763c64592915",
+      "bytes": 3426
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeTranslationCocycle.lean",
+      "git_blob": "1482d7576f688192707bc60898603cc42510e98d",
+      "sha256": "8974120cedc0317f6c9d7b2de9aded8288b8337ff9e49ad93c7bceee710ee492",
+      "bytes": 9164
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialComponentSquare.lean",
+      "git_blob": "a6979442e1d45a48cec6cf82059726243193948c",
+      "sha256": "8f6ac021d4aec901c19a0a3ef9fde9b3434dcbfe252b1f1dfd81b473eeaad958",
+      "bytes": 1015
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeOverlapRestrictionCoordinates.lean",
+      "git_blob": "c9065f173671bad10c7278e19d8cef84e993c32c",
+      "sha256": "59f4388905aa0fd1e5cc19e8fbd306db609b6c2bab18ee76a7fc2943c8cc9bf1",
+      "bytes": 4931
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialRefinement.lean",
+      "git_blob": "42c4ccc759dc6973da73cd2318a07e3c7c4487b4",
+      "sha256": "3ae6d946243dc3b5c835bd3f574d4b1016465a23dbd5af1d92401cc372bb4589",
+      "bytes": 2819
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenRestrictionModuleLocalization.lean",
+      "git_blob": "53b5c1374b1d27492aca8fd77f7db652189b34d6",
+      "sha256": "8340fc472eb501a0380d434ee2d44907583ffb2537266942f71d8d973ecc351a",
+      "bytes": 5544
+    },
+    {
+      "path": "RequestProject/Vasiu/AllStalkLiftsToGlobal.lean",
+      "git_blob": "97c45448fbdb08e860327dad99f1b7ccd68a51fb",
+      "sha256": "801889104a48731fb2b08d3b588f531c57d7b68fc1852793d4e8c9d7d0e919d6",
+      "bytes": 3389
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveFunctionFieldScalarCompatibility.lean",
+      "git_blob": "703e3d91e48097cf64b9473cee1253eab985e369",
+      "sha256": "acf54ef5bc08a59cbc27bad3bf15a113e2d289e028b422ad0755afa7b67f402c",
+      "bytes": 4248
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveStalkValuation.lean",
+      "git_blob": "c99a424478d27df03a68af3fdc802f8565fbfe8b",
+      "sha256": "4cfeae7b3e3c2c53e4eb280221d31dd22b8c9afc50411ed179e853d98fd8f566",
+      "bytes": 1695
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineOverlapModuleHomGluing.lean",
+      "git_blob": "59dc537726a412a1d4e0f4c26dd10d3019fce8da",
+      "sha256": "f8fbb925ac4c6498afd7ae1acdd5525c0f2370f70ef63249e2061cfd2a223181",
+      "bytes": 2614
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenTraceHomGenericLocalization.lean",
+      "git_blob": "6de4bf2dfad6b07ce066b26096485570e22a32fc",
+      "sha256": "db51f9e3005851f22e696efdfc90203ebf0354115674a82c0b0c5948645415b9",
+      "bytes": 6013
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupLaw.lean",
+      "git_blob": "e6c2cf6bf3bffd97cb4d392334c94f869032e81b",
+      "sha256": "c7ff667cf8c579eeb83eccc184d708788210359d1a5ef3657641a4cb3cd63132",
+      "bytes": 8516
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperStalkLifts.lean",
+      "git_blob": "cb93a669505bf166fae84d8d144cf4b2f3901a8f",
+      "sha256": "eec3753d66cb685b4407fc9cae42c3600178f5dc44836767faf2db34652e3b51",
+      "bytes": 2914
+    },
+    {
+      "path": "RequestProject/Vasiu/SpecPushforwardDifferentialCounit.lean",
+      "git_blob": "817d386c5f61d3d5015798a9b353a469a1cc67c8",
+      "sha256": "0366536d1d75af9ec845ee4129d544a229b9a65f0b6dd137ef9fd4f890417c67",
+      "bytes": 4803
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartFunctionFieldBasis.lean",
+      "git_blob": "4e18b4ab8f5de8ba0b29d6243940a33a01ab2b7c",
+      "sha256": "ffe418485fb01b95387559402e2db056acd062e7f4ee57add48feaf184d03bc1",
+      "bytes": 4903
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixFieldDifferentialTraceComparison.lean",
+      "git_blob": "5b0534ff84ba7caa0c7e541d7c76e4412679892b",
+      "sha256": "bfd22ec94ea1b53d9072df643ebbc1594f73c98ccb0af32c61e50eeb4bb05c68",
+      "bytes": 3574
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeChartSelectedStalkJet.lean",
+      "git_blob": "73429bfeba7e9bdb1a3ec073d798369f7945d0dd",
+      "sha256": "1e67a9956ff0b122d8b2054d551b432060e8e7e8c9da548baf302a4dd99e43e7",
+      "bytes": 2828
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHom.lean",
+      "git_blob": "15f1c1d110ca13aee493deadaef6eaee489fe06a",
+      "sha256": "c8ec3c03a917d1bda6c7e292898037aeb7fdba400590926a66343ea4bca23a47",
+      "bytes": 2910
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixDifferentialTraceNaturality.lean",
+      "git_blob": "7225beeea48c3a665b686dd4cc9a560c710cd7a4",
+      "sha256": "d96be147ffb9b3535aa36d4bda91ce39313243a8e59536cdff3956aec6411106",
+      "bytes": 1906
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveChartCoordinateGenericNonzero.lean",
+      "git_blob": "02eab4b7c1117f97fadd886e20c33eeb70db0bb0",
+      "sha256": "44aa27b44b97707b82cf94ecfa0e2f47705586a0812501aceedc22ff104d56a6",
+      "bytes": 1341
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperReducedConnectedGlobalSections.lean",
+      "git_blob": "7bbcd3c30530b3271136fce70dc9c6bdca883cf9",
+      "sha256": "ab177b2736c76fcafdad7423b2574570d078a260455fe6bce6c131b28d1eeb2a",
+      "bytes": 3163
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeFieldFibreGlobalSections.lean",
+      "git_blob": "6ffd9c182be343a8ce92a9f1436446c8f5e868f5",
+      "sha256": "fc05b42bc67f7eca114fd87d19be71b3331a9326f2a74fa96f3f53a67b0bf313",
+      "bytes": 4528
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeChartLeftMulMatrix.lean",
+      "git_blob": "0d272186d43600f79d74fcb4621c79039c847894",
+      "sha256": "95603db4b47bacfbc2f26a2e37b2051414d011921c08f3e9a9c6ec5e2a2c4baa",
+      "bytes": 1180
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenModuleHomApp.lean",
+      "git_blob": "8f62e86f6bb890bea5ca2f6ac5b877e82cdf0969",
+      "sha256": "736b29f0cfc8413f7ca51aa790ac6561134007524fafc617e3893a6eccd1254d",
+      "bytes": 4144
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineOpenHomOfSectionsApply.lean",
+      "git_blob": "8609a96e6bf007e03d39b39f961dcf8a8f15b86c",
+      "sha256": "eef5a68d04b21804e45ab15ac219dbe06c70fe9062f4e8e366b43da8d4119ea4",
+      "bytes": 5332
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedFactorAugmentation.lean",
+      "git_blob": "d25ec565a39c797659b606239ddcdf11acb2b235",
+      "sha256": "b0682d50519c5d5fbddd9f2c53ae6db230e1230a0af17f0cdd71876e7ddff96a",
+      "bytes": 1929
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationJetAlgebraEquiv.lean",
+      "git_blob": "fba5e23b683aa2268700bb08249262d90e050d2c",
+      "sha256": "523d07e5f998b5ae95ba0785dd39d94fa9f071a9c044f231cbdf2c6cafabadeb",
+      "bytes": 3214
+    },
+    {
+      "path": "RequestProject/Vasiu/JetAlgebraEquivTaylorPolynomial.lean",
+      "git_blob": "f4f691faf442b8e0e551a443eba443072059a468",
+      "sha256": "3ef7d0391e659683a63e7d3d81627aa16ba53dd184fc376c0760ca6ea0e07c23",
+      "bytes": 1979
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineQuotientMaximalStalk.lean",
+      "git_blob": "c528c3531bb65302594a71ae927a5296f55d5139",
+      "sha256": "9a1ed539b87c6c114c75a07b72349be00b0ea90d6c8e821a8a367b13f62903bf",
+      "bytes": 3140
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialGenericDifferentialInjection.lean",
+      "git_blob": "5527356947fc251b2d18699ddb78dbeaa8912fe0",
+      "sha256": "abf76ae1bbd52eee0b62c0c78c2cf7fbf045875d19fce9136639b645cb1722db",
+      "bytes": 3393
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineSelectedStalkJet.lean",
+      "git_blob": "3d8bab5cd4da645badf8bb634e4b80fcadf548fc",
+      "sha256": "ac98cf6fa51c9b64a5145b9c169666bd2298a6ae9592e7a0f6fac0f1f1ee4701",
+      "bytes": 2961
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorNumeratorGermSupport.lean",
+      "git_blob": "dbd26de49302c2b902aabbb2db37a65ef2dda400",
+      "sha256": "386ad4aaeccb887e12992b10a47d2f804147467d0c254952d2b01e1206e35e79",
+      "bytes": 1943
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixIdempotentDifferentialTrace.lean",
+      "git_blob": "6529154624920e6419258df210e24ca29a194f41",
+      "sha256": "9684dab12311832f9ffa3da87a25268b75300a5ec8a999efc14fdabac2caf79a",
+      "bytes": 3166
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedIdempotentSupport.lean",
+      "git_blob": "08a5888482ae539f182a881d2905828b1ddbf5cd",
+      "sha256": "5c87014627df5669a39e5fdcb7b0a90e3b33d37d361e5ef512148fa1061d442d",
+      "bytes": 1653
+    },
+    {
+      "path": "RequestProject/Vasiu/TargetOverlapDifferentialResidue.lean",
+      "git_blob": "19a78e52b9c2516cc6a1fc9da89b0a440aa136e5",
+      "sha256": "53c6586ec3f3ce07c159dc47f1b3a5168f9513d29226157604649e330e59f80f",
+      "bytes": 3482
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartInverseTraceAdjoint.lean",
+      "git_blob": "95d03dcfa7898c4b353c652f256a9ec602b4f793",
+      "sha256": "0df6ca03facbe2d8bcdbb2211a8f8b116ab9f66098c2bc10eaaaa62890d24b7e",
+      "bytes": 2953
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModuleFrameIsomorphism.lean",
+      "git_blob": "67a66250521ef56613bb9120022ccaa8a72b169a",
+      "sha256": "176d259937b53d2ef809e6254b418ef6e2c9334eec49dd0ad33cdfac7fce2aa2",
+      "bytes": 5093
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationJetSplit.lean",
+      "git_blob": "639a0b395e6717cdbdebb73d6c1eed8c0258aa33",
+      "sha256": "e27252dadc677ea83d2a0a55bdefe102891d6d9550df5b9bead8a1de84782333",
+      "bytes": 5426
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveOverlapLaurentAlgebra.lean",
+      "git_blob": "fa68c6bed81bab1d73ad08ca65c5d65992da0751",
+      "sha256": "b59f585ad2b893d190fbc62e0ce3b6960341c00fa901700d2e23c6a712c1b56a",
+      "bytes": 3247
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentTransitionFiniteBand.lean",
+      "git_blob": "3a04a70ed40383dda3404d49d2d47ee2c9fba1cf",
+      "sha256": "d7c679835819b3386bec86b0b445cdb4549a2238a9f953a1836adc9faae51519",
+      "bytes": 2806
+    },
+    {
+      "path": "RequestProject/Vasiu/TildeCokernelSections.lean",
+      "git_blob": "ece4bd951d138d12399cf9cfc61be6a0ad1f7c16",
+      "sha256": "45ec70a27423aa54cd04e1bfaa7c6b1b2141b36eab0ce14bfe931584a8b43ff7",
+      "bytes": 2576
+    },
+    {
+      "path": "RequestProject/Vasiu/FramedSectionBasis.lean",
+      "git_blob": "6409e43d6a39f125726311265938692e34ec5a10",
+      "sha256": "8469d8f65b0ccd3416cb6e78872fb188bf59f71bec43639fd18b17351dcbfea5",
+      "bytes": 2044
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeAlgebraQuotientBasis.lean",
+      "git_blob": "8f5cb9b848f58fcbaea56d2bfb4621d8847d301a",
+      "sha256": "dcaf789f736fc011487e7c484c14c42da28e087c24d447dbe632c93324dcacaa",
+      "bytes": 2605
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicModulesPullbackLocalSection.lean",
+      "git_blob": "987cd46158394d4e9e525d4434732d4eb2764117",
+      "sha256": "c9de3539004c956bbe88fa9961ed09423ebcdc18ea0af0f5fc3d9730771be619",
+      "bytes": 5600
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityDifferentialSections.lean",
+      "git_blob": "cbe8624197f52f320931fad8171e6ccd4b423ffb",
+      "sha256": "daee3c3007c8960880543d97b051ce5100675268deda0dc43ac47482968e709e",
+      "bytes": 3563
+    },
+    {
+      "path": "RequestProject/Vasiu/DominantFunctionFieldNaturality.lean",
+      "git_blob": "839d508cd5608e02b1d0358f5f51974802e24139",
+      "sha256": "bd2287b314cc6d8aa0667a94d611fd54b25b29b545ccf27006a15f49d380237d",
+      "bytes": 3065
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineOpenHomExt.lean",
+      "git_blob": "a2385dc68195d8310b74749eebc1e2746eedf9fc",
+      "sha256": "e5c43e227c2e6ec6904205a27dd0d5d74b2bf98095ef822045909ae0700a3b30",
+      "bytes": 4561
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeChartFractionBasis.lean",
+      "git_blob": "8d62f7702f05e3616090c0ec2c38259647973ead",
+      "sha256": "269132406270d7079dcff973478509b1db67e698d36a6bfee9129a822fa525db",
+      "bytes": 1952
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenModuleHomRestriction.lean",
+      "git_blob": "be82ade8b627f8ffa946f672c689de2a4f17920d",
+      "sha256": "9911b4d720c6473c559ce613518ec9166fffe193a2fa70ec765c947b5f21fffe",
+      "bytes": 5253
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicTranslationDifferentialRestriction.lean",
+      "git_blob": "8ad967857f86ad7ad07394cf14f48ad6640ecb5a",
+      "sha256": "8e9d7955e2aa3f9391691c969cd06c9ee7d85e70179795957daf2ee6bd370070",
+      "bytes": 8396
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveFunctionFieldRatFunc.lean",
+      "git_blob": "e146f868b102b900e90c3797346d855e93c16168",
+      "sha256": "c88478a19dac2fd3729a5fa61ce5f929ece32c2ee7e4f8104fb4519ea8420abf",
+      "bytes": 3434
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleTildeFromLocalizedSections.lean",
+      "git_blob": "59afdb62bd5b6ff8197e28231d161ec2db157d57",
+      "sha256": "cac922230751dd933bfd065c6a70eca35ef4f0ecb60acca141162fcfe4accc19",
+      "bytes": 3320
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalGenericTraceScalar.lean",
+      "git_blob": "ae157fd5fc005c2e01d3956e01ae6ead3889363c",
+      "sha256": "7dfa60acee401c3d458821f4c08cfcc0489fadffc2589f9c4c9eae603a48cf3d",
+      "bytes": 3173
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialPullbackPresentation.lean",
+      "git_blob": "a163f17c987a3cae71f842eefb9e4721b80c1f71",
+      "sha256": "9c4b204d8f7f28d3b23545e4f832349d75f09f48814186a946266e30e436d429",
+      "bytes": 2598
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialComparisonRefinement.lean",
+      "git_blob": "e153f878eae88f30b72ce71f79259da1f4934366",
+      "sha256": "26f01752e0d5053fabb57afbda6b0a794df7f487f52caf5de105644bb9ffe5c3",
+      "bytes": 2994
+    },
+    {
+      "path": "RequestProject/Vasiu/ConnectedAlgebraConstants.lean",
+      "git_blob": "e17ef315ba721c1f447c37c0bb19ce65573e245d",
+      "sha256": "f623a2f57d38dd257e251161a60dcf0519d72d52a3dd0a6a5841d673014f33c8",
+      "bytes": 3175
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedFactorAlgebraTrace.lean",
+      "git_blob": "3496433b3956d56d5bc0b8294c97478e0739f2ed",
+      "sha256": "77a33faa583945e4183e32980b82c900e8909c007969740c9d3144c6e0d6c8ac",
+      "bytes": 1796
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomScalars.lean",
+      "git_blob": "ac4ce2973f694b6f8e64c35a2f1fb2c851586120",
+      "sha256": "85a4f8fbfd1c15d263ca0332260c5d07b6f21efba1f39b8de3309f7cf4d20c24",
+      "bytes": 5282
+    },
+    {
+      "path": "RequestProject/Vasiu/WholePolynomialJetArtinian.lean",
+      "git_blob": "4626e9a3cb3885e8d93d62baf22c7df9d7ee0c76",
+      "sha256": "51c965e8ac9e534824f2aae6f4071e96bdc6c1c41ec5e6f85633eedc016dd697",
+      "bytes": 1376
+    },
+    {
+      "path": "RequestProject/Vasiu/FieldDifferentialTrace.lean",
+      "git_blob": "d31ea706a46fc95db78ee68c40a7f01cc17e14a4",
+      "sha256": "18eaef25d19646b6252b9ae544dbe8ea6daf02664fc0a25c07e68dc0c7534400",
+      "bytes": 3326
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineChartHomOfSections.lean",
+      "git_blob": "da3b5eb49de0758a826530e80ea2adf9d8dba111",
+      "sha256": "37effd3bd631c2a2cfb20fdbd58a9db85bac98030a9ddc5840c6b4b2b1d33cb9",
+      "bytes": 2760
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizationQuotientAtPrime.lean",
+      "git_blob": "97fc46c9124b796e51edb428ec57b6d35649f422",
+      "sha256": "1cf3648fe9335df3c1cc14c3e8e0a9649558ca39001564d39e22a074930156c7",
+      "bytes": 3318
+    },
+    {
+      "path": "RequestProject/Vasiu/ArtinianSelectedStalkQuotient.lean",
+      "git_blob": "e00f4990d0fe56a2e5ecd7df7a93d6cb3c441ead",
+      "sha256": "9449f03de378860b187647a391c4ddb5bb06c73a1e6bfd627d2b53a1b7cdce46",
+      "bytes": 1951
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomSheaf.lean",
+      "git_blob": "08e07a19ce74d98851a3d250e712e36a4fb2b817",
+      "sha256": "75c54d6611d5a30ce84a4df4cc96b30a344a8fe32991e14249617cb5285b0a4c",
+      "bytes": 2811
+    },
+    {
+      "path": "RequestProject/Vasiu/GlobalSectionsConnectedSpectrum.lean",
+      "git_blob": "67219245c64c36bddcc9b42c0834e156f233c15a",
+      "sha256": "cf6f69880c1449f7b36a0241396a8a872289da2130bceca7dee37ece4706a6c7",
+      "bytes": 1578
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineModuleGlobalSectionsFaithful.lean",
+      "git_blob": "479fcf46c40c98f52a0199fdbbef163cfd49e40b",
+      "sha256": "b795e479c3c5e0bc5cb7a0ed5ec5c05eddeb4db212c21494479f7383174a4d40",
+      "bytes": 1352
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerComparison.lean",
+      "git_blob": "9d99b3357cb5d323a9671fb239c8db767472692e",
+      "sha256": "53823c54c2e2a53e3f0ac21cd8f02aeadfef5a97dfd49b95d522bc772d892f4c",
+      "bytes": 6939
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartRegularTraceAdjoint.lean",
+      "git_blob": "589ec05552c07a9311a83f587996904fad630533",
+      "sha256": "b2688f20901ae374703c743aa5f8de8ba0b4d681bb0b4cc934c7e00d0fb1f1fe",
+      "bytes": 4632
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineLaurentOverlapSections.lean",
+      "git_blob": "81928d58e44aa14baa50113be48ebe7b63308d6e",
+      "sha256": "9cbba7b19ae89d162beeea34fa80276859acee6c9568c975546189ba7090ab37",
+      "bytes": 4685
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalAugmentationDifferentialBasis.lean",
+      "git_blob": "886ea7d61741531aed879a9df978c9696b413b8b",
+      "sha256": "5dadcb41a5e21c527d0bf64eceb6eb2277ff47e4ab09caf8c7b15344e682052f",
+      "bytes": 3206
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianIdentityFramedCartierChart.lean",
+      "git_blob": "ab5bb1863712f4a162fe0e887a4a7746a02e239d",
+      "sha256": "602ec5bd3b73dd6395eff21b84ded029c56765c29d9fe6a5363027d51d78a6ad",
+      "bytes": 4194
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeAlgebraQuotientTrace.lean",
+      "git_blob": "88a04181c34668a558c9c1f0830e1bbcb062539d",
+      "sha256": "8f44ef5f32a414a98d1c6ca23e70128dec3bdf7a9048f179e0ec12d61e4b6f92",
+      "bytes": 3329
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartDifferentialPullback.lean",
+      "git_blob": "631180d5aefb4b35b94bf786b7aaeb055b8e2ff8",
+      "sha256": "e6fbe46145fca715df7ea03f500fabfca97afcc3f9a53315832a067eeb21c0a2",
+      "bytes": 3577
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorNumeratorOffIdentity.lean",
+      "git_blob": "6de2459c1813abc65cce0881e4efe326d9b20eb8",
+      "sha256": "2c547d2545440ca3edcd356ef78806315e9f1811f344ea3367947f3ed6866ef0",
+      "bytes": 2390
+    },
+    {
+      "path": "RequestProject/Vasiu/RegularPrincipalPowerLayers.lean",
+      "git_blob": "af51a7c6755ecf9e4f71c3ad7684471fb44f57b8",
+      "sha256": "e10bc7653d58a87aff2dc66465d247d416c3033403b671fa92a754324f681cb4",
+      "bytes": 4340
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleLocalHomAdditive.lean",
+      "git_blob": "fbc3e608d7a8ba808487eac3b295e8c00e774172",
+      "sha256": "2cc3fb7d1767b732f747a7a825474e786a6808ab9a45a48365660c139ab1228e",
+      "bytes": 2846
+    },
+    {
+      "path": "RequestProject/Vasiu/SheafIsoOfBasis.lean",
+      "git_blob": "93a140822beaf4b5708bfabcf69918a79228156b",
+      "sha256": "8312f6243358dbbabc7eafd3b1bd3395a589dd7f2f3efd900463083afde08f3a",
+      "bytes": 1569
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialNormalizedDiagram.lean",
+      "git_blob": "7fc720a9f0eaf3e803ee3cc04fb1c7c373cfa8f2",
+      "sha256": "a3ab9ff4eda74ef819b8871e922f62582a6b32b070bcdf21b335b5e1ff474baa",
+      "bytes": 1515
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityAffineCharts.lean",
+      "git_blob": "225286a4645be50a798752344ff5113184a3fc71",
+      "sha256": "057770ba4e92c3e6d391df0790aeeee1b401e4ed3db2f2991983711a0bab4bff",
+      "bytes": 3633
+    },
+    {
+      "path": "RequestProject/Vasiu/SelectedRankOneAlgebraTrace.lean",
+      "git_blob": "fedeafa780171f1ad203d3a5d623136fcec68edb",
+      "sha256": "ce87ee7600df4c5b3324d072fb38c4b8e77ee57760885383966967b9332bfac6",
+      "bytes": 898
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialPullbackTargetRefinement.lean",
+      "git_blob": "38e766e2e78b7dcd454c3c6e1f4b6ab89772e46d",
+      "sha256": "b7b7b0f5c333ca436c8f21899d4f9e16e156aeea29061947abe08f67533f5ac1",
+      "bytes": 3479
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPostcomposition.lean",
+      "git_blob": "d4139f6fde3b26d8163cd6b345534f096e2d91d3",
+      "sha256": "5709aac8689a2eb43cf65737d051ae7b6e4f827cd506e4ac237364b55da506e4",
+      "bytes": 1769
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialNormalForm.lean",
+      "git_blob": "dd74832d9c267c575e6cfa88725e921271914bdc",
+      "sha256": "dab23be00186e0223a33471dac0e8d42d1b9c341566a08b8482030d6c71df4d7",
+      "bytes": 1421
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinement.lean",
+      "git_blob": "dad8c524ecd6a592af3cf06a10826a4a0506fdce",
+      "sha256": "f08aa107dc0dcc4bfd213b5a4a787bc0eb83d4236754290435796b42ba8267fa",
+      "bytes": 5152
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupDifferential.lean",
+      "git_blob": "e14eb32a33117e2ed2fa3cbccfa5f598593809c2",
+      "sha256": "3b5bcd09f9889be57411ab3e8120808f52c17e2c3b0231d6a03fdd883a49f0d1",
+      "bytes": 6604
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartOriginalNoetherCoefficient.lean",
+      "git_blob": "a98107cdba26c2f3f84666fb7044be241b2a3896",
+      "sha256": "015261cffbf75f998d8844dc8a93cb8adcb654f03e218e1d1433c434520d6fa8",
+      "bytes": 4165
+    },
+    {
+      "path": "RequestProject/Vasiu/ArtinianSelectedFactorLocalization.lean",
+      "git_blob": "5f8a1cc08f7c7abaef57f012666410af4ecdc558",
+      "sha256": "b24d3e33160b926c12e82061b64ebf072a847571e9b8123a12179b59ef85f08b",
+      "bytes": 4207
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerBaseChange.lean",
+      "git_blob": "885a94524bf5713b37c145ad40a69b48656814e9",
+      "sha256": "2047fd47af3dc96f31116e2c8993210d6ab35ebe5eaacb4b14fb78eb3b0f43a5",
+      "bytes": 10401
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartFrameTraceFunctional.lean",
+      "git_blob": "365aeae1ea3158ea01234d9cfc9739a02847ba77",
+      "sha256": "cb57ec8cf979022ed2d8428cb3db0890e65000ba6b570efd84a1e49268c76e52",
+      "bytes": 2664
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartPrincipalTraceAdjoint.lean",
+      "git_blob": "b9dd7903628dfd307d8d435474ce7f6d3cf62d85",
+      "sha256": "8fbd61273390684cf5fa2514c7c80e8212aa7376472296c7de628cdf1ad1ebc6",
+      "bytes": 4763
+    },
+    {
+      "path": "RequestProject/Vasiu/TraceFunctionalMultiple.lean",
+      "git_blob": "6dfdcae9919bc9ccbc901f930066736fa2e3e495",
+      "sha256": "48325ee1cc3529a2a01d05fa4a749e9ad709c73fbb3f1cf430c662ec56183327",
+      "bytes": 2004
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherImageNativeDifferent.lean",
+      "git_blob": "90a56c3076fe5b34ec320e614f143e2d3f75d5a8",
+      "sha256": "62737d0a57db7619ec4a7e9bdf474b57a9589f752351d88083c071dd191d61e8",
+      "bytes": 3640
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineModuleHomOfSections.lean",
+      "git_blob": "42d9c0a1cf8e25258d6b85b694bd53066a9a0530",
+      "sha256": "8d495718cf308a16a53f8c2d6fbe6fd4311ab38fa102800ec2940e599c9fb220",
+      "bytes": 2356
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerComposition.lean",
+      "git_blob": "5fcb2e2d9f18fccc2beb66f397ae32ecb8d8b4cc",
+      "sha256": "6ab7b68d672174322a55e7abaa1eed5332e3269251b19616928c8c8e08fdb2ff",
+      "bytes": 8559
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineChartSectionsEquiv.lean",
+      "git_blob": "b82499cf0d7c9a13ce977975d0137d2f0c1e6bc9",
+      "sha256": "4f94f575c92a30ec70c03f7908974d33bbeac21afc7775a5396f2a34598fef78",
+      "bytes": 3873
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartDedekindClosure.lean",
+      "git_blob": "e653bb0d1487b6aa247931be1b25fc626744823d",
+      "sha256": "e782b8934e79639d8ac806e5ad8fda02982e855725a549cc6fe2318bf7771599",
+      "bytes": 2795
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicRelativeGroupLawPullback.lean",
+      "git_blob": "388841b6bbdb639aef2e3d93f85ba6d295b17e1e",
+      "sha256": "853aea8753cef5dfb4727e61d02d67ab4164f5104640cc9137e8add0e25163a1",
+      "bytes": 5578
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportEndpoints.lean",
+      "git_blob": "516ef019db9dfea6bc258e3f927aa33f2914f24c",
+      "sha256": "6aeeed4016c023d06fef7fa75630be90036877bc530c56640af8436fc42e90e9",
+      "bytes": 1479
+    },
+    {
+      "path": "RequestProject/Vasiu/FramedPullbackSections.lean",
+      "git_blob": "1908ff08ca84f61aab93aaa9c5fd2411b10af3b6",
+      "sha256": "f983fa2680fb6bf3dabddbbacf3639d419b25269ad05daddae4968f26e2e02c2",
+      "bytes": 6588
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveLineLaurentOverlapRing.lean",
+      "git_blob": "d747607cbf8edf233864309db3d9b770616ddea8",
+      "sha256": "f5469534e98ede0b5c8bf796f28b98aa6cd7597ca0765205bf506f0708a5babc",
+      "bytes": 5815
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointRefinement.lean",
+      "git_blob": "142f4df6af2552187259d9634fff34d71e0385cc",
+      "sha256": "e6d8524dba5cf53cf4f696883173c49d56e4bca1265a36755f38a623b546be0d",
+      "bytes": 3023
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityChartKaehlerPresentation.lean",
+      "git_blob": "2d3c10a65ad45b95d0bc535157917b6cb3764306",
+      "sha256": "139e924949056a2b38f7af24a77235be5bbb77fc12c82dc9b3cc1ec0a8ee698c",
+      "bytes": 4811
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementConversions.lean",
+      "git_blob": "5d0b1546dcc88fc891d2b847f3983d8e972dc599",
+      "sha256": "69d2fae9d6d9d3b7d0f9d84e1583c190cf80e19e4d315a2c3c7126e121a5794e",
+      "bytes": 5160
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineDifferentialCoordinate.lean",
+      "git_blob": "1b26ba3a6d38d7464b51a774f0e24640ba60d1b7",
+      "sha256": "249f1ec9f67a43c2b182cd5fdc71ac8f3deb2f1528c5096142bc695fc26b348f",
+      "bytes": 4379
+    },
+    {
+      "path": "RequestProject/Vasiu/RegularPrincipalConormal.lean",
+      "git_blob": "c038ec98813022bd798cef67a346d64affb1bfd7",
+      "sha256": "bbedda328885649f215f4c4447026a0b6bddbfe609776ec65358719255cb63e0",
+      "bytes": 2357
+    },
+    {
+      "path": "RequestProject/Vasiu/ArtinianSelectedIdempotent.lean",
+      "git_blob": "f4041294fe924287caa7a5971499a5376deb9dae",
+      "sha256": "d0b35f4db84f12651c0316c3dd27b1fe14fdd898b6edb1f19c651619e6308471",
+      "bytes": 2007
+    },
+    {
+      "path": "RequestProject/Vasiu/MatrixFrameTraceFunctional.lean",
+      "git_blob": "9413a8db761f8bfefa4667e1eb31f1d82bc99f23",
+      "sha256": "21f18011469fd95c515f308a12a25904403b13ce64cb9c9519b19a4c45355353",
+      "bytes": 1666
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalDifferentActualFieldsNonzero.lean",
+      "git_blob": "638eee94f91e8c0bfb0484d79223df775bd571c2",
+      "sha256": "f465c479472b97980b1697fe8af09115253cba7a711cda857dae07ac350f5ae7",
+      "bytes": 1443
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialTensorNoetherIdeal.lean",
+      "git_blob": "7fc70c4fc2b3ec37633f9b4d93c4d8b4642e7b4f",
+      "sha256": "d605613108b1cc11af5774f75dd4d784389b82b0d5c4982b93c14a567e173c4b",
+      "bytes": 1820
+    },
+    {
+      "path": "RequestProject/Vasiu/CoinducedFieldTraceRealization.lean",
+      "git_blob": "6d6c69fbe257d015550f63f96dd9b385cfa98b98",
+      "sha256": "00c39e76ab29b6d342e0b677780e80c6840d02020cbc871cc985f1471e01fb01",
+      "bytes": 4477
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerPullback.lean",
+      "git_blob": "7d79c7e42deceb2e5cd44659b4dd1e86a0c01b3e",
+      "sha256": "69f24ab2ee3122a00ff18adfbce9b8d36bd6905a783400d5bc95fd7af293e3d5",
+      "bytes": 9059
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerAffineRestriction.lean",
+      "git_blob": "06b5b3f0b9461ca2f7654807d69441895071fdb0",
+      "sha256": "5695636283fccf4f29b637fa1e4f1b19dd57dbda7dc09bfb680a2285d0d483a8",
+      "bytes": 2364
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerAffinePullback.lean",
+      "git_blob": "b25a5331eb73792b5e2edaf1be04cd8d9aae5172",
+      "sha256": "f0656887d81345b15d2e177ad573f8197369da9d511002f66309048c4a222d20",
+      "bytes": 4057
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeDifferentTraceMultiplier.lean",
+      "git_blob": "e215e8b744e0af3d17416bf7b5064a58a3c8860b",
+      "sha256": "d9c6b47d79017d442f571a949b40d39d93e59d4f4e166d21eb4d7386fb3fa67e",
+      "bytes": 2334
+    },
+    {
+      "path": "RequestProject/Reuse/AnthropicKaehlerSmoothBasis.lean",
+      "git_blob": "12c480366d15086f7d36eb33e4a15b988ed5115f",
+      "sha256": "cd4e65a0e4e56540311f927e18c589d95d0207b9b68a9410b812c521a84ac4f5",
+      "bytes": 7547
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialRawTargetEndpointRefinement.lean",
+      "git_blob": "b55a18136f5900d2ce9389b3e9ad29ec7a866ea7",
+      "sha256": "00ae03d0d8aacd69b381ffce7631e72f0ada138805ddfd142317540c236d35ce",
+      "bytes": 2776
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothCurveAffineNormal.lean",
+      "git_blob": "84106669cdac0e28a39e57dc28fbfa34ca06da3a",
+      "sha256": "0fa9f5d52d16fd499b49ddb138350d5d4c690dcc0a4db9397c40a65a79b72454",
+      "bytes": 3090
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherAnnihilatorTraceEvaluation.lean",
+      "git_blob": "ad3c65836736fd7342edf5634ad5eb90c913559d",
+      "sha256": "21391a3d9eb154f034ea906ce9003185ee2d7770b19f568be56de0125de9063b",
+      "bytes": 3670
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedNoetherImage.lean",
+      "git_blob": "05cd3ab8ac802a569dbd9e83709119438292c2fa",
+      "sha256": "43108e7137b347e43d9c271359579ad3e69cf73b89cf445a36e099fd3aeb8211",
+      "bytes": 2790
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodIdentityRefinementData.lean",
+      "git_blob": "dd217856ec62163411c0d632618176e350bd66c8",
+      "sha256": "1f2a6139b688a17b217c7bd95ec9228f66d3b0765f0a44d05cdd248937062c5d",
+      "bytes": 5144
+    },
+    {
+      "path": "RequestProject/Vasiu/KaehlerCoefficientChange.lean",
+      "git_blob": "919a59425c257793d08f9621daefa982f2221046",
+      "sha256": "ddccef5a258e38de83fef6da0898c1c4734171a4bcce263a58319003b99ea3c0",
+      "bytes": 2243
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportIso.lean",
+      "git_blob": "bc81a1c0b2716f98e900f5b3f1b1658e76712c40",
+      "sha256": "d619eef7ca2a929a4d81f589cf1a1d2ff7593603535a2fcb7b271257dfff03ab",
+      "bytes": 1210
+    },
+    {
+      "path": "RequestProject/Vasiu/CoinducedHomTraceEvaluationField.lean",
+      "git_blob": "8d933be09a9dbe10b0b1367945735d7762324b7d",
+      "sha256": "c0c0999aea6949c5207727612cc4295be2c362c510d479da5a13ffb331d49f02",
+      "bytes": 2327
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialSourceEndpointRefinement.lean",
+      "git_blob": "bdba728563908f58b3ff4b48f5d4c70bb4e7382d",
+      "sha256": "97717f16d94d50e6471bbb8d1560c6184dc76264a902b3697210d527aca10c65",
+      "bytes": 2253
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorComponentCompatibility.lean",
+      "git_blob": "ca11ea77332d23c4743cc2baba29e4f083649c5f",
+      "sha256": "198a8a79c7a8427926ae22ca9cfe764c90f75a5e896fa64204246b8960a36aab",
+      "bytes": 950
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialTensorLocalNoether.lean",
+      "git_blob": "f787bc89bdf75090a57db1e65042cec3f27766a6",
+      "sha256": "25db720e555d5514d6195f757aa0c0110ec1f9acd0cbeecfd6c34aaef81535b7",
+      "bytes": 2674
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteIdealAnnihilatorLocalization.lean",
+      "git_blob": "397b9fd3761c2b08611a71cd292b99048fd2d52a",
+      "sha256": "4ba23c626536ccb75407ecc7691806cbb75ee94be2fee48a699931344e506e6a",
+      "bytes": 2818
+    },
+    {
+      "path": "RequestProject/Vasiu/CoinducedTraceBasis.lean",
+      "git_blob": "40dd59f4c0ab2a9f0582abd138651e4572366e39",
+      "sha256": "95895e5490e291509d1c88167615d6a234270e1e033f74c1952631bf9ba2cdf4",
+      "bytes": 1630
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalDifferentTraceAdjoint.lean",
+      "git_blob": "1336f590a5038233d12c45288e4a8644becfdba0",
+      "sha256": "cb3950b9326b82e7240440ce276c0fa2c6e5d99859b021cf212519416d869399",
+      "bytes": 6281
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointPresentations.lean",
+      "git_blob": "0f42349550a3b27c05ad2cb16f195f3c414a4b4f",
+      "sha256": "7f3b12f2ac120ce4302cfaeef930b60e5e48bf59c7c8103384acf88f65516f96",
+      "bytes": 5396
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransportComposite.lean",
+      "git_blob": "c4e35dc334b10b8ade39f9fc0c8b8e690568a4be",
+      "sha256": "e71fd2b09dcff9fca60bc1b37be14993b429f1495ea765e78602fd68894df71e",
+      "bytes": 1295
+    },
+    {
+      "path": "RequestProject/Vasiu/WholeBasisIntegralTraceRepresentation.lean",
+      "git_blob": "8bf98c68ade0f64d7b886689ab0c0a05b8e4e478",
+      "sha256": "6f182471de9fc43cceacdfda38f7d8aab1b3a60867d8c1194f0b09c21313eb5d",
+      "bytes": 2568
+    },
+    {
+      "path": "RequestProject/Vasiu/TensorCoinducedDual.lean",
+      "git_blob": "1fdb5f6eb425193b4a33d2cc80cd5fc29f81e000",
+      "sha256": "56d2b17bf6563ca1c7cbede97e37a8d20ed36e26c664aa14e24b01e0c9a2e703",
+      "bytes": 3260
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedQuotientMultiplicationSquare.lean",
+      "git_blob": "5f27546c22625a9b3cf4b8a1f673b7982c5bf2a9",
+      "sha256": "a9e9338d1e4862e57da383fe23f4ce931b5874e213fcced65551b0dc353f5ce2",
+      "bytes": 4156
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherQuotientChange.lean",
+      "git_blob": "a8ac76963e777e5c4c8bea1848d0fa085cf01d7a",
+      "sha256": "cda09838038e91a521817d6347b9b633dec09cd64186fcf540cfe28a1e9181c0",
+      "bytes": 1483
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicOriginIsoNeighborhoodFunctorTransport.lean",
+      "git_blob": "f39a22634866676ad3bb5df363e05c3d630c5042",
+      "sha256": "ad04433ea2fe1b29f2340147b11d38c2a513bd4576ed16b5e7798606ef5a3845",
+      "bytes": 1656
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupIdentityDifferentialEndpointData.lean",
+      "git_blob": "0ff6e05439488e210bd4c7104215906ab98657d1",
+      "sha256": "6560d334c4e0312e5050d9a6ba3b54e44ae40b8b04196b5abd0c7bf50c33e4fd",
+      "bytes": 2192
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalDifferentCodifferent.lean",
+      "git_blob": "68a573f400a13db067ce961b0754680e1a653512",
+      "sha256": "d9cd9eab8e0f79802bd957dd644155489e65d7efafe4d8978fd9642d7887d6ec",
+      "bytes": 2572
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialTensorQuotientMap.lean",
+      "git_blob": "71f66be84dbee739f3764ddce53a346f4c837eae",
+      "sha256": "ef54096c7767a200b64ce7df962636c2e4665bb0a4dc7a9ac6ec12e56822916a",
+      "bytes": 2155
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalNoetherCoefficient.lean",
+      "git_blob": "7e302683b4cf241e523ead907b444795bc95a36d",
+      "sha256": "560e524e1f27340a929970332efbf5733b1139b73a7fbb6eb5fc7b12247ce631",
+      "bytes": 4326
+    },
+    {
+      "path": "RequestProject/Vasiu/SurjectiveLocalRingQuotient.lean",
+      "git_blob": "4ae72011c7c6e350cadf3244e5bb484e35023c82",
+      "sha256": "aef940faccfc906bcea18ab529d4597d4f9f96710ad57005ec3d83049e0254c9",
+      "bytes": 1984
+    },
+    {
+      "path": "RequestProject/Vasiu/RegularDiagonalQuotientAnnihilator.lean",
+      "git_blob": "7de35977b8b064dffa7c95937ae21cf3b83095c9",
+      "sha256": "d5fb270100f5ba4f17c75ff76ce73d6c0141a26954ad1894b83bfebfb1648089",
+      "bytes": 2609
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherImageEquiv.lean",
+      "git_blob": "71414194171289a65436aa38b870b33fb44208c1",
+      "sha256": "5c96395e1a1365c1439c53047158e9ce4c05e9e6099c36d60988111ac1d2a5eb",
+      "bytes": 1424
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialRelativeTensorQuotient.lean",
+      "git_blob": "a34d7f1cf3763d509382a9f2c324e9efd01cf7b2",
+      "sha256": "be41e553805935e11473e90353a9b44624ae95d147e0d7bfbe599ab9887054c7",
+      "bytes": 5195
+    },
+    {
+      "path": "RequestProject/Vasiu/PrincipalConormalCoefficient.lean",
+      "git_blob": "d56dd9e6c4868c59b3199b3778f2eed2e034a933",
+      "sha256": "ad069e5699cd7a23bb672aed10e66e787980590465031604fedda05e203a64ad",
+      "bytes": 2080
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpointPresentation.lean",
+      "git_blob": "df87a87a6993aa5956f9e7239703cee729c08dcf",
+      "sha256": "0aa17712803c8211bfe8ec8cd57d6d1a2e44e5b86c2013928db2bba870c70f74",
+      "bytes": 1731
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedKaehlerCoordinate.lean",
+      "git_blob": "13b5bde8aa52639ade7f7543e91597ae33c294a1",
+      "sha256": "06b8b3612a0e81da407662fe8d4f12b9e888ffb8aad8f09f06977ada17b01369",
+      "bytes": 2974
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedDiagonalConormalLinear.lean",
+      "git_blob": "05622bfe402a1681c21f22671ca99b814344f47b",
+      "sha256": "3580b1c7f994ea9b320a0279d2c6fe0ebd0ceaf989196e287ba3f7658bb3ed36",
+      "bytes": 4800
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedDiagonalCartier.lean",
+      "git_blob": "446a99c74ce50f308342d7849e9b6797071c0ef0",
+      "sha256": "ce86c5f449a00bb27b832d5863018d6af15d91932ca8358ea59b33c185add670",
+      "bytes": 1998
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedDiagonalConormal.lean",
+      "git_blob": "29b2b0495a279cff2e3a08fc7291fc0d3c682bac",
+      "sha256": "dd16ba9347403b46a5fc58c4e92fb6af9951164c8ab59dd6b57ac5b2e7d47056",
+      "bytes": 4122
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpoints.lean",
+      "git_blob": "973735f97c93c4130e31b0e42a30d116216a5490",
+      "sha256": "ec6fdeb018a12b9a326f3b8862d65e099fdc69aa1555e7d93a41814fb4bbf33f",
+      "bytes": 542
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeSpecStalkLocalization.lean",
+      "git_blob": "9acdca6bc94e442ab4687defe7c252bf6ab5895d",
+      "sha256": "8da39b3cbb25d994ec21c05e8c424c4cad36b1b2ac5820d5f525628842531bee",
+      "bytes": 3230
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpointsAssoc.lean",
+      "git_blob": "dd6c141149ed96ffaf8c16f300f79586eea2e07c",
+      "sha256": "ecfed6cee1a0f39aaeeced70206fe6b7142c6ed0ee36f381f6470749015b0373",
+      "bytes": 2124
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpointsTransport.lean",
+      "git_blob": "a85723c6c72c5f85a75fd9295f97c91a17452ea7",
+      "sha256": "ba736cc40b3fc1dc87703e0f787314dfdba37353485047c532593d97717cc4e8",
+      "bytes": 1447
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualTensorDiagonalStalkEquation.lean",
+      "git_blob": "e1f3977556ea07f3980ce8ff8fbe15d18e9fa53a",
+      "sha256": "787873e70d0296fe72294b2bf279030e12ca2708e81ba91e426d90fe8a0faad3",
+      "bytes": 2526
+    },
+    {
+      "path": "RequestProject/Vasiu/KaehlerDiagonalLocalization.lean",
+      "git_blob": "cac8b7174d3475557cb00ad130db2fecc13526e2",
+      "sha256": "d317cc502277b28f872ef39201d3650b43e85698c0a08877ab5ae587c8777576",
+      "bytes": 2650
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPullbackEndpointsCore.lean",
+      "git_blob": "dce9697c6e44916939b2ec0401120fc27432903f",
+      "sha256": "f59a468a2bcbad75a34a9a3bf0812f130b04e50b9c8db70defb8448f1d8ab55d",
+      "bytes": 2344
+    },
+    {
+      "path": "RequestProject/Vasiu/SurjectiveScalarLocalization.lean",
+      "git_blob": "9a8affe1b5892e2446e8a32658e69112b689a393",
+      "sha256": "05309dc5b50d875e65990305465d8747e540eef6ee04b681dbd622876765fa89",
+      "bytes": 2286
+    },
+    {
+      "path": "RequestProject/Vasiu/SpecKernelGammaComparison.lean",
+      "git_blob": "5c9aca2bc8920ac25b38636ae690cb00d2f33988",
+      "sha256": "62da66817f6d6520c11a55062aa1759d9b4320cabbe8e0c4aa25941b3eb958d8",
+      "bytes": 2355
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineCartierStalkTransport.lean",
+      "git_blob": "2a41958f4de06f91d636fe9b74132fec7a9a0940",
+      "sha256": "c672904af054202de60a64d73d51e598a4faea4cf880404ee26d72da478210ea",
+      "bytes": 2290
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDifferentialPullbackCoherence.lean",
+      "git_blob": "b648a65af352f51757220ce424b6549d077e0434",
+      "sha256": "8e45c12363ae2bae0a6507c511918bb05f24d822ccff6e3e28ab0f42db8ade30",
+      "bytes": 3950
+    },
+    {
+      "path": "RequestProject/Vasiu/KaehlerTensorConormalAction.lean",
+      "git_blob": "75cb2616f9f4c1085fc42d89c6f1f2bf5e4bfa19",
+      "sha256": "a9231b2dad2b8cb57f6d0efbb076f329ab999b4aaa32d50e812eee3ae1c9b679",
+      "bytes": 1301
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualTensorDiagonalCartier.lean",
+      "git_blob": "01da7c10347a0b1efedf6eabf42a584196486b42",
+      "sha256": "a8bc534811284f1c324534ebaf3f2f7fcecd2a1e5418e7b7b1d32ed12753df48",
+      "bytes": 4063
+    }
+  ]
+}
