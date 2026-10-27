@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.IdentityDivisorFieldDimensionBounds",
+  "module": "RequestProject.Vasiu.IdentityPrincipalPartsCoefficients",
+  "source_sha256": "b74890b4f4c5b2328e22b38ce6b54e10787880e04a4e778e91c4e96711000ab1",
+  "exit_code": 0,
+  "elapsed_seconds": 10.053448214006494,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdentityPrincipalPartsCoefficients.olean",
+    "RequestProject/Vasiu/IdentityPrincipalPartsCoefficients.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.IdentityPrincipalPartsCoefficients.log"
+}
