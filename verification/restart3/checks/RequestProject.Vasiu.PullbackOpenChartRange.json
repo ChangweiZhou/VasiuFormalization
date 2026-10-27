@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PullbackOpenChartRange",
+  "module": "RequestProject.Vasiu.PullbackOpenChartRange",
+  "source_sha256": "00b806a7c1a1f379c7322dbc240bc3fc8246b67c65bd4fb6f3c367aa5404e160",
+  "exit_code": 0,
+  "elapsed_seconds": 3.1219192690000455,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PullbackOpenChartRange.olean",
+    "RequestProject/Vasiu/PullbackOpenChartRange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PullbackOpenChartRange.log"
+}

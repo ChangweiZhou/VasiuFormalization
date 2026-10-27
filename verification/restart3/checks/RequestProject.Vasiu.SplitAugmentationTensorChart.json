@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SplitAugmentationTensorChart",
+  "module": "RequestProject.Vasiu.SplitAugmentationTensorChart",
+  "source_sha256": "781e3f6dadbc7032f953dce8f658a23e4feb39a0e07a25b76147a76493428329",
+  "exit_code": 0,
+  "elapsed_seconds": 6.39170541600015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SplitAugmentationTensorChart.olean",
+    "RequestProject/Vasiu/SplitAugmentationTensorChart.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SplitAugmentationTensorChart.log"
+}
