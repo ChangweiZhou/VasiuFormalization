@@ -1,0 +1,20 @@
+{
+  "name": "ActualChartInverseTraceSections",
+  "source_sha256": "a76b22a603c45df6c44b3405c74d2f75d28d5e03a6b0a5429140763c64592915",
+  "exit_code": 0,
+  "elapsed_seconds": 22.800424363995262,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/ActualChartInverseTraceSections.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

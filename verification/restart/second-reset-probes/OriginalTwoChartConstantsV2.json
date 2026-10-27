@@ -1,0 +1,20 @@
+{
+  "name": "OriginalTwoChartConstantsV2",
+  "source_sha256": "3ad532d9f6e282e728faa4276c2911fe784593c2705613a9851d5f944d5d031c",
+  "exit_code": 0,
+  "elapsed_seconds": 9.281701178995718,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalTwoChartConstantsV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
