@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.PrincipalDifferentActualFieldsNonzero",
+  "module": "RequestProject.Vasiu.PrincipalDifferentActualFieldsNonzero",
+  "source_sha256": "f465c479472b97980b1697fe8af09115253cba7a711cda857dae07ac350f5ae7",
+  "exit_code": 0,
+  "elapsed_seconds": 4.4934337429949665,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PrincipalDifferentActualFieldsNonzero.olean",
+    "RequestProject/Vasiu/PrincipalDifferentActualFieldsNonzero.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.PrincipalDifferentActualFieldsNonzero.log"
+}

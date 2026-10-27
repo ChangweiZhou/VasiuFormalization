@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ActualChartDedekindClosure",
+  "module": "RequestProject.Vasiu.ActualChartDedekindClosure",
+  "source_sha256": "e782b8934e79639d8ac806e5ad8fda02982e855725a549cc6fe2318bf7771599",
+  "exit_code": 0,
+  "elapsed_seconds": 8.797642613993958,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualChartDedekindClosure.olean",
+    "RequestProject/Vasiu/ActualChartDedekindClosure.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualChartDedekindClosure.log"
+}
