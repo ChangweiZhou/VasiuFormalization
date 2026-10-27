@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.NoetherImageEquiv",
+  "module": "RequestProject.Vasiu.NoetherImageEquiv",
+  "source_sha256": "5c96395e1a1365c1439c53047158e9ce4c05e9e6099c36d60988111ac1d2a5eb",
+  "exit_code": 0,
+  "elapsed_seconds": 2.332050238001102,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NoetherImageEquiv.olean",
+    "RequestProject/Vasiu/NoetherImageEquiv.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.NoetherImageEquiv.log"
+}

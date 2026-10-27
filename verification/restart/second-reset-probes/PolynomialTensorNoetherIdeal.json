@@ -1,0 +1,20 @@
+{
+  "name": "PolynomialTensorNoetherIdeal",
+  "source_sha256": "d605613108b1cc11af5774f75dd4d784389b82b0d5c4982b93c14a567e173c4b",
+  "exit_code": 0,
+  "elapsed_seconds": 8.213023523006996,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/PolynomialTensorNoetherIdeal.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

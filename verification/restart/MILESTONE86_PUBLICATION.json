@@ -1,0 +1,170 @@
+{
+  "baseline": "a8c1a6b23f19b73a277d475ad690c8ee6b4c9f7c",
+  "scope": "focused checked milestone 86",
+  "normalization": "Metadata paths made portable; Lean source bytes unchanged from checked packet",
+  "intentional_existing_source_updates": [],
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE86.md",
+      "original_sha256": "0886369678a20082f8153b1ada488a982ce8deeab0d50f40e5f8083e449e53d8",
+      "published_sha256": "0886369678a20082f8153b1ada488a982ce8deeab0d50f40e5f8083e449e53d8",
+      "git_blob": "6e0a713df620e8489a167f6c1fe78b02b7b8f67e"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedQuotientMultiplicationSquare.lean",
+      "original_sha256": "a9e9338d1e4862e57da383fe23f4ce931b5874e213fcced65551b0dc353f5ce2",
+      "published_sha256": "a9e9338d1e4862e57da383fe23f4ce931b5874e213fcced65551b0dc353f5ce2",
+      "git_blob": "5f27546c22625a9b3cf4b8a1f673b7982c5bf2a9"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/LocalizedQuotientMultiplicationSquareV3.json",
+      "original_sha256": "8b91d53fdfafe9fc156a938e41e6f8752d1f25f95f5d823a2061fcfe0d79fe47",
+      "published_sha256": "951deccde82f909872eb18309142748d42d003937a8a30f250ff8faca87e4eaa",
+      "git_blob": "c891b1f0d36c1ab60578f56454f2b424b711b822"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/LocalizedQuotientMultiplicationSquareV3.log",
+      "original_sha256": "a9ecc6cf70c996ab4b5dc9bad0aa8e628c04fae481dd9894ec111c31e3fb6754",
+      "published_sha256": "a9ecc6cf70c996ab4b5dc9bad0aa8e628c04fae481dd9894ec111c31e3fb6754",
+      "git_blob": "a402fe34681eb75d1cc018823b06c383d7f4f3f3"
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherQuotientChange.lean",
+      "original_sha256": "cda09838038e91a521817d6347b9b633dec09cd64186fcf540cfe28a1e9181c0",
+      "published_sha256": "cda09838038e91a521817d6347b9b633dec09cd64186fcf540cfe28a1e9181c0",
+      "git_blob": "a8ac76963e777e5c4c8bea1848d0fa085cf01d7a"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/NoetherQuotientChange.json",
+      "original_sha256": "1a3a5b739f34da87028ae83c8150e85b4c62287ff71317d8491f040b98f66769",
+      "published_sha256": "254109f3d9ff2ea262018112d826f5fe3114fd6e6da617a1bedb964a32d664fd",
+      "git_blob": "31db0b747f1277b809a5dfc3dca734bd30e9657b"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/NoetherQuotientChange.log",
+      "original_sha256": "6f454464378daa74783e7c1d4035b7c900669e8e884f47484e3f8e71c4d27610",
+      "published_sha256": "6f454464378daa74783e7c1d4035b7c900669e8e884f47484e3f8e71c4d27610",
+      "git_blob": "d4c676c55e7ba4575c5b6ff4a51bf10ddeecabff"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialTensorLocalNoether.lean",
+      "original_sha256": "25db720e555d5514d6195f757aa0c0110ec1f9acd0cbeecfd6c34aaef81535b7",
+      "published_sha256": "25db720e555d5514d6195f757aa0c0110ec1f9acd0cbeecfd6c34aaef81535b7",
+      "git_blob": "f787bc89bdf75090a57db1e65042cec3f27766a6"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/PolynomialTensorLocalNoetherV2.json",
+      "original_sha256": "43e9b6fe4c8176f3bdd2ebb0a51d5b69c2a86d9ce0eb3190ac9503c3edf84144",
+      "published_sha256": "617fb8e2e6b153abaa03409f39786f735449b39837d092c08028af019c3d41ec",
+      "git_blob": "15551d73d309514148130d23be79ffa67fd57d87"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/PolynomialTensorLocalNoetherV2.log",
+      "original_sha256": "8ca12a0d18d57597fed3b08b1f8ab9e74e0ef056dfb16621318e14be98b3199d",
+      "published_sha256": "8ca12a0d18d57597fed3b08b1f8ab9e74e0ef056dfb16621318e14be98b3199d",
+      "git_blob": "34e7949b94557917c6c0ba9a849b5384e1f4d1f3"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialTensorNoetherIdeal.lean",
+      "original_sha256": "d605613108b1cc11af5774f75dd4d784389b82b0d5c4982b93c14a567e173c4b",
+      "published_sha256": "d605613108b1cc11af5774f75dd4d784389b82b0d5c4982b93c14a567e173c4b",
+      "git_blob": "7fc70c4fc2b3ec37633f9b4d93c4d8b4642e7b4f"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/PolynomialTensorNoetherIdeal.json",
+      "original_sha256": "79d16e14f00bddcffca2278fcfdc3e35ff527d8836c9a10c05ad27bbbd3e6a18",
+      "published_sha256": "f2f59c362041b737db05ba3ac54a03d0a13acea598603f19b17818a5e6215eaf",
+      "git_blob": "18be05210bcdfe87d7bd7ae8037e78c22a06b879"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/PolynomialTensorNoetherIdeal.log",
+      "original_sha256": "bc509269bef3c3b21007ba1aa4f331bd66cd804d54bf6dd1bd0bd7d22d41e428",
+      "published_sha256": "bc509269bef3c3b21007ba1aa4f331bd66cd804d54bf6dd1bd0bd7d22d41e428",
+      "git_blob": "7b36e56b156bdd2a611af743673f8e5cb9a3b3fc"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SurjectiveLocalRingQuotient.json",
+      "original_sha256": "c2648c41703054a15bef85ca62e9c71a5c91d0fb8992dc3ce33830ba0dda5616",
+      "published_sha256": "bae570a22c79df89f1c3e96c203d62f01b5954d0551d0d303ce126ffdd50197e",
+      "git_blob": "b3f26af27fdf1bd67479723c3af7a63c97ae3375"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SurjectiveLocalRingQuotient.log",
+      "original_sha256": "9ecc9148fd6720444e577f3882df0afb1a9f7185a44c500051401124af46b326",
+      "published_sha256": "9ecc9148fd6720444e577f3882df0afb1a9f7185a44c500051401124af46b326",
+      "git_blob": "48ef5b5a83d56c5b814a1905fcaf04ba3df8faab"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialTensorQuotientMap.json",
+      "original_sha256": "55df4570bcb4284f80f016b90b5ffa06e60ef8ac4467cca4c70386a67b6cf220",
+      "published_sha256": "cc6ea05a8b6831afed04bc0557210bca7d9dfa881c50f4ea092105a38b6cb840",
+      "git_blob": "9689247a38d369e71e793bd6d18b7ac5ba4672a3"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialTensorQuotientMap.log",
+      "original_sha256": "8b88b2c49cafeec04d5982867e00f62b3cc3a2181bcd25d11a39906fcae58115",
+      "published_sha256": "8b88b2c49cafeec04d5982867e00f62b3cc3a2181bcd25d11a39906fcae58115",
+      "git_blob": "876eb9ee61edb0698da83b319ba2cad1711736b7"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.NoetherImageEquiv.json",
+      "original_sha256": "c9df91770998ad4e8b381d226aa55ead3c6a2e14d7846319f1c98be79fa71385",
+      "published_sha256": "02ec2e76356c3f382cb00200d3c2bc4b489d5ddd831bf146cb770465af2d6d26",
+      "git_blob": "4a95777615cd656512089807f286c9f27c439da6"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.NoetherImageEquiv.log",
+      "original_sha256": "cb9e1e522451ff5f133614f78e641ef159ddeb04f76b265ace9b902a9d057286",
+      "published_sha256": "cb9e1e522451ff5f133614f78e641ef159ddeb04f76b265ace9b902a9d057286",
+      "git_blob": "243c0537f7d42a121f0cf79383e83249a764df00"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.LocalizedQuotientMultiplicationSquare.json",
+      "original_sha256": "a6caf9c288c851c8db73a78e21afb6174723b76fb4d96b9638a62af6a60ef565",
+      "published_sha256": "dd5e8c1b7906d94220f481700f28e78567b09486d72738a2f6cc228733548d07",
+      "git_blob": "24d4c3263afe9f0f0deed6cceb27ada4b1ac88ef"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.LocalizedQuotientMultiplicationSquare.log",
+      "original_sha256": "78a87a20335882caff8ca6f665de5a027c177a86e856ec27317a2a702ec81d81",
+      "published_sha256": "78a87a20335882caff8ca6f665de5a027c177a86e856ec27317a2a702ec81d81",
+      "git_blob": "2dd28fa7eba93b2845a5b62c33a2d8e949718485"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualLocalNoetherCoefficient.json",
+      "original_sha256": "f4a6eb2fe3bab5c99be41e341acdb75ea60de9f0dd88e0180804814b4282c56d",
+      "published_sha256": "e0cb1845aeed73b80b61b812cc170d4c1da7c5e9d38c23d39fc777ddf8532555",
+      "git_blob": "0a7d00e16670007542bca4f97595e2dec1833f30"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualLocalNoetherCoefficient.log",
+      "original_sha256": "88fe5bae7623d881ef9f6fa74131215f90ae148dccbd50f7bde05c9d3390fce7",
+      "published_sha256": "88fe5bae7623d881ef9f6fa74131215f90ae148dccbd50f7bde05c9d3390fce7",
+      "git_blob": "cfb801d870b62393411e0d0830d7090ad78d70e4"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.NoetherQuotientChange.json",
+      "original_sha256": "6e183386e4f6b2f72a88691268a6bec73dfa62b1e62e632cb800af155b912993",
+      "published_sha256": "f72ea34fd7fedd3d2be6751bfc3ec66c797969d2c8039d7220013505f6a7004e",
+      "git_blob": "1fea108f12cd1274fbabfe11bdd155b4c1f3429e"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.NoetherQuotientChange.log",
+      "original_sha256": "6f454464378daa74783e7c1d4035b7c900669e8e884f47484e3f8e71c4d27610",
+      "published_sha256": "6f454464378daa74783e7c1d4035b7c900669e8e884f47484e3f8e71c4d27610",
+      "git_blob": "d4c676c55e7ba4575c5b6ff4a51bf10ddeecabff"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialTensorLocalNoether.json",
+      "original_sha256": "3aecdbdd01ef290dd29b9637b5e666ac2bc8641f490c0a91123fe7c2a3bddb99",
+      "published_sha256": "291ecc791ca13274c13f4166b8e3a086cf29f17ae9ee7c6fbbfefce0aca2f49d",
+      "git_blob": "5ca0866323ffb67436b2e4dac748c5044f168d1e"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialTensorLocalNoether.log",
+      "original_sha256": "8ca12a0d18d57597fed3b08b1f8ab9e74e0ef056dfb16621318e14be98b3199d",
+      "published_sha256": "8ca12a0d18d57597fed3b08b1f8ab9e74e0ef056dfb16621318e14be98b3199d",
+      "git_blob": "34e7949b94557917c6c0ba9a849b5384e1f4d1f3"
+    }
+  ]
+}
