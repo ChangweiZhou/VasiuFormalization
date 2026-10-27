@@ -1,0 +1,20 @@
+{
+  "name": "OriginalChartPairedWeightedMittagLeffler",
+  "source_sha256": "da23bb5a681e03c72e594fa4e29c559b53c4984bbe19dc356687a4e2bc533a46",
+  "exit_code": 0,
+  "elapsed_seconds": 17.981588028997066,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalChartPairedWeightedMittagLeffler.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

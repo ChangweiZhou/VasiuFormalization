@@ -1,0 +1,74 @@
+{
+  "baseline": "3a5f752163f5bd68c69bbdcc725a4fb934173ad2",
+  "scope": "focused checked milestone 97",
+  "normalization": "Metadata paths made portable; Lean source bytes unchanged from checked packet",
+  "intentional_existing_source_updates": [],
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE97.md",
+      "original_sha256": "bdf12762678e26644d41a42912d11e094539ec6c3203e243e7e5caefa87138af",
+      "published_sha256": "bdf12762678e26644d41a42912d11e094539ec6c3203e243e7e5caefa87138af",
+      "git_blob": "11ec663ead6844de52cb915c9976b51a0b59ebf1"
+    },
+    {
+      "path": "RequestProject/Vasiu/SuppliedChartPairedWeightedMittagLeffler.lean",
+      "original_sha256": "2201c28f38d3a68b5ccdacec4797044957a1de8121083300cebcae8c543b7270",
+      "published_sha256": "2201c28f38d3a68b5ccdacec4797044957a1de8121083300cebcae8c543b7270",
+      "git_blob": "19e281e1fd4ecad7e905f6162287aa5e98887ced"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/SuppliedChartPairedWeightedMittagLeffler.json",
+      "original_sha256": "73172139136a573147240c70229ffc71c7427b1a9bc8e004aa2b985e4ad7a425",
+      "published_sha256": "7dc6140d6adb786f5923fe407534977343d0355e408fb5fa3aa12bedfe5bc143",
+      "git_blob": "7dbc077e704c2d2039c337ec110caf44a22a7944"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/SuppliedChartPairedWeightedMittagLeffler.log",
+      "original_sha256": "8b5e8f23c2d9494fd467c6bbe77d1efb0a6de40cf8b647dd122a28e7e39b3e04",
+      "published_sha256": "8b5e8f23c2d9494fd467c6bbe77d1efb0a6de40cf8b647dd122a28e7e39b3e04",
+      "git_blob": "f4196c5150c1561bf0ee2555e23e81e4b25f06d4"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalChartPairedWeightedMittagLeffler.lean",
+      "original_sha256": "da23bb5a681e03c72e594fa4e29c559b53c4984bbe19dc356687a4e2bc533a46",
+      "published_sha256": "da23bb5a681e03c72e594fa4e29c559b53c4984bbe19dc356687a4e2bc533a46",
+      "git_blob": "bc9c47f4b6a1ccae8cee8ab381b4ad6d523513c3"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalChartPairedWeightedMittagLeffler.json",
+      "original_sha256": "8fca31c594d1f29783a95a14ce2f8ef1e2a3770f6d1e408dc01fe0181056b48e",
+      "published_sha256": "50d94a1c33e93616a35ba6089f7465ddf4264ce883740b14b0536bbe89326c14",
+      "git_blob": "8c770bb9ddc25aa17cad7c125c118faeb633ea27"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalChartPairedWeightedMittagLeffler.log",
+      "original_sha256": "8f136f4e89cc54a3fe8380dfc5fa8809f7fbb70f8710c7613f633bfbd0d62dc3",
+      "published_sha256": "8f136f4e89cc54a3fe8380dfc5fa8809f7fbb70f8710c7613f633bfbd0d62dc3",
+      "git_blob": "f2ae9a2eb4d5dd26454fd3cdba30e5f732a0d30a"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalPrincipalPartsTraceCriterion.json",
+      "original_sha256": "94851abd97bb3f6c8556a38442001243f0208447f206255df6c6d595e3d47da9",
+      "published_sha256": "f584ba53a07dfa2398793e4f16e8ee1bac1c33dac74be6bfb9774f49a21d0ece",
+      "git_blob": "a17ccf0d8ea9301a558519a279b273f9611d435b"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalPrincipalPartsTraceCriterion.log",
+      "original_sha256": "f355db5ca8112072a05a15715562abb5c896d73d9a7bef95a54481b9fc30c885",
+      "published_sha256": "f355db5ca8112072a05a15715562abb5c896d73d9a7bef95a54481b9fc30c885",
+      "git_blob": "3ec39d5fb5c5a44e547e33759c69b5e88d4d7bb6"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SuppliedChartPairedWeightedMittagLeffler.json",
+      "original_sha256": "2248dc9018752b879e35d7b297b076bb9d8d642cd7ca6e8c8a620a4ea4a90902",
+      "published_sha256": "38c45721e1468f73a4de70cb81b11e1c1e783780760d4c51ae66969e67b546fa",
+      "git_blob": "19c8daea3c3679c396fc09fd96759b990463bf42"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.SuppliedChartPairedWeightedMittagLeffler.log",
+      "original_sha256": "8b5e8f23c2d9494fd467c6bbe77d1efb0a6de40cf8b647dd122a28e7e39b3e04",
+      "published_sha256": "8b5e8f23c2d9494fd467c6bbe77d1efb0a6de40cf8b647dd122a28e7e39b3e04",
+      "git_blob": "f4196c5150c1561bf0ee2555e23e81e4b25f06d4"
+    }
+  ]
+}
