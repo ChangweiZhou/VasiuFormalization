@@ -1,0 +1,20 @@
+{
+  "name": "ActualOverlapTraceSeparation",
+  "source_sha256": "8acf287d13b2a0781fbd2a621c0cc9bc878d0255c9c253870b4283b619cd749c",
+  "exit_code": 0,
+  "elapsed_seconds": 12.970596302999184,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/ActualOverlapTraceSeparation.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
