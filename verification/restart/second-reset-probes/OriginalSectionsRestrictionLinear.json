@@ -1,0 +1,20 @@
+{
+  "name": "OriginalSectionsRestrictionLinear",
+  "source_sha256": "929d158a8fabd346762779275dc0e52e94949363994b33b77eb9c6dd8ad68e1a",
+  "exit_code": 0,
+  "elapsed_seconds": 9.005603481004073,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/OriginalSectionsRestrictionLinear.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

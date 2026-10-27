@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ActualDualLatticeLocalFunctions",
+  "module": "RequestProject.Vasiu.ActualDualLatticeLocalFunctions",
+  "source_sha256": "c5206e2c80bd2f002ddda213588687bfc9ac404044d67d6e281e618b3d7d72e7",
+  "exit_code": 0,
+  "elapsed_seconds": 11.261932852998143,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualDualLatticeLocalFunctions.olean",
+    "RequestProject/Vasiu/ActualDualLatticeLocalFunctions.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ActualDualLatticeLocalFunctions.log"
+}
