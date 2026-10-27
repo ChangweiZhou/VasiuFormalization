@@ -1,0 +1,20 @@
+{
+  "name": "NoetherImageEquiv",
+  "source_sha256": "5c96395e1a1365c1439c53047158e9ce4c05e9e6099c36d60988111ac1d2a5eb",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0772801940038335,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/NoetherImageEquiv.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}
