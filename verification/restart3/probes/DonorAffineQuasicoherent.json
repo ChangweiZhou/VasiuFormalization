@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DonorAffineQuasicoherent",
+  "source_sha256": "c82b17b142449ac19c59d6065b96391365b1bbd847e4dc7073b3dc8950e0302f",
+  "exit_code": 0,
+  "elapsed_seconds": 24.305343371000163,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DonorAffineQuasicoherent.lean"
+  ],
+  "log": "verification/restart3/probes/DonorAffineQuasicoherent.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DonorAffineLocalizing",
+  "module": "RequestProject.Vasiu.DonorAffineLocalizing",
+  "source_sha256": "0bb845f18daf49c6a681fb183c616eb59bb047171371c5dc201a6654b42fd590",
+  "exit_code": 0,
+  "elapsed_seconds": 24.547900706999826,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DonorAffineLocalizing.olean",
+    "RequestProject/Vasiu/DonorAffineLocalizing.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DonorAffineLocalizing.log"
+}

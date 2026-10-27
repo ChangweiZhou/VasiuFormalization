@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DonorAffineLocalization",
+  "source_sha256": "147d64251960b6dbad1e0ad313bf9f2164b82834b283cc0fb397429f07810fbf",
+  "exit_code": 0,
+  "elapsed_seconds": 4.856988902000012,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DonorAffineLocalization.lean"
+  ],
+  "log": "verification/restart3/probes/DonorAffineLocalization.log"
+}
