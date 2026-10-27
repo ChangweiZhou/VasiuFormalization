@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MatchedEffectiveSectionIso",
+  "source_sha256": "a011d23759fe4e2bd0f8f088969fcf12dc8805b3d9397a7b65f2f557035a49b2",
+  "exit_code": 0,
+  "elapsed_seconds": 4.592391485000007,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MatchedEffectiveSectionIso.lean"
+  ],
+  "log": "verification/restart3/probes/MatchedEffectiveSectionIso.log"
+}
