@@ -1,0 +1,3 @@
+'VasiuICM.addCommGrpCat_isGrothendieckAbelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.abelianSheaf_hasExt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.abelianSheaf_enoughInjectives' depends on axioms: [propext, Classical.choice, Quot.sound]

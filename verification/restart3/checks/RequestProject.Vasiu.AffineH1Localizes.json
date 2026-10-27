@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AffineH1Localizes",
+  "module": "RequestProject.Vasiu.AffineH1Localizes",
+  "source_sha256": "92cae0a351040f3d33c03f5da9a602fb4ce945b0306996165c06176181e4ecfd",
+  "exit_code": 0,
+  "elapsed_seconds": 14.953304166999715,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineH1Localizes.olean",
+    "RequestProject/Vasiu/AffineH1Localizes.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AffineH1Localizes.log"
+}

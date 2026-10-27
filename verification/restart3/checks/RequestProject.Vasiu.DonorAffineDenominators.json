@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DonorAffineDenominators",
+  "module": "RequestProject.Vasiu.DonorAffineDenominators",
+  "source_sha256": "2685b8bb40f4ab001956e7e07edaed2a95d9be04a9cad47a5d2559f95443650c",
+  "exit_code": 0,
+  "elapsed_seconds": 14.926429226999971,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DonorAffineDenominators.olean",
+    "RequestProject/Vasiu/DonorAffineDenominators.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DonorAffineDenominators.log"
+}

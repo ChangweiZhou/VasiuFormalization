@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DonorAffineQuasicoherentLocalization",
+  "module": "RequestProject.Vasiu.DonorAffineQuasicoherentLocalization",
+  "source_sha256": "1d64780c95ee2848319c0d884a06087c705e89226763d2dc33578a7eb0e67d9c",
+  "exit_code": 0,
+  "elapsed_seconds": 5.525005809000049,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DonorAffineQuasicoherentLocalization.olean",
+    "RequestProject/Vasiu/DonorAffineQuasicoherentLocalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DonorAffineQuasicoherentLocalization.log"
+}
