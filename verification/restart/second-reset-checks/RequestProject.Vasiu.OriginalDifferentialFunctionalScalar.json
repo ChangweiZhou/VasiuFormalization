@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalDifferentialFunctionalScalar",
+  "module": "RequestProject.Vasiu.OriginalDifferentialFunctionalScalar",
+  "source_sha256": "6298606cfc006069b6d6b3ddc52a1d389cd65b31338e5698a1d48da86f62d942",
+  "exit_code": 0,
+  "elapsed_seconds": 12.632801407999068,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalDifferentialFunctionalScalar.olean",
+    "RequestProject/Vasiu/OriginalDifferentialFunctionalScalar.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalDifferentialFunctionalScalar.log"
+}

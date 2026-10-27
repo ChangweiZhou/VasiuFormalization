@@ -1,0 +1,20 @@
+{
+  "name": "ModuleConnectingImageZeroLiftV2",
+  "source_sha256": "bee6a88502542eae14b42f9eea9eea71c63e1136f72d0b397b513a6efbe263ef",
+  "exit_code": 0,
+  "elapsed_seconds": 22.413533003003977,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart/second-reset-probes/ModuleConnectingImageZeroLiftV2.lean"
+  ],
+  "scope": "focused immutable candidate check after second reset"
+}

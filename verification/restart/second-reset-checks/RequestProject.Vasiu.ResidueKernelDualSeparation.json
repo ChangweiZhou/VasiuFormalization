@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.ResidueKernelDualSeparation",
+  "module": "RequestProject.Vasiu.ResidueKernelDualSeparation",
+  "source_sha256": "8d56835dce709042d53e817c62a0319b0338099c9aa943928d0db393d573306a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.1937668660029885,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ResidueKernelDualSeparation.olean",
+    "RequestProject/Vasiu/ResidueKernelDualSeparation.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.ResidueKernelDualSeparation.log"
+}
