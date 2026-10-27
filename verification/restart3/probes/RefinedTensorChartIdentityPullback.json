@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RefinedTensorChartIdentityPullback",
+  "source_sha256": "969b4cf4714969eb0010813273ab5f11819d267a75f615e6fa97ad25eaa19598",
+  "exit_code": 0,
+  "elapsed_seconds": 5.498568968000654,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RefinedTensorChartIdentityPullback.lean"
+  ],
+  "log": "verification/restart3/probes/RefinedTensorChartIdentityPullback.log"
+}

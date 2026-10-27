@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MatchedRegularEquationPullbackFramesV4",
+  "source_sha256": "41d51802ce69bc9500782d90689064a4c5a0a8d29f6fe767d9b666ebb49a46e3",
+  "exit_code": 0,
+  "elapsed_seconds": 6.5987795000000915,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MatchedRegularEquationPullbackFramesV4.lean"
+  ],
+  "log": "verification/restart3/probes/MatchedRegularEquationPullbackFramesV4.log"
+}

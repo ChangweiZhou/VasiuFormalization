@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SplitSectionCartesianSquare",
+  "module": "RequestProject.Vasiu.SplitSectionCartesianSquare",
+  "source_sha256": "48c67059f2dbffef4a6bae4bab83c75273903325812b80ccfa1c04b027f322c7",
+  "exit_code": 0,
+  "elapsed_seconds": 1.4430557880004926,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SplitSectionCartesianSquare.olean",
+    "RequestProject/Vasiu/SplitSectionCartesianSquare.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SplitSectionCartesianSquare.log"
+}
