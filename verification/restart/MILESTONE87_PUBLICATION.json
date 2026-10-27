@@ -1,0 +1,74 @@
+{
+  "baseline": "055f0383d5ad83f9bdd0c8ffd69a727dc4065554",
+  "scope": "focused checked milestone 87",
+  "normalization": "Metadata paths made portable; Lean source bytes unchanged from checked packet",
+  "intentional_existing_source_updates": [],
+  "files": [
+    {
+      "path": "verification/restart/MILESTONE87.md",
+      "original_sha256": "34036da1f551d1a7ccbca65fff7f244ba7adb54c5e14c616f982dfcd55541592",
+      "published_sha256": "34036da1f551d1a7ccbca65fff7f244ba7adb54c5e14c616f982dfcd55541592",
+      "git_blob": "faabbdfe41e45ff45a9c2530cb0ca1c13fe6e9cd"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineDifferentialCoordinate.lean",
+      "original_sha256": "249f1ec9f67a43c2b182cd5fdc71ac8f3deb2f1528c5096142bc695fc26b348f",
+      "published_sha256": "249f1ec9f67a43c2b182cd5fdc71ac8f3deb2f1528c5096142bc695fc26b348f",
+      "git_blob": "1b26ba3a6d38d7464b51a774f0e24640ba60d1b7"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalAffineDifferentialCoordinateV2.json",
+      "original_sha256": "df8b152bf55cd59b66c86a8cd28f745cb07c66086062ec303737aee4a1200e20",
+      "published_sha256": "fcbaeb213fa9f5f4e7b8ce4b14db810b0db8966518dcd90a07c5442316e4f019",
+      "git_blob": "3bfe1907b221e9157bc7cfaedca47ee156465194"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/OriginalAffineDifferentialCoordinateV2.log",
+      "original_sha256": "724e12c53417f3c4594ca7a6699374ed3a0d333ac187292025aff43d46509c00",
+      "published_sha256": "724e12c53417f3c4594ca7a6699374ed3a0d333ac187292025aff43d46509c00",
+      "git_blob": "09fa06367375545aeabd2e251af90b5beffd628f"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualChartOriginalNoetherCoefficient.lean",
+      "original_sha256": "015261cffbf75f998d8844dc8a93cb8adcb654f03e218e1d1433c434520d6fa8",
+      "published_sha256": "015261cffbf75f998d8844dc8a93cb8adcb654f03e218e1d1433c434520d6fa8",
+      "git_blob": "a98107cdba26c2f3f84666fb7044be241b2a3896"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/ActualChartOriginalNoetherCoefficientV1.json",
+      "original_sha256": "b01e4728b21f0cff2bc4e87c96b23ceb55cda7cfe712f2cd046691188e3f1dbb",
+      "published_sha256": "0cfdc153373b70d8efcd7be64b8af13115474cd6a0a4f30e3b7d8f9a04c4a6d0",
+      "git_blob": "d97cbb1902201d725921be9dbe9192245f3694d1"
+    },
+    {
+      "path": "verification/restart/second-reset-probes/ActualChartOriginalNoetherCoefficientV1.log",
+      "original_sha256": "268af6c0c14e3af4c18d7e9b2dad2dac95607e519677840d8d1056cddf35897e",
+      "published_sha256": "268af6c0c14e3af4c18d7e9b2dad2dac95607e519677840d8d1056cddf35897e",
+      "git_blob": "d07e97dbad3af6dbec6bebadcc0f3771ca5f6ee5"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalAffineDifferentialCoordinate.json",
+      "original_sha256": "878d3d7548d64c321d99021d2392018ed407593b217b21783f28571f099a0acf",
+      "published_sha256": "073f2800f1e428ee14559d54c25b333a9389fa2e5e140522423c7cf88818a8fe",
+      "git_blob": "90ba8478921163a11f7c0687db4547ef6071e0c0"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalAffineDifferentialCoordinate.log",
+      "original_sha256": "724e12c53417f3c4594ca7a6699374ed3a0d333ac187292025aff43d46509c00",
+      "published_sha256": "724e12c53417f3c4594ca7a6699374ed3a0d333ac187292025aff43d46509c00",
+      "git_blob": "09fa06367375545aeabd2e251af90b5beffd628f"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialTensorNoetherIdeal.json",
+      "original_sha256": "aba29b4890c8a436b7bc7a22ec8fa9140c29dd87e535d9b4413d402ca1139e6d",
+      "published_sha256": "66ccfd100dae9eb0e9702b459c8e6e2ae193feed00a053ac43ace077cd713926",
+      "git_blob": "542a8754b110b0cbe286d9a20db9d8b15c6c4a51"
+    },
+    {
+      "path": "verification/restart/second-reset-checks/RequestProject.Vasiu.PolynomialTensorNoetherIdeal.log",
+      "original_sha256": "bc509269bef3c3b21007ba1aa4f331bd66cd804d54bf6dd1bd0bd7d22d41e428",
+      "published_sha256": "bc509269bef3c3b21007ba1aa4f331bd66cd804d54bf6dd1bd0bd7d22d41e428",
+      "git_blob": "7b36e56b156bdd2a611af743673f8e5cb9a3b3fc"
+    }
+  ]
+}
