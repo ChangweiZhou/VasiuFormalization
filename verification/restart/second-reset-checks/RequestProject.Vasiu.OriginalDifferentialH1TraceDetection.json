@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "ea7784ca5afaa0e29d313ce3c4a1cd021c800ea3",
+  "target": "RequestProject.Vasiu.OriginalDifferentialH1TraceDetection",
+  "module": "RequestProject.Vasiu.OriginalDifferentialH1TraceDetection",
+  "source_sha256": "8f902946c0cfd3cbf8e9715d5dbc2ea03e3c90c1260676a83bc16d146033cc4c",
+  "exit_code": 0,
+  "elapsed_seconds": 11.882747503994324,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalDifferentialH1TraceDetection.olean",
+    "RequestProject/Vasiu/OriginalDifferentialH1TraceDetection.lean"
+  ],
+  "log": "verification/restart/second-reset-checks/RequestProject.Vasiu.OriginalDifferentialH1TraceDetection.log"
+}
