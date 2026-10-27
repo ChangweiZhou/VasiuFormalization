@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModuleLocalHomGluing",
+  "module": "RequestProject.Vasiu.ModuleLocalHomGluing",
+  "source_sha256": "8d67654ed3c16bb8f1c49145f8e2f5d38ea10282bde7251473f43f00112072fe",
+  "exit_code": 0,
+  "elapsed_seconds": 13.343702155999836,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModuleLocalHomGluing.olean",
+    "RequestProject/Vasiu/ModuleLocalHomGluing.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModuleLocalHomGluing.log"
+}

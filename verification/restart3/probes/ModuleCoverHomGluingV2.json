@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModuleCoverHomGluingV2",
+  "source_sha256": "4618487e18c52cb2cfd2365eee6adbf2b8a5a16712348cf424a31b230351a38a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.086055063000003,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModuleCoverHomGluingV2.lean"
+  ],
+  "log": "verification/restart3/probes/ModuleCoverHomGluingV2.log"
+}
