@@ -1,0 +1,110 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 269,
+  "parent_commit": "1dbe6551ff1fe7b901e89b4eebbcea53826218bb",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE270.md",
+      "original_sha256": "ce4171f925a80031d341750519f8c2f43ccefe88945f808f07dc2899afa02f6a",
+      "published_sha256": "ce4171f925a80031d341750519f8c2f43ccefe88945f808f07dc2899afa02f6a",
+      "git_blob": "7187067372ef5998ff1b3b2a0ee6641982568056"
+    },
+    {
+      "path": "RequestProject/Vasiu/SchematicDenseSeparatedEquality.lean",
+      "original_sha256": "105a39e136d0ba9dba1e5511ac05419a9b0b9be0df331e2fad919a995b8a3165",
+      "published_sha256": "105a39e136d0ba9dba1e5511ac05419a9b0b9be0df331e2fad919a995b8a3165",
+      "git_blob": "e196e45c4eb23021c19b54181b7a2411df4b4726"
+    },
+    {
+      "path": "verification/restart3/probes/SchematicDenseSeparatedEqualityV1.json",
+      "original_sha256": "cf196c31e0f270c5b93c61c5006e4e4a88d70f63e300952f8ea528024a5be001",
+      "published_sha256": "1aa2d7309c9bd522ed8955cc3b2f74e3c112ceded4a1b59c9c5d856890fc5cb6",
+      "git_blob": "920d1a728ecf213ef087990f89ec23a3d1891d39"
+    },
+    {
+      "path": "verification/restart3/probes/SchematicDenseSeparatedEqualityV1.log",
+      "original_sha256": "99ab8148943a43265e647a1a4f0453de288a4ddb56432c68ade387a970b8f5c6",
+      "published_sha256": "99ab8148943a43265e647a1a4f0453de288a4ddb56432c68ade387a970b8f5c6",
+      "git_blob": "9c6055225c8558b79d13944638ab116556c9cb40"
+    },
+    {
+      "path": "RequestProject/Vasiu/SchematicImageDominance.lean",
+      "original_sha256": "fbd0e8231724a46bf9cd2dcba7c10a631c79eba3ae1ddc7d890831f96edecad2",
+      "published_sha256": "fbd0e8231724a46bf9cd2dcba7c10a631c79eba3ae1ddc7d890831f96edecad2",
+      "git_blob": "be7752b61a544ccee59c512edf2207fef167a29a"
+    },
+    {
+      "path": "verification/restart3/probes/SchematicImageDominanceV2.json",
+      "original_sha256": "7df0f85a2e40e13c64f3e178c6aba1e45a64b6616d375cd15cbb310d6b96275f",
+      "published_sha256": "9495889f0471dd18f89211bc7acab986b9784c6bd7593318a13aff3b25d3c05e",
+      "git_blob": "0a1e0030be6c25d53ee579a9b574d7aec624ec4a"
+    },
+    {
+      "path": "verification/restart3/probes/SchematicImageDominanceV2.log",
+      "original_sha256": "49c4562d2336e701fe803dc27477ca94c02132323f77c4b879ac908ec76453b5",
+      "published_sha256": "49c4562d2336e701fe803dc27477ca94c02132323f77c4b879ac908ec76453b5",
+      "git_blob": "1966845bd799359f0000786755acf5ade7967e70"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteChartCommonDenseOpen.lean",
+      "original_sha256": "28e07c1454acbe2b732c37765a4c70298631692ae34d0a85d260067e08adcd71",
+      "published_sha256": "28e07c1454acbe2b732c37765a4c70298631692ae34d0a85d260067e08adcd71",
+      "git_blob": "bcbe802e868729edffae0e3db826f224858336ee"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteChartCommonDenseOpenV2.json",
+      "original_sha256": "89264491054f9a9f6c54135505834152b3f3e004814122928aaf6bf0099cc3bf",
+      "published_sha256": "ca9e04146c611523690b6392c92208854d496896f9142931a80a38dcbbd75e35",
+      "git_blob": "a539fdb04c51335be5637e6b4ed5f7599caf05fb"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteChartCommonDenseOpenV2.log",
+      "original_sha256": "988994f883982ac24944a7120942b8fcead02381bc50e8558a32b6b81c4e3f36",
+      "published_sha256": "988994f883982ac24944a7120942b8fcead02381bc50e8558a32b6b81c4e3f36",
+      "git_blob": "a286e837d9ee1da3b9466351d1294bf7fa82b866"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoefficientEventuallyEmpty.lean",
+      "original_sha256": "abb0ec2b1079816646582c42123cfc6e7df85a9681c743feb353ced976860662",
+      "published_sha256": "abb0ec2b1079816646582c42123cfc6e7df85a9681c743feb353ced976860662",
+      "git_blob": "f8460bd4f3141fd66cca1f918feea43b093219af"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoefficientEventuallyEmptyV2.json",
+      "original_sha256": "a7204597360023848690a8873d9a6de87e8b01823f3b8edb7e74faa78cad9622",
+      "published_sha256": "5459a9f74ce146f47d115555d362d0170b9a4802946a148e622d6260a0e47e4b",
+      "git_blob": "5763487901e0259394f7fd66a698abff85ab27c4"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoefficientEventuallyEmptyV2.log",
+      "original_sha256": "2460e1b6ac6690e6f3a80caadfd2128a10fddd314574fb5d0216a2c01225218e",
+      "published_sha256": "2460e1b6ac6690e6f3a80caadfd2128a10fddd314574fb5d0216a2c01225218e",
+      "git_blob": "b83a60e552e0d6e6e6ef597d5fb18382b98bd835"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SchematicDenseSeparatedEquality.lean",
+      "candidate": "verification/restart3/probes/SchematicDenseSeparatedEqualityV1.lean",
+      "receipt": "verification/restart3/probes/SchematicDenseSeparatedEqualityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SchematicImageDominance.lean",
+      "candidate": "verification/restart3/probes/SchematicImageDominanceV2.lean",
+      "receipt": "verification/restart3/probes/SchematicImageDominanceV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteChartCommonDenseOpen.lean",
+      "candidate": "verification/restart3/probes/FiniteChartCommonDenseOpenV2.lean",
+      "receipt": "verification/restart3/probes/FiniteChartCommonDenseOpenV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoefficientEventuallyEmpty.lean",
+      "candidate": "verification/restart3/probes/FiniteCoefficientEventuallyEmptyV2.lean",
+      "receipt": "verification/restart3/probes/FiniteCoefficientEventuallyEmptyV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
