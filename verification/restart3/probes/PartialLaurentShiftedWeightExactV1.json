@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentShiftedWeightExactV1",
+  "source_sha256": "6e576251b9baa2b7cd5f6de7894a10b86c6d6329c656946bff8fa78287d9354b",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8071328930091113,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentShiftedWeightExactV1.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentShiftedWeightExactV1.log"
+}

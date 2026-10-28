@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PartialLaurentFiniteMatrixExact",
+  "module": "RequestProject.Vasiu.PartialLaurentFiniteMatrixExact",
+  "source_sha256": "f1d9965c7bd21fe4ad44ab2f1c7352dd2e96a6cd1a95023d0acc3f728c8b3c26",
+  "exit_code": 0,
+  "elapsed_seconds": 2.4095617689890787,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PartialLaurentFiniteMatrixExact.olean",
+    "RequestProject/Vasiu/PartialLaurentFiniteMatrixExact.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PartialLaurentFiniteMatrixExact.log"
+}
