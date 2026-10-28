@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CartesianOperationPullback",
+  "module": "RequestProject.Vasiu.CartesianOperationPullback",
+  "source_sha256": "e05ac8b1a502d13ab1bbd40ff26cc1d412111fd35b5bf0269bc255bc236fce46",
+  "exit_code": 0,
+  "elapsed_seconds": 12.389647142001195,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CartesianOperationPullback.olean",
+    "RequestProject/Vasiu/CartesianOperationPullback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CartesianOperationPullback.log"
+}

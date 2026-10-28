@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientStageLeftFlattenTensorLiftSurjectiveV4",
+  "source_sha256": "1b9cb118378ef972de1740066caff2063bfb9d6575d971f8bf762234281b6f64",
+  "exit_code": 0,
+  "elapsed_seconds": 8.485134041002311,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientStageLeftFlattenTensorLiftSurjectiveV4.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientStageLeftFlattenTensorLiftSurjectiveV4.log"
+}

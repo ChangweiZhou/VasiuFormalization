@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalOperationUnitInverseWords",
+  "module": "RequestProject.Vasiu.OriginalOperationUnitInverseWords",
+  "source_sha256": "7446200ca2742a62a38014b19674c015b6d26bd490513a54816bc1be43ba1a78",
+  "exit_code": 0,
+  "elapsed_seconds": 6.432589320997067,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalOperationUnitInverseWords.olean",
+    "RequestProject/Vasiu/OriginalOperationUnitInverseWords.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalOperationUnitInverseWords.log"
+}

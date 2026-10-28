@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalOperationUnitInverseWordsV4",
+  "source_sha256": "7446200ca2742a62a38014b19674c015b6d26bd490513a54816bc1be43ba1a78",
+  "exit_code": 0,
+  "elapsed_seconds": 6.5094487739988836,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalOperationUnitInverseWordsV4.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalOperationUnitInverseWordsV4.log"
+}

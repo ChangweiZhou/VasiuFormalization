@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientStageLeftFlattenTensorLiftSurjective",
+  "module": "RequestProject.Vasiu.CoefficientStageLeftFlattenTensorLiftSurjective",
+  "source_sha256": "1b9cb118378ef972de1740066caff2063bfb9d6575d971f8bf762234281b6f64",
+  "exit_code": 0,
+  "elapsed_seconds": 8.987133704998996,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientStageLeftFlattenTensorLiftSurjective.olean",
+    "RequestProject/Vasiu/CoefficientStageLeftFlattenTensorLiftSurjective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageLeftFlattenTensorLiftSurjective.log"
+}
