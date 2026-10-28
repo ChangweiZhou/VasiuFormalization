@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NatGradingIntComponentReadbackV2",
+  "source_sha256": "c9b374493153bb44c6214981eaf0187d77239987a81ffb4278d6db20a9fefd53",
+  "exit_code": 0,
+  "elapsed_seconds": 2.5936105949949706,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NatGradingIntComponentReadbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/NatGradingIntComponentReadbackV2.log"
+}
