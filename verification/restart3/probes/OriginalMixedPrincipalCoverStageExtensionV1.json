@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMixedPrincipalCoverStageExtensionV1",
+  "source_sha256": "7613f1b84b2ff5148ca72ee8eb2dd3504290c2d0d75cadcc8a0505c92ff0856d",
+  "exit_code": 0,
+  "elapsed_seconds": 9.435116995002318,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMixedPrincipalCoverStageExtensionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMixedPrincipalCoverStageExtensionV1.log"
+}

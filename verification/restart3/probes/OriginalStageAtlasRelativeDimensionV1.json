@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalStageAtlasRelativeDimensionV1",
+  "source_sha256": "9bb6d8a03ff2dccf039cef3fb86974f8939e4c9519fc727ea52e327897447486",
+  "exit_code": 0,
+  "elapsed_seconds": 4.651743588001409,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalStageAtlasRelativeDimensionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalStageAtlasRelativeDimensionV1.log"
+}
