@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TwoSectionFrameCoverEpiV1",
+  "source_sha256": "7f1e10a2212bd80399caf9774ef741b882c1430594bd6da4a9b6277703ad8baf",
+  "exit_code": 0,
+  "elapsed_seconds": 4.443364879996807,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TwoSectionFrameCoverEpiV1.lean"
+  ],
+  "log": "verification/restart3/probes/TwoSectionFrameCoverEpiV1.log"
+}

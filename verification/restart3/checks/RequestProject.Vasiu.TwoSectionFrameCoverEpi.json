@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.TwoSectionFrameCoverEpi",
+  "module": "RequestProject.Vasiu.TwoSectionFrameCoverEpi",
+  "source_sha256": "7f1e10a2212bd80399caf9774ef741b882c1430594bd6da4a9b6277703ad8baf",
+  "exit_code": 0,
+  "elapsed_seconds": 4.713808173000871,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/TwoSectionFrameCoverEpi.olean",
+    "RequestProject/Vasiu/TwoSectionFrameCoverEpi.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.TwoSectionFrameCoverEpi.log"
+}
