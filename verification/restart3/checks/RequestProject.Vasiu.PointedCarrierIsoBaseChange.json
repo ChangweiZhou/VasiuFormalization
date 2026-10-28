@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PointedCarrierIsoBaseChange",
+  "module": "RequestProject.Vasiu.PointedCarrierIsoBaseChange",
+  "source_sha256": "f268823a0bea8e78ada8981e30b76360e882d0e4dbff906eed775fd426e1ffa9",
+  "exit_code": 0,
+  "elapsed_seconds": 9.266874217006261,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PointedCarrierIsoBaseChange.olean",
+    "RequestProject/Vasiu/PointedCarrierIsoBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PointedCarrierIsoBaseChange.log"
+}

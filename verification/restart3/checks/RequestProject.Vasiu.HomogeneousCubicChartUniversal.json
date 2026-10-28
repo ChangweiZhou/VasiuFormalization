@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.HomogeneousCubicChartUniversal",
+  "module": "RequestProject.Vasiu.HomogeneousCubicChartUniversal",
+  "source_sha256": "98c775f0866a05970ab5a4bb3b799c1a526cb8478ced2b4f6ea484c2dfef9136",
+  "exit_code": 0,
+  "elapsed_seconds": 5.35998288099654,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/HomogeneousCubicChartUniversal.olean",
+    "RequestProject/Vasiu/HomogeneousCubicChartUniversal.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.HomogeneousCubicChartUniversal.log"
+}

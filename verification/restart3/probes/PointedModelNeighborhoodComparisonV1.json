@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PointedModelNeighborhoodComparisonV1",
+  "source_sha256": "f34fd0ecbbf622e68a809ebf80094bb4f9fea4b1238da2faf33d42e699933589",
+  "exit_code": 0,
+  "elapsed_seconds": 5.572886010995717,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PointedModelNeighborhoodComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/PointedModelNeighborhoodComparisonV1.log"
+}
