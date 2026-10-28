@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentCocycleBoundaryV1",
+  "source_sha256": "e4dca9241eb38a95abd5a63575a9f1c0500c2cb0f76c1ad6a7e608df4ff817d9",
+  "exit_code": 0,
+  "elapsed_seconds": 3.721417635999387,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentCocycleBoundaryV1.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentCocycleBoundaryV1.log"
+}
