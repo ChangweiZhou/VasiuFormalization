@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LaurentTopAlternatingCoefficientV4",
+  "source_sha256": "07aff8c96a09819d7b22ba5e5371ca422ea81bd6c252a9ea8bb1ef2a4ee48fe2",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0788752310036216,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LaurentTopAlternatingCoefficientV4.lean"
+  ],
+  "log": "verification/restart3/probes/LaurentTopAlternatingCoefficientV4.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealChartQuotientAlgebraV2",
+  "source_sha256": "ee1328df0ec9cb77b3c4a58f70119f22dd1b4d26283f61b8bd1e9532b07e5914",
+  "exit_code": 0,
+  "elapsed_seconds": 7.9883939249994,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealChartQuotientAlgebraV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealChartQuotientAlgebraV2.log"
+}
