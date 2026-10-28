@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalTripleOverlapAlgebraV2",
+  "source_sha256": "1eac0bb6fe47d7f08a6cf8ce3cdb829506d29a167f2df2642a1815892b68f29f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.84228097700543,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalTripleOverlapAlgebraV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalTripleOverlapAlgebraV2.log"
+}

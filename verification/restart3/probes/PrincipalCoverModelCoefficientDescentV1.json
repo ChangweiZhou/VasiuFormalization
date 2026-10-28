@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PrincipalCoverModelCoefficientDescentV1",
+  "source_sha256": "69c3942d0f573af2a5953572df260e759effc9f36135060fee8032a30d80333e",
+  "exit_code": 0,
+  "elapsed_seconds": 10.652825712000777,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PrincipalCoverModelCoefficientDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/PrincipalCoverModelCoefficientDescentV1.log"
+}

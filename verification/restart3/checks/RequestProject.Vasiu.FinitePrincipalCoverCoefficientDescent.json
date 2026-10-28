@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FinitePrincipalCoverCoefficientDescent",
+  "module": "RequestProject.Vasiu.FinitePrincipalCoverCoefficientDescent",
+  "source_sha256": "ae070affaee4e39247dae45191dc1bfbd6a16a41300273583b4674a036da06e3",
+  "exit_code": 0,
+  "elapsed_seconds": 26.337504692004586,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FinitePrincipalCoverCoefficientDescent.olean",
+    "RequestProject/Vasiu/FinitePrincipalCoverCoefficientDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FinitePrincipalCoverCoefficientDescent.log"
+}
