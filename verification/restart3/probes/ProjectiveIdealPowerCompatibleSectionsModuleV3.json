@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealPowerCompatibleSectionsModuleV3",
+  "source_sha256": "1c02812df32647a76c7fb3ec6589b42b2b9006737eadd7e933fbbf12504760ad",
+  "exit_code": 0,
+  "elapsed_seconds": 11.051475255997502,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealPowerCompatibleSectionsModuleV3.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealPowerCompatibleSectionsModuleV3.log"
+}

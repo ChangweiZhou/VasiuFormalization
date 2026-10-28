@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeCompletedHomologyEvaluationV1",
+  "source_sha256": "ad864c0704dae1f57f7c8f546a30a9aa0bcd644177df90313c7b783cb47e89f5",
+  "exit_code": 0,
+  "elapsed_seconds": 14.286353639996378,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeCompletedHomologyEvaluationV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeCompletedHomologyEvaluationV1.log"
+}

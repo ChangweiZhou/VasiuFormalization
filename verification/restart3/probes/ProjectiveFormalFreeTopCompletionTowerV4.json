@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeTopCompletionTowerV4",
+  "source_sha256": "1fe95c24a9b5daa861039d2683e6950bb88e1802fa80ca386ea3f47851932e44",
+  "exit_code": 0,
+  "elapsed_seconds": 9.754738269999507,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeTopCompletionTowerV4.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeTopCompletionTowerV4.log"
+}
