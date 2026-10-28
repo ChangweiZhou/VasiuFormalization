@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalLocalPushforwardPullbackSectionsV1",
+  "source_sha256": "a86936aac556299581c6d4456788f64437a757b7d41546ea71b25b41c15836e4",
+  "exit_code": 0,
+  "elapsed_seconds": 15.449234592000721,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalLocalPushforwardPullbackSectionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalLocalPushforwardPullbackSectionsV1.log"
+}
