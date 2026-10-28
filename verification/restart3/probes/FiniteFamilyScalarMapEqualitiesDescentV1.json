@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteFamilyScalarMapEqualitiesDescentV1",
+  "source_sha256": "2ac5032adabff0b84d1e79040a1404c4152ccb79ca530f4405fa7a24e8eda16a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.260916949999228,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteFamilyScalarMapEqualitiesDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteFamilyScalarMapEqualitiesDescentV1.log"
+}
