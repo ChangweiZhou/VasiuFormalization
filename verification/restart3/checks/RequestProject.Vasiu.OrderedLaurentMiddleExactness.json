@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OrderedLaurentMiddleExactness",
+  "module": "RequestProject.Vasiu.OrderedLaurentMiddleExactness",
+  "source_sha256": "39ef25c7da4d260393aa553e29d37449247341452f953d60d022ee0808608acc",
+  "exit_code": 0,
+  "elapsed_seconds": 4.1824247559998184,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OrderedLaurentMiddleExactness.olean",
+    "RequestProject/Vasiu/OrderedLaurentMiddleExactness.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentMiddleExactness.log"
+}

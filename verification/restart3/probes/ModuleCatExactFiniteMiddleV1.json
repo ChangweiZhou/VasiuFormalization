@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModuleCatExactFiniteMiddleV1",
+  "source_sha256": "35bb58a4657679a869db50229d4d50caafd9e67a6c21a5872c48f9caee715b3b",
+  "exit_code": 0,
+  "elapsed_seconds": 3.143570942003862,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModuleCatExactFiniteMiddleV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModuleCatExactFiniteMiddleV1.log"
+}

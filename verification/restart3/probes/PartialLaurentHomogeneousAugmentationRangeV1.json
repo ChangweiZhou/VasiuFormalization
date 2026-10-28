@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentHomogeneousAugmentationRangeV1",
+  "source_sha256": "4f5b77f74854ac5d0693e185f87ff2a77ac5b3033bb002e9421eba3716b5ec70",
+  "exit_code": 0,
+  "elapsed_seconds": 4.419950933006476,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentHomogeneousAugmentationRangeV1.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentHomogeneousAugmentationRangeV1.log"
+}
