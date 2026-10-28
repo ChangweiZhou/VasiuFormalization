@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteProjectiveAmbientDiagonalV1",
+  "source_sha256": "dbc41d70530afb4c16def08ac44cd0775281d4cba3f8ebfaa76227f1a7f25c62",
+  "exit_code": 0,
+  "elapsed_seconds": 5.34957630399731,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteProjectiveAmbientDiagonalV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteProjectiveAmbientDiagonalV1.log"
+}
