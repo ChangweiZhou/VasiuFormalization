@@ -1,0 +1,6 @@
+'VasiuICM.isPullback_spec_awayMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.awayMap_surjective_of_closedImmersion_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.away_nativeCoefficientMap_surjective_of_closedRestriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.awayMap_surjective_comp_of_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]

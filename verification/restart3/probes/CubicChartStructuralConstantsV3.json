@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CubicChartStructuralConstantsV3",
+  "source_sha256": "a2c773e677270b17698267d9c02a9223a0bd75fc530ed339945d2431ecfaf800",
+  "exit_code": 0,
+  "elapsed_seconds": 7.4320809520068,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CubicChartStructuralConstantsV3.lean"
+  ],
+  "log": "verification/restart3/probes/CubicChartStructuralConstantsV3.log"
+}

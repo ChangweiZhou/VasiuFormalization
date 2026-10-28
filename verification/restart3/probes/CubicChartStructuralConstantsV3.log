@@ -1,0 +1,9 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/CubicChartStructuralConstantsV3.lean:27:70: warning: This simp argument is unused:
+  RingHom.comp_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [← S̵p̵e̵c̵.̵m̵a̵p̵_̵c̵o̵m̵p̵,̵←̵S̲p̲e̲c̲.̲m̲a̲p̲_̲c̲o̲m̲p̲,̲ ̲←̲ CommRingCat.ofHom_comp, h̵o̵m̵o̵g̵e̵n̵e̵o̵u̵s̵C̵u̵b̵i̵c̵C̵h̵a̵r̵t̵C̵o̵n̵s̵t̵a̵n̵t̵s̵,̵h̵o̵m̵o̵g̵e̵n̵e̵o̵u̵s̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵A̵w̵a̵y̵C̵o̵n̵s̵t̵a̵n̵t̵s̵,̵R̵i̵n̵g̵H̵o̵m̵.̵c̵o̵m̵p̵_̵a̵s̵s̵o̵c̵]̵h̲o̲m̲o̲g̲e̲n̲e̲o̲u̲s̲C̲u̲b̲i̲c̲C̲h̲a̲r̲t̲C̲o̲n̲s̲t̲a̲n̲t̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲h̲o̲m̲o̲g̲e̲n̲e̲o̲u̲s̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲A̲w̲a̲y̲C̲o̲n̲s̲t̲a̲n̲t̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.cubicChartOriginalSectionMap_comp_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
