@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineTripleSpecPullbackV3",
+  "source_sha256": "dbc141c0459ccf53fcb2acacc836af88ac8f0574569cd2157697deb3d9f3db89",
+  "exit_code": 0,
+  "elapsed_seconds": 5.1062398180001765,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineTripleSpecPullbackV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineTripleSpecPullbackV3.log"
+}

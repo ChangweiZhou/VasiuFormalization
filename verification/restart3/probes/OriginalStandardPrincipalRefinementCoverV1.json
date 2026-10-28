@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalStandardPrincipalRefinementCoverV1",
+  "source_sha256": "7f2eab71f60b0fc4969ee6247e42fe16fd0fc22ba57af223329f683912557598",
+  "exit_code": 0,
+  "elapsed_seconds": 5.994033003000368,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalStandardPrincipalRefinementCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalStandardPrincipalRefinementCoverV1.log"
+}
