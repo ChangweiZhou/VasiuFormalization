@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedNormalizedLowPoleBasesV1",
+  "source_sha256": "55f519926a31cc663d7444689d11c9f081fb89183084014dbab5d92a65c38e27",
+  "exit_code": 0,
+  "elapsed_seconds": 15.054528415996174,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedNormalizedLowPoleBasesV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedNormalizedLowPoleBasesV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalOrderOneChartNormalizationV1",
+  "source_sha256": "748549b11bb9954975e0c9e5436fae6081b3f8aa357382eef347d318d745c849",
+  "exit_code": 0,
+  "elapsed_seconds": 10.577131234000262,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalOrderOneChartNormalizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalOrderOneChartNormalizationV1.log"
+}
