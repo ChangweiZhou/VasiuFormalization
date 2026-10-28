@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentWeightCochainComplexV2",
+  "source_sha256": "82991bd9c95ef7c8ca3f3e7bc04a4db64aaea1135864e21b3c437bdeaa42004b",
+  "exit_code": 0,
+  "elapsed_seconds": 8.144589206989622,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentWeightCochainComplexV2.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentWeightCochainComplexV2.log"
+}
