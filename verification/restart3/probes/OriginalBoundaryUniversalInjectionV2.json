@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalBoundaryUniversalInjectionV2",
+  "source_sha256": "70648a2d68bfaaa08b1b1ff5ee81f2d08ea738db341549a73cf36fd17d68dffe",
+  "exit_code": 0,
+  "elapsed_seconds": 32.848889117998624,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalBoundaryUniversalInjectionV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalBoundaryUniversalInjectionV2.log"
+}
