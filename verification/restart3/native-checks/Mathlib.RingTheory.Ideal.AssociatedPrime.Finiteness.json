@@ -1,0 +1,21 @@
+{
+  "scope": "exact missing native imports for coefficient prime devissage",
+  "module": "Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness",
+  "source_sha256": "cc7af9730c1dbf32ac61a5c16c29424ea54bc80a038fa0e24618080a6c69caac",
+  "exit_code": 0,
+  "elapsed_seconds": 6.85859646300014,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.olean",
+    ".lake/packages/mathlib/Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean"
+  ],
+  "log": "verification/restart3/native-checks/Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness.log"
+}

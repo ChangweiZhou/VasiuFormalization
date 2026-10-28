@@ -1,0 +1,100 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 120,
+  "parent_commit": "a0399e9035d16f6cf9b468dd5ef0c65a57a194c2",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE121.md",
+      "original_sha256": "87a5c7231db4f72d87c609e479e965b5339c4ed56c66726ba785beaeb47145bb",
+      "published_sha256": "87a5c7231db4f72d87c609e479e965b5339c4ed56c66726ba785beaeb47145bb",
+      "git_blob": "fa732dc7c8e4d9b7cdaeb0c90d94f14f7c21a690"
+    },
+    {
+      "path": "RequestProject/Vasiu/AugmentedCechCoefficientExtension.lean",
+      "original_sha256": "9c964cfadef15a1d6b88461edbae3c7ca942807029df5318036222dd7130b65b",
+      "published_sha256": "9c964cfadef15a1d6b88461edbae3c7ca942807029df5318036222dd7130b65b",
+      "git_blob": "77d58765ba730392286cf74896445a2076a00f01"
+    },
+    {
+      "path": "verification/restart3/probes/AugmentedCechCoefficientExtensionV4.json",
+      "original_sha256": "c7b00cb6832801072ebf9fc4c6b63fc976de2de668790f06d74c6c7158b231fd",
+      "published_sha256": "1b78b93c7656deb3cc4bb828557f3edfb8c17017bd1bf9f449d6dd4164c7d790",
+      "git_blob": "c6ef26684d3382ce6da39f1efce34c521351d1a2"
+    },
+    {
+      "path": "verification/restart3/probes/AugmentedCechCoefficientExtensionV4.log",
+      "original_sha256": "b94a72a197a5894e1b4c5f85737a726a573235174c024c61f0dcd87b858a4978",
+      "published_sha256": "b94a72a197a5894e1b4c5f85737a726a573235174c024c61f0dcd87b858a4978",
+      "git_blob": "d3d577c11f6010719d28e54398d7943087fabf32"
+    },
+    {
+      "path": "RequestProject/Vasiu/AugmentedCechNoetherianDevissage.lean",
+      "original_sha256": "0e20a02c94daa1335663edf08528661db42673542151217363a4e13ed8395076",
+      "published_sha256": "0e20a02c94daa1335663edf08528661db42673542151217363a4e13ed8395076",
+      "git_blob": "33fd0e236587e56c84a907d538fed18ffb5773e8"
+    },
+    {
+      "path": "verification/restart3/probes/AugmentedCechNoetherianDevissageV1.json",
+      "original_sha256": "b82e3e271f6566bd4fe0d4e1b597736a64089dac4dccf214dd5c2b02b06eef57",
+      "published_sha256": "60dc411e0fb1004f84c7f98b72fb1c60430c9c11f6f1f0e8d348597dead83e83",
+      "git_blob": "87be78d0d3c2f1715e9d6c2fe99b9771e390f7d0"
+    },
+    {
+      "path": "verification/restart3/probes/AugmentedCechNoetherianDevissageV1.log",
+      "original_sha256": "9bdc947e485017cc078bd80e6721d78678f1154f0fe33680a2dcfef3eed42e38",
+      "published_sha256": "9bdc947e485017cc078bd80e6721d78678f1154f0fe33680a2dcfef3eed42e38",
+      "git_blob": "7a75a5c96bc2c84232dd0df8e0411d7135fc0490"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AugmentedCechCoefficientExtension.json",
+      "original_sha256": "fae1a7cdaf8b2938b7a3de725e63474c87dbf3936c7efe3a33a197963b0f11b6",
+      "published_sha256": "f29cb2b5b8e58a70bd8f5af2cb2aba55e011f0f8531a8a2c7fcbb6a241c06dc9",
+      "git_blob": "4842c13499eee69b66bdf61e8d969328e8af13d0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AugmentedCechCoefficientExtension.log",
+      "original_sha256": "b94a72a197a5894e1b4c5f85737a726a573235174c024c61f0dcd87b858a4978",
+      "published_sha256": "b94a72a197a5894e1b4c5f85737a726a573235174c024c61f0dcd87b858a4978",
+      "git_blob": "d3d577c11f6010719d28e54398d7943087fabf32"
+    },
+    {
+      "path": "verification/restart3/native-checks/Mathlib.RingTheory.Ideal.AssociatedPrime.Basic.json",
+      "original_sha256": "3d1df8d82d8263c483eafcf2f71a4079c2435f4f13cd0a89c190464b17b901d5",
+      "published_sha256": "404a9224516d372b3db4c11063f446ad5f1f58776e4ca87022c0a5439a4769f9",
+      "git_blob": "90f3be24f0e6b23e7b87b34033204fbcb0f85739"
+    },
+    {
+      "path": "verification/restart3/native-checks/Mathlib.RingTheory.Ideal.AssociatedPrime.Basic.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/native-checks/Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness.json",
+      "original_sha256": "7c5051c7f837f628b833f942466f883430ca36e5d1b25d283a7f395ca763d4b9",
+      "published_sha256": "ab9d538661e36d0d2ab44cf5955b567fbb068673a588533b4f9c72d308a57be6",
+      "git_blob": "5e144151d36d844d434a9e3efa80ad2f7c5e14ca"
+    },
+    {
+      "path": "verification/restart3/native-checks/Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AugmentedCechCoefficientExtension.lean",
+      "candidate": "verification/restart3/probes/AugmentedCechCoefficientExtensionV4.lean",
+      "receipt": "verification/restart3/probes/AugmentedCechCoefficientExtensionV4.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AugmentedCechNoetherianDevissage.lean",
+      "candidate": "verification/restart3/probes/AugmentedCechNoetherianDevissageV1.lean",
+      "receipt": "verification/restart3/probes/AugmentedCechNoetherianDevissageV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
