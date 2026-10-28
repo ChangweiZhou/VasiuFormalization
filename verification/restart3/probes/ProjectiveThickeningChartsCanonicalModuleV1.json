@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveThickeningChartsCanonicalModuleV1",
+  "source_sha256": "b9d19237cb60aefc6c52eaf457235a1cb005c95c9ff839b1affc1353e3250cce",
+  "exit_code": 0,
+  "elapsed_seconds": 4.317306479992112,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveThickeningChartsCanonicalModuleV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveThickeningChartsCanonicalModuleV1.log"
+}
