@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPositiveDivisorFieldCechH1V2",
+  "source_sha256": "69fa8ac61011b248840d70e9b491bf945bcc873a6c62fbe999d2f6b794441f7b",
+  "exit_code": 0,
+  "elapsed_seconds": 12.62761911599955,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPositiveDivisorFieldCechH1V2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPositiveDivisorFieldCechH1V2.log"
+}
