@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StructuralUnitPrimeQuotientV3",
+  "source_sha256": "cbd4ea62e507d4977bdb5c0cff85ac15a4663d34455a61d76500f94e15d78b6d",
+  "exit_code": 0,
+  "elapsed_seconds": 9.545725718999165,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StructuralUnitPrimeQuotientV3.lean"
+  ],
+  "log": "verification/restart3/probes/StructuralUnitPrimeQuotientV3.log"
+}
