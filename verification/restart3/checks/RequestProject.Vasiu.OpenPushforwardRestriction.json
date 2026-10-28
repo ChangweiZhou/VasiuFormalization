@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OpenPushforwardRestriction",
+  "module": "RequestProject.Vasiu.OpenPushforwardRestriction",
+  "source_sha256": "9d8f7d37e967e3120b3923642b53d696b0b86de31fac96c0005bb29050fe8710",
+  "exit_code": 0,
+  "elapsed_seconds": 10.671780713000771,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OpenPushforwardRestriction.olean",
+    "RequestProject/Vasiu/OpenPushforwardRestriction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OpenPushforwardRestriction.log"
+}

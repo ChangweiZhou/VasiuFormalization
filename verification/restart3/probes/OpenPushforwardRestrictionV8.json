@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OpenPushforwardRestrictionV8",
+  "source_sha256": "9d8f7d37e967e3120b3923642b53d696b0b86de31fac96c0005bb29050fe8710",
+  "exit_code": 0,
+  "elapsed_seconds": 11.244638873999065,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OpenPushforwardRestrictionV8.lean"
+  ],
+  "log": "verification/restart3/probes/OpenPushforwardRestrictionV8.log"
+}
