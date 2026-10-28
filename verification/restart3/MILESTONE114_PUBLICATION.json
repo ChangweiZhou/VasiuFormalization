@@ -1,0 +1,123 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 113,
+  "parent_commit": "a4862ce0ec00dcebeaae437eca5439002f5c3cb4",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE114.md",
+      "original_sha256": "9b876f9e0f8e03fa7431b672591834943bbe35ad87ad6ba4c7aa5385f4e2b127",
+      "published_sha256": "9b876f9e0f8e03fa7431b672591834943bbe35ad87ad6ba4c7aa5385f4e2b127",
+      "git_blob": "e59b6fd9caf5d2d8e83605573b08f57d2289cc5d"
+    },
+    {
+      "path": "RequestProject/Vasiu/FramedTensorChartRestriction.lean",
+      "original_sha256": "8b68f29188eb8ecbc12fbb77fbae360fa387b953032fd8c435573675089b218d",
+      "published_sha256": "8b68f29188eb8ecbc12fbb77fbae360fa387b953032fd8c435573675089b218d",
+      "git_blob": "20cf2bb10776aacf96473110ffd59396434792b1"
+    },
+    {
+      "path": "verification/restart3/probes/FramedTensorChartRestrictionV2.json",
+      "original_sha256": "c0ac97c46c568054409b9f7aa673761125281be1e0d4719378e0ea07b0ecf07a",
+      "published_sha256": "762e5ca1f8f660f00197daa08f82b02f5f295de125995267d31cc6842772d3e8",
+      "git_blob": "47cce02793d02fb51749cdbe2750a0f2da75b055"
+    },
+    {
+      "path": "verification/restart3/probes/FramedTensorChartRestrictionV2.log",
+      "original_sha256": "597af48a81ef3ac224cd4e9462aa8e6c5339444191029b47950e092eeb2466aa",
+      "published_sha256": "597af48a81ef3ac224cd4e9462aa8e6c5339444191029b47950e092eeb2466aa",
+      "git_blob": "40ef71aa4f946c7c2310ac57a5a853527e15413a"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalAffineTensorSections.lean",
+      "original_sha256": "d2036827c875b3f000f767358bf39cbeb19934393bef3d6880450b1d54ce99ec",
+      "published_sha256": "d2036827c875b3f000f767358bf39cbeb19934393bef3d6880450b1d54ce99ec",
+      "git_blob": "3c9d4fad3b76b9132bd9bd5d86eb2b24e7a69ee8"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalAffineTensorSectionsV3.json",
+      "original_sha256": "c8823cf2375a279e0980472e942287aa2207a44fd0fe0a40d693d34d63041c4d",
+      "published_sha256": "9d1eb35bb72646957ad3c3b66908b0eaea18c6a64049ce5f2424e357cfaec5d4",
+      "git_blob": "ef173b8a703fa9b395538a389bc26d75312a9f8d"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalAffineTensorSectionsV3.log",
+      "original_sha256": "8e2fb4015c07aa1b8162da75b9369a52d3a19412f1599f296d1a03f2edbc9a7f",
+      "published_sha256": "8e2fb4015c07aa1b8162da75b9369a52d3a19412f1599f296d1a03f2edbc9a7f",
+      "git_blob": "9237a4679a201250aca56497412cc7ec8e0dc867"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualCechPushforwardTop.lean",
+      "original_sha256": "134e8b45e082f2a439dd36d585849fa5689b0f52b556e1fb1c7fcd80e42cb450",
+      "published_sha256": "134e8b45e082f2a439dd36d585849fa5689b0f52b556e1fb1c7fcd80e42cb450",
+      "git_blob": "b6836448a2c773f192c69833188d1ec34a4357e9"
+    },
+    {
+      "path": "verification/restart3/probes/ActualCechPushforwardTopV4.json",
+      "original_sha256": "cdce18b56cb84e814f88dde172a7834567626ad05e9a4dfb6fbdd005ea82fd21",
+      "published_sha256": "8aaed8009c1121385ff1d7b107132e2a8510ab00e50cb6f20a2c6bca0b7429c2",
+      "git_blob": "b06531c8f18191349bd6697bab88ddcc4b20082e"
+    },
+    {
+      "path": "verification/restart3/probes/ActualCechPushforwardTopV4.log",
+      "original_sha256": "22c2c203efa2679ceae24f17038895c1bf77882d1ec5c17e971944d4b01d41bc",
+      "published_sha256": "22c2c203efa2679ceae24f17038895c1bf77882d1ec5c17e971944d4b01d41bc",
+      "git_blob": "08b2b7f2f91fe12e55cde74aebe595953cba6987"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FramedTensorChartSections.json",
+      "original_sha256": "e081e77df7bcf4879439f705ab0b063ada34823b237a3ec2ebcb4e01106d7665",
+      "published_sha256": "3c1b8a873b14422c0bd7d31520ae949264051d7a07d509c4138cdf6628313389",
+      "git_blob": "5376bc9b602e6030259e9e81a06603337859b4cb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FramedTensorChartSections.log",
+      "original_sha256": "904b280c332f919d42f9f57434cf40cf090144538fd057db5feb953938a51b90",
+      "published_sha256": "904b280c332f919d42f9f57434cf40cf090144538fd057db5feb953938a51b90",
+      "git_blob": "119cd81a2afeec3d16ccadb2a996a7d96bcd21d6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalAffineTensorSections.json",
+      "original_sha256": "382c093d4713566fb85f1014307ada352f9ad93e3c07166ef128d0d1ad205d27",
+      "published_sha256": "986299af603ab9e996c9b50bea0300d5402282c97230044dbfec973b4de3d183",
+      "git_blob": "64153c6b01b5f6e57d5d12ecde794489788920c7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalAffineTensorSections.log",
+      "original_sha256": "8e2fb4015c07aa1b8162da75b9369a52d3a19412f1599f296d1a03f2edbc9a7f",
+      "published_sha256": "8e2fb4015c07aa1b8162da75b9369a52d3a19412f1599f296d1a03f2edbc9a7f",
+      "git_blob": "9237a4679a201250aca56497412cc7ec8e0dc867"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FramedTensorChartRestriction.json",
+      "original_sha256": "7b687880a596bac2c787215f004d38d3b2a18d4f6df0eabaedac7db87daf118a",
+      "published_sha256": "b8d8d2fc0235316547fa767ea20e5803ae8ec24e3c7016e1aa5c2a06e9e669ed",
+      "git_blob": "e76bca2ccd2d257001a0de58e572d81a9b160248"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FramedTensorChartRestriction.log",
+      "original_sha256": "597af48a81ef3ac224cd4e9462aa8e6c5339444191029b47950e092eeb2466aa",
+      "published_sha256": "597af48a81ef3ac224cd4e9462aa8e6c5339444191029b47950e092eeb2466aa",
+      "git_blob": "40ef71aa4f946c7c2310ac57a5a853527e15413a"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/FramedTensorChartRestriction.lean",
+      "candidate": "verification/restart3/probes/FramedTensorChartRestrictionV2.lean",
+      "receipt": "verification/restart3/probes/FramedTensorChartRestrictionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CanonicalAffineTensorSections.lean",
+      "candidate": "verification/restart3/probes/CanonicalAffineTensorSectionsV3.lean",
+      "receipt": "verification/restart3/probes/CanonicalAffineTensorSectionsV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ActualCechPushforwardTop.lean",
+      "candidate": "verification/restart3/probes/ActualCechPushforwardTopV4.lean",
+      "receipt": "verification/restart3/probes/ActualCechPushforwardTopV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
