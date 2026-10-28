@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PolynomialProjectiveSpaceProper",
+  "module": "RequestProject.Vasiu.PolynomialProjectiveSpaceProper",
+  "source_sha256": "be2b50a1a21e4e695d7d5d143acc6741627bc9278db215f0994bda2c13437654",
+  "exit_code": 0,
+  "elapsed_seconds": 8.05172641799436,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialProjectiveSpaceProper.olean",
+    "RequestProject/Vasiu/PolynomialProjectiveSpaceProper.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PolynomialProjectiveSpaceProper.log"
+}

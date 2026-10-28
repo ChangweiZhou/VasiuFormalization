@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialChartSchematicClosureV1",
+  "source_sha256": "23df8f111265878426b68ed911b8f0485e263c08417d350485e7129edf111f78",
+  "exit_code": 0,
+  "elapsed_seconds": 20.92758762500307,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialChartSchematicClosureV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialChartSchematicClosureV1.log"
+}
