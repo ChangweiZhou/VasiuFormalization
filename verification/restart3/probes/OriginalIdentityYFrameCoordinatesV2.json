@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalIdentityYFrameCoordinatesV2",
+  "source_sha256": "b459b27c7bf3a8213044789e38ba39401ad984da8bbdb3253846bf8f27f31606",
+  "exit_code": 0,
+  "elapsed_seconds": 7.810033597997972,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalIdentityYFrameCoordinatesV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalIdentityYFrameCoordinatesV2.log"
+}

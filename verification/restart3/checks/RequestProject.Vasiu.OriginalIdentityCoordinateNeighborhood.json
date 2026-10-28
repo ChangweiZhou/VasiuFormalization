@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalIdentityCoordinateNeighborhood",
+  "module": "RequestProject.Vasiu.OriginalIdentityCoordinateNeighborhood",
+  "source_sha256": "d3b2a1020c2246997dd5918ed2cd88d94414ce4d77d82ea97e624fa1f8c3b272",
+  "exit_code": 0,
+  "elapsed_seconds": 4.739387358000386,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalIdentityCoordinateNeighborhood.olean",
+    "RequestProject/Vasiu/OriginalIdentityCoordinateNeighborhood.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalIdentityCoordinateNeighborhood.log"
+}
