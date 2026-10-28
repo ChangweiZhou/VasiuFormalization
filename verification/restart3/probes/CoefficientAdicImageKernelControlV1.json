@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientAdicImageKernelControlV1",
+  "source_sha256": "0dfd7881563082db20fe5d57c103b3caf88df2ba0d6d387575598336d5a0e5c8",
+  "exit_code": 0,
+  "elapsed_seconds": 2.8000898039899766,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientAdicImageKernelControlV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientAdicImageKernelControlV1.log"
+}
