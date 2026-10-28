@@ -1,0 +1,6 @@
+'VasiuICM.FiniteCoordinate.polynomialProjectiveIdealChart_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FiniteCoordinate.projectiveIdeal_exists_coordinate_power_mem_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModuleCatConcreteHomologyFinite",
+  "module": "RequestProject.Vasiu.ModuleCatConcreteHomologyFinite",
+  "source_sha256": "d9a52f6463e57952208ed566caaf286333d31c4da930260c3bbc1192ea27a62f",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5872935380029958,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModuleCatConcreteHomologyFinite.olean",
+    "RequestProject/Vasiu/ModuleCatConcreteHomologyFinite.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModuleCatConcreteHomologyFinite.log"
+}

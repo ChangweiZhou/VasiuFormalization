@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModuleCatConcreteHomologyFiniteV1",
+  "source_sha256": "d9a52f6463e57952208ed566caaf286333d31c4da930260c3bbc1192ea27a62f",
+  "exit_code": 0,
+  "elapsed_seconds": 3.4150973960058764,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModuleCatConcreteHomologyFiniteV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModuleCatConcreteHomologyFiniteV1.log"
+}

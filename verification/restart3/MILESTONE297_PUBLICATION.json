@@ -1,0 +1,274 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 296,
+  "parent_commit": "571d3d86655f9cb674da63c29706a4c7acfa6fb8",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE297.md",
+      "original_sha256": "1aaa15414fcccea6a9f257fec5512b30436ed09479c31b636e1114cc9d31a413",
+      "published_sha256": "1aaa15414fcccea6a9f257fec5512b30436ed09479c31b636e1114cc9d31a413",
+      "git_blob": "8d9625bfe92aff13e72450d5ad092746b5cb297e"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinateHomogeneousPolynomialChartFractions.lean",
+      "original_sha256": "c0a07f7b2a491065d1c8cccbf887607cb5e9b70d0c2778d2e6259c48bb60bfb0",
+      "published_sha256": "c0a07f7b2a491065d1c8cccbf887607cb5e9b70d0c2778d2e6259c48bb60bfb0",
+      "git_blob": "a974a34a1d997ebf45728ef0c96fb35b0f6fa9c5"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateHomogeneousPolynomialChartFractionsV1.json",
+      "original_sha256": "96f268a9934203b1208db58ff440c00b702d5608c972b1e47da99c22a6b78889",
+      "published_sha256": "9989896018161a8d9002d9b28173caa15a35d728ec7e54c943f4d2646562a8cd",
+      "git_blob": "6b65f1cb90249f931f32fd49637892ea75148756"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateHomogeneousPolynomialChartFractionsV1.log",
+      "original_sha256": "a45c026e9fd6fd21dafa7c11302f5f0ede510cb5a80e1c348a57131157361b66",
+      "published_sha256": "a45c026e9fd6fd21dafa7c11302f5f0ede510cb5a80e1c348a57131157361b66",
+      "git_blob": "cd03c7dd907305e53602b5db5ad1eb4e92800b08"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateHomogeneousPolynomialChartFractions.json",
+      "original_sha256": "a8f5d2676471f4f9e1de27e8b16d9560fee4e57463e21c58cf0e6866a6826a7f",
+      "published_sha256": "8aab72c4c4636cce817a73c9e4623239fb512ceb7c0b9eede3acac5cb6a0200e",
+      "git_blob": "f7d417e52ab05f311e30af712ae7bdb34a2c28d6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateHomogeneousPolynomialChartFractions.log",
+      "original_sha256": "bffa5fc267e239e2b71c22196cc9b02fe363c43dc1d2c80f54b54bf023087d6b",
+      "published_sha256": "bffa5fc267e239e2b71c22196cc9b02fe363c43dc1d2c80f54b54bf023087d6b",
+      "git_blob": "670494039b337e11d5f1b09812f4cf038c200f57"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinateProjectiveIdealLocalDenominator.lean",
+      "original_sha256": "cdfabf893c1d815c2230847ca98eb840cb9531690187ad4927793a8e70099313",
+      "published_sha256": "cdfabf893c1d815c2230847ca98eb840cb9531690187ad4927793a8e70099313",
+      "git_blob": "9d62feeb930f0c46dff9797f66aeec49075fa000"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateProjectiveIdealLocalDenominatorV1.json",
+      "original_sha256": "361e73d4ecce0bfc511790fc9e21296c9d588596bae88403fa42664d7d65a4cb",
+      "published_sha256": "23d49a6428ed5a66175b7fd16a3b8cdb22f8bb73efd2d70a66aa5ed00d4c7ca6",
+      "git_blob": "7fc546b820a3eaf03d55c94ae2ac2f98a530c5dc"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateProjectiveIdealLocalDenominatorV1.log",
+      "original_sha256": "f40668456403126919aee266b94a34b324fd9cd39bdc320f4b308c3b02b02772",
+      "published_sha256": "f40668456403126919aee266b94a34b324fd9cd39bdc320f4b308c3b02b02772",
+      "git_blob": "648faced51a7273450aacb4ecdbd1621cf343a63"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateProjectiveIdealLocalDenominator.json",
+      "original_sha256": "8e8a720a72023ca3353f873086b38c34b9f81939518ab467a9b30a9700cc5f94",
+      "published_sha256": "e4bf19a8298f47f67023675ffab4a532243ef5691e47bec16fa121fce0d743ed",
+      "git_blob": "a5df0908c413eaa4b3c31cc154d3ce6a22b02ca4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateProjectiveIdealLocalDenominator.log",
+      "original_sha256": "f40668456403126919aee266b94a34b324fd9cd39bdc320f4b308c3b02b02772",
+      "published_sha256": "f40668456403126919aee266b94a34b324fd9cd39bdc320f4b308c3b02b02772",
+      "git_blob": "648faced51a7273450aacb4ecdbd1621cf343a63"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinateProjectiveIdealAllChartDenominator.lean",
+      "original_sha256": "732149c92fd261025ac1566ef653161d2967c5503ac8aa4f2829b9ccf5842998",
+      "published_sha256": "732149c92fd261025ac1566ef653161d2967c5503ac8aa4f2829b9ccf5842998",
+      "git_blob": "9e9c1d2328c0ba04f80726655a49aa92282b784a"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateProjectiveIdealAllChartDenominatorV1.json",
+      "original_sha256": "de81a7932946c76b6d82106076006807a57f068c747c1af5328bfc0b9a189cf5",
+      "published_sha256": "8e184f3e12c76ee5f5e53fc281f57413b3b56ef1d3e39c811b25853fee7529ad",
+      "git_blob": "71f92a66f3ac371af52f9b424984a845317abd42"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateProjectiveIdealAllChartDenominatorV1.log",
+      "original_sha256": "4865ee2fa825c80963a2b09a20e3a2f7a08751f8d1eb37833249c363b39c8e4f",
+      "published_sha256": "4865ee2fa825c80963a2b09a20e3a2f7a08751f8d1eb37833249c363b39c8e4f",
+      "git_blob": "53aad1391c1da9b8ef4e63eb3598bd00bf9fbcfa"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateProjectiveIdealAllChartDenominator.json",
+      "original_sha256": "ace60abfb5ce271649327b1d5a3e802f20798d92ead775e4c940253a39cb4862",
+      "published_sha256": "b9e7a03c56295ee50b3dfc732569031ff586976f46d2d174a91b9be150a19975",
+      "git_blob": "f8d60c9aa643ad50ab4abc7cf7dabba417ba21e2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateProjectiveIdealAllChartDenominator.log",
+      "original_sha256": "4865ee2fa825c80963a2b09a20e3a2f7a08751f8d1eb37833249c363b39c8e4f",
+      "published_sha256": "4865ee2fa825c80963a2b09a20e3a2f7a08751f8d1eb37833249c363b39c8e4f",
+      "git_blob": "53aad1391c1da9b8ef4e63eb3598bd00bf9fbcfa"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveChartNoetherian.lean",
+      "original_sha256": "cd0d18f7db93ff86aac0f144fb98373965ff6e3f768ce97489a7e121b5d14508",
+      "published_sha256": "cd0d18f7db93ff86aac0f144fb98373965ff6e3f768ce97489a7e121b5d14508",
+      "git_blob": "dac8583df01b62e80846c1c1d1c2107b1dd5d56d"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveChartNoetherianV1.json",
+      "original_sha256": "cddd96e8d4615c9bf0caafb03a7a0744a96f934dfe14563c087a07cbbc9f31bf",
+      "published_sha256": "02f4d2a00d6d3da89da6ccc8d8b371e889e89ce9480f63efdeb32daa4a46bc38",
+      "git_blob": "e92fd8a958ff01568121364a64d5d9d2f1ccc44b"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveChartNoetherianV1.log",
+      "original_sha256": "eb1cd33a1aa43ffaffd107fe8a99762fc37914281ebf021a3e01eddefaa2a6e3",
+      "published_sha256": "eb1cd33a1aa43ffaffd107fe8a99762fc37914281ebf021a3e01eddefaa2a6e3",
+      "git_blob": "69cf9c7afe13404b6b7fbc2dc42159b9b594ea52"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveChartNoetherian.json",
+      "original_sha256": "84838b6ebd5d5845283254fb1a6c6e79056084af4b497a129cdafb05e8a016ee",
+      "published_sha256": "c0e304b38e7ef675a71dffee4d1b0f76847df209a7c9b3b6222cbb43f360daf5",
+      "git_blob": "8425d5233035157cdc7742ec7bb4904e2dced7f4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveChartNoetherian.log",
+      "original_sha256": "eb1cd33a1aa43ffaffd107fe8a99762fc37914281ebf021a3e01eddefaa2a6e3",
+      "published_sha256": "eb1cd33a1aa43ffaffd107fe8a99762fc37914281ebf021a3e01eddefaa2a6e3",
+      "git_blob": "69cf9c7afe13404b6b7fbc2dc42159b9b594ea52"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinateProjectiveIdealFiniteHomogeneousGenerators.lean",
+      "original_sha256": "74396102811a8028c3dc80736aceb7d7cf262feed55b09360479d96047ea2408",
+      "published_sha256": "74396102811a8028c3dc80736aceb7d7cf262feed55b09360479d96047ea2408",
+      "git_blob": "07224876c86842e5a5178ae13f7abaf0b7b7c045"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateProjectiveIdealFiniteHomogeneousGeneratorsV1.json",
+      "original_sha256": "b55df5faa1075d97da0a942dc9a4595dba85e27e7595f7a3e5c79c5819414a33",
+      "published_sha256": "489c90f6a90fd639aec3316655c131861efcc92f62d3627032945dba2781af4b",
+      "git_blob": "d3ba75e201cc0244aa8e808ea99b26691651d536"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateProjectiveIdealFiniteHomogeneousGeneratorsV1.log",
+      "original_sha256": "af09cc51b86a83aaf66c81d962d2af292c485fa697d38d4589242336321bdf94",
+      "published_sha256": "af09cc51b86a83aaf66c81d962d2af292c485fa697d38d4589242336321bdf94",
+      "git_blob": "24c2ad0e889bb70144d8fd8e2a72eba7769c0f37"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateProjectiveIdealFiniteHomogeneousGenerators.json",
+      "original_sha256": "255ce27543f1055feed6f6c96c9685bd10c9842fe3c0bca2d8baba9d85ce1421",
+      "published_sha256": "95830e491b6390da19ca225c97b985582b2ac4b71916760686d73c4d8d358ca4",
+      "git_blob": "63902bba096c91506d57201ed339732b23c4203a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateProjectiveIdealFiniteHomogeneousGenerators.log",
+      "original_sha256": "af09cc51b86a83aaf66c81d962d2af292c485fa697d38d4589242336321bdf94",
+      "published_sha256": "af09cc51b86a83aaf66c81d962d2af292c485fa697d38d4589242336321bdf94",
+      "git_blob": "24c2ad0e889bb70144d8fd8e2a72eba7769c0f37"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealProducedLaurentAugmentation.lean",
+      "original_sha256": "20a5c95094bd2c164683f8e4dbc651c1e839f9790a51befdccaec6acd371e2fe",
+      "published_sha256": "20a5c95094bd2c164683f8e4dbc651c1e839f9790a51befdccaec6acd371e2fe",
+      "git_blob": "7e54600fa0b689257ac8f2117bad7f561fccb285"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealProducedLaurentAugmentationV1.json",
+      "original_sha256": "0e615665f7d0057fe4fd24723ef608aa7b023a741d441f9f862a2f4ef7d89527",
+      "published_sha256": "992d3e62a1247ac7b03dd04e28abeeea6e2a2b009f1b53a697fbebcac57ae917",
+      "git_blob": "ff3e1b8b4146f0674d31da7cb95299a0f4a201b9"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealProducedLaurentAugmentationV1.log",
+      "original_sha256": "afb82c40ab13962a2bd06af8a7535c14efb7a7df860d41f7ede71e8ba1d54d26",
+      "published_sha256": "afb82c40ab13962a2bd06af8a7535c14efb7a7df860d41f7ede71e8ba1d54d26",
+      "git_blob": "f80decfb70750495e5c01b7c789ef146b7de8065"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModuleCatConcreteHomologyFinite.lean",
+      "original_sha256": "d9a52f6463e57952208ed566caaf286333d31c4da930260c3bbc1192ea27a62f",
+      "published_sha256": "d9a52f6463e57952208ed566caaf286333d31c4da930260c3bbc1192ea27a62f",
+      "git_blob": "ddd736531d22264bc1806824c18febffc8487d75"
+    },
+    {
+      "path": "verification/restart3/probes/ModuleCatConcreteHomologyFiniteV1.json",
+      "original_sha256": "ed873ef4bfeb14ce20778ba03b6f6e6af774da15962b8a5409dfc4aa55dc50f5",
+      "published_sha256": "dccce400694a9ada48234f71479820f54569b4a8abbc3f0397d0d4328100763a",
+      "git_blob": "8ae514304d36e6fd5e2081c884d4c9da19127549"
+    },
+    {
+      "path": "verification/restart3/probes/ModuleCatConcreteHomologyFiniteV1.log",
+      "original_sha256": "f2a94dc2f9d374305ab63a099d9a2f435636b482ffc8f8579e73927ed1a6cb5f",
+      "published_sha256": "f2a94dc2f9d374305ab63a099d9a2f435636b482ffc8f8579e73927ed1a6cb5f",
+      "git_blob": "f56e384ee8ae029c5add34b5b9d055d231cb786f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModuleCatConcreteHomologyFinite.json",
+      "original_sha256": "e888030c2789f448cc5c02639fdc740cead2da8f61bb4ccd267c135b2dc1df91",
+      "published_sha256": "0f5cd7f564aa18e47ffb467b9833c4bdfff3a82a99444a1b5e8adc2887c32586",
+      "git_blob": "3e143aa9b315110f824b3c3252300e6069f3dae5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModuleCatConcreteHomologyFinite.log",
+      "original_sha256": "f2a94dc2f9d374305ab63a099d9a2f435636b482ffc8f8579e73927ed1a6cb5f",
+      "published_sha256": "f2a94dc2f9d374305ab63a099d9a2f435636b482ffc8f8579e73927ed1a6cb5f",
+      "git_blob": "f56e384ee8ae029c5add34b5b9d055d231cb786f"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentWeightHomologyFinite.lean",
+      "original_sha256": "df73909ce639bf4a731bda82a2a64c5901d7a24b5807c19e147459d68268f31f",
+      "published_sha256": "df73909ce639bf4a731bda82a2a64c5901d7a24b5807c19e147459d68268f31f",
+      "git_blob": "6a9b9ccf50c29aef5f9907ad1fd2025628df902f"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentWeightHomologyFiniteV1.json",
+      "original_sha256": "a67d6f1ea58cb6e78ec6e9c69cdfb70d787df13f24fc1d994f67ad006bffebab",
+      "published_sha256": "d6a30c0cb91aa52fe3a0dac88c5f4b19041f6e32242647f3864284ca125d6999",
+      "git_blob": "2af5eef30c5f2643fc5d3523497929cac750f0a9"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentWeightHomologyFiniteV1.log",
+      "original_sha256": "17b85b0fd05f8168499d470fc6786487be6a7a7c4c50dfbb9451af3da34bf373",
+      "published_sha256": "17b85b0fd05f8168499d470fc6786487be6a7a7c4c50dfbb9451af3da34bf373",
+      "git_blob": "b5e99187c98a9f58ce550c7974b7b6ecd614895d"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinateHomogeneousPolynomialChartFractions.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinateHomogeneousPolynomialChartFractionsV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinateHomogeneousPolynomialChartFractionsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinateProjectiveIdealLocalDenominator.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinateProjectiveIdealLocalDenominatorV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinateProjectiveIdealLocalDenominatorV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinateProjectiveIdealAllChartDenominator.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinateProjectiveIdealAllChartDenominatorV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinateProjectiveIdealAllChartDenominatorV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveChartNoetherian.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveChartNoetherianV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveChartNoetherianV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinateProjectiveIdealFiniteHomogeneousGenerators.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinateProjectiveIdealFiniteHomogeneousGeneratorsV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinateProjectiveIdealFiniteHomogeneousGeneratorsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealProducedLaurentAugmentation.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealProducedLaurentAugmentationV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealProducedLaurentAugmentationV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ModuleCatConcreteHomologyFinite.lean",
+      "candidate": "verification/restart3/probes/ModuleCatConcreteHomologyFiniteV1.lean",
+      "receipt": "verification/restart3/probes/ModuleCatConcreteHomologyFiniteV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentWeightHomologyFinite.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentWeightHomologyFiniteV1.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentWeightHomologyFiniteV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveChartNoetherian",
+  "module": "RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveChartNoetherian",
+  "source_sha256": "cd0d18f7db93ff86aac0f144fb98373965ff6e3f768ce97489a7e121b5d14508",
+  "exit_code": 0,
+  "elapsed_seconds": 4.453892257006373,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveChartNoetherian.olean",
+    "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveChartNoetherian.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveChartNoetherian.log"
+}
