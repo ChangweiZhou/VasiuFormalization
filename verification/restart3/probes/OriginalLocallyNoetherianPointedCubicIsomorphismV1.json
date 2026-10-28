@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalLocallyNoetherianPointedCubicIsomorphismV1",
+  "source_sha256": "5b214887527367b5098a12e1f133558be9a6b2cd69e19251c6e6ab7d5f1fc0ab",
+  "exit_code": 0,
+  "elapsed_seconds": 10.962178371002665,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalLocallyNoetherianPointedCubicIsomorphismV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalLocallyNoetherianPointedCubicIsomorphismV1.log"
+}
