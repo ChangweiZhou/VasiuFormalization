@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoherentTensorMapPushoutOfBijectiveV2",
+  "source_sha256": "103fc114cfcc58dd668022bef99dd70bf82d808d8062d8c7f398837d1899ffba",
+  "exit_code": 0,
+  "elapsed_seconds": 2.4878645069984486,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoherentTensorMapPushoutOfBijectiveV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoherentTensorMapPushoutOfBijectiveV2.log"
+}

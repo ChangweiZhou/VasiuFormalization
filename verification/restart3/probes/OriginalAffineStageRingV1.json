@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineStageRingV1",
+  "source_sha256": "f45c96527efd73d0e66bb3cb2709caa18e196eb59e5bda86eecc2c7da6497cb1",
+  "exit_code": 0,
+  "elapsed_seconds": 13.498487186996499,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineStageRingV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineStageRingV1.log"
+}

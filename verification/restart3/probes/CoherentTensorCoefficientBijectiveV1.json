@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoherentTensorCoefficientBijectiveV1",
+  "source_sha256": "581dbe4e9155adf575a6c36e65858a04d85f34f9b1e3ab0f260378b036412f55",
+  "exit_code": 0,
+  "elapsed_seconds": 4.991262873001688,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoherentTensorCoefficientBijectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoherentTensorCoefficientBijectiveV1.log"
+}
