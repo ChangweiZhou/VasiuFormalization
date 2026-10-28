@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteCoefficientEventuallyAffineV2",
+  "source_sha256": "7f72f95d9d73b9155a8a00fc8f9047027ea5635a35a2e8ed7efbe9dcb892de9c",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9973733789956896,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteCoefficientEventuallyAffineV2.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteCoefficientEventuallyAffineV2.log"
+}

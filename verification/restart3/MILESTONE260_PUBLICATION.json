@@ -1,0 +1,87 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 259,
+  "parent_commit": "668cbabe47d88fca1b317c65b773942080541b74",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE260.md",
+      "original_sha256": "a76bd64ee39ae284ac198c79182419da5c62aaff26f99b5aacf3234b3d7bdbb5",
+      "published_sha256": "a76bd64ee39ae284ac198c79182419da5c62aaff26f99b5aacf3234b3d7bdbb5",
+      "git_blob": "a18091be8230bca0e801f66e02e7e9a5100a92a8"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCoefficientCarrierComparison.lean",
+      "original_sha256": "e61ec91ce79003a0db36c6cd9131f6d6af9a8b113c774e12183136c6f5f3378f",
+      "published_sha256": "e61ec91ce79003a0db36c6cd9131f6d6af9a8b113c774e12183136c6f5f3378f",
+      "git_blob": "310760abda55ae618e6b5c878e231a41af98fd00"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCoefficientCarrierComparisonV1.json",
+      "original_sha256": "3e07eaa5448eaf27b62a17faf2c113c3e39141870c0a2b71ddc9b95794aa97ac",
+      "published_sha256": "db9b41f54e858e9c7ddd69507a3691e509f85774aa3aae3657c7c61fdf53f0cd",
+      "git_blob": "56bbc21cb05e9048ac82e3e975005a449cdb6f63"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCoefficientCarrierComparisonV1.log",
+      "original_sha256": "756691ac5165e43b419b6d9a70dd30a4f8537b61715e588e16e7d8cb9f5d2d75",
+      "published_sha256": "756691ac5165e43b419b6d9a70dd30a4f8537b61715e588e16e7d8cb9f5d2d75",
+      "git_blob": "b5f75680728835a7da13454f5861d3d09156b05e"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoefficientEventuallyAffine.lean",
+      "original_sha256": "7f72f95d9d73b9155a8a00fc8f9047027ea5635a35a2e8ed7efbe9dcb892de9c",
+      "published_sha256": "7f72f95d9d73b9155a8a00fc8f9047027ea5635a35a2e8ed7efbe9dcb892de9c",
+      "git_blob": "4b8c2a84e5d741b0eb8044bd000374a968858f3b"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoefficientEventuallyAffineV2.json",
+      "original_sha256": "1dce2734897b0fd87dda1888c644c396a5ce285dd42dc3a7259b83316f1679a5",
+      "published_sha256": "02805d655e93951f5bf5e567bb6d6e81b30dfe8e887dd15fb07cfdc6f807f5cc",
+      "git_blob": "df546d10d384d214326164491d03ddd37994618c"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoefficientEventuallyAffineV2.log",
+      "original_sha256": "9fb3294dd720b5a084524709523994cd7307c2dc9ea7348d4cb8ca65aae57494",
+      "published_sha256": "9fb3294dd720b5a084524709523994cd7307c2dc9ea7348d4cb8ca65aae57494",
+      "git_blob": "d0450c2762222fd7377ba54de96a6611500223a7"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineStructuralSectionsFinitePresentation.lean",
+      "original_sha256": "c7ecdf5dd0c2ee8953c154b2285df349aeba128fa934fa1efa0348d9900bf071",
+      "published_sha256": "c7ecdf5dd0c2ee8953c154b2285df349aeba128fa934fa1efa0348d9900bf071",
+      "git_blob": "4c4a6ba9c5e24268217f464d77e83ef87d5adaa1"
+    },
+    {
+      "path": "verification/restart3/probes/AffineStructuralSectionsFinitePresentationV1.json",
+      "original_sha256": "2c2b21fcaa3acb2ad8763280ed2fee62373003129509e825a9a1d25e95c9fbca",
+      "published_sha256": "5849d5d0e143df4654a6682667540e0a62db104e3b591cc7990a3d5a28a94ce2",
+      "git_blob": "29166afe15735606472b3cd8cf56ad63bc2136b0"
+    },
+    {
+      "path": "verification/restart3/probes/AffineStructuralSectionsFinitePresentationV1.log",
+      "original_sha256": "3314b088a88780d262b7f2ee1435a4fac1f5748e0c04868e0fc0e1a500ab6d2f",
+      "published_sha256": "3314b088a88780d262b7f2ee1435a4fac1f5748e0c04868e0fc0e1a500ab6d2f",
+      "git_blob": "d2a00a769de3e9390f2371991d1be317803627fa"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalCoefficientCarrierComparison.lean",
+      "candidate": "verification/restart3/probes/OriginalCoefficientCarrierComparisonV1.lean",
+      "receipt": "verification/restart3/probes/OriginalCoefficientCarrierComparisonV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoefficientEventuallyAffine.lean",
+      "candidate": "verification/restart3/probes/FiniteCoefficientEventuallyAffineV2.lean",
+      "receipt": "verification/restart3/probes/FiniteCoefficientEventuallyAffineV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineStructuralSectionsFinitePresentation.lean",
+      "candidate": "verification/restart3/probes/AffineStructuralSectionsFinitePresentationV1.lean",
+      "receipt": "verification/restart3/probes/AffineStructuralSectionsFinitePresentationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
