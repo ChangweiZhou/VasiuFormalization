@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalArbitraryAffineLocalTrivialization",
+  "module": "RequestProject.Vasiu.OriginalArbitraryAffineLocalTrivialization",
+  "source_sha256": "4badbd59a19009a8dce7e3fe2530e2780e11b6a36d288d6d951ed1e5ce44840b",
+  "exit_code": 0,
+  "elapsed_seconds": 14.432980165001936,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalArbitraryAffineLocalTrivialization.olean",
+    "RequestProject/Vasiu/OriginalArbitraryAffineLocalTrivialization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalArbitraryAffineLocalTrivialization.log"
+}

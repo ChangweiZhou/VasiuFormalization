@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalArbitrarySchemeLocalTrivializationV1",
+  "source_sha256": "7b9b6ef7b5ad276359e76131f33358b57940e5744196570a4656b1dec6b4de3a",
+  "exit_code": 0,
+  "elapsed_seconds": 13.753844125996693,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalArbitrarySchemeLocalTrivializationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalArbitrarySchemeLocalTrivializationV1.log"
+}
