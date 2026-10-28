@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentDenominatorProductV1",
+  "source_sha256": "2542bf8d584aa7361b71c4438a324a89cbb5acc5495ce8e6198c007b57904f89",
+  "exit_code": 0,
+  "elapsed_seconds": 2.5033528489875607,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentDenominatorProductV1.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentDenominatorProductV1.log"
+}
