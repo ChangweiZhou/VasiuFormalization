@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FilteredCubicCoefficientInfinityV1",
+  "source_sha256": "300e6bb42f1d922a73a6cc1d2e748cc2e61307a90a73f1030157edfb1ff54b46",
+  "exit_code": 0,
+  "elapsed_seconds": 6.814097774011316,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FilteredCubicCoefficientInfinityV1.lean"
+  ],
+  "log": "verification/restart3/probes/FilteredCubicCoefficientInfinityV1.log"
+}
