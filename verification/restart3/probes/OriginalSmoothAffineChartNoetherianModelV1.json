@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalSmoothAffineChartNoetherianModelV1",
+  "source_sha256": "201133e5eb79a8f2442d7785833fa136720b28d95f292488fb758e3680bb0489",
+  "exit_code": 0,
+  "elapsed_seconds": 4.428844967995246,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalSmoothAffineChartNoetherianModelV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalSmoothAffineChartNoetherianModelV1.log"
+}
