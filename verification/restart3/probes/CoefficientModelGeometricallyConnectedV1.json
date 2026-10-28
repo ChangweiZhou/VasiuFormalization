@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientModelGeometricallyConnectedV1",
+  "source_sha256": "66893ce8511cd431f1372c39be3cd00fe59e19291d59ccc5b475886070958b8e",
+  "exit_code": 0,
+  "elapsed_seconds": 14.812599861994386,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientModelGeometricallyConnectedV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientModelGeometricallyConnectedV1.log"
+}
