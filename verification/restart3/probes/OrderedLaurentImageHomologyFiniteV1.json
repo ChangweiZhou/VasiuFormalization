@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentImageHomologyFiniteV1",
+  "source_sha256": "5a764791bb1dddcdd7809b9f581c0ad16c2480ab5e3e881f8d0d1759e6ffb470",
+  "exit_code": 0,
+  "elapsed_seconds": 5.550922296999488,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentImageHomologyFiniteV1.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentImageHomologyFiniteV1.log"
+}
