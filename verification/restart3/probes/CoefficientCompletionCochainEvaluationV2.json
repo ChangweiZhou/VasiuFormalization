@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientCompletionCochainEvaluationV2",
+  "source_sha256": "f53f06425b958789786bac6fa8f28ed3fa48983c4940227810150f91d02b5f19",
+  "exit_code": 0,
+  "elapsed_seconds": 4.084299902009661,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientCompletionCochainEvaluationV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientCompletionCochainEvaluationV2.log"
+}

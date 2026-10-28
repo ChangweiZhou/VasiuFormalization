@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentKernelUniformStrictnessV2",
+  "source_sha256": "82474c04f9e3ed9acc10d5c333c7ddb6bf050841de0e7ef74759ce90cd0ecb75",
+  "exit_code": 0,
+  "elapsed_seconds": 5.587354728995706,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentKernelUniformStrictnessV2.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentKernelUniformStrictnessV2.log"
+}

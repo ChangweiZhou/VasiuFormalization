@@ -1,0 +1,64 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 332,
+  "parent_commit": "c54b90dafd58869d225e0bb77f08cea18c781507",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE333.md",
+      "original_sha256": "8a11d551df459138b6623c675397fedbc44714852bc72f9121490081684531c6",
+      "published_sha256": "8a11d551df459138b6623c675397fedbc44714852bc72f9121490081684531c6",
+      "git_blob": "2706789b938b02966b451a98931cbcac059827ee"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientCompletionCochainEvaluation.lean",
+      "original_sha256": "f53f06425b958789786bac6fa8f28ed3fa48983c4940227810150f91d02b5f19",
+      "published_sha256": "f53f06425b958789786bac6fa8f28ed3fa48983c4940227810150f91d02b5f19",
+      "git_blob": "4f9d335b25824a243d53c9770f4e63289e6e658b"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientCompletionCochainEvaluationV2.json",
+      "original_sha256": "607f7f5dbc8b0262f72019ebab38b2f31267093e4b6865abfa86411c292ae3de",
+      "published_sha256": "1bf1af657efb250efaa242ba8ac34d4d871e4be0280d47bfe31481728301b425",
+      "git_blob": "17d62583683ea2b157f4401abe585fafb6e5e31e"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientCompletionCochainEvaluationV2.log",
+      "original_sha256": "e4c2f2de3d1e1bb911383aae553f2398d79cefdd6b9397825a9a3cc84763995b",
+      "published_sha256": "e4c2f2de3d1e1bb911383aae553f2398d79cefdd6b9397825a9a3cc84763995b",
+      "git_blob": "f6dfe89dfc6d3ad4fe7f6c76d1922adbe50cdbc0"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentKernelUniformStrictness.lean",
+      "original_sha256": "82474c04f9e3ed9acc10d5c333c7ddb6bf050841de0e7ef74759ce90cd0ecb75",
+      "published_sha256": "82474c04f9e3ed9acc10d5c333c7ddb6bf050841de0e7ef74759ce90cd0ecb75",
+      "git_blob": "6d0f26b80930c4eb1eacecc328271a0d9610fd52"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentKernelUniformStrictnessV2.json",
+      "original_sha256": "01250ac623722ec4cad2887e5d720c52c60c9b4b1e27badbca8a59e2e48ce7e0",
+      "published_sha256": "adc6525670a7b70c36b6050556ec9a2a59ecff18dc9c2d60efa7cb8afd9db3af",
+      "git_blob": "2607b17c052213a80d624b176ce4c89aed1cbb47"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentKernelUniformStrictnessV2.log",
+      "original_sha256": "ff1cee4e38fa9ad5f8201408ec5b96e170eec92b946f276d1077ba70ba401880",
+      "published_sha256": "ff1cee4e38fa9ad5f8201408ec5b96e170eec92b946f276d1077ba70ba401880",
+      "git_blob": "465ed2a2aa2c447ae93b0b54ab4b6f1384c88d72"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CoefficientCompletionCochainEvaluation.lean",
+      "candidate": "verification/restart3/probes/CoefficientCompletionCochainEvaluationV2.lean",
+      "receipt": "verification/restart3/probes/CoefficientCompletionCochainEvaluationV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentKernelUniformStrictness.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentKernelUniformStrictnessV2.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentKernelUniformStrictnessV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
