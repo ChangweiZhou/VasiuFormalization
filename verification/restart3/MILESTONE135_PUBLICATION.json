@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 134,
+  "parent_commit": "098ddc0f7f41ae0f1bb2a793e5a2d4bc7a41f48a",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE135.md",
+      "original_sha256": "f8ae687a133e1a488605daa037a0ec3632153f23097fc833a60579a22270dc94",
+      "published_sha256": "f8ae687a133e1a488605daa037a0ec3632153f23097fc833a60579a22270dc94",
+      "git_blob": "ce14597db9b6f816564e0bb58cebebc9c83524cc"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrincipalPartsGeneratorFibreNonzero.lean",
+      "original_sha256": "191e7d12eb4e63f07baf70ee424a10d672c9cf202988f786bbb97b57a5e654f0",
+      "published_sha256": "191e7d12eb4e63f07baf70ee424a10d672c9cf202988f786bbb97b57a5e654f0",
+      "git_blob": "20b672ae96aec0c96ba74c74118737c40b35f724"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrincipalPartsGeneratorFibreNonzeroV3.json",
+      "original_sha256": "3d1a101a315b0b3bb522d5c992d9c457dea7b1bf88373ca8659504418fa504c6",
+      "published_sha256": "f5e62e4979c35203d4288aa0002807d057f654d79bdf3e6e19313a1a7affa34e",
+      "git_blob": "0a93d8a9e125477306bb51b510a9b1de12f691e3"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrincipalPartsGeneratorFibreNonzeroV3.log",
+      "original_sha256": "9d9c287b4292a0fbebbd737b0f2870ef33a71f17b1b46010a5a18020e0e87e86",
+      "published_sha256": "9d9c287b4292a0fbebbd737b0f2870ef33a71f17b1b46010a5a18020e0e87e86",
+      "git_blob": "47d0e924dabee4fe0a8f7851e4cdc1e7c4548bd4"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedPrincipalPartsGenerator.lean",
+      "original_sha256": "ba2970254c29a378e9baa2fb1026c2a807574d052a068ec3126d8fdf18f85b30",
+      "published_sha256": "ba2970254c29a378e9baa2fb1026c2a807574d052a068ec3126d8fdf18f85b30",
+      "git_blob": "f9bc11e2d18a515bf1309542f4abeb8e16f3eb90"
+    },
+    {
+      "path": "verification/restart3/probes/LocalizedPrincipalPartsGeneratorV2.json",
+      "original_sha256": "1736eecbd7c19a889d41908120490c1b333ea7f7029e99041950153303bbfa19",
+      "published_sha256": "31f2b7cfea20301c0b9747197bda636377e28248053e482ac48a081954fafeea",
+      "git_blob": "14f4340151452596f8c2535b725d058dbc137b82"
+    },
+    {
+      "path": "verification/restart3/probes/LocalizedPrincipalPartsGeneratorV2.log",
+      "original_sha256": "9709244b8ee39c85a38f07509b0aae54a9e9cd262edc984d9f428371ea634cf4",
+      "published_sha256": "9709244b8ee39c85a38f07509b0aae54a9e9cd262edc984d9f428371ea634cf4",
+      "git_blob": "62ae1e6860b0ff348319276859c7491289c976ab"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrincipalPartsMatchedPullbackIso.json",
+      "original_sha256": "81e846c62b6370caf47754ac70ef2128330b50e10c98d09b74b97b023d9e403f",
+      "published_sha256": "194e266ab8ee5962245721d407250919b4919fef57d978450d3bcb2c1735bcbc",
+      "git_blob": "5310a1b66689256155f9445d50add42951102c16"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrincipalPartsMatchedPullbackIso.log",
+      "original_sha256": "ca34a5e766151dc522443e189ffa68c9f25eb6364bb32cbb415721441dd9c0a4",
+      "published_sha256": "ca34a5e766151dc522443e189ffa68c9f25eb6364bb32cbb415721441dd9c0a4",
+      "git_blob": "400bcd0e46231c0096210ed844422a71100858a4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PrincipalPartsFrameNonzero.json",
+      "original_sha256": "1f877f6fb0e9dc1a01ec5219410e1424982d0e9b9f953ff8137e7793ab1715b4",
+      "published_sha256": "3799a65c6eb28ee8c17b0f7262d78f317cf74865c0c37d5dbe86e01346488ad0",
+      "git_blob": "3110e4e0c8055eac964cd64625d179f5beea799d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PrincipalPartsFrameNonzero.log",
+      "original_sha256": "d4fd10907d606096a6215651814b0c7336a2dbbb93aaf6ce036bc5de87204dbf",
+      "published_sha256": "d4fd10907d606096a6215651814b0c7336a2dbbb93aaf6ce036bc5de87204dbf",
+      "git_blob": "053816b2d0469aee6e050bd6d20bbe669cf45c82"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrincipalPartsGeneratorFibreNonzero.lean",
+      "candidate": "verification/restart3/probes/OriginalPrincipalPartsGeneratorFibreNonzeroV3.lean",
+      "receipt": "verification/restart3/probes/OriginalPrincipalPartsGeneratorFibreNonzeroV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/LocalizedPrincipalPartsGenerator.lean",
+      "candidate": "verification/restart3/probes/LocalizedPrincipalPartsGeneratorV2.lean",
+      "receipt": "verification/restart3/probes/LocalizedPrincipalPartsGeneratorV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

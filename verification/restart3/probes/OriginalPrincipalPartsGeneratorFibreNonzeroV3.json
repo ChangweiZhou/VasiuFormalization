@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalPartsGeneratorFibreNonzeroV3",
+  "source_sha256": "191e7d12eb4e63f07baf70ee424a10d672c9cf202988f786bbb97b57a5e654f0",
+  "exit_code": 0,
+  "elapsed_seconds": 12.317053923998174,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalPartsGeneratorFibreNonzeroV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalPartsGeneratorFibreNonzeroV3.log"
+}
