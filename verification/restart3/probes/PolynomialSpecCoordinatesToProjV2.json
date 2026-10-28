@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialSpecCoordinatesToProjV2",
+  "source_sha256": "afbabc15ef26e23b171ed18f3de90c0d8e58710d76b6d5458ac0fc9f00a15e01",
+  "exit_code": 0,
+  "elapsed_seconds": 6.130375152002671,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialSpecCoordinatesToProjV2.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialSpecCoordinatesToProjV2.log"
+}
