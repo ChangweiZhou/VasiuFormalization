@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TensorIdempotentUnitCoordinateDescentV1",
+  "source_sha256": "1d976c6cb6645010f89176a7a4a9a4dd0d0ed1565a92bef912e1677777d7ad3f",
+  "exit_code": 0,
+  "elapsed_seconds": 11.44371417799266,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TensorIdempotentUnitCoordinateDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/TensorIdempotentUnitCoordinateDescentV1.log"
+}

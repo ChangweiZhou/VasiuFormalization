@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TensorIdempotentFiniteFieldV1",
+  "source_sha256": "47209fa0653ef322c560670bb489fbe6f738e169fca264f461e2070f989a4781",
+  "exit_code": 0,
+  "elapsed_seconds": 6.332241720010643,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TensorIdempotentFiniteFieldV1.lean"
+  ],
+  "log": "verification/restart3/probes/TensorIdempotentFiniteFieldV1.log"
+}

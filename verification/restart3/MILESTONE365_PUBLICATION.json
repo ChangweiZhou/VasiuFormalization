@@ -1,0 +1,181 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 364,
+  "parent_commit": "eaab1f93289a621d9f2f00bbcc414bc5779f869a",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE365.md",
+      "original_sha256": "7243abaf2d2360879982963a016cdec8ebeddf2df211e3d44d8a61049e860f31",
+      "published_sha256": "7243abaf2d2360879982963a016cdec8ebeddf2df211e3d44d8a61049e860f31",
+      "git_blob": "01d389858fb517d5acc6c2a924a2bcae30580f6b"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalCompletionGoodFibre.lean",
+      "original_sha256": "6b610be93f23bfc62f6e13e2be4df097339d20c5f34d30b3a0fb98f8562b6cdd",
+      "published_sha256": "6b610be93f23bfc62f6e13e2be4df097339d20c5f34d30b3a0fb98f8562b6cdd",
+      "git_blob": "c6e80ea0c621f1efc3f5267d20544095fc3e1295"
+    },
+    {
+      "path": "verification/restart3/probes/LocalCompletionGoodFibreV3.json",
+      "original_sha256": "68631d1a197dd2a710e35c5d1af0399105468335c155d5924bdcd7d54833808a",
+      "published_sha256": "82d130538545f9b23d9300c527b2b157cf2590046a141ea1e29296b7fd93dac2",
+      "git_blob": "b0013b9cb7000e291c41249b5297dde4b0e37193"
+    },
+    {
+      "path": "verification/restart3/probes/LocalCompletionGoodFibreV3.log",
+      "original_sha256": "53e1cee3a63fbc74faf3f69b5ab2dfadeaa38fcb94eb5f033a18ebcdf729cea2",
+      "published_sha256": "53e1cee3a63fbc74faf3f69b5ab2dfadeaa38fcb94eb5f033a18ebcdf729cea2",
+      "git_blob": "806811d6e1108de95bfd0a39b5be76f7d3d238bc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LocalCompletionGoodFibre.json",
+      "original_sha256": "95a79ca3ff82968647a75d5bd5c44fe18eda9bd4b2e0928a902daff7a0890fd7",
+      "published_sha256": "b91d9dbff6b0dd6a53873366d1fc4837409490b52a7b5cceee7be3a3fd8c1885",
+      "git_blob": "ab218e9374b1834c9c17015111a0b4221100aab6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LocalCompletionGoodFibre.log",
+      "original_sha256": "53e1cee3a63fbc74faf3f69b5ab2dfadeaa38fcb94eb5f033a18ebcdf729cea2",
+      "published_sha256": "53e1cee3a63fbc74faf3f69b5ab2dfadeaa38fcb94eb5f033a18ebcdf729cea2",
+      "git_blob": "806811d6e1108de95bfd0a39b5be76f7d3d238bc"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperOriginalGeometricGoodFibre.lean",
+      "original_sha256": "3c076bf98707f6ee7e3c10f2d57fe159af7a0935160e890d02a332efc13c233c",
+      "published_sha256": "3c076bf98707f6ee7e3c10f2d57fe159af7a0935160e890d02a332efc13c233c",
+      "git_blob": "55aebfa6be7253aa118d1125331065e7f1167ca7"
+    },
+    {
+      "path": "verification/restart3/probes/ProperOriginalGeometricGoodFibreV1.json",
+      "original_sha256": "47ef81d0697404d911c68fdefd8ed55d99593dfce15735054099c344cb090dd0",
+      "published_sha256": "863822f9c3e7ca85d885965532a6e45b3384f5d0fa8c21987f9769fc8db3e5bf",
+      "git_blob": "e1f2b8cf24b5c3d2539451d07b370c6f936baff5"
+    },
+    {
+      "path": "verification/restart3/probes/ProperOriginalGeometricGoodFibreV1.log",
+      "original_sha256": "a7e1b526b4e0b353a348fda7425836743894f1a05032f6871c3bb5fbad4b3d42",
+      "published_sha256": "a7e1b526b4e0b353a348fda7425836743894f1a05032f6871c3bb5fbad4b3d42",
+      "git_blob": "183e2e4de5b2af45e7f06567494db344ba4fbc45"
+    },
+    {
+      "path": "RequestProject/Vasiu/TensorIdempotentUnitCoordinateDescent.lean",
+      "original_sha256": "1d976c6cb6645010f89176a7a4a9a4dd0d0ed1565a92bef912e1677777d7ad3f",
+      "published_sha256": "1d976c6cb6645010f89176a7a4a9a4dd0d0ed1565a92bef912e1677777d7ad3f",
+      "git_blob": "629acdbbdb621f58e31242e528d2798639e15031"
+    },
+    {
+      "path": "verification/restart3/probes/TensorIdempotentUnitCoordinateDescentV1.json",
+      "original_sha256": "497476bdaf4e307363b52a923958443ac0c486ae823702dd8c4842cb39fbffc0",
+      "published_sha256": "def13e85532175cded4ed9713c72244f324b82b9a727d573803942b3597cc205",
+      "git_blob": "777a1c976c0c8854eaf964b54ece2f1245be2817"
+    },
+    {
+      "path": "verification/restart3/probes/TensorIdempotentUnitCoordinateDescentV1.log",
+      "original_sha256": "8f7ddb0f4d001691e55deb7d98e60a1acd1d4d6bf78c94a5d464bb51e4e41dc4",
+      "published_sha256": "8f7ddb0f4d001691e55deb7d98e60a1acd1d4d6bf78c94a5d464bb51e4e41dc4",
+      "git_blob": "7be8efa09c313b8be2d4c688d797a56c70b3d845"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorIdempotentUnitCoordinateDescent.json",
+      "original_sha256": "43ab20770bbc1f8a5c5076de6ca5a35f4a82fab6f1cddfbdc1915e08bc6faddc",
+      "published_sha256": "42f12d52410b81d66ebff9215d818e8359efaccd39b0170eb71c6c6ca8bcffb5",
+      "git_blob": "4c259ea9f6414ad96a2efac25f8c5e0e50f05d6b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorIdempotentUnitCoordinateDescent.log",
+      "original_sha256": "8f7ddb0f4d001691e55deb7d98e60a1acd1d4d6bf78c94a5d464bb51e4e41dc4",
+      "published_sha256": "8f7ddb0f4d001691e55deb7d98e60a1acd1d4d6bf78c94a5d464bb51e4e41dc4",
+      "git_blob": "7be8efa09c313b8be2d4c688d797a56c70b3d845"
+    },
+    {
+      "path": "RequestProject/Vasiu/TensorUnitCoordinateSpecialization.lean",
+      "original_sha256": "386b9b6cd6be352c14e6e48fd2dbe2762b539e1a3bd06faf08762b2832ca5352",
+      "published_sha256": "386b9b6cd6be352c14e6e48fd2dbe2762b539e1a3bd06faf08762b2832ca5352",
+      "git_blob": "f4665a81182650188e9fbc4f17e0e6a291f49aab"
+    },
+    {
+      "path": "verification/restart3/probes/TensorUnitCoordinateSpecializationV2.json",
+      "original_sha256": "b7a0e31b6335f08f244792e7a002b10674d64a3cc58a0322503b2516fbae3c27",
+      "published_sha256": "b4d46422a0f2b541fc6282de33dfd1b2a88eaebb49ef3a092a4a399be56dbcfd",
+      "git_blob": "53f53e677188bc38e50146aa86a161d7a4f422ff"
+    },
+    {
+      "path": "verification/restart3/probes/TensorUnitCoordinateSpecializationV2.log",
+      "original_sha256": "464854e321b79b4b5ec4112cddb65dcc40e76bc37aa30bd263c074571f41dcd7",
+      "published_sha256": "464854e321b79b4b5ec4112cddb65dcc40e76bc37aa30bd263c074571f41dcd7",
+      "git_blob": "2d1aa0e65835bf4e5257cf16ea4c322b7413090f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorUnitCoordinateSpecialization.json",
+      "original_sha256": "bccc50218a94c91fbe7de42d78366d5c9b1c21aa8d91270f2ebee941b9e80f20",
+      "published_sha256": "3dd69b8ee0f02e0c5d2a87b68d0e0295bab085c8360dd15a93f1896b5204dce5",
+      "git_blob": "b48432c011b37136513d2fc2c9bdfcfdade58d1f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorUnitCoordinateSpecialization.log",
+      "original_sha256": "464854e321b79b4b5ec4112cddb65dcc40e76bc37aa30bd263c074571f41dcd7",
+      "published_sha256": "464854e321b79b4b5ec4112cddb65dcc40e76bc37aa30bd263c074571f41dcd7",
+      "git_blob": "2d1aa0e65835bf4e5257cf16ea4c322b7413090f"
+    },
+    {
+      "path": "RequestProject/Vasiu/TensorIdempotentFiniteField.lean",
+      "original_sha256": "47209fa0653ef322c560670bb489fbe6f738e169fca264f461e2070f989a4781",
+      "published_sha256": "47209fa0653ef322c560670bb489fbe6f738e169fca264f461e2070f989a4781",
+      "git_blob": "939290a2eea89077d87b132af9b3450727147a9f"
+    },
+    {
+      "path": "verification/restart3/probes/TensorIdempotentFiniteFieldV1.json",
+      "original_sha256": "dfe34e1bfa0106fed76b23032fac026937ef1af78346d63a49e905582f23c963",
+      "published_sha256": "4e8ac1285c548b6a1452ad4785832754a9938a434901568bafce071467d8450a",
+      "git_blob": "c5ff139ccc750901c1ed691abdbc4ab5135a8ffe"
+    },
+    {
+      "path": "verification/restart3/probes/TensorIdempotentFiniteFieldV1.log",
+      "original_sha256": "14e93ecc4c5a4e90872bd7be94bb6151197c643ac9aa53f12b42b344d7fd5067",
+      "published_sha256": "14e93ecc4c5a4e90872bd7be94bb6151197c643ac9aa53f12b42b344d7fd5067",
+      "git_blob": "b8ec7ea406a8610c4de2411eaf6f3941bda4fd82"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorIdempotentFiniteField.json",
+      "original_sha256": "077f212ba76796bf22bb5caf35c141f60d53e19ea73ccc1878dce930aa04bdc6",
+      "published_sha256": "65f798d3ff146c61b33ff6d9348c80f5b6eeb8546d866b1118229897ee92464a",
+      "git_blob": "1d55af78b168706f0a828c2c6620c7a73502fb0c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorIdempotentFiniteField.log",
+      "original_sha256": "14e93ecc4c5a4e90872bd7be94bb6151197c643ac9aa53f12b42b344d7fd5067",
+      "published_sha256": "14e93ecc4c5a4e90872bd7be94bb6151197c643ac9aa53f12b42b344d7fd5067",
+      "git_blob": "b8ec7ea406a8610c4de2411eaf6f3941bda4fd82"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/LocalCompletionGoodFibre.lean",
+      "candidate": "verification/restart3/probes/LocalCompletionGoodFibreV3.lean",
+      "receipt": "verification/restart3/probes/LocalCompletionGoodFibreV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProperOriginalGeometricGoodFibre.lean",
+      "candidate": "verification/restart3/probes/ProperOriginalGeometricGoodFibreV1.lean",
+      "receipt": "verification/restart3/probes/ProperOriginalGeometricGoodFibreV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/TensorIdempotentUnitCoordinateDescent.lean",
+      "candidate": "verification/restart3/probes/TensorIdempotentUnitCoordinateDescentV1.lean",
+      "receipt": "verification/restart3/probes/TensorIdempotentUnitCoordinateDescentV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/TensorUnitCoordinateSpecialization.lean",
+      "candidate": "verification/restart3/probes/TensorUnitCoordinateSpecializationV2.lean",
+      "receipt": "verification/restart3/probes/TensorUnitCoordinateSpecializationV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/TensorIdempotentFiniteField.lean",
+      "candidate": "verification/restart3/probes/TensorIdempotentFiniteFieldV1.lean",
+      "receipt": "verification/restart3/probes/TensorIdempotentFiniteFieldV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

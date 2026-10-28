@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalCompletionGoodFibreV3",
+  "source_sha256": "6b610be93f23bfc62f6e13e2be4df097339d20c5f34d30b3a0fb98f8562b6cdd",
+  "exit_code": 0,
+  "elapsed_seconds": 8.662231119000353,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalCompletionGoodFibreV3.lean"
+  ],
+  "log": "verification/restart3/probes/LocalCompletionGoodFibreV3.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.TensorIdempotentFiniteField",
+  "module": "RequestProject.Vasiu.TensorIdempotentFiniteField",
+  "source_sha256": "47209fa0653ef322c560670bb489fbe6f738e169fca264f461e2070f989a4781",
+  "exit_code": 0,
+  "elapsed_seconds": 7.321096910003689,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/TensorIdempotentFiniteField.olean",
+    "RequestProject/Vasiu/TensorIdempotentFiniteField.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.TensorIdempotentFiniteField.log"
+}
