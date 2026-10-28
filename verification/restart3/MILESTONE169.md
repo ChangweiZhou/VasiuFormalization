@@ -1,0 +1,11 @@
+# M169 — Genuine global multiplication of original divisor sections
+
+For the original smooth relative-dimension-one abelian family over ANY base, every pair of nonnegative orders m,n now has an actual bilinear product of original divisor sections L_m × L_n → L_(m+n) on EVERY carrier open. It is restriction-natural and sends the two actual effective-unit sections to the actual effective-unit section of the sum order. No rational-function model, supplied multiplication, flat base change, reducedness, or noetherian hypothesis is used.
+
+The construction produces shared-equation Cartier frames and their all-subopen product law. Regular bilinear cancellation proves uniqueness on each Cartier chart. Fresh affine refinements and regular restriction then prove compatibility on arbitrary overlaps. The target sheaf is genuinely glued, with bilinearity and restriction naturality proved by separatedness; the proof does not pretend that bilinear-domain data are ordinary linear sheaf morphisms. A produced point-indexed Cartier cover supplies every input to the global endpoint.
+
+The native pushforward sections over each base open now carry the actual Γ(S,V)-bilinear product, with actual restriction and constant-product readbacks. Fixing the left factor to its actual effective unit produces a genuine module morphism, proved equal to the original divisor order inclusion by regular unit cancellation. These statements use the existing native scalar actions without replacement.
+
+All exact focused checks retain the 180-second / 200,000-heartbeat / 6.5-GB limits and print only standard axioms. The global endpoint checks in 10.1 seconds. Failed drafts and binaries are excluded; named builds only serve downstream imports. Explicit subordinate-open arguments avoid unnecessary elaboration, without raising limits.
+
+Remaining: further product algebra laws, actual leading-pole coefficient compatibility, monomial bases and the cubic relation, and the actual family Weierstrass model. This milestone constructs binary multiplication; it does not yet assert a fully packaged graded algebra, associativity/commutativity API, cubic relation, or embedding. General nonnoetherian-source relative pushforward freeness/base change remains open.

@@ -1,0 +1,10 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/ModuleBilinearSectionGluingV1.lean:99:43: warning: This simp argument is unused:
+  RingHom.id_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵g̵l̵u̵e̵S̵e̵c̵t̵i̵o̵n̵_̵r̵e̵s̵t̵r̵i̵c̵t̵,̵P̵.̵m̵a̵p̵_̵s̵m̵u̵l̵,̵M̵.̵m̵a̵p̵_̵s̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵_̵r̵o̵o̵t̵_̵.̵m̵a̵p̵_̵s̵m̵u̵l̵,̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵R̵i̵n̵g̵H̵o̵m̵.̵i̵d̵_̵a̵p̵p̵l̵y̵]̵[̲g̲l̲u̲e̲S̲e̲c̲t̲i̲o̲n̲_̲r̲e̲s̲t̲r̲i̲c̲t̲,̲ ̲P̲.̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲M̲.̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲_̲r̲o̲o̲t̲_̲.̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.ModuleBilinearGlue.glueBilinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ModuleBilinearGlue.gluedLocalBilinearMap' depends on axioms: [propext, Classical.choice, Quot.sound]

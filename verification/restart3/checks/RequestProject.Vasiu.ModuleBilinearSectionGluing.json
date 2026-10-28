@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModuleBilinearSectionGluing",
+  "module": "RequestProject.Vasiu.ModuleBilinearSectionGluing",
+  "source_sha256": "590747434d7b317456f10c9a3f05753b4b5a7d46c3ae1f776a3dd0040b23d40a",
+  "exit_code": 0,
+  "elapsed_seconds": 7.693990983003459,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModuleBilinearSectionGluing.olean",
+    "RequestProject/Vasiu/ModuleBilinearSectionGluing.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModuleBilinearSectionGluing.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDivisorBilinearOverlapV1",
+  "source_sha256": "a4b5ab53cc8a067505f3ca65537e46caeda3d6591b9466858e0759b314af2ffb",
+  "exit_code": 0,
+  "elapsed_seconds": 6.392151791995275,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDivisorBilinearOverlapV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDivisorBilinearOverlapV1.log"
+}

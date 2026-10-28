@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FramedBilinearEffectiveUnitV3",
+  "source_sha256": "54b9ef8c42ed54d0bd4f133e4f4c50d8a35f4aceeb1c0620ebd186bfb8e49a5c",
+  "exit_code": 0,
+  "elapsed_seconds": 7.541567554995709,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FramedBilinearEffectiveUnitV3.lean"
+  ],
+  "log": "verification/restart3/probes/FramedBilinearEffectiveUnitV3.log"
+}

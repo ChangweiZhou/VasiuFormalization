@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "BilinearRegularFrameCancellationV1",
+  "source_sha256": "5fdd90fdb17d521a362f96a637ca06df087009dc93920006b7dc153eccb3588b",
+  "exit_code": 0,
+  "elapsed_seconds": 2.518499100999179,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/BilinearRegularFrameCancellationV1.lean"
+  ],
+  "log": "verification/restart3/probes/BilinearRegularFrameCancellationV1.log"
+}
