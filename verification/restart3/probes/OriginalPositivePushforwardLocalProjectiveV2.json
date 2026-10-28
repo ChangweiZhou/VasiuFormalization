@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPositivePushforwardLocalProjectiveV2",
+  "source_sha256": "f886a1b6beaba77a9af5588b9f1d8fce5a8c8ca41c1f44bfe60226d68fdf2764",
+  "exit_code": 0,
+  "elapsed_seconds": 14.002683574999537,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPositivePushforwardLocalProjectiveV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPositivePushforwardLocalProjectiveV2.log"
+}

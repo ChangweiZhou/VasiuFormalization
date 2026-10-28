@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedPositiveArbitraryBaseChangeV1",
+  "source_sha256": "3412478461060d077fc36e07d3c644957caab2af78b375d86b6794db08dedaf1",
+  "exit_code": 0,
+  "elapsed_seconds": 17.183154813999863,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedPositiveArbitraryBaseChangeV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedPositiveArbitraryBaseChangeV1.log"
+}
