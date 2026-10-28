@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeHomologyOpcyclesFunctorV1",
+  "source_sha256": "8d468ffa931cb5d50abf84da4c0e3ce4ea90af42d94480622e51e00833b83607",
+  "exit_code": 0,
+  "elapsed_seconds": 2.983949313987978,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeHomologyOpcyclesFunctorV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeHomologyOpcyclesFunctorV1.log"
+}

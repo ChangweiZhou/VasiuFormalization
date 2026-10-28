@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LinearMapOfSeparatingCoordinatesV2",
+  "source_sha256": "abc4a33e082905b2cb25c3d8653b07984484e581816b8a1b1d50c4a8bdb75e7b",
+  "exit_code": 0,
+  "elapsed_seconds": 2.9984621300100116,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LinearMapOfSeparatingCoordinatesV2.lean"
+  ],
+  "log": "verification/restart3/probes/LinearMapOfSeparatingCoordinatesV2.log"
+}
