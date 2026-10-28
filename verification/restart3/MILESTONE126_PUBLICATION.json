@@ -1,0 +1,88 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 125,
+  "parent_commit": "8015ee806e5dd4f19377f95c6ab18573f45fe19b",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE126.md",
+      "original_sha256": "3e2bedc7c9ac8edd2c3500b4697a438eee812f859f8ce1c3094e678c01af71ea",
+      "published_sha256": "3e2bedc7c9ac8edd2c3500b4697a438eee812f859f8ce1c3094e678c01af71ea",
+      "git_blob": "223ae1d031890a514ac5f634d1320ee7f466a96b"
+    },
+    {
+      "path": "RequestProject/Vasiu/AugmentedCechUniversalCoefficients.lean",
+      "original_sha256": "a1cf6763ec59ee4edd8557268ad4f0924ee5ed8c781628e9483247755f242e4a",
+      "published_sha256": "a1cf6763ec59ee4edd8557268ad4f0924ee5ed8c781628e9483247755f242e4a",
+      "git_blob": "cd7d56447341283a6230e17adfa3aaa602bb02fe"
+    },
+    {
+      "path": "verification/restart3/probes/AugmentedCechUniversalCoefficientsV3.json",
+      "original_sha256": "f5899eeeb930ba780f7d5fdc6546f371fbc12fd257d02a32dccd20d8ed12c180",
+      "published_sha256": "de78c6a7a3f913f8a7f7cc0d64511e06b4c64fc1c21a4ff94e5a1de15302e346",
+      "git_blob": "b43e8c4eec65de0f2da803a082712822f005f174"
+    },
+    {
+      "path": "verification/restart3/probes/AugmentedCechUniversalCoefficientsV3.log",
+      "original_sha256": "cad2be734081423a22a734cff2b4b871baba8c69d5866cdb886d761e08c46f1e",
+      "published_sha256": "cad2be734081423a22a734cff2b4b871baba8c69d5866cdb886d761e08c46f1e",
+      "git_blob": "87c39137746562ce47dc4ddd0499640c1c407d32"
+    },
+    {
+      "path": "RequestProject/Vasiu/StructuralUnitUniversalCoefficients.lean",
+      "original_sha256": "3ba3f58157fa4569f8cb0edbff37a6960e5d343bebbbde5f78370689c5e0021e",
+      "published_sha256": "3ba3f58157fa4569f8cb0edbff37a6960e5d343bebbbde5f78370689c5e0021e",
+      "git_blob": "d0d7f1e050bf3d0df703be02e6e38b9a47ba5070"
+    },
+    {
+      "path": "verification/restart3/probes/StructuralUnitUniversalCoefficientsV1.json",
+      "original_sha256": "1eda670ef9e9b9fc710795af6a3fec2f77e76253a329554185a7a1a1c669895f",
+      "published_sha256": "4f259fb3dda0b1af9ba35eefe1ee55325a1720e04c9aa58dfd5840189462189d",
+      "git_blob": "79e8b13073f98cff6511f921037f5207d1c02b42"
+    },
+    {
+      "path": "verification/restart3/probes/StructuralUnitUniversalCoefficientsV1.log",
+      "original_sha256": "1ba9b45a54da273c9ac7783f1aa68b7a12cefea5ebc0cca7441b482df8b30417",
+      "published_sha256": "1ba9b45a54da273c9ac7783f1aa68b7a12cefea5ebc0cca7441b482df8b30417",
+      "git_blob": "1029a4ba937bfd97a959d273451677343a19a6cf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AugmentedCechUniversalCoefficients.json",
+      "original_sha256": "03a8829739712ff6011bdee4a26831da03c68a1786d1509343b36402a2974e24",
+      "published_sha256": "ca0f19ddc832650a0111aa1e25a5437e7d1eff9b8b69ff504460104a5dccb8c0",
+      "git_blob": "5f12e29bf1a5cf6e2df93d6ea90a9223f956daac"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AugmentedCechUniversalCoefficients.log",
+      "original_sha256": "cad2be734081423a22a734cff2b4b871baba8c69d5866cdb886d761e08c46f1e",
+      "published_sha256": "cad2be734081423a22a734cff2b4b871baba8c69d5866cdb886d761e08c46f1e",
+      "git_blob": "87c39137746562ce47dc4ddd0499640c1c407d32"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StructuralUnitCechCokernelFlat.json",
+      "original_sha256": "a1381e8fd5062af3f7e5122ae7d7b46ecfb9bc9184d4efa68454e0ca130c9bf0",
+      "published_sha256": "208c40ad824f600674664ff258ed6570660bed324e15a782bd40978392bc2945",
+      "git_blob": "8d24d6ecb0c75a7daae64dcdc0e7d6b96bd1140a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StructuralUnitCechCokernelFlat.log",
+      "original_sha256": "3bbfea246f6a96dfbba9a4e4bf3026f342cd571f60d5925596f33b76cac361bc",
+      "published_sha256": "3bbfea246f6a96dfbba9a4e4bf3026f342cd571f60d5925596f33b76cac361bc",
+      "git_blob": "5655b1b8ecf0e2d35c86d84512925ee4815f74c6"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AugmentedCechUniversalCoefficients.lean",
+      "candidate": "verification/restart3/probes/AugmentedCechUniversalCoefficientsV3.lean",
+      "receipt": "verification/restart3/probes/AugmentedCechUniversalCoefficientsV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StructuralUnitUniversalCoefficients.lean",
+      "candidate": "verification/restart3/probes/StructuralUnitUniversalCoefficientsV1.lean",
+      "receipt": "verification/restart3/probes/StructuralUnitUniversalCoefficientsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
