@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FilteredCubicChartTwoMonicRegularV1",
+  "source_sha256": "80672ba7bd1b49e765ecfa6cc0b8a2c1e8c64a64c339c4f5cff41e367bbb7bbb",
+  "exit_code": 0,
+  "elapsed_seconds": 4.421988760004751,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FilteredCubicChartTwoMonicRegularV1.lean"
+  ],
+  "log": "verification/restart3/probes/FilteredCubicChartTwoMonicRegularV1.log"
+}
