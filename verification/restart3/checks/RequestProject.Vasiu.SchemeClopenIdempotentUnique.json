@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SchemeClopenIdempotentUnique",
+  "module": "RequestProject.Vasiu.SchemeClopenIdempotentUnique",
+  "source_sha256": "6a9803353367e1e60922f0b5a65e7a0d9962fafbe0c281565fc825b67631cfc0",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5366193130030297,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SchemeClopenIdempotentUnique.olean",
+    "RequestProject/Vasiu/SchemeClopenIdempotentUnique.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SchemeClopenIdempotentUnique.log"
+}

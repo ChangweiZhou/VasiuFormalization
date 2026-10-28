@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SchemeClopenIdempotentUniqueV2",
+  "source_sha256": "6a9803353367e1e60922f0b5a65e7a0d9962fafbe0c281565fc825b67631cfc0",
+  "exit_code": 0,
+  "elapsed_seconds": 4.095327689006808,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SchemeClopenIdempotentUniqueV2.lean"
+  ],
+  "log": "verification/restart3/probes/SchemeClopenIdempotentUniqueV2.log"
+}
