@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientTensorCompletionZeroTermV1",
+  "source_sha256": "8130e340a55d094ee6c1b1184f61938042b07b858cc349ec351cc5a914a56328",
+  "exit_code": 0,
+  "elapsed_seconds": 2.674409903003834,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientTensorCompletionZeroTermV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientTensorCompletionZeroTermV1.log"
+}

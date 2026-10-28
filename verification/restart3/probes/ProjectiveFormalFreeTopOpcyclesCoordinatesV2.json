@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeTopOpcyclesCoordinatesV2",
+  "source_sha256": "3d96431c4df8be3a7b3d43463b2fde480ad1ec6cd27cc4ea5c4b0c14af561210",
+  "exit_code": 0,
+  "elapsed_seconds": 23.891284744997392,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeTopOpcyclesCoordinatesV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeTopOpcyclesCoordinatesV2.log"
+}

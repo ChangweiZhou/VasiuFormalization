@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentCompletedMiddleHomologyZeroV3",
+  "source_sha256": "0d49585d1b23758cd1ee38f14c731adadcc0ceb0a69f427dba2759260c2e1262",
+  "exit_code": 0,
+  "elapsed_seconds": 7.419652819997282,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentCompletedMiddleHomologyZeroV3.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentCompletedMiddleHomologyZeroV3.log"
+}
