@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentFullCoordinateMapV2",
+  "source_sha256": "2e9e7dc44a47d22c1f7d9735b0ee55f3f1ca054e1c2806eb9779d6dea43ed017",
+  "exit_code": 0,
+  "elapsed_seconds": 2.7290601279964903,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentFullCoordinateMapV2.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentFullCoordinateMapV2.log"
+}
