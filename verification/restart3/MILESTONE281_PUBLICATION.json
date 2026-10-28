@@ -1,0 +1,157 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 280,
+  "parent_commit": "14d677dbf07c1b91fb4834d3447e9a754a2733ca",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE281.md",
+      "original_sha256": "10fb477ab049bfacb6a7985a9c63f726571d3a80d7fd77e7bfca9a4054a958e0",
+      "published_sha256": "10fb477ab049bfacb6a7985a9c63f726571d3a80d7fd77e7bfca9a4054a958e0",
+      "git_blob": "c5d4402551c29ecafc0bab87d2852e3fad312a92"
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentWeightAlternatingCochains.lean",
+      "original_sha256": "d785086fef0e35ac1050066c58ef5a57a6a75ae76b46b8b5e5be5fdf110d2895",
+      "published_sha256": "d785086fef0e35ac1050066c58ef5a57a6a75ae76b46b8b5e5be5fdf110d2895",
+      "git_blob": "d0ceb62f4dcab305ce0506b00469276cff10443d"
+    },
+    {
+      "path": "verification/restart3/probes/LaurentWeightAlternatingCochainsV3.json",
+      "original_sha256": "1dc6352a589661adb9b31727b1d50cebf9466382cba0c9ca39f44e466ecc58fe",
+      "published_sha256": "0f3dcedf3346680658b6e27391dd75f46c1514c7adf3ec6c65d643c93a535342",
+      "git_blob": "689c27f012fc794ecdcb695f7f1a5c3016312deb"
+    },
+    {
+      "path": "verification/restart3/probes/LaurentWeightAlternatingCochainsV3.log",
+      "original_sha256": "7db63d3e4976c689a46f9af994f624394055039918c6e337eedaeb398bce5a43",
+      "published_sha256": "7db63d3e4976c689a46f9af994f624394055039918c6e337eedaeb398bce5a43",
+      "git_blob": "727ba007f6dea1a6857f2b349f90e148ec2f6819"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LaurentWeightAlternatingCochains.json",
+      "original_sha256": "f217f99ed5d4ab3cc86aac9096c170cd9c7054ee6234b9541a8aa02ed5ebab52",
+      "published_sha256": "03a73a37ba13ac88e011cde1dcbddb11c6aa3e1820c574f2325bd349a9236bb8",
+      "git_blob": "ccfa6259e9a51e081110c1c00d96a406794efb27"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LaurentWeightAlternatingCochains.log",
+      "original_sha256": "ff315a860cd45d5d13460153728c7a3d7381180acdc3bbef95c8941ae0a651be",
+      "published_sha256": "ff315a860cd45d5d13460153728c7a3d7381180acdc3bbef95c8941ae0a651be",
+      "git_blob": "9bfcc1de6cbc6126b5adfb728bacd64fc79996c4"
+    },
+    {
+      "path": "RequestProject/Vasiu/LaurentWeightAlternatingExactness.lean",
+      "original_sha256": "dbb349d9cc2498381ff2f8508d8211b984e30780ca3de294838c609321f578f9",
+      "published_sha256": "dbb349d9cc2498381ff2f8508d8211b984e30780ca3de294838c609321f578f9",
+      "git_blob": "55f6a0a4dec85b081787e1057e072cff8862475b"
+    },
+    {
+      "path": "verification/restart3/probes/LaurentWeightAlternatingExactnessV2.json",
+      "original_sha256": "8c7432b00a55fae59555fbd891f92269a43668ef1c6bb536cf9eca20e96d5d58",
+      "published_sha256": "2e4b2fe786154b43faa5b31101db63d1c689fd0a6857809a3fda3f472c9fc0b5",
+      "git_blob": "492f8cc6bbfecc9e98fe81c2365ad3680428457d"
+    },
+    {
+      "path": "verification/restart3/probes/LaurentWeightAlternatingExactnessV2.log",
+      "original_sha256": "0b637d3f5252c754f272be67182404cbef46d4918b982e06f95b68008399a854",
+      "published_sha256": "0b637d3f5252c754f272be67182404cbef46d4918b982e06f95b68008399a854",
+      "git_blob": "29e9448fdf1c69b5c8c12b949726dc71b49c7774"
+    },
+    {
+      "path": "RequestProject/Vasiu/PartialLaurentLocalization.lean",
+      "original_sha256": "91236e20ec70449de4f8bb42e54a34a795ed852eaea65d44aa92ed86af69e2a5",
+      "published_sha256": "91236e20ec70449de4f8bb42e54a34a795ed852eaea65d44aa92ed86af69e2a5",
+      "git_blob": "a3a45dc5db8752bdba7905c4f5dbb21c1f21e67e"
+    },
+    {
+      "path": "verification/restart3/probes/PartialLaurentLocalizationV3.json",
+      "original_sha256": "ecbfae018263d4c465b6b56058f509506bcf2558120ef55919911f8d6472526d",
+      "published_sha256": "d2070bf7934f84e5b5ede7e91348977e777554476e3b4aa8d34efa00d28510ad",
+      "git_blob": "5f7e8aac31547e4409887b0486ea5e8ac0fcadc9"
+    },
+    {
+      "path": "verification/restart3/probes/PartialLaurentLocalizationV3.log",
+      "original_sha256": "d99720dfba555440f0bceafa08d773f0c4d446f4edc83d753d055126662db4a8",
+      "published_sha256": "d99720dfba555440f0bceafa08d773f0c4d446f4edc83d753d055126662db4a8",
+      "git_blob": "2dfac454219a9f4dcc86938bf5a0359265b79f2b"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealPowerGeometricThickening.lean",
+      "original_sha256": "481565a445f5d94611d5810c74417d337ed0d73c20c738d0ec67ea984b25c7c4",
+      "published_sha256": "481565a445f5d94611d5810c74417d337ed0d73c20c738d0ec67ea984b25c7c4",
+      "git_blob": "93de9ff648a99b802a52d04b6a6a09f77670f0de"
+    },
+    {
+      "path": "verification/restart3/probes/IdealPowerGeometricThickeningV3.json",
+      "original_sha256": "07fbcc8fa7a9c961aa5556e4e0d5a32af783f2b490c539ad175cfc007da9b614",
+      "published_sha256": "f34b92d9421e43931417a0da56072872b862cff20949837c5cb814006876dfb3",
+      "git_blob": "cdd9e698a91ddef8a14cd8fdc908871a7d33e8f7"
+    },
+    {
+      "path": "verification/restart3/probes/IdealPowerGeometricThickeningV3.log",
+      "original_sha256": "273938437a1ce5ea84234b865000fedf1527921b3650b8d384f9ae5a6145f0b6",
+      "published_sha256": "273938437a1ce5ea84234b865000fedf1527921b3650b8d384f9ae5a6145f0b6",
+      "git_blob": "f489ca9de59641ded3772140bbdb841d2e9360ea"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IdealPowerGeometricThickening.json",
+      "original_sha256": "2599eb76bb3cb59f7f8cf9f5317a716a96afb7939766f5215c430439e157f65a",
+      "published_sha256": "f9e401185b106bd70de737b5cef55064890356776379c427833648ba9e57be12",
+      "git_blob": "51fcb0323e4c837badacdbda63c378a2847af719"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IdealPowerGeometricThickening.log",
+      "original_sha256": "273938437a1ce5ea84234b865000fedf1527921b3650b8d384f9ae5a6145f0b6",
+      "published_sha256": "273938437a1ce5ea84234b865000fedf1527921b3650b8d384f9ae5a6145f0b6",
+      "git_blob": "f489ca9de59641ded3772140bbdb841d2e9360ea"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdealPowerCompatibleIdempotents.lean",
+      "original_sha256": "3065950a67f823cfd27d4229f19e2f683ece0a8f1fbe370c2c2a4650474d0f37",
+      "published_sha256": "3065950a67f823cfd27d4229f19e2f683ece0a8f1fbe370c2c2a4650474d0f37",
+      "git_blob": "fe4474be0fe5e66270ab404dd5977c47e765f8a5"
+    },
+    {
+      "path": "verification/restart3/probes/IdealPowerCompatibleIdempotentsV2.json",
+      "original_sha256": "f8b5051880a570cb504eab0d08044134ed7af2f5e720dd5ddca6d9280d11e0de",
+      "published_sha256": "bb5892d336c0483188cc51029f42af97ed5639342aa555b18aedb56fa78780f4",
+      "git_blob": "829cb0ce2e0259fbc49835a183f5aab4688b8163"
+    },
+    {
+      "path": "verification/restart3/probes/IdealPowerCompatibleIdempotentsV2.log",
+      "original_sha256": "f4ae71926b2d85b5234e8f71a5c4191171cb62487436f65536c5e8f4fbbe00fb",
+      "published_sha256": "f4ae71926b2d85b5234e8f71a5c4191171cb62487436f65536c5e8f4fbbe00fb",
+      "git_blob": "31904b6319202bb1e211abe0d60b8c846f937d28"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/LaurentWeightAlternatingCochains.lean",
+      "candidate": "verification/restart3/probes/LaurentWeightAlternatingCochainsV3.lean",
+      "receipt": "verification/restart3/probes/LaurentWeightAlternatingCochainsV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/LaurentWeightAlternatingExactness.lean",
+      "candidate": "verification/restart3/probes/LaurentWeightAlternatingExactnessV2.lean",
+      "receipt": "verification/restart3/probes/LaurentWeightAlternatingExactnessV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PartialLaurentLocalization.lean",
+      "candidate": "verification/restart3/probes/PartialLaurentLocalizationV3.lean",
+      "receipt": "verification/restart3/probes/PartialLaurentLocalizationV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IdealPowerGeometricThickening.lean",
+      "candidate": "verification/restart3/probes/IdealPowerGeometricThickeningV3.lean",
+      "receipt": "verification/restart3/probes/IdealPowerGeometricThickeningV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IdealPowerCompatibleIdempotents.lean",
+      "candidate": "verification/restart3/probes/IdealPowerCompatibleIdempotentsV2.lean",
+      "receipt": "verification/restart3/probes/IdealPowerCompatibleIdempotentsV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

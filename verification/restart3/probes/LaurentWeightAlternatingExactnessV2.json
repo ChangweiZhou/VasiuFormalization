@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LaurentWeightAlternatingExactnessV2",
+  "source_sha256": "dbb349d9cc2498381ff2f8508d8211b984e30780ca3de294838c609321f578f9",
+  "exit_code": 0,
+  "elapsed_seconds": 4.028529199989862,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LaurentWeightAlternatingExactnessV2.lean"
+  ],
+  "log": "verification/restart3/probes/LaurentWeightAlternatingExactnessV2.log"
+}
