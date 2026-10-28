@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealPowerAdicGlobalSectionsKernelV2",
+  "source_sha256": "074de9792b82f7d4ec2592cdab8dc1e604955579d043e2f10e8302315783ea96",
+  "exit_code": 0,
+  "elapsed_seconds": 17.327856592004537,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealPowerAdicGlobalSectionsKernelV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealPowerAdicGlobalSectionsKernelV2.log"
+}
