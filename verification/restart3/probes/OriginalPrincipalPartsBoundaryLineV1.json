@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalPartsBoundaryLineV1",
+  "source_sha256": "adac2d846d91844740515dd5e7349049cef5c65eb3692ce2e7bb034616c7d0b2",
+  "exit_code": 0,
+  "elapsed_seconds": 10.777766538998549,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalPartsBoundaryLineV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalPartsBoundaryLineV1.log"
+}

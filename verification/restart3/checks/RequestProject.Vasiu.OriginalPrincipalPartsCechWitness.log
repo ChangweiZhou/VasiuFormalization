@@ -1,0 +1,13 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/OriginalPrincipalPartsCechWitness.lean:78:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.AbelianSchemeCore.PrincipalPartsCechWitness.cochain_cycle`:
+  [SmoothOfRelativeDimension 1 A.hom]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SmoothOfRelativeDimension 1 A.hom] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.AbelianSchemeCore.exists_principalPartsCechWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AbelianSchemeCore.exists_finite_principalPartsCechWitness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.PrincipalPartsCechWitness.cochain_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
