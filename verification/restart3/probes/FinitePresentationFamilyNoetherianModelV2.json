@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FinitePresentationFamilyNoetherianModelV2",
+  "source_sha256": "7db5e3f28aa98ef8a98d91c498848e1cba3f5096e2575eb984f2981f634f5a37",
+  "exit_code": 0,
+  "elapsed_seconds": 7.712218370994378,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FinitePresentationFamilyNoetherianModelV2.lean"
+  ],
+  "log": "verification/restart3/probes/FinitePresentationFamilyNoetherianModelV2.log"
+}

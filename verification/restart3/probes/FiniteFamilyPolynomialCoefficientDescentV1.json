@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteFamilyPolynomialCoefficientDescentV1",
+  "source_sha256": "69da7a22bee32fe6ea159a1d52d6f922aaca50250e9c5f2af3bc7857053268b2",
+  "exit_code": 0,
+  "elapsed_seconds": 2.084527931998309,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteFamilyPolynomialCoefficientDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteFamilyPolynomialCoefficientDescentV1.log"
+}
