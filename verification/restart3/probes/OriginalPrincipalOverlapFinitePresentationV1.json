@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalOverlapFinitePresentationV1",
+  "source_sha256": "07abbe3863a92629567cc942fb781600e31f5865b26b3489c8d6a9d55b59f53e",
+  "exit_code": 0,
+  "elapsed_seconds": 7.342606092999631,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalOverlapFinitePresentationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalOverlapFinitePresentationV1.log"
+}

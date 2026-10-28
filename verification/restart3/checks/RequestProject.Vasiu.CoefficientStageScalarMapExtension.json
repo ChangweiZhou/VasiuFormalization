@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientStageScalarMapExtension",
+  "module": "RequestProject.Vasiu.CoefficientStageScalarMapExtension",
+  "source_sha256": "02db7e341dbb9ab47cdd04f15b140339985c5b85adaae293c16c09c7cb11f00b",
+  "exit_code": 0,
+  "elapsed_seconds": 20.627047141999356,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientStageScalarMapExtension.olean",
+    "RequestProject/Vasiu/CoefficientStageScalarMapExtension.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageScalarMapExtension.log"
+}
