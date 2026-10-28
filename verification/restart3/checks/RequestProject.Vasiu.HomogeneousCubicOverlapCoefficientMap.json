@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.HomogeneousCubicOverlapCoefficientMap",
+  "module": "RequestProject.Vasiu.HomogeneousCubicOverlapCoefficientMap",
+  "source_sha256": "150e684d737d5821d8f45ee69ea11a715f50432e2421203ab1b7bf7716857302",
+  "exit_code": 0,
+  "elapsed_seconds": 10.380721021996578,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/HomogeneousCubicOverlapCoefficientMap.olean",
+    "RequestProject/Vasiu/HomogeneousCubicOverlapCoefficientMap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.HomogeneousCubicOverlapCoefficientMap.log"
+}
