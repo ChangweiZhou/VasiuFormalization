@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NatGradingIntExtension",
+  "module": "RequestProject.Vasiu.NatGradingIntExtension",
+  "source_sha256": "4a477a55f62eb500502bf1f8b1529e68cac0b1249e42f210f3824c7e68015d96",
+  "exit_code": 0,
+  "elapsed_seconds": 4.950335298999562,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NatGradingIntExtension.olean",
+    "RequestProject/Vasiu/NatGradingIntExtension.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NatGradingIntExtension.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentTopResidualGeneratorsV1",
+  "source_sha256": "8c2489fa1e49c90fecb5fffadba9d529a3d14b62d2892428dfe0bd2402e2e198",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0772012770030415,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentTopResidualGeneratorsV1.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentTopResidualGeneratorsV1.log"
+}

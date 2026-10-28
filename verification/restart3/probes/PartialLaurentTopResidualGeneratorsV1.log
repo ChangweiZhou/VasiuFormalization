@@ -1,0 +1,22 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PartialLaurentTopResidualGeneratorsV1.lean:47:14: warning: This simp argument is unused:
+  Finsupp.filter_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵,̵F̵i̵n̵s̵u̵p̵p̵.̵f̵i̵l̵t̵e̵r̵_̵a̵p̵p̵l̵y̵,̵h̵h̵]̵[̲a̲,̲ ̲h̲h̲]̲ at hne
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PartialLaurentTopResidualGeneratorsV1.lean:59:37: warning: This simp argument is unused:
+  Finsupp.filter_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵,̵F̵i̵n̵s̵u̵p̵p̵.̵f̵i̵l̵t̵e̵r̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵g̵]̵[̲a̲,̲ ̲h̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PartialLaurentTopResidualGeneratorsV1.lean:76:14: warning: This simp argument is unused:
+  Finsupp.filter_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵,̵F̵i̵n̵s̵u̵p̵p̵.̵f̵i̵l̵t̵e̵r̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵g̵,̵p̵a̵r̵t̵i̵a̵l̵L̵a̵u̵r̵e̵n̵t̵C̵o̵e̵f̵f̵i̵c̵i̵e̵n̵t̵]̵[̲a̲,̲ ̲h̲n̲e̲g̲,̲ ̲p̲a̲r̲t̲i̲a̲l̲L̲a̲u̲r̲e̲n̲t̲C̲o̲e̲f̲f̲i̲c̲i̲e̲n̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.partialLaurent_top_residual_generators' depends on axioms: [propext, Classical.choice, Quot.sound]

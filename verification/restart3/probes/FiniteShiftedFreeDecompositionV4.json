@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteShiftedFreeDecompositionV4",
+  "source_sha256": "7d5052ba140a11b9ea7c6402231ad1ad064453f956765ab505d5cadcca784eca",
+  "exit_code": 0,
+  "elapsed_seconds": 2.9335031770024216,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteShiftedFreeDecompositionV4.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteShiftedFreeDecompositionV4.log"
+}

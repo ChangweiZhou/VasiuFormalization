@@ -1,0 +1,7 @@
+# M288 — Actual shifted graded free modules and ordered Laurent support
+
+The literal shifted finite free module has its native finite-support integer decomposition, arbitrary basis shifts, graded scalar action, and component-commuting finite generating map. The native polynomial natural grading is honestly extended by zero in negative degrees, including graded multiplication; no polynomial integer grading is assumed. These are finite syzygy prerequisites, not a terminating free resolution or kernel projectivity claim.
+
+Ordered Laurent coefficient data now PRODUCE alternating forms with exact sorted readbacks and actual negative-exponent support; no alternating-realization hypothesis is inserted here. Ordered faces are the literal sorted tuple deletions with actual coordinate restriction. An additional top residual theorem, explicitly retaining its alternating-realization input, yields actual finite-support same-weight boundaries plus a residual in the finite all-negative coefficient module. Discharging that input for full ordered section families remains a subsequent join.
+
+Nine checked exact sources with standard printed axioms and unchanged caps. Full finite ordered section-complex assembly, projective/proper cohomology finiteness, étale effectivity, descended geometric connectedness, and unrestricted-source relative H0/Weierstrass remain open. Failed drafts and binaries excluded; no remote CI pass claimed.
