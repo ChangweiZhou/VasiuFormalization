@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealProducedLaurentExactRowsV1",
+  "source_sha256": "3c5a226040330a31a36c59b624dfa19038446c16c736bd2ab4ba0d9f0abb0097",
+  "exit_code": 0,
+  "elapsed_seconds": 5.272834853007225,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealProducedLaurentExactRowsV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealProducedLaurentExactRowsV1.log"
+}
