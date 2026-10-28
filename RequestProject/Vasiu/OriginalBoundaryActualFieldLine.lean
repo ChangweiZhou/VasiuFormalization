@@ -16,7 +16,7 @@ open Scheme.Modules ActualCech
 variable {S : Scheme.{u}} [IsAffine S] (A : AbelianSchemeCore S)
   [SmoothOfRelativeDimension 1 A.hom]
 
-/-- Both actual boundary maps pass every geometric field test. The global
+/-- The actual boundary line passes every geometric field test. The global
 source section is fixed; its target section and witness use the SAME E,J. -/
 theorem PrincipalPartsCechWitness.actual_field_boundaryLine_injective
     (O : A.carrier.affineOpens) (hpre : A.one ⁻¹ᵁ O.1 = ⊤)
