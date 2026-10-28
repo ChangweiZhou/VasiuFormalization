@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalLowOrderQuotientCommonBasis",
+  "module": "RequestProject.Vasiu.OriginalLowOrderQuotientCommonBasis",
+  "source_sha256": "cef57ee65e12f6f1f055e372c42fb1dab2ffadbfa27c3706534ae77aced866c2",
+  "exit_code": 0,
+  "elapsed_seconds": 13.226465284998994,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalLowOrderQuotientCommonBasis.olean",
+    "RequestProject/Vasiu/OriginalLowOrderQuotientCommonBasis.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalLowOrderQuotientCommonBasis.log"
+}

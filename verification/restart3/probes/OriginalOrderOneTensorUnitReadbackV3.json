@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalOrderOneTensorUnitReadbackV3",
+  "source_sha256": "6df880d20ac0e4df9d375c50120a1a7a3db96df8468c7c4759886b6d9644608c",
+  "exit_code": 0,
+  "elapsed_seconds": 20.69598096900154,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalOrderOneTensorUnitReadbackV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalOrderOneTensorUnitReadbackV3.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedDivisorOrderQuotientBasisV1",
+  "source_sha256": "bb678ab6db8f2d5638a68c1da93106322d7e34c478085ce9470f86189dfd46bb",
+  "exit_code": 0,
+  "elapsed_seconds": 23.91197006800212,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedDivisorOrderQuotientBasisV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedDivisorOrderQuotientBasisV1.log"
+}

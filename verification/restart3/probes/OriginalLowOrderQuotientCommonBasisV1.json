@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalLowOrderQuotientCommonBasisV1",
+  "source_sha256": "cef57ee65e12f6f1f055e372c42fb1dab2ffadbfa27c3706534ae77aced866c2",
+  "exit_code": 0,
+  "elapsed_seconds": 11.284728670998447,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalLowOrderQuotientCommonBasisV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalLowOrderQuotientCommonBasisV1.log"
+}
