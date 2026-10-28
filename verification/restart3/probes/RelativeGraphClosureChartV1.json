@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RelativeGraphClosureChartV1",
+  "source_sha256": "e5cbb93ae505be54033692ac20db7cf79a0fb689525c32cb2dc5353dcd6ae3a8",
+  "exit_code": 0,
+  "elapsed_seconds": 8.691421702998923,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RelativeGraphClosureChartV1.lean"
+  ],
+  "log": "verification/restart3/probes/RelativeGraphClosureChartV1.log"
+}
