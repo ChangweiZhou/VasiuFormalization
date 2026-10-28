@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IrreducibleSchemeEventuallyProperV1",
+  "source_sha256": "bb9b642760528a9cbfc291acd1e8806b82944b36d58a0be89d32ba9bb8dd0fa3",
+  "exit_code": 0,
+  "elapsed_seconds": 7.609788647998357,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IrreducibleSchemeEventuallyProperV1.lean"
+  ],
+  "log": "verification/restart3/probes/IrreducibleSchemeEventuallyProperV1.log"
+}
