@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AffineCoefficientBaseChangeIso",
+  "module": "RequestProject.Vasiu.AffineCoefficientBaseChangeIso",
+  "source_sha256": "ebed81fdb4de86bf2e530d15a354552d7a41483db2baa42ddf551ffe20de4b34",
+  "exit_code": 0,
+  "elapsed_seconds": 13.717483426000399,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineCoefficientBaseChangeIso.olean",
+    "RequestProject/Vasiu/AffineCoefficientBaseChangeIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientBaseChangeIso.log"
+}
