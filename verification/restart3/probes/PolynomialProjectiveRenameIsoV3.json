@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialProjectiveRenameIsoV3",
+  "source_sha256": "28a01cd70d1d906065eb3fb004874969575631822098e76e5d4328004ca655a3",
+  "exit_code": 0,
+  "elapsed_seconds": 7.355789545006701,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialProjectiveRenameIsoV3.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialProjectiveRenameIsoV3.log"
+}

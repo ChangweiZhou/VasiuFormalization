@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PolynomialProjectiveRenameIso",
+  "module": "RequestProject.Vasiu.PolynomialProjectiveRenameIso",
+  "source_sha256": "28a01cd70d1d906065eb3fb004874969575631822098e76e5d4328004ca655a3",
+  "exit_code": 0,
+  "elapsed_seconds": 5.145840419994784,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialProjectiveRenameIso.olean",
+    "RequestProject/Vasiu/PolynomialProjectiveRenameIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PolynomialProjectiveRenameIso.log"
+}
