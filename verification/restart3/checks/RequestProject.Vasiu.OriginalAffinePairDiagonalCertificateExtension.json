@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalAffinePairDiagonalCertificateExtension",
+  "module": "RequestProject.Vasiu.OriginalAffinePairDiagonalCertificateExtension",
+  "source_sha256": "b45cedf6759f2377d170bb769ee7c0567c979a740652a19be1129498ca5198fe",
+  "exit_code": 0,
+  "elapsed_seconds": 9.43362166800216,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalAffinePairDiagonalCertificateExtension.olean",
+    "RequestProject/Vasiu/OriginalAffinePairDiagonalCertificateExtension.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffinePairDiagonalCertificateExtension.log"
+}

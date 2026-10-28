@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientPairTransitionComparisonV1",
+  "source_sha256": "5f05052b84a406bdef2bd1f628fb766c16af6e7e2f0c7a7155bb085446bc3ebd",
+  "exit_code": 0,
+  "elapsed_seconds": 4.6573972219994175,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientPairTransitionComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientPairTransitionComparisonV1.log"
+}

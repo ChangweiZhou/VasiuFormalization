@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalAffineDiagonalCoefficientFlatten",
+  "module": "RequestProject.Vasiu.OriginalAffineDiagonalCoefficientFlatten",
+  "source_sha256": "9963d108ab2419787f1873ae7306052fcd5d50ff81f684b8b622de956ef1172e",
+  "exit_code": 0,
+  "elapsed_seconds": 17.384018255004776,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalAffineDiagonalCoefficientFlatten.olean",
+    "RequestProject/Vasiu/OriginalAffineDiagonalCoefficientFlatten.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffineDiagonalCoefficientFlatten.log"
+}

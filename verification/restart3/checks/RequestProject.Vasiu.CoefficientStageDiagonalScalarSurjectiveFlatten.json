@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientStageDiagonalScalarSurjectiveFlatten",
+  "module": "RequestProject.Vasiu.CoefficientStageDiagonalScalarSurjectiveFlatten",
+  "source_sha256": "ebb5fa0519ec957a6223db513d082dc003adf1b901dd527d2292a32dae27f8c0",
+  "exit_code": 0,
+  "elapsed_seconds": 21.88346443699993,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientStageDiagonalScalarSurjectiveFlatten.olean",
+    "RequestProject/Vasiu/CoefficientStageDiagonalScalarSurjectiveFlatten.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageDiagonalScalarSurjectiveFlatten.log"
+}

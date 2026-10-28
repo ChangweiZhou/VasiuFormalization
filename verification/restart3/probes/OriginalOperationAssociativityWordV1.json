@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalOperationAssociativityWordV1",
+  "source_sha256": "295e1252f1fee9a1d7bd6f6a36dfd1b02ca3b678e8be6e2c8081315bd0b736db",
+  "exit_code": 0,
+  "elapsed_seconds": 4.696655715000816,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalOperationAssociativityWordV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalOperationAssociativityWordV1.log"
+}

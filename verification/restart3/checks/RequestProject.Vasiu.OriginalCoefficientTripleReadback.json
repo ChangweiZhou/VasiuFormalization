@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCoefficientTripleReadback",
+  "module": "RequestProject.Vasiu.OriginalCoefficientTripleReadback",
+  "source_sha256": "8099aa8c563a7425b6556bcdf2a1469c6787ddefcd68fe46eca7b4089ad94f00",
+  "exit_code": 0,
+  "elapsed_seconds": 5.2291659460024675,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientTripleReadback.olean",
+    "RequestProject/Vasiu/OriginalCoefficientTripleReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCoefficientTripleReadback.log"
+}
