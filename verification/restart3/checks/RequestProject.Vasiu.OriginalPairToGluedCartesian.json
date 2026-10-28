@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPairToGluedCartesian",
+  "module": "RequestProject.Vasiu.OriginalPairToGluedCartesian",
+  "source_sha256": "9bb7db6afdc80e629617a12575f9fb9008d0367d182de02c19ffd24e73533064",
+  "exit_code": 0,
+  "elapsed_seconds": 6.348968483995122,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPairToGluedCartesian.olean",
+    "RequestProject/Vasiu/OriginalPairToGluedCartesian.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPairToGluedCartesian.log"
+}

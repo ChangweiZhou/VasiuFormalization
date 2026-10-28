@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PrincipalMapCertificatesRelativeDimension",
+  "module": "RequestProject.Vasiu.PrincipalMapCertificatesRelativeDimension",
+  "source_sha256": "341d9b3636cbc7fc32354596a6fc57e94f818cdb2979962e7b672b4d2eea1e28",
+  "exit_code": 0,
+  "elapsed_seconds": 4.266516693001904,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PrincipalMapCertificatesRelativeDimension.olean",
+    "RequestProject/Vasiu/PrincipalMapCertificatesRelativeDimension.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PrincipalMapCertificatesRelativeDimension.log"
+}

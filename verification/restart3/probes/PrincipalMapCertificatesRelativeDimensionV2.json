@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PrincipalMapCertificatesRelativeDimensionV2",
+  "source_sha256": "341d9b3636cbc7fc32354596a6fc57e94f818cdb2979962e7b672b4d2eea1e28",
+  "exit_code": 0,
+  "elapsed_seconds": 4.759490056996583,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PrincipalMapCertificatesRelativeDimensionV2.lean"
+  ],
+  "log": "verification/restart3/probes/PrincipalMapCertificatesRelativeDimensionV2.log"
+}
