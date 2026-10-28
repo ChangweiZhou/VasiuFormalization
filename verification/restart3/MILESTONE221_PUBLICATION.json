@@ -1,0 +1,64 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 220,
+  "parent_commit": "43e401ccb95a33396b5882400c78f70fe5a8648c",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE221.md",
+      "original_sha256": "ac2103f975fd7c7635ac7761b560fd9ca6d8ec3e2a501c71274fc28d4729beb2",
+      "published_sha256": "ac2103f975fd7c7635ac7761b560fd9ca6d8ec3e2a501c71274fc28d4729beb2",
+      "git_blob": "fbdf62be947e0bf603cdde3e7c7ece264287003b"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteFamilyMapEventuallyBijective.lean",
+      "original_sha256": "5b848e5f944510f2fdb38d39a0a2a0a0a3a0d7267a1a039114e5f3919f8f84d4",
+      "published_sha256": "5b848e5f944510f2fdb38d39a0a2a0a0a3a0d7267a1a039114e5f3919f8f84d4",
+      "git_blob": "ce0f73001a985210b51791bae592166e0fe89a51"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteFamilyMapEventuallyBijectiveV2.json",
+      "original_sha256": "bb927c7b9e300fb0f37aabc72cf875650826598fbfa788d72ab28f843ec7e844",
+      "published_sha256": "fde3c08c5aa2b4892dfcbeb82581b3b3f5246c7bf8fd83a45a52109eabe9d2b7",
+      "git_blob": "1177f32c1c0e3cfff552bafff4820e95173e28e4"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteFamilyMapEventuallyBijectiveV2.log",
+      "original_sha256": "1d80593adbfb073f5560ed1b18beaf429b09b3f85217824fc5b7eac5a63de1bc",
+      "published_sha256": "1d80593adbfb073f5560ed1b18beaf429b09b3f85217824fc5b7eac5a63de1bc",
+      "git_blob": "a55abac20f885123e83a7f6b21022404fb6e29e9"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalAwayEventuallyBijective.lean",
+      "original_sha256": "00e4e198a3581951aaa52246b682b526023e495d5346fd9c9b2b4f00ea252a17",
+      "published_sha256": "00e4e198a3581951aaa52246b682b526023e495d5346fd9c9b2b4f00ea252a17",
+      "git_blob": "dc41e45051f04e2bb6f79ae216b8efa0390bbc61"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalAwayEventuallyBijectiveV2.json",
+      "original_sha256": "e2f8081bd11a5499d3e75cccd22aa2b64a8c4fd4fcb7811946e883b5ad8a4b19",
+      "published_sha256": "491c6ff05af09512b00ee351a1da70e86ffdc22f296492e87c18a9229c4a7a8f",
+      "git_blob": "ff0046db6fe68b4f4230a269083f359b9122ab96"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalAwayEventuallyBijectiveV2.log",
+      "original_sha256": "a4a2a4d828d98b665378b18e41b39a2eba3ff257f681080083f59f8489ab9092",
+      "published_sha256": "a4a2a4d828d98b665378b18e41b39a2eba3ff257f681080083f59f8489ab9092",
+      "git_blob": "86cace3e471c01021520f838737d221fcf8c7c9f"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/FiniteFamilyMapEventuallyBijective.lean",
+      "candidate": "verification/restart3/probes/FiniteFamilyMapEventuallyBijectiveV2.lean",
+      "receipt": "verification/restart3/probes/FiniteFamilyMapEventuallyBijectiveV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CanonicalAwayEventuallyBijective.lean",
+      "candidate": "verification/restart3/probes/CanonicalAwayEventuallyBijectiveV2.lean",
+      "receipt": "verification/restart3/probes/CanonicalAwayEventuallyBijectiveV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
