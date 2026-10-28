@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CanonicalRealizationTopTransportV3",
+  "source_sha256": "122347af31cd0cd21fcf647cf4405f64afb0d23c6de4bd2f60034771917a18c0",
+  "exit_code": 0,
+  "elapsed_seconds": 5.50165598699823,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CanonicalRealizationTopTransportV3.lean"
+  ],
+  "log": "verification/restart3/probes/CanonicalRealizationTopTransportV3.log"
+}

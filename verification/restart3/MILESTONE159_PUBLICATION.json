@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 158,
+  "parent_commit": "8ff9e46126319d2349d07646e8ac0294772b00db",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE159.md",
+      "original_sha256": "d4fcc112214710f7b1d4d145112870ce8a3dae671cbd9efcea06f1270b1d2313",
+      "published_sha256": "d4fcc112214710f7b1d4d145112870ce8a3dae671cbd9efcea06f1270b1d2313",
+      "git_blob": "2ec56ff9074eac0c08312b6fd71c8f8f3fb7fee4"
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenPullbackHomBijective.lean",
+      "original_sha256": "3c6457460470554f695c8db7665cd1931e79e3411d480e776f7086fd696ffabb",
+      "published_sha256": "3c6457460470554f695c8db7665cd1931e79e3411d480e776f7086fd696ffabb",
+      "git_blob": "4d09910e8959d6a5609113ec099d77df276e05ae"
+    },
+    {
+      "path": "verification/restart3/probes/OpenPullbackHomBijectiveV2.json",
+      "original_sha256": "05933fe814a859868b56f84c56b86344bd1675f5a6fe840705077c7597ac9e3a",
+      "published_sha256": "8bdf8703a18e42240240e68cb7081a2f2cfe3b01a4c075d5c2962e2c7da306e3",
+      "git_blob": "7048e42f714e06d7a5ca91bf3c0bc63c26f2ca1f"
+    },
+    {
+      "path": "verification/restart3/probes/OpenPullbackHomBijectiveV2.log",
+      "original_sha256": "5033d119dc2c68b2e830cc892614d3d039010a216c204a409d4b2a27ab4236df",
+      "published_sha256": "5033d119dc2c68b2e830cc892614d3d039010a216c204a409d4b2a27ab4236df",
+      "git_blob": "01f679836795ee859958edab33b19f20ef699e47"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenPullbackHomBijective.json",
+      "original_sha256": "a1e7c543731d39626b67e56f662d17d4cbfd4682c7b284edbbbcd9ba5d54c666",
+      "published_sha256": "5cd1b9dcdaf69ba62abbec458e18d4b31c6bbaa1729e1ca4fb6bddcadf9bd916",
+      "git_blob": "5b74c009ed855b43d9ef4092aa416ced532222f3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenPullbackHomBijective.log",
+      "original_sha256": "5033d119dc2c68b2e830cc892614d3d039010a216c204a409d4b2a27ab4236df",
+      "published_sha256": "5033d119dc2c68b2e830cc892614d3d039010a216c204a409d4b2a27ab4236df",
+      "git_blob": "01f679836795ee859958edab33b19f20ef699e47"
+    },
+    {
+      "path": "RequestProject/Vasiu/IteratedTargetPullbackIso.lean",
+      "original_sha256": "2866e21c448921dccd4c79e1f59c304f9b075081038b37fe24d2b40167980e18",
+      "published_sha256": "2866e21c448921dccd4c79e1f59c304f9b075081038b37fe24d2b40167980e18",
+      "git_blob": "c0595471f27d021be53a1e25fa3a8d08386223e7"
+    },
+    {
+      "path": "verification/restart3/probes/IteratedTargetPullbackIsoV2.json",
+      "original_sha256": "32c88e0e042027edf97eda94f355f6eb18db202b0a3070f4e6adc0cc42654e80",
+      "published_sha256": "c56ed0336b1ab979724aed21e36f0883d1ede8881dd739dc44f49bf17b1216de",
+      "git_blob": "a1f314b2ae7249ec81d5950e44ce65e906c7044a"
+    },
+    {
+      "path": "verification/restart3/probes/IteratedTargetPullbackIsoV2.log",
+      "original_sha256": "e2d9fce4bfec7d18f88ca116ac926bf0cf119c81fe8e90d1e30e347fcceb638c",
+      "published_sha256": "e2d9fce4bfec7d18f88ca116ac926bf0cf119c81fe8e90d1e30e347fcceb638c",
+      "git_blob": "642ca8c98f77547a74131748156be9dcf321a474"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IteratedTargetPullbackIso.json",
+      "original_sha256": "0adfc10a24cb0fa264af91647ea5f775105b0c0bc73432b1393022309f73c6ab",
+      "published_sha256": "c28e97912875b4aa65c9db4a5f88588380d3adebd6ca0fa1ed4c1216cf400dda",
+      "git_blob": "a91bb2fcb978b36eec9271fdd086e44a0520c108"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IteratedTargetPullbackIso.log",
+      "original_sha256": "e2d9fce4bfec7d18f88ca116ac926bf0cf119c81fe8e90d1e30e347fcceb638c",
+      "published_sha256": "e2d9fce4bfec7d18f88ca116ac926bf0cf119c81fe8e90d1e30e347fcceb638c",
+      "git_blob": "642ca8c98f77547a74131748156be9dcf321a474"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalRealizationTopTransport.lean",
+      "original_sha256": "122347af31cd0cd21fcf647cf4405f64afb0d23c6de4bd2f60034771917a18c0",
+      "published_sha256": "122347af31cd0cd21fcf647cf4405f64afb0d23c6de4bd2f60034771917a18c0",
+      "git_blob": "e105d088bdf2d8790ff3cc7bac6f295d4f270cce"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalRealizationTopTransportV3.json",
+      "original_sha256": "2ce8ce876d8f43d77f6733e6e36a1f3abf3bcb42912916f9d54a1b2c1ef66277",
+      "published_sha256": "45756cbc5fbbb423d4efefe150f769803fc8af1469dd34bbd69c6c8bb290d0c0",
+      "git_blob": "714fdc7e063b4d1f3d41419ec4453a568952d45e"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalRealizationTopTransportV3.log",
+      "original_sha256": "b46a736418aadb351265cfd65492df6ba98e292ee3418b221e306b8bf0017259",
+      "published_sha256": "b46a736418aadb351265cfd65492df6ba98e292ee3418b221e306b8bf0017259",
+      "git_blob": "cc8d0416319d2a1d9fa7a121b775a5193e56d741"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalRealizationTopTransport.json",
+      "original_sha256": "1d470b5b431bcf061280540bd19cedc2379335cde3ea2db40fa4343d40a6aa9e",
+      "published_sha256": "d9a9e40f497ac1dd17dea82ad32d6f611b64f903c8490a63ea6617c04d2baf62",
+      "git_blob": "4c570ba7cffe2bd0a547b1a7d3759b5a19260cde"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalRealizationTopTransport.log",
+      "original_sha256": "b46a736418aadb351265cfd65492df6ba98e292ee3418b221e306b8bf0017259",
+      "published_sha256": "b46a736418aadb351265cfd65492df6ba98e292ee3418b221e306b8bf0017259",
+      "git_blob": "cc8d0416319d2a1d9fa7a121b775a5193e56d741"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OpenPullbackHomBijective.lean",
+      "candidate": "verification/restart3/probes/OpenPullbackHomBijectiveV2.lean",
+      "receipt": "verification/restart3/probes/OpenPullbackHomBijectiveV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IteratedTargetPullbackIso.lean",
+      "candidate": "verification/restart3/probes/IteratedTargetPullbackIsoV2.lean",
+      "receipt": "verification/restart3/probes/IteratedTargetPullbackIsoV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CanonicalRealizationTopTransport.lean",
+      "candidate": "verification/restart3/probes/CanonicalRealizationTopTransportV3.lean",
+      "receipt": "verification/restart3/probes/CanonicalRealizationTopTransportV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
