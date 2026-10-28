@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdicCompletionQuotientSectionExact",
+  "module": "RequestProject.Vasiu.AdicCompletionQuotientSectionExact",
+  "source_sha256": "d68abc54cf7b9adfd8649df1f3ecb61a8834b1db50afdd057f99060f3e38d207",
+  "exit_code": 0,
+  "elapsed_seconds": 3.175011387997074,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdicCompletionQuotientSectionExact.olean",
+    "RequestProject/Vasiu/AdicCompletionQuotientSectionExact.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdicCompletionQuotientSectionExact.log"
+}

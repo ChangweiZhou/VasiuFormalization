@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdicCompletionQuotientSectionExactV1",
+  "source_sha256": "d68abc54cf7b9adfd8649df1f3ecb61a8834b1db50afdd057f99060f3e38d207",
+  "exit_code": 0,
+  "elapsed_seconds": 2.679841799006681,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdicCompletionQuotientSectionExactV1.lean"
+  ],
+  "log": "verification/restart3/probes/AdicCompletionQuotientSectionExactV1.log"
+}
