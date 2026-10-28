@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjFromGlobalSectionsUnitChartV2",
+  "source_sha256": "2ab413dfe4f8a1b64fd2bfeadd744e8aed0c4e97f6c376058165dfeb60a677e9",
+  "exit_code": 0,
+  "elapsed_seconds": 6.090123944006336,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjFromGlobalSectionsUnitChartV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjFromGlobalSectionsUnitChartV2.log"
+}
