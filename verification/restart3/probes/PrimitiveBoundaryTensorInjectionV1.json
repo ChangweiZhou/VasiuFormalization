@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PrimitiveBoundaryTensorInjectionV1",
+  "source_sha256": "987cb0db9c7ebd92d921a8996b005ab11f527fc4cc2ff74dd44f01b2f07da71a",
+  "exit_code": 0,
+  "elapsed_seconds": 1.7974107860027289,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PrimitiveBoundaryTensorInjectionV1.lean"
+  ],
+  "log": "verification/restart3/probes/PrimitiveBoundaryTensorInjectionV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteCechTensorDegreeTwoReadbackV1",
+  "source_sha256": "067dcfaf8067daf8876e778c886f1099c527454954fdc9ff6f9926dd23f44ce9",
+  "exit_code": 0,
+  "elapsed_seconds": 11.586462871997355,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteCechTensorDegreeTwoReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteCechTensorDegreeTwoReadbackV1.log"
+}

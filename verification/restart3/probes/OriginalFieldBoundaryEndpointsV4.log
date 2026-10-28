@@ -1,0 +1,9 @@
+'VasiuICM.AbelianSchemeCore.identityPrincipalParts_field_orderOne_derived_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.PrincipalPartsCechWitness.field_orderOne_boundaryLine_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.PrincipalPartsCechWitness.field_orderOne_boundaryQuotientDifferential_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
