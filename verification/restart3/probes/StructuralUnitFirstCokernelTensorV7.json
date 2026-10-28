@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StructuralUnitFirstCokernelTensorV7",
+  "source_sha256": "bafa7546dd74c78e453842b2211d14670aa7250257b4e247e8ae54df960963ad",
+  "exit_code": 0,
+  "elapsed_seconds": 16.791614179001044,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StructuralUnitFirstCokernelTensorV7.lean"
+  ],
+  "log": "verification/restart3/probes/StructuralUnitFirstCokernelTensorV7.log"
+}
