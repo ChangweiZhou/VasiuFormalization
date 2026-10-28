@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPositiveCanonicalBaseChange",
+  "module": "RequestProject.Vasiu.OriginalPositiveCanonicalBaseChange",
+  "source_sha256": "08a393511efc37772e08229ce0b6a3c8ebd10380a874c71cbbd0fd116fab3b3b",
+  "exit_code": 0,
+  "elapsed_seconds": 19.969011752997176,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPositiveCanonicalBaseChange.olean",
+    "RequestProject/Vasiu/OriginalPositiveCanonicalBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPositiveCanonicalBaseChange.log"
+}

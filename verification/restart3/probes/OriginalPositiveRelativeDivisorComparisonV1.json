@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPositiveRelativeDivisorComparisonV1",
+  "source_sha256": "48358fee82014e5f41b2b862b5ee82239fdd874e3197858bb533f1a5bbb04a16",
+  "exit_code": 0,
+  "elapsed_seconds": 13.260400474002381,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPositiveRelativeDivisorComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPositiveRelativeDivisorComparisonV1.log"
+}
