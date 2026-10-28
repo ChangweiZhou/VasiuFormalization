@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalBoundedPoleExtensionV2",
+  "source_sha256": "07e75bb00950039c0ed771aa343866bff17ed2ed47ae1a244b97044630286bc7",
+  "exit_code": 0,
+  "elapsed_seconds": 8.521840487999725,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalBoundedPoleExtensionV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalBoundedPoleExtensionV2.log"
+}
