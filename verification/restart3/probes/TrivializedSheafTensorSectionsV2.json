@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TrivializedSheafTensorSectionsV2",
+  "source_sha256": "e6c22a18bfadcf216205ccf5f8c53dcf79de5963c7f6dd488b404032b77c4d01",
+  "exit_code": 0,
+  "elapsed_seconds": 5.93813736499942,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TrivializedSheafTensorSectionsV2.lean"
+  ],
+  "log": "verification/restart3/probes/TrivializedSheafTensorSectionsV2.log"
+}
