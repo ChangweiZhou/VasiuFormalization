@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FieldBaseChangeNonemptyV1",
+  "source_sha256": "08ba148ee5025da26709104f9abe6e8536fcb7da4723f6a586df1d3634eb977d",
+  "exit_code": 0,
+  "elapsed_seconds": 3.651862439000979,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FieldBaseChangeNonemptyV1.lean"
+  ],
+  "log": "verification/restart3/probes/FieldBaseChangeNonemptyV1.log"
+}
