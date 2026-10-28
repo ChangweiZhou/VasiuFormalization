@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ProjectiveFormalFreeTopThetaProjection",
+  "module": "RequestProject.Vasiu.ProjectiveFormalFreeTopThetaProjection",
+  "source_sha256": "a40179a30986c59acb5fb64e2b493fc936066cf0e8b942a77e8058006511a587",
+  "exit_code": 0,
+  "elapsed_seconds": 32.98019036599726,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveFormalFreeTopThetaProjection.olean",
+    "RequestProject/Vasiu/ProjectiveFormalFreeTopThetaProjection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveFormalFreeTopThetaProjection.log"
+}

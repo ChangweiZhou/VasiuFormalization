@@ -1,0 +1,134 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 347,
+  "parent_commit": "4a3a63037cf63891fc83355962a22f40b3830b3d",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE348.md",
+      "original_sha256": "9852936728ccf6e2208d00158360ea5c29e34b57c5b32f12e2c6b9246effd017",
+      "published_sha256": "9852936728ccf6e2208d00158360ea5c29e34b57c5b32f12e2c6b9246effd017",
+      "git_blob": "592e120fd78cd0170f29e53c68a45fd050b62d8e"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveFormalFreeTopThetaProjection.lean",
+      "original_sha256": "a40179a30986c59acb5fb64e2b493fc936066cf0e8b942a77e8058006511a587",
+      "published_sha256": "a40179a30986c59acb5fb64e2b493fc936066cf0e8b942a77e8058006511a587",
+      "git_blob": "e6d5c19525f207cb694a2ad6d070d25e227a5e16"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeTopThetaProjectionV2.json",
+      "original_sha256": "00b6e33cde347ace0bd041ba0821ec08fd262f1ea1d714fa5f47aa7b71830cec",
+      "published_sha256": "39070c58414b34e90cb53e4bbdb0063d02e7f37e6b712c34189abd7ce24a5206",
+      "git_blob": "df2b8b34da8cf6d73f3e182cd104af5bad1a526e"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeTopThetaProjectionV2.log",
+      "original_sha256": "1d57a06848bf2cbda3e76aae1eb29432b4e792565b3637f2e4d298ff88e266c1",
+      "published_sha256": "1d57a06848bf2cbda3e76aae1eb29432b4e792565b3637f2e4d298ff88e266c1",
+      "git_blob": "e921c69e51430ca059c3ca147878530ca9046e92"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveFormalFreeTopThetaProjection.json",
+      "original_sha256": "feb8321171218656b70163faaa5c03586a058dad5c9d2cc7d4de350534457cf9",
+      "published_sha256": "c048a3a923b8d7f0f81a14062c10f1ffe821ef3195144abff86ef3bb2b392415",
+      "git_blob": "14ece2b300f9f74220b525a6bf9126ed3c3fb73b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveFormalFreeTopThetaProjection.log",
+      "original_sha256": "e53cdc80f6bf552d3eefe50f076c82dd9f99e09fa1a1d699fc82e9110b521d58",
+      "published_sha256": "e53cdc80f6bf552d3eefe50f076c82dd9f99e09fa1a1d699fc82e9110b521d58",
+      "git_blob": "7b2f18b409506ce06b20854dedad84823639e78b"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentImageThetaComparison.lean",
+      "original_sha256": "084d11157cf27fb23039a10aec01492b22916bea4646a1a0a112689a71449e5b",
+      "published_sha256": "084d11157cf27fb23039a10aec01492b22916bea4646a1a0a112689a71449e5b",
+      "git_blob": "2a29290523460b35a8311559f9178e201150cccd"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentImageThetaComparisonV2.json",
+      "original_sha256": "3dfe1163a4fce32f3e128e5d9b83c0b6088d236c0e9efae7f23ac8231168a0ec",
+      "published_sha256": "59dd3183f15a3c9c027954d05b16622765f92bf73ac942f877538d37627c1893",
+      "git_blob": "62c10560f3023b352307f426938964d574f81c72"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentImageThetaComparisonV2.log",
+      "original_sha256": "a5f97a86db1466483d04a47afd4950e259bc7a82e1656870a11eb28a9694d01b",
+      "published_sha256": "a5f97a86db1466483d04a47afd4950e259bc7a82e1656870a11eb28a9694d01b",
+      "git_blob": "1ff045f67bcc3f30e2d2c6ab64a868c186ec0320"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentImageThetaComparison.json",
+      "original_sha256": "49a2fd66c551f3b6177bf1f213ee4ffd457bcc4549780461c37236fa0fe385c1",
+      "published_sha256": "f48c7122dc56f284bc7bf1238f5139545ba57060a590e48394ec4d1ef025edf7",
+      "git_blob": "17f6d21d691effdc0064ec79117754c8475b8065"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentImageThetaComparison.log",
+      "original_sha256": "a5f97a86db1466483d04a47afd4950e259bc7a82e1656870a11eb28a9694d01b",
+      "published_sha256": "a5f97a86db1466483d04a47afd4950e259bc7a82e1656870a11eb28a9694d01b",
+      "git_blob": "1ff045f67bcc3f30e2d2c6ab64a868c186ec0320"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealCompletedSectionsTowerReadback.lean",
+      "original_sha256": "4efffb83f4e8a063e1609408557b19f6c34530448aa0f5f4471c18e465e6023d",
+      "published_sha256": "4efffb83f4e8a063e1609408557b19f6c34530448aa0f5f4471c18e465e6023d",
+      "git_blob": "5b765754fe37d910fb97f4418683b6791bdd21bf"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealCompletedSectionsTowerReadbackV1.json",
+      "original_sha256": "6054708ca2248fbadecb0bcda7e39a120a05e82bbc717ee12b59630b32c3ef42",
+      "published_sha256": "f13efee966f8910d75ec9138b03d8a825edfa85d6a912b7b5a4acbfcc29f0ee9",
+      "git_blob": "476e358ef33cedd4d074c8aebf90a8fb7e813553"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealCompletedSectionsTowerReadbackV1.log",
+      "original_sha256": "393e1ac8bb749138dfb33dac20d913a43e04ba8daa4b873c49af01cce380c643",
+      "published_sha256": "393e1ac8bb749138dfb33dac20d913a43e04ba8daa4b873c49af01cce380c643",
+      "git_blob": "a03867d9f66c44985c7cb4eead76f203b06ff370"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealThetaComparison.lean",
+      "original_sha256": "40866b66cf1c95de2b0661d330db13d96adcf83d40e085cdfde4581a6bf9974e",
+      "published_sha256": "40866b66cf1c95de2b0661d330db13d96adcf83d40e085cdfde4581a6bf9974e",
+      "git_blob": "c7f926cbb5b0fab2b6e62b114dd672ceecd7c1f0"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealThetaComparisonV1.json",
+      "original_sha256": "b1aa40e1c9056421b974cb423709af8c8fce4bb0f9cd43d4d5ccf80a3b315d4c",
+      "published_sha256": "4714eb956a54cf12bbb4ad6322914d722429c9a1f50111f4164e83bb6e4b1932",
+      "git_blob": "33d56fbac54eeb2962ca1416aa1f246e51605d77"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealThetaComparisonV1.log",
+      "original_sha256": "a78ee944edb9e4e01b054466698fe715e2de82787045427ce3412d618a650df2",
+      "published_sha256": "a78ee944edb9e4e01b054466698fe715e2de82787045427ce3412d618a650df2",
+      "git_blob": "1e43dcc08b045a8b6e97c9a09f3a0503caba2a16"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveFormalFreeTopThetaProjection.lean",
+      "candidate": "verification/restart3/probes/ProjectiveFormalFreeTopThetaProjectionV2.lean",
+      "receipt": "verification/restart3/probes/ProjectiveFormalFreeTopThetaProjectionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentImageThetaComparison.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentImageThetaComparisonV2.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentImageThetaComparisonV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealCompletedSectionsTowerReadback.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealCompletedSectionsTowerReadbackV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealCompletedSectionsTowerReadbackV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealThetaComparison.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealThetaComparisonV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealThetaComparisonV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

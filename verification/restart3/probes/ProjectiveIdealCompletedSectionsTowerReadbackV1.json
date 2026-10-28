@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealCompletedSectionsTowerReadbackV1",
+  "source_sha256": "4efffb83f4e8a063e1609408557b19f6c34530448aa0f5f4471c18e465e6023d",
+  "exit_code": 0,
+  "elapsed_seconds": 5.3236074519954855,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealCompletedSectionsTowerReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealCompletedSectionsTowerReadbackV1.log"
+}
