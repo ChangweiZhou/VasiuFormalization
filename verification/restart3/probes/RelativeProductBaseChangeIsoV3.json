@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RelativeProductBaseChangeIsoV3",
+  "source_sha256": "b760724c970922d6334064bf3022ab97fa10babc98ef3be98c458926876b0822",
+  "exit_code": 0,
+  "elapsed_seconds": 6.15935414100386,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RelativeProductBaseChangeIsoV3.lean"
+  ],
+  "log": "verification/restart3/probes/RelativeProductBaseChangeIsoV3.log"
+}

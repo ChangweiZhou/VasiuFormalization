@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TensorPairRelativeProductV1",
+  "source_sha256": "d0bbdff33b2bb0f31e887a442b34db422f0cbf5b41dcbee298475962e00d063d",
+  "exit_code": 0,
+  "elapsed_seconds": 5.669827511999756,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TensorPairRelativeProductV1.lean"
+  ],
+  "log": "verification/restart3/probes/TensorPairRelativeProductV1.log"
+}
