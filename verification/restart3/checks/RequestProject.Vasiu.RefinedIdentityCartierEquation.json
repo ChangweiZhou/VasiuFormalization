@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RefinedIdentityCartierEquation",
+  "module": "RequestProject.Vasiu.RefinedIdentityCartierEquation",
+  "source_sha256": "0952bcb8c1df74f68248df310c177e7b21bcdb3c026f331f42019c27c72c40c8",
+  "exit_code": 0,
+  "elapsed_seconds": 6.696425279000323,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RefinedIdentityCartierEquation.olean",
+    "RequestProject/Vasiu/RefinedIdentityCartierEquation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RefinedIdentityCartierEquation.log"
+}

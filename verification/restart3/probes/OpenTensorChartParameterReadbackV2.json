@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OpenTensorChartParameterReadbackV2",
+  "source_sha256": "f356e1b70237ad28c21522da12570615e1025eccf42abea672144db0003e6746",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8980354240011366,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OpenTensorChartParameterReadbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/OpenTensorChartParameterReadbackV2.log"
+}

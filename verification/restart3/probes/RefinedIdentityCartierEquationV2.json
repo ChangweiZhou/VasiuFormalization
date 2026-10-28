@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RefinedIdentityCartierEquationV2",
+  "source_sha256": "0952bcb8c1df74f68248df310c177e7b21bcdb3c026f331f42019c27c72c40c8",
+  "exit_code": 0,
+  "elapsed_seconds": 5.460479401001066,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RefinedIdentityCartierEquationV2.lean"
+  ],
+  "log": "verification/restart3/probes/RefinedIdentityCartierEquationV2.log"
+}
