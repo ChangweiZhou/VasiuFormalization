@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousCubicChartClosedImmersionV3",
+  "source_sha256": "4665e75268e353d6dfe00985e8da8b9caad16fedc29e40043958d6c007c2db19",
+  "exit_code": 0,
+  "elapsed_seconds": 3.025760076001461,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousCubicChartClosedImmersionV3.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousCubicChartClosedImmersionV3.log"
+}
