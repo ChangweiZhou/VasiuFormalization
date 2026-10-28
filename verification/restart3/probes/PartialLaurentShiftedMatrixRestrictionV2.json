@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentShiftedMatrixRestrictionV2",
+  "source_sha256": "252424f4d0583812fbb35f1b8b16f8558de66ac1b9c1fc9979eb6e3f8ddfac87",
+  "exit_code": 0,
+  "elapsed_seconds": 6.24303367799439,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentShiftedMatrixRestrictionV2.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentShiftedMatrixRestrictionV2.log"
+}
