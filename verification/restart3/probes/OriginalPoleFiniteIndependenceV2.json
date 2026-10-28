@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPoleFiniteIndependenceV2",
+  "source_sha256": "5d9995876099871efd80ea46734d8246e8d725ea6b728d861f243b5eff119b03",
+  "exit_code": 0,
+  "elapsed_seconds": 8.870526344006066,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPoleFiniteIndependenceV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPoleFiniteIndependenceV2.log"
+}

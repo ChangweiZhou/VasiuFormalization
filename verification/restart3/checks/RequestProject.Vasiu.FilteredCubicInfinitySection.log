@@ -1,0 +1,5 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FilteredCubicInfinitySection.lean:25:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'VasiuICM.filteredCubicInfinityChart_app_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.filteredCubicInfinity_over_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

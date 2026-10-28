@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCubicFactorizationIsoV1",
+  "source_sha256": "5bf47eaf835460046d5866646173d2d7d88a02bb7a6886f2084684e409b9330c",
+  "exit_code": 0,
+  "elapsed_seconds": 8.193642252997961,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCubicFactorizationIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCubicFactorizationIsoV1.log"
+}
