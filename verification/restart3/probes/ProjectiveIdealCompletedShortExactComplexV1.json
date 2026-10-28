@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealCompletedShortExactComplexV1",
+  "source_sha256": "4e8d9abb4780d6990349376b4f18595e1801eade7c2047da16eb7fca34a5ce6b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.286101953999605,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealCompletedShortExactComplexV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealCompletedShortExactComplexV1.log"
+}

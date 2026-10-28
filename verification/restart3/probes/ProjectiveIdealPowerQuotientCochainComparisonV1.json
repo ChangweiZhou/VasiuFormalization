@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealPowerQuotientCochainComparisonV1",
+  "source_sha256": "e7974984ce08e7c1b325610b6717ffd8a23a46eb17003f8edf3fb670074db681",
+  "exit_code": 0,
+  "elapsed_seconds": 49.45885066500341,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealPowerQuotientCochainComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealPowerQuotientCochainComparisonV1.log"
+}

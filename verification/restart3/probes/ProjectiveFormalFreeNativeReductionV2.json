@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeNativeReductionV2",
+  "source_sha256": "adba3d2902ce56f9f8ce466a67c4eb7e900ab7d4f31a04a6f56e3a519fbb8570",
+  "exit_code": 0,
+  "elapsed_seconds": 14.238611823006067,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeNativeReductionV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeNativeReductionV2.log"
+}

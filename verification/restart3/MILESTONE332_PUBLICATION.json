@@ -1,0 +1,93 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 331,
+  "parent_commit": "4f3ef026a9370128bae1924872eccb7eef1af3c8",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE332.md",
+      "original_sha256": "1df5ce7b1b02636821500bf962dd3697b21fda531d62685f9e23a7ab9ce847db",
+      "published_sha256": "1df5ce7b1b02636821500bf962dd3697b21fda531d62685f9e23a7ab9ce847db",
+      "git_blob": "55f46c9bd546d8fc5e3fc878740d3f0b9231d2ee"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealPowerQuotientCochainComparison.lean",
+      "original_sha256": "e7974984ce08e7c1b325610b6717ffd8a23a46eb17003f8edf3fb670074db681",
+      "published_sha256": "e7974984ce08e7c1b325610b6717ffd8a23a46eb17003f8edf3fb670074db681",
+      "git_blob": "79a66ab91b503d8e4a3585335880785129873110"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerQuotientCochainComparisonV1.json",
+      "original_sha256": "754a0606fdc1b91e4c712584099ca488a2d9cbd9c5ee829d29932527cc7832ef",
+      "published_sha256": "830d1eb6c685ccf22baf5b1c41f9409c2189ccbdbbaf437b393c0bd56987e79a",
+      "git_blob": "5603b3d45e041af47a4e15c9f4fda6fb86a0c691"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerQuotientCochainComparisonV1.log",
+      "original_sha256": "95085ab8c67d5c743d80b6ef591bdf8988ddd05d6f12072521690d9de0637dab",
+      "published_sha256": "95085ab8c67d5c743d80b6ef591bdf8988ddd05d6f12072521690d9de0637dab",
+      "git_blob": "3d770689056761895f49c5bd8e6fac4d64c4cd75"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveIdealPowerQuotientCochainComparison.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealCompletedShortExactComplex.lean",
+      "original_sha256": "4e8d9abb4780d6990349376b4f18595e1801eade7c2047da16eb7fca34a5ce6b",
+      "published_sha256": "4e8d9abb4780d6990349376b4f18595e1801eade7c2047da16eb7fca34a5ce6b",
+      "git_blob": "a9d2d10ecb91406cd41626cbe4ba5c3fd91e002d"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealCompletedShortExactComplexV1.json",
+      "original_sha256": "5f34628247ccd5eac9af0956f74f3e4ba33df4f24af638003ff7a3868e8893de",
+      "published_sha256": "dd4d0caf867d6166af99e301442d99c07a37724b84cc722f8fafd58ed1879c79",
+      "git_blob": "7d1f2b7535f7089b76c84b3ceeb19504b53e51f8"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealCompletedShortExactComplexV1.log",
+      "original_sha256": "62612e236b94f30c75a2950706c2e91999ce624c4f3a3f3acd8baba69267c858",
+      "published_sha256": "62612e236b94f30c75a2950706c2e91999ce624c4f3a3f3acd8baba69267c858",
+      "git_blob": "21e9a161626aaa6999da831d1370e417dccbbfcb"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveFormalFreeNativeReduction.lean",
+      "original_sha256": "adba3d2902ce56f9f8ce466a67c4eb7e900ab7d4f31a04a6f56e3a519fbb8570",
+      "published_sha256": "adba3d2902ce56f9f8ce466a67c4eb7e900ab7d4f31a04a6f56e3a519fbb8570",
+      "git_blob": "352c702a2d3eada318537cc713b6e3fb95c16e7c"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeNativeReductionV2.json",
+      "original_sha256": "ee6463f73e11352a51361b93e4ea76f43e96107e8d589839d76c3380c03dcad6",
+      "published_sha256": "e1213cd0dc26078550450bcc54ecb3387c1a8a9a9e31fc9f3780e1509a913951",
+      "git_blob": "1b0e54a31000f62467cce2f91659aada9c3f76cf"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeNativeReductionV2.log",
+      "original_sha256": "db149dd5af027ac90b1cc07f31d1403a1a410183d28dbc395beb870064736c71",
+      "published_sha256": "db149dd5af027ac90b1cc07f31d1403a1a410183d28dbc395beb870064736c71",
+      "git_blob": "1d68258282f11b41522e73dce842ee9abf77b874"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealPowerQuotientCochainComparison.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealPowerQuotientCochainComparisonV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealPowerQuotientCochainComparisonV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealCompletedShortExactComplex.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealCompletedShortExactComplexV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealCompletedShortExactComplexV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveFormalFreeNativeReduction.lean",
+      "candidate": "verification/restart3/probes/ProjectiveFormalFreeNativeReductionV2.lean",
+      "receipt": "verification/restart3/probes/ProjectiveFormalFreeNativeReductionV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
