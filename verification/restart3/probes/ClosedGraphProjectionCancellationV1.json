@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ClosedGraphProjectionCancellationV1",
+  "source_sha256": "f72f2dab7720d8decf63ac98a85bf1a41f5ebfbb0c0377aa244d4f697986335c",
+  "exit_code": 0,
+  "elapsed_seconds": 6.990188830000989,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ClosedGraphProjectionCancellationV1.lean"
+  ],
+  "log": "verification/restart3/probes/ClosedGraphProjectionCancellationV1.log"
+}

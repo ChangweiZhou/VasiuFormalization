@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RelativeGraphClosureSourceRelationV1",
+  "source_sha256": "7e9e38aad64ef75f8af80660b690950acd099390c9581b32f73c48157d51ea71",
+  "exit_code": 0,
+  "elapsed_seconds": 7.80097454800125,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RelativeGraphClosureSourceRelationV1.lean"
+  ],
+  "log": "verification/restart3/probes/RelativeGraphClosureSourceRelationV1.log"
+}
