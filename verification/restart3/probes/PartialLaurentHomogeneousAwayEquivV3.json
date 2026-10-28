@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentHomogeneousAwayEquivV3",
+  "source_sha256": "3dddc37d87164a9e823741e9554c8051466d18c13d1b145a829ffd1bdbb97ca3",
+  "exit_code": 0,
+  "elapsed_seconds": 8.523547884993604,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentHomogeneousAwayEquivV3.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentHomogeneousAwayEquivV3.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialProjectiveOverlapLaurentEquivV1",
+  "source_sha256": "260a4d26f97afc037d522d052d39cfe5932bf5e097718581fe15e3d040d73191",
+  "exit_code": 0,
+  "elapsed_seconds": 4.278248934992007,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialProjectiveOverlapLaurentEquivV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialProjectiveOverlapLaurentEquivV1.log"
+}
