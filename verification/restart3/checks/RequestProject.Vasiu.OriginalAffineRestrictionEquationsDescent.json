@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalAffineRestrictionEquationsDescent",
+  "module": "RequestProject.Vasiu.OriginalAffineRestrictionEquationsDescent",
+  "source_sha256": "7e1719980f7711c51035a81c421f955b0d721d2c59ceebd1289324890787ef36",
+  "exit_code": 0,
+  "elapsed_seconds": 29.851336461004394,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalAffineRestrictionEquationsDescent.olean",
+    "RequestProject/Vasiu/OriginalAffineRestrictionEquationsDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffineRestrictionEquationsDescent.log"
+}

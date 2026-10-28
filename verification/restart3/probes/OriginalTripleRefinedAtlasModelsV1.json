@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalTripleRefinedAtlasModelsV1",
+  "source_sha256": "f1103295095ca80e89337b0fa82ba3871713365f5e09b3a0c5165ec5826c503b",
+  "exit_code": 0,
+  "elapsed_seconds": 5.713782102997357,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalTripleRefinedAtlasModelsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalTripleRefinedAtlasModelsV1.log"
+}
