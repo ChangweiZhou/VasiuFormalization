@@ -1,0 +1,123 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 128,
+  "parent_commit": "443c5eea9d9d32d9ae10a97bc8c0a9eda0305adf",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE129.md",
+      "original_sha256": "0efdfcb6204ea76c3d1bec30782f1ee515b3700eedb3c66f58484145d5b0a500",
+      "published_sha256": "0efdfcb6204ea76c3d1bec30782f1ee515b3700eedb3c66f58484145d5b0a500",
+      "git_blob": "f9eb747849a5b7d2135c9cb6c5ba5a0c8a5b1d0c"
+    },
+    {
+      "path": "RequestProject/Vasiu/CechH1IsoTransport.lean",
+      "original_sha256": "f81255d3e8e18ca3a904c09d1e4913ca52f49f810de53f59b5e037915085ba24",
+      "published_sha256": "f81255d3e8e18ca3a904c09d1e4913ca52f49f810de53f59b5e037915085ba24",
+      "git_blob": "495eeb9b68bbafd0d6d042ccd8669348db8719c7"
+    },
+    {
+      "path": "verification/restart3/probes/CechH1IsoTransportV1.json",
+      "original_sha256": "b61a3bf2c2474f0df991246095cac36ed2f780ca8b82cb68c10c1a39f0df3aa0",
+      "published_sha256": "a11e2d39a338c6996284dd11974419bafdf172b21cb8f50312d8d1afcf8a1020",
+      "git_blob": "0ee811a344a47284e42e8a3e5babfe5da2d37a11"
+    },
+    {
+      "path": "verification/restart3/probes/CechH1IsoTransportV1.log",
+      "original_sha256": "dc18b73b75eb543dbd325fa6916b651020d5466cc34901d7047f24654b037e8f",
+      "published_sha256": "dc18b73b75eb543dbd325fa6916b651020d5466cc34901d7047f24654b037e8f",
+      "git_blob": "f5c81f240767fbdc0d841c543dc4f82b3f6d4be8"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualCechH1Exact.lean",
+      "original_sha256": "50c98c6cb116f7a701328cd9dcad96470c4c043966c04af85da4e6974bcbb0ed",
+      "published_sha256": "50c98c6cb116f7a701328cd9dcad96470c4c043966c04af85da4e6974bcbb0ed",
+      "git_blob": "5a8b1c20baffbfa0bca7355fd18f6bd9d2bf769c"
+    },
+    {
+      "path": "verification/restart3/probes/ActualCechH1ExactV1.json",
+      "original_sha256": "6f09e7ba8425e073a1edf454bf56c454ff45353407a96e1bcf8355b2047230ab",
+      "published_sha256": "1d0aed28ec37bab63f711b5b386861342dee1e9c6f52436e6428b09ac7b86d85",
+      "git_blob": "826cb4647257877d5751d532a810a72d670b7b00"
+    },
+    {
+      "path": "verification/restart3/probes/ActualCechH1ExactV1.log",
+      "original_sha256": "df7a60d603c6468ef1e93c4dd868110985baae2bf61ba8c44a0d5df30752ed85",
+      "published_sha256": "df7a60d603c6468ef1e93c4dd868110985baae2bf61ba8c44a0d5df30752ed85",
+      "git_blob": "7f6eb878241ff8c3c0e93610aeb500b016f43405"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFieldFibreCechH1.lean",
+      "original_sha256": "9649ae046d2a65a24c749072e22524082c5dd71873a8e57e6080a3b940dd9eff",
+      "published_sha256": "9649ae046d2a65a24c749072e22524082c5dd71873a8e57e6080a3b940dd9eff",
+      "git_blob": "ec0a677f44bcd823b1b8fd95699ed6d5d012aa50"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldFibreCechH1V2.json",
+      "original_sha256": "673dd9b77b4d82fb050f036f8e1f5b706aa10c34d909a9aae928392097886707",
+      "published_sha256": "f134934de2cf6681eb8a82b904fd7631be6b14369d6cef32e9aad1c5fd04e2ab",
+      "git_blob": "1fa270804a1b5ef1678bc21f69e1ef8a89c9d0e6"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldFibreCechH1V2.log",
+      "original_sha256": "256e10e607199cd22718001e4250dacf1d996b13f3857504417ed005752dba63",
+      "published_sha256": "256e10e607199cd22718001e4250dacf1d996b13f3857504417ed005752dba63",
+      "git_blob": "3af5710b9e83f00e196197d5411fa05f3cf6dd7e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CechH1IsoTransport.json",
+      "original_sha256": "6a834beba9f9708e8296c39ec5d7c2f6247cf4710e2677a091ac82880e6d19ab",
+      "published_sha256": "389c5999961d2747a5bfb99ea446dcabc0973cc745e93c46f1f337002ffc8966",
+      "git_blob": "72bd93662c00a2995b49e0b819bdc01dbccc0850"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CechH1IsoTransport.log",
+      "original_sha256": "dc18b73b75eb543dbd325fa6916b651020d5466cc34901d7047f24654b037e8f",
+      "published_sha256": "dc18b73b75eb543dbd325fa6916b651020d5466cc34901d7047f24654b037e8f",
+      "git_blob": "f5c81f240767fbdc0d841c543dc4f82b3f6d4be8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPositiveDivisorFieldCechH1.json",
+      "original_sha256": "e681bd108c981548066b98e1c3a26a75d4c22a82802b171e066df66aacf051db",
+      "published_sha256": "beebb05e2e07b3b550fd14334a8d2b8dec89d58efd67304d6c2ef47edca2a233",
+      "git_blob": "1b7af93b5ab1fcdc01401fe1ae5040669849fa91"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPositiveDivisorFieldCechH1.log",
+      "original_sha256": "f54eb83d2b3d226d181bbf6eaf17aff3d5fe674367b08c1ebab08c5579379210",
+      "published_sha256": "f54eb83d2b3d226d181bbf6eaf17aff3d5fe674367b08c1ebab08c5579379210",
+      "git_blob": "6708fa023673b13ff70de661851f4efdb91765f6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ActualCechH1Exact.json",
+      "original_sha256": "4b8350a266d38be85e76454b54e5d6dab9ba1b776803053d48675c70fa8cc47b",
+      "published_sha256": "a17a61edaa80246f3469e6a3c939c23b0f71cdc696b1bed26a1d78478f3a7cfb",
+      "git_blob": "2a6685b079fe09093846eebc075f7c4f9106fb8a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ActualCechH1Exact.log",
+      "original_sha256": "df7a60d603c6468ef1e93c4dd868110985baae2bf61ba8c44a0d5df30752ed85",
+      "published_sha256": "df7a60d603c6468ef1e93c4dd868110985baae2bf61ba8c44a0d5df30752ed85",
+      "git_blob": "7f6eb878241ff8c3c0e93610aeb500b016f43405"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CechH1IsoTransport.lean",
+      "candidate": "verification/restart3/probes/CechH1IsoTransportV1.lean",
+      "receipt": "verification/restart3/probes/CechH1IsoTransportV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ActualCechH1Exact.lean",
+      "candidate": "verification/restart3/probes/ActualCechH1ExactV1.lean",
+      "receipt": "verification/restart3/probes/ActualCechH1ExactV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalFieldFibreCechH1.lean",
+      "candidate": "verification/restart3/probes/OriginalFieldFibreCechH1V2.lean",
+      "receipt": "verification/restart3/probes/OriginalFieldFibreCechH1V2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
