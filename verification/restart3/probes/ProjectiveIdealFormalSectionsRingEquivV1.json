@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealFormalSectionsRingEquivV1",
+  "source_sha256": "bc1594bf89275193e4c13aa29d81f9cdab82c6e81b7d36739ee9973fc4be57be",
+  "exit_code": 0,
+  "elapsed_seconds": 7.288917273996049,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealFormalSectionsRingEquivV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealFormalSectionsRingEquivV1.log"
+}

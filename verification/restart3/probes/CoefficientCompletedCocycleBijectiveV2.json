@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientCompletedCocycleBijectiveV2",
+  "source_sha256": "db2976f1706ee5ee660f0a9e488bf854c4782494b0e21b1dc18b13fd19f92bcc",
+  "exit_code": 0,
+  "elapsed_seconds": 5.406542366006761,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientCompletedCocycleBijectiveV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientCompletedCocycleBijectiveV2.log"
+}
