@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FinitePresentationIsomorphismCoefficientDescentV1",
+  "source_sha256": "c9b68f01b725fea9bac7fb269aba4aca21c1cfa1c7f792a86942fc94f34e7f92",
+  "exit_code": 0,
+  "elapsed_seconds": 13.430755052999302,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FinitePresentationIsomorphismCoefficientDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/FinitePresentationIsomorphismCoefficientDescentV1.log"
+}

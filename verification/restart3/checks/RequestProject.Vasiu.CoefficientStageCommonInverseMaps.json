@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientStageCommonInverseMaps",
+  "module": "RequestProject.Vasiu.CoefficientStageCommonInverseMaps",
+  "source_sha256": "eb4829885953f1979f3d3e2fa24290d08ab15b6d136fd0a474c7df41a0fe1e08",
+  "exit_code": 0,
+  "elapsed_seconds": 12.739782123004261,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientStageCommonInverseMaps.olean",
+    "RequestProject/Vasiu/CoefficientStageCommonInverseMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageCommonInverseMaps.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientStageExtensionInverse",
+  "module": "RequestProject.Vasiu.CoefficientStageExtensionInverse",
+  "source_sha256": "7e5a66921775df6f4a65783aa6b71e26d5850854b88b43fd16b5e1938706365d",
+  "exit_code": 0,
+  "elapsed_seconds": 9.772687983997457,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientStageExtensionInverse.olean",
+    "RequestProject/Vasiu/CoefficientStageExtensionInverse.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageExtensionInverse.log"
+}

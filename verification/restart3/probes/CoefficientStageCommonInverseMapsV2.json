@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientStageCommonInverseMapsV2",
+  "source_sha256": "eb4829885953f1979f3d3e2fa24290d08ab15b6d136fd0a474c7df41a0fe1e08",
+  "exit_code": 0,
+  "elapsed_seconds": 12.335568096001225,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientStageCommonInverseMapsV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientStageCommonInverseMapsV2.log"
+}

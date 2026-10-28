@@ -1,0 +1,146 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 212,
+  "parent_commit": "66e7e2d7c1a4b1c10c8f8ce7f0207f610d0ee227",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE213.md",
+      "original_sha256": "505dadfca2aec74db636dc452081f5b161f2c2ac9ef0de9db679ca4da5535cfa",
+      "published_sha256": "505dadfca2aec74db636dc452081f5b161f2c2ac9ef0de9db679ca4da5535cfa",
+      "git_blob": "273745b5c6f61b1fb85c2a21f3b7910993f3d14e"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientStageExtensionInverse.lean",
+      "original_sha256": "7e5a66921775df6f4a65783aa6b71e26d5850854b88b43fd16b5e1938706365d",
+      "published_sha256": "7e5a66921775df6f4a65783aa6b71e26d5850854b88b43fd16b5e1938706365d",
+      "git_blob": "2d57e6b7ae9e1e58a11b456de4db8375fa8b958d"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageExtensionInverseV1.json",
+      "original_sha256": "2a8defb0e3a96750b048e86da0440a3434f3ce22b753a98d539f19b4a317b1ba",
+      "published_sha256": "793f06a90ef0a3bad67ad8a8b383599192f3b2fb1f1fe7e94a402f24f89d9592",
+      "git_blob": "c29c993d86231d75f2462ef86743453f5f04e71b"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageExtensionInverseV1.log",
+      "original_sha256": "413ad97c90ec3e77086a8cebf851dc5e05a6f654858e0dd96ed1fde5b96bae88",
+      "published_sha256": "413ad97c90ec3e77086a8cebf851dc5e05a6f654858e0dd96ed1fde5b96bae88",
+      "git_blob": "e89094f747b60e2d5d639beb4524a93c897ae30a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageExtensionInverse.json",
+      "original_sha256": "3b22900bdd624b75e6efb90f9e01938c29fecea455e5ddb7ac10aa70a48af9d2",
+      "published_sha256": "da29305085ac513b8fae7b6199dedc1ede44473d94c130031f233b8cb52186ab",
+      "git_blob": "2576fb431f0cb90619d85a0dc7b96f8c8f08ee2d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageExtensionInverse.log",
+      "original_sha256": "413ad97c90ec3e77086a8cebf851dc5e05a6f654858e0dd96ed1fde5b96bae88",
+      "published_sha256": "413ad97c90ec3e77086a8cebf851dc5e05a6f654858e0dd96ed1fde5b96bae88",
+      "git_blob": "e89094f747b60e2d5d639beb4524a93c897ae30a"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientStageCommonInverseMaps.lean",
+      "original_sha256": "eb4829885953f1979f3d3e2fa24290d08ab15b6d136fd0a474c7df41a0fe1e08",
+      "published_sha256": "eb4829885953f1979f3d3e2fa24290d08ab15b6d136fd0a474c7df41a0fe1e08",
+      "git_blob": "32d11cda7817be80316eeeccbd11fc5f1c19e594"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageCommonInverseMapsV2.json",
+      "original_sha256": "d833fa21cf0e6b9253442b9828b9c08dc5d5fc8d5e9daf93f6992adb443cdcfe",
+      "published_sha256": "148190b715b473f0594786ffa628b66717c6b509fbff352e7d72dd2209c9d786",
+      "git_blob": "f962ffcc1bcda75326fa0c32dd873885dc6d5ff2"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageCommonInverseMapsV2.log",
+      "original_sha256": "a05cfec71f9535fa0325c3b21e7789ab1a18780770b7b27771a8e71ac0a6d32a",
+      "published_sha256": "a05cfec71f9535fa0325c3b21e7789ab1a18780770b7b27771a8e71ac0a6d32a",
+      "git_blob": "eb080b8f3f765153394a3497438dd521a20c1429"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageCommonInverseMaps.json",
+      "original_sha256": "bd9f26127141a6c7f516492c2d6d33b52b6290fe92d798c12be30e31657fecc6",
+      "published_sha256": "cb348917cfa04c55197a63ddc518af107232ecfd5739649b6808cec9cf3c4d9e",
+      "git_blob": "218c54ed1ef16e6d629338515e6054be14ba9f11"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageCommonInverseMaps.log",
+      "original_sha256": "a05cfec71f9535fa0325c3b21e7789ab1a18780770b7b27771a8e71ac0a6d32a",
+      "published_sha256": "a05cfec71f9535fa0325c3b21e7789ab1a18780770b7b27771a8e71ac0a6d32a",
+      "git_blob": "eb080b8f3f765153394a3497438dd521a20c1429"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteTypeInverseEquationsDescent.lean",
+      "original_sha256": "ae027fd664012b36cc822da7b7edca8d2170bc7310870eb0cb837dc71c541026",
+      "published_sha256": "ae027fd664012b36cc822da7b7edca8d2170bc7310870eb0cb837dc71c541026",
+      "git_blob": "42e6d6cdd43efe6204b60546c61b55009fd8afbf"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteTypeInverseEquationsDescentV3.json",
+      "original_sha256": "585ec0f6ce9214ecb7c4fb93fdf7fe24c1d1db9a03dac4671caa69e3b77631a3",
+      "published_sha256": "b5c0ec18a815ea6830da1c93b406305661c85c04ce96cb57247581dd637c09af",
+      "git_blob": "234ff6661cc3731a877451239bd9c9eb421c41e9"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteTypeInverseEquationsDescentV3.log",
+      "original_sha256": "1ec8ecc5d008677267ca521ad789a3cc919fc68f9f159d1cd2a194dd5bdd5158",
+      "published_sha256": "1ec8ecc5d008677267ca521ad789a3cc919fc68f9f159d1cd2a194dd5bdd5158",
+      "git_blob": "8e5f3575f4a1b2725998236e6017ed016a017151"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteTypeInverseEquationsDescent.json",
+      "original_sha256": "621afc419bfc99d72fc7f551e5e3859dfc8a8b3f4a6086c5704e54dce9536fd5",
+      "published_sha256": "7a17601176fde0dcc2abbaf6436980c675ff2c2c7fb724aa525d5b66056f131c",
+      "git_blob": "b3be5b969f96df19afcb0ad95e4820f2df85e0c1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteTypeInverseEquationsDescent.log",
+      "original_sha256": "1ec8ecc5d008677267ca521ad789a3cc919fc68f9f159d1cd2a194dd5bdd5158",
+      "published_sha256": "1ec8ecc5d008677267ca521ad789a3cc919fc68f9f159d1cd2a194dd5bdd5158",
+      "git_blob": "8e5f3575f4a1b2725998236e6017ed016a017151"
+    },
+    {
+      "path": "RequestProject/Vasiu/FinitePresentationIsomorphismCoefficientDescent.lean",
+      "original_sha256": "c9b68f01b725fea9bac7fb269aba4aca21c1cfa1c7f792a86942fc94f34e7f92",
+      "published_sha256": "c9b68f01b725fea9bac7fb269aba4aca21c1cfa1c7f792a86942fc94f34e7f92",
+      "git_blob": "b1da965ed220591094a07074f08efa96ae7ca4ae"
+    },
+    {
+      "path": "verification/restart3/probes/FinitePresentationIsomorphismCoefficientDescentV1.json",
+      "original_sha256": "1c4c2d7b463d00633ae6f806e0b4cf3876ddb4938077bbe7837d09100c11f0dc",
+      "published_sha256": "c32e9abf650443d08cff6e569f1d333ddd2edfd399ba8c5b3e93e6eb1f86c534",
+      "git_blob": "63740a91a11bea35606582fac5de60fa50caa5ce"
+    },
+    {
+      "path": "verification/restart3/probes/FinitePresentationIsomorphismCoefficientDescentV1.log",
+      "original_sha256": "ef018d9f06b00a734dc9cf258517ba535a94800c3d16207ed0d059f72fca106a",
+      "published_sha256": "ef018d9f06b00a734dc9cf258517ba535a94800c3d16207ed0d059f72fca106a",
+      "git_blob": "1a1b6b825333cda7b3be7e5afa16f6bb77a73dec"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CoefficientStageExtensionInverse.lean",
+      "candidate": "verification/restart3/probes/CoefficientStageExtensionInverseV1.lean",
+      "receipt": "verification/restart3/probes/CoefficientStageExtensionInverseV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CoefficientStageCommonInverseMaps.lean",
+      "candidate": "verification/restart3/probes/CoefficientStageCommonInverseMapsV2.lean",
+      "receipt": "verification/restart3/probes/CoefficientStageCommonInverseMapsV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteTypeInverseEquationsDescent.lean",
+      "candidate": "verification/restart3/probes/FiniteTypeInverseEquationsDescentV3.lean",
+      "receipt": "verification/restart3/probes/FiniteTypeInverseEquationsDescentV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FinitePresentationIsomorphismCoefficientDescent.lean",
+      "candidate": "verification/restart3/probes/FinitePresentationIsomorphismCoefficientDescentV1.lean",
+      "receipt": "verification/restart3/probes/FinitePresentationIsomorphismCoefficientDescentV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
