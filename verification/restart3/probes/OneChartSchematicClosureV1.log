@@ -1,0 +1,34 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OneChartSchematicClosureV1.lean:17:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.oneChart_schematicClosure_restrict_kernel`:
+  [IsClosedImmersion i]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsClosedImmersion i] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OneChartSchematicClosureV1.lean:31:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.oneChart_schematicClosure_factor`:
+  [IsClosedImmersion i]
+  [IsOpenImmersion j]
+  [QuasiCompact j]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsClosedImmersion i] [IsOpenImmersion j] [QuasiCompact j] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OneChartSchematicClosureV1.lean:37:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.oneChart_schematicClosure_proper`:
+  [IsClosedImmersion i]
+  [IsOpenImmersion j]
+  [QuasiCompact j]
+  [IsNoetherianRing D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsClosedImmersion i] [IsOpenImmersion j] [QuasiCompact j] [IsNoetherianRing D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OneChartSchematicClosureV1.lean:39:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.oneChart_schematicClosure_finitePresentation`:
+  [IsClosedImmersion i]
+  [IsOpenImmersion j]
+  [QuasiCompact j]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsClosedImmersion i] [IsOpenImmersion j] [QuasiCompact j] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.oneChart_schematicClosure_cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.oneChart_schematicClosure_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.oneChart_schematicClosure_proper_finitelyPresented' depends on axioms: [propext, Classical.choice, Quot.sound]
