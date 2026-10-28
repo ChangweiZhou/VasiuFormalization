@@ -1,0 +1,33 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalStageAtlasGlueDataV4.lean:22:8: warning: automatically included section variable(s) unused in theorem `_private.verification.restart3.probes.OriginalStageAtlasGlueDataV4.0.VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlas_pair_left`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalStageAtlasGlueDataV4.lean:25:8: warning: automatically included section variable(s) unused in theorem `_private.verification.restart3.probes.OriginalStageAtlasGlueDataV4.0.VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlas_triple_left`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalStageAtlasGlueDataV4.lean:28:8: warning: automatically included section variable(s) unused in theorem `_private.verification.restart3.probes.OriginalStageAtlasGlueDataV4.0.VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlas_triple_right`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalStageAtlasGlueDataV4.lean:31:8: warning: automatically included section variable(s) unused in theorem `_private.verification.restart3.probes.OriginalStageAtlasGlueDataV4.0.VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlas_pair_symm`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalStageAtlasGlueDataV4.lean:34:8: warning: automatically included section variable(s) unused in theorem `_private.verification.restart3.probes.OriginalStageAtlasGlueDataV4.0.VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlas_triple_cyclic`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlasGlueData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

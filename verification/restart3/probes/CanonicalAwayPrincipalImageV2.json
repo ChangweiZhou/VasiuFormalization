@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CanonicalAwayPrincipalImageV2",
+  "source_sha256": "8877c037757cd109eb76d9f7c9620e8d206fd07176877c110759d4439b0c3836",
+  "exit_code": 0,
+  "elapsed_seconds": 3.998804426002607,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CanonicalAwayPrincipalImageV2.lean"
+  ],
+  "log": "verification/restart3/probes/CanonicalAwayPrincipalImageV2.log"
+}

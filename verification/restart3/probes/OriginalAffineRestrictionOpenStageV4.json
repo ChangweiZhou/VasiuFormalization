@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineRestrictionOpenStageV4",
+  "source_sha256": "5f175833593b7c148cb318029215903ef344e73d5807c3cf4d43dd91a5cdde43",
+  "exit_code": 0,
+  "elapsed_seconds": 16.815993602998788,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineRestrictionOpenStageV4.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineRestrictionOpenStageV4.log"
+}

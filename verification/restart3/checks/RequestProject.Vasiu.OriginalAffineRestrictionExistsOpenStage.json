@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalAffineRestrictionExistsOpenStage",
+  "module": "RequestProject.Vasiu.OriginalAffineRestrictionExistsOpenStage",
+  "source_sha256": "f670e062c79c2b708fd8d7665a778e5c1a771d1a9785fab0994a5b08e7813c4b",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8920951250038343,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalAffineRestrictionExistsOpenStage.olean",
+    "RequestProject/Vasiu/OriginalAffineRestrictionExistsOpenStage.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffineRestrictionExistsOpenStage.log"
+}
