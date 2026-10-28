@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalFiniteAffineFamilySmoothModelData",
+  "module": "RequestProject.Vasiu.OriginalFiniteAffineFamilySmoothModelData",
+  "source_sha256": "986a30de08f83da2007baf6209bfec0b7c44078c0aba6c089594eda73cb5c1c1",
+  "exit_code": 0,
+  "elapsed_seconds": 12.931525469000917,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalFiniteAffineFamilySmoothModelData.olean",
+    "RequestProject/Vasiu/OriginalFiniteAffineFamilySmoothModelData.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalFiniteAffineFamilySmoothModelData.log"
+}
