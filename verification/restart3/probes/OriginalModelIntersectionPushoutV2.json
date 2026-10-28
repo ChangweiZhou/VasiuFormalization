@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalModelIntersectionPushoutV2",
+  "source_sha256": "d4c38288ff3fa4158129c0617f49581ff613b31750e298d0da8c2a29f40578b9",
+  "exit_code": 0,
+  "elapsed_seconds": 12.134180858003674,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalModelIntersectionPushoutV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalModelIntersectionPushoutV2.log"
+}

@@ -1,0 +1,122 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 228,
+  "parent_commit": "494f51328b06ff108e367719aca3768b60667308",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE229.md",
+      "original_sha256": "3ea713dc513b6f6961b82f7dd3b9310312160526425cb7fa372b1e57ec82a888",
+      "published_sha256": "3ea713dc513b6f6961b82f7dd3b9310312160526425cb7fa372b1e57ec82a888",
+      "git_blob": "e6344be42fc31232dd8c3f3d24a1c161ac86eed8"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalRestrictionFunctorEqualOpenEquiv.lean",
+      "original_sha256": "e1bf6d6a654d70d8219a1e8015bfd821fac06e2a7a5b98ed2bd3df20f9fff327",
+      "published_sha256": "e1bf6d6a654d70d8219a1e8015bfd821fac06e2a7a5b98ed2bd3df20f9fff327",
+      "git_blob": "18008347b1449392b4f085c0e04483ba14fe40b7"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalRestrictionFunctorEqualOpenEquivV2.json",
+      "original_sha256": "5c176c50b4ab4952c6ecee5e027c16028ec3d7189884e7ad2c004cde63dceb6b",
+      "published_sha256": "75832ed01e43b92e47a00c82cddb847bee8c5c5ff628b7bc6dbf507bbd6cac1d",
+      "git_blob": "38fdb472df0586beb16ed48862377f2f958bfad9"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalRestrictionFunctorEqualOpenEquivV2.log",
+      "original_sha256": "1b2f0f2af742f75c10c6dd868c1948891793434649e1535e39136f5abc9efc61",
+      "published_sha256": "1b2f0f2af742f75c10c6dd868c1948891793434649e1535e39136f5abc9efc61",
+      "git_blob": "d99c7bbf311a57aadde0be09a591ca383b9349d1"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineStageModelInstances.lean",
+      "original_sha256": "d86079fa386cc5ce1fe45de15bd2031793eb106c06f2d0766962a6ccc9bd63c4",
+      "published_sha256": "d86079fa386cc5ce1fe45de15bd2031793eb106c06f2d0766962a6ccc9bd63c4",
+      "git_blob": "2c419d927bb711ee2bb6835441e89fce9b079c91"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalAffineStageModelInstancesV1.json",
+      "original_sha256": "a27b1080d7b7fe822a50f926d8eefac61efbfcab9e5569288695d1d547e2774d",
+      "published_sha256": "22596143b3501eccc4f02a2bbf5cbfd740fa0cdcd68bb0a7b52ecd2c129d9655",
+      "git_blob": "7d6390d06fa32f3972b4965be7e9e0c255e2555c"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalAffineStageModelInstancesV1.log",
+      "original_sha256": "2825279019e54719c4b0dc14418ee04d4bcb0dc7bd2ac044677518455a6a954b",
+      "published_sha256": "2825279019e54719c4b0dc14418ee04d4bcb0dc7bd2ac044677518455a6a954b",
+      "git_blob": "73cc35d1ecfd033ba692d44781fb494ff4d3a252"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffineStageModelInstances.json",
+      "original_sha256": "40a88dd437f8cc13b1cbc0ab267bb92436ff71bd82fb88b7cda3434fb69e542f",
+      "published_sha256": "d60e33f2865c0bf2051635e8093bfd401029cb0395033b53f46eb263b443939d",
+      "git_blob": "95b99fd1443e5a73c8a64b3e22f4bf3f151b7155"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffineStageModelInstances.log",
+      "original_sha256": "2825279019e54719c4b0dc14418ee04d4bcb0dc7bd2ac044677518455a6a954b",
+      "published_sha256": "2825279019e54719c4b0dc14418ee04d4bcb0dc7bd2ac044677518455a6a954b",
+      "git_blob": "73cc35d1ecfd033ba692d44781fb494ff4d3a252"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalModelIntersectionPushout.lean",
+      "original_sha256": "d4c38288ff3fa4158129c0617f49581ff613b31750e298d0da8c2a29f40578b9",
+      "published_sha256": "d4c38288ff3fa4158129c0617f49581ff613b31750e298d0da8c2a29f40578b9",
+      "git_blob": "acd96a0c7d819b746b6f8e836927f8747ac7cf7d"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalModelIntersectionPushoutV2.json",
+      "original_sha256": "768a627ec48ccb9ca9c01c471e096e69eb6e961df700a9d7943c5e652ce65b11",
+      "published_sha256": "e2285208da4c13aefa7456e69a4d8d5976947f77d3c2394298f0a97a9fc96b21",
+      "git_blob": "acc5baaab210a0c50419a7d6760ba790d084f176"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalModelIntersectionPushoutV2.log",
+      "original_sha256": "896531ee0496a30705ac455363fd1dda852d1f4a52d3b9bd5ba95dc4375de119",
+      "published_sha256": "896531ee0496a30705ac455363fd1dda852d1f4a52d3b9bd5ba95dc4375de119",
+      "git_blob": "9f4f94ed5ee30d896aae5d6e9c81f65d2e3d8d48"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineInclusionPrincipalCertificate.lean",
+      "original_sha256": "99ce72313fef2f53235519ba31503fc405db340572f468aac95f1cb12863bb39",
+      "published_sha256": "99ce72313fef2f53235519ba31503fc405db340572f468aac95f1cb12863bb39",
+      "git_blob": "c593b1be2965ae47559177f0d75e9e64201c79bb"
+    },
+    {
+      "path": "verification/restart3/probes/AffineInclusionPrincipalCertificateV1.json",
+      "original_sha256": "9f752045f4988f925104af7302e6048f67e0e5aecf3e2d050685a403e41912e0",
+      "published_sha256": "de1b9dc732a4f1899e13897629ae7b19e34fb603dcb9e93b4f9dc44719077ab6",
+      "git_blob": "20a63adc23af65c5d7edc1f8783d015176fe4169"
+    },
+    {
+      "path": "verification/restart3/probes/AffineInclusionPrincipalCertificateV1.log",
+      "original_sha256": "868e0b74d8626a078c3bc64eba6bed520a2ce90304686c8a6fb93005473b0f93",
+      "published_sha256": "868e0b74d8626a078c3bc64eba6bed520a2ce90304686c8a6fb93005473b0f93",
+      "git_blob": "7acdfbcc5c59486240e827a8f88c4a68c1b70567"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalRestrictionFunctorEqualOpenEquiv.lean",
+      "candidate": "verification/restart3/probes/OriginalRestrictionFunctorEqualOpenEquivV2.lean",
+      "receipt": "verification/restart3/probes/OriginalRestrictionFunctorEqualOpenEquivV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalAffineStageModelInstances.lean",
+      "candidate": "verification/restart3/probes/OriginalAffineStageModelInstancesV1.lean",
+      "receipt": "verification/restart3/probes/OriginalAffineStageModelInstancesV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalModelIntersectionPushout.lean",
+      "candidate": "verification/restart3/probes/OriginalModelIntersectionPushoutV2.lean",
+      "receipt": "verification/restart3/probes/OriginalModelIntersectionPushoutV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineInclusionPrincipalCertificate.lean",
+      "candidate": "verification/restart3/probes/AffineInclusionPrincipalCertificateV1.lean",
+      "receipt": "verification/restart3/probes/AffineInclusionPrincipalCertificateV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
