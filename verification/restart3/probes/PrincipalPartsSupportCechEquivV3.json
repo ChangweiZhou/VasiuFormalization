@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PrincipalPartsSupportCechEquivV3",
+  "source_sha256": "4eaddad5455b5a116b6e7616fef667a7c43be553e1995265beaad1ac5aeb8c8e",
+  "exit_code": 0,
+  "elapsed_seconds": 9.052597185000195,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PrincipalPartsSupportCechEquivV3.lean"
+  ],
+  "log": "verification/restart3/probes/PrincipalPartsSupportCechEquivV3.log"
+}
