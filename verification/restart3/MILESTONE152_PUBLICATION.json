@@ -1,0 +1,76 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 151,
+  "parent_commit": "6f93d4eab0a489ad9655dafb05d687796ac60ab9",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE152.md",
+      "original_sha256": "03333ca2e100f47a26b4eca7f1b2f55816e2226791617287cbb9da5cb2978a4a",
+      "published_sha256": "03333ca2e100f47a26b4eca7f1b2f55816e2226791617287cbb9da5cb2978a4a",
+      "git_blob": "ba5994e04e6f9841b061663e3eaa81d1a9a481aa"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalPushforwardBaseChange.lean",
+      "original_sha256": "596f2f288aeb59a4ef61a627008b68e94de7408e4960a69bb8409e81a382703e",
+      "published_sha256": "596f2f288aeb59a4ef61a627008b68e94de7408e4960a69bb8409e81a382703e",
+      "git_blob": "2d013206bd9689f6a994c17f39b66995606ce232"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalPushforwardBaseChangeV1.json",
+      "original_sha256": "469fb23f48bb3f786447a155f2ccac3f4846541ad305ce1c25bbbb3bc325c660",
+      "published_sha256": "7f1ddab5863ec7953e397cca46fb0d927e21be167589b2fc20fd5cff43138a78",
+      "git_blob": "429a14bb3b919910bfbd9a85f706b1c0f0809714"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalPushforwardBaseChangeV1.log",
+      "original_sha256": "106d7e796ee404e7df65f8768f69ee636d0448db82100308b45b90ecf5fb37f8",
+      "published_sha256": "106d7e796ee404e7df65f8768f69ee636d0448db82100308b45b90ecf5fb37f8",
+      "git_blob": "f0fb5c3c5c1ea0259d33fa0f10ff7a6597d4af4c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalPushforwardBaseChange.json",
+      "original_sha256": "9a9167a2e53dd25a5e49fa78ef8382822d21c206f2ad2400f0c4d4e78ec60458",
+      "published_sha256": "3490327e5033ce6b8e5d0deed2e0e8d3372c4bcf8c30e8c437799c39877f5d46",
+      "git_blob": "86f9d10b33284f2e5d0948eadd83cf402f2074d9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalPushforwardBaseChange.log",
+      "original_sha256": "106d7e796ee404e7df65f8768f69ee636d0448db82100308b45b90ecf5fb37f8",
+      "published_sha256": "106d7e796ee404e7df65f8768f69ee636d0448db82100308b45b90ecf5fb37f8",
+      "git_blob": "f0fb5c3c5c1ea0259d33fa0f10ff7a6597d4af4c"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalBaseChangeSectionReadback.lean",
+      "original_sha256": "e123bac8624bc1f68186c955f611e047b4d0005c2247189601430db0acb9a35f",
+      "published_sha256": "e123bac8624bc1f68186c955f611e047b4d0005c2247189601430db0acb9a35f",
+      "git_blob": "ad9347681ca293fbb283b0d1d047448d71f6fd6e"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.json",
+      "original_sha256": "a7bd405ae27558c687704758fde1a38e1671822a82401cb01f3e61eb7feefdb0",
+      "published_sha256": "f16a4a76b044a991c9cfb893211f9b0aaca78a6675e565942742f39d5c25eeb3",
+      "git_blob": "3934e2b3368d0dafaed17e3ee8271f1917e9f51d"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.log",
+      "original_sha256": "24d53c90b800b24c9a5bd07413f5b588249443419c597016931cbabf9fddbedb",
+      "published_sha256": "24d53c90b800b24c9a5bd07413f5b588249443419c597016931cbabf9fddbedb",
+      "git_blob": "8be15811f40bd1ca2352c96c9ca9ce76c5c9da3d"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CanonicalPushforwardBaseChange.lean",
+      "candidate": "verification/restart3/probes/CanonicalPushforwardBaseChangeV1.lean",
+      "receipt": "verification/restart3/probes/CanonicalPushforwardBaseChangeV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CanonicalBaseChangeSectionReadback.lean",
+      "candidate": "verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.lean",
+      "receipt": "verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

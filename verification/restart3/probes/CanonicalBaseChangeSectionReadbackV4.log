@@ -1,0 +1,21 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.lean:35:4: warning: This simp argument is unused:
+  Hom.id_app
+
+Hint: Omit it from the simp argument list.
+  simp only [pushforwardBaseChangeAdjoint, ̲Hom.comp_app, ̲CategoryTheory.comp_apply,
+      Scheme.Modules.pushforward_map_app, ̲Scheme.Modules.pushforwardComp_hom_app_app,
+      Scheme.Modules.pushforwardComp_inv_app_app, ̲Scheme.Modules.pushforwardCongr_hom_app_app,
+      H̵o̵m̵.̵i̵d̵_̵a̵p̵p̵,̵CategoryTheory.id_apply] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.lean:35:15: warning: This simp argument is unused:
+  CategoryTheory.id_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pushforwardBaseChangeAdjoint, ̲Hom.comp_app, ̲CategoryTheory.comp_apply,
+      Scheme.Modules.pushforward_map_app, ̲Scheme.Modules.pushforwardComp_hom_app_app,
+      Scheme.Modules.pushforwardComp_inv_app_app, ̲Scheme.Modules.pushforwardCongr_hom_app_app,
+      Hom.id_app,̵C̵a̵t̵e̵g̵o̵r̵y̵T̵h̵e̵o̵r̵y̵.̵i̵d̵_̵a̵p̵p̵l̵y̵] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.pushforwardBaseChangeHom_top' depends on axioms: [propext, Classical.choice, Quot.sound]

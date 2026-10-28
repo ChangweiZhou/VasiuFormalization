@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CanonicalBaseChangeSectionReadbackV4",
+  "source_sha256": "e123bac8624bc1f68186c955f611e047b4d0005c2247189601430db0acb9a35f",
+  "exit_code": 0,
+  "elapsed_seconds": 6.232756859000801,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.lean"
+  ],
+  "log": "verification/restart3/probes/CanonicalBaseChangeSectionReadbackV4.log"
+}
