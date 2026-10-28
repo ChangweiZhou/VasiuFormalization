@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteProjectiveIdempotentTransferV1",
+  "source_sha256": "b94be2d0f58f07f86532bfeeec0b7c84b7000d16ca54fa06ef96136c22f3b145",
+  "exit_code": 0,
+  "elapsed_seconds": 11.370248189996346,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteProjectiveIdempotentTransferV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteProjectiveIdempotentTransferV1.log"
+}

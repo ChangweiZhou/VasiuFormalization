@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalCompletionPointFamilyRestrictionV1",
+  "source_sha256": "08c18f9017a759b78db627be64a219d3af402f44eb3cb16b8f4abd05f37f9d84",
+  "exit_code": 0,
+  "elapsed_seconds": 5.195684733000235,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalCompletionPointFamilyRestrictionV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalCompletionPointFamilyRestrictionV1.log"
+}
