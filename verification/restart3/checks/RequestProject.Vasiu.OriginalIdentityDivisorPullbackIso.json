@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalIdentityDivisorPullbackIso",
+  "module": "RequestProject.Vasiu.OriginalIdentityDivisorPullbackIso",
+  "source_sha256": "cdd1c17758a972f7a1fbd18ed44a5e469457c77363845da36602bf0e2d0c73a3",
+  "exit_code": 0,
+  "elapsed_seconds": 11.40833733999898,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalIdentityDivisorPullbackIso.olean",
+    "RequestProject/Vasiu/OriginalIdentityDivisorPullbackIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalIdentityDivisorPullbackIso.log"
+}

@@ -1,0 +1,9 @@
+# M115 — Actual original-divisor H0 under flat affine base change
+
+For the original relative-dimension-one abelian scheme A over affine S and any FLAT morphism g:T→S with T affine, the native pushforward-top sections of every original identity-divisor module O(ne) commute with tensor base change. The target is the original identity-divisor module of the literal A.baseChange g. The comparison includes its actual global pure-tensor formula: a base scalar times the original pulled-back section, transported by the produced divisor-sheaf comparison. The latter retains effective-section preservation.
+
+FiniteCechTensorSquare produces C0/C1 tensor equivalences from the actual canonical affine chart comparisons and restricted frames on affine overlaps. Both differentials are literal restriction differences, and their square is proved, not assumed. FiniteFramedFlatH0BaseChange combines that produced square, actual sheaf-gluing H0/kernel identifications, and the native tensor/kernel theorem under honest scalar flatness. OriginalDivisorFlatPushforwardTop supplies the actual family cover, derives scalar flatness from Flat g, supplies the original divisor comparison, proves the pure-tensor formula globally, and composes the checked native pushforward scalar bridges.
+
+All three source candidates passed fixed-limit Lean 4.28.0 checks (180 seconds, 200000 heartbeats, 6500 MB, one worker). All four printed exported endpoint axiom sets are exactly propext, Classical.choice, and Quot.sound. Sources match the successful immutable probes. The Cech-square module has one harmless unused-simp warning.
+
+The result is flat AFFINE section base change. It does not claim arbitrary nonflat base change, finite local freeness, expected relative rank, or proper cohomological finiteness. In particular general residue-field maps need not be flat. No finite-complex, differential-surjectivity, or desired cohomological comparison premise is inserted.

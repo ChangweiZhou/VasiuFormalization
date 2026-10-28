@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDivisorFlatPushforwardTopV3",
+  "source_sha256": "3b81b6b6b4788ffc0975e897fb5088663b0f1105b59ba3505b39dc73dfdd5891",
+  "exit_code": 0,
+  "elapsed_seconds": 12.09068213899991,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDivisorFlatPushforwardTopV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDivisorFlatPushforwardTopV3.log"
+}
