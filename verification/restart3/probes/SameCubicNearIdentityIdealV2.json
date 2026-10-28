@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SameCubicNearIdentityIdealV2",
+  "source_sha256": "e705eac757326b6473882ecb1a3bf6bf67d40c7a835d36597470d85380619e3f",
+  "exit_code": 0,
+  "elapsed_seconds": 8.266463332998683,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SameCubicNearIdentityIdealV2.lean"
+  ],
+  "log": "verification/restart3/probes/SameCubicNearIdentityIdealV2.log"
+}

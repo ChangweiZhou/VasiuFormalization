@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SameCubicChartRestrictionReadbackV2",
+  "source_sha256": "0cd5a6a1d48be25688b9869ee010c89999f7b15239dd9d9565d6bd97fff35ba8",
+  "exit_code": 0,
+  "elapsed_seconds": 5.026630706997821,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SameCubicChartRestrictionReadbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/SameCubicChartRestrictionReadbackV2.log"
+}
