@@ -1,0 +1,87 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 334,
+  "parent_commit": "a2dc9f375f0cd9c7c54eb47db4e0a09f7daa2d82",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE335.md",
+      "original_sha256": "2937e1f71a4425e7bb044b70188a5258c4053dd52df5e242443594ec2931d9f8",
+      "published_sha256": "2937e1f71a4425e7bb044b70188a5258c4053dd52df5e242443594ec2931d9f8",
+      "git_blob": "ae0ac663b84e72832d32e9aef2f0d2cf3959f7ac"
+    },
+    {
+      "path": "RequestProject/Vasiu/PartialLaurentLinearInsertion.lean",
+      "original_sha256": "0b5d905f50770ee6058451f05267afc50732e9f5108c4b101d4b86453481a2d3",
+      "published_sha256": "0b5d905f50770ee6058451f05267afc50732e9f5108c4b101d4b86453481a2d3",
+      "git_blob": "5c9fd792b03757e0568aa895c6f86b342b42f930"
+    },
+    {
+      "path": "verification/restart3/probes/PartialLaurentLinearInsertionV1.json",
+      "original_sha256": "ee835720fa674fb4389239b527a3307173c9b0de877eecaa5dd9d3d6898e4fac",
+      "published_sha256": "68c24593195b329f923a410fd55a75b70cc42fa54b807cf9410f5f476e78ff72",
+      "git_blob": "16e71a2ad7a8f7c38d434e20686c16cc5d4a73c9"
+    },
+    {
+      "path": "verification/restart3/probes/PartialLaurentLinearInsertionV1.log",
+      "original_sha256": "9f64e91c616779e6f0fb6dd1ab78cb46a3736a2829af16c4fc2dfd49c867a285",
+      "published_sha256": "9f64e91c616779e6f0fb6dd1ab78cb46a3736a2829af16c4fc2dfd49c867a285",
+      "git_blob": "966663ec2391d549298bad94421cc95302c4945c"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveFormalFreeNativeTopNaturality.lean",
+      "original_sha256": "296ab20d6e75f31bd5853891e9d0ce9259003b1fe05f3cd9027e9d3121a56237",
+      "published_sha256": "296ab20d6e75f31bd5853891e9d0ce9259003b1fe05f3cd9027e9d3121a56237",
+      "git_blob": "ab760e13d95ff805fa1ffa64a46e20faac9b6ce8"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeNativeTopNaturalityV1.json",
+      "original_sha256": "63b3a8e77819b368b527a33451a0e7f5d85652d4e74bf6f1a8e6023aa73093cb",
+      "published_sha256": "68e3a631593c09f2ecf3ec5682004c6bc93cbdb59bb784cf9b40a93e841a4d04",
+      "git_blob": "c51024f29bba64f3014a7ddc046676b5c6e4bdf0"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeNativeTopNaturalityV1.log",
+      "original_sha256": "cf9ee98af347195c3dde01c87936cce1d02ebb11c13066e2308a03f150ebb4f2",
+      "published_sha256": "cf9ee98af347195c3dde01c87936cce1d02ebb11c13066e2308a03f150ebb4f2",
+      "git_blob": "06ec04837394100e02c7cadd6fbaf81b8cb9d681"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealPowerQuotientComponentReadback.lean",
+      "original_sha256": "9cd6e05538edbbe08cca8479d945dbb3cd7057a41058a34ad243de7b7694308d",
+      "published_sha256": "9cd6e05538edbbe08cca8479d945dbb3cd7057a41058a34ad243de7b7694308d",
+      "git_blob": "7c2990dcce0e384015582cbe55470c9876c15cdd"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerQuotientComponentReadbackV1.json",
+      "original_sha256": "dddd33d24329e5183bc973be53a6c58164bf6a7d5c77fe2c6aa7b0486d4c7358",
+      "published_sha256": "c227aaa91837a7bd5ca9a6e491de2a80e3633959193b527a956c0b92ddff6aa6",
+      "git_blob": "78ae2de1ecd91008a76828d85753c06191c1bba8"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerQuotientComponentReadbackV1.log",
+      "original_sha256": "a7d77c9b53970e6200738078a5a1425ac74fc4d49844288a0085951badb98db3",
+      "published_sha256": "a7d77c9b53970e6200738078a5a1425ac74fc4d49844288a0085951badb98db3",
+      "git_blob": "4ef16187f67afbb68bb7d8f81e95ee8aa8f0910c"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PartialLaurentLinearInsertion.lean",
+      "candidate": "verification/restart3/probes/PartialLaurentLinearInsertionV1.lean",
+      "receipt": "verification/restart3/probes/PartialLaurentLinearInsertionV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveFormalFreeNativeTopNaturality.lean",
+      "candidate": "verification/restart3/probes/ProjectiveFormalFreeNativeTopNaturalityV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveFormalFreeNativeTopNaturalityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealPowerQuotientComponentReadback.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealPowerQuotientComponentReadbackV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealPowerQuotientComponentReadbackV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
