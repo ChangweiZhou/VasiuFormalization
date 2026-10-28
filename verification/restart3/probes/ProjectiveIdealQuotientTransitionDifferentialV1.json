@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealQuotientTransitionDifferentialV1",
+  "source_sha256": "b703c02d7a8a455aa8687a63da8a7cbc83568f963c65a9813ac74610b45d0720",
+  "exit_code": 0,
+  "elapsed_seconds": 17.20676555999671,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealQuotientTransitionDifferentialV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealQuotientTransitionDifferentialV1.log"
+}

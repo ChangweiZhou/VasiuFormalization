@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeTopCoefficientV2",
+  "source_sha256": "56c74d8d520a713696228c96de2c03dda5d12e65c9cd22fbb366b09749e2bc0d",
+  "exit_code": 0,
+  "elapsed_seconds": 4.7469566610088805,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeTopCoefficientV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeTopCoefficientV2.log"
+}
