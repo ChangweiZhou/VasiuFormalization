@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ThreeCoordinatesRelativeStructureV1",
+  "source_sha256": "426d6f2a07a38249adf90d5454fb41ec140d05329688df624afb24cad28a96f7",
+  "exit_code": 0,
+  "elapsed_seconds": 10.781396414997289,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ThreeCoordinatesRelativeStructureV1.lean"
+  ],
+  "log": "verification/restart3/probes/ThreeCoordinatesRelativeStructureV1.log"
+}
