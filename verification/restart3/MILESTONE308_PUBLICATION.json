@@ -1,0 +1,122 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 307,
+  "parent_commit": "7b2059b096ac116d466de521c45834fce3ba7d1f",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE308.md",
+      "original_sha256": "71bf298743fbf7e7a47554b392bebc8508a47517758631c1455150a83db7c6bd",
+      "published_sha256": "71bf298743fbf7e7a47554b392bebc8508a47517758631c1455150a83db7c6bd",
+      "git_blob": "c6cdf2bb685a108e443da5fc4fad51db3cc0b300"
+    },
+    {
+      "path": "RequestProject/Vasiu/IrreducibleFiniteFinProjectiveChartClosures.lean",
+      "original_sha256": "e2d1d4fc7cd9e52bd58f79eaf87497b72c95e78eb813792f0c040a5f76b12e26",
+      "published_sha256": "e2d1d4fc7cd9e52bd58f79eaf87497b72c95e78eb813792f0c040a5f76b12e26",
+      "git_blob": "79d8f260a18204f3170d6631b8c3d815b81dbdff"
+    },
+    {
+      "path": "verification/restart3/probes/IrreducibleFiniteFinProjectiveChartClosuresV1.json",
+      "original_sha256": "9d31b32e453dcffc3230dd8d29cc45a1ddc6be773796781e395919d354cd3e74",
+      "published_sha256": "94c3ea826155772c77d24d30060fa168b4fe075ac6a40d251514279a165cb02a",
+      "git_blob": "6b9f4c197be579242a11dab0640dd3b09e1a49ed"
+    },
+    {
+      "path": "verification/restart3/probes/IrreducibleFiniteFinProjectiveChartClosuresV1.log",
+      "original_sha256": "cc261f20a7147d4b7ee7312dfc468ece6e680fa2214d03f3ac806f6cfa9bd3b0",
+      "published_sha256": "cc261f20a7147d4b7ee7312dfc468ece6e680fa2214d03f3ac806f6cfa9bd3b0",
+      "git_blob": "ad38e06faade650991425ff67b13ad041859d487"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinatesToProjNaturality.lean",
+      "original_sha256": "5a8c813df4a7545a1e6613da2483fd80dc620f891d72d1682b5fe2ecac770c2d",
+      "published_sha256": "5a8c813df4a7545a1e6613da2483fd80dc620f891d72d1682b5fe2ecac770c2d",
+      "git_blob": "22dc3cccf2809f64c707289c4af3e3fcd9b996d0"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinatesToProjNaturalityV1.json",
+      "original_sha256": "779faa7945f69b5c4f5910a312cef6f56f8ffe07b9fbfcc048cae915af57a667",
+      "published_sha256": "4ea37b6751dab5723104304efd78eaca263fc4eb71cbc266a55c42024b4d82ff",
+      "git_blob": "00561dee502a9a853d6e9199281367c260c3bf84"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinatesToProjNaturalityV1.log",
+      "original_sha256": "534e2e5dca2baf9c3ca89206109c2b0f531d49b6e47d8e25199c3ce291755b92",
+      "published_sha256": "534e2e5dca2baf9c3ca89206109c2b0f531d49b6e47d8e25199c3ce291755b92",
+      "git_blob": "a7d72990d1fa25e1c1b35fac6c9a3688b0e625b3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinatesToProjNaturality.json",
+      "original_sha256": "5b3982ec63bff10101bb91a1e8059355c0f3befc44906cdd8da74c2fefa0addd",
+      "published_sha256": "f4a9c1b34d9c0d474fc3a3eeedbae75f3f9883d83cef773d4a347e1ed8a397dd",
+      "git_blob": "def952b7f8e4d67aadac01ffb00efcaf561f5d4e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinatesToProjNaturality.log",
+      "original_sha256": "534e2e5dca2baf9c3ca89206109c2b0f531d49b6e47d8e25199c3ce291755b92",
+      "published_sha256": "534e2e5dca2baf9c3ca89206109c2b0f531d49b6e47d8e25199c3ce291755b92",
+      "git_blob": "a7d72990d1fa25e1c1b35fac6c9a3688b0e625b3"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinateOverlapRatios.lean",
+      "original_sha256": "1a56a2485b611a117314a7626d77073c97c1f211fb0aa5b5650fd7d409b6976d",
+      "published_sha256": "1a56a2485b611a117314a7626d77073c97c1f211fb0aa5b5650fd7d409b6976d",
+      "git_blob": "b0755209b07f42aaf905f9939333e9c5b51829d9"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateOverlapRatiosV2.json",
+      "original_sha256": "2f746568590624b6ff7af76869c90532458a82b15880cc893434686c42dda893",
+      "published_sha256": "25f2d12625b3ced7e97cfe3526643d6b0dc16aa81b618b0102ae6b34f19df17c",
+      "git_blob": "506d7e4c38f657970879f1d29542423c081a0ceb"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateOverlapRatiosV2.log",
+      "original_sha256": "6d1241f9f78b6d2eafa80a096f215b377a83b005c183a67d089d4c9a78f42866",
+      "published_sha256": "6d1241f9f78b6d2eafa80a096f215b377a83b005c183a67d089d4c9a78f42866",
+      "git_blob": "e42b5fd67989d5899e1b26221c9810d2293a8ad4"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinatesCommonPullback.lean",
+      "original_sha256": "5dcb5fb1797fa11052bf2f0d151174aa3f2c83d45d3e8e833c2865e2b2521411",
+      "published_sha256": "5dcb5fb1797fa11052bf2f0d151174aa3f2c83d45d3e8e833c2865e2b2521411",
+      "git_blob": "08fc3fbda663425fc3895ddcbdb486fd2b5d119f"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinatesCommonPullbackV2.json",
+      "original_sha256": "33fbc27e8eca013c6b8dc04561ee664fd92660b4a0bb4b2eae4c7ed50964fc0e",
+      "published_sha256": "bffd8e57dc45ccb4cbdd7558ee1861d5b264537d7012a1640e33cce21e691c54",
+      "git_blob": "9be17560ef5eda0d2c9a5ac04ef0f7f9244da7e1"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinatesCommonPullbackV2.log",
+      "original_sha256": "6a52dfdb15c4d775ba5fbc849f617e1a049500e202bb0c154babd5c37fd4ffb5",
+      "published_sha256": "6a52dfdb15c4d775ba5fbc849f617e1a049500e202bb0c154babd5c37fd4ffb5",
+      "git_blob": "ab616ca6bfcf137a56432a81c489819d5bb03254"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IrreducibleFiniteFinProjectiveChartClosures.lean",
+      "candidate": "verification/restart3/probes/IrreducibleFiniteFinProjectiveChartClosuresV1.lean",
+      "receipt": "verification/restart3/probes/IrreducibleFiniteFinProjectiveChartClosuresV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinatesToProjNaturality.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinatesToProjNaturalityV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinatesToProjNaturalityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinateOverlapRatios.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinateOverlapRatiosV2.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinateOverlapRatiosV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinatesCommonPullback.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinatesCommonPullbackV2.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinatesCommonPullbackV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

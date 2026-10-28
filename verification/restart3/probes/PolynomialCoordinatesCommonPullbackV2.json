@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialCoordinatesCommonPullbackV2",
+  "source_sha256": "5dcb5fb1797fa11052bf2f0d151174aa3f2c83d45d3e8e833c2865e2b2521411",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7227580519975163,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialCoordinatesCommonPullbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialCoordinatesCommonPullbackV2.log"
+}

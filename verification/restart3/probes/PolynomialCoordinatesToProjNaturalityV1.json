@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialCoordinatesToProjNaturalityV1",
+  "source_sha256": "5a8c813df4a7545a1e6613da2483fd80dc620f891d72d1682b5fe2ecac770c2d",
+  "exit_code": 0,
+  "elapsed_seconds": 3.3323089869954856,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialCoordinatesToProjNaturalityV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialCoordinatesToProjNaturalityV1.log"
+}
