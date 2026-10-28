@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicJetObstruction",
+  "module": "RequestProject.Vasiu.WeierstrassCubicJetObstruction",
+  "source_sha256": "797b3d5c019a3e2127152c134689df1e99bbf00c344e2353c45dacbaf7eb7cfd",
+  "exit_code": 0,
+  "elapsed_seconds": 3.799552649994439,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicJetObstruction.olean",
+    "RequestProject/Vasiu/WeierstrassCubicJetObstruction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicJetObstruction.log"
+}

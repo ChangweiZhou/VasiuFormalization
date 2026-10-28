@@ -1,0 +1,228 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 203,
+  "parent_commit": "3eec73d6ac82b6153269c3da97d6153fa1d98f70",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE204.md",
+      "original_sha256": "ef39ae90a4c2ac1270a853748cca0aa5fb53899297a0d7b7eeeef156224c8f2a",
+      "published_sha256": "ef39ae90a4c2ac1270a853748cca0aa5fb53899297a0d7b7eeeef156224c8f2a",
+      "git_blob": "d3dc398d6055b15f72c6ed35d43aacad15cde2a8"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCharTwoZeroAOneSingular.lean",
+      "original_sha256": "499aa19c5cd294841e2ca16b72a14f24c061005fa9c89a8e4268fc539526c522",
+      "published_sha256": "499aa19c5cd294841e2ca16b72a14f24c061005fa9c89a8e4268fc539526c522",
+      "git_blob": "3cfe0a3c010f257be86b03a8315764ed5b97f57c"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassCharTwoZeroAOneSingularV2.json",
+      "original_sha256": "1f0e7197d5be881d8f708fde394e4897abda9a84d7dfc039422eb690b72281fa",
+      "published_sha256": "1ee77c15b861bb241b7e2e22a6e5f8301db0dcc9f99e271ca01793f850993597",
+      "git_blob": "eecf6ae6c4d98093a672a2864f51e9595dd0b4b4"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassCharTwoZeroAOneSingularV2.log",
+      "original_sha256": "dcb62a16ad2dcc7fefad82a9914b2dc93c0f5b8a5d54dda0edfba6f63d546939",
+      "published_sha256": "dcb62a16ad2dcc7fefad82a9914b2dc93c0f5b8a5d54dda0edfba6f63d546939",
+      "git_blob": "e7cc2021c45492915649eb6b04c0a2702cfbea30"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCharTwoZeroAOneSingular.json",
+      "original_sha256": "c882e8130748b23e6fff793bd0655556b3d168ce822daf49677cf724d119985d",
+      "published_sha256": "1fcef7ac8219bc06e93ae9104f4248638a0f3974c148a28e264adb15366c54a1",
+      "git_blob": "ab051587083885250fb2e52a1eaafcea941b6caf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCharTwoZeroAOneSingular.log",
+      "original_sha256": "b265e19c45ddfd717d883a68e74f798090d4407aac7044fb9fcdd794bb5c9659",
+      "published_sha256": "b265e19c45ddfd717d883a68e74f798090d4407aac7044fb9fcdd794bb5c9659",
+      "git_blob": "6aa33fe11249c73e8931f8126a8eb18a6a89edd1"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCharTwoNonzeroAOneSingular.lean",
+      "original_sha256": "74acae4c23e20918d6149625482181653f69f231b9ac9be20fc6b08f2130bd3e",
+      "published_sha256": "74acae4c23e20918d6149625482181653f69f231b9ac9be20fc6b08f2130bd3e",
+      "git_blob": "56a931df9a9ab339fbbc2bcd8d2a02f7215116ce"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassCharTwoNonzeroAOneSingularV2.json",
+      "original_sha256": "cab167eda73f87e151598677eeecd7c0addeec70cd1f019c28a834eecc481e79",
+      "published_sha256": "fa56f157a87d67ba7373aabf05cbc2c333312eeea0e4cf935e6642b446bfce11",
+      "git_blob": "8622574714ced7d0e5bd2bb4bc4dd0505e3d0dad"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassCharTwoNonzeroAOneSingularV2.log",
+      "original_sha256": "5fef1f8dd6b2276e9a8ab71a250f558bc002b53821568a88b5586dd0ba6f1f66",
+      "published_sha256": "5fef1f8dd6b2276e9a8ab71a250f558bc002b53821568a88b5586dd0ba6f1f66",
+      "git_blob": "88b3b97a6012c2e5e5d1a5331da0701801bd0942"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCharTwoNonzeroAOneSingular.json",
+      "original_sha256": "779e88ba33ccfedb4abe07da8ce1dbf44c336233d39d8464b571de6d0556ce6c",
+      "published_sha256": "dad98185d0f28500472909c3baa3a96f0a4f6707b6e007f115a99d8195f30385",
+      "git_blob": "0e2c4df590759880ca2bbb33a26aab47b8ca5658"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCharTwoNonzeroAOneSingular.log",
+      "original_sha256": "e4e6950ec38bc472014d5b84c0c229b3ebcd1334a4b5886ed0907e5805c29aef",
+      "published_sha256": "e4e6950ec38bc472014d5b84c0c229b3ebcd1334a4b5886ed0907e5805c29aef",
+      "git_blob": "6ec8b821804c8b04bfad80f2052d41ec63010798"
+    },
+    {
+      "path": "RequestProject/Vasiu/CubicZeroDiscriminantRepeatedRoot.lean",
+      "original_sha256": "c1f0bf1e6865886050180345b2a54d85e459c3e89d37e462c718eaf8d8d4a6c8",
+      "published_sha256": "c1f0bf1e6865886050180345b2a54d85e459c3e89d37e462c718eaf8d8d4a6c8",
+      "git_blob": "08518bbfdbf0fd3622c91b11d07cb0e7e14a360d"
+    },
+    {
+      "path": "verification/restart3/probes/CubicZeroDiscriminantRepeatedRootV1.json",
+      "original_sha256": "e898fd8457402df3beb9d8e0922b18474441e8ead81efaa56429b394a6f15e10",
+      "published_sha256": "bbd7ea3e66378bf8bf9ebb166b6d66af907d2f76aa484339e45fbf2c02f5beb5",
+      "git_blob": "428710ab7736129b655e2ca195fa3d03f483d956"
+    },
+    {
+      "path": "verification/restart3/probes/CubicZeroDiscriminantRepeatedRootV1.log",
+      "original_sha256": "5ca630cf3846d4a1f629ca0abb1187106c08c1168dbb593e064c94ea7cbec7e9",
+      "published_sha256": "5ca630cf3846d4a1f629ca0abb1187106c08c1168dbb593e064c94ea7cbec7e9",
+      "git_blob": "0339b19e4d911957dcd7a3674085b9d4eb538e3b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CubicZeroDiscriminantRepeatedRoot.json",
+      "original_sha256": "6804fbd2211dd3a9306d239d6e4013ce92f2a033537e4b668ab8ec415a0d9ff1",
+      "published_sha256": "ee3145fac69ee974ba374017ae2ea0d9bc3a0d8b722749b72d907e4a8af4a0ff",
+      "git_blob": "d0ee24b1c5c7d92ce575f73a3d8ac503e873e3ff"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CubicZeroDiscriminantRepeatedRoot.log",
+      "original_sha256": "5ca630cf3846d4a1f629ca0abb1187106c08c1168dbb593e064c94ea7cbec7e9",
+      "published_sha256": "5ca630cf3846d4a1f629ca0abb1187106c08c1168dbb593e064c94ea7cbec7e9",
+      "git_blob": "0339b19e4d911957dcd7a3674085b9d4eb538e3b"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassNonTwoSingular.lean",
+      "original_sha256": "995fd2a6a82a074f10261770fb5702c5e50c92d9e8f1d0d153999e81e4f9c170",
+      "published_sha256": "995fd2a6a82a074f10261770fb5702c5e50c92d9e8f1d0d153999e81e4f9c170",
+      "git_blob": "191036c94960a01931fbbdb245018b51c8aa852c"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassNonTwoSingularV1.json",
+      "original_sha256": "811e29dbc168f3f4a6a825fdae7c1ce22c0627ff72b4409b172e78c48e79b8d7",
+      "published_sha256": "b3b62b63bd2cfd7939812ac87ec405b041d2eba44dd65116af54e21077837b19",
+      "git_blob": "3c1546c4988a996720de4b367289e5a149be403f"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassNonTwoSingularV1.log",
+      "original_sha256": "2331b26e8100ca35fd5b85f63faf87576f634fab3540e80e069b3b123c559159",
+      "published_sha256": "2331b26e8100ca35fd5b85f63faf87576f634fab3540e80e069b3b123c559159",
+      "git_blob": "d86149641cac80a553e7abd39f195b3f53eea274"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassNonTwoSingular.json",
+      "original_sha256": "60ff4b4a06655da1ec17180c50cd7945916f09bd1ed4d77e4a6e56b19d97aa7d",
+      "published_sha256": "affc8e14be5a42f11b92c6e20068bc270944d1dd51ec66e988d7d7699a2f85d8",
+      "git_blob": "316f6cbb31f4a3aee424da2549fbdc5f6ae99f51"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassNonTwoSingular.log",
+      "original_sha256": "d2e3f046d6a966c4ce9c2b07afd63a690babc55fe38de455ecee9bbb14d6bfce",
+      "published_sha256": "d2e3f046d6a966c4ce9c2b07afd63a690babc55fe38de455ecee9bbb14d6bfce",
+      "git_blob": "2b0b1f05961d8338d8a8965957489b4e083e10b2"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassDiscriminantGeometricConverse.lean",
+      "original_sha256": "8fdf587a7eece8f3f4404be31e71538ce969b0832d026f96cbd86d4523e307d4",
+      "published_sha256": "8fdf587a7eece8f3f4404be31e71538ce969b0832d026f96cbd86d4523e307d4",
+      "git_blob": "f63f2fb448fd04fd6118f5e3c4cd11df98f335a5"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassDiscriminantGeometricConverseV1.json",
+      "original_sha256": "24271347c00500a8a1e980bd3d7029542cc6ce41d219291982c3f7c4e7039a99",
+      "published_sha256": "125c83e27aa0d7129d801fba48e5e94d196682c08367f647307b083a521ad571",
+      "git_blob": "94a5c3b871a154ce2e4825e5e623f2aa5fda0813"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassDiscriminantGeometricConverseV1.log",
+      "original_sha256": "b32e4ae7ab0d3f74ed7cdfe2977a6a8304c5b5bb1da11aaafc64b0f6cfa8d126",
+      "published_sha256": "b32e4ae7ab0d3f74ed7cdfe2977a6a8304c5b5bb1da11aaafc64b0f6cfa8d126",
+      "git_blob": "ffee6e8e2632ab48f6c990cd870256bf6b77fe72"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassDiscriminantGeometricConverse.json",
+      "original_sha256": "cb6de9cd36cb72558b633bc2d79c52cf47d22ecf9bab7a8cf45274c141707925",
+      "published_sha256": "179f9b0348e41988946c9352daa3512ea0fb3642ba6db77eacce9677c79dd8f6",
+      "git_blob": "aa2794496c835fe11d29249e00869ff5f6024512"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassDiscriminantGeometricConverse.log",
+      "original_sha256": "b32e4ae7ab0d3f74ed7cdfe2977a6a8304c5b5bb1da11aaafc64b0f6cfa8d126",
+      "published_sha256": "b32e4ae7ab0d3f74ed7cdfe2977a6a8304c5b5bb1da11aaafc64b0f6cfa8d126",
+      "git_blob": "ffee6e8e2632ab48f6c990cd870256bf6b77fe72"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassCubicJetObstruction.lean",
+      "original_sha256": "797b3d5c019a3e2127152c134689df1e99bbf00c344e2353c45dacbaf7eb7cfd",
+      "published_sha256": "797b3d5c019a3e2127152c134689df1e99bbf00c344e2353c45dacbaf7eb7cfd",
+      "git_blob": "d7ed841939b028623844d42e75779bea9eb5520c"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassCubicJetObstructionV2.json",
+      "original_sha256": "f5cb23c30f5a6293b41c94ccb8d8d30206ace6afee5c221ab73f921b5bb4eeea",
+      "published_sha256": "d74326f328434ff868f1cec54f7c501f3639a1c11d3d1a727e5103a93f424c19",
+      "git_blob": "c4b3cbfa18445a87a514837e0b54c141c821d689"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassCubicJetObstructionV2.log",
+      "original_sha256": "228b18f214148970f611a02c15eb2aabe7b8d54fdff1e5c219ebc9a4970850e3",
+      "published_sha256": "228b18f214148970f611a02c15eb2aabe7b8d54fdff1e5c219ebc9a4970850e3",
+      "git_blob": "b438cc921182c2c94a7e851ad22468dcfc4e55bd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicJetObstruction.json",
+      "original_sha256": "cdb5636f0016a9df91b085473600a8b2a89a34e28f6a2acdc01dbb37238d0629",
+      "published_sha256": "e8f7b966d4a02b66d995342e8173680b1d26eaf96952bfa2fdd44b0361287651",
+      "git_blob": "4de96f377856c394418cc514765c445f786ac16a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicJetObstruction.log",
+      "original_sha256": "4e4251400036e7942b0863ef1e91c2df1e3c80ab66a81dd6edbe9ca41a2884c7",
+      "published_sha256": "4e4251400036e7942b0863ef1e91c2df1e3c80ab66a81dd6edbe9ca41a2884c7",
+      "git_blob": "047752ff3cfdba2167965a197ee7465c709e48aa"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/WeierstrassCharTwoZeroAOneSingular.lean",
+      "candidate": "verification/restart3/probes/WeierstrassCharTwoZeroAOneSingularV2.lean",
+      "receipt": "verification/restart3/probes/WeierstrassCharTwoZeroAOneSingularV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/WeierstrassCharTwoNonzeroAOneSingular.lean",
+      "candidate": "verification/restart3/probes/WeierstrassCharTwoNonzeroAOneSingularV2.lean",
+      "receipt": "verification/restart3/probes/WeierstrassCharTwoNonzeroAOneSingularV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CubicZeroDiscriminantRepeatedRoot.lean",
+      "candidate": "verification/restart3/probes/CubicZeroDiscriminantRepeatedRootV1.lean",
+      "receipt": "verification/restart3/probes/CubicZeroDiscriminantRepeatedRootV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/WeierstrassNonTwoSingular.lean",
+      "candidate": "verification/restart3/probes/WeierstrassNonTwoSingularV1.lean",
+      "receipt": "verification/restart3/probes/WeierstrassNonTwoSingularV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/WeierstrassDiscriminantGeometricConverse.lean",
+      "candidate": "verification/restart3/probes/WeierstrassDiscriminantGeometricConverseV1.lean",
+      "receipt": "verification/restart3/probes/WeierstrassDiscriminantGeometricConverseV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/WeierstrassCubicJetObstruction.lean",
+      "candidate": "verification/restart3/probes/WeierstrassCubicJetObstructionV2.lean",
+      "receipt": "verification/restart3/probes/WeierstrassCubicJetObstructionV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
