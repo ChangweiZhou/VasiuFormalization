@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteCoordinatePolynomialProjectiveSpaceProperV1",
+  "source_sha256": "ef45fced12136e4687fa90e5dc187ddad67978e83ac8e49dcfee14b2d47c5552",
+  "exit_code": 0,
+  "elapsed_seconds": 8.488178296989645,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceProperV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceProperV1.log"
+}

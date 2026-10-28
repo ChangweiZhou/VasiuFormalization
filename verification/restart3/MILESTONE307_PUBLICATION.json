@@ -1,0 +1,274 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 306,
+  "parent_commit": "44e44a23bc5000b174084ff15d8110d7f1151b68",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE307.md",
+      "original_sha256": "49658e849f790c37c59c2b3a6754521ca2d9931075cd3d095535df1d536d9999",
+      "published_sha256": "49658e849f790c37c59c2b3a6754521ca2d9931075cd3d095535df1d536d9999",
+      "git_blob": "dc1f2dfda8f7684c68fed5c43eb533153cb18367"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveClosedImmersionGlobalSectionsFinite.lean",
+      "original_sha256": "96b4c20ec9d728848b0836eef6e044ad811d8563984d07923e3f0e9c0ad8642b",
+      "published_sha256": "96b4c20ec9d728848b0836eef6e044ad811d8563984d07923e3f0e9c0ad8642b",
+      "git_blob": "bbd0117f33a0f09f998be81c2b21828aa643706b"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveClosedImmersionGlobalSectionsFiniteV1.json",
+      "original_sha256": "bb228c69a46b434b1739b4f88ee7e03c2c4c0a48eb425f63fb4e3e9dede98c07",
+      "published_sha256": "d803cb7a84abb540863c3ab7b97298f18e53473c0f46b7690de0ad36b0bae692",
+      "git_blob": "0408f98d49761a469cea7b92e5ba7d48b6aa6ea8"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveClosedImmersionGlobalSectionsFiniteV1.log",
+      "original_sha256": "a2d69b729f3e6ca2f3d12925f5d747a234016796db35200ab06aff975c4a44aa",
+      "published_sha256": "a2d69b729f3e6ca2f3d12925f5d747a234016796db35200ab06aff975c4a44aa",
+      "git_blob": "0ac5de2b16500cd15f5c7133d78bac1c5e868d39"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinatesToProj.lean",
+      "original_sha256": "13855d899593ed93c0a13b4507d18088dbb7c1be083fdc30201bfdfaa3cc3ca7",
+      "published_sha256": "13855d899593ed93c0a13b4507d18088dbb7c1be083fdc30201bfdfaa3cc3ca7",
+      "git_blob": "535fa76a29736bfa899a141507c6859c7d141399"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinatesToProjV2.json",
+      "original_sha256": "90713aea1c6e8d4269ff555494d2dab586900aa5e574f726efed6ba12bad5755",
+      "published_sha256": "fe11d72445b2e322e168154c9225d495757732eb0d388a4a59feb04497b5e379",
+      "git_blob": "cb37c5f81a9c84b3a295142792739e54cfc921a5"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinatesToProjV2.log",
+      "original_sha256": "7596d2139a3f3d193d48e5cfdb2d15ff99edbe69538ce1df3843ef3a1650dbad",
+      "published_sha256": "7596d2139a3f3d193d48e5cfdb2d15ff99edbe69538ce1df3843ef3a1650dbad",
+      "git_blob": "852f1ab164193ac2e002b2c3171f2ab520b0d7b7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinatesToProj.json",
+      "original_sha256": "776216d5466f2189b7eeea47eab06b6b0312997e8dca954e1e18b6e32a862ce0",
+      "published_sha256": "12bbdc3953bf8c00dee222fc16ac98afe290ffcbf710be3e9932fc73a2f9ed85",
+      "git_blob": "ecce3d69acea169678d7fd628ab287c5352acd88"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinatesToProj.log",
+      "original_sha256": "7596d2139a3f3d193d48e5cfdb2d15ff99edbe69538ce1df3843ef3a1650dbad",
+      "published_sha256": "7596d2139a3f3d193d48e5cfdb2d15ff99edbe69538ce1df3843ef3a1650dbad",
+      "git_blob": "852f1ab164193ac2e002b2c3171f2ab520b0d7b7"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinateOptionHomogeneousChartPolynomialEquiv.lean",
+      "original_sha256": "f062f5fc7db619031f765e1bb03f4ab7ff0cb7cf6e175f37fad29077f044b498",
+      "published_sha256": "f062f5fc7db619031f765e1bb03f4ab7ff0cb7cf6e175f37fad29077f044b498",
+      "git_blob": "da9df144eb87abf60820e5409ed0c57eac50725d"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateOptionHomogeneousChartPolynomialEquivV1.json",
+      "original_sha256": "214795b8bd43273a0eec7085b3937ee10cda45a980302dfbe1b137d7ef794f55",
+      "published_sha256": "e77706703d6848821a3448d325cf9549aa17bc4a8a648c1d82a1326667b13297",
+      "git_blob": "52f20e1ee6edfab6c1bf93934d94bd4e5f62d95e"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateOptionHomogeneousChartPolynomialEquivV1.log",
+      "original_sha256": "5b38ff0426f568c17bb98c725f9e72e255f61e3b6d06d647cc888bf395863e42",
+      "published_sha256": "5b38ff0426f568c17bb98c725f9e72e255f61e3b6d06d647cc888bf395863e42",
+      "git_blob": "68d57f193c088c0765367d892bd6f849b100f281"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateOptionHomogeneousChartPolynomialEquiv.json",
+      "original_sha256": "98d2f0bf5e86adc1f5806c1f273bc716f09bf9a7e4c367b3990402eb5a64d108",
+      "published_sha256": "e9cf17245b0ba98c509fcd6a4ef6ae2b93be9a81ec54b5aaaab594d57fcf52d3",
+      "git_blob": "44521f8e29a67fd04a234b0d722a2dbc577fe6e1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateOptionHomogeneousChartPolynomialEquiv.log",
+      "original_sha256": "cd7b2b0b7e702cbb931aecee70ef948b04d1482f7d90d6668c215aa30d01f350",
+      "published_sha256": "cd7b2b0b7e702cbb931aecee70ef948b04d1482f7d90d6668c215aa30d01f350",
+      "git_blob": "876104cbfd772b510caf20269b54857085aed056"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveSpaceStructure.lean",
+      "original_sha256": "8b0bebf4c9f1e2de9115942d4a7ee39d1211b2f71f1cd22b9751e029b1171ace",
+      "published_sha256": "8b0bebf4c9f1e2de9115942d4a7ee39d1211b2f71f1cd22b9751e029b1171ace",
+      "git_blob": "d36592ee870f1141922451c93e5b70303ddebeb2"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceStructureV1.json",
+      "original_sha256": "a23af3fee90fd7eb872352fa9a4a530eda769f9a852232beaa2f5ece555cb08e",
+      "published_sha256": "234a1fce42d0a656d4eaa4e89a5f9d2fa1541be1c9dfe8b5489d88762fc6c45e",
+      "git_blob": "cce5572d60b153a6cdacf882db60e086879be0da"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceStructureV1.log",
+      "original_sha256": "6594e7c1964f79a28834280d416986c34656ac47d610634396443a4fdd6511af",
+      "published_sha256": "6594e7c1964f79a28834280d416986c34656ac47d610634396443a4fdd6511af",
+      "git_blob": "f3f0524a138189cfe8ff0554684ed7b764c35a83"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveSpaceStructure.json",
+      "original_sha256": "1fefbf06a3d863bb550f3fa09d6642e33d641bb79f7988df5c7c4c8050df6582",
+      "published_sha256": "98f8e7b3e2b23f030cb64434a1feb25056dd6204c9480a6d2a627d59492e4920",
+      "git_blob": "4b17ac775d9b34a7af205f77dd4c8ffabd9dd1a1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveSpaceStructure.log",
+      "original_sha256": "6594e7c1964f79a28834280d416986c34656ac47d610634396443a4fdd6511af",
+      "published_sha256": "6594e7c1964f79a28834280d416986c34656ac47d610634396443a4fdd6511af",
+      "git_blob": "f3f0524a138189cfe8ff0554684ed7b764c35a83"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinateOptionProjectiveChartSpecEmbedding.lean",
+      "original_sha256": "9885331d9dc2d6ca2508b1f10a7392339599b16900cc951bceb3a32bf4ef34fb",
+      "published_sha256": "9885331d9dc2d6ca2508b1f10a7392339599b16900cc951bceb3a32bf4ef34fb",
+      "git_blob": "8b3336bafa67e7b53850fed890364add5cc6ff95"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateOptionProjectiveChartSpecEmbeddingV1.json",
+      "original_sha256": "fddab2a34d1637fac5087f432cf40e80b4b31b7b68b12fbd7bd6e20dc9b02cdd",
+      "published_sha256": "711da9dcef3e6d7f3d3628c4a3adc0f523a8abb5e1a0eea011d7f940d2dae5b6",
+      "git_blob": "22c061fdfd5b6b84fd16a864eb300d4b16128d6b"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinateOptionProjectiveChartSpecEmbeddingV1.log",
+      "original_sha256": "e4644c75bf82759617964d7eae4303a14b3c6bf8ee7d82a7f8923dd4aec34589",
+      "published_sha256": "e4644c75bf82759617964d7eae4303a14b3c6bf8ee7d82a7f8923dd4aec34589",
+      "git_blob": "8a13fd442a8ff0782cdb737ed2438ec8bf7375c6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateOptionProjectiveChartSpecEmbedding.json",
+      "original_sha256": "1cfb192819cf737d7b16578c9a851f577208c3535c1777ae77ce3be7f29bcba7",
+      "published_sha256": "c37dac815eee47a98628b5b74a924fce3b86ce1af2c9a8fb151ce2fd7b4ad1aa",
+      "git_blob": "a81956b438034b23b1c6dd66b60f7ad8202fc799"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinateOptionProjectiveChartSpecEmbedding.log",
+      "original_sha256": "e4644c75bf82759617964d7eae4303a14b3c6bf8ee7d82a7f8923dd4aec34589",
+      "published_sha256": "e4644c75bf82759617964d7eae4303a14b3c6bf8ee7d82a7f8923dd4aec34589",
+      "git_blob": "8a13fd442a8ff0782cdb737ed2438ec8bf7375c6"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveSpaceProper.lean",
+      "original_sha256": "ef45fced12136e4687fa90e5dc187ddad67978e83ac8e49dcfee14b2d47c5552",
+      "published_sha256": "ef45fced12136e4687fa90e5dc187ddad67978e83ac8e49dcfee14b2d47c5552",
+      "git_blob": "0c37b837f43cb9e483b4c4560ac8f8a06490213c"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceProperV1.json",
+      "original_sha256": "aba3a034ade013423e2e8affc0601b2baaee74ea6037f6ca3e9f48db3772de33",
+      "published_sha256": "a08f076b3c25bee1acd1d1368262fc88ab01b6bd607b956d6489cf293be5b8e9",
+      "git_blob": "5a088c7574fbf0918f220ff2f58b168fbdfa8e81"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceProperV1.log",
+      "original_sha256": "f139db070f4b0f4ff1f59e760caba317f974720e05f1b7d1e8bbdf363a1a6f5c",
+      "published_sha256": "f139db070f4b0f4ff1f59e760caba317f974720e05f1b7d1e8bbdf363a1a6f5c",
+      "git_blob": "0cf8017de77f0236e7c6214d19c361e877f79066"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveSpaceProper.json",
+      "original_sha256": "bece7cca1828890d3dc22485b4581a3d572e3f1f7af9da2d70e7974c9822a2bb",
+      "published_sha256": "90a8db0a1518961090e67825bd0689cf905ee9382fd9486da68dea899a135178",
+      "git_blob": "80f0d8a5e516e3c1ea778019aa7d7cd0232b4a4f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialProjectiveSpaceProper.log",
+      "original_sha256": "f139db070f4b0f4ff1f59e760caba317f974720e05f1b7d1e8bbdf363a1a6f5c",
+      "published_sha256": "f139db070f4b0f4ff1f59e760caba317f974720e05f1b7d1e8bbdf363a1a6f5c",
+      "git_blob": "0cf8017de77f0236e7c6214d19c361e877f79066"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteCoordinatePolynomialChartSchematicClosure.lean",
+      "original_sha256": "872514efdb8ae1c82ff2c9ff0bb0b7cea811b6a4578481ed4d071f68ad935ec5",
+      "published_sha256": "872514efdb8ae1c82ff2c9ff0bb0b7cea811b6a4578481ed4d071f68ad935ec5",
+      "git_blob": "4ed0dfb34fb2ad5553b145e5ad8f0f3c063d3709"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialChartSchematicClosureV1.json",
+      "original_sha256": "766d2b1158ddf51d27657781c6febfe07525c5056ee699f9b3fdac72f4d63751",
+      "published_sha256": "eb5d602cc90edfe1a74720f97076e6215247548c7fef857c29ae1291ac235e38",
+      "git_blob": "fde71ce03c63a33a28c2e6ea9c928314bba6d6e2"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteCoordinatePolynomialChartSchematicClosureV1.log",
+      "original_sha256": "8cf03434cda99968f2305226ff04c2e096ba79050dec5efb145fbc78f3f0f6b0",
+      "published_sha256": "8cf03434cda99968f2305226ff04c2e096ba79050dec5efb145fbc78f3f0f6b0",
+      "git_blob": "a0b12a191417da72491c1eb3bbf9b4b8b1b90143"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialChartSchematicClosure.json",
+      "original_sha256": "f46d0184609eb842391ddb836eafa8ec1bba20e345d9fef8936df5910ea0fb54",
+      "published_sha256": "e02b63c351e42922d5f91d2343b89e5bf6d8800142bfd6239bcdae43ae90b216",
+      "git_blob": "5ad634ba3eac22eccfb2537f638821c369782e25"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoordinatePolynomialChartSchematicClosure.log",
+      "original_sha256": "3e9f4807ecac63e7baeac998f02952c30fd4c209a04a6ec8f440ff6874957680",
+      "published_sha256": "3e9f4807ecac63e7baeac998f02952c30fd4c209a04a6ec8f440ff6874957680",
+      "git_blob": "1f30fc1b4e4e4134b2027fd23bac30e03be78afa"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineSchemeRetainedFinProjectiveClosure.lean",
+      "original_sha256": "397c92f3024b16cdc8811d6b01be1d6085bf0ab9df7a27d8f7fa60f634fb80a9",
+      "published_sha256": "397c92f3024b16cdc8811d6b01be1d6085bf0ab9df7a27d8f7fa60f634fb80a9",
+      "git_blob": "72c7629bf0f3a6955f086a635f9f386bd3236fa7"
+    },
+    {
+      "path": "verification/restart3/probes/AffineSchemeRetainedFinProjectiveClosureV1.json",
+      "original_sha256": "d362515ae92a1b417ac6a6bbecde7a65aeba14c7ed553423ac299a9474fefd12",
+      "published_sha256": "564bbb0a526eb3669356bbe856242dc1cae27ae8ade117e1f2e5118987f75bff",
+      "git_blob": "b978becc49372f327bab242baa804d6dc705e2e6"
+    },
+    {
+      "path": "verification/restart3/probes/AffineSchemeRetainedFinProjectiveClosureV1.log",
+      "original_sha256": "d1ea42e0035f36fa7eeee922944f71d8d6329cba0f4ff3c8b31c38d6488b07e3",
+      "published_sha256": "d1ea42e0035f36fa7eeee922944f71d8d6329cba0f4ff3c8b31c38d6488b07e3",
+      "git_blob": "dfddb30313ced83aba6c1d926ccc4dc71627c214"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveClosedImmersionGlobalSectionsFinite.lean",
+      "candidate": "verification/restart3/probes/ProjectiveClosedImmersionGlobalSectionsFiniteV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveClosedImmersionGlobalSectionsFiniteV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinatesToProj.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinatesToProjV2.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinatesToProjV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinateOptionHomogeneousChartPolynomialEquiv.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinateOptionHomogeneousChartPolynomialEquivV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinateOptionHomogeneousChartPolynomialEquivV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveSpaceStructure.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceStructureV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceStructureV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinateOptionProjectiveChartSpecEmbedding.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinateOptionProjectiveChartSpecEmbeddingV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinateOptionProjectiveChartSpecEmbeddingV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinatePolynomialProjectiveSpaceProper.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceProperV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinatePolynomialProjectiveSpaceProperV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteCoordinatePolynomialChartSchematicClosure.lean",
+      "candidate": "verification/restart3/probes/FiniteCoordinatePolynomialChartSchematicClosureV1.lean",
+      "receipt": "verification/restart3/probes/FiniteCoordinatePolynomialChartSchematicClosureV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineSchemeRetainedFinProjectiveClosure.lean",
+      "candidate": "verification/restart3/probes/AffineSchemeRetainedFinProjectiveClosureV1.lean",
+      "receipt": "verification/restart3/probes/AffineSchemeRetainedFinProjectiveClosureV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveClosedImmersionGlobalSectionsFiniteV1",
+  "source_sha256": "96b4c20ec9d728848b0836eef6e044ad811d8563984d07923e3f0e9c0ad8642b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.4014007990044774,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveClosedImmersionGlobalSectionsFiniteV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveClosedImmersionGlobalSectionsFiniteV1.log"
+}

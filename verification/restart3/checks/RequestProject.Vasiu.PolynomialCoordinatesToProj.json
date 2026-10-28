@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PolynomialCoordinatesToProj",
+  "module": "RequestProject.Vasiu.PolynomialCoordinatesToProj",
+  "source_sha256": "13855d899593ed93c0a13b4507d18088dbb7c1be083fdc30201bfdfaa3cc3ca7",
+  "exit_code": 0,
+  "elapsed_seconds": 6.698204053012887,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialCoordinatesToProj.olean",
+    "RequestProject/Vasiu/PolynomialCoordinatesToProj.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinatesToProj.log"
+}

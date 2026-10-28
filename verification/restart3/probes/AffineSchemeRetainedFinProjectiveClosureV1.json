@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineSchemeRetainedFinProjectiveClosureV1",
+  "source_sha256": "397c92f3024b16cdc8811d6b01be1d6085bf0ab9df7a27d8f7fa60f634fb80a9",
+  "exit_code": 0,
+  "elapsed_seconds": 5.902910802004044,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineSchemeRetainedFinProjectiveClosureV1.lean"
+  ],
+  "log": "verification/restart3/probes/AffineSchemeRetainedFinProjectiveClosureV1.log"
+}

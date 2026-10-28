@@ -4,13 +4,13 @@ import RequestProject.Vasiu.ProjFromGlobalSectionsUnitChart
 /-! Actual arbitrary-coordinate native Proj maps, their exact affine-chart
 factorization, and unit rescaling invariance for later Segre chart gluing. -/
 noncomputable section
-universe u
+universe u v
 open CategoryTheory AlgebraicGeometry
 namespace VasiuICM
 attribute [local instance] MvPolynomial.gradedAlgebra
-variable {σ R : Type u} [CommRing R]
+variable {σ : Type v} {R : Type u} [CommRing R]
 
-theorem polynomialCoordinates_irrelevant_eq_top {C : Type u} [CommRing C]
+theorem polynomialCoordinates_irrelevant_eq_top {C : Type (max u v)} [CommRing C]
     (ρ : R →+* C) (a : σ → C) (j : σ) (hj : a j = 1) :
     (HomogeneousIdeal.irrelevant (MvPolynomial.homogeneousSubmodule σ R)).toIdeal.map
       (MvPolynomial.eval₂Hom ρ a) = ⊤ := by
@@ -22,14 +22,14 @@ theorem polynomialCoordinates_irrelevant_eq_top {C : Type u} [CommRing C]
   have h := Ideal.mem_map_of_mem (MvPolynomial.eval₂Hom ρ a) hx
   simpa only [MvPolynomial.eval₂Hom_X',hj] using h
 
-def polynomialCoordinatesToProj (X : Scheme.{u})
+def polynomialCoordinatesToProj (X : Scheme.{max u v})
     (ρ : R →+* Γ(X,⊤)) (a : σ → Γ(X,⊤))
     (hf : (HomogeneousIdeal.irrelevant (MvPolynomial.homogeneousSubmodule σ R)).toIdeal.map
       (MvPolynomial.eval₂Hom ρ a) = ⊤) :
     X ⟶ Proj (MvPolynomial.homogeneousSubmodule σ R) :=
   Proj.fromOfGlobalSections _ (MvPolynomial.eval₂Hom ρ a) hf
 
-theorem polynomialCoordinatesToProj_preimage (X : Scheme.{u})
+theorem polynomialCoordinatesToProj_preimage (X : Scheme.{max u v})
     (ρ : R →+* Γ(X,⊤)) (a : σ → Γ(X,⊤)) (hf) (i : σ) :
     polynomialCoordinatesToProj X ρ a hf ⁻¹ᵁ
       Proj.basicOpen (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X i) =
@@ -39,7 +39,7 @@ theorem polynomialCoordinatesToProj_preimage (X : Scheme.{u})
       (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.eval₂Hom ρ a) hf
       (show 0 < (1:ℕ) by decide) (MvPolynomial.isHomogeneous_X R i)
 
-theorem polynomialCoordinatesToProj_unit_chart (X : Scheme.{u})
+theorem polynomialCoordinatesToProj_unit_chart (X : Scheme.{max u v})
     (ρ : R →+* Γ(X,⊤)) (a : σ → Γ(X,⊤)) (hf) (j : σ) (ha : IsUnit (a j)) :
     polynomialCoordinatesToProj X ρ a hf =
       X.toSpecΓ ≫ Spec.map (CommRingCat.ofHom (polynomialCoordinateAwayEvaluation ρ a j ha)) ≫
@@ -53,7 +53,7 @@ theorem polynomialCoordinatesToProj_unit_chart (X : Scheme.{u})
       (MvPolynomial.X j) (show 0 < (1:ℕ) by decide) (MvPolynomial.isHomogeneous_X R j)
       (by simpa only [MvPolynomial.eval₂Hom_X'] using ha)
 
-theorem polynomialCoordinatesToProj_rescale (X : Scheme.{u})
+theorem polynomialCoordinatesToProj_rescale (X : Scheme.{max u v})
     (ρ : R →+* Γ(X,⊤)) (a b : σ → Γ(X,⊤)) (ha) (hb)
     (j : σ) (haj : IsUnit (a j)) (hbj : IsUnit (b j))
     (c : Γ(X,⊤)) (hba : ∀ i, b i = c * a i) :
