@@ -1,0 +1,11 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/CanonicalOpenBaseChangeV7.lean:40:4: warning: This simp argument is unused:
+  pushforward_map_app
+
+Hint: Omit it from the simp argument list.
+  simp only [̵o̵p̵e̵n̵P̵u̵s̵h̵f̵o̵r̵w̵a̵r̵d̵P̵u̵l̵l̵b̵a̵c̵k̵I̵s̵o̵,̵o̵p̵e̵n̵P̵u̵s̵h̵f̵o̵r̵w̵a̵r̵d̵R̵e̵s̵t̵r̵i̵c̵t̵i̵o̵n̵I̵s̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵I̵s̵o̵.̵t̵r̵a̵n̵s̵_̵h̵o̵m̵,̵a̵s̵I̵s̵o̵_̵h̵o̵m̵,̵H̵o̵m̵.̵c̵o̵m̵p̵_̵a̵p̵p̵,̵C̵a̵t̵e̵g̵o̵r̵y̵T̵h̵e̵o̵r̵y̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵p̵u̵s̵h̵f̵o̵r̵w̵a̵r̵d̵_̵m̵a̵p̵_̵a̵p̵p̵,̵r̵e̵s̵t̵r̵i̵c̵t̵A̵d̵j̵u̵n̵c̵t̵i̵o̵n̵_̵u̵n̵i̵t̵_̵a̵p̵p̵_̵a̵p̵p̵]̵[̲o̲p̲e̲n̲P̲u̲s̲h̲f̲o̲r̲w̲a̲r̲d̲P̲u̲l̲l̲b̲a̲c̲k̲I̲s̲o̲,̲ ̲o̲p̲e̲n̲P̲u̲s̲h̲f̲o̲r̲w̲a̲r̲d̲R̲e̲s̲t̲r̲i̲c̲t̲i̲o̲n̲I̲s̲o̲,̲ ̲I̲s̲o̲.̲t̲r̲a̲n̲s̲_̲h̲o̲m̲,̲ ̲a̲s̲I̲s̲o̲_̲h̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲H̲o̲m̲.̲c̲o̲m̲p̲_̲a̲p̲p̲,̲ ̲C̲a̲t̲e̲g̲o̲r̲y̲T̲h̲e̲o̲r̲y̲.̲c̲o̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲r̲e̲s̲t̲r̲i̲c̲t̲A̲d̲j̲u̲n̲c̲t̲i̲o̲n̲_̲u̲n̲i̲t̲_̲a̲p̲p̲_̲a̲p̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.pushforwardBaseChangeHom_isIso_of_open' depends on axioms: [propext, Classical.choice, Quot.sound]
