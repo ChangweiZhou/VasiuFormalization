@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineRelativeDimensionPrincipalCoverV2",
+  "source_sha256": "9db5797d483b1bc3300726bafa4aed6b68543478a8486fb8eae4a850acbf4973",
+  "exit_code": 0,
+  "elapsed_seconds": 5.379491302999668,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineRelativeDimensionPrincipalCoverV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineRelativeDimensionPrincipalCoverV2.log"
+}
