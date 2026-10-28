@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPointedEllipticCubicModelV1",
+  "source_sha256": "9fa40b88477f8b9063c5a55f1ff5ac6186837c4ba51663d92c1f95daad326c13",
+  "exit_code": 0,
+  "elapsed_seconds": 9.433877944000415,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPointedEllipticCubicModelV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPointedEllipticCubicModelV1.log"
+}
