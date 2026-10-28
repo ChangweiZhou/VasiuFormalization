@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeFiniteFunctionQuotientV1",
+  "source_sha256": "e3895dde78fe1c91c4bd0cd4d10c7bc10cb06e0d6cfdede8938531c095a8bbf1",
+  "exit_code": 0,
+  "elapsed_seconds": 4.0118955000070855,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeFiniteFunctionQuotientV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeFiniteFunctionQuotientV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealPowerCompletedKernelEquivV1",
+  "source_sha256": "450e1a6f1363a6377e1d42e5e6d908a11e755a678569c29c8a1f579a94390d2f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.061448761000065,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealPowerCompletedKernelEquivV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealPowerCompletedKernelEquivV1.log"
+}
