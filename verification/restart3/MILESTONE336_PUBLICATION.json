@@ -1,0 +1,93 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 335,
+  "parent_commit": "4143ddd0c1490fc50ec83e09cbbea946e9d50894",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE336.md",
+      "original_sha256": "907a71fa705ed0de6684f0346d7e02cef521e2e31057d29761ce0460bbe8ed31",
+      "published_sha256": "907a71fa705ed0de6684f0346d7e02cef521e2e31057d29761ce0460bbe8ed31",
+      "git_blob": "e1fab0c7a5e9856ad01b5e23df06e7bee9b07156"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealQuotientTransitionLinearComp.lean",
+      "original_sha256": "47648d1875691663671693308ee6d91c4fda3aaf508f1d0b5e44b907d0e86ee5",
+      "published_sha256": "47648d1875691663671693308ee6d91c4fda3aaf508f1d0b5e44b907d0e86ee5",
+      "git_blob": "ea3ef8a5a488efe5150141ce5aca0268c1783b95"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealQuotientTransitionLinearCompV1.json",
+      "original_sha256": "1cf37455dc3b4d5559ab1d0466a74a52eb0eb66815ed2bdb75bc020d4a26de76",
+      "published_sha256": "a06d7d1bcbe8059a5231ba364abe8551c63de5192092a63e0aeff3308b306c77",
+      "git_blob": "ed8e1aec1087011c7db22eb11b2be7479b534bd2"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealQuotientTransitionLinearCompV1.log",
+      "original_sha256": "5ace57553dfa454d12d6aaac00192e53e20c02ec7c5cb6dd0bc488bceb66e27a",
+      "published_sha256": "5ace57553dfa454d12d6aaac00192e53e20c02ec7c5cb6dd0bc488bceb66e27a",
+      "git_blob": "e3d81a4b2554028ccc25bfe1bb0595d4f821845d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveIdealQuotientTransitionLinearComp.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentLinearRealization.lean",
+      "original_sha256": "92a785860a164a3835d2b05683306338bf70ef588263a454fb4d05cb6263cf71",
+      "published_sha256": "92a785860a164a3835d2b05683306338bf70ef588263a454fb4d05cb6263cf71",
+      "git_blob": "450698c680c1ad6be81255725453d94d9408daee"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentLinearRealizationV1.json",
+      "original_sha256": "49073750acce1ab98f5f480d3b3787a93742da73a7603e1d9f0f62b66288271e",
+      "published_sha256": "66ce417d5ad61809c05ad3352117986ed3a138ee256c930bf0107cdea36c2b97",
+      "git_blob": "1fd96e4bc09d60b2d4eaa1b8c20ee399bc17cd05"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentLinearRealizationV1.log",
+      "original_sha256": "a2a50bd18eec49e7917c43abe1a882843a2bf3e6117b244dcffe2aac00caca87",
+      "published_sha256": "a2a50bd18eec49e7917c43abe1a882843a2bf3e6117b244dcffe2aac00caca87",
+      "git_blob": "7a3cd7ddba44821805e32358b84e2146715e9e64"
+    },
+    {
+      "path": "RequestProject/Vasiu/PartialLaurentInsertionHomotopy.lean",
+      "original_sha256": "d755e11fe588d71dc16ff3c471d0bdfc60d8ce0ccf3f6bc6557ee725493f4e73",
+      "published_sha256": "d755e11fe588d71dc16ff3c471d0bdfc60d8ce0ccf3f6bc6557ee725493f4e73",
+      "git_blob": "7e1fd4527567a924734e16789a1edd2977e3fbe7"
+    },
+    {
+      "path": "verification/restart3/probes/PartialLaurentInsertionHomotopyV2.json",
+      "original_sha256": "32331c26e065ad6da02ec98c37e9e3725957400b14a2aae642a0d7533b68f490",
+      "published_sha256": "e2f2554c56fe750d14dee626122da0715d8a1462469a3ada0aa079164330e8b3",
+      "git_blob": "96d7dc0bb4bc070ee2ebba8783d49fa94513cf1f"
+    },
+    {
+      "path": "verification/restart3/probes/PartialLaurentInsertionHomotopyV2.log",
+      "original_sha256": "28e03567feadca5cf173d088684f683cf41e7c4d6d91ea47437178c2a29580ab",
+      "published_sha256": "28e03567feadca5cf173d088684f683cf41e7c4d6d91ea47437178c2a29580ab",
+      "git_blob": "718710de63c73d17be712723fdd4af922649c92d"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealQuotientTransitionLinearComp.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealQuotientTransitionLinearCompV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealQuotientTransitionLinearCompV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentLinearRealization.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentLinearRealizationV1.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentLinearRealizationV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PartialLaurentInsertionHomotopy.lean",
+      "candidate": "verification/restart3/probes/PartialLaurentInsertionHomotopyV2.lean",
+      "receipt": "verification/restart3/probes/PartialLaurentInsertionHomotopyV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
