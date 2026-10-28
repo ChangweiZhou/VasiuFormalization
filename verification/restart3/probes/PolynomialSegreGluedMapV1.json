@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialSegreGluedMapV1",
+  "source_sha256": "2f41da321b381a33a04361277ee40d5b2165396a68059f7ffd98f798a0037336",
+  "exit_code": 0,
+  "elapsed_seconds": 8.753888092003763,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialSegreGluedMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialSegreGluedMapV1.log"
+}

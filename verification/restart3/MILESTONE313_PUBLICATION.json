@@ -1,0 +1,146 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 312,
+  "parent_commit": "697582970799dc29822ceee02df243940e7c4825",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE313.md",
+      "original_sha256": "3db8041c582251cfcb8dc2d42ce7c5126035a3efde9fdca32aeffa6f8110db3e",
+      "published_sha256": "3db8041c582251cfcb8dc2d42ce7c5126035a3efde9fdca32aeffa6f8110db3e",
+      "git_blob": "a512b2c604721911c8b7f5352bc5f2bf3b53404d"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSegreChartAgreement.lean",
+      "original_sha256": "4561489b8448eda5187530584c44e62dc162c267e75571f42144d64213d01ad4",
+      "published_sha256": "4561489b8448eda5187530584c44e62dc162c267e75571f42144d64213d01ad4",
+      "git_blob": "a85781e18e4fc404c3245a585b9e9c09d67444ad"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreChartAgreementV3.json",
+      "original_sha256": "34ae4aaf7349d60df0d6d29610c53f14d3b9091a8d458c090a17c8c2a8a52671",
+      "published_sha256": "335b5242d0f80bb67379235fd13e1ff25db256823a43d8250536902c65bbd3ae",
+      "git_blob": "f2c9af18740e505fb3e413f49c217ad6254131d1"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreChartAgreementV3.log",
+      "original_sha256": "11665b9f9d8a9d452840bb6c8d8fdf14f9994ae079035426211a8f1dd1afcdfa",
+      "published_sha256": "11665b9f9d8a9d452840bb6c8d8fdf14f9994ae079035426211a8f1dd1afcdfa",
+      "git_blob": "e65671dcbf2e7c2f37c15b3d60e9754ae896aede"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreChartAgreement.json",
+      "original_sha256": "780fdefa253258102cb99649ff42b1a7e2dcfa9d1ab5dd8dd5ad7e71d675c951",
+      "published_sha256": "b7972e45f8bb6082fd126c03772ce865be17db806f4d281eecada8d9894ed495",
+      "git_blob": "b3d0fa2ef4d54c4b8c9db0cda5c0169fb2a4a8af"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreChartAgreement.log",
+      "original_sha256": "11665b9f9d8a9d452840bb6c8d8fdf14f9994ae079035426211a8f1dd1afcdfa",
+      "published_sha256": "11665b9f9d8a9d452840bb6c8d8fdf14f9994ae079035426211a8f1dd1afcdfa",
+      "git_blob": "e65671dcbf2e7c2f37c15b3d60e9754ae896aede"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSegreOverlapProjections.lean",
+      "original_sha256": "e2d067686f0559f5206d8656da40967952950e60f9de7264c083c1c7d12271d7",
+      "published_sha256": "e2d067686f0559f5206d8656da40967952950e60f9de7264c083c1c7d12271d7",
+      "git_blob": "776afcbcd94233053693408eab296f30f5344670"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreOverlapProjectionsV2.json",
+      "original_sha256": "b78b33da67ace48d83bb523c37ba8df0de980eabf426a65dcdafc94ac7faac66",
+      "published_sha256": "0045026e77053f9c0f4bc022f1cc60ed11860a40ca775b5214b13d24a55c367f",
+      "git_blob": "7aacb9a9f0a0ae407b9a0cc94187aea46d500aba"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreOverlapProjectionsV2.log",
+      "original_sha256": "fbda9391de30a135fa689b4ba22499f1f35d870ab973f9c112b793276574cc34",
+      "published_sha256": "fbda9391de30a135fa689b4ba22499f1f35d870ab973f9c112b793276574cc34",
+      "git_blob": "02d53b1189057180047f3ea6dc66d01894f1d2ef"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreOverlapProjections.json",
+      "original_sha256": "b006bb0a29f1784e89f1e25fa6af2e4dfa4e283503d79c82ec57de3d50496087",
+      "published_sha256": "458fe17fbb6472e51efaed8b1a2642106bd3289d99abe411459994ff9b353249",
+      "git_blob": "bfa00da092b47fd143d2378055b70784b5fbdddb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreOverlapProjections.log",
+      "original_sha256": "fbda9391de30a135fa689b4ba22499f1f35d870ab973f9c112b793276574cc34",
+      "published_sha256": "fbda9391de30a135fa689b4ba22499f1f35d870ab973f9c112b793276574cc34",
+      "git_blob": "02d53b1189057180047f3ea6dc66d01894f1d2ef"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSegreGluedMap.lean",
+      "original_sha256": "2f41da321b381a33a04361277ee40d5b2165396a68059f7ffd98f798a0037336",
+      "published_sha256": "2f41da321b381a33a04361277ee40d5b2165396a68059f7ffd98f798a0037336",
+      "git_blob": "eac04bb9ae195e9d1ef1f4103c3024b5b64eb4d1"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreGluedMapV1.json",
+      "original_sha256": "3cfc7700302a932d4783091c1a38efa9f5b4c3d384b3fd81e2f67f4c0e08a369",
+      "published_sha256": "c4a100d6d0a5db13ba73fe82fd696bd0382e89516de50f5db91a5edd2bb1e122",
+      "git_blob": "e638f92633c7f17077b085c12e1d86d24ee6a66e"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreGluedMapV1.log",
+      "original_sha256": "3683b7d6b98a0c534eea6e149ed39dd1a0040502a8423fb880804ca79bae78a1",
+      "published_sha256": "3683b7d6b98a0c534eea6e149ed39dd1a0040502a8423fb880804ca79bae78a1",
+      "git_blob": "d42769f2bc564f1364197f48d387e1c1dc107030"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinateChartPreimage.lean",
+      "original_sha256": "9aa13bd0aa1d980142569291682c2d7c0f2b42e882c9ee756882b742b8a397de",
+      "published_sha256": "9aa13bd0aa1d980142569291682c2d7c0f2b42e882c9ee756882b742b8a397de",
+      "git_blob": "f535e88edaaf542fb8c1b9c125f7f563d8cf8a38"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateChartPreimageV2.json",
+      "original_sha256": "20921cc0bef2458ec3d6e27ea9bb711e0e5da22af2ee396b3c625cef3f5c1381",
+      "published_sha256": "ea470a4cd341443c077f3eabb5a75d8fb69f388c10c1814f329dc117bd37aebb",
+      "git_blob": "797488b20a926a962f26eafd5fc292f28fff5b7d"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateChartPreimageV2.log",
+      "original_sha256": "2d4a9e2c40c19ebcfb54712c9f5cd885418532b8ca04e1a980d8baf649929a67",
+      "published_sha256": "2d4a9e2c40c19ebcfb54712c9f5cd885418532b8ca04e1a980d8baf649929a67",
+      "git_blob": "79f2e418ace9ede29902918fbb3e9c0efa946d8b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateChartPreimage.json",
+      "original_sha256": "6bfbdefb03c4e8ccb10920f841b91fd3c5419940943f3ae7738e43a7c63ab415",
+      "published_sha256": "f0b3ebc2de0a99db4065d09e7f5738694abe1ec4add5e6d3d9cc5eb7aa8d8f11",
+      "git_blob": "2d62f7e7db6b08fe46a742395714ab441a6cd50c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateChartPreimage.log",
+      "original_sha256": "2d4a9e2c40c19ebcfb54712c9f5cd885418532b8ca04e1a980d8baf649929a67",
+      "published_sha256": "2d4a9e2c40c19ebcfb54712c9f5cd885418532b8ca04e1a980d8baf649929a67",
+      "git_blob": "79f2e418ace9ede29902918fbb3e9c0efa946d8b"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PolynomialSegreChartAgreement.lean",
+      "candidate": "verification/restart3/probes/PolynomialSegreChartAgreementV3.lean",
+      "receipt": "verification/restart3/probes/PolynomialSegreChartAgreementV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialSegreOverlapProjections.lean",
+      "candidate": "verification/restart3/probes/PolynomialSegreOverlapProjectionsV2.lean",
+      "receipt": "verification/restart3/probes/PolynomialSegreOverlapProjectionsV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialSegreGluedMap.lean",
+      "candidate": "verification/restart3/probes/PolynomialSegreGluedMapV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialSegreGluedMapV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinateChartPreimage.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinateChartPreimageV2.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinateChartPreimageV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
