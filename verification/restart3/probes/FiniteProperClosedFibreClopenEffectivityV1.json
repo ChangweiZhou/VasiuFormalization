@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteProperClosedFibreClopenEffectivityV1",
+  "source_sha256": "b3c796940f32f3f46f70095c15c7c023ef53f1ceafd3aae74f195f1b03286cb1",
+  "exit_code": 0,
+  "elapsed_seconds": 29.863988110999344,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteProperClosedFibreClopenEffectivityV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteProperClosedFibreClopenEffectivityV1.log"
+}

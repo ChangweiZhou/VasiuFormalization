@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.LocalCompletionPointFamilyFibreRange",
+  "module": "RequestProject.Vasiu.LocalCompletionPointFamilyFibreRange",
+  "source_sha256": "f3e728eabf60453be74a6ce9ba2b67cec07e0a0b43130954c01ea7570e66ca90",
+  "exit_code": 0,
+  "elapsed_seconds": 5.183968106997781,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/LocalCompletionPointFamilyFibreRange.olean",
+    "RequestProject/Vasiu/LocalCompletionPointFamilyFibreRange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.LocalCompletionPointFamilyFibreRange.log"
+}

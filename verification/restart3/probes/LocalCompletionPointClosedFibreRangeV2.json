@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalCompletionPointClosedFibreRangeV2",
+  "source_sha256": "086a4b79e0ca39e5fd800cf770c109a24f8b091895937b0a0cafdce0be50e686",
+  "exit_code": 0,
+  "elapsed_seconds": 5.218399863995728,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalCompletionPointClosedFibreRangeV2.lean"
+  ],
+  "log": "verification/restart3/probes/LocalCompletionPointClosedFibreRangeV2.log"
+}
