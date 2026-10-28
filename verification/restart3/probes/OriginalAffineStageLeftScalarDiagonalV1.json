@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineStageLeftScalarDiagonalV1",
+  "source_sha256": "00da47c19ba23b697de9502951d66d18b775c950f2b81927f298dccd2874ba0b",
+  "exit_code": 0,
+  "elapsed_seconds": 7.398311882992857,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineStageLeftScalarDiagonalV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineStageLeftScalarDiagonalV1.log"
+}
