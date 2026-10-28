@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FramedLocalCubicFactorizationV1",
+  "source_sha256": "e126c61b891f5dc57cb963f32a17b2f25234f7305cf67e0b447abf65f89b74ee",
+  "exit_code": 0,
+  "elapsed_seconds": 4.050735202996293,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FramedLocalCubicFactorizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/FramedLocalCubicFactorizationV1.log"
+}
