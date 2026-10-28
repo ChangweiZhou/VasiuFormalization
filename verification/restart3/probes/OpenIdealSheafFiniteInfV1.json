@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OpenIdealSheafFiniteInfV1",
+  "source_sha256": "03d1764bed2501187a26e50e55964844a0f4d1cb29e2b2108e8b94626c6e3e3e",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9648750870037475,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OpenIdealSheafFiniteInfV1.lean"
+  ],
+  "log": "verification/restart3/probes/OpenIdealSheafFiniteInfV1.log"
+}
