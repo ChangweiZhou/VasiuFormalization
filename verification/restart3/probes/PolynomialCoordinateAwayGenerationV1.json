@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialCoordinateAwayGenerationV1",
+  "source_sha256": "f6f123d68a2427708edd65f5a3de22028a1f800683b92aba62f58e6d6600015e",
+  "exit_code": 0,
+  "elapsed_seconds": 7.1302756990044145,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialCoordinateAwayGenerationV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialCoordinateAwayGenerationV1.log"
+}

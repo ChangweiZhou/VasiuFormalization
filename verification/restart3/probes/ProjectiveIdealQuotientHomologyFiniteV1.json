@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealQuotientHomologyFiniteV1",
+  "source_sha256": "94d2f6a38bf5e7853092e4e5c0654f540ea3252a0f66e6dee23b2cc6bc9ccd94",
+  "exit_code": 0,
+  "elapsed_seconds": 6.580561572001898,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealQuotientHomologyFiniteV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealQuotientHomologyFiniteV1.log"
+}
