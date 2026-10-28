@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientCompletionSuccessorFamiliesV1",
+  "source_sha256": "0a10938bdcd193bfe39a98fa7f436027648852504c7d9a0569dd0b4c3adabab3",
+  "exit_code": 0,
+  "elapsed_seconds": 3.560781655993196,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientCompletionSuccessorFamiliesV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientCompletionSuccessorFamiliesV1.log"
+}

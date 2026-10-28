@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientCompletedKernelFamiliesV1",
+  "source_sha256": "3e5821234c635088033d68544c76cc6609cc7417932cafea732d2f85dfe764de",
+  "exit_code": 0,
+  "elapsed_seconds": 3.3729580940125743,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientCompletedKernelFamiliesV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientCompletedKernelFamiliesV1.log"
+}
