@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineCoefficientRestrictionCartesianV2",
+  "source_sha256": "de176258547f0544478a3356ec8d9a4f5d447c91aead34f8fc13f3782d31eceb",
+  "exit_code": 0,
+  "elapsed_seconds": 6.18512269200437,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineCoefficientRestrictionCartesianV2.lean"
+  ],
+  "log": "verification/restart3/probes/AffineCoefficientRestrictionCartesianV2.log"
+}

@@ -1,0 +1,134 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 263,
+  "parent_commit": "15dd1ef6b1bb44db291d9011483581a04161f1ea",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE264.md",
+      "original_sha256": "c44ba76890afd437b5c3cb548f48fef4a1516fc9d35feeeae750c098daa59511",
+      "published_sha256": "c44ba76890afd437b5c3cb548f48fef4a1516fc9d35feeeae750c098daa59511",
+      "git_blob": "a558a2c0bf4190d7ef8d934321feed3bea09c20f"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialProjectiveSpaceStructure.lean",
+      "original_sha256": "bc08531bdfed05fbc5d1a9d63d7633dba558be22227736634d002e3e3c0c3a9f",
+      "published_sha256": "bc08531bdfed05fbc5d1a9d63d7633dba558be22227736634d002e3e3c0c3a9f",
+      "git_blob": "c0e9d782e165d8fd0a2d776d3ccfcce050b595b1"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialProjectiveSpaceStructureV2.json",
+      "original_sha256": "1e497408e8ca92513565c2ac5ea57e78b53f19a59251047da3301b7a26bf18db",
+      "published_sha256": "47d759464e0ed0bb07b547359257fe2d1b46de89f516b8f98a103a6aed19e3ef",
+      "git_blob": "3fd6e2c667be286e4a21e451a51ed3682d9ef253"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialProjectiveSpaceStructureV2.log",
+      "original_sha256": "c2775eec3e678149fc9b82620742264d94a7f6246cac55af6b1bfcdda5f2a5f9",
+      "published_sha256": "c2775eec3e678149fc9b82620742264d94a7f6246cac55af6b1bfcdda5f2a5f9",
+      "git_blob": "cbe969a57153c6813ff5aaf1c07cfb34e21b4087"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialProjectiveSpaceStructure.json",
+      "original_sha256": "03c3bc0cb977ebb29a36d4dc992a60ee15d7aa51a8f41a1de5900533c9e205c1",
+      "published_sha256": "596a3550cc12a33f59f0c4b3e8257a9ecd31b2d9e432ad7a70c13cafdea2cc4c",
+      "git_blob": "5b24251641ec536114d204b10e933dd5fa35ce40"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialProjectiveSpaceStructure.log",
+      "original_sha256": "c2775eec3e678149fc9b82620742264d94a7f6246cac55af6b1bfcdda5f2a5f9",
+      "published_sha256": "c2775eec3e678149fc9b82620742264d94a7f6246cac55af6b1bfcdda5f2a5f9",
+      "git_blob": "cbe969a57153c6813ff5aaf1c07cfb34e21b4087"
+    },
+    {
+      "path": "RequestProject/Vasiu/OptionProjectiveChartSpecEmbedding.lean",
+      "original_sha256": "6901a707c36fdcfc38367242e12832229da78b07958f9909fcf3433298c16ee1",
+      "published_sha256": "6901a707c36fdcfc38367242e12832229da78b07958f9909fcf3433298c16ee1",
+      "git_blob": "2ac51239713c959190e7dc0e7e19e1e90bee37fe"
+    },
+    {
+      "path": "verification/restart3/probes/OptionProjectiveChartSpecEmbeddingV1.json",
+      "original_sha256": "8f523c2fa7ef56d9ed5688bbd311a2a9fa1167278c66515e306fc3a4943e9f69",
+      "published_sha256": "ac63649c107997578df87d1a470ec70b7d2a13a62e6c693b9918523c95fe97c5",
+      "git_blob": "a9ac65b29bb955a23c2c109ec32b107ae446495c"
+    },
+    {
+      "path": "verification/restart3/probes/OptionProjectiveChartSpecEmbeddingV1.log",
+      "original_sha256": "a50af2ad81614b21ec40ace948788d7649b53f8efe8778621457c800ca3ef012",
+      "published_sha256": "a50af2ad81614b21ec40ace948788d7649b53f8efe8778621457c800ca3ef012",
+      "git_blob": "a7b31062ac5359103a8d99b8ba780628071840e5"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineCoefficientBaseChangeCartesian.lean",
+      "original_sha256": "8511c993950058287df0bb92bb91efe34a8670c05b301f7032ef9988910ba0d9",
+      "published_sha256": "8511c993950058287df0bb92bb91efe34a8670c05b301f7032ef9988910ba0d9",
+      "git_blob": "dc069cb0037383d9a8e00915c56cf9a0a6afae96"
+    },
+    {
+      "path": "verification/restart3/probes/AffineCoefficientBaseChangeCartesianV1.json",
+      "original_sha256": "842d52b377da1595bfe8ab248228c565fce8e8fa3d0bac9b5ec9a80832ee1eee",
+      "published_sha256": "24e7b694f1f1ff6aaed77f0121726346006fa89230519efa282c9742a79be06a",
+      "git_blob": "e29f3dfadacc205771a7d81b5a6bac4e9d4af2bb"
+    },
+    {
+      "path": "verification/restart3/probes/AffineCoefficientBaseChangeCartesianV1.log",
+      "original_sha256": "2a048a13856dd4cb9a0114c2c017ff555a69d16c5e7135630ffbe368cfcef5c5",
+      "published_sha256": "2a048a13856dd4cb9a0114c2c017ff555a69d16c5e7135630ffbe368cfcef5c5",
+      "git_blob": "b6046a7b424191b869fac5ed1608f8fdbe16781d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientBaseChangeCartesian.json",
+      "original_sha256": "a023e4b278ed8756cd234f2e5b98e2da60d65924384588c7cf952b7db3a9ada0",
+      "published_sha256": "89f10b041254f9bbaea407bf8a88dda31ebf49bbf5f3610879e4b99e29c6cc6c",
+      "git_blob": "6314d38635e8c0c08dbf6f78f5e695ceb90a6ee3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientBaseChangeCartesian.log",
+      "original_sha256": "2a048a13856dd4cb9a0114c2c017ff555a69d16c5e7135630ffbe368cfcef5c5",
+      "published_sha256": "2a048a13856dd4cb9a0114c2c017ff555a69d16c5e7135630ffbe368cfcef5c5",
+      "git_blob": "b6046a7b424191b869fac5ed1608f8fdbe16781d"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineCoefficientRestrictionCartesian.lean",
+      "original_sha256": "de176258547f0544478a3356ec8d9a4f5d447c91aead34f8fc13f3782d31eceb",
+      "published_sha256": "de176258547f0544478a3356ec8d9a4f5d447c91aead34f8fc13f3782d31eceb",
+      "git_blob": "11173a32915ccdc2c2cbe16230b31df3335bbc35"
+    },
+    {
+      "path": "verification/restart3/probes/AffineCoefficientRestrictionCartesianV2.json",
+      "original_sha256": "3e4503aa4b81729cff94b0a405f661feeec455e773d4469d3c609ba973af96b5",
+      "published_sha256": "bc15635e4e0b422eeba5eb6d8982d4cbdafbbc89b1284c7226f82dfb5305cccd",
+      "git_blob": "57dc900bc1f480cfa0e890a9cd0bb9ae880c4f7f"
+    },
+    {
+      "path": "verification/restart3/probes/AffineCoefficientRestrictionCartesianV2.log",
+      "original_sha256": "c7bc7c48ee45491577f0c90a482f73d8e2dc229a9766c556cea997e9476c687f",
+      "published_sha256": "c7bc7c48ee45491577f0c90a482f73d8e2dc229a9766c556cea997e9476c687f",
+      "git_blob": "4f762e5c0dd11ca31e8a2da01451693e2ac56459"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PolynomialProjectiveSpaceStructure.lean",
+      "candidate": "verification/restart3/probes/PolynomialProjectiveSpaceStructureV2.lean",
+      "receipt": "verification/restart3/probes/PolynomialProjectiveSpaceStructureV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OptionProjectiveChartSpecEmbedding.lean",
+      "candidate": "verification/restart3/probes/OptionProjectiveChartSpecEmbeddingV1.lean",
+      "receipt": "verification/restart3/probes/OptionProjectiveChartSpecEmbeddingV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineCoefficientBaseChangeCartesian.lean",
+      "candidate": "verification/restart3/probes/AffineCoefficientBaseChangeCartesianV1.lean",
+      "receipt": "verification/restart3/probes/AffineCoefficientBaseChangeCartesianV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineCoefficientRestrictionCartesian.lean",
+      "candidate": "verification/restart3/probes/AffineCoefficientRestrictionCartesianV2.lean",
+      "receipt": "verification/restart3/probes/AffineCoefficientRestrictionCartesianV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

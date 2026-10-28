@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialProjectiveSpaceStructureV2",
+  "source_sha256": "bc08531bdfed05fbc5d1a9d63d7633dba558be22227736634d002e3e3c0c3a9f",
+  "exit_code": 0,
+  "elapsed_seconds": 6.770809579000343,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialProjectiveSpaceStructureV2.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialProjectiveSpaceStructureV2.log"
+}
