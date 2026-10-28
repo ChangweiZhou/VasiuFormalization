@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalStageChartPullbackIso",
+  "module": "RequestProject.Vasiu.OriginalStageChartPullbackIso",
+  "source_sha256": "fab729dbcc9366df91b135339e0eccd52edc9e55441c14234d50058a196bb864",
+  "exit_code": 0,
+  "elapsed_seconds": 8.607485779000854,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalStageChartPullbackIso.olean",
+    "RequestProject/Vasiu/OriginalStageChartPullbackIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalStageChartPullbackIso.log"
+}

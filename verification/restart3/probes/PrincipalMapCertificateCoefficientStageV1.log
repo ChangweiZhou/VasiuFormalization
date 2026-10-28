@@ -1,0 +1,5 @@
+'VasiuICM.coefficientStageScalarMapExtension_principalCertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.coefficientStageRightFlatten_isPushout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.coefficientStageRightFlatten_principalCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
