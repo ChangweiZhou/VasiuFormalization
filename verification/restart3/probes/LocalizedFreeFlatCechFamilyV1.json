@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedFreeFlatCechFamilyV1",
+  "source_sha256": "5f41dc885620d38516cdeb95b5002406cb04b17d08ddc2c37d6af0d52f88b9e7",
+  "exit_code": 0,
+  "elapsed_seconds": 14.734498260000692,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedFreeFlatCechFamilyV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedFreeFlatCechFamilyV1.log"
+}
