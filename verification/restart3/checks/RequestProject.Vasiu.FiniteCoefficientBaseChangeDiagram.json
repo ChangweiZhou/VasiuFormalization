@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FiniteCoefficientBaseChangeDiagram",
+  "module": "RequestProject.Vasiu.FiniteCoefficientBaseChangeDiagram",
+  "source_sha256": "eccc32d5882e262a568936eec53e5fdec717271495b5e81dfb2b23b01d55abb2",
+  "exit_code": 0,
+  "elapsed_seconds": 4.126519548997749,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FiniteCoefficientBaseChangeDiagram.olean",
+    "RequestProject/Vasiu/FiniteCoefficientBaseChangeDiagram.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoefficientBaseChangeDiagram.log"
+}

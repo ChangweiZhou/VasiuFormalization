@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteCoefficientBaseChangeDiagramV1",
+  "source_sha256": "eccc32d5882e262a568936eec53e5fdec717271495b5e81dfb2b23b01d55abb2",
+  "exit_code": 0,
+  "elapsed_seconds": 4.762530002000858,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteCoefficientBaseChangeDiagramV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteCoefficientBaseChangeDiagramV1.log"
+}
