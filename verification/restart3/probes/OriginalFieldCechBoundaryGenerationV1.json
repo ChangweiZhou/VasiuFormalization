@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalFieldCechBoundaryGenerationV1",
+  "source_sha256": "e82bc71f12e73c43d4827d8fac552c7b1fc86a0174d4b80af3f2684b73c9725f",
+  "exit_code": 0,
+  "elapsed_seconds": 16.50722484599828,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalFieldCechBoundaryGenerationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalFieldCechBoundaryGenerationV1.log"
+}

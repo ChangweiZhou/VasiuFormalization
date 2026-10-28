@@ -1,0 +1,76 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 132,
+  "parent_commit": "352954a552a055d8439a3475367449ea8219a28a",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE133.md",
+      "original_sha256": "b86b469d65e9dd191ebd65c1f3e3a7e8245a9079a7999b9974a629b5fa90dd0a",
+      "published_sha256": "b86b469d65e9dd191ebd65c1f3e3a7e8245a9079a7999b9974a629b5fa90dd0a",
+      "git_blob": "9f97f785af3003db4443a4603f3d3902638c40a1"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFieldUnitCechLift.lean",
+      "original_sha256": "33bc511fb20d8ecacc491d04e880c34f0e44e5fa4cfbdbc0405beb2d78617136",
+      "published_sha256": "33bc511fb20d8ecacc491d04e880c34f0e44e5fa4cfbdbc0405beb2d78617136",
+      "git_blob": "bb0d8ca0f05c77e1b254e38489ceb0164a240b01"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldUnitCechLiftV3.json",
+      "original_sha256": "dbd79f5afa643bddf9bbb0dd702f70edf8424026c35109919ecf4851a5b566db",
+      "published_sha256": "9970a39a895f5f7950fcb0657886ddca361b3973bfc25edbfde5027060efa5ed",
+      "git_blob": "4ea0ff16461d3ccf70fff54915df55a903a67365"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldUnitCechLiftV3.log",
+      "original_sha256": "89580abf63af2f03b02c2b390662ebb169cd973fcae33961241cc58ee01756e8",
+      "published_sha256": "89580abf63af2f03b02c2b390662ebb169cd973fcae33961241cc58ee01756e8",
+      "git_blob": "c60c1a82d65d0a7da0f11662f4416e79db9c08a8"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFieldCechBoundaryGeneration.lean",
+      "original_sha256": "e82bc71f12e73c43d4827d8fac552c7b1fc86a0174d4b80af3f2684b73c9725f",
+      "published_sha256": "e82bc71f12e73c43d4827d8fac552c7b1fc86a0174d4b80af3f2684b73c9725f",
+      "git_blob": "f17fdc343b74be0852f73bd1912c68e5aecc4a47"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldCechBoundaryGenerationV1.json",
+      "original_sha256": "4c2698dd8a0f9e6a1ba00fec3c00c2e0551437ecd39c24bcf30f2aaddbdcd76b",
+      "published_sha256": "a2e01e5cc1b15053d54268c5cd8b6a02f6042f66f3bfbd26bc7e62df92cff8fb",
+      "git_blob": "ac944136e85ff4d141776f058d354ec89c40ec8f"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldCechBoundaryGenerationV1.log",
+      "original_sha256": "46d083429ea6625da6a733e50426d9809928f2478e1d65c5b912e5b798e9549e",
+      "published_sha256": "46d083429ea6625da6a733e50426d9809928f2478e1d65c5b912e5b798e9549e",
+      "git_blob": "bbafe28c99c5c5aa886a30dcca197106885761a8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalFieldUnitCechLift.json",
+      "original_sha256": "7b9a63c7e4524ca220d62752ccf0eb87bc7b376d2779483cea870e844cde515a",
+      "published_sha256": "1d08aa38aaf20ab8210b7e377a949986b339eace9e5728dce08e063207b23261",
+      "git_blob": "0415bc3f2234a277524f600c8dc4c7be63b60763"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalFieldUnitCechLift.log",
+      "original_sha256": "89580abf63af2f03b02c2b390662ebb169cd973fcae33961241cc58ee01756e8",
+      "published_sha256": "89580abf63af2f03b02c2b390662ebb169cd973fcae33961241cc58ee01756e8",
+      "git_blob": "c60c1a82d65d0a7da0f11662f4416e79db9c08a8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalFieldUnitCechLift.lean",
+      "candidate": "verification/restart3/probes/OriginalFieldUnitCechLiftV3.lean",
+      "receipt": "verification/restart3/probes/OriginalFieldUnitCechLiftV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalFieldCechBoundaryGeneration.lean",
+      "candidate": "verification/restart3/probes/OriginalFieldCechBoundaryGenerationV1.lean",
+      "receipt": "verification/restart3/probes/OriginalFieldCechBoundaryGenerationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
