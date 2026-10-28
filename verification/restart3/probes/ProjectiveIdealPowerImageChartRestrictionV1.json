@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealPowerImageChartRestrictionV1",
+  "source_sha256": "de1f796bf3973970f409e5aa0575ce4f95232f153878678a599b2253a48deb65",
+  "exit_code": 0,
+  "elapsed_seconds": 4.421655619007652,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealPowerImageChartRestrictionV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealPowerImageChartRestrictionV1.log"
+}
