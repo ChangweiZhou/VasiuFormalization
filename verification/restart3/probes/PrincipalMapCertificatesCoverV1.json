@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PrincipalMapCertificatesCoverV1",
+  "source_sha256": "2da6db732690e103e93c07599a609fcf9d080fea0123bc503d251927caf11cad",
+  "exit_code": 0,
+  "elapsed_seconds": 3.260188571999606,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PrincipalMapCertificatesCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/PrincipalMapCertificatesCoverV1.log"
+}

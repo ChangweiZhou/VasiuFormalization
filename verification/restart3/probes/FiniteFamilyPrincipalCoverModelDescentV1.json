@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteFamilyPrincipalCoverModelDescentV1",
+  "source_sha256": "57d450a74b44daef12e67b7f99d34c8eb97874365d60dd34b8a4fbfba58c184d",
+  "exit_code": 0,
+  "elapsed_seconds": 4.645786768000107,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteFamilyPrincipalCoverModelDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteFamilyPrincipalCoverModelDescentV1.log"
+}
