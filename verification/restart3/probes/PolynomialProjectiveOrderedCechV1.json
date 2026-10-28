@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialProjectiveOrderedCechV1",
+  "source_sha256": "35b2a4e368721b8d3a1ff5c139e94bf36319e6d4ae83b519c3c055f578b1bf84",
+  "exit_code": 0,
+  "elapsed_seconds": 5.5132855720003136,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialProjectiveOrderedCechV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialProjectiveOrderedCechV1.log"
+}
