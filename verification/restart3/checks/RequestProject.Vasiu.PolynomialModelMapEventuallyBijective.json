@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PolynomialModelMapEventuallyBijective",
+  "module": "RequestProject.Vasiu.PolynomialModelMapEventuallyBijective",
+  "source_sha256": "1e62e6dd18bcca449d123ca61a3f1b0b10e03595e037d053cd3ac632ebd4648f",
+  "exit_code": 0,
+  "elapsed_seconds": 9.745009227000992,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialModelMapEventuallyBijective.olean",
+    "RequestProject/Vasiu/PolynomialModelMapEventuallyBijective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PolynomialModelMapEventuallyBijective.log"
+}

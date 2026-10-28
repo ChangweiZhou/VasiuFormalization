@@ -1,0 +1,16 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/CoefficientBaseChangeAwayNaturalityV2.lean:41:14: warning: This simp argument is unused:
+  Localization.awayMap
+
+Hint: Omit it from the simp argument list.
+  simp [̵T̵,̵L̵o̵c̵a̵l̵i̵z̵a̵t̵i̵o̵n̵.̵a̵w̵a̵y̵M̵a̵p̵,̵I̵s̵L̵o̵c̵a̵l̵i̵z̵a̵t̵i̵o̵n̵.̵A̵w̵a̵y̵.̵m̵a̵p̵]̵[̲T̲,̲ ̲I̲s̲L̲o̲c̲a̲l̲i̲z̲a̲t̲i̲o̲n̲.̲A̲w̲a̲y̲.̲m̲a̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/CoefficientBaseChangeAwayNaturalityV2.lean:50:14: warning: This simp argument is unused:
+  Localization.awayMap
+
+Hint: Omit it from the simp argument list.
+  simp [̵T̵,̵L̵o̵c̵a̵l̵i̵z̵a̵t̵i̵o̵n̵.̵a̵w̵a̵y̵M̵a̵p̵,̵I̵s̵L̵o̵c̵a̵l̵i̵z̵a̵t̵i̵o̵n̵.̵A̵w̵a̵y̵.̵m̵a̵p̵]̵[̲T̲,̲ ̲I̲s̲L̲o̲c̲a̲l̲i̲z̲a̲t̲i̲o̲n̲.̲A̲w̲a̲y̲.̲m̲a̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.coefficientBaseChangeAway_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.exists_coefficientBaseChangeAway_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]

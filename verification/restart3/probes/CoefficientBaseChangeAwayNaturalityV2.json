@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientBaseChangeAwayNaturalityV2",
+  "source_sha256": "6085ecea38ec1ef284b70ec26b0b527a6973e27c87afb316765fa85ce2c8ed99",
+  "exit_code": 0,
+  "elapsed_seconds": 9.133375366996916,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientBaseChangeAwayNaturalityV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientBaseChangeAwayNaturalityV2.log"
+}
