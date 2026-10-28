@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SchemeIdempotentEffectivityClosedThickening",
+  "module": "RequestProject.Vasiu.SchemeIdempotentEffectivityClosedThickening",
+  "source_sha256": "bf522194a9fce5c7508b7bb8469aa2bf835f233371e3e8bbd9b9e4f56a0f67a5",
+  "exit_code": 0,
+  "elapsed_seconds": 4.190513337991433,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SchemeIdempotentEffectivityClosedThickening.olean",
+    "RequestProject/Vasiu/SchemeIdempotentEffectivityClosedThickening.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SchemeIdempotentEffectivityClosedThickening.log"
+}

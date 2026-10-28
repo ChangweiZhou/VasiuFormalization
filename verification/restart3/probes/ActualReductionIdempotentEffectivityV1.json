@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualReductionIdempotentEffectivityV1",
+  "source_sha256": "90468c38dc409dfe673864b3e40efbc83258652b3456b20b8cafec7832761f39",
+  "exit_code": 0,
+  "elapsed_seconds": 6.74821712099947,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualReductionIdempotentEffectivityV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualReductionIdempotentEffectivityV1.log"
+}

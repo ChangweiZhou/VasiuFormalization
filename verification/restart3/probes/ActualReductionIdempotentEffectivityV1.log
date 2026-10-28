@@ -1,0 +1,10 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/ActualReductionIdempotentEffectivityV1.lean:34:32: warning: This simp argument is unused:
+  Scheme.IdealSheafData.coe_support_vanishingIdeal
+
+Hint: Omit it from the simp argument list.
+  simp [actualReductionIdeal,̵ ̵S̵c̵h̵e̵m̵e̵.̵I̵d̵e̵a̵l̵S̵h̵e̵a̵f̵D̵a̵t̵a̵.̵c̵o̵e̵_̵s̵u̵p̵p̵o̵r̵t̵_̵v̵a̵n̵i̵s̵h̵i̵n̵g̵I̵d̵e̵a̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.actualReduction_isReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.actualReductionι_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.actualReduction_baseChange_idempotent_effectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
