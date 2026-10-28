@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveAdicMatrixWeightRangeV1",
+  "source_sha256": "e21d7765dbaf3c908a1eeb0b73814ebe8cab37e31955b392bf7967374c40e13d",
+  "exit_code": 0,
+  "elapsed_seconds": 2.7197195810003905,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveAdicMatrixWeightRangeV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveAdicMatrixWeightRangeV1.log"
+}

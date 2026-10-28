@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ProjectiveAdicMatrixLocalization",
+  "module": "RequestProject.Vasiu.ProjectiveAdicMatrixLocalization",
+  "source_sha256": "92d7e1d4f1f4496be31050a08992ea2582ab36ae27e51905facd6cde32d45881",
+  "exit_code": 0,
+  "elapsed_seconds": 6.0621397419890855,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveAdicMatrixLocalization.olean",
+    "RequestProject/Vasiu/ProjectiveAdicMatrixLocalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveAdicMatrixLocalization.log"
+}

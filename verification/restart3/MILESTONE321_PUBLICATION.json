@@ -1,0 +1,134 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 320,
+  "parent_commit": "b21a7133750f1c0f717c8a6b787c644d3bfcf4d1",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE321.md",
+      "original_sha256": "4f5793746f03397614fab652164e0bc2106a5ebc2980b80de69ee4d6e042e04c",
+      "published_sha256": "4f5793746f03397614fab652164e0bc2106a5ebc2980b80de69ee4d6e042e04c",
+      "git_blob": "59bd7d256b5056283d8ae21ba6dd28ee8f39e3aa"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveAdicMatrixLocalization.lean",
+      "original_sha256": "92d7e1d4f1f4496be31050a08992ea2582ab36ae27e51905facd6cde32d45881",
+      "published_sha256": "92d7e1d4f1f4496be31050a08992ea2582ab36ae27e51905facd6cde32d45881",
+      "git_blob": "2d81bad0bffd2eda836c3544101c7b9b8025a917"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveAdicMatrixLocalizationV2.json",
+      "original_sha256": "c3887d47374f6132c57619debbb8436d18574e0dd5b9d5c8ac63bd657f98b98e",
+      "published_sha256": "ec861f214f2b86f6bd28182929c3106ce3a941fd5bb48c583bbc5bd7a2737d63",
+      "git_blob": "7c9990fa1c7b425337144e4860b808003d4a8b1a"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveAdicMatrixLocalizationV2.log",
+      "original_sha256": "b0d47664bbab24d7448b531bbef73984bf3c1d52802034084880808894fedcb7",
+      "published_sha256": "b0d47664bbab24d7448b531bbef73984bf3c1d52802034084880808894fedcb7",
+      "git_blob": "96fb4c67d708e26b53328cbcaa6d80dc8b72d6c0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveAdicMatrixLocalization.json",
+      "original_sha256": "a08f43f4f7ea02478eea5c7bba25878a58183355b4eeef44c5fde7fce9ff8795",
+      "published_sha256": "13be1f6a6f8c13888f549c32c2049873c83f14a42dd57a05a209465d46e724aa",
+      "git_blob": "946af4c0b784830707c6732cb4fe51a0cf572349"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveAdicMatrixLocalization.log",
+      "original_sha256": "b0d47664bbab24d7448b531bbef73984bf3c1d52802034084880808894fedcb7",
+      "published_sha256": "b0d47664bbab24d7448b531bbef73984bf3c1d52802034084880808894fedcb7",
+      "git_blob": "96fb4c67d708e26b53328cbcaa6d80dc8b72d6c0"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveAdicMatrixScalarFiltration.lean",
+      "original_sha256": "348b47c2151faba0ec18cae4f8ede617d19f33f536ecd9ab675efc53353193e1",
+      "published_sha256": "348b47c2151faba0ec18cae4f8ede617d19f33f536ecd9ab675efc53353193e1",
+      "git_blob": "3f3b7348f423060bfeb7ebd05d4d4642490d0435"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveAdicMatrixScalarFiltrationV1.json",
+      "original_sha256": "eac7acde736f7daf36770b8136190a7ba480ee1f6d2a9b724f4e35665452a767",
+      "published_sha256": "25f03cd4567ad79c04edd831815cf4157d36470031c82e6d79d43a0720293710",
+      "git_blob": "6b53c567ba43227d160f573b93587ddd493e3ece"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveAdicMatrixScalarFiltrationV1.log",
+      "original_sha256": "575fb792b6d4d2b3c0cff5a4ff298f01d2952dbd245d7b839bd5258abc33bc36",
+      "published_sha256": "575fb792b6d4d2b3c0cff5a4ff298f01d2952dbd245d7b839bd5258abc33bc36",
+      "git_blob": "07a756844998937426728330cdc0a2cb44c6dc3e"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveAdicMatrixWeightRange.lean",
+      "original_sha256": "e21d7765dbaf3c908a1eeb0b73814ebe8cab37e31955b392bf7967374c40e13d",
+      "published_sha256": "e21d7765dbaf3c908a1eeb0b73814ebe8cab37e31955b392bf7967374c40e13d",
+      "git_blob": "e6916712db68331732d04ceb771caec787642698"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveAdicMatrixWeightRangeV1.json",
+      "original_sha256": "9f33c274caf199fb4f30e1a9a6d2c023d166637b359eea5180c8cda97a16ec84",
+      "published_sha256": "a29d436403280465799ead743e2778d582d7e4b9291a26642ebf7c2241565550",
+      "git_blob": "e253d42ddbeb9f5399f4ec5348b30dd06b917849"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveAdicMatrixWeightRangeV1.log",
+      "original_sha256": "74f33014f2b1882b0052f093f48696befad80ee5532d6969bb5c723f3bd9a39f",
+      "published_sha256": "74f33014f2b1882b0052f093f48696befad80ee5532d6969bb5c723f3bd9a39f",
+      "git_blob": "2eb73037a099994779ede9425dcd4219f4ea9aff"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveAdicMatrixWeightRange.json",
+      "original_sha256": "1f5c6276e7358bf15fc957339a526ec2e5f16d46f393c21082b72276b81c95e8",
+      "published_sha256": "162362616531bb412b546b95075708d5ce4c13ff0a5e6d1f74e1d79a9f855a35",
+      "git_blob": "f07e6afe4e2909b3dffa35830c2c0e7cdfc5e666"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveAdicMatrixWeightRange.log",
+      "original_sha256": "74f33014f2b1882b0052f093f48696befad80ee5532d6969bb5c723f3bd9a39f",
+      "published_sha256": "74f33014f2b1882b0052f093f48696befad80ee5532d6969bb5c723f3bd9a39f",
+      "git_blob": "2eb73037a099994779ede9425dcd4219f4ea9aff"
+    },
+    {
+      "path": "RequestProject/Vasiu/StructureSheafFlatH0AlgebraEquiv.lean",
+      "original_sha256": "fb3cd6a6cef63bdf272a050e206ee5f7b4c493814676e5b2ab33414388a03a11",
+      "published_sha256": "fb3cd6a6cef63bdf272a050e206ee5f7b4c493814676e5b2ab33414388a03a11",
+      "git_blob": "43b1d5b7b2184cefaad0ce080e74687ff355becb"
+    },
+    {
+      "path": "verification/restart3/probes/StructureSheafFlatH0AlgebraEquivV1.json",
+      "original_sha256": "e535dbcb549a32579950e22ce10e99d8528fa7f183811e769edf204960d5bb87",
+      "published_sha256": "92cc3da79d18bf063831b739bc528c88f97f8e020a58820ef465207f255f418f",
+      "git_blob": "d12d04198c23a25c51129993f60796860c54215e"
+    },
+    {
+      "path": "verification/restart3/probes/StructureSheafFlatH0AlgebraEquivV1.log",
+      "original_sha256": "d48d28c06b54bb6f253115424412586ad65b0495dd662b9e0c099edcdc2b4a48",
+      "published_sha256": "d48d28c06b54bb6f253115424412586ad65b0495dd662b9e0c099edcdc2b4a48",
+      "git_blob": "da61f2e07c1b0aa1bb7668cb9648c22425a6bd18"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveAdicMatrixLocalization.lean",
+      "candidate": "verification/restart3/probes/ProjectiveAdicMatrixLocalizationV2.lean",
+      "receipt": "verification/restart3/probes/ProjectiveAdicMatrixLocalizationV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveAdicMatrixScalarFiltration.lean",
+      "candidate": "verification/restart3/probes/ProjectiveAdicMatrixScalarFiltrationV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveAdicMatrixScalarFiltrationV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveAdicMatrixWeightRange.lean",
+      "candidate": "verification/restart3/probes/ProjectiveAdicMatrixWeightRangeV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveAdicMatrixWeightRangeV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StructureSheafFlatH0AlgebraEquiv.lean",
+      "candidate": "verification/restart3/probes/StructureSheafFlatH0AlgebraEquivV1.lean",
+      "receipt": "verification/restart3/probes/StructureSheafFlatH0AlgebraEquivV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

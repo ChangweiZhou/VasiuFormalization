@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StructureSheafFlatH0AlgebraEquivV1",
+  "source_sha256": "fb3cd6a6cef63bdf272a050e206ee5f7b4c493814676e5b2ab33414388a03a11",
+  "exit_code": 0,
+  "elapsed_seconds": 14.531696514997748,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StructureSheafFlatH0AlgebraEquivV1.lean"
+  ],
+  "log": "verification/restart3/probes/StructureSheafFlatH0AlgebraEquivV1.log"
+}
