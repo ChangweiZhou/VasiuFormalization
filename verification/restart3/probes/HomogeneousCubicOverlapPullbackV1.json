@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousCubicOverlapPullbackV1",
+  "source_sha256": "880e664fb1988e0f6cc654a0557ef3c84e0f983ad3aa20fe37482f24cc81f21e",
+  "exit_code": 0,
+  "elapsed_seconds": 6.637094049001462,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousCubicOverlapPullbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousCubicOverlapPullbackV1.log"
+}
