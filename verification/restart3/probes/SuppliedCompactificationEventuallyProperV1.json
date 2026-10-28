@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SuppliedCompactificationEventuallyProperV1",
+  "source_sha256": "0e420b28d14bbfbf0ce723262651dacf4626ce88baddb10b05ebdd5cfb55d95d",
+  "exit_code": 0,
+  "elapsed_seconds": 11.885790187996463,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SuppliedCompactificationEventuallyProperV1.lean"
+  ],
+  "log": "verification/restart3/probes/SuppliedCompactificationEventuallyProperV1.log"
+}
