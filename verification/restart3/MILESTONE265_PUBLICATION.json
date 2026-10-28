@@ -1,0 +1,87 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 264,
+  "parent_commit": "8549972a8c8e1f647db3dfb6f009f04f0b5fa17c",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE265.md",
+      "original_sha256": "1ba9a6b6431929178d07519c2154dd358f21cae79d4410eb415c621158906c21",
+      "published_sha256": "1ba9a6b6431929178d07519c2154dd358f21cae79d4410eb415c621158906c21",
+      "git_blob": "ce55f008f142c5cbd72d1ced89dcba1207ef385e"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineTargetRestrictionProperties.lean",
+      "original_sha256": "f72d84e345d616b579708d5eb51ff2740c670447844640cbe06c66d2e7e76c70",
+      "published_sha256": "f72d84e345d616b579708d5eb51ff2740c670447844640cbe06c66d2e7e76c70",
+      "git_blob": "133bd65c098d3757ef08ee0cb60410c277ffdf1f"
+    },
+    {
+      "path": "verification/restart3/probes/AffineTargetRestrictionPropertiesV2.json",
+      "original_sha256": "1ecf000ab984a20c0fbfd23e7d61ede7d42dc4caaf2c3e2e5b79de457cad6cb9",
+      "published_sha256": "19c4d404ea710f5606d02a0b3cfe96b8a2be5162812bf2d0746b1aa5038df11b",
+      "git_blob": "11d360a97ffe367b7044d2d1cf5d07d489fdb2e8"
+    },
+    {
+      "path": "verification/restart3/probes/AffineTargetRestrictionPropertiesV2.log",
+      "original_sha256": "f15d9da334f19b27c7de3cd45f2795ea53df5fb74f621b0fa65105fd099fd943",
+      "published_sha256": "f15d9da334f19b27c7de3cd45f2795ea53df5fb74f621b0fa65105fd099fd943",
+      "git_blob": "a2d037e026ba4a1549790251edb1d84fdffd24c1"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientClosedImmersionStageMonotonicity.lean",
+      "original_sha256": "cd553db31231fe682a7a764975e797ce62c8955b94af8c7f506d9651cfb95120",
+      "published_sha256": "cd553db31231fe682a7a764975e797ce62c8955b94af8c7f506d9651cfb95120",
+      "git_blob": "cc184138038b109881d78e2cb8836c7b441bd3da"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientClosedImmersionStageMonotonicityV1.json",
+      "original_sha256": "02b72a42ae2917ce491df333021dff846694fb3ca08a7b7120f1277a63a9cb89",
+      "published_sha256": "4a0ba4721a35d3a900a19abfbb34e305e071c853cf781474e41ece24e60f753e",
+      "git_blob": "6043928574c98864b74917642f99aead47ab9c9f"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientClosedImmersionStageMonotonicityV1.log",
+      "original_sha256": "4c8159250d694fde5f99c890941575f5e930bf71385c296e935142870e9b214d",
+      "published_sha256": "4c8159250d694fde5f99c890941575f5e930bf71385c296e935142870e9b214d",
+      "git_blob": "0e4443db71da6f5850cd30eef7f95758fed551c3"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteTypeAffinePolynomialClosedEmbedding.lean",
+      "original_sha256": "ccf3540ea9aa45ab6a208eb84173a8d5978a11ac5b7629ee98450030d7232423",
+      "published_sha256": "ccf3540ea9aa45ab6a208eb84173a8d5978a11ac5b7629ee98450030d7232423",
+      "git_blob": "8e64407ef6eb146cbb43e35e425061c67edd5839"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteTypeAffinePolynomialClosedEmbeddingV1.json",
+      "original_sha256": "500debf0c68ae8cc76c9e2eff0cb0a07bfd5485ccdac72a451b9a2eb0bc3e8a6",
+      "published_sha256": "fa5c79a0277dd1abfdf617544c4d89a73c5b066ba0c399b87ef9263c3aac724a",
+      "git_blob": "d53ab6b82479f655311ffb2e18c810c94de23f30"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteTypeAffinePolynomialClosedEmbeddingV1.log",
+      "original_sha256": "94019102d0203b2bf56ce16b0d4aa2476b40d7f501469f767f12adad01eec616",
+      "published_sha256": "94019102d0203b2bf56ce16b0d4aa2476b40d7f501469f767f12adad01eec616",
+      "git_blob": "7257e9cb118dabac494d5d1637dfd3a850e1cdd3"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AffineTargetRestrictionProperties.lean",
+      "candidate": "verification/restart3/probes/AffineTargetRestrictionPropertiesV2.lean",
+      "receipt": "verification/restart3/probes/AffineTargetRestrictionPropertiesV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CoefficientClosedImmersionStageMonotonicity.lean",
+      "candidate": "verification/restart3/probes/CoefficientClosedImmersionStageMonotonicityV1.lean",
+      "receipt": "verification/restart3/probes/CoefficientClosedImmersionStageMonotonicityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteTypeAffinePolynomialClosedEmbedding.lean",
+      "candidate": "verification/restart3/probes/FiniteTypeAffinePolynomialClosedEmbeddingV1.lean",
+      "receipt": "verification/restart3/probes/FiniteTypeAffinePolynomialClosedEmbeddingV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
