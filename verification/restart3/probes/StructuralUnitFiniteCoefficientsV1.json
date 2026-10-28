@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StructuralUnitFiniteCoefficientsV1",
+  "source_sha256": "e706f3899d4961cd63b3dc1ee5f5039ea1a76f67640bba163ab3a7a0cb7c6230",
+  "exit_code": 0,
+  "elapsed_seconds": 6.896061708001071,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StructuralUnitFiniteCoefficientsV1.lean"
+  ],
+  "log": "verification/restart3/probes/StructuralUnitFiniteCoefficientsV1.log"
+}

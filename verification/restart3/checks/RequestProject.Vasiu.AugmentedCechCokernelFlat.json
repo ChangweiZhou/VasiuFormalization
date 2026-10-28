@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AugmentedCechCokernelFlat",
+  "module": "RequestProject.Vasiu.AugmentedCechCokernelFlat",
+  "source_sha256": "e0eefcda1761db5fd6830f4b237ab62029031ed4406ffbb647bb4f4c20748bf9",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9840040349990886,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AugmentedCechCokernelFlat.olean",
+    "RequestProject/Vasiu/AugmentedCechCokernelFlat.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AugmentedCechCokernelFlat.log"
+}
