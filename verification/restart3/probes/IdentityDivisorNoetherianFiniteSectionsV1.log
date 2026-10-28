@@ -1,0 +1,15 @@
+'VasiuICM.AbelianSchemeCore.identityPrincipalPartsProjection_noetherian_structural_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.identityDivisorBaseSectionComplex_noetherian_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.identityDivisor_noetherian_finite_sections_of_principalParts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.exists_identityDivisor_noetherian_finite_sections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.exists_identityDivisor_noetherian_finitelyPresented_sections' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

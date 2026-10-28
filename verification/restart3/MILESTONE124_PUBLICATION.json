@@ -1,0 +1,88 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 123,
+  "parent_commit": "e37dc2868fe55510625568e11aaeb602a8f143c3",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE124.md",
+      "original_sha256": "3960a04cab76a80e6aeb672eded5de56317bcbcd059f4a448edb3cf6ca6fe18c",
+      "published_sha256": "3960a04cab76a80e6aeb672eded5de56317bcbcd059f4a448edb3cf6ca6fe18c",
+      "git_blob": "10503a837ed5c25039e48edfcef1a8f4dbb44f99"
+    },
+    {
+      "path": "RequestProject/Vasiu/AbelianSchemeNoetherianAffineSectionMaps.lean",
+      "original_sha256": "4f945ac4b8b626c980f9e52bca26b8cb98b543e5ef14efc454622acb44a3c722",
+      "published_sha256": "4f945ac4b8b626c980f9e52bca26b8cb98b543e5ef14efc454622acb44a3c722",
+      "git_blob": "10d30b398e0537ba45b0ba9cdd66a18f0b2f23c0"
+    },
+    {
+      "path": "verification/restart3/probes/AbelianSchemeNoetherianAffineSectionMapsV1.json",
+      "original_sha256": "a4bd421c50199038494b07128f47785d087c0e002a6ec417418ec86a1dd521f7",
+      "published_sha256": "722faa054cde3b4dce174815370ee2a04a7c692b1c826f2b02e8182932069f7d",
+      "git_blob": "a6cec638a475edf8e733995c59bd9602eea2973e"
+    },
+    {
+      "path": "verification/restart3/probes/AbelianSchemeNoetherianAffineSectionMapsV1.log",
+      "original_sha256": "41d86ecf1206f7a7a65e8d860609c5f8178d65a97684e20f6d6d2817831f4d10",
+      "published_sha256": "41d86ecf1206f7a7a65e8d860609c5f8178d65a97684e20f6d6d2817831f4d10",
+      "git_blob": "e892f25708e16c54d8cbe19c997ba73e4d9dfea8"
+    },
+    {
+      "path": "RequestProject/Vasiu/IdentityDivisorNoetherianFiniteSections.lean",
+      "original_sha256": "90604da7ffbb61478c8f02dc12c4e25a2dc61a58284fb600a2366de716c1f790",
+      "published_sha256": "90604da7ffbb61478c8f02dc12c4e25a2dc61a58284fb600a2366de716c1f790",
+      "git_blob": "d9ded37a1bae7b0b41888e27191adb9d7f56f855"
+    },
+    {
+      "path": "verification/restart3/probes/IdentityDivisorNoetherianFiniteSectionsV1.json",
+      "original_sha256": "72409dfada1eb8920f2f3d74d696f2f715018c338b0d67ef6d15a5982da9adcb",
+      "published_sha256": "ec67a0523600634c5e1df7c1037031cd10593fd22110d16205e8cb337fb17b4d",
+      "git_blob": "120e995f36c21a93c05aaff22c2320ea96777365"
+    },
+    {
+      "path": "verification/restart3/probes/IdentityDivisorNoetherianFiniteSectionsV1.log",
+      "original_sha256": "08cbcf202c1618497666716c0e284b2e4cc646398c24128f1b9dc021e37dc6bb",
+      "published_sha256": "08cbcf202c1618497666716c0e284b2e4cc646398c24128f1b9dc021e37dc6bb",
+      "git_blob": "b46b75b17cb883be693029f8b2bdd8b2a76ed178"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AbelianSchemeNoetherianGlobalSections.json",
+      "original_sha256": "053e4e58d129daa79f0c29f8a20a766fdd520dc371baa3ba043b69eadf7c447b",
+      "published_sha256": "f6718076e1c781c197e2b05568e8740c5477c3985ed677cef918467d0c4a11e4",
+      "git_blob": "0b8a6c5a81762d723894a3e13b5dd4f358a2716c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AbelianSchemeNoetherianGlobalSections.log",
+      "original_sha256": "e06e23ffd473047ff333fc24a79de060a03a495c95b4e31f5bdce80c38b7e21c",
+      "published_sha256": "e06e23ffd473047ff333fc24a79de060a03a495c95b4e31f5bdce80c38b7e21c",
+      "git_blob": "71c628b384a8e16c21aa0d50823afcd7129f45cc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AbelianSchemeNoetherianAffineSectionMaps.json",
+      "original_sha256": "c611cedab0c65f00d5b9dc321f47c5d96f4ed7a35b114a8b2a4d8c524ff7d0ce",
+      "published_sha256": "edb72a69fd53b262531a85d056387ce27229c0de3248d6108f6c0ae5a717473d",
+      "git_blob": "b99b396dee2f1d280f4b27b80bf387145fa151d9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AbelianSchemeNoetherianAffineSectionMaps.log",
+      "original_sha256": "41d86ecf1206f7a7a65e8d860609c5f8178d65a97684e20f6d6d2817831f4d10",
+      "published_sha256": "41d86ecf1206f7a7a65e8d860609c5f8178d65a97684e20f6d6d2817831f4d10",
+      "git_blob": "e892f25708e16c54d8cbe19c997ba73e4d9dfea8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AbelianSchemeNoetherianAffineSectionMaps.lean",
+      "candidate": "verification/restart3/probes/AbelianSchemeNoetherianAffineSectionMapsV1.lean",
+      "receipt": "verification/restart3/probes/AbelianSchemeNoetherianAffineSectionMapsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IdentityDivisorNoetherianFiniteSections.lean",
+      "candidate": "verification/restart3/probes/IdentityDivisorNoetherianFiniteSectionsV1.lean",
+      "receipt": "verification/restart3/probes/IdentityDivisorNoetherianFiniteSectionsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

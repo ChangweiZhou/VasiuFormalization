@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IdentityDivisorNoetherianFiniteSectionsV1",
+  "source_sha256": "90604da7ffbb61478c8f02dc12c4e25a2dc61a58284fb600a2366de716c1f790",
+  "exit_code": 0,
+  "elapsed_seconds": 20.758839693000482,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IdentityDivisorNoetherianFiniteSectionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/IdentityDivisorNoetherianFiniteSectionsV1.log"
+}
