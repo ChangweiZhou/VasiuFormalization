@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalPartsSupportRowsV1",
+  "source_sha256": "3a91e1346bc2a2bdf0f749993d760affb1fb5f7597ceb15f1758f2a72ebc9487",
+  "exit_code": 0,
+  "elapsed_seconds": 13.318818134001049,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalPartsSupportRowsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalPartsSupportRowsV1.log"
+}

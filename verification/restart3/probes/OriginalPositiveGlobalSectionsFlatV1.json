@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPositiveGlobalSectionsFlatV1",
+  "source_sha256": "18dbed0bb30c188ffc47a3fa6b939db628ce02bbf29729e99e0c52e56ba3d27f",
+  "exit_code": 0,
+  "elapsed_seconds": 12.659714579000138,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPositiveGlobalSectionsFlatV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPositiveGlobalSectionsFlatV1.log"
+}
