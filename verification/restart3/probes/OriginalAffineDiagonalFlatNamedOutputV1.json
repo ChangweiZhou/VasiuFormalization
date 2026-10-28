@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineDiagonalFlatNamedOutputV1",
+  "source_sha256": "00b316efd2edd840e0754b29f4bf78caa9fc298e12255ae532bf3c1acf3ffea4",
+  "exit_code": 0,
+  "elapsed_seconds": 19.459770182002103,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineDiagonalFlatNamedOutputV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineDiagonalFlatNamedOutputV1.log"
+}

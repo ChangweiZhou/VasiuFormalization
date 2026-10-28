@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OperationTripleMapNaturality",
+  "module": "RequestProject.Vasiu.OperationTripleMapNaturality",
+  "source_sha256": "abb6e2e3e17b36d62c85cefa106073c1af240368ca96f8b33f92eabbfa678cb5",
+  "exit_code": 0,
+  "elapsed_seconds": 6.090562493001926,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OperationTripleMapNaturality.olean",
+    "RequestProject/Vasiu/OperationTripleMapNaturality.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OperationTripleMapNaturality.log"
+}
