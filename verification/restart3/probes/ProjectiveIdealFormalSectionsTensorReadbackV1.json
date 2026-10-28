@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealFormalSectionsTensorReadbackV1",
+  "source_sha256": "f02db673ff26cccdca9fc87797d3cb12f3de927f489483efc786968f5c95f3eb",
+  "exit_code": 0,
+  "elapsed_seconds": 8.899126854987117,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealFormalSectionsTensorReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealFormalSectionsTensorReadbackV1.log"
+}

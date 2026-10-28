@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AffineCoefficientTensorNormalization",
+  "module": "RequestProject.Vasiu.AffineCoefficientTensorNormalization",
+  "source_sha256": "81231e6649a1b02112c65dc6e4ed18aebe16c8b167ec3d620b796dccb3fe3a6f",
+  "exit_code": 0,
+  "elapsed_seconds": 5.568633739996585,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineCoefficientTensorNormalization.olean",
+    "RequestProject/Vasiu/AffineCoefficientTensorNormalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientTensorNormalization.log"
+}

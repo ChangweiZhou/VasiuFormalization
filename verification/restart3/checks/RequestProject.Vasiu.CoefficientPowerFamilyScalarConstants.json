@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientPowerFamilyScalarConstants",
+  "module": "RequestProject.Vasiu.CoefficientPowerFamilyScalarConstants",
+  "source_sha256": "97955d414a380cb6e5371403626461b391c311d4a650d0d68e781622f9ca5e4b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.428331800998421,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientPowerFamilyScalarConstants.olean",
+    "RequestProject/Vasiu/CoefficientPowerFamilyScalarConstants.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientPowerFamilyScalarConstants.log"
+}
