@@ -1,0 +1,76 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 233,
+  "parent_commit": "efb545ed24c4ec28200c55abcde17a2c11ec9e8b",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE234.md",
+      "original_sha256": "2f07bb94a52415739c4cedc39d2bcc095f4cb87a0310884d78b80899dc3188a8",
+      "published_sha256": "2f07bb94a52415739c4cedc39d2bcc095f4cb87a0310884d78b80899dc3188a8",
+      "git_blob": "ce40fd44427ebfc6f71271ae3206e9fa7ebe3d20"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalIntersectionTensorAmbientBijective.lean",
+      "original_sha256": "06c9221dcc9b9630f1938a85f43f644f4c97ac903e41d82eda0189a02ada8f4d",
+      "published_sha256": "06c9221dcc9b9630f1938a85f43f644f4c97ac903e41d82eda0189a02ada8f4d",
+      "git_blob": "174ae82b4c2309c3472b9c6ee2340f5876a83b1b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalIntersectionTensorAmbientBijectiveV1.json",
+      "original_sha256": "5d5cbc88271c3959012646c5da552cea4ed31787cd9fb095fb6a8b91993ff323",
+      "published_sha256": "e361a47255d789810a6a902f50191b80b5fc651b0d34f4ddf9ed34221a3400e4",
+      "git_blob": "6d9632a4ad153d88e6fe37dae6e1aa11f3ae6b5d"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalIntersectionTensorAmbientBijectiveV1.log",
+      "original_sha256": "cfdbe0c9485060090cd8e0f1e9fa32652939325fe403629878f41935b40a478e",
+      "published_sha256": "cfdbe0c9485060090cd8e0f1e9fa32652939325fe403629878f41935b40a478e",
+      "git_blob": "3942c598a1179d182a4b682abb20b1e173ca0513"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientStageRightFlattenNaturality.lean",
+      "original_sha256": "0fa38f84f7b553f3db0ff145eee1ecf3e474714a9d45316e51ee5387ccacde87",
+      "published_sha256": "0fa38f84f7b553f3db0ff145eee1ecf3e474714a9d45316e51ee5387ccacde87",
+      "git_blob": "570bc187e0f25b39e600c896235062caabb1855d"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageRightFlattenNaturalityV4.json",
+      "original_sha256": "af2fc32c03a18550bfce6ed6db3f34541267e6a8c8860894c3d7e5a579615df0",
+      "published_sha256": "dfc79f0b6fc861c805bd0cddd6674fe256f700da1fe686359938cbde64b217bf",
+      "git_blob": "59286f0f092f9abeb33e8eb1bf3f13cc9b2fce64"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageRightFlattenNaturalityV4.log",
+      "original_sha256": "9484f4a0952cf38c7ff3fb2014210bbf1e3600837d8bd20c25da3adcc5ffe783",
+      "published_sha256": "9484f4a0952cf38c7ff3fb2014210bbf1e3600837d8bd20c25da3adcc5ffe783",
+      "git_blob": "f9c6b0b92855a4788822bee7eef03d03342657df"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageRightFlattenNaturality.json",
+      "original_sha256": "72adfbab21eb5434d2c33fe12a34cc13b760390c7bc948368eae5b1afd07d8d6",
+      "published_sha256": "b9019bb1d042da2fd2a5d77771fbf18adf02c47af771f95f6bd1fcafb8a730d7",
+      "git_blob": "170c330450e7908af4c049ac0afa1f2106b931ab"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageRightFlattenNaturality.log",
+      "original_sha256": "9484f4a0952cf38c7ff3fb2014210bbf1e3600837d8bd20c25da3adcc5ffe783",
+      "published_sha256": "9484f4a0952cf38c7ff3fb2014210bbf1e3600837d8bd20c25da3adcc5ffe783",
+      "git_blob": "f9c6b0b92855a4788822bee7eef03d03342657df"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalIntersectionTensorAmbientBijective.lean",
+      "candidate": "verification/restart3/probes/OriginalIntersectionTensorAmbientBijectiveV1.lean",
+      "receipt": "verification/restart3/probes/OriginalIntersectionTensorAmbientBijectiveV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CoefficientStageRightFlattenNaturality.lean",
+      "candidate": "verification/restart3/probes/CoefficientStageRightFlattenNaturalityV4.lean",
+      "receipt": "verification/restart3/probes/CoefficientStageRightFlattenNaturalityV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
