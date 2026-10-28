@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FirstZeroHomologyInclusionV3",
+  "source_sha256": "d9dcb0c2124037f550c9eeb0875521c1085e3d3918b67aa59bc32cbf6bd63868",
+  "exit_code": 0,
+  "elapsed_seconds": 4.017365072999382,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FirstZeroHomologyInclusionV3.lean"
+  ],
+  "log": "verification/restart3/probes/FirstZeroHomologyInclusionV3.log"
+}

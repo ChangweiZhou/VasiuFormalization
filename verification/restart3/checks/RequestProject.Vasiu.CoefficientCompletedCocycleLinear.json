@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoefficientCompletedCocycleLinear",
+  "module": "RequestProject.Vasiu.CoefficientCompletedCocycleLinear",
+  "source_sha256": "31fd920813413e92240dd0d51a0f5d30e61fbdccad650dea345be27f74c27138",
+  "exit_code": 0,
+  "elapsed_seconds": 3.531608397999662,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientCompletedCocycleLinear.olean",
+    "RequestProject/Vasiu/CoefficientCompletedCocycleLinear.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoefficientCompletedCocycleLinear.log"
+}

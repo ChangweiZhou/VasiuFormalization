@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FirstZeroHomologyNaturalTransformationV1",
+  "source_sha256": "e0eabc58ec0e41f32e3461ea24ac954ce9aaf07d0bb6cb4cbb76a3f148331e60",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0127036519988906,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FirstZeroHomologyNaturalTransformationV1.lean"
+  ],
+  "log": "verification/restart3/probes/FirstZeroHomologyNaturalTransformationV1.log"
+}
