@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineBasisSheafTrivializationV2",
+  "source_sha256": "0627c6da5564c0746c551fedbc1d88f0855fd8d35436fb7b27da8b673830cfd7",
+  "exit_code": 0,
+  "elapsed_seconds": 6.595413021997956,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineBasisSheafTrivializationV2.lean"
+  ],
+  "log": "verification/restart3/probes/AffineBasisSheafTrivializationV2.log"
+}
