@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.TensorCokernelDifferentialSquare",
+  "module": "RequestProject.Vasiu.TensorCokernelDifferentialSquare",
+  "source_sha256": "55da5d0b627ea20256d4aa85425086052ad64dd86373ebe1f001e3848874d547",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7991086580004776,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/TensorCokernelDifferentialSquare.olean",
+    "RequestProject/Vasiu/TensorCokernelDifferentialSquare.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.TensorCokernelDifferentialSquare.log"
+}

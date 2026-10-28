@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FlatMapFibreInjection",
+  "module": "RequestProject.Vasiu.FlatMapFibreInjection",
+  "source_sha256": "20e727ad5ab4fadad49c9b68b7d70f17d60cfbe449e87053bef7a22523a32363",
+  "exit_code": 0,
+  "elapsed_seconds": 5.232417260998773,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FlatMapFibreInjection.olean",
+    "RequestProject/Vasiu/FlatMapFibreInjection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FlatMapFibreInjection.log"
+}

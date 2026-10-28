@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualFieldCoefficientInjectionV4",
+  "source_sha256": "a835d9494e7bd7fe5576e517055469a7564e2c6130e5e0f26189d9012764d780",
+  "exit_code": 0,
+  "elapsed_seconds": 4.6798136190009245,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualFieldCoefficientInjectionV4.lean"
+  ],
+  "log": "verification/restart3/probes/ActualFieldCoefficientInjectionV4.log"
+}

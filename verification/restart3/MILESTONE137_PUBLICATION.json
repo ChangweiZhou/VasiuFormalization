@@ -1,0 +1,135 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 136,
+  "parent_commit": "eb7b5b6b833879b986fe266d8cc7435908fa4faa",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE137.md",
+      "original_sha256": "22b1a1e9295a2a9197b80509fa7e858b1be8347d3122ff402337f5dd17b438c1",
+      "published_sha256": "22b1a1e9295a2a9197b80509fa7e858b1be8347d3122ff402337f5dd17b438c1",
+      "git_blob": "07189e34d47f18a9bc8dcc74f29608b4d27ef82d"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualCechModuleIsoTransport.lean",
+      "original_sha256": "861de5571e2d11d91c3a461608edac6dd171bd5d205fcf6385e15cbd5dd2d095",
+      "published_sha256": "861de5571e2d11d91c3a461608edac6dd171bd5d205fcf6385e15cbd5dd2d095",
+      "git_blob": "d4d79b95445c7cd7c8e7f584317fc4949e7d8efc"
+    },
+    {
+      "path": "verification/restart3/probes/ActualCechModuleIsoTransportV2.json",
+      "original_sha256": "8ead24a3e453082f26a034888ce23db3dd6cf125bf075834cd413cad0052c017",
+      "published_sha256": "db9679b47b20f15a14a4a00cc3028dd73457c74953e7fefce0088846f6c0bee9",
+      "git_blob": "6513cde01c0ed912e05428e37f14344054521121"
+    },
+    {
+      "path": "verification/restart3/probes/ActualCechModuleIsoTransportV2.log",
+      "original_sha256": "c5f3358a5d4582c029edc338f07b4dd3403ec68a1f685a652b2eda0c732e21da",
+      "published_sha256": "c5f3358a5d4582c029edc338f07b4dd3403ec68a1f685a652b2eda0c732e21da",
+      "git_blob": "843d3f6c26b536c415661128c206b501ccda0e11"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFieldCoefficientInjection.lean",
+      "original_sha256": "a835d9494e7bd7fe5576e517055469a7564e2c6130e5e0f26189d9012764d780",
+      "published_sha256": "a835d9494e7bd7fe5576e517055469a7564e2c6130e5e0f26189d9012764d780",
+      "git_blob": "2ca97c5ac271216e3ee2db05669ef3fefc33be92"
+    },
+    {
+      "path": "verification/restart3/probes/ActualFieldCoefficientInjectionV4.json",
+      "original_sha256": "f4e11fd0bfbf90f3555ff5b34b12ca7f3fe2965e19e3e75ec701db69416f7411",
+      "published_sha256": "c5e0a6ba1735346cb2e3b3d1bad65564bb6857d3bda5f85b5a4b3db2ec664015",
+      "git_blob": "2f5bdf094d715a1a316cea43ed1bbd55c2131fe1"
+    },
+    {
+      "path": "verification/restart3/probes/ActualFieldCoefficientInjectionV4.log",
+      "original_sha256": "7c840cdc67687fa4b3acf6201a71c5f71a1bcfeb3977a27f4e682542065ffe3f",
+      "published_sha256": "7c840cdc67687fa4b3acf6201a71c5f71a1bcfeb3977a27f4e682542065ffe3f",
+      "git_blob": "919f9c66c7570ef599559c38824fc2e8481a09f2"
+    },
+    {
+      "path": "RequestProject/Vasiu/TensorCokernelDifferentialSquare.lean",
+      "original_sha256": "55da5d0b627ea20256d4aa85425086052ad64dd86373ebe1f001e3848874d547",
+      "published_sha256": "55da5d0b627ea20256d4aa85425086052ad64dd86373ebe1f001e3848874d547",
+      "git_blob": "49b23f75aaa0b857695ddf8553a8f2b656b16a1e"
+    },
+    {
+      "path": "verification/restart3/probes/TensorCokernelDifferentialSquareV1.json",
+      "original_sha256": "e29c69193329751a4adc57129618bf995d5e68a8728514f864488a15234eed24",
+      "published_sha256": "a799675bb90b54a9a7db4fd8a2ed2b993b5e07e55c72c097b695ef9099245f21",
+      "git_blob": "86d354620935106e14050920360fbf51e108ae57"
+    },
+    {
+      "path": "verification/restart3/probes/TensorCokernelDifferentialSquareV1.log",
+      "original_sha256": "36d2cc0f9be7e16a8605dd9bec7273905db77b28c004be45279cb619db6edcfa",
+      "published_sha256": "36d2cc0f9be7e16a8605dd9bec7273905db77b28c004be45279cb619db6edcfa",
+      "git_blob": "2a5a8907beb635770b13966841ff58f07aa30cba"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ActualCechModuleIsoTransport.json",
+      "original_sha256": "e2c17752d0c35e48b6769ec361b9ac5139e331c90b2fa16b5a5c5857b9c8881b",
+      "published_sha256": "336f7aeac1f0cc106a7e3f482c9ae194ee360b865f6c6714f6e6ca6122308f6e",
+      "git_blob": "3e747b0384d36504ae64d9795b30464758eecfe6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ActualCechModuleIsoTransport.log",
+      "original_sha256": "c5f3358a5d4582c029edc338f07b4dd3403ec68a1f685a652b2eda0c732e21da",
+      "published_sha256": "c5f3358a5d4582c029edc338f07b4dd3403ec68a1f685a652b2eda0c732e21da",
+      "git_blob": "843d3f6c26b536c415661128c206b501ccda0e11"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCechTensorDegreeTwoReadback.json",
+      "original_sha256": "c4be38dcb0b673dde62b523b169693d9b215e5a1c3b2492e6353f2f7b9de0986",
+      "published_sha256": "aaf3ecf95656a0fd98381ffd1bba61a2eeaa5763e46bd11ef0d2be927e5ba964",
+      "git_blob": "2a7e380134a529f709b1d4aa2b7f7fae5568ceb7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteCechTensorDegreeTwoReadback.log",
+      "original_sha256": "aca34b05cbf95cb87ada410faf82fb7aaa9c24f77ee4afa53f396e31068ebb3e",
+      "published_sha256": "aca34b05cbf95cb87ada410faf82fb7aaa9c24f77ee4afa53f396e31068ebb3e",
+      "git_blob": "885286fb98dd2fa160b26b335f9c6da8e200e118"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorCokernelDifferentialSquare.json",
+      "original_sha256": "029edecceda53e26dbaf74059f3b0c0c0ffb3ee893fc7fc780616e9d7c621b33",
+      "published_sha256": "c655e3d43659cc18413034595df21e72871e51ab104a4aea50ff330cfdc66caf",
+      "git_blob": "f24a497f31f201984e3c8739c8d678942e8b1e99"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorCokernelDifferentialSquare.log",
+      "original_sha256": "36d2cc0f9be7e16a8605dd9bec7273905db77b28c004be45279cb619db6edcfa",
+      "published_sha256": "36d2cc0f9be7e16a8605dd9bec7273905db77b28c004be45279cb619db6edcfa",
+      "git_blob": "2a5a8907beb635770b13966841ff58f07aa30cba"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FlatMapFibreInjection.json",
+      "original_sha256": "feea855e14939b83b518f2c65b95ddc6b6b163cb62e75f7e4f4aa11f1e5d49ab",
+      "published_sha256": "bb017065f7f51b5cd52d487d9df0ffde83fc3d094b3e5264b8c49a6f9de3117d",
+      "git_blob": "9307b6c71f901501ffac32c31246a86820bd444b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FlatMapFibreInjection.log",
+      "original_sha256": "46048a06a4726173f702908a110582a68f97dc1738eaf68fea94562b6ded4723",
+      "published_sha256": "46048a06a4726173f702908a110582a68f97dc1738eaf68fea94562b6ded4723",
+      "git_blob": "47ba8438c9d98987c1f0081f2040f845d40171f0"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ActualCechModuleIsoTransport.lean",
+      "candidate": "verification/restart3/probes/ActualCechModuleIsoTransportV2.lean",
+      "receipt": "verification/restart3/probes/ActualCechModuleIsoTransportV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ActualFieldCoefficientInjection.lean",
+      "candidate": "verification/restart3/probes/ActualFieldCoefficientInjectionV4.lean",
+      "receipt": "verification/restart3/probes/ActualFieldCoefficientInjectionV4.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/TensorCokernelDifferentialSquare.lean",
+      "candidate": "verification/restart3/probes/TensorCokernelDifferentialSquareV1.lean",
+      "receipt": "verification/restart3/probes/TensorCokernelDifferentialSquareV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

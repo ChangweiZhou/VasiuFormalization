@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualCechModuleIsoTransportV2",
+  "source_sha256": "861de5571e2d11d91c3a461608edac6dd171bd5d205fcf6385e15cbd5dd2d095",
+  "exit_code": 0,
+  "elapsed_seconds": 5.462568007998925,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualCechModuleIsoTransportV2.lean"
+  ],
+  "log": "verification/restart3/probes/ActualCechModuleIsoTransportV2.log"
+}
