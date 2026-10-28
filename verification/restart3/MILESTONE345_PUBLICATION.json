@@ -1,0 +1,122 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 344,
+  "parent_commit": "2a729d8670d5c613c72ccbb30a08facafc0d0f8e",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE345.md",
+      "original_sha256": "2414c30fa978bd330d87b8f72d826e6ce857d1b0f6229b19d606a8e1d231d86f",
+      "published_sha256": "2414c30fa978bd330d87b8f72d826e6ce857d1b0f6229b19d606a8e1d231d86f",
+      "git_blob": "45bf65181f165182c12ccd61fb365aa11abe625f"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientTensorCompletionExact.lean",
+      "original_sha256": "0a553c580752b78e9a9d67c94c00836e528e6717372cb3fd37292e27d09c541e",
+      "published_sha256": "0a553c580752b78e9a9d67c94c00836e528e6717372cb3fd37292e27d09c541e",
+      "git_blob": "6e704b18eeff8c53a31734729c06902e82df25b5"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientTensorCompletionExactV4.json",
+      "original_sha256": "ba3a9194d387705a11fb419ca4419562d429c44cb95c4815c66421785a7769af",
+      "published_sha256": "11c31daca661a58d504ec12580bdbfe6823425f1571e6e1d6bbf935034870923",
+      "git_blob": "5184252ef1723cff632b30733c20ac6c450b9480"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientTensorCompletionExactV4.log",
+      "original_sha256": "97a9703d323e3beba42ee90f699bdb3447d31a192623c4956aeefc654fd75057",
+      "published_sha256": "97a9703d323e3beba42ee90f699bdb3447d31a192623c4956aeefc654fd75057",
+      "git_blob": "638407ff0c24bc583bcc05946a741c09aa02bf01"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientTensorCompletionExact.json",
+      "original_sha256": "3b839c4436839f155ab07b89e446040228b90b42e9908be7edfa59c5924489e1",
+      "published_sha256": "cb8da4ace370e8a1afe4701bc57bc6be0006fb63128084afcf60e2246da10c6f",
+      "git_blob": "d6d55a0369c590a4a25d76ca114923651006bd59"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientTensorCompletionExact.log",
+      "original_sha256": "97a9703d323e3beba42ee90f699bdb3447d31a192623c4956aeefc654fd75057",
+      "published_sha256": "97a9703d323e3beba42ee90f699bdb3447d31a192623c4956aeefc654fd75057",
+      "git_blob": "638407ff0c24bc583bcc05946a741c09aa02bf01"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientTensorCompletionTwoRow.lean",
+      "original_sha256": "5b112d3b3ac6fa86e80dc47b9772e580bafe5feb0bae014f4bd6806c52a8c060",
+      "published_sha256": "5b112d3b3ac6fa86e80dc47b9772e580bafe5feb0bae014f4bd6806c52a8c060",
+      "git_blob": "514721dceff0276db19e5bcfe84a6eda468a2d77"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientTensorCompletionTwoRowV1.json",
+      "original_sha256": "b8bdac4b891fc2ad0d82c18296631ad7bbf9fe0c9da3983238b5167d604e92e7",
+      "published_sha256": "d59bd1ca68c7d22921cff6e0f611db051ea404c99ce3757ddfd4c92d27b1c31a",
+      "git_blob": "6d72171f55566e71357f254c76812c42ef0b062a"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientTensorCompletionTwoRowV1.log",
+      "original_sha256": "d3e431a514218113985db807d8da213267e3dd540811f4f6b29232243a69da42",
+      "published_sha256": "d3e431a514218113985db807d8da213267e3dd540811f4f6b29232243a69da42",
+      "git_blob": "1531e7397f73964eb1e684e1e10298090515f430"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealCohomologyCompletionComparison.lean",
+      "original_sha256": "7be999fe18690d3bb546d40836e8371f11d9b90f1dce8e6a5184102d1bd79a9e",
+      "published_sha256": "7be999fe18690d3bb546d40836e8371f11d9b90f1dce8e6a5184102d1bd79a9e",
+      "git_blob": "4f4148d9e60793e51f445857ba173710f09a8082"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealCohomologyCompletionComparisonV1.json",
+      "original_sha256": "7716f6a40f17d43b05ccd842e95b3953ef5e3bf17b8ba67220c1ff0623553c3a",
+      "published_sha256": "ac39897f58dcbebcaabc53a988f678b178a729a52b9381431f55812737373eff",
+      "git_blob": "489012c903955cc760c18d1778f771ebd758ac76"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealCohomologyCompletionComparisonV1.log",
+      "original_sha256": "633d275e0e67454ade755f3719205f58062e9c8ba015bb980519d7ee49c17085",
+      "published_sha256": "633d275e0e67454ade755f3719205f58062e9c8ba015bb980519d7ee49c17085",
+      "git_blob": "6bfc4b1010a6c04874eafe34329894db8b88c4e2"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentMappedAboveBoundHomologyZero.lean",
+      "original_sha256": "b28b800012d0212ce351b11013f8ce3ecf3135e1e1a87b99ffa83eb764f531ed",
+      "published_sha256": "b28b800012d0212ce351b11013f8ce3ecf3135e1e1a87b99ffa83eb764f531ed",
+      "git_blob": "1981a84dec9affd6a63745c7d5f08763168fabc5"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentMappedAboveBoundHomologyZeroV1.json",
+      "original_sha256": "8baaff858f0be104db62e67141d41c6b5d15d59bf8c0f79901c6bf5517bee2c8",
+      "published_sha256": "e82a31359be8d47363cc9d1c3a2b4660f55e8e5b065992177ded692d8aa1f08b",
+      "git_blob": "a4456a2b331d975471705e626fac51fa6503949a"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentMappedAboveBoundHomologyZeroV1.log",
+      "original_sha256": "d9ef3dc6bd0d9d92c207a873991b9438be27e141e2858c696ebafad020e340e2",
+      "published_sha256": "d9ef3dc6bd0d9d92c207a873991b9438be27e141e2858c696ebafad020e340e2",
+      "git_blob": "20ff279bb7966b46afd99470912673d86349bb8f"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CoefficientTensorCompletionExact.lean",
+      "candidate": "verification/restart3/probes/CoefficientTensorCompletionExactV4.lean",
+      "receipt": "verification/restart3/probes/CoefficientTensorCompletionExactV4.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CoefficientTensorCompletionTwoRow.lean",
+      "candidate": "verification/restart3/probes/CoefficientTensorCompletionTwoRowV1.lean",
+      "receipt": "verification/restart3/probes/CoefficientTensorCompletionTwoRowV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealCohomologyCompletionComparison.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealCohomologyCompletionComparisonV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealCohomologyCompletionComparisonV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentMappedAboveBoundHomologyZero.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentMappedAboveBoundHomologyZeroV1.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentMappedAboveBoundHomologyZeroV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
