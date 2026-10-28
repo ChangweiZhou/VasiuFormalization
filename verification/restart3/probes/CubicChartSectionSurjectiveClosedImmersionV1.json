@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CubicChartSectionSurjectiveClosedImmersionV1",
+  "source_sha256": "c1b35378281d7932703f13db3a1c7e6fb309bacc9510ed8f3070e9cf4153cae8",
+  "exit_code": 0,
+  "elapsed_seconds": 5.040133128000889,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CubicChartSectionSurjectiveClosedImmersionV1.lean"
+  ],
+  "log": "verification/restart3/probes/CubicChartSectionSurjectiveClosedImmersionV1.log"
+}

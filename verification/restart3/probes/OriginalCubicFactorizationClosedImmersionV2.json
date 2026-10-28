@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCubicFactorizationClosedImmersionV2",
+  "source_sha256": "fa51a0a6d96d1b807c47dcce41526470d0e5f1198702321d190924313cb6b940",
+  "exit_code": 0,
+  "elapsed_seconds": 11.519417838004301,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCubicFactorizationClosedImmersionV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCubicFactorizationClosedImmersionV2.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedOriginalCubicClosedImmersionV1",
+  "source_sha256": "b6026f2eed864e7fbb29052fe4ffa7770891dbda1e07ca21396628d3fd1ecce6",
+  "exit_code": 0,
+  "elapsed_seconds": 22.901434833998792,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedOriginalCubicClosedImmersionV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedOriginalCubicClosedImmersionV1.log"
+}
