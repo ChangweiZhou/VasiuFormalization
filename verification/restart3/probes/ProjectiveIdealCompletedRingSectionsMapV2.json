@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealCompletedRingSectionsMapV2",
+  "source_sha256": "cef9d4a01ad7f91f16f777ac03064661fedc8424808273906ace229a04359be3",
+  "exit_code": 0,
+  "elapsed_seconds": 13.219183295004768,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealCompletedRingSectionsMapV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealCompletedRingSectionsMapV2.log"
+}
