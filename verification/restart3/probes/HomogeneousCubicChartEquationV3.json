@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousCubicChartEquationV3",
+  "source_sha256": "1ded9ea1c42ec4c276430557b7e0ff87054f14fe0e81c94f5c55d9dc2e4003c8",
+  "exit_code": 0,
+  "elapsed_seconds": 7.390026271001261,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousCubicChartEquationV3.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousCubicChartEquationV3.log"
+}
