@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ResidueExtensionStageNativeFibreIso",
+  "module": "RequestProject.Vasiu.ResidueExtensionStageNativeFibreIso",
+  "source_sha256": "151750aafd6509b1322b0394e470fc0d6c0fcc016211a233bed5f383b2124749",
+  "exit_code": 0,
+  "elapsed_seconds": 7.019794748004642,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ResidueExtensionStageNativeFibreIso.olean",
+    "RequestProject/Vasiu/ResidueExtensionStageNativeFibreIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ResidueExtensionStageNativeFibreIso.log"
+}

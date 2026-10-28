@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.GeometricConnectednessFiniteFieldCriterionNonempty",
+  "module": "RequestProject.Vasiu.GeometricConnectednessFiniteFieldCriterionNonempty",
+  "source_sha256": "884103c2601c17cfb37e194e9fb2b2f7aa941c3ae32879e6e2893c3aa845870e",
+  "exit_code": 0,
+  "elapsed_seconds": 5.060318673000438,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/GeometricConnectednessFiniteFieldCriterionNonempty.olean",
+    "RequestProject/Vasiu/GeometricConnectednessFiniteFieldCriterionNonempty.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.GeometricConnectednessFiniteFieldCriterionNonempty.log"
+}
