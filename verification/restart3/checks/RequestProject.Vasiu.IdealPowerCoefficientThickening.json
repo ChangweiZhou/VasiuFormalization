@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IdealPowerCoefficientThickening",
+  "module": "RequestProject.Vasiu.IdealPowerCoefficientThickening",
+  "source_sha256": "b5a4f18a5eb5e1d5e3e670b549ac32d6122613992a85aed41a7a21f3cc8da26c",
+  "exit_code": 0,
+  "elapsed_seconds": 3.874931258993456,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdealPowerCoefficientThickening.olean",
+    "RequestProject/Vasiu/IdealPowerCoefficientThickening.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IdealPowerCoefficientThickening.log"
+}

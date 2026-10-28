@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentExponentAlgebraV1",
+  "source_sha256": "e5f2215f9f68de0666c2e6518397f60e6bfa25fc8d4465d0132888ef2bd05b59",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8165181819931604,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentExponentAlgebraV1.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentExponentAlgebraV1.log"
+}

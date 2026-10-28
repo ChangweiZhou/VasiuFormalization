@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LaurentWeightCechTupleContractionV2",
+  "source_sha256": "f7235ce35191b67f2df968b7871b3a6aa119a6cd136ab882364ea15f054d7a34",
+  "exit_code": 0,
+  "elapsed_seconds": 4.321549842992681,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LaurentWeightCechTupleContractionV2.lean"
+  ],
+  "log": "verification/restart3/probes/LaurentWeightCechTupleContractionV2.log"
+}
