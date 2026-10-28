@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPoleHighestCoefficientV1",
+  "source_sha256": "e25a129e5a173e18b98cdc34a20e82149669d6f73c12c1c5ebe09c3059881484",
+  "exit_code": 0,
+  "elapsed_seconds": 11.0825422659982,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPoleHighestCoefficientV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPoleHighestCoefficientV1.log"
+}

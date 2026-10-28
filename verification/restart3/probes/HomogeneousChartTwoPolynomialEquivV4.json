@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousChartTwoPolynomialEquivV4",
+  "source_sha256": "7413d7516ffdb0b532f5290f7a67ada86bd718f7b9c78c776d48fe07f1dd77f9",
+  "exit_code": 0,
+  "elapsed_seconds": 9.774584084996604,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousChartTwoPolynomialEquivV4.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousChartTwoPolynomialEquivV4.log"
+}

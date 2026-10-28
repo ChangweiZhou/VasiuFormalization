@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalComplementChartMapInjectiveV1",
+  "source_sha256": "85b3d69f69a2309b974616a0a6ada3faaa44e68825031549cb522b0856bd2397",
+  "exit_code": 0,
+  "elapsed_seconds": 9.983801718000905,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalComplementChartMapInjectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalComplementChartMapInjectiveV1.log"
+}
