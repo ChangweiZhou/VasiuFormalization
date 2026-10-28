@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoherentSquareTensorMapV1",
+  "source_sha256": "a607a8941c48a612a300c7358d39290e0321f9db69d0defe92e2b1cfe5f0d022",
+  "exit_code": 0,
+  "elapsed_seconds": 2.7076497210000525,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoherentSquareTensorMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoherentSquareTensorMapV1.log"
+}

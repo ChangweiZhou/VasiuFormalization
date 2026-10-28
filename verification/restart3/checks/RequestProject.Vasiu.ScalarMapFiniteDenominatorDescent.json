@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ScalarMapFiniteDenominatorDescent",
+  "module": "RequestProject.Vasiu.ScalarMapFiniteDenominatorDescent",
+  "source_sha256": "3a05b2057f2a9a0c124f47edbaa1682c32bdd9ed1c9d68ad95bbc0d1bcc0ff1a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.91289544999745,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ScalarMapFiniteDenominatorDescent.olean",
+    "RequestProject/Vasiu/ScalarMapFiniteDenominatorDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ScalarMapFiniteDenominatorDescent.log"
+}
