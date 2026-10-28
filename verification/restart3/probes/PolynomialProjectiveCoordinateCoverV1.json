@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialProjectiveCoordinateCoverV1",
+  "source_sha256": "095fd6d09198452fc02bb848ff00f3354efd858588f70b18a9eff9bc9416a789",
+  "exit_code": 0,
+  "elapsed_seconds": 4.216088233995833,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialProjectiveCoordinateCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialProjectiveCoordinateCoverV1.log"
+}
