@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PolynomialCoordinateOverlapRenameCore",
+  "module": "RequestProject.Vasiu.PolynomialCoordinateOverlapRenameCore",
+  "source_sha256": "94b8d155238cab7fa6d433d3ab5422f46550e7a350a0d9c27988f6e84d2d1d64",
+  "exit_code": 0,
+  "elapsed_seconds": 3.008565831987653,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialCoordinateOverlapRenameCore.olean",
+    "RequestProject/Vasiu/PolynomialCoordinateOverlapRenameCore.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateOverlapRenameCore.log"
+}

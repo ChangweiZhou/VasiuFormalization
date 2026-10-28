@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialSegreOverlapTensorInstancesV1",
+  "source_sha256": "3a8de625446fa1b36044328c6e4be1dcfef25f0689c6f4e2f51fee06ea64f041",
+  "exit_code": 0,
+  "elapsed_seconds": 4.650268172990764,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialSegreOverlapTensorInstancesV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialSegreOverlapTensorInstancesV1.log"
+}

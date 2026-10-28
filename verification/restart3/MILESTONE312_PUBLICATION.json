@@ -1,0 +1,181 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 311,
+  "parent_commit": "497a34358562833dc5f574fa33d75a7e0a85ce98",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE312.md",
+      "original_sha256": "cc287d3243974500b211748f0e97460fe5ed025d507379b70ba004446334e57a",
+      "published_sha256": "cc287d3243974500b211748f0e97460fe5ed025d507379b70ba004446334e57a",
+      "git_blob": "5efbc69827acde0be9b839b92a0ac5c427786f29"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSegreOverlapTensorInstances.lean",
+      "original_sha256": "3a8de625446fa1b36044328c6e4be1dcfef25f0689c6f4e2f51fee06ea64f041",
+      "published_sha256": "3a8de625446fa1b36044328c6e4be1dcfef25f0689c6f4e2f51fee06ea64f041",
+      "git_blob": "b44f9c653416f336784c8d3162ae08ed32515f01"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreOverlapTensorInstancesV1.json",
+      "original_sha256": "e563ad8b2c7b5670e198733efd9bfe726c29bc8558aae9a413886bf7cfa53860",
+      "published_sha256": "9febbfdeab02ed00d4c042f82c73d5b2b3697b2faeae5bd8f0af645e4efbf92a",
+      "git_blob": "6d3ddac5beefa24552960497505c96dfdb87f00e"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreOverlapTensorInstancesV1.log",
+      "original_sha256": "8235411b24edad3b810c030bf19440157483bd9f066505e2f78cc46d14fb43d1",
+      "published_sha256": "8235411b24edad3b810c030bf19440157483bd9f066505e2f78cc46d14fb43d1",
+      "git_blob": "e3695fe6418643ebcf5ef10007bef18d8d37d3db"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreOverlapTensorInstances.json",
+      "original_sha256": "58e0903dd0410c0221a8c53941e8355c4f011216ba2fcb2d10127de5a77bcdba",
+      "published_sha256": "ca79715b057701f61422b42098cc4dfc6ea5c9663aee535f00d039573d4b0417",
+      "git_blob": "7a4500d6ceca6ae65a4d3ed0f156a7a25d4f8540"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreOverlapTensorInstances.log",
+      "original_sha256": "8235411b24edad3b810c030bf19440157483bd9f066505e2f78cc46d14fb43d1",
+      "published_sha256": "8235411b24edad3b810c030bf19440157483bd9f066505e2f78cc46d14fb43d1",
+      "git_blob": "e3695fe6418643ebcf5ef10007bef18d8d37d3db"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinateOverlapRenameCore.lean",
+      "original_sha256": "94b8d155238cab7fa6d433d3ab5422f46550e7a350a0d9c27988f6e84d2d1d64",
+      "published_sha256": "94b8d155238cab7fa6d433d3ab5422f46550e7a350a0d9c27988f6e84d2d1d64",
+      "git_blob": "418bae7ee6f468fb0cacdb49eaeb84d3426f8cc4"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateOverlapRenameCoreV1.json",
+      "original_sha256": "251adc7809215150c3dba9040f080525c2d35e89ebfd2b2f03aa7515c813e4a9",
+      "published_sha256": "a1a47e2383b0dfa5e7388f3d20d4b21745460d55a051f4b2cd673acd48078001",
+      "git_blob": "049dc02b99d5f8e7710b7295ba270cdbd1fb761e"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateOverlapRenameCoreV1.log",
+      "original_sha256": "eec4cc672409d1a1486eb97a6ecc377d7cfd239436b23f12f4f4e04851665c92",
+      "published_sha256": "eec4cc672409d1a1486eb97a6ecc377d7cfd239436b23f12f4f4e04851665c92",
+      "git_blob": "fbdbf900acb79b821d6d58b7c00a3f78b94a3c40"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateOverlapRenameCore.json",
+      "original_sha256": "456a2d790bdc6c5881dd85209ba8a421dfb7138e0ce99e967272b069ccc9ab7c",
+      "published_sha256": "ca89ecb0cc94e592708eb03e68a0b85ec174a882ddfa1548d0b43172224775b3",
+      "git_blob": "8af3907a7635cfe1a918bae2ff1acb77058e1d79"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateOverlapRenameCore.log",
+      "original_sha256": "eec4cc672409d1a1486eb97a6ecc377d7cfd239436b23f12f4f4e04851665c92",
+      "published_sha256": "eec4cc672409d1a1486eb97a6ecc377d7cfd239436b23f12f4f4e04851665c92",
+      "git_blob": "fbdbf900acb79b821d6d58b7c00a3f78b94a3c40"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinateRenameFractionReadback.lean",
+      "original_sha256": "7d6f050e83f08a03da643bff466717141fc5891084d3a4de6b69379be040934d",
+      "published_sha256": "7d6f050e83f08a03da643bff466717141fc5891084d3a4de6b69379be040934d",
+      "git_blob": "4a1c0917e05e22e2c1ef325ef3afb4dc0a96e743"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateRenameFractionReadbackV1.json",
+      "original_sha256": "e534f1dde49d127856b694c5eb9eb33f13168e1ab6b9a224cdd571985693e761",
+      "published_sha256": "ffb7a5ae611656c55a7b9fc5a7c593f3c94f08247585b097aaa68fd7668288f7",
+      "git_blob": "d2d02225f09d9e71b26575c4c0d35be363d92996"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateRenameFractionReadbackV1.log",
+      "original_sha256": "3389d237cc623b76674c54c18f47a7d9e1dfcf22de3ab80df93ae61085d50b57",
+      "published_sha256": "3389d237cc623b76674c54c18f47a7d9e1dfcf22de3ab80df93ae61085d50b57",
+      "git_blob": "8ca1722486230992f871c9ce824d09da63cca5bc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateRenameFractionReadback.json",
+      "original_sha256": "e83805e0281752be8b3ce037751c59f6754f8302b166e1887393c54ceec5fbf2",
+      "published_sha256": "9c9d165ec796508d874a71aa5603a486480d93d863202ce86484336359f1b3aa",
+      "git_blob": "8bdf6d8c6f1136b05346f2b94a010e5b6aca4757"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialCoordinateRenameFractionReadback.log",
+      "original_sha256": "3389d237cc623b76674c54c18f47a7d9e1dfcf22de3ab80df93ae61085d50b57",
+      "published_sha256": "3389d237cc623b76674c54c18f47a7d9e1dfcf22de3ab80df93ae61085d50b57",
+      "git_blob": "8ca1722486230992f871c9ce824d09da63cca5bc"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialCoordinateOverlapRename.lean",
+      "original_sha256": "0976a9c1f7cfbfbc640e9152518f3b2b01f0969d4bb18547630d2178afa33b77",
+      "published_sha256": "0976a9c1f7cfbfbc640e9152518f3b2b01f0969d4bb18547630d2178afa33b77",
+      "git_blob": "a0d0a2d8b6c7d84ff776d9b644a377fc848f944c"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateOverlapRenameV3.json",
+      "original_sha256": "050b1ddd376082391698f4973b81f9f3d2f61feef2d21d709e9875d36c30de17",
+      "published_sha256": "9e895d6c22536e491dd13802a0017139e1094543f863edad8895ebcfae1cd16b",
+      "git_blob": "346d3f02d9795347ba2a799865b0a0a153b3391a"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialCoordinateOverlapRenameV3.log",
+      "original_sha256": "e90cd48f8c27ae7e51f9b6c9d2a49cd27125216fea6433ee780dafe7110f1ad0",
+      "published_sha256": "e90cd48f8c27ae7e51f9b6c9d2a49cd27125216fea6433ee780dafe7110f1ad0",
+      "git_blob": "bc62827bce9772d85b2b3a69f676f122813cc2ef"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSegreDoubleProductChart.lean",
+      "original_sha256": "0e386c1abad3fb8b1b5af6200505eada68853b12044a64012705b25b345f225d",
+      "published_sha256": "0e386c1abad3fb8b1b5af6200505eada68853b12044a64012705b25b345f225d",
+      "git_blob": "ebd84e31b4b2af403879f77e4f892744777e3159"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreDoubleProductChartV4.json",
+      "original_sha256": "3d8f92cc7315082da8c3c02ae490d665980508af0bb4ea52aba3d4056be241ee",
+      "published_sha256": "304fcc7563849fa4a22cbe14e583d2cb52ae724994133c905b2e708cfc481069",
+      "git_blob": "566ea617fd4293e279f868e0083eb122f2134bd4"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreDoubleProductChartV4.log",
+      "original_sha256": "b7e2e2e917e9368cb36dca2d50a8f79dd778deac2ea81f3b856ecb8e622ba4d3",
+      "published_sha256": "b7e2e2e917e9368cb36dca2d50a8f79dd778deac2ea81f3b856ecb8e622ba4d3",
+      "git_blob": "2c9bd77bb19a99382479f8fbaf06c77d94c5c5cd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreDoubleProductChart.json",
+      "original_sha256": "a08a45798cacac486835f96f8598a6ac583628c54332c56cc8da68963c7a953e",
+      "published_sha256": "a6cab3baef95d8b7f73a7fddda7c2367de99523349bbaa6a52866bf846a18e13",
+      "git_blob": "fc4504f1b450f10f76cdef23ecc0327a8ca3d334"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreDoubleProductChart.log",
+      "original_sha256": "b7e2e2e917e9368cb36dca2d50a8f79dd778deac2ea81f3b856ecb8e622ba4d3",
+      "published_sha256": "b7e2e2e917e9368cb36dca2d50a8f79dd778deac2ea81f3b856ecb8e622ba4d3",
+      "git_blob": "2c9bd77bb19a99382479f8fbaf06c77d94c5c5cd"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PolynomialSegreOverlapTensorInstances.lean",
+      "candidate": "verification/restart3/probes/PolynomialSegreOverlapTensorInstancesV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialSegreOverlapTensorInstancesV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinateOverlapRenameCore.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinateOverlapRenameCoreV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinateOverlapRenameCoreV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinateRenameFractionReadback.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinateRenameFractionReadbackV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinateRenameFractionReadbackV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialCoordinateOverlapRename.lean",
+      "candidate": "verification/restart3/probes/PolynomialCoordinateOverlapRenameV3.lean",
+      "receipt": "verification/restart3/probes/PolynomialCoordinateOverlapRenameV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialSegreDoubleProductChart.lean",
+      "candidate": "verification/restart3/probes/PolynomialSegreDoubleProductChartV4.lean",
+      "receipt": "verification/restart3/probes/PolynomialSegreDoubleProductChartV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
