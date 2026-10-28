@@ -1,0 +1,7 @@
+'VasiuICM.HasGeometricallyConnectedFibres.of_carrier_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.HasGeometricallyConnectedFibres.connectedSpace_pullback_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.coefficientModel_baseChange_connected_fibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

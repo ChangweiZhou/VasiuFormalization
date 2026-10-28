@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricallyConnectedNativePredicateV1",
+  "source_sha256": "17a2cb84493fc9fbebdc6a7eecbf5791adb43e715c4b3e0db35becbc9e449081",
+  "exit_code": 0,
+  "elapsed_seconds": 6.353442079998786,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricallyConnectedNativePredicateV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricallyConnectedNativePredicateV1.log"
+}

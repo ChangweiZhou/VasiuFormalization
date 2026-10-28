@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricallyConnectedSurjectiveDescentV1",
+  "source_sha256": "ca47fc14afbeed17c0ab0739fa61bde7beb165e3b5f7124da18e19757fb536f0",
+  "exit_code": 0,
+  "elapsed_seconds": 7.953151300986065,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricallyConnectedSurjectiveDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricallyConnectedSurjectiveDescentV1.log"
+}
