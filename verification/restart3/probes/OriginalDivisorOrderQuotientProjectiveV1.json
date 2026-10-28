@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDivisorOrderQuotientProjectiveV1",
+  "source_sha256": "66de0515ac2cb6664a1752b26b11e09f174d2ce1386c24d4bc2b5b4e3ff5d1a3",
+  "exit_code": 0,
+  "elapsed_seconds": 24.307442411998636,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDivisorOrderQuotientProjectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDivisorOrderQuotientProjectiveV1.log"
+}
