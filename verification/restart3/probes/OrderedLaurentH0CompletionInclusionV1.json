@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentH0CompletionInclusionV1",
+  "source_sha256": "3ff5613779522a172bc1072b4a19b554850bfeb7a035173ca173c493ab7d9e4e",
+  "exit_code": 0,
+  "elapsed_seconds": 10.713858735995018,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentH0CompletionInclusionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentH0CompletionInclusionV1.log"
+}
