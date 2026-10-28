@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentShiftedTermsV2",
+  "source_sha256": "999f472d865a08fa92d470c5f4cf07770ce5f6903a800e079dd08abaf170222e",
+  "exit_code": 0,
+  "elapsed_seconds": 6.956489168995176,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentShiftedTermsV2.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentShiftedTermsV2.log"
+}

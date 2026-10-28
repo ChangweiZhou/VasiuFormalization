@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentShiftedMatrixCochainV2",
+  "source_sha256": "9d05557034ea43c614fc7ccba7a8fbc3a2c86da548e09600e3608dca5a0bcee9",
+  "exit_code": 0,
+  "elapsed_seconds": 23.784639994992176,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentShiftedMatrixCochainV2.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentShiftedMatrixCochainV2.log"
+}
