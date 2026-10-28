@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalDivisorLeadingCoefficientKernel",
+  "module": "RequestProject.Vasiu.OriginalDivisorLeadingCoefficientKernel",
+  "source_sha256": "4ac04f3445f113b50a5aa811249d6e5b07fda1d464863993f60fef848bc2b770",
+  "exit_code": 0,
+  "elapsed_seconds": 7.202378162997775,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalDivisorLeadingCoefficientKernel.olean",
+    "RequestProject/Vasiu/OriginalDivisorLeadingCoefficientKernel.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalDivisorLeadingCoefficientKernel.log"
+}

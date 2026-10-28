@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDivisorNativeLeadingCoefficientV1",
+  "source_sha256": "f8cf1047ca7c3a758827333313af46d59d0d24118da9f7288477b11b3d289257",
+  "exit_code": 0,
+  "elapsed_seconds": 7.720026966999285,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDivisorNativeLeadingCoefficientV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDivisorNativeLeadingCoefficientV1.log"
+}
