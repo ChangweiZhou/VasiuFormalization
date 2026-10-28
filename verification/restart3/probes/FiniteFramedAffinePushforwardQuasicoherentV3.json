@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteFramedAffinePushforwardQuasicoherentV3",
+  "source_sha256": "33ff0fc8414aaf1038035dda29992db24e9c4e7e1a2208cab5e4d8c6ad32b282",
+  "exit_code": 0,
+  "elapsed_seconds": 9.850849092999852,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteFramedAffinePushforwardQuasicoherentV3.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteFramedAffinePushforwardQuasicoherentV3.log"
+}
