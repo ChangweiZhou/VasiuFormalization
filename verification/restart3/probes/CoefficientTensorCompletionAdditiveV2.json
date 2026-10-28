@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientTensorCompletionAdditiveV2",
+  "source_sha256": "ebab201bd351bcf0bbe8ffb26db10cdd71b5641530b8f3c95ea19073c76da6e1",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8267361629987136,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientTensorCompletionAdditiveV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientTensorCompletionAdditiveV2.log"
+}
