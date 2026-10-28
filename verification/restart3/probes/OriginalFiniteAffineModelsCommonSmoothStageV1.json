@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalFiniteAffineModelsCommonSmoothStageV1",
+  "source_sha256": "70351e8d50b1eb940a51f2b955f4eca54b107a364f33f351f008462dbe4870d2",
+  "exit_code": 0,
+  "elapsed_seconds": 4.655418567002926,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalFiniteAffineModelsCommonSmoothStageV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalFiniteAffineModelsCommonSmoothStageV1.log"
+}

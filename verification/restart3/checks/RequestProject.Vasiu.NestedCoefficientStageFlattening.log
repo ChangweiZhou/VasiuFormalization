@@ -1,0 +1,4 @@
+'VasiuICM.flattenCoefficientStage_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.flattenCoefficientStage_val' depends on axioms: [propext, Quot.sound]
+'VasiuICM.flattenCoefficientStageTensorEquiv' depends on axioms: [propext, Quot.sound]
+'VasiuICM.flattenCoefficientStage_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

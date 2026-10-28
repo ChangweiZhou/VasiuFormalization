@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SmoothCoefficientStageMonotonicity",
+  "module": "RequestProject.Vasiu.SmoothCoefficientStageMonotonicity",
+  "source_sha256": "ada9ac01d1fb01f6e0d70dfda6d902c513d33613bf908df57c2bb8acb6e8a1ff",
+  "exit_code": 0,
+  "elapsed_seconds": 6.998894620999636,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SmoothCoefficientStageMonotonicity.olean",
+    "RequestProject/Vasiu/SmoothCoefficientStageMonotonicity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SmoothCoefficientStageMonotonicity.log"
+}

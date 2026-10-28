@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SmoothCoefficientStageMonotonicityV1",
+  "source_sha256": "ada9ac01d1fb01f6e0d70dfda6d902c513d33613bf908df57c2bb8acb6e8a1ff",
+  "exit_code": 0,
+  "elapsed_seconds": 7.063506789003441,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SmoothCoefficientStageMonotonicityV1.lean"
+  ],
+  "log": "verification/restart3/probes/SmoothCoefficientStageMonotonicityV1.log"
+}
