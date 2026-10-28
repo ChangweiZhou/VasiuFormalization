@@ -1,0 +1,65 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 119,
+  "parent_commit": "12608f0591f9cdef89a42b8809f0dced254b9cc7",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE120.md",
+      "original_sha256": "77712fc533c1c91b4ff9c7ec72f55be4df3c470cc722398e0e5a32417fe27d4d",
+      "published_sha256": "77712fc533c1c91b4ff9c7ec72f55be4df3c470cc722398e0e5a32417fe27d4d",
+      "git_blob": "583d920b07c5699a2a8f0a4d9262e658f1ba66ac"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFlatFieldPushforwardRank.lean",
+      "original_sha256": "e8b75fd8266cd3e161aef165b6a1f71dae73946f0916a305e1f59464c75f17a0",
+      "published_sha256": "e8b75fd8266cd3e161aef165b6a1f71dae73946f0916a305e1f59464c75f17a0",
+      "git_blob": "cd8a45767ee1b4d699d4e95c529a39ce74edf4f9"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFlatFieldPushforwardRankV2.json",
+      "original_sha256": "3e1a37af72861a425cb66b270b266f2f84269c81a73d6d76ff459920da3036e5",
+      "published_sha256": "12260731f5b578203c78dabf7d303c414e5e151148102dc02351fd159c37560f",
+      "git_blob": "f18b57131593b0624dbc93b357fecd5dd0a8bcde"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFlatFieldPushforwardRankV2.log",
+      "original_sha256": "347fc07ca0fad9aa4fc3c15c521c08beafe5874d80a27f1802e345157d50bece",
+      "published_sha256": "347fc07ca0fad9aa4fc3c15c521c08beafe5874d80a27f1802e345157d50bece",
+      "git_blob": "353d168e80917dc8497c0d648c8d597c8369217d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalDivisorFlatPushforwardTop.json",
+      "original_sha256": "101d87ee8fc39b3a94d600c465a1ebac777b381d31190852bfbe773688c3a817",
+      "published_sha256": "24e846dcf09303a49e060a4eccd3c1571c1778ec5eae867273e2e137fb946927",
+      "git_blob": "bde3d66ef41f410f49266d2133586080dffd2c8d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalDivisorFlatPushforwardTop.log",
+      "original_sha256": "a52b992b93f75fc93953a3927fb4615d66c61fefb581b7b5f3ba3dd662820fb4",
+      "published_sha256": "a52b992b93f75fc93953a3927fb4615d66c61fefb581b7b5f3ba3dd662820fb4",
+      "git_blob": "024ae73bd346200b3881d8d3ffa8fe3b169a95a6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalFibrePositiveDivisorRank.json",
+      "original_sha256": "74296f5213c771e82cf5a7ee1f8e2fbac99fb2067225c0313316890a951e3a2d",
+      "published_sha256": "3b34eead78019abda4c89898bfe41f3bd1880cca00d95f1adff7f3617375f0ed",
+      "git_blob": "b33f38903df04ab766d8771a4ba1668d9947bd01"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalFibrePositiveDivisorRank.log",
+      "original_sha256": "4225eb3013df2ce41cf245da50eeb81ecba14680178bd18111b1e9e575248460",
+      "published_sha256": "4225eb3013df2ce41cf245da50eeb81ecba14680178bd18111b1e9e575248460",
+      "git_blob": "5652e286f4d7665eb5c983d4b719b437a9e16ba0"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalFlatFieldPushforwardRank.lean",
+      "candidate": "verification/restart3/probes/OriginalFlatFieldPushforwardRankV2.lean",
+      "receipt": "verification/restart3/probes/OriginalFlatFieldPushforwardRankV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
