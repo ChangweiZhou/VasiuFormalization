@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialSegreChartSurjectiveV1",
+  "source_sha256": "0d2fdb6e5c62c1a1bc9206ded24c5fe097f2023186de16143a685a8e7766d44b",
+  "exit_code": 0,
+  "elapsed_seconds": 11.203201444004662,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialSegreChartSurjectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialSegreChartSurjectiveV1.log"
+}
