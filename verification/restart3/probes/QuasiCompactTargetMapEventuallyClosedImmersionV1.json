@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "QuasiCompactTargetMapEventuallyClosedImmersionV1",
+  "source_sha256": "6be8eace0060d4b01244aa4ad0e241f53c7f7d6a493afe725cb7c4a537e05dd1",
+  "exit_code": 0,
+  "elapsed_seconds": 8.43663523899886,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/QuasiCompactTargetMapEventuallyClosedImmersionV1.lean"
+  ],
+  "log": "verification/restart3/probes/QuasiCompactTargetMapEventuallyClosedImmersionV1.log"
+}

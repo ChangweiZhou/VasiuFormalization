@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AffineCoefficientTargetCoverClosedImmersion",
+  "module": "RequestProject.Vasiu.AffineCoefficientTargetCoverClosedImmersion",
+  "source_sha256": "716411fd234db6a238c5ad174820099dad0be9b066dd2925c37bee265ec8254f",
+  "exit_code": 0,
+  "elapsed_seconds": 10.35941180500231,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineCoefficientTargetCoverClosedImmersion.olean",
+    "RequestProject/Vasiu/AffineCoefficientTargetCoverClosedImmersion.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientTargetCoverClosedImmersion.log"
+}

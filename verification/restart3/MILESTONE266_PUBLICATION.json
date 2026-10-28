@@ -1,0 +1,111 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 265,
+  "parent_commit": "8bc2d056dd78bc4d5bcf02d9bf217250d96e1878",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE266.md",
+      "original_sha256": "b312e4139d5ce1c84480ac32c70d7baf715e868e20a9794100c7fa010a9be9d1",
+      "published_sha256": "b312e4139d5ce1c84480ac32c70d7baf715e868e20a9794100c7fa010a9be9d1",
+      "git_blob": "2e3b0d74f4db564ed4656055046bfd29864c410b"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineTargetRestrictionEventuallyClosed.lean",
+      "original_sha256": "646bd892f119be179da2bf7994e0b57ef2c9bbc2b4a2bcad587ef8a19d9accec",
+      "published_sha256": "646bd892f119be179da2bf7994e0b57ef2c9bbc2b4a2bcad587ef8a19d9accec",
+      "git_blob": "00556c9228cda09fc9fe480ac181c1f270a8c84f"
+    },
+    {
+      "path": "verification/restart3/probes/AffineTargetRestrictionEventuallyClosedV1.json",
+      "original_sha256": "d05db082638f0327685bb72b4f152424ce2ec2535056d502bf811ab2176bb00c",
+      "published_sha256": "4eb77dde42275dd24c7921a02bd3090ff5828442ace9d06f186b3eaeb5e8bf6b",
+      "git_blob": "4c6ef122d3433b263a242749f7beeb16877effa1"
+    },
+    {
+      "path": "verification/restart3/probes/AffineTargetRestrictionEventuallyClosedV1.log",
+      "original_sha256": "0a4d50815ad139ce484bdd89dba5ba3f575724099f8ed95d96412884c3603968",
+      "published_sha256": "0a4d50815ad139ce484bdd89dba5ba3f575724099f8ed95d96412884c3603968",
+      "git_blob": "b8e82a511e6bbcf4cdd2dc5a084e08b01765ae21"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineTargetRestrictionEventuallyClosed.json",
+      "original_sha256": "cce06c5e82682bc612624e547ea16133f833dc51f84a27ea88cce409efdb9b3c",
+      "published_sha256": "148d23a973a08f3c5682984453ae4fc568050af0fb9ee10fa982099589c4c7d1",
+      "git_blob": "a8c5a8fa0627b88319954a010f69c42bb9a44567"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineTargetRestrictionEventuallyClosed.log",
+      "original_sha256": "0a4d50815ad139ce484bdd89dba5ba3f575724099f8ed95d96412884c3603968",
+      "published_sha256": "0a4d50815ad139ce484bdd89dba5ba3f575724099f8ed95d96412884c3603968",
+      "git_blob": "b8e82a511e6bbcf4cdd2dc5a084e08b01765ae21"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineCoefficientTargetCoverClosedImmersion.lean",
+      "original_sha256": "716411fd234db6a238c5ad174820099dad0be9b066dd2925c37bee265ec8254f",
+      "published_sha256": "716411fd234db6a238c5ad174820099dad0be9b066dd2925c37bee265ec8254f",
+      "git_blob": "1dc31c5af539d69539125580114084d3ef4b265a"
+    },
+    {
+      "path": "verification/restart3/probes/AffineCoefficientTargetCoverClosedImmersionV2.json",
+      "original_sha256": "3b3a55ae67153ef20575b5c5049e735c2101b7eb2bd348dbfecb40180aacf902",
+      "published_sha256": "ecacc05c6ff11670a8c9635ee75019723dbd0ce697c2c976c5298b41dcf285fc",
+      "git_blob": "58034fe25a187aab31089d2333b20990602d7d2f"
+    },
+    {
+      "path": "verification/restart3/probes/AffineCoefficientTargetCoverClosedImmersionV2.log",
+      "original_sha256": "404598aef5b10c2092e69bc149acd2fd1b3b670cc08ce4ec45da7508307e92f2",
+      "published_sha256": "404598aef5b10c2092e69bc149acd2fd1b3b670cc08ce4ec45da7508307e92f2",
+      "git_blob": "2076cf8524a64e4d59066d3730e852bae39a4bfc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientTargetCoverClosedImmersion.json",
+      "original_sha256": "766bf15a5f3ee0c2a14d25fb6da5614a0618b81f298ced96a140bd8c0878aaa6",
+      "published_sha256": "6cbf597731f00531329ee13116aa181aa61c8b5637de1417a439844ea1214a94",
+      "git_blob": "fb787644142ffa68edb31f882a31ab5cf6d0cb51"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineCoefficientTargetCoverClosedImmersion.log",
+      "original_sha256": "404598aef5b10c2092e69bc149acd2fd1b3b670cc08ce4ec45da7508307e92f2",
+      "published_sha256": "404598aef5b10c2092e69bc149acd2fd1b3b670cc08ce4ec45da7508307e92f2",
+      "git_blob": "2076cf8524a64e4d59066d3730e852bae39a4bfc"
+    },
+    {
+      "path": "RequestProject/Vasiu/QuasiCompactTargetMapEventuallyClosedImmersion.lean",
+      "original_sha256": "6be8eace0060d4b01244aa4ad0e241f53c7f7d6a493afe725cb7c4a537e05dd1",
+      "published_sha256": "6be8eace0060d4b01244aa4ad0e241f53c7f7d6a493afe725cb7c4a537e05dd1",
+      "git_blob": "c952d4b7d4ff82cb3b53601da0e486dca5516ca8"
+    },
+    {
+      "path": "verification/restart3/probes/QuasiCompactTargetMapEventuallyClosedImmersionV1.json",
+      "original_sha256": "dcae57fd64d1cb9e3446db648faff96ac354b5564f69fe4dcd772bb0fc64a0f3",
+      "published_sha256": "5511e02991784e13a91550cc42483506b57af8345e45227b26591f9fb30823e2",
+      "git_blob": "7a9512dce9746c0eb463719b6de8102e9935367c"
+    },
+    {
+      "path": "verification/restart3/probes/QuasiCompactTargetMapEventuallyClosedImmersionV1.log",
+      "original_sha256": "314d0c29234d7110959e7b6f7ed225043e45818231dd153487566dc8a2a07ed3",
+      "published_sha256": "314d0c29234d7110959e7b6f7ed225043e45818231dd153487566dc8a2a07ed3",
+      "git_blob": "7d9dbccb3c86d0ce224dd155437166ab17d28e48"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AffineTargetRestrictionEventuallyClosed.lean",
+      "candidate": "verification/restart3/probes/AffineTargetRestrictionEventuallyClosedV1.lean",
+      "receipt": "verification/restart3/probes/AffineTargetRestrictionEventuallyClosedV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineCoefficientTargetCoverClosedImmersion.lean",
+      "candidate": "verification/restart3/probes/AffineCoefficientTargetCoverClosedImmersionV2.lean",
+      "receipt": "verification/restart3/probes/AffineCoefficientTargetCoverClosedImmersionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/QuasiCompactTargetMapEventuallyClosedImmersion.lean",
+      "candidate": "verification/restart3/probes/QuasiCompactTargetMapEventuallyClosedImmersionV1.lean",
+      "receipt": "verification/restart3/probes/QuasiCompactTargetMapEventuallyClosedImmersionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

@@ -1,0 +1,5 @@
+'VasiuICM.affineCoefficientOpenInclusion_isOpenImmersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.affineCoefficientOpenInclusion_opensRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.affineCoefficientBaseChangeMap_closedImmersion_of_target_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
