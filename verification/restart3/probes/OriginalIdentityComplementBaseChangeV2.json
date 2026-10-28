@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalIdentityComplementBaseChangeV2",
+  "source_sha256": "c5f857326d824798eecb4c0667ca7724f14ff862258e4c46463cda2ac1d4faf3",
+  "exit_code": 0,
+  "elapsed_seconds": 4.338776208001946,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalIdentityComplementBaseChangeV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalIdentityComplementBaseChangeV2.log"
+}
