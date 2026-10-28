@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ProjectiveThickeningChartsOriginalScalar",
+  "module": "RequestProject.Vasiu.ProjectiveThickeningChartsOriginalScalar",
+  "source_sha256": "901f20e58a60a616b3c64dea8b8ece967313c44c6f6fe354cc1d248a21c527f1",
+  "exit_code": 0,
+  "elapsed_seconds": 6.546296545988298,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveThickeningChartsOriginalScalar.olean",
+    "RequestProject/Vasiu/ProjectiveThickeningChartsOriginalScalar.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveThickeningChartsOriginalScalar.log"
+}
