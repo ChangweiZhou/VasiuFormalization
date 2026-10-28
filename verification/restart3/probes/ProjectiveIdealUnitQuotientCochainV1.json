@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealUnitQuotientCochainV1",
+  "source_sha256": "5e1c8c69b0cedfd73958404d4f444faebd604b78eedc85af06a7de8ad134323d",
+  "exit_code": 0,
+  "elapsed_seconds": 19.03454260599392,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealUnitQuotientCochainV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealUnitQuotientCochainV1.log"
+}

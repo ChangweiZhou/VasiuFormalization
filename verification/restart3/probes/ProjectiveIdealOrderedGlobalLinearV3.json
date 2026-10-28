@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealOrderedGlobalLinearV3",
+  "source_sha256": "7740cae4a73ec37a5e9189db8a0407516d7d9a110ce268c980eecfd9529ad534",
+  "exit_code": 0,
+  "elapsed_seconds": 15.36154209500819,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealOrderedGlobalLinearV3.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealOrderedGlobalLinearV3.log"
+}
