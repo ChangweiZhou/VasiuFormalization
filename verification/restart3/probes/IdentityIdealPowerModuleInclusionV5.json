@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IdentityIdealPowerModuleInclusionV5",
+  "source_sha256": "c1906e4b006804419ee022c39d74b46b46aaa29370974a03a517320dcbcf4bba",
+  "exit_code": 0,
+  "elapsed_seconds": 7.09849785500046,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IdentityIdealPowerModuleInclusionV5.lean"
+  ],
+  "log": "verification/restart3/probes/IdentityIdealPowerModuleInclusionV5.log"
+}

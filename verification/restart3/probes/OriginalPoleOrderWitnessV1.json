@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPoleOrderWitnessV1",
+  "source_sha256": "061ce29d535e55dd413e0f7aaeb1346d2b637d244cd0735e9c42cd32290640c8",
+  "exit_code": 0,
+  "elapsed_seconds": 5.252309629999218,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPoleOrderWitnessV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPoleOrderWitnessV1.log"
+}
