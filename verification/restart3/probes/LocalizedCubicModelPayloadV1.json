@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedCubicModelPayloadV1",
+  "source_sha256": "60042de5d78eac7d5c753edf7d0ed103c9145ec35578d830d0a95821136fb69c",
+  "exit_code": 0,
+  "elapsed_seconds": 10.516907360994082,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedCubicModelPayloadV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedCubicModelPayloadV1.log"
+}
