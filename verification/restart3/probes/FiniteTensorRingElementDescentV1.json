@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteTensorRingElementDescentV1",
+  "source_sha256": "ca2238d39965b2b477d56aeaee25ddfe4188a7340529713a481bb30b61ad882e",
+  "exit_code": 0,
+  "elapsed_seconds": 3.860672638998949,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteTensorRingElementDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteTensorRingElementDescentV1.log"
+}

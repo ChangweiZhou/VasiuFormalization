@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineRestrictionDenominatorsV3",
+  "source_sha256": "408be596627ed56b6d7734f3de77cf56b7c14c9f809d2b0a6e6cc254d9d674ae",
+  "exit_code": 0,
+  "elapsed_seconds": 14.979462728006183,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineRestrictionDenominatorsV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineRestrictionDenominatorsV3.log"
+}
