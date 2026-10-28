@@ -1,0 +1,122 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 238,
+  "parent_commit": "526d5afc0de7fee899cc8d6cedbe646993a816e4",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE239.md",
+      "original_sha256": "9dd4789881a7a87c54c8a43e71a773a2e545faeb03b0ae190f39c5b8f1b29c1b",
+      "published_sha256": "9dd4789881a7a87c54c8a43e71a773a2e545faeb03b0ae190f39c5b8f1b29c1b",
+      "git_blob": "c06dc63af0c7f6dd48871bab816766cc334323e7"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalStageAtlasStructure.lean",
+      "original_sha256": "846ed491fa3b9aee545cde4c01f4a8be2dff3c280bf0575571555d73b01d699e",
+      "published_sha256": "846ed491fa3b9aee545cde4c01f4a8be2dff3c280bf0575571555d73b01d699e",
+      "git_blob": "49666f41a92621a9bf13aa6c57a7182df082bf37"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalStageAtlasStructureV2.json",
+      "original_sha256": "945d5ead5d87f1ff93fa19a07061bacc5e58d0b53048e91658a87402cbed0c56",
+      "published_sha256": "66613183b784b66dd3f960296efc47ea039d93f4b7a34ca216fcc541078b766a",
+      "git_blob": "31340be0fcd6b562cf8f8c1cb1f2b76afc78911a"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalStageAtlasStructureV2.log",
+      "original_sha256": "9425fd68df59aa53fc9202a976ac59cfc4ac61e902c685ef40c03c4840828d13",
+      "published_sha256": "9425fd68df59aa53fc9202a976ac59cfc4ac61e902c685ef40c03c4840828d13",
+      "git_blob": "74c4824b6fe2f33101a771cfc5fef762e5d03d41"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMixedTripleRefinedStageGlueData.lean",
+      "original_sha256": "22f1bfe3953522bca35c93ed6202035f8f51fc11118e9a746be5fcb3e4c9ccd6",
+      "published_sha256": "22f1bfe3953522bca35c93ed6202035f8f51fc11118e9a746be5fcb3e4c9ccd6",
+      "git_blob": "b07307ac22b5b8b6e6d45751f772cdab46a3fbc7"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMixedTripleRefinedStageGlueDataV1.json",
+      "original_sha256": "0861cdc9da1748ac4fc9133bcd86c08aa202af44520d95ca30278b428348986a",
+      "published_sha256": "43418d44f879f4f17fa5bfe4a9ac5b2f4b31e7bd3da4856a117eb4bc7e6c09e0",
+      "git_blob": "ee2e36f217dea07d81d37bef36be924c1e17bbce"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMixedTripleRefinedStageGlueDataV1.log",
+      "original_sha256": "14756793892e7329d7bf2c55bb32a62aa8e275ad6b2e1033066b74fa22895162",
+      "published_sha256": "14756793892e7329d7bf2c55bb32a62aa8e275ad6b2e1033066b74fa22895162",
+      "git_blob": "627459aec2f4d27b35ff0f5d0131b1bd953f15c4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMixedTripleRefinedStageGlueData.json",
+      "original_sha256": "0ff08d671e2a4525c03ef6908dd58db0a9d3c524aff7049be3c54e5a799caf05",
+      "published_sha256": "e45d5c355f6ea5a352919545f0b6e60a7f611d83913a6469292545722e3d0db0",
+      "git_blob": "b167ec9dbde78d3c965d5a985f55b7a19e19a226"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMixedTripleRefinedStageGlueData.log",
+      "original_sha256": "14756793892e7329d7bf2c55bb32a62aa8e275ad6b2e1033066b74fa22895162",
+      "published_sha256": "14756793892e7329d7bf2c55bb32a62aa8e275ad6b2e1033066b74fa22895162",
+      "git_blob": "627459aec2f4d27b35ff0f5d0131b1bd953f15c4"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMixedGluingModelProducer.lean",
+      "original_sha256": "c8dd72df6de6c2e2e985ae3ae113f3404081353ff690fe91abe934e41d1b36cb",
+      "published_sha256": "c8dd72df6de6c2e2e985ae3ae113f3404081353ff690fe91abe934e41d1b36cb",
+      "git_blob": "990b6dd4e8bae87b00f0d409b430ee1395f2c320"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMixedGluingModelProducerV1.json",
+      "original_sha256": "7f944f000fede6990f442dd0d4004bdc3290eff0a0952a3e11df9ee950cd369c",
+      "published_sha256": "a51741614200a58e6979cd394aceb6443ce401b5c5cbbb11ca8453cffab64045",
+      "git_blob": "02b8897cca3331a73af6c384c5f0dca87ad713e4"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMixedGluingModelProducerV1.log",
+      "original_sha256": "163624abba12983f690c9ad9ec5d5c1ab36dc51249c894c43dc43e9798de736b",
+      "published_sha256": "163624abba12983f690c9ad9ec5d5c1ab36dc51249c894c43dc43e9798de736b",
+      "git_blob": "ede0a818edf38ae0201a55aa9d46a0513822ac70"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalAffineRestrictionPrincipalStage.lean",
+      "original_sha256": "112e93b23beafdf333b1c967adfab5fa6ec04f689b502a66ab59d09a3e99119a",
+      "published_sha256": "112e93b23beafdf333b1c967adfab5fa6ec04f689b502a66ab59d09a3e99119a",
+      "git_blob": "aed537eea1b375f00debf119181d678860ad79ee"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalAffineRestrictionPrincipalStageV2.json",
+      "original_sha256": "e62ae617614091757af79571799ab9231ee67f667aa80448921e6df3dc051604",
+      "published_sha256": "f9bd4fa6445527eedd5a6056fb9880f6139a8846a0dce6d3c5493615432af6a9",
+      "git_blob": "984adff66465b10b442594347f42b698906fb9d9"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalAffineRestrictionPrincipalStageV2.log",
+      "original_sha256": "e6789102edaba451a8b84fe7b2770bc755b07f46a32b147c6a6e0fb34030e803",
+      "published_sha256": "e6789102edaba451a8b84fe7b2770bc755b07f46a32b147c6a6e0fb34030e803",
+      "git_blob": "6f92d1045a38374f5879d05affb7eb6e43c658f5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalStageAtlasStructure.lean",
+      "candidate": "verification/restart3/probes/OriginalStageAtlasStructureV2.lean",
+      "receipt": "verification/restart3/probes/OriginalStageAtlasStructureV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalMixedTripleRefinedStageGlueData.lean",
+      "candidate": "verification/restart3/probes/OriginalMixedTripleRefinedStageGlueDataV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMixedTripleRefinedStageGlueDataV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalMixedGluingModelProducer.lean",
+      "candidate": "verification/restart3/probes/OriginalMixedGluingModelProducerV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMixedGluingModelProducerV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalAffineRestrictionPrincipalStage.lean",
+      "candidate": "verification/restart3/probes/OriginalAffineRestrictionPrincipalStageV2.lean",
+      "receipt": "verification/restart3/probes/OriginalAffineRestrictionPrincipalStageV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
