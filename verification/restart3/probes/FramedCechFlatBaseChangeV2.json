@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FramedCechFlatBaseChangeV2",
+  "source_sha256": "0b60e2a82e33eac00f462c2570f94b56a0505a0a7df9c1034db905965e496d37",
+  "exit_code": 0,
+  "elapsed_seconds": 11.507725744999334,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FramedCechFlatBaseChangeV2.lean"
+  ],
+  "log": "verification/restart3/probes/FramedCechFlatBaseChangeV2.log"
+}
