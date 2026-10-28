@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CanonicalBaseChangeSourceOpenImmersionsV1",
+  "source_sha256": "aeab84e164f935dcb3f6bac05e60afa292596fe42602a95ce68be3e3495f9a99",
+  "exit_code": 0,
+  "elapsed_seconds": 3.794278336001298,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CanonicalBaseChangeSourceOpenImmersionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/CanonicalBaseChangeSourceOpenImmersionsV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CanonicalBaseChangeSourceOpenImmersions",
+  "module": "RequestProject.Vasiu.CanonicalBaseChangeSourceOpenImmersions",
+  "source_sha256": "aeab84e164f935dcb3f6bac05e60afa292596fe42602a95ce68be3e3495f9a99",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5944742309984576,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CanonicalBaseChangeSourceOpenImmersions.olean",
+    "RequestProject/Vasiu/CanonicalBaseChangeSourceOpenImmersions.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CanonicalBaseChangeSourceOpenImmersions.log"
+}
