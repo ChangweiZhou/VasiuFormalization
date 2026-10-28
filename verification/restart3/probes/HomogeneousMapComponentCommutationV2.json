@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousMapComponentCommutationV2",
+  "source_sha256": "87ca8aaf2e970b535644bd944a7c981973bee362ad4a12105bde407e5d0043c0",
+  "exit_code": 0,
+  "elapsed_seconds": 3.177321209994261,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousMapComponentCommutationV2.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousMapComponentCommutationV2.log"
+}

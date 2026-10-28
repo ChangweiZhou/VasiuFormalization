@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentHomogeneousRestrictionV1",
+  "source_sha256": "27cb60c4d8bbed8785bf9d2ee0e3eb8b35623b3c615e89c8d173129735df530c",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9561016100051347,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentHomogeneousRestrictionV1.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentHomogeneousRestrictionV1.log"
+}

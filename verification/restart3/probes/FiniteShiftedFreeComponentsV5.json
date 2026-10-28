@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteShiftedFreeComponentsV5",
+  "source_sha256": "7ce1f98779957b03741bea1a596be7915643f1e24f516833c4eaa8c4f855f368",
+  "exit_code": 0,
+  "elapsed_seconds": 4.258821259994875,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteShiftedFreeComponentsV5.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteShiftedFreeComponentsV5.log"
+}
