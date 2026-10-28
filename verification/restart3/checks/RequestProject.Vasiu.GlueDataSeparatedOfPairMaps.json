@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.GlueDataSeparatedOfPairMaps",
+  "module": "RequestProject.Vasiu.GlueDataSeparatedOfPairMaps",
+  "source_sha256": "9d4fde0717459027cf5c5f735d7777d955bb6ec31d8bc40f0440078a5f998cac",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7373048340014066,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/GlueDataSeparatedOfPairMaps.olean",
+    "RequestProject/Vasiu/GlueDataSeparatedOfPairMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.GlueDataSeparatedOfPairMaps.log"
+}

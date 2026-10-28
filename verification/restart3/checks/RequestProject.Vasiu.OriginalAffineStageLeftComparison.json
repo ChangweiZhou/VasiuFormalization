@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalAffineStageLeftComparison",
+  "module": "RequestProject.Vasiu.OriginalAffineStageLeftComparison",
+  "source_sha256": "c765cc45dfa97dc53bc6008c46a89a758284be1e687b55fbe5748b7dfbb843b3",
+  "exit_code": 0,
+  "elapsed_seconds": 12.976048532997083,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalAffineStageLeftComparison.olean",
+    "RequestProject/Vasiu/OriginalAffineStageLeftComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalAffineStageLeftComparison.log"
+}
