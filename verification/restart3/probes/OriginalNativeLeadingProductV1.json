@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalNativeLeadingProductV1",
+  "source_sha256": "ddbef393d14e67884914b0223eaf42107a1cf3e87340f674508160c6b9d4be01",
+  "exit_code": 0,
+  "elapsed_seconds": 6.850511928998458,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalNativeLeadingProductV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalNativeLeadingProductV1.log"
+}

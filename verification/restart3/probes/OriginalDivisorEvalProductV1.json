@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDivisorEvalProductV1",
+  "source_sha256": "18592c42eea01429603fbce09ba6c81ff4fa97ce032607d8fee4400ded1f74a6",
+  "exit_code": 0,
+  "elapsed_seconds": 6.136343233003572,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDivisorEvalProductV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDivisorEvalProductV1.log"
+}
