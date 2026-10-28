@@ -1,0 +1,99 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 368,
+  "parent_commit": "770a5baa54ff3de0935670c35cea2a60188bbe15",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE369.md",
+      "original_sha256": "06cafc625174b7b4a5e5d9432965adb3f504aa5321daedd344562d5cb475ca56",
+      "published_sha256": "06cafc625174b7b4a5e5d9432965adb3f504aa5321daedd344562d5cb475ca56",
+      "git_blob": "f7da4e6677377700fa0e493ff774ce9281954c6d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFiniteStageGeometricallyConnectedSchemeModel.lean",
+      "original_sha256": "d4141609b94cab1792d8d01833d818e33bf0aadfb8282b6aa8987a7aa59f36b3",
+      "published_sha256": "d4141609b94cab1792d8d01833d818e33bf0aadfb8282b6aa8987a7aa59f36b3",
+      "git_blob": "94f7b24021a8ab963a4d4dd97e031c0f9fcdd526"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFiniteStageGeometricallyConnectedSchemeModelV2.json",
+      "original_sha256": "73f6bf1b39389bec477c2ce108c68030ec42061e3af80fbcf8e6e77fae704be6",
+      "published_sha256": "87de7c5a67068c2ad5483123fa9bb8a90f2d6ad06233374090b0884aee7e62b2",
+      "git_blob": "70b21f084a8977fbc483f007e71a6ab295ddbf24"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFiniteStageGeometricallyConnectedSchemeModelV2.log",
+      "original_sha256": "c422c8f444e11dddd978798c3998cd11dcc2d47195f8962e56aeead8e473a925",
+      "published_sha256": "c422c8f444e11dddd978798c3998cd11dcc2d47195f8962e56aeead8e473a925",
+      "git_blob": "05445ef08dbd92d082c7b87f9c063f19e27ee832"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCoefficientAbelianModelCertificate.lean",
+      "original_sha256": "be66316701b124e8e3a9c53b11bb72ece8364cfa3ab8cc689297b8e9585d7317",
+      "published_sha256": "be66316701b124e8e3a9c53b11bb72ece8364cfa3ab8cc689297b8e9585d7317",
+      "git_blob": "a913b5197119cfd67a162ee679dfcef7ed11f617"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCoefficientAbelianModelCertificateV3.json",
+      "original_sha256": "7096010015f34fa158eba6bd83781c179072c0eb6fcbc8dbac543d611c4535ac",
+      "published_sha256": "f9d5b4e002d40c0325950001c41a5f887762c04ca0a1d5eee61ddca3d161c8cf",
+      "git_blob": "7ebfac4fd9b11025f01a184996e346497a68acb8"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCoefficientAbelianModelCertificateV3.log",
+      "original_sha256": "f969784c8f15d44faffd0158066b8d582d4d5fd07ca42f0040885c55f1c9e37f",
+      "published_sha256": "f969784c8f15d44faffd0158066b8d582d4d5fd07ca42f0040885c55f1c9e37f",
+      "git_blob": "7988473766b7ba8acb74fcd5a8a2972d5cb228c7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCoefficientAbelianModelCertificate.json",
+      "original_sha256": "9651ec4cfe1996e5dd281930acff1484f533013f13e06c9b6b9feafa462e5bea",
+      "published_sha256": "fbf4990e43e30d63840a84642b6a0bbf9554a099f81761f35f301e315d2394a8",
+      "git_blob": "00ec06899af37f93f253847a8667f79cdf3d11c3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCoefficientAbelianModelCertificate.log",
+      "original_sha256": "f969784c8f15d44faffd0158066b8d582d4d5fd07ca42f0040885c55f1c9e37f",
+      "published_sha256": "f969784c8f15d44faffd0158066b8d582d4d5fd07ca42f0040885c55f1c9e37f",
+      "git_blob": "7988473766b7ba8acb74fcd5a8a2972d5cb228c7"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFiniteStageAbelianSchemeModel.lean",
+      "original_sha256": "b9c0e19d5af94243fc8841fa4d5da88332537d3e330f1ef3f27281cf5283ec97",
+      "published_sha256": "b9c0e19d5af94243fc8841fa4d5da88332537d3e330f1ef3f27281cf5283ec97",
+      "git_blob": "975f8148c5d185f690750b323d11006d97d10a20"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFiniteStageAbelianSchemeModelV3.json",
+      "original_sha256": "e3bb7fe0c64f9e5344e31432a7070c9185c66e2ec1b2855b5312573a2ee55770",
+      "published_sha256": "5b792b37e6a49f98bf00ae73dae4800fe849f81393b00034136d981c8113ca38",
+      "git_blob": "fa75401259adc13a0dffc011b81f47f35241f13b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFiniteStageAbelianSchemeModelV3.log",
+      "original_sha256": "21e75936483a0674afcbd4204c2d8286c955fca4e023902af9fb84f91a93a56d",
+      "published_sha256": "21e75936483a0674afcbd4204c2d8286c955fca4e023902af9fb84f91a93a56d",
+      "git_blob": "5007f670e4f37aff8d4106e35402c51e02a4f2f5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalFiniteStageGeometricallyConnectedSchemeModel.lean",
+      "candidate": "verification/restart3/probes/OriginalFiniteStageGeometricallyConnectedSchemeModelV2.lean",
+      "receipt": "verification/restart3/probes/OriginalFiniteStageGeometricallyConnectedSchemeModelV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalCoefficientAbelianModelCertificate.lean",
+      "candidate": "verification/restart3/probes/OriginalCoefficientAbelianModelCertificateV3.lean",
+      "receipt": "verification/restart3/probes/OriginalCoefficientAbelianModelCertificateV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalFiniteStageAbelianSchemeModel.lean",
+      "candidate": "verification/restart3/probes/OriginalFiniteStageAbelianSchemeModelV3.lean",
+      "receipt": "verification/restart3/probes/OriginalFiniteStageAbelianSchemeModelV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

@@ -1,0 +1,12 @@
+'VasiuICM.AbelianSchemeCore.OriginalCoefficientOperationData.abelianModelCertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.OriginalCoefficientOperationData.coefficientAbelianSchemeCore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.OriginalCoefficientOperationData.coefficientAbelianSchemeCore_toCommGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.OriginalCoefficientOperationData.coefficientAbelianSchemeCore_original_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
