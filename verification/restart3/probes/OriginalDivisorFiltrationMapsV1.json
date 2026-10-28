@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDivisorFiltrationMapsV1",
+  "source_sha256": "5799aadc07099414f266815de2fe78ffde81cc2cb5992e15f70407f61e79cb7b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.370702288997563,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDivisorFiltrationMapsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDivisorFiltrationMapsV1.log"
+}
