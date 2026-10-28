@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ProjectiveIdealKernelNaturality",
+  "module": "RequestProject.Vasiu.ProjectiveIdealKernelNaturality",
+  "source_sha256": "66cb9071d63da0a46e598b0f22ddbc1beaa1ac14067a4b0ba11ebd815a45f7c4",
+  "exit_code": 0,
+  "elapsed_seconds": 6.780782772999373,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveIdealKernelNaturality.olean",
+    "RequestProject/Vasiu/ProjectiveIdealKernelNaturality.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveIdealKernelNaturality.log"
+}
