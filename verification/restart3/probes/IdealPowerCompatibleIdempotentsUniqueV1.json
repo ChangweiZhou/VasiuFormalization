@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IdealPowerCompatibleIdempotentsUniqueV1",
+  "source_sha256": "237e298b0b0de33c4c3bfbdc688186548347b9e7f55f73dac74a948a932c091a",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7176139319926733,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IdealPowerCompatibleIdempotentsUniqueV1.lean"
+  ],
+  "log": "verification/restart3/probes/IdealPowerCompatibleIdempotentsUniqueV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientCompletedFamilyPowerScalarReadbackV1",
+  "source_sha256": "03f6b064cf69cdcc9647ee22cfd2b0dc2bf741ab4e0a618228c3e4c70773dedf",
+  "exit_code": 0,
+  "elapsed_seconds": 4.151116989000002,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientCompletedFamilyPowerScalarReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientCompletedFamilyPowerScalarReadbackV1.log"
+}
