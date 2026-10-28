@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentShiftedThetaComparisonV2",
+  "source_sha256": "fc17cd6e514bf8f5b723a0a430c6c48c919b826984a7bbd118a4ce344d7b8bf2",
+  "exit_code": 0,
+  "elapsed_seconds": 3.6982063860050403,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentShiftedThetaComparisonV2.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentShiftedThetaComparisonV2.log"
+}

@@ -1,0 +1,186 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 350,
+  "parent_commit": "c0da1be7218d318ad2f3ceb0611a3b7f0aef1874",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE351.md",
+      "original_sha256": "02b92f8cb55f75fa3cf9a4a07c082af48fce01c3e38a9fb0030e9e8f6d567aeb",
+      "published_sha256": "02b92f8cb55f75fa3cf9a4a07c082af48fce01c3e38a9fb0030e9e8f6d567aeb",
+      "git_blob": "f5f2e0e9a76082da8265e5ba4fb73a40b06b2ea9"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentH0ThetaSquare.lean",
+      "original_sha256": "09f773776855b7139ab0df9c63dd1b5e1a657b4c026f2995792ba6fa18c37619",
+      "published_sha256": "09f773776855b7139ab0df9c63dd1b5e1a657b4c026f2995792ba6fa18c37619",
+      "git_blob": "c158334f52046f3559ddec3cc177f527c78e09e0"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentH0ThetaSquareV1.json",
+      "original_sha256": "ea9221890f7a059f73df91071e8074f068e567c3027ae0c81b3571dbd4d87660",
+      "published_sha256": "8c79ba88d43941d157bb2e44999e542b10447b2136a6fd31dc8e1fe296cb499f",
+      "git_blob": "3661dfb732ac46b10b695824cb684958e631dd37"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentH0ThetaSquareV1.log",
+      "original_sha256": "9da70431a6eef87aaa33021c861eb22cab30413e2fc9e42a029a7f64d64f8618",
+      "published_sha256": "9da70431a6eef87aaa33021c861eb22cab30413e2fc9e42a029a7f64d64f8618",
+      "git_blob": "2b466a29973cab915edeefff79b3c93219970bb6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentH0ThetaSquare.json",
+      "original_sha256": "1f74e9e209a97741807b1836c808679901970ccdff40ab2652e4cb11b3eec0ee",
+      "published_sha256": "c5c08d4cc6b5b1c999ca5b44409eee0a67143af7f931d7a673f2cb588b280cb0",
+      "git_blob": "0edf2264d0468243200b896e5dafbd1274bba8c9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentH0ThetaSquare.log",
+      "original_sha256": "9da70431a6eef87aaa33021c861eb22cab30413e2fc9e42a029a7f64d64f8618",
+      "published_sha256": "9da70431a6eef87aaa33021c861eb22cab30413e2fc9e42a029a7f64d64f8618",
+      "git_blob": "2b466a29973cab915edeefff79b3c93219970bb6"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentShiftedThetaComparison.lean",
+      "original_sha256": "fc17cd6e514bf8f5b723a0a430c6c48c919b826984a7bbd118a4ce344d7b8bf2",
+      "published_sha256": "fc17cd6e514bf8f5b723a0a430c6c48c919b826984a7bbd118a4ce344d7b8bf2",
+      "git_blob": "9fff476585629fa080f6a94e58c244c6d6c09415"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentShiftedThetaComparisonV2.json",
+      "original_sha256": "765ea2c421e51d4ef9a2764bebb362af90cb93a0dbbf222e5854e34268f87276",
+      "published_sha256": "9ff4f20444d67de0e1d93f1b6873976bf714386ca32cdf5de4cc9410887ca4ed",
+      "git_blob": "4129d62b1154d4ac933c7944491c9f10bf2c29b0"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentShiftedThetaComparisonV2.log",
+      "original_sha256": "355b002a50caa41ab07d72bc81929553407fd3ed4272d7debd1813b3d76e8513",
+      "published_sha256": "355b002a50caa41ab07d72bc81929553407fd3ed4272d7debd1813b3d76e8513",
+      "git_blob": "c119d77ab4eabd35cf02b7bc834d340ebb39e376"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealPowerOriginalSectionKernelReadback.lean",
+      "original_sha256": "6da46dc7a67bbe298bd4f41fad393a08118c1c84932438402786287291337ec5",
+      "published_sha256": "6da46dc7a67bbe298bd4f41fad393a08118c1c84932438402786287291337ec5",
+      "git_blob": "a728869557f38ebd8f479d8b8a3e8ccb0bb77337"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerOriginalSectionKernelReadbackV1.json",
+      "original_sha256": "ab2f43df30f7fda67d798a75cff45ab622000274cc04ea4cf41af4e3b4153c04",
+      "published_sha256": "85ea37b514dc97e3771a5bc0d06ffbbd9df943872a4875fdfc4d7f93de0c4e80",
+      "git_blob": "b8e4678ca8eb7a05c646886b3b6d680b4197d006"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerOriginalSectionKernelReadbackV1.log",
+      "original_sha256": "f89bc23242c819017622004948e97c6683ed1889472ecd84d2a7bba069335381",
+      "published_sha256": "f89bc23242c819017622004948e97c6683ed1889472ecd84d2a7bba069335381",
+      "git_blob": "d3aeae3339572b7f119a059a10744490bbd0d57c"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentH0ThetaIsIso.lean",
+      "original_sha256": "ab582272bc4496df0cd9f4af4a26ae6fa270d75e248b4ba93206167adeb5dc04",
+      "published_sha256": "ab582272bc4496df0cd9f4af4a26ae6fa270d75e248b4ba93206167adeb5dc04",
+      "git_blob": "2f65d266ae56964874f697248a31eb90caf5e772"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentH0ThetaIsIsoV2.json",
+      "original_sha256": "3338c8795ad23dd9453127949ef57464bfa66f8490bb8bbc92ee10b9135cd9e3",
+      "published_sha256": "7bee24fdf081077d562cc0fe3375f963767eacdee5dd79140ab35eab2fc13547",
+      "git_blob": "69d60f44656747d3666caff81b31f152ff366784"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentH0ThetaIsIsoV2.log",
+      "original_sha256": "c296d249ef5627380c3edb9ce7ab89e46e8007c324357344a9d54af909abfb0c",
+      "published_sha256": "c296d249ef5627380c3edb9ce7ab89e46e8007c324357344a9d54af909abfb0c",
+      "git_blob": "755a6238efeaac71cda8ba931ec3d22caa13a6e2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentH0ThetaIsIso.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveFormalFreeThetaDegrees.lean",
+      "original_sha256": "933ed4daba5cd9e746c637cafea71a3157452a0e452321bcf7ec244cd5192ad6",
+      "published_sha256": "933ed4daba5cd9e746c637cafea71a3157452a0e452321bcf7ec244cd5192ad6",
+      "git_blob": "593a01946f75194489199f45f3d04e46811daff5"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeThetaDegreesV2.json",
+      "original_sha256": "2afe604255fbee52c1b9d92b0b95c760e23e240f2ad3d58dffa221aa382da0f8",
+      "published_sha256": "a4d758516aa74b59b988c2986cea613aa8f209f4cc08322115be2728e0f80e41",
+      "git_blob": "2a02a980b0909efc9f3d3fa1f3a6f31067d9cb76"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveFormalFreeThetaDegreesV2.log",
+      "original_sha256": "ff91a7b6407efb66e9fba4e4f359d4ce55568ecae82a28cc32acd83c04be7b37",
+      "published_sha256": "ff91a7b6407efb66e9fba4e4f359d4ce55568ecae82a28cc32acd83c04be7b37",
+      "git_blob": "4a0f932d1ba02959cf842c95e282803cf7023d38"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveFormalFreeThetaDegrees.json",
+      "original_sha256": "6d4f1237fcec74cdfcbcb3f17c67da6ea73473d76e8ecd04568adc979b45057b",
+      "published_sha256": "fedc77f39256ac8640cf7b74a16bc8838a2cf65e7575f778beaa402239e67b2c",
+      "git_blob": "c8cd53292ef8d3854ee04471a43f0691fa5c6e24"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveFormalFreeThetaDegrees.log",
+      "original_sha256": "662130005a68dcbea4a65020168473e24d6be97f7f0573379250fc9d8da3569f",
+      "published_sha256": "662130005a68dcbea4a65020168473e24d6be97f7f0573379250fc9d8da3569f",
+      "git_blob": "f624d1a17ee73f7e9e7c5f9b43f7902b8e9428bd"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealPowerCompatibleSectionsRing.lean",
+      "original_sha256": "f8a442c3d7d430a06d0595ba76699b44dc2ae146a1e1dcf050f7bc60f55fa8f4",
+      "published_sha256": "f8a442c3d7d430a06d0595ba76699b44dc2ae146a1e1dcf050f7bc60f55fa8f4",
+      "git_blob": "49cca3ec743fca2996d82e3db633c58cec63ad6f"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerCompatibleSectionsRingV1.json",
+      "original_sha256": "93db6556ae1c7d84d69acf2bbc122d54040f1e0c3ad23620bea39c7a94796b65",
+      "published_sha256": "4af426afc14ed7a61fa1a1806d25bf435a93380801fb051dbcbe2ea93b60609c",
+      "git_blob": "a0948038993bab1f2ea2c34a526e339e8f2587ab"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealPowerCompatibleSectionsRingV1.log",
+      "original_sha256": "724b70062bb267c2b16e280383ef647724a053b8dea0325edbb20f032f09c165",
+      "published_sha256": "724b70062bb267c2b16e280383ef647724a053b8dea0325edbb20f032f09c165",
+      "git_blob": "1ce8e22c4b7b3b9ad78863b4f0053ec70c8ae861"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentH0ThetaSquare.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentH0ThetaSquareV1.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentH0ThetaSquareV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentShiftedThetaComparison.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentShiftedThetaComparisonV2.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentShiftedThetaComparisonV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealPowerOriginalSectionKernelReadback.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealPowerOriginalSectionKernelReadbackV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealPowerOriginalSectionKernelReadbackV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentH0ThetaIsIso.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentH0ThetaIsIsoV2.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentH0ThetaIsIsoV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveFormalFreeThetaDegrees.lean",
+      "candidate": "verification/restart3/probes/ProjectiveFormalFreeThetaDegreesV2.lean",
+      "receipt": "verification/restart3/probes/ProjectiveFormalFreeThetaDegreesV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealPowerCompatibleSectionsRing.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealPowerCompatibleSectionsRingV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealPowerCompatibleSectionsRingV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
