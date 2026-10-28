@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalEffectiveUnitBasicOpenV2",
+  "source_sha256": "814b057ff168ad596e37cbab2dadc41c9eea37e12799fede87b9e448dbac4a66",
+  "exit_code": 0,
+  "elapsed_seconds": 10.451795018001576,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalEffectiveUnitBasicOpenV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalEffectiveUnitBasicOpenV2.log"
+}
