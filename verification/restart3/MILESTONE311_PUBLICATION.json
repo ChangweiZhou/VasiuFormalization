@@ -1,0 +1,122 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 310,
+  "parent_commit": "cad19e26a896587f9ca7812ae64f8b96ecf0b03d",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE311.md",
+      "original_sha256": "9c6b6b7164d9b319f73c04f6d6beb25c5bbfb6f6a5aee0e72df55580db96ab9e",
+      "published_sha256": "9c6b6b7164d9b319f73c04f6d6beb25c5bbfb6f6a5aee0e72df55580db96ab9e",
+      "git_blob": "c90cf1295d3ba161cc5e8079feca3cb5212cc5b8"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSpecCoordinatesPreimage.lean",
+      "original_sha256": "ae9d63c2cc7a6c02e30713c5e8c38c194f835623a3c49815c382885e06ea6fc4",
+      "published_sha256": "ae9d63c2cc7a6c02e30713c5e8c38c194f835623a3c49815c382885e06ea6fc4",
+      "git_blob": "8d910a74f64c9fc312672395507a4651dc4589e6"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSpecCoordinatesPreimageV3.json",
+      "original_sha256": "27ddcc09aaf7ecaf8be93be84acdb876036dc0f6d586fa0e61216540fd95baa0",
+      "published_sha256": "1790dad3b61b2a86cdafcd503c828b3e8e68dbd1be3c72d1a47eb71475bc674c",
+      "git_blob": "5458b9f1f8ea5d45c20d1711c5476d2492e745cb"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSpecCoordinatesPreimageV3.log",
+      "original_sha256": "f8e150da00bc038771e1917251150c5f5281034b4e408868a6a2f1d7cdd9f49b",
+      "published_sha256": "f8e150da00bc038771e1917251150c5f5281034b4e408868a6a2f1d7cdd9f49b",
+      "git_blob": "67caf075a1515333511dc6c9628663148bb3a34f"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSegreProductChartCover.lean",
+      "original_sha256": "03c9bb3ef5b2737782ce470193f6455c4b5e7c752e439b89ddc37789d51411e8",
+      "published_sha256": "03c9bb3ef5b2737782ce470193f6455c4b5e7c752e439b89ddc37789d51411e8",
+      "git_blob": "071f3e2505c53e3654f5f60df3a575411f496eee"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreProductChartCoverV3.json",
+      "original_sha256": "af480ec5f9372a030cad9a6e715a274bd0d87b942248a6715dd2082cd4cbb119",
+      "published_sha256": "32583992baea06a062e95e67ddbbf4580e46947d6ebc53ba8e5a5b4879e76367",
+      "git_blob": "f6c8384e5a03f2e3b99310fc21ee9b814e592fc4"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSegreProductChartCoverV3.log",
+      "original_sha256": "00539626a892dcef6e36758e1bd49bb3704ca8c0caa1733adf13cee6be0ad00b",
+      "published_sha256": "00539626a892dcef6e36758e1bd49bb3704ca8c0caa1733adf13cee6be0ad00b",
+      "git_blob": "829b20212a309c03a2886d65759d2139b49916ad"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreProductChartCover.json",
+      "original_sha256": "110cd5e475873e4e5eb2d021ea5f2ebc5f716e9c672b23939279ab52a9614ca1",
+      "published_sha256": "e5aa1b0dca11f04758451a6d651a9c8e2e8bb6679ff5d2f99ca9698d09553fd2",
+      "git_blob": "00f34cbc549c55f4614a30253e5c86b838b19eef"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialSegreProductChartCover.log",
+      "original_sha256": "00539626a892dcef6e36758e1bd49bb3704ca8c0caa1733adf13cee6be0ad00b",
+      "published_sha256": "00539626a892dcef6e36758e1bd49bb3704ca8c0caa1733adf13cee6be0ad00b",
+      "git_blob": "829b20212a309c03a2886d65759d2139b49916ad"
+    },
+    {
+      "path": "RequestProject/Vasiu/SpecTensorPullbackNaturality.lean",
+      "original_sha256": "db365b2855119cf6844946e06d1d3ccc919d6fdd1ca4d59edf9d9354bef15148",
+      "published_sha256": "db365b2855119cf6844946e06d1d3ccc919d6fdd1ca4d59edf9d9354bef15148",
+      "git_blob": "51ae886270394d28f443c3c27515ac654140d4d6"
+    },
+    {
+      "path": "verification/restart3/probes/SpecTensorPullbackNaturalityV1.json",
+      "original_sha256": "230461ab1fb951e06a9442e1ebbab86fcbc23240e31ea713cd1f69e875e6a94b",
+      "published_sha256": "b1193263ee458de7cc64af6ef4b8e5f0113edb3cea31d5f8a32103fd8d21a285",
+      "git_blob": "387d4728f80f8f4ed3da228a08901168e8445ab7"
+    },
+    {
+      "path": "verification/restart3/probes/SpecTensorPullbackNaturalityV1.log",
+      "original_sha256": "f1b45240b0444da0403701c7cc10b364ea26992a8e0c106b7053a8be322ed14b",
+      "published_sha256": "f1b45240b0444da0403701c7cc10b364ea26992a8e0c106b7053a8be322ed14b",
+      "git_blob": "bc0a1a47cd4025edd60f829a2faba121c140ba62"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialSpecCoordinatesComparison.lean",
+      "original_sha256": "df9b1d4411048b5298135b42882d2e5da4152880e4d5e57bd5fff78846a1ea68",
+      "published_sha256": "df9b1d4411048b5298135b42882d2e5da4152880e4d5e57bd5fff78846a1ea68",
+      "git_blob": "9d033c934a5cd8bec8e792f252450bf59df6e015"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSpecCoordinatesComparisonV1.json",
+      "original_sha256": "c77ccbd77a49e43422c1decfa948d05e28498eaa662921df70ca77c7a635be3c",
+      "published_sha256": "92552dbbaea29a00e7df6d53fbd7e5c6038558fb7c7d65adedf9637ad84fcfed",
+      "git_blob": "8232018ec5458fac5ae44e9d1fa0d99db0b7149c"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialSpecCoordinatesComparisonV1.log",
+      "original_sha256": "0bdbf1df46a1c7a4d70720ebac7ef9f9d80ffa88a1ef5233fb0f962abd71f6db",
+      "published_sha256": "0bdbf1df46a1c7a4d70720ebac7ef9f9d80ffa88a1ef5233fb0f962abd71f6db",
+      "git_blob": "494722c95991d8a0c73ecc815402f8c2cc77a9d2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PolynomialSpecCoordinatesPreimage.lean",
+      "candidate": "verification/restart3/probes/PolynomialSpecCoordinatesPreimageV3.lean",
+      "receipt": "verification/restart3/probes/PolynomialSpecCoordinatesPreimageV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialSegreProductChartCover.lean",
+      "candidate": "verification/restart3/probes/PolynomialSegreProductChartCoverV3.lean",
+      "receipt": "verification/restart3/probes/PolynomialSegreProductChartCoverV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SpecTensorPullbackNaturality.lean",
+      "candidate": "verification/restart3/probes/SpecTensorPullbackNaturalityV1.lean",
+      "receipt": "verification/restart3/probes/SpecTensorPullbackNaturalityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialSpecCoordinatesComparison.lean",
+      "candidate": "verification/restart3/probes/PolynomialSpecCoordinatesComparisonV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialSpecCoordinatesComparisonV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

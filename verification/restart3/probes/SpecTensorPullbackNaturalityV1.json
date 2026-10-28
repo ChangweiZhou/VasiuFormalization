@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SpecTensorPullbackNaturalityV1",
+  "source_sha256": "db365b2855119cf6844946e06d1d3ccc919d6fdd1ca4d59edf9d9354bef15148",
+  "exit_code": 0,
+  "elapsed_seconds": 4.351366856993991,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SpecTensorPullbackNaturalityV1.lean"
+  ],
+  "log": "verification/restart3/probes/SpecTensorPullbackNaturalityV1.log"
+}
