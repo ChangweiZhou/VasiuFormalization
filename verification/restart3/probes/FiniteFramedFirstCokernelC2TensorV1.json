@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteFramedFirstCokernelC2TensorV1",
+  "source_sha256": "4e42131b5cf646619b3ed74595e57c05e06adb0e0822a62f41781a340da3252b",
+  "exit_code": 0,
+  "elapsed_seconds": 11.515925181000057,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteFramedFirstCokernelC2TensorV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteFramedFirstCokernelC2TensorV1.log"
+}
