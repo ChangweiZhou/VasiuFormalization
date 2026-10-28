@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedPositiveFiniteProjectiveRankV1",
+  "source_sha256": "b0843c25cc4a755111734a0e02dabd12bbb42ddc72161060ed199605b292e65d",
+  "exit_code": 0,
+  "elapsed_seconds": 21.46392683399972,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedPositiveFiniteProjectiveRankV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedPositiveFiniteProjectiveRankV1.log"
+}

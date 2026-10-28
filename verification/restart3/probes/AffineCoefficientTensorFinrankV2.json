@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineCoefficientTensorFinrankV2",
+  "source_sha256": "c07230494670bf6cdb2598b7f576f681ed50a366a561794550df96b505f0e9bd",
+  "exit_code": 0,
+  "elapsed_seconds": 6.6234260679993895,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineCoefficientTensorFinrankV2.lean"
+  ],
+  "log": "verification/restart3/probes/AffineCoefficientTensorFinrankV2.log"
+}
