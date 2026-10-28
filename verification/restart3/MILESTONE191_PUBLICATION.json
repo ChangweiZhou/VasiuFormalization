@@ -1,0 +1,111 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 190,
+  "parent_commit": "29d038f1bc2dab5637692231229df6b16e48c07f",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE191.md",
+      "original_sha256": "6d0d1c76806dd4c3a28cfb9b3f6cf3eddc4c298357d46ea3c08cb4d3bd438b4a",
+      "published_sha256": "6d0d1c76806dd4c3a28cfb9b3f6cf3eddc4c298357d46ea3c08cb4d3bd438b4a",
+      "git_blob": "47ca2c19a4e43edcce7461b5a984c9aebbfb7080"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedFiniteCubicFactorization.lean",
+      "original_sha256": "b4f3bcf78a610d5c8266a35daf4c0b0802314d46d5d2fbd861e8a0f1d941b5bd",
+      "published_sha256": "b4f3bcf78a610d5c8266a35daf4c0b0802314d46d5d2fbd861e8a0f1d941b5bd",
+      "git_blob": "4e309ef61497b8f834777628fbf3f244910b34ce"
+    },
+    {
+      "path": "verification/restart3/probes/LocalizedFiniteCubicFactorizationV1.json",
+      "original_sha256": "7238847ea3a9037dda6544424cb7d364aefe6993256f394aefd3629b2ee43c4c",
+      "published_sha256": "f5d922061912641718d3716fac6e224a85af836f2c17e80be4e61deb80c84f47",
+      "git_blob": "2beeeb14aacd8c1597b0924d84b50d9eeb6432fd"
+    },
+    {
+      "path": "verification/restart3/probes/LocalizedFiniteCubicFactorizationV1.log",
+      "original_sha256": "6315aeab0df980a50f78115f1ad5581b5ff9e0f4bd0ce259b87a833419693213",
+      "published_sha256": "6315aeab0df980a50f78115f1ad5581b5ff9e0f4bd0ce259b87a833419693213",
+      "git_blob": "fbd241b5ed3dcbf93c016eac7d9d87ccc85c3611"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalIdentityComplementAffine.lean",
+      "original_sha256": "da0c4e10980de955d9d682cef1bedba76fbe9ba24044380a1781e9457440cb1b",
+      "published_sha256": "da0c4e10980de955d9d682cef1bedba76fbe9ba24044380a1781e9457440cb1b",
+      "git_blob": "3a56a6871cbf52ad671bd96412f7a9fed7a04c36"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalIdentityComplementAffineV1.json",
+      "original_sha256": "3ac66feda768567cfacc00641b182003e8455f89a0221e55a6bfb06cc2f37b9c",
+      "published_sha256": "d70ec1189ec7cb92c7e03dd7160459cb34d66907a9264952e757d2df8193b99c",
+      "git_blob": "71fffbcb00901463296e81aa1a5a5ec9b3cb9143"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalIdentityComplementAffineV1.log",
+      "original_sha256": "5636a27ffcbf7fb4a54585eb6556def0d37d04ea9748a56cd74aba0e9eff396f",
+      "published_sha256": "5636a27ffcbf7fb4a54585eb6556def0d37d04ea9748a56cd74aba0e9eff396f",
+      "git_blob": "e37b0feebf71a754c874cab6a0be73d872534a68"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalIdentityComplementAffine.json",
+      "original_sha256": "a56dd2ff290ed140a9a018fc53a9dac3355117500e883aa92b0b4533caa1f260",
+      "published_sha256": "27f7a6561f53f6088d136b8fcc1083df22cdb190f5a149e78d086bc2e078ad6a",
+      "git_blob": "d25b132e2e6cfde05adbf74272b97b294515e419"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalIdentityComplementAffine.log",
+      "original_sha256": "5636a27ffcbf7fb4a54585eb6556def0d37d04ea9748a56cd74aba0e9eff396f",
+      "published_sha256": "5636a27ffcbf7fb4a54585eb6556def0d37d04ea9748a56cd74aba0e9eff396f",
+      "git_blob": "e37b0feebf71a754c874cab6a0be73d872534a68"
+    },
+    {
+      "path": "RequestProject/Vasiu/CubicChartZeroSurjectivity.lean",
+      "original_sha256": "51f935636e44b2a11e6e4739948ee95a77aa3c4e1a87940af21240e5764c8e14",
+      "published_sha256": "51f935636e44b2a11e6e4739948ee95a77aa3c4e1a87940af21240e5764c8e14",
+      "git_blob": "8eb58f7e619d8d87d6b84c6002feac0c758b8171"
+    },
+    {
+      "path": "verification/restart3/probes/CubicChartZeroSurjectivityV3.json",
+      "original_sha256": "be515f9b80a8fd789047d5813f4e6ca4641079d5967e0c4996bc745c1a1b80da",
+      "published_sha256": "66f6b9ed1db3ab44134bec6e824dbae7d7c4777871df0af3027879b17c846d81",
+      "git_blob": "5c70b5e0ac8b6264ee8e7a784df6bf080416205d"
+    },
+    {
+      "path": "verification/restart3/probes/CubicChartZeroSurjectivityV3.log",
+      "original_sha256": "c3f46da21452d78d4ee11793bc248bd9cf7618d9f8e33e54e0159899838c5a05",
+      "published_sha256": "c3f46da21452d78d4ee11793bc248bd9cf7618d9f8e33e54e0159899838c5a05",
+      "git_blob": "880a838b5237f327871933eec379102d86aa53f3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CubicChartZeroSurjectivity.json",
+      "original_sha256": "73d367725d6b5c93264f612b0b7faab7d70ad1726eeed352125aac2255bba135",
+      "published_sha256": "0a185b30f273c39337193753ce0a1e61b0259a9da613f74c6eb2a127211a692f",
+      "git_blob": "a57d0c1fcd73c17a30a8b3bb9affb3620e7b13d1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CubicChartZeroSurjectivity.log",
+      "original_sha256": "86de3a5ed4617b3770c0b464c7499b9e3927464adbe3cc30eb9e318e2c5d0fb9",
+      "published_sha256": "86de3a5ed4617b3770c0b464c7499b9e3927464adbe3cc30eb9e318e2c5d0fb9",
+      "git_blob": "49ef597036ad16d3be7ef1cbb4b0a9fb461c200b"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/LocalizedFiniteCubicFactorization.lean",
+      "candidate": "verification/restart3/probes/LocalizedFiniteCubicFactorizationV1.lean",
+      "receipt": "verification/restart3/probes/LocalizedFiniteCubicFactorizationV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalIdentityComplementAffine.lean",
+      "candidate": "verification/restart3/probes/OriginalIdentityComplementAffineV1.lean",
+      "receipt": "verification/restart3/probes/OriginalIdentityComplementAffineV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CubicChartZeroSurjectivity.lean",
+      "candidate": "verification/restart3/probes/CubicChartZeroSurjectivityV3.lean",
+      "receipt": "verification/restart3/probes/CubicChartZeroSurjectivityV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
