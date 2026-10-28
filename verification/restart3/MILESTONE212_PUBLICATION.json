@@ -1,0 +1,146 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 211,
+  "parent_commit": "5dc44f6b42c437e4ca9c12f36184a30cc8088efd",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE212.md",
+      "original_sha256": "3ab436c69909b109a4cb4bcbd739a36bbfa20d4fc120b9f3a0f8f90d6ac8f29d",
+      "published_sha256": "3ab436c69909b109a4cb4bcbd739a36bbfa20d4fc120b9f3a0f8f90d6ac8f29d",
+      "git_blob": "0847e03858495db22a9af9888c7959814e0fd6eb"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientInverseAmbientComparison.lean",
+      "original_sha256": "eb404bd631a515d508d9af01df31bfe5a71acce2fee53d82afba856b2ac9a051",
+      "published_sha256": "eb404bd631a515d508d9af01df31bfe5a71acce2fee53d82afba856b2ac9a051",
+      "git_blob": "12e206f95b288a5f9089a39fba7a19b19d30520d"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientInverseAmbientComparisonV2.json",
+      "original_sha256": "32b3fc18f4730d57da33023ce799549b22b1636dc080a7f99e3edcf69dd9f42e",
+      "published_sha256": "b34c54b8b3138e29d4b38f7b9ea0041965fb9c85736a518349c46f712b1551ee",
+      "git_blob": "64623880168e925cefed4726356770d49431d267"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientInverseAmbientComparisonV2.log",
+      "original_sha256": "4911ff350512c775e67481abb8230aa508afd2b3604c0e4ff1b06f317bc260f1",
+      "published_sha256": "4911ff350512c775e67481abb8230aa508afd2b3604c0e4ff1b06f317bc260f1",
+      "git_blob": "9e5b72a4da64bcc22fbaaa29515f2c90b37a313c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientInverseAmbientComparison.json",
+      "original_sha256": "61b80b29bd635ce152b2298fb5c590adaae3d37bb03b2a0bce41dc048014e12c",
+      "published_sha256": "6c854999899c1dfc69df31a3d701df7c87e103c05d0f40deaa1ba97ea5f3efd0",
+      "git_blob": "f95aacf07b8698efbb0c058fc7f604c00a3dc836"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientInverseAmbientComparison.log",
+      "original_sha256": "4911ff350512c775e67481abb8230aa508afd2b3604c0e4ff1b06f317bc260f1",
+      "published_sha256": "4911ff350512c775e67481abb8230aa508afd2b3604c0e4ff1b06f317bc260f1",
+      "git_blob": "9e5b72a4da64bcc22fbaaa29515f2c90b37a313c"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineIntersectionTensorSections.lean",
+      "original_sha256": "1ed83fe2f4a99586dd3decbe418ef2e03b57663246f53852df6b8f0ac707bd68",
+      "published_sha256": "1ed83fe2f4a99586dd3decbe418ef2e03b57663246f53852df6b8f0ac707bd68",
+      "git_blob": "8346c96e8c6cbb27a9aa0d7a1fedccd23cbfffe6"
+    },
+    {
+      "path": "verification/restart3/probes/AffineIntersectionTensorSectionsV1.json",
+      "original_sha256": "24c8c0247c051c2e57a4a93d251c7888992adf9b248d136cfa51bada3686745b",
+      "published_sha256": "66974a7627a225e90955b2d0cf822dfaa23159bfd8f0eff76ebe22257b1cad11",
+      "git_blob": "9a39bbcefe22f76d0bcdc4f73b649468b0c384ea"
+    },
+    {
+      "path": "verification/restart3/probes/AffineIntersectionTensorSectionsV1.log",
+      "original_sha256": "2e42e0166df9f0d36df7670204f66537bcc71422a450a30fc07489fc979a8f03",
+      "published_sha256": "2e42e0166df9f0d36df7670204f66537bcc71422a450a30fc07489fc979a8f03",
+      "git_blob": "408f32b2987519901210fe3db48ae70b893d379d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineIntersectionTensorSections.json",
+      "original_sha256": "35e25721356ea14912a7c1df83c08ce12a1af11b31af1cec22d116703a1eaae7",
+      "published_sha256": "8639d850cde833728cc6ed72e337af2b637fd46621f41274bbd24835adbb8db4",
+      "git_blob": "e5b9227426dc95a1a7a9e82de272cbb2ab773b39"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineIntersectionTensorSections.log",
+      "original_sha256": "2e42e0166df9f0d36df7670204f66537bcc71422a450a30fc07489fc979a8f03",
+      "published_sha256": "2e42e0166df9f0d36df7670204f66537bcc71422a450a30fc07489fc979a8f03",
+      "git_blob": "408f32b2987519901210fe3db48ae70b893d379d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalTripleOverlapTensorSections.lean",
+      "original_sha256": "da7b3c08a0d777a839d6ad37de720d30af6cb0c34bc47b659334929776b7d9b1",
+      "published_sha256": "da7b3c08a0d777a839d6ad37de720d30af6cb0c34bc47b659334929776b7d9b1",
+      "git_blob": "3e038682966b513c4b60a8e7d1ede1d800b40392"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalTripleOverlapTensorSectionsV1.json",
+      "original_sha256": "15eaeb70837140a671d35ae0d9ce630dfefa9ca459862d9b60cf6546c1592a9f",
+      "published_sha256": "7740d0c1ad7f64258b2eaa970c13ba3d5344ee12f710e955cfdfad4ec2764b0e",
+      "git_blob": "d0962abc6080bdbf11bdd346415305bdc2afea02"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalTripleOverlapTensorSectionsV1.log",
+      "original_sha256": "c6813f7b1dc9a9d98f3b74d013f0ad75dd0e6543743df749143d1a111860bd38",
+      "published_sha256": "c6813f7b1dc9a9d98f3b74d013f0ad75dd0e6543743df749143d1a111860bd38",
+      "git_blob": "dcccb50624225471b2a061d9fef686f15906d384"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalTripleOverlapTensorSections.json",
+      "original_sha256": "4c5a12e0b61758edfe0591183438e852ab41fafaf8a1c1fa4a19943767f2476f",
+      "published_sha256": "8acf91bd01e08d65334c8fb7ca0c53ffc0516b2447e2d0dd4527cebcad28b10e",
+      "git_blob": "54e4a8241eee92b1346bd4e4a6b1d058b7a74418"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalTripleOverlapTensorSections.log",
+      "original_sha256": "c6813f7b1dc9a9d98f3b74d013f0ad75dd0e6543743df749143d1a111860bd38",
+      "published_sha256": "c6813f7b1dc9a9d98f3b74d013f0ad75dd0e6543743df749143d1a111860bd38",
+      "git_blob": "dcccb50624225471b2a061d9fef686f15906d384"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalTripleOverlapCyclic.lean",
+      "original_sha256": "d74f7748c2833992bbe69ab884cd305349666269879ae3a216140ddfda2e3428",
+      "published_sha256": "d74f7748c2833992bbe69ab884cd305349666269879ae3a216140ddfda2e3428",
+      "git_blob": "4985329ad28efdff31aa51d39ac4b1043684f7f5"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalTripleOverlapCyclicV2.json",
+      "original_sha256": "7b2c6e12b8e15525679c39515b2f8e785e66e7a491712a1a7d686a8fe8232b54",
+      "published_sha256": "d87ebd9a2971074593a957b72f609da4dea9caab5218781ce105d32722289f00",
+      "git_blob": "62ff11796639e8c3780c86f6e6547a41bf3b459f"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalTripleOverlapCyclicV2.log",
+      "original_sha256": "f1d7f345b07be461be2ed189ed93b6b275e5184f3111c0a4e08f5c6625bfdcdd",
+      "published_sha256": "f1d7f345b07be461be2ed189ed93b6b275e5184f3111c0a4e08f5c6625bfdcdd",
+      "git_blob": "d7c20b572cdca7121f03fb186bc96c04f15e3155"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CoefficientInverseAmbientComparison.lean",
+      "candidate": "verification/restart3/probes/CoefficientInverseAmbientComparisonV2.lean",
+      "receipt": "verification/restart3/probes/CoefficientInverseAmbientComparisonV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineIntersectionTensorSections.lean",
+      "candidate": "verification/restart3/probes/AffineIntersectionTensorSectionsV1.lean",
+      "receipt": "verification/restart3/probes/AffineIntersectionTensorSectionsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalTripleOverlapTensorSections.lean",
+      "candidate": "verification/restart3/probes/OriginalTripleOverlapTensorSectionsV1.lean",
+      "receipt": "verification/restart3/probes/OriginalTripleOverlapTensorSectionsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalTripleOverlapCyclic.lean",
+      "candidate": "verification/restart3/probes/OriginalTripleOverlapCyclicV2.lean",
+      "receipt": "verification/restart3/probes/OriginalTripleOverlapCyclicV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

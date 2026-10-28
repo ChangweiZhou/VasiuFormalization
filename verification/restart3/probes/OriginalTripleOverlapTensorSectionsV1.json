@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalTripleOverlapTensorSectionsV1",
+  "source_sha256": "da7b3c08a0d777a839d6ad37de720d30af6cb0c34bc47b659334929776b7d9b1",
+  "exit_code": 0,
+  "elapsed_seconds": 5.312666238998645,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalTripleOverlapTensorSectionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalTripleOverlapTensorSectionsV1.log"
+}
