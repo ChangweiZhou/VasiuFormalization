@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteUnitWitnessSubalgebraV1",
+  "source_sha256": "439fec8e6dec6c430fb26272152e94ca07dba39adcc547980d18afb0f328b209",
+  "exit_code": 0,
+  "elapsed_seconds": 2.5955295879975893,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteUnitWitnessSubalgebraV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteUnitWitnessSubalgebraV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProperLocalCompletionPreconnectedV1",
+  "source_sha256": "f52092b9343d180fbd4d01cb275d01c1a7f3653ba643b61d2bfd16f117a57eb5",
+  "exit_code": 0,
+  "elapsed_seconds": 9.003242171005695,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProperLocalCompletionPreconnectedV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProperLocalCompletionPreconnectedV1.log"
+}
