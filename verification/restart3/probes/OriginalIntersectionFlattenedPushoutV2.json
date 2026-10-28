@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalIntersectionFlattenedPushoutV2",
+  "source_sha256": "413687e4afae8a1871d774e8327d10cae8cacaf56a88fe71025d324580039d53",
+  "exit_code": 0,
+  "elapsed_seconds": 12.936637462997169,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalIntersectionFlattenedPushoutV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalIntersectionFlattenedPushoutV2.log"
+}

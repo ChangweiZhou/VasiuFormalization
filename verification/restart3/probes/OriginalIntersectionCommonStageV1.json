@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalIntersectionCommonStageV1",
+  "source_sha256": "7dc5064b81b8d64a8afc54d1a6b46b14f15d6353984ab53b50f97abd5863f108",
+  "exit_code": 0,
+  "elapsed_seconds": 11.194834693000303,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalIntersectionCommonStageV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalIntersectionCommonStageV1.log"
+}
