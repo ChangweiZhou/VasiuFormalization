@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FramedProjectiveCoordinateRestriction",
+  "module": "RequestProject.Vasiu.FramedProjectiveCoordinateRestriction",
+  "source_sha256": "48381793b0bd2a2d953a5c4b98c114f5ab067983e30f2f8f9d94f2d02415bf5b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.021779588001664,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FramedProjectiveCoordinateRestriction.olean",
+    "RequestProject/Vasiu/FramedProjectiveCoordinateRestriction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FramedProjectiveCoordinateRestriction.log"
+}

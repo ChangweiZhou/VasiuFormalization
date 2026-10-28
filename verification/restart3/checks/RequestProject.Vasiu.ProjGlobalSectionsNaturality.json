@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ProjGlobalSectionsNaturality",
+  "module": "RequestProject.Vasiu.ProjGlobalSectionsNaturality",
+  "source_sha256": "cb5570bcf292c2aaa00dab166d52707edffcfc2a77f1738d5fe49346a81ac482",
+  "exit_code": 0,
+  "elapsed_seconds": 3.591991950001102,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjGlobalSectionsNaturality.olean",
+    "RequestProject/Vasiu/ProjGlobalSectionsNaturality.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ProjGlobalSectionsNaturality.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousAwayProjectiveMapV1",
+  "source_sha256": "e319450d5e6b5a6f61db8802f44646ec3a641f6a12fd2dd38c986b5607e11a29",
+  "exit_code": 0,
+  "elapsed_seconds": 3.6025832849991275,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousAwayProjectiveMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousAwayProjectiveMapV1.log"
+}

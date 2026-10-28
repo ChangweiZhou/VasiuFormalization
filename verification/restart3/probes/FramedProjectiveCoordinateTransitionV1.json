@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FramedProjectiveCoordinateTransitionV1",
+  "source_sha256": "daa2df30d577d0174cb1b2dc1eeda9bb14f529c985c48ebf6bbbec368ebd6452",
+  "exit_code": 0,
+  "elapsed_seconds": 3.341427888000908,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FramedProjectiveCoordinateTransitionV1.lean"
+  ],
+  "log": "verification/restart3/probes/FramedProjectiveCoordinateTransitionV1.log"
+}

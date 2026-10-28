@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FrameTransitionUnitV2",
+  "source_sha256": "57366c90c930efdf95512ea7f1543789ba03c68a3dd3ece086904ed0479ed875",
+  "exit_code": 0,
+  "elapsed_seconds": 4.336617774999468,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FrameTransitionUnitV2.lean"
+  ],
+  "log": "verification/restart3/probes/FrameTransitionUnitV2.log"
+}

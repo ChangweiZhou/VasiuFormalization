@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.HomogeneousAwayProjectiveMap",
+  "module": "RequestProject.Vasiu.HomogeneousAwayProjectiveMap",
+  "source_sha256": "e319450d5e6b5a6f61db8802f44646ec3a641f6a12fd2dd38c986b5607e11a29",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5407026120010414,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/HomogeneousAwayProjectiveMap.olean",
+    "RequestProject/Vasiu/HomogeneousAwayProjectiveMap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.HomogeneousAwayProjectiveMap.log"
+}
