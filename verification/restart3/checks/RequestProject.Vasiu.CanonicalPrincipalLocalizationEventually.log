@@ -1,0 +1,3 @@
+'VasiuICM.fixed_tensor_unit_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.fixed_tensor_unit_mono' depends on axioms: [propext, Quot.sound]
+'VasiuICM.canonical_principal_localization_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
