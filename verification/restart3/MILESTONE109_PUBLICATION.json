@@ -1,0 +1,44 @@
+{
+  "status": "checked actual field and residue-fibre positive-divisor rank",
+  "parent_commit": "62c34a77baf9335ecda772b32206d668ef84bff1",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE109.md",
+      "original_sha256": "7f3e3d2416f12ff04b38b6d59c056afeeaaef7960c628ff69b1a49241787b0ac",
+      "published_sha256": "7f3e3d2416f12ff04b38b6d59c056afeeaaef7960c628ff69b1a49241787b0ac",
+      "git_blob": "e4ab282b8e81f85171bf0583c68563f2c7775fb2"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFibrePositiveDivisorRank.lean",
+      "original_sha256": "897fd7c7bef653559310ac6e01f1988d84275a63c424cd0608fdb2c6e59427d4",
+      "published_sha256": "897fd7c7bef653559310ac6e01f1988d84275a63c424cd0608fdb2c6e59427d4",
+      "git_blob": "1495ff4fbfa80559f1db1af6eceff0a55f80d4af"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFibrePositiveDivisorRankV2.json",
+      "original_sha256": "e011169c1defd9d9b90d42a6227bf260a079e715b6f4b4e2c467174f007c03a8",
+      "published_sha256": "1b41d91f4623bdc0a5dfeb60dfa7123f1f118c65264a8e1ad5cb29a66db70c8a",
+      "git_blob": "209596a8eccbae080b8c2aa05f2fab0499f24e2c"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFibrePositiveDivisorRankV2.log",
+      "original_sha256": "4225eb3013df2ce41cf245da50eeb81ecba14680178bd18111b1e9e575248460",
+      "published_sha256": "4225eb3013df2ce41cf245da50eeb81ecba14680178bd18111b1e9e575248460",
+      "git_blob": "5652e286f4d7665eb5c983d4b719b437a9e16ba0"
+    },
+    {
+      "path": "verification/restart3/M109_FIELD_DIMENSION_CONE.json",
+      "original_sha256": "e79d74c279641f2467a6c0310ca1a690e554afd941b8dbef329df29ace3114d6",
+      "published_sha256": "e79d74c279641f2467a6c0310ca1a690e554afd941b8dbef329df29ace3114d6",
+      "git_blob": "5ba36e916d97c75c897289b7144910e3df765eee"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalFibrePositiveDivisorRank.lean",
+      "candidate": "verification/restart3/probes/OriginalFibrePositiveDivisorRankV2.lean",
+      "receipt": "verification/restart3/probes/OriginalFibrePositiveDivisorRankV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}
