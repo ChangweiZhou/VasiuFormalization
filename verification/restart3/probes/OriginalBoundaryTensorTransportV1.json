@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalBoundaryTensorTransportV1",
+  "source_sha256": "6ea1635f2689f149a3c9b9ac0a765e14575c574ed59340a135aa6cdbba5dfac3",
+  "exit_code": 0,
+  "elapsed_seconds": 12.299775671002863,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalBoundaryTensorTransportV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalBoundaryTensorTransportV1.log"
+}
