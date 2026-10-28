@@ -1,0 +1,146 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 298,
+  "parent_commit": "7b1e2814cbff41bef54ddafcc053a6a547628eee",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE299.md",
+      "original_sha256": "686e9ebb4b22321e379d56e9cbd0c92de1515419e9ce146eb6e92a63da6d4178",
+      "published_sha256": "686e9ebb4b22321e379d56e9cbd0c92de1515419e9ce146eb6e92a63da6d4178",
+      "git_blob": "001eb5e303a0766347ae80acbd7aeec7410b457e"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealLaurentQuotientSections.lean",
+      "original_sha256": "be660b9bca7720044808a271c9aa8cc7a3f80d4e10f2e8b40cbfe759e091e4a0",
+      "published_sha256": "be660b9bca7720044808a271c9aa8cc7a3f80d4e10f2e8b40cbfe759e091e4a0",
+      "git_blob": "a9a5e9224afb7d32fca351f1fa8bea6b5fc8cce0"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealLaurentQuotientSectionsV3.json",
+      "original_sha256": "cd655d541538e248ea22932a890678d2750b41e2b41ce3c224259f03419ad55a",
+      "published_sha256": "3a31eb5ca3997080f4f6c8a015f38406d1c028dfcdccaea5d543e1a82323a3ad",
+      "git_blob": "c115c9e84285ad15da484ec10087b51149cd5adc"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealLaurentQuotientSectionsV3.log",
+      "original_sha256": "f4276fa85ee0fe6e38bf519b9af6e4b4c1b66cc32b60e4b15dbb85d16c862d3e",
+      "published_sha256": "f4276fa85ee0fe6e38bf519b9af6e4b4c1b66cc32b60e4b15dbb85d16c862d3e",
+      "git_blob": "9124154a2c42f68c1306a9377dad582d4600498d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveIdealLaurentQuotientSections.json",
+      "original_sha256": "3f44f6aff3ead22b7d1f2807abe2c941f9ed9770fa71976282aadc0e76232131",
+      "published_sha256": "29ac2164c64baa02e68525864d8ec6be5d4590134c49ff1f9859dcb7af2fea61",
+      "git_blob": "f67b551c687950510c88a5aeacb7178f926c55c2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveIdealLaurentQuotientSections.log",
+      "original_sha256": "f4276fa85ee0fe6e38bf519b9af6e4b4c1b66cc32b60e4b15dbb85d16c862d3e",
+      "published_sha256": "f4276fa85ee0fe6e38bf519b9af6e4b4c1b66cc32b60e4b15dbb85d16c862d3e",
+      "git_blob": "9124154a2c42f68c1306a9377dad582d4600498d"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveIdealLaurentQuotientScalar.lean",
+      "original_sha256": "c165c6d9bc1c2c57e586a0a51236f44882f0f15fb6fa18bba74868bb6264e026",
+      "published_sha256": "c165c6d9bc1c2c57e586a0a51236f44882f0f15fb6fa18bba74868bb6264e026",
+      "git_blob": "52c14ecfde913a0c452f4f84cc096a84aa060652"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealLaurentQuotientScalarV1.json",
+      "original_sha256": "5e7d0e2fa29750d5d50b6f23d2c1452cc098bb7904ad6afb350585eee366068b",
+      "published_sha256": "ce1262a103ce71dbb4654d01ee55f55deae94d9ce35a62017dd99f4fab7b1a88",
+      "git_blob": "dab4b38cbee2d171c12ede313bcaa168466acc06"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveIdealLaurentQuotientScalarV1.log",
+      "original_sha256": "09160b0c5b1cef653a6e142c865448e50b854d09619cc57cf89091b1a41ee5a4",
+      "published_sha256": "09160b0c5b1cef653a6e142c865448e50b854d09619cc57cf89091b1a41ee5a4",
+      "git_blob": "c444adf4884dcfd6b7cdfa313b1365e7d58b48c0"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialHomogeneousMatrixSyzygy.lean",
+      "original_sha256": "9cbd672b57159205998d52864aed7395ed4b4591c387cbe36a7dc356561ac04b",
+      "published_sha256": "9cbd672b57159205998d52864aed7395ed4b4591c387cbe36a7dc356561ac04b",
+      "git_blob": "eea8b893bc5a7d0893d9e51970db8512dc5a6108"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialHomogeneousMatrixSyzygyV1.json",
+      "original_sha256": "36d7101510b23c08c028b86a45e2af5aa08ca59cb261d7bec3fe06ae8056684e",
+      "published_sha256": "11ecbd76f895c07f07c85dd3f45b5585c32b915c776aec1445c9532b0981a694",
+      "git_blob": "b91455580659e4dc13b79912ff4682d126126b02"
+    },
+    {
+      "path": "verification/restart3/probes/PolynomialHomogeneousMatrixSyzygyV1.log",
+      "original_sha256": "8158c303c23fd7061d37598bbc57cd6eaf5cd91b45b1c470061068fe1ccee62e",
+      "published_sha256": "8158c303c23fd7061d37598bbc57cd6eaf5cd91b45b1c470061068fe1ccee62e",
+      "git_blob": "5310a2bb583a2805ff0dde5d8c6bd10fc14360de"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialHomogeneousMatrixSyzygy.json",
+      "original_sha256": "83e9078e57ece671ac16aeb4bb3414ccb736b2be2eb574b30e6ea3d2a4b771cf",
+      "published_sha256": "f48faacc2d8dd16e40a9f461ca6cb2b27dc947d25076f4658ca1129f23bd1952",
+      "git_blob": "0f22258d21e4ee53807fbae543a78ab79f71b45b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PolynomialHomogeneousMatrixSyzygy.log",
+      "original_sha256": "8158c303c23fd7061d37598bbc57cd6eaf5cd91b45b1c470061068fe1ccee62e",
+      "published_sha256": "8158c303c23fd7061d37598bbc57cd6eaf5cd91b45b1c470061068fe1ccee62e",
+      "git_blob": "5310a2bb583a2805ff0dde5d8c6bd10fc14360de"
+    },
+    {
+      "path": "RequestProject/Vasiu/OrderedLaurentShiftedBiproductHomology.lean",
+      "original_sha256": "9fe2b46bf2e5f41d66584ea8c678a559e106a58df894e46385c478490b4106c3",
+      "published_sha256": "9fe2b46bf2e5f41d66584ea8c678a559e106a58df894e46385c478490b4106c3",
+      "git_blob": "b905ced1c20b630378663a776aaf8fd5256e71b9"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentShiftedBiproductHomologyV2.json",
+      "original_sha256": "8bad97d6852b09ee4b0f55a25ee235988a99915ed3e5ae85e9e1229716a1d8b1",
+      "published_sha256": "48f60459e99f8f4680004d28e9efd94a584081e6cd6426aaee3b2da016cde0d9",
+      "git_blob": "9f1ee6769ced366535a83fcc82feea34c0112e7a"
+    },
+    {
+      "path": "verification/restart3/probes/OrderedLaurentShiftedBiproductHomologyV2.log",
+      "original_sha256": "a1eb441635093b4f81a05e8cf8db4c10657cba9b11c28daba31b2068066c385a",
+      "published_sha256": "a1eb441635093b4f81a05e8cf8db4c10657cba9b11c28daba31b2068066c385a",
+      "git_blob": "417169b8660ffaac21be7301bc38dabd2716ddf1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentShiftedBiproductHomology.json",
+      "original_sha256": "5e43fdeaf6f37faaee9e782b68f1032c15e92dfb4d8f635ef49e26fb5fd0a7ac",
+      "published_sha256": "7f3bf5fd7168bc0dd706d982b795df83eb0948f7a1a224509b26d5bbf7af854f",
+      "git_blob": "cc3613607e28095b8ecd870e3b5cd27f98ead777"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OrderedLaurentShiftedBiproductHomology.log",
+      "original_sha256": "a1eb441635093b4f81a05e8cf8db4c10657cba9b11c28daba31b2068066c385a",
+      "published_sha256": "a1eb441635093b4f81a05e8cf8db4c10657cba9b11c28daba31b2068066c385a",
+      "git_blob": "417169b8660ffaac21be7301bc38dabd2716ddf1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealLaurentQuotientSections.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealLaurentQuotientSectionsV3.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealLaurentQuotientSectionsV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveIdealLaurentQuotientScalar.lean",
+      "candidate": "verification/restart3/probes/ProjectiveIdealLaurentQuotientScalarV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveIdealLaurentQuotientScalarV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PolynomialHomogeneousMatrixSyzygy.lean",
+      "candidate": "verification/restart3/probes/PolynomialHomogeneousMatrixSyzygyV1.lean",
+      "receipt": "verification/restart3/probes/PolynomialHomogeneousMatrixSyzygyV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OrderedLaurentShiftedBiproductHomology.lean",
+      "candidate": "verification/restart3/probes/OrderedLaurentShiftedBiproductHomologyV2.lean",
+      "receipt": "verification/restart3/probes/OrderedLaurentShiftedBiproductHomologyV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

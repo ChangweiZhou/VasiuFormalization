@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OrderedLaurentShiftedBiproductHomologyV2",
+  "source_sha256": "9fe2b46bf2e5f41d66584ea8c678a559e106a58df894e46385c478490b4106c3",
+  "exit_code": 0,
+  "elapsed_seconds": 7.662879917988903,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OrderedLaurentShiftedBiproductHomologyV2.lean"
+  ],
+  "log": "verification/restart3/probes/OrderedLaurentShiftedBiproductHomologyV2.log"
+}
