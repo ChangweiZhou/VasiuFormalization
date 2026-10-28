@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffinePairDiagonalSurjectivityPredicateV1",
+  "source_sha256": "299f9eed7085642ad15a43b592d9b38f38f319295bd54f0a44c7c40a8d9fa3ea",
+  "exit_code": 0,
+  "elapsed_seconds": 3.614835412998218,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffinePairDiagonalSurjectivityPredicateV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffinePairDiagonalSurjectivityPredicateV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientStageTensorLiftSurjectiveMonotonicityV4",
+  "source_sha256": "0775c3e3a22774d2a177df048d89b4f9d4dbd02cda70d4eaf2f9bcf0dd1e9958",
+  "exit_code": 0,
+  "elapsed_seconds": 17.393532500995207,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientStageTensorLiftSurjectiveMonotonicityV4.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientStageTensorLiftSurjectiveMonotonicityV4.log"
+}
