@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCommonStageCommutativity",
+  "module": "RequestProject.Vasiu.OriginalCommonStageCommutativity",
+  "source_sha256": "88aecadcf42d7026dfc4ff60a188542efc30179e20f9ff43f8a2c7b91da8f65c",
+  "exit_code": 0,
+  "elapsed_seconds": 4.724853106003138,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCommonStageCommutativity.olean",
+    "RequestProject/Vasiu/OriginalCommonStageCommutativity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCommonStageCommutativity.log"
+}

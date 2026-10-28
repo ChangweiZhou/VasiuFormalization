@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCommonStageAssociativityV1",
+  "source_sha256": "f4161c4f23be39ef885862f52b408f37a8594411398aa1622d590b8544fda9a6",
+  "exit_code": 0,
+  "elapsed_seconds": 4.184254831001454,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCommonStageAssociativityV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCommonStageAssociativityV1.log"
+}

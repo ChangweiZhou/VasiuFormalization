@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCommonStageCommutativityV2",
+  "source_sha256": "88aecadcf42d7026dfc4ff60a188542efc30179e20f9ff43f8a2c7b91da8f65c",
+  "exit_code": 0,
+  "elapsed_seconds": 4.3706490070035215,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCommonStageCommutativityV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCommonStageCommutativityV2.log"
+}
