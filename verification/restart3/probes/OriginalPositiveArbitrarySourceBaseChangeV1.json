@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPositiveArbitrarySourceBaseChangeV1",
+  "source_sha256": "dae8bef15b9b5f1296161548daf126f1dc77e9d891cc770c94dec26ec87b77d5",
+  "exit_code": 0,
+  "elapsed_seconds": 11.268748689995846,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPositiveArbitrarySourceBaseChangeV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPositiveArbitrarySourceBaseChangeV1.log"
+}
