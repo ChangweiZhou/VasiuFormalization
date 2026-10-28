@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoordinateOpenInverseBridgeV2",
+  "source_sha256": "9275e0e7d30cc3990d1e394965eea6403cb8b6026ef121f83f4c7d68ba0b5c81",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5035285930061946,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoordinateOpenInverseBridgeV2.lean"
+  ],
+  "log": "verification/restart3/probes/CoordinateOpenInverseBridgeV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CoordinateOpenInverseBridge",
+  "module": "RequestProject.Vasiu.CoordinateOpenInverseBridge",
+  "source_sha256": "9275e0e7d30cc3990d1e394965eea6403cb8b6026ef121f83f4c7d68ba0b5c81",
+  "exit_code": 0,
+  "elapsed_seconds": 2.9519303320121253,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CoordinateOpenInverseBridge.olean",
+    "RequestProject/Vasiu/CoordinateOpenInverseBridge.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CoordinateOpenInverseBridge.log"
+}

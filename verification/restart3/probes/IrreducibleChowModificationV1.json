@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IrreducibleChowModificationV1",
+  "source_sha256": "0778e70f1d63d5fd128650d49b8fde532ff27cbbe62b338b6db2c983ea42d73c",
+  "exit_code": 0,
+  "elapsed_seconds": 6.172320971003501,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IrreducibleChowModificationV1.lean"
+  ],
+  "log": "verification/restart3/probes/IrreducibleChowModificationV1.log"
+}
