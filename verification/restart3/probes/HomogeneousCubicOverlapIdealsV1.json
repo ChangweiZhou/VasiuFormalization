@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousCubicOverlapIdealsV1",
+  "source_sha256": "17773bd9504e1e623ea7883680246eec175a5ec75f93bb42f02c219837c17f81",
+  "exit_code": 0,
+  "elapsed_seconds": 3.6177743680018466,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousCubicOverlapIdealsV1.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousCubicOverlapIdealsV1.log"
+}
