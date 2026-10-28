@@ -1,0 +1,99 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 230,
+  "parent_commit": "844accf9e5ab5c9f01b4269d5a7fc64fc6cb8cac",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE231.md",
+      "original_sha256": "2e4627a3d939e4200b08fc5458b6f3ea7607c6aa1ae5c64d59f3b12a3d8694ee",
+      "published_sha256": "2e4627a3d939e4200b08fc5458b6f3ea7607c6aa1ae5c64d59f3b12a3d8694ee",
+      "git_blob": "ff5ec28c4b495266cbc5f9f345666db9bbe1b4fc"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientStageScalarMapPushout.lean",
+      "original_sha256": "2bb6639477fa21cb4741a8fec62f8f35bc684f45f75e3cd3bdaae6cfbeb40c1c",
+      "published_sha256": "2bb6639477fa21cb4741a8fec62f8f35bc684f45f75e3cd3bdaae6cfbeb40c1c",
+      "git_blob": "6ae09653827c9d76e3e7953eb5d47808165023dd"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageScalarMapPushoutV2.json",
+      "original_sha256": "021c27771ef46e601ae6820419afeef73a1e85c430e1764af918a194ad372fa5",
+      "published_sha256": "0691e52c168655fc73a3711805df9a1a9ac5fa9f6394d34eecc9f856eaf0f262",
+      "git_blob": "e612d596726d02e3097b60e661288d8976a4c576"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageScalarMapPushoutV2.log",
+      "original_sha256": "bcc9482167cf0a7155a7364108c534e6262013e04ec83417ff01b42a1ae2a9bc",
+      "published_sha256": "bcc9482167cf0a7155a7364108c534e6262013e04ec83417ff01b42a1ae2a9bc",
+      "git_blob": "fbc9b683e16cef4066bd67ac47b156def11f998b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageScalarMapPushout.json",
+      "original_sha256": "070d824705a328b11e9986398d63ab2122b00ac64469bfd22ee31b2ffedb4572",
+      "published_sha256": "b677f50cae23d75e213c0056baf8044f91e4952de4a1a9e6f0dc7952de16ff02",
+      "git_blob": "58f2685ed389d14f007b017fef1a07eb0dcceb26"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CoefficientStageScalarMapPushout.log",
+      "original_sha256": "bcc9482167cf0a7155a7364108c534e6262013e04ec83417ff01b42a1ae2a9bc",
+      "published_sha256": "bcc9482167cf0a7155a7364108c534e6262013e04ec83417ff01b42a1ae2a9bc",
+      "git_blob": "fbc9b683e16cef4066bd67ac47b156def11f998b"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientStageRightFlattenIso.lean",
+      "original_sha256": "88fa1ec5248ed7874ebf99255bba89b7263ed074397028b1f8a47b0b64a8cc45",
+      "published_sha256": "88fa1ec5248ed7874ebf99255bba89b7263ed074397028b1f8a47b0b64a8cc45",
+      "git_blob": "7d7132b800cd19c5e3cc4ddd3e635782bbe9543c"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageRightFlattenIsoV2.json",
+      "original_sha256": "d6e1d8d4b24f6f77b0eb25eebd291e528aea66aef5557126a099fe6fa70bbf81",
+      "published_sha256": "980ee6f00f5c6c2d031ef5287152a32f6d4a08b98ff4b44f5e9e36006ad6896b",
+      "git_blob": "c6d488b6329c2d11e0fb4f38557e0f2048e7ff46"
+    },
+    {
+      "path": "verification/restart3/probes/CoefficientStageRightFlattenIsoV2.log",
+      "original_sha256": "28069d5f2d5ae84ac03b34c95d206098e3cda929c93d7423622375e34fa8b388",
+      "published_sha256": "28069d5f2d5ae84ac03b34c95d206098e3cda929c93d7423622375e34fa8b388",
+      "git_blob": "a823b7b693f616a2daa8f8e249f1ef0cb34ff4c8"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoherentTensorCoefficientNaturality.lean",
+      "original_sha256": "4db189535ea65156bb63fc5f7e38c100b60cee80d26c707cb33dcee6bfa21da3",
+      "published_sha256": "4db189535ea65156bb63fc5f7e38c100b60cee80d26c707cb33dcee6bfa21da3",
+      "git_blob": "e6bfc25b1fa81dbe2e04944b0404ce149af5e506"
+    },
+    {
+      "path": "verification/restart3/probes/CoherentTensorCoefficientNaturalityV2.json",
+      "original_sha256": "d41e222d226cba6dbbef7bba549f52ce734a2609b14b45e5afd6d7166ed8f3b2",
+      "published_sha256": "35f93c000f7f29bd486741aac6d8388e7cf9da05ac48f10c40aa2a45de51e7f6",
+      "git_blob": "7152bee492100ba553458aa35c7e09ce57e9db76"
+    },
+    {
+      "path": "verification/restart3/probes/CoherentTensorCoefficientNaturalityV2.log",
+      "original_sha256": "c9dffdac4a49089c40f31959c2373634ad06aa3fb590125d381d9333f046570d",
+      "published_sha256": "c9dffdac4a49089c40f31959c2373634ad06aa3fb590125d381d9333f046570d",
+      "git_blob": "ffb0da0d812c11b080edc285d54d4b84f6c967e5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CoefficientStageScalarMapPushout.lean",
+      "candidate": "verification/restart3/probes/CoefficientStageScalarMapPushoutV2.lean",
+      "receipt": "verification/restart3/probes/CoefficientStageScalarMapPushoutV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CoefficientStageRightFlattenIso.lean",
+      "candidate": "verification/restart3/probes/CoefficientStageRightFlattenIsoV2.lean",
+      "receipt": "verification/restart3/probes/CoefficientStageRightFlattenIsoV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CoherentTensorCoefficientNaturality.lean",
+      "candidate": "verification/restart3/probes/CoherentTensorCoefficientNaturalityV2.lean",
+      "receipt": "verification/restart3/probes/CoherentTensorCoefficientNaturalityV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
