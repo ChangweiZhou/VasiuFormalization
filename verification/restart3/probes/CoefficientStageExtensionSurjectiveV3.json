@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CoefficientStageExtensionSurjectiveV3",
+  "source_sha256": "5913fd9c795792340fb1812d65352b47bb639c81072faf5d3f090edc17bd96c8",
+  "exit_code": 0,
+  "elapsed_seconds": 6.192590725993796,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CoefficientStageExtensionSurjectiveV3.lean"
+  ],
+  "log": "verification/restart3/probes/CoefficientStageExtensionSurjectiveV3.log"
+}

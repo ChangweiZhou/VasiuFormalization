@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalInverseFiniteCoefficientDescentV2",
+  "source_sha256": "2c38ef570cdcf9cbd3e4098010dbc8bba9b442ba2d354326e5456a058c3b7604",
+  "exit_code": 0,
+  "elapsed_seconds": 5.136993790001725,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalInverseFiniteCoefficientDescentV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalInverseFiniteCoefficientDescentV2.log"
+}
