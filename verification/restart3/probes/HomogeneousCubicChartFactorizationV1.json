@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousCubicChartFactorizationV1",
+  "source_sha256": "1b1eb84cc4958a0688a175af59649ec0ab63d3f0db12aab419642354b7941f48",
+  "exit_code": 0,
+  "elapsed_seconds": 4.6122049409968895,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousCubicChartFactorizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousCubicChartFactorizationV1.log"
+}

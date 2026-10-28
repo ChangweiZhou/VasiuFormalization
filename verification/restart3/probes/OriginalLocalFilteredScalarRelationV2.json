@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalLocalFilteredScalarRelationV2",
+  "source_sha256": "22b344d2635d03b669e196d3aaae16f7f4bed4d1057290080fa1bb88be791c86",
+  "exit_code": 0,
+  "elapsed_seconds": 7.764386426999408,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalLocalFilteredScalarRelationV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalLocalFilteredScalarRelationV2.log"
+}

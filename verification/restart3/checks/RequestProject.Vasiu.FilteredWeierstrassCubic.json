@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FilteredWeierstrassCubic",
+  "module": "RequestProject.Vasiu.FilteredWeierstrassCubic",
+  "source_sha256": "4ffa40b7e4508443ac76c31a797b6e3b4c7247c8cb84b4941dc20c689371d2c5",
+  "exit_code": 0,
+  "elapsed_seconds": 2.6740718520013615,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FilteredWeierstrassCubic.olean",
+    "RequestProject/Vasiu/FilteredWeierstrassCubic.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FilteredWeierstrassCubic.log"
+}

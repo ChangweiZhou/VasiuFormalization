@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalLocalFilteredScalarRelation",
+  "module": "RequestProject.Vasiu.OriginalLocalFilteredScalarRelation",
+  "source_sha256": "22b344d2635d03b669e196d3aaae16f7f4bed4d1057290080fa1bb88be791c86",
+  "exit_code": 0,
+  "elapsed_seconds": 8.183673102001194,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalLocalFilteredScalarRelation.olean",
+    "RequestProject/Vasiu/OriginalLocalFilteredScalarRelation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalLocalFilteredScalarRelation.log"
+}
