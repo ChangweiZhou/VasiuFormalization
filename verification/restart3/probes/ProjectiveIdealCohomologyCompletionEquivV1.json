@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealCohomologyCompletionEquivV1",
+  "source_sha256": "b933f090810b4f9003afbc06b9e0585fa778a5bd59afa3920cc897b059225515",
+  "exit_code": 0,
+  "elapsed_seconds": 9.303551771008642,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealCohomologyCompletionEquivV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealCohomologyCompletionEquivV1.log"
+}
