@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RegularFrameHomCancellation",
+  "module": "RequestProject.Vasiu.RegularFrameHomCancellation",
+  "source_sha256": "6add75e382faa25ab086c183a38b8f9c4f455be11c1407ae9d3344d927bfc675",
+  "exit_code": 0,
+  "elapsed_seconds": 4.755787935999251,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RegularFrameHomCancellation.olean",
+    "RequestProject/Vasiu/RegularFrameHomCancellation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RegularFrameHomCancellation.log"
+}

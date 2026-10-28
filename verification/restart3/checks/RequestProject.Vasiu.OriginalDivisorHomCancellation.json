@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalDivisorHomCancellation",
+  "module": "RequestProject.Vasiu.OriginalDivisorHomCancellation",
+  "source_sha256": "af55eeb57762e209836d202685102f939f2ef652c0904f9b96cd4224dc8469d0",
+  "exit_code": 0,
+  "elapsed_seconds": 5.963049400997988,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalDivisorHomCancellation.olean",
+    "RequestProject/Vasiu/OriginalDivisorHomCancellation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalDivisorHomCancellation.log"
+}
