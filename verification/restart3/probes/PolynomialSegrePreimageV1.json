@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomialSegrePreimageV1",
+  "source_sha256": "f4332febaa78ae8042229ca1234e22c6dea35e48fd20fd3df40c52ff135c8261",
+  "exit_code": 0,
+  "elapsed_seconds": 5.027921945991693,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomialSegrePreimageV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomialSegrePreimageV1.log"
+}
