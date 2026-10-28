@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMonomialBasisExtensionV1",
+  "source_sha256": "9cad756d8e7c36199c5ba1976024861729429fe26837505f44af9ee6aaa7ac89",
+  "exit_code": 0,
+  "elapsed_seconds": 10.554438845996629,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMonomialBasisExtensionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMonomialBasisExtensionV1.log"
+}
