@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedOriginalModuleBaseChangeV1",
+  "source_sha256": "bf92bf8e8c00a0646ab98b4454b1b961dad23da97847daa18817e36e0c1dbe18",
+  "exit_code": 0,
+  "elapsed_seconds": 15.545828289999918,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedOriginalModuleBaseChangeV1.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedOriginalModuleBaseChangeV1.log"
+}

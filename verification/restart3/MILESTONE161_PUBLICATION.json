@@ -1,0 +1,111 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 160,
+  "parent_commit": "666afcbe26045862b9eefee2696ee9643d05d3dc",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE161.md",
+      "original_sha256": "7c691afe7dea41486eb14bd31e369499b0b032fa2993dfae9822d3a0a9ed263c",
+      "published_sha256": "7c691afe7dea41486eb14bd31e369499b0b032fa2993dfae9822d3a0a9ed263c",
+      "git_blob": "7bf1203654a5949631e206b3b63c9e1bd380133c"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalRealizationIso.lean",
+      "original_sha256": "25e4db91e355727bb19be7a55a453dfb6ddc0ea5c801ff84277e2e97c5a7e639",
+      "published_sha256": "25e4db91e355727bb19be7a55a453dfb6ddc0ea5c801ff84277e2e97c5a7e639",
+      "git_blob": "8a77f3ba7a4f37816a5f060a98c9b940d7eeb454"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalRealizationIsoV1.json",
+      "original_sha256": "a8974b94518c80bbfee7ad0d38f4fae33bfcf07f5a59efd0580c3646715236cc",
+      "published_sha256": "6276e078471dc7834ae6589b7e47ea881ac90c6757d35b5476912f71aa7a4149",
+      "git_blob": "100bc2249879f3a50bb18626206ed415e6719b3e"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalRealizationIsoV1.log",
+      "original_sha256": "8e4b77b763419da5de8790f194058c71a6394c34f9e4794c38676c1b3009f60e",
+      "published_sha256": "8e4b77b763419da5de8790f194058c71a6394c34f9e4794c38676c1b3009f60e",
+      "git_blob": "646777e8826ad902903c3f0aff0ab8f35164dc64"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalRealizationIso.json",
+      "original_sha256": "93811794cd5154f709ab736b291dc8defda016f7ea7ba9b652a62fba3e0f5fb4",
+      "published_sha256": "377666214a8a5b3c50364a23c818589e6c91cc050d3e910f24fca98e0c9a7eb9",
+      "git_blob": "f817c4cf3ce3275bc58f28a4a7115e9c25cc3026"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalRealizationIso.log",
+      "original_sha256": "8e4b77b763419da5de8790f194058c71a6394c34f9e4794c38676c1b3009f60e",
+      "published_sha256": "8e4b77b763419da5de8790f194058c71a6394c34f9e4794c38676c1b3009f60e",
+      "git_blob": "646777e8826ad902903c3f0aff0ab8f35164dc64"
+    },
+    {
+      "path": "RequestProject/Vasiu/CanonicalBaseChangeModuleNaturality.lean",
+      "original_sha256": "0b56d7ea047e468c1f6d8c702d06fb67f27686550bbdb109b4efc4c916820175",
+      "published_sha256": "0b56d7ea047e468c1f6d8c702d06fb67f27686550bbdb109b4efc4c916820175",
+      "git_blob": "57460283b0fbf95f7489be9554209c5386e1a5bf"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalBaseChangeModuleNaturalityV1.json",
+      "original_sha256": "e93ada5042d4c897ec62a2d424270c5242ab5756714dc76e17ce3863382409fd",
+      "published_sha256": "92ac9a020cadef2e2e1ec195df9142adcf95894618bfdea24a56a5c861bd3429",
+      "git_blob": "642606c9cfce3e32d6b8dc12bb15a40fd5344cdf"
+    },
+    {
+      "path": "verification/restart3/probes/CanonicalBaseChangeModuleNaturalityV1.log",
+      "original_sha256": "76a7585fd0c14544d84e12585f3d0772c1a40d122b1bca5c43b6a82b74522738",
+      "published_sha256": "76a7585fd0c14544d84e12585f3d0772c1a40d122b1bca5c43b6a82b74522738",
+      "git_blob": "81e0978d37ee87d06a06ab82d312fe4d43f42651"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalBaseChangeModuleNaturality.json",
+      "original_sha256": "d732a72e7aaa98906b55c0b02d3fb62434feb7259af616818070fede1ac2e8e7",
+      "published_sha256": "17d330815edd0617296419e4daed80f4526bed0dfe5e9d778bfd444eb691e9ea",
+      "git_blob": "5a298e1c7f12bd5398979ae2b773f77ae08ed1ac"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CanonicalBaseChangeModuleNaturality.log",
+      "original_sha256": "76a7585fd0c14544d84e12585f3d0772c1a40d122b1bca5c43b6a82b74522738",
+      "published_sha256": "76a7585fd0c14544d84e12585f3d0772c1a40d122b1bca5c43b6a82b74522738",
+      "git_blob": "81e0978d37ee87d06a06ab82d312fe4d43f42651"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalizedOriginalModuleBaseChange.lean",
+      "original_sha256": "bf92bf8e8c00a0646ab98b4454b1b961dad23da97847daa18817e36e0c1dbe18",
+      "published_sha256": "bf92bf8e8c00a0646ab98b4454b1b961dad23da97847daa18817e36e0c1dbe18",
+      "git_blob": "c20d8acd46b8d39773a00929f770007e23c5806a"
+    },
+    {
+      "path": "verification/restart3/probes/LocalizedOriginalModuleBaseChangeV1.json",
+      "original_sha256": "4296cfcecf5e40a506037e4332b52ef3d009f038729e2dfda8aec36f43a56e4b",
+      "published_sha256": "3cc10bc8b915b06815dbb237e30f7b5ac8a5263602f5b38ef3caa5e674eec45b",
+      "git_blob": "b38e5f30add9975fdeb9d0c9acad4a3889157f8d"
+    },
+    {
+      "path": "verification/restart3/probes/LocalizedOriginalModuleBaseChangeV1.log",
+      "original_sha256": "fa07506f24af0fb6419fa762745255be2ed67dd5d0afc2a9f4a3e446b4b5cef6",
+      "published_sha256": "fa07506f24af0fb6419fa762745255be2ed67dd5d0afc2a9f4a3e446b4b5cef6",
+      "git_blob": "49bf500712a8b427c80fce05895be0e06edb134d"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CanonicalRealizationIso.lean",
+      "candidate": "verification/restart3/probes/CanonicalRealizationIsoV1.lean",
+      "receipt": "verification/restart3/probes/CanonicalRealizationIsoV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CanonicalBaseChangeModuleNaturality.lean",
+      "candidate": "verification/restart3/probes/CanonicalBaseChangeModuleNaturalityV1.lean",
+      "receipt": "verification/restart3/probes/CanonicalBaseChangeModuleNaturalityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/LocalizedOriginalModuleBaseChange.lean",
+      "candidate": "verification/restart3/probes/LocalizedOriginalModuleBaseChangeV1.lean",
+      "receipt": "verification/restart3/probes/LocalizedOriginalModuleBaseChangeV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
