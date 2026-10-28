@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ResidueExtensionStageV3",
+  "source_sha256": "33218476d2ace7042f12412aba08104b68f3183a886205a0c4101b6fece682d0",
+  "exit_code": 0,
+  "elapsed_seconds": 5.183449752992601,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ResidueExtensionStageV3.lean"
+  ],
+  "log": "verification/restart3/probes/ResidueExtensionStageV3.log"
+}
