@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalCompletionResiduePointV3",
+  "source_sha256": "d0c380c0f0a009c257d3610a21be80c7f2d10eaecfac244e090d1e37323616ab",
+  "exit_code": 0,
+  "elapsed_seconds": 2.9713866429956397,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalCompletionResiduePointV3.lean"
+  ],
+  "log": "verification/restart3/probes/LocalCompletionResiduePointV3.log"
+}
