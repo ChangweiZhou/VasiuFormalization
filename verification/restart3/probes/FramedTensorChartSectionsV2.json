@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FramedTensorChartSectionsV2",
+  "source_sha256": "db9c8e60fb2860cd13a7c2c8683088b969109c4df0c20ab009089e79d418092f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.926765872998658,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FramedTensorChartSectionsV2.lean"
+  ],
+  "log": "verification/restart3/probes/FramedTensorChartSectionsV2.log"
+}

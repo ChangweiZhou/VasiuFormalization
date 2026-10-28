@@ -1,0 +1,64 @@
+{
+  "status": "checked; publication pending approval at predecessor M109",
+  "parent_milestone": 111,
+  "parent_commit": "72eec70acf11e75fee2b821f6230813640f2bbaf",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE112.md",
+      "original_sha256": "d6350f3be68743feaeca74484e51261ae08522d05be0d482e8231f278b144621",
+      "published_sha256": "d6350f3be68743feaeca74484e51261ae08522d05be0d482e8231f278b144621",
+      "git_blob": "6e7ff22f5e17fdea347b57a059509aa0c76cf890"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalDivisorFiniteFlatCechCover.lean",
+      "original_sha256": "d26d13c93706221091230ee1967a1fd9dbbd4b8c677a1998767cee98574d8c54",
+      "published_sha256": "d26d13c93706221091230ee1967a1fd9dbbd4b8c677a1998767cee98574d8c54",
+      "git_blob": "41ea1b97e98013da879c6bdd5107a08bea083d6f"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalDivisorFiniteFlatCechCoverV2.json",
+      "original_sha256": "763f088c4b528cfc6ad2664bb66d75e272b9a15884868f8ea27adc6bf7862660",
+      "published_sha256": "ecf65333c7dbe164b46055179954f62de3632413a699c9fcbb0e2896495d6d94",
+      "git_blob": "1b13babcb5b36f55289d8375d87ff54f321b598b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalDivisorFiniteFlatCechCoverV2.log",
+      "original_sha256": "088a763a2b75661ce23ac463fd0df101b93db3e249d92b91775a5e9f88036e74",
+      "published_sha256": "088a763a2b75661ce23ac463fd0df101b93db3e249d92b91775a5e9f88036e74",
+      "git_blob": "29b9edc1091edc674ee678ac778f9e39792baeaa"
+    },
+    {
+      "path": "RequestProject/Vasiu/FramedTensorChartSections.lean",
+      "original_sha256": "db9c8e60fb2860cd13a7c2c8683088b969109c4df0c20ab009089e79d418092f",
+      "published_sha256": "db9c8e60fb2860cd13a7c2c8683088b969109c4df0c20ab009089e79d418092f",
+      "git_blob": "231f9a253291fd59ad3c9e80afe89b959636c29b"
+    },
+    {
+      "path": "verification/restart3/probes/FramedTensorChartSectionsV2.json",
+      "original_sha256": "a8d2dc5a7df5104670442111b076c42b4d36d6861b331d8b8cfb6596473dbcdb",
+      "published_sha256": "506c521c38ac9cabba0a03592e16fb4e58bc7853cfe806ce551f1df3d1738ffd",
+      "git_blob": "7922967c0f99cd5aea163c1000a87f42842d235a"
+    },
+    {
+      "path": "verification/restart3/probes/FramedTensorChartSectionsV2.log",
+      "original_sha256": "904b280c332f919d42f9f57434cf40cf090144538fd057db5feb953938a51b90",
+      "published_sha256": "904b280c332f919d42f9f57434cf40cf090144538fd057db5feb953938a51b90",
+      "git_blob": "119cd81a2afeec3d16ccadb2a996a7d96bcd21d6"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalDivisorFiniteFlatCechCover.lean",
+      "candidate": "verification/restart3/probes/OriginalDivisorFiniteFlatCechCoverV2.lean",
+      "receipt": "verification/restart3/probes/OriginalDivisorFiniteFlatCechCoverV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FramedTensorChartSections.lean",
+      "candidate": "verification/restart3/probes/FramedTensorChartSectionsV2.lean",
+      "receipt": "verification/restart3/probes/FramedTensorChartSectionsV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
