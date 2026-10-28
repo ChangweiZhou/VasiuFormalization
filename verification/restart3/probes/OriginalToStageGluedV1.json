@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalToStageGluedV1",
+  "source_sha256": "780a87cec4c2f760496916ac2f02aeeef9ecc013e70813591aed2f2fd2453602",
+  "exit_code": 0,
+  "elapsed_seconds": 7.519561111002986,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalToStageGluedV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalToStageGluedV1.log"
+}

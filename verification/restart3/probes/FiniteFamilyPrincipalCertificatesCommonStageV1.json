@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteFamilyPrincipalCertificatesCommonStageV1",
+  "source_sha256": "bb6c7a3b21d1535fd91861292dbdb22526ac596e88c09b036012e0b8899b1387",
+  "exit_code": 0,
+  "elapsed_seconds": 8.553555387996312,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteFamilyPrincipalCertificatesCommonStageV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteFamilyPrincipalCertificatesCommonStageV1.log"
+}
