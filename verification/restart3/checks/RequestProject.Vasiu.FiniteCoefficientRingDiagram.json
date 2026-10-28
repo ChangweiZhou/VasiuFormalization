@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FiniteCoefficientRingDiagram",
+  "module": "RequestProject.Vasiu.FiniteCoefficientRingDiagram",
+  "source_sha256": "e5c36e06bbada70bea966f699a4a813cae707362d5bc503ebc6366323b3bb0e2",
+  "exit_code": 0,
+  "elapsed_seconds": 1.9718983530037804,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FiniteCoefficientRingDiagram.olean",
+    "RequestProject/Vasiu/FiniteCoefficientRingDiagram.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FiniteCoefficientRingDiagram.log"
+}

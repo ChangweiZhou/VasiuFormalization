@@ -1,0 +1,12 @@
+'VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlasStructure_locallyOfFinitePresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlasGlued_quasiSeparatedSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlasStructure_quasiCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.FiniteAffineRestrictionFunctorData.stageAtlasStructure_quasiSeparated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
