@@ -1,0 +1,64 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 270,
+  "parent_commit": "9a325fdd4b7512f95b0ca9c1b0f8a3dd87ccb2cb",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE271.md",
+      "original_sha256": "84580b8f9b7cbceb8674f1d680d6051a508619b655ca1e92918c614ea6e18e14",
+      "published_sha256": "84580b8f9b7cbceb8674f1d680d6051a508619b655ca1e92918c614ea6e18e14",
+      "git_blob": "0ae1c42bbacf3cb491784dd87d5ff2efa61a249b"
+    },
+    {
+      "path": "RequestProject/Vasiu/SchematicImageOpenRestriction.lean",
+      "original_sha256": "0625f19928f366a66cda0c3e9a49e57bde14cbc1b925361c3cd99a80229bba17",
+      "published_sha256": "0625f19928f366a66cda0c3e9a49e57bde14cbc1b925361c3cd99a80229bba17",
+      "git_blob": "5767bef5fc2480e8a3bdf3ff2a5a5b2e765baf4c"
+    },
+    {
+      "path": "verification/restart3/probes/SchematicImageOpenRestrictionV1.json",
+      "original_sha256": "f501dece55ac495510e992305c8bdc1c1efc2dd89e0e687b04b38c9a0b00ccbf",
+      "published_sha256": "319534f2833e073d1b9506687c40f9fb7a9d683946bbd15bf327d0ef1ce92344",
+      "git_blob": "5f7a033fd903842820eb8799dca50ace49b5866e"
+    },
+    {
+      "path": "verification/restart3/probes/SchematicImageOpenRestrictionV1.log",
+      "original_sha256": "02a67ac032fc90c9208893aa77043f347620fbf102f54c96a623f2b2746463ac",
+      "published_sha256": "02a67ac032fc90c9208893aa77043f347620fbf102f54c96a623f2b2746463ac",
+      "git_blob": "6664bf88ddd3cda5d8cbbd5c5e96463ee23759ab"
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherianIrreducibleClosedCover.lean",
+      "original_sha256": "862e1616532be56e765331b962a20dc79383146558cf0c04ce5c4cde51339735",
+      "published_sha256": "862e1616532be56e765331b962a20dc79383146558cf0c04ce5c4cde51339735",
+      "git_blob": "a46df016ec2b7ab8b2be60046df532480e76d870"
+    },
+    {
+      "path": "verification/restart3/probes/NoetherianIrreducibleClosedCoverV3.json",
+      "original_sha256": "087ab5e7957989d8907676283188f993a50da5594a74e99a1f7c2acb7c893852",
+      "published_sha256": "100a9147f305a820b876871d10dcda9fb1bc5fa8711747f5fb6d863839d491bf",
+      "git_blob": "76affa9bce677d7d7979cb75c657d6f544af5ab4"
+    },
+    {
+      "path": "verification/restart3/probes/NoetherianIrreducibleClosedCoverV3.log",
+      "original_sha256": "78f80f992d289402dfd945b2f1924fe2714b1af37f5e306966c42be1a48e5110",
+      "published_sha256": "78f80f992d289402dfd945b2f1924fe2714b1af37f5e306966c42be1a48e5110",
+      "git_blob": "79e80bd031f5b05994234f8070d8206da5126973"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SchematicImageOpenRestriction.lean",
+      "candidate": "verification/restart3/probes/SchematicImageOpenRestrictionV1.lean",
+      "receipt": "verification/restart3/probes/SchematicImageOpenRestrictionV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NoetherianIrreducibleClosedCover.lean",
+      "candidate": "verification/restart3/probes/NoetherianIrreducibleClosedCoverV3.lean",
+      "receipt": "verification/restart3/probes/NoetherianIrreducibleClosedCoverV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
