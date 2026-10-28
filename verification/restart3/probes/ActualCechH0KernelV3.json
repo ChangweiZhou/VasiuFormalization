@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualCechH0KernelV3",
+  "source_sha256": "4dfb530ca2327133feb57a65e1e914be4b4d7a4d22d3d38ddf1c3abaaa138e23",
+  "exit_code": 0,
+  "elapsed_seconds": 6.197514449000664,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualCechH0KernelV3.lean"
+  ],
+  "log": "verification/restart3/probes/ActualCechH0KernelV3.log"
+}
