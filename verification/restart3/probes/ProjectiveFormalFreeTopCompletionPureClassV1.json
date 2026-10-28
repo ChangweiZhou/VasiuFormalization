@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveFormalFreeTopCompletionPureClassV1",
+  "source_sha256": "2933c3889c222f107253c0c291a9c9edd2022ab5e0b1a804c33c4a36d347c6f2",
+  "exit_code": 0,
+  "elapsed_seconds": 11.715759357000934,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveFormalFreeTopCompletionPureClassV1.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveFormalFreeTopCompletionPureClassV1.log"
+}
