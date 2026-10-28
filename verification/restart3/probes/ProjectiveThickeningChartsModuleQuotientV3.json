@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveThickeningChartsModuleQuotientV3",
+  "source_sha256": "1d9c84fd7dc7851e215d7f774905278ce114f265561b2059e52104df758be6ff",
+  "exit_code": 0,
+  "elapsed_seconds": 4.663460201001726,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveThickeningChartsModuleQuotientV3.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveThickeningChartsModuleQuotientV3.log"
+}
