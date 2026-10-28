@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealPowerLaurentModuleComparisonMkV6",
+  "source_sha256": "f85b41105c58dbc34642849f8e18e06a2aeb5cb7e9db260b809f14d6f78711d0",
+  "exit_code": 0,
+  "elapsed_seconds": 16.900962847008486,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealPowerLaurentModuleComparisonMkV6.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealPowerLaurentModuleComparisonMkV6.log"
+}
