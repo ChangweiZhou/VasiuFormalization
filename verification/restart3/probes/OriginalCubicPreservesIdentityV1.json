@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCubicPreservesIdentityV1",
+  "source_sha256": "e0f07b9a0d2b8551fca340fd5c695b938e738c0461ee9794d63f3c4d996ae907",
+  "exit_code": 0,
+  "elapsed_seconds": 8.375999812000373,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCubicPreservesIdentityV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCubicPreservesIdentityV1.log"
+}

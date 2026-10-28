@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalLocallyNoetherianDirectCubicModelV1",
+  "source_sha256": "2291c3fdd23f6e35911d7e5cb92931c0e9dda6a5d50af8761bdaa4b91f0f823f",
+  "exit_code": 0,
+  "elapsed_seconds": 12.69719704399904,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalLocallyNoetherianDirectCubicModelV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalLocallyNoetherianDirectCubicModelV1.log"
+}
