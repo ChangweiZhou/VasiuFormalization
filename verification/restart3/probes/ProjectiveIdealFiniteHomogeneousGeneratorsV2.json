@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealFiniteHomogeneousGeneratorsV2",
+  "source_sha256": "862b816564a764c4e34d003dce6eadf3e13f873b74145515275f21444f5d51e7",
+  "exit_code": 0,
+  "elapsed_seconds": 4.827231864997884,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealFiniteHomogeneousGeneratorsV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealFiniteHomogeneousGeneratorsV2.log"
+}

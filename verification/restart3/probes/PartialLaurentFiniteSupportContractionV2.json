@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PartialLaurentFiniteSupportContractionV2",
+  "source_sha256": "4476e2a2316e29ab58cd1736de0cfa62321f466a6f7def8c479253a64c8ce1e1",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0663886120019015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PartialLaurentFiniteSupportContractionV2.lean"
+  ],
+  "log": "verification/restart3/probes/PartialLaurentFiniteSupportContractionV2.log"
+}

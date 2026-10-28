@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealAllChartDenominatorV3",
+  "source_sha256": "d3bd8ba020f85fb058bc48e390845fbb99865c0cef0e4679591de73ed21591e2",
+  "exit_code": 0,
+  "elapsed_seconds": 6.668798779006465,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealAllChartDenominatorV3.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealAllChartDenominatorV3.log"
+}
