@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FlatCokernelLeftKernelTensorV3",
+  "source_sha256": "2e7d0bfb881cb4778df0e2f3b03f5dc7e7ab84a243fc299844464e4028f39a73",
+  "exit_code": 0,
+  "elapsed_seconds": 4.7158315050000965,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FlatCokernelLeftKernelTensorV3.lean"
+  ],
+  "log": "verification/restart3/probes/FlatCokernelLeftKernelTensorV3.log"
+}

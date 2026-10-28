@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IdentityDistinguishedFramedSupportCoverV2",
+  "source_sha256": "d198b0de08696d86c63cf1a744ae52a04d1dacbdab8818751ba2a683bb6aab82",
+  "exit_code": 0,
+  "elapsed_seconds": 5.090191846997186,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IdentityDistinguishedFramedSupportCoverV2.lean"
+  ],
+  "log": "verification/restart3/probes/IdentityDistinguishedFramedSupportCoverV2.log"
+}
