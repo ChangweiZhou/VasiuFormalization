@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealOrderedGlobalRestrictionV5",
+  "source_sha256": "964df09b9aba40fa69e0f5b49d87620fa3769b39fbf37c927e8c9c48b15d747a",
+  "exit_code": 0,
+  "elapsed_seconds": 28.504671308997786,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealOrderedGlobalRestrictionV5.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealOrderedGlobalRestrictionV5.log"
+}

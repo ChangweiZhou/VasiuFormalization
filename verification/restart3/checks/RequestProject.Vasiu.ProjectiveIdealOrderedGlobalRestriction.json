@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ProjectiveIdealOrderedGlobalRestriction",
+  "module": "RequestProject.Vasiu.ProjectiveIdealOrderedGlobalRestriction",
+  "source_sha256": "964df09b9aba40fa69e0f5b49d87620fa3769b39fbf37c927e8c9c48b15d747a",
+  "exit_code": 0,
+  "elapsed_seconds": 23.488568729997496,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ProjectiveIdealOrderedGlobalRestriction.olean",
+    "RequestProject/Vasiu/ProjectiveIdealOrderedGlobalRestriction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveIdealOrderedGlobalRestriction.log"
+}

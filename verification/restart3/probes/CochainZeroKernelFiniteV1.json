@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CochainZeroKernelFiniteV1",
+  "source_sha256": "679abe1bbfdc1a0c30fb7b80f75f2eebc958938606f278f3fec01e206cefe775",
+  "exit_code": 0,
+  "elapsed_seconds": 3.3448322089971043,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CochainZeroKernelFiniteV1.lean"
+  ],
+  "log": "verification/restart3/probes/CochainZeroKernelFiniteV1.log"
+}

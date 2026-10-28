@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProjectiveIdealOrderedQuotientMapV4",
+  "source_sha256": "c4bf01d310039a3b1fc19b20963998855774bdedd512b13c5deb38e4a3c1f09e",
+  "exit_code": 0,
+  "elapsed_seconds": 11.28053236399137,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProjectiveIdealOrderedQuotientMapV4.lean"
+  ],
+  "log": "verification/restart3/probes/ProjectiveIdealOrderedQuotientMapV4.log"
+}
