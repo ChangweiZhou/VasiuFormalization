@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FilteredCubicNativeChartInverseReadback",
+  "module": "RequestProject.Vasiu.FilteredCubicNativeChartInverseReadback",
+  "source_sha256": "474e2cec00231f8aa3843abff8cfc782745ca275363e2a2ed0587649cb9b00e7",
+  "exit_code": 0,
+  "elapsed_seconds": 8.966517551001743,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FilteredCubicNativeChartInverseReadback.olean",
+    "RequestProject/Vasiu/FilteredCubicNativeChartInverseReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FilteredCubicNativeChartInverseReadback.log"
+}
