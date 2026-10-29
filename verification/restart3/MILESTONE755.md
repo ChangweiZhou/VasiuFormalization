@@ -1,0 +1,5 @@
+# M755 — Residual change-matrix invertibility from actual columns
+
+Two native index homomorphisms with actual column equations determine an invertible residual-three matrix whenever the target index homomorphism is injective. This proves invertibility from the column/readback hypotheses rather than taking an invertible matrix as input. Producing the columns geometrically remains a separate application.
+
+ResidualThreeIndexMatrix V3 checked exit 0 in 3.37 seconds and exact production importer in 2.90 seconds. Standard axioms and exact successful hash retained. V1 hit the unchanged 200000-heartbeat cap due to unconstrained matrix elaboration; V2 exposed a missing exact ZMod field provider. V3 explicitly specializes the matrix and imports that provider, without increasing caps. Prior failed receipts preserved locally but failed candidates excluded from publication. GeometricResidualThreeChangeMatrix V1 also excluded pending its explicit value/pair readback repair. No prescribed fibre or full-source conclusion asserted.
