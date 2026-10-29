@@ -1,0 +1,2 @@
+import RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero
+#print axioms GoodReductionJacobian.RelativeGroupLaw.eq_one_of_sqZero_of_nsmul_eq_one_of_isUnit

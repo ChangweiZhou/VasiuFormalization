@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero",
+  "module": "RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero",
+  "source_sha256": "a9228c54bb39e26816764931f1dcd01add6a6b1227e1b01ae27198ba603a0dbc",
+  "exit_code": 0,
+  "elapsed_seconds": 20.446871630992973,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicRelativeGroupLawSquareZero.olean",
+    "RequestProject/Reuse/AnthropicRelativeGroupLawSquareZero.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero.log"
+}

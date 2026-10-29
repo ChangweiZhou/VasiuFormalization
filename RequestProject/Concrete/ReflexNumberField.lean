@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+import Mathlib.Tactic.Ext
 
 /-!
 # Reflex fields as finite subextensions of a fixed algebraic closure of `ℚ`
@@ -143,3 +145,6 @@ theorem finrank_composite_le (E₁ E₂ : ReflexNumberField) :
 end ReflexNumberField
 
 end VasiuICM
+
+#print axioms VasiuICM.ReflexNumberField.composite
+#print axioms VasiuICM.ReflexNumberField.finrank_composite_le

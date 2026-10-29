@@ -16,7 +16,7 @@ import Mathlib.Tactic.LinearCombination
 open CategoryTheory AlgebraicGeometry NeronModelInfra GoodReductionJacobian
 
 set_option autoImplicit false
-set_option maxHeartbeats 3200000
+set_option maxHeartbeats 200000
 
 open scoped TensorProduct
 
