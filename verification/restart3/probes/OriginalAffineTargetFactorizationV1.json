@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalAffineTargetFactorizationV1",
+  "source_sha256": "11309b0677dbc119a184bd80c64527b7de898814e7aec07927c625c00fc99e37",
+  "exit_code": 0,
+  "elapsed_seconds": 9.079265075997682,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalAffineTargetFactorizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalAffineTargetFactorizationV1.log"
+}
