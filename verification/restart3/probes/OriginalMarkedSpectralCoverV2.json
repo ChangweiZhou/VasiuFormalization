@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedSpectralCoverV2",
+  "source_sha256": "37bdc286fa8af99ac3ecc612ece2922545e9c850bd5fcb6f2bf648ba0daf2527",
+  "exit_code": 0,
+  "elapsed_seconds": 35.99291686700599,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedSpectralCoverV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedSpectralCoverV2.log"
+}

@@ -1,0 +1,7 @@
+# M401 — Produced marked spectral cover and literal overlap maps
+
+The original-only local marked model is now bundled into the existing MarkedPresentation type with the SAME native curve and exact original section readbacks (7.96s). For an original relative-one family over Spec R with its actual intrinsic three-basis and invertible3, an actual spectral affine open cover and all marked-presentation/carrier/origin/P/Q data are produced (35.99s), indexed by actual base points. No cover, chart, model or native marking is supplied; no finite-cover hypothesis is added. The cover-index universe is explicitly the original base universe.
+
+Actual spectral overlap maps now produce literal coefficient ring maps, both projection readbacks and the common-base triangle from the genuine pullback condition (6.35s). The general affine Γ/Spec coefficient triangle also checks3.60s. These are inputs to the existing global classifier gluing, not a claim that classifier descent is already completed. Standard axioms for the new endpoints; fixed limits unchanged.
+
+P0 dependency recovery: HopfIdeal retains exact declaration bodies with one explicit missing tactic import and lowered historical1m/400k limits to200k/20k (31.48s probe;33.89s module). AffineClosedSubgroup lowers historical1m/400k to200k/20k with no declaration changes (5.99s). Original and intermediate bytes/hash records retained. This does not complete live actual-consumer migration, source construction or healthy-regular extension. Failed candidates, binaries and unrelated sources excluded.

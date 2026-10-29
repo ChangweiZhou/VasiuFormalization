@@ -1,3 +1,4 @@
+import Mathlib.Tactic.LinearCombination
 import RequestProject.Concrete.AffineGroupPoints
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 
@@ -65,8 +66,8 @@ namespace VasiuICM
 
 universe u v w
 
-set_option maxHeartbeats 1000000
-set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 open TensorProduct
 
@@ -1078,3 +1079,6 @@ theorem augmentationIdeal_multiplicativeGroup_ne_bot (k : Type u) [CommRing k] [
 end AffineGroupHopf
 
 end VasiuICM
+
+#print axioms VasiuICM.HopfIdeal.mk_augmentation_eq
+#print axioms VasiuICM.AffineGroupHopf.pointsMap_quotientInclusion_augmentation_eq_one
