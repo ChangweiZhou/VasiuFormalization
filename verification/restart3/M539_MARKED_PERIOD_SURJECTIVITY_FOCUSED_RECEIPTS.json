@@ -1,0 +1,47 @@
+{
+  "scope": "exact six named restored dependencies; not global build",
+  "modules": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularMarkedPeriodSurjectivity",
+      "source_sha256": "3cc5d3689b3a2c1733b2c74f0e307931bcf320dce26ff4593b027884c4330b43",
+      "original_git_blob": "99d86be29b3d57518c7627351eeb3d75e30af766",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularMarkedPeriodSurjectivity.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularPeriodMarkingRecovery",
+      "source_sha256": "0d59bdfa6b2bcfc6a8325a2d339fbded884a68aa8fbd4a191f6e11575e0e8eb2",
+      "original_git_blob": "89abc4170f8521fdebb3c16ef3d37bb1fd2f1540",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodMarkingRecovery.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.LatticeJSurjectivity",
+      "source_sha256": "03d91e58e11a4288dfde7a00cd95fc081d35e2bab7fb41f9af30c84f1ebacf36",
+      "original_git_blob": "8d5d96e4aed904abfd7247a4b828755fe40f37da",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.LatticeJSurjectivity.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.EisensteinTauLattice",
+      "source_sha256": "51d8dca83dd31c641ea5076350082db55a74db9caa9016f7446855f2f485e438",
+      "original_git_blob": "ce18fe2daffdb7ff55a2d5eb7c7c8c073d0ecff7",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.EisensteinTauLattice.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularSpecialLatticeJValues",
+      "source_sha256": "d87611e7705d86661a4c5cb66fc4a7b9cbaed12fc27e8620fd0f2d7a4b4c4bcf",
+      "original_git_blob": "28f3ef3a18c87f282e4b15e2b1bdf7b86171303c",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularSpecialLatticeJValues.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularLatticeJRigidity",
+      "source_sha256": "f7a2b3e57321e99e9d25873d9c39ab50fd624a57ff7ded9c08bd34c6ce8ff94a",
+      "original_git_blob": "444e3d0baa02d0894ad824d0dc91bd252479ebc9",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLatticeJRigidity.json",
+      "exit_code": 0
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.StandardModularArithmeticGenericCarrier
 import RequestProject.Vasiu.StandardModularToricClassSet
 import RequestProject.Vasiu.StandardModularExactGenericIndices
 
@@ -46,8 +47,8 @@ them from actual arithmetic.
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 1600000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 namespace VasiuICM
 namespace StandardModularExactGenericObjects
@@ -191,3 +192,15 @@ def targetToCoverIso (hp5 : 5 ≤ p) :
 
 end StandardModularExactGenericObjects
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularExactGenericObjects.toricClassSet_subsingleton
+
+#print axioms VasiuICM.StandardModularExactGenericObjects.coverGenericObject
+
+#print axioms VasiuICM.StandardModularExactGenericObjects.targetGenericObject
+
+#print axioms VasiuICM.StandardModularExactGenericObjects.targetToCoverHom_over
+
+#print axioms VasiuICM.StandardModularExactGenericObjects.targetToCoverHom_isIso
+
+#print axioms VasiuICM.StandardModularExactGenericObjects.targetToCoverIso

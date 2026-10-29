@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdjointInvariantCoordinateArithmetic",
+  "module": "RequestProject.Vasiu.AdjointInvariantCoordinateArithmetic",
+  "source_sha256": "feab71b133108ed58664ad053efb685628f445a397b3626704c12dd98d5ad0d4",
+  "exit_code": 0,
+  "elapsed_seconds": 8.43270142399706,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdjointInvariantCoordinateArithmetic.olean",
+    "RequestProject/Vasiu/AdjointInvariantCoordinateArithmetic.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdjointInvariantCoordinateArithmetic.log"
+}

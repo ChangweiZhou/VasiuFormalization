@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalGroundMarkedUniversalIsoUniqueV1",
+  "source_sha256": "c5e6ef58585d9bc7ef9667f6508f778b83f39a5084a074f930a58f2471dc0786",
+  "exit_code": 0,
+  "elapsed_seconds": 5.119488850003108,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalGroundMarkedUniversalIsoUniqueV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalGroundMarkedUniversalIsoUniqueV1.log"
+}

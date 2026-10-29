@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeGenericLocalizedEvaluationsV2",
+  "source_sha256": "850d2ca7a9844d4725557e7d9b01b074648b57f667ad0aea87b70acfef5d5cd0",
+  "exit_code": 0,
+  "elapsed_seconds": 10.903703962016152,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeGenericLocalizedEvaluationsV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeGenericLocalizedEvaluationsV2.log"
+}

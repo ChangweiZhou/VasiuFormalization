@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeTargetEllipticV3",
+  "source_sha256": "e06a9ee576c1fc6abdd6ba302d110b3cb3517e4b873c74d172a6b9bc1ad84aac",
+  "exit_code": 0,
+  "elapsed_seconds": 2.3668459890177473,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeTargetEllipticV3.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeTargetEllipticV3.log"
+}

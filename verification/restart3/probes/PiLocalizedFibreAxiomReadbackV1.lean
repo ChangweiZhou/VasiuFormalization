@@ -1,0 +1,5 @@
+import RequestProject.Concrete.PiLocalizedFibre
+
+#print axioms VasiuICM.PiLocalizedFibre.map_comap_eq
+#print axioms VasiuICM.PiLocalizedFibre.comap_map_eq_of_saturated
+#print axioms VasiuICM.PiLocalizedFibre.saturated_of_flat_quotient

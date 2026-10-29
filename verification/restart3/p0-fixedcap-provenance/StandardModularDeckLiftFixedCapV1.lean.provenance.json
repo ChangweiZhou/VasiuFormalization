@@ -1,0 +1,17 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularDeckLift.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularDeckLift.original.txt",
+  "original_sha256": "c01504a57cacf541a8fe83d93c43e20c86a1226bbcb89aa8d0591e909fec0c69",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularDeckLiftFixedCapV1.lean",
+  "candidate_sha256": "4e2e701aa056def1706dd79e51267c9affd6b283fd5cc9abb445e2795b200f08",
+  "change": "Only maxHeartbeats 1000000 lowered to 200000, plus six inline endpoint axiom readbacks. Original proofs/imports unchanged; no synth override exists.",
+  "status": "source-only; not compiled",
+  "axiom_readbacks": [
+    "deckLift_mul_self",
+    "coverDeterminant_deckLift",
+    "standardModularDeckCharacter_deckLift",
+    "deckLift_notMem_levelThreeCompactOpen",
+    "deckLift_conj_mem",
+    "deckLift_normalizes"
+  ]
+}

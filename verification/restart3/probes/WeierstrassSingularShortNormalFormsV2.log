@@ -1,0 +1,88 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:22:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:23:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:24:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:39:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:51:24: warning: `pow_eq_zero` has been deprecated: Use `eq_zero_of_pow_eq_zero` instead
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:52:22: warning: This simp argument is unused:
+  W.a₁_of_isShortNF
+
+Hint: Omit it from the simp argument list.
+  simp [cusp, W̵.̵a̵₁̵_̵o̵f̵_̵i̵s̵S̵h̵o̵r̵t̵N̵F̵,̵ ̵W.a₂_of_isShortNF, W.a₃_of_isShortNF, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:52:41: warning: This simp argument is unused:
+  W.a₂_of_isShortNF
+
+Hint: Omit it from the simp argument list.
+  simp [cusp, W.a₁_of_isShortNF, W.a₂̵_̵o̵f̵_̵i̵s̵S̵h̵o̵r̵t̵N̵F̵,̵
+  ̵ ̵ ̵ ̵ ̵W̵.̵a̵₃_of_isShortNF, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:53:4: warning: This simp argument is unused:
+  W.a₃_of_isShortNF
+
+Hint: Omit it from the simp argument list.
+  simp [cusp, W.a₁_of_isShortNF, W.a₂_of_isShortNF, W̵.̵a̵₃̵_̵o̵f̵_̵i̵s̵S̵h̵o̵r̵t̵N̵F̵,̵ ̵ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:57:46: warning: unused variable `h3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:81:4: warning: This simp argument is unused:
+  W.a₁_of_isShortNF
+
+Hint: Omit it from the simp argument list.
+  simp [node, variableChange_a₁, variableChange_a₂,
+  ̵  ̵ ̵ ̵variableChange_a₃, variableChange_a₄,
+  ̲  ̲ ̲ ̲variableChange_a₆,
+  ̵  ̵ ̵ ̵W.a₁̵_̵o̵f̵_̵i̵s̵S̵h̵o̵r̵t̵N̵F̵,̵ ̵W̵.̵a̵₂_of_isShortNF, W.a₃_of_isShortNF, hA, hB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:81:23: warning: This simp argument is unused:
+  W.a₂_of_isShortNF
+
+Hint: Omit it from the simp argument list.
+  simp [node, variableChange_a₁, variableChange_a₂,
+  ̵  ̵ ̵ ̵variableChange_a₃, variableChange_a₄,
+  ̲  ̲ ̲ ̲variableChange_a₆,
+  ̵  ̵ ̵ ̵W.a₁_of_isShortNF, W.a₂̵_̵o̵f̵_̵i̵s̵S̵h̵o̵r̵t̵N̵F̵,̵ ̵W̵.̵a̵₃_of_isShortNF, hA, hB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:81:42: warning: This simp argument is unused:
+  W.a₃_of_isShortNF
+
+Hint: Omit it from the simp argument list.
+  simp [node, variableChange_a₁, variableChange_a₂,
+  ̵  ̵ ̵ ̵variableChange_a₃, variableChange_a₄,
+  ̲  ̲ ̲ ̲variableChange_a₆,
+  ̵  ̵ ̵ ̵W.a₁_of_isShortNF, W.a₂_of_isShortNF, W̵.̵a̵₃̵_̵o̵f̵_̵i̵s̵S̵ho̵r̵t̵N̵F̵,̵ ̵h̵A, hB]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:81:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:90:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeierstrassSingularShortNormalFormsV2.lean:90:2: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'VasiuICM.WeierstrassSingularShortNormalForms.short_eq_cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassSingularShortNormalForms.short_exists_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassSingularShortNormalForms.node_equation' depends on axioms: [propext, Classical.choice, Quot.sound]

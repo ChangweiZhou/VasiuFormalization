@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AE3PiLocalizationBaseAxiomReadbackV1",
+  "source_sha256": "39848d13d2077a0033f59a78a117253c7d7c1ab78b5e98656380eeb6dd0d6654",
+  "exit_code": 0,
+  "elapsed_seconds": 2.772641082003247,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AE3PiLocalizationBaseAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/AE3PiLocalizationBaseAxiomReadbackV1.log"
+}

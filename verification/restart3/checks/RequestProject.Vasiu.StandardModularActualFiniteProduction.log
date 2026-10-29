@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularActualProduction.ActualModularProductionInput.coverFiniteGeometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularActualProduction.ActualModularProductionInput.transferData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularActualProduction.actualFiniteAdjoint_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularActualProduction.actualFiniteCover_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

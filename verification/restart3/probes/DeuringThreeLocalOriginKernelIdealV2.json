@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeLocalOriginKernelIdealV2",
+  "source_sha256": "8a6f731c1ac0cafdad77ff9c9bb88ce32a773df7f3eef4934379aae6a7f53ddd",
+  "exit_code": 0,
+  "elapsed_seconds": 4.638387209997745,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeLocalOriginKernelIdealV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeLocalOriginKernelIdealV2.log"
+}

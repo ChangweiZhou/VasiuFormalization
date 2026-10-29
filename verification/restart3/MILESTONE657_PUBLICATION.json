@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 656,
+  "parent_commit": "PENDING_M656",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE657.md",
+      "original_sha256": "f6f3dca4c7b2c9632086c97c9fcf3e16b1c4f40170ebbe27978a44639e1eabc1",
+      "published_sha256": "f6f3dca4c7b2c9632086c97c9fcf3e16b1c4f40170ebbe27978a44639e1eabc1",
+      "git_blob": "b675db040de102c042079208e9f242e7989412b9"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicLowerTorsionLabels.lean",
+      "original_sha256": "2f2b0924d332849a3e406eb3de29ddeaaa89a1d26376cdb7754e5d69e9d69d2a",
+      "published_sha256": "2f2b0924d332849a3e406eb3de29ddeaaa89a1d26376cdb7754e5d69e9d69d2a",
+      "git_blob": "efd4d1bad360771c5a3e6e5b2adf4c48cc46c492"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicLowerTorsionLabelsV2.json",
+      "original_sha256": "9247a8f04a7ab27b40684ce2f52c3499ba8e9bdc4d740e868de34ada265c93be",
+      "published_sha256": "c2c42a1f88e921d4cd44948af8a020551f84e12a2db7d41449aba4079b1e2328",
+      "git_blob": "c471e9d04397cefcdd49c65abbd22a1c62d58fee"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicLowerTorsionLabelsV2.log",
+      "original_sha256": "166f39d6446856e26bc6726432a09c3e574f8b8800dfdc3a67fb24ffafba3c8a",
+      "published_sha256": "166f39d6446856e26bc6726432a09c3e574f8b8800dfdc3a67fb24ffafba3c8a",
+      "git_blob": "b10d6007215ee83442786d3e2f79416e7a2661e1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicLowerTorsionLabels.json",
+      "original_sha256": "a4276ed19f22bca76f5d3123015ec4f22c4428f0a134744458dc9580ea78555b",
+      "published_sha256": "823a0d450eb4af547bff2b70c95ec006617ae3f1a037c1ea6929392446d4d5bf",
+      "git_blob": "6a0965b4a71baaa591a2db23baafb7da2259435b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicLowerTorsionLabels.log",
+      "original_sha256": "cc2703078834fa1e1deaa95f84a50d32fc43fc45bca602f3fb73c1a655c29049",
+      "published_sha256": "cc2703078834fa1e1deaa95f84a50d32fc43fc45bca602f3fb73c1a655c29049",
+      "git_blob": "3caa61a4a3d59e7050995da0cc1cf71852805988"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicLowerTorsionLabels.lean",
+      "candidate": "verification/restart3/probes/IntrinsicLowerTorsionLabelsV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicLowerTorsionLabelsV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

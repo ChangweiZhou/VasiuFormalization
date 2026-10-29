@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 531,
+  "parent_commit": "PENDING_M531",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE532.md",
+      "original_sha256": "78bd49b2f8fbb002aa9d4112b4364f47488a63d8f9dec9c851a3523ee9a11ae1",
+      "published_sha256": "78bd49b2f8fbb002aa9d4112b4364f47488a63d8f9dec9c851a3523ee9a11ae1",
+      "git_blob": "2c175627a8484f55180dc586bbe3f5fd57c6edb1"
+    },
+    {
+      "path": "RequestProject/External/FLT/IntegerMatrixLifting.lean",
+      "original_sha256": "16b460aeb7d23842485b0fce4dbc6247b6106b166a488a672dc1ed504dee79cf",
+      "published_sha256": "16b460aeb7d23842485b0fce4dbc6247b6106b166a488a672dc1ed504dee79cf",
+      "git_blob": "bdb5ecdb74e49b8c4c96ad086b115e63f0501f25"
+    },
+    {
+      "path": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsV1.json",
+      "original_sha256": "e744a7dc2a32e7cc6585bd3cb80886b5f5f866e1512a293cc256a909c0e340d3",
+      "published_sha256": "d9201e9720ffb10672444768a359b16aea3b9418044f5922621c985b929a3456",
+      "git_blob": "89a25470be0091a05bcab2d7325645e62b433e99"
+    },
+    {
+      "path": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/IntegerMatrixLifting.original.txt",
+      "original_sha256": "9890c9e24c164b00193dae7b9c631898326df0cf5cb902cc3fb9b72a303de843",
+      "published_sha256": "9890c9e24c164b00193dae7b9c631898326df0cf5cb902cc3fb9b72a303de843",
+      "git_blob": "eb41fc358cb951fde9c9284260e413827cee6190"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/IntegerMatrixLiftingNamedTacticsV1.lean.provenance.json",
+      "original_sha256": "f8443c82433bb580f9849251d20cc61d523e2dc8b523ad3ab09f61c6ff8145ec",
+      "published_sha256": "357ded5070b237197f05510c55b1a2d5a699510782c277aef55d7b23cf71ff06",
+      "git_blob": "c2e009885c97725bf0ff1f94b9f0db3c85448792"
+    },
+    {
+      "path": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsAxiomReadbackV2.lean",
+      "original_sha256": "a8577378cbb9878ad02757bb590f415de47ef740ab4fcae0d6abac7ab2ec3caf",
+      "published_sha256": "a8577378cbb9878ad02757bb590f415de47ef740ab4fcae0d6abac7ab2ec3caf",
+      "git_blob": "b8db0267eabfc462cbddad7b03c4fef561afbd94"
+    },
+    {
+      "path": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsAxiomReadbackV2.json",
+      "original_sha256": "b0022e81ac10cf982869365999f16ea403c2461f3cd7e480b1225c2591513112",
+      "published_sha256": "057f25db168de4b1a786adce46e463c5e51d906229c1aa7bad54da0970669306",
+      "git_blob": "f2e257bdd8fb6a9b3141ce4f9df881921cdc46fa"
+    },
+    {
+      "path": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsAxiomReadbackV2.log",
+      "original_sha256": "7d82b16c144bc684a98159c1ca80daae77169448a966f3f004e100570f0bcfc7",
+      "published_sha256": "7d82b16c144bc684a98159c1ca80daae77169448a966f3f004e100570f0bcfc7",
+      "git_blob": "84252a59d421a9debcf380dbd8266e9a5f7e27b0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.IntegerMatrixLifting.json",
+      "original_sha256": "f052e6274e912268735adddc850bae325f32e25d63353f9aa2272d0d2b527f2d",
+      "published_sha256": "433db8c454f7b441ac0d7ba2ad9b16c1b617e0536fa5d30d984dc25abaf574ec",
+      "git_blob": "0f3feec3ce2e0666186c4e24c84522bbc54e1a35"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.IntegerMatrixLifting.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/External/FLT/IntegerMatrixLifting.lean",
+      "candidate": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsV1.lean",
+      "receipt": "verification/restart3/probes/IntegerMatrixLiftingNamedTacticsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

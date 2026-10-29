@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SeparatedSpectrumProjectorsNamedImportsAxiomReadbackV1",
+  "source_sha256": "e26e22e074911979a15b4c5b9cba1a20085db05ae130d039aa38b45f11908d61",
+  "exit_code": 0,
+  "elapsed_seconds": 2.7890143739932682,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SeparatedSpectrumProjectorsNamedImportsAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/SeparatedSpectrumProjectorsNamedImportsAxiomReadbackV1.log"
+}

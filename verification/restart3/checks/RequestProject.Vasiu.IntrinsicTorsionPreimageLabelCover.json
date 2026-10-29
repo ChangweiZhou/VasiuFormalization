@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicTorsionPreimageLabelCover",
+  "module": "RequestProject.Vasiu.IntrinsicTorsionPreimageLabelCover",
+  "source_sha256": "656e14d5d0a4a556ae6b2ad659e698627972f34f435cd4075fc6562e5e123fce",
+  "exit_code": 0,
+  "elapsed_seconds": 9.226546263002092,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicTorsionPreimageLabelCover.olean",
+    "RequestProject/Vasiu/IntrinsicTorsionPreimageLabelCover.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicTorsionPreimageLabelCover.log"
+}

@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 473,
+  "parent_commit": "PENDING_M473",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE474.md",
+      "original_sha256": "a805044d7e699d62e0c248340d31b7ad8e63cb00938c0ded42b31bd425729d2c",
+      "published_sha256": "a805044d7e699d62e0c248340d31b7ad8e63cb00938c0ded42b31bd425729d2c",
+      "git_blob": "e735908ff807a1fa96edd499b875021ab2bc9e12"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveHodgeCocharacter.lean",
+      "original_sha256": "f8ec4c0d609342a3360c7ce4de08fa2cb3c9fd2d725b561b83eff4b64aca5e2b",
+      "published_sha256": "f8ec4c0d609342a3360c7ce4de08fa2cb3c9fd2d725b561b83eff4b64aca5e2b",
+      "git_blob": "4dc56ea567e27366cb3962b1785afa986cca41fb"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsV1.json",
+      "original_sha256": "f324682a819fa93155d03890374bfcb36e149fb653cf4beb1398e7e8b112556c",
+      "published_sha256": "20fc6a16d6f7c687cc83235aee62ec741167e4bd62e1e6cbbae23e8f2554a1f4",
+      "git_blob": "74484d15edd542bdce7c01ed796b2f03f4782101"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsV1.log",
+      "original_sha256": "e345f8a3612ed06a1c3c49ade2cfb8ecbe9f17dc58767324d4c98e499bf6d164",
+      "published_sha256": "e345f8a3612ed06a1c3c49ade2cfb8ecbe9f17dc58767324d4c98e499bf6d164",
+      "git_blob": "e672611cb5e716ff0ca10c4d9b7ac2a14a8215f4"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ModularCurveHodgeCocharacter.original.lean",
+      "original_sha256": "0c6f9a58d8bef362a63efc10193d9797484b0507f693540eaa0092f2601a37e6",
+      "published_sha256": "0c6f9a58d8bef362a63efc10193d9797484b0507f693540eaa0092f2601a37e6",
+      "git_blob": "c0907c61b8806aceb3e1273d75343b323652c3f0"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ModularCurveHodgeCocharacterNamedImportsV1.lean.provenance.json",
+      "original_sha256": "5c90e5f74f9aee5cbb2d89796eacdf5b12b915c1f575a81cf0c7786233b9f528",
+      "published_sha256": "1c8cebee730098bf854436c3d1632fd041f46a220ac1e9296bc8dfa218dd7cad",
+      "git_blob": "123676ba55503419890b07bd132694afd6851d31"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsAxiomReadbackV1.lean",
+      "original_sha256": "c6ff24bf3b49d7134839aa7d92504ea9c840a2415e9d400af512afe0dfaccfd2",
+      "published_sha256": "c6ff24bf3b49d7134839aa7d92504ea9c840a2415e9d400af512afe0dfaccfd2",
+      "git_blob": "2cade3097f41370b2bceb2a592849aadbe0199bb"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsAxiomReadbackV1.json",
+      "original_sha256": "7509aef888b5320332e33e18b17a607340b256ed24def5aa9432832f5c51a5e3",
+      "published_sha256": "7efafc201b8648538426c75aa4efdeca4cb96ae5acb2a795257e0b274eb69c81",
+      "git_blob": "ce42ffeddf02785fd67188a49cb7f43a94439b16"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsAxiomReadbackV1.log",
+      "original_sha256": "41cc10ff94bd14161c250632c49ed9e5df47bd2bee2131177d4468ce152c0477",
+      "published_sha256": "41cc10ff94bd14161c250632c49ed9e5df47bd2bee2131177d4468ce152c0477",
+      "git_blob": "ae26479c6960eeaf7b6d59ae3cfdb42a5c5454ce"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveHodgeCocharacter.json",
+      "original_sha256": "57fa36b92c5697e5970550a91b5a0ca75602d0e98e9a1a4b2bd2cf25159e6186",
+      "published_sha256": "31b51c9d4ee842a1deea22a1d2c62cb14cd178775fd9545a376009658756bec8",
+      "git_blob": "4f99bfed04bda33662c6b16b9dab219a0b775198"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveHodgeCocharacter.log",
+      "original_sha256": "e345f8a3612ed06a1c3c49ade2cfb8ecbe9f17dc58767324d4c98e499bf6d164",
+      "published_sha256": "e345f8a3612ed06a1c3c49ade2cfb8ecbe9f17dc58767324d4c98e499bf6d164",
+      "git_blob": "e672611cb5e716ff0ca10c4d9b7ac2a14a8215f4"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ModularCurveHodgeCocharacter.lean",
+      "candidate": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

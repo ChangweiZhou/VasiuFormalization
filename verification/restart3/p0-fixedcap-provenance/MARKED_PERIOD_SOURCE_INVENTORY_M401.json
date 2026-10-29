@@ -1,0 +1,130 @@
+{
+  "head": "96d5fb29b32a3a714ab1526f18e710c905f966b2",
+  "missing": [
+    {
+      "path": "RequestProject/Vasiu/StandardModularMarkedPeriodComparison.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularPeriodUniformization.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeFieldClassification.lean",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 1000000"
+      ]
+    },
+    {
+      "path": "RequestProject/External/FLT/PeriodPairUniformization.lean",
+      "options": [
+        "set_option autoImplicit false",
+        "set_option linter.unusedSectionVars false",
+        "set_option linter.unusedVariables false",
+        "set_option synthInstance.maxHeartbeats 800000",
+        "set_option maxHeartbeats 6400000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFieldClassifierUniqueness.lean",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 1000000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeTorsion.lean",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 800000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreSections.lean",
+      "options": [
+        "set_option maxHeartbeats 1000000",
+        "set_option synthInstance.maxHeartbeats 800000"
+      ]
+    },
+    {
+      "path": "RequestProject/External/FLT/PeriodPairUniformizationDefinitions.lean",
+      "options": [
+        "set_option autoImplicit false"
+      ]
+    },
+    {
+      "path": "RequestProject/External/FLT/P2MUtil.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLatticeDiscriminant.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeGroupScheme.lean",
+      "options": [
+        "set_option maxHeartbeats 1000000",
+        "set_option synthInstance.maxHeartbeats 800000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreBasis.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeSections.lean",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 1600000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/EllipticCurveThreeTorsionBound.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularEllipticLattice.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularHodgePeriod.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularRationalHodgeStabilizer.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveSpecialPoints.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveCMSpecialPair.lean",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/ComplexMultiplicationTorus.lean",
+      "options": []
+    }
+  ],
+  "existingBoundary": [
+    "RequestProject/Vasiu/StandardModularFineLevelThreeScheme.lean",
+    "RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean",
+    "RequestProject/Vasiu/ModularCurveComplexUniformization.lean",
+    "RequestProject/Vasiu/StandardModularFullLevelSaturation.lean",
+    "RequestProject/Vasiu/ModularCurveHodgeMorphism.lean",
+    "RequestProject/Concrete/AffineGroupBaseChange.lean",
+    "RequestProject/Concrete/AffineGroupMorphismProperties.lean",
+    "RequestProject/Concrete/AffineClosedSubgroup.lean",
+    "RequestProject/Concrete/GeneralLinearHopf.lean"
+  ]
+}

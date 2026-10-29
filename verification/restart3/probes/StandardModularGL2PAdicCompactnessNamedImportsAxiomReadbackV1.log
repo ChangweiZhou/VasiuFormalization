@@ -1,0 +1,13 @@
+'VasiuICM.GeneralLinearTwoPAdicCompactness.fixedCoverPAdicLevel_subgroup_eq_integralLevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearTwoPAdicCompactness.inversePairPoint_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearTwoPAdicCompactness.integralLevel_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearTwoPAdicCompactness.fixedCoverPAdicLevel_isCompactOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.fixedCoverPAdicLevel_isCompactOpen' depends on axioms: [propext, Classical.choice, Quot.sound]

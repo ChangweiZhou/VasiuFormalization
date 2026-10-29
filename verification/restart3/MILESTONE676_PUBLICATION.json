@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 675,
+  "parent_commit": "PENDING_M675",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE676.md",
+      "original_sha256": "7976491d156b4e66a00f70be6cad6de44bf985b2e12167599c02fd9dd0ce1755",
+      "published_sha256": "7976491d156b4e66a00f70be6cad6de44bf985b2e12167599c02fd9dd0ce1755",
+      "git_blob": "7da387827b003552bfdde98f07b4d2f686234890"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeNativeGroupGeometry.lean",
+      "original_sha256": "0e2321a4375dce58b772ac6f7bb793c6447b8b5d5ed9da075a1736401aa424e4",
+      "published_sha256": "0e2321a4375dce58b772ac6f7bb793c6447b8b5d5ed9da075a1736401aa424e4",
+      "git_blob": "97aa2086da74247a6945040b68be4053a1bd5ca0"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeNativeGroupGeometryV1.json",
+      "original_sha256": "d7f61de5adc992b7c285e38eafff1081c3fae7153759403e46fed8de336ecc3a",
+      "published_sha256": "de511b2f7c89e17632682e6b18e8da58c4ebc9e4d916b296ce3afcf75a9cd381",
+      "git_blob": "365a32dfa041d26b829ec5ae9420e4643d7d0590"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeNativeGroupGeometryV1.log",
+      "original_sha256": "4a0c003042225ef7448c3f9422d50020548f5e64fef65719bcb97129aa377818",
+      "published_sha256": "4a0c003042225ef7448c3f9422d50020548f5e64fef65719bcb97129aa377818",
+      "git_blob": "562ac5daf302efc5c95f69cc5fca63a3a616a7fb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeNativeGroupGeometry.json",
+      "original_sha256": "365487c6ba828dd90f6de3ac7fbe20f7429bd3391a3ba7ab92e6b535f671696b",
+      "published_sha256": "d6e4c82c5b9eede6f5db5a45bfe771ce80e344877f4187f965153bcf5c149114",
+      "git_blob": "a8b665a22d233cdb87e55491234e57788409d506"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeNativeGroupGeometry.log",
+      "original_sha256": "4a0c003042225ef7448c3f9422d50020548f5e64fef65719bcb97129aa377818",
+      "published_sha256": "4a0c003042225ef7448c3f9422d50020548f5e64fef65719bcb97129aa377818",
+      "git_blob": "562ac5daf302efc5c95f69cc5fca63a3a616a7fb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeNativeGroupGeometry.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeNativeGroupGeometryV1.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeNativeGroupGeometryV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

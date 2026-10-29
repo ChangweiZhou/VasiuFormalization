@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularGL2PAdicCompactnessNamedImportsAxiomReadbackV1",
+  "source_sha256": "18e206fc55f2df5381fe499a5428c6996fc6d6941f9a64f8c916dcbd9dabeceb",
+  "exit_code": 0,
+  "elapsed_seconds": 9.377983504993608,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularGL2PAdicCompactnessNamedImportsAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularGL2PAdicCompactnessNamedImportsAxiomReadbackV1.log"
+}

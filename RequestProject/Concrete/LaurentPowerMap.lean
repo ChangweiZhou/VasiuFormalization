@@ -1,4 +1,10 @@
-import Mathlib
+import Mathlib.Algebra.Polynomial.Laurent
+import Mathlib.RingTheory.AdjoinRoot
+import Mathlib.RingTheory.RingHom.FinitePresentation
+import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Descent
+import Mathlib.Tactic.NormNum
+import Lean.Elab.Tactic.Omega
 
 /-!
 # The `n`-th power map of `𝔾ₘ` is faithfully flat and finitely presented
@@ -345,3 +351,6 @@ end
 
 end LaurentPowerMap
 end VasiuICM
+
+#print axioms VasiuICM.LaurentPowerMap.adjoinRootEquiv
+#print axioms VasiuICM.LaurentPowerMap.powerRingHom_faithfullyFlat_finitePresentation

@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedThreePowerTransitionMap_etale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedThreePowerTransition_spec_etale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedThreePowerTransitionLE_finiteEtale_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

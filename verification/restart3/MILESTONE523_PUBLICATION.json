@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 522,
+  "parent_commit": "PENDING_M522",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE523.md",
+      "original_sha256": "d47fe943e84491838cd7cf01bdf485a453e780df8326214ad51c1134673126b0",
+      "published_sha256": "d47fe943e84491838cd7cf01bdf485a453e780df8326214ad51c1134673126b0",
+      "git_blob": "539803df18c6d156f8e28ff21250151d9c2278d1"
+    },
+    {
+      "path": "RequestProject/Vasiu/PeriodLatticeHomothetyCoordinates.lean",
+      "original_sha256": "81b33aa6fded9dc88a14f796a50b3fe95d7415a3fc5ef140af5f5874a644cc8a",
+      "published_sha256": "81b33aa6fded9dc88a14f796a50b3fe95d7415a3fc5ef140af5f5874a644cc8a",
+      "git_blob": "723a48f821f654c39e3fb3692f833ab8ba60de63"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodLatticeHomothetyCoordinatesV1.json",
+      "original_sha256": "04b78a784728f81e3bfb93f1d73efbd697b40c42f9c4695db603cd1a422a3350",
+      "published_sha256": "470bb8e3600b49393531bd1af9060eca932e801b5f7356d0c904b06fffaee8f1",
+      "git_blob": "1c62dc81eb619fd3f1c685e637d77538f9fe45b4"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodLatticeHomothetyCoordinatesV1.log",
+      "original_sha256": "eae273542a56332303deb810472b0be90fd09e3cb65c5c32b8ce3bce330a88ab",
+      "published_sha256": "eae273542a56332303deb810472b0be90fd09e3cb65c5c32b8ce3bce330a88ab",
+      "git_blob": "ede3a17607c94ed14bc81c468801756454ce038b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PeriodLatticeHomothetyCoordinates.json",
+      "original_sha256": "457e48b43323e1ede7e0512979587cfc3860df2b98bb925a28718dee55bf9f96",
+      "published_sha256": "d23935907e1ae1ec0632a360b2faa81c85c8d45e6471fab483d8df918a9867fd",
+      "git_blob": "657291aaab0e4ef844605f7a14e0647e27afca31"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PeriodLatticeHomothetyCoordinates.log",
+      "original_sha256": "eae273542a56332303deb810472b0be90fd09e3cb65c5c32b8ce3bce330a88ab",
+      "published_sha256": "eae273542a56332303deb810472b0be90fd09e3cb65c5c32b8ce3bce330a88ab",
+      "git_blob": "ede3a17607c94ed14bc81c468801756454ce038b"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/PERIOD_LATTICE_HOMOTHETY_COORDINATES_V1.provenance.json",
+      "original_sha256": "4516ded29952bcd48b43615bb8175962762131424768c1a1c601170027dabd3b",
+      "published_sha256": "4516ded29952bcd48b43615bb8175962762131424768c1a1c601170027dabd3b",
+      "git_blob": "4dd8809c2cd115588bda4f2797e5646f84c908da"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularPeriodCovariance.M523original.txt",
+      "original_sha256": "2cfbea7b5b701e3e489742fb702b778aa9063da5eb8c6ab5b4dcb224958acb8d",
+      "published_sha256": "2cfbea7b5b701e3e489742fb702b778aa9063da5eb8c6ab5b4dcb224958acb8d",
+      "git_blob": "037329a2e56a797d54328d39b1df1aa0248fb888"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PeriodLatticeHomothetyCoordinates.lean",
+      "candidate": "verification/restart3/probes/PeriodLatticeHomothetyCoordinatesV1.lean",
+      "receipt": "verification/restart3/probes/PeriodLatticeHomothetyCoordinatesV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

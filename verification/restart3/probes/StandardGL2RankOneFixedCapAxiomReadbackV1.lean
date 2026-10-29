@@ -1,0 +1,10 @@
+import RequestProject.Vasiu.StandardGL2RankOne
+
+#print axioms VasiuICM.StandardGL2RankOne.hypersurfaceIdeal_isPrime
+#print axioms VasiuICM.StandardGL2RankOne.specialLinearPresentation
+#print axioms VasiuICM.StandardGL2RankOne.specialLinearCoord_isDomain
+#print axioms VasiuICM.StandardGL2RankOne.specialLinear_bigCell_factorization
+#print axioms VasiuICM.StandardGL2RankOne.specialLinear_coroot_conjugates_upper
+#print axioms VasiuICM.StandardGL2RankOne.specialLinear_coroot_conjugates_lower
+#print axioms VasiuICM.StandardGL2RankOne.specialLinear_opposite_root_gauss
+#print axioms VasiuICM.StandardGL2RankOne.specialLinear_weyl_coroot_relation

@@ -1,0 +1,57 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 441,
+  "parent_commit": "PENDING_M441",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE442.md",
+      "original_sha256": "15ed26299788552f758ba87420771bed85117d0bd2a5b6a5e45b12fe307df5dc",
+      "published_sha256": "15ed26299788552f758ba87420771bed85117d0bd2a5b6a5e45b12fe307df5dc",
+      "git_blob": "8897ea3f019c8bf70e9e8d78c57177d1fe97c145"
+    },
+    {
+      "path": "RequestProject/Foundations/ExtensionCotangentBaseChange.lean",
+      "original_sha256": "81d4160b5bcf3648594dfa341c7100b96e6603ddf658ec26770c11098e85c514",
+      "published_sha256": "81d4160b5bcf3648594dfa341c7100b96e6603ddf658ec26770c11098e85c514",
+      "git_blob": "1ffb6285c279ed2a3447aed2793a0dad2ded9bc1"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionCotangentBaseChangeCleanV1.json",
+      "original_sha256": "f320871b2f407a2097bcfef71a095d149d8e4f3a5bed09caae1d85ec0ebab2b8",
+      "published_sha256": "0bdbc30307fe0be7691193e91fc489b0e9a8623b5ff23c6c875aa0bd1afd11fe",
+      "git_blob": "da5dd1e845b5d2bb7b31bd62ebec2cf130f185a3"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionCotangentBaseChangeCleanV1.log",
+      "original_sha256": "c2682f25d24ad7b2e507a4d4b14617c2e66830b78cb6085e96e4bc81270569f5",
+      "published_sha256": "c2682f25d24ad7b2e507a4d4b14617c2e66830b78cb6085e96e4bc81270569f5",
+      "git_blob": "e77babaedff7f9202c9dbacd5a2e680e023a85bd"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ExtensionCotangentBaseChangeOriginalV1.txt",
+      "original_sha256": "2c4a18fdf73f72d6af01bcdf5d9a50bbd70222bb791d39c0e9a80660e2a19c3a",
+      "published_sha256": "2c4a18fdf73f72d6af01bcdf5d9a50bbd70222bb791d39c0e9a80660e2a19c3a",
+      "git_blob": "55a1e1e55ffad14c54fbc642469d1b2f1f9364a2"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ExtensionCotangentBaseChangeFixedCapV1.provenance.json",
+      "original_sha256": "24e32a1babf11a01ee886d94ad66e0736009bdb5fe396f8c8ba9a871737edb91",
+      "published_sha256": "24e32a1babf11a01ee886d94ad66e0736009bdb5fe396f8c8ba9a871737edb91",
+      "git_blob": "5e76359a1e4c58e993e0348c3a119432952bbb5e"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/EXTENSION_COTANGENT_CLEAN_PROVENANCE_V1.json",
+      "original_sha256": "aee4b291510250b2d13258ab8db0e13b88618b9577fda160dbdb19820e0bedaa",
+      "published_sha256": "aee4b291510250b2d13258ab8db0e13b88618b9577fda160dbdb19820e0bedaa",
+      "git_blob": "a7aea0569f8c8b3f5a1882f5452e4d58bd23e1cd"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Foundations/ExtensionCotangentBaseChange.lean",
+      "candidate": "verification/restart3/probes/ExtensionCotangentBaseChangeCleanV1.lean",
+      "receipt": "verification/restart3/probes/ExtensionCotangentBaseChangeCleanV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

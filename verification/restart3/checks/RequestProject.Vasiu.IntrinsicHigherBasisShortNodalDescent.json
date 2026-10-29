@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicHigherBasisShortNodalDescent",
+  "module": "RequestProject.Vasiu.IntrinsicHigherBasisShortNodalDescent",
+  "source_sha256": "e5fd39be50d8b3ea1c0d28e6bf80c7bfa5d1b3c959468f245952f330b4511830",
+  "exit_code": 0,
+  "elapsed_seconds": 13.163993780006422,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicHigherBasisShortNodalDescent.olean",
+    "RequestProject/Vasiu/IntrinsicHigherBasisShortNodalDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicHigherBasisShortNodalDescent.log"
+}

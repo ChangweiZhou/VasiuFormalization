@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 659,
+  "parent_commit": "PENDING_M659",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE660.md",
+      "original_sha256": "2bce82c177ca00e6fbbc5645949d0d130e293df2b6c3d0b3f991a1c2c5e9b091",
+      "published_sha256": "2bce82c177ca00e6fbbc5645949d0d130e293df2b6c3d0b3f991a1c2c5e9b091",
+      "git_blob": "4865be34c7b4f057f92989162a04e9c37e67e927"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicDrinfeldLowerBasis.lean",
+      "original_sha256": "dae40bdfbdd7f0cbd0ed84cabcb0e42aa413ba4b6bfb25971459fd2cbcf6c71e",
+      "published_sha256": "dae40bdfbdd7f0cbd0ed84cabcb0e42aa413ba4b6bfb25971459fd2cbcf6c71e",
+      "git_blob": "ca9e83585d42f62512324dd69b3e49f7ad0c5cc0"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisV2.json",
+      "original_sha256": "875398c1868d6bf3fc630e50a828c89ed1aad0cd9a3ebf07676e908aadb7a7ca",
+      "published_sha256": "97b4c23d28e21db7d2c2baad9d7d921e6c38db59699c962c11ebe76395c57d0f",
+      "git_blob": "ba7cdae2f7ef62cd0f36136019a8c580817d2e3b"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisV2.log",
+      "original_sha256": "dc33b355ad041773188a2b920c0fc69c92ae56e3268795d48ef3d75cbaa635a6",
+      "published_sha256": "dc33b355ad041773188a2b920c0fc69c92ae56e3268795d48ef3d75cbaa635a6",
+      "git_blob": "582537142fe8be84ab003bfc8ca702de2e299969"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicDrinfeldLowerBasis.json",
+      "original_sha256": "eaf0b11c6a4d1242eb62a64f24dd3cdd2b2424e3bfd64213e75f95e25ff82eee",
+      "published_sha256": "669e51756ca5e8a9d6b9a711298c41b6715970d6b606bbec332bddfafb688e7f",
+      "git_blob": "ea5e053c669a2411ae570c90c3497fb40b33d439"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicDrinfeldLowerBasis.log",
+      "original_sha256": "dc33b355ad041773188a2b920c0fc69c92ae56e3268795d48ef3d75cbaa635a6",
+      "published_sha256": "dc33b355ad041773188a2b920c0fc69c92ae56e3268795d48ef3d75cbaa635a6",
+      "git_blob": "582537142fe8be84ab003bfc8ca702de2e299969"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicDrinfeldLowerBasis.lean",
+      "candidate": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

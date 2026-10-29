@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Concrete.LaurentPowerMap",
+  "source_sha256": "5a3134d5b8fa7604ad0d17915aeac99f150a8f6411c04781ff4dc241b121697f",
+  "exit_code": 0,
+  "elapsed_seconds": 35.33655838300183,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Concrete/LaurentPowerMap.olean",
+    "RequestProject/Concrete/LaurentPowerMap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Concrete.LaurentPowerMap.log"
+}

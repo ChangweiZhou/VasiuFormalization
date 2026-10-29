@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularActualProductionProjectionDocumentationV1",
+  "source_sha256": "483b77362513c0b631a4bdfc8649b3beee6f5813947e96dba73c44a9bef1816a",
+  "exit_code": 0,
+  "elapsed_seconds": 58.822882576001575,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularActualProductionProjectionDocumentationV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularActualProductionProjectionDocumentationV1.log"
+}

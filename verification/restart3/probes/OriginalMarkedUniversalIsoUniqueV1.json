@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedUniversalIsoUniqueV1",
+  "source_sha256": "1dd574c07ee95aaddd8213f21f4df9b10321e4eae28dc9fe8f3133319a4c9fcb",
+  "exit_code": 0,
+  "elapsed_seconds": 5.953461140001309,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedUniversalIsoUniqueV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedUniversalIsoUniqueV1.log"
+}

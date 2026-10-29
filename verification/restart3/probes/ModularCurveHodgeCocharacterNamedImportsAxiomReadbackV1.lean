@@ -1,0 +1,9 @@
+import RequestProject.Vasiu.ModularCurveHodgeCocharacter
+
+#print axioms VasiuICM.DeligneComplexSplitting.splitMatrix_det
+#print axioms VasiuICM.DeligneComplexSplitting.baseChangePullback_counit
+#print axioms VasiuICM.DeligneComplexSplitting.baseChangePullback_comul
+#print axioms VasiuICM.DeligneComplexSplitting.firstFactor
+#print axioms VasiuICM.DeligneComplexSplitting.fromActualHodge_entry
+#print axioms VasiuICM.DeligneComplexSplitting.splitMatrix_specializes_to_complexifiedHodgeMatrix
+#print axioms VasiuICM.DeligneComplexSplitting.rationalMatrix_isConjugate_to_specializedActualHodge

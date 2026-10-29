@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "Sl2StringPositionRecoveryNamedImportsV1",
+  "source_sha256": "27c705b91d67ed5395065fb265d6af62e8cfee12157805a6b379b18f14525f1f",
+  "exit_code": 0,
+  "elapsed_seconds": 15.395625143995858,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/Sl2StringPositionRecoveryNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/Sl2StringPositionRecoveryNamedImportsV1.log"
+}

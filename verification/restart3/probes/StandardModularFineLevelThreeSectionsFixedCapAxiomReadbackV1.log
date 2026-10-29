@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularFineLevelThreeScheme.sectionEquation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.yc_add_yc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.yc_sub_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.xc_sub_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.psiThree_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

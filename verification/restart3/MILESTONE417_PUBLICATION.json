@@ -1,0 +1,51 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 416,
+  "parent_commit": "PENDING_M416",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE417.md",
+      "original_sha256": "454efa1dc6ef2cd632079eeda61d95884168e3172a1b1fb5a43a87032ed67fcc",
+      "published_sha256": "454efa1dc6ef2cd632079eeda61d95884168e3172a1b1fb5a43a87032ed67fcc",
+      "git_blob": "960f330c9e2cedf20ffbf570d89ffa4e44772c88"
+    },
+    {
+      "path": "RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean",
+      "original_sha256": "8eefaaf36d42c4e8311bf8751e1edea7166346a31d82b21db83e909205d7f8f8",
+      "published_sha256": "8eefaaf36d42c4e8311bf8751e1edea7166346a31d82b21db83e909205d7f8f8",
+      "git_blob": "c108619e0da2a922eb03377570d3b80d2d554d86"
+    },
+    {
+      "path": "verification/restart3/probes/ThreeTorsionSplitAlgebraFixedCapV1.json",
+      "original_sha256": "32a27b39bd22bbdb58931d355d002153bce058fe8c9920fa62d15326b6702404",
+      "published_sha256": "1c11415a9510e28d23667754ab5a9391c7b4e08a2a5eaa8af9902309f1d5f4e1",
+      "git_blob": "2f9fdd22a481f648636de3cf62d1699b120f1226"
+    },
+    {
+      "path": "verification/restart3/probes/ThreeTorsionSplitAlgebraFixedCapV1.log",
+      "original_sha256": "3bc2a291648648929b9d06eee35b549858bc08438fc9266fcc5d4aed7b65a6f9",
+      "published_sha256": "3bc2a291648648929b9d06eee35b549858bc08438fc9266fcc5d4aed7b65a6f9",
+      "git_blob": "73c48c67973126ec55840dd30f1cf029cc37b485"
+    },
+    {
+      "path": "verification/restart3/native-torsion-fixedcap-provenance/ThreeTorsionSplitAlgebra.json",
+      "original_sha256": "5f47fca78727a7ec85cf831a1507c5ca6aa0f079d72d2f51c487fd2003245b01",
+      "published_sha256": "5f47fca78727a7ec85cf831a1507c5ca6aa0f079d72d2f51c487fd2003245b01",
+      "git_blob": "71541ea156ef7300c03460793f556509b689e1a0"
+    },
+    {
+      "path": "verification/restart3/native-torsion-fixedcap-provenance/ThreeTorsionSplitAlgebra.original.txt",
+      "original_sha256": "48b8aef34a387044b8b8acc05b7823a63731f5cbf05e242cd7445fa879ab11ab",
+      "published_sha256": "48b8aef34a387044b8b8acc05b7823a63731f5cbf05e242cd7445fa879ab11ab",
+      "git_blob": "3b9679cbfc49b7a9a62209ef58be847039dee0b7"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ThreeTorsionSplitAlgebra.lean",
+      "candidate": "verification/restart3/probes/ThreeTorsionSplitAlgebraFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/ThreeTorsionSplitAlgebraFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

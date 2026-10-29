@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicIntegralAllThreePowerGoodReductionV1",
+  "source_sha256": "4831840d78c808a7939497e720098c2d3d3f48a96a7c230c577cbe177253bd0c",
+  "exit_code": 0,
+  "elapsed_seconds": 11.474469834996853,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicIntegralAllThreePowerGoodReductionV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicIntegralAllThreePowerGoodReductionV1.log"
+}

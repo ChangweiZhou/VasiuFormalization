@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 455,
+  "parent_commit": "PENDING_M455",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE456.md",
+      "original_sha256": "2c0666d901244cfdac762d1daf9fbda62500cf258851a4d42933459db48c5626",
+      "published_sha256": "2c0666d901244cfdac762d1daf9fbda62500cf258851a4d42933459db48c5626",
+      "git_blob": "8ff9dc40cb4a7bedf0fcf314c677549e6ebdc40d"
+    },
+    {
+      "path": "RequestProject/Conditional/AE3OverlapGroups.lean",
+      "original_sha256": "b8a36f0f6ebc0b74f20e2d8980310e8baea1e7035a5978f5e5d4c6da3c3ed24d",
+      "published_sha256": "b8a36f0f6ebc0b74f20e2d8980310e8baea1e7035a5978f5e5d4c6da3c3ed24d",
+      "git_blob": "1c3b3682b855e09baa8578d472037657ffe64117"
+    },
+    {
+      "path": "verification/restart3/probes/AE3OverlapGroupsNamedImportsV1.json",
+      "original_sha256": "18a68dded4a6b2b7557c1bcd6757dd4a0f764de0d877691234b48871190d95b2",
+      "published_sha256": "bd3bfff92cf3282b42bed128cb80eef42bf6a5efff4d87ec89743ec66b756dc6",
+      "git_blob": "7993fdaec3523e401c1f586e36d2c25a8b639bc7"
+    },
+    {
+      "path": "verification/restart3/probes/AE3OverlapGroupsNamedImportsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AE3OverlapGroups.original.lean",
+      "original_sha256": "f56d060cbc73dc3dd060dc67fba64aaf128c379720d79940dddd0b820a7581a1",
+      "published_sha256": "f56d060cbc73dc3dd060dc67fba64aaf128c379720d79940dddd0b820a7581a1",
+      "git_blob": "e6f83a15593741afbfe51b944affa73ddf648b19"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AE3OverlapGroupsNamedImportsV1.provenance.json",
+      "original_sha256": "a9d46035d0c7506d334e8bb33a7d709f8999f38a2745752929d33d7f95c2e21d",
+      "published_sha256": "a9d46035d0c7506d334e8bb33a7d709f8999f38a2745752929d33d7f95c2e21d",
+      "git_blob": "eb02883ae4b9b06251b0a7958a67f996c5816cf3"
+    },
+    {
+      "path": "verification/restart3/probes/AE3OverlapGroupsAxiomReadbackV1.lean",
+      "original_sha256": "79884248edf7001d8680849e206ffe636246f0651b8158372c390517d41b4a52",
+      "published_sha256": "79884248edf7001d8680849e206ffe636246f0651b8158372c390517d41b4a52",
+      "git_blob": "d4d0928b856885d021560a12b167a7e9ab95017c"
+    },
+    {
+      "path": "verification/restart3/probes/AE3OverlapGroupsAxiomReadbackV1.json",
+      "original_sha256": "d0bd1610cf0a4d9e40360fcb3e8204aa1958344a0d6559b0a9c2dcb0869c07d3",
+      "published_sha256": "541fd44f61ba981bcbeac2dfe346f52b692f7515cc44dbb80a04351a5d25a715",
+      "git_blob": "d20ec80f5928edea18bb0dc618f2d6e6dd31028e"
+    },
+    {
+      "path": "verification/restart3/probes/AE3OverlapGroupsAxiomReadbackV1.log",
+      "original_sha256": "4ec699bd4d36e9a898a3361aaf6832c82039060bbd6a87a5d09db3298944aa27",
+      "published_sha256": "4ec699bd4d36e9a898a3361aaf6832c82039060bbd6a87a5d09db3298944aa27",
+      "git_blob": "28f83e29e87ab22e2c0ddb0142d2163fcd1325bc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3OverlapGroups.json",
+      "original_sha256": "b0a170c156fceeea76283f0dd02fb6d20eae468e2b1a4187603911d0f1ebba05",
+      "published_sha256": "f2a4d46dfa088ab68a5593f526fac8c53f9c638b30e1c978306d51fc7d39ee50",
+      "git_blob": "533a6bb8bb934ca68b2b3605d190aee8b9163837"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3OverlapGroups.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Conditional/AE3OverlapGroups.lean",
+      "candidate": "verification/restart3/probes/AE3OverlapGroupsNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/AE3OverlapGroupsNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

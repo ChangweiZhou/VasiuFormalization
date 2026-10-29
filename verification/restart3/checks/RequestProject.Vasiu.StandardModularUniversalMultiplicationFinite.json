@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularUniversalDrinfeldBasisRepresentation",
+  "module": "RequestProject.Vasiu.StandardModularUniversalMultiplicationFinite",
+  "source_sha256": "c4cf84c71dc00fe0a45117d292161c974c993ad648b26ce16c2481d9b4e28152",
+  "exit_code": 0,
+  "elapsed_seconds": 4.05714243897819,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalMultiplicationFinite.olean",
+    "RequestProject/Vasiu/StandardModularUniversalMultiplicationFinite.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalMultiplicationFinite.log"
+}

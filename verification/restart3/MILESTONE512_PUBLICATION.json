@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 511,
+  "parent_commit": "PENDING_M511",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE512.md",
+      "original_sha256": "88f1e79c66da3687b71a19ac3c4ca585d357c1326d9dc709799ebf1b798a4f8c",
+      "published_sha256": "88f1e79c66da3687b71a19ac3c4ca585d357c1326d9dc709799ebf1b798a4f8c",
+      "git_blob": "66fb0746e6cbb6d5607deb2d5375a4a393c34427"
+    },
+    {
+      "path": "RequestProject/External/FLT/PeriodPairUniformization.lean",
+      "original_sha256": "ec25f15ec2a6566c685b97161e47f35174a15a94dd4384881614d4757d95ba3f",
+      "published_sha256": "ec25f15ec2a6566c685b97161e47f35174a15a94dd4384881614d4757d95ba3f",
+      "git_blob": "80b3eeb4c0019239391b9a3d8f66119e525d87ad"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapV4.json",
+      "original_sha256": "a7d9d5fe412c7119904b5fe440f84fee10003ad8d7f520d4992c3f39f3644ccb",
+      "published_sha256": "993c1e74f52a9e44869991c2c3df9b7d34010813fc150e5599b9d28bb5c77995",
+      "git_blob": "35c0c143370a7bc8a829c146e1c4a954546ed3ed"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapV4.log",
+      "original_sha256": "7a2ab28ddfc7b9776216bf158255c0bb6839323d02e82c620f22ab86647ffe21",
+      "published_sha256": "7a2ab28ddfc7b9776216bf158255c0bb6839323d02e82c620f22ab86647ffe21",
+      "git_blob": "9f624a9d6856e657d17427ba2041495b5c1be084"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/PeriodPairUniformization.original.txt",
+      "original_sha256": "3ba90db306eca543d7c98c7f6c72706692fa18613a1be1f3f8fefc0bb496037a",
+      "published_sha256": "3ba90db306eca543d7c98c7f6c72706692fa18613a1be1f3f8fefc0bb496037a",
+      "git_blob": "45475c465b7344a69269e28082c79a8f67df746f"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/PeriodPairUniformizationNamedImportsFixedCapV2.lean.provenance.json",
+      "original_sha256": "a7b013867a81d9bc8134e8213ed8255797f6516c34c0058a7c5cfd91b9b52f13",
+      "published_sha256": "6eb29a88dc908093a5a7b478a7c81b08760eaf8b39bbfaece8d4065f903ba393",
+      "git_blob": "f06a6395cb3f1faf884300be678fac415a4ac400"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapAxiomReadbackV1.lean",
+      "original_sha256": "1edccdbd9c148eb9be12ab8ba1897f99eb00e0e2199e5eff3b76ebc66b8c6e83",
+      "published_sha256": "1edccdbd9c148eb9be12ab8ba1897f99eb00e0e2199e5eff3b76ebc66b8c6e83",
+      "git_blob": "ddd7a370b3fbbf25959fe9880586d5d06a1e3292"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapAxiomReadbackV1.json",
+      "original_sha256": "dac8ca53082b34a2ad68dc92a14141946a861d087f2021fcf7ae60a0425fcb25",
+      "published_sha256": "21b22cacf0ad9e5c2586810dba214fa2048ea36e66fd99717e22eb477e55baaf",
+      "git_blob": "66863a02374231351e7e1f587bfcc94ef97f8413"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapAxiomReadbackV1.log",
+      "original_sha256": "127ece98c0e89002b5ceee40c58c0393a4841529843666cfee6d53d04ef03d82",
+      "published_sha256": "127ece98c0e89002b5ceee40c58c0393a4841529843666cfee6d53d04ef03d82",
+      "git_blob": "550aa49f5a3076a10f07f96658fa31cc89ec0cbd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.PeriodPairUniformization.json",
+      "original_sha256": "3c56b5f14e031d11e9659764f854c0a88b7e88f8778d37844e733dcd0188f01f",
+      "published_sha256": "653b6102966f2c24df69fe1d29e24270828a19e950b3061673039342206efa58",
+      "git_blob": "d4b7dea9fa638d534efed4333a6637bcf93a5c8c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.PeriodPairUniformization.log",
+      "original_sha256": "324031bb058809afd67169c0edee76e243e3e5e81361c5b7263498a475824562",
+      "published_sha256": "324031bb058809afd67169c0edee76e243e3e5e81361c5b7263498a475824562",
+      "git_blob": "eb2432619da76a93a79905120746e67b4fbd9c5f"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/External/FLT/PeriodPairUniformization.lean",
+      "candidate": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapV4.lean",
+      "receipt": "verification/restart3/probes/PeriodPairUniformizationNamedImportsFixedCapV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

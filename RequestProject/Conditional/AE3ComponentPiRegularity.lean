@@ -1,3 +1,5 @@
+import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
+import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import RequestProject.Conditional.AE3PiLocalizationBase
 
 /-!

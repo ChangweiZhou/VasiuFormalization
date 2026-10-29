@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GL2AdjointSplitReductiveFixedCapV1",
+  "source_sha256": "7f27912e8a827a21b86691e41dfb3a6638dd80703c18a9e5134573cbda68bdf5",
+  "exit_code": 0,
+  "elapsed_seconds": 65.84737248599413,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GL2AdjointSplitReductiveFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/GL2AdjointSplitReductiveFixedCapV1.log"
+}

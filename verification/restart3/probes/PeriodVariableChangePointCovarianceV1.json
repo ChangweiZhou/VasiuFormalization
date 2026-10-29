@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodVariableChangePointCovarianceV1",
+  "source_sha256": "4b5701a86537f16605dfd90a29c3ab2c12f4ac63d0772170b398333eee3b7077",
+  "exit_code": 0,
+  "elapsed_seconds": 13.724486897001043,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodVariableChangePointCovarianceV1.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodVariableChangePointCovarianceV1.log"
+}

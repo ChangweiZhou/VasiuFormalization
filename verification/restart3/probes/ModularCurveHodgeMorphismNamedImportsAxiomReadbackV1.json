@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModularCurveHodgeMorphismNamedImportsAxiomReadbackV1",
+  "source_sha256": "e44892af32032e038607095cdfd79f0507ca0371afc28bce8ebcabbb329147c0",
+  "exit_code": 0,
+  "elapsed_seconds": 9.78074237400142,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModularCurveHodgeMorphismNamedImportsAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModularCurveHodgeMorphismNamedImportsAxiomReadbackV1.log"
+}

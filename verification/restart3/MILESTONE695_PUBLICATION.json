@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 694,
+  "parent_commit": "PENDING_M694",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE695.md",
+      "original_sha256": "09dddb0929aef031fcba8381dcd6ef0b2c66658f89b3ad37613d5c8f21e154a1",
+      "published_sha256": "09dddb0929aef031fcba8381dcd6ef0b2c66658f89b3ad37613d5c8f21e154a1",
+      "git_blob": "be35ed67fc05a87ec2eef6a80f90eb5f9633f214"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalThreePowerPrescribedRefinement.lean",
+      "original_sha256": "d57a474a4373407d14b8b604b5e7d76f763baebbb6c9edcf83ee4d12f007ffbf",
+      "published_sha256": "d57a474a4373407d14b8b604b5e7d76f763baebbb6c9edcf83ee4d12f007ffbf",
+      "git_blob": "0f20b13dc655677216b6d92be449a93dc0ea0ba0"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerPrescribedRefinementV1.json",
+      "original_sha256": "4619242f9d8c9e57bc22f903b13cba020ef60b908573a5a012ebcbb474f97da4",
+      "published_sha256": "d68cc1ef98ce423f31089f9882cb8de30f41c1e27a750df7c7c72ead73b9d276",
+      "git_blob": "dd767eb69ee88db41f75a8a54778e9b8eeb51f96"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerPrescribedRefinementV1.log",
+      "original_sha256": "be0ac30916c7a71e359c5c2cc51748cf01df04397f6ed42bf711fe57fa41f2fd",
+      "published_sha256": "be0ac30916c7a71e359c5c2cc51748cf01df04397f6ed42bf711fe57fa41f2fd",
+      "git_blob": "68ad6d7ba3297ffb64e96b37414603771ed6b769"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerPrescribedRefinement.json",
+      "original_sha256": "7b8598d0bd6933a215784b8fef97094ef22b33c12d26e98709aa4b7373f2f588",
+      "published_sha256": "8cec6c6d8a1ad8a0f8c2b2db6c0739dec232235b781da59cb47efa70e229de9a",
+      "git_blob": "f88ef43e28892224a4c294e569825a5c2a67d4d8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerPrescribedRefinement.log",
+      "original_sha256": "be0ac30916c7a71e359c5c2cc51748cf01df04397f6ed42bf711fe57fa41f2fd",
+      "published_sha256": "be0ac30916c7a71e359c5c2cc51748cf01df04397f6ed42bf711fe57fa41f2fd",
+      "git_blob": "68ad6d7ba3297ffb64e96b37414603771ed6b769"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteGeometricFieldSchemePoints.lean",
+      "original_sha256": "003c9acec21c290c5a87bddb1c24092fc0085710cf80ad47b99c1e8e329b8242",
+      "published_sha256": "003c9acec21c290c5a87bddb1c24092fc0085710cf80ad47b99c1e8e329b8242",
+      "git_blob": "9eebd48af53da1d3c3d92ad7f454d0143f73da32"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGeometricFieldSchemePointsV1.json",
+      "original_sha256": "6576035b917f4cf3ed7d71bb9b20ed92cd3db68626a582152dc27480e2d20bdd",
+      "published_sha256": "a2b80df3650bc5ebdd93bd255c493a5638ed01fe119df6f19eaa0e90b268289e",
+      "git_blob": "ee15a34f5213eb110c79893a3bdabf4a52db1c40"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGeometricFieldSchemePointsV1.log",
+      "original_sha256": "05d64adaf5d5a95c1d9ed0012e05729a261bd4e6b1025e317cad453531e9a67d",
+      "published_sha256": "05d64adaf5d5a95c1d9ed0012e05729a261bd4e6b1025e317cad453531e9a67d",
+      "git_blob": "1c61c4b3d090ccd34d6bc7f22050f44e3adf871c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteGeometricFieldSchemePoints.json",
+      "original_sha256": "7cde4f53fc529202fbc4ac4cd5901479bcdb92816cffa834c036c214aaa522f0",
+      "published_sha256": "e85d38c465158a83ad698e4644cce28333de0ae74f583c25de1c2890d98b8f23",
+      "git_blob": "0b4f6f2ad122074e9f945872ceb8dc9029f3be07"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteGeometricFieldSchemePoints.log",
+      "original_sha256": "05d64adaf5d5a95c1d9ed0012e05729a261bd4e6b1025e317cad453531e9a67d",
+      "published_sha256": "05d64adaf5d5a95c1d9ed0012e05729a261bd4e6b1025e317cad453531e9a67d",
+      "git_blob": "1c61c4b3d090ccd34d6bc7f22050f44e3adf871c"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalThreePowerPrescribedRefinement.lean",
+      "candidate": "verification/restart3/probes/UniversalThreePowerPrescribedRefinementV1.lean",
+      "receipt": "verification/restart3/probes/UniversalThreePowerPrescribedRefinementV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FiniteGeometricFieldSchemePoints.lean",
+      "candidate": "verification/restart3/probes/FiniteGeometricFieldSchemePointsV1.lean",
+      "receipt": "verification/restart3/probes/FiniteGeometricFieldSchemePointsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

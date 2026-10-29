@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 603,
+  "parent_commit": "PENDING_M603",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE604.md",
+      "original_sha256": "4a21d27114bffad4a366f44527357137dc76d1f4d4a30054e325b42b3fb3b34a",
+      "published_sha256": "4a21d27114bffad4a366f44527357137dc76d1f4d4a30054e325b42b3fb3b34a",
+      "git_blob": "6656d2717021efd119dbb27aaf4efb0ca5d3dba8"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicThreeBasisFourAffineRoots.lean",
+      "original_sha256": "612008769ece7d01ee147a9bb059d73ff2b38d70332a5f8c1091d4ad18685e47",
+      "published_sha256": "612008769ece7d01ee147a9bb059d73ff2b38d70332a5f8c1091d4ad18685e47",
+      "git_blob": "145da7b61715e30da50f6d45fa4e8e5cb0c33e2d"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisFourAffineRootsV2.json",
+      "original_sha256": "9ad249548f36be3978713c12388dbe855d357f31834d54e0d920ab2449585506",
+      "published_sha256": "65b6c7271c66e197dcf567718a3d32ce9a8dd00914f55d07f9bb519c78869889",
+      "git_blob": "4548c4e2e8bb4b1cd4bf20eae89b3cc8487dd64d"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisFourAffineRootsV2.log",
+      "original_sha256": "4f7f8fac187a7b14d0228118e306f26252f8ef3b5b85842ad6eaa97f105770de",
+      "published_sha256": "4f7f8fac187a7b14d0228118e306f26252f8ef3b5b85842ad6eaa97f105770de",
+      "git_blob": "76594d11ba3d9d2074a78e92c900e4944a843366"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisFourAffineRoots.json",
+      "original_sha256": "d5f862ac9ce44ce89f068e158506310eb504ea1ec25d9de6fe7eec0dc5d875a6",
+      "published_sha256": "a99f0976b6e14178503e351fd4ce5bc9effd9c3ce28c50866fdeb77e876a47fb",
+      "git_blob": "e8d7f87d156581a187217b2d7d958954294aae17"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisFourAffineRoots.log",
+      "original_sha256": "4f7f8fac187a7b14d0228118e306f26252f8ef3b5b85842ad6eaa97f105770de",
+      "published_sha256": "4f7f8fac187a7b14d0228118e306f26252f8ef3b5b85842ad6eaa97f105770de",
+      "git_blob": "76594d11ba3d9d2074a78e92c900e4944a843366"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicThreeBasisDivisionFactorization.lean",
+      "original_sha256": "8f2cd37d32b94d7b69c0830772c7ec62f67dde88d77b5246e899b3e7c6ad1897",
+      "published_sha256": "8f2cd37d32b94d7b69c0830772c7ec62f67dde88d77b5246e899b3e7c6ad1897",
+      "git_blob": "41b96cb651b214ce548f96967ea51de9c7f3c544"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisDivisionFactorizationV1.json",
+      "original_sha256": "4485001c03cb891b30405b133d83289a67df608dc8c48c81e6733154315267cc",
+      "published_sha256": "946f48a01fd66204adb3bd5b6d318cad1f25ac88b2fec923f789f4636779fea4",
+      "git_blob": "3cf91d806db8a6df3ee8fad9973c5c6f7b03ed5b"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisDivisionFactorizationV1.log",
+      "original_sha256": "975418cdb789d2313c3ce662c7f5efbd2e04ef98db416ccbdd4c17d0094bbaa4",
+      "published_sha256": "975418cdb789d2313c3ce662c7f5efbd2e04ef98db416ccbdd4c17d0094bbaa4",
+      "git_blob": "e399b957b55df58bea0d27460f1731bf270b4e08"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisDivisionFactorization.json",
+      "original_sha256": "a5c163d74606136d57a6217365a1d6388843b76aa6c32b4d786e250ecb38d10d",
+      "published_sha256": "f13ca1d626b6613389f090874a32e0ad917fff54933d7ee74bfba8731786ef86",
+      "git_blob": "cd63e7f27a884049faa11e3a0ee2afc3ccd16d24"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisDivisionFactorization.log",
+      "original_sha256": "975418cdb789d2313c3ce662c7f5efbd2e04ef98db416ccbdd4c17d0094bbaa4",
+      "published_sha256": "975418cdb789d2313c3ce662c7f5efbd2e04ef98db416ccbdd4c17d0094bbaa4",
+      "git_blob": "e399b957b55df58bea0d27460f1731bf270b4e08"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicThreeBasisFourAffineRoots.lean",
+      "candidate": "verification/restart3/probes/IntrinsicThreeBasisFourAffineRootsV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicThreeBasisFourAffineRootsV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicThreeBasisDivisionFactorization.lean",
+      "candidate": "verification/restart3/probes/IntrinsicThreeBasisDivisionFactorizationV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicThreeBasisDivisionFactorizationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

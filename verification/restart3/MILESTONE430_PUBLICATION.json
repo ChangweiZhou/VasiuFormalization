@@ -1,0 +1,39 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 429,
+  "parent_commit": "PENDING_M429",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE430.md",
+      "original_sha256": "04f7762ae657a4d18e8dd9054899b5e8acb9724f18c0fdacd2bb465301893190",
+      "published_sha256": "04f7762ae657a4d18e8dd9054899b5e8acb9724f18c0fdacd2bb465301893190",
+      "git_blob": "f1d7db00443e3e31271f05d81716f3cd77eb76a1"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalRationalCoverRepresentationNaturality.lean",
+      "original_sha256": "9dab49efb76ea93e48ea18f798e85f25089db81bc53d7af3b357814aabcdf49a",
+      "published_sha256": "9dab49efb76ea93e48ea18f798e85f25089db81bc53d7af3b357814aabcdf49a",
+      "git_blob": "a167d832769b71c2150e0485e75b5fc69c0a0dd8"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalRationalCoverRepresentationNaturalityV2.json",
+      "original_sha256": "69ab21bf462c62fdd33cb6c10fa0819e6b9a09baea4c5b1ce6b08cdfdcc15f70",
+      "published_sha256": "587b7f68cda3ee357e66d53893c320aa1cd7366283c15e7da971ab976c819642",
+      "git_blob": "2d3bb206018c180525219aca5152a0a792031fd9"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalRationalCoverRepresentationNaturalityV2.log",
+      "original_sha256": "9f10347bd92f5f8cc30a89de75923cead5a5c488104cea2ed0bb47f225d63488",
+      "published_sha256": "9f10347bd92f5f8cc30a89de75923cead5a5c488104cea2ed0bb47f225d63488",
+      "git_blob": "5cb778160cd426901edc5b4b881c2242375f77f9"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalRationalCoverRepresentationNaturality.lean",
+      "candidate": "verification/restart3/probes/OriginalRationalCoverRepresentationNaturalityV2.lean",
+      "receipt": "verification/restart3/probes/OriginalRationalCoverRepresentationNaturalityV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

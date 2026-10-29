@@ -1,0 +1,25 @@
+'VasiuICM.StandardModularZariskiClosure.genericEmbedding_isIsomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.contractedIdeal_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.closureClosedSubgroup_eq_whole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.closureFibreSpecialLinear_bigCell_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.ClosureFibreBigCellCoordinate.closureFibreBigCellAlgEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.ClosureFibreBigCellCoordinate.localization_algebraMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.closureGroup_isSmooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.closureGroup_hasConnectedFibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularZariskiClosure.closureGroup_isFlat' depends on axioms: [propext, Classical.choice, Quot.sound]

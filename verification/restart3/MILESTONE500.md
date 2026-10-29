@@ -1,0 +1,7 @@
+# M500 — Exact generic base helpers independent of legacy EP producers
+
+StandardModularGenericBaseHelpers extracts the exact original arithmetic-prime, fraction-ring, base-change transport and generic pullback-isomorphism helper bodies under their original namespaces. It imports only the checked literal Boundary, not the historical finite-EP or normalization producers. Candidate 11.67 seconds; exact importer 17.00 seconds; all three printed endpoints use standard axioms under unchanged resource caps.
+
+The original pointVariety default smoothTestClass tag is preserved, not claimed to be Vasiu's full healthy-regular class. The corrected production boundary separately retags to the explicitly supplied test class. No extension property is inferred here. Original source texts and extraction provenance are retained; joint imports of old modules require coordinated remove-and-re-export of extracted names, and those old modules are not in this live cone.
+
+Included focused hypothesis-flow review records exact constructor hashes and the still-open identification/construction of the full healthy-regular test class and all-level geometry. This review is source-only, not a compiler check of the still-pending production drafts. Live P0 migration remains incomplete. Checked helper locally only; publication blocked pending fresh exact-destination approval. No compiled artifacts or unfinished candidates.

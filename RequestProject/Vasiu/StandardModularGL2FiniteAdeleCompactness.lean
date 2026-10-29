@@ -1,3 +1,5 @@
+import Mathlib.Topology.Algebra.MvPolynomial
+import Mathlib.Topology.Instances.Matrix
 import RequestProject.Vasiu.StandardModularGL2FiniteAdeleLevel
 import RequestProject.Vasiu.StandardModularFiniteAdeleLevel
 
@@ -23,7 +25,7 @@ open IsDedekindDomain
 namespace VasiuICM
 namespace GeneralLinearTwoFiniteAdeleCompactness
 
-set_option synthInstance.maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 noncomputable local instance localContinuousAdd
     (v : HeightOneSpectrum ℤ) :
@@ -358,3 +360,11 @@ theorem generalLinearTwoFiniteAdelicLevel_isCompactOpen :
     generalLinearTwoFiniteAdeleIntegralLevel_isOpen⟩
 
 end VasiuICM
+
+#print axioms VasiuICM.GeneralLinearTwoFiniteAdeleCompactness.inversePairPoint_continuous
+
+#print axioms VasiuICM.GeneralLinearTwoFiniteAdeleCompactness.level_isCompact
+
+#print axioms VasiuICM.generalLinearTwoFiniteAdeleIntegralLevel_isCompact
+
+#print axioms VasiuICM.generalLinearTwoFiniteAdelicLevel_isCompactOpen

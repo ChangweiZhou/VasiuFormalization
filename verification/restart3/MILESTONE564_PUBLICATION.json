@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 563,
+  "parent_commit": "PENDING_M563",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE564.md",
+      "original_sha256": "aee344c86d3228e3cbcb7db2bba35ee517a33fd6f752b8473e4817ca3b04136b",
+      "published_sha256": "aee344c86d3228e3cbcb7db2bba35ee517a33fd6f752b8473e4817ca3b04136b",
+      "git_blob": "c9f0d0d8ebdf9518cc51ea4fcf13436da8006d9b"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointPrincipalThreeMatrixLift.lean",
+      "original_sha256": "5b8d2f2f85e00483025e6ac1c965cc7f638dfaef056d61987f2b1c30a6e787bd",
+      "published_sha256": "5b8d2f2f85e00483025e6ac1c965cc7f638dfaef056d61987f2b1c30a6e787bd",
+      "git_blob": "6ce1defbdec0174ce455eace2f311adbe4f93858"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.json",
+      "original_sha256": "6e39fc1e4871093cf0fd602cf8f34d63938e68dc9a967cf452780aeb4fe84052",
+      "published_sha256": "b667f53704dafe0c9d54a2969c2d610ae33a2de6eb0d471cd2ec7c0aba817698",
+      "git_blob": "7c7d562955689be33f93a4a4a03b9a4ed354208a"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.log",
+      "original_sha256": "d94670305c4baeadd867e0a43343904eef34958fa2d0348185a77cad97a38ef2",
+      "published_sha256": "d94670305c4baeadd867e0a43343904eef34958fa2d0348185a77cad97a38ef2",
+      "git_blob": "d0ea4a3d81ce9254eb13b53cec2d98b9e6d53671"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointPrincipalThreeMatrixLift.json",
+      "original_sha256": "dbe9fcafdd02ace99052e7fd188a363498f1a555c63de48835713be8b6090a88",
+      "published_sha256": "a4561833a31f041f170eb2c8d23d72bd6a769558082e2da1a1d8d44f12713de8",
+      "git_blob": "69f104d452dde12bf7781729b8ebfdfac2a0591c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointPrincipalThreeMatrixLift.log",
+      "original_sha256": "708a9c6c39124b6789cb1973d45bb9e4e9c12458906e9d12f096120f14ede2f7",
+      "published_sha256": "708a9c6c39124b6789cb1973d45bb9e4e9c12458906e9d12f096120f14ede2f7",
+      "git_blob": "241e1fa1a202499e9dfa32f3fd726d828d4f11b7"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointPrincipalThreeMatrixLift.lean",
+      "candidate": "verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.lean",
+      "receipt": "verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

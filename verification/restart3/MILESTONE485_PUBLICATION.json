@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 484,
+  "parent_commit": "PENDING_M484",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE485.md",
+      "original_sha256": "59c0e59c87c71eb8433a4344653cba34c468f14538133fe197209308f47ab453",
+      "published_sha256": "59c0e59c87c71eb8433a4344653cba34c468f14538133fe197209308f47ab453",
+      "git_blob": "792eb409e5a8f6233b034f1b617492eb81f86322"
+    },
+    {
+      "path": "RequestProject/Concrete/GeneralLinearIntegralCompactness.lean",
+      "original_sha256": "5592361df8302e143f07a62ce6d1fb93d525e02867d4b0e1c09409d7fc17cafd",
+      "published_sha256": "5592361df8302e143f07a62ce6d1fb93d525e02867d4b0e1c09409d7fc17cafd",
+      "git_blob": "5a06edbda257be64adb91979f900e738ef91ec61"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsV1.json",
+      "original_sha256": "530b5af7b9ead246ad94fee4605ff47d132174e3ad86cb342a3e2313bcb3fc38",
+      "published_sha256": "558254d12a826e1a28f4082c064b1684a19b42b9bb68cc85068171ce4edbe60a",
+      "git_blob": "a39029461bc3c806f87f05f8a6599e2af72e351f"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/GeneralLinearIntegralCompactness.original.lean",
+      "original_sha256": "f27ea350016797015e7f89cf4c813f77b77d83c9dee27350e388d8b87909f3f3",
+      "published_sha256": "f27ea350016797015e7f89cf4c813f77b77d83c9dee27350e388d8b87909f3f3",
+      "git_blob": "4b1c8d992b75a6e3849b93e67bf17e9fb79a0290"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/GeneralLinearIntegralCompactnessNamedImportsV1.lean.provenance.json",
+      "original_sha256": "fe850dfb11f2a54e5620d4cc5dcb1559c7fbda02734bfd9791b76a9b9d652407",
+      "published_sha256": "070f826e6c53cc9cd49d5f2e9ca5ac9c704a9a1ff0db97883d03f7fe2be9b7a9",
+      "git_blob": "ad70105e52620b8bb3806123a844379d6dab9a58"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsAxiomReadbackV1.lean",
+      "original_sha256": "63b40f046fd22df23b9369e07e9a11679c7b8ef16b3a7915e9887fbbc1c7a938",
+      "published_sha256": "63b40f046fd22df23b9369e07e9a11679c7b8ef16b3a7915e9887fbbc1c7a938",
+      "git_blob": "a23941573e7fafc70859cf31d72ebc0dd82ba269"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsAxiomReadbackV1.json",
+      "original_sha256": "0c522f866945bfe12b215404073c1e8f076b0096caf2256a4b9cdaa3aa495bc2",
+      "published_sha256": "f6de7b98f450b9b9c6a5fdd08ac132da5fc6c5e9393cc428aaa533b43cde8154",
+      "git_blob": "9a06d40cd07c907e0609e4a37e8d5ed42d9a9ae5"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsAxiomReadbackV1.log",
+      "original_sha256": "4630cfc5ad448caebbd1854314353032139a800e185be10eb5886c2155a4e7fa",
+      "published_sha256": "4630cfc5ad448caebbd1854314353032139a800e185be10eb5886c2155a4e7fa",
+      "git_blob": "00e89c7b641e9732e535b57670fc2505f660593d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.GeneralLinearIntegralCompactness.json",
+      "original_sha256": "d683bb609f97ad8cf0fca5fc5a000d7b24e6df13d7696c5862e1b87f61db40c7",
+      "published_sha256": "a17142cbe831bce30ef7229262b2b6182e11a46375d5191304955bc4df5ae5a1",
+      "git_blob": "9eb71ecb0d1be50ac13900d5e4cf06f5467e6ff2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.GeneralLinearIntegralCompactness.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Concrete/GeneralLinearIntegralCompactness.lean",
+      "candidate": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

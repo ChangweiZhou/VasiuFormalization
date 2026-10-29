@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicOriginalAbelianAllThreePowerExtensionV1",
+  "source_sha256": "1ccd4636a83a5c5bbcfb97b02a65f9faa6546a274918cc858234e077094ea1c3",
+  "exit_code": 0,
+  "elapsed_seconds": 17.168562050006585,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicOriginalAbelianAllThreePowerExtensionV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicOriginalAbelianAllThreePowerExtensionV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeTorsionPairLocusDescentV1",
+  "source_sha256": "51ef10570dba7fb93a55b77bb12a007682b5aaaf7a8698e59e562f2f9142b621",
+  "exit_code": 0,
+  "elapsed_seconds": 8.628088044002652,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeTorsionPairLocusDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeTorsionPairLocusDescentV1.log"
+}

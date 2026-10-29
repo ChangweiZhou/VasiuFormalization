@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicDrinfeldBasisShearV1",
+  "source_sha256": "73984dfabd3d0620caf734b0aa338a312eff8e25fdf56cce7ead58186899d6b9",
+  "exit_code": 0,
+  "elapsed_seconds": 5.440076122991741,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicDrinfeldBasisShearV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicDrinfeldBasisShearV1.log"
+}

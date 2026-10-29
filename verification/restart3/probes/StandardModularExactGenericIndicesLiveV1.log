@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularExactGenericIndices.coverIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularExactGenericIndices.adjointIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularExactGenericIndices.targetIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularExactGenericIndices.coverIndex_ne_adjointIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularExactGenericIndices.targetIndex_ne_coverIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularExactGenericIndices.targetIndex_ne_adjointIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

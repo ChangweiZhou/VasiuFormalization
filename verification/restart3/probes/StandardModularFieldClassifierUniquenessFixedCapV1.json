@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularFieldClassifierUniquenessFixedCapV1",
+  "source_sha256": "c6633e7b38b10e2b4699b98a8c92515cf4d008bf271addc0d4a4a30daabc365e",
+  "exit_code": 0,
+  "elapsed_seconds": 10.478750491980463,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularFieldClassifierUniquenessFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularFieldClassifierUniquenessFixedCapV1.log"
+}

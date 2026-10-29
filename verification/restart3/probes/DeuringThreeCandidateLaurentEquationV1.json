@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeCandidateLaurentEquationV1",
+  "source_sha256": "98ef32f76f2a558da6113b1d5b28a328f1257f38f6bd1bf51817cc81a0b86ceb",
+  "exit_code": 0,
+  "elapsed_seconds": 4.89200550300302,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeCandidateLaurentEquationV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeCandidateLaurentEquationV1.log"
+}

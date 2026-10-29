@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeTorsionPairBasisFiniteEtaleV1",
+  "source_sha256": "68cea20de7f2279da1d5d79edfec78574da5df8c518921ca7fcd60d215fe74bc",
+  "exit_code": 0,
+  "elapsed_seconds": 9.86192084098002,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeTorsionPairBasisFiniteEtaleV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeTorsionPairBasisFiniteEtaleV1.log"
+}

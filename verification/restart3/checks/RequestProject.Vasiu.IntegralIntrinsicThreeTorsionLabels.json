@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntegralIntrinsicThreeTorsionLabels",
+  "module": "RequestProject.Vasiu.IntegralIntrinsicThreeTorsionLabels",
+  "source_sha256": "5a74fdebda01c184fab54b2da8a9f62b1a07a6451d5cd970b2504fa334e1bb64",
+  "exit_code": 0,
+  "elapsed_seconds": 47.680268274998525,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntegralIntrinsicThreeTorsionLabels.olean",
+    "RequestProject/Vasiu/IntegralIntrinsicThreeTorsionLabels.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntegralIntrinsicThreeTorsionLabels.log"
+}

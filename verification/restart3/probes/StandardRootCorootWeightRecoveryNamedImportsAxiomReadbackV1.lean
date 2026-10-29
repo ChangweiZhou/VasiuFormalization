@@ -1,0 +1,5 @@
+import RequestProject.Conditional.StandardRootCorootWeightRecovery
+
+#print axioms VasiuICM.StandardRootCorootWeightRecoveryData.fullCharacterSubmodule
+#print axioms VasiuICM.StandardRootCorootWeightRecoveryData.mixedRange_actionCharacter_eq_of_commonGenericAction
+#print axioms VasiuICM.StandardRootCorootWeightRecoveryData.ae3_torusRecovery_of_s_le_p_le_two_mul_s

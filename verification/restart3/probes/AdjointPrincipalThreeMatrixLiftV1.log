@@ -1,0 +1,25 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.lean:25:46: warning: This simp argument is unused:
+  Matrix.scalar_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.GeneralLinearGroup.scalar, Matrix.s̵c̵a̵l̵a̵r̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵diagonal_apply, Matrix.one_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.lean:26:8: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.GeneralLinearGroup.scalar, Matrix.scalar_apply, M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵ ̵Matrix.one_apply, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/AdjointPrincipalThreeMatrixLiftV1.lean:26:31: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.GeneralLinearGroup.scalar, Matrix.scalar_apply, Matrix.diagonal_apply, M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.GL2Adjoint.representation_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.integralProductMatrix_principalThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.exists_principalThreeMatrix_same_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

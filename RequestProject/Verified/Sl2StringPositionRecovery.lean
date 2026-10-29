@@ -1,4 +1,10 @@
-import Mathlib
+import Mathlib.LinearAlgebra.Basis.Basic
+import Mathlib.Algebra.Module.LinearMap.End
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Tauto
+import Mathlib.Tactic.Ring
+import Lean.Elab.Tactic.Omega
 
 /-!
 # Recovery of positions in a based integral `sl₂` string

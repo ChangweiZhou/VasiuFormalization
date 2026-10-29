@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 702,
+  "parent_commit": "PENDING_M702",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE703.md",
+      "original_sha256": "2a26c356ecd81212532edc73aa5397f54ecf2313f4b4182dbbd2de7fa8408b92",
+      "published_sha256": "2a26c356ecd81212532edc73aa5397f54ecf2313f4b4182dbbd2de7fa8408b92",
+      "git_blob": "f05fb50b4df484e57ecef812f5e0f75a58c22d17"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeGeometricPrescribedThreeBasis.lean",
+      "original_sha256": "6f8a5a2142d881c2edb1712a95d5bb26f2bdb753f291b5abdb8210b285f1bf42",
+      "published_sha256": "6f8a5a2142d881c2edb1712a95d5bb26f2bdb753f291b5abdb8210b285f1bf42",
+      "git_blob": "ecea729148f6a78e3b540aefccc8bde82cebb75d"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGeometricPrescribedThreeBasisV1.json",
+      "original_sha256": "75f151832114732991c241c2b27fbd6b8f316470e1b4151d1d5c8f7edfc85024",
+      "published_sha256": "e49c1cb3044aa9399d677ea843d2c99352b9de4f3e94a8486a2628432931e24e",
+      "git_blob": "3bf38d5993d8111c7e0e6686eee3358e27cae68f"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGeometricPrescribedThreeBasisV1.log",
+      "original_sha256": "c2ba358cc57fc0dee31058dea9c09698339a8ca3d9deb61ca0abf8893f287e51",
+      "published_sha256": "c2ba358cc57fc0dee31058dea9c09698339a8ca3d9deb61ca0abf8893f287e51",
+      "git_blob": "ff213f138c2bf69d178247120078e1b98b6acb3d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGeometricPrescribedThreeBasis.json",
+      "original_sha256": "18c6b16a4341545f072c16f66354feb9bfa454fb7454451e5e94eb7336687801",
+      "published_sha256": "7b493b3999927168b3f837e52a371eb544b343d09c3919bbceb73bb393f8a634",
+      "git_blob": "4c02ea776319bbc4ba2d343bf617de153204012e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGeometricPrescribedThreeBasis.log",
+      "original_sha256": "c2ba358cc57fc0dee31058dea9c09698339a8ca3d9deb61ca0abf8893f287e51",
+      "published_sha256": "c2ba358cc57fc0dee31058dea9c09698339a8ca3d9deb61ca0abf8893f287e51",
+      "git_blob": "ff213f138c2bf69d178247120078e1b98b6acb3d"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeGeometricPrescribedThreeBasis.lean",
+      "candidate": "verification/restart3/probes/NativeGeometricPrescribedThreeBasisV1.lean",
+      "receipt": "verification/restart3/probes/NativeGeometricPrescribedThreeBasisV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

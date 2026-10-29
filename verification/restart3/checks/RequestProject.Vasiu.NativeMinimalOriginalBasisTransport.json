@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeMinimalOriginalBasisTransport",
+  "module": "RequestProject.Vasiu.NativeMinimalOriginalBasisTransport",
+  "source_sha256": "d19ea3f62de340c7934ee8b521d4a1e32d88b06347ca11671ed95b5efaa57e14",
+  "exit_code": 0,
+  "elapsed_seconds": 14.292312156001572,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeMinimalOriginalBasisTransport.olean",
+    "RequestProject/Vasiu/NativeMinimalOriginalBasisTransport.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalOriginalBasisTransport.log"
+}

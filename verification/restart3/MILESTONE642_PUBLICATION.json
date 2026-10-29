@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 641,
+  "parent_commit": "PENDING_M641",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE642.md",
+      "original_sha256": "ed8be9b1968a3cfff39ebd5848ade2657a69e5429785e52c79689e25866a2792",
+      "published_sha256": "ed8be9b1968a3cfff39ebd5848ade2657a69e5429785e52c79689e25866a2792",
+      "git_blob": "9e65710f21292af57b2d60b83861789d33cba3bb"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeOriginNeighborhoodOpenRefinement.lean",
+      "original_sha256": "ebf57a6119e863365e8be5259b0b56ddf34da52a71c33a02c23efbbbbd50307d",
+      "published_sha256": "ebf57a6119e863365e8be5259b0b56ddf34da52a71c33a02c23efbbbbd50307d",
+      "git_blob": "e4f6a2c2b50b45bd6dcab43ed84bf99d9237990f"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeOriginNeighborhoodOpenRefinementV2.json",
+      "original_sha256": "fa5b730e19dbcc4b3a450d7ee3c95163d929ddf72139501f50e76e0736aeb2eb",
+      "published_sha256": "bc9153180165e7b3880011230ebbebcc321b2ff3fdaa97d1c9ab790e87da1783",
+      "git_blob": "91a4d0e3021ebee1bdea696036fe114b5782cc8d"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeOriginNeighborhoodOpenRefinementV2.log",
+      "original_sha256": "663f807930baa901183b67fa595f660f5953d69a82365766e78da10a1682f557",
+      "published_sha256": "663f807930baa901183b67fa595f660f5953d69a82365766e78da10a1682f557",
+      "git_blob": "6a2621a967142e368c526f65c6e124caa3a7cb41"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeOriginNeighborhoodOpenRefinement.json",
+      "original_sha256": "dccb7bccf1f770769cd0b7744c08861b220595c284eff4dfee4253894ad0325a",
+      "published_sha256": "3e17dd4c59e759587fb6ed6b4247ecbe67f1138c249ef1eab1f492cf9a0d0eac",
+      "git_blob": "74739ebce7c7b7f65bb74c61f6d4626c60eb6983"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeOriginNeighborhoodOpenRefinement.log",
+      "original_sha256": "663f807930baa901183b67fa595f660f5953d69a82365766e78da10a1682f557",
+      "published_sha256": "663f807930baa901183b67fa595f660f5953d69a82365766e78da10a1682f557",
+      "git_blob": "6a2621a967142e368c526f65c6e124caa3a7cb41"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeSourceThreeOpenCover.lean",
+      "original_sha256": "e26438eaff5284b424cdcdbd33140efc6537c551392cdd59c4217abf0a8ec257",
+      "published_sha256": "e26438eaff5284b424cdcdbd33140efc6537c551392cdd59c4217abf0a8ec257",
+      "git_blob": "3096cfa0c1d3b32a7be11c88fc08da9fecec5354"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeSourceThreeOpenCoverV1.json",
+      "original_sha256": "4f92eb20f4cc2e1a7ea0c8c21fc0148c27e99c73ccdfe0fe18699f871f73dd19",
+      "published_sha256": "d5fcba8f2797239d1092d8cf80fdd34f2a4ddbc7cf89c22fcfdf3b73db76f7ff",
+      "git_blob": "c73710c389ee7ef5f3e47af028ebc27c7a1e6dfc"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeSourceThreeOpenCoverV1.log",
+      "original_sha256": "0ee4b4193343143efa13a8b79d2cc035c57e1aaafa996787ecd6f9e71d27eeda",
+      "published_sha256": "0ee4b4193343143efa13a8b79d2cc035c57e1aaafa996787ecd6f9e71d27eeda",
+      "git_blob": "76f06832c0b9b5a072e8bfb47b3e6a51d428abec"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeSourceThreeOpenCover.json",
+      "original_sha256": "71f6a09aff6ec276234b859da634a5d789503d0fd81b9827be989bcbec39277b",
+      "published_sha256": "6c78536bc4448b0f3bfff57216e5e59ff14e1b821b2a826456327c44ff5b3fd5",
+      "git_blob": "4f80a4329fbf22ff22a9a90967949a942ddfa9f2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeSourceThreeOpenCover.log",
+      "original_sha256": "0ee4b4193343143efa13a8b79d2cc035c57e1aaafa996787ecd6f9e71d27eeda",
+      "published_sha256": "0ee4b4193343143efa13a8b79d2cc035c57e1aaafa996787ecd6f9e71d27eeda",
+      "git_blob": "76f06832c0b9b5a072e8bfb47b3e6a51d428abec"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeOriginNeighborhoodOpenRefinement.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeOriginNeighborhoodOpenRefinementV2.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeOriginNeighborhoodOpenRefinementV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeSourceThreeOpenCover.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeSourceThreeOpenCoverV1.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeSourceThreeOpenCoverV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

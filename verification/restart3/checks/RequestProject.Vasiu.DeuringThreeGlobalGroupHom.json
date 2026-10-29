@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DeuringThreeGlobalGroupHom",
+  "module": "RequestProject.Vasiu.DeuringThreeGlobalGroupHom",
+  "source_sha256": "b65aaec99226046bada55651c21524d5d14e312e351929718b93d87e0595322e",
+  "exit_code": 0,
+  "elapsed_seconds": 13.203264712996315,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DeuringThreeGlobalGroupHom.olean",
+    "RequestProject/Vasiu/DeuringThreeGlobalGroupHom.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeGlobalGroupHom.log"
+}

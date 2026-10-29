@@ -1,0 +1,3 @@
+'VasiuICM.integer_eq_zero_of_all_threePower_dvd' depends on axioms: [propext, Quot.sound]
+'VasiuICM.nativeValue_exponent_dvd_of_threePower_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.nativeValue_eq_one_of_all_threePower_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

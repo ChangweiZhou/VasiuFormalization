@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 611,
+  "parent_commit": "PENDING_M611",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE612.md",
+      "original_sha256": "c9a6a2923da3daf105c9f556eb1fc5f36f5085d96622d3a37d90b005c38cfe4b",
+      "published_sha256": "c9a6a2923da3daf105c9f556eb1fc5f36f5085d96622d3a37d90b005c38cfe4b",
+      "git_blob": "6a1f467bce59726b9bf669f5ff8f7868a330be89"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeNodeSlopeParameterization.lean",
+      "original_sha256": "fa111bb5621192ce0c298371279adaf5ad784aa849c710afe59083b418dc723e",
+      "published_sha256": "fa111bb5621192ce0c298371279adaf5ad784aa849c710afe59083b418dc723e",
+      "git_blob": "6a04f91fc63de2795fb888f1d2b66a507517403d"
+    },
+    {
+      "path": "verification/restart3/probes/NativeNodeSlopeParameterizationV2.json",
+      "original_sha256": "1d0b67e203b0bf10c402a401b0f35b821891c89a6d4f47cab2fb1e070c223500",
+      "published_sha256": "aad48581628503565a553fd601892da8ea1ebfb57ebc7010a5ccb7aeea727f7c",
+      "git_blob": "548cbb6c4b6c6b5f8a523680cbe145826869e2a7"
+    },
+    {
+      "path": "verification/restart3/probes/NativeNodeSlopeParameterizationV2.log",
+      "original_sha256": "ce9549fd5947aaa0c5eddaadb5f1e570406f4d4b39575b13f028f443ede2342f",
+      "published_sha256": "ce9549fd5947aaa0c5eddaadb5f1e570406f4d4b39575b13f028f443ede2342f",
+      "git_blob": "0685fc6efd3bbf3042969525f3cf85038fe2b751"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeNodeSlopeParameterization.json",
+      "original_sha256": "14dd4188f6b60eae118465f1df7feda9e76ecc5537947a10bfb949a848bcc5fa",
+      "published_sha256": "d3deae1bce7d57c581d7d467382f8256b0f93a091bd2d7336c83858a8353611f",
+      "git_blob": "4e530a5b17e2d32e3a09ed4c47ec238cdc76dc5b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeNodeSlopeParameterization.log",
+      "original_sha256": "c23e6294fd8beddaf2f18a8c887362b9aebb4451d5e2826a826db87757f99174",
+      "published_sha256": "c23e6294fd8beddaf2f18a8c887362b9aebb4451d5e2826a826db87757f99174",
+      "git_blob": "87b282aa68ed11adefcb8e417102535a764d608b"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeSplitNodeUnitParameterization.lean",
+      "original_sha256": "6ca851a122bcc70f438a9ddf53c7aea3fe85a2e8ccb9c06f49627d05b0b17f69",
+      "published_sha256": "6ca851a122bcc70f438a9ddf53c7aea3fe85a2e8ccb9c06f49627d05b0b17f69",
+      "git_blob": "0e1510e7eb6ede9caaa62db187ba96ccc18fcf04"
+    },
+    {
+      "path": "verification/restart3/probes/NativeSplitNodeUnitParameterizationV3.json",
+      "original_sha256": "c41871f54a3aa9d1de31913cae810a76684aabff96ba291111de1f1a01fd0f44",
+      "published_sha256": "73cd32ef260aeb7e789fa4dd43437af8ba8620f2f490718ce02a1ac8f06aebf5",
+      "git_blob": "07f698d27fedb374391c68a4eab8795a87762339"
+    },
+    {
+      "path": "verification/restart3/probes/NativeSplitNodeUnitParameterizationV3.log",
+      "original_sha256": "bad67d89924b7ca210b61dc0bd98ac893138afbe86a281c89b0847d1c9a05e34",
+      "published_sha256": "bad67d89924b7ca210b61dc0bd98ac893138afbe86a281c89b0847d1c9a05e34",
+      "git_blob": "64625c2297e4cc5619a03500da874f24f16cab0a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeSplitNodeUnitParameterization.json",
+      "original_sha256": "8f61671bbe47059ac0f0625a4d2a207555fd31f6a7a367cff69d671c2ef5f738",
+      "published_sha256": "fc79230179cf63f1e56de7f1afc94f01b6a6518ad16c7d7857dbe664402f1605",
+      "git_blob": "8fb8836068b63b0d8132fce8734af4e42d38141e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeSplitNodeUnitParameterization.log",
+      "original_sha256": "84b23be80e68475d720e4203184fc3b6b3f510aa23871aeb2daebc81d4b998bd",
+      "published_sha256": "84b23be80e68475d720e4203184fc3b6b3f510aa23871aeb2daebc81d4b998bd",
+      "git_blob": "5e3a8b15d2fcd67cebe5fbb0d3ac720a086014f1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeNodeSlopeParameterization.lean",
+      "candidate": "verification/restart3/probes/NativeNodeSlopeParameterizationV2.lean",
+      "receipt": "verification/restart3/probes/NativeNodeSlopeParameterizationV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeSplitNodeUnitParameterization.lean",
+      "candidate": "verification/restart3/probes/NativeSplitNodeUnitParameterizationV3.lean",
+      "receipt": "verification/restart3/probes/NativeSplitNodeUnitParameterizationV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicPuncturedAffineChartV3",
+  "source_sha256": "4e83170aefbc25649298bb222bcaeacee9a5c0d94664526bd366cc85d00b6e04",
+  "exit_code": 0,
+  "elapsed_seconds": 7.832971656986047,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicPuncturedAffineChartV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicPuncturedAffineChartV3.log"
+}

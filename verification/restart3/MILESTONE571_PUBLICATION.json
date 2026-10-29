@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 570,
+  "parent_commit": "PENDING_M570",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE571.md",
+      "original_sha256": "a6909742a44f68aedeb4c901057a067fba13bfbfcb5d0ea44a35bdd7ba5321b8",
+      "published_sha256": "a6909742a44f68aedeb4c901057a067fba13bfbfcb5d0ea44a35bdd7ba5321b8",
+      "git_blob": "9d8b539f81b3a37d15f6da1232464ced9a2fe0c8"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointHodgeOnePlusEvaluation.lean",
+      "original_sha256": "bd9d4c4643ee57bf7d5b4428c1b925965d5d18e83ccadc7fe823c63446993620",
+      "published_sha256": "bd9d4c4643ee57bf7d5b4428c1b925965d5d18e83ccadc7fe823c63446993620",
+      "git_blob": "c9d2c7fd6088e8260e14354ff58a2efcb8289821"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointHodgeOnePlusEvaluationV2.json",
+      "original_sha256": "ed07d1dce87e3ee71d842665f09447cd227aca6187fb2ac9bb4e6b9b7a757599",
+      "published_sha256": "39521959037bf13e08019b55607f2aea9f676a393b84dff1bc32e1fe2b132984",
+      "git_blob": "5b9352e0a426a55d1bcc481bcc46036623b0cdba"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointHodgeOnePlusEvaluationV2.log",
+      "original_sha256": "ad44394ffeff34478e3c3d336d43879bbc130a759afcd78dbad37ba8a7904908",
+      "published_sha256": "ad44394ffeff34478e3c3d336d43879bbc130a759afcd78dbad37ba8a7904908",
+      "git_blob": "47a8f39b5c7ef336af3ea3ae972043e7ed869617"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointHodgeOnePlusEvaluation.json",
+      "original_sha256": "d2c7a6f71f890c96f72bd798d1596b94ffbcf18ec8eff0ec2215c038bfc6aa28",
+      "published_sha256": "d69bd9fd3748152d47efb368c88df53fae8130669125b8a3a854020e05e82a81",
+      "git_blob": "66571b80b44f6e43f059f6d33ba71c83e24663a0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointHodgeOnePlusEvaluation.log",
+      "original_sha256": "ad44394ffeff34478e3c3d336d43879bbc130a759afcd78dbad37ba8a7904908",
+      "published_sha256": "ad44394ffeff34478e3c3d336d43879bbc130a759afcd78dbad37ba8a7904908",
+      "git_blob": "47a8f39b5c7ef336af3ea3ae972043e7ed869617"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeligneOnePlusImaginaryEvaluation.lean",
+      "original_sha256": "c7179a6b2cc31e6f3a7d52f068dfb16e8ef9f1bcf251e337d914346bf5065f14",
+      "published_sha256": "c7179a6b2cc31e6f3a7d52f068dfb16e8ef9f1bcf251e337d914346bf5065f14",
+      "git_blob": "7994d22e1c318931dc48c4aabfac815fb63dbbf8"
+    },
+    {
+      "path": "verification/restart3/probes/DeligneOnePlusImaginaryEvaluationV1.json",
+      "original_sha256": "fc8b363044a59d0ce306159dffc7270c7f38b963ff34e2738161c8517ebd56f0",
+      "published_sha256": "9ef71dd63316d4ed34b28c52ce01781a8d64d068740a28fa2c549bf242c2b6bb",
+      "git_blob": "f84bd84ed5a972419369acefceda6eb6d74c5dee"
+    },
+    {
+      "path": "verification/restart3/probes/DeligneOnePlusImaginaryEvaluationV1.log",
+      "original_sha256": "53761bcd6e585396d747e7cc84a810e5d36efcabc9457389849f5bdafd6370f0",
+      "published_sha256": "53761bcd6e585396d747e7cc84a810e5d36efcabc9457389849f5bdafd6370f0",
+      "git_blob": "03a5c035124df580c3cec1449cae5dcfa7256711"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeligneOnePlusImaginaryEvaluation.json",
+      "original_sha256": "91acd639ea4b56c53671f7a161b1a2671afb17ec9e9ce1917131bb235a2ba48f",
+      "published_sha256": "df2de2c3c774fccff5440d7f57b301694e4192912f9ad812f5350012dcc2808a",
+      "git_blob": "b1b3603bba9ac648cf5936b80833bc95ea334cdd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeligneOnePlusImaginaryEvaluation.log",
+      "original_sha256": "53761bcd6e585396d747e7cc84a810e5d36efcabc9457389849f5bdafd6370f0",
+      "published_sha256": "53761bcd6e585396d747e7cc84a810e5d36efcabc9457389849f5bdafd6370f0",
+      "git_blob": "03a5c035124df580c3cec1449cae5dcfa7256711"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointHodgeOnePlusEvaluation.lean",
+      "candidate": "verification/restart3/probes/AdjointHodgeOnePlusEvaluationV2.lean",
+      "receipt": "verification/restart3/probes/AdjointHodgeOnePlusEvaluationV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DeligneOnePlusImaginaryEvaluation.lean",
+      "candidate": "verification/restart3/probes/DeligneOnePlusImaginaryEvaluationV1.lean",
+      "receipt": "verification/restart3/probes/DeligneOnePlusImaginaryEvaluationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

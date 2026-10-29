@@ -1,0 +1,17 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SeparatedSpectrumProjectorsNamedImportsV3.lean:68:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.separatedSpectrumInverse_mul_sub`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SeparatedSpectrumProjectorsNamedImportsV3.lean:111:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.unitSeparated_prod_X_sub_C_dvd`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.separatedSpectrum_projector_mul_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.separatedSpectrum_sum_projectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.separatedSpectrum_projector_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.separatedSpectrum_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.separatedSpectrum_acts_as_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 713,
+  "parent_commit": "PENDING_M713",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE714.md",
+      "original_sha256": "5ba39fe7b6600545cb3c1a7a0a196aed627e2146fbf2f42215fe48f3ee8a2092",
+      "published_sha256": "5ba39fe7b6600545cb3c1a7a0a196aed627e2146fbf2f42215fe48f3ee8a2092",
+      "git_blob": "5e1840d54f1a3fdd25b2c3ef9684b81ea9fc58a5"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedTransitionSurjective.lean",
+      "original_sha256": "a115eb1e29fa50c44269e9072d30e2d396d135e55f9cc462b8c5eada1b70d480",
+      "published_sha256": "a115eb1e29fa50c44269e9072d30e2d396d135e55f9cc462b8c5eada1b70d480",
+      "git_blob": "232cc4de18502cce2d23be0273c5161d5fbddd76"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedTransitionSurjectiveV1.json",
+      "original_sha256": "caf24d37448fe1f90073ab66b3df6d25b4332559fe3341286dda6c901e619817",
+      "published_sha256": "94525f331ff51955154a596ea3f2a490d3a407f4c6a9d118e65f5e2ee5428d5b",
+      "git_blob": "56cc9a6c2f6e17b6e29c12648aa83df0feb8af4d"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedTransitionSurjectiveV1.log",
+      "original_sha256": "f30b371e65e42d88637ea57641302215d58da6d4388b318122bb08f3eb0975dc",
+      "published_sha256": "f30b371e65e42d88637ea57641302215d58da6d4388b318122bb08f3eb0975dc",
+      "git_blob": "f5428d9d8ccfab21bb32520bc7d501e020ccf914"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedTransitionSurjective.json",
+      "original_sha256": "7b671e95db6d65e1b2a3f903bf7230c6791587fc431cacc7516fa1199f6500fa",
+      "published_sha256": "b20187521a4e0859461626e9e93d0124db41697a411b179eb19913f2d601ab7c",
+      "git_blob": "1ecd45951e5270ac027ab1ebf4829bb4a82d96cd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedTransitionSurjective.log",
+      "original_sha256": "f30b371e65e42d88637ea57641302215d58da6d4388b318122bb08f3eb0975dc",
+      "published_sha256": "f30b371e65e42d88637ea57641302215d58da6d4388b318122bb08f3eb0975dc",
+      "git_blob": "f5428d9d8ccfab21bb32520bc7d501e020ccf914"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedTransitionSurjective.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedTransitionSurjectiveV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedTransitionSurjectiveV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

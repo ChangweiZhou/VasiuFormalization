@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 462,
+  "parent_commit": "PENDING_M462",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE463.md",
+      "original_sha256": "afa3074cd71cce84b122eddaf1b3ec25f755b67ca8e2c64b56059ec6ef3403ca",
+      "published_sha256": "afa3074cd71cce84b122eddaf1b3ec25f755b67ca8e2c64b56059ec6ef3403ca",
+      "git_blob": "a34cc055ba414d9f407c4515b10052bfb2f8e9c7"
+    },
+    {
+      "path": "RequestProject/Verified/OneDimensionalTorusCharacters.lean",
+      "original_sha256": "0380b7608fedf87c8868ff189ab60d303a4445ec58399d14191b9d99becd5929",
+      "published_sha256": "0380b7608fedf87c8868ff189ab60d303a4445ec58399d14191b9d99becd5929",
+      "git_blob": "ef5a5edb7259472206fbbed6072d31838fd1c8dc"
+    },
+    {
+      "path": "verification/restart3/probes/OneDimensionalTorusCharactersNamedImportsV1.json",
+      "original_sha256": "95cf66973d4aac20e6457d231b5c73c43ee6c42d0f3a71ff139e35c04c7b4f6a",
+      "published_sha256": "1e401794489287c4c891ce14345de30d6160559d58152cbdf7767358f472ddcb",
+      "git_blob": "56768e9da06e3cf298549217b33746a8e3b3cdd8"
+    },
+    {
+      "path": "verification/restart3/probes/OneDimensionalTorusCharactersNamedImportsV1.log",
+      "original_sha256": "e4f6340b787c7c6fbd9187671bfd8233b81f5f245b57d265565434d7154a9e8b",
+      "published_sha256": "e4f6340b787c7c6fbd9187671bfd8233b81f5f245b57d265565434d7154a9e8b",
+      "git_blob": "9acd391ff6d5ca8ed501e486239146f2c82a8769"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/OneDimensionalTorusCharacters.original.lean",
+      "original_sha256": "2911630b91d9b0c9bdb74bf1cc682036e8a199da86b99d926cd15ec71927de82",
+      "published_sha256": "2911630b91d9b0c9bdb74bf1cc682036e8a199da86b99d926cd15ec71927de82",
+      "git_blob": "9aaaeb59c52dd7e3f1349eaadf09ad278c43df88"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/OneDimensionalTorusCharactersNamedImportsV1.provenance.json",
+      "original_sha256": "aaa4b6d43547208ba8d0b0222b8123a705a22453c7f120050b43545347e51780",
+      "published_sha256": "aaa4b6d43547208ba8d0b0222b8123a705a22453c7f120050b43545347e51780",
+      "git_blob": "8129d4662dce0c6bf8bba1bc07c6d6ab4ecbc01d"
+    },
+    {
+      "path": "verification/restart3/probes/OneDimensionalTorusCharactersAxiomReadbackV1.lean",
+      "original_sha256": "f21d45d5e6e0a3a14a25f3fe12b49deda87582c8b71c6a80be5d89bb7b8d64b3",
+      "published_sha256": "f21d45d5e6e0a3a14a25f3fe12b49deda87582c8b71c6a80be5d89bb7b8d64b3",
+      "git_blob": "2fe7bda37cdb2dd03b555198daf9d0c0f81e2a9f"
+    },
+    {
+      "path": "verification/restart3/probes/OneDimensionalTorusCharactersAxiomReadbackV1.json",
+      "original_sha256": "1762c3402c5b17b19dbad7bcdb18a8586d55915ce9df4bbd723423f2de4bf402",
+      "published_sha256": "1e457f472823c8a0b9b735415ed79ecc4e6292f775f21787363a15c90df4eb06",
+      "git_blob": "7320965bb7a626b7638412785ec54497c2577118"
+    },
+    {
+      "path": "verification/restart3/probes/OneDimensionalTorusCharactersAxiomReadbackV1.log",
+      "original_sha256": "e4f6340b787c7c6fbd9187671bfd8233b81f5f245b57d265565434d7154a9e8b",
+      "published_sha256": "e4f6340b787c7c6fbd9187671bfd8233b81f5f245b57d265565434d7154a9e8b",
+      "git_blob": "9acd391ff6d5ca8ed501e486239146f2c82a8769"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.OneDimensionalTorusCharacters.json",
+      "original_sha256": "c85e6f29cefab7f4c4c9d1117d077b5375ad4797cdaf8c9c1545e3b691afb6bf",
+      "published_sha256": "b1291270d74a87ae2582e051dd5998bac03c36587b46479a61490ed779117610",
+      "git_blob": "f40e99a5f6aa4cce5ded6d75ea931b0c7661aab1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.OneDimensionalTorusCharacters.log",
+      "original_sha256": "e4f6340b787c7c6fbd9187671bfd8233b81f5f245b57d265565434d7154a9e8b",
+      "published_sha256": "e4f6340b787c7c6fbd9187671bfd8233b81f5f245b57d265565434d7154a9e8b",
+      "git_blob": "9acd391ff6d5ca8ed501e486239146f2c82a8769"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Verified/OneDimensionalTorusCharacters.lean",
+      "candidate": "verification/restart3/probes/OneDimensionalTorusCharactersNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/OneDimensionalTorusCharactersNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

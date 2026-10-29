@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointPointKernelScalarUnitsV1",
+  "source_sha256": "3713c301d24492a32ff80b30c3b1e01144202faabb5df28a1c0c5a9b8ac86fa5",
+  "exit_code": 0,
+  "elapsed_seconds": 5.439705188997323,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointPointKernelScalarUnitsV1.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointPointKernelScalarUnitsV1.log"
+}

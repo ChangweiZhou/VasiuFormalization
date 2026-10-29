@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 718,
+  "parent_commit": "PENDING_M718",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE719.md",
+      "original_sha256": "2f6d57e10dad770559d0627188dbad7067580892922711a6e61f34717429deb1",
+      "published_sha256": "2f6d57e10dad770559d0627188dbad7067580892922711a6e61f34717429deb1",
+      "git_blob": "b88ac54d9ad1eae8026d4736d232f097cc745415"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeBasisTorsionPairMap.lean",
+      "original_sha256": "292b8d9205078bbfec8f1413b47eb19552bf3a2f6045652dacf2593630627333",
+      "published_sha256": "292b8d9205078bbfec8f1413b47eb19552bf3a2f6045652dacf2593630627333",
+      "git_blob": "0ec7928b8c1683ea4724ea166025d519f6f402d5"
+    },
+    {
+      "path": "verification/restart3/probes/NativeBasisTorsionPairMapV2.json",
+      "original_sha256": "4d9c6910b566c0ea3fff4eca9bec2529d55e92d237f6ec865de7fe0aa226d229",
+      "published_sha256": "55f00c83cffd0975ed7b86a3daf2e79831e80f8f07d963ff327befbb95e14f1e",
+      "git_blob": "6c3b29352a3bd47396a94d5c8e1b60899c374c74"
+    },
+    {
+      "path": "verification/restart3/probes/NativeBasisTorsionPairMapV2.log",
+      "original_sha256": "a18ee837d81d8687f5053e49005bd58a6454acafca291565b9f9b2bec1796a95",
+      "published_sha256": "a18ee837d81d8687f5053e49005bd58a6454acafca291565b9f9b2bec1796a95",
+      "git_blob": "3aab508499c67281e4ce1b94872e1d3d82b13a05"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeBasisTorsionPairMap.json",
+      "original_sha256": "15c3a9e586819e0568d4231864ed490981fdc275d4abef73c417dce2d4073a3c",
+      "published_sha256": "2d9eade1467d00380d328a79a4acf5a80ad61111f41f0240c594db7b37fa6529",
+      "git_blob": "98436677f8c56a395c951350c57d044c81b767b4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeBasisTorsionPairMap.log",
+      "original_sha256": "a18ee837d81d8687f5053e49005bd58a6454acafca291565b9f9b2bec1796a95",
+      "published_sha256": "a18ee837d81d8687f5053e49005bd58a6454acafca291565b9f9b2bec1796a95",
+      "git_blob": "3aab508499c67281e4ce1b94872e1d3d82b13a05"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeTorsionPairBasisIdeal.lean",
+      "original_sha256": "d754a8b058034e3ecd8dd50748f883a83b040d2ce17b7b9df7e973a1823a6623",
+      "published_sha256": "d754a8b058034e3ecd8dd50748f883a83b040d2ce17b7b9df7e973a1823a6623",
+      "git_blob": "7cfda70df5c65360c29b1cfa4af7a8fea05b9c9f"
+    },
+    {
+      "path": "verification/restart3/probes/NativeTorsionPairBasisIdealV1.json",
+      "original_sha256": "d20c3743a11436c8e25d886145014f0a5bf16674c019bca1decc3392ee8cfd4f",
+      "published_sha256": "7129aecc1a704ef3c68187d3a9730a5e79c35ce4fad834c11cfcbd9011860bf9",
+      "git_blob": "3444e25c97efc8a4f5c32f7d9a273af23d828e5f"
+    },
+    {
+      "path": "verification/restart3/probes/NativeTorsionPairBasisIdealV1.log",
+      "original_sha256": "6c8401e63cd01b4ca75a0f5aa314a59e4df8975a8d562b156f92836114ec1d3f",
+      "published_sha256": "6c8401e63cd01b4ca75a0f5aa314a59e4df8975a8d562b156f92836114ec1d3f",
+      "git_blob": "15da5d32a5d1df6dd26f184928a181e84f938210"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeTorsionPairBasisIdeal.json",
+      "original_sha256": "1fba7a35d1f6be26d13a2d513b18a8e5f4dab76279e8d56c7fcc852093ad95ec",
+      "published_sha256": "adbc9201808ca038e9716541685f013e1ac6bde8afc64d2efd96a800aa4adb73",
+      "git_blob": "70e214a8a4432364855e2d653b3a31c251bedf87"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeTorsionPairBasisIdeal.log",
+      "original_sha256": "6c8401e63cd01b4ca75a0f5aa314a59e4df8975a8d562b156f92836114ec1d3f",
+      "published_sha256": "6c8401e63cd01b4ca75a0f5aa314a59e4df8975a8d562b156f92836114ec1d3f",
+      "git_blob": "15da5d32a5d1df6dd26f184928a181e84f938210"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeBasisTorsionPairMap.lean",
+      "candidate": "verification/restart3/probes/NativeBasisTorsionPairMapV2.lean",
+      "receipt": "verification/restart3/probes/NativeBasisTorsionPairMapV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeTorsionPairBasisIdeal.lean",
+      "candidate": "verification/restart3/probes/NativeTorsionPairBasisIdealV1.lean",
+      "receipt": "verification/restart3/probes/NativeTorsionPairBasisIdealV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

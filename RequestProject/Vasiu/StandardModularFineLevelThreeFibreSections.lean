@@ -26,8 +26,8 @@ open WeierstrassCurve WeierstrassCurve.Affine
 
 noncomputable section
 
-set_option maxHeartbeats 1000000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 section Fibre
 

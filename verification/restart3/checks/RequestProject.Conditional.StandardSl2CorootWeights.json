@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Conditional.StandardSl2CorootWeights",
+  "source_sha256": "4b742df11db98dcd7281371501ba195c207527fc2cae3118cab31e13be339e0c",
+  "exit_code": 0,
+  "elapsed_seconds": 11.088409832009347,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/StandardSl2CorootWeights.olean",
+    "RequestProject/Conditional/StandardSl2CorootWeights.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.StandardSl2CorootWeights.log"
+}

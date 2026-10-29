@@ -24,7 +24,7 @@ open scoped TensorProduct
 -- typeclass expression.  The explicit annotations below keep the definitions
 -- transparent, while this local budget lets elaboration normalize that
 -- expression once when the module is compiled.
-set_option maxHeartbeats 1000000
+set_option maxHeartbeats 200000
 
 variable (n : Type uι) [Fintype n] [DecidableEq n]
 variable (k : Type uk) [CommRing k]

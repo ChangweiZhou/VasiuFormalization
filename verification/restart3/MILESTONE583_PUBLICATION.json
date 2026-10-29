@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 582,
+  "parent_commit": "PENDING_M582",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE583.md",
+      "original_sha256": "f9c138272821150c22b89c9b3c9ca7baa434dad01381099606333da1195e734e",
+      "published_sha256": "f9c138272821150c22b89c9b3c9ca7baa434dad01381099606333da1195e734e",
+      "git_blob": "15c74c4de8b310af0a70897cc28491a6d536413a"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularActualFiniteProduction.lean",
+      "original_sha256": "409d38e46e0d749c4274ef238907170c287103a6ee56b71ac9e9a659817f8917",
+      "published_sha256": "409d38e46e0d749c4274ef238907170c287103a6ee56b71ac9e9a659817f8917",
+      "git_blob": "f4a44871b820c3702ee6e28daa07670ed7302c8e"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularActualFiniteProductionPrincipalThreeV2.json",
+      "original_sha256": "961e0d8d1a0b8257da28c360d1395853d667fe83f265a045968bf7c59f9ed774",
+      "published_sha256": "b05a2b926a8208589e82234f5d46550b8a51fdd2e154e9b0c8e014f49dc718c2",
+      "git_blob": "ec86dcb10e4738d5ca4ac79d3f9a36d639e8b0e1"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularActualFiniteProductionPrincipalThreeV2.log",
+      "original_sha256": "37594331bcafd6d9fa8088f4d85674ef51fda218068793415d0cac867d0e587f",
+      "published_sha256": "37594331bcafd6d9fa8088f4d85674ef51fda218068793415d0cac867d0e587f",
+      "git_blob": "11c3258701ada0dc519a8ad04de694ba777d7f13"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularActualFiniteProductionBeforePrincipalThreeMigration.txt",
+      "original_sha256": "d4e0cdd6e505c2a686a27b85732f237f10a5cc0e2b7c784a2971bef868c38b0c",
+      "published_sha256": "d4e0cdd6e505c2a686a27b85732f237f10a5cc0e2b7c784a2971bef868c38b0c",
+      "git_blob": "1e603b566a4d1dfbf8eead6765264476a7b5ad98"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ACTUAL_FINITE_PRINCIPAL_THREE_MIGRATION_V2.json",
+      "original_sha256": "d248d08324de45e2c1806823ed1e3737e80ad9e0809c5ec7a76804e1c073d706",
+      "published_sha256": "d248d08324de45e2c1806823ed1e3737e80ad9e0809c5ec7a76804e1c073d706",
+      "git_blob": "c67713b9f5f61d1b405de133c9417f8ecb957ffc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularActualFiniteProduction.json",
+      "original_sha256": "755db9d2a979795d7efad771f3a878c07897a41bded7d46e7e110f38fbf45421",
+      "published_sha256": "ebd43a0344b2257aa56c44ca66c4722f21136f77812d2234926c40b24ca3c4b6",
+      "git_blob": "ad059893ebeeee3b76651ee8bd801bbcd37c2c5e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularActualFiniteProduction.log",
+      "original_sha256": "37594331bcafd6d9fa8088f4d85674ef51fda218068793415d0cac867d0e587f",
+      "published_sha256": "37594331bcafd6d9fa8088f4d85674ef51fda218068793415d0cac867d0e587f",
+      "git_blob": "11c3258701ada0dc519a8ad04de694ba777d7f13"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularActualFiniteProduction.lean",
+      "candidate": "verification/restart3/probes/StandardModularActualFiniteProductionPrincipalThreeV2.lean",
+      "receipt": "verification/restart3/probes/StandardModularActualFiniteProductionPrincipalThreeV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

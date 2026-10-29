@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 696,
+  "parent_commit": "PENDING_M696",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE697.md",
+      "original_sha256": "bf6e0745155b068a0e3431646df5b56f9b166640174952ebeb004937748cfa0b",
+      "published_sha256": "bf6e0745155b068a0e3431646df5b56f9b166640174952ebeb004937748cfa0b",
+      "git_blob": "87bab1454fe7cdb24db11b55803d1e5e4e4c8be9"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedThreePowerAlgebraChoice.lean",
+      "original_sha256": "8b706e57656bc02066517cff495f027858c34742c5159558020ec6a6465531f4",
+      "published_sha256": "8b706e57656bc02066517cff495f027858c34742c5159558020ec6a6465531f4",
+      "git_blob": "4b3da758d5354073a5f901054cf6167e1efe4ab2"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerAlgebraChoiceV2.json",
+      "original_sha256": "dd555e38cdf220b3e45a757985892c896a7ed856f3a213bae2ceb6debd4665b9",
+      "published_sha256": "bb9ef99e1cf582614a083dc0f60eb1cab97fbf4b56c1feb21c56144f553ee1fd",
+      "git_blob": "5fa3d08905086e8f7e07d2421ab3f663f7b03d62"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerAlgebraChoiceV2.log",
+      "original_sha256": "369fa3626c393ab58d8e08160c8765931492bda7f8f9460afbda30f82b93d59b",
+      "published_sha256": "369fa3626c393ab58d8e08160c8765931492bda7f8f9460afbda30f82b93d59b",
+      "git_blob": "f6732b4abe47b95a53258d16e9b6380c1015a06f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerAlgebraChoice.json",
+      "original_sha256": "e3bb7c18e92584e749c6b69ec95ef6616dfcbdef4d28ff6e2d73acd3c22b4b2d",
+      "published_sha256": "3db528321c8366452c21b594e702917ac8ed16e0f0176f79aa15699dff36b19a",
+      "git_blob": "b9788b9ce384a8acffb4e520b05680881fccfde4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerAlgebraChoice.log",
+      "original_sha256": "369fa3626c393ab58d8e08160c8765931492bda7f8f9460afbda30f82b93d59b",
+      "published_sha256": "369fa3626c393ab58d8e08160c8765931492bda7f8f9460afbda30f82b93d59b",
+      "git_blob": "f6732b4abe47b95a53258d16e9b6380c1015a06f"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedThreePowerAlgebraChoice.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedThreePowerAlgebraChoiceV2.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedThreePowerAlgebraChoiceV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

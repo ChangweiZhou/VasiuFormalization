@@ -1,0 +1,12 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularExactGenericObjects",
+  "original_file": "source-drafts/p0-migration/StandardModularExactGenericObjectsOriginalV1.txt",
+  "original_sha256": "933ee997ccbb45eaecaa2c3761ace6e2d3d81f7ae7ba53cb8228d57fb42fb640",
+  "candidate_file": "source-drafts/p0-migration/StandardModularExactGenericObjectsFixedCapV1.lean",
+  "candidate_sha256": "27e09b144a77a5f4b8fe903e38e763ed32f936d48a9af4f3814137e9b57cf39b",
+  "changes": [
+    "max1.6m/synth800k -> 200k/20k",
+    "six actual generic object/toric class/over-base comparison axiom prints"
+  ],
+  "status": "SOURCE ONLY; not checked; all original public hypotheses and proof bodies unchanged"
+}

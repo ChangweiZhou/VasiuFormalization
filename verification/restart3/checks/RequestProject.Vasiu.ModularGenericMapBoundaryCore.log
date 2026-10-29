@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularGenericMapBoundary.mapPackageBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularGenericMapBoundary.mapPackageBoundary_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularGenericMapBoundary.mapPackageBoundary_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularGenericMapBoundary.mapPackageBoundary_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

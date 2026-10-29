@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CanonicalShimuraModelComplexPointsNamedImportsAxiomReadbackV1",
+  "source_sha256": "161c4884b4ca86b0ba9c8073e2a2ce09e2abda3f4fcfb99a0c9a358eb0565efc",
+  "exit_code": 0,
+  "elapsed_seconds": 12.019649024994578,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CanonicalShimuraModelComplexPointsNamedImportsAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/CanonicalShimuraModelComplexPointsNamedImportsAxiomReadbackV1.log"
+}

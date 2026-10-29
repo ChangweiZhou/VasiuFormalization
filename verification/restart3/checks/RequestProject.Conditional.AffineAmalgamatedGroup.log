@@ -1,0 +1,4 @@
+'VasiuICM.FiniteAffineAmalgamDiagram.globalCoordinateAlgebra_ext' depends on axioms: [propext, Quot.sound]
+'VasiuICM.FiniteAffineAmalgamDiagram.AmalgamatedEmbeddingClosureData.amalgamatedGroup_eq_schematicClosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

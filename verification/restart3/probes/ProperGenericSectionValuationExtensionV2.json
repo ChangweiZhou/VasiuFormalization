@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ProperGenericSectionValuationExtensionV2",
+  "source_sha256": "3787ec2724b207be7ac878b1f3f1914bfc52e5a96ac6875e53fdb6278c63cb5e",
+  "exit_code": 0,
+  "elapsed_seconds": 4.151281452010153,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ProperGenericSectionValuationExtensionV2.lean"
+  ],
+  "log": "verification/restart3/probes/ProperGenericSectionValuationExtensionV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer",
+  "module": "RequestProject.Conditional.FullPrimeToPQuasiCompact",
+  "source_sha256": "037fd961b0d81b25bd0c8396239fac71895d95240477d7ef3cc78ebe58c9d096",
+  "exit_code": 0,
+  "elapsed_seconds": 8.32578129900503,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/FullPrimeToPQuasiCompact.olean",
+    "RequestProject/Conditional/FullPrimeToPQuasiCompact.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.FullPrimeToPQuasiCompact.log"
+}

@@ -25,7 +25,7 @@ open IsDedekindDomain
 namespace VasiuICM
 namespace MultiplicativeFiniteAdeleCompactness
 
-set_option synthInstance.maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 noncomputable local instance localContinuousAdd
     (v : HeightOneSpectrum ℤ) :
@@ -351,3 +351,11 @@ theorem toricTargetFiniteAdelicLevel_isCompactOpen :
     toricTargetFiniteAdelicLevel_isOpen⟩
 
 end VasiuICM
+
+#print axioms VasiuICM.MultiplicativeFiniteAdeleCompactness.unitPairPoint_continuous
+
+#print axioms VasiuICM.multiplicativeFiniteAdeleIntegralSubgroup_isCompact
+
+#print axioms VasiuICM.toricTargetFiniteAdeleIntegralSubgroup_isCompact
+
+#print axioms VasiuICM.toricTargetFiniteAdelicLevel_isCompactOpen

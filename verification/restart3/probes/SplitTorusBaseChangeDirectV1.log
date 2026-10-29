@@ -1,0 +1,102 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:221:28: warning: This simp argument is unused:
+  LinearMap.map_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [TensorProduct.tmul_zero, TensorProduct.zero_tmul, LinearEquiv.map_zero,
+  ̲  ̲ ̲ ̲L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵a̵p̵_̵z̵e̵r̵o̵,̵ ̵splitTorus_algHom_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:226:86: warning: This simp argument is unused:
+  LinearMap.map_add
+
+Hint: Omit it from the simp argument list.
+  simp only [TensorProduct.tmul_add, TensorProduct.add_tmul, LinearEquiv.map_add,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵a̵p̵_̵a̵d̵d̵,̵ ̵splitTorus_algHom_add, hp, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:241:48: warning: This simp argument is unused:
+  TensorProduct.zero_tmul
+
+Hint: Omit it from the simp argument list.
+  simp only [TensorProduct.tmul_zero, T̵e̵n̵s̵o̵r̵P̵r̵o̵d̵u̵c̵t̵.̵z̵e̵r̵o̵_̵t̵m̵u̵l̵,̵LinearEquiv.map_zero, LinearMap.map_zero,
+  ̲  ̲ ̲ ̲splitTorus_algHom_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:242:28: warning: This simp argument is unused:
+  LinearMap.map_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [TensorProduct.tmul_zero, TensorProduct.zero_tmul, LinearEquiv.map_zero,
+  ̲  ̲ ̲ ̲L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵a̵p̵_̵z̵e̵r̵o̵,̵ ̵splitTorus_algHom_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:247:62: warning: This simp argument is unused:
+  LinearMap.map_add
+
+Hint: Omit it from the simp argument list.
+  simp only [TensorProduct.tmul_add, LinearEquiv.map_add, L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵a̵p̵_̵a̵d̵d̵,̵ ̵splitTorus_algHom_add, hp, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:264:25: warning: This simp argument is unused:
+  TensorProduct.zero_tmul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵T̵e̵n̵s̵o̵r̵P̵r̵o̵d̵u̵c̵t̵.̵z̵e̵r̵o̵_̵t̵m̵u̵l̵,̵ ̵T̵e̵n̵s̵o̵r̵P̵r̵o̵d̵u̵c̵t̵.̵t̵m̵u̵l̵_̵z̵e̵r̵o̵,̵[̲T̲e̲n̲s̲o̲r̲P̲r̲o̲d̲u̲c̲t̲.̲t̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ LinearEquiv.map_zero, LinearMap.map_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:270:41: warning: This simp argument is unused:
+  TensorProduct.add_tmul
+
+Hint: Omit it from the simp argument list.
+  simp only [TensorProduct.tmul_add, T̵e̵n̵s̵o̵r̵P̵r̵o̵d̵u̵c̵t̵.̵a̵d̵d̵_̵t̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵LinearEquiv.map_add, LinearMap.map_add, hp, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:290:13: warning: This simp argument is unused:
+  LinearMap.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵ ̵AlgEquiv.toLinearMap_apply,
+  ̵  ̵ ̵ ̵tensorBaseChangeAlgEquiv_tmul, counit_tmul,
+  ̲  ̲ ̲ ̲CommSemiring.counit_apply,
+  ̵  ̵ ̵ ̵Algebra.smul_def, smul_eq_mul, map_mul, mul_one, mul_assoc,
+      Algebra.algebraMap_self, RingHom.id_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:290:35: warning: This simp argument is unused:
+  AlgEquiv.toLinearMap_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [LinearMap.comp_apply, A̵l̵g̵E̵q̵u̵i̵v̵.̵to̵L̵i̵n̵ea̵r̵M̵a̵p̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵t̵e̵nsorBaseChangeAlgEquiv_tmul, counit_tmul,
+  ̲  ̲ ̲ ̲CommSemiring.counit_apply,
+  ̵  ̵ ̵ ̵Algebra.smul_def, smul_eq_mul, map_mul, mul_one, mul_assoc,
+      Algebra.algebraMap_self, RingHom.id_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:292:22: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [LinearMap.comp_apply, AlgEquiv.toLinearMap_apply,
+  ̵  ̵ ̵ ̵tensorBaseChangeAlgEquiv_tmul,
+  ̲  ̲ ̲ ̲counit_tmul, CommSemiring.counit_apply,
+  ̵  ̵ ̵ ̵Algebra.smul_def, s̵mu̵l̵_̵e̵q̵_̵m̵u̵l̵,̵ ̵m̵ap_mul, mul_one, mul_assoc,
+      Algebra.algebraMap_self, RingHom.id_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean:292:53: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [LinearMap.comp_apply, AlgEquiv.toLinearMap_apply,
+  ̵  ̵ ̵ ̵tensorBaseChangeAlgEquiv_tmul,
+  ̲  ̲ ̲ ̲counit_tmul, CommSemiring.counit_apply,
+  ̵  ̵ ̵ ̵Algebra.smul_def, smul_eq_mul, map_mul, mul_one, ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵
+      Algebra.algebraMap_self, RingHom.id_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.tensorBaseChange_comul_left' depends on axioms: [propext, Quot.sound]
+'VasiuICM.tensorBaseChange_comul_right' depends on axioms: [propext, Quot.sound]
+'VasiuICM.tensorBaseChangeBialgEquiv' depends on axioms: [propext, Quot.sound]
+'VasiuICM.splitTorusBaseChangeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

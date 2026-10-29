@@ -1,0 +1,6 @@
+import RequestProject.Concrete.FpqcFiniteGroupTorsor
+
+#print axioms VasiuICM.FiniteGroupQuotient.etale_of_isFpqcFiniteGroupTorsor
+#print axioms VasiuICM.FiniteGroupQuotient.formallySmooth_of_isFpqcFiniteGroupTorsor
+#print axioms VasiuICM.FiniteGroupQuotient.cocycle_of_isFiniteGroupTorsor
+#print axioms VasiuICM.FiniteGroupQuotient.isFiniteLevelQuotient_quotientProj_of_fpqc

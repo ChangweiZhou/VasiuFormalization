@@ -24,7 +24,7 @@ namespace VasiuICM
 namespace StandardModularAdjointCompactness
 
 set_option linter.unusedSectionVars false
-set_option synthInstance.maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 noncomputable local instance gl3Hopf :
     HopfAlgebra ℚ (GeneralLinearCoordinate.Coordinate (Fin 3) ℚ) :=
@@ -260,3 +260,15 @@ theorem cover_mapsTo_level :
 end AwayFromP
 end StandardModularAdjointCompactness
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularAdjointCompactness.PAdic.level_isCompactOpen
+
+#print axioms VasiuICM.StandardModularAdjointCompactness.PAdic.cover_mapsTo_level
+
+#print axioms VasiuICM.StandardModularAdjointCompactness.FiniteAdele.level_isCompactOpen
+
+#print axioms VasiuICM.StandardModularAdjointCompactness.FiniteAdele.cover_mapsTo_level
+
+#print axioms VasiuICM.StandardModularAdjointCompactness.AwayFromP.level_isCompactOpen
+
+#print axioms VasiuICM.StandardModularAdjointCompactness.AwayFromP.cover_mapsTo_level

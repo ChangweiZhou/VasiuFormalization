@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 714,
+  "parent_commit": "PENDING_M714",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE715.md",
+      "original_sha256": "111d489dd37ac164f4b137b68281bc88ae6e26f05a79dc852cab3bf40b1fcf39",
+      "published_sha256": "111d489dd37ac164f4b137b68281bc88ae6e26f05a79dc852cab3bf40b1fcf39",
+      "git_blob": "4877fc72a8de660505a32c83cc43d0e354c95456"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteEtaleLabelLocusIsoDescent.lean",
+      "original_sha256": "a67414e7fc0468766e0001027c14fe2f920aac42ddccdb581ac8a984b1fac5d8",
+      "published_sha256": "a67414e7fc0468766e0001027c14fe2f920aac42ddccdb581ac8a984b1fac5d8",
+      "git_blob": "4071898b4e5ff4b6a5a91bc27cc3fab3f5c6f0b3"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteEtaleLabelLocusIsoDescentV1.json",
+      "original_sha256": "57c33275cf7e44e43f2c8d5cfd3bbcf0d6e69fe24645cc276e5fded006079e0a",
+      "published_sha256": "95b4380c9f43e31021be3964fa1ef089cc2af9782a5cde68c0bf42896147acdf",
+      "git_blob": "9bf8a54dc6e10095c0e7b883d88e51d32af44722"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteEtaleLabelLocusIsoDescentV1.log",
+      "original_sha256": "9f16bb408bd354fdcc567019ec8ceab39fcf51bbc44882f205ed69d9da9a49cb",
+      "published_sha256": "9f16bb408bd354fdcc567019ec8ceab39fcf51bbc44882f205ed69d9da9a49cb",
+      "git_blob": "986f9ff534af819d7185527c7f1f1e0381f5dc54"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteEtaleLabelLocusIsoDescent.json",
+      "original_sha256": "439b50024e4977ee8fe0c04cde0c892c4853a791ad869535ae253198b6fb8490",
+      "published_sha256": "61a9b8ab5d73296f19bf2c8802e04fed703862b0fe833824d86cd07be85b89ec",
+      "git_blob": "098ee2f262de6050a608399907aff6aa2d1e1142"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteEtaleLabelLocusIsoDescent.log",
+      "original_sha256": "9f16bb408bd354fdcc567019ec8ceab39fcf51bbc44882f205ed69d9da9a49cb",
+      "published_sha256": "9f16bb408bd354fdcc567019ec8ceab39fcf51bbc44882f205ed69d9da9a49cb",
+      "git_blob": "986f9ff534af819d7185527c7f1f1e0381f5dc54"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/FiniteEtaleLabelLocusIsoDescent.lean",
+      "candidate": "verification/restart3/probes/FiniteEtaleLabelLocusIsoDescentV1.lean",
+      "receipt": "verification/restart3/probes/FiniteEtaleLabelLocusIsoDescentV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicChartInclusionReadbacksV1",
+  "source_sha256": "d21acdd584ba92d11abf36ae5df6ca1fd585a62722034f62ce14be1e859f2ed1",
+  "exit_code": 0,
+  "elapsed_seconds": 4.915971542999614,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicChartInclusionReadbacksV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicChartInclusionReadbacksV1.log"
+}

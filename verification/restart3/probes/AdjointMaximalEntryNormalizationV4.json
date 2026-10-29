@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointMaximalEntryNormalizationV4",
+  "source_sha256": "e811273cdd67d6b4cc848be82f0b44285851dfeb3361507ecb8f383bb3377e47",
+  "exit_code": 0,
+  "elapsed_seconds": 4.300143350992585,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointMaximalEntryNormalizationV4.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointMaximalEntryNormalizationV4.log"
+}

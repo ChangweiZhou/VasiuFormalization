@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularAdjointPrimeToPLevel",
+  "module": "RequestProject.Vasiu.StandardModularToricTargetFiniteAdeleCompactness",
+  "source_sha256": "2081000c1337d334bb5e35d93d466704d56f0773f992b103396fcbe24e141648",
+  "exit_code": 0,
+  "elapsed_seconds": 18.165605243004393,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularToricTargetFiniteAdeleCompactness.olean",
+    "RequestProject/Vasiu/StandardModularToricTargetFiniteAdeleCompactness.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularToricTargetFiniteAdeleCompactness.log"
+}

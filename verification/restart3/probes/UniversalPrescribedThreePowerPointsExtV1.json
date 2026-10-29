@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedThreePowerPointsExtV1",
+  "source_sha256": "d5dad34178cfd754c8920f8697692557d38c6ccba58fc8d82695d4870ec3d86d",
+  "exit_code": 0,
+  "elapsed_seconds": 17.99500381699181,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedThreePowerPointsExtV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedThreePowerPointsExtV1.log"
+}

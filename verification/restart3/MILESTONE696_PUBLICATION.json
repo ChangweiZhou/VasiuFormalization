@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 695,
+  "parent_commit": "PENDING_M695",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE696.md",
+      "original_sha256": "379134100ed638dd877a0073e63584f775f2989ecee63e073201074080a8ba65",
+      "published_sha256": "379134100ed638dd877a0073e63584f775f2989ecee63e073201074080a8ba65",
+      "git_blob": "9f1877dbdac5e1c69fb638abedf09bcc66b70518"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalThreePowerBasisTransition.lean",
+      "original_sha256": "d4001e53c7a372c3925295481f3d2235b9dcc8db844436954debba3a767e8f95",
+      "published_sha256": "d4001e53c7a372c3925295481f3d2235b9dcc8db844436954debba3a767e8f95",
+      "git_blob": "0e48d4850cde0f1f317c9087a53e30cd5812ebc8"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisTransitionV2.json",
+      "original_sha256": "78ee5a104ce6a1fc953a81d6c2870a6036ba648b4e5d479d412d7569f43118b7",
+      "published_sha256": "dae961cc2d0b0f555721db160ebb6c8ffdff50cf09d9556b946c4f234955292b",
+      "git_blob": "ea1320129bd5f6fcad747cdcd9af2837ec4eee30"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisTransitionV2.log",
+      "original_sha256": "19bbbc70bbce5cc0fbfcc58307cf1243817eddabb931c2d7f8f8e853835d0332",
+      "published_sha256": "19bbbc70bbce5cc0fbfcc58307cf1243817eddabb931c2d7f8f8e853835d0332",
+      "git_blob": "f469b2b366b2cb5749aadcc741f797a7187f91a5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisTransition.json",
+      "original_sha256": "f556d14e5ddf0495bb8cffc0753dd38f86bdbd2259f1d7e1fe30816f5a980f67",
+      "published_sha256": "b69862c58990cf58f0a87f008932047c673e746221bebd72b45b372ca016321f",
+      "git_blob": "0d6281ca41864848c999d4f9b47680f912726a29"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisTransition.log",
+      "original_sha256": "19bbbc70bbce5cc0fbfcc58307cf1243817eddabb931c2d7f8f8e853835d0332",
+      "published_sha256": "19bbbc70bbce5cc0fbfcc58307cf1243817eddabb931c2d7f8f8e853835d0332",
+      "git_blob": "f469b2b366b2cb5749aadcc741f797a7187f91a5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalThreePowerBasisTransition.lean",
+      "candidate": "verification/restart3/probes/UniversalThreePowerBasisTransitionV2.lean",
+      "receipt": "verification/restart3/probes/UniversalThreePowerBasisTransitionV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

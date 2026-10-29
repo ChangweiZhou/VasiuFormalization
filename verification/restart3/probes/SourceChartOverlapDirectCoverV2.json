@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SourceChartOverlapDirectCoverV2",
+  "source_sha256": "6a8ec33f9ee7a19852678711c6c3ff9907e1ebe4da0410252195c0c593d1ccfe",
+  "exit_code": 0,
+  "elapsed_seconds": 5.319436294987099,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SourceChartOverlapDirectCoverV2.lean"
+  ],
+  "log": "verification/restart3/probes/SourceChartOverlapDirectCoverV2.log"
+}

@@ -3,7 +3,9 @@ import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.LinearAlgebra.DirectSum.Finsupp
-import Mathlib.Tactic
+import Mathlib.Tactic.Ext
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.FinCases
 
 /-!
 # Descent of flatness along a finite flat cover

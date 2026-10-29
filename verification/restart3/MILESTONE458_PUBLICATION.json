@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 457,
+  "parent_commit": "PENDING_M457",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE458.md",
+      "original_sha256": "a3a437ab123519505432503bb3724c1188ed138f2ac94e3c232dbf3a9262511a",
+      "published_sha256": "a3a437ab123519505432503bb3724c1188ed138f2ac94e3c232dbf3a9262511a",
+      "git_blob": "35f5c2d399dddd8e73d2d31857b7626e0f7fa0a9"
+    },
+    {
+      "path": "RequestProject/Verified/BoundedAdditiveMatrixFamily.lean",
+      "original_sha256": "d1782349f46852e792344f3002c65d77973124e39637b2fd8950ef7a290da6c3",
+      "published_sha256": "d1782349f46852e792344f3002c65d77973124e39637b2fd8950ef7a290da6c3",
+      "git_blob": "47cc007dbacec63019320552b52034ffa67ec6db"
+    },
+    {
+      "path": "verification/restart3/probes/BoundedAdditiveMatrixFamilyNamedImportsV1.json",
+      "original_sha256": "3c75ea8a5ff58fb0a97d3ef34c858c0bacdd524f50158eb96e09e87e182d5c73",
+      "published_sha256": "e4b2bc19e470e10ff7706eec9a5c3fed7b7bff77af5170c25355e0cf58ab1e6c",
+      "git_blob": "20b0564f18461300ea9891e25ad11ca2defd548c"
+    },
+    {
+      "path": "verification/restart3/probes/BoundedAdditiveMatrixFamilyNamedImportsV1.log",
+      "original_sha256": "7c6f8751181180b37883f8f0b568599d2e810dd3e93e263854dc727461622cae",
+      "published_sha256": "7c6f8751181180b37883f8f0b568599d2e810dd3e93e263854dc727461622cae",
+      "git_blob": "b7504869013644811539a535ad7eb9c1b68cd2f9"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/BoundedAdditiveMatrixFamily.original.lean",
+      "original_sha256": "3ada529f2fd2c366e00c07d9633b2b1ec8d098598b2c1cb6931b465e9c5e25eb",
+      "published_sha256": "3ada529f2fd2c366e00c07d9633b2b1ec8d098598b2c1cb6931b465e9c5e25eb",
+      "git_blob": "357b699ae7a85fed545b5f05334c5189a2085cff"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/BoundedAdditiveMatrixFamilyNamedImportsV1.provenance.json",
+      "original_sha256": "97428d5708a21be8d41ef2077b73a473624ec29a53eb1f835d2dbb2ad194fba3",
+      "published_sha256": "97428d5708a21be8d41ef2077b73a473624ec29a53eb1f835d2dbb2ad194fba3",
+      "git_blob": "471bc1295cd6c2df8701f9fda83b5a16936bd70b"
+    },
+    {
+      "path": "verification/restart3/probes/BoundedAdditiveMatrixFamilyAxiomReadbackV1.lean",
+      "original_sha256": "436e6c6edd51940c9b2b28c875716826951309520bf8501b5c7016bf154ee398",
+      "published_sha256": "436e6c6edd51940c9b2b28c875716826951309520bf8501b5c7016bf154ee398",
+      "git_blob": "fb03708be60582b007d5007518b983ac9b170a91"
+    },
+    {
+      "path": "verification/restart3/probes/BoundedAdditiveMatrixFamilyAxiomReadbackV1.json",
+      "original_sha256": "6ebe2f4a6f086da49361aa6b8426899bf4aefa53f2595a63a7ebc67093981d5b",
+      "published_sha256": "4d397d96d528d36e48f750e41dfda1a32f35e5aa4ac3dba04ca5d1228162197c",
+      "git_blob": "d02fd964c2d94c35873f2ceae161a6b15fffb52f"
+    },
+    {
+      "path": "verification/restart3/probes/BoundedAdditiveMatrixFamilyAxiomReadbackV1.log",
+      "original_sha256": "b1763d3e2d0fa25bd9e09f2b0e381efc59c1eb919a77bcb291781cf47d38206e",
+      "published_sha256": "b1763d3e2d0fa25bd9e09f2b0e381efc59c1eb919a77bcb291781cf47d38206e",
+      "git_blob": "8698e42ccd36e90845a7e8afb819c61e46299824"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.BoundedAdditiveMatrixFamily.json",
+      "original_sha256": "287a64e5572887d732015107baf394356b21f661492e1be60d5a2a885d9b3f3a",
+      "published_sha256": "26214af39f04704152c436552018a84fad716c372289d894a2b55420025333e7",
+      "git_blob": "497f94f71262f425b570e9271e2da8145192c7c5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.BoundedAdditiveMatrixFamily.log",
+      "original_sha256": "0b13bb01e793e50c42da6ff4954e06c438a7b4467d0c8b68e80eb680d26c7d00",
+      "published_sha256": "0b13bb01e793e50c42da6ff4954e06c438a7b4467d0c8b68e80eb680d26c7d00",
+      "git_blob": "fa0d7def4a9cb86faab1be8fbc8a0c9d63aedcc5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Verified/BoundedAdditiveMatrixFamily.lean",
+      "candidate": "verification/restart3/probes/BoundedAdditiveMatrixFamilyNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/BoundedAdditiveMatrixFamilyNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

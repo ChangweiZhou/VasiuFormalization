@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalRationalCoverRepresentationNaturalityV2",
+  "source_sha256": "9dab49efb76ea93e48ea18f798e85f25089db81bc53d7af3b357814aabcdf49a",
+  "exit_code": 0,
+  "elapsed_seconds": 19.66037489801238,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalRationalCoverRepresentationNaturalityV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalRationalCoverRepresentationNaturalityV2.log"
+}

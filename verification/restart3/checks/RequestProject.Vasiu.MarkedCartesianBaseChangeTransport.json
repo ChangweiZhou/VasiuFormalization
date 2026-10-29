@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.MarkedCartesianBaseChangeTransport",
+  "module": "RequestProject.Vasiu.MarkedCartesianBaseChangeTransport",
+  "source_sha256": "1899e8ec64178ac126e77e51f4497523d1d5411fcadd77927dcc3b9b8c485ec4",
+  "exit_code": 0,
+  "elapsed_seconds": 6.25711493100971,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/MarkedCartesianBaseChangeTransport.olean",
+    "RequestProject/Vasiu/MarkedCartesianBaseChangeTransport.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.MarkedCartesianBaseChangeTransport.log"
+}

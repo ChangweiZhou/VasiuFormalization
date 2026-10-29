@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModelGeometryBoundaryTestClassV1",
+  "source_sha256": "76857772491500f02385eb671f7db593578492796c6ed98fdf012ba8d5630da4",
+  "exit_code": 0,
+  "elapsed_seconds": 6.926477583008818,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModelGeometryBoundaryTestClassV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModelGeometryBoundaryTestClassV1.log"
+}

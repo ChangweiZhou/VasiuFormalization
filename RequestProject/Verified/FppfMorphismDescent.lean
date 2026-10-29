@@ -1,3 +1,5 @@
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
+import Mathlib.AlgebraicGeometry.Limits
 import RequestProject.Verified.FpqcMorphismDescentGeneral
 
 /-!

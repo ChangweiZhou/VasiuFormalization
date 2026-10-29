@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 684,
+  "parent_commit": "PENDING_M684",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE685.md",
+      "original_sha256": "0e264e3bdb736c9c00a65f449fef25dc96a0e7aca8cb20f69f67acea58a555a8",
+      "published_sha256": "0e264e3bdb736c9c00a65f449fef25dc96a0e7aca8cb20f69f67acea58a555a8",
+      "git_blob": "92b1f48d6c771c8bfbaa0a3266e20a63c79899ef"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicOriginalAllThreePowerAbelianExtension.lean",
+      "original_sha256": "3c7689dfdea1074e1c0064c14533486f33f1e23c76b21166844e6721a4e68ef3",
+      "published_sha256": "3c7689dfdea1074e1c0064c14533486f33f1e23c76b21166844e6721a4e68ef3",
+      "git_blob": "214bc187902ef91cb2a3b8e6dd5d557f7e83f958"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicOriginalAllThreePowerAbelianExtensionV1.json",
+      "original_sha256": "010d6cb13f7d78e0a521ad4b798b418ff0162ef4db8be2af8ae038fbb6dcf4e6",
+      "published_sha256": "81a5d656fb1ea5a4c335d2d056c71b63ad33937febd672bc6e29b46a8282d97c",
+      "git_blob": "14a00a68a426621b3ceceab2ceb15805b9ae6e2b"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicOriginalAllThreePowerAbelianExtensionV1.log",
+      "original_sha256": "ef0766b4bf850d51a0aedc7750f0d6ce348f274f9a846746768ab2ab26d5b3ec",
+      "published_sha256": "ef0766b4bf850d51a0aedc7750f0d6ce348f274f9a846746768ab2ab26d5b3ec",
+      "git_blob": "556e697693b22a2bd5626e0c34aaea0cba2043a3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicOriginalAllThreePowerAbelianExtension.json",
+      "original_sha256": "1185d82e5920911a5eb6f12dc82c903cda1cd66d62adcd09e61c160133d3710a",
+      "published_sha256": "d3c7d4ad48e3734e7716c65dc3442877336e8c32c2ac4373002be6d16e9c0aed",
+      "git_blob": "e8cf9936ed94e5e1ac6868c093af496c16e64f57"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicOriginalAllThreePowerAbelianExtension.log",
+      "original_sha256": "ef0766b4bf850d51a0aedc7750f0d6ce348f274f9a846746768ab2ab26d5b3ec",
+      "published_sha256": "ef0766b4bf850d51a0aedc7750f0d6ce348f274f9a846746768ab2ab26d5b3ec",
+      "git_blob": "556e697693b22a2bd5626e0c34aaea0cba2043a3"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicOriginalAllThreePowerAbelianExtension.lean",
+      "candidate": "verification/restart3/probes/IntrinsicOriginalAllThreePowerAbelianExtensionV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicOriginalAllThreePowerAbelianExtensionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

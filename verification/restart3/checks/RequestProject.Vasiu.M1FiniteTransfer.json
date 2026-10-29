@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.M1FiniteTransfer",
+  "module": "RequestProject.Vasiu.M1FiniteTransfer",
+  "source_sha256": "875f61e29b6f795395c1a68d950e0318613f0b0b6bfe4df4bd0e293b66dcc3ae",
+  "exit_code": 0,
+  "elapsed_seconds": 8.905602352984715,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/M1FiniteTransfer.olean",
+    "RequestProject/Vasiu/M1FiniteTransfer.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.M1FiniteTransfer.log"
+}

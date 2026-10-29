@@ -1,0 +1,10 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularZariskiClosure.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularZariskiClosure.original.lean",
+  "original_sha256": "ebb8076bd4c03c5bcb433ddb9e4538b4d16940dfd22757c1132980c447acff57",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularZariskiClosureFixedCapV1.lean",
+  "candidate_sha256": "a4b32793a523ff15685ca9172383733f602bae141da3f026a3d6f79dc48c7fc2",
+  "change": "Only maxHeartbeats1000000 to200000 and synthInstance.maxHeartbeats200000 to20000 in ClosureFibreBigCellCoordinate. All imports/bodies/hypotheses unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularZariskiClosureFixedCapAxiomReadbackV1.lean"
+}

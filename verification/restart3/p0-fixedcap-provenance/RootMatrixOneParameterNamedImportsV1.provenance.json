@@ -1,0 +1,9 @@
+{
+  "source": "vasiu-rebuilt3-20261027/RequestProject/Verified/RootMatrixOneParameter.lean",
+  "original_copy": "source-drafts/p0-migration/source-review-provenance/RootMatrixOneParameter.original.lean",
+  "original_sha256": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
+  "draft": "source-drafts/p0-migration/RootMatrixOneParameterNamedImportsV1.lean",
+  "draft_sha256": "6d240281424974e60af331afc808e2a86092f9fcc71691c5298bb65a65c609c3",
+  "change": "Only aggregate replaced by named matrix GL/ToLin, polynomial evaluation/ring and exact tactics imports. All bodies and explicit affine/open-factorization premises retained.",
+  "status": "source-only uncompiled"
+}

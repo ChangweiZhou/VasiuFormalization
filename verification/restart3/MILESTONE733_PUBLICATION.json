@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 732,
+  "parent_commit": "PENDING_M732",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE733.md",
+      "original_sha256": "7c09d9b611b6a67268fcb39b37f1c7f19a653a7fedb9b30227e31fcf9b490c3f",
+      "published_sha256": "7c09d9b611b6a67268fcb39b37f1c7f19a653a7fedb9b30227e31fcf9b490c3f",
+      "git_blob": "3169b534e005d963e9e9c80687af7a2640fd341c"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedTransitionEtale.lean",
+      "original_sha256": "619b09f4c658046991bf03df7e1f404f3f3aa443b0a196e25f9d53b2801f4b4e",
+      "published_sha256": "619b09f4c658046991bf03df7e1f404f3f3aa443b0a196e25f9d53b2801f4b4e",
+      "git_blob": "b11ca5a8526ca5ef12c87c621cfc38f37821a28c"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedTransitionEtaleV1.json",
+      "original_sha256": "214061d8f3a4b3f1aea045652b1cc6fc0c4631d756d79333c4ba36ba481cf034",
+      "published_sha256": "b3bc92d07443b2b0235f567e8ce8a4d54d5aff11762e51e81d4c4a0e7ff44377",
+      "git_blob": "0400cfe4e885d708045f34b4229c9de37fc08b86"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedTransitionEtaleV1.log",
+      "original_sha256": "921b147740f42256c10adfb532a6373dab2f371733fc5f612f61c2bbd3d95f8a",
+      "published_sha256": "921b147740f42256c10adfb532a6373dab2f371733fc5f612f61c2bbd3d95f8a",
+      "git_blob": "2e1fea0e1302d1916d66159cfbbdfd3527628812"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedTransitionEtale.json",
+      "original_sha256": "c6cba4829abbbee08d8a3fdf807ea004cf0a665c6ce7d5a1c74cd74cb30a5f32",
+      "published_sha256": "4a64dcdd7e520c5280a351bdbf1792d146f67c46118831d376bc10015f7b6fe4",
+      "git_blob": "e84b6d33401cba9983cb3bfd6eb6b53fff1d19da"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedTransitionEtale.log",
+      "original_sha256": "921b147740f42256c10adfb532a6373dab2f371733fc5f612f61c2bbd3d95f8a",
+      "published_sha256": "921b147740f42256c10adfb532a6373dab2f371733fc5f612f61c2bbd3d95f8a",
+      "git_blob": "2e1fea0e1302d1916d66159cfbbdfd3527628812"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedThreePowerFaithfullyFlat.lean",
+      "original_sha256": "39ee432e4f9b5b81c83508cf1656cc098c5ee376519ca3b8430f83ab5084c461",
+      "published_sha256": "39ee432e4f9b5b81c83508cf1656cc098c5ee376519ca3b8430f83ab5084c461",
+      "git_blob": "456e37ae2ef9bdac3d674fd2142fa7b4407ce430"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerFaithfullyFlatV1.json",
+      "original_sha256": "b7669793100ac91b47376024991a3896319b186417f69c3f6f2aa80097d02435",
+      "published_sha256": "d888294bb64942c22a3d7bb014f1865591871b39bcf08c8f4c8fcf80ada45bb2",
+      "git_blob": "5ed33600c3f71a8c4aec47d8a4a20c22bd842b0e"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerFaithfullyFlatV1.log",
+      "original_sha256": "3512e6f3af0cac4281696b7b542cea502c1658c7fba458c702e3f64d0efe7928",
+      "published_sha256": "3512e6f3af0cac4281696b7b542cea502c1658c7fba458c702e3f64d0efe7928",
+      "git_blob": "d478b73ff296edf1c58a933055976d5bc4b17697"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerFaithfullyFlat.json",
+      "original_sha256": "b9a5e7b802258914013cb06748fb5f97b02018a1b93779184b9286543f35082c",
+      "published_sha256": "52bcc7741da552c426d7cfc3253da839bbdf7668f2fdeef5176a294e9c2b1099",
+      "git_blob": "5a26b18f0a025b4ad6c110627b38a6af5367fb45"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerFaithfullyFlat.log",
+      "original_sha256": "3512e6f3af0cac4281696b7b542cea502c1658c7fba458c702e3f64d0efe7928",
+      "published_sha256": "3512e6f3af0cac4281696b7b542cea502c1658c7fba458c702e3f64d0efe7928",
+      "git_blob": "d478b73ff296edf1c58a933055976d5bc4b17697"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedTransitionEtale.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedTransitionEtaleV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedTransitionEtaleV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedThreePowerFaithfullyFlat.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedThreePowerFaithfullyFlatV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedThreePowerFaithfullyFlatV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,12 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness",
+  "original_file": "source-drafts/p0-migration/StandardModularToricTargetAwayFromPCompactnessOriginalV1.txt",
+  "original_sha256": "75001e97157bffee1db933d246c8d855a45d35aa75fa136b2c9398e68fcf6c1a",
+  "candidate_file": "source-drafts/p0-migration/StandardModularToricTargetAwayFromPCompactnessFixedCapV1.lean",
+  "candidate_sha256": "6a3ddc3835ed952bd2ad962103dea7d54ea5006e10f92fc5ce94e95640027c23",
+  "changes": [
+    "synth200k -> 20k; default max retained",
+    "four exact original compactness/continuity endpoint prints"
+  ],
+  "status": "SOURCE ONLY; not checked; exact original mathematical bodies and hypotheses unchanged"
+}

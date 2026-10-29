@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.Algebra.CharP.Defs
+import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # One-dimensional torus characters in Vasiu, Addenda and Errata §AE.3

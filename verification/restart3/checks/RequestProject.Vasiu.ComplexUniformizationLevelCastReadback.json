@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ComplexUniformizationLevelCastReadback",
+  "module": "RequestProject.Vasiu.ComplexUniformizationLevelCastReadback",
+  "source_sha256": "0d9c76e67f840ac35fd4648a39c6ca17e41136d32848ddc427bbc39cab8ca3af",
+  "exit_code": 0,
+  "elapsed_seconds": 2.7559953419840895,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ComplexUniformizationLevelCastReadback.olean",
+    "RequestProject/Vasiu/ComplexUniformizationLevelCastReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ComplexUniformizationLevelCastReadback.log"
+}

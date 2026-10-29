@@ -1,0 +1,15 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularGL2FiniteAdeleCompactness",
+  "original_file": "source-drafts/p0-migration/StandardModularGL2FiniteAdeleCompactnessOriginalV1.txt",
+  "original_sha256": "c1bfeb33b739b1080c8445e718622a796a4bd02cbcfecc74091d388f1680dfff",
+  "candidate_file": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularGL2FiniteAdeleCompactnessNamedImportsV3.lean",
+  "candidate_sha256": "19380b0f6732388973e6ba4460e6940dc574c3a56c6c0771b107938e912c2bcb",
+  "changes": [
+    "synthInstance.maxHeartbeats200k -> 20k; no maxHeartbeats override added",
+    "four continuity/compactness/compact-open endpoint axiom prints",
+    "Add only Mathlib.Topology.Instances.Matrix for native matrix topology and continuous_matrix line99; preserve all lowered caps and original bodies.",
+    "Add exact Topology.Algebra.MvPolynomial provider for MvPolynomial.continuous_eval at29. V2 was not submitted; V3 is final candidate."
+  ],
+  "status": "SOURCE ONLY; not checked; exact original proof bodies/public hypotheses retained",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularGL2FiniteAdeleCompactnessNamedImportsAxiomReadbackV2.lean"
+}

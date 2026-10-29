@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularFineLevelThreeFibreSections",
+  "module": "RequestProject.Vasiu.StandardModularFineLevelThreeFibreSections",
+  "source_sha256": "bfa5b24da1460c8ecc9b6c7d5f4de6338d8d8609eae53409e7abda119b782a4e",
+  "exit_code": 0,
+  "elapsed_seconds": 30.969854235998355,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularFineLevelThreeFibreSections.olean",
+    "RequestProject/Vasiu/StandardModularFineLevelThreeFibreSections.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeFibreSections.log"
+}

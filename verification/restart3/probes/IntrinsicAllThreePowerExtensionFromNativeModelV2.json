@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicAllThreePowerExtensionFromNativeModelV2",
+  "source_sha256": "c8177256dd54cdea56f053a71f07799b9b87fafde5b7df2aa5894fbbfee02b60",
+  "exit_code": 0,
+  "elapsed_seconds": 17.01509234000696,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicAllThreePowerExtensionFromNativeModelV2.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicAllThreePowerExtensionFromNativeModelV2.log"
+}

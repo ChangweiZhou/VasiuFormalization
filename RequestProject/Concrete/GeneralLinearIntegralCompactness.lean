@@ -1,3 +1,5 @@
+import Mathlib.Topology.Instances.Matrix
+import Mathlib.Topology.Algebra.MvPolynomial
 import RequestProject.Concrete.RepresentedClosedImmersionTopology
 import RequestProject.Concrete.GeneralLinearHopf
 

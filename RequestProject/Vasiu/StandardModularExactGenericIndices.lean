@@ -1,4 +1,4 @@
-import RequestProject.Vasiu.StandardModularHeckeBoundaryLevelAudit
+import RequestProject.Vasiu.ModularCurveLiteralBoundary
 
 /-!
 # The exact production indices of the modular prime-to-`p` transfer
@@ -141,25 +141,17 @@ theorem targetIndex_ne_adjointIndex :
     congrArg CanonicalModelIndex.datum h
   exact Datum.noConfusion hd
 
-/-! ## The residual defect of the index-blind boundary, at these exact indices -/
-
-open StandardModularHeckePrimeToPModel StandardModularHeckeBoundaryLevelAudit
-
-/-- **The old boundary collapses the three distinct production indices.**  At
-the exact indices frozen above, the level-blind boundary of
-`StandardModularHeckePrimeToPModel` assigns one and the same generic object.
-This is the statement the present round replaces. -/
-theorem heckeBoundary_collapses_indices {p : ℕ} {hp : p.Prime}
-    (X : ModularPrimeToPICM p hp) (five_le_p : 5 ≤ p) :
-    X.heckeBoundary.genericShimuraVariety
-        (coverIndex p hp five_le_p).group (coverIndex p hp five_le_p).level
-        (coverIndex p hp five_le_p).datum (boundary.reflexField (.adjoint))
-        (basePrime p hp) =
-      X.heckeBoundary.genericShimuraVariety
-        (targetIndex p hp five_le_p).group (targetIndex p hp five_le_p).level
-        (targetIndex p hp five_le_p).datum (boundary.reflexField (.adjoint))
-        (basePrime p hp) :=
-  (targetObject_eq_coverObject X five_le_p).symm
-
 end StandardModularExactGenericIndices
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularExactGenericIndices.coverIndex
+
+#print axioms VasiuICM.StandardModularExactGenericIndices.adjointIndex
+
+#print axioms VasiuICM.StandardModularExactGenericIndices.targetIndex
+
+#print axioms VasiuICM.StandardModularExactGenericIndices.coverIndex_ne_adjointIndex
+
+#print axioms VasiuICM.StandardModularExactGenericIndices.targetIndex_ne_coverIndex
+
+#print axioms VasiuICM.StandardModularExactGenericIndices.targetIndex_ne_adjointIndex

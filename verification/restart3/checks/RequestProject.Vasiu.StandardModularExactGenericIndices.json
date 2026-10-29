@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularExactGenericIndices",
+  "module": "RequestProject.Vasiu.StandardModularExactGenericIndices",
+  "source_sha256": "9af3c3bd2f40d9cdb5e78347ba5d9e078e672e786329fae4aaa92a95d206388b",
+  "exit_code": 0,
+  "elapsed_seconds": 15.234966118005104,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularExactGenericIndices.olean",
+    "RequestProject/Vasiu/StandardModularExactGenericIndices.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularExactGenericIndices.log"
+}

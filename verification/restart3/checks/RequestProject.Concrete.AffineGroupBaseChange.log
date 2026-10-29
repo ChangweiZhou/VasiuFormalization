@@ -1,0 +1,7 @@
+'VasiuICM.AffineGroupHopf.baseChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AffineGroupHopf.toBaseChange_injective_of_faithfullyFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.HopfIdeal.tensorTensorTensorComm_mem_idealTensorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

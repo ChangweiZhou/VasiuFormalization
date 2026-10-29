@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 558,
+  "parent_commit": "PENDING_M558",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE559.md",
+      "original_sha256": "9e1f4def6a74dec9908bfe69c7133d377bde3e1a1cc3e3fd65a93847eb8d294b",
+      "published_sha256": "9e1f4def6a74dec9908bfe69c7133d377bde3e1a1cc3e3fd65a93847eb8d294b",
+      "git_blob": "b2e16a9f888bf79110d8f99226d99455a69c28ae"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointIntegralValuationSquares.lean",
+      "original_sha256": "a39f8e7db738a60ec749cb4c0729cc484e7a8b322dc5f0952133a92c3a2f1461",
+      "published_sha256": "a39f8e7db738a60ec749cb4c0729cc484e7a8b322dc5f0952133a92c3a2f1461",
+      "git_blob": "76c862f000a4a5cedfbadfb5363575fe794c43e2"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointIntegralValuationSquaresV3.json",
+      "original_sha256": "dfce6f6160a09cda82e9b3c35dfd1043e48daea9839b6b97eace79221ba99b2b",
+      "published_sha256": "ada927ae94e0296aa307ac5fb991f5a7d19f2b953903e61216ed30d8148f02f8",
+      "git_blob": "d817ded9360f250bcfdd59139885328f2eba827f"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointIntegralValuationSquaresV3.log",
+      "original_sha256": "d0c6f5a7c81fac1ad5a453a201d3e00dffc301b3967795f1d8efd7699b6f03db",
+      "published_sha256": "d0c6f5a7c81fac1ad5a453a201d3e00dffc301b3967795f1d8efd7699b6f03db",
+      "git_blob": "f83de036adf59c740fa69a77ecdc530e60345e54"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointIntegralValuationSquares.json",
+      "original_sha256": "5cd25d1b5ac0bdbd0b91acd2ab04566a383749d8b15d823a326b3101b7c148d0",
+      "published_sha256": "1938013f13b06987f6e6bf9bd82a95b911e0e65e0ea97bba2827f3503602c3fa",
+      "git_blob": "0260f1def02d8ec887f6478961ee2cffd2288917"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointIntegralValuationSquares.log",
+      "original_sha256": "5be8a584653d8f4223d6df37465df02abcdedb7696a69cf4d26893b829f2a6b2",
+      "published_sha256": "5be8a584653d8f4223d6df37465df02abcdedb7696a69cf4d26893b829f2a6b2",
+      "git_blob": "2f11b1232b80f9b37e9c7ac532744f8957354cf9"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointMaximalEntryNormalization.lean",
+      "original_sha256": "e811273cdd67d6b4cc848be82f0b44285851dfeb3361507ecb8f383bb3377e47",
+      "published_sha256": "e811273cdd67d6b4cc848be82f0b44285851dfeb3361507ecb8f383bb3377e47",
+      "git_blob": "4283efe94ad0de8bf0a5880dea41e066fea02193"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointMaximalEntryNormalizationV4.json",
+      "original_sha256": "1b42fc9571c33a8d491d69f895264efd9708f8c6a0c6e01bf2bea8daa52c39e4",
+      "published_sha256": "dab109ac19115b2c579520c8bad8d5887e3fa8e728e9a45cd0a69f0f67b164eb",
+      "git_blob": "9e5deb806ce8db2bf015ab7c05e4fabe481a2c21"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointMaximalEntryNormalizationV4.log",
+      "original_sha256": "b4f11eba98a7c9e2b6410530273b38161075abc88cd59ddb0450a1edf0492670",
+      "published_sha256": "b4f11eba98a7c9e2b6410530273b38161075abc88cd59ddb0450a1edf0492670",
+      "git_blob": "f3ee96fa1b55ba36776551dd7db7c24b2caddb24"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointMaximalEntryNormalization.json",
+      "original_sha256": "6a3a0929f3ba7be4777d3ae4536894fbcc0dee66dfa5f50553b51a1ac705e461",
+      "published_sha256": "9fd6457997f5909397e16ba58543c166b4f5a5aaef37005037064deec12c8a54",
+      "git_blob": "d5721b477ad7bd9d036c0ae2910a32f8766b062d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointMaximalEntryNormalization.log",
+      "original_sha256": "b4f11eba98a7c9e2b6410530273b38161075abc88cd59ddb0450a1edf0492670",
+      "published_sha256": "b4f11eba98a7c9e2b6410530273b38161075abc88cd59ddb0450a1edf0492670",
+      "git_blob": "f3ee96fa1b55ba36776551dd7db7c24b2caddb24"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointIntegralValuationSquares.lean",
+      "candidate": "verification/restart3/probes/AdjointIntegralValuationSquaresV3.lean",
+      "receipt": "verification/restart3/probes/AdjointIntegralValuationSquaresV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AdjointMaximalEntryNormalization.lean",
+      "candidate": "verification/restart3/probes/AdjointMaximalEntryNormalizationV4.lean",
+      "receipt": "verification/restart3/probes/AdjointMaximalEntryNormalizationV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

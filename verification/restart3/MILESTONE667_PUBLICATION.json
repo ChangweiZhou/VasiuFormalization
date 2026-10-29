@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 666,
+  "parent_commit": "PENDING_M666",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE667.md",
+      "original_sha256": "67a53a270b878ea16ed98049a86bdb2070a776c92a7aae66f415aa59381b2eca",
+      "published_sha256": "67a53a270b878ea16ed98049a86bdb2070a776c92a7aae66f415aa59381b2eca",
+      "git_blob": "48394b422b8d48d1aaeb1010267864090b6f7ae3"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicHigherBasisAlignedNodalStep.lean",
+      "original_sha256": "71569f054f5e69be86471d7d456a618909ce9be39ec4f75e7f91292187a061dc",
+      "published_sha256": "71569f054f5e69be86471d7d456a618909ce9be39ec4f75e7f91292187a061dc",
+      "git_blob": "66f882f22d844ad723ec94820d4990444fc7373b"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicHigherBasisAlignedNodalStepV2.json",
+      "original_sha256": "6c578d9ebf487188561d13bcfe84dbdc1cea4b885e84a6ecebaf51ef16b08489",
+      "published_sha256": "2d948df1b9dd69ee3a88e39ca9c526404059ce7f395f520d2a5d4d7065dab075",
+      "git_blob": "f6e4adb752ecd3dc66c0c3ed6489600066857c2b"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicHigherBasisAlignedNodalStepV2.log",
+      "original_sha256": "64d2378174b05ef1681a167053881457c1cf2e15435b670555de0d586259ab61",
+      "published_sha256": "64d2378174b05ef1681a167053881457c1cf2e15435b670555de0d586259ab61",
+      "git_blob": "52ba663dedbc539a22cb784c5cea5e5749657d5c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicHigherBasisAlignedNodalStep.json",
+      "original_sha256": "c69a8e4e7ff441a3652dd17a3bc01453edd3e72a4a0ee10a6bac33b6ca485d5c",
+      "published_sha256": "cc12b9957c69f3df2bec4eff7269e6f6a61bb62ec40c442b948b00e4874684bc",
+      "git_blob": "63d49f2a9ae9fffadf93778918efedb6aa0d802b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicHigherBasisAlignedNodalStep.log",
+      "original_sha256": "601d55e76cc9d2a1a3d56e854ce0de02095ec975d386fc915c59c7b330b59d53",
+      "published_sha256": "601d55e76cc9d2a1a3d56e854ce0de02095ec975d386fc915c59c7b330b59d53",
+      "git_blob": "3fdc33f00185870fac5dde99544c3e551399b55e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicHigherBasisAlignedNodalStep.lean",
+      "candidate": "verification/restart3/probes/IntrinsicHigherBasisAlignedNodalStepV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicHigherBasisAlignedNodalStepV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -42,7 +42,7 @@ namespace VasiuICM
 namespace StandardModularDeckLift
 open GeneralLinearCoordinate StandardModularDeckCharacter
 noncomputable section
-set_option maxHeartbeats 1000000
+set_option maxHeartbeats 200000
 
 /-- The integral matrix `[[1,1],[0,-1]]`. -/
 def deckIntMatrix : Matrix (Fin 2) (Fin 2) ℤ := !![1, 1; 0, -1]
@@ -267,3 +267,10 @@ theorem deckLift_normalizes (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p) :
 end
 end StandardModularDeckLift
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularDeckLift.deckLift_mul_self
+#print axioms VasiuICM.StandardModularDeckLift.coverDeterminant_deckLift
+#print axioms VasiuICM.StandardModularDeckLift.standardModularDeckCharacter_deckLift
+#print axioms VasiuICM.StandardModularDeckLift.deckLift_notMem_levelThreeCompactOpen
+#print axioms VasiuICM.StandardModularDeckLift.deckLift_conj_mem
+#print axioms VasiuICM.StandardModularDeckLift.deckLift_normalizes

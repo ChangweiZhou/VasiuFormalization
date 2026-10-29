@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 689,
+  "parent_commit": "PENDING_M689",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE690.md",
+      "original_sha256": "817b40d0298c627daa6e021e00d24c586df29fcd1fa424318d8126009cbe5342",
+      "published_sha256": "817b40d0298c627daa6e021e00d24c586df29fcd1fa424318d8126009cbe5342",
+      "git_blob": "0d4dd340fdcd47fb2862902153286059fccb3463"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalThreePowerBasisAlgebra.lean",
+      "original_sha256": "1bdcfcf48fd59cef32224157712cf6c905f56edc57221df6ebd8bb35c049c403",
+      "published_sha256": "1bdcfcf48fd59cef32224157712cf6c905f56edc57221df6ebd8bb35c049c403",
+      "git_blob": "5db551d62bb8a0cd1423dc01fb0d563fdbcd55e8"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisAlgebraV1.json",
+      "original_sha256": "2a6798ede59f0275e5a16c07cff8257af3144a4833b3bc1ea9bf27eb921b7f96",
+      "published_sha256": "ddd91557f8ec1846e42e004f13879125cf62ca44dca5078783a093c88abfa73b",
+      "git_blob": "6787bc32c133304a2e4f0582d57c11e662438243"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisAlgebraV1.log",
+      "original_sha256": "32c0c97a36c22fcd273e81d4ebae8491827d827e5cba41615ef779bc67fa0d00",
+      "published_sha256": "32c0c97a36c22fcd273e81d4ebae8491827d827e5cba41615ef779bc67fa0d00",
+      "git_blob": "a850f8daa3e287d2ce97167a3f9d8113b8ad2585"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisAlgebra.json",
+      "original_sha256": "b74ae25a7ea4a3e1f1cef0efc4f89e0c33bb6ecbaf59a6cbb96aa6bc519edf5d",
+      "published_sha256": "9b9e48350e9be8783c24eba3d92c7c2355775ee548cd4c3563d09e362a58f27a",
+      "git_blob": "fe3c0574b6fa01d8eef139ca165224f947f9e4f5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisAlgebra.log",
+      "original_sha256": "32c0c97a36c22fcd273e81d4ebae8491827d827e5cba41615ef779bc67fa0d00",
+      "published_sha256": "32c0c97a36c22fcd273e81d4ebae8491827d827e5cba41615ef779bc67fa0d00",
+      "git_blob": "a850f8daa3e287d2ce97167a3f9d8113b8ad2585"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalThreePowerBasisAlgebra.lean",
+      "candidate": "verification/restart3/probes/UniversalThreePowerBasisAlgebraV1.lean",
+      "receipt": "verification/restart3/probes/UniversalThreePowerBasisAlgebraV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

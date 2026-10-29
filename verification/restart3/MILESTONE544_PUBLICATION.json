@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 543,
+  "parent_commit": "PENDING_M543",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE544.md",
+      "original_sha256": "257a07f7800599e3fbf6a1b7639b51be49958ce15958ae6da1d24286ea4cc21b",
+      "published_sha256": "257a07f7800599e3fbf6a1b7639b51be49958ce15958ae6da1d24286ea4cc21b",
+      "git_blob": "d8eb85f538ecd7f4416e42a530ccdffedbc220ff"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularDeckLift.lean",
+      "original_sha256": "4e2e701aa056def1706dd79e51267c9affd6b283fd5cc9abb445e2795b200f08",
+      "published_sha256": "4e2e701aa056def1706dd79e51267c9affd6b283fd5cc9abb445e2795b200f08",
+      "git_blob": "67f43ae27ad828a7e8663d9de4885fb1be087dea"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularDeckLiftFixedCapV1.json",
+      "original_sha256": "4b3125ccd795e0f64784e9eea833093dda05ea6c8b5de0a62625a42d3a3d41b3",
+      "published_sha256": "87174f611c096a3ab493886a5977a286befadc452ea84782dda5f70e5ed834bd",
+      "git_blob": "d2c918f95b03c154ce11bbce66d3bd3178af4900"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularDeckLiftFixedCapV1.log",
+      "original_sha256": "859e8e948077bf0f0d0376b2343bc5daa08167e6b8b818a21166be1dfdba136c",
+      "published_sha256": "859e8e948077bf0f0d0376b2343bc5daa08167e6b8b818a21166be1dfdba136c",
+      "git_blob": "47b6b8c972e2989090b9edc4ba4ff2d567a5eeb9"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularDeckLift.original.txt",
+      "original_sha256": "c01504a57cacf541a8fe83d93c43e20c86a1226bbcb89aa8d0591e909fec0c69",
+      "published_sha256": "c01504a57cacf541a8fe83d93c43e20c86a1226bbcb89aa8d0591e909fec0c69",
+      "git_blob": "7e82bea2a3ece72337f9aa59901996ceac3cce3f"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularDeckLiftFixedCapV1.lean.provenance.json",
+      "original_sha256": "12fc45051a6d587d8ca4de0f4155c2c63b0ef9da3aba0bc5745ee49a060cf5fc",
+      "published_sha256": "69bc91745c867ddad714fd019aab35349013b8661a21b8f0fd8a0fcba68c520f",
+      "git_blob": "399e3f2b8abd292ae8c78a6616c6238a1c23ccd9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularDeckLift.json",
+      "original_sha256": "cdd3bb1cc3434c64659d1717d98f55c8bd77da9e9ee4369118948f4e7763b534",
+      "published_sha256": "beff1e6709fcc74f2ea9f44a6d42295bae701d452dcf1f29c2ee356bdd8a7569",
+      "git_blob": "e6a7906155dd88731c2ab327d934a5c121996772"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularDeckLift.log",
+      "original_sha256": "859e8e948077bf0f0d0376b2343bc5daa08167e6b8b818a21166be1dfdba136c",
+      "published_sha256": "859e8e948077bf0f0d0376b2343bc5daa08167e6b8b818a21166be1dfdba136c",
+      "git_blob": "47b6b8c972e2989090b9edc4ba4ff2d567a5eeb9"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularDeckLift.lean",
+      "candidate": "verification/restart3/probes/StandardModularDeckLiftFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/StandardModularDeckLiftFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

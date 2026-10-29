@@ -1,0 +1,12 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularToricTargetFiniteAdeleCompactness",
+  "original_file": "source-drafts/p0-migration/StandardModularToricTargetFiniteAdeleCompactnessOriginalV1.txt",
+  "original_sha256": "640ec7fc9cccffd8378ba4f90cff12788b23306a8b99e4c37e6b54ea5b26a5aa",
+  "candidate_file": "source-drafts/p0-migration/StandardModularToricTargetFiniteAdeleCompactnessFixedCapV1.lean",
+  "candidate_sha256": "2081000c1337d334bb5e35d93d466704d56f0773f992b103396fcbe24e141648",
+  "changes": [
+    "synth200k -> 20k; default max retained",
+    "four exact original compactness/continuity endpoint prints"
+  ],
+  "status": "SOURCE ONLY; not checked; exact original mathematical bodies and hypotheses unchanged"
+}

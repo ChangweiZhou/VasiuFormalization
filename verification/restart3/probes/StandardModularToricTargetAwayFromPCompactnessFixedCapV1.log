@@ -1,0 +1,6 @@
+'VasiuICM.MultiplicativeAwayFromPCompactness.unitPairPoint_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.multiplicativeAwayFromPIntegralSubgroup_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.toricTargetAwayFromPIntegralSubgroup_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.toricTargetAwayFromPIntegralLevel_isCompactOpen' depends on axioms: [propext, Classical.choice, Quot.sound]

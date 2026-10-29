@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntegralShortNormalFormDiscriminant",
+  "module": "RequestProject.Vasiu.IntegralShortNormalFormDiscriminant",
+  "source_sha256": "e50952b01ea81c9b26777b263ed7fbdd71eaf27c82bfecb4bae98d552d74002c",
+  "exit_code": 0,
+  "elapsed_seconds": 2.330211530002998,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntegralShortNormalFormDiscriminant.olean",
+    "RequestProject/Vasiu/IntegralShortNormalFormDiscriminant.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntegralShortNormalFormDiscriminant.log"
+}

@@ -41,8 +41,8 @@ premise.
 -/
 
 noncomputable section
-set_option maxHeartbeats 1600000
-set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 namespace VasiuICM
 namespace ModularCurveToricTarget
@@ -258,3 +258,9 @@ theorem mem_kernel_points_iff_mu2
 
 end ModularCurveToricTarget
 end VasiuICM
+
+#print axioms VasiuICM.ModularCurveToricTarget.kernel_points_scalar
+
+#print axioms VasiuICM.ModularCurveToricTarget.mem_kernel_of_scalar
+
+#print axioms VasiuICM.ModularCurveToricTarget.mem_kernel_points_iff_mu2

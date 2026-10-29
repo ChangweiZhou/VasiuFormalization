@@ -1,0 +1,75 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 499,
+  "parent_commit": "PENDING_M499",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE500.md",
+      "original_sha256": "f4dc65587ab147407e0544f73d201776e79405fd0508a13466e1b5bebc331147",
+      "published_sha256": "f4dc65587ab147407e0544f73d201776e79405fd0508a13466e1b5bebc331147",
+      "git_blob": "72573aa471cf2cc3aed8ca1018dc823536f0c8f7"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularGenericBaseHelpers.lean",
+      "original_sha256": "ea8fc46231326ea0887fdc2b8e430f8b6a176eaff31c4aadc3e946de355371ce",
+      "published_sha256": "ea8fc46231326ea0887fdc2b8e430f8b6a176eaff31c4aadc3e946de355371ce",
+      "git_blob": "ced0c67a642b3268c72dafb1d7ba77d3ea3f3d14"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularGenericBaseHelpersV1.json",
+      "original_sha256": "5bffa1f0ccdf33e5e4dcd6437d388e30b4a0383007da8e7fc780f6cc75c76a92",
+      "published_sha256": "3419c3e73b6605d679f633de2c6fbec5f9862aee184b3fdb8931352fc60beb4a",
+      "git_blob": "21b70ba2cfd9802b51cc43838502adcafe61b6af"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularGenericBaseHelpersV1.log",
+      "original_sha256": "61556e91bade6f14dbaadc364962070f11df13e8293c7c0ddc0d054400b3cd9b",
+      "published_sha256": "61556e91bade6f14dbaadc364962070f11df13e8293c7c0ddc0d054400b3cd9b",
+      "git_blob": "928978ac984c1bc44dc3bfaef918fc10b9904957"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGenericBaseHelpers.json",
+      "original_sha256": "98d77c899a76fde5fa13428092016319c9a2ad2a259082895c458a415568e2c2",
+      "published_sha256": "bc1f8b0c70a2786f4d73dcb1cdb8f5e0ce105d22d5a197d3cfbdd191c320ae1f",
+      "git_blob": "178f5bb5233a6ce7f64aca6bca4f72a7e9875e47"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGenericBaseHelpers.log",
+      "original_sha256": "61556e91bade6f14dbaadc364962070f11df13e8293c7c0ddc0d054400b3cd9b",
+      "published_sha256": "61556e91bade6f14dbaadc364962070f11df13e8293c7c0ddc0d054400b3cd9b",
+      "git_blob": "928978ac984c1bc44dc3bfaef918fc10b9904957"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/GENERIC_BASE_HELPERS_EXTRACTION_V1.provenance.json",
+      "original_sha256": "473059a88d0164636c1531428058b06c188d46fc1f3d932ffd3aab7c32401b3a",
+      "published_sha256": "473059a88d0164636c1531428058b06c188d46fc1f3d932ffd3aab7c32401b3a",
+      "git_blob": "5e0b185e846f4a519cf41264506bb1db8d710ccf"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularFixedModelBoundaryOriginalHelperReviewV1.txt",
+      "original_sha256": "72ed13fe44563c8fe1c4882cc6dd111d802d552f6be71c23f09628cd3203e4ae",
+      "published_sha256": "72ed13fe44563c8fe1c4882cc6dd111d802d552f6be71c23f09628cd3203e4ae",
+      "git_blob": "034b7b1788c81c249513255c9fa3418f28295fde"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularCoverNormalizationTrivialOriginalHelperReviewV1.txt",
+      "original_sha256": "4b5dd46e1d21b10d4881fd314c89a05549f07904d86dfc1c86e8c10c47a513d0",
+      "published_sha256": "4b5dd46e1d21b10d4881fd314c89a05549f07904d86dfc1c86e8c10c47a513d0",
+      "git_blob": "92f7191a5e2eb31db2cb21e5a5d21b9d65cd6982"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FiniteProductionHypothesisFlowReviewV1.md",
+      "original_sha256": "767c1fa190469571854a23f36c019dc1e0d412b29c92c13cac68cf6f8b0c0695",
+      "published_sha256": "767c1fa190469571854a23f36c019dc1e0d412b29c92c13cac68cf6f8b0c0695",
+      "git_blob": "d473d34cbfffe5c38b69b5f09670d5868f84e744"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularGenericBaseHelpers.lean",
+      "candidate": "verification/restart3/probes/StandardModularGenericBaseHelpersV1.lean",
+      "receipt": "verification/restart3/probes/StandardModularGenericBaseHelpersV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

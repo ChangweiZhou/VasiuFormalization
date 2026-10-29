@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "Va3RankTwoGoodEmbeddingFixedCapAxiomReadbackV1",
+  "source_sha256": "ea3df5f0330f6f3bf3db8db47972348bf700e2649433678d9f0a07c981ecba91",
+  "exit_code": 0,
+  "elapsed_seconds": 14.821676272986224,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/Va3RankTwoGoodEmbeddingFixedCapAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/Va3RankTwoGoodEmbeddingFixedCapAxiomReadbackV1.log"
+}

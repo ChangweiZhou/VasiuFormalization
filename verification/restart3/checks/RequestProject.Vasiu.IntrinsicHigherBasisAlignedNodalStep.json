@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicHigherBasisAlignedNodalStep",
+  "module": "RequestProject.Vasiu.IntrinsicHigherBasisAlignedNodalStep",
+  "source_sha256": "71569f054f5e69be86471d7d456a618909ce9be39ec4f75e7f91292187a061dc",
+  "exit_code": 0,
+  "elapsed_seconds": 11.044881601992529,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicHigherBasisAlignedNodalStep.olean",
+    "RequestProject/Vasiu/IntrinsicHigherBasisAlignedNodalStep.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicHigherBasisAlignedNodalStep.log"
+}

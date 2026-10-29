@@ -1,0 +1,38 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean:63:23: warning: This simp argument is unused:
+  one_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [map_zero, one_p̵o̵w̵,̵ ̵o̵n̵e̵_̵mul, mul_one, zero_mul, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean:63:32: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [map_zero, one_pow, o̵n̵e̵_̵mul,̵ ̵m̵u̵l̵_one, zero_mul, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean:63:41: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [map_zero, one_pow, one_mul, m̵u̵l̵_̵o̵n̵e̵,̵ ̵zero_mul, add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean:63:50: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [map_zero, one_pow, one_mul, mul_one, z̵e̵r̵o̵_̵m̵u̵l̵,̵ ̵add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean:63:60: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [map_zero, one_pow, one_mul, mul_one, zero_mul,̵ ̵a̵d̵d̵_̵z̵e̵r̵o̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.DeuringThreeCandidate.origin_neighborhood_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.originY_source_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.originY_neighborhood_span' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualAdjointHomNoCommutingComparisonV1",
+  "source_sha256": "192638a677a98868c5817f226216d7896267300eb32dfd9ca7bd900672e7c581",
+  "exit_code": 0,
+  "elapsed_seconds": 10.61431172300945,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualAdjointHomNoCommutingComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualAdjointHomNoCommutingComparisonV1.log"
+}

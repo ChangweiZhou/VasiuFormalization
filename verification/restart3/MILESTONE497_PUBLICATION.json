@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 496,
+  "parent_commit": "PENDING_M496",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE497.md",
+      "original_sha256": "4da830d9aca074c7423d9055c2ff660b6a24848c4bcc21629fe89451046cccbb",
+      "published_sha256": "4da830d9aca074c7423d9055c2ff660b6a24848c4bcc21629fe89451046cccbb",
+      "git_blob": "ee832ac92b675203392559eba3b6dcfe7fe2eba1"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularPGL2GeometricReductivity.lean",
+      "original_sha256": "3b633ba761d78936fa734fe41241a73a1ee3916e02c9a56c3b72f04b95a7cc15",
+      "published_sha256": "3b633ba761d78936fa734fe41241a73a1ee3916e02c9a56c3b72f04b95a7cc15",
+      "git_blob": "d7b792202baef15cbc6b0ba62184f585d35c533a"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapV1.json",
+      "original_sha256": "46d1bedeeb518f5c7d2e6f6e68da0fd59f2488ae04cdf68997adfcc805ea8149",
+      "published_sha256": "fb55e36addd54a8b135cde53af3759441ee38cf37a49d9fe0d99dbd749eb34ae",
+      "git_blob": "cf344d9662138478c3771a6e123d206ba187cc01"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapV1.log",
+      "original_sha256": "1d2636b096f8bb8643f68f431376afa1adf521f8a752b5b5adc0adcca8fbbe35",
+      "published_sha256": "1d2636b096f8bb8643f68f431376afa1adf521f8a752b5b5adc0adcca8fbbe35",
+      "git_blob": "c1370761ccacab6b87c6d86f0910955e0e7247b7"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularPGL2GeometricReductivity.original.txt",
+      "original_sha256": "52d52df300343371287a2ccbd848f225bd952a24b40690f9cdfc64ce2afa72f2",
+      "published_sha256": "52d52df300343371287a2ccbd848f225bd952a24b40690f9cdfc64ce2afa72f2",
+      "git_blob": "2ba6fb0e34d7423d058bbe83cfeb040e6e804b17"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularPGL2GeometricReductivityFixedCapV1.lean.provenance.json",
+      "original_sha256": "2c46576c36d50faa62259a8480d903e43690d904d0d62341bb0abd1990e1effc",
+      "published_sha256": "254dfaef7f10b3c344789f550c663ecaee7713736aa91f9f708171f5ff742bcf",
+      "git_blob": "3268381b8865b1e7a8dadf68eddaab150ae3c74c"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapAxiomReadbackV1.lean",
+      "original_sha256": "0c3e5bf8e2a2d5a27093bbe35ad221061f84ce6d8178ce551b6f083cf96213e8",
+      "published_sha256": "0c3e5bf8e2a2d5a27093bbe35ad221061f84ce6d8178ce551b6f083cf96213e8",
+      "git_blob": "40db61447aa40010297a43e026812f7e6f5adfb3"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapAxiomReadbackV1.json",
+      "original_sha256": "b003ea917c2f37459614db28034c372470d740ba38ac798bb1654abe1b113be3",
+      "published_sha256": "75902f242de2714ea3c217aebdcdb03799d3c9ed62089cafc770271872e8ffb3",
+      "git_blob": "95e120b9ae434a758be7bf1c92d2c4b4137bbacb"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapAxiomReadbackV1.log",
+      "original_sha256": "8d66a36c7e0e070ca49c9e46c0610f110c294da05c1f4b5ba0a9edeceaa6b264",
+      "published_sha256": "8d66a36c7e0e070ca49c9e46c0610f110c294da05c1f4b5ba0a9edeceaa6b264",
+      "git_blob": "93b66d8dac53bef2c14175c1746284e8aafd93ea"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPGL2GeometricReductivity.json",
+      "original_sha256": "a85e194eceb993481dd034fc3362614e915ef69f12e0fcb4d2ba6788ed9de747",
+      "published_sha256": "d1bafdc5a6e1e2a76afd54e35e1f1b1f9e23fd2c450435b27a63679be700d019",
+      "git_blob": "2357b858f3d0c80f1696bc33a6191511d3150adf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPGL2GeometricReductivity.log",
+      "original_sha256": "0d3282ccc2622640b42146ccd21a74c1a45fc30a194559fad1c121faa8dc5d6a",
+      "published_sha256": "0d3282ccc2622640b42146ccd21a74c1a45fc30a194559fad1c121faa8dc5d6a",
+      "git_blob": "b3fab6bfa23a2952d5ac1ae478b9dd4df91ef6f2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularPGL2GeometricReductivity.lean",
+      "candidate": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/StandardModularPGL2GeometricReductivityFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

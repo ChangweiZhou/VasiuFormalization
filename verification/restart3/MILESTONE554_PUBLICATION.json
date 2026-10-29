@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 553,
+  "parent_commit": "PENDING_M553",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE554.md",
+      "original_sha256": "2ab00c33119dc60002ee783163262415c3b7725815f12ad39241cf8d29569a38",
+      "published_sha256": "2ab00c33119dc60002ee783163262415c3b7725815f12ad39241cf8d29569a38",
+      "git_blob": "030ed29f292a94f61aa9742c7016fa4cb66bf1f8"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointSwapDeckResidueObstruction.lean",
+      "original_sha256": "add2f48ddc3f115abc4348e43a2e83b2389a5abef5e7d198859d6513d40047ad",
+      "published_sha256": "add2f48ddc3f115abc4348e43a2e83b2389a5abef5e7d198859d6513d40047ad",
+      "git_blob": "42fa4cb3e655cb6901c9f397233f2ea88cce1c03"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointSwapDeckResidueObstructionV3.json",
+      "original_sha256": "6e6bea7c5182ea8591dd0e47f349f6cfbd0dc5e266f6d65d6ac92834cbda3c62",
+      "published_sha256": "ac903e5e1097d9b3940c83635ae3c242bfc21aab9c489365f50125909a43d658",
+      "git_blob": "def38c5057f427c1bbf2430cc216973f38822110"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointSwapDeckResidueObstructionV3.log",
+      "original_sha256": "df74329be3a322ca3eb2a0c38440474a062d9b46da998627b3030145a36b5b54",
+      "published_sha256": "df74329be3a322ca3eb2a0c38440474a062d9b46da998627b3030145a36b5b54",
+      "git_blob": "e81228075b9d09718f0ec80bfc326c8de5074ab1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointSwapDeckResidueObstruction.json",
+      "original_sha256": "e999ecf7a9335b6087a751cf0d3643489524d500e3aa132cb7c6ac080824519c",
+      "published_sha256": "4539e41f04ca9009a0a02fb5a51a500814398a1726d8bcad67879e3abb60b9dc",
+      "git_blob": "9a96efe58b8c822ddcb4bb3a6bebf4666f5cfdd2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointSwapDeckResidueObstruction.log",
+      "original_sha256": "df74329be3a322ca3eb2a0c38440474a062d9b46da998627b3030145a36b5b54",
+      "published_sha256": "df74329be3a322ca3eb2a0c38440474a062d9b46da998627b3030145a36b5b54",
+      "git_blob": "e81228075b9d09718f0ec80bfc326c8de5074ab1"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointSwapDeckLevelNonmembership.lean",
+      "original_sha256": "285c096809d1daf075dce6ce859a276b89a39113b980a3baa10c269e208e7005",
+      "published_sha256": "285c096809d1daf075dce6ce859a276b89a39113b980a3baa10c269e208e7005",
+      "git_blob": "55b37527c973c4c816c67b2976c1a5b7d90168f6"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointSwapDeckLevelNonmembershipV2.json",
+      "original_sha256": "ea6f38a9410b06ef9f6566f66faef0f2ff46808ba96587192150997f6f4c669f",
+      "published_sha256": "14f0fbca35db2d66a351323712c492dca8aa04270010cd42a364156e26bac5d0",
+      "git_blob": "397c5d8f32c5df608decadf6d222140991d039d9"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointSwapDeckLevelNonmembershipV2.log",
+      "original_sha256": "de83dae4f12dc7ad2b2b84049550dda0b0c99fb2ecdf9fc84c3e67516c195be1",
+      "published_sha256": "de83dae4f12dc7ad2b2b84049550dda0b0c99fb2ecdf9fc84c3e67516c195be1",
+      "git_blob": "9ef950a4b3fce442c5eb31ea0d045b48ecc5f898"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointSwapDeckLevelNonmembership.json",
+      "original_sha256": "3103a49f1cb18d56ad0d87eb6536af9a89f3073e567d6db67252ef4ed45445ce",
+      "published_sha256": "e5e82a1847ff402158245a0c955b1a717de8967bf8d2a40412992611bc7c1751",
+      "git_blob": "559d4bf05d1abde3fa39c6e509a3cbf6787af295"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointSwapDeckLevelNonmembership.log",
+      "original_sha256": "de83dae4f12dc7ad2b2b84049550dda0b0c99fb2ecdf9fc84c3e67516c195be1",
+      "published_sha256": "de83dae4f12dc7ad2b2b84049550dda0b0c99fb2ecdf9fc84c3e67516c195be1",
+      "git_blob": "9ef950a4b3fce442c5eb31ea0d045b48ecc5f898"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointSwapDeckResidueObstruction.lean",
+      "candidate": "verification/restart3/probes/AdjointSwapDeckResidueObstructionV3.lean",
+      "receipt": "verification/restart3/probes/AdjointSwapDeckResidueObstructionV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AdjointSwapDeckLevelNonmembership.lean",
+      "candidate": "verification/restart3/probes/AdjointSwapDeckLevelNonmembershipV2.lean",
+      "receipt": "verification/restart3/probes/AdjointSwapDeckLevelNonmembershipV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

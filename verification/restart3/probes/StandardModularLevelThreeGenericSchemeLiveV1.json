@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularLevelThreeGenericSchemeLiveV1",
+  "source_sha256": "15f9b5484c42f903ad84be88c597ac2a138b11c5de9a6df7a2a4a844ad8e6d2c",
+  "exit_code": 0,
+  "elapsed_seconds": 14.57072520701331,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularLevelThreeGenericSchemeLiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularLevelThreeGenericSchemeLiveV1.log"
+}

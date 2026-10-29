@@ -1,0 +1,38 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Verified/BoundedAdditiveMatrixFamily.lean:230:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Verified/BoundedAdditiveMatrixFamily.lean:351:2: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'VasiuICM.BoundedMatrixPolynomialFamily.matrixNestedCoeff_bivariateAt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.coeff_convolution_of_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.coeff_product_eq_zero_of_total_ge_p' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_coeff_eq_truncatedExp_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_differential_pow_p_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_matrix_family_eq_truncatedExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_matrix_family_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.evalOver_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.mapFamily_isAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_evalOver_eq_truncatedExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.boundedAdditiveNaturalFamily_eq_rootMatrixOneParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_natural_family_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

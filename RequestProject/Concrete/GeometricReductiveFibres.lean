@@ -1,3 +1,4 @@
+import Mathlib.FieldTheory.IsAlgClosed.Basic
 import RequestProject.Concrete.GeneralLinearBaseChange
 import RequestProject.Concrete.AffineGroupMorphismProperties
 
@@ -141,3 +142,5 @@ theorem trivial_hasReductiveGeometricFibres
 end AffineGroupHopf
 
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.trivial_hasReductiveGeometricFibres

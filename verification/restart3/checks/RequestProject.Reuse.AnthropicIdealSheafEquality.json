@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Reuse.AnthropicIdealSheafEquality",
+  "module": "RequestProject.Reuse.AnthropicIdealSheafEquality",
+  "source_sha256": "c7688c283ef2df73654cf787eb2b6cf554e67fca9635c5dc27269e008cc300a1",
+  "exit_code": 0,
+  "elapsed_seconds": 3.1218135099916253,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Reuse/AnthropicIdealSheafEquality.olean",
+    "RequestProject/Reuse/AnthropicIdealSheafEquality.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicIdealSheafEquality.log"
+}

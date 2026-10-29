@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CyclicKernelTorsionPreimageV1",
+  "source_sha256": "eb6c103899f477f50bbc0f9692c55e01769f84e57a78b4bd8f68fe98fb7fd7a5",
+  "exit_code": 0,
+  "elapsed_seconds": 6.5367160239838995,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CyclicKernelTorsionPreimageV1.lean"
+  ],
+  "log": "verification/restart3/probes/CyclicKernelTorsionPreimageV1.log"
+}

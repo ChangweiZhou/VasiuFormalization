@@ -1,0 +1,30 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeLocalizedEvaluationLaws.lean:18:44: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [originL, map_originG, map_add, map_s̵u̵b̵,̵ ̵ma̵p̵_̵m̵ul, map_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeLocalizedEvaluationLaws.lean:18:62: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [originL, map_originG, map_add, map_sub, map_mul,̵ ̵m̵a̵p̵_̵p̵o̵w̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeuringThreeLocalizedEvaluationLaws.lean:22:34: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [xNumerator, map_add, map_s̵u̵b̵,̵ ̵ma̵p̵_̵m̵ul, map_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.DeuringThreeCandidate.map_outputX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.map_outputY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.map_originOutputU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.map_originOutputV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.mapped_origin_source_equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.DeuringThreeCandidate.mapped_affine_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeuringThreeCandidate.mapped_origin_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

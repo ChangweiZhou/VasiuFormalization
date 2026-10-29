@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularJLine",
+  "module": "RequestProject.Vasiu.StandardModularJLine",
+  "source_sha256": "f254f1ef0d71c28cf640c494f45ed9dbaeba1dd6ce8349e05af3e15bd2a77118",
+  "exit_code": 0,
+  "elapsed_seconds": 11.457425354979932,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularJLine.olean",
+    "RequestProject/Vasiu/StandardModularJLine.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularJLine.log"
+}

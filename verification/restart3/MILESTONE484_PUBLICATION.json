@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 483,
+  "parent_commit": "PENDING_M483",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE484.md",
+      "original_sha256": "32687540a89df03207c0424b4a9d7d62e6dba94b773aaf24b5ce89dea624a43b",
+      "published_sha256": "32687540a89df03207c0424b4a9d7d62e6dba94b773aaf24b5ce89dea624a43b",
+      "git_blob": "5b6a13f24b38ecd6b0e312e155eb9d88bb111836"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularToricTargetAwayFromPCompactness.lean",
+      "original_sha256": "6a3ddc3835ed952bd2ad962103dea7d54ea5006e10f92fc5ce94e95640027c23",
+      "published_sha256": "6a3ddc3835ed952bd2ad962103dea7d54ea5006e10f92fc5ce94e95640027c23",
+      "git_blob": "406f50909f6b5c86e67217e20632846d9031ac1f"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularToricTargetAwayFromPCompactnessFixedCapV1.json",
+      "original_sha256": "0af70f45e53d771f2ca2d36a30550ac4ec8ddc0a49532c15286d0d0ac88dab20",
+      "published_sha256": "e9d8465253a139e97af7973ebadfe603cd95ee09106d6868b4fff7156f19ff5a",
+      "git_blob": "6cbfc3841ec46e3fe255b994d55e924f6298a438"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularToricTargetAwayFromPCompactnessFixedCapV1.log",
+      "original_sha256": "8e3bf7bf43bed99005c488d64346448efb71e5221b448a75a70934b88734124d",
+      "published_sha256": "8e3bf7bf43bed99005c488d64346448efb71e5221b448a75a70934b88734124d",
+      "git_blob": "818397026431fe9ae30101c76f1d74a63a1c17fb"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularToricTargetAwayFromPCompactnessOriginalV1.txt",
+      "original_sha256": "75001e97157bffee1db933d246c8d855a45d35aa75fa136b2c9398e68fcf6c1a",
+      "published_sha256": "75001e97157bffee1db933d246c8d855a45d35aa75fa136b2c9398e68fcf6c1a",
+      "git_blob": "2c9b3fcbd9644d6c0bc2af8b711e8d2e085a6e72"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularToricTargetAwayFromPCompactnessFixedCapV1.provenance.json",
+      "original_sha256": "a94fc83bc09196098de407dc0864e137f62671d1dc0c916b0fdab4c35946b9b2",
+      "published_sha256": "a94fc83bc09196098de407dc0864e137f62671d1dc0c916b0fdab4c35946b9b2",
+      "git_blob": "b93f72130451bc0529e7d7c5be97ee61d9e6af51"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness.json",
+      "original_sha256": "fd7ccabc32676f24533bca2468b4e6aa3846bc6fb00fa1fbffd37832bee401a9",
+      "published_sha256": "582f29538c0fc659bca4cf581a1ef0d64685ae593fe1f3cf869343b4bb42cb9c",
+      "git_blob": "331b1e8085211902c7a808d1cd30f994241aedfa"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularToricTargetAwayFromPCompactness.log",
+      "original_sha256": "8e3bf7bf43bed99005c488d64346448efb71e5221b448a75a70934b88734124d",
+      "published_sha256": "8e3bf7bf43bed99005c488d64346448efb71e5221b448a75a70934b88734124d",
+      "git_blob": "818397026431fe9ae30101c76f1d74a63a1c17fb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularToricTargetAwayFromPCompactness.lean",
+      "candidate": "verification/restart3/probes/StandardModularToricTargetAwayFromPCompactnessFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/StandardModularToricTargetAwayFromPCompactnessFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

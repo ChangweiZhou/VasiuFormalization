@@ -1,0 +1,5 @@
+import RequestProject.Conditional.AE3OverlapGroups
+
+#print axioms VasiuICM.OverlapAE3Groups.overlapNilradical_isNilpotent
+#print axioms VasiuICM.OverlapAE3Groups.reducedOverlapRing_isReduced
+#print axioms VasiuICM.OverlapAE3Groups.torusLie_equal_over_overlapNilradical

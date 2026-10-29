@@ -1,0 +1,11 @@
+'VasiuICM.DeligneComplexSplitting.splitMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeligneComplexSplitting.baseChangePullback_counit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeligneComplexSplitting.baseChangePullback_comul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeligneComplexSplitting.firstFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeligneComplexSplitting.fromActualHodge_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.DeligneComplexSplitting.splitMatrix_specializes_to_complexifiedHodgeMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.DeligneComplexSplitting.rationalMatrix_isConjugate_to_specializedActualHodge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

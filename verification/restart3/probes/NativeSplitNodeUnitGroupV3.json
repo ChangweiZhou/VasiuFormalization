@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeSplitNodeUnitGroupV3",
+  "source_sha256": "f7c7a5dfb1a46d23b18577c1afd01f9fb08d1d0efed6423b3acd000db199e5f6",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7909355720039457,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeSplitNodeUnitGroupV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeSplitNodeUnitGroupV3.log"
+}

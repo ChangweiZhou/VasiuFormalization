@@ -1,0 +1,46 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Conditional/ElementaryPLieRecoverable.lean:55:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ElementaryPLieRecoverableData.elementary_pairwiseUnit`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Conditional/ElementaryPLieRecoverable.lean:73:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ElementaryPLieRecoverableData.elementary_generic_splitSpectrum_annihilates`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Conditional/ElementaryPLieRecoverable.lean:151:12: warning: This simp argument is unused:
+  IsScalarTower.algebraMap_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵I̵s̵S̵c̵a̵l̵a̵r̵T̵o̵w̵e̵r̵.̵a̵l̵g̵e̵b̵r̵a̵M̵a̵p̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Conditional/ElementaryPLieRecoverable.lean:289:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ElementaryPLieRecoverableData.elementary_character_eq_of_differential_eq`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Conditional/ElementaryPLieRecoverable.lean:300:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Conditional/ElementaryPLieRecoverable.lean:300:26: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'VasiuICM.ElementaryPLieRecoverableData.elementary_pairwiseUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ElementaryPLieRecoverableData.elementary_splitSpectrum_annihilates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ElementaryPLieRecoverableData.elementary_projector_generic_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ElementaryPLieRecoverableData.elementaryPLieRecoverable_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ElementaryPLieRecoverableData.elementary_character_eq_of_differential_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

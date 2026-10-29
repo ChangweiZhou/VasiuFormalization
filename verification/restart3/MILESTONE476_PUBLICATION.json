@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 475,
+  "parent_commit": "PENDING_M475",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE476.md",
+      "original_sha256": "382970f4124a6fe3f53cd7af764bd13fc94f443390ea48af80469f386456420c",
+      "published_sha256": "382970f4124a6fe3f53cd7af764bd13fc94f443390ea48af80469f386456420c",
+      "git_blob": "97c8ca4bb8d524859723fc6985c35310e1cd5080"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveSL2KernelMu2.lean",
+      "original_sha256": "649e6f30a2aec0f8b391daa779ed08974e966ddf89366e3c2f7cfdef6242ef9d",
+      "published_sha256": "649e6f30a2aec0f8b391daa779ed08974e966ddf89366e3c2f7cfdef6242ef9d",
+      "git_blob": "c2951819918849b5fe009b0da16190cf2a2bede4"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveSL2KernelMu2FixedCapV1.json",
+      "original_sha256": "d7b22e714a9daf32e7fc5719613cc90604f88e5eac5ed0361cedfc749229bc1d",
+      "published_sha256": "8f6a6f778df4b57908ac5f479a2582e8dc96091f340272b69800ce8c2f053a72",
+      "git_blob": "d4be36fdc8e5623c87bfca70ccb6062c60ca163f"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveSL2KernelMu2FixedCapV1.log",
+      "original_sha256": "4e331798f0f354bdb796a0883d07715a35cd79c74cc4866032f0c872d7de2204",
+      "published_sha256": "4e331798f0f354bdb796a0883d07715a35cd79c74cc4866032f0c872d7de2204",
+      "git_blob": "867f6969afbc4783f99b285bea8c01e200107b79"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ModularCurveSL2KernelMu2OriginalV1.txt",
+      "original_sha256": "904f8a1e9f7a0869828e40aa0fb7eb28e6f969c978bb65f543256778b0a96e01",
+      "published_sha256": "904f8a1e9f7a0869828e40aa0fb7eb28e6f969c978bb65f543256778b0a96e01",
+      "git_blob": "be6547989c892d7310839c3fa1102cb14957ca1f"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ModularCurveSL2KernelMu2FixedCapV1.provenance.json",
+      "original_sha256": "bd73bc137845443bae740d2b4efa740ccb6e2512b4e2517e491ce3588d5a8d9c",
+      "published_sha256": "bd73bc137845443bae740d2b4efa740ccb6e2512b4e2517e491ce3588d5a8d9c",
+      "git_blob": "ba327f664db337811d8de79c35af1b12ded748a1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveSL2KernelMu2.json",
+      "original_sha256": "830a18d10e5f5e7a1bb050b573f1f38f748d196ddb82e63b9aea6aebe55089e3",
+      "published_sha256": "cae806ee74f3507cb12effe1dd7f1ff0c311c71e47d07e2d77d0cd0e91a46c75",
+      "git_blob": "5cf662a4d05c87108dbdba3c65b85e8a6ebb0bde"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveSL2KernelMu2.log",
+      "original_sha256": "4e331798f0f354bdb796a0883d07715a35cd79c74cc4866032f0c872d7de2204",
+      "published_sha256": "4e331798f0f354bdb796a0883d07715a35cd79c74cc4866032f0c872d7de2204",
+      "git_blob": "867f6969afbc4783f99b285bea8c01e200107b79"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ModularCurveSL2KernelMu2.lean",
+      "candidate": "verification/restart3/probes/ModularCurveSL2KernelMu2FixedCapV1.lean",
+      "receipt": "verification/restart3/probes/ModularCurveSL2KernelMu2FixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

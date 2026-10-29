@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CyclicThreeTargetImageDisjoint",
+  "module": "RequestProject.Vasiu.CyclicThreeTargetImageDisjoint",
+  "source_sha256": "00157525909f827534068a325faf6642635d2f8ea2493a24e10aa68832a22554",
+  "exit_code": 0,
+  "elapsed_seconds": 7.145238919008989,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CyclicThreeTargetImageDisjoint.olean",
+    "RequestProject/Vasiu/CyclicThreeTargetImageDisjoint.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTargetImageDisjoint.log"
+}

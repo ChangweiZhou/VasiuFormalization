@@ -1,0 +1,87 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 438,
+  "parent_commit": "PENDING_M438",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE439.md",
+      "original_sha256": "fdad9573ce3a9ddf5623e593556da5c47740b41cdc40f3c9b7bc755fcecf1731",
+      "published_sha256": "fdad9573ce3a9ddf5623e593556da5c47740b41cdc40f3c9b7bc755fcecf1731",
+      "git_blob": "c6f2171325f161c147f4dac0df72ec876466f84d"
+    },
+    {
+      "path": "RequestProject/Verified/FaithfullyFlatAmitsur.lean",
+      "original_sha256": "80523f9ce5fb9764696f9aab8a0579bc977850039a1ae509e8f09e3520239863",
+      "published_sha256": "80523f9ce5fb9764696f9aab8a0579bc977850039a1ae509e8f09e3520239863",
+      "git_blob": "654e7d4ea9f2a4ea87ef25b6cfad1a3e69ffa2eb"
+    },
+    {
+      "path": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsV2.json",
+      "original_sha256": "55ec27be70439c24cf8eae9eb3d2f8ef07175febb6abd2329434f41dd32c18bb",
+      "published_sha256": "f636b7bbaa2317e147efc08ceb6263d172be2a234c55bdb94cca2db8d39536fb",
+      "git_blob": "a156f21bd69d72324e56712c23c98bc5cd948504"
+    },
+    {
+      "path": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsV2.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FaithfullyFlatAmitsur.original.lean",
+      "original_sha256": "175098c945de1cd9f70bae750215848313375263263b2f6313fa93e9edd4da08",
+      "published_sha256": "175098c945de1cd9f70bae750215848313375263263b2f6313fa93e9edd4da08",
+      "git_blob": "206fc3bab43d7a74db6ee90767ace800711fc864"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FaithfullyFlatAmitsurNamedImportsV1.provenance.json",
+      "original_sha256": "a51bdadf94ca576b0c3b7d18f2861c6809206a9e78d743cab9de5cd033a4372d",
+      "published_sha256": "a51bdadf94ca576b0c3b7d18f2861c6809206a9e78d743cab9de5cd033a4372d",
+      "git_blob": "6d0209079e3ae741bd3ba2adce37e0466191e401"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FaithfullyFlatAmitsurNamedImportsV2.provenance.json",
+      "original_sha256": "e37b99cb124fc97cf998c6e4f53a9aedd91e21f749ca905b7cae89f9161874fc",
+      "published_sha256": "e37b99cb124fc97cf998c6e4f53a9aedd91e21f749ca905b7cae89f9161874fc",
+      "git_blob": "40a65bd810fb19abc8b42595340755f2a9fa1fcc"
+    },
+    {
+      "path": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsAxiomReadbackV1.lean",
+      "original_sha256": "5b6899362a8742c22f698fa820c8b896000695d2eb61af9d148b542a77b934d9",
+      "published_sha256": "5b6899362a8742c22f698fa820c8b896000695d2eb61af9d148b542a77b934d9",
+      "git_blob": "99d6a30f0bd808b2030a435fd68ee01f97a6d520"
+    },
+    {
+      "path": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsAxiomReadbackV1.json",
+      "original_sha256": "ede93ea23902ff508325f6c5e02c62c3a771640a76ec13d4faf80c435c62b329",
+      "published_sha256": "9bcecf2d89072b72ab896e1d6f4bc4a91060e5e0df4125b09737a6e84c5e03c5",
+      "git_blob": "199a0f4cde9e314dfd03285d3f33e8449664ad32"
+    },
+    {
+      "path": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsAxiomReadbackV1.log",
+      "original_sha256": "f4cbdbfe9a15c04a34a3680219809992541071d3958ffd45c257852b28e3ebf5",
+      "published_sha256": "f4cbdbfe9a15c04a34a3680219809992541071d3958ffd45c257852b28e3ebf5",
+      "git_blob": "ce5f9aae4c8ab1fd0872468b3af905a1cde732ca"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.FaithfullyFlatAmitsur.json",
+      "original_sha256": "7c98d7e87bf66f29e2e6fbb2cb9fb6b60ce5021e1dc92a88fbe2cc5d4232fd76",
+      "published_sha256": "65b407f721d8aa42af9863ec1ac87742e180385c1cb2ef0536144422167dcb9a",
+      "git_blob": "d02fc5176ee5a5f51a10b7113bcb90e3c7d86738"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.FaithfullyFlatAmitsur.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Verified/FaithfullyFlatAmitsur.lean",
+      "candidate": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsV2.lean",
+      "receipt": "verification/restart3/probes/FaithfullyFlatAmitsurNamedImportsV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

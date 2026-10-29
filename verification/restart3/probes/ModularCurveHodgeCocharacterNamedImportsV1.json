@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModularCurveHodgeCocharacterNamedImportsV1",
+  "source_sha256": "f8ec4c0d609342a3360c7ce4de08fa2cb3c9fd2d725b561b83eff4b64aca5e2b",
+  "exit_code": 0,
+  "elapsed_seconds": 14.14777289199992,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModularCurveHodgeCocharacterNamedImportsV1.log"
+}

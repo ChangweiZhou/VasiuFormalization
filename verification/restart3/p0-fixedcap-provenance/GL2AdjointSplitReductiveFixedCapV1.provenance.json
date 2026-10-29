@@ -1,0 +1,12 @@
+{
+  "module": "RequestProject.Vasiu.GL2AdjointSplitReductive",
+  "original_file": "source-drafts/p0-migration/GL2AdjointSplitReductiveOriginalV1.txt",
+  "original_sha256": "62cd922e39362c09a34a805e5013065155de7ec6033511812cac7836201a1a6f",
+  "candidate_file": "source-drafts/p0-migration/GL2AdjointSplitReductiveFixedCapV1.lean",
+  "candidate_sha256": "7f27912e8a827a21b86691e41dfb3a6638dd80703c18a9e5134573cbda68bdf5",
+  "changes": [
+    "all source-local maxHeartbeats overrides lowered to200000 and synthInstance.maxHeartbeats to20000",
+    "five actual torus/root/reductivity endpoint axiom prints appended"
+  ],
+  "status": "SOURCE ONLY; not checked; all original public APIs and proof bodies unchanged"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ThreeTorsionSplitAlgebraFixedCapV1",
+  "source_sha256": "8eefaaf36d42c4e8311bf8751e1edea7166346a31d82b21db83e909205d7f8f8",
+  "exit_code": 0,
+  "elapsed_seconds": 21.902613069003564,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ThreeTorsionSplitAlgebraFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/ThreeTorsionSplitAlgebraFixedCapV1.log"
+}

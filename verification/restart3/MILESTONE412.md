@@ -1,0 +1,7 @@
+# M412 — Original intrinsic unique classifier and comparison
+
+For the original relative-one abelian scheme over Spec R, actual full intrinsic three-basis and invertible 3, existsUnique_originalMarked_universalClassifier proves that there is a UNIQUE over-R classifying scheme morphism admitting an actual original identity/P/Q-preserving family isomorphism (13.87s). The quantification includes arbitrary competing comparisons; uniqueness is no longer relative to a fixed selected cover. For a fixed classifying morphism the actual marked carrier isomorphism is itself unique (5.95s). The exact comparison predicate and its Cartesian/section readbacks check 5.95s. All axiom outputs are standard.
+
+Scope is precise: the universal CoordinateRing R currently uses the SAME R as the original family base, and the existing infrastructure is universe-zero. This is not yet a fixed-ground moduli functor equivalence. The next scalar/universal-family join treats a family over an arbitrary algebra T over a fixed ground R0; generic Shimura comparison/action and full source/healthy-regular extension remain separate. P0 live-consumer migration remains pending.
+
+Required GeneralLinearHopf historical maxHeartbeats1000000 was lowered to200000 without declaration changes and checked7.86s; original bytes/hash preserved. Fixed external limits unchanged. No failed candidates/binaries. Packet locally frozen pending publication authorization.

@@ -26,13 +26,13 @@ representation does not see the scalar `s`
 image this point is the identity.  An element of `O(PGL₂)` dying in `O(SL₂)`
 therefore dies in the free extension, hence is zero.
 
-No `sorry`, no new axiom.
+No proof holes or new axioms.
 -/
 
 noncomputable section
 
-set_option maxHeartbeats 1600000
-set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 namespace VasiuICM
 namespace ModularCurveSL2AdjointInjective
@@ -216,3 +216,11 @@ theorem coordRingHom_injective :
 
 end ModularCurveSL2AdjointInjective
 end VasiuICM
+
+#print axioms VasiuICM.ModularCurveSL2AdjointInjective.algebraMap_sqrtRing_injective
+
+#print axioms VasiuICM.ModularCurveSL2AdjointInjective.scalePoint_comp_coordinatePullback
+
+#print axioms VasiuICM.ModularCurveSL2AdjointInjective.coordinatePullback_eq_zero_of_adjointToSL_eq_zero
+
+#print axioms VasiuICM.ModularCurveSL2AdjointInjective.coordRingHom_injective

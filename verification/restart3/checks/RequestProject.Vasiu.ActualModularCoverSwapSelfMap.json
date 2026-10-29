@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ActualModularCoverSwapSelfMap",
+  "module": "RequestProject.Vasiu.ActualModularCoverSwapSelfMap",
+  "source_sha256": "468cb4376ff4ee22222aad70824d9bad4b5ff914dd3bc826ed1520dabf123bc0",
+  "exit_code": 0,
+  "elapsed_seconds": 12.837916188000236,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularCoverSwapSelfMap.olean",
+    "RequestProject/Vasiu/ActualModularCoverSwapSelfMap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ActualModularCoverSwapSelfMap.log"
+}

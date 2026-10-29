@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeligneOnePlusImaginaryEvaluationV1",
+  "source_sha256": "c7179a6b2cc31e6f3a7d52f068dfb16e8ef9f1bcf251e337d914346bf5065f14",
+  "exit_code": 0,
+  "elapsed_seconds": 8.600760169007117,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeligneOnePlusImaginaryEvaluationV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeligneOnePlusImaginaryEvaluationV1.log"
+}

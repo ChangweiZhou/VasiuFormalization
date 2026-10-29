@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModularCurveGoodLattice",
+  "module": "RequestProject.Vasiu.ModularCurveGoodLattice",
+  "source_sha256": "e57e7f13112f28aa1dc2768c14faaa7c48b0b433bc65c40d434d7c8ef9bdb5cb",
+  "exit_code": 0,
+  "elapsed_seconds": 11.373445016011829,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModularCurveGoodLattice.olean",
+    "RequestProject/Vasiu/ModularCurveGoodLattice.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveGoodLattice.log"
+}

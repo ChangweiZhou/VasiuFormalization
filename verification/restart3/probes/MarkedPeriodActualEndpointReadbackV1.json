@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MarkedPeriodActualEndpointReadbackV1",
+  "source_sha256": "de8ba316c9199a1b20375ff7151a88ddfd8c11405b9d218f1243b32e35f4ab1a",
+  "exit_code": 0,
+  "elapsed_seconds": 20.114763665013015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MarkedPeriodActualEndpointReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/MarkedPeriodActualEndpointReadbackV1.log"
+}

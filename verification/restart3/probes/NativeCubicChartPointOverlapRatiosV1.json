@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicChartPointOverlapRatiosV1",
+  "source_sha256": "f3a2a47ba24a420f11f544b8a4dc4684dec3263d0b914e94ef7b55cb14b0c7c8",
+  "exit_code": 0,
+  "elapsed_seconds": 6.830838037014473,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicChartPointOverlapRatiosV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicChartPointOverlapRatiosV1.log"
+}

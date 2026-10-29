@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalThreePowerBasisTransition",
+  "module": "RequestProject.Vasiu.UniversalThreePowerBasisTransition",
+  "source_sha256": "d4001e53c7a372c3925295481f3d2235b9dcc8db844436954debba3a767e8f95",
+  "exit_code": 0,
+  "elapsed_seconds": 15.97744525197777,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalThreePowerBasisTransition.olean",
+    "RequestProject/Vasiu/UniversalThreePowerBasisTransition.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisTransition.log"
+}

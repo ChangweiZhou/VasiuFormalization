@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DeligneOnePlusImaginaryEvaluation",
+  "module": "RequestProject.Vasiu.DeligneOnePlusImaginaryEvaluation",
+  "source_sha256": "c7179a6b2cc31e6f3a7d52f068dfb16e8ef9f1bcf251e337d914346bf5065f14",
+  "exit_code": 0,
+  "elapsed_seconds": 8.605707748007262,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DeligneOnePlusImaginaryEvaluation.olean",
+    "RequestProject/Vasiu/DeligneOnePlusImaginaryEvaluation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DeligneOnePlusImaginaryEvaluation.log"
+}

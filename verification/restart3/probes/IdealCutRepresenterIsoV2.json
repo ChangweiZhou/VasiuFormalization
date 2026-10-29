@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IdealCutRepresenterIsoV2",
+  "source_sha256": "f86fe84bb7b282066e1e87e54e5ddcb0c1b43ca42e921cd1caf5a3d2d0651191",
+  "exit_code": 0,
+  "elapsed_seconds": 6.002339213009691,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IdealCutRepresenterIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/IdealCutRepresenterIsoV2.log"
+}

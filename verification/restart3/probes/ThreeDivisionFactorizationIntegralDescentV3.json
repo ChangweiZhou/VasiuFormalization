@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ThreeDivisionFactorizationIntegralDescentV3",
+  "source_sha256": "58b207b7c744968782cb636e02294df67821a123dbaf6b4cfa299055b3119c18",
+  "exit_code": 0,
+  "elapsed_seconds": 2.8269703810219653,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ThreeDivisionFactorizationIntegralDescentV3.lean"
+  ],
+  "log": "verification/restart3/probes/ThreeDivisionFactorizationIntegralDescentV3.log"
+}

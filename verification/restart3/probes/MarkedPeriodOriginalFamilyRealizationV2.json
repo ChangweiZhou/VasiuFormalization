@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MarkedPeriodOriginalFamilyRealizationV2",
+  "source_sha256": "5ae0cc3cc3c5f3bca00db9a31fdf05d7fff0cba21067f340cf43932a670182b0",
+  "exit_code": 0,
+  "elapsed_seconds": 14.957825394027168,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MarkedPeriodOriginalFamilyRealizationV2.lean"
+  ],
+  "log": "verification/restart3/probes/MarkedPeriodOriginalFamilyRealizationV2.log"
+}

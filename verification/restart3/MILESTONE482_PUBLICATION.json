@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 481,
+  "parent_commit": "PENDING_M481",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE482.md",
+      "original_sha256": "1122e5ff96d177de4090c48dfe5cbb46b038d3d953790c66a5b36c11f9f7ce67",
+      "published_sha256": "1122e5ff96d177de4090c48dfe5cbb46b038d3d953790c66a5b36c11f9f7ce67",
+      "git_blob": "5d4746077a4706038e326ffd060413eff5d9af1f"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularGL2AwayFromPCompactness.lean",
+      "original_sha256": "fb3c61c8ed314983190a02c3d97b6fff69b6ce0318f8675e76427ff057d6166d",
+      "published_sha256": "fb3c61c8ed314983190a02c3d97b6fff69b6ce0318f8675e76427ff057d6166d",
+      "git_blob": "ea12386a382efb8519bc2856ec5f0494d1e966c5"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularGL2AwayFromPCompactnessSplitV3.json",
+      "original_sha256": "77cf3adad936c026499173a00076e8d6ebb5e80c3223bf234989b8da96ec2a05",
+      "published_sha256": "ffdf79c0696d6b3e44cb7a0958f946d11902c7f549724ef5eb62e46851cee7bb",
+      "git_blob": "ba51c6f3b3ea729a9db59e288dca5618406a5d42"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularGL2AwayFromPCompactnessSplitV3.log",
+      "original_sha256": "ff792dfa68d9a0aa6aa9cb5cbda1aae4d822d0a3f34a33f521884ac6c0e0f7ab",
+      "published_sha256": "ff792dfa68d9a0aa6aa9cb5cbda1aae4d822d0a3f34a33f521884ac6c0e0f7ab",
+      "git_blob": "8f06c233f37193dff8b52980315644453448faa5"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularGL2AwayFromPCompactnessOriginalV1.txt",
+      "original_sha256": "93ad378cd7f1afc276b55f1ab50f211d70f84072f3ab62ddb9637799186ba554",
+      "published_sha256": "93ad378cd7f1afc276b55f1ab50f211d70f84072f3ab62ddb9637799186ba554",
+      "git_blob": "fbbc86a8c983d944b8f2cff01e8562888fb4f6f3"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularGL2AwayFromPCompactnessCHECKED_PROVENANCE_V1.json",
+      "original_sha256": "aa368dc84d91dc8f6905170e86c41a1cf7452be4f5c00c5d4031305adf7ad34d",
+      "published_sha256": "aa368dc84d91dc8f6905170e86c41a1cf7452be4f5c00c5d4031305adf7ad34d",
+      "git_blob": "d8e2a40e161b399fadac7ed92e9db49a900b307f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness.json",
+      "original_sha256": "ad2b8d4121abbdd0f9abbb8b5157cc301a599706b5e07bd85b80fa90eee5b064",
+      "published_sha256": "a4896102856c9e0b17182fbff1c9aaccd22d5efed1ef6e8a075d9f4625fb8776",
+      "git_blob": "85fcb259e6df21ea98387d86f2afc86a0235176b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness.log",
+      "original_sha256": "ff792dfa68d9a0aa6aa9cb5cbda1aae4d822d0a3f34a33f521884ac6c0e0f7ab",
+      "published_sha256": "ff792dfa68d9a0aa6aa9cb5cbda1aae4d822d0a3f34a33f521884ac6c0e0f7ab",
+      "git_blob": "8f06c233f37193dff8b52980315644453448faa5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularGL2AwayFromPCompactness.lean",
+      "candidate": "verification/restart3/probes/StandardModularGL2AwayFromPCompactnessSplitV3.lean",
+      "receipt": "verification/restart3/probes/StandardModularGL2AwayFromPCompactnessSplitV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

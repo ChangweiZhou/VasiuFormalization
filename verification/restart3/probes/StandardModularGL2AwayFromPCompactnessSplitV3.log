@@ -1,0 +1,10 @@
+'VasiuICM.GeneralLinearTwoAwayFromPCompactness.inversePairPoint_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearTwoAwayFromPCompactness.level_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.generalLinearTwoAwayFromPIntegralLevel_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.standardModularCoverAwayFromPIntegralLevel_isCompactOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

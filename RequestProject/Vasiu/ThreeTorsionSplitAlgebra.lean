@@ -43,7 +43,8 @@ namespace ThreeTorsionSplitAlgebra
 
 open MvPolynomial
 
-set_option maxHeartbeats 1000000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 /-- A Weierstrass equation `Y² + a₁XY + a₃Y = X³` over `R` together with a
 complete list of the eight affine three-torsion sections, in totally split
@@ -689,3 +690,8 @@ end TorsionData
 
 end ThreeTorsionSplitAlgebra
 end VasiuICM
+
+#print axioms VasiuICM.ThreeTorsionSplitAlgebra.TorsionData.equivPi
+#print axioms VasiuICM.ThreeTorsionSplitAlgebra.TorsionData.Phi_injective
+#print axioms VasiuICM.ThreeTorsionSplitAlgebra.TorsionData.Phi_surjective
+#print axioms VasiuICM.ThreeTorsionSplitAlgebra.TorsionData.equivPi_baseChange

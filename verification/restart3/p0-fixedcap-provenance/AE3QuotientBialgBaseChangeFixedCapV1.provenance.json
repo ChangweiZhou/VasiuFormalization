@@ -1,0 +1,14 @@
+{
+  "module": "RequestProject.Conditional.AE3QuotientBialgBaseChange",
+  "original_file": "source-drafts/p0-migration/AE3QuotientBialgBaseChangeOriginalV1.txt",
+  "original_sha256": "7ac9fdb095baddc026b23fa91fa21545eb5feea2d3f8e14061a8235800c1ed8f",
+  "candidate_file": "source-drafts/p0-migration/AE3QuotientBialgBaseChangeFixedCapV1.lean",
+  "candidate_sha256": "1a5a28814735ad7fa02eadd53925409c2984f55903b823326af13172c0753815",
+  "changes": [
+    "global scoped synthInstance.maxHeartbeats 800000 -> 20000",
+    "global scoped maxHeartbeats 1000000 -> 200000",
+    "five endpoint axiom prints appended"
+  ],
+  "status": "SOURCE ONLY; not checked, no compiler launched by this agent",
+  "scope": "Exact original quotient-indexed bialgebra base-change and scalar-extension compatibility statement types and proof bodies unchanged."
+}

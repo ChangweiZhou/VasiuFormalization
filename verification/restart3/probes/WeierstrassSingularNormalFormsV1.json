@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "WeierstrassSingularNormalFormsV1",
+  "source_sha256": "517e5c1321c509742d89c844a6403264a0d732b9ef64b5258df7cb1d34b12eaf",
+  "exit_code": 0,
+  "elapsed_seconds": 2.84178942599101,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/WeierstrassSingularNormalFormsV1.lean"
+  ],
+  "log": "verification/restart3/probes/WeierstrassSingularNormalFormsV1.log"
+}

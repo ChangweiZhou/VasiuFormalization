@@ -340,7 +340,7 @@ instance bcRingTower : IsScalarTower R P.Ring (T ⊗[R] P.Ring) := by
   rw [Algebra.TensorProduct.algebraMap_apply, Algebra.algebraMap_eq_smul_one,
     Algebra.algebraMap_eq_smul_one, TensorProduct.smul_tmul]
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- **The cotangent space of a presentation commutes with base change.** -/
 noncomputable def bcCotangentSpaceEquiv :
     (T ⊗[R] S) ⊗[S] P.CotangentSpace ≃ₗ[T ⊗[R] S]
@@ -352,7 +352,7 @@ noncomputable def bcCotangentSpaceEquiv :
       AlgebraTensorModule.congr (LinearEquiv.refl (T ⊗[R] S) (T ⊗[R] S))
         (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring (T ⊗[R] P.Ring))
 
-set_option maxHeartbeats 400000 in
+set_option maxHeartbeats 200000 in
 /-- The target of `bcCotangentSpaceEquiv` is the cotangent space of the
 base-changed presentation. -/
 lemma bcCotangentSpace_eq :

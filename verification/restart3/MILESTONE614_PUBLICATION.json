@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 613,
+  "parent_commit": "PENDING_M613",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE614.md",
+      "original_sha256": "80d3bc04675959f9d4e423abc712e929178ecaa7da45604e9bbaacb151507e6d",
+      "published_sha256": "80d3bc04675959f9d4e423abc712e929178ecaa7da45604e9bbaacb151507e6d",
+      "git_blob": "9f60920ca8c594784f429e48b61e37b5e755e285"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeTargetElliptic.lean",
+      "original_sha256": "e06a9ee576c1fc6abdd6ba302d110b3cb3517e4b873c74d172a6b9bc1ad84aac",
+      "published_sha256": "e06a9ee576c1fc6abdd6ba302d110b3cb3517e4b873c74d172a6b9bc1ad84aac",
+      "git_blob": "6762e77b295201a0b334ee9cc0c0cd5299f25b4b"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeTargetEllipticV3.json",
+      "original_sha256": "40497e03db10771d421771e5ec53b1ad200c0e18a91d4c9b7baa7181de0b6656",
+      "published_sha256": "dd245d6112076f749afc6300d87e2e2c602d72ef69696d7c8a0348a3ee550603",
+      "git_blob": "7c2858d1f6459686095d21cb76ef58c337fd20bc"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeTargetEllipticV3.log",
+      "original_sha256": "ffd00c91cdbe630d832e98e555d4227b71c7fca1e8338105a3bb14f0d12e3e31",
+      "published_sha256": "ffd00c91cdbe630d832e98e555d4227b71c7fca1e8338105a3bb14f0d12e3e31",
+      "git_blob": "9acd14185659d197190a1b22f5a43738ab70314c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeTargetElliptic.json",
+      "original_sha256": "5c36f88f91614674d9d45663f82ae6bb163764c9eeed62ca22ecb7318d4adfca",
+      "published_sha256": "de1036867459c54bebdbff61cbeb856639589ca6a9674adad0e5fb10b57db855",
+      "git_blob": "bdda2adbeff6c5a34d4d40ad9bc4c0d2640d9a76"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeTargetElliptic.log",
+      "original_sha256": "ffd00c91cdbe630d832e98e555d4227b71c7fca1e8338105a3bb14f0d12e3e31",
+      "published_sha256": "ffd00c91cdbe630d832e98e555d4227b71c7fca1e8338105a3bb14f0d12e3e31",
+      "git_blob": "9acd14185659d197190a1b22f5a43738ab70314c"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeTargetElliptic.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeTargetEllipticV3.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeTargetEllipticV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

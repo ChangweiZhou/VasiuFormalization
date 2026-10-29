@@ -1,3 +1,5 @@
+import Mathlib.Algebra.MvPolynomial.Division
+import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import RequestProject.Vasiu.GL2SplitReductive
 
 namespace VasiuICM
@@ -499,7 +501,7 @@ theorem polynomialDetRel_prime : Prime (polynomialDetRel K) := by
   · exact ((MvPolynomial.X_prime (i := (0 : Fin 3))).irreducible
       |>.isRelPrime_iff_not_dvd.mpr (x0_not_dvd_q K)).neg_right
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 theorem hypersurfaceIdeal_isPrime : (hypersurfaceIdeal K).IsPrime := by
   have hpoly : polynomialDetRel K ≠ 0 := (polynomialDetRel_prime K).ne_zero
   letI : (Ideal.span {polynomialDetRel K} :

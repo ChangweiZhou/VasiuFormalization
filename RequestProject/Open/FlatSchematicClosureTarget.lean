@@ -350,8 +350,8 @@ theorem closureQuotient_flat_of_isDedekindDomain [IsDedekindDomain D.R] :
   letI : Module.IsTorsionFree D.R D.closureQuotient := D.closureQuotient_isTorsionFree
   infer_instance
 
-set_option maxHeartbeats 1000000 in
-set_option synthInstance.maxHeartbeats 400000 in
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- **Flatness descends the generic Hopf coideal condition.**
 
 If the contracted quotient is flat over `R`, then its tensor square is
@@ -403,10 +403,10 @@ theorem closure_comul_stable_of_flat [Module.Flat D.R D.closureQuotient] :
           (((1 : D.K) ⊗ₜ[D.K] (1 : D.K)) ⊗ₜ[D.R] t))) =
         TensorProduct.map g g t := by
     induction t using TensorProduct.induction_on with
-    | zero => simp
+    | zero => simp only [tmul_zero, LinearEquiv.map_zero, LinearMap.map_zero]
     | tmul x y => rfl
     | add p q hp hq =>
-        simp only [tmul_add, map_add]
+        simp only [tmul_add, LinearEquiv.map_add, LinearMap.map_add]
         exact congrArg₂ (fun x y ↦ x + y) hp hq
   rw [← hcompat]
   have hcomul : Coalgebra.comul (R := D.K) (D.toGeneric a) =
@@ -618,3 +618,7 @@ theorem trivialFlatClosureGroupData :
 end TrivialInstance
 
 end VasiuICM
+
+#print axioms VasiuICM.GenericFibreSubgroupData.closure_comul_stable_of_flat
+#print axioms VasiuICM.GenericFibreSubgroupData.flatClosureGroupDataOfDedekind
+#print axioms VasiuICM.FlatClosureGroupData.unique_of_same_generic_fibre

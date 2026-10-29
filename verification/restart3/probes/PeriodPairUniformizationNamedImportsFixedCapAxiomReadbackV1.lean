@@ -1,0 +1,5 @@
+import RequestProject.External.FLT.PeriodPairUniformization
+
+#print axioms PeriodPair.discriminant_ne_zero
+#print axioms P2MW.S_PeriodPair_isUniformization_toPoint.solution
+#print axioms PeriodPair.isUniformization_toPoint

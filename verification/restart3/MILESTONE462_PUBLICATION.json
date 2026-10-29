@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 461,
+  "parent_commit": "PENDING_M461",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE462.md",
+      "original_sha256": "03d7c43ed382471929b6c0b90884fc06d2dd31e17edd371f9e5e8bfaa9c59dcc",
+      "published_sha256": "03d7c43ed382471929b6c0b90884fc06d2dd31e17edd371f9e5e8bfaa9c59dcc",
+      "git_blob": "92f965e198aa409025942bcc9277e35455580a31"
+    },
+    {
+      "path": "RequestProject/Open/FlatSchematicClosureTarget.lean",
+      "original_sha256": "fedf4432d96e7f6dbe3547a5075d9d41d5376597c293d4ab2368d193947be495",
+      "published_sha256": "fedf4432d96e7f6dbe3547a5075d9d41d5376597c293d4ab2368d193947be495",
+      "git_blob": "9ee1a8b6d5567d2529379c7b99e6ae5933cc9ff5"
+    },
+    {
+      "path": "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.json",
+      "original_sha256": "bc8401ebab0f00f21e2daaab01426b073d4008ccc91695dc5bb5b2b29d1cd9bc",
+      "published_sha256": "92ccdf984aef8afdd0724de0be8d7bc92376c27d73c4a838c769f10eefa9fd01",
+      "git_blob": "a41419ac5fbf64598bda3c8262969343ec1961c3"
+    },
+    {
+      "path": "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.log",
+      "original_sha256": "2ad0874bf98c9a80a90abcdaa25c3945707dc9a7821e6bb63a6635128cb7d509",
+      "published_sha256": "2ad0874bf98c9a80a90abcdaa25c3945707dc9a7821e6bb63a6635128cb7d509",
+      "git_blob": "57d976e39007fc663ed6286a6b427354db5b16c7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Open.FlatSchematicClosureTarget.json",
+      "original_sha256": "0bec556d95ffdd7dd2fe84cbdd9636b41224c43433cf64bac4c7263ab596df26",
+      "published_sha256": "8f8cf2d4fa375071422925001ba443c679bd6d0295aaf6f3c3772957debe6b32",
+      "git_blob": "ee696b27ea9804e0f5c2cb46a3fb05db74dcb2a8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Open.FlatSchematicClosureTarget.log",
+      "original_sha256": "2ad0874bf98c9a80a90abcdaa25c3945707dc9a7821e6bb63a6635128cb7d509",
+      "published_sha256": "2ad0874bf98c9a80a90abcdaa25c3945707dc9a7821e6bb63a6635128cb7d509",
+      "git_blob": "57d976e39007fc663ed6286a6b427354db5b16c7"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FlatSchematicClosureTargetOriginalV1.txt",
+      "original_sha256": "efc1092ae29426354fbc95638bc65af8078c13bca69d3387efbec45ec960a934",
+      "published_sha256": "efc1092ae29426354fbc95638bc65af8078c13bca69d3387efbec45ec960a934",
+      "git_blob": "67cf588bb228770cde765c4b6d308a1d6efbef55"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FlatSchematicClosureTargetFixedCapV2.provenance.json",
+      "original_sha256": "1f47bfe8a4051621c87b4172fd15921096f7c8388fe26f97ef44b7bc9854766d",
+      "published_sha256": "1f47bfe8a4051621c87b4172fd15921096f7c8388fe26f97ef44b7bc9854766d",
+      "git_blob": "5b083d24d49cdbcd676275ec7a940aabc726c6b5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Open/FlatSchematicClosureTarget.lean",
+      "candidate": "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.lean",
+      "receipt": "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

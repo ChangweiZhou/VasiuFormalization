@@ -1,0 +1,15 @@
+{
+  "status": "frozen source-only candidate; not compiler checked",
+  "original": "source-drafts/p0-migration/StandardModularVa3AmbientQuasiCompactOriginalV1.txt",
+  "original_sha256": "c2b67bf321effe67fb21ce487eb36d69d4ecad958c86017639b7112dabab77af",
+  "candidate": "source-drafts/p0-migration/StandardModularVa3AmbientQuasiCompactLiveV1.lean",
+  "candidate_sha256": "f7621e642fad0fe30469d9b6a489a0ac4794e26ee916e0541ddad5499a073e9b",
+  "retained_exact_theorem": "quasiCompact_baseModelOverTargetPrime statement and proof; historical ICM docstring replaced with finite-base wording",
+  "new_theorem": "quasiCompact_baseModelOverTargetPrime_of_production specializes retained theorem to existing M.baseModel_quasiCompact; no added hypothesis",
+  "removed_import": "StandardModularVa3BaseChangeCompatibility; replaced with corrected StandardModularActualProduction only",
+  "removed_endpoints": [
+    "quasiCompact_descendedToAmbient",
+    "quasiCompact_descendedComponent_of_baseModel"
+  ],
+  "reason": "These endpoints require unproduced source component I, source extension A, compatibility K and effective descent Q; do not import legacy production path to obtain them. No assertion that old downstream callers compile."
+}

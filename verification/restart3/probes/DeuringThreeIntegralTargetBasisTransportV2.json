@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeIntegralTargetBasisTransportV2",
+  "source_sha256": "208aa3e30fc0c9cad259518990a63f52a1cb05099943f73d0bcf0631314549d2",
+  "exit_code": 0,
+  "elapsed_seconds": 9.54680000297958,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeIntegralTargetBasisTransportV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeIntegralTargetBasisTransportV2.log"
+}

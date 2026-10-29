@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer",
+  "module": "RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer",
+  "source_sha256": "05237c679a934feaa20edb05f45edb5a1a1d816e31c7a93461f0f0f9db8ea196",
+  "exit_code": 0,
+  "elapsed_seconds": 7.931998365995241,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/SourceFaithfulFiniteLevelTransfer.olean",
+    "RequestProject/Conditional/SourceFaithfulFiniteLevelTransfer.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer.log"
+}

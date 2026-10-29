@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualAdjointDeligneHomOrbitV2",
+  "source_sha256": "e56484cff8d128d00117f9a65aafcfd46abdba7bd27f7263d2c5b7322bc1d65e",
+  "exit_code": 0,
+  "elapsed_seconds": 9.654650467011379,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualAdjointDeligneHomOrbitV2.lean"
+  ],
+  "log": "verification/restart3/probes/ActualAdjointDeligneHomOrbitV2.log"
+}

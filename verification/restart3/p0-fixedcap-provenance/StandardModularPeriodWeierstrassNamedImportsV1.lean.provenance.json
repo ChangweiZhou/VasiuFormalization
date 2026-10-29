@@ -1,0 +1,11 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularPeriodWeierstrass.original.txt",
+  "original_sha256": "e17e66f4ead1607b362a01f1cbcadb82e697870f78c314b3bb383e074aec6bbc",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularPeriodWeierstrassNamedImportsV1.lean",
+  "candidate_sha256": "3874c3aaff957df500706d0ce214ea8e2e9cda8417e52d53f07920c7c2364370",
+  "added_import": "Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass",
+  "change": "Only exact native WeierstrassCurve provider. All proofs, scope and imports otherwise unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularPeriodWeierstrassNamedImportsAxiomReadbackV1.lean"
+}

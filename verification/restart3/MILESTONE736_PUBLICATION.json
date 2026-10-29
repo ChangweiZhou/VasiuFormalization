@@ -1,0 +1,121 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 735,
+  "parent_commit": "PENDING_M735",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE736.md",
+      "original_sha256": "240859ec39a5fd340a1a0a5b706bd5b23fe2125c9ea4126496a2edc46272486e",
+      "published_sha256": "240859ec39a5fd340a1a0a5b706bd5b23fe2125c9ea4126496a2edc46272486e",
+      "git_blob": "4bc0820a538775e45805c1f0653dcfbec95c4449"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperGenericSectionValuationExtension.lean",
+      "original_sha256": "3787ec2724b207be7ac878b1f3f1914bfc52e5a96ac6875e53fdb6278c63cb5e",
+      "published_sha256": "3787ec2724b207be7ac878b1f3f1914bfc52e5a96ac6875e53fdb6278c63cb5e",
+      "git_blob": "22b00924a9c9da94965440bfc8a1bb784f478582"
+    },
+    {
+      "path": "verification/restart3/probes/ProperGenericSectionValuationExtensionV2.json",
+      "original_sha256": "1ec1996ba3b588f2d8c823371512735c383d39f7f7ae12bfc56d4f4b4cb8eb51",
+      "published_sha256": "7c1dfdadbb1ccedc9073e77583e747840b6eb8c2a169ab53adfcffb5426b9075",
+      "git_blob": "aa7a73223b4151c7f9559496d886e95d49706dc1"
+    },
+    {
+      "path": "verification/restart3/probes/ProperGenericSectionValuationExtensionV2.log",
+      "original_sha256": "8d85a33026d9d9cb4b373390930a1a8c95424d3f63b9ae14657e4d1ba500dad0",
+      "published_sha256": "8d85a33026d9d9cb4b373390930a1a8c95424d3f63b9ae14657e4d1ba500dad0",
+      "git_blob": "d1165fbc16ec2aa4c27861ebdf02f0cb6dce49f8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProperGenericSectionValuationExtension.json",
+      "original_sha256": "82136fc9494b63a97ad562df3940be95c1a873114c77b76af393adb3da15dbea",
+      "published_sha256": "b0c83f7046d4222e1a42a33d4d2bcefb42fd00632b36abe4ede9232a62f35df2",
+      "git_blob": "f7a8ae15266b2f49fe49c27280ea9bd70e0058e5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProperGenericSectionValuationExtension.log",
+      "original_sha256": "8d85a33026d9d9cb4b373390930a1a8c95424d3f63b9ae14657e4d1ba500dad0",
+      "published_sha256": "8d85a33026d9d9cb4b373390930a1a8c95424d3f63b9ae14657e4d1ba500dad0",
+      "git_blob": "d1165fbc16ec2aa4c27861ebdf02f0cb6dce49f8"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeBasisIdealUniversalSections.lean",
+      "original_sha256": "19b07f7fac1aeb81e3f6ec43f7db6995c8b65c6b42c5a64c6c4f775beafee286",
+      "published_sha256": "19b07f7fac1aeb81e3f6ec43f7db6995c8b65c6b42c5a64c6c4f775beafee286",
+      "git_blob": "49dcb55dd264e771ca39d159fd756a097af9561c"
+    },
+    {
+      "path": "verification/restart3/probes/NativeBasisIdealUniversalSectionsV1.json",
+      "original_sha256": "105da9a52d3eb7b5aa4726d44fac0db6d7e6de3cb91606ff486f39e305bd34ff",
+      "published_sha256": "fb259956c3dad3ea8513f9ac54acf55829a7042a138cf5e2a9bec3476259e571",
+      "git_blob": "fa4d812f52401c56bf8019990d1bfcb9fbc823ea"
+    },
+    {
+      "path": "verification/restart3/probes/NativeBasisIdealUniversalSectionsV1.log",
+      "original_sha256": "49294958cb4078d8e0c3d37d87be69f824cdbfb8e23d0fa3bc873ae1db3a1fa9",
+      "published_sha256": "49294958cb4078d8e0c3d37d87be69f824cdbfb8e23d0fa3bc873ae1db3a1fa9",
+      "git_blob": "e6af77638c93f5483354b51148edb87c9c38739a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeBasisIdealUniversalSections.json",
+      "original_sha256": "fdb75d20e5c5e9f04d2e76b08832d7531f8fb5571a09ec73d886e7b5a4b3c796",
+      "published_sha256": "3f87bbab18b38912038627fdab271560ff507ff50d9efa74b18229aa931eae18",
+      "git_blob": "dc96985acd932082babbda5222b2e00c051f16bc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeBasisIdealUniversalSections.log",
+      "original_sha256": "49294958cb4078d8e0c3d37d87be69f824cdbfb8e23d0fa3bc873ae1db3a1fa9",
+      "published_sha256": "49294958cb4078d8e0c3d37d87be69f824cdbfb8e23d0fa3bc873ae1db3a1fa9",
+      "git_blob": "e6af77638c93f5483354b51148edb87c9c38739a"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeBasisIdealClassifyingMap.lean",
+      "original_sha256": "cdfcac62db54791e906dd9821bef737f9d910f3c4294396a2abe424429c7b0bc",
+      "published_sha256": "cdfcac62db54791e906dd9821bef737f9d910f3c4294396a2abe424429c7b0bc",
+      "git_blob": "93f7413d2b9615c1d499dfe429a5d11b044a40b6"
+    },
+    {
+      "path": "verification/restart3/probes/NativeBasisIdealClassifyingMapV1.json",
+      "original_sha256": "12f9fcedd5e42b66bc7321e93ba76b24c79abe12d89e1ee212b88672d9e75425",
+      "published_sha256": "76330bd32afd4f1bd71dd985d24398dc67f58d63132a81c2e8e793b70133ef9f",
+      "git_blob": "5edba474d01fd844aceb73af60a9cadf54de32ea"
+    },
+    {
+      "path": "verification/restart3/probes/NativeBasisIdealClassifyingMapV1.log",
+      "original_sha256": "65a101653013c60316bf186c7268900e1233c02a326422deee4c8c266ed5e438",
+      "published_sha256": "65a101653013c60316bf186c7268900e1233c02a326422deee4c8c266ed5e438",
+      "git_blob": "45fd645dd822e65347551400fc80f920eec96918"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeBasisIdealClassifyingMap.json",
+      "original_sha256": "5bfa057a73bdf14770b8de1de12844c246041502adf125f6a197eadd1ebc8af7",
+      "published_sha256": "533c6ec38119a94df4b1cb62a64eefa62ed721b5ffebe55b58e0c2005bc7268d",
+      "git_blob": "4159eeb6459cce4e108b5fba1b4fca4be60d9033"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeBasisIdealClassifyingMap.log",
+      "original_sha256": "65a101653013c60316bf186c7268900e1233c02a326422deee4c8c266ed5e438",
+      "published_sha256": "65a101653013c60316bf186c7268900e1233c02a326422deee4c8c266ed5e438",
+      "git_blob": "45fd645dd822e65347551400fc80f920eec96918"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProperGenericSectionValuationExtension.lean",
+      "candidate": "verification/restart3/probes/ProperGenericSectionValuationExtensionV2.lean",
+      "receipt": "verification/restart3/probes/ProperGenericSectionValuationExtensionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeBasisIdealUniversalSections.lean",
+      "candidate": "verification/restart3/probes/NativeBasisIdealUniversalSectionsV1.lean",
+      "receipt": "verification/restart3/probes/NativeBasisIdealUniversalSectionsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeBasisIdealClassifyingMap.lean",
+      "candidate": "verification/restart3/probes/NativeBasisIdealClassifyingMapV1.lean",
+      "receipt": "verification/restart3/probes/NativeBasisIdealClassifyingMapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

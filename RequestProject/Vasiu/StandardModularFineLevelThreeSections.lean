@@ -31,8 +31,8 @@ open WeierstrassCurve
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 400000
-set_option maxHeartbeats 1600000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 /-! ## The parameter `t = B / C` -/
 

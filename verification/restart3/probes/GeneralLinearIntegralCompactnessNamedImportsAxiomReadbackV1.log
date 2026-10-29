@@ -1,0 +1,15 @@
+'VasiuICM.GeneralLinearIntegralCompactness.mem_pointIntegralSubgroup_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearIntegralCompactness.pointIntegralSubgroup_isOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearIntegralCompactness.inversePairPoint_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearIntegralCompactness.inversePairPoint_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearIntegralCompactness.pointIntegralSubgroup_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

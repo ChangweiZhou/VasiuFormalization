@@ -1,5 +1,6 @@
 import RequestProject.Verified.RootMatrixOneParameter
-import Mathlib
+import Mathlib.Algebra.Polynomial.Coeff
+import Mathlib.Data.Nat.Choose.Basic
 
 /-!
 # Bounded-degree additive matrix polynomial families

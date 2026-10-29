@@ -16,8 +16,8 @@ namespace GL2AdjointSplitReductive
 
 open scoped TensorProduct Matrix
 
-set_option maxHeartbeats 800000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 local notation "O" => ℚ
 local notation "GL2" => GeneralLinearCoordinate.affineGroup (Fin 2) O
@@ -1615,3 +1615,13 @@ theorem isReductive : AffineGroupHopf.IsReductive PGL2 :=
 
 end GL2AdjointSplitReductive
 end VasiuICM
+
+#print axioms VasiuICM.GL2AdjointSplitReductive.torusEmb_surjective
+
+#print axioms VasiuICM.GL2AdjointSplitReductive.generated_by_torus_and_roots
+
+#print axioms VasiuICM.GL2AdjointSplitReductive.rootEmbedding_weight
+
+#print axioms VasiuICM.GL2AdjointSplitReductive.splitReductiveDatum
+
+#print axioms VasiuICM.GL2AdjointSplitReductive.isReductive

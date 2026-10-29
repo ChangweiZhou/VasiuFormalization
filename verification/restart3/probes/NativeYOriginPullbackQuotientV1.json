@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeYOriginPullbackQuotientV1",
+  "source_sha256": "60060f34c8ae2af040d3463ce23cbb49f740f84e159a504e9229892f919ed5e5",
+  "exit_code": 0,
+  "elapsed_seconds": 22.341814244980924,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeYOriginPullbackQuotientV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeYOriginPullbackQuotientV1.log"
+}

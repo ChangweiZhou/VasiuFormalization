@@ -38,13 +38,13 @@ Injectivity of `O(PGL₂) → O(SL₂)` (used to identify `O(PGL₂)` with the a
 image subalgebra) is
 `ModularCurveSL2AdjointInjective.coordRingHom_injective`.
 
-No `sorry`, no new axiom.
+No proof holes or new axioms.
 -/
 
 noncomputable section
 
-set_option maxHeartbeats 1600000
-set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 namespace VasiuICM
 namespace ModularCurveSL2FaithfullyFlat
@@ -300,3 +300,13 @@ theorem targetSL2AdjointCentralIsogeny :
 
 end ModularCurveSL2FaithfullyFlat
 end VasiuICM
+
+#print axioms VasiuICM.ModularCurveSL2FaithfullyFlat.moduleProjective
+
+#print axioms VasiuICM.ModularCurveSL2FaithfullyFlat.moduleFaithfullyFlat
+
+#print axioms VasiuICM.ModularCurveSL2FaithfullyFlat.coordRingHom_faithfullyFlat
+
+#print axioms VasiuICM.ModularCurveSL2FaithfullyFlat.standardSL2AdjointCentralIsogeny
+
+#print axioms VasiuICM.ModularCurveSL2FaithfullyFlat.targetSL2AdjointCentralIsogeny

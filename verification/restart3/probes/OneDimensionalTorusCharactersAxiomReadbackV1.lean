@@ -1,0 +1,5 @@
+import RequestProject.Verified.OneDimensionalTorusCharacters
+
+#print axioms VasiuICM.torusCharacterDifferential_ne_of_not_dvd_sub
+#print axioms VasiuICM.isUnit_intCast_of_residueChar_not_dvd
+#print axioms VasiuICM.isUnit_torusCharacterDifferential_sub

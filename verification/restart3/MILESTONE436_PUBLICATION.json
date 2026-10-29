@@ -1,0 +1,97 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 435,
+  "parent_commit": "PENDING_M435",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE436.md",
+      "original_sha256": "69316452f13e7a3ead90538049eccf985da2803743bf76bd1e0505ca9f79a50a",
+      "published_sha256": "69316452f13e7a3ead90538049eccf985da2803743bf76bd1e0505ca9f79a50a",
+      "git_blob": "fc4e71b78e9b925986480fcbffea219e46cfee3a"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalNativeMarkedFamily.lean",
+      "original_sha256": "afea319b7e07161d859782a1ede2e7a839ea72706676252d51c69b4c4737237d",
+      "published_sha256": "afea319b7e07161d859782a1ede2e7a839ea72706676252d51c69b4c4737237d",
+      "git_blob": "3ae474bfe663011bc98eede79738d5e59da6a92c"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalNativeMarkedFamilyV1.json",
+      "original_sha256": "08c3f9fdb323d71bc36deb40a569aa3376e8af1d58e2146555ed75237c4b99da",
+      "published_sha256": "44ed409d3af8fb5404f042c3fcc9b98d3cc2dad864ec97744b30e875f8daa2c6",
+      "git_blob": "5a214fb2694940a7cecf4c42daaa0508364abba3"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalNativeMarkedFamilyV1.log",
+      "original_sha256": "d87c443293d9891f6a72293d7accc9e888721dc6cd19fcea3c96de4cf6dc58de",
+      "published_sha256": "d87c443293d9891f6a72293d7accc9e888721dc6cd19fcea3c96de4cf6dc58de",
+      "git_blob": "a65f3fc307513e7c5f00713493b5957c310ee144"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalNativeMarkedFamily.json",
+      "original_sha256": "76da2ac8a97b0d4a66b9d7146fb00efd43a51c1cdfd6fa2f0c37740a0f3abdff",
+      "published_sha256": "d25ff23ede2c70934a74f919c90f2296584161f19dce0a5f5f9aa80124ba0362",
+      "git_blob": "6bfc6b5a7049cc859caef4df2636598c4debafca"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalNativeMarkedFamily.log",
+      "original_sha256": "d87c443293d9891f6a72293d7accc9e888721dc6cd19fcea3c96de4cf6dc58de",
+      "published_sha256": "d87c443293d9891f6a72293d7accc9e888721dc6cd19fcea3c96de4cf6dc58de",
+      "git_blob": "a65f3fc307513e7c5f00713493b5957c310ee144"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalMarkedPullbackNativeIso.lean",
+      "original_sha256": "9a85e522c743585e3c0961328ca85183945cb1282e11190b303cacb22bb05405",
+      "published_sha256": "9a85e522c743585e3c0961328ca85183945cb1282e11190b303cacb22bb05405",
+      "git_blob": "0d6b8e27a49b3dfca2374fca37d77565b2c1ee6b"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalMarkedPullbackNativeIsoV1.json",
+      "original_sha256": "285af536c4a40a56dfbb82d6fc4cd1c6e8ff5102a01bc7092c5d95276457d3ef",
+      "published_sha256": "dabf6fc46d817b96387e2b1bfec32859801ce5a3911c2d73265ac8e51fff749c",
+      "git_blob": "5a8cb248bebc872b4aed10c4f7c60c4e4e196e69"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalMarkedPullbackNativeIsoV1.log",
+      "original_sha256": "6471c4beffb6c0a2fe3b124596fd3bf4b47b1592c94a0a68abeac12ac043862f",
+      "published_sha256": "6471c4beffb6c0a2fe3b124596fd3bf4b47b1592c94a0a68abeac12ac043862f",
+      "git_blob": "dddd9c039ff5ad12a0bc5042a76451d049d23ecf"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedSwapBaseChange.lean",
+      "original_sha256": "3cf3cd8f63bcd7e49329c42faecf056ad9347b8d55b398982f12e1b1804a1ba2",
+      "published_sha256": "3cf3cd8f63bcd7e49329c42faecf056ad9347b8d55b398982f12e1b1804a1ba2",
+      "git_blob": "7e41ebc35e7ff715843ea796dab850ae049d9193"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedSwapBaseChangeV1.json",
+      "original_sha256": "d4fb794c8beddbde77e1d706c53fa8e80b30d20603ddea51617bb6fdc8264236",
+      "published_sha256": "6e0256b3756d1b88e534aef2916803e993837599362f7337f2b4ddafc2d0355b",
+      "git_blob": "7c506e5bb2f3847521c5c8a47d1024b7bf69796f"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedSwapBaseChangeV1.log",
+      "original_sha256": "380cfb1dff237e1c51e45c84f51773975c1ad24b1da04f5ee406c30a7279634a",
+      "published_sha256": "380cfb1dff237e1c51e45c84f51773975c1ad24b1da04f5ee406c30a7279634a",
+      "git_blob": "58d639a31aaf398047d0d2ab4198b1ca4d70a124"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalNativeMarkedFamily.lean",
+      "candidate": "verification/restart3/probes/UniversalNativeMarkedFamilyV1.lean",
+      "receipt": "verification/restart3/probes/UniversalNativeMarkedFamilyV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/UniversalMarkedPullbackNativeIso.lean",
+      "candidate": "verification/restart3/probes/UniversalMarkedPullbackNativeIsoV1.lean",
+      "receipt": "verification/restart3/probes/UniversalMarkedPullbackNativeIsoV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedSwapBaseChange.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedSwapBaseChangeV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedSwapBaseChangeV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

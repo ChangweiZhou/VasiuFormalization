@@ -1,0 +1,22 @@
+{
+  "status": "SOURCE ONLY pending checks, no working edits",
+  "entries": [
+    {
+      "target": "RequestProject/Vasiu/M1Production.lean",
+      "candidate": "source-drafts/p0-migration/v7-live-entry/M1ProductionLiveV8.lean",
+      "sha256": "542fa8d377b6f7276b73fa6b8ba597d618cddcce680cbafa76e082675427f321",
+      "original_file": "source-drafts/p0-migration/v7-live-entry/M1ProductionOriginalV7.txt",
+      "original_sha256": "16ea7016caf173a675348681516875bae70cf39f2d1cae28dfb36fbf8c1b22f0"
+    },
+    {
+      "target": "RequestProject/Vasiu/StandardModularActualProduction.lean",
+      "candidate": "source-drafts/p0-migration/v7-live-entry/StandardModularActualProductionLiveV9.lean",
+      "sha256": "dd53a54f7fdc5d6ed0b598ec9df1bb1e5db8a008e55a97e987307e48366d614c",
+      "original_file": "source-drafts/p0-migration/v7-live-entry/StandardModularActualProductionOriginalV7.txt",
+      "original_sha256": "e958574cb207f0507f7606939c1fb0b8851a2cb7d7dc7f759c19eea54dde6d38"
+    }
+  ],
+  "changes": "M1 LiveV8 unchanged; Actual LiveV9 imports checked ActualSourceFiniteProduction, transitively corrected finite producer, exposing genuine ofSourceFaithful bridge, with transferData/ofSourceFaithful axiom prints. Truthful historical provenance comments retained.",
+  "excluded": "All uncompiled legacy Lean files excluded from checked Vasiu publication;32 historical callers remain separate unchecked migration queue",
+  "scope": "Same-path corrected API replacement, not new source geometry. No old finiteEP aliases."
+}

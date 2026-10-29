@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularJLineNamedImportsAxiomReadbackV1",
+  "source_sha256": "c55f5288f17b9c0155c81656379b1decfec29e29d6f73954c63f95baf3be33ee",
+  "exit_code": 0,
+  "elapsed_seconds": 12.99153342100908,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularJLineNamedImportsAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularJLineNamedImportsAxiomReadbackV1.log"
+}

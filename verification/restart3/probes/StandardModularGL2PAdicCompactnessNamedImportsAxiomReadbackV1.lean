@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.StandardModularGL2PAdicCompactness
+
+#print axioms VasiuICM.GeneralLinearTwoPAdicCompactness.fixedCoverPAdicLevel_subgroup_eq_integralLevel
+#print axioms VasiuICM.GeneralLinearTwoPAdicCompactness.inversePairPoint_continuous
+#print axioms VasiuICM.GeneralLinearTwoPAdicCompactness.integralLevel_isCompact
+#print axioms VasiuICM.GeneralLinearTwoPAdicCompactness.fixedCoverPAdicLevel_isCompactOpen
+#print axioms VasiuICM.fixedCoverPAdicLevel_isCompactOpen

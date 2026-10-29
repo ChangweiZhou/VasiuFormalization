@@ -1,0 +1,10 @@
+'VasiuICM.StandardModularVa3ComparisonBase.fractionRingLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularLevelThreeGenericScheme.genericBaseToRat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularLevelThreeGenericScheme.fixedGenericShimuraVariety' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularLevelThreeGenericScheme.fixedGenericShimuraVariety_structureMorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

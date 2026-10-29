@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 740,
+  "parent_commit": "PENDING_M740",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE741.md",
+      "original_sha256": "d49a58a023ad753220db652c82dc3d460dabd1fab1af9e3905a77695237ef15c",
+      "published_sha256": "d49a58a023ad753220db652c82dc3d460dabd1fab1af9e3905a77695237ef15c",
+      "git_blob": "d55d99375b0f9dc4a782ef1e050a9c8951f0935f"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedStageValuationLift.lean",
+      "original_sha256": "fefcb99601db4551944f6997e269602e5d79697b04887159b47b37fa4b444f73",
+      "published_sha256": "fefcb99601db4551944f6997e269602e5d79697b04887159b47b37fa4b444f73",
+      "git_blob": "a3936bf623744687a665f9417f080f34c362a7bc"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedStageValuationLiftV1.json",
+      "original_sha256": "0e926c7151c5de43ce144c484b1f2972426f62695cbbff8e3d854a301bb53bc4",
+      "published_sha256": "36857c78b1b1d4724bd099010cb4cc59343be3aba4d98974f69fc81b1d6859a1",
+      "git_blob": "b43b2e3181b60aa1b6f160f966a8edfb4753dc80"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedStageValuationLiftV1.log",
+      "original_sha256": "8162b6e6c15e525325a5e48b4b60153f690277d551cac65a39187518c144d90b",
+      "published_sha256": "8162b6e6c15e525325a5e48b4b60153f690277d551cac65a39187518c144d90b",
+      "git_blob": "b2c3b083a515aef1421acf40132d150acbe4fffb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedStageValuationLift.json",
+      "original_sha256": "b3371d8b3a4399a3d536074f6654bdbdece0bdea2bc70fbc5ee6b734686fce8a",
+      "published_sha256": "dbc9dd0e1c066a1872f9ec2fd64006f9b9cd8d96cc4043c172a2031af866f990",
+      "git_blob": "f3b1ead57a5bdaf518c6ee877deb34feed1910ef"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedStageValuationLift.log",
+      "original_sha256": "8162b6e6c15e525325a5e48b4b60153f690277d551cac65a39187518c144d90b",
+      "published_sha256": "8162b6e6c15e525325a5e48b4b60153f690277d551cac65a39187518c144d90b",
+      "git_blob": "b2c3b083a515aef1421acf40132d150acbe4fffb"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedLimitValuationLift.lean",
+      "original_sha256": "8f335972a12ded28f4df2e392c9cb39969d9855b8dfdfd07d7c4228e8c02a280",
+      "published_sha256": "8f335972a12ded28f4df2e392c9cb39969d9855b8dfdfd07d7c4228e8c02a280",
+      "git_blob": "b2164cd3d97fad5da24bcf1db718d1a5ec8936d5"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitValuationLiftV1.json",
+      "original_sha256": "d44af492c66c3bb9c5ab7022eea7828733ced8722f7f62b48cc0de2207fda546",
+      "published_sha256": "24ef4203318e4d861309d370ed42bc0961386c9c8dd1d651132d18bb6d302198",
+      "git_blob": "2615a8a123a06b353448dbd87f7345e9b2166ed7"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitValuationLiftV1.log",
+      "original_sha256": "2aa5fcf16f1bfff0022706494fff6cd3182bfa36339842b804c3d1ad9f3b7efe",
+      "published_sha256": "2aa5fcf16f1bfff0022706494fff6cd3182bfa36339842b804c3d1ad9f3b7efe",
+      "git_blob": "aafd7be66553dc7260e0cf798b6de57bb1c3564e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitValuationLift.json",
+      "original_sha256": "dfa439d4f28d9c755ff9b87ebc69e5d833833415d0dc7c2d04026445bf85c7d6",
+      "published_sha256": "1f46f15fd4ae41c68479e8801b5695008191b6024452ab195d224f415af02c67",
+      "git_blob": "39393690e518318a4add44b206efb0e53e5c88fd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitValuationLift.log",
+      "original_sha256": "2aa5fcf16f1bfff0022706494fff6cd3182bfa36339842b804c3d1ad9f3b7efe",
+      "published_sha256": "2aa5fcf16f1bfff0022706494fff6cd3182bfa36339842b804c3d1ad9f3b7efe",
+      "git_blob": "aafd7be66553dc7260e0cf798b6de57bb1c3564e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedStageValuationLift.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedStageValuationLiftV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedStageValuationLiftV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedLimitValuationLift.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedLimitValuationLiftV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedLimitValuationLiftV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

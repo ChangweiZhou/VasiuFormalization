@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedDiagramMarkingsV1",
+  "source_sha256": "e3799fb2560255756be371d97fc3858d294ca03254a7c281f536e6e7dbf8eafc",
+  "exit_code": 0,
+  "elapsed_seconds": 15.171762754005613,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedDiagramMarkingsV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedDiagramMarkingsV1.log"
+}

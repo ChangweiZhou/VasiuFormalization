@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeGenericGroupIsoBasisTransferV2",
+  "source_sha256": "b383c5755f848cb9fabc79d0121b459d5fa5569baa30f89d8cd7ee832ecc066f",
+  "exit_code": 0,
+  "elapsed_seconds": 9.557739605021197,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeGenericGroupIsoBasisTransferV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeGenericGroupIsoBasisTransferV2.log"
+}

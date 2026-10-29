@@ -1,0 +1,9 @@
+{
+  "source": "vasiu-rebuilt3-20261027/RequestProject/Conditional/QuotientBaseGeometry.lean",
+  "original_copy": "source-drafts/p0-migration/source-review-provenance/QuotientBaseGeometry.original.lean",
+  "original_sha256": "ae193da5a6ecded28670a61299a3618db2e78926f13b66f56efbf3d1ccc47039",
+  "draft": "source-drafts/p0-migration/QuotientBaseGeometryNamedImportsV1.lean",
+  "draft_sha256": "e8e056b657f8b620611c4c13b3e94664dfa196060adc1456b05d1168f5bce479",
+  "change": "Only aggregate replaced by five precise imports: minimal primes, quotient algebra maps, MvPolynomial eval, rational field, finite vector notation. All bodies/anti-collapse checks unchanged.",
+  "status": "source-only uncompiled"
+}

@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 686,
+  "parent_commit": "PENDING_M686",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE687.md",
+      "original_sha256": "61419373aa72b3bdd8b11ea9f3ab4490002b37ae7975152528a57e9801268c86",
+      "published_sha256": "61419373aa72b3bdd8b11ea9f3ab4490002b37ae7975152528a57e9801268c86",
+      "git_blob": "49ef251a4235d576aeca377861fd0e71d058d951"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalFieldPointedNativeModel.lean",
+      "original_sha256": "55335c53913897578d341b36c3abd527ea085340cb05c8cc5051015bbeea2491",
+      "published_sha256": "55335c53913897578d341b36c3abd527ea085340cb05c8cc5051015bbeea2491",
+      "git_blob": "0e7d631c85b6db6329fa7c231b72259cbd0bd519"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldPointedNativeModelV1.json",
+      "original_sha256": "bc70683c007909c0017d38f987cfdf7b87967d6fe08a13ba06147cad0650847e",
+      "published_sha256": "b859a3a3cb9e2672f1b5d720ff1221f1203b049e24bf4b1a4d09b1999a361063",
+      "git_blob": "9f8e965ea51ce8911356966cf33802c0feeb8039"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalFieldPointedNativeModelV1.log",
+      "original_sha256": "b38fe6e9632c0d2b15c36bfa821b1d49a35e9998b8795b845798886a6f3ce782",
+      "published_sha256": "b38fe6e9632c0d2b15c36bfa821b1d49a35e9998b8795b845798886a6f3ce782",
+      "git_blob": "7067722631111a1a92e04d46ee2de238636363db"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalFieldPointedNativeModel.json",
+      "original_sha256": "d782c47d1af1f131fada42ecad2ee6b71a57d95a80cb8f9f6182a74a44236fbc",
+      "published_sha256": "f9d9a769cb6a7767b962bdc16effc1011092f5eade40678c6f14873554a35450",
+      "git_blob": "4d93a617494237299cc3dc42daa3b4949fba1119"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalFieldPointedNativeModel.log",
+      "original_sha256": "c11100d735ca065ef7bf2c59fd7f5882e7a6392542326a36608cd1635c7a645e",
+      "published_sha256": "c11100d735ca065ef7bf2c59fd7f5882e7a6392542326a36608cd1635c7a645e",
+      "git_blob": "e3b0baddf850270e47dc03db923ef3dc883bc8b2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalFieldPointedNativeModel.lean",
+      "candidate": "verification/restart3/probes/OriginalFieldPointedNativeModelV1.lean",
+      "receipt": "verification/restart3/probes/OriginalFieldPointedNativeModelV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

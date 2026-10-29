@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 724,
+  "parent_commit": "PENDING_M724",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE725.md",
+      "original_sha256": "d6940ed7fdb62843c450cc19f2b4458896490a53cc28445029d7ce2a4fed90f9",
+      "published_sha256": "d6940ed7fdb62843c450cc19f2b4458896490a53cc28445029d7ce2a4fed90f9",
+      "git_blob": "aaa8233b1db70237451b88042f7d0b8b941f0f81"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalThreePowerBasisIdealIso.lean",
+      "original_sha256": "e347156d25eefef3ff71369c0a215509a78e6ed692888f3edeccadfda1c1d9cb",
+      "published_sha256": "e347156d25eefef3ff71369c0a215509a78e6ed692888f3edeccadfda1c1d9cb",
+      "git_blob": "2ddd0420966f833392275bb3b1bc2081ff02bfd5"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisIdealIsoV3.json",
+      "original_sha256": "9e66f10a90bb007dc6218f999b6f65d910f781f7547bbeff19968f8ac4d63fc8",
+      "published_sha256": "fb3579bc1a1e7b814291c4a1490a5d95cb30d6e9fbf551bd6a2fd70d73b2fbdb",
+      "git_blob": "2ba5afa35c5fd88b3569cfc9edec32d0fe89c236"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisIdealIsoV3.log",
+      "original_sha256": "90bd97c6f7c04c77153d4af448a2670abf826e366d01a699b351f168531b0c48",
+      "published_sha256": "90bd97c6f7c04c77153d4af448a2670abf826e366d01a699b351f168531b0c48",
+      "git_blob": "bf70fbe44df33af2b9b653c6a7d4ab6243e43891"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisIdealIso.json",
+      "original_sha256": "56150185b831739d451e6d21140c532ccab7ecf977945a30ed77ea0a6fa6def7",
+      "published_sha256": "0a80a5434e56ca3c005f796334cdd29c4e7a2be2728f57f93648778cc2e016f6",
+      "git_blob": "24a98777316d651cf2944ad60ca13fa00fcd5ac9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisIdealIso.log",
+      "original_sha256": "90bd97c6f7c04c77153d4af448a2670abf826e366d01a699b351f168531b0c48",
+      "published_sha256": "90bd97c6f7c04c77153d4af448a2670abf826e366d01a699b351f168531b0c48",
+      "git_blob": "bf70fbe44df33af2b9b653c6a7d4ab6243e43891"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalThreePowerBasisIdealIso.lean",
+      "candidate": "verification/restart3/probes/UniversalThreePowerBasisIdealIsoV3.lean",
+      "receipt": "verification/restart3/probes/UniversalThreePowerBasisIdealIsoV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

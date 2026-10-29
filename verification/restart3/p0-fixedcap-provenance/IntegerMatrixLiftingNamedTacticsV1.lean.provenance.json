@@ -1,0 +1,16 @@
+{
+  "source": "RequestProject/External/FLT/IntegerMatrixLifting.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/IntegerMatrixLifting.original.txt",
+  "original_sha256": "9890c9e24c164b00193dae7b9c631898326df0cf5cb902cc3fb9b72a303de843",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/IntegerMatrixLiftingNamedTacticsV1.lean",
+  "candidate_sha256": "16b460aeb7d23842485b0fce4dbc6247b6106b166a488a672dc1ed504dee79cf",
+  "imports_replacing_tactic_aggregate": [
+    "Mathlib.Tactic.Ext",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.LinearCombination"
+  ],
+  "change": "Only replace Mathlib.Tactic with exact Ext/FinCases/Ring/LinearCombination. Native cast tactics remain from existing basic imports. FLT attribution and every proof/body/import otherwise retained.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/IntegerMatrixLiftingNamedTacticsAxiomReadbackV1.lean"
+}

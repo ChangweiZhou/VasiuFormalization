@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Algebra.Rat
 import RequestProject.Vasiu.DeligneTorusHopfIdeal
 import RequestProject.Concrete.GeneralLinearBaseChange
 import RequestProject.Concrete.PerfectAlternating

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularTargetGeometricReductivityFixedCapAxiomReadbackV1",
+  "source_sha256": "653c73cf05d0248fbc55b9fbe81cc88189913aa9ef37b3a84df5bdb105d6f7ce",
+  "exit_code": 0,
+  "elapsed_seconds": 11.104398307012161,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularTargetGeometricReductivityFixedCapAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularTargetGeometricReductivityFixedCapAxiomReadbackV1.log"
+}

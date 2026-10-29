@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeShortThreeDivisionConverseV1",
+  "source_sha256": "d51692f81d3367f620639c3f43e102a925fe21787e70f6a630b1cf47712be15d",
+  "exit_code": 0,
+  "elapsed_seconds": 4.74042932401062,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeShortThreeDivisionConverseV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeShortThreeDivisionConverseV1.log"
+}

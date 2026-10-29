@@ -1,0 +1,8 @@
+import RequestProject.Verified.SmoothOverFieldReduced
+
+#print axioms VasiuICM.SmoothReduced.sumAlgEquiv_pderiv
+#print axioms VasiuICM.SmoothReduced.splitPreSub_jacobian
+#print axioms VasiuICM.SmoothReduced.isReduced_of_etale_of_isDomain
+#print axioms VasiuICM.SmoothReduced.isReduced_of_isStandardSmooth
+#print axioms VasiuICM.SmoothReduced.isReduced_of_smooth
+#print axioms VasiuICM.SmoothReduced.isReduced_of_smooth_over_field

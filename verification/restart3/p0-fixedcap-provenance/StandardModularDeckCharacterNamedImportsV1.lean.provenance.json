@@ -1,0 +1,11 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularDeckCharacter.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularDeckCharacter.original.txt",
+  "original_sha256": "6630ad33960606352700280b732ebb9921409b64efc28a29e28e99f9ca369bd9",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularDeckCharacterNamedImportsV1.lean",
+  "candidate_sha256": "dec12c50d4877cbf9eb92a520c32f00c654790a0dc7bfb460920fa3370f3a76e",
+  "added_import": "Mathlib.Tactic.NormNum.Prime",
+  "change": "Only precise norm_num prime-number tactic provider; all original proof bodies and options unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularDeckCharacterNamedImportsAxiomReadbackV1.lean"
+}

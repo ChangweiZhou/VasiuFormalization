@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointPrincipalThreeQuotientProjectionV2",
+  "source_sha256": "1a8e2c41e092f0eabc6b93b30832d7a765144b4cb9fed77d648945f4fba87cfa",
+  "exit_code": 0,
+  "elapsed_seconds": 12.291075603978243,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointPrincipalThreeQuotientProjectionV2.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointPrincipalThreeQuotientProjectionV2.log"
+}

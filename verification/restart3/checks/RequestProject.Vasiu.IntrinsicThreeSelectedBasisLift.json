@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicThreeSelectedBasisLift",
+  "module": "RequestProject.Vasiu.IntrinsicThreeSelectedBasisLift",
+  "source_sha256": "8a517441625b471da9b9e75ff3de88ef3b83d85450be13d7a8f321734e215276",
+  "exit_code": 0,
+  "elapsed_seconds": 9.32927826998639,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicThreeSelectedBasisLift.olean",
+    "RequestProject/Vasiu/IntrinsicThreeSelectedBasisLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeSelectedBasisLift.log"
+}

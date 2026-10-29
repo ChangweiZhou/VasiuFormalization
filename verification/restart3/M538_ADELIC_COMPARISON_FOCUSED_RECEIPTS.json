@@ -1,0 +1,82 @@
+{
+  "scope": "exact eleven named restored dependencies; not global build",
+  "modules": [
+    {
+      "module": "RequestProject.Vasiu.StandardModularAdelicPeriodComparison",
+      "source_sha256": "fe30880533c6e6da5d00380a12cc28e7a103d36deebceff4dec7133e2f68a538",
+      "original_git_blob": "2df1065de284ae097d3efa5e6f19a94fcede676e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularAdelicPeriodComparison.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularPeriodFactorizationIndependence",
+      "source_sha256": "6c05a0ccb1fa592d02c6fc38ea33db646e6f6ded880e14353fba89d43a9fe6bc",
+      "original_git_blob": "c850bc57578f640cf8c3b2849e11a3dd8b501d78",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodFactorizationIndependence.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularPeriodClassifierEquivariance",
+      "source_sha256": "f7fb162bb1cbf0a59e720e88961d1305638d811255e653a912bf872b1ce73f75",
+      "original_git_blob": "c87cba5b493a405ee13d7e5c893d38419fe5017e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodClassifierEquivariance.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularPeriodCovariance",
+      "source_sha256": "2cfbea7b5b701e3e489742fb702b778aa9063da5eb8c6ab5b4dcb224958acb8d",
+      "original_git_blob": "037329a2e56a797d54328d39b1df1aa0248fb888",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodCovariance.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularFineLevelThreeUniversalProperty",
+      "source_sha256": "aba983aedc4fa57d1a3572b2ee37759c5d4fec03451946d286f23d7614e3015d",
+      "original_git_blob": "b1daf61acecd3bf60adf911235f01fbc75f83703",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeUniversalProperty.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularPeriodJInvariant",
+      "source_sha256": "2a7112266a2eb0a8a151bf4ae1674ea4a97d5e77acc27db2f06f869a088e15aa",
+      "original_git_blob": "8ee21b46e66269f7e81ffddf5b11f96f4ba8903c",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodJInvariant.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.CanonicalShimuraModelComplexPoints",
+      "source_sha256": "44fa8cfdd024347e7e5b8eb8ce75b708c2b408dd9a85cb98d741ff9292255628",
+      "original_git_blob": "1737909194b9e2ac2b278565cb8e353dc377667c",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.CanonicalShimuraModelComplexPoints.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularFineLevelThreeExactOrder",
+      "source_sha256": "bf35b635cc108f4e033993d07cd323d17044e7e76e9647246015114c1b4c7428",
+      "original_git_blob": "efa32ee807a13849df0e42b4bd63eda046c20f74",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeExactOrder.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularJLine",
+      "source_sha256": "f254f1ef0d71c28cf640c494f45ed9dbaeba1dd6ce8349e05af3e15bd2a77118",
+      "original_git_blob": "90c9ca038e80524680ccb6ac18362445212444e2",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularJLine.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularEllipticLatticeModuli",
+      "source_sha256": "f97650107782d39c1ee0b08704c3484104c643daee5f4a2d01434249147ef3cf",
+      "original_git_blob": "229d74f2c9b9cbe7d3ff753b508a41a35bff0fea",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularEllipticLatticeModuli.json",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularPeriodLatticeQuotient",
+      "source_sha256": "eb0cead71adb011de4f9311a159d3c321ec512fdb87b0205dfaf3d9e5323b3d2",
+      "original_git_blob": "ccae3c9b54bd88a31518ee5746a26d2f795ebeab",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodLatticeQuotient.json",
+      "exit_code": 0
+    }
+  ]
+}

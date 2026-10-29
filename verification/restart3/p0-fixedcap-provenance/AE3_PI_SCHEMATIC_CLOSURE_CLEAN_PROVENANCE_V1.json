@@ -1,0 +1,70 @@
+{
+  "module": "RequestProject.Conditional.AE3PiSchematicClosure",
+  "status": "CHECKED AND PROMOTED, full probe28.51s; actual module importer separate/running",
+  "original_sha256": "ee4dbd316ac3725404af5869c41e3792cd3a1735cbb735dfb57e53ffbbadb24a",
+  "cap_only_sha256": "ba75e04e08036c76df1b29ab6eba5e623f619f31240fbeb5e01beee8850dcf77",
+  "checked_clean_sha256": "b57bd56149efdcb58b2dc4da19be53d7c8b2bd55aee5396d8b39483e1390958c",
+  "receipt": "verification/restart3/probes/AE3PiSchematicClosureSplitV4.json",
+  "original_file": "source-drafts/p0-migration/AE3PiSchematicClosureOriginalV1.txt",
+  "checked_file": "source-drafts/p0-migration/AE3PiSchematicClosureSplitV4.lean",
+  "retained_original_public_declarations": [
+    "ofFlat",
+    "piBase",
+    "piPowers",
+    "isLocalization_piBase",
+    "piPowers_le_nonZeroDivisors",
+    "algebraMap_piBase_injective",
+    "piGenericGroup",
+    "toPiGeneric",
+    "counit_toPiGeneric",
+    "antipode_toPiGeneric",
+    "contractedIdeal",
+    "mem_contractedIdeal",
+    "closureQuotient",
+    "map_contractedIdeal_le",
+    "map_contractedIdeal_eq",
+    "counit_eq_zero_of_mem_contractedIdeal",
+    "antipode_mem_contractedIdeal",
+    "smul_mem_contractedIdeal_iff",
+    "eq_contractedIdeal_of_flat",
+    "closureQuotientMap",
+    "closureQuotientMap_injective",
+    "closureQuotientMapAlgHom",
+    "closure_comul_stable_of_flat",
+    "PiGenericFibreSubgroupData.contractedClosureDataOfFlat",
+    "toHopfIdeal",
+    "toClosedSubgroup",
+    "closureGroup",
+    "closureGroup_Coord",
+    "PiGenericFibreSubgroupData.flatClosureGroupDataOfFlat",
+    "closureGroup",
+    "unique_of_same_generic_fibre",
+    "trivialPiGenericFibreData",
+    "trivialPiGenericFibreData_contractedIdeal",
+    "trivialPiContractedClosureData",
+    "trivialPiFlatClosureGroupData"
+  ],
+  "removed_original_public_declarations": [],
+  "new_public_declarations": [
+    "closure_pi_comul_readback",
+    "closure_tensor_compat",
+    "closure_tensor_generic_comul_zero"
+  ],
+  "preserved_flatness_hypotheses": [
+    "Module.Flat D.R D.closureQuotient",
+    "Module.Flat D.piBase (D.piGenericGroup.Coord \u29f8 D.genericIdeal.toIdeal)"
+  ],
+  "decomposition": [
+    "Actual localization tensor compatibility by pure-tensor induction, typed map_zero/map_add",
+    "Native generic comultiplication readback isolated as rfl",
+    "Generic quotient tensor-comultiplication zero via direct congrArg/calc",
+    "Original two-flatness reflection theorem consumes exact opaque identities"
+  ],
+  "limits": "Original maxHeartbeats2m/synth400k lowered200k/20k; no raises",
+  "axiom_endpoints": [
+    "closure_comul_stable_of_flat",
+    "flatClosureGroupDataOfFlat",
+    "unique_of_same_generic_fibre"
+  ],
+  "scope": "Same original mathematical public APIs and two genuine flatness assumptions; no automatic flatness claim, no unconditional source construction. Failed intermediate candidates excluded."
+}

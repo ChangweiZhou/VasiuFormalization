@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.Noetherian.Nilpotent
 import RequestProject.Conditional.AE3GlobalReductiveClosure
 import RequestProject.Conditional.AE3ComponentGroups
 import RequestProject.Conditional.AE3PiLocalizedGroup

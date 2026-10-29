@@ -10,8 +10,8 @@ namespace StandardModularPGL2GeometricReductivity
 
 open Matrix
 
-set_option maxHeartbeats 800000
-set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 abbrev GL3Point (A : Type) [CommRing A] :=
   Matrix.GeneralLinearGroup (Fin 3) A

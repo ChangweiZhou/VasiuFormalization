@@ -1,0 +1,15 @@
+'VasiuICM.StandardModularFineLevelThreeScheme.firstFibreSection_addOrderOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.secondFibreSection_addOrderOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.fibreSections_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.fibre_levelThreeStructure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularFineLevelThreeScheme.param_levelThreeStructure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

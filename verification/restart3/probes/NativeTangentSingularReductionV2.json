@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeTangentSingularReductionV2",
+  "source_sha256": "809ac7753495fd06167af190212088a54db9dfa4011a1ff0ba7699365f1dc77b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.4649764739733655,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeTangentSingularReductionV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeTangentSingularReductionV2.log"
+}

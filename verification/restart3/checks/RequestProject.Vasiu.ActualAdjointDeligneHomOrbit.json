@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ActualAdjointDeligneHomOrbit",
+  "module": "RequestProject.Vasiu.ActualAdjointDeligneHomOrbit",
+  "source_sha256": "e56484cff8d128d00117f9a65aafcfd46abdba7bd27f7263d2c5b7322bc1d65e",
+  "exit_code": 0,
+  "elapsed_seconds": 13.023917769023683,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualAdjointDeligneHomOrbit.olean",
+    "RequestProject/Vasiu/ActualAdjointDeligneHomOrbit.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ActualAdjointDeligneHomOrbit.log"
+}

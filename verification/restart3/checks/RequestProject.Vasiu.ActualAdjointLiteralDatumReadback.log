@@ -1,0 +1,4 @@
+'VasiuICM.literalAdjoint_hodgeHom_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.literalAdjoint_homOrbit_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.literalAdjointHodgeHomOrbitEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.literalAdjointHodgeHomOrbitEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

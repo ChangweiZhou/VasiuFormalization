@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeNodalValuationRelationV1",
+  "source_sha256": "4a54549c7720361f7b2458fd2297f6aeb3be570ba1e71865d1e0ab0a9039856b",
+  "exit_code": 0,
+  "elapsed_seconds": 8.658039582980564,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeNodalValuationRelationV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeNodalValuationRelationV1.log"
+}

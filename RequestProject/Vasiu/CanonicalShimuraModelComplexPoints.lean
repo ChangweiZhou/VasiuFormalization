@@ -1,3 +1,5 @@
+import Mathlib.AlgebraicGeometry.Scheme
+import Mathlib.CategoryTheory.Comma.Over.Basic
 import RequestProject.Vasiu.ModularCurveComplexUniformization
 
 /-!

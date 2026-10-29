@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointExplicitFieldPointLiftV2",
+  "source_sha256": "fee53d35c73d6fbd1898e2f12f6dfb2dc39d891397d107c00f432419c61538aa",
+  "exit_code": 0,
+  "elapsed_seconds": 8.31827786998474,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointExplicitFieldPointLiftV2.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointExplicitFieldPointLiftV2.log"
+}

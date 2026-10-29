@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.StandardModularLatticeDiscriminant
+#print axioms VasiuICM.StandardModularLatticeDiscriminant.lattice_delta_ne_zero

@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 523,
+  "parent_commit": "PENDING_M523",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE524.md",
+      "original_sha256": "447c05cc890cc35adba1f24ae0da1c9f006bacbfe1fd6722f76840fa2435c69e",
+      "published_sha256": "447c05cc890cc35adba1f24ae0da1c9f006bacbfe1fd6722f76840fa2435c69e",
+      "git_blob": "78adb8d2de6f20c06ea37ed27708b53b8f3bbf69"
+    },
+    {
+      "path": "RequestProject/Vasiu/PeriodVariableChangePointCovariance.lean",
+      "original_sha256": "4b5701a86537f16605dfd90a29c3ab2c12f4ac63d0772170b398333eee3b7077",
+      "published_sha256": "4b5701a86537f16605dfd90a29c3ab2c12f4ac63d0772170b398333eee3b7077",
+      "git_blob": "5dc737ed11ec97ace8cd3da871bce9756f113413"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodVariableChangePointCovarianceV1.json",
+      "original_sha256": "afc7002a43cfd70374312ac5577378da44b7f903e517e6dea109ec3a5cc8ef41",
+      "published_sha256": "8a6acd024bf469883461483980c087c07e537b87c2e16aeb8b16bb5312dd3373",
+      "git_blob": "9aa44a029cc0bf4af471dc0abd3498db261b89b0"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodVariableChangePointCovarianceV1.log",
+      "original_sha256": "8a9732bf75cd62d8394c405ceac5bd5f73c9f5ce48ec5fb9cf147b6221220b39",
+      "published_sha256": "8a9732bf75cd62d8394c405ceac5bd5f73c9f5ce48ec5fb9cf147b6221220b39",
+      "git_blob": "b63f01920a46f2a689ca45ad625ba3bc80af3a6f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PeriodVariableChangePointCovariance.json",
+      "original_sha256": "a8e82b485b91e92ba2259decaa08624342af9497b80c135c548b17bb8a6d6365",
+      "published_sha256": "c3a16a8858418b6ebdce1ecbb03ec21309a720b69334b4965f47791cefd0a29f",
+      "git_blob": "f547e1809d73763272b882725a262d7c3bdb9009"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PeriodVariableChangePointCovariance.log",
+      "original_sha256": "8a9732bf75cd62d8394c405ceac5bd5f73c9f5ce48ec5fb9cf147b6221220b39",
+      "published_sha256": "8a9732bf75cd62d8394c405ceac5bd5f73c9f5ce48ec5fb9cf147b6221220b39",
+      "git_blob": "b63f01920a46f2a689ca45ad625ba3bc80af3a6f"
+    },
+    {
+      "path": "RequestProject/Vasiu/MarkedPeriodVariableChangeLatticeCongruence.lean",
+      "original_sha256": "47758a4d6bfd4941316322362de3738b9ff8b8f3418d34080432a5f65149c5a9",
+      "published_sha256": "47758a4d6bfd4941316322362de3738b9ff8b8f3418d34080432a5f65149c5a9",
+      "git_blob": "fed2ef0eea9433f1796e454ed5a536210e2f7672"
+    },
+    {
+      "path": "verification/restart3/probes/MarkedPeriodVariableChangeLatticeCongruenceV1.json",
+      "original_sha256": "f78a964a794c2fea85566b2092617df7fbf497e15475c52575988911060cb0c4",
+      "published_sha256": "8664ecf36f7d60877bd43415a8026e39e70b9f13536d6a23466b3a754b4cfffe",
+      "git_blob": "5e6ca680b13f275c18b10caa89ab86b256d38744"
+    },
+    {
+      "path": "verification/restart3/probes/MarkedPeriodVariableChangeLatticeCongruenceV1.log",
+      "original_sha256": "88979de30aec8c650a553d50b44ae812057535e369913027c4a0f51d139ae9cf",
+      "published_sha256": "88979de30aec8c650a553d50b44ae812057535e369913027c4a0f51d139ae9cf",
+      "git_blob": "d9de4fd43750fec87164657015a8e45008076e54"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.MarkedPeriodVariableChangeLatticeCongruence.json",
+      "original_sha256": "4f3c414db0cc7bb44c48bb6474dfd30a0d8a76d1db746d7bc90e60828ee78e6e",
+      "published_sha256": "77318cf51d1b04b07b24e7a9db4ec09eb252c37561e49d031c3a2f93930cf1ca",
+      "git_blob": "b68270f1734f4b582e862991f2b151ad40b88b07"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.MarkedPeriodVariableChangeLatticeCongruence.log",
+      "original_sha256": "1b63ff77510e1a652045d07dd6fe24fc5901c4b0aedf2e26e8f2e9dcc5b5472d",
+      "published_sha256": "1b63ff77510e1a652045d07dd6fe24fc5901c4b0aedf2e26e8f2e9dcc5b5472d",
+      "git_blob": "a80c5035f67f7669ce12fdce12be51773ee5d29b"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PeriodVariableChangePointCovariance.lean",
+      "candidate": "verification/restart3/probes/PeriodVariableChangePointCovarianceV1.lean",
+      "receipt": "verification/restart3/probes/PeriodVariableChangePointCovarianceV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/MarkedPeriodVariableChangeLatticeCongruence.lean",
+      "candidate": "verification/restart3/probes/MarkedPeriodVariableChangeLatticeCongruenceV1.lean",
+      "receipt": "verification/restart3/probes/MarkedPeriodVariableChangeLatticeCongruenceV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,9 @@
+'VasiuICM.Module.Flat.of_flat_tensorProduct_of_faithfullyFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Module.Flat.of_flat_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.Module.FaithfullyFlat.of_faithfullyFlat_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.Module.FaithfullyFlat.pi_localizationAway_of_span_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.Module.Flat.of_flat_two_localizationAway' depends on axioms: [propext, Classical.choice, Quot.sound]

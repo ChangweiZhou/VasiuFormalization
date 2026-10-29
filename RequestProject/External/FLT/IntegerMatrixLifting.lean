@@ -2,7 +2,10 @@ import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 import Mathlib.Data.ZMod.Basic
 import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 import Mathlib.Data.Int.GCD
-import Mathlib.Tactic
+import Mathlib.Tactic.Ext
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.LinearCombination
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 /-!
 # Integer matrix lifts

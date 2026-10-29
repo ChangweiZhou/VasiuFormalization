@@ -1,0 +1,13 @@
+'VasiuICM.GL2AdjointIntegralModel.integralAdjointQuotient_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GL2AdjointIntegralModel.integralPGL2_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.GL2AdjointIntegralModel.integralPGL2GenericFibreNativeEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GL2AdjointIntegralModel.integralAdjointQuotient_genericFibre_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GL2AdjointIntegralModel.integralAdjointQuotient_genericFibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

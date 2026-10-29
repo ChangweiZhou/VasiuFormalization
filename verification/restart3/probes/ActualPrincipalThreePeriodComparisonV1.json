@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualPrincipalThreePeriodComparisonV1",
+  "source_sha256": "eada526059f91ce3057bd3253dd8cfa5b894b1f5191f64e659d30da89b84086a",
+  "exit_code": 0,
+  "elapsed_seconds": 17.531544836005196,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualPrincipalThreePeriodComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualPrincipalThreePeriodComparisonV1.log"
+}

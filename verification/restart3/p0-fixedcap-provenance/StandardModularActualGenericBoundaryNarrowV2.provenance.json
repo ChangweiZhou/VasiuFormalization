@@ -1,0 +1,19 @@
+{
+  "status": "V2 SOURCE ONLY pending exact recheck; V1 checked as recorded",
+  "original": "source-drafts/p0-migration/StandardModularActualGenericBoundaryOriginalV1.txt",
+  "original_sha256": "7f9ccd12f2dafdbdb01821277ad3895bae3e4472ca53bea6562975147618f6a1",
+  "candidate": "source-drafts/p0-migration/StandardModularActualGenericBoundaryNarrowV2.lean",
+  "candidate_sha256": "9cd6b21bdcbd301f94e23446ff9023107d380c6a827a9dc2ae960c2ac44b6a26",
+  "changes": [
+    "source options lowered200k/20k",
+    "direct narrow GenericBaseHelpers import added only where used (Exact/ActualBoundary)",
+    "original endpoint axiom prints",
+    "V2 removes ONLY unused provisional ExactGenericBoundary import; own actual package/morphism/adjoint non-isomorphism declarations unchanged"
+  ],
+  "scope": "Exact original bodies and all hypotheses unchanged, no old EP import; actual and provisional boundary scopes remain distinct",
+  "checked_predecessor": {
+    "file": "source-drafts/p0-migration/StandardModularActualGenericBoundaryNarrowFixedCapV1.lean",
+    "sha256": "7c62d4c59e841cf476eb350975c15c240dd597119b49ef8a399f7154c9d57d64",
+    "check": "15.98s all four standard endpoints; promoted per parent"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IdempotentQuotientChartGluing",
+  "module": "RequestProject.Vasiu.IdempotentQuotientChartGluing",
+  "source_sha256": "7855b04c655a7c6d64668efc7cf0ad6c614a2dadda24f56fb64851d94b4bd35a",
+  "exit_code": 0,
+  "elapsed_seconds": 3.91587018899736,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdempotentQuotientChartGluing.olean",
+    "RequestProject/Vasiu/IdempotentQuotientChartGluing.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IdempotentQuotientChartGluing.log"
+}

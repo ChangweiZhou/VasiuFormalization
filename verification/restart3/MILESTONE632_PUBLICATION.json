@@ -1,0 +1,121 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 631,
+  "parent_commit": "PENDING_M631",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE632.md",
+      "original_sha256": "4cd8f84e01324345c18eeff489ba60509048887b1fc7f66a467a240f3547c3f1",
+      "published_sha256": "4cd8f84e01324345c18eeff489ba60509048887b1fc7f66a467a240f3547c3f1",
+      "git_blob": "d9699f63fe458c21b7269a8a2a6454d1955341d9"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicThreeBasisSingularResidueSelection.lean",
+      "original_sha256": "d2c5e16f806ad214da969619fb2ecc390a9ed0458e54cf8ca061320a18fce601",
+      "published_sha256": "d2c5e16f806ad214da969619fb2ecc390a9ed0458e54cf8ca061320a18fce601",
+      "git_blob": "7bc37d0833203bbfd7c35d660c884061cff899e4"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisSingularResidueSelectionV1.json",
+      "original_sha256": "fa9ecd3bfb35d370e6ac3d35b54f3d0e93a5540173dd6ead7c4a8afd96467b18",
+      "published_sha256": "a324b1d94e8781a2ff4d77379e2552351919c8e91b6bc3e0bb326034333614db",
+      "git_blob": "fe515684e9a4321b94ae810383adcb8ba3cdee5a"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisSingularResidueSelectionV1.log",
+      "original_sha256": "bf61f9af270a48a7a0f1c5b198ad531030cf7683719a9e499a747320a6c6b066",
+      "published_sha256": "bf61f9af270a48a7a0f1c5b198ad531030cf7683719a9e499a747320a6c6b066",
+      "git_blob": "87bdc2cad15cc9c36940e591907056ccb6c19193"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisSingularResidueSelection.json",
+      "original_sha256": "59276245bc9c175da376b33b5770908dd1bf086c4f621fb8c2777713526b7dd0",
+      "published_sha256": "5ad6dc136eb82326108536856b71f4098bb403c9ce3786df02ac6601544fcb2b",
+      "git_blob": "57ad520c86a95483b706806effd701f625c7f836"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisSingularResidueSelection.log",
+      "original_sha256": "bf61f9af270a48a7a0f1c5b198ad531030cf7683719a9e499a747320a6c6b066",
+      "published_sha256": "bf61f9af270a48a7a0f1c5b198ad531030cf7683719a9e499a747320a6c6b066",
+      "git_blob": "87bdc2cad15cc9c36940e591907056ccb6c19193"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeShortThreeDivisionConverse.lean",
+      "original_sha256": "d51692f81d3367f620639c3f43e102a925fe21787e70f6a630b1cf47712be15d",
+      "published_sha256": "d51692f81d3367f620639c3f43e102a925fe21787e70f6a630b1cf47712be15d",
+      "git_blob": "c408e7f342c0f24bda88e66439cac475a5598ef0"
+    },
+    {
+      "path": "verification/restart3/probes/NativeShortThreeDivisionConverseV1.json",
+      "original_sha256": "f8f8f3653692ea1e2bca434cde7e0b06a784b0d1132482202dff9e0af4c1a9ae",
+      "published_sha256": "9f5f099cfccd1a9ca047c9232c8b2cfb8815f52a4dd403dc51981a553d1ccb08",
+      "git_blob": "9b5e949b990ce3d81dd3377df6219fa4235744de"
+    },
+    {
+      "path": "verification/restart3/probes/NativeShortThreeDivisionConverseV1.log",
+      "original_sha256": "500c9b1295e12e8256bd8e4862d3d825d88515e2a0de2e54d3a5398c01e20c75",
+      "published_sha256": "500c9b1295e12e8256bd8e4862d3d825d88515e2a0de2e54d3a5398c01e20c75",
+      "git_blob": "f29c8e7798edde37128857cb0b170745e839648f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeShortThreeDivisionConverse.json",
+      "original_sha256": "6edb20f4f414e231c6b6f8d93d5bb8d7680f59fa57bba16b1c190bc207c55be8",
+      "published_sha256": "02351b6713baa530af2c87273a9bc64f1e07d421243264defb642a56064666b4",
+      "git_blob": "6af7fa446bbb59b9c6fafcb8fc07849cee1164d0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeShortThreeDivisionConverse.log",
+      "original_sha256": "c77c040dcac8421d0167da0b9e4b5de494b0ba638340c9ef3df5c78dfb994db1",
+      "published_sha256": "c77c040dcac8421d0167da0b9e4b5de494b0ba638340c9ef3df5c78dfb994db1",
+      "git_blob": "fd0a93df5da9c8baa6203cbc36e8169775960fcf"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeIntegralUnitCFourMinimal.lean",
+      "original_sha256": "829e58bbdae7be6202f712cfe9612e683d2c9eb5ae205cab24eaeb718b0bc558",
+      "published_sha256": "829e58bbdae7be6202f712cfe9612e683d2c9eb5ae205cab24eaeb718b0bc558",
+      "git_blob": "f1d5dc97e162a2062cf4e30aa0519eafd045821f"
+    },
+    {
+      "path": "verification/restart3/probes/NativeIntegralUnitCFourMinimalV3.json",
+      "original_sha256": "728bb3a3055e7612aeabb85a3d713772956e7a25f5cbdc404b58e79ba653d833",
+      "published_sha256": "3da2a9a1ff482a2cecff905602df68962378d666dd7693271de32c8fb5218ea6",
+      "git_blob": "e9bcfc9957c7dd890bb94e37eebe541b3df68f31"
+    },
+    {
+      "path": "verification/restart3/probes/NativeIntegralUnitCFourMinimalV3.log",
+      "original_sha256": "1cbe01199339e22c431b747658ec1d2070a449d7b97949b756f2c9b716afb8a4",
+      "published_sha256": "1cbe01199339e22c431b747658ec1d2070a449d7b97949b756f2c9b716afb8a4",
+      "git_blob": "520868c3380f850b4a14be8f00ae394407ff79fb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeIntegralUnitCFourMinimal.json",
+      "original_sha256": "28a739d62baba673e2f38532554ea03f694a7bd51bdadfb2da3ba87689a4c9d9",
+      "published_sha256": "167c778bc5eb394b940722c7d66cb8013b8088cb03ef0b244ee4c89c646d6741",
+      "git_blob": "939258d209b9ae7a5f41823b36e64c8d18e0bfb2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeIntegralUnitCFourMinimal.log",
+      "original_sha256": "1cbe01199339e22c431b747658ec1d2070a449d7b97949b756f2c9b716afb8a4",
+      "published_sha256": "1cbe01199339e22c431b747658ec1d2070a449d7b97949b756f2c9b716afb8a4",
+      "git_blob": "520868c3380f850b4a14be8f00ae394407ff79fb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicThreeBasisSingularResidueSelection.lean",
+      "candidate": "verification/restart3/probes/IntrinsicThreeBasisSingularResidueSelectionV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicThreeBasisSingularResidueSelectionV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeShortThreeDivisionConverse.lean",
+      "candidate": "verification/restart3/probes/NativeShortThreeDivisionConverseV1.lean",
+      "receipt": "verification/restart3/probes/NativeShortThreeDivisionConverseV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeIntegralUnitCFourMinimal.lean",
+      "candidate": "verification/restart3/probes/NativeIntegralUnitCFourMinimalV3.lean",
+      "receipt": "verification/restart3/probes/NativeIntegralUnitCFourMinimalV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

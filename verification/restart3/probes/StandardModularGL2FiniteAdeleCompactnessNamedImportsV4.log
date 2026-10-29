@@ -1,0 +1,8 @@
+'VasiuICM.GeneralLinearTwoFiniteAdeleCompactness.inversePairPoint_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GeneralLinearTwoFiniteAdeleCompactness.level_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.generalLinearTwoFiniteAdeleIntegralLevel_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.generalLinearTwoFiniteAdelicLevel_isCompactOpen' depends on axioms: [propext, Classical.choice, Quot.sound]

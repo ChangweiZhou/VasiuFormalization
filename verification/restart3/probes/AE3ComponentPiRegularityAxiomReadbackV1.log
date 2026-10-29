@@ -1,0 +1,9 @@
+'VasiuICM.QuotientBaseGeometry.IsCodimensionZeroComponentIdeal.isReduced_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.QuotientBaseGeometry.IsCodimensionZeroComponentIdeal.quotient_mk_mem_nonZeroDivisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.QuotientBaseGeometry.ComponentIdealFamily.pi_mem_nonZeroDivisors_componentBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

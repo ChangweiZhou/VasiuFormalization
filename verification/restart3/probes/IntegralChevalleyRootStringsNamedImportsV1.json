@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntegralChevalleyRootStringsNamedImportsV1",
+  "source_sha256": "b0dfec8544b9e96dd89bd47853874e8f8171163eeb7504f80c653a64cf868f80",
+  "exit_code": 0,
+  "elapsed_seconds": 5.758639919004054,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.log"
+}

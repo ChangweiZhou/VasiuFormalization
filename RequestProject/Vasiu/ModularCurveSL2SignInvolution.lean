@@ -35,13 +35,13 @@ algebras:
   `parityEven_mem_adjointImage`: the even part of any element of `O(SL₂)` lies
   in `S`.
 
-No `sorry`, no new axiom.
+No proof holes or new axioms.
 -/
 
 noncomputable section
 
-set_option maxHeartbeats 1600000
-set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 namespace VasiuICM
 namespace ModularCurveSL2SignInvolution
@@ -462,3 +462,13 @@ theorem parityOdd_mul_entry_mem (x : SLCoord) {e : SLCoord} (he : e ∈ entrySet
 
 end ModularCurveSL2SignInvolution
 end VasiuICM
+
+#print axioms VasiuICM.ModularCurveSL2SignInvolution.slSignHom_involutive
+
+#print axioms VasiuICM.ModularCurveSL2SignInvolution.slSignHom_fixes_adjointImage
+
+#print axioms VasiuICM.ModularCurveSL2SignInvolution.span_gen_top
+
+#print axioms VasiuICM.ModularCurveSL2SignInvolution.parityEven_mem
+
+#print axioms VasiuICM.ModularCurveSL2SignInvolution.parityOdd_mul_entry_mem

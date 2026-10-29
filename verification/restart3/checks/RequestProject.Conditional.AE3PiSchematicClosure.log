@@ -1,0 +1,9 @@
+'VasiuICM.PiGenericFibreSubgroupData.closure_comul_stable_of_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.PiGenericFibreSubgroupData.flatClosureGroupDataOfFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.PiFlatClosureGroupData.unique_of_same_generic_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

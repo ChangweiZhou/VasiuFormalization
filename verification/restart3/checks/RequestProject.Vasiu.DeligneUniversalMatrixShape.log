@@ -1,0 +1,9 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/DeligneUniversalMatrixShape.lean:29:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵c̵o̵m̵p̵l̵e̵x̵U̵n̵i̵t̵s̵T̵o̵G̵L̵2̵,̵[̲c̲o̲m̲p̲l̲e̲x̲U̲n̲i̲t̲s̲T̲o̲G̲L̲2̲,̲ complexImaginaryUnit, complexMultiplicationMatrix, hm.1, hm.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.delignePointMatrix_linear_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.delignePointMatrix_conjugate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

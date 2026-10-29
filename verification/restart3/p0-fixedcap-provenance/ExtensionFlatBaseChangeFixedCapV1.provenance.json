@@ -1,0 +1,9 @@
+{
+  "source": "vasiu-rebuilt3-20261027/RequestProject/Foundations/ExtensionFlatBaseChange.lean",
+  "original_copy": "source-drafts/p0-migration/source-review-provenance/ExtensionFlatBaseChange.original.lean",
+  "original_sha256": "6d11e211730c257c352d112cdb4a77166ace1907de4e7784c17ed82c4080fc75",
+  "draft": "source-drafts/p0-migration/ExtensionFlatBaseChangeFixedCapV1.lean",
+  "draft_sha256": "51cfc1a275e73e858b39c4f430992d13641262949c74bff41f3ada157d18f7f2",
+  "change": "Only two scoped maxHeartbeats 1000000/400000 lowered to200000. No synth overrides; sole checker retains synth20000. All bodies/imports unchanged.",
+  "status": "source-only uncompiled"
+}

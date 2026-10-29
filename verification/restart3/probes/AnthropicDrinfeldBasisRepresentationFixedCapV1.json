@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AnthropicDrinfeldBasisRepresentationFixedCapV1",
+  "source_sha256": "20f9de643dd870cdba9c9fb78f16e49f2a54fba8157764bf5f62148f20d92714",
+  "exit_code": 0,
+  "elapsed_seconds": 5.961612104001688,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AnthropicDrinfeldBasisRepresentationFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/AnthropicDrinfeldBasisRepresentationFixedCapV1.log"
+}

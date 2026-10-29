@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeNativeGroupKernelBridgeV2",
+  "source_sha256": "4f1a8fa8e73bbfd118e40e93f49bb973ec4c7d3f787f3084068b7eebacd3324f",
+  "exit_code": 0,
+  "elapsed_seconds": 31.99522514900309,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeNativeGroupKernelBridgeV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeNativeGroupKernelBridgeV2.log"
+}

@@ -1,0 +1,4 @@
+import RequestProject.Conditional.VasiuAE3ActualSourceData
+
+#print axioms VasiuICM.AE3ActualTypedCaseEvidence.fullOverlapEquality
+#print axioms VasiuICM.vasiuAE3FiniteAffineAmalgamDiagram

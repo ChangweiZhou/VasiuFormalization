@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "VasiuAE3ActualSourceDataNamedImportsV1",
+  "source_sha256": "518b18d4a82da2e6cf597ab0a2249f145f3828e28a88aa30806ba9da78402df1",
+  "exit_code": 0,
+  "elapsed_seconds": 11.560532122006407,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/VasiuAE3ActualSourceDataNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/VasiuAE3ActualSourceDataNamedImportsV1.log"
+}

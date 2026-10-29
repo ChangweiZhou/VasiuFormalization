@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularUnramifiedHyperspecial",
+  "module": "RequestProject.Vasiu.StandardModularPGL2Smoothness",
+  "source_sha256": "62c764845b9aa81a02a0966ec54ff390cb42ecadd750371a54887b6b06d6f50b",
+  "exit_code": 0,
+  "elapsed_seconds": 8.632079398987116,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularPGL2Smoothness.olean",
+    "RequestProject/Vasiu/StandardModularPGL2Smoothness.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPGL2Smoothness.log"
+}

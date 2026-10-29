@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 552,
+  "parent_commit": "PENDING_M552",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE553.md",
+      "original_sha256": "04e1a8839cc809ea708efd84d28056a3677f1758274c4bbf2541830f0cbb99d7",
+      "published_sha256": "04e1a8839cc809ea708efd84d28056a3677f1758274c4bbf2541830f0cbb99d7",
+      "git_blob": "e1dcaa76663498396aec051a0f3a2a17ba2df650"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointInvariantCoordinateArithmetic.lean",
+      "original_sha256": "feab71b133108ed58664ad053efb685628f445a397b3626704c12dd98d5ad0d4",
+      "published_sha256": "feab71b133108ed58664ad053efb685628f445a397b3626704c12dd98d5ad0d4",
+      "git_blob": "b028469a1b25dd6a9e7163bf46d8cd1051daf80b"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointInvariantCoordinateArithmeticV1.json",
+      "original_sha256": "d86eb79f86f30106a791bc99e98fe8b8bc9c901e77ca7474f1d73d0740a6cf7c",
+      "published_sha256": "a5e4ea74e241b58c12b14ae29cbf534577789f4e0b7d9b45d0851e7d0825d717",
+      "git_blob": "638f51dd1c8b77216a6d6019e0c5ab8febe21234"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointInvariantCoordinateArithmeticV1.log",
+      "original_sha256": "4ac482eb91b2c19430b68e797ff0b178f15fe0d2b54e60e5b00b7881041cc9fe",
+      "published_sha256": "4ac482eb91b2c19430b68e797ff0b178f15fe0d2b54e60e5b00b7881041cc9fe",
+      "git_blob": "ca3605ead80047bc93773bc50a8033081cbf6bf6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointInvariantCoordinateArithmetic.json",
+      "original_sha256": "cb4f7394d0d6cdaa4b54e3913328447605f2f47e526e6f10e3ff3e01d1587d83",
+      "published_sha256": "f668666dab2d033316ba1c4f8e28a69eb160ad53d719bbc34ac92bec7d1614a3",
+      "git_blob": "e566817a53b19c916f7dc046ee33a21d350d8133"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointInvariantCoordinateArithmetic.log",
+      "original_sha256": "4ac482eb91b2c19430b68e797ff0b178f15fe0d2b54e60e5b00b7881041cc9fe",
+      "published_sha256": "4ac482eb91b2c19430b68e797ff0b178f15fe0d2b54e60e5b00b7881041cc9fe",
+      "git_blob": "ca3605ead80047bc93773bc50a8033081cbf6bf6"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointComplexPointLifting.lean",
+      "original_sha256": "2eddebd2cce1acb88fb71699c62975d00dd42e8819574c3e5d542a9a7100ee86",
+      "published_sha256": "2eddebd2cce1acb88fb71699c62975d00dd42e8819574c3e5d542a9a7100ee86",
+      "git_blob": "86836083b2c91cb3e0467b52fd281dab65028d64"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointComplexPointLiftingV2.json",
+      "original_sha256": "e5f45fab4945d4ec74540cc4e441cc8ec894667ae6a11a6969630486ba2364fe",
+      "published_sha256": "0b212db6d20d404a79815bb449cf2524309c56c8a6d475640a97fe5055756b3b",
+      "git_blob": "327ab09ad1345dc3adc7723165b22e9f0eb582b9"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointComplexPointLiftingV2.log",
+      "original_sha256": "1d7f3a1a02be3ebe626cde8271f7c1cdba7e9e038988ffadf25609d5c8e14cf7",
+      "published_sha256": "1d7f3a1a02be3ebe626cde8271f7c1cdba7e9e038988ffadf25609d5c8e14cf7",
+      "git_blob": "ffe49289a3389cd94885232cc0493a4af477d2d5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointComplexPointLifting.json",
+      "original_sha256": "08eab3b8f40fd361be96f8eadd31bfe8af8cc4dde03466e5c5e1367da5f8ed7e",
+      "published_sha256": "6fb23cb2636149cfe8d98c4c8f9c8d66e98ed664c785b3e498524c84b7a3d6e8",
+      "git_blob": "ac47728416d42df21404ed8c1f772b93c5e12ff7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointComplexPointLifting.log",
+      "original_sha256": "1d7f3a1a02be3ebe626cde8271f7c1cdba7e9e038988ffadf25609d5c8e14cf7",
+      "published_sha256": "1d7f3a1a02be3ebe626cde8271f7c1cdba7e9e038988ffadf25609d5c8e14cf7",
+      "git_blob": "ffe49289a3389cd94885232cc0493a4af477d2d5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointInvariantCoordinateArithmetic.lean",
+      "candidate": "verification/restart3/probes/AdjointInvariantCoordinateArithmeticV1.lean",
+      "receipt": "verification/restart3/probes/AdjointInvariantCoordinateArithmeticV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AdjointComplexPointLifting.lean",
+      "candidate": "verification/restart3/probes/AdjointComplexPointLiftingV2.lean",
+      "receipt": "verification/restart3/probes/AdjointComplexPointLiftingV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

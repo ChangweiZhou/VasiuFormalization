@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 721,
+  "parent_commit": "PENDING_M721",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE722.md",
+      "original_sha256": "113ade3e1b18f54685fa09c5b3a5190c166cf5012594d13b9f7f60d8b5c4d238",
+      "published_sha256": "113ade3e1b18f54685fa09c5b3a5190c166cf5012594d13b9f7f60d8b5c4d238",
+      "git_blob": "586a0a23e69530dcfba0b099bb5fae71880638cd"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalThreePowerBasisPairMap.lean",
+      "original_sha256": "4d770e598158b58a747469e550cccd2601fae724cbfde61b3a4e70375f3e8e07",
+      "published_sha256": "4d770e598158b58a747469e550cccd2601fae724cbfde61b3a4e70375f3e8e07",
+      "git_blob": "fe7982cf57e8a8fae11038ff01e8a425dbb94d7b"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisPairMapV2.json",
+      "original_sha256": "f65b038b152c330d370d954883c03cb1409cc2bcf9865df3a11a01adfbcaffb4",
+      "published_sha256": "400bd2026ccd1430b6cd5027827d3078702e7299cbea9704b6018f2130f4ce3d",
+      "git_blob": "6830ac3feddb3147e7b5e7ac1f2e6742a83ba442"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalThreePowerBasisPairMapV2.log",
+      "original_sha256": "e3e347ec37cae85753b1ef87bd20a4e46d74ead73e68672d7766894bf536d4bc",
+      "published_sha256": "e3e347ec37cae85753b1ef87bd20a4e46d74ead73e68672d7766894bf536d4bc",
+      "git_blob": "40d058cedecb3a015614fd32ad98ede234dfa698"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisPairMap.json",
+      "original_sha256": "ec28ec2f17f8b601e921d305c512da5140800d0bf7fae84ce1793361ea2438eb",
+      "published_sha256": "605238e706b4f5ecead607db7705e8cb7595ec888af4ef5a6ff8240ce9555963",
+      "git_blob": "f865eb5f7d2cb5b2d334df78bf5b40eff2b634d8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalThreePowerBasisPairMap.log",
+      "original_sha256": "e3e347ec37cae85753b1ef87bd20a4e46d74ead73e68672d7766894bf536d4bc",
+      "published_sha256": "e3e347ec37cae85753b1ef87bd20a4e46d74ead73e68672d7766894bf536d4bc",
+      "git_blob": "40d058cedecb3a015614fd32ad98ede234dfa698"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedDiagramMarkings.lean",
+      "original_sha256": "e3799fb2560255756be371d97fc3858d294ca03254a7c281f536e6e7dbf8eafc",
+      "published_sha256": "e3799fb2560255756be371d97fc3858d294ca03254a7c281f536e6e7dbf8eafc",
+      "git_blob": "a7f6ee60906e0d7e6385b648ab1ad883cf326351"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedDiagramMarkingsV1.json",
+      "original_sha256": "dba638195b6b6bc64bdd8c48175ed57ffea0dc24575bb827564fba9aaf9bf720",
+      "published_sha256": "12494c3fa99055a053d9c95faaec63a66ae2329a847085fd2d7dbb74ca539d69",
+      "git_blob": "a1b53e8f4bd165b1fa1b0a260569b3ecca429818"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedDiagramMarkingsV1.log",
+      "original_sha256": "8a32922e89d7f4804d96790a16cfa0d20c1092192aa7c834fbb1d6290cf0615a",
+      "published_sha256": "8a32922e89d7f4804d96790a16cfa0d20c1092192aa7c834fbb1d6290cf0615a",
+      "git_blob": "228f02b517faac33e7cef42f03ea4ffbe64eba5e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedDiagramMarkings.json",
+      "original_sha256": "c6b2276c4a75b051aaed458497514e021800bc2130e6ab8d0aa8b6633e282cb7",
+      "published_sha256": "dc30f5940edbf8f0e6fb4f9db514c283267a81c46b05bc777ca4caa31965e6f2",
+      "git_blob": "dc3bdd5f4014d69d3d5dbdc5c2422eeb9d15de51"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedDiagramMarkings.log",
+      "original_sha256": "8a32922e89d7f4804d96790a16cfa0d20c1092192aa7c834fbb1d6290cf0615a",
+      "published_sha256": "8a32922e89d7f4804d96790a16cfa0d20c1092192aa7c834fbb1d6290cf0615a",
+      "git_blob": "228f02b517faac33e7cef42f03ea4ffbe64eba5e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalThreePowerBasisPairMap.lean",
+      "candidate": "verification/restart3/probes/UniversalThreePowerBasisPairMapV2.lean",
+      "receipt": "verification/restart3/probes/UniversalThreePowerBasisPairMapV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedDiagramMarkings.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedDiagramMarkingsV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedDiagramMarkingsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

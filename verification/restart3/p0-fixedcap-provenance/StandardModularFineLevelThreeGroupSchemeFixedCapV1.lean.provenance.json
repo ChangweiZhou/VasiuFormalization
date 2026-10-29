@@ -1,0 +1,10 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularFineLevelThreeGroupScheme.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularFineLevelThreeGroupScheme.original.txt",
+  "original_sha256": "ae6bffd53db591fc1837ceea353c37f4ac2d4e0903863a58c6a40892c2524830",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularFineLevelThreeGroupSchemeFixedCapV1.lean",
+  "candidate_sha256": "0061b6b240f1fc10b46ec8ecb75b9ffa757c81b66bd4f945becc5125ee1c6990",
+  "change": "Only existing maxHeartbeats overrides lowered to200000 and synthInstance overrides to20000. All bodies/imports/attribution/hypotheses retained.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularFineLevelThreeGroupSchemeFixedCapAxiomReadbackV1.lean"
+}

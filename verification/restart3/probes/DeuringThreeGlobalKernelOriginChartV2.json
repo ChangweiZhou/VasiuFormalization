@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeGlobalKernelOriginChartV2",
+  "source_sha256": "d30a2465b859fd07ac9a51d17a8c30c2682ec26375f406be8309753b27f5e78a",
+  "exit_code": 0,
+  "elapsed_seconds": 12.172299847996328,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeGlobalKernelOriginChartV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeGlobalKernelOriginChartV2.log"
+}

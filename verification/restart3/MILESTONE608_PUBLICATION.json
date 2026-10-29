@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 607,
+  "parent_commit": "PENDING_M607",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE608.md",
+      "original_sha256": "4b3a133e18ae6a5fc631465130ac210abf78027401b75ad2cd39e95f5455b7cd",
+      "published_sha256": "4b3a133e18ae6a5fc631465130ac210abf78027401b75ad2cd39e95f5455b7cd",
+      "git_blob": "e4f3dd430c9c83544705e71de05b034f129a46fb"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeMinimalOriginalBasisTransport.lean",
+      "original_sha256": "d19ea3f62de340c7934ee8b521d4a1e32d88b06347ca11671ed95b5efaa57e14",
+      "published_sha256": "d19ea3f62de340c7934ee8b521d4a1e32d88b06347ca11671ed95b5efaa57e14",
+      "git_blob": "a2856e0416934a64e54c00a5c9ec51b1bc0c3a38"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalOriginalBasisTransportV1.json",
+      "original_sha256": "d1208622df9535d4a239426219c8ced27337e02601b2c3bac2c4ff6354b0e495",
+      "published_sha256": "09adc20c070f0fa7620c39389ace2e76309309d20b8d778b98243767c92efb83",
+      "git_blob": "85b43b035203ffe8cc7da6ecd348421525ffb670"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalOriginalBasisTransportV1.log",
+      "original_sha256": "a0b658ae41752e751b52b42cc0e86d26b16d7f6615c81b6da8a9cdad20c70973",
+      "published_sha256": "a0b658ae41752e751b52b42cc0e86d26b16d7f6615c81b6da8a9cdad20c70973",
+      "git_blob": "e3d9c1b5827645864a8951647b59ef35f4ed93eb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalOriginalBasisTransport.json",
+      "original_sha256": "31e9ce1cee4f82f958e8cac128febc5fddb3bd9f42c9f5f3b77dd86c3723f3fc",
+      "published_sha256": "1addb50646acb892108f6f3e59b143abbdb28f05fb72879008482ef46f0ed71f",
+      "git_blob": "90bc23f91b061278a21a5cf79024e9ff63abc821"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalOriginalBasisTransport.log",
+      "original_sha256": "a0b658ae41752e751b52b42cc0e86d26b16d7f6615c81b6da8a9cdad20c70973",
+      "published_sha256": "a0b658ae41752e751b52b42cc0e86d26b16d7f6615c81b6da8a9cdad20c70973",
+      "git_blob": "e3d9c1b5827645864a8951647b59ef35f4ed93eb"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeMinimalIntegralShortBasis.lean",
+      "original_sha256": "1b0750dbe5fbfccfea3113fa1b0b3fa15bec99f5ffbb8fe6cbf6f90213092742",
+      "published_sha256": "1b0750dbe5fbfccfea3113fa1b0b3fa15bec99f5ffbb8fe6cbf6f90213092742",
+      "git_blob": "6f332c400b41fff1bf39d118f81d4621cff76434"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalIntegralShortBasisV1.json",
+      "original_sha256": "d4b21de96ee2dfb0814a523602546c015eca88dec00728dbdf461f7939aea37a",
+      "published_sha256": "1bf89cc5d22969258837eab262d5b477ff153bd06985a75dcec6ab945305cc46",
+      "git_blob": "20d565e46a957b201e54efb56262d3b2bd6031f2"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalIntegralShortBasisV1.log",
+      "original_sha256": "eb9edf879dff206468ecc4bfe9c91895bdf208aaef7002a1c3505d0a030a3f75",
+      "published_sha256": "eb9edf879dff206468ecc4bfe9c91895bdf208aaef7002a1c3505d0a030a3f75",
+      "git_blob": "2f3edf1c00178223e91a760808d2f4195bee6115"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalIntegralShortBasis.json",
+      "original_sha256": "0134553fb3fac811a0423688acb9db1a9abc2b25c45e32a9d0c947fe6ff8433b",
+      "published_sha256": "2f6762326d6526d53c386a3512ea8c84ec020baf1424741d0c9300d9567f0f80",
+      "git_blob": "21175a02e5f4883c616a42511e630fb679280e4b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalIntegralShortBasis.log",
+      "original_sha256": "eb9edf879dff206468ecc4bfe9c91895bdf208aaef7002a1c3505d0a030a3f75",
+      "published_sha256": "eb9edf879dff206468ecc4bfe9c91895bdf208aaef7002a1c3505d0a030a3f75",
+      "git_blob": "2f3edf1c00178223e91a760808d2f4195bee6115"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeMinimalOriginalBasisTransport.lean",
+      "candidate": "verification/restart3/probes/NativeMinimalOriginalBasisTransportV1.lean",
+      "receipt": "verification/restart3/probes/NativeMinimalOriginalBasisTransportV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeMinimalIntegralShortBasis.lean",
+      "candidate": "verification/restart3/probes/NativeMinimalIntegralShortBasisV1.lean",
+      "receipt": "verification/restart3/probes/NativeMinimalIntegralShortBasisV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

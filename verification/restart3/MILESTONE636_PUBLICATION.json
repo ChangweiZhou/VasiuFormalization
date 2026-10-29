@@ -1,0 +1,121 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 635,
+  "parent_commit": "PENDING_M635",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE636.md",
+      "original_sha256": "cd8e3bfb4fe0f64ed232ed760e7f134ee8a4e91a7a8cc1b7fd8a9d2def1838e5",
+      "published_sha256": "cd8e3bfb4fe0f64ed232ed760e7f134ee8a4e91a7a8cc1b7fd8a9d2def1838e5",
+      "git_blob": "fbca0284a1d93870b907b3fb8a1682e523d1afcb"
+    },
+    {
+      "path": "RequestProject/Vasiu/DominantIntegralStalkInjective.lean",
+      "original_sha256": "7d80714d5252b554e347bc51ba793e00ef282ad1f514143d19a409dcc33798f7",
+      "published_sha256": "7d80714d5252b554e347bc51ba793e00ef282ad1f514143d19a409dcc33798f7",
+      "git_blob": "3bd6a5430b1236e6ea1b7b42c02c2cfe0b62553f"
+    },
+    {
+      "path": "verification/restart3/probes/DominantIntegralStalkInjectiveV2.json",
+      "original_sha256": "dd216b577db6c9a2300b5c185fdcc6d793289eb056b48c580c8b9b6b9919ba64",
+      "published_sha256": "96a8195ac5bd4e122e3bd0a47054d846ab3f50b47dcd5f7d8640504031fd73b5",
+      "git_blob": "672aeb8ba0b7ad2c5fac8442a94644deebda9ec1"
+    },
+    {
+      "path": "verification/restart3/probes/DominantIntegralStalkInjectiveV2.log",
+      "original_sha256": "34f301be972cfe8494628a22582142c94cf6ca39fcb5a630ede47f8023ab7c8c",
+      "published_sha256": "34f301be972cfe8494628a22582142c94cf6ca39fcb5a630ede47f8023ab7c8c",
+      "git_blob": "435d57f8b2b916160dfe97de9b8457726345a1ee"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DominantIntegralStalkInjective.json",
+      "original_sha256": "44ca9163e8d3ce63d8435af68cc9a73801c20a53126b64e4c72080794dbbe807",
+      "published_sha256": "e67b6d7fb119ddc24f09567a505d0894de03d1f43808a700eb972f99e675ef3d",
+      "git_blob": "77cecdd05332d1df8fe5b45281268089dc609fdf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DominantIntegralStalkInjective.log",
+      "original_sha256": "34f301be972cfe8494628a22582142c94cf6ca39fcb5a630ede47f8023ab7c8c",
+      "published_sha256": "34f301be972cfe8494628a22582142c94cf6ca39fcb5a630ede47f8023ab7c8c",
+      "git_blob": "435d57f8b2b916160dfe97de9b8457726345a1ee"
+    },
+    {
+      "path": "RequestProject/Vasiu/DominantSmoothCurveFlat.lean",
+      "original_sha256": "f82fa30a9ceed444608df48f6c4ea750113666123a09bfc204098147f37f044a",
+      "published_sha256": "f82fa30a9ceed444608df48f6c4ea750113666123a09bfc204098147f37f044a",
+      "git_blob": "cf48e1fe5332a27f34765e67ab6c3b883e0e4d20"
+    },
+    {
+      "path": "verification/restart3/probes/DominantSmoothCurveFlatV1.json",
+      "original_sha256": "2e9696c3c9ba57b167a9ee612e3580d3a6600df2910b593f717292e94d1c0e87",
+      "published_sha256": "3ea122ead6bfb08a5227948a2b8cf32b29b33d9e8b92764cd1fcd316c1296b58",
+      "git_blob": "7847c07a31e19ec65f3fb18f5283da6115c5daef"
+    },
+    {
+      "path": "verification/restart3/probes/DominantSmoothCurveFlatV1.log",
+      "original_sha256": "112065c3a0a3780efc674fd0cdf9e0fea2299795219d09d61a5c6809fc11a9a9",
+      "published_sha256": "112065c3a0a3780efc674fd0cdf9e0fea2299795219d09d61a5c6809fc11a9a9",
+      "git_blob": "1dfe94bde78d69f7cd2af346c8787b06310a2a03"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DominantSmoothCurveFlat.json",
+      "original_sha256": "664a720ca0adece47d2b11799418b135c560360f6c5df22728b5955df1308672",
+      "published_sha256": "a549317f025f716f29a48814af25b7c60037e3fff32f22ecd1adc6bba0840b32",
+      "git_blob": "51200d95c23f5505a4031caa7481ad93ee6b806b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DominantSmoothCurveFlat.log",
+      "original_sha256": "112065c3a0a3780efc674fd0cdf9e0fea2299795219d09d61a5c6809fc11a9a9",
+      "published_sha256": "112065c3a0a3780efc674fd0cdf9e0fea2299795219d09d61a5c6809fc11a9a9",
+      "git_blob": "1dfe94bde78d69f7cd2af346c8787b06310a2a03"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeFiniteFlatGroupHom.lean",
+      "original_sha256": "6a2ac55fd72a39e73d2db81cefa01f868d50bdff213113dfede3eef2d119d0b0",
+      "published_sha256": "6a2ac55fd72a39e73d2db81cefa01f868d50bdff213113dfede3eef2d119d0b0",
+      "git_blob": "1450a00f6e011ca5581b828c30096f43f5398b2f"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeFiniteFlatGroupHomV1.json",
+      "original_sha256": "39f2ce320f48d9dc62196354195e50e0fa865d7c27e2d6dc2420a30ab80f60e5",
+      "published_sha256": "f57093037c931b8aed770d82e8b48deb1fc9db72d3acf9f5e8e0077c3ebd300e",
+      "git_blob": "c20d11892b74ee352c3c6790b2d3fa0cf93b2334"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeFiniteFlatGroupHomV1.log",
+      "original_sha256": "925a47f1ddbf6ed8a05a51ba54bcb40ba136fbe91215ab771ca1350e2059972e",
+      "published_sha256": "925a47f1ddbf6ed8a05a51ba54bcb40ba136fbe91215ab771ca1350e2059972e",
+      "git_blob": "0668201082ad78eacc16b462783d51f160bae583"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeFiniteFlatGroupHom.json",
+      "original_sha256": "64751ddf19c40ac119c662ed4be2d0c3d64d5a3e90b7df6428e2eec1d47f957f",
+      "published_sha256": "a41f773a68ad48f0e7b22c3e6474b62876700f0f291c48b819f9a0a74acea095",
+      "git_blob": "e14f7b208186aa69d942cd6eead0d04d60999e1f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeFiniteFlatGroupHom.log",
+      "original_sha256": "925a47f1ddbf6ed8a05a51ba54bcb40ba136fbe91215ab771ca1350e2059972e",
+      "published_sha256": "925a47f1ddbf6ed8a05a51ba54bcb40ba136fbe91215ab771ca1350e2059972e",
+      "git_blob": "0668201082ad78eacc16b462783d51f160bae583"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DominantIntegralStalkInjective.lean",
+      "candidate": "verification/restart3/probes/DominantIntegralStalkInjectiveV2.lean",
+      "receipt": "verification/restart3/probes/DominantIntegralStalkInjectiveV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DominantSmoothCurveFlat.lean",
+      "candidate": "verification/restart3/probes/DominantSmoothCurveFlatV1.lean",
+      "receipt": "verification/restart3/probes/DominantSmoothCurveFlatV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeFiniteFlatGroupHom.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeFiniteFlatGroupHomV1.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeFiniteFlatGroupHomV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModularGenericMapFamilyCore",
+  "module": "RequestProject.Vasiu.ModularGenericMapFamilyCore",
+  "source_sha256": "09a73c64e9dfd8cb9b42b7c5e236977cfa754ffb38998a47dcfd72322038f89d",
+  "exit_code": 0,
+  "elapsed_seconds": 12.345101903978502,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModularGenericMapFamilyCore.olean",
+    "RequestProject/Vasiu/ModularGenericMapFamilyCore.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModularGenericMapFamilyCore.log"
+}

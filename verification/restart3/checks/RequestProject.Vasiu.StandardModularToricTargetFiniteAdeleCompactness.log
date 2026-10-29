@@ -1,0 +1,8 @@
+'VasiuICM.MultiplicativeFiniteAdeleCompactness.unitPairPoint_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.multiplicativeFiniteAdeleIntegralSubgroup_isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.toricTargetFiniteAdeleIntegralSubgroup_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.toricTargetFiniteAdelicLevel_isCompactOpen' depends on axioms: [propext, Classical.choice, Quot.sound]

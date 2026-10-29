@@ -1,0 +1,3 @@
+'VasiuICM.AffineGroupHopf.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AffineGroupHopf.tensorLift' depends on axioms: [propext, Quot.sound]
+'VasiuICM.AffineGroupHopf.hom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]

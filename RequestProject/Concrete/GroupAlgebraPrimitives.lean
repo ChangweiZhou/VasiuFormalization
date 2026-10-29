@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ext
 
 /-!
 # Primitive elements, and their absence from group algebras
@@ -152,3 +155,7 @@ theorem primitive_eq_zero (f : MonoidAlgebra k G) (hf : IsPrimitiveElt k f) : f 
 end MonoidAlgebraPrimitive
 
 end VasiuICM
+
+#print axioms VasiuICM.IsPrimitiveElt.counit_eq_zero
+#print axioms VasiuICM.IsPrimitiveElt.map
+#print axioms VasiuICM.MonoidAlgebraPrimitive.primitive_eq_zero

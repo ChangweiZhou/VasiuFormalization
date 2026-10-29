@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.Flat.TorsionFree
 import RequestProject.Concrete.AffineGroupBaseChange
 
 /-!
@@ -252,3 +253,5 @@ theorem saturated_of_flat_quotient (I : Ideal A) [Module.Flat R (A ⧸ I)]
 end Flat
 
 end VasiuICM.GenericFibreLocalization
+
+#print axioms VasiuICM.GenericFibreLocalization.saturated_of_flat_quotient

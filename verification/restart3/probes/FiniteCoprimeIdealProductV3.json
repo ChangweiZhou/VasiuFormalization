@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteCoprimeIdealProductV3",
+  "source_sha256": "870568a5ad864e7e903645f1b359a083646ea8aedef1685be67a9c161b26de57",
+  "exit_code": 0,
+  "elapsed_seconds": 4.056265381994308,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteCoprimeIdealProductV3.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteCoprimeIdealProductV3.log"
+}

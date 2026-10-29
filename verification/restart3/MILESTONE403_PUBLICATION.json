@@ -1,0 +1,86 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 402,
+  "parent_commit": "PENDING_M402",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE403.md",
+      "original_sha256": "de2e1ffedb294fa05661e6841c029ff6e2d54f1f1ac19d4368f27d4a751fe450",
+      "published_sha256": "de2e1ffedb294fa05661e6841c029ff6e2d54f1f1ac19d4368f27d4a751fe450",
+      "git_blob": "21e325f93df167b05253924684f25ce33cb5f5ba"
+    },
+    {
+      "path": "RequestProject/Vasiu/SpectralOverBaseAlgebraMaps.lean",
+      "original_sha256": "0132a61c9f323450de30575c0a146a2b56c8827ff38f49a8fd8e7aae3c2d31d5",
+      "published_sha256": "0132a61c9f323450de30575c0a146a2b56c8827ff38f49a8fd8e7aae3c2d31d5",
+      "git_blob": "3b1b3175a68b155d659ac85ef4723221d41f7079"
+    },
+    {
+      "path": "verification/restart3/probes/SpectralOverBaseAlgebraMapsV2.json",
+      "original_sha256": "fb89177aeb9b5480cfcd6e8b7ebc60639af300d92ca2ae3f2312456e60823031",
+      "published_sha256": "1d44ad3f11054989f97cba0ac1dac06d299c3e626525e7701658fbfe4f4150b4",
+      "git_blob": "a4f5d3e0fb4fd581e05f3010b31f660c0c8d79bc"
+    },
+    {
+      "path": "verification/restart3/probes/SpectralOverBaseAlgebraMapsV2.log",
+      "original_sha256": "d612eb73f44aee3d236bf822f4414f74f88c0738a83c56f0df29dd6d4ee5d4cc",
+      "published_sha256": "d612eb73f44aee3d236bf822f4414f74f88c0738a83c56f0df29dd6d4ee5d4cc",
+      "git_blob": "0d17501d58dc748fca611013379ae685ed944bad"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SpectralOverBaseAlgebraMaps.json",
+      "original_sha256": "f9fe4c118564f4a578bdb3d4b4b31283bfb9691cdafd26f1aa506ba6ef648f0b",
+      "published_sha256": "ccd9002db1d91abfcfc1fa2ebd714324653ff39b11e87094c92b5d4c84517a57",
+      "git_blob": "9bdc47102c82a02ba365e2908e7fadd5ffdb251c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SpectralOverBaseAlgebraMaps.log",
+      "original_sha256": "d612eb73f44aee3d236bf822f4414f74f88c0738a83c56f0df29dd6d4ee5d4cc",
+      "published_sha256": "d612eb73f44aee3d236bf822f4414f74f88c0738a83c56f0df29dd6d4ee5d4cc",
+      "git_blob": "0d17501d58dc748fca611013379ae685ed944bad"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedGlobalClassifier.lean",
+      "original_sha256": "9a0197b8bc3b4e3aa0b2dfa07c84d1950bf912557bcc776732c88642b0e4ba41",
+      "published_sha256": "9a0197b8bc3b4e3aa0b2dfa07c84d1950bf912557bcc776732c88642b0e4ba41",
+      "git_blob": "56e09d5ae35a6bbc2d0260beb9c3a26bf566c7d7"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedGlobalClassifierV1.json",
+      "original_sha256": "9992ed088c09c2d66e113e4f7f41ba737b19684079c6504d88e278246b1c910b",
+      "published_sha256": "9a4354c1afb8940ef0fdcbca0ef7aa57ce695e00a8ee201340dbff6f72fe04ea",
+      "git_blob": "e9f4d990bea5be11624f6d13167330dfc8c6cd09"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedGlobalClassifierV1.log",
+      "original_sha256": "a6f83f565ca86273825a78cb20d6227a4b30a8a363cb013f5f934f19d264096b",
+      "published_sha256": "a6f83f565ca86273825a78cb20d6227a4b30a8a363cb013f5f934f19d264096b",
+      "git_blob": "e06a1bd5620edd9d5b7b9eac2afb4f4795cb1110"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLevelThreeLocalClassifyingGluing.json",
+      "original_sha256": "9d5aee1f5eae7cc44eb6aa10f023bc3d732dbd472eed09fc2176dd465b38a2ea",
+      "published_sha256": "c80ca2c6e4ebf93a5e2b7791653cecb96d46db73dda8e215528a32309a7da889",
+      "git_blob": "433209fb2cdf5021e6bd2e1a3a3f30bcd49114ad"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLevelThreeLocalClassifyingGluing.log",
+      "original_sha256": "02d9d4ae8383c96fd92869c741472edfa98444ed9c2a27ff37f161dc52fa002b",
+      "published_sha256": "02d9d4ae8383c96fd92869c741472edfa98444ed9c2a27ff37f161dc52fa002b",
+      "git_blob": "90d7f1525bf16e4d0a9f356d0c8ee114093040d3"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SpectralOverBaseAlgebraMaps.lean",
+      "candidate": "verification/restart3/probes/SpectralOverBaseAlgebraMapsV2.lean",
+      "receipt": "verification/restart3/probes/SpectralOverBaseAlgebraMapsV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedGlobalClassifier.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedGlobalClassifierV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedGlobalClassifierV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

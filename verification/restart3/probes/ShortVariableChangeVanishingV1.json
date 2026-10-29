@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ShortVariableChangeVanishingV1",
+  "source_sha256": "0007bc18402f4adbf5bdf6b278e63bbd325783971d3b486961f3e2e83d942904",
+  "exit_code": 0,
+  "elapsed_seconds": 3.05026013602037,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ShortVariableChangeVanishingV1.lean"
+  ],
+  "log": "verification/restart3/probes/ShortVariableChangeVanishingV1.log"
+}

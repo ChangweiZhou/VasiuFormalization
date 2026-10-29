@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Verified.FppfMorphismDescent",
+  "module": "RequestProject.Verified.FppfMorphismDescent",
+  "source_sha256": "7de080a6564668f0ee7c773d78ae1b5187d09f52f23071c549fc69c04a7f677b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.659181631999672,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Verified/FppfMorphismDescent.olean",
+    "RequestProject/Verified/FppfMorphismDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Verified.FppfMorphismDescent.log"
+}

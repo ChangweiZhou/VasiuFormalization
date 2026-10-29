@@ -1,3 +1,4 @@
+import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
 import RequestProject.Vasiu.StandardModularEllipticLattice
 
 /-!

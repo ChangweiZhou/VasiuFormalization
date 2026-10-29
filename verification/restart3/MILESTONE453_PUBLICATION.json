@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 452,
+  "parent_commit": "PENDING_M452",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE453.md",
+      "original_sha256": "d5506d21d0a687100d10df17688379c254161175a6e042c0a4301dc2c036e9df",
+      "published_sha256": "d5506d21d0a687100d10df17688379c254161175a6e042c0a4301dc2c036e9df",
+      "git_blob": "2fa5c609921f38ededa980b972cd428014f55df4"
+    },
+    {
+      "path": "RequestProject/Conditional/NilpotentLayerQuotient.lean",
+      "original_sha256": "e8852396410c2e564a0ea2e24bfd9c4bba8e560efbbe6bb9b73f1dd339479651",
+      "published_sha256": "e8852396410c2e564a0ea2e24bfd9c4bba8e560efbbe6bb9b73f1dd339479651",
+      "git_blob": "382e26ebc3aff8fe3b79d5e1ea2959980394dbc0"
+    },
+    {
+      "path": "verification/restart3/probes/NilpotentLayerQuotientNamedImportsV1.json",
+      "original_sha256": "73409b6c14b40954ab1fb310d03bb7c8ea01efbe541b9973d1dc213990de938f",
+      "published_sha256": "62730fb2e53cfb3d3a90aab30c2b0c317685f98bc9c6c04db25afcb8bb6fa29a",
+      "git_blob": "3486c4087aed83c97dc9b38632e528bd928198cc"
+    },
+    {
+      "path": "verification/restart3/probes/NilpotentLayerQuotientNamedImportsV1.log",
+      "original_sha256": "f79aeb35559996c83355b6aa63ae934741ae800e4d97b1e6ccad1796f3a7df8c",
+      "published_sha256": "f79aeb35559996c83355b6aa63ae934741ae800e4d97b1e6ccad1796f3a7df8c",
+      "git_blob": "428b6bfd5c7f2dda4f0bb6496452fb0c4d3457fb"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/NilpotentLayerQuotient.original.lean",
+      "original_sha256": "4e23a7735d617e0925c9ccced7bac87fecb49d9f2a2a6ee1757e241e00e4746f",
+      "published_sha256": "4e23a7735d617e0925c9ccced7bac87fecb49d9f2a2a6ee1757e241e00e4746f",
+      "git_blob": "d81d94c4e6b5062bdcdf54840d72817c152f15c2"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/NilpotentLayerQuotientNamedImportsV1.provenance.json",
+      "original_sha256": "27589ff196fa5eea0cdd0c64890dd6463f6250f1c989a1f03d5274e3379c560a",
+      "published_sha256": "27589ff196fa5eea0cdd0c64890dd6463f6250f1c989a1f03d5274e3379c560a",
+      "git_blob": "dfb16e108113891a5c9b814145961e42bb1fe402"
+    },
+    {
+      "path": "verification/restart3/probes/NilpotentLayerQuotientAxiomReadbackV1.lean",
+      "original_sha256": "5dd8d7d5d15bd62211c744ae68fc43347151188bce1f008d082e073fa7a06e5b",
+      "published_sha256": "5dd8d7d5d15bd62211c744ae68fc43347151188bce1f008d082e073fa7a06e5b",
+      "git_blob": "dd8fc1854bce0db1123ee182ea920e2502414bcb"
+    },
+    {
+      "path": "verification/restart3/probes/NilpotentLayerQuotientAxiomReadbackV1.json",
+      "original_sha256": "4fa3048c967658f356951ced4bbf035d3b4ce5090ee0d3d10ec64c5946930ea5",
+      "published_sha256": "963e6d34d8737b2a5841f8927bdf654b41e9a2dbc20afb05e870358362a5c208",
+      "git_blob": "220a8c3e04914f067f12802e47aaea5c19cc778c"
+    },
+    {
+      "path": "verification/restart3/probes/NilpotentLayerQuotientAxiomReadbackV1.log",
+      "original_sha256": "c4722427191794dac82b0a2a546beab2bc5e60d703fa6388dfd1af619dc3a66b",
+      "published_sha256": "c4722427191794dac82b0a2a546beab2bc5e60d703fa6388dfd1af619dc3a66b",
+      "git_blob": "e41fc0d8b0f678ff3fe8eb3189d51936aee04254"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.NilpotentLayerQuotient.json",
+      "original_sha256": "22f377458d5a1114a8b03185209b6bb2109260c43546a1b31364706cd58f6773",
+      "published_sha256": "68dcc9f563dc07bebd3102ecd42592cbe67c0765ffe76fe0d9d598633bd3dff3",
+      "git_blob": "833c85043ec2f6c4f85ee52ad31d915e26eabbab"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.NilpotentLayerQuotient.log",
+      "original_sha256": "f79aeb35559996c83355b6aa63ae934741ae800e4d97b1e6ccad1796f3a7df8c",
+      "published_sha256": "f79aeb35559996c83355b6aa63ae934741ae800e4d97b1e6ccad1796f3a7df8c",
+      "git_blob": "428b6bfd5c7f2dda4f0bb6496452fb0c4d3457fb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Conditional/NilpotentLayerQuotient.lean",
+      "candidate": "verification/restart3/probes/NilpotentLayerQuotientNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/NilpotentLayerQuotientNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

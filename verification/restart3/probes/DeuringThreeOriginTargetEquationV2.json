@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeOriginTargetEquationV2",
+  "source_sha256": "c90eb4693fc67592ae7b1d982b8b5bace51662e72ae12ee012f5409363bafcab",
+  "exit_code": 0,
+  "elapsed_seconds": 5.448711098986678,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeOriginTargetEquationV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeOriginTargetEquationV2.log"
+}

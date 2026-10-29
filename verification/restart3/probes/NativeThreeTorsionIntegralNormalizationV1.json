@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeThreeTorsionIntegralNormalizationV1",
+  "source_sha256": "d0258b85566e694286c5ecf3e2e879200ba964d6ca77975996c0a4e5b3f73cf6",
+  "exit_code": 0,
+  "elapsed_seconds": 7.189700252987677,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeThreeTorsionIntegralNormalizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeThreeTorsionIntegralNormalizationV1.log"
+}

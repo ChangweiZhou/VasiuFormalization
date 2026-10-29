@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModularCurveSL2FaithfullyFlat",
+  "module": "RequestProject.Vasiu.ModularCurveSL2KernelMu2",
+  "source_sha256": "649e6f30a2aec0f8b391daa779ed08974e966ddf89366e3c2f7cfdef6242ef9d",
+  "exit_code": 0,
+  "elapsed_seconds": 12.946939651999855,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModularCurveSL2KernelMu2.olean",
+    "RequestProject/Vasiu/ModularCurveSL2KernelMu2.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveSL2KernelMu2.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntegralIntrinsicThreeTorsionLabelsV1",
+  "source_sha256": "5a74fdebda01c184fab54b2da8a9f62b1a07a6451d5cd970b2504fa334e1bb64",
+  "exit_code": 0,
+  "elapsed_seconds": 46.060733901002095,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntegralIntrinsicThreeTorsionLabelsV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntegralIntrinsicThreeTorsionLabelsV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularIntegralMatrixResidueThree",
+  "module": "RequestProject.Vasiu.StandardModularIntegralMatrixResidueThree",
+  "source_sha256": "9f31c5dc7109675fb3e37d3bde2a76389aeea1509f0a6fd65fc65293ecfa1f0c",
+  "exit_code": 0,
+  "elapsed_seconds": 25.92099875799613,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularIntegralMatrixResidueThree.olean",
+    "RequestProject/Vasiu/StandardModularIntegralMatrixResidueThree.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularIntegralMatrixResidueThree.log"
+}

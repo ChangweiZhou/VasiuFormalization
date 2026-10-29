@@ -1,0 +1,141 @@
+{
+  "head": "96d5fb29b32a3a714ab1526f18e710c905f966b2",
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/StandardModularMarkedPeriodComparison.lean",
+      "sha": "e157b47e379d288a0e54f9665e66232bdd052b70",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularPeriodUniformization.lean",
+      "sha": "a3bacb8983a0193e6f2b3f38d87814de186f2df9",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeFieldClassification.lean",
+      "sha": "a0f9b21b8a82415de9c719ed7a1de1c4dae64503",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 1000000"
+      ]
+    },
+    {
+      "path": "RequestProject/External/FLT/PeriodPairUniformization.lean",
+      "sha": "45475c465b7344a69269e28082c79a8f67df746f",
+      "options": [
+        "set_option autoImplicit false",
+        "set_option linter.unusedSectionVars false",
+        "set_option linter.unusedVariables false",
+        "set_option synthInstance.maxHeartbeats 800000",
+        "set_option maxHeartbeats 6400000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFieldClassifierUniqueness.lean",
+      "sha": "6037d807cdcd7be887abd86f4f2e6c2cc4386c94",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 1000000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeTorsion.lean",
+      "sha": "1d60cd3c52bceaa6e2cb2a03bdaa6c4b0ef6e433",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 800000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreSections.lean",
+      "sha": "8e2cdec482f4be74fcd9612b1b990a548a572924",
+      "options": [
+        "set_option maxHeartbeats 1000000",
+        "set_option synthInstance.maxHeartbeats 800000"
+      ]
+    },
+    {
+      "path": "RequestProject/External/FLT/PeriodPairUniformizationDefinitions.lean",
+      "sha": "c08c566dfb00cfd5890fd9546d372a010da3500d",
+      "options": [
+        "set_option autoImplicit false"
+      ]
+    },
+    {
+      "path": "RequestProject/External/FLT/P2MUtil.lean",
+      "sha": "9e69a9aab766172741be924453642c54aeaaf210",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularLatticeDiscriminant.lean",
+      "sha": "33b5c27ab15deb14a91850bdcb4382962676c2e1",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeGroupScheme.lean",
+      "sha": "9ed0e9eff8d8225dce3dbf6b91ebfc2252d26c8e",
+      "options": [
+        "set_option maxHeartbeats 1000000",
+        "set_option synthInstance.maxHeartbeats 800000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreBasis.lean",
+      "sha": "5b8a946872e47ba3730697d6810e4436dd975577",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean",
+      "sha": "d404a4cc98813436c9328e32ffb41d1f59e1f982",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFineLevelThreeSections.lean",
+      "sha": "d2d846a69bfc047686f235b50ed9abaa26f2af03",
+      "options": [
+        "set_option synthInstance.maxHeartbeats 400000",
+        "set_option maxHeartbeats 1600000"
+      ]
+    },
+    {
+      "path": "RequestProject/Vasiu/EllipticCurveThreeTorsionBound.lean",
+      "sha": "cb9460e7d631ec6cd776fc3da38e2165c5431a13",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularEllipticLattice.lean",
+      "sha": "b507cfa73ae782a71ba3d02c6cd3f6afa6fd1ea8",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularHodgePeriod.lean",
+      "sha": "f8a870cf47edac10bb128c14d4e25be7228ebd2d",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularRationalHodgeStabilizer.lean",
+      "sha": "35d1c9c11c3bd1806ada65d8044f4fe1b98c3699",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveSpecialPoints.lean",
+      "sha": "559a60b4e426427ad15cb94d98cae3cbcce48b48",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean",
+      "sha": "ec9ebb38b30f641550370d45a25b5990c9c86a74",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveCMSpecialPair.lean",
+      "sha": "8b5d317e4cf2967861a75f681fcc436208650686",
+      "options": []
+    },
+    {
+      "path": "RequestProject/Vasiu/ComplexMultiplicationTorus.lean",
+      "sha": "9ff56e0ccc97767d7b8a752a548daf8572a25df5",
+      "options": []
+    }
+  ]
+}

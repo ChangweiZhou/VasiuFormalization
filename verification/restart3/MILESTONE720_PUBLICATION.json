@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 719,
+  "parent_commit": "PENDING_M719",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE720.md",
+      "original_sha256": "6a328171754a112f8a5d7450ff4ae63e95253003fa3287503be10efa31e56b88",
+      "published_sha256": "6a328171754a112f8a5d7450ff4ae63e95253003fa3287503be10efa31e56b88",
+      "git_blob": "ca8adb65f04137c6eddbe68384fd9e7c4d789c07"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedThreePowerDiagram.lean",
+      "original_sha256": "b846367a694e84b64c4e72dc8015131e562d81865ec26667c8b4e8a1b8400c44",
+      "published_sha256": "b846367a694e84b64c4e72dc8015131e562d81865ec26667c8b4e8a1b8400c44",
+      "git_blob": "9048536f805cb2eb0c5b933cdfcefde857610c90"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerDiagramV2.json",
+      "original_sha256": "9b5c350806b4afe44d9333011bc67b249e93bcc3529df79aa093728025a27c34",
+      "published_sha256": "5c7cfea4bc1e9eb4475874b8cdb03175b572f080c1330512fc6a1470110d8df8",
+      "git_blob": "6e43e7bf0757a51002aaa73a0a0f5244767d6fc4"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerDiagramV2.log",
+      "original_sha256": "76711fba7ef285a8fb8ff3a72951b459402f80423ba589425f829f8d4cc9b915",
+      "published_sha256": "76711fba7ef285a8fb8ff3a72951b459402f80423ba589425f829f8d4cc9b915",
+      "git_blob": "45fb2f7b1e0f480f819038e85d2749b7ac85439b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerDiagram.json",
+      "original_sha256": "4c529bdbffb7219a830bfde0a719a4579b8c8a47d0ebb2526907b609b1165b24",
+      "published_sha256": "0f02c6c4beee0f2788301bcce2b31caf32b2d59ffeaad4648f2e439020c5c9a0",
+      "git_blob": "f9e5e692772381edae2f7ae63bcb3861259fbe13"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerDiagram.log",
+      "original_sha256": "76711fba7ef285a8fb8ff3a72951b459402f80423ba589425f829f8d4cc9b915",
+      "published_sha256": "76711fba7ef285a8fb8ff3a72951b459402f80423ba589425f829f8d4cc9b915",
+      "git_blob": "45fb2f7b1e0f480f819038e85d2749b7ac85439b"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedThreePowerDiagram.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedThreePowerDiagramV2.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedThreePowerDiagramV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

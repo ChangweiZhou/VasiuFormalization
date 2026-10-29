@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DeuringThreeNodalValuationRelation",
+  "module": "RequestProject.Vasiu.DeuringThreeNodalValuationRelation",
+  "source_sha256": "4a54549c7720361f7b2458fd2297f6aeb3be570ba1e71865d1e0ab0a9039856b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.115010256005917,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DeuringThreeNodalValuationRelation.olean",
+    "RequestProject/Vasiu/DeuringThreeNodalValuationRelation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeNodalValuationRelation.log"
+}

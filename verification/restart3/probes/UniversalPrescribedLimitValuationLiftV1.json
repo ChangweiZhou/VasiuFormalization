@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedLimitValuationLiftV1",
+  "source_sha256": "8f335972a12ded28f4df2e392c9cb39969d9855b8dfdfd07d7c4228e8c02a280",
+  "exit_code": 0,
+  "elapsed_seconds": 29.52370203001192,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedLimitValuationLiftV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedLimitValuationLiftV1.log"
+}

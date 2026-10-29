@@ -1,0 +1,15 @@
+'VasiuICM.BoundedMatrixPolynomialFamily.coeff_convolution_of_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_coeff_eq_truncatedExp_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_differential_pow_p_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.boundedAdditiveNaturalFamily_eq_rootMatrixOneParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedMatrixPolynomialFamily.bounded_additive_natural_family_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

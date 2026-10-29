@@ -1,0 +1,12 @@
+'VasiuICM.BoundedPolynomialRootFamilyData.coordinatePolynomial_eq_universalPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedPolynomialRootFamilyData.toBoundedMatrixPolynomialFamily_isAdditive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedPolynomialRootFamilyData.toBoundedMatrixPolynomialFamily_isUnital' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.BoundedPolynomialRootFamilyData.polynomiallyRepresentedRootFamily_eq_truncatedExponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

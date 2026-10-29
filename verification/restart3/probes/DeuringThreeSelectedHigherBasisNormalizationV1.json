@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeSelectedHigherBasisNormalizationV1",
+  "source_sha256": "9a893550edcecd0dab77d0613010cee7259af81d0b484162d23d92f0cae48084",
+  "exit_code": 0,
+  "elapsed_seconds": 8.029012972983764,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeSelectedHigherBasisNormalizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeSelectedHigherBasisNormalizationV1.log"
+}

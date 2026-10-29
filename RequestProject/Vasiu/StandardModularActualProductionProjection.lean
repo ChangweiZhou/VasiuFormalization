@@ -1,78 +1,27 @@
 import RequestProject.Vasiu.StandardModularActualProduction
 
-/-!
-# Va3 6.2.3's field `K`: the generic-fibre projection equation, proved
-
-Informal source references.
-
-* `Va3_src/Va3_2003.tex`, Lemma 6.2.3: the base-change compatibility of the
-  selected integral component `C''_p`, whose remaining content after
-  `StandardModularVa3BaseChangeCompatibility` is a single equation in `𝓜`.
-* `Va3_src/Va3_2003.tex`, 6.1.2: the Hodge-cover model `𝓜₁` and the
-  normalization morphism `ν : 𝓜₁ → 𝓜`.
-* `Va3_src/Va3_2003.tex`, §2.4: Deligne functoriality of generic Shimura
-  varieties along a finite map of Shimura quadruples.
-
-## What this module does
-
-`StandardModularVa3BaseChangeCompatibility.va3BaseChangeCompatibilityK` reduced
-Va3 6.2.3's field `K` at the actual production carrier to one naturality
-equation: on the generic fibre of `C''_p`, the Hodge-cover normalization
-`ν : 𝓜₁ → 𝓜` agrees with the component comparison followed by Deligne's generic
-Shimura functoriality morphism into the base model.  That equation was the
-wiring input `hproj`.
-
-It is now a theorem, `ActualModularProductionInput.va3WiringInputs_hproj`, with
-no caller input.  What made it unprovable before is that the generic
-identification of the Hodge-cover model used by the integral component came from
-an existential integral-canonical-model witness, so it was pinned only up to an
-automorphism of the generic Shimura variety, whereas
-`CoverModelPresentation.factorization` speaks about the presentation's own
-generic identification.  Since `StandardModularActualProduction` builds the
-integral component from `ActualModularProductionInput.coverGenericIso` — the
-presentation's identification, transported to the constructed normalization —
-the two sides now refer to one and the same datum, and the equation can be
-computed.
-
-The computation is organised as follows.
-
-* `familyBaseChangeMap_hom_fst` and the `MapComp` lemmas — the `𝓦`-coordinate of
-  Deligne functoriality at the actual boundary is the underlying family map, and
-  those family maps compose: toric-target → Hodge-cover → adjoint.
-* `ActualModularProductionInput.sigmaTC` and
-  `sigma_comp_coverToBaseModelHom` — consequently the toric-target-to-cover
-  comparison `σ`, followed by Va3's generic-to-model morphism, is the
-  toric-target generic-to-model morphism of the transfer carrier.
-* `comparison_iso_inv`, `coverComponent_inclusion`,
-  `targetComponent_inclusion_fst`,
-  `genericComparisonOverExtension_comp_canonical_inv` — the component machinery
-  of Va3 6.2.3's field `C` at the trivial reflex-generated Galois base is
-  transparent: the comparison is the identity, the cover component is the target
-  component transported along the base-changed Deligne morphism, and the target
-  component inclusion splits the pullback along the identity base map.
-* `keyA`, `keyB`, `keyC` — the three steps of the computation.
-* `va3WiringInputs_hproj` — the equation itself.
--/
-
+/-! Actual finite-production projection readbacks. The generic algebraic projection and
+composition lemmas are retained unchanged; the endpoint consumes the corrected
+live input and its finite generic identification. Historical component-wiring
+lemmas requiring old ICM/full-to-finite generic identifications are not exported.
+Their exact source is preserved as verification text, not asserted here. -/
 noncomputable section
-
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 1600000
-
 namespace VasiuICM
-
 open CategoryTheory AlgebraicGeometry Limits
 open ModularCurveLiteralSemantics StandardModularFixedModelBoundary
 open StandardModularExactGenericPackage StandardModularActualGenericBoundary
-open StandardModularVa3GenericBoundaryComponent
-open StandardModularActualCoverNormalization
-open StandardModularActualExactPresentation
 
 namespace StandardModularActualProductionProjection
 
 variable {p : ℕ} {hp : p.Prime}
 
-/-! ## 1. The `𝓦`-coordinate of Deligne functoriality at the actual boundary -/
+/-! ## 1. Algebraic comparison-map readbacks
+
+The packageFamily/familyAt lemmas in this section concern the retained legacy
+algebraic package when specialized to that package. They do not certify its
+sigma-quotient branch as canonical Shimura functoriality. The final live
+production endpoint below is generic in the current transferData boundary and
+does not apply these legacy package specializations. -/
 
 theorem transportBaseChangeMap_hom_fst {E F : ReflexNumberField}
     {v : ReflexPrimeDatum E} {w : ReflexPrimeDatum F} {X : GenericShimuraVariety E v}
@@ -227,379 +176,28 @@ end Generic
 
 end StandardModularActualProductionProjection
 
-namespace StandardModularActualProduction
-
-open StandardModularActualProductionProjection
-
-namespace ActualModularProductionInput
-
-variable {p : ℕ} {hp : p.Prime} [Fact p.Prime] {five_le_p : 5 ≤ p}
+namespace StandardModularActualProduction.ActualModularProductionInput
+variable {p : ℕ} {hp : p.Prime} {five_le_p : 5 ≤ p}
 variable (M : ActualModularProductionInput p hp five_le_p)
 
-local notation "E₀" => StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase M.transferData
-
-/-! ## 2. The toric-target-to-cover comparison and Va3's generic-to-model morphism -/
-
-/-- **The toric-target-to-cover comparison `σ` of the actual production
-carrier**: Deligne functoriality from the toric-target index to the Hodge-cover
-index, followed by the projection of the functoriality pullback. -/
-def sigmaTC (M : ActualModularProductionInput p hp five_le_p) :
-    M.transferData.targetGenericShimuraVariety.carrier ⟶
-      M.transferData.coverGenericShimuraVariety.carrier :=
-  M.transferData.targetToCoverGenericFunctoriality.hom ≫
-    pullback.fst M.transferData.coverGenericShimuraVarietyAtCoverPrime.structureMorphism
-      M.transferData.targetToCoverFiniteMap.genericBaseMap
-
-theorem sigma_comp_coverFunctoriality (M : ActualModularProductionInput p hp five_le_p) :
-    sigmaTC M ≫ ((coverGenericFunctoriality
-          (actualModularBoundary (exactModularGenericPackage p hp five_le_p)) five_le_p).hom ≫
-        pullback.fst
-          ((actualModularBoundary (exactModularGenericPackage p hp five_le_p)).genericShimuraVariety
-            ModularCurveShimura.adjointGroup
-            (standardModularAdjointPrimeToPFiniteAdelicLevel p hp
-              (ModularPrincipalLevelIndex.three p hp five_le_p))
-            (.adjoint) (boundary.reflexField (.adjoint)) (basePrime p hp)).structureMorphism
-          (coverToAdjointFiniteMap (p := p) (hp := hp) five_le_p).genericBaseMap) =
-      M.transferData.targetGenericFunctoriality.hom ≫
-        pullback.fst M.transferData.baseGenericShimuraVariety.structureMorphism
-          M.transferData.genericBaseMap := by
-  have hT : ((familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) M.transferData.targetPrime).obj (.target)).carrier =
-      ((familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) (basePrime p hp)).obj (.target)).carrier := by
-    rw [StandardModularVa3Arithmetic.targetPrime_eq M.transferData]
-    rfl
-  have e1 : (coverGenericFunctoriality
-        (actualModularBoundary (exactModularGenericPackage p hp five_le_p)) five_le_p).hom ≫
-      pullback.fst
-        ((actualModularBoundary (exactModularGenericPackage p hp five_le_p)).genericShimuraVariety
-          ModularCurveShimura.adjointGroup
-          (standardModularAdjointPrimeToPFiniteAdelicLevel p hp
-            (ModularPrincipalLevelIndex.three p hp five_le_p))
-          (.adjoint) (boundary.reflexField (.adjoint)) (basePrime p hp)).structureMorphism
-        (coverToAdjointFiniteMap (p := p) (hp := hp) five_le_p).genericBaseMap =
-      eqToHom rfl ≫ (familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) (basePrime p hp)).map (.cover) (.adjoint) trivial :=
-    familyBaseChangeMap_hom_fst
-      (fun u => familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) u) (.adjoint) (.cover) _ _ _
-  have e2 : M.transferData.targetToCoverGenericFunctoriality.hom ≫
-      pullback.fst M.transferData.coverGenericShimuraVarietyAtCoverPrime.structureMorphism
-        M.transferData.targetToCoverFiniteMap.genericBaseMap =
-      eqToHom hT ≫ (familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) (basePrime p hp)).map (.target) (.cover) trivial :=
-    familyBaseChangeMap_hom_fst
-      (fun u => familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) u) (.cover) (.target) _ _ _
-  have e3 : M.transferData.targetGenericFunctoriality.hom ≫
-      pullback.fst M.transferData.baseGenericShimuraVariety.structureMorphism
-        M.transferData.genericBaseMap =
-      eqToHom hT ≫ (familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) (basePrime p hp)).map (.target) (.adjoint) trivial :=
-    familyBaseChangeMap_hom_fst
-      (fun u => familyAt (exactModularGenericPackage p hp five_le_p)
-        (boundary.reflexField (.adjoint)) u) (.adjoint) (.target) _ _ _
-  rw [sigmaTC, e2, e1, e3]
-  simp only [eqToHom_refl, Category.id_comp, Category.assoc]
-  rw [mapComp_familyAt (exactModularGenericPackage p hp five_le_p)
-    (boundary.reflexField (.adjoint)) (basePrime p hp) trivial trivial trivial]
-
-theorem sigma_comp_coverToBaseModelHom (M : ActualModularProductionInput p hp five_le_p) :
-    sigmaTC M ≫ coverToBaseModelHom
-        (actualModularBoundary (exactModularGenericPackage p hp five_le_p)) five_le_p
-        M.baseModel M.baseModel_isICM =
-      (M.transferData.targetGenericToBaseChange
-          M.transferData.targetGenericFunctoriality).hom ≫
-        pullback.fst M.transferData.baseModel.structureMorphism
-          M.transferData.arithmeticBaseMap.baseMap := by
-  rw [targetGenericToBaseChange_hom_fst, ← sigma_comp_coverFunctoriality M,
-    coverToBaseModelHom, ← Category.assoc, ← Category.assoc]
-  rfl
-
-
-
-/-! ## 3. The component machinery of Va3 6.2.3's field `C` is transparent -/
-
-/-- Va3 6.2.3's component comparison at the actual production carrier is the
-identity: the Hodge-cover component is *defined* as the transport of the target
-component along the base-changed Deligne morphism. -/
-theorem comparison_iso_inv :
-    M.va3ComponentComparisonC.comparison.iso.inv =
-      𝟙 M.va3ComponentComparisonC.targetComponent.carrier := rfl
-
-/-- The Hodge-cover component inclusion is the target-component inclusion
-followed by the base change of Deligne's finite Shimura morphism. -/
-theorem coverComponent_inclusion :
-    M.va3ComponentComparisonC.coverComponent.inclusion =
-      M.va3ComponentComparisonC.targetComponent.inclusion ≫
-        Va3FiniteGaloisBase.genericComparisonOverExtension (D := M.transferData) E₀ := rfl
-
-/-- Over the trivial reflex-generated Galois base the target component is the
-whole target generic Shimura variety, and its inclusion splits the projection of
-the pullback along the identity base map. -/
-theorem targetComponent_inclusion_fst :
-    M.va3ComponentComparisonC.targetComponent.inclusion ≫
-        pullback.fst M.transferData.targetGenericShimuraVariety.structureMorphism
-          (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-            M.transferData).base.genericMap =
-      𝟙 _ := by
-  show (𝟙 _ ≫ (selfPullbackIso
-      M.transferData.targetGenericShimuraVariety.structureMorphism).hom) ≫ _ = _
-  rw [Category.id_comp]
-  exact selfPullbackIso_hom_fst _
-
-/-- The base-changed Deligne morphism, read through the canonical cover
-comparison, is the projection of the target pullback followed by Deligne
-functoriality itself. -/
-theorem genericComparisonOverExtension_comp_canonical_inv :
-    Va3FiniteGaloisBase.genericComparisonOverExtension (D := M.transferData) E₀ ≫
-        (canonicalCoverComparison M.transferData).inv =
-      pullback.fst M.transferData.targetGenericShimuraVariety.structureMorphism
-          (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-            M.transferData).base.genericMap ≫
-        M.transferData.targetToCoverGenericFunctoriality.hom := by
-  show pullback.lift _ _ _ ≫ pullback.fst _ _ = _
-  exact pullback.lift_fst _ _ _
-
-
-/-- The defining factorization of `σ`. -/
-theorem sigmaTC_def :
-    sigmaTC M =
-      M.transferData.targetToCoverGenericFunctoriality.hom ≫
-        pullback.fst M.transferData.coverGenericShimuraVarietyAtCoverPrime.structureMorphism
-          M.transferData.targetToCoverFiniteMap.genericBaseMap := rfl
-
-/-- The cover-prime and base-prime readings of the Hodge-cover generic Shimura
-variety, and of the target-to-cover arithmetic base map, agree. -/
-theorem fst_bridge :
-    pullback.fst M.transferData.coverGenericShimuraVarietyAtCoverPrime.structureMorphism
-        M.transferData.targetToCoverFiniteMap.genericBaseMap =
-      pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
-        (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap := rfl
-
-/-- The selected integral component is the whole auxiliary source model, so its
-projection back to the Hodge-cover model is the arithmetic base-change
-projection. -/
-theorem sourceProjection_eq :
-    M.va3SourceIntegralComponentI.sourceProjection =
-      𝟙 (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).carrier ≫
-        ICMBaseChange.baseChangeProj (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.transferData.coverAllLevel.structureMorphism := rfl
-
-/-- Cancelling the identity component comparison. -/
-theorem comparison_iso_inv_comp {Z : Scheme.{0}}
-    (g : M.va3ComponentComparisonC.targetComponent.carrier ⟶ Z) :
-    M.va3ComponentComparisonC.comparison.iso.inv ≫ g = g := Category.id_comp g
-
-/-- **The generic identification of Va3 6.2.3's integral component, unfolded.**
-
-It is built from `ActualModularProductionInput.coverGenericIso` — the
-presentation's own generic identification of the Hodge-cover model — and not
-from any chosen integral-canonical-model witness.  This is the step that makes
-`va3WiringInputs_hproj` provable. -/
-theorem genericIso_hom_eq [IsIso M.va3ComponentComparisonC.coverComponent.inclusion] :
-    M.va3SourceIntegralComponentI.genericIso.hom =
-      ICMGeometry.genericFibreMap
-          (𝟙 (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).carrier) rfl ≫
-        ((ICMBaseChange.baseChangeGenericIso
-            (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)).hom ≫
-          (canonicalCoverComparison M.transferData).hom) ≫
-        inv M.va3ComponentComparisonC.coverComponent.inclusion := rfl
-
-/-! ## 4. The three steps of the computation -/
-
-/-- **Step 1**: the component machinery cancels, leaving the inverse of Deligne
-functoriality from the toric-target index to the Hodge-cover index. -/
-@[reassoc]
-theorem keyA [IsIso M.transferData.targetToCoverGenericFunctoriality.hom]
-    [IsIso M.va3ComponentComparisonC.coverComponent.inclusion] :
-    (canonicalCoverComparison M.transferData).hom ≫
-        inv M.va3ComponentComparisonC.coverComponent.inclusion ≫
-        M.va3ComponentComparisonC.targetComponent.inclusion ≫
-        pullback.fst M.transferData.targetGenericShimuraVariety.structureMorphism
-          (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-            M.transferData).base.genericMap =
-      inv M.transferData.targetToCoverGenericFunctoriality.hom := by
-  haveI : IsIso (Va3FiniteGaloisBase.genericComparisonOverExtension
-      (D := M.transferData) E₀) :=
-    genericComparisonOverExtension_isIso M.transferData inferInstance _
-  haveI : IsIso M.va3ComponentComparisonC.targetComponent.inclusion := by
-    show IsIso (𝟙 _ ≫ (selfPullbackIso
-      M.transferData.targetGenericShimuraVariety.structureMorphism).hom)
-    infer_instance
-  have hd := genericComparisonOverExtension_comp_canonical_inv M
-  have h2 : inv (Va3FiniteGaloisBase.genericComparisonOverExtension (D := M.transferData) E₀) ≫
-      pullback.fst M.transferData.targetGenericShimuraVariety.structureMorphism
-        (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-          M.transferData).base.genericMap =
-      (canonicalCoverComparison M.transferData).inv ≫
-        inv M.transferData.targetToCoverGenericFunctoriality.hom := by
-    rw [IsIso.inv_comp_eq, ← Category.assoc, hd, Category.assoc, IsIso.hom_inv_id,
-      Category.comp_id]
-  have hci_inv : inv M.va3ComponentComparisonC.coverComponent.inclusion =
-      inv (Va3FiniteGaloisBase.genericComparisonOverExtension (D := M.transferData) E₀) ≫
-        inv M.va3ComponentComparisonC.targetComponent.inclusion := by
-    apply IsIso.inv_eq_of_hom_inv_id
-    rw [coverComponent_inclusion M]
-    simp
-  rw [hci_inv, Category.assoc, IsIso.inv_hom_id_assoc, h2, Iso.hom_inv_id_assoc]
-
-/-- **Step 2**: that inverse, composed with the toric-target generic-to-model
-morphism, is the Hodge-cover generic-to-model morphism of [Va3, 6.1.2]. -/
-theorem keyB [IsIso M.transferData.targetToCoverGenericFunctoriality.hom] :
-    inv M.transferData.targetToCoverGenericFunctoriality.hom ≫
-        (M.transferData.targetGenericToBaseChange
-          M.transferData.targetGenericFunctoriality).hom ≫
+/-- The actual finite target-to-base-change projection uses exactly the
+finite generic identification in the corrected transfer data. -/
+theorem targetGenericToBaseChange_hom_fst
+    (F : M.transferData.TargetGenericFunctoriality) :
+    (M.transferData.targetGenericToBaseChange F).hom ≫
         pullback.fst M.transferData.baseModel.structureMorphism
           M.transferData.arithmeticBaseMap.baseMap =
-      pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
-        coverToBaseModelHom
-          (actualModularBoundary (exactModularGenericPackage p hp five_le_p)) five_le_p
-          M.baseModel M.baseModel_isICM := by
-  have h := sigma_comp_coverToBaseModelHom M
-  rw [sigmaTC_def, fst_bridge] at h
-  rw [← h]
-  simp only [← Category.assoc]
-  rw [IsIso.inv_hom_id, Category.id_comp]
+      (F.hom ≫ pullback.fst M.transferData.baseGenericShimuraVariety.structureMorphism
+          M.transferData.genericBaseMap) ≫
+        M.transferData.baseGenericIso.inv ≫
+          ICMGeometry.genericFibreProj M.transferData.baseModel.structureMorphism :=
+  StandardModularActualProductionProjection.targetGenericToBaseChange_hom_fst
+    M.transferData F
 
-/-- **Step 3**: the Hodge-cover generic-to-model morphism, read through the
-scalar extension to Va3's Galois base, is the generic-fibre projection of the
-auxiliary source model followed by the base-change projection and the
-normalization `ν`.  This is where
-`ActualModularProductionInput.coverGenericIso_factorization` — the compatibility
-with `CoverModelPresentation.factorization` — enters. -/
-theorem keyC :
-    (ICMBaseChange.baseChangeGenericIso
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)).hom ≫
-        pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
-        coverToBaseModelHom
-          (actualModularBoundary (exactModularGenericPackage p hp five_le_p)) five_le_p
-          M.baseModel M.baseModel_isICM =
-      ICMGeometry.genericFibreProj
-          (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).structureMorphism ≫
-        ICMBaseChange.baseChangeProj (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          M.transferData.coverAllLevel.structureMorphism ≫
-        M.transferData.coverAllLevelToBase := by
-  have hinv := baseChangeGenericIso_inv_proj
-    (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-    (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)
-  rw [M.coverGenericIso_factorization,
-    ← StandardModularVa3GenericBoundaryComponent.allLevelIso_inv_proj]
-  calc (ICMBaseChange.baseChangeGenericIso
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)).hom ≫
-        pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
-        ((StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso).inv ≫
-          ICMGeometry.genericFibreProj M.transferData.coverAllLevel.structureMorphism ≫
-            M.transferData.coverAllLevelToBase)
-      = (ICMBaseChange.baseChangeGenericIso
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)).hom ≫
-        (pullback.fst M.transferData.coverGenericShimuraVariety.structureMorphism
-            (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀).genericMap ≫
-          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso).inv ≫
-            ICMGeometry.genericFibreProj M.transferData.coverAllLevel.structureMorphism) ≫
-          M.transferData.coverAllLevelToBase := by
-        simp only [Category.assoc]
-    _ = (ICMBaseChange.baseChangeGenericIso
-          (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-          (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)).hom ≫
-        ((ICMBaseChange.baseChangeGenericIso
-            (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso M.transferData M.coverGenericIso)
-            (StandardModularVa3GenericBoundaryComponent.allLevelIso_over M.transferData M.coverGenericIso
-            M.coverGenericIso_over)).inv ≫
-          ICMGeometry.genericFibreProj (ICMBaseChange.baseChangeStruct
-              (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-              M.transferData.coverAllLevel.structureMorphism) ≫
-            ICMBaseChange.baseChangeProj
-              (Va3FiniteGaloisBase.sourceBase (D := M.transferData) E₀)
-              M.transferData.coverAllLevel.structureMorphism) ≫
-          M.transferData.coverAllLevelToBase := by rw [hinv]
-    _ = _ := by
-        simp only [Category.assoc, Iso.hom_inv_id_assoc]
-        rfl
-
-/-- **Va3 6.2.3's field `K`, remaining equation, proved at the actual modular
-production carrier.**
-
-Informal source: Va3, Lemma 6.2.3 through 3.2.14--3.2.15.  On the generic fibre
-of the selected integral component `C''_p`, the Hodge-cover normalization
-`ν : 𝓜₁ → 𝓜` agrees with the component comparison followed by Deligne's generic
-Shimura functoriality morphism into the base model.
-
-This used to be the wiring input `hproj` of `Va3WiringInputs`.  There is now no
-caller argument. -/
-theorem va3WiringInputs_hproj :
-    ICMGeometry.genericFibreProj
-          ((StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-              M.transferData).sourceComponentStructure
-            M.va3SourceIntegralComponentI.sourceComponent) ≫
-        M.va3SourceIntegralComponentI.sourceProjection ≫
-          M.transferData.coverAllLevelToBase =
-      (M.va3SourceIntegralComponentI.genericIso.hom ≫
-          M.va3ComponentComparisonC.comparison.iso.inv ≫
-          M.va3ComponentComparisonC.targetComponent.inclusion ≫
-          pullback.fst
-            M.transferData.targetGenericShimuraVariety.structureMorphism
-            (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-              M.transferData).base.genericMap ≫
-          (M.transferData.targetGenericToBaseChange
-            M.transferData.targetGenericFunctoriality).hom) ≫
-        pullback.fst M.transferData.baseModel.structureMorphism
-          M.transferData.arithmeticBaseMap.baseMap := by
-  haveI : IsIso M.transferData.targetToCoverGenericFunctoriality.hom :=
-    StandardModularActualVa3Component.toricToCover_functoriality_hom_isIso
-      (exactModularGenericPackage p hp five_le_p) M.transferData.targetToCoverFiniteMap
-      (StandardModularVa3Arithmetic.targetPrime_eq M.transferData)
-  haveI : IsIso (Va3FiniteGaloisBase.genericComparisonOverExtension
-      (D := M.transferData) E₀) :=
-    genericComparisonOverExtension_isIso M.transferData inferInstance _
-  haveI : IsIso M.va3ComponentComparisonC.targetComponent.inclusion := by
-    show IsIso (𝟙 _ ≫ (selfPullbackIso
-      M.transferData.targetGenericShimuraVariety.structureMorphism).hom)
-    infer_instance
-  haveI : IsIso M.va3ComponentComparisonC.coverComponent.inclusion := by
-    rw [coverComponent_inclusion M]; infer_instance
-  rw [sourceProjection_eq M, Category.id_comp, genericIso_hom_eq M]
-  simp only [Category.assoc]
-  rw [comparison_iso_inv_comp M, keyA_assoc M, keyB M, keyC M]
-  have hmap := ICMGeometry.genericFibreMap_proj
-    (fM := (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-      M.transferData).sourceComponentStructure M.va3SourceIntegralComponentI.sourceComponent)
-    (fN := (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).structureMorphism)
-    (𝟙 (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).carrier) rfl
-  have hid : ICMGeometry.genericFibreProj
-        ((StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-            M.transferData).sourceComponentStructure
-          M.va3SourceIntegralComponentI.sourceComponent) ≫
-      𝟙 (Va3FiniteGaloisBase.sourceModel (D := M.transferData) E₀).carrier =
-      ICMGeometry.genericFibreProj
-        ((StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase
-            M.transferData).sourceComponentStructure
-          M.va3SourceIntegralComponentI.sourceComponent) := Category.comp_id _
-  conv_rhs => rw [← Category.assoc, hmap, hid]
-
-
-end ActualModularProductionInput
-
-end StandardModularActualProduction
-
+end StandardModularActualProduction.ActualModularProductionInput
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularActualProductionProjection.familyBaseChangeMap_hom_fst
+#print axioms VasiuICM.StandardModularActualProductionProjection.mapComp_familyAt
+#print axioms VasiuICM.StandardModularActualProductionProjection.targetGenericToBaseChange_hom_fst
+#print axioms VasiuICM.StandardModularActualProduction.ActualModularProductionInput.targetGenericToBaseChange_hom_fst

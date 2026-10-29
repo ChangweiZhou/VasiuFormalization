@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricDrinfeldTripleLiftV1",
+  "source_sha256": "18c0f15f9604179aa9479986b07e00d976122e051eb292cdc05c9aa24732527f",
+  "exit_code": 0,
+  "elapsed_seconds": 8.728051223006332,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricDrinfeldTripleLiftV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricDrinfeldTripleLiftV1.log"
+}

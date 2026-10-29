@@ -1,0 +1,63 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 478,
+  "parent_commit": "PENDING_M478",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE479.md",
+      "original_sha256": "b1eb8ce813503f1c4bf691c46b542fffb425da3e817e79ac67a8be54d84fcb14",
+      "published_sha256": "b1eb8ce813503f1c4bf691c46b542fffb425da3e817e79ac67a8be54d84fcb14",
+      "git_blob": "284c130346585dab75489ab827a0d739b7b1becf"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCurveSL2AdjointInjective.lean",
+      "original_sha256": "67abfb2fecc45501cfea92597c327e7331f2918f72a9cab70f82955f28760e48",
+      "published_sha256": "67abfb2fecc45501cfea92597c327e7331f2918f72a9cab70f82955f28760e48",
+      "git_blob": "43c2a42265f9dc98c745304e9864ca5a1d80b548"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveSL2AdjointInjectiveFixedCapV1.json",
+      "original_sha256": "c00748f6b7fbd5baa29f2c7cfcb578b4314bf8b1dfd8958a668ca091edec7862",
+      "published_sha256": "8a3b881dc1eaf4884d297439758176057bea7b4ea9cb2313f7ad47e0c82c1507",
+      "git_blob": "72dbe6d4f1e5c74d0593ceeb0795bda2508dcb0d"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCurveSL2AdjointInjectiveFixedCapV1.log",
+      "original_sha256": "2e21f6604d26414334d980464466f915da05ad3bdac635361ec9ecf157b9a970",
+      "published_sha256": "2e21f6604d26414334d980464466f915da05ad3bdac635361ec9ecf157b9a970",
+      "git_blob": "45495d1bf7d7b0293bc7e8c98a0737871b3632cf"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ModularCurveSL2AdjointInjectiveOriginalV1.txt",
+      "original_sha256": "2acc36f91159bce76567ed691bd5307ea8b969d0c0ca87b773fdf7db2dfe110b",
+      "published_sha256": "2acc36f91159bce76567ed691bd5307ea8b969d0c0ca87b773fdf7db2dfe110b",
+      "git_blob": "4dedd3713fd8aaeeb673c39bdb8971bd7d6c8e4b"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ModularCurveSL2AdjointInjectiveFixedCapV1.provenance.json",
+      "original_sha256": "791bb4643d47953240e9518f9bd6158826ce82ab5a16f95f789a63066fd8efb5",
+      "published_sha256": "791bb4643d47953240e9518f9bd6158826ce82ab5a16f95f789a63066fd8efb5",
+      "git_blob": "0d4ad3bf3f578d665d5461f54ed2b3069cda77af"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveSL2AdjointInjective.json",
+      "original_sha256": "ba63e6999ad92322d51da04487fe745d93e30fdf21c1c50046f41e200183653f",
+      "published_sha256": "9dca043a126469fc3f74e0f533476cdc51534f912937752b204591b3faf899d1",
+      "git_blob": "1febfdfe0fc6327f7defe2925793a4607aa86ada"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveSL2AdjointInjective.log",
+      "original_sha256": "2e21f6604d26414334d980464466f915da05ad3bdac635361ec9ecf157b9a970",
+      "published_sha256": "2e21f6604d26414334d980464466f915da05ad3bdac635361ec9ecf157b9a970",
+      "git_blob": "45495d1bf7d7b0293bc7e8c98a0737871b3632cf"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ModularCurveSL2AdjointInjective.lean",
+      "candidate": "verification/restart3/probes/ModularCurveSL2AdjointInjectiveFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/ModularCurveSL2AdjointInjectiveFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

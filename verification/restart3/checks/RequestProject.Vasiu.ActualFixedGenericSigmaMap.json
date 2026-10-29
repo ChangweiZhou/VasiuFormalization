@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ActualFixedGenericSigmaMap",
+  "module": "RequestProject.Vasiu.ActualFixedGenericSigmaMap",
+  "source_sha256": "5905188fad67013ca7e2f0acad6f5b841eb802951c00d93f1424da3ed53e4919",
+  "exit_code": 0,
+  "elapsed_seconds": 6.919041936984286,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualFixedGenericSigmaMap.olean",
+    "RequestProject/Vasiu/ActualFixedGenericSigmaMap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ActualFixedGenericSigmaMap.log"
+}

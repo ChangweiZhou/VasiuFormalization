@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicFiniteThreePowerNodalIteration",
+  "module": "RequestProject.Vasiu.IntrinsicFiniteThreePowerNodalIteration",
+  "source_sha256": "7cd867009b48f0d6fc83d9195c829b03484a9fb63edcd916bddf88f783d6528e",
+  "exit_code": 0,
+  "elapsed_seconds": 15.668801813997561,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicFiniteThreePowerNodalIteration.olean",
+    "RequestProject/Vasiu/IntrinsicFiniteThreePowerNodalIteration.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicFiniteThreePowerNodalIteration.log"
+}

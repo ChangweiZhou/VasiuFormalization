@@ -1005,8 +1005,8 @@ end ClosureFibreRoots
 
 namespace ClosureFibreBigCellCoordinate
 
-set_option maxHeartbeats 1000000
-set_option synthInstance.maxHeartbeats 200000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 variable (p : ℕ) (hp : p.Prime)
 variable (K : Type) [Field K] [Algebra (IntLocalizedAt p hp) K]

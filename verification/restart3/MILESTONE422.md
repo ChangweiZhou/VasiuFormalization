@@ -1,0 +1,5 @@
+# M422 — Actual integral component evaluations and intrinsic torsion
+
+The intrinsic kernel-components map now takes each literal CRT evaluation to the actual ambient affine section, with exact x/y coordinate readbacks (46.06s). These sections are identified with the independently constructed native coordinate sections and their actual intrinsic third multiples are proved equal to the original identity morphism, via actual kernel lifts (8.46s). No torsion hypothesis is added.
+
+The origin-plus-eight evaluation ring isomorphism is constructed over the same integral coefficient ring (4.99s). This algebraic splitting is not yet claimed as the labeled full basis: the final finite coproduct isomorphism, prescribed P/Q/group-label joins and full product-of-graph-ideals equality are pending. Standard axioms only and unchanged fixed caps; arbitrary coefficient rings, characteristic 2 and nonreduced bases are retained. P0 and later source/healthy-regular obligations remain open. Checked/frozen locally only, publication pending approval. Failed candidates and binaries excluded.

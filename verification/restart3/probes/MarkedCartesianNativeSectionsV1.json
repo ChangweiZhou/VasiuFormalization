@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MarkedCartesianNativeSectionsV1",
+  "source_sha256": "8b694575e7ed47e1b58fad2d32a8f28acf7a42b7e69669aa9dc4ad1d6296b620",
+  "exit_code": 0,
+  "elapsed_seconds": 4.044083910994232,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MarkedCartesianNativeSectionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/MarkedCartesianNativeSectionsV1.log"
+}

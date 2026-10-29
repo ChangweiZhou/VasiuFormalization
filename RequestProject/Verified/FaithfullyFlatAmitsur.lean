@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.RingTheory.TensorProduct.Basic
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.Choose
 
 /-!
 # The Amitsur equalizer of a faithfully flat ring extension

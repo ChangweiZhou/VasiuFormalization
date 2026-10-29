@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalPrescribedThreePowerDiagram",
+  "module": "RequestProject.Vasiu.UniversalPrescribedThreePowerDiagram",
+  "source_sha256": "b846367a694e84b64c4e72dc8015131e562d81865ec26667c8b4e8a1b8400c44",
+  "exit_code": 0,
+  "elapsed_seconds": 29.606943817983847,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalPrescribedThreePowerDiagram.olean",
+    "RequestProject/Vasiu/UniversalPrescribedThreePowerDiagram.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerDiagram.log"
+}

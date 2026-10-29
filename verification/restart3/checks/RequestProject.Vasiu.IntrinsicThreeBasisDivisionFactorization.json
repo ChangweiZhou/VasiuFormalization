@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicThreeBasisDivisionFactorization",
+  "module": "RequestProject.Vasiu.IntrinsicThreeBasisDivisionFactorization",
+  "source_sha256": "8f2cd37d32b94d7b69c0830772c7ec62f67dde88d77b5246e899b3e7c6ad1897",
+  "exit_code": 0,
+  "elapsed_seconds": 9.014588034013286,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicThreeBasisDivisionFactorization.olean",
+    "RequestProject/Vasiu/IntrinsicThreeBasisDivisionFactorization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisDivisionFactorization.log"
+}

@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 466,
+  "parent_commit": "PENDING_M466",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE467.md",
+      "original_sha256": "5e6389321dd8ed55091bdf30ad627c6650d85d2273e216e5564374fff56eb059",
+      "published_sha256": "5e6389321dd8ed55091bdf30ad627c6650d85d2273e216e5564374fff56eb059",
+      "git_blob": "e4a7d97ae1202239a721aeb9857726be1898b747"
+    },
+    {
+      "path": "RequestProject/Conditional/StandardRootCorootWeightRecovery.lean",
+      "original_sha256": "d76a580b556eaa8efffb811bd87c797e04a13ff7cf34a338fac3932af8b4d1f2",
+      "published_sha256": "d76a580b556eaa8efffb811bd87c797e04a13ff7cf34a338fac3932af8b4d1f2",
+      "git_blob": "072dab2d8a0bb968a161f266853b4830202a1a57"
+    },
+    {
+      "path": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsV1.json",
+      "original_sha256": "cc57c24bab5f445aa285eab335594a2751f5c0f5e8c8d4515e16e7d09f67d4b7",
+      "published_sha256": "d35bc2061da8ba6b50b74bba0ac5f4e60b9b79320df02c48815974b002b81005",
+      "git_blob": "89c092658da69bc4b5cb838af745056447e8a265"
+    },
+    {
+      "path": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsV1.log",
+      "original_sha256": "709f95861b38c92db22091d7ef409d39d212ff3fdcfb7b4b1cac3691be814c43",
+      "published_sha256": "709f95861b38c92db22091d7ef409d39d212ff3fdcfb7b4b1cac3691be814c43",
+      "git_blob": "adeb9dd01fc29dc963035ab27c66484cb2a0f76e"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardRootCorootWeightRecovery.original.lean",
+      "original_sha256": "fd33325f09bdf3040f0d61ffa9ea51312259ceac31c7da28b58f637453632f69",
+      "published_sha256": "fd33325f09bdf3040f0d61ffa9ea51312259ceac31c7da28b58f637453632f69",
+      "git_blob": "a58b6b8cc828bc0959ef3db82b9fac9aeb9ead4e"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardRootCorootWeightRecoveryNamedImportsV1.lean.provenance.json",
+      "original_sha256": "72bdc43006f6b760978a12dba21b8b8c8960aa76ec52ec352c714086f7ec8209",
+      "published_sha256": "0ba7df99a654a50c476959c188d86561c2d38d2b577df6cbdd4d53e9a66687c0",
+      "git_blob": "4f80d22a7abce2e496144af99e460dd9afee3bd3"
+    },
+    {
+      "path": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsAxiomReadbackV1.lean",
+      "original_sha256": "aaac7342abe680bb568be2ed23a99ef7830cfc9205e8076b4f6351f4f2843c57",
+      "published_sha256": "aaac7342abe680bb568be2ed23a99ef7830cfc9205e8076b4f6351f4f2843c57",
+      "git_blob": "2a1126b096708a2d640d12db2513a68a2a0ca8c3"
+    },
+    {
+      "path": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsAxiomReadbackV1.json",
+      "original_sha256": "f15e1fd25f57de678dc6166f39d0110f1dad57f1af795b68610c00a12dbb6c77",
+      "published_sha256": "8f3738bd536a231c46b8a8508025f6e5d4bfd92470508e6f42ec98787d3ddf1f",
+      "git_blob": "bc825dddfe4d1a85d46214682b44a558fed48750"
+    },
+    {
+      "path": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsAxiomReadbackV1.log",
+      "original_sha256": "709f95861b38c92db22091d7ef409d39d212ff3fdcfb7b4b1cac3691be814c43",
+      "published_sha256": "709f95861b38c92db22091d7ef409d39d212ff3fdcfb7b4b1cac3691be814c43",
+      "git_blob": "adeb9dd01fc29dc963035ab27c66484cb2a0f76e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.StandardRootCorootWeightRecovery.json",
+      "original_sha256": "a52495a64e520027ac3bf5b4ef1d2cf29e5956d0c2de21ef1b9c4e8da796f491",
+      "published_sha256": "0c86cefee9d10897caca3c7fa025788c7fab9cba1bc88cfd53268c21e9c20b8e",
+      "git_blob": "6e8a46e8d33e9460728d8dd92c49a58d3b79aff4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.StandardRootCorootWeightRecovery.log",
+      "original_sha256": "709f95861b38c92db22091d7ef409d39d212ff3fdcfb7b4b1cac3691be814c43",
+      "published_sha256": "709f95861b38c92db22091d7ef409d39d212ff3fdcfb7b4b1cac3691be814c43",
+      "git_blob": "adeb9dd01fc29dc963035ab27c66484cb2a0f76e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Conditional/StandardRootCorootWeightRecovery.lean",
+      "candidate": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/StandardRootCorootWeightRecoveryNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeGlobalKernelOpenCoverV3",
+  "source_sha256": "6b6dd31df104eda2102770e4d45efbe5c85c6dd874b3d802a67ffe99b1f819ca",
+  "exit_code": 0,
+  "elapsed_seconds": 21.842790631984826,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeGlobalKernelOpenCoverV3.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeGlobalKernelOpenCoverV3.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreePointedGlobalExtensionV3",
+  "source_sha256": "727ca5ca6ba09152f0132c0e3571af23f55e4a9b443698b0e8649f3dab00745a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.523477521986933,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreePointedGlobalExtensionV3.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreePointedGlobalExtensionV3.log"
+}

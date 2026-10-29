@@ -1,0 +1,5 @@
+# M529 — Actual standard-marked principal-three Hodge faithfulness
+
+From equality of actual constructed standard-marked period classifiers, produced an actual integral invertible matrix A congruent to identity modulo three whose actual rational Hodge action carries J to K. The same chosen classifier variable changes give lattice/marking covariance; native lattice bases construct A, marked-thirds divisibility proves its reduction, and exact period reconstruction proves its Hodge action. No comparison, matrix, invertibility or equivariance premise is supplied.
+
+Matrix assembly candidate12.15/importer15.63 and faithfulness candidate7.55/importer10.19 passed with standard axioms under fixed limits. The failed map-one simplification candidate is excluded. This is standard marking faithfulness, not yet arbitrary residual marking/full adelic quotient injectivity, surjectivity or canonical arithmetic descent. Checked locally only; publication blocked pending fresh approval. No remote retry or compiled artifacts.

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PrincipalThreeGenericPresentationV1",
+  "source_sha256": "c0d829d1f0a1cc92ef7185d41aae04c210c5cb6984358ecd5a579d541f322d6a",
+  "exit_code": 0,
+  "elapsed_seconds": 21.708561098988866,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PrincipalThreeGenericPresentationV1.lean"
+  ],
+  "log": "verification/restart3/probes/PrincipalThreeGenericPresentationV1.log"
+}

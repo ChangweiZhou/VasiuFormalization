@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdjointModThreeScalarCorrection",
+  "module": "RequestProject.Vasiu.AdjointModThreeScalarCorrection",
+  "source_sha256": "1061e3cfe43798c18742674ce58f3810b552df291e943ff0d487cd99e5ea5800",
+  "exit_code": 0,
+  "elapsed_seconds": 5.0394428790023085,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdjointModThreeScalarCorrection.olean",
+    "RequestProject/Vasiu/AdjointModThreeScalarCorrection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdjointModThreeScalarCorrection.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassWeightedThreeDivisionScaling",
+  "module": "RequestProject.Vasiu.WeierstrassWeightedThreeDivisionScaling",
+  "source_sha256": "66d809332debf9a230bdd90b8482002ca4d98d5121fd561aa7be0dcb398520af",
+  "exit_code": 0,
+  "elapsed_seconds": 4.249313195003197,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassWeightedThreeDivisionScaling.olean",
+    "RequestProject/Vasiu/WeierstrassWeightedThreeDivisionScaling.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassWeightedThreeDivisionScaling.log"
+}

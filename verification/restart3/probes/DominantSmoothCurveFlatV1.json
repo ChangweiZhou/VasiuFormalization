@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DominantSmoothCurveFlatV1",
+  "source_sha256": "f82fa30a9ceed444608df48f6c4ea750113666123a09bfc204098147f37f044a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.222755986003904,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DominantSmoothCurveFlatV1.lean"
+  ],
+  "log": "verification/restart3/probes/DominantSmoothCurveFlatV1.log"
+}

@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.StandardModularDeckCharacter
+
+#print axioms VasiuICM.StandardModularDeckCharacter.unitsThreeSign_eq_one_iff
+#print axioms VasiuICM.StandardModularDeckCharacter.levelThreeIdeleCharacter_of_padicIntUnit
+#print axioms VasiuICM.StandardModularDeckCharacter.levelThreeIdeleCharacter_neg_one
+#print axioms VasiuICM.StandardModularDeckCharacter.standardModularDeckCharacter_eq_one_of_levelThree

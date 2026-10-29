@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FlatCoverDescentAxiomReadbackV1",
+  "source_sha256": "4e53f63706a756077ed8911419acd73a3eea3de8682de2fdc370a0004e2d2448",
+  "exit_code": 0,
+  "elapsed_seconds": 4.628850153007079,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FlatCoverDescentAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/FlatCoverDescentAxiomReadbackV1.log"
+}

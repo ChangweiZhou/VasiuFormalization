@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AE3PiLocalizationBaseNamedImportsV1",
+  "source_sha256": "67de0529a446f54142ee921339fb40777edf7d43382b32159527fec2a06ed9d2",
+  "exit_code": 0,
+  "elapsed_seconds": 6.837618724995991,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AE3PiLocalizationBaseNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/AE3PiLocalizationBaseNamedImportsV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeGoodReductionGenericGroupIsoV2",
+  "source_sha256": "85094495d51ae2d362a1d558427423862fb6ba37b601ed222034694de0493c49",
+  "exit_code": 0,
+  "elapsed_seconds": 23.1799033129937,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeGoodReductionGenericGroupIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeGoodReductionGenericGroupIsoV2.log"
+}

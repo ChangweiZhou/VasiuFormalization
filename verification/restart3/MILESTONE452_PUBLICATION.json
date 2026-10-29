@@ -1,0 +1,87 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 451,
+  "parent_commit": "PENDING_M451",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE452.md",
+      "original_sha256": "7066648ceb854dd96e9288a65fb7c1b31a4422f5a896267a75cd94c99f2f0609",
+      "published_sha256": "7066648ceb854dd96e9288a65fb7c1b31a4422f5a896267a75cd94c99f2f0609",
+      "git_blob": "202433803ed766f0f9b3d3de18f064d9ead4c082"
+    },
+    {
+      "path": "RequestProject/Concrete/AffineGroupBaseChangeTower.lean",
+      "original_sha256": "4db6126872233d59ed3a06eb64b6c28f373c5889884b3de424c2b0593f0f8c14",
+      "published_sha256": "4db6126872233d59ed3a06eb64b6c28f373c5889884b3de424c2b0593f0f8c14",
+      "git_blob": "3049c93321b05688c14f40c4f518ccee6f5164a2"
+    },
+    {
+      "path": "verification/restart3/probes/AffineGroupBaseChangeTowerFixedCapV1.json",
+      "original_sha256": "d15634cabe02596cf0b95564718bfee529b76c683ee3bb5d700e07abd37a84d3",
+      "published_sha256": "be693a2e1bd94356c50e41d19632ed05ec25a4a445c945ef7cc1e4b7327b4604",
+      "git_blob": "b82452ab46008db224f1f6addcfe27cfa8377309"
+    },
+    {
+      "path": "verification/restart3/probes/AffineGroupBaseChangeTowerFixedCapV1.log",
+      "original_sha256": "c5964cce081a13199e90d1752d90bb6d6879058c06cdd006effd96e6b183cf8f",
+      "published_sha256": "c5964cce081a13199e90d1752d90bb6d6879058c06cdd006effd96e6b183cf8f",
+      "git_blob": "1e6bcafce8e14dc690f241b8149c31240995fcb8"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AffineGroupBaseChangeTowerOriginalV1.txt",
+      "original_sha256": "37bd6b0840700539ca19d1f906a6148addbb5cb275fd041089fea37645df09a2",
+      "published_sha256": "37bd6b0840700539ca19d1f906a6148addbb5cb275fd041089fea37645df09a2",
+      "git_blob": "248cf90bdd1fd8fb6e502c6a6a47ccf3a89b57a5"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AffineGroupBaseChangeTowerFixedCapV1.provenance.json",
+      "original_sha256": "de9c1048bae54f0cfc0984d966a8a2e9a10b6d302ad63a0978c62315baa89fbb",
+      "published_sha256": "de9c1048bae54f0cfc0984d966a8a2e9a10b6d302ad63a0978c62315baa89fbb",
+      "git_blob": "b63c105d580dbe29001dca38f95cf88c5de1881c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.AffineGroupBaseChangeTower.json",
+      "original_sha256": "17a092620b1d18eaca5bd66dc156da2690dd07d93909d388c747cd6f5f61dbb6",
+      "published_sha256": "5731a5ba841821dad40b4586c13732e324b6e883832f07f5a39ed0f33eaa0ef5",
+      "git_blob": "1335c3d9af05f4834cbf70c28a1de835d3f0235d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.AffineGroupBaseChangeTower.log",
+      "original_sha256": "c5964cce081a13199e90d1752d90bb6d6879058c06cdd006effd96e6b183cf8f",
+      "published_sha256": "c5964cce081a13199e90d1752d90bb6d6879058c06cdd006effd96e6b183cf8f",
+      "git_blob": "1e6bcafce8e14dc690f241b8149c31240995fcb8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedComponentPiClosure.json",
+      "original_sha256": "598fda8b6e4bfe80be7abafdea4daf9546815d9764ba672331bf8af4bf266f8f",
+      "published_sha256": "aa8eaed947465ce1378fb14bfc91d9b6c997467c6461dc9595e0a3dfd682b5b1",
+      "git_blob": "66042554c110f15b7da2887890ef7c8c1f513e79"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedComponentPiClosure.log",
+      "original_sha256": "71ec37efa59cf6b5219ff8fd5a411577599c814fa636c6520295dee8facd6bf0",
+      "published_sha256": "71ec37efa59cf6b5219ff8fd5a411577599c814fa636c6520295dee8facd6bf0",
+      "git_blob": "b15f77a1f7d9d287f312a1b326c08746d16e6863"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedComponentMigration.json",
+      "original_sha256": "3383bc1ee375d13527593fe40eb57ff8488a67851fb484d814bf03dc32c0dfb2",
+      "published_sha256": "0b4d85e03c68da66a4ba8993e7a954d165b401c3b4fed0564ce7f2b641495a01",
+      "git_blob": "3ad752a05c8026dd56b0daefc88fa0b12ce622ac"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedComponentMigration.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Concrete/AffineGroupBaseChangeTower.lean",
+      "candidate": "verification/restart3/probes/AffineGroupBaseChangeTowerFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/AffineGroupBaseChangeTowerFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

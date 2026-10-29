@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineGroupInnerHomNaturalityV1",
+  "source_sha256": "2de203f013382424546e6d728a28f8887fd81377cf67ccc72cc82186772c1c29",
+  "exit_code": 0,
+  "elapsed_seconds": 4.178296207013773,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineGroupInnerHomNaturalityV1.lean"
+  ],
+  "log": "verification/restart3/probes/AffineGroupInnerHomNaturalityV1.log"
+}

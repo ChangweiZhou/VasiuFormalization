@@ -1,0 +1,10 @@
+'VasiuICM.StandardModularDeckLift.deckLift_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularDeckLift.coverDeterminant_deckLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularDeckLift.standardModularDeckCharacter_deckLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularDeckLift.deckLift_notMem_levelThreeCompactOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularDeckLift.deckLift_conj_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.StandardModularDeckLift.deckLift_normalizes' depends on axioms: [propext, Classical.choice, Quot.sound]

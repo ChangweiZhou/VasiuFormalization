@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualCoverUniformizationRepresentativeReadbackV1",
+  "source_sha256": "700efccde17453fea976c7c5abb67c3a7072b3ee78d16bc20243586e4823b9e3",
+  "exit_code": 0,
+  "elapsed_seconds": 10.460058680997463,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualCoverUniformizationRepresentativeReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualCoverUniformizationRepresentativeReadbackV1.log"
+}

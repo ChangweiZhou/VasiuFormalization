@@ -1,0 +1,23 @@
+{
+  "status": "source-only; not checked or applied",
+  "original_path": "vasiu-rebuilt3-20261027/RequestProject/Vasiu/StandardModularActualFiniteProduction.lean",
+  "original_preserved": "source-drafts/p0-migration/StandardModularActualFiniteProductionBeforePrincipalThreeMigration.txt",
+  "original_sha256": "d4e0cdd6e505c2a686a27b85732f237f10a5cc0e2b7c784a2971bef868c38b0c",
+  "candidate_path": "source-drafts/p0-migration/StandardModularActualFiniteProductionPrincipalThreeV2.lean",
+  "candidate_sha256": "409d38e46e0d749c4274ef238907170c287103a6ee56b71ac9e9a659817f8917",
+  "changes": [
+    "direct imports of new map-package boundary and checked principal-three presentation",
+    "actualHealthyModularBoundary exact finite branch retargeted from historical sigma package to produced principal-three package",
+    "two exact carrier readbacks and scope documentation"
+  ],
+  "unchanged": "Every ActualModularProductionInput field and transferData proof retained; source/healthy all-level EP remains explicitly supplied. Generic targets change intentionally; no conversion from old sigma input.",
+  "next_importers": [
+    "StandardModularActualSourceFiniteProduction",
+    "StandardModularActualProduction",
+    "StandardModularActualProductionProjection",
+    "StandardModularActualProductionIndex",
+    "StandardModularVa3AmbientQuasiCompact"
+  ],
+  "caveat": "Boundary still datum/base-dispatched, not a proved all-level canonical functor; canonical descent/reciprocity and healthy/source construction remain open.",
+  "diagnostic_repair": "V1 failed only hp inference in two new carrier readback statement headers; V2 explicitly supplies hp in those two abbreviation applications. All production fields/proofs remain identical."
+}

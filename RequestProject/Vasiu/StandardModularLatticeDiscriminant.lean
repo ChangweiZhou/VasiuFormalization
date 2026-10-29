@@ -1,3 +1,4 @@
+import Mathlib.Analysis.Complex.Polynomial.Basic
 import RequestProject.Vasiu.StandardModularPeriodWeierstrass
 
 /-!

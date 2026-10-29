@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointPrincipalThreePointLiftV2",
+  "source_sha256": "92fb8e43473a827010ecaf7b4afb03914d52111e5f41108687746f7462e16f00",
+  "exit_code": 0,
+  "elapsed_seconds": 6.728577658999711,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointPrincipalThreePointLiftV2.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointPrincipalThreePointLiftV2.log"
+}

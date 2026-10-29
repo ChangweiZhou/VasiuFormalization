@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularAdjointCompactnessFixedCapV1",
+  "source_sha256": "1984858c8fe2a3ffa27726ea51f691b3c038a89739c48ffd3b5cee670f2f3de2",
+  "exit_code": 0,
+  "elapsed_seconds": 20.872164197993698,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularAdjointCompactnessFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularAdjointCompactnessFixedCapV1.log"
+}

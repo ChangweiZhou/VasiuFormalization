@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 691,
+  "parent_commit": "PENDING_M691",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE692.md",
+      "original_sha256": "09b0070eb8aa1f17d525e8f20e167c51bbaf1b8992c14a21780fd8a097efb25f",
+      "published_sha256": "09b0070eb8aa1f17d525e8f20e167c51bbaf1b8992c14a21780fd8a097efb25f",
+      "git_blob": "91dcc19dadf72bc48f1bb321b25057e1931fbc3b"
+    },
+    {
+      "path": "RequestProject/Vasiu/TwoSectionEqualityFiniteAlgebra.lean",
+      "original_sha256": "b2cc59637662abf6894493ed629022357469637c1b1d5d781d9ba85fae6861f2",
+      "published_sha256": "b2cc59637662abf6894493ed629022357469637c1b1d5d781d9ba85fae6861f2",
+      "git_blob": "da296437c8cf709ef922c7e59572929410ed6378"
+    },
+    {
+      "path": "verification/restart3/probes/TwoSectionEqualityFiniteAlgebraV1.json",
+      "original_sha256": "b3ed37384e4db2d80be8d8c524b469bfea8d555947155c0ec2251186325772ba",
+      "published_sha256": "00b8784a83373e7917b469df1333b3577392b461b29828ac5b3d8b03c492d6d6",
+      "git_blob": "12203a29b55e2b4c7775dd34d4a5184cd5412a7c"
+    },
+    {
+      "path": "verification/restart3/probes/TwoSectionEqualityFiniteAlgebraV1.log",
+      "original_sha256": "a79accde122a7a7aa87ced3905b4fc319fdf2de513eac7800988905e6afae073",
+      "published_sha256": "a79accde122a7a7aa87ced3905b4fc319fdf2de513eac7800988905e6afae073",
+      "git_blob": "5b303224dfcf6216ad3215b46006d96dea44a796"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TwoSectionEqualityFiniteAlgebra.json",
+      "original_sha256": "3f65f8730ef1bdd790b04fde634434636f19fc0de581c29bba8e61683210e12a",
+      "published_sha256": "4715e5d6cd9a53f67f81c20aa16ff028d651fcc2c04e96339801d368890036a7",
+      "git_blob": "4880ba4251647875a6bc6d803fe806714b9a84b1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TwoSectionEqualityFiniteAlgebra.log",
+      "original_sha256": "a79accde122a7a7aa87ced3905b4fc319fdf2de513eac7800988905e6afae073",
+      "published_sha256": "a79accde122a7a7aa87ced3905b4fc319fdf2de513eac7800988905e6afae073",
+      "git_blob": "5b303224dfcf6216ad3215b46006d96dea44a796"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicDrinfeldLowerBasisAffineTest.lean",
+      "original_sha256": "821600f358bbdb36963ec343d41a5ef1dae51f3478b226484018589015e140f3",
+      "published_sha256": "821600f358bbdb36963ec343d41a5ef1dae51f3478b226484018589015e140f3",
+      "git_blob": "cd4ec7cf6abb7dcc7c3993a57d8cbb513dfc6c2a"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisAffineTestV2.json",
+      "original_sha256": "408377897271a130899363ad7f1afbbf8c9d9bb72e7847157bf3ec86a2e2621c",
+      "published_sha256": "01ce073c16d4d7411da67cfe91d007b41515d824dd6ded0babff07b66b67f1ba",
+      "git_blob": "0355187cac7bf43a82af6b4f3ad2db07b9e1c3c4"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisAffineTestV2.log",
+      "original_sha256": "b14c5efabb7d4f67cafe9a512207abc8980b089c3eec3464d1539ec860022e4c",
+      "published_sha256": "b14c5efabb7d4f67cafe9a512207abc8980b089c3eec3464d1539ec860022e4c",
+      "git_blob": "20cd0a186b1e11ad3bd42487b8e08934747d48aa"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicDrinfeldLowerBasisAffineTest.json",
+      "original_sha256": "e2012f7012e41c893385178dd16ff748b12312dbe99ced5f6469c8974d00999e",
+      "published_sha256": "658ee0ef8d4ade2e7e24fcd74bf4d598e413bd8737f1417e031413e4247b80e8",
+      "git_blob": "416d6e0766f83b14fc6099e5558ac5264b8b9343"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicDrinfeldLowerBasisAffineTest.log",
+      "original_sha256": "b14c5efabb7d4f67cafe9a512207abc8980b089c3eec3464d1539ec860022e4c",
+      "published_sha256": "b14c5efabb7d4f67cafe9a512207abc8980b089c3eec3464d1539ec860022e4c",
+      "git_blob": "20cd0a186b1e11ad3bd42487b8e08934747d48aa"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/TwoSectionEqualityFiniteAlgebra.lean",
+      "candidate": "verification/restart3/probes/TwoSectionEqualityFiniteAlgebraV1.lean",
+      "receipt": "verification/restart3/probes/TwoSectionEqualityFiniteAlgebraV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicDrinfeldLowerBasisAffineTest.lean",
+      "candidate": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisAffineTestV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisAffineTestV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

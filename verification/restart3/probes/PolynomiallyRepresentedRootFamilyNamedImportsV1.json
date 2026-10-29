@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PolynomiallyRepresentedRootFamilyNamedImportsV1",
+  "source_sha256": "552df381c8972134e04423e07f7bac4d7a1840ca052d4c745dce133c43154ba1",
+  "exit_code": 0,
+  "elapsed_seconds": 5.850068738000118,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PolynomiallyRepresentedRootFamilyNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/PolynomiallyRepresentedRootFamilyNamedImportsV1.log"
+}

@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 444,
+  "parent_commit": "PENDING_M444",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE445.md",
+      "original_sha256": "1d004db23b80793049389395b279aa8d9d1b20a1f2452396d488d62377d62f1f",
+      "published_sha256": "1d004db23b80793049389395b279aa8d9d1b20a1f2452396d488d62377d62f1f",
+      "git_blob": "9710bc52729696b925341e72693c554e17cc5117"
+    },
+    {
+      "path": "RequestProject/Concrete/FpqcFiniteGroupTorsor.lean",
+      "original_sha256": "a1f5cfe24c1e06463595a18600e5160bb927db4b3a8a11730ad7865b8362874f",
+      "published_sha256": "a1f5cfe24c1e06463595a18600e5160bb927db4b3a8a11730ad7865b8362874f",
+      "git_blob": "1e583be61d4d9a895d77b741040d0bc7d5a3069e"
+    },
+    {
+      "path": "verification/restart3/probes/FpqcFiniteGroupTorsorNamedImportsV1.json",
+      "original_sha256": "941d3fdd94ef0915bcb4f63c78eb971c12f992efabc7a88449b17a58019f6eb6",
+      "published_sha256": "fae771db971817bd995a7ef7355bb18b9069687ad544261f8aa8d6f79ae91a37",
+      "git_blob": "85c7b44be870a684e012bc9fc69928c57c4674a9"
+    },
+    {
+      "path": "verification/restart3/probes/FpqcFiniteGroupTorsorNamedImportsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FpqcFiniteGroupTorsor.original.lean",
+      "original_sha256": "894f884c88e3917b469e78adf489aa74d1f9937b9a4994a79e749e817e9f1e31",
+      "published_sha256": "894f884c88e3917b469e78adf489aa74d1f9937b9a4994a79e749e817e9f1e31",
+      "git_blob": "eb33715a76b058845e0864811bcaefe40c6b1f34"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FpqcFiniteGroupTorsorNamedImportsV1.provenance.json",
+      "original_sha256": "8ad5d1d48f9ae49d39f49ffa86cc4fbfb2770344634249056fed5f53eb40933b",
+      "published_sha256": "8ad5d1d48f9ae49d39f49ffa86cc4fbfb2770344634249056fed5f53eb40933b",
+      "git_blob": "69ba7849645c880540b624454c481453d6828f24"
+    },
+    {
+      "path": "verification/restart3/probes/FpqcFiniteGroupTorsorAxiomReadbackV1.lean",
+      "original_sha256": "0c4bac48b45d56b32d57957135e1689fe575928fd5a20e9449fd512deb0fb5c7",
+      "published_sha256": "0c4bac48b45d56b32d57957135e1689fe575928fd5a20e9449fd512deb0fb5c7",
+      "git_blob": "8d27cb4338542d4a1601cdc37928fb048c8352ed"
+    },
+    {
+      "path": "verification/restart3/probes/FpqcFiniteGroupTorsorAxiomReadbackV1.json",
+      "original_sha256": "322a2f216a856bb644c1ecc3ac2cc9b2170f9dc91b0af523b1c2198d679bf073",
+      "published_sha256": "858876c49e2d2abe7ea4be0eda0f26d4375bfd82cccc9661c0e90febc214c48c",
+      "git_blob": "8ac6b8c6cc150fa57a1226c2ff7ccb37538d5a58"
+    },
+    {
+      "path": "verification/restart3/probes/FpqcFiniteGroupTorsorAxiomReadbackV1.log",
+      "original_sha256": "988617fea173f06ba5c561f17540f3d5619f8b0790f361e6179d3987e1fe58d4",
+      "published_sha256": "988617fea173f06ba5c561f17540f3d5619f8b0790f361e6179d3987e1fe58d4",
+      "git_blob": "7a52b9cddf98055c0c4778b8dc19bc4af122811b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.FpqcFiniteGroupTorsor.json",
+      "original_sha256": "9c06eed566df09dbeef853b9d4b945014028402d176a43ed0178dc84d931e0fb",
+      "published_sha256": "cd0c44930ac0a674b83430dd588b56c655fdebcaf6c1a629ced5699436434544",
+      "git_blob": "3d69302fe0c82e4a47bdc9f9b64948f62621e930"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.FpqcFiniteGroupTorsor.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Concrete/FpqcFiniteGroupTorsor.lean",
+      "candidate": "verification/restart3/probes/FpqcFiniteGroupTorsorNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/FpqcFiniteGroupTorsorNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

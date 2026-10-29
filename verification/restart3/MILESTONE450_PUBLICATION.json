@@ -1,0 +1,93 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 449,
+  "parent_commit": "PENDING_M449",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE450.md",
+      "original_sha256": "30af93493299e940f258c09ee104f4c78db1f48647ec8ca26184ad33739b7d0a",
+      "published_sha256": "30af93493299e940f258c09ee104f4c78db1f48647ec8ca26184ad33739b7d0a",
+      "git_blob": "75e24ae4af81725687d39755549efcf3ad8fad34"
+    },
+    {
+      "path": "RequestProject/Conditional/AE3PiSchematicClosure.lean",
+      "original_sha256": "b57bd56149efdcb58b2dc4da19be53d7c8b2bd55aee5396d8b39483e1390958c",
+      "published_sha256": "b57bd56149efdcb58b2dc4da19be53d7c8b2bd55aee5396d8b39483e1390958c",
+      "git_blob": "ce0405b5a4e587bc2433784353d3c05514a9dbc8"
+    },
+    {
+      "path": "verification/restart3/probes/AE3PiSchematicClosureSplitV4.json",
+      "original_sha256": "98c6113fa322e754a0d235f1c5d70f2822c2e1cc0745c8a6bfcccdd171948aff",
+      "published_sha256": "cea04fc79ccaead2e93b7c1182ae4de936f3b1d0e0e60f726e62d7ebb6cd5e96",
+      "git_blob": "88e845faec0da7defb9019a22cfced186b965119"
+    },
+    {
+      "path": "verification/restart3/probes/AE3PiSchematicClosureSplitV4.log",
+      "original_sha256": "121660e3a00b199c255aae4799a923fb741f403f71a8e3a05986af3e93bdd966",
+      "published_sha256": "121660e3a00b199c255aae4799a923fb741f403f71a8e3a05986af3e93bdd966",
+      "git_blob": "176e3cdef455be6e7c8a3cbf0555a2b73b5d310f"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AE3PiSchematicClosureOriginalV1.txt",
+      "original_sha256": "ee4dbd316ac3725404af5869c41e3792cd3a1735cbb735dfb57e53ffbbadb24a",
+      "published_sha256": "ee4dbd316ac3725404af5869c41e3792cd3a1735cbb735dfb57e53ffbbadb24a",
+      "git_blob": "32aea81002a8431573ab7511b6c3d2218170c89e"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AE3PiSchematicClosureFixedCapV1.provenance.json",
+      "original_sha256": "1fc9e022027520f9aae5ac2632070f4b481fb2e2595560fccc10e81596dd47dd",
+      "published_sha256": "1fc9e022027520f9aae5ac2632070f4b481fb2e2595560fccc10e81596dd47dd",
+      "git_blob": "7e5e4eeac47b9f6ed813396b8341805027a1a051"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/AE3_PI_SCHEMATIC_CLOSURE_CLEAN_PROVENANCE_V1.json",
+      "original_sha256": "540e40c90bd8e11af7fd392fdfc0c303d343c28c1e7a38528512b73c6354b810",
+      "published_sha256": "540e40c90bd8e11af7fd392fdfc0c303d343c28c1e7a38528512b73c6354b810",
+      "git_blob": "9326c9c2037b3eafdfbff6f0e4e196b694973e6e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3PiSchematicClosure.json",
+      "original_sha256": "7c2a66ba15219e924aca1ca007745f17779a5bf34b19ffc5b7a5222c3c2624e6",
+      "published_sha256": "c325109d6e3c46446d46d05696b2b58ce5857ba443589838009ee243b84a4859",
+      "git_blob": "69baebc92d56b94271d9ed8120404887a90f65a4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3PiSchematicClosure.log",
+      "original_sha256": "121660e3a00b199c255aae4799a923fb741f403f71a8e3a05986af3e93bdd966",
+      "published_sha256": "121660e3a00b199c255aae4799a923fb741f403f71a8e3a05986af3e93bdd966",
+      "git_blob": "176e3cdef455be6e7c8a3cbf0555a2b73b5d310f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedPiClosure.json",
+      "original_sha256": "a26ba248a32bedf0cc44c3fb7e8fb451cda5c4bfa3973d9d094f43df62c1e9c0",
+      "published_sha256": "5922da1c589d157f026a12bb910d224a3a0b473a2c9ec0e04d43e33d0acbdaf0",
+      "git_blob": "0383928dc44c5f690b45f9bd55958ede2e64bc53"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedPiClosure.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3ComponentGroups.json",
+      "original_sha256": "c014a0a946ceed6c5050f3a47da2725c1d797a5646f943c2ebb14ea1b812221a",
+      "published_sha256": "bde81c685a1d8f7eeaa2f1f56aaba012500301feb02b005260e6801cbbb25d93",
+      "git_blob": "38f1a5f34957ab920a8130e170a612b11d378bfc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Conditional.AE3ComponentGroups.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Conditional/AE3PiSchematicClosure.lean",
+      "candidate": "verification/restart3/probes/AE3PiSchematicClosureSplitV4.lean",
+      "receipt": "verification/restart3/probes/AE3PiSchematicClosureSplitV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

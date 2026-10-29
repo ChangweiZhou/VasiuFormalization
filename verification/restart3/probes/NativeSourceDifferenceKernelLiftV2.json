@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeSourceDifferenceKernelLiftV2",
+  "source_sha256": "9f32a82b28ee40572ba160739bda7b14abe7f3b013b60b0e9512e6e6e05fccdb",
+  "exit_code": 0,
+  "elapsed_seconds": 7.88753208599519,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeSourceDifferenceKernelLiftV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeSourceDifferenceKernelLiftV2.log"
+}

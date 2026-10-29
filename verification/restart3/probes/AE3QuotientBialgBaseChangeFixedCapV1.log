@@ -1,0 +1,11 @@
+'VasiuICM.AffineGroupHopf.ClosedSubgroup.baseChangeQuotBialgEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AffineGroupHopf.ClosedSubgroup.transportQuotientBialgEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ScalarExtensionAlgHom.tensorMap_comul_of_baseChange_bialgHom' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ScalarExtensionAlgHom.counit_of_baseChange_bialgHom' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ScalarExtensionAlgHom.antipode_of_baseChange_bialgHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,5 +1,11 @@
 import RequestProject.Verified.TruncatedExponential
-import Mathlib
+import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
+import Mathlib.Algebra.MvPolynomial.Eval
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Algebra.Polynomial.AlgebraMap
+import Mathlib.Tactic.ApplyFun
+import Mathlib.Tactic.Ring
+import Lean.Elab.Tactic.Omega
 
 /-!
 # Matrix root one-parameter subgroups

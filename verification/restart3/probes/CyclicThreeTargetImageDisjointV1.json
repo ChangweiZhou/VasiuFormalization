@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CyclicThreeTargetImageDisjointV1",
+  "source_sha256": "00157525909f827534068a325faf6642635d2f8ea2493a24e10aa68832a22554",
+  "exit_code": 0,
+  "elapsed_seconds": 8.806849207001505,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CyclicThreeTargetImageDisjointV1.lean"
+  ],
+  "log": "verification/restart3/probes/CyclicThreeTargetImageDisjointV1.log"
+}

@@ -1,4 +1,14 @@
-import Mathlib
+import Mathlib.Analysis.Complex.RemovableSingularity
+import Mathlib.Analysis.Meromorphic.Order
+import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.Analysis.Analytic.Order
+import Mathlib.LinearAlgebra.Projectivization.Basic
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.ByContra
+import Mathlib.Tactic.Convert
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.Continuity
 import RequestProject.External.FLT.PeriodPairUniformizationDefinitions
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.Vasiu.StandardModularLatticeDiscriminant
@@ -22,8 +32,8 @@ namespace P2MW.S_PeriodPair_isUniformization_toPoint
 set_option autoImplicit false
 set_option linter.unusedSectionVars false
 set_option linter.unusedVariables false
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 6400000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 namespace Bornology
 p2m_export "Bornology" "IsBounded.subset ext induced IsBounded cobounded"

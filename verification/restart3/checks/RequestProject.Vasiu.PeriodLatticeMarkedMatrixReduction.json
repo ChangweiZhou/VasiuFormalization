@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PeriodLatticeMarkedMatrixReduction",
+  "module": "RequestProject.Vasiu.PeriodLatticeMarkedMatrixReduction",
+  "source_sha256": "b48c1b31c2282433a23402cc8dc1368e1d027b9c882eaa9dbf50a3fdc210dc2e",
+  "exit_code": 0,
+  "elapsed_seconds": 5.073186686000554,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PeriodLatticeMarkedMatrixReduction.olean",
+    "RequestProject/Vasiu/PeriodLatticeMarkedMatrixReduction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PeriodLatticeMarkedMatrixReduction.log"
+}

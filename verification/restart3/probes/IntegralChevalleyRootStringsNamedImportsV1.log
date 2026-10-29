@@ -1,0 +1,83 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:45:9: warning: unused variable `hστ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:89:5: warning: unused variable `hστ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:110:47: warning: unused variable `hr`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:240:23: warning: This simp argument is unused:
+  Polynomial.coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  simp [hcond,̵ ̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵c̵o̵e̵f̵f̵_̵C̵_̵m̵u̵l̵_̵X̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:241:23: warning: This simp argument is unused:
+  Polynomial.coeff_C_mul_X
+
+Hint: Omit it from the simp argument list.
+  simp [hcond,̵ ̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵c̵o̵e̵f̵f̵_̵C̵_̵m̵u̵l̵_̵X̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:247:25: warning: This simp argument is unused:
+  and_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hb, a̵n̵d̵_̵f̵a̵l̵s̵e̵,̵ ̵↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:247:36: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  simp only [hb, and_false,̵ ̵↓̵r̵e̵d̵u̵c̵e̵I̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:249:10: warning: This simp argument is unused:
+  ← Polynomial.sum_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵←̵ ̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵s̵u̵m̵_̵d̵e̵f̵]̵
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:276:26: warning: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  simp only [eq_comm,̵ ̵a̵n̵d̵_̵t̵r̵u̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:476:5: warning: unused variable `F`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:478:15: warning: unused variable `hdim`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralChevalleyRootStringsNamedImportsV1.lean:478:53: warning: unused variable `hsp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyCoordinatePolynomial_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyCoordinatePolynomial_degree_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyCoordinatePolynomial_coeff_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyRootFamily_eq_rootMatrixOneParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyRootCoordinateData' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyCoordinatePullback_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ChevalleyRootHomomorphismFormulaData.chevalleyRootFamily_closedImmersion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

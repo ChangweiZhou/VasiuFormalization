@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.GenericExtensionOpenReadback",
+  "module": "RequestProject.Vasiu.GenericExtensionOpenReadback",
+  "source_sha256": "3a8051351db5184bb93b127dcdb71ec2a39023252a430dbb9efa93de024287f7",
+  "exit_code": 0,
+  "elapsed_seconds": 7.141013020998798,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/GenericExtensionOpenReadback.olean",
+    "RequestProject/Vasiu/GenericExtensionOpenReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.GenericExtensionOpenReadback.log"
+}

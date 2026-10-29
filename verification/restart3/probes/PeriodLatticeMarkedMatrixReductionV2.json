@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodLatticeMarkedMatrixReductionV2",
+  "source_sha256": "b48c1b31c2282433a23402cc8dc1368e1d027b9c882eaa9dbf50a3fdc210dc2e",
+  "exit_code": 0,
+  "elapsed_seconds": 5.262142708990723,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodLatticeMarkedMatrixReductionV2.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodLatticeMarkedMatrixReductionV2.log"
+}

@@ -123,8 +123,8 @@ open WeierstrassCurve WeierstrassCurve.Affine
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 400000
-set_option maxHeartbeats 1000000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 /-! ## Coordinate transforms attached to an admissible change of variables -/
 

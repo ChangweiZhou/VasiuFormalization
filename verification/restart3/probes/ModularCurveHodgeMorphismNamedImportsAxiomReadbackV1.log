@@ -1,0 +1,17 @@
+'VasiuICM.ModularCurveShimura.h_tmul_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ModularCurveShimura.hImaginaryMatrix_eq_complexMultiplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ModularCurveShimura.hImaginaryMatrix_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ModularCurveShimura.standardHodgeComplexStructure_isWeightMinusOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ModularCurveShimura.standardSymplectic_hodge_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ModularCurveShimura.standardSymplectic_hodge_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ModularCurveShimura.standardPolarizedHodgeStructure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

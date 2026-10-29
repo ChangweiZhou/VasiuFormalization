@@ -1,0 +1,167 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 405,
+  "parent_commit": "PENDING_M405",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE406.md",
+      "original_sha256": "e757f2de881e4d471151d42fb3285dcf92f84655e76e799396f91bd96566aca4",
+      "published_sha256": "e757f2de881e4d471151d42fb3285dcf92f84655e76e799396f91bd96566aca4",
+      "git_blob": "9ffb057792f32dbb1b660238eaadb93999ee5ffe"
+    },
+    {
+      "path": "RequestProject/Vasiu/CartesianCarrierGluing.lean",
+      "original_sha256": "86c6d3c7f36c4d20150e79d5ca82c55129285f0c2f77a1da891dc994134237b0",
+      "published_sha256": "86c6d3c7f36c4d20150e79d5ca82c55129285f0c2f77a1da891dc994134237b0",
+      "git_blob": "5af5e20d5f219d6dd91f2c1612536c4ab1574383"
+    },
+    {
+      "path": "verification/restart3/probes/CartesianCarrierGluingV2.json",
+      "original_sha256": "5b14fc37c0e6299e2660844b6bcff685807f59217de08eedd8bd381a0e76d1fe",
+      "published_sha256": "c6260643aed13fd95597fb143c37d87a295e2b5d9dac6578c53ff9a2953da123",
+      "git_blob": "a08c927e12664405c36f2c85204d02dc00f618dd"
+    },
+    {
+      "path": "verification/restart3/probes/CartesianCarrierGluingV2.log",
+      "original_sha256": "d1d90d1d3a27287149e706cb9557b578bffdfb33193bade602deeef5f16eb58a",
+      "published_sha256": "d1d90d1d3a27287149e706cb9557b578bffdfb33193bade602deeef5f16eb58a",
+      "git_blob": "a26fa20f919847d3cda51dde2feb187acea2375c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CartesianCarrierGluing.json",
+      "original_sha256": "a572de11bd44b2473a98f5cba0330b93130b23a18871315ca3f44b77db377b98",
+      "published_sha256": "c18b5c1acd1e77101ada50bac9b982a3809a333fff5278c607d72b32fb38982f",
+      "git_blob": "3b325ac79e6514a2111d19320ef8abb8e9561000"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CartesianCarrierGluing.log",
+      "original_sha256": "d1d90d1d3a27287149e706cb9557b578bffdfb33193bade602deeef5f16eb58a",
+      "published_sha256": "d1d90d1d3a27287149e706cb9557b578bffdfb33193bade602deeef5f16eb58a",
+      "git_blob": "a26fa20f919847d3cda51dde2feb187acea2375c"
+    },
+    {
+      "path": "RequestProject/Vasiu/CartesianCarrierGluingSections.lean",
+      "original_sha256": "4054c51f078b4bbc03fe475fe342bb853f01522bcdea62d67561457273f23810",
+      "published_sha256": "4054c51f078b4bbc03fe475fe342bb853f01522bcdea62d67561457273f23810",
+      "git_blob": "38de24c3da25949b7b5450acc2b529ab3ca55cc2"
+    },
+    {
+      "path": "verification/restart3/probes/CartesianCarrierGluingSectionsV1.json",
+      "original_sha256": "a0715e319d0989771cf8790670b4ffce11693ed26c4849f8db8425d752adadc1",
+      "published_sha256": "ec78b6d8cc374b502135c83f9b07d33f30f4673468606f059d1f4c4ce86375ac",
+      "git_blob": "21db24147015a80556c909c1e13c725f8a0aa994"
+    },
+    {
+      "path": "verification/restart3/probes/CartesianCarrierGluingSectionsV1.log",
+      "original_sha256": "c6268a73fbddb04fa219210909a369fc84c1000abbb6f352dbad7cafba7c59d0",
+      "published_sha256": "c6268a73fbddb04fa219210909a369fc84c1000abbb6f352dbad7cafba7c59d0",
+      "git_blob": "69e1f211fa7d8035fd5e836352fce3ad975455a5"
+    },
+    {
+      "path": "RequestProject/Vasiu/MarkedCartesianComparisonUnique.lean",
+      "original_sha256": "67b8264a86c7de29351dc49998377ff1236316e8bbe1269bd3a6cb98f989976c",
+      "published_sha256": "67b8264a86c7de29351dc49998377ff1236316e8bbe1269bd3a6cb98f989976c",
+      "git_blob": "8e943e71427c5faacd0df2bbfcd70d233b9cd10c"
+    },
+    {
+      "path": "verification/restart3/probes/MarkedCartesianComparisonUniqueV2.json",
+      "original_sha256": "a21de3ba5edc0983a35ad8b5135ab2c569b64068383b50c918dad49e9cae5997",
+      "published_sha256": "43c4a8bc0500d586e25dc64f4b9934ae733a3b8f1cc79a42606404797b36bc07",
+      "git_blob": "42dae062e5943c6060d1e49ac7af3d1a7500ca45"
+    },
+    {
+      "path": "verification/restart3/probes/MarkedCartesianComparisonUniqueV2.log",
+      "original_sha256": "c7ce96ba8b7758f120d73722058a5a7108b034f5f0514e8712ac48620fc3feea",
+      "published_sha256": "c7ce96ba8b7758f120d73722058a5a7108b034f5f0514e8712ac48620fc3feea",
+      "git_blob": "fe31fbb5f51a817f8c0d8e69a4ea421bb1627c42"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCartesianMapRestriction.lean",
+      "original_sha256": "ebf3200bc90e13ef2a496fc4982188f02798823b7be2d3ab8c8de6e29e44c321",
+      "published_sha256": "ebf3200bc90e13ef2a496fc4982188f02798823b7be2d3ab8c8de6e29e44c321",
+      "git_blob": "44b7a19fdcbe34fa3ec1c425cd9b37504a2411fb"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCartesianMapRestrictionV1.json",
+      "original_sha256": "f3cc15504d20b5434d484d81c9dab8d5e37016482b8fddd5c20d4c33019f2e8d",
+      "published_sha256": "f208d0c8e91cd27cb26098cc2e74db8c9ea3b3d8047bdf1c17e6a7935f363ece",
+      "git_blob": "425a008062a7f806f9c4a292248d271839fcb72b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCartesianMapRestrictionV1.log",
+      "original_sha256": "da11365625880b63f819a74d15e79c2dbbb58a9289a2c30876b554711acd4663",
+      "published_sha256": "da11365625880b63f819a74d15e79c2dbbb58a9289a2c30876b554711acd4663",
+      "git_blob": "f70fc044a9de6070b85f1611150fb8be2f5764f3"
+    },
+    {
+      "path": "RequestProject/Concrete/LaurentPowerMap.lean",
+      "original_sha256": "5a3134d5b8fa7604ad0d17915aeac99f150a8f6411c04781ff4dc241b121697f",
+      "published_sha256": "5a3134d5b8fa7604ad0d17915aeac99f150a8f6411c04781ff4dc241b121697f",
+      "git_blob": "0df205c862f7a54ddfa73c1ac6d43b85990782fd"
+    },
+    {
+      "path": "verification/restart3/probes/LaurentPowerMapNamedImportsV1.json",
+      "original_sha256": "9d630ceb4c0a8a1568f44d62245f295b63126b3e6b743eff3b514d8e7066b5f1",
+      "published_sha256": "39fb71a991627fec23be387e4167b2c6501599839662866025e82d85235d2523",
+      "git_blob": "3a8fdab5d670f238d4a7641d281e68d09cc570db"
+    },
+    {
+      "path": "verification/restart3/probes/LaurentPowerMapNamedImportsV1.log",
+      "original_sha256": "6f104d3cdef9c01c8337cd31099385e3578caecea6c9b6cb336b3b9ad62eef1e",
+      "published_sha256": "6f104d3cdef9c01c8337cd31099385e3578caecea6c9b6cb336b3b9ad62eef1e",
+      "git_blob": "8c3aea66aeacb65e9e307b12b5fc57705e8a09e1"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/LaurentPowerMap.json",
+      "original_sha256": "26a77f254e42b06da32ac3880d32fbeb5b4b5d8314cea6f82b6bdaca579a17a6",
+      "published_sha256": "26a77f254e42b06da32ac3880d32fbeb5b4b5d8314cea6f82b6bdaca579a17a6",
+      "git_blob": "d83330ab40980fc68d3aa95986748ee79df98f7c"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/LaurentPowerMap.original.txt",
+      "original_sha256": "acadda30ef41b09fd0e4e15426a977f90cf7ea199c8fe882607a9fc2639cac6d",
+      "published_sha256": "acadda30ef41b09fd0e4e15426a977f90cf7ea199c8fe882607a9fc2639cac6d",
+      "git_blob": "bb87ab53dde7f441fbb92045ea0eab69988b59de"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.LaurentPowerMap.json",
+      "original_sha256": "dde8d8fa141d2d8a94ed3283b8732e5d712baa43c552c2e078ba3a76ea7a327e",
+      "published_sha256": "c46a049d71b7cf33d4d32d53f5de495f2946a7777e7881c21dee068f0094b4ef",
+      "git_blob": "3f5c45b5c9bca900f546daf6bea08a05fe718457"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.LaurentPowerMap.log",
+      "original_sha256": "6f104d3cdef9c01c8337cd31099385e3578caecea6c9b6cb336b3b9ad62eef1e",
+      "published_sha256": "6f104d3cdef9c01c8337cd31099385e3578caecea6c9b6cb336b3b9ad62eef1e",
+      "git_blob": "8c3aea66aeacb65e9e307b12b5fc57705e8a09e1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CartesianCarrierGluing.lean",
+      "candidate": "verification/restart3/probes/CartesianCarrierGluingV2.lean",
+      "receipt": "verification/restart3/probes/CartesianCarrierGluingV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CartesianCarrierGluingSections.lean",
+      "candidate": "verification/restart3/probes/CartesianCarrierGluingSectionsV1.lean",
+      "receipt": "verification/restart3/probes/CartesianCarrierGluingSectionsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/MarkedCartesianComparisonUnique.lean",
+      "candidate": "verification/restart3/probes/MarkedCartesianComparisonUniqueV2.lean",
+      "receipt": "verification/restart3/probes/MarkedCartesianComparisonUniqueV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalCartesianMapRestriction.lean",
+      "candidate": "verification/restart3/probes/OriginalCartesianMapRestrictionV1.lean",
+      "receipt": "verification/restart3/probes/OriginalCartesianMapRestrictionV1.json"
+    },
+    {
+      "source": "RequestProject/Concrete/LaurentPowerMap.lean",
+      "candidate": "verification/restart3/probes/LaurentPowerMapNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/LaurentPowerMapNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

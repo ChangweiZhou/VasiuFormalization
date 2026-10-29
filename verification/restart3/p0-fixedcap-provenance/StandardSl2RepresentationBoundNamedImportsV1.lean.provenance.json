@@ -1,0 +1,15 @@
+{
+  "source": "RequestProject/Conditional/StandardSl2RepresentationBound.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardSl2RepresentationBound.original.lean",
+  "original_sha256": "4e15fb1d183b1ab4a6b51eca2106b21fb2a75b6a213199fff8fdbbded1fd739a",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardSl2RepresentationBoundNamedImportsV1.lean",
+  "candidate_sha256": "d1807e1bddc0f032faa7d173739e91462592e5b920e032895b2990c0a65dc648",
+  "imports_replacing_aggregate": [
+    "Mathlib.Data.Finset.Lattice.Fold",
+    "Mathlib.Data.Int.Basic",
+    "Lean.Elab.Tactic.Omega"
+  ],
+  "change": "Only aggregate Mathlib replaced with precise finite supremum, integer and omega providers. All bodies, dimension/root-string formula and weight bound hypotheses unchanged. No options changed.",
+  "status": "source-only, not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardSl2RepresentationBoundNamedImportsAxiomReadbackV1.lean"
+}

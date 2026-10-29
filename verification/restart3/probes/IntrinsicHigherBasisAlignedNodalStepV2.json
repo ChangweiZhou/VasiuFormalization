@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicHigherBasisAlignedNodalStepV2",
+  "source_sha256": "71569f054f5e69be86471d7d456a618909ce9be39ec4f75e7f91292187a061dc",
+  "exit_code": 0,
+  "elapsed_seconds": 11.669993406976573,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicHigherBasisAlignedNodalStepV2.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicHigherBasisAlignedNodalStepV2.log"
+}

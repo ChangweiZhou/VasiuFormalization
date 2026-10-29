@@ -1,0 +1,16 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularAdjointGenericObject",
+  "original_file": "source-drafts/p0-migration/StandardModularAdjointGenericObjectOriginalV1.txt",
+  "original_sha256": "62938b51fabb7a4150d02bcd22744e2064fed182690dcb5cf1f3770125cedb62",
+  "candidate_file": "source-drafts/p0-migration/StandardModularAdjointGenericObjectNativeActionV3.lean",
+  "candidate_sha256": "8d2862db9cf74bdcd6125c8f35fa75dcf5dcd177a0e46e0cd11dabc9dc97ad0c",
+  "changes": [
+    "max2m/synth800k -> 200k/20k",
+    "six native adjoint finite quotient/deck/over-base/non-isomorphism prints",
+    "scoped Module AffineRing AffineRing pinned to native Semiring.toModule",
+    "scoped DistribMulAction AffineRing AffineRing pinned to that exact Module.toDistribMulAction projection; avoids localization self-action search, not scalar transport"
+  ],
+  "provider_review": "All explicit opened namespaces are supplied by DeckInvolution and now checked ExactGenericObjects/narrow arithmetic carrier; no old FixedModelBoundary or period-uniformization name referenced. No speculative import added.",
+  "status": "CHECKED22.12s all six endpoints standard axioms and promoted exact per parent08:22 report; importer pending",
+  "excluded": "Failed V1/V2 diagnostic code excluded from publication; original preserved as TXT provenance"
+}

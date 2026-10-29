@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdjointPrincipalThreeQuotientProjection",
+  "module": "RequestProject.Vasiu.AdjointPrincipalThreeQuotientProjection",
+  "source_sha256": "1a8e2c41e092f0eabc6b93b30832d7a765144b4cb9fed77d648945f4fba87cfa",
+  "exit_code": 0,
+  "elapsed_seconds": 11.71835432300577,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdjointPrincipalThreeQuotientProjection.olean",
+    "RequestProject/Vasiu/AdjointPrincipalThreeQuotientProjection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdjointPrincipalThreeQuotientProjection.log"
+}

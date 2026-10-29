@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntegralTorsionCoproductIsoV2",
+  "source_sha256": "a592191228451acc40fb3c367d25d1808c00f68d25519e156c82b3f541bea5d1",
+  "exit_code": 0,
+  "elapsed_seconds": 12.603066986994236,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntegralTorsionCoproductIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/IntegralTorsionCoproductIsoV2.log"
+}

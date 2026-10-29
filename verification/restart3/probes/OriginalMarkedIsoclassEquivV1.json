@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedIsoclassEquivV1",
+  "source_sha256": "063a80a3b28f5a9d0f3f0b2125664aa495d203fc94b6d60a4563796bd5a0bcc0",
+  "exit_code": 0,
+  "elapsed_seconds": 32.94745992901153,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedIsoclassEquivV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedIsoclassEquivV1.log"
+}

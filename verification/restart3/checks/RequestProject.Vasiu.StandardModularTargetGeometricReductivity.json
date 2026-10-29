@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularTargetGeometricReductivity",
+  "module": "RequestProject.Vasiu.StandardModularTargetGeometricReductivity",
+  "source_sha256": "c179e5b2e542e6adb74753b2126b47c80fee854f562c8121d9939f5789f53642",
+  "exit_code": 0,
+  "elapsed_seconds": 7.7439500549808145,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularTargetGeometricReductivity.olean",
+    "RequestProject/Vasiu/StandardModularTargetGeometricReductivity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularTargetGeometricReductivity.log"
+}

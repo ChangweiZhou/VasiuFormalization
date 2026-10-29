@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalPrescribedThreePowerGeometricPoint",
+  "module": "RequestProject.Vasiu.UniversalPrescribedThreePowerGeometricPoint",
+  "source_sha256": "caae20c343853def126dcfd6a94bce9943ef3ab3c5e36f6845c52ac301724144",
+  "exit_code": 0,
+  "elapsed_seconds": 18.439556432014797,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalPrescribedThreePowerGeometricPoint.olean",
+    "RequestProject/Vasiu/UniversalPrescribedThreePowerGeometricPoint.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerGeometricPoint.log"
+}

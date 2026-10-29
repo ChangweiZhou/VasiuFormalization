@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Conditional.FiniteLevelIntegralModels",
+  "source_sha256": "2dec5673e9d7fb76e8a6efb45158c826343271e4b2aacea2ba5457ef87e50b69",
+  "exit_code": 0,
+  "elapsed_seconds": 4.170456848994945,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/FiniteLevelIntegralModels.olean",
+    "RequestProject/Conditional/FiniteLevelIntegralModels.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.FiniteLevelIntegralModels.log"
+}

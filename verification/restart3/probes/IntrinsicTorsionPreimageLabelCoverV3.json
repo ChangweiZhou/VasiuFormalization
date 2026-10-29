@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicTorsionPreimageLabelCoverV3",
+  "source_sha256": "656e14d5d0a4a556ae6b2ad659e698627972f34f435cd4075fc6562e5e123fce",
+  "exit_code": 0,
+  "elapsed_seconds": 8.747827829996822,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicTorsionPreimageLabelCoverV3.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicTorsionPreimageLabelCoverV3.log"
+}

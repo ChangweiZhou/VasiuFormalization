@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedLimitFamily_isDrinfeldBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedLimitAbelianScheme_relativeDimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedLimitFamilyFirst_coherence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.prescribedLimitFamilySecond_coherence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

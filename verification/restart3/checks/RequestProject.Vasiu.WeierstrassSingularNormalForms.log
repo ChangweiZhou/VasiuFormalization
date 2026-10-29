@@ -1,0 +1,20 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/WeierstrassSingularNormalForms.lean:42:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassSingularShortNormalForms.cusp_origin_singular`:
+  [Invertible 2]
+  [Invertible 3]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Invertible 2] [Invertible 3] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/WeierstrassSingularNormalForms.lean:45:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassSingularShortNormalForms.node_origin_singular`:
+  [Invertible 2]
+  [Invertible 3]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Invertible 2] [Invertible 3] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.WeierstrassSingularShortNormalForms.exists_variableChange_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassSingularShortNormalForms.exists_variableChange_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

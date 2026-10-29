@@ -1,0 +1,11 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularFineLevelThreeUniversalProperty.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularFineLevelThreeUniversalProperty.original.txt",
+  "original_sha256": "cea75a2691b277d8ce4b5b7b90e360730aa1cf057416c61fc4a09575cc114e42",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularFineLevelThreeUniversalPropertyNamedImportsV1.lean",
+  "candidate_sha256": "aba983aedc4fa57d1a3572b2ee37759c5d4fec03451946d286f23d7614e3015d",
+  "added_import": "Mathlib.AlgebraicGeometry.AffineScheme",
+  "change": "Only native affine Scheme.Spec fullness provider; all original proof bodies and caps unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularFineLevelThreeUniversalPropertyNamedImportsAxiomReadbackV1.lean"
+}

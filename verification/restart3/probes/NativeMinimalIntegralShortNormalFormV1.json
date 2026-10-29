@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeMinimalIntegralShortNormalFormV1",
+  "source_sha256": "a7bc6e0ae650ddfb84fe61d66bd47f0cfe8a0f2567b2b8e3b2f14c36aae97181",
+  "exit_code": 0,
+  "elapsed_seconds": 5.050481258018408,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeMinimalIntegralShortNormalFormV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeMinimalIntegralShortNormalFormV1.log"
+}

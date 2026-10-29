@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdjointScalarPointNaturality",
+  "module": "RequestProject.Vasiu.AdjointScalarPointNaturality",
+  "source_sha256": "b14782174e5e6c51ed20c8ad86cb2aa07e591745d4391a1be3d6a3dfc510f987",
+  "exit_code": 0,
+  "elapsed_seconds": 9.391671121993568,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdjointScalarPointNaturality.olean",
+    "RequestProject/Vasiu/AdjointScalarPointNaturality.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdjointScalarPointNaturality.log"
+}

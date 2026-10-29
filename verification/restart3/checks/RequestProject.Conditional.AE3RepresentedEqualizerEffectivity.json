@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Conditional.AE3RepresentedEqualizerEffectivity",
+  "source_sha256": "e64bb6a3d23d5f318438e2ee5a18376c1eef8d2ccee90f38dc7b72475420d165",
+  "exit_code": 0,
+  "elapsed_seconds": 27.50827702600509,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/AE3RepresentedEqualizerEffectivity.olean",
+    "RequestProject/Conditional/AE3RepresentedEqualizerEffectivity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedEqualizerEffectivity.log"
+}

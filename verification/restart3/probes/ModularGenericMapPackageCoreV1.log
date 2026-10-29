@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularGenericMapPackageCore.ModularGenericMapPackage.ofSigmaPackage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularGenericMapPackageCore.principalThreeGenericMapPackage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularGenericMapPackageCore.principalThreeGenericMapPackage_coverToAdjoint_isIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

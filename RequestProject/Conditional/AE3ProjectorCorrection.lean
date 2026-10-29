@@ -1,3 +1,6 @@
+import Mathlib.Algebra.Module.LinearMap.End
+import Mathlib.Algebra.Module.Submodule.Range
+import Mathlib.Algebra.Module.Submodule.Ker
 import RequestProject.Verified.NilpotentConjugationLinearization
 
 /-!

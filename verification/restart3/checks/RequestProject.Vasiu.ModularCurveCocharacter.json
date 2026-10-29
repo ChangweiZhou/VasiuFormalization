@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ModularCurveCocharacter",
+  "module": "RequestProject.Vasiu.ModularCurveCocharacter",
+  "source_sha256": "238e4190c9170ad23e296530450056a1608fe65983508cae79972c9f0031ee45",
+  "exit_code": 0,
+  "elapsed_seconds": 10.747574912005803,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ModularCurveCocharacter.olean",
+    "RequestProject/Vasiu/ModularCurveCocharacter.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveCocharacter.log"
+}

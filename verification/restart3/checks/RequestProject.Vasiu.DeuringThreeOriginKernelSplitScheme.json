@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DeuringThreeOriginKernelSplitScheme",
+  "module": "RequestProject.Vasiu.DeuringThreeOriginKernelSplitScheme",
+  "source_sha256": "68aefcc6636ba79e178d1d350f0ee51e61eb4df4b934c861e5e8253913c1becf",
+  "exit_code": 0,
+  "elapsed_seconds": 9.120436555997003,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DeuringThreeOriginKernelSplitScheme.olean",
+    "RequestProject/Vasiu/DeuringThreeOriginKernelSplitScheme.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeOriginKernelSplitScheme.log"
+}

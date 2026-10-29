@@ -1,0 +1,9 @@
+import RequestProject.Vasiu.ModularCurveHodgeMorphism
+
+#print axioms VasiuICM.ModularCurveShimura.h_tmul_entry
+#print axioms VasiuICM.ModularCurveShimura.hImaginaryMatrix_eq_complexMultiplication
+#print axioms VasiuICM.ModularCurveShimura.hImaginaryMatrix_sq
+#print axioms VasiuICM.ModularCurveShimura.standardHodgeComplexStructure_isWeightMinusOne
+#print axioms VasiuICM.ModularCurveShimura.standardSymplectic_hodge_invariant
+#print axioms VasiuICM.ModularCurveShimura.standardSymplectic_hodge_positive
+#print axioms VasiuICM.ModularCurveShimura.standardPolarizedHodgeStructure

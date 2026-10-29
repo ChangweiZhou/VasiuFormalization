@@ -1,3 +1,5 @@
+import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.RingTheory.Bialgebra.TensorProduct
 import RequestProject.Concrete.AffineGroupHopf
 import Mathlib.RingTheory.FiniteStability
 
@@ -216,3 +218,7 @@ theorem pow_succ_Coord (G : AffineGroupHopf.{u, u} k) (m : ℕ) :
 
 end AffineGroupHopf
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.prod
+#print axioms VasiuICM.AffineGroupHopf.tensorLift
+#print axioms VasiuICM.AffineGroupHopf.hom_ext

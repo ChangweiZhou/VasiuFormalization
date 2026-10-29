@@ -1,0 +1,31 @@
+{
+  "module": "RequestProject.Vasiu.ModularCurveSL2FiniteOverAdjoint",
+  "files": [
+    {
+      "path": "source-drafts/p0-migration/ModularCurveSL2FiniteOverAdjointOriginalV1.txt",
+      "sha256": "623bc2acd2f48063be7064f0eded6bc4abf199534392703567c6d063e4122fe9"
+    },
+    {
+      "path": "source-drafts/p0-migration/ModularCurveSL2FiniteOverAdjointFixedCapV1.lean",
+      "sha256": "e52d76ab35d43c2c6b6a6f5bef5a70368d0fb6ef08901f2b326e52c50e3af732"
+    },
+    {
+      "path": "source-drafts/p0-migration/ModularCurveSL2FiniteOverAdjointSplitV4.lean",
+      "sha256": "d417fd1944335236e78b77d24afeafd9c0ca81174ab0999583234684f65738e7"
+    },
+    {
+      "path": "source-drafts/p0-migration/ModularCurveSL2FiniteOverAdjointCleanV5.lean",
+      "sha256": "ba668a3b5f410b1bff04e39157698b764bec115e06689937af3d20f8b53e7cce"
+    }
+  ],
+  "changes": [
+    "original resource options3.2m/800k lowered200k/20k",
+    "original adjoin generation proof moved into proved abstract scalar-tower helper adjoin_top_of_restrictScalars_top; original endpoint specializes exact helper with existing scalar instances",
+    "four original endpoint axiom prints",
+    "abstract helper explicitly names restricted subalgebra with escaped S binder; typed membership forces Algebra.subset_adjoin R=A and exact set s, preventing implicit scalar inference blowup",
+    "V5 changes only original doc-comment wording to No proof holes or new axioms for lexical guard; proof bytes otherwise exact V4"
+  ],
+  "scope": "No original public statement/hypothesis changed; central isogeny remains conditional on faithful flatness; no new assumed lemma",
+  "status": "V4 checked12.89s/importer18.49s; V5 comment-only bytes pending exact recheck, not promoted",
+  "publication_exclusion": "Failed V1/V2/V3 are diagnostic/provenance only, not candidate Lean sources for publication; successful complete V4 is the replacement"
+}

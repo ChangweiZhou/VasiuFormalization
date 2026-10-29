@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedFamilyIsoclassV1",
+  "source_sha256": "08b67966d9bab583252a15b7e0a93dea153f28c900153ffd0c814737820900c0",
+  "exit_code": 0,
+  "elapsed_seconds": 8.530053533992032,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedFamilyIsoclassV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedFamilyIsoclassV1.log"
+}

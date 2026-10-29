@@ -1,0 +1,7 @@
+'VasiuICM.DeuringThreeCandidate.globalExtension_punctured_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.DeuringThreeCandidate.globalKernel_punctured_preimage_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.DeuringThreeCandidate.globalKernel_twoOpenCover' depends on axioms: [propext, Classical.choice, Quot.sound]

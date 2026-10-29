@@ -1,0 +1,9 @@
+{
+  "source": "vasiu-rebuilt3-20261027/RequestProject/Concrete/FiniteGroupInvariants.lean",
+  "original_copy": "source-drafts/p0-migration/source-review-provenance/FiniteGroupInvariants.original.lean",
+  "original_sha256": "f92441444a788e290d48329c4f2db30479a5db8feef3a041d2fd0d563e378f5f",
+  "draft": "source-drafts/p0-migration/FiniteGroupInvariantsNamedImportsV1.lean",
+  "draft_sha256": "6d10331ea62bd54c1396767ec91b30c5fd1cfa4d24dd1d4a2fb1c9349bfe6817",
+  "change": "Aggregate Mathlib replaced only by Invariant.Basic (fixed subalgebra/orbit polynomial/integrality) and Noetherian.Basic (finite-module consequence). No body changes or cap overrides.",
+  "status": "source-only uncompiled"
+}

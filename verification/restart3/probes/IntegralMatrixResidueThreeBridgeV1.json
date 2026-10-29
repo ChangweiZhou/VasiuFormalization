@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntegralMatrixResidueThreeBridgeV1",
+  "source_sha256": "c9d3bd532406a58978cd255677d4f0e63467c15c4536830a351b6e0f16869fd2",
+  "exit_code": 0,
+  "elapsed_seconds": 11.999229884997476,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntegralMatrixResidueThreeBridgeV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntegralMatrixResidueThreeBridgeV1.log"
+}

@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 644,
+  "parent_commit": "PENDING_M644",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE645.md",
+      "original_sha256": "5e5510e7af829196663c2e392f0f6e245d600668bc491635b7c3d259a3d58eb4",
+      "published_sha256": "5e5510e7af829196663c2e392f0f6e245d600668bc491635b7c3d259a3d58eb4",
+      "git_blob": "5807704b9b5fddfc4725adf493e11847ba03f754"
+    },
+    {
+      "path": "RequestProject/Vasiu/CyclicThreeTargetTorsionLabelOpen.lean",
+      "original_sha256": "7c115c2f7cddd7575f850cc24f735db8754ad2fa09b476be4e248b2589cf2e7e",
+      "published_sha256": "7c115c2f7cddd7575f850cc24f735db8754ad2fa09b476be4e248b2589cf2e7e",
+      "git_blob": "11e5b0d9f2ad662c5e34f1402690897a666ab278"
+    },
+    {
+      "path": "verification/restart3/probes/CyclicThreeTargetTorsionLabelOpenV1.json",
+      "original_sha256": "460c1779f08e9eee71c457af763a0a993a844fb466b3a296ce6bc42e49eb400e",
+      "published_sha256": "93987bb91bb10b4c261134604efe437593d0ee0b0ab2224482f6f91cbca2f945",
+      "git_blob": "0e4b0498033e24119eb3180b3d0aaacf6206e741"
+    },
+    {
+      "path": "verification/restart3/probes/CyclicThreeTargetTorsionLabelOpenV1.log",
+      "original_sha256": "ae44e09b7d23f987818a657b5acea893bb4bb8786523e43979f0c7f2d8723a1d",
+      "published_sha256": "ae44e09b7d23f987818a657b5acea893bb4bb8786523e43979f0c7f2d8723a1d",
+      "git_blob": "8921a7b8dee5c7db3b5d272a35d82aca2407c12e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTargetTorsionLabelOpen.json",
+      "original_sha256": "95c0908c472b7bf2555d56249df5506357f40ef0eec8672f665eb16f458e0333",
+      "published_sha256": "8e69c9898527871a78e2faf3259dc080efcf151d304d716e46259f457df54ff5",
+      "git_blob": "e3abc6ca3eeb926e4fd6a84a90700b8cc8cb1b9d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTargetTorsionLabelOpen.log",
+      "original_sha256": "ae44e09b7d23f987818a657b5acea893bb4bb8786523e43979f0c7f2d8723a1d",
+      "published_sha256": "ae44e09b7d23f987818a657b5acea893bb4bb8786523e43979f0c7f2d8723a1d",
+      "git_blob": "8921a7b8dee5c7db3b5d272a35d82aca2407c12e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CyclicThreeTargetTorsionLabelOpen.lean",
+      "candidate": "verification/restart3/probes/CyclicThreeTargetTorsionLabelOpenV1.lean",
+      "receipt": "verification/restart3/probes/CyclicThreeTargetTorsionLabelOpenV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

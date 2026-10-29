@@ -1,0 +1,39 @@
+{
+  "module": "RequestProject.Concrete.SplitTorusBaseChange",
+  "scope": "single required source only; resource settings lowered, declarations unchanged",
+  "old_sha256": "6d0fcf3e471a68a5a4d49e2eaf50e2213ff245ae12fa785f03989c1376549ac4",
+  "new_sha256": "9dd00181b4ed9a01348b286a1b0c34c4f770f3804522a76bc50733fa60a6b293",
+  "changes": [
+    {
+      "option": "maxHeartbeats",
+      "old": 1000000,
+      "new": 200000
+    },
+    {
+      "option": "maxHeartbeats",
+      "old": 1000000,
+      "new": 200000
+    },
+    {
+      "option": "maxHeartbeats",
+      "old": 1000000,
+      "new": 200000
+    },
+    {
+      "option": "synthInstance.maxHeartbeats",
+      "old": 1000000,
+      "new": 20000
+    },
+    {
+      "option": "synthInstance.maxHeartbeats",
+      "old": 1000000,
+      "new": 20000
+    },
+    {
+      "option": "synthInstance.maxHeartbeats",
+      "old": 1000000,
+      "new": 20000
+    }
+  ],
+  "check_status": "pending"
+}

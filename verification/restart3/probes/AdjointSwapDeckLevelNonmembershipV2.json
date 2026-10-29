@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointSwapDeckLevelNonmembershipV2",
+  "source_sha256": "285c096809d1daf075dce6ce859a276b89a39113b980a3baa10c269e208e7005",
+  "exit_code": 0,
+  "elapsed_seconds": 11.681268726999406,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointSwapDeckLevelNonmembershipV2.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointSwapDeckLevelNonmembershipV2.log"
+}

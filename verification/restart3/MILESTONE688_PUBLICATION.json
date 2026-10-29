@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 687,
+  "parent_commit": "PENDING_M687",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE688.md",
+      "original_sha256": "e9b420826a4307b48c7eb4330c5b973dc098af5a0e277b48efa459f87a8f35be",
+      "published_sha256": "e9b420826a4307b48c7eb4330c5b973dc098af5a0e277b48efa459f87a8f35be",
+      "git_blob": "f0600edaedf9dcb53e2c089522b64dc09a8ea783"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicAllThreePowerExtensionFromNativeModel.lean",
+      "original_sha256": "c8177256dd54cdea56f053a71f07799b9b87fafde5b7df2aa5894fbbfee02b60",
+      "published_sha256": "c8177256dd54cdea56f053a71f07799b9b87fafde5b7df2aa5894fbbfee02b60",
+      "git_blob": "5e836a2a76c0ee5547eb03a82e2ec5d56e137377"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicAllThreePowerExtensionFromNativeModelV2.json",
+      "original_sha256": "8bf8ef3cb5389b6154633cdbcaac46d7df9d9d7d786d0620539eaf459e335283",
+      "published_sha256": "5eb6b23c63e15a0df2f7d52c2c73cad2d24f071e0c4900cdb30d2e1b025c2a6d",
+      "git_blob": "9ca65f53a70a1d04381c29853db754d8031ef019"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicAllThreePowerExtensionFromNativeModelV2.log",
+      "original_sha256": "f1aba54c2ba01759ff25b2d90c1e35aed367c7be7ac6fbbf87c95d9d26b72d12",
+      "published_sha256": "f1aba54c2ba01759ff25b2d90c1e35aed367c7be7ac6fbbf87c95d9d26b72d12",
+      "git_blob": "9c6320676bfe0b2f2d7f2facbcfbc44577b1dacc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicAllThreePowerExtensionFromNativeModel.json",
+      "original_sha256": "b87fe7994b32098bfa78353d0eb45c1e5c65274a24c1a88399bd8f2f177349c6",
+      "published_sha256": "2d012a4d5da6cba7857059f1e892c206a369101850e27a858eefdbe109ec40e4",
+      "git_blob": "8c6bc7a35e67bf2b0a591c39ba8dbdf693fa144c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicAllThreePowerExtensionFromNativeModel.log",
+      "original_sha256": "f1aba54c2ba01759ff25b2d90c1e35aed367c7be7ac6fbbf87c95d9d26b72d12",
+      "published_sha256": "f1aba54c2ba01759ff25b2d90c1e35aed367c7be7ac6fbbf87c95d9d26b72d12",
+      "git_blob": "9c6320676bfe0b2f2d7f2facbcfbc44577b1dacc"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicOriginalAbelianAllThreePowerExtension.lean",
+      "original_sha256": "1ccd4636a83a5c5bbcfb97b02a65f9faa6546a274918cc858234e077094ea1c3",
+      "published_sha256": "1ccd4636a83a5c5bbcfb97b02a65f9faa6546a274918cc858234e077094ea1c3",
+      "git_blob": "343c96d8da51d835469618ae19abfd4205b3bbf0"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicOriginalAbelianAllThreePowerExtensionV1.json",
+      "original_sha256": "bf7612f24cc0f047c6507599017ac32d4f6a50670169cfa37b1e83c6be4db43c",
+      "published_sha256": "7b30fe85543bfa37041a961803ca1145e000100904020f8dd631ef3c4307f33e",
+      "git_blob": "45cc4c4056f54d460200e67afdbb491916939a22"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicOriginalAbelianAllThreePowerExtensionV1.log",
+      "original_sha256": "c686d5ee61894a5404e8b6cf93df090313c241df6d4fd1261611a740d056243e",
+      "published_sha256": "c686d5ee61894a5404e8b6cf93df090313c241df6d4fd1261611a740d056243e",
+      "git_blob": "d4f55be7f28cdbdab6bb3138567f424862ae2fca"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicOriginalAbelianAllThreePowerExtension.json",
+      "original_sha256": "487cd97abf527c74cd7e9feb6267af98cf688dd7985ed4ccdc55263ce8fb4c92",
+      "published_sha256": "ee381efe1c1c40446783c8c0b0c57daaebb90b1013bef652e7cc585c41038082",
+      "git_blob": "b144c92ae8d7c2ea54c65d94b37fd5411be4803a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicOriginalAbelianAllThreePowerExtension.log",
+      "original_sha256": "c686d5ee61894a5404e8b6cf93df090313c241df6d4fd1261611a740d056243e",
+      "published_sha256": "c686d5ee61894a5404e8b6cf93df090313c241df6d4fd1261611a740d056243e",
+      "git_blob": "d4f55be7f28cdbdab6bb3138567f424862ae2fca"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicAllThreePowerExtensionFromNativeModel.lean",
+      "candidate": "verification/restart3/probes/IntrinsicAllThreePowerExtensionFromNativeModelV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicAllThreePowerExtensionFromNativeModelV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicOriginalAbelianAllThreePowerExtension.lean",
+      "candidate": "verification/restart3/probes/IntrinsicOriginalAbelianAllThreePowerExtensionV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicOriginalAbelianAllThreePowerExtensionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCurveIdentityBasisTransportV1",
+  "source_sha256": "3b3f0614c95b5420577c4d1e747aa83143999f570ab74afe14ac954958c21cf3",
+  "exit_code": 0,
+  "elapsed_seconds": 9.520455637015402,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCurveIdentityBasisTransportV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCurveIdentityBasisTransportV1.log"
+}

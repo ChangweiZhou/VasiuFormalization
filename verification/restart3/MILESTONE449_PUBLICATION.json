@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 448,
+  "parent_commit": "PENDING_M448",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE449.md",
+      "original_sha256": "b9e5d9ea631f3e385dd41c261f5d6ecdd86684859dfc9ca758d5a96146ac85c7",
+      "published_sha256": "b9e5d9ea631f3e385dd41c261f5d6ecdd86684859dfc9ca758d5a96146ac85c7",
+      "git_blob": "e21b6e2de5ba353c23e4cf8a827a2a061496f246"
+    },
+    {
+      "path": "RequestProject/Concrete/PiLocalizedFibre.lean",
+      "original_sha256": "ea5d38f7f8545a7957a98edde5ead7c8d9393b960afb333fe8d60ca903e735f6",
+      "published_sha256": "ea5d38f7f8545a7957a98edde5ead7c8d9393b960afb333fe8d60ca903e735f6",
+      "git_blob": "a7ce72df31e63d46e7de93e4e4b6c00bee6b0a48"
+    },
+    {
+      "path": "verification/restart3/probes/PiLocalizedFibreNamedImportsV1.json",
+      "original_sha256": "c068126778d13b08510b8916c1df2573e9fccb220f0af93e5a66c34bc3e04bc0",
+      "published_sha256": "f633848d332b6b027c3b684d882c3725a979625b3c896e84485db7c1b3cfd996",
+      "git_blob": "8cf9cb8271b0bcfd1e6b32f75e2275210d7d0cba"
+    },
+    {
+      "path": "verification/restart3/probes/PiLocalizedFibreNamedImportsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/PiLocalizedFibre.original.lean",
+      "original_sha256": "5020476b17ac8cce67023aa46d17ccc9d7b69dd45facb8e55f825d16adfb30ba",
+      "published_sha256": "5020476b17ac8cce67023aa46d17ccc9d7b69dd45facb8e55f825d16adfb30ba",
+      "git_blob": "ef4e51fe3d68cf9e1ccfb721bbfe35993c7a0c05"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/PiLocalizedFibreNamedImportsV1.provenance.json",
+      "original_sha256": "8fc45a4d1522ad567af958ad1a661a108432e2bf249d2cdadecd749464d5af05",
+      "published_sha256": "8fc45a4d1522ad567af958ad1a661a108432e2bf249d2cdadecd749464d5af05",
+      "git_blob": "592592570513339c6e8a507aa1f4ef0a4a5502ea"
+    },
+    {
+      "path": "verification/restart3/probes/PiLocalizedFibreAxiomReadbackV1.lean",
+      "original_sha256": "22a81b02359c4e6d1465d47446a53dd536093bcc86a3a3b03a1a5b86cc3a4a93",
+      "published_sha256": "22a81b02359c4e6d1465d47446a53dd536093bcc86a3a3b03a1a5b86cc3a4a93",
+      "git_blob": "bbf9570515f7e206d2b152a4b61cbea7487e9575"
+    },
+    {
+      "path": "verification/restart3/probes/PiLocalizedFibreAxiomReadbackV1.json",
+      "original_sha256": "732b374e56edd89064cdaabc8727a46beaeadabf0bbae4d76c14c7ae272a7e48",
+      "published_sha256": "e36ce13f3c09312aec58b9ca5a434984db67c83ce91857f77c4ffe7e43d5020c",
+      "git_blob": "a1b28fa0b4128d0e6f2fc3e01f94a304d9e810f0"
+    },
+    {
+      "path": "verification/restart3/probes/PiLocalizedFibreAxiomReadbackV1.log",
+      "original_sha256": "f6f64598535027f61e7096822bac67c4ec3d9541a4a97a5fe86a25aa440c54b1",
+      "published_sha256": "f6f64598535027f61e7096822bac67c4ec3d9541a4a97a5fe86a25aa440c54b1",
+      "git_blob": "8b6b5976a003d2ef261d430c94b1ff7a70f23571"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.PiLocalizedFibre.json",
+      "original_sha256": "e59dea7224bef682a3253c9099622cc8c8c9d557c711f9b10847ff5dac5eb401",
+      "published_sha256": "f97c63bf1484082503ac8928570b0da0c87f4b314d4378c4b1feea5dd6f1e9fc",
+      "git_blob": "85780b91a1b6111acb23f8b580ef172e067cefe0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.PiLocalizedFibre.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Concrete/PiLocalizedFibre.lean",
+      "candidate": "verification/restart3/probes/PiLocalizedFibreNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/PiLocalizedFibreNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

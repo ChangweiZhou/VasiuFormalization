@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 571,
+  "parent_commit": "PENDING_M571",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE572.md",
+      "original_sha256": "deffe8ce48387ae8c56e6a09f95c56ea40414eb21675d87d37d7eb48a8850fd4",
+      "published_sha256": "deffe8ce48387ae8c56e6a09f95c56ea40414eb21675d87d37d7eb48a8850fd4",
+      "git_blob": "d6d560006c423a82a410a7ee61236909c45899e1"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineGroupInnerAlgHom.lean",
+      "original_sha256": "ef885b60edbe39949b757426fd0c27b095bf75a9a1ee7eea31d8dae19d919f82",
+      "published_sha256": "ef885b60edbe39949b757426fd0c27b095bf75a9a1ee7eea31d8dae19d919f82",
+      "git_blob": "85a2ce47bd6a52874b5a65d8b3dd6a83ea8b998e"
+    },
+    {
+      "path": "verification/restart3/probes/AffineGroupInnerAlgHomV1.json",
+      "original_sha256": "49d287e00f2a0a218b94164b38174277dd71024d27579209adeea27515d91e5a",
+      "published_sha256": "fa42498dfbab6b26bf10b42e0a603f782c44bb27ee00309bca8812e17033734a",
+      "git_blob": "168e79de83d9faefa0c0e0b232dc1c3b85671e74"
+    },
+    {
+      "path": "verification/restart3/probes/AffineGroupInnerAlgHomV1.log",
+      "original_sha256": "8bac55fde4ca114868554c2e1334dcbc3215f02670dc9ad2303bc4c6e4df15e5",
+      "published_sha256": "8bac55fde4ca114868554c2e1334dcbc3215f02670dc9ad2303bc4c6e4df15e5",
+      "git_blob": "81e7753755d0d27edcd19ec926d87ea4d4623c36"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineGroupInnerAlgHom.json",
+      "original_sha256": "80c4d62c95359a38ad64a1e1214cef25e9580b1a0f0ef2dbe8d1a69b65e5903a",
+      "published_sha256": "87717689b65ca10b1dcef28f64c52c35dca53dc139f8f84a8b03c5389c7690aa",
+      "git_blob": "1535e16e685c4eddb0ccb8bdc2e4b5311adff6d5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineGroupInnerAlgHom.log",
+      "original_sha256": "8bac55fde4ca114868554c2e1334dcbc3215f02670dc9ad2303bc4c6e4df15e5",
+      "published_sha256": "8bac55fde4ca114868554c2e1334dcbc3215f02670dc9ad2303bc4c6e4df15e5",
+      "git_blob": "81e7753755d0d27edcd19ec926d87ea4d4623c36"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineGroupInnerHom.lean",
+      "original_sha256": "2a8b6992b6d6bfa1dc401ae55bd799d5887ddd1bf19b84b9279172f527c6071a",
+      "published_sha256": "2a8b6992b6d6bfa1dc401ae55bd799d5887ddd1bf19b84b9279172f527c6071a",
+      "git_blob": "ecd203f7c41e7877c8c040813249b476199343f0"
+    },
+    {
+      "path": "verification/restart3/probes/AffineGroupInnerHomV5.json",
+      "original_sha256": "b5f7c72fd9cddfbb5a69f131dbccdf63e5db5bbf2333e87335aca34c7f27b840",
+      "published_sha256": "3c71f2a2839bb8836ca0e8d178d0dadb2795020c5fd4828fdb95dd76e2195881",
+      "git_blob": "64b8b79b7b098799f92d59d26dfc89e10a733dda"
+    },
+    {
+      "path": "verification/restart3/probes/AffineGroupInnerHomV5.log",
+      "original_sha256": "40744f0bb4599009fca46c14887b0764c3292774450668b467cb94e1d84af904",
+      "published_sha256": "40744f0bb4599009fca46c14887b0764c3292774450668b467cb94e1d84af904",
+      "git_blob": "3bfd9e628a7c4230e6b4455fa9d271fe51c4a08e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineGroupInnerHom.json",
+      "original_sha256": "499bf1a731da6dd9cb9d09d0772613a595a5e1b5d1f662da74d5ed25de429670",
+      "published_sha256": "bde8c3ab32aedafa7d0c0613d133972e9847ccdb1d41874da34a48b9198f9002",
+      "git_blob": "294f192d125fe581b6e3d7607f5f2c1ca26ba59c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineGroupInnerHom.log",
+      "original_sha256": "40744f0bb4599009fca46c14887b0764c3292774450668b467cb94e1d84af904",
+      "published_sha256": "40744f0bb4599009fca46c14887b0764c3292774450668b467cb94e1d84af904",
+      "git_blob": "3bfd9e628a7c4230e6b4455fa9d271fe51c4a08e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AffineGroupInnerAlgHom.lean",
+      "candidate": "verification/restart3/probes/AffineGroupInnerAlgHomV1.lean",
+      "receipt": "verification/restart3/probes/AffineGroupInnerAlgHomV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineGroupInnerHom.lean",
+      "candidate": "verification/restart3/probes/AffineGroupInnerHomV5.lean",
+      "receipt": "verification/restart3/probes/AffineGroupInnerHomV5.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

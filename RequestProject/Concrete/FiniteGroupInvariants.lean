@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.RingTheory.Invariant.Basic
+import Mathlib.RingTheory.Noetherian.Basic
 
 /-!
 # The actual invariant algebra `A^Γ` of a finite group action, and its actual properties

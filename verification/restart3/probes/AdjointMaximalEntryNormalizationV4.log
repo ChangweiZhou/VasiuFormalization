@@ -1,0 +1,8 @@
+'VasiuICM.GL2Adjoint.exists_maximal_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.GL2Adjoint.maximal_entry_ratios_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.GL2Adjoint.inverse_entries_integral_of_det_valuation_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GL2Adjoint.exists_scalar_integral_of_adjoint_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

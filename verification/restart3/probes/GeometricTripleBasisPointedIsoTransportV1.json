@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricTripleBasisPointedIsoTransportV1",
+  "source_sha256": "c250b3802c2380d792a148ef6bff22bedfdc2506034a4345cab6e3dc8ad0cdcd",
+  "exit_code": 0,
+  "elapsed_seconds": 16.60276745300507,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricTripleBasisPointedIsoTransportV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricTripleBasisPointedIsoTransportV1.log"
+}

@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 440,
+  "parent_commit": "PENDING_M440",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE441.md",
+      "original_sha256": "9a6500581de1a13d56474db1e8a7018791081eac48e8398241b6e3fcbb2c0e98",
+      "published_sha256": "9a6500581de1a13d56474db1e8a7018791081eac48e8398241b6e3fcbb2c0e98",
+      "git_blob": "668d153a51ec7ada99c63d3879013faa9e93d68e"
+    },
+    {
+      "path": "RequestProject/Foundations/ExtensionFlatBaseChange.lean",
+      "original_sha256": "51cfc1a275e73e858b39c4f430992d13641262949c74bff41f3ada157d18f7f2",
+      "published_sha256": "51cfc1a275e73e858b39c4f430992d13641262949c74bff41f3ada157d18f7f2",
+      "git_blob": "fd5994183fcf36393afcdfc9a978585317c2df97"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapV1.json",
+      "original_sha256": "fd92b2571ad10d5f3df2d185dad1a76c7d37447ebd72ee70880d3b646e384b55",
+      "published_sha256": "4bf584978891d05b7435b57bc586cc78e6be1657f0253da9fb3280e46ca21177",
+      "git_blob": "8b1e41e9eaa5bc407eee4df8e0f65974d8863120"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ExtensionFlatBaseChange.original.lean",
+      "original_sha256": "6d11e211730c257c352d112cdb4a77166ace1907de4e7784c17ed82c4080fc75",
+      "published_sha256": "6d11e211730c257c352d112cdb4a77166ace1907de4e7784c17ed82c4080fc75",
+      "git_blob": "54a9e1aff092496d86994d193353d0cb33625856"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/ExtensionFlatBaseChangeFixedCapV1.provenance.json",
+      "original_sha256": "72987ca7c6414f8304812b7b488f4a9c1b3df8c18d537c7ea329120b34606b1d",
+      "published_sha256": "72987ca7c6414f8304812b7b488f4a9c1b3df8c18d537c7ea329120b34606b1d",
+      "git_blob": "3500eb14676985b58700ec633d49f4e7a6ca9b7d"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapAxiomReadbackV1.lean",
+      "original_sha256": "b2d4e7f1e3d8bf994e2862ffc23cb476cd81448bc0707d4d52e86489e8cdb132",
+      "published_sha256": "b2d4e7f1e3d8bf994e2862ffc23cb476cd81448bc0707d4d52e86489e8cdb132",
+      "git_blob": "7ba8a7c859c5392f98611b898684e4b0b4180c8b"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapAxiomReadbackV1.json",
+      "original_sha256": "303ed2622daaf045854692c04c03c7f333a569795b0d4b19f403374eebe1ed2b",
+      "published_sha256": "eafe0b382e6f827cc1271d8c1e6ed2820e026828cfabc456717a252bd773601e",
+      "git_blob": "0b706d61bae82f0a8f94238817487e95492d4343"
+    },
+    {
+      "path": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapAxiomReadbackV1.log",
+      "original_sha256": "72c6f5e3df9284586db8875e23332bc9fe6831a85ddbeb0b9f4ab2ce45611018",
+      "published_sha256": "72c6f5e3df9284586db8875e23332bc9fe6831a85ddbeb0b9f4ab2ce45611018",
+      "git_blob": "70c732e14f4a8d579457da48890712b8463076bd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Foundations.ExtensionFlatBaseChange.json",
+      "original_sha256": "6f2ba3d6a54dd2c58d431e102762ba61d76684a1ae76846c4869b5f393f31237",
+      "published_sha256": "17039195395c370c0c47b6281bef5d7f3e519b99afe1c03930755cdce8e88b1f",
+      "git_blob": "d76ae179bf621a9c56350a0a96fb9d3e78ed1db4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Foundations.ExtensionFlatBaseChange.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Foundations/ExtensionFlatBaseChange.lean",
+      "candidate": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/ExtensionFlatBaseChangeFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

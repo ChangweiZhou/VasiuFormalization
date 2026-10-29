@@ -16,8 +16,8 @@ namespace VasiuICM
 
 universe u v w u₂ w₂
 
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 1000000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 open scoped TensorProduct PiLocalizationBase
 open PiLocalizationBase PiLocalizedAE3Group QuotientBaseGeometry
@@ -317,3 +317,13 @@ theorem antipode_of_baseChange_bialgHom
 end ScalarExtensionAlgHom
 
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.ClosedSubgroup.baseChangeQuotBialgEquiv
+
+#print axioms VasiuICM.AffineGroupHopf.ClosedSubgroup.transportQuotientBialgEquiv
+
+#print axioms VasiuICM.ScalarExtensionAlgHom.tensorMap_comul_of_baseChange_bialgHom
+
+#print axioms VasiuICM.ScalarExtensionAlgHom.counit_of_baseChange_bialgHom
+
+#print axioms VasiuICM.ScalarExtensionAlgHom.antipode_of_baseChange_bialgHom

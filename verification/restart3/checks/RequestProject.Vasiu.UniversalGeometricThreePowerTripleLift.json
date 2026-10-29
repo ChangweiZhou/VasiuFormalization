@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalGeometricThreePowerTripleLift",
+  "module": "RequestProject.Vasiu.UniversalGeometricThreePowerTripleLift",
+  "source_sha256": "d61dcda28e0dbd3fb6948534c1db4845db914161875dcafeb1a766850fa781c2",
+  "exit_code": 0,
+  "elapsed_seconds": 15.770782686013263,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalGeometricThreePowerTripleLift.olean",
+    "RequestProject/Vasiu/UniversalGeometricThreePowerTripleLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalGeometricThreePowerTripleLift.log"
+}

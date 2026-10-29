@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import RequestProject.Conditional.AE3ComponentGroups
 import RequestProject.Conditional.AE3TorusLieCongruence
 import Mathlib.RingTheory.Noetherian.Nilpotent

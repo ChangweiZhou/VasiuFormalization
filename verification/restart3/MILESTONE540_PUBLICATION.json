@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 539,
+  "parent_commit": "PENDING_M539",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE540.md",
+      "original_sha256": "50abb14fc6d4a97872d9a7722fccd9aa0f4312bce9aeddf1e99f12bcc61b586c",
+      "published_sha256": "50abb14fc6d4a97872d9a7722fccd9aa0f4312bce9aeddf1e99f12bcc61b586c",
+      "git_blob": "8b7312f5a5eac0a20ffc608dc3d6a0818aa2e99d"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualPrincipalThreePeriodComparison.lean",
+      "original_sha256": "eada526059f91ce3057bd3253dd8cfa5b894b1f5191f64e659d30da89b84086a",
+      "published_sha256": "eada526059f91ce3057bd3253dd8cfa5b894b1f5191f64e659d30da89b84086a",
+      "git_blob": "17c74378f6d736b9e591cb81f3f08fbc5443383d"
+    },
+    {
+      "path": "verification/restart3/probes/ActualPrincipalThreePeriodComparisonV1.json",
+      "original_sha256": "eefc7cc7bb67f2a891cb6b43feb1a3d881fe365a82ca547758c03eeabcdff0fc",
+      "published_sha256": "65c328de74d419c383900e32de011ed1d605bb1e4085bfbd378898d61cbbe23b",
+      "git_blob": "14d463cd30019655a1e403e95c8e901320378115"
+    },
+    {
+      "path": "verification/restart3/probes/ActualPrincipalThreePeriodComparisonV1.log",
+      "original_sha256": "eb03617f7ba3b424b1e01f58f2cce79f2b16277e3700544765956b43e1c00a17",
+      "published_sha256": "eb03617f7ba3b424b1e01f58f2cce79f2b16277e3700544765956b43e1c00a17",
+      "git_blob": "3b80c2e72b6f3e69a42931ed23342ad187bc75fa"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ActualPrincipalThreePeriodComparison.json",
+      "original_sha256": "703d1ac56be984464b18eba6518c1be61e2c590dfe3560a7bef89451a483320a",
+      "published_sha256": "c886709caf441b0578acff89e4b9446d25d916b9c2fed53bb01f3647d4500859",
+      "git_blob": "9ef1f1bb67c2d44eb5750624c2d7f977e28c1056"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ActualPrincipalThreePeriodComparison.log",
+      "original_sha256": "eb03617f7ba3b424b1e01f58f2cce79f2b16277e3700544765956b43e1c00a17",
+      "published_sha256": "eb03617f7ba3b424b1e01f58f2cce79f2b16277e3700544765956b43e1c00a17",
+      "git_blob": "3b80c2e72b6f3e69a42931ed23342ad187bc75fa"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ActualPrincipalThreePeriodComparison.lean",
+      "candidate": "verification/restart3/probes/ActualPrincipalThreePeriodComparisonV1.lean",
+      "receipt": "verification/restart3/probes/ActualPrincipalThreePeriodComparisonV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

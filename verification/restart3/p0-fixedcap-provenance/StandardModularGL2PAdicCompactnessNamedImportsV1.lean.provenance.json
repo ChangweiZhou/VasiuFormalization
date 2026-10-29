@@ -1,0 +1,14 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularGL2PAdicCompactness.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularGL2PAdicCompactness.original.lean",
+  "original_sha256": "c5e6766d11a0a90d8f802262e8b77daa9e43c108cdcb9eb177846c31884f6466",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularGL2PAdicCompactnessNamedImportsV1.lean",
+  "candidate_sha256": "41502ae884b2831ede2e8f27eb16156cb7be6ac4c9b76da82d9b485cdccefe09",
+  "added_imports": [
+    "Mathlib.Topology.Instances.Matrix",
+    "Mathlib.Topology.Algebra.MvPolynomial"
+  ],
+  "change": "Only native matrix topology and polynomial continuity providers; all bodies/options/actual fixed-level assumptions preserved.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularGL2PAdicCompactnessNamedImportsAxiomReadbackV1.lean"
+}

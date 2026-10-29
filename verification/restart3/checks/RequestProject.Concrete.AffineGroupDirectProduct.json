@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Concrete.AffineGroupDirectProduct",
+  "source_sha256": "2b98c0e0aa268cb0a7039cd0f28aadb0b2a4eadd19ff0a24b85670f2a4f40c2a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.436110449008993,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Concrete/AffineGroupDirectProduct.olean",
+    "RequestProject/Concrete/AffineGroupDirectProduct.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Concrete.AffineGroupDirectProduct.log"
+}

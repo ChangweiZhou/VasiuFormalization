@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.StandardModularFineLevelThreeSections
+
+#print axioms VasiuICM.StandardModularFineLevelThreeScheme.sectionEquation
+#print axioms VasiuICM.StandardModularFineLevelThreeScheme.yc_add_yc
+#print axioms VasiuICM.StandardModularFineLevelThreeScheme.yc_sub_isUnit
+#print axioms VasiuICM.StandardModularFineLevelThreeScheme.xc_sub_isUnit
+#print axioms VasiuICM.StandardModularFineLevelThreeScheme.psiThree_factor

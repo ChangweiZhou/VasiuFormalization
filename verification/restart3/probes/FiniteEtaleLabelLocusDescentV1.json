@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteEtaleLabelLocusDescentV1",
+  "source_sha256": "dc186eaa45615ed1b693fd3523b95d30efed21cb7f709ebbcb195c38ed19f366",
+  "exit_code": 0,
+  "elapsed_seconds": 6.434989091998432,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteEtaleLabelLocusDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteEtaleLabelLocusDescentV1.log"
+}

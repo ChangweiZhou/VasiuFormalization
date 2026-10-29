@@ -27,7 +27,7 @@ namespace MultiplicativeAwayFromPCompactness
 
 variable {ell : ℕ} {hell : ell.Prime}
 
-set_option synthInstance.maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 noncomputable local instance localContinuousAdd
     (v : RationalAwayFromPPlaces ell) :
@@ -363,3 +363,11 @@ theorem toricTargetAwayFromPIntegralLevel_isCompactOpen :
     toricTargetAwayFromPIntegralLevel_isOpen (p := ell) (hp := hell)⟩
 
 end VasiuICM
+
+#print axioms VasiuICM.MultiplicativeAwayFromPCompactness.unitPairPoint_continuous
+
+#print axioms VasiuICM.multiplicativeAwayFromPIntegralSubgroup_isCompact
+
+#print axioms VasiuICM.toricTargetAwayFromPIntegralSubgroup_isCompact
+
+#print axioms VasiuICM.toricTargetAwayFromPIntegralLevel_isCompactOpen

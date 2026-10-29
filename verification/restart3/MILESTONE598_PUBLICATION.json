@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 597,
+  "parent_commit": "PENDING_M597",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE598.md",
+      "original_sha256": "9cdb07df5f143ab0d5122837749efe2e8de44cae19994d7593f71837d5a7eeae",
+      "published_sha256": "9cdb07df5f143ab0d5122837749efe2e8de44cae19994d7593f71837d5a7eeae",
+      "git_blob": "ce518d9a0812b519e308263763e8563dd5ef4cc1"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassSplitThreeDivisionCoefficientDivisibility.lean",
+      "original_sha256": "94390fdf7e3f490ac900b2dd856da65e41e9bffe4ada6284e9a133ca4e7387cc",
+      "published_sha256": "94390fdf7e3f490ac900b2dd856da65e41e9bffe4ada6284e9a133ca4e7387cc",
+      "git_blob": "795fc5700ff436bef413a6e136e7d0df157b755f"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassSplitThreeDivisionCoefficientDivisibilityV3.json",
+      "original_sha256": "e7a6c3fcff1a1dadab3f13911cb1efcbc5837fbeafb43ea3e7bafe324b22238f",
+      "published_sha256": "c83953f17385c08772de049280d1395c48155218f134a15716a688292e2e5acd",
+      "git_blob": "7d88911ec42cebdd4eae7488b13ccee42de2a8fe"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassSplitThreeDivisionCoefficientDivisibilityV3.log",
+      "original_sha256": "b6f8f516b70506a3b8aa616081d23d16c784c15d9c0c31ecbe554ed23246c603",
+      "published_sha256": "b6f8f516b70506a3b8aa616081d23d16c784c15d9c0c31ecbe554ed23246c603",
+      "git_blob": "8ffd9701d9e3f0dc6b2a2d44dffb7aabb78961cf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassSplitThreeDivisionCoefficientDivisibility.json",
+      "original_sha256": "f36f8350590f32772d1793b3c6e0eec9e490166c36c270a16d2260009b97a33e",
+      "published_sha256": "e7aa9c798bf8d1efdfbd510f5452fc295bee35b699126bbe0cb2d2147debdefd",
+      "git_blob": "5977e9b36448c5873e0227320b78dc92e58b2133"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassSplitThreeDivisionCoefficientDivisibility.log",
+      "original_sha256": "efc82ee1928fb42f5fc81f2b0887381d420c91d57522415b842196a79fb94dc1",
+      "published_sha256": "efc82ee1928fb42f5fc81f2b0887381d420c91d57522415b842196a79fb94dc1",
+      "git_blob": "4d6982f226c63e2dca3e23fc1aa14dd68159657e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/WeierstrassSplitThreeDivisionCoefficientDivisibility.lean",
+      "candidate": "verification/restart3/probes/WeierstrassSplitThreeDivisionCoefficientDivisibilityV3.lean",
+      "receipt": "verification/restart3/probes/WeierstrassSplitThreeDivisionCoefficientDivisibilityV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

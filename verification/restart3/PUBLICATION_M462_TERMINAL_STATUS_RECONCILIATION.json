@@ -1,0 +1,19 @@
+{
+  "milestone": 462,
+  "source": "RequestProject/Open/FlatSchematicClosureTarget.lean",
+  "source_sha256": "fedf4432d96e7f6dbe3547a5075d9d41d5376597c293d4ab2368d193947be495",
+  "verified_current_production_bytes_match_frozen_packet": true,
+  "historical_provenance_status": "V2 check active, no success/promotion claimed",
+  "chronology_correction": "The preserved provenance was written before the check. Its active-status wording is historical and superseded by the exact hash-matched terminal probe and production-module checks included in M462. This publication uses the completed promoted production source, not an unfinished candidate. Original provenance and source bytes are unchanged.",
+  "terminal_probe": {
+    "path": "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.json",
+    "exit_code": 0,
+    "elapsed_seconds": 21.879418403987074
+  },
+  "terminal_production_module": {
+    "path": "verification/restart3/checks/RequestProject.Open.FlatSchematicClosureTarget.json",
+    "exit_code": 0,
+    "elapsed_seconds": 17.00041335300193
+  },
+  "verification": "Independent cache and production-source hash comparison performed before denied-chunk retry."
+}

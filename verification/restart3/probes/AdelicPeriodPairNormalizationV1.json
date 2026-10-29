@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdelicPeriodPairNormalizationV1",
+  "source_sha256": "60806a4db7160df7a8b2fe4c9c9e6bb136634ccab8d3124e9dbbea33fd43009a",
+  "exit_code": 0,
+  "elapsed_seconds": 5.653816906007705,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdelicPeriodPairNormalizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/AdelicPeriodPairNormalizationV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Conditional.AE3RepresentedQuotientAmalgam",
+  "source_sha256": "f1fa00fdc74fce3284bdcd8d6b20157844a28200165036fc285af382fa55cc6e",
+  "exit_code": 0,
+  "elapsed_seconds": 22.6398138020013,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/AE3RepresentedQuotientAmalgam.olean",
+    "RequestProject/Conditional/AE3RepresentedQuotientAmalgam.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedQuotientAmalgam.log"
+}

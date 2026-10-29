@@ -1,0 +1,17 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/NativeAffineThreeTorsionIntegralSpecialization.lean:14:1: warning: automatically included section variable(s) unused in theorem `VasiuICM.NativeAffineThreeTorsionIntegralSpecialization.aeval_psiThree_eq_zero`:
+  [IsDomain R]
+  [IsDiscreteValuationRing R]
+  [IsFractionRing R K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] [IsDiscreteValuationRing R] [IsFractionRing R K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.NativeAffineThreeTorsionIntegralSpecialization.aeval_psiThree_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.NativeAffineThreeTorsionIntegralSpecialization.exists_integral_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.NativeAffineThreeTorsionIntegralSpecialization.exists_integral_point_in_maximalIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

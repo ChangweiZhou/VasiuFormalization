@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularAdelicPeriodComparison",
+  "module": "RequestProject.Vasiu.StandardModularAdelicPeriodComparison",
+  "source_sha256": "fe30880533c6e6da5d00380a12cc28e7a103d36deebceff4dec7133e2f68a538",
+  "exit_code": 0,
+  "elapsed_seconds": 5.830284345021937,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularAdelicPeriodComparison.olean",
+    "RequestProject/Vasiu/StandardModularAdelicPeriodComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularAdelicPeriodComparison.log"
+}

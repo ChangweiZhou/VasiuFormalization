@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AnthropicDrinfeldBasisEqualizerFixedCapV1",
+  "source_sha256": "2869e77aecae249550a8f5d9b6d75617d326763c3df680930f6bc71ebb1d1863",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5777263219933957,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AnthropicDrinfeldBasisEqualizerFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/AnthropicDrinfeldBasisEqualizerFixedCapV1.log"
+}

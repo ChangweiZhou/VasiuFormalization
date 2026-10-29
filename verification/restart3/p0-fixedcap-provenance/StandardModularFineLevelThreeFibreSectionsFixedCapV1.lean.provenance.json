@@ -1,0 +1,10 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreSections.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularFineLevelThreeFibreSections.original.txt",
+  "original_sha256": "4d4445c9473c10c7aa361310f35ec7e79778ae582fa9de0a5b1b39a2bec2d126",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularFineLevelThreeFibreSectionsFixedCapV1.lean",
+  "candidate_sha256": "bfa5b24da1460c8ecc9b6c7d5f4de6338d8d8609eae53409e7abda119b782a4e",
+  "change": "Only existing maxHeartbeats overrides lowered to200000 and synthInstance overrides to20000. All bodies/imports/attribution/hypotheses retained.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularFineLevelThreeFibreSectionsFixedCapAxiomReadbackV1.lean"
+}

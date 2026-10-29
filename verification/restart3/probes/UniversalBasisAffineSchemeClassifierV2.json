@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalBasisAffineSchemeClassifierV2",
+  "source_sha256": "6673848c1a21e5f482cc2e74bd17bef151cf82388b1a6115b61415d9539a587a",
+  "exit_code": 0,
+  "elapsed_seconds": 13.960114336019615,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalBasisAffineSchemeClassifierV2.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalBasisAffineSchemeClassifierV2.log"
+}

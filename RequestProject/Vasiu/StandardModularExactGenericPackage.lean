@@ -2,58 +2,38 @@ import RequestProject.Vasiu.StandardModularAdjointGenericObject
 import RequestProject.Vasiu.StandardModularExactGenericIndices
 
 /-!
-# The fixed modular generic package at the exact production indices
+# Legacy sigma-invariant algebraic package at the modular index labels
 
-Informal source references.
+Semantic correction (2026-10-29): this file packages concrete schemes and
+finite algebraic morphisms. The `.adjoint` branch of
+`exactModularGenericPackage` is `Spec R^σ`, with the degree-two invariant-ring
+map from `Spec R`. It is NOT established as the canonical Shimura scheme or
+the canonical cover-to-adjoint morphism for the original principal-three
+PGL₂ datum and level.
 
-* `Va3_src/Va3_2003.tex`, §3.2.7(2) (the adjoint replacement
-  `(G₁,X₁,H₁) ↦ (G₁^{ad},X₁^{ad},H₁^{ad})`) and §3.2.7(3) (the toric-part
-  replacement `(G₁,X₁,H₁) ↦ (G₁ × 𝔾ₘ, X₁ × {pt}, H₁ × H^{tor})`).
-* `Va3_src/Va3_2003.tex`, Lemma 6.2.3 and
-  `Vasiu_integral_models_streamlined.tex`, §8.1, which consume the three
-  generic objects and the two finite morphisms between them.
+The checked native quotient projection for that level is bijective, whereas
+the actual invariant-ring map has an explicit pair of distinct complex points
+with equal image. The checked commuting-comparison obstruction therefore
+rules out identifying these maps through compatible complex comparisons.
+It does not rule out an unrelated bare set equivalence or a bare
+`CanonicalModelAlgebraicUniformization` certificate: those types do not impose
+this cross-group functoriality square.
 
-`StandardModularExactGenericIndices` freezes the three exact indices consumed by
-the modular `M1` path and proves that they are pairwise distinct although their
-reflex fields and reflex primes agree.  `StandardModularExactGenericObjects` and
-`StandardModularAdjointGenericObject` construct the three actual generic Shimura
-schemes at those indices.  This module packages exactly those objects and
-exactly the morphisms between them that the transfer consumes — nothing else:
-
-* `ModularGenericPackage` — the **smallest fixed modular generic package**: the
-  Hodge-cover, adjoint and toric-target generic Shimura schemes over the modular
-  arithmetic generic base, together with their arithmetic structure morphisms,
-  the toric-target-to-cover morphism (an isomorphism) and the cover-to-adjoint
-  morphism (integral, and **not** an isomorphism).
-* `exactModularGenericPackage` — the actual package at the exact production
-  levels, for `p ≥ 5`.  Its toric comparison is an isomorphism by the class-set
-  theorem `ℚ^× \ 𝔸_f^× / H^{tor} = {1}`
-  (`StandardModularExactGenericObjects.targetToCoverHom_isIso`), not by any
-  identification of indices; its cover-to-adjoint morphism is the actual
-  degree-two quotient by the deck involution, which is proved *not* to be an
-  isomorphism.
-* `targetToAdjoint` and its properties — the composite finite morphism from the
-  toric target to the adjoint object, again not an isomorphism.
-* `no_common_carrier_for_cover_and_adjoint` — **no** generic object can serve as
-  both the cover and the adjoint object compatibly with the actual quotient
-  morphism.  This is the precise sense in which the index-blind assignment
-  audited in `StandardModularHeckeBoundaryLevelAudit` cannot represent the
-  adjoint replacement.
-
-Why this is a *package* and not a `ModelGeometryBoundary`.  A
-`ModelGeometryBoundary` must produce a generic morphism for **every** finite map
-of Shimura quadruples, i.e. for every ordered pair of data; for the modular
-production that would in particular require a morphism from the adjoint object
-back to the Hodge cover, which has no mathematical counterpart (the covering is
-a proper quotient, `coverToAdjointHom_not_isIso`).  Rather than manufacture such
-values, the transfer-relevant data are specialized here to the three indices
-that are actually consumed.
+All declarations and proof bodies below are retained. In particular the
+integral and non-isomorphism results remain valid for the chosen sigma
+quotient. The field `coverToAdjoint_not_isIso` is a restriction of this legacy
+algebraic package, not a necessary property of the original adjoint Shimura
+projection. Distinct datum indices alone do not prohibit an isomorphic
+comparison. The cover representability and toric class-set results are not
+withdrawn. Canonical/source-faithful production of the disputed adjoint branch
+must use a corrected object/map and an actual commuting comparison; no Va3
+adjoint-replacement conclusion is supplied by this package.
 -/
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 2000000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 namespace VasiuICM
 namespace StandardModularExactGenericPackage
@@ -67,36 +47,34 @@ variable (p : ℕ) (hp : p.Prime)
 
 /-! ## The package -/
 
-/-- **The smallest fixed modular generic package.**
+/-- **The retained sigma-quotient algebraic package (not a canonical adjoint package).**
 
-It carries exactly the three actual generic Shimura schemes at the exact
+It carries three chosen algebraic schemes, stored in `GenericShimuraVariety` records, at the
 production indices of `StandardModularExactGenericIndices`, their arithmetic
 structure morphisms (inside the `GenericShimuraVariety` records), and the two
 actual finite morphisms among them:
 
-* the toric-target-to-cover morphism of Va3 §3.2.7(3), required to be an
+* the chosen toric-target-to-cover morphism, required to be an
   isomorphism — the scheme-level form of the toric class-set computation;
-* the cover-to-adjoint morphism of Va3 §3.2.7(2), required to be integral and
-  required **not** to be an isomorphism, so that no instance of this package can
-  degenerate to the index-blind identification. -/
+* the chosen cover-to-invariant-quotient morphism, required to be integral and
+  non-isomorphic. This is a property of this legacy package, not of the
+  original principal-three adjoint Shimura projection. -/
 structure ModularGenericPackage where
   /-- The actual Hodge-cover generic Shimura scheme at the exact cover level. -/
   coverObject : GenericShimuraVariety (boundary.reflexField (.adjoint)) (basePrime p hp)
-  /-- The actual adjoint generic Shimura scheme at the exact image level. -/
+  /-- The chosen `.adjoint`-labelled algebraic scheme; canonical identification
+  at the original adjoint level is not supplied by this field. -/
   adjointObject : GenericShimuraVariety (boundary.reflexField (.adjoint)) (basePrime p hp)
   /-- The actual toric-target generic Shimura scheme at the exact product
   level. -/
   targetObject : GenericShimuraVariety (boundary.reflexField (.adjoint)) (basePrime p hp)
-  /-- The cover object carries the healthy-regular class of the arithmetic
-  base. -/
+  /-- The cover record uses the explicitly specified smooth test class. -/
   coverObject_testClass : coverObject.testClass =
     ICMGeometry.HealthyRegularTestClass.smoothTestClass (basePrime p hp).localRing
-  /-- The adjoint object carries the healthy-regular class of the arithmetic
-  base. -/
+  /-- The adjoint-labelled record uses the explicitly specified smooth test class. -/
   adjointObject_testClass : adjointObject.testClass =
     ICMGeometry.HealthyRegularTestClass.smoothTestClass (basePrime p hp).localRing
-  /-- The toric-target object carries the healthy-regular class of the
-  arithmetic base. -/
+  /-- The target record uses the explicitly specified smooth test class. -/
   targetObject_testClass : targetObject.testClass =
     ICMGeometry.HealthyRegularTestClass.smoothTestClass (basePrime p hp).localRing
   /-- **[Va3, 3.2.7(3)]** the actual toric-target-to-cover morphism. -/
@@ -107,16 +85,18 @@ structure ModularGenericPackage where
   /-- It is an isomorphism: the toric factor contributes only its class set,
   which is a singleton at the exact production level. -/
   targetToCover_isIso : IsIso targetToCover
-  /-- **[Va3, 3.2.7(2)]** the actual cover-to-adjoint morphism. -/
+  /-- The chosen cover-to-`.adjoint` algebraic morphism; not a certified
+  realization of the Va3 adjoint replacement. -/
   coverToAdjoint : coverObject.carrier ⟶ adjointObject.carrier
   /-- It is a morphism over the modular arithmetic generic base. -/
   coverToAdjoint_over : coverToAdjoint ≫ adjointObject.structureMorphism =
     coverObject.structureMorphism
-  /-- It is integral, as Va3 §2.4 pro-finiteness requires of a finite Shimura
-  morphism. -/
+  /-- Integrality of the chosen algebraic morphism. Integrality alone does not
+  identify it with the source-cited Shimura morphism. -/
   coverToAdjoint_integral : IsIntegralHom coverToAdjoint
-  /-- It is **not** an isomorphism: the adjoint object is a proper quotient of
-  the Hodge cover, so no instance of this package identifies the two indices. -/
+  /-- It is not an isomorphism, by this package's explicit requirement. For
+  `exactModularGenericPackage` this concerns the proper sigma quotient, not
+  the original principal-three adjoint projection. -/
   coverToAdjoint_not_isIso : ¬ IsIso coverToAdjoint
 
 namespace ModularGenericPackage
@@ -135,8 +115,8 @@ def targetToCoverIso : P.targetObject.carrier ≅ P.coverObject.carrier :=
 @[simp] theorem targetToCoverIso_hom : P.targetToCoverIso.hom = P.targetToCover := rfl
 
 /-- **The composite finite morphism from the toric target to the adjoint
-object**, which is the map Va3 Lemma 6.2.3 obtains by composing the toric-part
-replacement with the adjoint replacement. -/
+object** of this algebraic package. No identification with the
+source-cited Va3 composite is supplied for its sigma-quotient branch. -/
 def targetToAdjoint : P.targetObject.carrier ⟶ P.adjointObject.carrier :=
   P.targetToCover ≫ P.coverToAdjoint
 
@@ -193,7 +173,7 @@ theorem no_retraction_coverToAdjoint
 
 end ModularGenericPackage
 
-/-! ## The actual package at the exact production levels -/
+/-! ## The legacy algebraic package at the recorded index labels -/
 
 variable (hp5 : 5 ≤ p)
 
@@ -204,13 +184,13 @@ theorem coverToAdjointHom_isIntegralHom : IsIntegralHom coverToAdjointHom := by
   intro x
   exact Algebra.IsIntegral.isIntegral (R := adjointSubalgebra) x
 
-/-- **The actual modular generic package at the exact production indices**, for
+/-- **The legacy algebraic package assigned to the modular index labels**, for
 `p ≥ 5`.
 
 * cover: the fine level-three modular scheme `Spec R` at the exact `GL₂` level
   `GL₂(ℤ_p)K^p(3)`;
-* adjoint: `Spec R^σ`, the deck-invariant quotient, at the exact `PGL₂` image
-  level;
+* `.adjoint` label: `Spec R^σ`, the deck-invariant quotient, NOT a certified
+  canonical realization at the original PGL₂ principal-three level;
 * toric target: the class-set disjoint union of copies of the cover, at the
   exact `GL₂ × 𝔾ₘ` product level;
 * toric-target-to-cover: the codiagonal, an isomorphism by the class-set
@@ -267,3 +247,9 @@ theorem exactModularGenericPackage_universal_property (T : CommRingCat)
 
 end StandardModularExactGenericPackage
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularExactGenericPackage.exactModularGenericPackage
+
+#print axioms VasiuICM.StandardModularExactGenericPackage.exactModularGenericPackage_deck_invariant
+
+#print axioms VasiuICM.StandardModularExactGenericPackage.exactModularGenericPackage_universal_property

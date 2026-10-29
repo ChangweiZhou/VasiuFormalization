@@ -198,7 +198,7 @@ noncomputable def ExactTargetHasReductiveGeometricFibres
         IsNaturallyUnipotentVia (targetFibreEquiv p hp K) H →
         H = AffineGroupHopf.ClosedSubgroup.trivialSubgroup G
 
-set_option maxHeartbeats 800000 in
+set_option maxHeartbeats 200000 in
 /-- The exact integral target `GL₂ × Gₘ/ℤ_(p)` has smooth connected
 reductive geometric fibres. -/
 theorem exactTarget_hasReductiveGeometricFibres

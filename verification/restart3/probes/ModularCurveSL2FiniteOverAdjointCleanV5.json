@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModularCurveSL2FiniteOverAdjointCleanV5",
+  "source_sha256": "ba668a3b5f410b1bff04e39157698b764bec115e06689937af3d20f8b53e7cce",
+  "exit_code": 0,
+  "elapsed_seconds": 14.574285875991336,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModularCurveSL2FiniteOverAdjointCleanV5.lean"
+  ],
+  "log": "verification/restart3/probes/ModularCurveSL2FiniteOverAdjointCleanV5.log"
+}

@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 692,
+  "parent_commit": "PENDING_M692",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE693.md",
+      "original_sha256": "b95d217b1190d64b5836faf87a88e71708557c00421443cbd7b70a9d8ec5fadb",
+      "published_sha256": "b95d217b1190d64b5836faf87a88e71708557c00421443cbd7b70a9d8ec5fadb",
+      "git_blob": "e699d70552ae3e41e873d96e7425e9fb4e05793e"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeInvertibleMultiplicationSurjective.lean",
+      "original_sha256": "ca6df1d405ad8e03180b4b91a569685566631a321fd89d36a53ad53190994c8f",
+      "published_sha256": "ca6df1d405ad8e03180b4b91a569685566631a321fd89d36a53ad53190994c8f",
+      "git_blob": "17d0c10042afad1753f4d4f6648f6b989cf72005"
+    },
+    {
+      "path": "verification/restart3/probes/NativeInvertibleMultiplicationSurjectiveV2.json",
+      "original_sha256": "97e54877ab4b4e1b235310b6d4c7a94de5a60fba26ab0f67dfd65b7c60c1b5cc",
+      "published_sha256": "49cac4fc185bf622798bc3ac5584cad5bcef5e323fe3036ad473521a5c6699c7",
+      "git_blob": "8dfae0eb355dfa0d6279856e00f01853100d11d1"
+    },
+    {
+      "path": "verification/restart3/probes/NativeInvertibleMultiplicationSurjectiveV2.log",
+      "original_sha256": "b09632d76bfb1bc75e4b97d2a83054d8bc1b37e617b9e6b73901b98117a3f8b4",
+      "published_sha256": "b09632d76bfb1bc75e4b97d2a83054d8bc1b37e617b9e6b73901b98117a3f8b4",
+      "git_blob": "3afe197e472538098810b213927ac52d07894aa6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeInvertibleMultiplicationSurjective.json",
+      "original_sha256": "6e6cf675c3e57a290695fc7346b664bbfa877b5c7fe8b90b4fd9ad5a8a6bc423",
+      "published_sha256": "08d89db17205ffaf767baa9f3bdbd17ee2817b249565d86dc6cd52513b48a4fc",
+      "git_blob": "59520866ef888cf0d9dfe438a7f6f6bef4aede53"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeInvertibleMultiplicationSurjective.log",
+      "original_sha256": "b09632d76bfb1bc75e4b97d2a83054d8bc1b37e617b9e6b73901b98117a3f8b4",
+      "published_sha256": "b09632d76bfb1bc75e4b97d2a83054d8bc1b37e617b9e6b73901b98117a3f8b4",
+      "git_blob": "3afe197e472538098810b213927ac52d07894aa6"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeGeometricMultiplicationSectionLift.lean",
+      "original_sha256": "bc2f8fc06bbd61e53f4c44fb1c7302dc20355ca4d28a05290aa36ee801eb634a",
+      "published_sha256": "bc2f8fc06bbd61e53f4c44fb1c7302dc20355ca4d28a05290aa36ee801eb634a",
+      "git_blob": "56f98a6e1b2981bfd062b6c4a26c550def01def9"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGeometricMultiplicationSectionLiftV1.json",
+      "original_sha256": "99bdf83cb1f7c9ce2ef3ad20a18dda097b7f0f82ce5cf66f1e1cf8fbfd7f20b6",
+      "published_sha256": "43c82b9e52f34bc46603fb71e324217197e0b59bf68350d964fba964154c8d40",
+      "git_blob": "e8c37caa23788d62fb1b3c6bef72d8784d21bed1"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGeometricMultiplicationSectionLiftV1.log",
+      "original_sha256": "a08318aa340b13c56409c59c07073c38816ebfe44ee1d1dd1d6d60e43b041e16",
+      "published_sha256": "a08318aa340b13c56409c59c07073c38816ebfe44ee1d1dd1d6d60e43b041e16",
+      "git_blob": "e7eca2673cdb300d721ba01e48dd08b41b4080af"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGeometricMultiplicationSectionLift.json",
+      "original_sha256": "cab2c8ccf2cf6067cb9302227e0ae221cb213625713f6f184c3b754b250646cc",
+      "published_sha256": "72d1ed349ba878c3db5aaa0237b079e45314328c1c1dac3764d2e0dedfd34094",
+      "git_blob": "18b44a5d7b7ec8f99b20768c4dad15aa0613afc0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGeometricMultiplicationSectionLift.log",
+      "original_sha256": "a08318aa340b13c56409c59c07073c38816ebfe44ee1d1dd1d6d60e43b041e16",
+      "published_sha256": "a08318aa340b13c56409c59c07073c38816ebfe44ee1d1dd1d6d60e43b041e16",
+      "git_blob": "e7eca2673cdb300d721ba01e48dd08b41b4080af"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeInvertibleMultiplicationSurjective.lean",
+      "candidate": "verification/restart3/probes/NativeInvertibleMultiplicationSurjectiveV2.lean",
+      "receipt": "verification/restart3/probes/NativeInvertibleMultiplicationSurjectiveV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeGeometricMultiplicationSectionLift.lean",
+      "candidate": "verification/restart3/probes/NativeGeometricMultiplicationSectionLiftV1.lean",
+      "receipt": "verification/restart3/probes/NativeGeometricMultiplicationSectionLiftV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

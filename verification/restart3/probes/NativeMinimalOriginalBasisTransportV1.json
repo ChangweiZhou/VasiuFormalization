@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeMinimalOriginalBasisTransportV1",
+  "source_sha256": "d19ea3f62de340c7934ee8b521d4a1e32d88b06347ca11671ed95b5efaa57e14",
+  "exit_code": 0,
+  "elapsed_seconds": 12.26720871499856,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeMinimalOriginalBasisTransportV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeMinimalOriginalBasisTransportV1.log"
+}

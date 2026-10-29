@@ -1,0 +1,191 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 640,
+  "parent_commit": "PENDING_M640",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE641.md",
+      "original_sha256": "a55199b23e92b0ca4f0c7a6a531427163814ae2c2cb18010295e16eeaa5e3432",
+      "published_sha256": "a55199b23e92b0ca4f0c7a6a531427163814ae2c2cb18010295e16eeaa5e3432",
+      "git_blob": "f043b42baff4d8cfbe2979e693d8e1813a6d9faf"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicAffineCoordinateOpens.lean",
+      "original_sha256": "dd2318ae522e785293a5e7a2ba89b6b9615c9281bd53d1f07a788be656a559c3",
+      "published_sha256": "dd2318ae522e785293a5e7a2ba89b6b9615c9281bd53d1f07a788be656a559c3",
+      "git_blob": "04abea68b551942d0ec769428ae0e1030a963900"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicAffineCoordinateOpensV2.json",
+      "original_sha256": "5c3d07fb1970bd304865928e2727116c97568293e572bc2c8bf7579a1d9f9a0a",
+      "published_sha256": "8cf710d0300aea94e54cdca4940ee1c78f49e59dfbaa23fd885022bf4a4dd8cd",
+      "git_blob": "7610264fd345238ea80502511c7c6df05ec9a131"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicAffineCoordinateOpensV2.log",
+      "original_sha256": "6a29894d3c5c79c3e8d4f9cb0579909392aee2004613f65c2d3a4a3cb9c4d1e9",
+      "published_sha256": "6a29894d3c5c79c3e8d4f9cb0579909392aee2004613f65c2d3a4a3cb9c4d1e9",
+      "git_blob": "b19b0aa311f79131cdee9d8e5dde809bfd50d9cb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicAffineCoordinateOpens.json",
+      "original_sha256": "a43775353f25c5c6c393117b7ebba24ed7954c917e2c240d90bab52bc858bf26",
+      "published_sha256": "df072041adcaa9b9de1356f8fb83da935110f152b424923cc58f37c93a27be4f",
+      "git_blob": "437950b2e3467379be1aa3566a7f3c4dd866cce2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicAffineCoordinateOpens.log",
+      "original_sha256": "6a29894d3c5c79c3e8d4f9cb0579909392aee2004613f65c2d3a4a3cb9c4d1e9",
+      "published_sha256": "6a29894d3c5c79c3e8d4f9cb0579909392aee2004613f65c2d3a4a3cb9c4d1e9",
+      "git_blob": "b19b0aa311f79131cdee9d8e5dde809bfd50d9cb"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean",
+      "original_sha256": "ac861878f008408575175c9252e7c73d6794656a018e5bfb40da28423f134b7e",
+      "published_sha256": "ac861878f008408575175c9252e7c73d6794656a018e5bfb40da28423f134b7e",
+      "git_blob": "72bea4f31efebd664247eb180ece079c9df55160"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeOriginNeighborhoodCoverAlgebraV4.json",
+      "original_sha256": "fe14813176211b34454e6b08aad48d7a024ae7e1cf3e597a9070b074f437e2e6",
+      "published_sha256": "c120e65dc997121a4172c831fe891c6a446f03f9c2105caed542729afb9df5a2",
+      "git_blob": "86b8af8d3575234d8c4aea0b71bf7b9f99114064"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeOriginNeighborhoodCoverAlgebraV4.log",
+      "original_sha256": "9c3999a9c8f69b5af572b7185461f2a0acf81ffbe63d7681e511f223e6d0c238",
+      "published_sha256": "9c3999a9c8f69b5af572b7185461f2a0acf81ffbe63d7681e511f223e6d0c238",
+      "git_blob": "700bbe597d2ed911ca5c6b3e7638bcef9fe1718a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeOriginNeighborhoodCoverAlgebra.json",
+      "original_sha256": "e959451b1177e199a52418e4daff08ffb71398b788e3d44e3e43d8f6e381487d",
+      "published_sha256": "cfab0f92def2d19644450c4d073f6666f57cdddae932ee624012328cfa99441b",
+      "git_blob": "d75f88d87f80fe8ca871d636b581cdcfa3859fae"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeOriginNeighborhoodCoverAlgebra.log",
+      "original_sha256": "8ce4aed0e25b659843fb59ab343e25bc622a579c5f0dc18ec6acf793598539be",
+      "published_sha256": "8ce4aed0e25b659843fb59ab343e25bc622a579c5f0dc18ec6acf793598539be",
+      "git_blob": "c52efe248c2eb549643d07628d7c6b1f51c852ed"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeYNegationCoverAlgebra.lean",
+      "original_sha256": "691eef133dbf423b2c44bc37abeba5793db343e64fa11f947425d4b40efdfb4f",
+      "published_sha256": "691eef133dbf423b2c44bc37abeba5793db343e64fa11f947425d4b40efdfb4f",
+      "git_blob": "0c51f9b28cddc8f65ecbefdae72dbf2bd4afb555"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeYNegationCoverAlgebraV1.json",
+      "original_sha256": "c00d036b8b5c75ad72d6441cadcd54f5a8f29d511ee61b32fe31a94f88b3669a",
+      "published_sha256": "0c56d72cfc0e78fa9013fdb606d4bfd9b7e1314d06aa9d0f3b8fd4a19e523900",
+      "git_blob": "cb705def775cbc74c69c477ef37d5c522320bfe9"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeYNegationCoverAlgebraV1.log",
+      "original_sha256": "448e6644d357fb51e0dff2966319051f6aa0777c7044cc33a6c0ca8bc9502165",
+      "published_sha256": "448e6644d357fb51e0dff2966319051f6aa0777c7044cc33a6c0ca8bc9502165",
+      "git_blob": "e3ab4489e13c0b2a5a3ceb2830dbd138c6a55723"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeYNegationCoverAlgebra.json",
+      "original_sha256": "46f0d7148f590b02678f83597b26fcb9fa13a2b791852e22435bdaf5e6318a73",
+      "published_sha256": "2713321ca88da2f30b7de1ca36c50f01c2d6923ea71b94360b18933d8516bf1b",
+      "git_blob": "7ef4b48e1dc2d165401edf5beeab838fdb93504c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeYNegationCoverAlgebra.log",
+      "original_sha256": "448e6644d357fb51e0dff2966319051f6aa0777c7044cc33a6c0ca8bc9502165",
+      "published_sha256": "448e6644d357fb51e0dff2966319051f6aa0777c7044cc33a6c0ca8bc9502165",
+      "git_blob": "e3ab4489e13c0b2a5a3ceb2830dbd138c6a55723"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicPuncturedNegationInvariant.lean",
+      "original_sha256": "75f9369dff972a62bfaca8f2f9329d70adca518a5baa59be43a29df29af50ac1",
+      "published_sha256": "75f9369dff972a62bfaca8f2f9329d70adca518a5baa59be43a29df29af50ac1",
+      "git_blob": "f2defa0ab3248491036c4c5f5227fd0a67eac6b8"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicPuncturedNegationInvariantV1.json",
+      "original_sha256": "bbfbe58ca091a704cdbc5b340dd2adcf0c507724c5e26213807040df8e234393",
+      "published_sha256": "303ca51dfcac76bd2a511156f75089fb767297e1bf7a400ec4214934eac607a5",
+      "git_blob": "8bdb3fdd420a31d7cacc5a65e25d1a8abd7266e8"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicPuncturedNegationInvariantV1.log",
+      "original_sha256": "54ecbf34f31395f8f07e31d2c132e06e62ca44896262db96fb18745d89f3ec1b",
+      "published_sha256": "54ecbf34f31395f8f07e31d2c132e06e62ca44896262db96fb18745d89f3ec1b",
+      "git_blob": "72babf6cd969970489b06a41b3a0dc07310a0a20"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicPuncturedNegationInvariant.json",
+      "original_sha256": "c53f51d048f630e848a3be15143a4557cac9c8e7e45f82f6c5a05e9aab41459a",
+      "published_sha256": "854a13f632a0b0a51727300782d4ad0b374070fb07009aec41cf294acd09d232",
+      "git_blob": "5beb36d308bc60c38c224049bfc794b763dd3e28"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicPuncturedNegationInvariant.log",
+      "original_sha256": "54ecbf34f31395f8f07e31d2c132e06e62ca44896262db96fb18745d89f3ec1b",
+      "published_sha256": "54ecbf34f31395f8f07e31d2c132e06e62ca44896262db96fb18745d89f3ec1b",
+      "git_blob": "72babf6cd969970489b06a41b3a0dc07310a0a20"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeYNegationOpenCover.lean",
+      "original_sha256": "3ee03d7eeb0aedefc82e9282733798251673353597e2ef3d95936f2e6f6063c1",
+      "published_sha256": "3ee03d7eeb0aedefc82e9282733798251673353597e2ef3d95936f2e6f6063c1",
+      "git_blob": "ba16ebc94b3be8e14b1b482cb16bda6777cf5935"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeYNegationOpenCoverV1.json",
+      "original_sha256": "19889fed219b1a369774fded1fd67e28ada9160c3dd03e5b992e1bda41bd6eb1",
+      "published_sha256": "83a0a78aca2745cff766cba66174f5a183242b2d8cb6a1e14808dd4a3cb3f834",
+      "git_blob": "d549444c6fec44e2a490bf2071369283d247af6f"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeYNegationOpenCoverV1.log",
+      "original_sha256": "ef604339a10b71f6baab4b573a3da12e4ee23633e5071152985e8bb6e6683cdc",
+      "published_sha256": "ef604339a10b71f6baab4b573a3da12e4ee23633e5071152985e8bb6e6683cdc",
+      "git_blob": "d2b5b46e15a953c10d9d7140b66054dc941d05b8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeYNegationOpenCover.json",
+      "original_sha256": "45df9afc63814011e70af2f32ddf4a9e6ad1abafc722a0d8682b18c2921c1a02",
+      "published_sha256": "c2cb6e0bf5e7a39d8bf2bf8a4b04f6332f74e1209a4448fe95548abe98587239",
+      "git_blob": "eb8d80d8e5a0fbc01182d086a0513ecb056e176f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeYNegationOpenCover.log",
+      "original_sha256": "ef604339a10b71f6baab4b573a3da12e4ee23633e5071152985e8bb6e6683cdc",
+      "published_sha256": "ef604339a10b71f6baab4b573a3da12e4ee23633e5071152985e8bb6e6683cdc",
+      "git_blob": "d2b5b46e15a953c10d9d7140b66054dc941d05b8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCubicAffineCoordinateOpens.lean",
+      "candidate": "verification/restart3/probes/NativeCubicAffineCoordinateOpensV2.lean",
+      "receipt": "verification/restart3/probes/NativeCubicAffineCoordinateOpensV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeOriginNeighborhoodCoverAlgebra.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeOriginNeighborhoodCoverAlgebraV4.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeOriginNeighborhoodCoverAlgebraV4.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeYNegationCoverAlgebra.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeYNegationCoverAlgebraV1.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeYNegationCoverAlgebraV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicPuncturedNegationInvariant.lean",
+      "candidate": "verification/restart3/probes/NativeCubicPuncturedNegationInvariantV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicPuncturedNegationInvariantV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeYNegationOpenCover.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeYNegationOpenCoverV1.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeYNegationOpenCoverV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

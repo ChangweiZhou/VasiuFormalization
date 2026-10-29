@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 551,
+  "parent_commit": "PENDING_M551",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE552.md",
+      "original_sha256": "4efe035b76f97e123a3372b62d9c56a4bad5f0dc05ac921344af59b7c16a3305",
+      "published_sha256": "4efe035b76f97e123a3372b62d9c56a4bad5f0dc05ac921344af59b7c16a3305",
+      "git_blob": "0f4ca95386089d6c299e9e2878ba5b6d8f6588a3"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointInvariantCoordinates.lean",
+      "original_sha256": "420f182a09d436812df373bac54a58ba69cf81d32633e82511750a439b00d202",
+      "published_sha256": "420f182a09d436812df373bac54a58ba69cf81d32633e82511750a439b00d202",
+      "git_blob": "472f83cc10438913059391e8d3bd524dfc04e63d"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointInvariantCoordinatesV1.json",
+      "original_sha256": "162eebc3e2c5a828084b4bebba0f41c6fdada98ad160605c9dce9bd921e36c80",
+      "published_sha256": "dedb194b1bd1e8f7d849dfc7c1276396f4648febb4b6bb9783db8c3ace72fca0",
+      "git_blob": "edbab8c1e9e03f46c28ec94bf1128ccf5289a67f"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointInvariantCoordinatesV1.log",
+      "original_sha256": "166d823a24630775f27a1a8d80f8c5c1c31e9abc552fb6afb139487ce7753fe2",
+      "published_sha256": "166d823a24630775f27a1a8d80f8c5c1c31e9abc552fb6afb139487ce7753fe2",
+      "git_blob": "41222a2f9d112406613f0f260a553eaa5fd4d297"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointInvariantCoordinates.json",
+      "original_sha256": "e8ead43a45191276652cfabd4ebded1afc8d4925b8487f36fbbd0eaa32f61e3c",
+      "published_sha256": "f382bd07e3b7529498d1a7cd38106cec4000df7208994b36fb3ab61a15629441",
+      "git_blob": "3e856a7827c0f2133d7bbfd7f8c067c8c26e552d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointInvariantCoordinates.log",
+      "original_sha256": "166d823a24630775f27a1a8d80f8c5c1c31e9abc552fb6afb139487ce7753fe2",
+      "published_sha256": "166d823a24630775f27a1a8d80f8c5c1c31e9abc552fb6afb139487ce7753fe2",
+      "git_blob": "41222a2f9d112406613f0f260a553eaa5fd4d297"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointInvariantCoordinates.lean",
+      "candidate": "verification/restart3/probes/AdjointInvariantCoordinatesV1.lean",
+      "receipt": "verification/restart3/probes/AdjointInvariantCoordinatesV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicChartPointOverlapRatios",
+  "module": "RequestProject.Vasiu.NativeCubicChartPointOverlapRatios",
+  "source_sha256": "f3a2a47ba24a420f11f544b8a4dc4684dec3263d0b914e94ef7b55cb14b0c7c8",
+  "exit_code": 0,
+  "elapsed_seconds": 5.589108532003593,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicChartPointOverlapRatios.olean",
+    "RequestProject/Vasiu/NativeCubicChartPointOverlapRatios.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicChartPointOverlapRatios.log"
+}

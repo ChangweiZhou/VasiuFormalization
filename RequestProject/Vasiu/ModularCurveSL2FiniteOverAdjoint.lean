@@ -49,13 +49,13 @@ Faithful flatness of `O(PGL₂) → O(SL₂)` is not proved here; it is proved i
 `RequestProject/Vasiu/ModularCurveSL2FaithfullyFlat.lean`, which therefore
 turns `SGA3StandardSL2AdjointCentralIsogeny` into a theorem.
 
-No `sorry`, no new axiom.
+No proof holes or new axioms.
 -/
 
 noncomputable section
 
-set_option maxHeartbeats 3200000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 namespace VasiuICM
 namespace ModularCurveSL2FiniteOverAdjoint
@@ -277,17 +277,28 @@ theorem adjoin_rat_entries_top :
   exact GeneralLinearCoordinate.adjoin_range_entry_eq_top_of_det_eq_one slQuotient
     slQuotient_surjective slQuotient_determinantElement
 
-theorem adjoin_adjointImage_entries_top :
-    Algebra.adjoin (↥S) ({slEntry00, slEntry01, slEntry10, slEntry11} : Set SLCoord) = ⊤ := by
-  have hle :
-      Algebra.adjoin ℚ ({slEntry00, slEntry01, slEntry10, slEntry11} : Set SLCoord) ≤
-        (Algebra.adjoin (↥S)
-          ({slEntry00, slEntry01, slEntry10, slEntry11} : Set SLCoord)).restrictScalars ℚ :=
-    Algebra.adjoin_le fun x hx => Algebra.subset_adjoin hx
-  rw [adjoin_rat_entries_top] at hle
+/-- Scalar enlargement preserves generation; the abstract carrier keeps the
+restrict-scalars membership conversion independent of the large quotient. -/
+theorem adjoin_top_of_restrictScalars_top
+    {R A B : Type*} [CommRing R] [CommRing A] [CommRing B]
+    [Algebra R A] [Algebra R B] [Algebra A B] [IsScalarTower R A B]
+    (s : Set B) (h : Algebra.adjoin R s = ⊤) :
+    Algebra.adjoin A s = ⊤ := by
+  have hle : Algebra.adjoin R s ≤ (Algebra.adjoin A s).restrictScalars R :=
+    Algebra.adjoin_le («S» := (Algebra.adjoin A s).restrictScalars R) (by
+      intro x hx
+      change x ∈ Algebra.adjoin A s
+      exact Algebra.subset_adjoin (R := A) (s := s) hx)
+  rw [h] at hle
   apply eq_top_iff.mpr
   intro y _
   exact hle Algebra.mem_top
+
+theorem adjoin_adjointImage_entries_top :
+    Algebra.adjoin (↥S) ({slEntry00, slEntry01, slEntry10, slEntry11} : Set SLCoord) = ⊤ := by
+  exact adjoin_top_of_restrictScalars_top (R := ℚ) (A := ↥S)
+    ({slEntry00, slEntry01, slEntry10, slEntry11} : Set SLCoord)
+    adjoin_rat_entries_top
 
 /-- **`O(SL₂)` is a finite module over the image of the adjoint coordinate
 algebra.**
@@ -419,3 +430,11 @@ theorem centralIsogeny_of_faithfullyFlat
 
 end ModularCurveSL2FiniteOverAdjoint
 end VasiuICM
+
+#print axioms VasiuICM.ModularCurveSL2FiniteOverAdjoint.moduleFinite_adjointImage
+
+#print axioms VasiuICM.ModularCurveSL2FiniteOverAdjoint.coordRingHom_finite
+
+#print axioms VasiuICM.ModularCurveSL2FiniteOverAdjoint.coordRingHom_finitePresentation
+
+#print axioms VasiuICM.ModularCurveSL2FiniteOverAdjoint.centralIsogeny_of_faithfullyFlat

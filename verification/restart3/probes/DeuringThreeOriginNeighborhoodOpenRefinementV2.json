@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeOriginNeighborhoodOpenRefinementV2",
+  "source_sha256": "ebf57a6119e863365e8be5259b0b56ddf34da52a71c33a02c23efbbbbd50307d",
+  "exit_code": 0,
+  "elapsed_seconds": 8.49876482100808,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeOriginNeighborhoodOpenRefinementV2.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeOriginNeighborhoodOpenRefinementV2.log"
+}

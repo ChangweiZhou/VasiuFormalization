@@ -6,8 +6,8 @@ namespace VasiuICM
 namespace StandardModularUnramifiedHyperspecial
 
 open StandardModularClosureGeometricReductivity
-set_option maxHeartbeats 800000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 /-- The exact standard cover has a smooth affine integral model, honest
 connected reductive geometric fibres, and the specified rational generic

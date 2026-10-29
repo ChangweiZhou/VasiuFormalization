@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalGroundClassifierMarkedIsoV2",
+  "source_sha256": "5c105114333fff8488dd6a4bdadb1a30dd0ae5e071d46fe848ce8834d7e46d7d",
+  "exit_code": 0,
+  "elapsed_seconds": 34.78985370199371,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalGroundClassifierMarkedIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalGroundClassifierMarkedIsoV2.log"
+}

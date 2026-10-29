@@ -1,0 +1,8 @@
+import RequestProject.Verified.RootMatrixOneParameter
+
+#print axioms VasiuICM.rootMatrixExp_add
+#print axioms VasiuICM.rootMatrixExp_injective
+#print axioms VasiuICM.rootMatrixExp_coordinateRing_surjective
+#print axioms VasiuICM.rootMatrixCoordinatePullback_represents_family
+#print axioms VasiuICM.rootMatrixOneParameter_det_isUnit
+#print axioms VasiuICM.rootMatrixOneParameter_closedImmersion

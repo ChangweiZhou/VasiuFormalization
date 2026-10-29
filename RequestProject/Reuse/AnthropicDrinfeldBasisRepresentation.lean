@@ -46,7 +46,7 @@ theorem exists_fac_of_comap_eq_bot {X T : Scheme.{u}} (J : X.IdealSheafData) (u 
 end AnthropicBasisRepresentationAux
 
 open AnthropicBasisRepresentationAux in
-set_option maxHeartbeats 6400000 in
+set_option maxHeartbeats 200000 in
 theorem GoodReductionJacobian.RelativeGroupLaw.exists_moduleFinite_represents_isDrinfeldBasisOver_of_two_le
     {R : Type u} [CommRing R] {A : Scheme.{u}} {f : A ⟶ Spec (CommRingCat.of R)}
     [IsSeparated f] [SmoothOfRelativeDimension 1 f]

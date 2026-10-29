@@ -1,0 +1,5 @@
+import RequestProject.Conditional.AE3ComponentPiRegularity
+
+#print axioms VasiuICM.QuotientBaseGeometry.IsCodimensionZeroComponentIdeal.isReduced_quotient
+#print axioms VasiuICM.QuotientBaseGeometry.IsCodimensionZeroComponentIdeal.quotient_mk_mem_nonZeroDivisors
+#print axioms VasiuICM.QuotientBaseGeometry.ComponentIdealFamily.pi_mem_nonZeroDivisors_componentBase

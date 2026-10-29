@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.FiniteStability
 import RequestProject.Concrete.AffineClosedSubgroup
 
 /-!
@@ -247,3 +248,5 @@ end Points
 end AffineGroupHopf
 
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.directProduct

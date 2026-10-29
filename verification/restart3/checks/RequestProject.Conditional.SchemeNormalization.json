@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.SchemeNormalization",
+  "module": "RequestProject.Conditional.SchemeNormalization",
+  "source_sha256": "29b32e0d4f88aedb2abdd9219454c98ae6383c5b59dc34be2db7f73e514dd03b",
+  "exit_code": 0,
+  "elapsed_seconds": 18.531551109001157,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/SchemeNormalization.olean",
+    "RequestProject/Conditional/SchemeNormalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.SchemeNormalization.log"
+}

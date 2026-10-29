@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularExactGenericPackageNarrowFixedCapV1",
+  "source_sha256": "9d1f7d67daa0a6dca7f96cdd7ae12dc04b84e7515f4410df10607bc9f6a16b79",
+  "exit_code": 0,
+  "elapsed_seconds": 23.99898458700045,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularExactGenericPackageNarrowFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularExactGenericPackageNarrowFixedCapV1.log"
+}

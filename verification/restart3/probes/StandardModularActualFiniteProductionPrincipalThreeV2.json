@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularActualFiniteProductionPrincipalThreeV2",
+  "source_sha256": "409d38e46e0d749c4274ef238907170c287103a6ee56b71ac9e9a659817f8917",
+  "exit_code": 0,
+  "elapsed_seconds": 44.30363048700383,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularActualFiniteProductionPrincipalThreeV2.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularActualFiniteProductionPrincipalThreeV2.log"
+}

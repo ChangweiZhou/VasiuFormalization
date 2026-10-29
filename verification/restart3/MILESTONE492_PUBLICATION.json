@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 491,
+  "parent_commit": "PENDING_M491",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE492.md",
+      "original_sha256": "366c75df58300456bef5ed9a00f15e9aa28528e3ee3be6c20d5cf98dfe04583f",
+      "published_sha256": "366c75df58300456bef5ed9a00f15e9aa28528e3ee3be6c20d5cf98dfe04583f",
+      "git_blob": "aaa067c5bb1abd578a856e04df8fa69bc4400483"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularZariskiClosure.lean",
+      "original_sha256": "a4b32793a523ff15685ca9172383733f602bae141da3f026a3d6f79dc48c7fc2",
+      "published_sha256": "a4b32793a523ff15685ca9172383733f602bae141da3f026a3d6f79dc48c7fc2",
+      "git_blob": "0a5b159a38385933084a5abe1cf1bb6ad69674ce"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularZariskiClosureFixedCapV1.json",
+      "original_sha256": "6176c0a139e21c398636ee2ec4494a33f601aa5e1325f65aecda76dcfab51d14",
+      "published_sha256": "cb460fc4eabf6c356b81bf3f4119f446992445e89c1bd097876ff08cd9bf2ed3",
+      "git_blob": "073cd8d9970bae73895c0a82fc8d6217b9c8e26c"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularZariskiClosureFixedCapV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularZariskiClosure.original.lean",
+      "original_sha256": "ebb8076bd4c03c5bcb433ddb9e4538b4d16940dfd22757c1132980c447acff57",
+      "published_sha256": "ebb8076bd4c03c5bcb433ddb9e4538b4d16940dfd22757c1132980c447acff57",
+      "git_blob": "46d63b99d6dd5c595202a5c28ca7234b736f2fc6"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularZariskiClosureFixedCapV1.lean.provenance.json",
+      "original_sha256": "048b832af731f2eec480ee2606e66ae0602ab845fb260fb8bb7acdc612555e41",
+      "published_sha256": "c58b2098f34fbbd22042ac7a7a7249c370e5c5377e894cd7f8fd4db507962a4e",
+      "git_blob": "69c1d86e6a1e5564cfbb3098ef9dc59fd56717aa"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularZariskiClosureFixedCapAxiomReadbackV1.lean",
+      "original_sha256": "ede554edd2819d1f8e56a7becc2b5924f44037fe8551fbc5037b9b4a01d70b26",
+      "published_sha256": "ede554edd2819d1f8e56a7becc2b5924f44037fe8551fbc5037b9b4a01d70b26",
+      "git_blob": "9e7c6d48da52d5e12ed4bf5d2f01011e77982b82"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularZariskiClosureFixedCapAxiomReadbackV1.json",
+      "original_sha256": "dbfcecd0a93d9ab24184a0b8aa863650466cf0fb024ca7ef70110cedd1e2242c",
+      "published_sha256": "5ba1a09f860f7c0201565674034b5a348c04c0fe10eafcab4e777e8ce6b94156",
+      "git_blob": "c082f09efa11d8d665031de59267936ac2b80104"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularZariskiClosureFixedCapAxiomReadbackV1.log",
+      "original_sha256": "cc77a1412a9683ab8dc73bc4a2d85792ea74ff33920d2a338d31fed19d8958c1",
+      "published_sha256": "cc77a1412a9683ab8dc73bc4a2d85792ea74ff33920d2a338d31fed19d8958c1",
+      "git_blob": "7f5c54c6c2d158e18cbeac37ed1a659b07c5ca62"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularZariskiClosure.json",
+      "original_sha256": "bae30c1b6efeb79e886b36796271a15bd8a1d3d48ed6a7d73603cb3a88b8b9d9",
+      "published_sha256": "3bb865520221fb5ea82de2007a286237b9ecfa929334f6f1b73dc472c101c485",
+      "git_blob": "aafca033b94c740678198d0b60ace3cd3a35098d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularZariskiClosure.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularZariskiClosure.lean",
+      "candidate": "verification/restart3/probes/StandardModularZariskiClosureFixedCapV1.lean",
+      "receipt": "verification/restart3/probes/StandardModularZariskiClosureFixedCapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

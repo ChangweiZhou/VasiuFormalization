@@ -1,3 +1,5 @@
+import Mathlib.Topology.Instances.Matrix
+import Mathlib.Topology.Algebra.MvPolynomial
 import RequestProject.Vasiu.StandardModularFixedPAdicCompatibility
 import RequestProject.Concrete.GeneralLinearHopf
 import Mathlib.NumberTheory.Padics.ProperSpace

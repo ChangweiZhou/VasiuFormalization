@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Concrete.FiniteEtaleTower",
+  "source_sha256": "1202aebb3361aa036b93a42295d6a49670a1a14ebb23bb834a4b91286ca31814",
+  "exit_code": 0,
+  "elapsed_seconds": 3.982209449997754,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Concrete/FiniteEtaleTower.olean",
+    "RequestProject/Concrete/FiniteEtaleTower.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Concrete.FiniteEtaleTower.log"
+}

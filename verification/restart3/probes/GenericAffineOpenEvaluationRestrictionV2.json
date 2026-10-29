@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GenericAffineOpenEvaluationRestrictionV2",
+  "source_sha256": "9174630646bf282aa8aa1b9318ceebf2d653641c693c7dcd9925cbca492d9523",
+  "exit_code": 0,
+  "elapsed_seconds": 4.815265918994555,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GenericAffineOpenEvaluationRestrictionV2.lean"
+  ],
+  "log": "verification/restart3/probes/GenericAffineOpenEvaluationRestrictionV2.log"
+}

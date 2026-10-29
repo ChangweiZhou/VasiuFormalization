@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeThreeDivisionFourRootsV3",
+  "source_sha256": "e5af20de32350dc30fe6b01c8db13de206662cec948bf7c10775c8b62ea09c8e",
+  "exit_code": 0,
+  "elapsed_seconds": 3.448757297010161,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeThreeDivisionFourRootsV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeThreeDivisionFourRootsV3.log"
+}

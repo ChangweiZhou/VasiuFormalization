@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GL2AdjointGroupAxiomReadbackV1",
+  "source_sha256": "251c8b25a080416884c71d61399159f4584b3b98723c34e18da3b256a7712518",
+  "exit_code": 0,
+  "elapsed_seconds": 6.926462885996443,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GL2AdjointGroupAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/GL2AdjointGroupAxiomReadbackV1.log"
+}

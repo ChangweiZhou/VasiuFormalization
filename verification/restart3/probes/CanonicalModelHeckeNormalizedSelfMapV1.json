@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CanonicalModelHeckeNormalizedSelfMapV1",
+  "source_sha256": "ca77ff98562a11d72ef4b3ef1e954b8f0d9c4823a31c56d68b9e5ce5d26dca23",
+  "exit_code": 0,
+  "elapsed_seconds": 11.278755587991327,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CanonicalModelHeckeNormalizedSelfMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/CanonicalModelHeckeNormalizedSelfMapV1.log"
+}

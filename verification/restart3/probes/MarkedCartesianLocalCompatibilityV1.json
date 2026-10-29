@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MarkedCartesianLocalCompatibilityV1",
+  "source_sha256": "feef7059ccafae4ef95c6feea68026ab275b37d3e0b7156391bfb0af2ee67294",
+  "exit_code": 0,
+  "elapsed_seconds": 5.223727279997547,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MarkedCartesianLocalCompatibilityV1.lean"
+  ],
+  "log": "verification/restart3/probes/MarkedCartesianLocalCompatibilityV1.log"
+}

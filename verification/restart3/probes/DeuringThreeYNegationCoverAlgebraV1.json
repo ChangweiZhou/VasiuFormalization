@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeYNegationCoverAlgebraV1",
+  "source_sha256": "691eef133dbf423b2c44bc37abeba5793db343e64fa11f947425d4b40efdfb4f",
+  "exit_code": 0,
+  "elapsed_seconds": 8.365850761008915,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeYNegationCoverAlgebraV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeYNegationCoverAlgebraV1.log"
+}

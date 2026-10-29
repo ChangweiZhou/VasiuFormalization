@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 595,
+  "parent_commit": "PENDING_M595",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE596.md",
+      "original_sha256": "f1421594928a7d785cad030628ba6c35c6ba85a6c86677403f8887858f67c1dd",
+      "published_sha256": "f1421594928a7d785cad030628ba6c35c6ba85a6c86677403f8887858f67c1dd",
+      "git_blob": "a1831718be003290164137f2204a888992ec2d12"
+    },
+    {
+      "path": "RequestProject/Vasiu/ShortThreeDivisionRootDivisibilityUpgrade.lean",
+      "original_sha256": "7cd3a9f518d3fd35fe56d3d1cc56d94e9b2bc7ad670ea06d9c578eeddad7ceb8",
+      "published_sha256": "7cd3a9f518d3fd35fe56d3d1cc56d94e9b2bc7ad670ea06d9c578eeddad7ceb8",
+      "git_blob": "1afda24f5e4d3f6230100af41799024b5d0de4e7"
+    },
+    {
+      "path": "verification/restart3/probes/ShortThreeDivisionRootDivisibilityUpgradeV3.json",
+      "original_sha256": "fe8fff8a82fdea4c39a7e03bcb100024c72d1ac96901223d1c1f6e5fb37404c5",
+      "published_sha256": "acd1c22958c6c4d8c0006d12ad0414a11f9b65b381012b77be5b9cef2574e94e",
+      "git_blob": "097b360698e896f6bb04c741ebda967fad94b823"
+    },
+    {
+      "path": "verification/restart3/probes/ShortThreeDivisionRootDivisibilityUpgradeV3.log",
+      "original_sha256": "bab28e6d7bb4c5b0fbc777bf39d4d1107828c3d4a77718304dbf38bfca2a12af",
+      "published_sha256": "bab28e6d7bb4c5b0fbc777bf39d4d1107828c3d4a77718304dbf38bfca2a12af",
+      "git_blob": "e8e4d8f29ad9e76df15ad8504a00973de6694335"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ShortThreeDivisionRootDivisibilityUpgrade.json",
+      "original_sha256": "4a84689b4ee006f01773e38f8c3e0edc280d8cf79a8731fd849512add6d8233e",
+      "published_sha256": "ff5005be9af1cc3a81e921a9c3afe7bd8594e29352b0f97163735a40eeaa48a6",
+      "git_blob": "c4e9060bb0c273ac048eb9c477d67bcfc18ca688"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ShortThreeDivisionRootDivisibilityUpgrade.log",
+      "original_sha256": "bab28e6d7bb4c5b0fbc777bf39d4d1107828c3d4a77718304dbf38bfca2a12af",
+      "published_sha256": "bab28e6d7bb4c5b0fbc777bf39d4d1107828c3d4a77718304dbf38bfca2a12af",
+      "git_blob": "e8e4d8f29ad9e76df15ad8504a00973de6694335"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ShortThreeDivisionRootDivisibilityUpgrade.lean",
+      "candidate": "verification/restart3/probes/ShortThreeDivisionRootDivisibilityUpgradeV3.lean",
+      "receipt": "verification/restart3/probes/ShortThreeDivisionRootDivisibilityUpgradeV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

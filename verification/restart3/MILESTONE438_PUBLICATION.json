@@ -1,0 +1,74 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 437,
+  "parent_commit": "PENDING_M437",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE438.md",
+      "original_sha256": "251b879a05dfc734c0f6524e181b95a044dab4d60b671552ae1de2571c45ba06",
+      "published_sha256": "251b879a05dfc734c0f6524e181b95a044dab4d60b671552ae1de2571c45ba06",
+      "git_blob": "1f9d8b4d0f7e51b0a1ec84594516c8cac131760c"
+    },
+    {
+      "path": "RequestProject/Vasiu/RationalDeckUniversalOriginalComparison.lean",
+      "original_sha256": "04f1487bcfb0d360c373116fbed6c13eb5b5c621642ae8a15a8b6e63f416cb32",
+      "published_sha256": "04f1487bcfb0d360c373116fbed6c13eb5b5c621642ae8a15a8b6e63f416cb32",
+      "git_blob": "e9b3097e04e4cb8e8f49766805d1dddbe0abb507"
+    },
+    {
+      "path": "verification/restart3/probes/RationalDeckUniversalOriginalComparisonV2.json",
+      "original_sha256": "28951d50af33442df658b8cf9dbf631a04b928a6c923f839734384f279cf0d63",
+      "published_sha256": "b2017270453787945f54b3d3c0ca488a026178b58d64b1627f944a00769b803f",
+      "git_blob": "f269b47a3da506de81471a6b295baeed57e2a6fd"
+    },
+    {
+      "path": "verification/restart3/probes/RationalDeckUniversalOriginalComparisonV2.log",
+      "original_sha256": "49dd89899262987b260602137ff00fe09171b42c701001403157b20f0b538662",
+      "published_sha256": "49dd89899262987b260602137ff00fe09171b42c701001403157b20f0b538662",
+      "git_blob": "ccdd5a68c3e71c047ebf0ca55190717515bfe71c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.RationalDeckUniversalOriginalComparison.json",
+      "original_sha256": "689316482fa477c308d0887411507a98ad55d75410203db7f846bfa55439a898",
+      "published_sha256": "5e2b8990f3657616df38a0bcd508fde0e197c89638e98f7ac2e8969ec0ddd59f",
+      "git_blob": "188c054561cf02a779f3ca001eda0bf53c53271d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.RationalDeckUniversalOriginalComparison.log",
+      "original_sha256": "49dd89899262987b260602137ff00fe09171b42c701001403157b20f0b538662",
+      "published_sha256": "49dd89899262987b260602137ff00fe09171b42c701001403157b20f0b538662",
+      "git_blob": "ccdd5a68c3e71c047ebf0ca55190717515bfe71c"
+    },
+    {
+      "path": "RequestProject/Vasiu/RationalDeckOriginalIsoclassAction.lean",
+      "original_sha256": "65def873e371c3bf7e4dc726a8c9b730f7872b596929baf6d817bda3d3f41043",
+      "published_sha256": "65def873e371c3bf7e4dc726a8c9b730f7872b596929baf6d817bda3d3f41043",
+      "git_blob": "906e596ceb1cd83992a93e5306ec0fb015c747da"
+    },
+    {
+      "path": "verification/restart3/probes/RationalDeckOriginalIsoclassActionV1.json",
+      "original_sha256": "7757568b555b9bff4014abfe6eedeed78de74e3ccf14d94c53f41ba57829ddbf",
+      "published_sha256": "da7b2ccf2b10aa749be320ef58f1289720b1d7b509530786cdf263e9b038cfad",
+      "git_blob": "fa65f2a00255679662f632d35e4483c2ca58f530"
+    },
+    {
+      "path": "verification/restart3/probes/RationalDeckOriginalIsoclassActionV1.log",
+      "original_sha256": "0d75cfec4c106228c36367d6e9f0db63732cd92e14f9bcd63c780589b41a6f49",
+      "published_sha256": "0d75cfec4c106228c36367d6e9f0db63732cd92e14f9bcd63c780589b41a6f49",
+      "git_blob": "145eb977249dceb36eee26de5d0f4477087ffb92"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/RationalDeckUniversalOriginalComparison.lean",
+      "candidate": "verification/restart3/probes/RationalDeckUniversalOriginalComparisonV2.lean",
+      "receipt": "verification/restart3/probes/RationalDeckUniversalOriginalComparisonV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/RationalDeckOriginalIsoclassAction.lean",
+      "candidate": "verification/restart3/probes/RationalDeckOriginalIsoclassActionV1.lean",
+      "receipt": "verification/restart3/probes/RationalDeckOriginalIsoclassActionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,6 @@
+'VasiuICM.rootMatrixExp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.rootMatrixExp_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.rootMatrixExp_coordinateRing_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.rootMatrixCoordinatePullback_represents_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.rootMatrixOneParameter_det_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.rootMatrixOneParameter_closedImmersion' depends on axioms: [propext, Classical.choice, Quot.sound]

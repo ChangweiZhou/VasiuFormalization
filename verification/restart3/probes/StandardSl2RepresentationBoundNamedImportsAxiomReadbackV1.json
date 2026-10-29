@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardSl2RepresentationBoundNamedImportsAxiomReadbackV1",
+  "source_sha256": "6ca704e460b5f0f5862e7675c6577eb00828f32ed5f85757c87ecf4b78619d71",
+  "exit_code": 0,
+  "elapsed_seconds": 2.137088468996808,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardSl2RepresentationBoundNamedImportsAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardSl2RepresentationBoundNamedImportsAxiomReadbackV1.log"
+}

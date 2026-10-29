@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeneralLinearIntegralCompactnessNamedImportsV1",
+  "source_sha256": "5592361df8302e143f07a62ce6d1fb93d525e02867d4b0e1c09409d7fc17cafd",
+  "exit_code": 0,
+  "elapsed_seconds": 7.114108259003842,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeneralLinearIntegralCompactnessNamedImportsV1.log"
+}

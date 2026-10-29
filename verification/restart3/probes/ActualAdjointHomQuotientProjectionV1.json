@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualAdjointHomQuotientProjectionV1",
+  "source_sha256": "952ad0f681a4af165adda2cfb865411be095df242bdbcc0c6a0ccc36abb87f0d",
+  "exit_code": 0,
+  "elapsed_seconds": 8.989327807008522,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualAdjointHomQuotientProjectionV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualAdjointHomQuotientProjectionV1.log"
+}

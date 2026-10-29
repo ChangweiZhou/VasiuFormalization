@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.RingTheory.Etale.Field
+import Mathlib.Algebra.MvPolynomial.Equiv
+import Mathlib.Data.Finset.Lattice.Fold
+import Mathlib.Tactic.Choose
+import Lean.Elab.Tactic.Omega
 
 /-!
 # A smooth algebra over a field is reduced, and a smooth scheme over a field is reduced
@@ -29,7 +34,7 @@ Informal source references.
 * `VasiuICM.SmoothReduced.isReduced_of_smooth_over_field` — a scheme smooth over
   `Spec K` is reduced.
 
-No `sorry`, no new axiom.
+No proof holes or new axioms.
 -/
 
 universe u

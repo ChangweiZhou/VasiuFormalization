@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularAdjointGenericObject.invariant_coordinates_reconstruct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointGenericObject.invariant_coordinates_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointGenericObject.invariantCoordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointGenericObject.antiInvariantCoordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

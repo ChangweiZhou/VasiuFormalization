@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardModularFineLevelThreeGroupSchemeFixedCapAxiomReadbackV1",
+  "source_sha256": "89f8fed313a2e675eeb32a88d3dbfcd743dd02f2d166d3c16092a7f812042786",
+  "exit_code": 0,
+  "elapsed_seconds": 7.604087270010496,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardModularFineLevelThreeGroupSchemeFixedCapAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/StandardModularFineLevelThreeGroupSchemeFixedCapAxiomReadbackV1.log"
+}

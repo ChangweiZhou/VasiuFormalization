@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 685,
+  "parent_commit": "PENDING_M685",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE686.md",
+      "original_sha256": "ae4267fd6503a6ee1cbafdf3f40ce25e4ad96fdf86380c4f8506abf56ec553c9",
+      "published_sha256": "ae4267fd6503a6ee1cbafdf3f40ce25e4ad96fdf86380c4f8506abf56ec553c9",
+      "git_blob": "d988cee420136059cd33b2b29097f65db8e3145a"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativePointedModelAlongBaseIso.lean",
+      "original_sha256": "a694148419cfa48e2f318b8fa774b5c2391088e9dbe7d7329d6e543361342deb",
+      "published_sha256": "a694148419cfa48e2f318b8fa774b5c2391088e9dbe7d7329d6e543361342deb",
+      "git_blob": "a03fdf78edbbb844189e2f46a149e4a4e2ea199f"
+    },
+    {
+      "path": "verification/restart3/probes/NativePointedModelAlongBaseIsoV1.json",
+      "original_sha256": "9e8d0910e900e88cec13824ed47a43066ab11ad2012ea3599c845d918031d82a",
+      "published_sha256": "7b264b3a6379ad223bca4b1691db55f80f39dd4dfc2a3c53ab8b9ff310762923",
+      "git_blob": "2bbadd00d19bc0a1e12c56169393410524fe3097"
+    },
+    {
+      "path": "verification/restart3/probes/NativePointedModelAlongBaseIsoV1.log",
+      "original_sha256": "86e4048548cf557bdf9972971c727485de86bf2959aecf6e0b48d366d1176ded",
+      "published_sha256": "86e4048548cf557bdf9972971c727485de86bf2959aecf6e0b48d366d1176ded",
+      "git_blob": "a0297cca3f4d5a1b530ceb9cfec7fa66ca74631a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativePointedModelAlongBaseIso.json",
+      "original_sha256": "a4b8ef370c027c7ee90b8766ddd12ac7844e34de27aa17f683fd62d075dcef93",
+      "published_sha256": "2407dc2533f94c7fe7c2444c7f0b8cb8ca7ac5bada6a171ba256124e96743b6f",
+      "git_blob": "9dc9c6d86f484937b72ae4d4067c57d33d2ec9c9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativePointedModelAlongBaseIso.log",
+      "original_sha256": "a87370a057ec3ce8726b29de0e533f4b3804ec9653380a2ab1f3ea636da622cc",
+      "published_sha256": "a87370a057ec3ce8726b29de0e533f4b3804ec9653380a2ab1f3ea636da622cc",
+      "git_blob": "617cd2525d5ac1530ee3b34b6b77bbe24a6117e4"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativePointedModelAlongBaseIso.lean",
+      "candidate": "verification/restart3/probes/NativePointedModelAlongBaseIsoV1.lean",
+      "receipt": "verification/restart3/probes/NativePointedModelAlongBaseIsoV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

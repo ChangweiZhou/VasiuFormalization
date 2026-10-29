@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.CorrectedPreabelianTransferBase",
+  "module": "RequestProject.Conditional.AE3RepresentedComponentPiClosure",
+  "source_sha256": "82531df4a696b6e39f8d916677d0fb1d2f2f63de0b8d97e6caee57c011d91c33",
+  "exit_code": 0,
+  "elapsed_seconds": 8.1480914309941,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/AE3RepresentedComponentPiClosure.olean",
+    "RequestProject/Conditional/AE3RepresentedComponentPiClosure.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.AE3RepresentedComponentPiClosure.log"
+}

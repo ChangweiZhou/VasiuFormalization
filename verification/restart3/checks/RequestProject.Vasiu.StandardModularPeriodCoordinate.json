@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularPeriodCoordinate",
+  "module": "RequestProject.Vasiu.StandardModularPeriodCoordinate",
+  "source_sha256": "f9b9b0c0c0dd69fab3fac7d163d81111a51647ac9c39feecfbf77df3be6f8c17",
+  "exit_code": 0,
+  "elapsed_seconds": 6.015177761990344,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularPeriodCoordinate.olean",
+    "RequestProject/Vasiu/StandardModularPeriodCoordinate.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodCoordinate.log"
+}

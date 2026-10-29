@@ -1,0 +1,11 @@
+{
+  "source": "RequestProject/Vasiu/ModularCurveHodgeMorphism.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/ModularCurveHodgeMorphism.original.lean",
+  "original_sha256": "a82d6b29ac0678b0f173580930b08b1b6af3e9ba86b44560ec0d79e5842dda79",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/ModularCurveHodgeMorphismNamedImportsV1.lean",
+  "candidate_sha256": "98f9d5a6399f7c2bdcefce39a232ca254cd1a931c212541014ef710f67514b6f",
+  "added_import": "Mathlib.Algebra.Algebra.Rat",
+  "change": "Only native rational scalar algebra provider added. Actual Hodge morphism, polarization, bodies/options unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/ModularCurveHodgeMorphismNamedImportsAxiomReadbackV1.lean"
+}

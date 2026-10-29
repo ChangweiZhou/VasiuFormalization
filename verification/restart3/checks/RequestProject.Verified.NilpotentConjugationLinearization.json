@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Verified.NilpotentConjugationLinearization",
+  "module": "RequestProject.Verified.NilpotentConjugationLinearization",
+  "source_sha256": "adbbededf5ad17d6b598068e8ee3c165fb61ed536aa9839108c6ff89b80f3a92",
+  "exit_code": 0,
+  "elapsed_seconds": 2.066775675993995,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Verified/NilpotentConjugationLinearization.olean",
+    "RequestProject/Verified/NilpotentConjugationLinearization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Verified.NilpotentConjugationLinearization.log"
+}

@@ -167,8 +167,8 @@ open WeierstrassCurve WeierstrassCurve.Affine
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 400000
-set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 /-! ## The quadratic relation and the units it produces -/
 

@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 599,
+  "parent_commit": "PENDING_M599",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE600.md",
+      "original_sha256": "52755d67063f64bb0bf73647bc70f857468a1336b40519f23fab74a19d8ac7dd",
+      "published_sha256": "52755d67063f64bb0bf73647bc70f857468a1336b40519f23fab74a19d8ac7dd",
+      "git_blob": "b58112ff252c463be354c0ee391a4c7522b6d20c"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassWeightedThreeDivisionScaling.lean",
+      "original_sha256": "66d809332debf9a230bdd90b8482002ca4d98d5121fd561aa7be0dcb398520af",
+      "published_sha256": "66d809332debf9a230bdd90b8482002ca4d98d5121fd561aa7be0dcb398520af",
+      "git_blob": "bd52f0e8f59bbd5799491ea99f4bd04a566ac3b0"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassWeightedThreeDivisionScalingV3.json",
+      "original_sha256": "9f3fda74bc807ba9b3e8fbec7fd8bde8a52a92bcfdc17f1d49837c505c4234d0",
+      "published_sha256": "53e57135522e859a60fc4907053b3379a2cf1d40762294bbedf9fb6a6eba77ab",
+      "git_blob": "e7bb33529db8267056408ff9752a872ccc10e42f"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassWeightedThreeDivisionScalingV3.log",
+      "original_sha256": "05bc4a13d62bdaceae783e2ce499cf2595e1c212350a36dff06496a97b8cd9a8",
+      "published_sha256": "05bc4a13d62bdaceae783e2ce499cf2595e1c212350a36dff06496a97b8cd9a8",
+      "git_blob": "8ca4b8b2e7b855c343a8600a5b11230d4f975e04"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassWeightedThreeDivisionScaling.json",
+      "original_sha256": "2c316a040e851667b07544516386ae7d542835c1ef06b28b2cdf4fbab4748d62",
+      "published_sha256": "6ea219617abf8a0ee40f6f84741a8eefb82b46b76ecebec1353a48c35bc33b7a",
+      "git_blob": "8db89f02f2aa9d8116c6c34a67c7ec96eedda2fb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassWeightedThreeDivisionScaling.log",
+      "original_sha256": "801a4aec22b4e9777d6cd36abeb434c784578028b352c5498aff17508796f409",
+      "published_sha256": "801a4aec22b4e9777d6cd36abeb434c784578028b352c5498aff17508796f409",
+      "git_blob": "d036666ebc5057b3655c4c420e7db5e0ea7cbee8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/WeierstrassWeightedThreeDivisionScaling.lean",
+      "candidate": "verification/restart3/probes/WeierstrassWeightedThreeDivisionScalingV3.lean",
+      "receipt": "verification/restart3/probes/WeierstrassWeightedThreeDivisionScalingV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

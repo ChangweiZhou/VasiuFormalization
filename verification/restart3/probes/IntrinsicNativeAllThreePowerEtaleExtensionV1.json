@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicNativeAllThreePowerEtaleExtensionV1",
+  "source_sha256": "461296022b5278622c57890bc906c51e8fd38ad4ba3f6393fb33969f82cd06a9",
+  "exit_code": 0,
+  "elapsed_seconds": 12.308607959013898,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicNativeAllThreePowerEtaleExtensionV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicNativeAllThreePowerEtaleExtensionV1.log"
+}

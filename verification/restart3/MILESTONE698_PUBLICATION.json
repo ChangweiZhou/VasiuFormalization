@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 697,
+  "parent_commit": "PENDING_M697",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE698.md",
+      "original_sha256": "1585b4d1cd27a62ce2e712b04efcf84222c891fbfc473bc02c938242e1f79fa7",
+      "published_sha256": "1585b4d1cd27a62ce2e712b04efcf84222c891fbfc473bc02c938242e1f79fa7",
+      "git_blob": "fd571ba6cdc70aab7fac3470d2fd39f55a183e80"
+    },
+    {
+      "path": "RequestProject/Vasiu/GeometricDrinfeldBasisSectionSpan.lean",
+      "original_sha256": "3a4608eec0a2e742546a258cf094f6fccee39e1fa68a831d22e209b4574364be",
+      "published_sha256": "3a4608eec0a2e742546a258cf094f6fccee39e1fa68a831d22e209b4574364be",
+      "git_blob": "8e82a0a325bed0d93db364b65fe6b62003f95a02"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricDrinfeldBasisSectionSpanV2.json",
+      "original_sha256": "70d70a6fb012ee4ab5637965abc7aaa4fc97b624ee132c7e2cbb6f0096aab7e3",
+      "published_sha256": "1a38878fb7f50a42512547899d9cda2c4e45efcd9ab065b30e4d3124bd8144b0",
+      "git_blob": "41ec1062ca01a47e6ab39f86be0ce72ebade34f5"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricDrinfeldBasisSectionSpanV2.log",
+      "original_sha256": "a1b4b9aa3c97494a16b660fa002f90b366dd877a8be7cfe0291a2e98a487ff4c",
+      "published_sha256": "a1b4b9aa3c97494a16b660fa002f90b366dd877a8be7cfe0291a2e98a487ff4c",
+      "git_blob": "1ef427d5e167a043078eb7b1cff227ffddabcdc7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeometricDrinfeldBasisSectionSpan.json",
+      "original_sha256": "adc2525ca8b486390984a9fd59e6befbdfb4bf207f2d6a49ce78e92e1b3043d3",
+      "published_sha256": "3703c258368ee636e0bcc87ce322f092cfebd0b86016ecdefdce9501a3c2e797",
+      "git_blob": "afd0215f9d8088cbbeb89f634aabb2a6ae729917"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeometricDrinfeldBasisSectionSpan.log",
+      "original_sha256": "fd01e422fa675bd7a8426c80dc139ed6fc2450b8d3d58102242282cf7bf7e21b",
+      "published_sha256": "fd01e422fa675bd7a8426c80dc139ed6fc2450b8d3d58102242282cf7bf7e21b",
+      "git_blob": "6ed6a972a94bae370f999388879f2a0c419f8568"
+    },
+    {
+      "path": "RequestProject/Vasiu/ThreePowerSectionTransitionArithmetic.lean",
+      "original_sha256": "f650973366bcd6a839c76cd0232e11e78ce6ae46ed51fca309ffc0f9c25ae8f9",
+      "published_sha256": "f650973366bcd6a839c76cd0232e11e78ce6ae46ed51fca309ffc0f9c25ae8f9",
+      "git_blob": "021cb7a3d56db2d5631600467815eeb6a66a935c"
+    },
+    {
+      "path": "verification/restart3/probes/ThreePowerSectionTransitionArithmeticV1.json",
+      "original_sha256": "911006cf9dc01c1e5fd0860b1a4ea7ed847de26924fa548ee7f59fdfcd5f14cf",
+      "published_sha256": "e705956f31bdea5f85cc9f858d282f832bfd3a59a2d1ce1781c31fdaa9fb4f45",
+      "git_blob": "b8d1426b97a8b7386e5084ab302816abf30f63f1"
+    },
+    {
+      "path": "verification/restart3/probes/ThreePowerSectionTransitionArithmeticV1.log",
+      "original_sha256": "63f545734412b214ec0b36b47dfdfbcafd0b5462f112dce046f62b2889642947",
+      "published_sha256": "63f545734412b214ec0b36b47dfdfbcafd0b5462f112dce046f62b2889642947",
+      "git_blob": "92d82541548d04e277eaf1966c6537c3863c5286"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ThreePowerSectionTransitionArithmetic.json",
+      "original_sha256": "5a01d314e5912a4e82a2829e3beafc416bfe3d166a4db1d73d3dacb8ba42d7bd",
+      "published_sha256": "2168d9e52ee035bc76ab5c231bb7751fbdb4e8a17c4125cd2bbef58dcaebe7ec",
+      "git_blob": "bfadd78f0cc4e3c7c67931fdebc04dc31f48b41c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ThreePowerSectionTransitionArithmetic.log",
+      "original_sha256": "63f545734412b214ec0b36b47dfdfbcafd0b5462f112dce046f62b2889642947",
+      "published_sha256": "63f545734412b214ec0b36b47dfdfbcafd0b5462f112dce046f62b2889642947",
+      "git_blob": "92d82541548d04e277eaf1966c6537c3863c5286"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/GeometricDrinfeldBasisSectionSpan.lean",
+      "candidate": "verification/restart3/probes/GeometricDrinfeldBasisSectionSpanV2.lean",
+      "receipt": "verification/restart3/probes/GeometricDrinfeldBasisSectionSpanV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ThreePowerSectionTransitionArithmetic.lean",
+      "candidate": "verification/restart3/probes/ThreePowerSectionTransitionArithmeticV1.lean",
+      "receipt": "verification/restart3/probes/ThreePowerSectionTransitionArithmeticV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

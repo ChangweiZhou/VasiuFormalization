@@ -1,0 +1,9 @@
+{
+  "source": "vasiu-rebuilt3-20261027/RequestProject/Conditional/PolynomiallyRepresentedRootFamily.lean",
+  "original_copy": "source-drafts/p0-migration/source-review-provenance/PolynomiallyRepresentedRootFamily.original.lean",
+  "original_sha256": "3a078aad48a1fa4e3d5c7d7537a7ba0d0a0b0fde56ac0b896618f731e60cdbf0",
+  "draft": "source-drafts/p0-migration/PolynomiallyRepresentedRootFamilyNamedImportsV1.lean",
+  "draft_sha256": "552df381c8972134e04423e07f7bac4d7a1840ca052d4c745dce133c43154ba1",
+  "change": "Only aggregate replaced by Polynomial.Eval.Degree and Tactic.NormNum. All actual polynomial representation/degree/differential hypotheses and bodies retained.",
+  "status": "source-only uncompiled"
+}

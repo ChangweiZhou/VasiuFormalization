@@ -1,4 +1,7 @@
 import RequestProject.Concrete.AffineGroupHopf
+import Mathlib.LinearAlgebra.Matrix.MvPolynomial
+import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
+import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 
 /-!
 # The coordinate algebra of the general linear group
@@ -320,3 +323,7 @@ end Naturality
 end GeneralLinearCoordinate
 
 end VasiuICM
+
+#print axioms VasiuICM.GeneralLinearCoordinate.coordinate_finiteType
+#print axioms VasiuICM.GeneralLinearCoordinate.pointsEquiv
+#print axioms VasiuICM.GeneralLinearCoordinate.matrixUnitOfPoint_comp

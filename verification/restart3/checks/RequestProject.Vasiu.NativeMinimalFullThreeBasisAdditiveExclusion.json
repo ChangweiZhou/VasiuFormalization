@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeMinimalFullThreeBasisAdditiveExclusion",
+  "module": "RequestProject.Vasiu.NativeMinimalFullThreeBasisAdditiveExclusion",
+  "source_sha256": "9f1dee8b903962c215cac57afbf73d594f0daa4967959d5c2e3e761e9dbfdce9",
+  "exit_code": 0,
+  "elapsed_seconds": 10.767901804007124,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeMinimalFullThreeBasisAdditiveExclusion.olean",
+    "RequestProject/Vasiu/NativeMinimalFullThreeBasisAdditiveExclusion.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalFullThreeBasisAdditiveExclusion.log"
+}

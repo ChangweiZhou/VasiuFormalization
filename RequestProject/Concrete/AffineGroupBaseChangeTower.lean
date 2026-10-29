@@ -96,7 +96,7 @@ private theorem baseChangeTower_tensorSquare
       R T R T T T G.Coord G.Coord).map_add]
     rw [h₁, h₂]
 
-set_option maxHeartbeats 800000 in
+set_option maxHeartbeats 200000 in
 /-- Iterated affine-group base change agrees with direct base change as a
 bialgebra over the final base. -/
 noncomputable def baseChangeTowerBialgEquiv :
@@ -134,3 +134,6 @@ theorem baseChangeTowerBialgEquiv_tmul
 end AffineGroupHopf
 
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.baseChangeTowerBialgEquiv
+#print axioms VasiuICM.AffineGroupHopf.baseChangeTowerBialgEquiv_tmul

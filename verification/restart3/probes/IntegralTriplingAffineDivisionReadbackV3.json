@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntegralTriplingAffineDivisionReadbackV3",
+  "source_sha256": "a1cd5edc379d55c8f59ceead7087f55e9d76784b5f9d50b1d927a99d4aa82ff3",
+  "exit_code": 0,
+  "elapsed_seconds": 4.5782360559969675,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntegralTriplingAffineDivisionReadbackV3.lean"
+  ],
+  "log": "verification/restart3/probes/IntegralTriplingAffineDivisionReadbackV3.log"
+}

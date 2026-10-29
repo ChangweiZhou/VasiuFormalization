@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SchemeNormalizationFixedCapAxiomReadbackV1",
+  "source_sha256": "60bbae8391708f28943648e18befe9727b1ed00bb9bea549ccdb5dc39aa6776e",
+  "exit_code": 0,
+  "elapsed_seconds": 6.733200233007665,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SchemeNormalizationFixedCapAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/SchemeNormalizationFixedCapAxiomReadbackV1.log"
+}

@@ -1,0 +1,7 @@
+'VasiuICM.ICMGeometry.IsIntegralCanonicalModel.toFullPrimeToP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FullHeckeICM.FullPrimeToPICM.isFullPrimeToPCanonicalModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FullHeckeICM.FullPrimeToPICM.finiteLevelGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]

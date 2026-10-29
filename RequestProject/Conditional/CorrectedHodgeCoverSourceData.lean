@@ -589,7 +589,7 @@ theorem field_primeAbove_ramificationIdx_eq_one
   ringOfIntegers_ramificationIdx_eq_one_of_discr_not_dvd
     hp C.field_unramifiedAtP P hP
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- The corrected Hodge cover's actual totally real field supplies the
 finite-étale semilocal ring-of-integers extension over the Target-M base
 `ℤ_(p)`.  This strengthens the pointwise ramification-index statement to the
@@ -776,7 +776,7 @@ namespace RepresentedHodgeCoverModel
 open AffineGroupHopf
 
 /-- The prime of the model; Vasiu §6.4.2 requires `p ≥ 5`. -/
-theorem prime_five : Nat.Prime 5 := by norm_num
+theorem prime_five : Nat.Prime 5 := Nat.prime_five
 
 /-- The actual base ring `ℤ_(5)` of the integral model. -/
 abbrev Zp : Type := IntLocalizedAt 5 prime_five

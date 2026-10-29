@@ -1,58 +1,39 @@
+import RequestProject.Vasiu.StandardModularGenericBaseHelpers
 import RequestProject.Vasiu.StandardModularExactGenericPackage
-import RequestProject.Vasiu.StandardModularExactGenericBoundary
 
 /-!
-# The modular model-geometry boundary carrying all three actual generic objects
+# Algebraic boundary dispatch for the legacy sigma-invariant package
 
-Informal source references.
+Semantic correction (2026-10-29): this file builds an inhabitant of the
+existing `ModelGeometryBoundary` type from a datum-indexed algebraic family.
+The type records scheme maps, their base compatibility and integrality; it
+does not require agreement with the actual map of adelic double quotients.
+Consequently this construction is NOT a proof of Deligne/Va3 canonical
+functoriality for the `.cover → .adjoint` branch of
+`exactModularGenericPackage`, whose map is `Spec R → Spec R^σ`.
 
-* `Va3_src/Va3_2003.tex`, §2.4: a finite map of Shimura quadruples, and the
-  pro-finiteness (here: integrality) of the induced morphism of generic Shimura
-  varieties.
-* `Va3_src/Va3_2003.tex`, §3.2.7(2), (3): the adjoint replacement and the
-  toric-part replacement.
-* `De2, Cor. 5.4`, as cited by `ModelGeometryBoundary.finiteMapFunctoriality`.
+For the original principal-three adjoint datum/level, the checked quotient
+projection is bijective. The sigma-invariant map instead identifies an
+explicit pair of distinct complex points. Their required commuting comparison
+is obstructed; an unrelated bare uniformization certificate is not refuted.
+The implementation of `finiteMapFunctoriality` below dispatches on datum labels
+and reflex-base data and contains no such analytic compatibility proof.
 
-`StandardModularExactGenericBoundary` made the modular boundary sensitive to the
-Shimura datum for the *toric target* only; its comparison morphisms were
-required to be isomorphisms, so the adjoint datum still had to receive the
-Hodge-cover object.  The actual adjoint object `Spec R^σ` of
-`StandardModularAdjointGenericObject` is a proper quotient of the cover, so it
-cannot be inserted into a family of that shape.
-
-This module replaces isomorphisms by **actual morphisms**, and thereby carries
-all three actual objects of `StandardModularExactGenericPackage` in an actual
-`ModelGeometryBoundary`:
-
-* `DatumMapAllowed`, `allowed_of_mapsDatum` — the modular semantics
-  (`ModularCurveLiteralSemantics.MapsDatum`) admits a map of data only in the
-  six directions `cover → cover`, `cover → adjoint`, `adjoint → adjoint`,
-  `target → cover`, `target → adjoint`, `target → target`; in the three
-  remaining directions it is `False`.  Consequently no morphism has to be
-  invented in a direction that has no mathematical counterpart — in particular
-  none from the adjoint object back to the Hodge cover.
-* `GSVMapFamily`, `packageFamily` — a datum-indexed family of generic Shimura
-  schemes with an actual integral morphism over the arithmetic base in each
-  allowed direction; the package of
-  `StandardModularExactGenericPackage.exactModularGenericPackage` gives one.
-* `morphismBaseChangeMap` — Deligne functoriality out of such a morphism.
-* `actualModularBoundary` — the resulting actual boundary, with
-  `actualModularBoundary_cover`, `actualModularBoundary_adjoint`,
-  `actualModularBoundary_target` identifying the three attached objects.
-* `actualModularBoundary_targetToCover_isIso` and
-  `actualModularBoundary_coverToAdjoint_not_isIso` — its toric comparison is an
-  isomorphism (by the class-set theorem) while its adjoint comparison is
-  **not**.  The second statement is the exact price of honesty: the argument of
-  `StandardModularGenericBoundary`, which deduced Va3 6.1.2's normalization
-  clause from invertibility of the cover-to-adjoint comparison, is unavailable
-  at this boundary, because that invertibility was an artefact of the
-  index-blind interpretation.
+All declarations/proofs are retained as algebraic results. The names
+`actualModularBoundary` and `finiteMapFunctoriality` are retained API names,
+not a certification of the disputed branch as a canonical Shimura model.
+`DatumMapAllowed` describes the chosen literal predicate, not a classification
+of all mathematical Shimura morphisms. The sigma-quotient non-isomorphism
+cannot be used to reject the genuine principal-three adjoint projection.
+Corrected finite geometry and separately supplied healthy-regular all-level
+EP obligations are unaffected; no finite EP or full-level smoothness is
+asserted here.
 -/
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 2000000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 namespace VasiuICM
 namespace StandardModularActualGenericBoundary
@@ -62,7 +43,7 @@ open ModularCurveLiteralSemantics StandardModularFixedModelBoundary
 open StandardModularCoverNormalizationTrivial
 open StandardModularExactGenericPackage
 
-/-! ## Which maps of modular data exist -/
+/-! ## Allowed directions in the recorded literal datum predicate -/
 
 /-- The directions in which the modular semantics admits a map of Shimura data.
 The three missing directions are exactly those in which
@@ -78,9 +59,9 @@ def DatumMapAllowed : boundary.Datum → boundary.Datum → Prop
   | .cover, .target => False
   | .adjoint, .target => False
 
-/-- **An actual map of modular Shimura data goes in an allowed direction.**  In
-particular there is no map from the adjoint datum to the Hodge-cover datum, so
-a boundary never has to produce a generic morphism in that direction. -/
+/-- **The chosen literal `MapsDatum` predicate implies an allowed direction.**
+The excluded direction is a statement about that recorded predicate, not a
+classification of all mathematical maps of Shimura data. -/
 theorem allowed_of_mapsDatum {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
     (f : AffineGroupHopf.Hom G₁ G₂) {X Y : boundary.Datum}
     (h : boundary.MapsDatum f X Y) : DatumMapAllowed X Y := by
@@ -94,9 +75,9 @@ theorem allowed_of_mapsDatum {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
 together with an actual integral morphism over that base in every allowed
 direction.
 
-This is the weakening of `StandardModularExactGenericBoundary.GSVFamily` which
-the actual adjoint object forces: the comparison morphisms are *not* required to
-be isomorphisms. -/
+Unlike `StandardModularExactGenericBoundary.GSVFamily`, this algebraic
+record permits non-isomorphic comparison maps. That permits the sigma quotient
+but does not establish its canonical interpretation. -/
 structure GSVMapFamily (E : ReflexNumberField) (w : ReflexPrimeDatum E) where
   /-- The generic Shimura scheme attached to each datum. -/
   obj : boundary.Datum → GenericShimuraVariety E w
@@ -110,7 +91,7 @@ structure GSVMapFamily (E : ReflexNumberField) (w : ReflexPrimeDatum E) where
   map : ∀ X Y, DatumMapAllowed X Y → ((obj X).carrier ⟶ (obj Y).carrier)
   /-- Each comparison is a morphism over the arithmetic base. -/
   map_over : ∀ X Y h, map X Y h ≫ (obj Y).structureMorphism = (obj X).structureMorphism
-  /-- Each comparison is integral, i.e. pro-finite in the sense of Va3 §2.4. -/
+  /-- Each chosen comparison is integral; no analytic functoriality square is included. -/
   map_integral : ∀ X Y h, IsIntegralHom (map X Y h)
 
 /-- Transport of a family along an equality of reflex fields and primes. -/
@@ -163,9 +144,9 @@ def packageMap (P : ModularGenericPackage p hp) :
   | .cover, .target, h => h.elim
   | .adjoint, .target, h => h.elim
 
-/-- **The actual modular family of generic Shimura schemes.**  It attaches the
-three actual objects of the package to the three modular data, and the actual
-finite morphisms of Va3 §3.2.7 to the allowed directions. -/
+/-- The chosen algebraic package family. It attaches its three scheme
+records to the three datum labels and its chosen finite morphisms to allowed
+directions. The sigma branch is not certified as Va3 canonical functoriality. -/
 def packageFamily (P : ModularGenericPackage p hp) :
     GSVMapFamily (boundary.reflexField (.adjoint)) (basePrime p hp) where
   obj := packageObj P
@@ -214,14 +195,15 @@ def packageFamily (P : ModularGenericPackage p hp) :
 @[simp] theorem packageFamily_map_targetToCover (P : ModularGenericPackage p hp) (h) :
     (packageFamily P).map .target .cover h = P.targetToCover := rfl
 
-/-! ## Deligne functoriality from an actual morphism -/
+/-! ## Algebraic pullback comparison from a given integral morphism -/
 
-/-- **Deligne functoriality from an actual integral morphism over the base.**
+/-- **Algebraic pullback comparison from a given integral morphism over the base.**
 
 Given two generic Shimura schemes over one arithmetic base and an actual
 integral morphism between them over that base, the comparison morphism into the
 pullback along the identity base map is again integral.  No invertibility is
-assumed; this is what allows the actual adjoint quotient to be carried. -/
+assumed. This permits carrying the algebraic sigma quotient without
+certifying it as the canonical adjoint quotient. -/
 def morphismBaseChangeMap {E : ReflexNumberField} {v : ReflexPrimeDatum E}
     (A B : GenericShimuraVariety E v) (φ : B.carrier ⟶ A.carrier)
     (hφ : φ ≫ A.structureMorphism = B.structureMorphism) (hint : IsIntegralHom φ) :
@@ -306,8 +288,9 @@ theorem isIso_of_transportBaseChangeMap_hom {E F : ReflexNumberField}
   subst hb
   exact h
 
-/-- Deligne functoriality of a family of generic Shimura schemes with actual
-morphisms, over a lying-over relation of primes of one reflex field. -/
+/-- Algebraic comparison for a family of scheme records with chosen
+morphisms, over a lying-over relation of primes of one reflex field.
+This does not establish the analytic functoriality square. -/
 def familyBaseChangeMap {E : ReflexNumberField}
     (P : (u : ReflexPrimeDatum E) → GSVMapFamily E u) (X Y : boundary.Datum)
     (hallow : DatumMapAllowed Y X)
@@ -355,7 +338,7 @@ theorem isIso_familyBaseChangeMap_hom {E : ReflexNumberField}
 variable (P : ModularGenericPackage p hp)
 
 open Classical in
-/-- The actual interpretation: the package family at the modular reflex prime,
+/-- The algebraic dispatch: the package family at the modular reflex prime,
 the constant family at the arithmetic base elsewhere. -/
 def familyAt (E : ReflexNumberField) (w : ReflexPrimeDatum E) : GSVMapFamily E w :=
   if h : E = boundary.reflexField (.adjoint) ∧ HEq w (basePrime p hp) then
@@ -367,16 +350,14 @@ theorem familyAt_base :
   rw [familyAt, dif_pos ⟨rfl, HEq.rfl⟩]
   rfl
 
-/-- **The modular model-geometry boundary carrying the three actual generic
-objects.**
+/-- An algebraic boundary record obtained from the chosen family.
 
-At the modular reflex prime it attaches the actual Hodge-cover, adjoint and
-toric-target generic Shimura schemes of the package, and its Deligne
-functoriality is built from the actual finite morphisms between them.
-
-Its test class is `smoothTestClass`, so every extension property stated through
-this boundary is the smooth-test-class restriction of [Va3, 3.2.3 3)]; the
-source's healthy-regular class is not yet formalized (audit item 6b). -/
+At the modular reflex prime it attaches the package objects. Its
+`finiteMapFunctoriality` field is constructed from the chosen integral maps
+and datum-label dispatch, not from a proved complex uniformization square.
+For the legacy sigma-quotient branch this must not be advertised as the
+canonical Deligne/Va3 functorial morphism. The recorded test class is the
+explicit `smoothTestClass`; no source-strength healthy-regular EP is derived. -/
 def actualModularBoundary : ModelGeometryBoundary.{0} boundary where
   healthyRegularTestClass := fun _ w =>
     ICMGeometry.HealthyRegularTestClass.smoothTestClass w.localRing
@@ -396,7 +377,7 @@ theorem actualModularBoundary_cover
   rw [familyAt_base]
   rfl
 
-/-- At the adjoint datum the boundary attaches the **actual adjoint object**,
+/-- At the adjoint label the boundary attaches the **chosen algebraic object**,
 not the Hodge cover. -/
 theorem actualModularBoundary_adjoint
     (G : AffineGroupHopf.{0, 0} ℚ) (H : FiniteAdelicLevel G) :
@@ -416,15 +397,10 @@ theorem actualModularBoundary_target
   rw [familyAt_base]
   rfl
 
-/-- **The cover-to-adjoint comparison of this boundary is not an
-isomorphism.**
-
-If Deligne functoriality along a finite map from the Hodge-cover quadruple to
-the adjoint quadruple were an isomorphism at this boundary, the actual quotient
-morphism of the package would be one, which it is not.  At the index-blind
-boundary the same comparison *is* an isomorphism
-(`StandardModularGenericBoundary.boundaryOfGeneric_functoriality_hom_isIso`);
-that is precisely the artefact this reconstruction removes. -/
+/-- Non-isomorphism of the chosen algebraic comparison in this boundary.
+For the legacy exact package this follows from the sigma quotient. It does
+not imply non-isomorphism of the original adjoint Shimura projection, nor
+certify that the chosen map realizes that projection. -/
 theorem actualModularBoundary_coverToAdjoint_not_isIso
     {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
     {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
@@ -467,11 +443,9 @@ theorem actualModularBoundary_targetToCover_isIso
     exact P.targetToCover_isIso
   exact key _ (familyAt_base P) _
 
-/-- **There is no finite map of modular Shimura quadruples from the adjoint
-datum to the Hodge-cover datum.**
-
-This is why the boundary above needs no morphism in that direction, and hence
-why it can carry the actual adjoint object without inventing data. -/
+/-- The literal datum predicate used here excludes this direction.
+This is a consequence of `ModularCurveLiteralSemantics.MapsDatum`, not an
+independent geometric classification or justification of the sigma branch. -/
 theorem isEmpty_finiteShimuraQuadrupleMap_adjoint_cover
     {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
     {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
@@ -482,3 +456,11 @@ theorem isEmpty_finiteShimuraQuadrupleMap_adjoint_cover
 
 end StandardModularActualGenericBoundary
 end VasiuICM
+
+#print axioms VasiuICM.StandardModularActualGenericBoundary.actualModularBoundary
+
+#print axioms VasiuICM.StandardModularActualGenericBoundary.actualModularBoundary_coverToAdjoint_not_isIso
+
+#print axioms VasiuICM.StandardModularActualGenericBoundary.actualModularBoundary_targetToCover_isIso
+
+#print axioms VasiuICM.StandardModularActualGenericBoundary.isEmpty_finiteShimuraQuadrupleMap_adjoint_cover

@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 530,
+  "parent_commit": "PENDING_M530",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE531.md",
+      "original_sha256": "e1d984fbc1164a3eb3f76e4129ff17a9b4c3e9dfc0efefd73359f88e92ca6688",
+      "published_sha256": "e1d984fbc1164a3eb3f76e4129ff17a9b4c3e9dfc0efefd73359f88e92ca6688",
+      "git_blob": "cff6b7a3c44ce889a7f76f6330770d591674fcf6"
+    },
+    {
+      "path": "RequestProject/Vasiu/ResidualPeriodClassifierIntegralMatrix.lean",
+      "original_sha256": "ed4dd35cbd6b3c78c5fb860488b5b5d8c09baa01c6d71f1fcdccf742917b5ad7",
+      "published_sha256": "ed4dd35cbd6b3c78c5fb860488b5b5d8c09baa01c6d71f1fcdccf742917b5ad7",
+      "git_blob": "18f188973d97b955f69a115878cfbdae46729f3a"
+    },
+    {
+      "path": "verification/restart3/probes/ResidualPeriodClassifierIntegralMatrixV1.json",
+      "original_sha256": "a22993ba166b5d2b5190fe20b4a013ee6c7c5264573307aaf2c4900271eac70a",
+      "published_sha256": "96cbf6d37a4481c9f3de6f91ce2176d7268f7ed6ed4bd60ec0ab3151a664bda6",
+      "git_blob": "5eb7324e1e3b51eca7c2236c1f8578bdd95c149d"
+    },
+    {
+      "path": "verification/restart3/probes/ResidualPeriodClassifierIntegralMatrixV1.log",
+      "original_sha256": "ad5b6ec16a0e80620b8ae8c366cec256b77425579a31959116109cd80544a866",
+      "published_sha256": "ad5b6ec16a0e80620b8ae8c366cec256b77425579a31959116109cd80544a866",
+      "git_blob": "075b8322ebe3b4fa1d21ae82e00bfd4a8426c949"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ResidualPeriodClassifierIntegralMatrix.json",
+      "original_sha256": "036f62b22f38ffac1dc2b16727a7049d72d9fad17cf53e16be174198e45bb88f",
+      "published_sha256": "edaffb0bbeb9d5c005a45a1e5c8f2ef60bd2dfa009d064576ad8869119ac2371",
+      "git_blob": "85941d7e20840d46f8140fa50a29c8a19f9a301f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ResidualPeriodClassifierIntegralMatrix.log",
+      "original_sha256": "ad5b6ec16a0e80620b8ae8c366cec256b77425579a31959116109cd80544a866",
+      "published_sha256": "ad5b6ec16a0e80620b8ae8c366cec256b77425579a31959116109cd80544a866",
+      "git_blob": "075b8322ebe3b4fa1d21ae82e00bfd4a8426c949"
+    },
+    {
+      "path": "RequestProject/Vasiu/ResidualPeriodClassifierHodgeFaithfulness.lean",
+      "original_sha256": "3974c6b33f54a5b3175a226182ba68bdcad607cf63cf449063d02a381907ada0",
+      "published_sha256": "3974c6b33f54a5b3175a226182ba68bdcad607cf63cf449063d02a381907ada0",
+      "git_blob": "3c63f65fad225e902f2a0de4d1644574d14c3439"
+    },
+    {
+      "path": "verification/restart3/probes/ResidualPeriodClassifierHodgeFaithfulnessV1.json",
+      "original_sha256": "e5d0b77e9c6bb48792d824df5b4b4c83a631f17e5df9cc5b81e7b59a9b7a5356",
+      "published_sha256": "7e3e8029ebac95410de8a3b5d671af91a4ed4273957323e5d75d60526852ae92",
+      "git_blob": "6099c4fc8d6ded4df4390169686aac0cfaf9c679"
+    },
+    {
+      "path": "verification/restart3/probes/ResidualPeriodClassifierHodgeFaithfulnessV1.log",
+      "original_sha256": "7ca55aae8e2fd7cf0066155c07848682b14aef6a561201c0ca640667d8bb0f30",
+      "published_sha256": "7ca55aae8e2fd7cf0066155c07848682b14aef6a561201c0ca640667d8bb0f30",
+      "git_blob": "3dbc69d086272b9e01fa5674c1b3954fddf58a04"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ResidualPeriodClassifierHodgeFaithfulness.json",
+      "original_sha256": "71f98816bb4eb3b0a65b7829b8f2359b92778f4f894a9122834d0f35764618e8",
+      "published_sha256": "1d1a8af87e07c4c962677ae8409eaf995241939d6ff7bc1830d6259da79c97de",
+      "git_blob": "81279a1bb36c4031687a2fd5f2538f6c7fdd342d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ResidualPeriodClassifierHodgeFaithfulness.log",
+      "original_sha256": "7ca55aae8e2fd7cf0066155c07848682b14aef6a561201c0ca640667d8bb0f30",
+      "published_sha256": "7ca55aae8e2fd7cf0066155c07848682b14aef6a561201c0ca640667d8bb0f30",
+      "git_blob": "3dbc69d086272b9e01fa5674c1b3954fddf58a04"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ResidualPeriodClassifierIntegralMatrix.lean",
+      "candidate": "verification/restart3/probes/ResidualPeriodClassifierIntegralMatrixV1.lean",
+      "receipt": "verification/restart3/probes/ResidualPeriodClassifierIntegralMatrixV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ResidualPeriodClassifierHodgeFaithfulness.lean",
+      "candidate": "verification/restart3/probes/ResidualPeriodClassifierHodgeFaithfulnessV1.lean",
+      "receipt": "verification/restart3/probes/ResidualPeriodClassifierHodgeFaithfulnessV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

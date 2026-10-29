@@ -1,0 +1,109 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 433,
+  "parent_commit": "PENDING_M433",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE434.md",
+      "original_sha256": "749b29f1ec66ae0d89dddc8c192425788191794b4f97878286276d7e2de80bd2",
+      "published_sha256": "749b29f1ec66ae0d89dddc8c192425788191794b4f97878286276d7e2de80bd2",
+      "git_blob": "914f4bf26dc33ecbce7021177ccba832fe6302f2"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveVariableChangeOfCurveEq.lean",
+      "original_sha256": "2326899590b69d80f1c9eb6eb4eb38eb86182248e8ab736a71319d2c40560db0",
+      "published_sha256": "2326899590b69d80f1c9eb6eb4eb38eb86182248e8ab736a71319d2c40560db0",
+      "git_blob": "8e2bc50acc96e75ec5240dc7d1d9f3c2226588b1"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveVariableChangeOfCurveEqV2.json",
+      "original_sha256": "172a584147a51e1a943eaa50336b76539b9ae3a9c0eeb79232ef92277a72537c",
+      "published_sha256": "535cecc7fae9faaaaebec059ab923ed6d81132fb84d9b5b44128ae0575fc1074",
+      "git_blob": "039bec0aa8d92d3bd259195af0e3d03d5642bc29"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveVariableChangeOfCurveEqV2.log",
+      "original_sha256": "218f632873c75299cbeb52e22ca532fe442322fff4b489113d611f35134da799",
+      "published_sha256": "218f632873c75299cbeb52e22ca532fe442322fff4b489113d611f35134da799",
+      "git_blob": "bd747ff8f58ba507b28578eb4c6ddcf547917c86"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveVariableChangeOfCurveEq.json",
+      "original_sha256": "0d322cb02b9dc4d9c2bd40220abe890c22e0f60616de363d7f8fd168118a8206",
+      "published_sha256": "4eca8288fd220e57f8f6444cf758e7592d4b16a9b95ef58aa12a1c7341a72c2b",
+      "git_blob": "73770cbaed90742caadf4059947b24636280f29d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveVariableChangeOfCurveEq.log",
+      "original_sha256": "218f632873c75299cbeb52e22ca532fe442322fff4b489113d611f35134da799",
+      "published_sha256": "218f632873c75299cbeb52e22ca532fe442322fff4b489113d611f35134da799",
+      "git_blob": "bd747ff8f58ba507b28578eb4c6ddcf547917c86"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProjectiveVariableChangeEquationSections.lean",
+      "original_sha256": "3ac169e6f271eaa3a37321b317a30ef4f021dcb54f51e13dca13867b97d7ba8f",
+      "published_sha256": "3ac169e6f271eaa3a37321b317a30ef4f021dcb54f51e13dca13867b97d7ba8f",
+      "git_blob": "c391712eafedd487201da0fee240ceed4ab90f1b"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveVariableChangeEquationSectionsV1.json",
+      "original_sha256": "9ebcf5e4854b19170f54bf4c0268b9999cd4d6c5b878b3ae71800a6343121516",
+      "published_sha256": "ec600eb1e0bd813e8b044a510789612d2414989f4198ba5944e7f09fb6f15a73",
+      "git_blob": "8ad8a9f876efb013f86abd67b01b40e52ea04454"
+    },
+    {
+      "path": "verification/restart3/probes/ProjectiveVariableChangeEquationSectionsV1.log",
+      "original_sha256": "5776c4991fc5b73b095ebc3efc107f0cb8941702f7dfa9aef2bb728833097481",
+      "published_sha256": "5776c4991fc5b73b095ebc3efc107f0cb8941702f7dfa9aef2bb728833097481",
+      "git_blob": "f916ed8c78961c9167a7bfa9bb940a389b8a64fc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveVariableChangeEquationSections.json",
+      "original_sha256": "061cae02d22eeff58d8e367543fd006a75566438b1af79d16593781b62c3bd12",
+      "published_sha256": "aa4f4f0169bc1a3f4c8ff40bbd4d07afcf5a564690a779dafbf305aa8d5fe46b",
+      "git_blob": "9c2b24ae9cd2744de0a90563afd0b70d68e84c0f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ProjectiveVariableChangeEquationSections.log",
+      "original_sha256": "5776c4991fc5b73b095ebc3efc107f0cb8941702f7dfa9aef2bb728833097481",
+      "published_sha256": "5776c4991fc5b73b095ebc3efc107f0cb8941702f7dfa9aef2bb728833097481",
+      "git_blob": "f916ed8c78961c9167a7bfa9bb940a389b8a64fc"
+    },
+    {
+      "path": "RequestProject/Vasiu/RationalDeckUniversalProjectiveSwap.lean",
+      "original_sha256": "a2634f407790bfde4368a74f645cf8797537b94813da9c103fe494388272adcf",
+      "published_sha256": "a2634f407790bfde4368a74f645cf8797537b94813da9c103fe494388272adcf",
+      "git_blob": "308a5bd0fc6a51c6dd3748a16cb80d1b3816846c"
+    },
+    {
+      "path": "verification/restart3/probes/RationalDeckUniversalProjectiveSwapV9.json",
+      "original_sha256": "20d115b38531c407e184a8ea456240133e6f8a95312c8c6cd792c3e60317958b",
+      "published_sha256": "84de720cb8040f938c1a85e8db6811d9ec394e187dadaf525b62cb119dd9f5c3",
+      "git_blob": "7a6d567e52a224c524f24f42e921cd1dfd830639"
+    },
+    {
+      "path": "verification/restart3/probes/RationalDeckUniversalProjectiveSwapV9.log",
+      "original_sha256": "89cb21ac88548bf94bf6c0fa5c9f54a97070d94b62adcca1121d91f22be75a1a",
+      "published_sha256": "89cb21ac88548bf94bf6c0fa5c9f54a97070d94b62adcca1121d91f22be75a1a",
+      "git_blob": "bb60486e81251b6b14f5683aff36685754ad35f1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ProjectiveVariableChangeOfCurveEq.lean",
+      "candidate": "verification/restart3/probes/ProjectiveVariableChangeOfCurveEqV2.lean",
+      "receipt": "verification/restart3/probes/ProjectiveVariableChangeOfCurveEqV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ProjectiveVariableChangeEquationSections.lean",
+      "candidate": "verification/restart3/probes/ProjectiveVariableChangeEquationSectionsV1.lean",
+      "receipt": "verification/restart3/probes/ProjectiveVariableChangeEquationSectionsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/RationalDeckUniversalProjectiveSwap.lean",
+      "candidate": "verification/restart3/probes/RationalDeckUniversalProjectiveSwapV9.lean",
+      "receipt": "verification/restart3/probes/RationalDeckUniversalProjectiveSwapV9.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

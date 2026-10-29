@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 591,
+  "parent_commit": "PENDING_M591",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE592.md",
+      "original_sha256": "31c3376ef24e5bebc486ee397e36061f289794bf260364eb76457712dbf31a8d",
+      "published_sha256": "31c3376ef24e5bebc486ee397e36061f289794bf260364eb76457712dbf31a8d",
+      "git_blob": "853b6cfa5dbaadb55e744c032f24585dcd08267b"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeAffineThreeTorsionDivision.lean",
+      "original_sha256": "08e6b48540eca5ba423cd7d6d8aaa92e880c049f2e7451443b80d5e0f352d083",
+      "published_sha256": "08e6b48540eca5ba423cd7d6d8aaa92e880c049f2e7451443b80d5e0f352d083",
+      "git_blob": "03dbe1943bbabe4d64aa06718ca806f1c1f32022"
+    },
+    {
+      "path": "verification/restart3/probes/NativeAffineThreeTorsionDivisionV3.json",
+      "original_sha256": "ecd0c24e395a9e67151934eb135818e4801faac88ccf7422ea17cc498810480d",
+      "published_sha256": "c6670973e37b2d8f138c70676faa759d856d1f7428a862b58a5a84a4e3dcdd0e",
+      "git_blob": "5e1704aa18d1cd854d68f9d9d905304fcf44d39e"
+    },
+    {
+      "path": "verification/restart3/probes/NativeAffineThreeTorsionDivisionV3.log",
+      "original_sha256": "d104e1dc274097bf232b8387bab915924f7b3391508725b51235086d64bab2c7",
+      "published_sha256": "d104e1dc274097bf232b8387bab915924f7b3391508725b51235086d64bab2c7",
+      "git_blob": "0f6f5e54a831ef12add1492af4abbffe2961defc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeAffineThreeTorsionDivision.json",
+      "original_sha256": "5d50ac97d9c9eaf405c549c493bda3fdff4e3ba047515143e6dea5bf1a45d039",
+      "published_sha256": "2789c2cc5c410f6588f973c71b8df49edaf8dcf2afd9d3f6b9b08c248967383e",
+      "git_blob": "27fc9c9364c2376861fa9fa6d63215bd307170ae"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeAffineThreeTorsionDivision.log",
+      "original_sha256": "d104e1dc274097bf232b8387bab915924f7b3391508725b51235086d64bab2c7",
+      "published_sha256": "d104e1dc274097bf232b8387bab915924f7b3391508725b51235086d64bab2c7",
+      "git_blob": "0f6f5e54a831ef12add1492af4abbffe2961defc"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeMinimalDiscriminantScaling.lean",
+      "original_sha256": "70b745564f5531f5d66bfdbb28c87b5416a3da14fc3591e0ef387ed34775057a",
+      "published_sha256": "70b745564f5531f5d66bfdbb28c87b5416a3da14fc3591e0ef387ed34775057a",
+      "git_blob": "77fbb78aea8067206480cab15d9fccdb9efa7c1c"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalDiscriminantScalingV2.json",
+      "original_sha256": "757de0a05ce12a754a4a537708d192a517d4b41840479e325d9add6ac66ee857",
+      "published_sha256": "c0c2c0fb92541dee48440dc6cf258fc60f63a391339cb394b0e2a8acd0cf3a45",
+      "git_blob": "2e8efac3fad6998e28861b64f9e599bf2f05c4a9"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalDiscriminantScalingV2.log",
+      "original_sha256": "99b44991e1d07bf57776d7d70eb5c354794304909218c13aa50e1a9d845a4c8d",
+      "published_sha256": "99b44991e1d07bf57776d7d70eb5c354794304909218c13aa50e1a9d845a4c8d",
+      "git_blob": "4641d81cd8634cc295fb285fd031c470cef69d65"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalDiscriminantScaling.json",
+      "original_sha256": "ccc8342be39527c19d2569f456bce2f03dafc7b9c93d95ccb0ce67d01399f64f",
+      "published_sha256": "890a899f87f6efaab1033ff8b3180a7b221b53c24abe4d08e7ced4dd8a34a3d2",
+      "git_blob": "7989e4d52a2a704db4d3d3378ae17b6984a5995f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalDiscriminantScaling.log",
+      "original_sha256": "99b44991e1d07bf57776d7d70eb5c354794304909218c13aa50e1a9d845a4c8d",
+      "published_sha256": "99b44991e1d07bf57776d7d70eb5c354794304909218c13aa50e1a9d845a4c8d",
+      "git_blob": "4641d81cd8634cc295fb285fd031c470cef69d65"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeAffineThreeTorsionDivision.lean",
+      "candidate": "verification/restart3/probes/NativeAffineThreeTorsionDivisionV3.lean",
+      "receipt": "verification/restart3/probes/NativeAffineThreeTorsionDivisionV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeMinimalDiscriminantScaling.lean",
+      "candidate": "verification/restart3/probes/NativeMinimalDiscriminantScalingV2.lean",
+      "receipt": "verification/restart3/probes/NativeMinimalDiscriminantScalingV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

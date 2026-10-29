@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeNodeSlopeAddition",
+  "module": "RequestProject.Vasiu.NativeNodeSlopeAddition",
+  "source_sha256": "355aac4dab9aa50f1b671ee578afaf4bc990e0fa4ab49f8b3f146ad4c4583e7a",
+  "exit_code": 0,
+  "elapsed_seconds": 5.289113731007092,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeNodeSlopeAddition.olean",
+    "RequestProject/Vasiu/NativeNodeSlopeAddition.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeNodeSlopeAddition.log"
+}

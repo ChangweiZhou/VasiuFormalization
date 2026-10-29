@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PiLocalizedFibreAxiomReadbackV1",
+  "source_sha256": "22a81b02359c4e6d1465d47446a53dd536093bcc86a3a3b03a1a5b86cc3a4a93",
+  "exit_code": 0,
+  "elapsed_seconds": 4.363964611009578,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PiLocalizedFibreAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/PiLocalizedFibreAxiomReadbackV1.log"
+}

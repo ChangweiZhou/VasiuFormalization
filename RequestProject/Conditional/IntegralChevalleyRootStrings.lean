@@ -1,7 +1,8 @@
 import RequestProject.Conditional.PolynomiallyRepresentedRootFamily
 import RequestProject.Concrete.GeneralLinearRootSubgroup
 import RequestProject.Verified.RootStringPrimitiveCoordinate
-import Mathlib
+import Mathlib.Algebra.Polynomial.Degree.Defs
+import Mathlib.Tactic.SplitIfs
 
 /-!
 # Integral Chevalley root strings

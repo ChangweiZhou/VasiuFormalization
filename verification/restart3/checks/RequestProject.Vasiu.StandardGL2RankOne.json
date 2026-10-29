@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardGL2RankOne",
+  "module": "RequestProject.Vasiu.StandardGL2RankOne",
+  "source_sha256": "dc73261a5a4f507922ffa9f6c0f974a38a5df726b71be8bf94f20e51bf443efe",
+  "exit_code": 0,
+  "elapsed_seconds": 27.75615684001241,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardGL2RankOne.olean",
+    "RequestProject/Vasiu/StandardGL2RankOne.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardGL2RankOne.log"
+}

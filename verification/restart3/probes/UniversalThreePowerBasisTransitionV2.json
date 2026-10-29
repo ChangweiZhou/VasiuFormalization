@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalThreePowerBasisTransitionV2",
+  "source_sha256": "d4001e53c7a372c3925295481f3d2235b9dcc8db844436954debba3a767e8f95",
+  "exit_code": 0,
+  "elapsed_seconds": 13.121501541987527,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalThreePowerBasisTransitionV2.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalThreePowerBasisTransitionV2.log"
+}

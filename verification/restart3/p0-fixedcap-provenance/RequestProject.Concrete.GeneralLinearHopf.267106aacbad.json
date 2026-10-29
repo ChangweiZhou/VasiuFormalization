@@ -1,0 +1,14 @@
+{
+  "module": "RequestProject.Concrete.GeneralLinearHopf",
+  "scope": "single required source only; resource settings lowered, declarations unchanged",
+  "old_sha256": "267106aacbad49956694faba50965b4cfcfbbb512c140703095f5e57f20a6dd4",
+  "new_sha256": "11ae51f89e4f737f7c0b14618ad913ae86c695fac645f5b75f749ccbd4fc662b",
+  "changes": [
+    {
+      "option": "maxHeartbeats",
+      "old": 1000000,
+      "new": 200000
+    }
+  ],
+  "check_status": "pending"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TwoSectionEqualityClosedCutV2",
+  "source_sha256": "f461ba3179b4ff58171229c7e02f195cc669199d2e358595ec48bb1349ef576d",
+  "exit_code": 0,
+  "elapsed_seconds": 6.913472830987303,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TwoSectionEqualityClosedCutV2.lean"
+  ],
+  "log": "verification/restart3/probes/TwoSectionEqualityClosedCutV2.log"
+}

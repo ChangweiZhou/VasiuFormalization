@@ -1,0 +1,3 @@
+'VasiuICM.IsPrimitiveElt.counit_eq_zero' depends on axioms: [propext, Quot.sound]
+'VasiuICM.IsPrimitiveElt.map' depends on axioms: [propext, Quot.sound]
+'VasiuICM.MonoidAlgebraPrimitive.primitive_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

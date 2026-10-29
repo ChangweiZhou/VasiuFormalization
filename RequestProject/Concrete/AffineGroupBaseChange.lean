@@ -1,3 +1,6 @@
+import Mathlib.LinearAlgebra.TensorProduct.RightExactness
+import Mathlib.RingTheory.FiniteStability
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import RequestProject.Concrete.AffineClosedSubgroup
 
 /-!
@@ -38,8 +41,8 @@ universe u v w u₂ w₂
 
 open TensorProduct
 
-set_option maxHeartbeats 1000000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 set_option maxRecDepth 8000
 
 /-- A ring homomorphism between algebras whose base rings differ by scalar
@@ -263,9 +266,45 @@ theorem one_tmul_mem_baseChangeIdeal {I : Ideal A} {a : A} (ha : a ∈ I) :
     (1 : S) ⊗ₜ[R] a ∈ baseChangeIdeal S I :=
   Ideal.mem_map_of_mem _ ha
 
-/-- **Transport of the coideal condition along base change.**  If
-`t ∈ I ⊗ A + A ⊗ I` then its image in `(S ⊗ A) ⊗_S (S ⊗ A)` lies in
-`J ⊗ (S ⊗ A) + (S ⊗ A) ⊗ J`, where `J` is the extension of `I`. -/
+/-- Left range summand of the coideal tensor transport; isolated so its
+finite tensor induction has its own fixed elaboration budget. -/
+theorem tensorTensorTensorComm_mem_idealTensorSum_left {I : Ideal A}
+    (u : (I.restrictScalars R) ⊗[R] A) :
+    (AlgebraTensorModule.tensorTensorTensorComm R S R S S S A A)
+      (((1 : S) ⊗ₜ[S] (1 : S)) ⊗ₜ[R]
+        (TensorProduct.map (I.restrictScalars R).subtype
+          (LinearMap.id (R := R) (M := A)) u))
+      ∈ idealTensorSum S (baseChangeIdeal S I) := by
+  induction u using TensorProduct.induction_on with
+  | zero => simp only [map_zero, tmul_zero, Submodule.zero_mem]
+  | tmul a b =>
+    simp only [TensorProduct.map_tmul, LinearMap.id_coe, id_eq,
+      Submodule.coe_subtype, AlgebraTensorModule.tensorTensorTensorComm_tmul]
+    exact tmul_mem_idealTensorSum_left (one_tmul_mem_baseChangeIdeal S a.2) _
+  | add p q hp hq =>
+    rw [map_add, tmul_add, map_add]
+    exact Submodule.add_mem _ hp hq
+
+/-- Right range summand of the same actual coideal transport. -/
+theorem tensorTensorTensorComm_mem_idealTensorSum_right {I : Ideal A}
+    (u : A ⊗[R] (I.restrictScalars R)) :
+    (AlgebraTensorModule.tensorTensorTensorComm R S R S S S A A)
+      (((1 : S) ⊗ₜ[S] (1 : S)) ⊗ₜ[R]
+        (TensorProduct.map (LinearMap.id (R := R) (M := A))
+          (I.restrictScalars R).subtype u))
+      ∈ idealTensorSum S (baseChangeIdeal S I) := by
+  induction u using TensorProduct.induction_on with
+  | zero => simp only [map_zero, tmul_zero, Submodule.zero_mem]
+  | tmul a b =>
+    simp only [TensorProduct.map_tmul, LinearMap.id_coe, id_eq,
+      Submodule.coe_subtype, AlgebraTensorModule.tensorTensorTensorComm_tmul]
+    exact tmul_mem_idealTensorSum_right _ (one_tmul_mem_baseChangeIdeal S b.2)
+  | add p q hp hq =>
+    rw [map_add, tmul_add, map_add]
+    exact Submodule.add_mem _ hp hq
+
+/-- Transport of the coideal condition through the same native tensor
+reassociation, assembled from its two independently checked range summands. -/
 theorem tensorTensorTensorComm_mem_idealTensorSum {I : Ideal A} {t : A ⊗[R] A}
     (ht : t ∈ idealTensorSum R I) :
     (AlgebraTensorModule.tensorTensorTensorComm R S R S S S A A)
@@ -274,33 +313,10 @@ theorem tensorTensorTensorComm_mem_idealTensorSum {I : Ideal A} {t : A ⊗[R] A}
   obtain ⟨t₁, ht₁, t₂, ht₂, rfl⟩ := Submodule.mem_sup.mp ht
   obtain ⟨u₁, rfl⟩ := ht₁
   obtain ⟨u₂, rfl⟩ := ht₂
-  clear ht
   rw [tmul_add, map_add]
-  refine Submodule.add_mem _ ?_ ?_
-  · induction u₁ using TensorProduct.induction_on with
-    | zero => simp
-    | tmul a b =>
-      simp only [TensorProduct.map_tmul, LinearMap.id_coe, id_eq, Submodule.coe_subtype]
-      have : (AlgebraTensorModule.tensorTensorTensorComm R S R S S S A A)
-          (((1 : S) ⊗ₜ[S] (1 : S)) ⊗ₜ[R] ((a : A) ⊗ₜ[R] b))
-          = ((1 : S) ⊗ₜ[R] (a : A)) ⊗ₜ[S] ((1 : S) ⊗ₜ[R] b) := by simp
-      rw [this]
-      exact tmul_mem_idealTensorSum_left (one_tmul_mem_baseChangeIdeal S a.2) _
-    | add p q hp hq =>
-      rw [map_add, tmul_add, map_add]
-      exact Submodule.add_mem _ hp hq
-  · induction u₂ using TensorProduct.induction_on with
-    | zero => simp
-    | tmul a b =>
-      simp only [TensorProduct.map_tmul, LinearMap.id_coe, id_eq, Submodule.coe_subtype]
-      have : (AlgebraTensorModule.tensorTensorTensorComm R S R S S S A A)
-          (((1 : S) ⊗ₜ[S] (1 : S)) ⊗ₜ[R] (a ⊗ₜ[R] (b : A)))
-          = ((1 : S) ⊗ₜ[R] a) ⊗ₜ[S] ((1 : S) ⊗ₜ[R] (b : A)) := by simp
-      rw [this]
-      exact tmul_mem_idealTensorSum_right _ (one_tmul_mem_baseChangeIdeal S b.2)
-    | add p q hp hq =>
-      rw [map_add, tmul_add, map_add]
-      exact Submodule.add_mem _ hp hq
+  exact Submodule.add_mem _
+    (tensorTensorTensorComm_mem_idealTensorSum_left S u₁)
+    (tensorTensorTensorComm_mem_idealTensorSum_right S u₂)
 
 /-- **Base change of a Hopf ideal.**
 
@@ -971,3 +987,8 @@ end GenericFibre
 end AffineGroupHopf
 
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.baseChange
+#print axioms VasiuICM.AffineGroupHopf.toBaseChange_injective_of_faithfullyFlat
+
+#print axioms VasiuICM.HopfIdeal.tensorTensorTensorComm_mem_idealTensorSum

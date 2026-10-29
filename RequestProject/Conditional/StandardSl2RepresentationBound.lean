@@ -1,6 +1,8 @@
 import RequestProject.Conditional.IntegralChevalleyRootStrings
 import RequestProject.Conditional.PLieRecoverableTorus
-import Mathlib
+import Mathlib.Data.Finset.Lattice.Fold
+import Mathlib.Data.Int.Basic
+import Lean.Elab.Tactic.Omega
 
 /-!
 # Standard `SL₂` representation bounds in AE.3

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeLocalizedOriginReadbackV3",
+  "source_sha256": "3998bd423623331728ccc9ca7f1713c1ad52e13493b85711ad5adfcf5c9b222f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.362105245003477,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeLocalizedOriginReadbackV3.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeLocalizedOriginReadbackV3.log"
+}

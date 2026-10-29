@@ -1,0 +1,5 @@
+# M404 — Uniqueness of actual marked native scheme isomorphisms
+
+The strengthened recognition theorem retains equality of the original scheme morphism with the projective morphism induced by its marked variable change. Consequently any two isomorphisms between the same native marked projective curves that preserve the actual structure map, canonical origin and both marked sections are equal as scheme isomorphisms. This is not merely uniqueness of a coordinate change after one has been supplied. Both endpoints checked 6.73s, standard axioms only, fixed limits unchanged.
+
+The result closes the local uniqueness input for gluing actual universal-family comparison isomorphisms. Such global comparison has not yet been proved. M403 gives the original-only global classifying map, not representability by itself. P0 live-consumer migration and later full source/healthy-regular extension remain open. Failed V1 excluded. This packet remains local pending publication approval; no remote success is claimed.

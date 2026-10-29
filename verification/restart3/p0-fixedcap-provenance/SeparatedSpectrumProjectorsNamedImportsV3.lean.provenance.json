@@ -1,0 +1,21 @@
+{
+  "source": "RequestProject/Verified/SeparatedSpectrumProjectors.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/SeparatedSpectrumProjectors.original.lean",
+  "original_sha256": "b71629bad65c91d23c44911008c2f9d5237677983d0dd098894f1087fda2b4a1",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/SeparatedSpectrumProjectorsNamedImportsV3.lean",
+  "candidate_sha256": "5e2365bf8818c23e9e20c435773a457fabccb57c5f5c206fd8d3ba58320fcee1",
+  "change": "V2 plus exact Mathlib.Algebra.Polynomial.Eval.Algebra provider for simp eval\u2082_mul' on noncommutative R-algebras (line42). Original bodies/options/hypotheses unchanged.",
+  "imports": [
+    "Mathlib.Algebra.Polynomial.Eval.Algebra",
+    "Mathlib.Algebra.Algebra.Basic",
+    "Mathlib.Algebra.Module.LinearMap.End",
+    "Mathlib.Algebra.Module.Submodule.Equiv",
+    "Mathlib.Algebra.Polynomial.Div",
+    "Mathlib.Algebra.Polynomial.Coeff",
+    "Mathlib.RingTheory.Coprime.Lemmas",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.Convert"
+  ],
+  "status": "Prepared source-only by reviewer; parent reported V3 compiler pass 7.90s with five standard-axiom endpoints; importer/readback pending at metadata update.",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/SeparatedSpectrumProjectorsNamedImportsAxiomReadbackV1.lean"
+}

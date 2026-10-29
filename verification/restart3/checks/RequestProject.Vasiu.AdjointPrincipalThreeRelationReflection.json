@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdjointPrincipalThreeRelationReflection",
+  "module": "RequestProject.Vasiu.AdjointPrincipalThreeRelationReflection",
+  "source_sha256": "7d70eeeb2fe0ed2e3a1194050c37295f93eba8eacc4270b5d1533777ee016527",
+  "exit_code": 0,
+  "elapsed_seconds": 11.971173778991215,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdjointPrincipalThreeRelationReflection.olean",
+    "RequestProject/Vasiu/AdjointPrincipalThreeRelationReflection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdjointPrincipalThreeRelationReflection.log"
+}

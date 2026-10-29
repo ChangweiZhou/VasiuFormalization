@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicAffineCoordinateOpensV2",
+  "source_sha256": "dd2318ae522e785293a5e7a2ba89b6b9615c9281bd53d1f07a788be656a559c3",
+  "exit_code": 0,
+  "elapsed_seconds": 8.294539730995893,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicAffineCoordinateOpensV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicAffineCoordinateOpensV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ToricProductAdelicQuotient",
+  "module": "RequestProject.Vasiu.ToricProductAdelicQuotient",
+  "source_sha256": "18ea342595f451f3358f12c3925f155164aecf994ff7148f1373803f200fb377",
+  "exit_code": 0,
+  "elapsed_seconds": 14.041015094990144,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ToricProductAdelicQuotient.olean",
+    "RequestProject/Vasiu/ToricProductAdelicQuotient.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ToricProductAdelicQuotient.log"
+}

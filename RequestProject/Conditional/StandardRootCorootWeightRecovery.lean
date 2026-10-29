@@ -1,3 +1,4 @@
+import Mathlib.LinearAlgebra.TensorProduct.Basic
 import RequestProject.Conditional.StandardSl2CorootWeights
 
 /-!

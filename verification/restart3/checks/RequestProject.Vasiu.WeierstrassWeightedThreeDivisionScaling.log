@@ -1,0 +1,14 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/WeierstrassWeightedThreeDivisionScaling.lean:35:48: warning: This simp argument is unused:
+  eval₂_finset_prod
+
+Hint: Omit it from the simp argument list.
+  simp only [eval₂_one, eval₂_mul, eval₂_C, e̵v̵a̵l̵₂̵_̵f̵i̵n̵s̵e̵t̵_̵p̵r̵o̵d̵,̵ ̵eval₂_sub, eval₂_X, hx, C_mul, Fin.prod_univ_succ,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲Fin.prod_univ_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.WeierstrassWeightedThreeDivisionScaling.scaled_threeDivision_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassWeightedThreeDivisionScaling.scaled_point_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

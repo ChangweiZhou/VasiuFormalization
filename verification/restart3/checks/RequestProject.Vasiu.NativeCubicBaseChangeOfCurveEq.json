@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicBaseChangeOfCurveEq",
+  "module": "RequestProject.Vasiu.NativeCubicBaseChangeOfCurveEq",
+  "source_sha256": "923d915dd30373aed67aa8a1cd79a72a4cbe7321ba861655c96d1fdfaf2963a4",
+  "exit_code": 0,
+  "elapsed_seconds": 6.913750234001782,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicBaseChangeOfCurveEq.olean",
+    "RequestProject/Vasiu/NativeCubicBaseChangeOfCurveEq.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicBaseChangeOfCurveEq.log"
+}

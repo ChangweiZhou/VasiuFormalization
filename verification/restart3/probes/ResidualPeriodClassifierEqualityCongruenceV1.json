@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ResidualPeriodClassifierEqualityCongruenceV1",
+  "source_sha256": "720b53cd836b018198388cefb8a6241535c48fa2a1cb5c207777a740e2f22a70",
+  "exit_code": 0,
+  "elapsed_seconds": 11.48514681798406,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ResidualPeriodClassifierEqualityCongruenceV1.lean"
+  ],
+  "log": "verification/restart3/probes/ResidualPeriodClassifierEqualityCongruenceV1.log"
+}

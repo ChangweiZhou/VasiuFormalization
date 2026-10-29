@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.GeometricDrinfeldBasisSectionSpan",
+  "module": "RequestProject.Vasiu.GeometricDrinfeldBasisSectionSpan",
+  "source_sha256": "3a4608eec0a2e742546a258cf094f6fccee39e1fa68a831d22e209b4574364be",
+  "exit_code": 0,
+  "elapsed_seconds": 16.44340575800743,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/GeometricDrinfeldBasisSectionSpan.olean",
+    "RequestProject/Vasiu/GeometricDrinfeldBasisSectionSpan.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.GeometricDrinfeldBasisSectionSpan.log"
+}

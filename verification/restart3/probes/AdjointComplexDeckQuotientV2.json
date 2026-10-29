@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointComplexDeckQuotientV2",
+  "source_sha256": "b0c3fa8eedae10a0ceab4b71634ad1b1a5fb8f58aae92e41e6da22dc6207d75c",
+  "exit_code": 0,
+  "elapsed_seconds": 10.03595151999616,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointComplexDeckQuotientV2.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointComplexDeckQuotientV2.log"
+}

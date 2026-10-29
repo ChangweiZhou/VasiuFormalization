@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedTransitionSurjectiveV1",
+  "source_sha256": "a115eb1e29fa50c44269e9072d30e2d396d135e55f9cc462b8c5eada1b70d480",
+  "exit_code": 0,
+  "elapsed_seconds": 10.247242022014689,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedTransitionSurjectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedTransitionSurjectiveV1.log"
+}

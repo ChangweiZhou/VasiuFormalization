@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 736,
+  "parent_commit": "PENDING_M736",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE737.md",
+      "original_sha256": "c15d313a4b7479741bca7fe100b1e213cde7c4cc34298c373f2bdf203859fae1",
+      "published_sha256": "c15d313a4b7479741bca7fe100b1e213cde7c4cc34298c373f2bdf203859fae1",
+      "git_blob": "ec0201f8a6be4bb8c0f9dfc4332b9f93939184aa"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedLimitFieldFamily.lean",
+      "original_sha256": "2e6133873beba59fe3395af258c9f021c5f22574c8d9d3a1b729db3208e6d168",
+      "published_sha256": "2e6133873beba59fe3395af258c9f021c5f22574c8d9d3a1b729db3208e6d168",
+      "git_blob": "8b6829ab73fe4d4c62195eefc93594cece7ad413"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitFieldFamilyV1.json",
+      "original_sha256": "79c15907f2b9db8cb72e16674c6fd63a864a75fa739618fbe43b390d82903774",
+      "published_sha256": "631fa2ba345c4b69343c47a733ac6197b1ab0d4343ffebaee2428c27eb73a145",
+      "git_blob": "6ad09e12bfc3d05935c5f45ed6a4dc9c6c7bf24e"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitFieldFamilyV1.log",
+      "original_sha256": "b19114b522f22a1b66e49af3915f33889356e7258a753464fd475d551c921f9d",
+      "published_sha256": "b19114b522f22a1b66e49af3915f33889356e7258a753464fd475d551c921f9d",
+      "git_blob": "3543a2de2f593c6d3a5d24d67efd5de2c18567a0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitFieldFamily.json",
+      "original_sha256": "ad8356f4370e7cda09af41557072ef157666574ee27e5be8ed7f5bddb8dde75e",
+      "published_sha256": "da9ece0a0936d3234198c50febe50cb845a3eed450a44c4aa811a054ee82f22e",
+      "git_blob": "ce3585eba7b953ab3e0752e570109846d840dc64"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitFieldFamily.log",
+      "original_sha256": "b19114b522f22a1b66e49af3915f33889356e7258a753464fd475d551c921f9d",
+      "published_sha256": "b19114b522f22a1b66e49af3915f33889356e7258a753464fd475d551c921f9d",
+      "git_blob": "3543a2de2f593c6d3a5d24d67efd5de2c18567a0"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedLimitDVRFamilyExtension.lean",
+      "original_sha256": "7811a955340b217a6ed4a2cd8382772f5048243b45688203b9e9065a14c3464a",
+      "published_sha256": "7811a955340b217a6ed4a2cd8382772f5048243b45688203b9e9065a14c3464a",
+      "git_blob": "f1827c2deab30c9552ccaee7ce691b9e1fe27c67"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitDVRFamilyExtensionV1.json",
+      "original_sha256": "2e99839fd1411ccffde705b22ea3aa232980dee12fa4e8750c7d480c0d68e08c",
+      "published_sha256": "2dce6569fa40d08d60d1f9b272b8d73f8e232f58753cb9a46f28fd6a7ee15810",
+      "git_blob": "cf361de40af406036f75c74c27c85a41f2c37640"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitDVRFamilyExtensionV1.log",
+      "original_sha256": "588829d2918d21cc37aa9599a9513fb40d73b81279a6a1da54d97819a63fcf58",
+      "published_sha256": "588829d2918d21cc37aa9599a9513fb40d73b81279a6a1da54d97819a63fcf58",
+      "git_blob": "2e7fbf325492735485ddc29de5a39d49c0bc31f7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitDVRFamilyExtension.json",
+      "original_sha256": "baf354ded1d6c66359aaa4097b6103f678f18cf04a6abcaba7a882a4e69fc03d",
+      "published_sha256": "52dffb9745862a56315b0d812b5d9922fb7551107cea475f5bc5e0b67c4eeb98",
+      "git_blob": "5efabd6884089aa99a37fcd72a4b2508eb70a2ef"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitDVRFamilyExtension.log",
+      "original_sha256": "588829d2918d21cc37aa9599a9513fb40d73b81279a6a1da54d97819a63fcf58",
+      "published_sha256": "588829d2918d21cc37aa9599a9513fb40d73b81279a6a1da54d97819a63fcf58",
+      "git_blob": "2e7fbf325492735485ddc29de5a39d49c0bc31f7"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedLimitFieldFamily.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedLimitFieldFamilyV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedLimitFieldFamilyV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedLimitDVRFamilyExtension.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedLimitDVRFamilyExtensionV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedLimitDVRFamilyExtensionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

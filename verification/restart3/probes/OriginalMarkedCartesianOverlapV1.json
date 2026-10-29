@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedCartesianOverlapV1",
+  "source_sha256": "cf1d3bdeb92607f2a895c7d84517e9c9f4c06d7857c63a7d367704db2a8041a8",
+  "exit_code": 0,
+  "elapsed_seconds": 4.848976687004324,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedCartesianOverlapV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedCartesianOverlapV1.log"
+}

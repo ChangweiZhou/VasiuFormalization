@@ -271,8 +271,83 @@ noncomputable def closureQuotientMapAlgHom :
     exact congrArg (Ideal.Quotient.mk D.genericIdeal.toIdeal)
       (D.toPiGeneric.commutes r)
 
-set_option maxHeartbeats 2000000 in
-set_option synthInstance.maxHeartbeats 400000 in
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
+/-- The actual localized quotient tensor comparison, checked on pure tensors. -/
+theorem closure_tensor_compat (t : D.ambient.Coord ⊗[D.R] D.ambient.Coord) :
+  let qK := D.genericIdeal.mkAlgHom
+  let g : D.ambient.Coord →ₗ[D.R]
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal) :=
+    (qK.restrictScalars D.R).toLinearMap ∘ₗ D.toPiGeneric.toLinearMap
+  let Q := TensorProduct.map qK.toLinearMap qK.toLinearMap
+  let E := IsLocalization.moduleTensorEquiv D.piPowers D.piBase
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal)
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal)
+  let T := AlgebraTensorModule.tensorTensorTensorComm
+    D.R D.piBase D.R D.piBase D.piBase D.piBase
+    D.ambient.Coord D.ambient.Coord
+  let G := TensorProduct.map g g
+  let oneTensor : D.piBase ⊗[D.piBase] D.piBase :=
+    (1 : D.piBase) ⊗ₜ[D.piBase] (1 : D.piBase)
+  E (Q (T (oneTensor ⊗ₜ[D.R] t))) = G t := by
+  dsimp only
+  induction t using TensorProduct.induction_on with
+  | zero => simp only [TensorProduct.tmul_zero, LinearEquiv.map_zero, LinearMap.map_zero]
+  | tmul x y => rfl
+  | add p q hp hq =>
+      simp only [TensorProduct.tmul_add, LinearEquiv.map_add, LinearMap.map_add, hp, hq]
+
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
+theorem closure_pi_comul_readback (a : D.ambient.Coord) :
+  let T := AlgebraTensorModule.tensorTensorTensorComm
+    D.R D.piBase D.R D.piBase D.piBase D.piBase
+    D.ambient.Coord D.ambient.Coord
+  let oneTensor : D.piBase ⊗[D.piBase] D.piBase :=
+    (1 : D.piBase) ⊗ₜ[D.piBase] (1 : D.piBase)
+  Coalgebra.comul (R := D.piBase) (D.toPiGeneric a) =
+    T (oneTensor ⊗ₜ[D.R] Coalgebra.comul (R := D.R) a) := rfl
+
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
+theorem closure_tensor_generic_comul_zero (a : D.ambient.Coord) (ha : a ∈ D.contractedIdeal) :
+  let qK := D.genericIdeal.mkAlgHom
+  let g : D.ambient.Coord →ₗ[D.R]
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal) :=
+    (qK.restrictScalars D.R).toLinearMap ∘ₗ D.toPiGeneric.toLinearMap
+  TensorProduct.map g g (Coalgebra.comul (R := D.R) a) = 0 := by
+  dsimp only
+  let qK := D.genericIdeal.mkAlgHom
+  let g : D.ambient.Coord →ₗ[D.R]
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal) :=
+    (qK.restrictScalars D.R).toLinearMap ∘ₗ D.toPiGeneric.toLinearMap
+  change TensorProduct.map g g (Coalgebra.comul (R := D.R) a) = 0
+  have haK : D.toPiGeneric a ∈ D.genericIdeal.toIdeal :=
+    (D.mem_contractedIdeal).mp ha
+  let Q := TensorProduct.map qK.toLinearMap qK.toLinearMap
+  have hzeroK : Q (Coalgebra.comul (R := D.piBase) (D.toPiGeneric a)) = 0 := by
+    rw [← D.genericIdeal.comul_mk,
+      D.genericIdeal.mkAlgHom_eq_zero haK, map_zero]
+  let E := IsLocalization.moduleTensorEquiv D.piPowers D.piBase
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal)
+      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal)
+  let T := AlgebraTensorModule.tensorTensorTensorComm
+    D.R D.piBase D.R D.piBase D.piBase D.piBase
+    D.ambient.Coord D.ambient.Coord
+  let G := TensorProduct.map g g
+  let oneTensor : D.piBase ⊗[D.piBase] D.piBase :=
+    (1 : D.piBase) ⊗ₜ[D.piBase] (1 : D.piBase)
+  calc
+    G (Coalgebra.comul (R := D.R) a) =
+        E (Q (T (oneTensor ⊗ₜ[D.R] Coalgebra.comul (R := D.R) a))) :=
+      (D.closure_tensor_compat (Coalgebra.comul (R := D.R) a)).symm
+    _ = E (Q (Coalgebra.comul (R := D.piBase) (D.toPiGeneric a))) :=
+      congrArg (fun t => E (Q t)) (D.closure_pi_comul_readback a).symm
+    _ = E 0 := congrArg E hzeroK
+    _ = 0 := E.toLinearMap.map_zero
+
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- **Flatness descends the π-generic Hopf coideal condition.**
 
 If the contracted quotient is flat over `R` and the prescribed generic
@@ -316,46 +391,7 @@ theorem closure_comul_stable_of_flat
     ext x
     rfl
   rw [hcomp]
-  have haK : D.toPiGeneric a ∈ D.genericIdeal.toIdeal :=
-    (D.mem_contractedIdeal).mp ha
-  let Q := TensorProduct.map qK.toLinearMap qK.toLinearMap
-  have hzeroK : Q (Coalgebra.comul (R := D.piBase) (D.toPiGeneric a)) = 0 := by
-    rw [← D.genericIdeal.comul_mk,
-      D.genericIdeal.mkAlgHom_eq_zero haK, map_zero]
-  let E := IsLocalization.moduleTensorEquiv D.piPowers D.piBase
-      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal)
-      (D.piGenericGroup.Coord ⧸ D.genericIdeal.toIdeal)
-  let T := AlgebraTensorModule.tensorTensorTensorComm
-    D.R D.piBase D.R D.piBase D.piBase D.piBase
-    D.ambient.Coord D.ambient.Coord
-  let G := TensorProduct.map g g
-  let oneTensor : D.piBase ⊗[D.piBase] D.piBase :=
-    (1 : D.piBase) ⊗ₜ[D.piBase] (1 : D.piBase)
-  have hcompat (t : D.ambient.Coord ⊗[D.R] D.ambient.Coord) :
-      E (Q (T (oneTensor ⊗ₜ[D.R] t))) = G t := by
-    induction t using TensorProduct.induction_on with
-    | zero => simp
-    | tmul x y => rfl
-    | add p q hp hq =>
-        calc
-          E (Q (T (oneTensor ⊗ₜ[D.R] (p + q)))) =
-              E (Q (T (oneTensor ⊗ₜ[D.R] p + oneTensor ⊗ₜ[D.R] q))) := by
-                exact congrArg (fun z => E (Q (T z)))
-                  (TensorProduct.tmul_add oneTensor p q)
-          _ = E (Q (T (oneTensor ⊗ₜ[D.R] p) +
-              T (oneTensor ⊗ₜ[D.R] q))) :=
-                congrArg (fun z => E (Q z)) (T.map_add _ _)
-          _ = E (Q (T (oneTensor ⊗ₜ[D.R] p)) +
-              Q (T (oneTensor ⊗ₜ[D.R] q))) :=
-                congrArg E (Q.map_add _ _)
-          _ = E (Q (T (oneTensor ⊗ₜ[D.R] p))) +
-              E (Q (T (oneTensor ⊗ₜ[D.R] q))) := E.map_add _ _
-          _ = G p + G q := congrArg₂ (fun x y ↦ x + y) hp hq
-          _ = G (p + q) := (G.map_add p q).symm
-  rw [← hcompat]
-  have hcomul : Coalgebra.comul (R := D.piBase) (D.toPiGeneric a) =
-      T (oneTensor ⊗ₜ[D.R] Coalgebra.comul (R := D.R) a) := rfl
-  rw [← hcomul, hzeroK, map_zero]
+  exact D.closure_tensor_generic_comul_zero a ha
 
 end PiGenericFibreSubgroupData
 
@@ -513,3 +549,7 @@ theorem trivialPiFlatClosureGroupData
 end TrivialInstance
 
 end VasiuICM
+
+#print axioms VasiuICM.PiGenericFibreSubgroupData.closure_comul_stable_of_flat
+#print axioms VasiuICM.PiGenericFibreSubgroupData.flatClosureGroupDataOfFlat
+#print axioms VasiuICM.PiFlatClosureGroupData.unique_of_same_generic_fibre

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineGroupDirectProductNamedImportsV1",
+  "source_sha256": "2b98c0e0aa268cb0a7039cd0f28aadb0b2a4eadd19ff0a24b85670f2a4f40c2a",
+  "exit_code": 0,
+  "elapsed_seconds": 7.455900498011033,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineGroupDirectProductNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/AffineGroupDirectProductNamedImportsV1.log"
+}

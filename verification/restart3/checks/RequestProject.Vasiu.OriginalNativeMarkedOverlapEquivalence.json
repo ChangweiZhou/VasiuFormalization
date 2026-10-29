@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalNativeMarkedOverlapEquivalence",
+  "module": "RequestProject.Vasiu.OriginalNativeMarkedOverlapEquivalence",
+  "source_sha256": "2fb1148a6d83491139874bf283cbf0b8bb595d4cccf65fcf9b69a1f5d287c214",
+  "exit_code": 0,
+  "elapsed_seconds": 5.763817116006976,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalNativeMarkedOverlapEquivalence.olean",
+    "RequestProject/Vasiu/OriginalNativeMarkedOverlapEquivalence.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalNativeMarkedOverlapEquivalence.log"
+}

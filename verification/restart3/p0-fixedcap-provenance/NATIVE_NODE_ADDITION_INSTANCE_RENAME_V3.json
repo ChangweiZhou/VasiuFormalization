@@ -1,0 +1,10 @@
+{
+  "status": "replacement checked and importer succeeded; dependent group proof remains pending",
+  "original_candidate": "source-drafts/p0-migration/NativeNodeSlopeAdditionV2.lean",
+  "original_sha256": "8a032015165b1f9da14791a953e2642e15b9639b32321e26265091e0a3e18bda",
+  "replacement_candidate": "source-drafts/p0-migration/NativeNodeSlopeAdditionV3.lean",
+  "replacement_sha256": "355aac4dab9aa50f1b671ee578afaf4bc990e0fa4ab49f8b3f146ad4c4583e7a",
+  "change": "Only explicit local instance declaration name nodeSlopeAdditionDecidableEq replaces anonymous generated namespace name. Native algebra, formulas, statements, all proofs, caps and imports unchanged. Fixes duplicate declaration imported jointly with NativeSplitNodeUnitParameterization. Frozen prior source/packet not mutated.",
+  "dependent_same_bytes_candidate": "source-drafts/p0-migration/NativeSplitNodeUnitGroupV2.lean",
+  "dependent_sha256": "1fca141b6b0c289551ceecc61b00334c9ef8cbc184eaebb5ef66b54c62df3c61"
+}

@@ -1,4 +1,10 @@
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import Mathlib.GroupTheory.Index
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Ring
 
 /-!
 Ported from Anthropic's `fermats-last-theorem` repository at commit

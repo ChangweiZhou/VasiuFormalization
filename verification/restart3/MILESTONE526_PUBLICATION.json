@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 525,
+  "parent_commit": "PENDING_M525",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE526.md",
+      "original_sha256": "4c7fe057ab5647d0eebac065886ff77972cb26d6a0c36b180ee7290fb425341d",
+      "published_sha256": "4c7fe057ab5647d0eebac065886ff77972cb26d6a0c36b180ee7290fb425341d",
+      "git_blob": "c1e1b18b225d7d2d5b2757b8bef2b9677e3f6792"
+    },
+    {
+      "path": "RequestProject/Vasiu/MarkedPeriodClassifierEqualityCongruence.lean",
+      "original_sha256": "051264d439a78c03713e35c1c07d989643114b18c85a2cf890509be194ea4d35",
+      "published_sha256": "051264d439a78c03713e35c1c07d989643114b18c85a2cf890509be194ea4d35",
+      "git_blob": "36a42b969ccf538cbc5076b4ddda22d39fbab882"
+    },
+    {
+      "path": "verification/restart3/probes/MarkedPeriodClassifierEqualityCongruenceV2.json",
+      "original_sha256": "33fc8cbd3c9cf4445155aa356d158f2fc2e7465a54bf873fb0d915e5405b19f6",
+      "published_sha256": "5b1d895f2aa117be8d913988bc457475d81c5addb4de406f24d1947f49543243",
+      "git_blob": "c505534aee56ebd8c84466e67327e758d2bb1557"
+    },
+    {
+      "path": "verification/restart3/probes/MarkedPeriodClassifierEqualityCongruenceV2.log",
+      "original_sha256": "8628514501abef2216ff9a9dd167dd92e254d4c8b5dc5bec0fba9ac014e298f9",
+      "published_sha256": "8628514501abef2216ff9a9dd167dd92e254d4c8b5dc5bec0fba9ac014e298f9",
+      "git_blob": "2452a9b11f86cf9d59a394ffdba7e768bc971255"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.MarkedPeriodClassifierEqualityCongruence.json",
+      "original_sha256": "1afe6612591a25497a93ba120a04c1d7c541c9bbcb41588a283a7d5a7167ca09",
+      "published_sha256": "fed89a68d444c691e2f82dbfee16cc277a06ac1dafe3d197afc65fcac20c1032",
+      "git_blob": "909d46338f381361cf8e94f5823660fc7c82ae99"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.MarkedPeriodClassifierEqualityCongruence.log",
+      "original_sha256": "8628514501abef2216ff9a9dd167dd92e254d4c8b5dc5bec0fba9ac014e298f9",
+      "published_sha256": "8628514501abef2216ff9a9dd167dd92e254d4c8b5dc5bec0fba9ac014e298f9",
+      "git_blob": "2452a9b11f86cf9d59a394ffdba7e768bc971255"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/MarkedPeriodClassifierEqualityCongruence.lean",
+      "candidate": "verification/restart3/probes/MarkedPeriodClassifierEqualityCongruenceV2.lean",
+      "receipt": "verification/restart3/probes/MarkedPeriodClassifierEqualityCongruenceV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

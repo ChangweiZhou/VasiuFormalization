@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteGeometricFieldLabeledSchemeV3",
+  "source_sha256": "7f4fcdf361bfdfa8afa5ea0497bae3194830fd2c6db87647b6ea6be89c5ab466",
+  "exit_code": 0,
+  "elapsed_seconds": 8.924593010015087,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteGeometricFieldLabeledSchemeV3.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteGeometricFieldLabeledSchemeV3.log"
+}

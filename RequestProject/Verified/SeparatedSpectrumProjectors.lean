@@ -1,4 +1,12 @@
-import Mathlib
+import Mathlib.Algebra.Polynomial.Eval.Algebra
+import Mathlib.Algebra.Algebra.Basic
+import Mathlib.Algebra.Module.LinearMap.End
+import Mathlib.Algebra.Module.Submodule.Equiv
+import Mathlib.Algebra.Polynomial.Div
+import Mathlib.Algebra.Polynomial.Coeff
+import Mathlib.RingTheory.Coprime.Lemmas
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Convert
 
 /-!
 # Integral projectors for a unit-separated spectrum

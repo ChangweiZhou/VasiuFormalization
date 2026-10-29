@@ -1,0 +1,32 @@
+{
+  "status": "frozen source-only same-path candidate, uncompiled",
+  "source_sha256": "c7492af396dbef75c4ffbdd0ba152125ed34808ab89c0da00b9b66f37b989ed9",
+  "candidate_sha256": "15f9b5484c42f903ad84be88c597ac2a138b11c5de9a6df7a2a4a844ad8e6d2c",
+  "same_path": "RequestProject/Vasiu/StandardModularLevelThreeGenericScheme.lean",
+  "retained_public_endpoints": [
+    "fineLevelThreeComplexUniformization (same type, new actual checked proof)",
+    "fixedGenericShimuraVariety_carrier_hasComplexUniformization (exact original type/proof)"
+  ],
+  "duplicate_declarations_reexported_from_ArithmeticGenericCarrier": [
+    "localRingToRat",
+    "localRingToRat_injective",
+    "genericBaseToRat",
+    "ratToGenericBase",
+    "fixedGenericStructureMorphism",
+    "fixedGenericShimuraVariety",
+    "fixedGenericShimuraVariety_carrier",
+    "fixedGenericShimuraVariety_structureMorphism"
+  ],
+  "historical_generic_helpers_not_exported_here": [
+    "specOverRat",
+    "complexPointsRingEquiv",
+    "over_iff",
+    "rationalComplexPointsAlgEquiv"
+  ],
+  "removed_imports": [
+    "StandardModularAdelicPeriodEquivalence (duplicate actual injectivity name)",
+    "StandardModularVa3GeometricBase (duplicates arithmetic carrier helper names)",
+    "Crystalline.ModuleVectorGroup"
+  ],
+  "scope": "Actual exact-index complex uniformization of fixed carrier. No reciprocity/canonical arithmetic descent. Old generic helper consumers would require separate precise migration; no global compatibility claim."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicDrinfeldLowerBasisV2",
+  "source_sha256": "dae40bdfbdd7f0cbd0ed84cabcb0e42aa413ba4b6bfb25971459fd2cbcf6c71e",
+  "exit_code": 0,
+  "elapsed_seconds": 11.441912170994328,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicDrinfeldLowerBasisV2.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicDrinfeldLowerBasisV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ShortVariableChangeVanishing",
+  "module": "RequestProject.Vasiu.ShortVariableChangeVanishing",
+  "source_sha256": "0007bc18402f4adbf5bdf6b278e63bbd325783971d3b486961f3e2e83d942904",
+  "exit_code": 0,
+  "elapsed_seconds": 3.365431984013412,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ShortVariableChangeVanishing.olean",
+    "RequestProject/Vasiu/ShortVariableChangeVanishing.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ShortVariableChangeVanishing.log"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "RequestProject/Vasiu/StandardModularUnramifiedHyperspecial.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularUnramifiedHyperspecial.original.txt",
+  "original_sha256": "c0ffb232258de34926c8a6e669347c47fe272ee252b832a0b5bda7d8b9fd78d9",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularUnramifiedHyperspecialFixedCapV1.lean",
+  "candidate_sha256": "bf8e012163324a39c961824869335037b2e2f114f0c017c2a7758c976d5b7218",
+  "change": "Only maxHeartbeats800000 to200000 and synthInstance.maxHeartbeats800000 to20000. Original imports, all exact named level/unramified hypotheses and proofs unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularUnramifiedHyperspecialFixedCapAxiomReadbackV1.lean"
+}

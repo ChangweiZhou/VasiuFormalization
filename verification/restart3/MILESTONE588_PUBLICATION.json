@@ -1,0 +1,121 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 587,
+  "parent_commit": "PENDING_M587",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE588.md",
+      "original_sha256": "9c631a0b652e0ad5b82c1b30d7e22d470eb21f046b241b6fd791ecb37eb2baae",
+      "published_sha256": "9c631a0b652e0ad5b82c1b30d7e22d470eb21f046b241b6fd791ecb37eb2baae",
+      "git_blob": "85d0ca0938de50d98a2e9ed2639b6685f8918b4b"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicBaseChangeOfCurveEq.lean",
+      "original_sha256": "923d915dd30373aed67aa8a1cd79a72a4cbe7321ba861655c96d1fdfaf2963a4",
+      "published_sha256": "923d915dd30373aed67aa8a1cd79a72a4cbe7321ba861655c96d1fdfaf2963a4",
+      "git_blob": "349d652839d1c00453423b85184a8f8b0234927b"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicBaseChangeOfCurveEqV1.json",
+      "original_sha256": "23ef908e3d888e3a8d2ef6604de60d89698a2806af01cb40b555c3be37895b0e",
+      "published_sha256": "f040d6d8dea3917d0cbfc9879455714904ce3b14c477a125277a8d6aad45584b",
+      "git_blob": "32813bb9ff0423e4a73e019e90b924a9147129a3"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicBaseChangeOfCurveEqV1.log",
+      "original_sha256": "5ec76da1e8599a135a3972ef3d374f8a0b3f52115c8e2c7ada178e672fb10bbc",
+      "published_sha256": "5ec76da1e8599a135a3972ef3d374f8a0b3f52115c8e2c7ada178e672fb10bbc",
+      "git_blob": "3a8799e91f9b8230c866df3a90ed856de14ae37e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicBaseChangeOfCurveEq.json",
+      "original_sha256": "e598474971a89a40107cbecef6ea115de3d41c24ca70332117215a48564b816f",
+      "published_sha256": "ea0effe84147f802cbd2fd3418fb982d954de7be063697596c50ab634188a59b",
+      "git_blob": "0846cd7438363e908baa62f36697127c8aa48b8e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicBaseChangeOfCurveEq.log",
+      "original_sha256": "5ec76da1e8599a135a3972ef3d374f8a0b3f52115c8e2c7ada178e672fb10bbc",
+      "published_sha256": "5ec76da1e8599a135a3972ef3d374f8a0b3f52115c8e2c7ada178e672fb10bbc",
+      "git_blob": "3a8799e91f9b8230c866df3a90ed856de14ae37e"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeGoodReductionGenericFibreIso.lean",
+      "original_sha256": "6785020a4cef4f7e8f4641540e007050d0a329b854c2911a016844998c6f8b6d",
+      "published_sha256": "6785020a4cef4f7e8f4641540e007050d0a329b854c2911a016844998c6f8b6d",
+      "git_blob": "85a777f5f2da2ab7a748e77b00eceb42fd2e8311"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGoodReductionGenericFibreIsoV1.json",
+      "original_sha256": "c0fee66b17340f20502ae5ffe336eb14c1dae996b51fa5f2c212d5692603d3ed",
+      "published_sha256": "f240f4c8a6ae480c6e2c4bc849fe7a0b7a75767fcf1f6edf4a14b84a6a6694a9",
+      "git_blob": "1e2b398c05a3bb54a44969e14b1d60e0e13a6c72"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGoodReductionGenericFibreIsoV1.log",
+      "original_sha256": "05e93afd375b0de4f71e26999a78ff74602362c1a7fbd8a34f63cc1a689be127",
+      "published_sha256": "05e93afd375b0de4f71e26999a78ff74602362c1a7fbd8a34f63cc1a689be127",
+      "git_blob": "55385d27ea20b0b291b681e06f1942ab90b6d8e5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGoodReductionGenericFibreIso.json",
+      "original_sha256": "1fc0d721dda5f0252d1dfaf5347124803d222b94d857934f96b1b59ccf71a99d",
+      "published_sha256": "661bc6b20ec8719c5a8f19ddec6447e021ee60567cd0514ed72213149d8fe749",
+      "git_blob": "29a9120df82b038b735dfdc3611f9e4e9bcc0d62"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGoodReductionGenericFibreIso.log",
+      "original_sha256": "05e93afd375b0de4f71e26999a78ff74602362c1a7fbd8a34f63cc1a689be127",
+      "published_sha256": "05e93afd375b0de4f71e26999a78ff74602362c1a7fbd8a34f63cc1a689be127",
+      "git_blob": "55385d27ea20b0b291b681e06f1942ab90b6d8e5"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeGoodReductionGenericGroupIso.lean",
+      "original_sha256": "85094495d51ae2d362a1d558427423862fb6ba37b601ed222034694de0493c49",
+      "published_sha256": "85094495d51ae2d362a1d558427423862fb6ba37b601ed222034694de0493c49",
+      "git_blob": "4d8939dfee0126ee28df7c76db0e7cbec8796680"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGoodReductionGenericGroupIsoV2.json",
+      "original_sha256": "57d69bfb3e70f9b54891aafb561096846ef4d191a910c14449577646910c7fcd",
+      "published_sha256": "0a7c64b04db94398a8c0537ea36ac8c633a75362c851dfcb2a994f36a8e76d79",
+      "git_blob": "2695bfc106e7832b6f0a5a27099bcf7e35b2c703"
+    },
+    {
+      "path": "verification/restart3/probes/NativeGoodReductionGenericGroupIsoV2.log",
+      "original_sha256": "085534efdba002f7babd6a0172e56825abc6c2b4865b0f25ebfad0a52df8b522",
+      "published_sha256": "085534efdba002f7babd6a0172e56825abc6c2b4865b0f25ebfad0a52df8b522",
+      "git_blob": "b7fe00bf9b771e65e39c653d6fa4f9ef659f071f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGoodReductionGenericGroupIso.json",
+      "original_sha256": "78139d824ef7af884c4022de31a1fca8c1f156fe5c05645acf1ab20240eb8485",
+      "published_sha256": "8c95f7594a2c60237dadc34acaed2c07ed89e5f1ffabe6fb395f8da795fd1855",
+      "git_blob": "11244f46f1a27615e3757f402e60ee355167833b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeGoodReductionGenericGroupIso.log",
+      "original_sha256": "085534efdba002f7babd6a0172e56825abc6c2b4865b0f25ebfad0a52df8b522",
+      "published_sha256": "085534efdba002f7babd6a0172e56825abc6c2b4865b0f25ebfad0a52df8b522",
+      "git_blob": "b7fe00bf9b771e65e39c653d6fa4f9ef659f071f"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCubicBaseChangeOfCurveEq.lean",
+      "candidate": "verification/restart3/probes/NativeCubicBaseChangeOfCurveEqV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicBaseChangeOfCurveEqV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeGoodReductionGenericFibreIso.lean",
+      "candidate": "verification/restart3/probes/NativeGoodReductionGenericFibreIsoV1.lean",
+      "receipt": "verification/restart3/probes/NativeGoodReductionGenericFibreIsoV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeGoodReductionGenericGroupIso.lean",
+      "candidate": "verification/restart3/probes/NativeGoodReductionGenericGroupIsoV2.lean",
+      "receipt": "verification/restart3/probes/NativeGoodReductionGenericGroupIsoV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

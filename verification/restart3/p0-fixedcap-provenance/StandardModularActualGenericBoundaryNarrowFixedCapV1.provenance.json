@@ -1,0 +1,13 @@
+{
+  "status": "SOURCE ONLY; pending helper/adjoint prerequisites and compiler",
+  "original": "source-drafts/p0-migration/StandardModularActualGenericBoundaryOriginalV1.txt",
+  "original_sha256": "7f9ccd12f2dafdbdb01821277ad3895bae3e4472ca53bea6562975147618f6a1",
+  "candidate": "source-drafts/p0-migration/StandardModularActualGenericBoundaryNarrowFixedCapV1.lean",
+  "candidate_sha256": "7c62d4c59e841cf476eb350975c15c240dd597119b49ef8a399f7154c9d57d64",
+  "changes": [
+    "source options lowered200k/20k",
+    "direct narrow GenericBaseHelpers import added only where used (Exact/ActualBoundary)",
+    "original endpoint axiom prints"
+  ],
+  "scope": "Exact original bodies and all hypotheses unchanged, no old EP import; actual and provisional boundary scopes remain distinct"
+}

@@ -122,7 +122,7 @@ noncomputable def bcHomT : P.Hom (bcExt (T := T) P) where
     rfl
   algebraMap_toRingHom x := rfl
 
-set_option maxHeartbeats 400000 in
+set_option maxHeartbeats 200000 in
 /-- The bundled cotangent-space comparison, defined as Mathlib's canonical
 `liftBaseChange` map so that no cross-phrasing unification occurs. -/
 noncomputable def bcCSMap :
@@ -130,10 +130,11 @@ noncomputable def bcCSMap :
   (Extension.CotangentSpace.map (bcHomT (T := T) P)).liftBaseChange (T ⊗[R] S)
 
 
-set_option maxHeartbeats 1000000 in
-/-- **The cotangent space commutes with base change**, bundled form. -/
-noncomputable def bcExtCotangentSpaceEquiv :
-    (T ⊗[R] S) ⊗[S] P.CotangentSpace ≃ₗ[T ⊗[R] S] (bcExt (T := T) P).CotangentSpace :=
+set_option maxHeartbeats 200000 in
+/-- Explicit inverse to the canonical bundled cotangent-space map. -/
+noncomputable def bcCSInv :
+    (bcExt (T := T) P).CotangentSpace →ₗ[T ⊗[R] S]
+      (T ⊗[R] S) ⊗[S] P.CotangentSpace :=
   letI := (bcHomT (T := T) P).toRingHom.toAlgebra
   haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
     .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
@@ -143,49 +144,136 @@ noncomputable def bcExtCotangentSpaceEquiv :
     .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
   haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
     infer_instance
-  { __ := (Extension.CotangentSpace.map (bcHomT (T := T) P)).liftBaseChange (T ⊗[R] S)
-    invFun := LinearMap.liftBaseChange (T ⊗[R] S) (by
+  LinearMap.liftBaseChange (T ⊗[R] S) (by
       refine LinearMap.liftBaseChange _ ?_ ∘ₗ
         (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring (T ⊗[R] P.Ring)).symm.toLinearMap
       exact (TensorProduct.mk _ _ _ 1).restrictScalars P.Ring ∘ₗ
         (TensorProduct.mk _ _ _ 1).restrictScalars P.Ring)
-    left_inv x := by
-      change (LinearMap.liftBaseChange _ _ ∘ₗ LinearMap.liftBaseChange _ _) x =
-        LinearMap.id (R := T ⊗[R] S) x
-      congr 1
-      ext : 4
-      refine Derivation.liftKaehlerDifferential_unique
-        (R := R) (S := P.Ring) (M := (T ⊗[R] S) ⊗[S] P.CotangentSpace) _ _ ?_
-      ext a
-      have : (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring (T ⊗[R] P.Ring)).symm
-          ((KaehlerDifferential.D T (bcExt (T := T) P).Ring)
-            ((bcHomT (T := T) P).toRingHom a))
-          = 1 ⊗ₜ KaehlerDifferential.D R P.Ring a := by
-        have h := KaehlerDifferential.tensorKaehlerEquiv_symm_D_tmul R T P.Ring (1 : T) a
-        rw [map_one] at h
-        exact h
-      simp
-      erw [this]
-      simp
-    right_inv x := by
-      change (LinearMap.liftBaseChange _ _ ∘ₗ LinearMap.liftBaseChange _ _) x =
-        LinearMap.id (R := T ⊗[R] S) x
-      congr 1
-      ext a
-      dsimp only [bcExt]
-      dsimp
-      obtain ⟨y, hy⟩ := (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring
-        (T ⊗[R] P.Ring)).surjective (KaehlerDifferential.D T (T ⊗[R] P.Ring) a)
-      simp only [one_smul, ← hy, LinearEquiv.symm_apply_apply]
-      change (((Extension.CotangentSpace.map (bcHomT (T := T) P)).liftBaseChange
-          (T ⊗[R] S)).restrictScalars (T ⊗[R] P.Ring) ∘ₗ
-        LinearMap.liftBaseChange _ _) y = ((TensorProduct.mk _ _ _ 1) ∘ₗ
-          (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring
-            (T ⊗[R] P.Ring)).toLinearMap) y
-      congr 1
-      ext b
-      simp; rfl }
 
+set_option maxHeartbeats 200000 in
+theorem bcExt_tensorKaehlerEquiv_symm_D_includeRight (a : P.Ring) :
+  letI := (bcHomT (T := T) P).toRingHom.toAlgebra
+  haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
+  letI := ((algebraMap S (T ⊗[R] S)).comp (algebraMap P.Ring S)).toAlgebra
+  haveI : IsScalarTower P.Ring S (T ⊗[R] S) := .of_algebraMap_eq' rfl
+  haveI : IsScalarTower P.Ring (bcExt (T := T) P).Ring (T ⊗[R] S) :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
+  haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
+    infer_instance
+  (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring (T ⊗[R] P.Ring)).symm
+      ((KaehlerDifferential.D T (bcExt (T := T) P).Ring)
+        ((bcHomT (T := T) P).toRingHom a))
+      = 1 ⊗ₜ KaehlerDifferential.D R P.Ring a := by
+  letI := (bcHomT (T := T) P).toRingHom.toAlgebra
+  haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
+  letI := ((algebraMap S (T ⊗[R] S)).comp (algebraMap P.Ring S)).toAlgebra
+  haveI : IsScalarTower P.Ring S (T ⊗[R] S) := .of_algebraMap_eq' rfl
+  haveI : IsScalarTower P.Ring (bcExt (T := T) P).Ring (T ⊗[R] S) :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
+  haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
+    infer_instance
+  have h := KaehlerDifferential.tensorKaehlerEquiv_symm_D_tmul R T P.Ring (1 : T) a
+  rw [map_one] at h
+  exact h
+
+set_option maxHeartbeats 200000 in
+theorem bcCSInv_leftInverse : Function.LeftInverse (bcCSInv (T := T) P)
+    (bcCSMap (T := T) P) := by
+  letI := (bcHomT (T := T) P).toRingHom.toAlgebra
+  haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
+  letI := ((algebraMap S (T ⊗[R] S)).comp (algebraMap P.Ring S)).toAlgebra
+  haveI : IsScalarTower P.Ring S (T ⊗[R] S) := .of_algebraMap_eq' rfl
+  haveI : IsScalarTower P.Ring (bcExt (T := T) P).Ring (T ⊗[R] S) :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
+  haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
+    infer_instance
+  intro x
+  change (LinearMap.liftBaseChange _ _ ∘ₗ LinearMap.liftBaseChange _ _) x =
+    LinearMap.id (R := T ⊗[R] S) x
+  congr 1
+  ext : 4
+  refine Derivation.liftKaehlerDifferential_unique
+    (R := R) (S := P.Ring) (M := (T ⊗[R] S) ⊗[S] P.CotangentSpace) _ _ ?_
+  ext a
+  have this := bcExt_tensorKaehlerEquiv_symm_D_includeRight (T := T) P a
+  simp
+  erw [this]
+  simp
+
+set_option maxHeartbeats 200000 in
+theorem bcCSMap_comp_kaehlerLift :
+  letI := (bcHomT (T := T) P).toRingHom.toAlgebra
+  haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
+  letI := ((algebraMap S (T ⊗[R] S)).comp (algebraMap P.Ring S)).toAlgebra
+  haveI : IsScalarTower P.Ring S (T ⊗[R] S) := .of_algebraMap_eq' rfl
+  haveI : IsScalarTower P.Ring (bcExt (T := T) P).Ring (T ⊗[R] S) :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
+  haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
+    infer_instance
+  (((Extension.CotangentSpace.map (bcHomT (T := T) P)).liftBaseChange
+      (T ⊗[R] S)).restrictScalars (T ⊗[R] P.Ring) ∘ₗ
+    LinearMap.liftBaseChange (T ⊗[R] P.Ring)
+      ((TensorProduct.mk S (T ⊗[R] S) P.CotangentSpace (1 : T ⊗[R] S)).restrictScalars P.Ring ∘ₗ
+        (TensorProduct.mk P.Ring S (KaehlerDifferential R P.Ring) (1 : S)))) =
+    ((TensorProduct.mk (T ⊗[R] P.Ring) (T ⊗[R] S)
+      (KaehlerDifferential T (T ⊗[R] P.Ring)) (1 : T ⊗[R] S)) ∘ₗ
+      (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring
+        (T ⊗[R] P.Ring)).toLinearMap) := by
+  letI := (bcHomT (T := T) P).toRingHom.toAlgebra
+  haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
+  letI := ((algebraMap S (T ⊗[R] S)).comp (algebraMap P.Ring S)).toAlgebra
+  haveI : IsScalarTower P.Ring S (T ⊗[R] S) := .of_algebraMap_eq' rfl
+  haveI : IsScalarTower P.Ring (bcExt (T := T) P).Ring (T ⊗[R] S) :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
+  haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
+    infer_instance
+  ext b
+  simp; rfl
+
+set_option maxHeartbeats 200000 in
+theorem bcCSMap_comp_bcCSInv :
+    bcCSMap (T := T) P ∘ₗ bcCSInv (T := T) P = LinearMap.id := by
+  letI := (bcHomT (T := T) P).toRingHom.toAlgebra
+  haveI : IsScalarTower R P.Ring (bcExt (T := T) P).Ring :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).toRingHom_algebraMap r).symm
+  letI := ((algebraMap S (T ⊗[R] S)).comp (algebraMap P.Ring S)).toAlgebra
+  haveI : IsScalarTower P.Ring S (T ⊗[R] S) := .of_algebraMap_eq' rfl
+  haveI : IsScalarTower P.Ring (bcExt (T := T) P).Ring (T ⊗[R] S) :=
+    .of_algebraMap_eq fun r ↦ ((bcHomT (T := T) P).algebraMap_toRingHom r).symm
+  haveI : Algebra.IsPushout R T P.Ring (T ⊗[R] P.Ring) := by
+    infer_instance
+  change LinearMap.liftBaseChange _ _ ∘ₗ LinearMap.liftBaseChange _ _ =
+    LinearMap.id (R := T ⊗[R] S)
+  ext a
+  dsimp only [bcExt]
+  dsimp
+  obtain ⟨y, hy⟩ := (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring
+    (T ⊗[R] P.Ring)).surjective (KaehlerDifferential.D T (T ⊗[R] P.Ring) a)
+  simp only [one_smul, ← hy, LinearEquiv.symm_apply_apply]
+  change (((Extension.CotangentSpace.map (bcHomT (T := T) P)).liftBaseChange
+      (T ⊗[R] S)).restrictScalars (T ⊗[R] P.Ring) ∘ₗ
+    LinearMap.liftBaseChange _ _) y = ((TensorProduct.mk _ _ _ 1) ∘ₗ
+      (KaehlerDifferential.tensorKaehlerEquiv R T P.Ring
+        (T ⊗[R] P.Ring)).toLinearMap) y
+  exact LinearMap.congr_fun (bcCSMap_comp_kaehlerLift (T := T) P) y
+
+
+theorem bcCSInv_rightInverse : Function.RightInverse (bcCSInv (T := T) P)
+    (bcCSMap (T := T) P) := fun x => LinearMap.congr_fun (bcCSMap_comp_bcCSInv (T := T) P) x
+
+set_option maxHeartbeats 200000 in
+/-- The cotangent space commutes with base change, using separately checked inverse laws. -/
+noncomputable def bcExtCotangentSpaceEquiv :
+    (T ⊗[R] S) ⊗[S] P.CotangentSpace ≃ₗ[T ⊗[R] S] (bcExt (T := T) P).CotangentSpace :=
+  { bcCSMap (T := T) P with
+    invFun := bcCSInv (T := T) P
+    left_inv := bcCSInv_leftInverse (T := T) P
+    right_inv := bcCSInv_rightInverse (T := T) P }
 
 /-! ### The cotangent module against `bcExt`
 
@@ -370,7 +458,7 @@ noncomputable abbrev bcKerMapT :
   ((bcHomT (T := T) P).mapKer (bcHomT_halg P)).liftBaseChange
     (bcExt (T := T) P).Ring
 
-set_option maxHeartbeats 400000 in
+set_option maxHeartbeats 200000 in
 lemma bcKerMapT_bijective : Function.Bijective (bcKerMapT (T := T) P) := by
   constructor
   · exact bcKerMapOB_injective P
@@ -465,7 +553,7 @@ lemma bcTensorCotangentInvFun_smul_mk
   rw [e.symm_apply_apply]
   simp
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- The cotangent-module comparison, phrased throughout against `bcExt`. -/
 noncomputable def bcExtCotangentEquivT :
     (T ⊗[R] S) ⊗[S] P.Cotangent ≃ₗ[T ⊗[R] S]
@@ -496,7 +584,7 @@ noncomputable def bcExtCotangentEquivT :
       simp [Extension.Hom.mapKer,
         bcTensorCotangentInvFun_smul_mk]
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- **Flat base change for the first homology of the cotangent complex.**
 
 This is the flat-base-change analogue of Mathlib's
@@ -571,7 +659,7 @@ instance bcBaseFaithfullyFlat : Module.FaithfullyFlat S (T ⊗[R] S) := by
   exact Module.FaithfullyFlat.of_linearEquiv S (S ⊗[R] T)
     (commRight (R := R) T S)
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- **Smoothness descends along faithfully flat base change.** -/
 theorem smooth_of_smooth_baseChange [Algebra.Smooth T (T ⊗[R] S)] :
     Algebra.Smooth R S := by
@@ -644,3 +732,8 @@ instance smooth_descendsAlong_surjective_inf_flat_inf_quasiCompact :
     RingHom.Smooth.codescendsAlong_faithfullyFlat
 
 end VasiuICM.FlatBaseChange
+
+#print axioms VasiuICM.FlatBaseChange.bcExtCotangentSpaceEquiv
+#print axioms VasiuICM.FlatBaseChange.bcExtCotangentEquivT
+#print axioms VasiuICM.FlatBaseChange.bcExtH1CotangentEquiv
+#print axioms VasiuICM.FlatBaseChange.smooth_of_smooth_baseChange

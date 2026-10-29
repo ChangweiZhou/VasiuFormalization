@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeGeometricDrinfeldBasisLiftV1",
+  "source_sha256": "cb67182d149890f1eed6173c667803a8aec4658baff01e03da0a2267b881de2c",
+  "exit_code": 0,
+  "elapsed_seconds": 7.693283545988379,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeGeometricDrinfeldBasisLiftV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeGeometricDrinfeldBasisLiftV1.log"
+}

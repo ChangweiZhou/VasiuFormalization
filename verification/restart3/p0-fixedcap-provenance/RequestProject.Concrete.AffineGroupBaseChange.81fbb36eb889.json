@@ -1,0 +1,19 @@
+{
+  "module": "RequestProject.Concrete.AffineGroupBaseChange",
+  "scope": "single required source only; resource settings lowered, declarations unchanged",
+  "old_sha256": "81fbb36eb8894f55dd48e9b3282c817a7fb95f1de4456057166be18a344cd1de",
+  "new_sha256": "375551c0f6d7ee7827ca7a8b18ccc082a3a557daa67759a06b2a165cc76f8fcb",
+  "changes": [
+    {
+      "option": "maxHeartbeats",
+      "old": 1000000,
+      "new": 200000
+    },
+    {
+      "option": "synthInstance.maxHeartbeats",
+      "old": 800000,
+      "new": 20000
+    }
+  ],
+  "check_status": "pending"
+}

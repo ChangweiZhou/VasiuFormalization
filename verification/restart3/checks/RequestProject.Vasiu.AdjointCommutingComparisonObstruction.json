@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AdjointCommutingComparisonObstruction",
+  "module": "RequestProject.Vasiu.AdjointCommutingComparisonObstruction",
+  "source_sha256": "e4ae7d60a253998cba151fc1f57d29ebf58cbe622f650857bf775753f38df7f3",
+  "exit_code": 0,
+  "elapsed_seconds": 25.26395440098713,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AdjointCommutingComparisonObstruction.olean",
+    "RequestProject/Vasiu/AdjointCommutingComparisonObstruction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AdjointCommutingComparisonObstruction.log"
+}

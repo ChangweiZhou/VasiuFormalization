@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualAdjointLiteralDatumReadbackV1",
+  "source_sha256": "6e0171a5cf89fd7b18c0ab5af8a5583aeb1ccc61e773f28fe832563cb18a6554",
+  "exit_code": 0,
+  "elapsed_seconds": 10.921631523000542,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualAdjointLiteralDatumReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualAdjointLiteralDatumReadbackV1.log"
+}

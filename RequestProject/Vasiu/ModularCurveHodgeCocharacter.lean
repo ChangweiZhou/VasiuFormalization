@@ -1,3 +1,4 @@
+import Mathlib.LinearAlgebra.Complex.Module
 import RequestProject.Vasiu.ModularCurveCocharacter
 import RequestProject.Vasiu.ModularCurveHodgeMorphism
 import RequestProject.Concrete.SplitTorusBaseChange

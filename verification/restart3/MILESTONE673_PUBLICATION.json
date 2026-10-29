@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 672,
+  "parent_commit": "PENDING_M672",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE673.md",
+      "original_sha256": "4dab03d4fdc88b8d6427cdb915006a63e756bef767a5672ee5ecc148f3101194",
+      "published_sha256": "4dab03d4fdc88b8d6427cdb915006a63e756bef767a5672ee5ecc148f3101194",
+      "git_blob": "b017473ff1f6f9ca92459bf7bf8d3617402a9750"
+    },
+    {
+      "path": "RequestProject/Vasiu/CyclicThreeTorsionPreimageIndexFilter.lean",
+      "original_sha256": "6332ff4a8136506690aaaec250c8128649e9be24829be25943c0871578cfcb3e",
+      "published_sha256": "6332ff4a8136506690aaaec250c8128649e9be24829be25943c0871578cfcb3e",
+      "git_blob": "3fc21b05a32373240024c7eaa289efa837543c4d"
+    },
+    {
+      "path": "verification/restart3/probes/CyclicThreeTorsionPreimageIndexFilterV2.json",
+      "original_sha256": "fd9c50ce40757c94656b572974507e1b7440d4d4ad51a4eeb205e4eb9437108f",
+      "published_sha256": "9383a586f5b67e0ff8947ef77e0b04bc96b68376119a14193344c1396956eae5",
+      "git_blob": "f680c121f3ecaf8d26a96419b894f1e11b7eafa3"
+    },
+    {
+      "path": "verification/restart3/probes/CyclicThreeTorsionPreimageIndexFilterV2.log",
+      "original_sha256": "d3b93d0f2ebc9b89364b8bd287ee80711650470ff98eb436ba2ea5e4d3e6b994",
+      "published_sha256": "d3b93d0f2ebc9b89364b8bd287ee80711650470ff98eb436ba2ea5e4d3e6b994",
+      "git_blob": "bf44912537256c66e731affc35d60d51a1f322c8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTorsionPreimageIndexFilter.json",
+      "original_sha256": "bea71923d47a2b999a8b1ad2d2f288f247180e42575e547ca167571bea8c423e",
+      "published_sha256": "758a5836c624c13f3db7a2f25e0dad516e9544d63f8f007a0e42c9151d435dcf",
+      "git_blob": "479e7309060654423e98c32f16f990cc33516646"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTorsionPreimageIndexFilter.log",
+      "original_sha256": "d3b93d0f2ebc9b89364b8bd287ee80711650470ff98eb436ba2ea5e4d3e6b994",
+      "published_sha256": "d3b93d0f2ebc9b89364b8bd287ee80711650470ff98eb436ba2ea5e4d3e6b994",
+      "git_blob": "bf44912537256c66e731affc35d60d51a1f322c8"
+    },
+    {
+      "path": "RequestProject/Vasiu/CyclicThreeTargetTorsionLabelSurjective.lean",
+      "original_sha256": "c7624fde268415bea473c488ba664803615f11a259a7d331ec3134070e8576a6",
+      "published_sha256": "c7624fde268415bea473c488ba664803615f11a259a7d331ec3134070e8576a6",
+      "git_blob": "a6915f4fc278b28b232b28e3129362992f14f73e"
+    },
+    {
+      "path": "verification/restart3/probes/CyclicThreeTargetTorsionLabelSurjectiveV2.json",
+      "original_sha256": "17c424bc58dd19fd83dd446ed0834dc7e145676b9090fead1d3241b60db2c59e",
+      "published_sha256": "8c04e03ecf44d81ecdd5d8b61441c495497cca398a96099e4959579e314cc5ca",
+      "git_blob": "e81fad67748f61510b28714a522d979db9a42c8c"
+    },
+    {
+      "path": "verification/restart3/probes/CyclicThreeTargetTorsionLabelSurjectiveV2.log",
+      "original_sha256": "fbbbf1de4789eef71e412e01d94ccee82a1445f3671efc7077713cf234c11d7b",
+      "published_sha256": "fbbbf1de4789eef71e412e01d94ccee82a1445f3671efc7077713cf234c11d7b",
+      "git_blob": "0e9f28983b69dabb1af01a0ae0c9c0ac5779e8ad"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTargetTorsionLabelSurjective.json",
+      "original_sha256": "84f15e9e05257ceb4f83b16c6ca0883e230e7fddb0f382ff04732fd692cc24b1",
+      "published_sha256": "be46e09298a3ca8ddc00dca3ff4c1c7a8db088d7b120b51bb25d7272ea4a0ffb",
+      "git_blob": "7d332c35b6230547591c0cc218758997d34377b3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.CyclicThreeTargetTorsionLabelSurjective.log",
+      "original_sha256": "fbbbf1de4789eef71e412e01d94ccee82a1445f3671efc7077713cf234c11d7b",
+      "published_sha256": "fbbbf1de4789eef71e412e01d94ccee82a1445f3671efc7077713cf234c11d7b",
+      "git_blob": "0e9f28983b69dabb1af01a0ae0c9c0ac5779e8ad"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/CyclicThreeTorsionPreimageIndexFilter.lean",
+      "candidate": "verification/restart3/probes/CyclicThreeTorsionPreimageIndexFilterV2.lean",
+      "receipt": "verification/restart3/probes/CyclicThreeTorsionPreimageIndexFilterV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/CyclicThreeTargetTorsionLabelSurjective.lean",
+      "candidate": "verification/restart3/probes/CyclicThreeTargetTorsionLabelSurjectiveV2.lean",
+      "receipt": "verification/restart3/probes/CyclicThreeTargetTorsionLabelSurjectiveV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

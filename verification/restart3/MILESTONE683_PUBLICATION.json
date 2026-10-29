@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 682,
+  "parent_commit": "PENDING_M682",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE683.md",
+      "original_sha256": "ad29924dde19d4f8cf4f9943852899c337e51d15becce821375e5a33e240dc2a",
+      "published_sha256": "ad29924dde19d4f8cf4f9943852899c337e51d15becce821375e5a33e240dc2a",
+      "git_blob": "0ebf0c96a4de55f61742694307649e8499cbe189"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicIntegralAllThreePowerGoodReduction.lean",
+      "original_sha256": "4831840d78c808a7939497e720098c2d3d3f48a96a7c230c577cbe177253bd0c",
+      "published_sha256": "4831840d78c808a7939497e720098c2d3d3f48a96a7c230c577cbe177253bd0c",
+      "git_blob": "75573a163ec9612422d7baa92e7044234aa7571c"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicIntegralAllThreePowerGoodReductionV1.json",
+      "original_sha256": "2f9daac65322cc5e9dfed2c481190ee5d9520aab8de06ef2ff3b4ea63b317a62",
+      "published_sha256": "844fdfc2466ad691eabdf8e3731bc094c19083406a044117573d20f68deb16c2",
+      "git_blob": "4d4078dc6280b136bb87fdcce0071d6a320ab947"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicIntegralAllThreePowerGoodReductionV1.log",
+      "original_sha256": "f3ad02f94dfb1786c2da07870ed870a5d7ea3387d0c525fcc0786adc1a216419",
+      "published_sha256": "f3ad02f94dfb1786c2da07870ed870a5d7ea3387d0c525fcc0786adc1a216419",
+      "git_blob": "ff00e792acb835fb8b3ef3c7821d9fc44c7a4d43"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicIntegralAllThreePowerGoodReduction.json",
+      "original_sha256": "0e6e434ac3a50544c11ac9c51ca4e732b7c52a543efaf56173859464a705f968",
+      "published_sha256": "8c5b6c93496bdb3679df31e09ad26ad93e2b3ed429fc590ab66f4a7b425a5846",
+      "git_blob": "84d14e79e06665468370c992777079b4e595d488"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicIntegralAllThreePowerGoodReduction.log",
+      "original_sha256": "f3ad02f94dfb1786c2da07870ed870a5d7ea3387d0c525fcc0786adc1a216419",
+      "published_sha256": "f3ad02f94dfb1786c2da07870ed870a5d7ea3387d0c525fcc0786adc1a216419",
+      "git_blob": "ff00e792acb835fb8b3ef3c7821d9fc44c7a4d43"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicMinimalAllThreePowerGoodReduction.lean",
+      "original_sha256": "47f1352f10a4508f34595612d30fad575cbd4d57fbaacd472e65ec2381e735ff",
+      "published_sha256": "47f1352f10a4508f34595612d30fad575cbd4d57fbaacd472e65ec2381e735ff",
+      "git_blob": "8da2c654de007cb6d4d544707d43f9397faf7f03"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicMinimalAllThreePowerGoodReductionV1.json",
+      "original_sha256": "326bef106a6f30b736e9d8764a2359cb051b47747c475a91bed740d06c0ec870",
+      "published_sha256": "f138ae625b6f5e3b1a271e0fb7b37a43ae767c9d1e6afc76c22b497b90186eb8",
+      "git_blob": "d4456b57ee8748c028d91f9b133d4a36b1efa9ad"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicMinimalAllThreePowerGoodReductionV1.log",
+      "original_sha256": "d017fd147419be3f0efc9a7a14a4a059c5ff0c76eae85edd5854d697458bd5f2",
+      "published_sha256": "d017fd147419be3f0efc9a7a14a4a059c5ff0c76eae85edd5854d697458bd5f2",
+      "git_blob": "079e3c3c3ffc25597a916a6efb26f8b65ae15d7a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicMinimalAllThreePowerGoodReduction.json",
+      "original_sha256": "acbcfcd26b42b83705a9c8a9eb734d8eef4f42e3888cf705cf28dfff0d4b1549",
+      "published_sha256": "ac60805e4a541c98aaeae79372df783286c3303268591eed18ffabf4f5ab466a",
+      "git_blob": "fd1bc0664156739781f7c582040172fa3a72b942"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicMinimalAllThreePowerGoodReduction.log",
+      "original_sha256": "d017fd147419be3f0efc9a7a14a4a059c5ff0c76eae85edd5854d697458bd5f2",
+      "published_sha256": "d017fd147419be3f0efc9a7a14a4a059c5ff0c76eae85edd5854d697458bd5f2",
+      "git_blob": "079e3c3c3ffc25597a916a6efb26f8b65ae15d7a"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicIntegralAllThreePowerGoodReduction.lean",
+      "candidate": "verification/restart3/probes/IntrinsicIntegralAllThreePowerGoodReductionV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicIntegralAllThreePowerGoodReductionV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicMinimalAllThreePowerGoodReduction.lean",
+      "candidate": "verification/restart3/probes/IntrinsicMinimalAllThreePowerGoodReductionV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicMinimalAllThreePowerGoodReductionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

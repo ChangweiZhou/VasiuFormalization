@@ -1,0 +1,8 @@
+import RequestProject.Vasiu.CanonicalShimuraModelComplexPoints
+
+#print axioms VasiuICM.CanonicalShimuraModel.complexPointsMulAction
+#print axioms VasiuICM.CanonicalShimuraModel.galois_smul_over
+#print axioms VasiuICM.CanonicalShimuraModel.rationalComplexPointsEquiv_equivariant
+#print axioms VasiuICM.CanonicalShimuraModel.ComplexUniformization.galoisAction
+#print axioms VasiuICM.CanonicalShimuraModel.ComplexUniformization.equiv_galoisAction
+#print axioms VasiuICM.CanonicalShimuraModel.ComplexUniformization.of_iso

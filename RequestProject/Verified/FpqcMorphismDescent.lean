@@ -1,3 +1,8 @@
+import Mathlib.AlgebraicGeometry.Sites.BigZariski
+import Mathlib.CategoryTheory.Sites.Hypercover.Subcanonical
+import Mathlib.AlgebraicGeometry.Morphisms.Flat
+import Mathlib.AlgebraicGeometry.Pullbacks
+import Mathlib.Algebra.Polynomial.Eval.Defs
 import RequestProject.Verified.FaithfullyFlatAmitsur
 
 /-!
@@ -348,3 +353,7 @@ theorem not_surjective_trivialCover : ¬ Surjective trivialCover := by
 end Negative
 
 end VasiuICM.FpqcDescent
+
+#print axioms VasiuICM.FpqcDescent.descendsMorphismsAlong_specMap
+#print axioms VasiuICM.FpqcDescent.descendsMorphismsAlong_of_isAffineHom
+#print axioms VasiuICM.FpqcDescent.not_descendsMorphismsAlong_trivialCover

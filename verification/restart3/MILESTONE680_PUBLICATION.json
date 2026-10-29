@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 679,
+  "parent_commit": "PENDING_M679",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE680.md",
+      "original_sha256": "e41821eb65e0ee6c5667cf7f22ed176e8471eca3d42496a89a04b7d8b6fe647b",
+      "published_sha256": "e41821eb65e0ee6c5667cf7f22ed176e8471eca3d42496a89a04b7d8b6fe647b",
+      "git_blob": "c144aa5e1658ff2626329585caf58421e2f5e923"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicHigherBasisShortNodalDescent.lean",
+      "original_sha256": "e5fd39be50d8b3ea1c0d28e6bf80c7bfa5d1b3c959468f245952f330b4511830",
+      "published_sha256": "e5fd39be50d8b3ea1c0d28e6bf80c7bfa5d1b3c959468f245952f330b4511830",
+      "git_blob": "60340a47e54f98898726059570d98656147c4dcb"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicHigherBasisShortNodalDescentV1.json",
+      "original_sha256": "e67f5895975347bf9671d628c21b9932199d9d7ad16d7b29c87afa9a121adb44",
+      "published_sha256": "46ecc6cfafc927d484ffe82eb79d8f909147fd485c0a86d93a291276ea0172bd",
+      "git_blob": "59a30cc89ef123afe17508ae7d2a901fec79f0a8"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicHigherBasisShortNodalDescentV1.log",
+      "original_sha256": "6b14254cb0bec9d71e2cd755d6b353858432d1c407db04a6b0470c9950cfe6e0",
+      "published_sha256": "6b14254cb0bec9d71e2cd755d6b353858432d1c407db04a6b0470c9950cfe6e0",
+      "git_blob": "72aee9680c7cc94c0c65f721749d2920e9983b9e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicHigherBasisShortNodalDescent.json",
+      "original_sha256": "bdb7fc4be7cf4d97d49ec7c2beb86fe164af38ee84321659c5ecb157790cead1",
+      "published_sha256": "9354893026a1dfc29dfc051f846ae303bfb77f28b595b6d42db17d640d1bbeba",
+      "git_blob": "48e9c7c2f08a3aafdabea726e0f05f8cd53e1e65"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicHigherBasisShortNodalDescent.log",
+      "original_sha256": "6b14254cb0bec9d71e2cd755d6b353858432d1c407db04a6b0470c9950cfe6e0",
+      "published_sha256": "6b14254cb0bec9d71e2cd755d6b353858432d1c407db04a6b0470c9950cfe6e0",
+      "git_blob": "72aee9680c7cc94c0c65f721749d2920e9983b9e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicHigherBasisShortNodalDescent.lean",
+      "candidate": "verification/restart3/probes/IntrinsicHigherBasisShortNodalDescentV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicHigherBasisShortNodalDescentV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

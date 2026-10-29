@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
 import RequestProject.Concrete.AffineGroupBaseChange
 import RequestProject.Concrete.ReductiveGroupScheme
 
@@ -190,13 +191,21 @@ theorem baseChange_tensor_algHom_ext {C : Type*} [Semiring C] [Algebra S C]
 end TensorBaseChange
 
 
+private theorem splitTorus_algHom_zero {R A B : Type*} [CommSemiring R]
+    [Semiring A] [Semiring B] [Algebra R A] [Algebra R B] (f : A →ₐ[R] B) :
+    f 0 = 0 := map_zero f
+
+private theorem splitTorus_algHom_add {R A B : Type*} [CommSemiring R]
+    [Semiring A] [Semiring B] [Algebra R A] [Algebra R B] (f : A →ₐ[R] B) (a b : A) :
+    f (a + b) = f a + f b := map_add f a b
+
 section TensorBaseChangeBialgebra
 
 variable (k : Type u) [CommRing k] (S : Type u) [CommRing S] [Algebra k S]
   (A : Type u) [CommRing A] [Bialgebra k A] (B : Type u) [CommRing B] [Bialgebra k B]
 
-set_option maxHeartbeats 1000000 in
-set_option synthInstance.maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- The comultiplication comparison on the first family of generators. -/
 theorem tensorBaseChange_comul_left (a : A) :
     (Algebra.TensorProduct.map (tensorBaseChangeAlgEquiv k S A B : _ →ₐ[S] _)
@@ -208,15 +217,16 @@ theorem tensorBaseChange_comul_left (a : A) :
   simp only [comul_tmul, CommSemiring.comul_apply, Bialgebra.comul_one]
   generalize Coalgebra.comul (R := k) a = t
   induction t using TensorProduct.induction_on with
-  | zero => simp
+  | zero => simp only [TensorProduct.tmul_zero, TensorProduct.zero_tmul,
+      LinearEquiv.map_zero, LinearMap.map_zero, splitTorus_algHom_zero]
   | tmul x y =>
       simp only [AlgebraTensorModule.tensorTensorTensorComm_tmul]
       rfl
   | add p q hp hq =>
-      simp only [TensorProduct.tmul_add, TensorProduct.add_tmul, map_add, hp, hq]
+      simp only [TensorProduct.tmul_add, TensorProduct.add_tmul, LinearEquiv.map_add, LinearMap.map_add, splitTorus_algHom_add, hp, hq]
 
-set_option maxHeartbeats 1000000 in
-set_option synthInstance.maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- The comultiplication comparison on the second family of generators. -/
 theorem tensorBaseChange_comul_right (b : B) :
     (Algebra.TensorProduct.map (tensorBaseChangeAlgEquiv k S A B : _ →ₐ[S] _)
@@ -228,36 +238,70 @@ theorem tensorBaseChange_comul_right (b : B) :
   simp only [comul_tmul, CommSemiring.comul_apply, Bialgebra.comul_one]
   generalize Coalgebra.comul (R := k) b = t
   induction t using TensorProduct.induction_on with
-  | zero => simp
+  | zero => simp only [TensorProduct.tmul_zero, TensorProduct.zero_tmul,
+      LinearEquiv.map_zero, LinearMap.map_zero, splitTorus_algHom_zero]
   | tmul x y =>
       simp only [AlgebraTensorModule.tensorTensorTensorComm_tmul]
       rfl
   | add p q hp hq =>
-      simp only [TensorProduct.tmul_add, map_add, hp, hq]
+      simp only [TensorProduct.tmul_add, LinearEquiv.map_add, LinearMap.map_add, splitTorus_algHom_add, hp, hq]
 
-set_option maxHeartbeats 1000000 in
-set_option synthInstance.maxHeartbeats 1000000 in
-/-- **Base change commutes with tensor products of bialgebras**:
-`S ⊗[k] (A ⊗[k] B) ≅ (S ⊗[k] A) ⊗[S] (S ⊗[k] B)` as `S`-bialgebras.  On
-represented affine groups this is the statement that base change commutes with
-products. -/
+theorem tensorBaseChange_comul_pure_linear (s : S) (a : A) (b : B) :
+    TensorProduct.map (tensorBaseChangeAlgEquiv k S A B).toLinearMap
+      (tensorBaseChangeAlgEquiv k S A B).toLinearMap
+      (Coalgebra.comul (R := S) (s ⊗ₜ[k] (a ⊗ₜ[k] b))) =
+      Coalgebra.comul (R := S)
+        ((tensorBaseChangeAlgEquiv k S A B).toLinearMap (s ⊗ₜ[k] (a ⊗ₜ[k] b))) := by
+  simp only [AlgEquiv.toLinearMap_apply, tensorBaseChangeAlgEquiv_tmul,
+    comul_tmul, CommSemiring.comul_apply]
+  generalize Coalgebra.comul (R := k) a = ta
+  generalize Coalgebra.comul (R := k) b = tb
+  induction ta using TensorProduct.induction_on with
+  | zero => simp only [TensorProduct.zero_tmul, TensorProduct.tmul_zero,
+      LinearEquiv.map_zero, LinearMap.map_zero]
+  | tmul a₁ a₂ =>
+    induction tb using TensorProduct.induction_on with
+    | zero => simp only [TensorProduct.zero_tmul, TensorProduct.tmul_zero,
+        LinearEquiv.map_zero, LinearMap.map_zero]
+    | tmul b₁ b₂ =>
+      simp only [AlgebraTensorModule.tensorTensorTensorComm_tmul, TensorProduct.map_tmul,
+        AlgEquiv.toLinearMap_apply, tensorBaseChangeAlgEquiv_tmul]
+    | add p q hp hq =>
+      simp only [TensorProduct.tmul_add, TensorProduct.add_tmul,
+        LinearEquiv.map_add, LinearMap.map_add, hp, hq]
+  | add p q hp hq =>
+    simp only [TensorProduct.tmul_add, TensorProduct.add_tmul,
+      LinearEquiv.map_add, LinearMap.map_add, hp, hq]
+
+theorem tensorBaseChange_comul_linear_square :
+    (TensorProduct.map (tensorBaseChangeAlgEquiv k S A B).toLinearMap
+      (tensorBaseChangeAlgEquiv k S A B).toLinearMap).comp (Coalgebra.comul (R := S)) =
+      (Coalgebra.comul (R := S)).comp (tensorBaseChangeAlgEquiv k S A B).toLinearMap := by
+  ext a b
+  exact tensorBaseChange_comul_pure_linear k S A B 1 a b
+
+theorem tensorBaseChange_counit_linear_square :
+    (Coalgebra.counit (R := S)).comp (tensorBaseChangeAlgEquiv k S A B).toLinearMap =
+      Coalgebra.counit (R := S) := by
+  ext a b
+  change Coalgebra.counit (R := S)
+    (tensorBaseChangeAlgEquiv k S A B ((1 : S) ⊗ₜ[k] (a ⊗ₜ[k] b))) =
+      Coalgebra.counit (R := S) ((1 : S) ⊗ₜ[k] (a ⊗ₜ[k] b))
+  simp only [LinearMap.comp_apply, AlgEquiv.toLinearMap_apply,
+    tensorBaseChangeAlgEquiv_tmul, counit_tmul, CommSemiring.counit_apply,
+    Algebra.smul_def, smul_eq_mul, map_mul, mul_one, mul_assoc,
+    Algebra.algebraMap_self, RingHom.id_apply]
+
+set_option maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
+/-- Base change commutes with tensor products of bialgebras, using direct
+comultiplication and counit identities on the actual tensor modules. -/
 noncomputable def tensorBaseChangeBialgEquiv :
     S ⊗[k] (A ⊗[k] B) ≃ₐc[S] (S ⊗[k] A) ⊗[S] (S ⊗[k] B) :=
-  BialgEquiv.ofAlgEquiv (R := S) (A := S ⊗[k] (A ⊗[k] B))
-      (B := (S ⊗[k] A) ⊗[S] (S ⊗[k] B)) (tensorBaseChangeAlgEquiv k S A B)
-    (by
-      refine baseChange_tensor_algHom_ext (C := S) (fun a => ?_) (fun b => ?_) <;>
-        · simp only [AlgHom.comp_apply, AlgHom.coe_coe, Bialgebra.counitAlgHom_apply,
-            tensorBaseChangeAlgEquiv_tmul]
-          simp)
-    (by
-      refine baseChange_tensor_algHom_ext
-        (C := ((S ⊗[k] A) ⊗[S] (S ⊗[k] B)) ⊗[S] ((S ⊗[k] A) ⊗[S] (S ⊗[k] B)))
-        (fun a => ?_) (fun b => ?_)
-      · simpa only [AlgHom.comp_apply, AlgHom.coe_coe, Bialgebra.comulAlgHom_apply] using
-          tensorBaseChange_comul_left k S A B a
-      · simpa only [AlgHom.comp_apply, AlgHom.coe_coe, Bialgebra.comulAlgHom_apply] using
-          tensorBaseChange_comul_right k S A B b)
+  { tensorBaseChangeAlgEquiv k S A B with
+    map_smul' := map_smul (tensorBaseChangeAlgEquiv k S A B)
+    counit_comp := tensorBaseChange_counit_linear_square k S A B
+    map_comp_comul := tensorBaseChange_comul_linear_square k S A B }
 
 @[simp]
 theorem tensorBaseChangeBialgEquiv_tmul (s : S) (a : A) (b : B) :
@@ -470,3 +514,8 @@ theorem additiveGroupBaseChangeEquiv_one_tmul_X :
 end AdditiveGroup
 
 end VasiuICM
+
+#print axioms VasiuICM.tensorBaseChange_comul_left
+#print axioms VasiuICM.tensorBaseChange_comul_right
+#print axioms VasiuICM.tensorBaseChangeBialgEquiv
+#print axioms VasiuICM.splitTorusBaseChangeEquiv

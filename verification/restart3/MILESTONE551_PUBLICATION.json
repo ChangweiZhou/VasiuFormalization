@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 550,
+  "parent_commit": "PENDING_M550",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE551.md",
+      "original_sha256": "79d2985e1003db4b118f556b6a81dddc7d7fcf73d5b7490346a721016167eaa5",
+      "published_sha256": "79d2985e1003db4b118f556b6a81dddc7d7fcf73d5b7490346a721016167eaa5",
+      "git_blob": "06e0c734d5f59a42516c9d5fb1f9ffb369ac8a79"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjointComplexPointDeckFibres.lean",
+      "original_sha256": "6ccb72ab4f4442cfafce3dc6a86c2d218f5a548449172ab877122860fa4a320a",
+      "published_sha256": "6ccb72ab4f4442cfafce3dc6a86c2d218f5a548449172ab877122860fa4a320a",
+      "git_blob": "f5890838a58a8d0e65534ae93de34951fb039eab"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointComplexPointDeckFibresV2.json",
+      "original_sha256": "4906bfa7838bbf24ab441c55c76af1eabd8a138690752d5bc872bc81d809f6e9",
+      "published_sha256": "fa0c862a95464a137a888ede36d4c191c333035f43332c072a31a21c35777d84",
+      "git_blob": "d48b0e1a16c35e97727ee7c25a5051b5ae4c8b09"
+    },
+    {
+      "path": "verification/restart3/probes/AdjointComplexPointDeckFibresV2.log",
+      "original_sha256": "cf99220e447b6620b2f4a3fc714176d38d5d2aba3dbfbea4993ee848cb0adad9",
+      "published_sha256": "cf99220e447b6620b2f4a3fc714176d38d5d2aba3dbfbea4993ee848cb0adad9",
+      "git_blob": "b525ec2c70f13c76cb8918e2c7315df2878e88fc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointComplexPointDeckFibres.json",
+      "original_sha256": "03986d49d8f86cc25d7a8aded30e36119d6bc31b1ebe6730d2b91ecf2cea3c5e",
+      "published_sha256": "d791185cc47c80144c528cf6e7e8a36f5fc27ba48ebf6ff80560914b42821cde",
+      "git_blob": "822bb33b52cd06f6fc583574c9db343373ef70a3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjointComplexPointDeckFibres.log",
+      "original_sha256": "cf99220e447b6620b2f4a3fc714176d38d5d2aba3dbfbea4993ee848cb0adad9",
+      "published_sha256": "cf99220e447b6620b2f4a3fc714176d38d5d2aba3dbfbea4993ee848cb0adad9",
+      "git_blob": "b525ec2c70f13c76cb8918e2c7315df2878e88fc"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjointComplexPointDeckFibres.lean",
+      "candidate": "verification/restart3/probes/AdjointComplexPointDeckFibresV2.lean",
+      "receipt": "verification/restart3/probes/AdjointComplexPointDeckFibresV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

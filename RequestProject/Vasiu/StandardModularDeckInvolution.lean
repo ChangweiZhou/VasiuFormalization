@@ -45,8 +45,8 @@ builds the actual adjoint generic scheme.
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 2000000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 namespace VasiuICM
 namespace StandardModularDeckInvolution

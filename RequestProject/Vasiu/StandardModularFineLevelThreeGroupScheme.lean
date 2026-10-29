@@ -41,8 +41,8 @@ open ThreeTorsionSplitAlgebra CategoryTheory AlgebraicGeometry
 
 noncomputable section
 
-set_option maxHeartbeats 1000000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 /-! ## `3` is invertible on the fine level-three base -/
 

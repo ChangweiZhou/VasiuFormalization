@@ -1,0 +1,11 @@
+{
+  "source": "RequestProject/Conditional/StandardRootCorootWeightRecovery.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardRootCorootWeightRecovery.original.lean",
+  "original_sha256": "fd33325f09bdf3040f0d61ffa9ea51312259ceac31c7da28b58f637453632f69",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardRootCorootWeightRecoveryNamedImportsV1.lean",
+  "candidate_sha256": "d76a580b556eaa8efffb811bd87c797e04a13ff7cf34a338fac3932af8b4d1f2",
+  "added_import": "Mathlib.LinearAlgebra.TensorProduct.Basic",
+  "change": "Only add native tensor module/notation provider. All original bodies and generic compatibility/effectivity inputs unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardRootCorootWeightRecoveryNamedImportsAxiomReadbackV1.lean"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "StandardGL2RankOneFixedCapV3",
+  "source_sha256": "dc73261a5a4f507922ffa9f6c0f974a38a5df726b71be8bf94f20e51bf443efe",
+  "exit_code": 0,
+  "elapsed_seconds": 24.993547646008665,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/StandardGL2RankOneFixedCapV3.lean"
+  ],
+  "log": "verification/restart3/probes/StandardGL2RankOneFixedCapV3.log"
+}

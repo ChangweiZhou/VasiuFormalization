@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeThreeDivisionFourRoots",
+  "module": "RequestProject.Vasiu.NativeThreeDivisionFourRoots",
+  "source_sha256": "e5af20de32350dc30fe6b01c8db13de206662cec948bf7c10775c8b62ea09c8e",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5441098339797463,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeThreeDivisionFourRoots.olean",
+    "RequestProject/Vasiu/NativeThreeDivisionFourRoots.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeThreeDivisionFourRoots.log"
+}

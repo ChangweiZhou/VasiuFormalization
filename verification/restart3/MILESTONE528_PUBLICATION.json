@@ -1,0 +1,104 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 527,
+  "parent_commit": "PENDING_M527",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE528.md",
+      "original_sha256": "bc2c528bd25b6298397f37d140f1b8731a166f72234eccaf199245a79496bc13",
+      "published_sha256": "bc2c528bd25b6298397f37d140f1b8731a166f72234eccaf199245a79496bc13",
+      "git_blob": "738b861c33fbd48c26bdacfc0a8c4699d6a8ae1c"
+    },
+    {
+      "path": "RequestProject/Vasiu/HodgePeriodInjective.lean",
+      "original_sha256": "16811768507d109410c59248be8bce9e9883e44853c0c999be050b2e19cf796b",
+      "published_sha256": "16811768507d109410c59248be8bce9e9883e44853c0c999be050b2e19cf796b",
+      "git_blob": "b750433166e6b8b729c23a4701c4ed4722735a70"
+    },
+    {
+      "path": "verification/restart3/probes/HodgePeriodInjectiveV1.json",
+      "original_sha256": "cdb836c588c85e87800af9c07d48a02f84157c2354a8c2ac4e0d010494929684",
+      "published_sha256": "d81585ed1533b0a7828aa3db539f611243a60ecdeae6cf624f435a7c385e9964",
+      "git_blob": "1e721e2fa6ceb650f32b74f7f6aa50e58ac45b0d"
+    },
+    {
+      "path": "verification/restart3/probes/HodgePeriodInjectiveV1.log",
+      "original_sha256": "04a16ef4f78493416feb61e120462a6e5aebf45961510e2a0f55d18453a590ec",
+      "published_sha256": "04a16ef4f78493416feb61e120462a6e5aebf45961510e2a0f55d18453a590ec",
+      "git_blob": "557b902b1bc2245333fe6562d195307476bfe49a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.HodgePeriodInjective.json",
+      "original_sha256": "9f26b687f262da577d4e82d4c3ebf6e7db726a331c912ba98c8ac0823f2ec121",
+      "published_sha256": "70a782c6297857edbd7c4bf14902af645a6d5db2b753e8acc978715b8b342ba2",
+      "git_blob": "6a24439209a3539a69272aff0e8f0e56cd493b0d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.HodgePeriodInjective.log",
+      "original_sha256": "04a16ef4f78493416feb61e120462a6e5aebf45961510e2a0f55d18453a590ec",
+      "published_sha256": "04a16ef4f78493416feb61e120462a6e5aebf45961510e2a0f55d18453a590ec",
+      "git_blob": "557b902b1bc2245333fe6562d195307476bfe49a"
+    },
+    {
+      "path": "RequestProject/Vasiu/PeriodIntegralMatrixHodgeAction.lean",
+      "original_sha256": "38e97fec521c4c5e04768aec67486360c422d6dd0caca372187e0d65e487a945",
+      "published_sha256": "38e97fec521c4c5e04768aec67486360c422d6dd0caca372187e0d65e487a945",
+      "git_blob": "3fa2c9eeb577bc376281dfc334a338d21abcc079"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodIntegralMatrixHodgeActionV1.json",
+      "original_sha256": "b235712a15822ccb5e8ecf16b9568dfd11ba2e9ee23367768dd2831c86e7d5e1",
+      "published_sha256": "789977f92d2c4c1dad3f4317cd8565a322b5b255ce287a0267d668b90c6a3d27",
+      "git_blob": "d1a7bd6887b5e9b05e2cead739261982f12acd34"
+    },
+    {
+      "path": "verification/restart3/probes/PeriodIntegralMatrixHodgeActionV1.log",
+      "original_sha256": "bb87483e953c5b744a4cc0205f145a4e43100707ae878c7b8080d092d892bb69",
+      "published_sha256": "bb87483e953c5b744a4cc0205f145a4e43100707ae878c7b8080d092d892bb69",
+      "git_blob": "ac7292fac0538d5dc76aacc2e89f5e06e123b07e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PeriodIntegralMatrixHodgeAction.json",
+      "original_sha256": "e880c45afb9fe13e8739c10316e3e1ada948255033fdc614522ffad6d969c3ff",
+      "published_sha256": "00ffd0e31d6fbea4b517e632493e9df012e1e4d878712048224dd909aff9efb0",
+      "git_blob": "328f95ccbdf0e6f16dd20ae339ec43ceed909820"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PeriodIntegralMatrixHodgeAction.log",
+      "original_sha256": "bb87483e953c5b744a4cc0205f145a4e43100707ae878c7b8080d092d892bb69",
+      "published_sha256": "bb87483e953c5b744a4cc0205f145a4e43100707ae878c7b8080d092d892bb69",
+      "git_blob": "ac7292fac0538d5dc76aacc2e89f5e06e123b07e"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/PERIOD_COORDINATE_RESTORATION_M401.json",
+      "original_sha256": "814e4d3836cf5404b215533b60322ae85c9ff3c14f7195784cbf19543b55d43f",
+      "published_sha256": "c1fc2764ba875b89718f0e8456d6521ecc6886949b897da6c925ac8f61728e12",
+      "git_blob": "aa6aa162961859855ab22ea4e1eb8a3c232e6f44"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodCoordinate.json",
+      "original_sha256": "2ed75b55c6e0e12b2083c4b13d32524281780cbe7b101d6cccfda81d69184e61",
+      "published_sha256": "1f8998971e6c39c2e2c3d813b5254b603e991430eb004db0428b7c6bd9ebd861",
+      "git_blob": "385cc4f69132c2757aae41bb9149e0a5642cfac4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodCoordinate.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/HodgePeriodInjective.lean",
+      "candidate": "verification/restart3/probes/HodgePeriodInjectiveV1.lean",
+      "receipt": "verification/restart3/probes/HodgePeriodInjectiveV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/PeriodIntegralMatrixHodgeAction.lean",
+      "candidate": "verification/restart3/probes/PeriodIntegralMatrixHodgeActionV1.lean",
+      "receipt": "verification/restart3/probes/PeriodIntegralMatrixHodgeActionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

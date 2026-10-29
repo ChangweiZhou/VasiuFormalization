@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeIntegralUnitCFourMinimalV3",
+  "source_sha256": "829e58bbdae7be6202f712cfe9612e683d2c9eb5ae205cab24eaeb718b0bc558",
+  "exit_code": 0,
+  "elapsed_seconds": 4.2166971350088716,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeIntegralUnitCFourMinimalV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeIntegralUnitCFourMinimalV3.log"
+}

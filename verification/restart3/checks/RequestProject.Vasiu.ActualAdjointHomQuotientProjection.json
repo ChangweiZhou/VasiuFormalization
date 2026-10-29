@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ActualAdjointHomQuotientProjection",
+  "module": "RequestProject.Vasiu.ActualAdjointHomQuotientProjection",
+  "source_sha256": "952ad0f681a4af165adda2cfb865411be095df242bdbcc0c6a0ccc36abb87f0d",
+  "exit_code": 0,
+  "elapsed_seconds": 9.794291000987869,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualAdjointHomQuotientProjection.olean",
+    "RequestProject/Vasiu/ActualAdjointHomQuotientProjection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ActualAdjointHomQuotientProjection.log"
+}

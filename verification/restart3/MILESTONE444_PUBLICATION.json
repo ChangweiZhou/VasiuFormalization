@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 443,
+  "parent_commit": "PENDING_M443",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE444.md",
+      "original_sha256": "753b4cb2c54ab74ac7e82d781b1918660a51b36de9226aeb798a58a4470e8bdd",
+      "published_sha256": "753b4cb2c54ab74ac7e82d781b1918660a51b36de9226aeb798a58a4470e8bdd",
+      "git_blob": "b2a2594a8f3fccbb44fd043b73d7430c7941550c"
+    },
+    {
+      "path": "RequestProject/Concrete/FiniteGroupInvariants.lean",
+      "original_sha256": "6d10331ea62bd54c1396767ec91b30c5fd1cfa4d24dd1d4a2fb1c9349bfe6817",
+      "published_sha256": "6d10331ea62bd54c1396767ec91b30c5fd1cfa4d24dd1d4a2fb1c9349bfe6817",
+      "git_blob": "6e53623f6930351085d83dc2ae0565ba7410a9d0"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGroupInvariantsNamedImportsV1.json",
+      "original_sha256": "3f027985cf693c13f95fb590012f45dd1ad4abcebeb9c60a827bd0c3c8d53bcc",
+      "published_sha256": "0caaebad524135f67b569060b3479d40d3e1908f8904b5bc1730da6d30693e9f",
+      "git_blob": "6cd0f3663bc75f8218055dd2e296ea29d60e55bd"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGroupInvariantsNamedImportsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FiniteGroupInvariants.original.lean",
+      "original_sha256": "f92441444a788e290d48329c4f2db30479a5db8feef3a041d2fd0d563e378f5f",
+      "published_sha256": "f92441444a788e290d48329c4f2db30479a5db8feef3a041d2fd0d563e378f5f",
+      "git_blob": "9f8ba0bbf397e464629164a456447fd303202c51"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/FiniteGroupInvariantsNamedImportsV1.provenance.json",
+      "original_sha256": "7d1a63b5f215879fb30009a4a228657b17a880b1fdaf1043a90c9b5621c3f1dc",
+      "published_sha256": "7d1a63b5f215879fb30009a4a228657b17a880b1fdaf1043a90c9b5621c3f1dc",
+      "git_blob": "377a850f45f5d2c2e8c4487de9e07d12d4c7fc52"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGroupInvariantsAxiomReadbackV1.lean",
+      "original_sha256": "b8d7bf04fd8ef96f161f1322ddbb572fc3ee0a9847a226bc65432a2f1b5905f6",
+      "published_sha256": "b8d7bf04fd8ef96f161f1322ddbb572fc3ee0a9847a226bc65432a2f1b5905f6",
+      "git_blob": "fbee0749c968193844e9315d55f2020e189b2937"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGroupInvariantsAxiomReadbackV1.json",
+      "original_sha256": "c4469f50fcf085078775678348e3bb7eecb5f39feed007e52b4950a065ba4ed9",
+      "published_sha256": "17ea521b30c4e17a374bec9f24bb107b729f7c8a141e42c7fa9a66adfe6686bf",
+      "git_blob": "5451f15458886cf8f8ab13177d2af33609e93c9c"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteGroupInvariantsAxiomReadbackV1.log",
+      "original_sha256": "e043ae788089208e19822c0643fd1b104150d1f7bc22c04677b63d4cafa5ea65",
+      "published_sha256": "e043ae788089208e19822c0643fd1b104150d1f7bc22c04677b63d4cafa5ea65",
+      "git_blob": "ed1c79383b808a8a64566ee5c2be8022f2db394d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.FiniteGroupInvariants.json",
+      "original_sha256": "49877477a1b1843ec3d2bf85a56583a3bd253db1bd3f97885e09607fb307ecbc",
+      "published_sha256": "5fc3d6e2dd75b6494fd6f0a75f8ecf9a69892135a61eb7b1f42349c284313043",
+      "git_blob": "522be8a1b9cb2040d0a8eea1e1f3f91e7efdee2b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.FiniteGroupInvariants.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Concrete/FiniteGroupInvariants.lean",
+      "candidate": "verification/restart3/probes/FiniteGroupInvariantsNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/FiniteGroupInvariantsNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

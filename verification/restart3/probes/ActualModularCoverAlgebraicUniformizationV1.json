@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ActualModularCoverAlgebraicUniformizationV1",
+  "source_sha256": "07c3be1e31ead87322463a452dd78fb6b5c6716406b025d14ca503210daf76db",
+  "exit_code": 0,
+  "elapsed_seconds": 17.85872732498683,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ActualModularCoverAlgebraicUniformizationV1.lean"
+  ],
+  "log": "verification/restart3/probes/ActualModularCoverAlgebraicUniformizationV1.log"
+}

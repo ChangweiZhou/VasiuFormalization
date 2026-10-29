@@ -1,3 +1,5 @@
+import Mathlib.Algebra.Algebra.Rat
+import Mathlib.Data.Real.Basic
 import RequestProject.Concrete.GeneralLinearHopf
 import RequestProject.Concrete.HopfIdeal
 import RequestProject.Concrete.AffineGroupMorphismProperties

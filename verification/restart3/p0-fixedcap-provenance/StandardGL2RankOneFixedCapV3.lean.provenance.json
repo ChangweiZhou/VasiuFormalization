@@ -1,0 +1,10 @@
+{
+  "source": "RequestProject/Vasiu/StandardGL2RankOne.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardGL2RankOne.original.lean",
+  "original_sha256": "d46f9e715e1081ffc94a00ef4d92612f3555ed8c81a46f114bc215a5daecfe37",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardGL2RankOneFixedCapV3.lean",
+  "candidate_sha256": "dc73261a5a4f507922ffa9f6c0f974a38a5df726b71be8bf94f20e51bf443efe",
+  "change": "Retain scoped200k reduction and Polynomial.UniqueFactorization; add exact Algebra.MvPolynomial.Division for X_prime306. Original proof bodies/hypotheses unchanged.",
+  "status": "source-only; not compiled",
+  "axiom_readback": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardGL2RankOneFixedCapAxiomReadbackV1.lean"
+}

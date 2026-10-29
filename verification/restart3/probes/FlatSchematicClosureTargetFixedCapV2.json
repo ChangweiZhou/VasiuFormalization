@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FlatSchematicClosureTargetFixedCapV2",
+  "source_sha256": "fedf4432d96e7f6dbe3547a5075d9d41d5376597c293d4ab2368d193947be495",
+  "exit_code": 0,
+  "elapsed_seconds": 21.879418403987074,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.lean"
+  ],
+  "log": "verification/restart3/probes/FlatSchematicClosureTargetFixedCapV2.log"
+}

@@ -19,8 +19,8 @@ namespace GL2AdjointIntegralModel
 open scoped TensorProduct
 open GL2AdjointBase
 
-set_option maxHeartbeats 800000
-set_option synthInstance.maxHeartbeats 800000
+set_option maxHeartbeats 200000
+set_option synthInstance.maxHeartbeats 20000
 
 variable (p : ℕ) (hp : p.Prime)
 
@@ -423,3 +423,13 @@ theorem integralAdjointQuotient_genericFibre :
 
 end GL2AdjointIntegralModel
 end VasiuICM
+
+#print axioms VasiuICM.GL2AdjointIntegralModel.integralAdjointQuotient_flat
+
+#print axioms VasiuICM.GL2AdjointIntegralModel.integralPGL2_flat
+
+#print axioms VasiuICM.GL2AdjointIntegralModel.integralPGL2GenericFibreNativeEquiv
+
+#print axioms VasiuICM.GL2AdjointIntegralModel.integralAdjointQuotient_genericFibre_native
+
+#print axioms VasiuICM.GL2AdjointIntegralModel.integralAdjointQuotient_genericFibre

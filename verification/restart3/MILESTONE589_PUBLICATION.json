@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 588,
+  "parent_commit": "PENDING_M588",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE589.md",
+      "original_sha256": "86d35285370f9fef7feb3a943d31e430dc202177a89fbebdff4246c81f5ba740",
+      "published_sha256": "86d35285370f9fef7feb3a943d31e430dc202177a89fbebdff4246c81f5ba740",
+      "git_blob": "3f1b7141b6b6a8fed8b65f648b7fd4b03c0b7736"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularPrimeBaseResidueCharacteristic.lean",
+      "original_sha256": "c372bf613511ab08e6eab68b6655dd3199ed37acfaadb7e1dc4a8ccec025e719",
+      "published_sha256": "c372bf613511ab08e6eab68b6655dd3199ed37acfaadb7e1dc4a8ccec025e719",
+      "git_blob": "e40c8a07b1a07dc24d88b628f9b5fdca740e627f"
+    },
+    {
+      "path": "verification/restart3/probes/ModularPrimeBaseResidueCharacteristicV5.json",
+      "original_sha256": "a27b2f23a74639af82eb8840944370879dffe5e7537e831d8dcc80b63e6c5bd1",
+      "published_sha256": "bbd59bff2acb7855f120f1993ccd5fa0ba338ed290641557d857c88c7d83903e",
+      "git_blob": "201f6343aaf0ea9c9b4f000be100468eed7a523a"
+    },
+    {
+      "path": "verification/restart3/probes/ModularPrimeBaseResidueCharacteristicV5.log",
+      "original_sha256": "c9a5ff05474545dcf560ed99298af9a5db44119a6466ad6195b08297c28d17b6",
+      "published_sha256": "c9a5ff05474545dcf560ed99298af9a5db44119a6466ad6195b08297c28d17b6",
+      "git_blob": "23b398f1d8d1da3746df4559aa27c4613a35fe3a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularPrimeBaseResidueCharacteristic.json",
+      "original_sha256": "8761890b93a5743ba726247d5e6e8a2daddc6a471bc0483bf8632b965313cf46",
+      "published_sha256": "dbdae41653a40cc1ddc85afa4294bbcf696aec571f67c02e70e6148498ef2dcc",
+      "git_blob": "d578d6ad024e4c6dd2c8ff525abc9c7551c55e61"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularPrimeBaseResidueCharacteristic.log",
+      "original_sha256": "c9a5ff05474545dcf560ed99298af9a5db44119a6466ad6195b08297c28d17b6",
+      "published_sha256": "c9a5ff05474545dcf560ed99298af9a5db44119a6466ad6195b08297c28d17b6",
+      "git_blob": "23b398f1d8d1da3746df4559aa27c4613a35fe3a"
+    },
+    {
+      "path": "RequestProject/Vasiu/WeierstrassThreeDivisionIntegralCoordinates.lean",
+      "original_sha256": "f89fd7ebf17875504c220070eb28b89698bf9e6377684ff1e050241d716c7eb5",
+      "published_sha256": "f89fd7ebf17875504c220070eb28b89698bf9e6377684ff1e050241d716c7eb5",
+      "git_blob": "14c1774bba7de1fda15686faa9b2fb1e44d8c31c"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassThreeDivisionIntegralCoordinatesV1.json",
+      "original_sha256": "0c0e0cad83c7f7045565ced3516d87b1f2b617f59da3974f363bffddc06b47ae",
+      "published_sha256": "97de21295013860fac0dd84bb0f372934510d30a76ece2cec97e406091141b7a",
+      "git_blob": "038079299a9aac680915c70668dfeb93fa3e4bab"
+    },
+    {
+      "path": "verification/restart3/probes/WeierstrassThreeDivisionIntegralCoordinatesV1.log",
+      "original_sha256": "982136275a4fefe586f08aebd69cd26579d595a7dfd17362ac00d561b2864912",
+      "published_sha256": "982136275a4fefe586f08aebd69cd26579d595a7dfd17362ac00d561b2864912",
+      "git_blob": "8b83ea8fa9ae64b48326e20d8195327bf9fc35ec"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassThreeDivisionIntegralCoordinates.json",
+      "original_sha256": "3d873d690b0ffad5c368af7a37015ba52c245e676e74b26bb306e222b3bc372a",
+      "published_sha256": "ee64ac833a89f4912f18c300aa89c2a12e21cab74215b731f48d6a63f5e1c253",
+      "git_blob": "85ba26fab7dcd7fb48c0a3121e19d36b441d3a99"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassThreeDivisionIntegralCoordinates.log",
+      "original_sha256": "982136275a4fefe586f08aebd69cd26579d595a7dfd17362ac00d561b2864912",
+      "published_sha256": "982136275a4fefe586f08aebd69cd26579d595a7dfd17362ac00d561b2864912",
+      "git_blob": "8b83ea8fa9ae64b48326e20d8195327bf9fc35ec"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ModularPrimeBaseResidueCharacteristic.lean",
+      "candidate": "verification/restart3/probes/ModularPrimeBaseResidueCharacteristicV5.lean",
+      "receipt": "verification/restart3/probes/ModularPrimeBaseResidueCharacteristicV5.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/WeierstrassThreeDivisionIntegralCoordinates.lean",
+      "candidate": "verification/restart3/probes/WeierstrassThreeDivisionIntegralCoordinatesV1.lean",
+      "receipt": "verification/restart3/probes/WeierstrassThreeDivisionIntegralCoordinatesV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

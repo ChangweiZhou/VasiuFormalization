@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicThreeBasisMinimalNodalStep",
+  "module": "RequestProject.Vasiu.IntrinsicThreeBasisMinimalNodalStep",
+  "source_sha256": "950ab8baf8d155cd849951970049b0c6bf8b941047bf3fbdd37d38f8cb16de8c",
+  "exit_code": 0,
+  "elapsed_seconds": 8.359546534018591,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicThreeBasisMinimalNodalStep.olean",
+    "RequestProject/Vasiu/IntrinsicThreeBasisMinimalNodalStep.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisMinimalNodalStep.log"
+}

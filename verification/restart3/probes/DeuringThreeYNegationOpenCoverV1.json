@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeYNegationOpenCoverV1",
+  "source_sha256": "3ee03d7eeb0aedefc82e9282733798251673353597e2ef3d95936f2e6f6063c1",
+  "exit_code": 0,
+  "elapsed_seconds": 5.515348530985648,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeYNegationOpenCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeYNegationOpenCoverV1.log"
+}

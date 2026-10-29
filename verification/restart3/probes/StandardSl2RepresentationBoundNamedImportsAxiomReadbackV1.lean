@@ -1,0 +1,5 @@
+import RequestProject.Conditional.StandardSl2RepresentationBound
+
+#print axioms VasiuICM.StandardSl2RepresentationBoundData.dimension_le_s
+#print axioms VasiuICM.rootString_degree_lt_prime_of_dimension_le_s
+#print axioms VasiuICM.standardSubtorus_nondivisible_of_two_mul_s_lt_p

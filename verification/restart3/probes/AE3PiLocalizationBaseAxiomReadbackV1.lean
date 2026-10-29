@@ -1,0 +1,9 @@
+import RequestProject.Conditional.AE3PiLocalizationBase
+
+#print axioms VasiuICM.PiLocalizationBase.maximalIdeal_eq_span_of_irreducible
+#print axioms VasiuICM.PiLocalizationBase.piLocalizationMap_comp
+#print axioms VasiuICM.PiLocalizationBase.isDomain_R0PiLocalization
+#print axioms VasiuICM.PiLocalizationBase.isReduced_RPiLocalization
+#print axioms VasiuICM.PiLocalizationBase.pi_mem_nonZeroDivisors_of_flat
+#print axioms VasiuICM.PiLocalizationBase.r0_to_r_piLocalization_comm
+#print axioms VasiuICM.PiLocalizationBase.componentToOverlapPiLocalization_comp_rToComponent

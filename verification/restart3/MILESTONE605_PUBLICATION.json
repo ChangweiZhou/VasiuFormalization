@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 604,
+  "parent_commit": "PENDING_M604",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE605.md",
+      "original_sha256": "70155c817f813fcaf5bccae8e8e44b61a1ab72896d83918924d85457b43fb71e",
+      "published_sha256": "70155c817f813fcaf5bccae8e8e44b61a1ab72896d83918924d85457b43fb71e",
+      "git_blob": "bba220f7bffffa2b882f931969eed0e6f5b054af"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeMinimalSplitThreeDivisionResidueCriterion.lean",
+      "original_sha256": "042165d4b93813483276a947c42ee321634e92e79dce3d278a31d3185b3116ce",
+      "published_sha256": "042165d4b93813483276a947c42ee321634e92e79dce3d278a31d3185b3116ce",
+      "git_blob": "93a88c0959868dcf45be3363a62994904de13173"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalSplitThreeDivisionResidueCriterionV1.json",
+      "original_sha256": "24a6e8872973cba0ebd40c76b5072d74b4fde7a8cd8ef330c349cc62a511addc",
+      "published_sha256": "ffd7407c9ec228a234089bfc6149bb27bb460749523f35acc3fd100ba8741970",
+      "git_blob": "a75a2ec76fc722021b169375ea22c0cdf1c083f5"
+    },
+    {
+      "path": "verification/restart3/probes/NativeMinimalSplitThreeDivisionResidueCriterionV1.log",
+      "original_sha256": "46b7b3b86ca3bb1d933687c5645585a071d9896291e1c61d32d9d3625576548b",
+      "published_sha256": "46b7b3b86ca3bb1d933687c5645585a071d9896291e1c61d32d9d3625576548b",
+      "git_blob": "36b17a4c1375d6d1646438d8b795ba775482ad13"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalSplitThreeDivisionResidueCriterion.json",
+      "original_sha256": "52420ed2ec58a03c65efa7f0a15cf96b1f6ebccd5b3a930c55196727403508f6",
+      "published_sha256": "0f480bf2a1396c77c7e6abad6514a799b7ac340f18e67a90ae2f6f756bba73ea",
+      "git_blob": "cf6f4862470123359b2df51288bad7d88bc22fab"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeMinimalSplitThreeDivisionResidueCriterion.log",
+      "original_sha256": "3ee3e1307ef8526be8e3f6618da764412474bbfd6c9cca89d596a1998b928288",
+      "published_sha256": "3ee3e1307ef8526be8e3f6618da764412474bbfd6c9cca89d596a1998b928288",
+      "git_blob": "648cedcf8caceed3d4188b559224b3f9cd26ace2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeMinimalSplitThreeDivisionResidueCriterion.lean",
+      "candidate": "verification/restart3/probes/NativeMinimalSplitThreeDivisionResidueCriterionV1.lean",
+      "receipt": "verification/restart3/probes/NativeMinimalSplitThreeDivisionResidueCriterionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

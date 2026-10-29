@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeOriginKernelSplitSchemeV1",
+  "source_sha256": "68aefcc6636ba79e178d1d350f0ee51e61eb4df4b934c861e5e8253913c1becf",
+  "exit_code": 0,
+  "elapsed_seconds": 32.553795108018676,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeOriginKernelSplitSchemeV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeOriginKernelSplitSchemeV1.log"
+}

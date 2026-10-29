@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Concrete.FpqcFiniteGroupTorsor",
+  "module": "RequestProject.Concrete.FpqcFiniteGroupTorsor",
+  "source_sha256": "a1f5cfe24c1e06463595a18600e5160bb927db4b3a8a11730ad7865b8362874f",
+  "exit_code": 0,
+  "elapsed_seconds": 6.886743451002985,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Concrete/FpqcFiniteGroupTorsor.olean",
+    "RequestProject/Concrete/FpqcFiniteGroupTorsor.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Concrete.FpqcFiniteGroupTorsor.log"
+}

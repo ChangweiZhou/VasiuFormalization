@@ -85,7 +85,7 @@ def HasReductiveRankTwoFibres {R : Type} [CommRing R]
           IsNaturallyUnipotentVia e H →
           H = AffineGroupHopf.ClosedSubgroup.trivialSubgroup (C.baseChange K)
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- Represented `GL₂` over any base has reductive geometric fibres in the
 above sense. -/
 theorem standardGL2_hasReductiveRankTwoFibres (R : Type) [CommRing R] :

@@ -1,0 +1,9 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/AE3ProjectorCorrectionNamedImportsV1.lean:75:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'VasiuICM.AE3ProjectorCorrectionData.projector_image_kernel_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AE3ProjectorCorrectionData.linearized_conjugation_replace_by_projector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularGoodEmbedding",
+  "module": "RequestProject.Vasiu.StandardModularGL2GeometricReductivity",
+  "source_sha256": "b9e7254d39b60b30855cc4f7789eddbb0b777c4d4f3335ab918ef00f129d9ce0",
+  "exit_code": 0,
+  "elapsed_seconds": 6.249290128995199,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularGL2GeometricReductivity.olean",
+    "RequestProject/Vasiu/StandardModularGL2GeometricReductivity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGL2GeometricReductivity.log"
+}

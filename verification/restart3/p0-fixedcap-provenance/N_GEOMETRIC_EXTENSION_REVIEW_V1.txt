@@ -1,0 +1,23 @@
+Source-only narrow N review, 2026-10-29. Not compilation/publication certification.
+
+The general geometric argument exists. normalFlatGenericClopenExtension_of_inputs takes arbitrary T, open generic inclusion, locally noetherian T-tests, domain stalks, dense generic fibre, and open-restriction stability. It constructs the actual cover using GenericGroupingData, not an assumed N output.
+
+Over a DVR, genericInclusion_isOpenImmersion proves openness; denseRange_genericFibreProj_of_flat proves density for any Flat morphism, without Smooth. GenericGroupingData requires locally noetherian ambient scheme and domain stalks, not the stronger normality/regularity predicate. Its groupOpen_isOpenCover, groupOpen_disjoint and groupOpen_generic_mem_range give the exact geometry.
+
+NormalFlatGenericClopenExtensionTheorem.extend returns an indexed open cover, pairwise disjointness, T-membership of restricted test schemes, and containment of the restricted generic-map image in each actual coproduct summand. It does not produce an extension morphism, extension property or ICM.
+
+Smallest genuine future endpoint: for a literal f:Y -> Spec O, O a DVR, with IsLocallyNoetherian Y, Flat f, and domain stalks, construct the disjoint opens and generic image containment directly. Restrictions retain noetherianness and flatness by open immersion; domain stalks transport through Scheme.Opens.stalkIso. A regular-stalk variant derives domains by Foundations.IsRegularLocalRing.isDomain (with noetherian stalk instance). No smooth-source assumption is needed. This would be a specialization of existing geometry, not new Faltings mathematics.
+
+Current HealthyRegularTestClass contains only IsHealthyRegular and healthy_of_smooth. It supplies none of Flat, local noetherianness, domain/regular stalks or open stability. Therefore arbitrary corrected production T cannot acquire N from the above theorem without additional actual semantic properties. Do not equate T with smoothTestClass. A true healthy-regular class/abelian-extension law and its semantic bridge remain distinct prerequisites. No assumption-only N wrapper should be reported as closing these.
+
+The old unconditional theorem is unconditional only for smoothTestClass: Smooth supplies local noetherianness, flatness and open stability; the checked-source regular-stalk theorem supplies domain stalks. That wrapper does not imply arbitrary healthy-class N.
+
+Dependency caution: Va3ComponentNormalization is a large historical module. Avoid restoring/building its full cone merely to acquire the 13-line N definition; a precisely preserved definition split or direct pointwise endpoint can avoid old producer dependencies. Source provenance below records review copies only.
+
+{
+  "Conditional/Va3NormalFlatClopenExtensionFromInputs.lean": "65a5842e26a2d24acee01c5ebbd43c06ad0059d5b130d152bdf96f11db97f2bb",
+  "Conditional/Va3FlatGenericFibreDensity.lean": "a4f777612c5ff602cc4723c7d2a13b0c2831ebc36217c3c30a4bd8fced0e1b2b",
+  "Conditional/Va3ComponentNormalization.lean": "da0ea36e98a9ca6815fefd270299bfc98b5654d327e973f10954eb89a4c08025",
+  "Foundations/GenericClopenGrouping.lean": "a63bdc8d330c6e6992cc214b0c4c26a3f4876bdbb98277a17eea86c85f95fa62",
+  "Verified/SmoothRegularStalksUnconditional.lean": "ffddc1010f17fea2f1e33745ebd4d2ab2a30302352dd19a81df6cbeab748415a"
+}

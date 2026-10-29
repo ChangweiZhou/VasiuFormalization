@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 562,
+  "parent_commit": "PENDING_M562",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE563.md",
+      "original_sha256": "d919d146303088b114954983207fdd44e91a33f4e584dce043c9954c3395d8fd",
+      "published_sha256": "d919d146303088b114954983207fdd44e91a33f4e584dce043c9954c3395d8fd",
+      "git_blob": "1600657398ae5e085f67a12dceeb5f4842db1454"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntegralMatrixResidueThreeBridge.lean",
+      "original_sha256": "c9d3bd532406a58978cd255677d4f0e63467c15c4536830a351b6e0f16869fd2",
+      "published_sha256": "c9d3bd532406a58978cd255677d4f0e63467c15c4536830a351b6e0f16869fd2",
+      "git_blob": "3eb6b2cead0e07f51e26a4990d4d664d7e5784a2"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralMatrixResidueThreeBridgeV1.json",
+      "original_sha256": "51f931e21f75007f59dc2628ecc9d99084c5a8aca04f924be820953b3d8a686f",
+      "published_sha256": "0722d30b134e48e4a37ebb980e2f9b9122301d5530c0eba9e5b0560dbdcf050a",
+      "git_blob": "67e77e0737dd7c201c15140d223c040a39610e7e"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralMatrixResidueThreeBridgeV1.log",
+      "original_sha256": "ea1793b135179994bf184908daa646fd97af3fd747c6141930ab9940eef1f180",
+      "published_sha256": "ea1793b135179994bf184908daa646fd97af3fd747c6141930ab9940eef1f180",
+      "git_blob": "3490870380bd68688d644285d688e2737269ebf8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralMatrixResidueThreeBridge.json",
+      "original_sha256": "7efa3f3a2ca28e7f23a221610717e011325e31905a256971095932436a740eed",
+      "published_sha256": "9ccef3941d2ea2169ba119f5bedec211ea32083ce00690dad7edcd5c7aca6838",
+      "git_blob": "97278b67058cb12299819f1a710c5387eb7415c5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralMatrixResidueThreeBridge.log",
+      "original_sha256": "ea1793b135179994bf184908daa646fd97af3fd747c6141930ab9940eef1f180",
+      "published_sha256": "ea1793b135179994bf184908daa646fd97af3fd747c6141930ab9940eef1f180",
+      "git_blob": "3490870380bd68688d644285d688e2737269ebf8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntegralMatrixResidueThreeBridge.lean",
+      "candidate": "verification/restart3/probes/IntegralMatrixResidueThreeBridgeV1.lean",
+      "receipt": "verification/restart3/probes/IntegralMatrixResidueThreeBridgeV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

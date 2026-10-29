@@ -1,5 +1,6 @@
 import RequestProject.Verified.BoundedAdditiveMatrixFamily
-import Mathlib
+import Mathlib.Algebra.Polynomial.Eval.Degree
+import Mathlib.Tactic.NormNum
 
 /-!
 # Polynomially represented root families

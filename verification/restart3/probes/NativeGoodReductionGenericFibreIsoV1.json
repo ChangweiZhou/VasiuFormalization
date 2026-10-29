@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeGoodReductionGenericFibreIsoV1",
+  "source_sha256": "6785020a4cef4f7e8f4641540e007050d0a329b854c2911a016844998c6f8b6d",
+  "exit_code": 0,
+  "elapsed_seconds": 16.48887763399398,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeGoodReductionGenericFibreIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeGoodReductionGenericFibreIsoV1.log"
+}

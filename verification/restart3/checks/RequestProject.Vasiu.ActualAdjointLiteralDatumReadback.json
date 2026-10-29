@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ActualAdjointLiteralDatumReadback",
+  "module": "RequestProject.Vasiu.ActualAdjointLiteralDatumReadback",
+  "source_sha256": "6e0171a5cf89fd7b18c0ab5af8a5583aeb1ccc61e773f28fe832563cb18a6554",
+  "exit_code": 0,
+  "elapsed_seconds": 15.9676197420049,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ActualAdjointLiteralDatumReadback.olean",
+    "RequestProject/Vasiu/ActualAdjointLiteralDatumReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ActualAdjointLiteralDatumReadback.log"
+}

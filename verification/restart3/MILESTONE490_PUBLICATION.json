@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 489,
+  "parent_commit": "PENDING_M489",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE490.md",
+      "original_sha256": "ffb5b41ccdf09b83b5ebe6656faa4e2a5ad3cc4a84dec55b865f67241319ff72",
+      "published_sha256": "ffb5b41ccdf09b83b5ebe6656faa4e2a5ad3cc4a84dec55b865f67241319ff72",
+      "git_blob": "42371239de09c5a2283a1d826b2e0227c4d7d9f6"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardGL2RankOne.lean",
+      "original_sha256": "dc73261a5a4f507922ffa9f6c0f974a38a5df726b71be8bf94f20e51bf443efe",
+      "published_sha256": "dc73261a5a4f507922ffa9f6c0f974a38a5df726b71be8bf94f20e51bf443efe",
+      "git_blob": "9da4acc85653d1b53eaae51b4c387bf8293bb43b"
+    },
+    {
+      "path": "verification/restart3/probes/StandardGL2RankOneFixedCapV3.json",
+      "original_sha256": "b41160e2a9bf2a7b61e1f508294860af5e5c8d5ecff329578076f5e5ef3d1176",
+      "published_sha256": "fa528507b990bc5bd94ea7b256bce0b335415a1ed3bc8fff286ddbb97c0b07b9",
+      "git_blob": "075ebcd9c840f80749cc76e5a7d21fdeb2d65691"
+    },
+    {
+      "path": "verification/restart3/probes/StandardGL2RankOneFixedCapV3.log",
+      "original_sha256": "2a1e9ecf699e0f16a946f7faf023cbc100a5bf82ed0bf69e01df6aedd693d2fc",
+      "published_sha256": "2a1e9ecf699e0f16a946f7faf023cbc100a5bf82ed0bf69e01df6aedd693d2fc",
+      "git_blob": "dd8741a834eae6798ce63d9ba59360847724f7f0"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardGL2RankOne.original.lean",
+      "original_sha256": "d46f9e715e1081ffc94a00ef4d92612f3555ed8c81a46f114bc215a5daecfe37",
+      "published_sha256": "d46f9e715e1081ffc94a00ef4d92612f3555ed8c81a46f114bc215a5daecfe37",
+      "git_blob": "c3040313d45d33c0aedc5ee762456a8eeb22abcf"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardGL2RankOneFixedCapV3.lean.provenance.json",
+      "original_sha256": "315e001b52e3fe189c651bccb2b07733ae435d445fd01b69479629ceaf052b2d",
+      "published_sha256": "c7aa9353adc9abebd87bd9c040c767c5c1a750e7486f03cfee8267951433aac7",
+      "git_blob": "c2e1fa549d7f7daf17c69d6cebca909f59320b7a"
+    },
+    {
+      "path": "verification/restart3/probes/StandardGL2RankOneFixedCapAxiomReadbackV1.lean",
+      "original_sha256": "6b4344459ff6c68e635898b37513a0dff471a1af27c60656f8f07925f28e868b",
+      "published_sha256": "6b4344459ff6c68e635898b37513a0dff471a1af27c60656f8f07925f28e868b",
+      "git_blob": "d141e6877614547ab14440c7aa424a27e38aecfc"
+    },
+    {
+      "path": "verification/restart3/probes/StandardGL2RankOneFixedCapAxiomReadbackV1.json",
+      "original_sha256": "cc7104fc024770b2b14595e62e21a062d10f0992d385ba86f8a7ffba86f6875c",
+      "published_sha256": "5010bdaa912102a73349a3cb1a435339a2cc1576691ff74cfd7dd4d947b3e3c2",
+      "git_blob": "616e09bb3cd0c533f01a4ff136858bbc3b45401e"
+    },
+    {
+      "path": "verification/restart3/probes/StandardGL2RankOneFixedCapAxiomReadbackV1.log",
+      "original_sha256": "b78527d496df3b9cd8f3152bb8a9b3f6ff90cd78d8edd343295c25376252f82f",
+      "published_sha256": "b78527d496df3b9cd8f3152bb8a9b3f6ff90cd78d8edd343295c25376252f82f",
+      "git_blob": "45246b8c66a7bd43bf7bcbaf709509eb19dea762"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardGL2RankOne.json",
+      "original_sha256": "ccdc8d6e55aedd67882d058cac1f62480c14e8309bb9808158a4374f2d9c2df3",
+      "published_sha256": "52c9cb626f5f44f73b1bb6f5ebdd305982a1ec13d313919737adca3dab49a369",
+      "git_blob": "23b8f6a1d17f028f6b2f348399f7bfc1dce29eae"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardGL2RankOne.log",
+      "original_sha256": "5b87a924807bbfe45064e7dc38cd3b7a920ca3ab9492cc99093989251d3a0764",
+      "published_sha256": "5b87a924807bbfe45064e7dc38cd3b7a920ca3ab9492cc99093989251d3a0764",
+      "git_blob": "9310e6f8aab53767ca0eaa373f7ebf87ceeede43"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardGL2RankOne.lean",
+      "candidate": "verification/restart3/probes/StandardGL2RankOneFixedCapV3.lean",
+      "receipt": "verification/restart3/probes/StandardGL2RankOneFixedCapV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

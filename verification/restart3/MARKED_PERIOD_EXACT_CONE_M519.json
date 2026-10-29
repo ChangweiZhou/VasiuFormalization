@@ -1,0 +1,116 @@
+{
+  "scope": "exact named restored 22-source cone only",
+  "matched": 22,
+  "modules": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularMarkedPeriodComparison.lean",
+      "sha256": "ea6d3598b7c6db829da7717dc87208281fe246040d59dab5db25962b40666830",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularMarkedPeriodComparison.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularPeriodUniformization.lean",
+      "sha256": "616c67f56e52e10e166a749e57eba6ada68fbc86845ac3c0fcb0105f7bb47000",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodUniformization.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeFieldClassification.lean",
+      "sha256": "2a430b66482052b1611f880e36d8a78bd3ee1082ee14ea50049d9e214680960c",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeFieldClassification.json"
+    },
+    {
+      "source": "RequestProject/External/FLT/PeriodPairUniformization.lean",
+      "sha256": "ec25f15ec2a6566c685b97161e47f35174a15a94dd4384881614d4757d95ba3f",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.PeriodPairUniformization.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFieldClassifierUniqueness.lean",
+      "sha256": "c6633e7b38b10e2b4699b98a8c92515cf4d008bf271addc0d4a4a30daabc365e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFieldClassifierUniqueness.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeTorsion.lean",
+      "sha256": "6bb0e59048247c8b0fdb7a1044685822a1fbc99a10b3aeb9e1e8150eafd6704a",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeTorsion.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreSections.lean",
+      "sha256": "bfa5b24da1460c8ecc9b6c7d5f4de6338d8d8609eae53409e7abda119b782a4e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeFibreSections.json"
+    },
+    {
+      "source": "RequestProject/External/FLT/PeriodPairUniformizationDefinitions.lean",
+      "sha256": "f43662e86897b6f7bfa549e0c8cc72b2e716ac09c3b5347e791c908c0fa275c6",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.PeriodPairUniformizationDefinitions.json"
+    },
+    {
+      "source": "RequestProject/External/FLT/P2MUtil.lean",
+      "sha256": "664cf292d7230575bb7f658aeb9c6c4018230b95ff87cfe3c6c6716573cb2db3",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.P2MUtil.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularLatticeDiscriminant.lean",
+      "sha256": "784f6206d7d9c770631ae07021fe02455f405abf35ee098bac0fcf6c724c7d6f",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLatticeDiscriminant.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeGroupScheme.lean",
+      "sha256": "0061b6b240f1fc10b46ec8ecb75b9ffa757c81b66bd4f945becc5125ee1c6990",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeGroupScheme.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeFibreBasis.lean",
+      "sha256": "919f0d437583c80177f02cd32f37d429c77b947ca67a3eb672fc19ee2352ecf4",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeFibreBasis.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularPeriodWeierstrass.lean",
+      "sha256": "3874c3aaff957df500706d0ce214ea8e2e9cda8417e52d53f07920c7c2364370",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularPeriodWeierstrass.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFineLevelThreeSections.lean",
+      "sha256": "613110f9329150da3110cca249f97552bdeb2b842b2212d709a6f2fcb77940d6",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeSections.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/EllipticCurveThreeTorsionBound.lean",
+      "sha256": "c65a1328b86d97459fad037bb34cc5e7173e187c3a0be73bc9000946c9d00bb8",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.EllipticCurveThreeTorsionBound.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularEllipticLattice.lean",
+      "sha256": "62cd7b994d6224fde10a0726c94dc800dfbe7b42f9a396465c9dbc775f6b1c75",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularEllipticLattice.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularHodgePeriod.lean",
+      "sha256": "238cb412249985f149d7adac3d818c0f2f4291183da4f3247c1ccb721059fa2e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularHodgePeriod.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularRationalHodgeStabilizer.lean",
+      "sha256": "eeaa587a11855256a5626730c18786231b83ed5365658355ba24aa2340975c7a",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularRationalHodgeStabilizer.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ModularCurveSpecialPoints.lean",
+      "sha256": "b25abaf4741b37c86810d83e652129173e137559efc550df2824dc05c3038e99",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveSpecialPoints.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/StandardModularFullLevelComplexReduction.lean",
+      "sha256": "f7fb66d260dc3ea309b1826fcaa3eefaf20cf2150940b083018e2a79a9ecfdd2",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFullLevelComplexReduction.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ModularCurveCMSpecialPair.lean",
+      "sha256": "3148b001a0d86f7eb6e83da9f136bf0315e3630d33ef0ae98cbd9f727f36f14f",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.ModularCurveCMSpecialPair.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ComplexMultiplicationTorus.lean",
+      "sha256": "092a001c6791ee5cca8b6b9fc88b1d01417b0911496357e936f5ac7ffe8914f4",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.ComplexMultiplicationTorus.json"
+    }
+  ]
+}

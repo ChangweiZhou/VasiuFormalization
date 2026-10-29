@@ -1,0 +1,57 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 432,
+  "parent_commit": "PENDING_M432",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE433.md",
+      "original_sha256": "59d8768c93d6061fdc767b29c8bff31fbbbc977cf0ebf5fdb9a77a1bf409fe71",
+      "published_sha256": "59d8768c93d6061fdc767b29c8bff31fbbbc977cf0ebf5fdb9a77a1bf409fe71",
+      "git_blob": "83c64f380d318722dd7de6f83f5c62d9ff608ab8"
+    },
+    {
+      "path": "RequestProject/Concrete/SplitTorusBaseChange.lean",
+      "original_sha256": "e64e20cf1a7bbd4d30f4c50fb4cbfb6000cb03e6f43ae9c5813632c49677ca38",
+      "published_sha256": "e64e20cf1a7bbd4d30f4c50fb4cbfb6000cb03e6f43ae9c5813632c49677ca38",
+      "git_blob": "b7da97d51ebb624880e6cbce40952aae681979ca"
+    },
+    {
+      "path": "verification/restart3/probes/SplitTorusBaseChangeDirectV1.json",
+      "original_sha256": "1043079b4b5d4b1ebd6e0cfa42a8fa9b4b44678cd6274a105bf0d2dc29977bfe",
+      "published_sha256": "31610c6abbdf15bf270b1f343138f2f47fda36d8da4bac1635579627de0a955b",
+      "git_blob": "da5005325b57ff8324e6920c16e0afef4d4e79fc"
+    },
+    {
+      "path": "verification/restart3/probes/SplitTorusBaseChangeDirectV1.log",
+      "original_sha256": "2c1dfc2fd575cf65db6fd7015a7dc684264874e7a901c5db8127617dbcc1993a",
+      "published_sha256": "2c1dfc2fd575cf65db6fd7015a7dc684264874e7a901c5db8127617dbcc1993a",
+      "git_blob": "99db24eee0f21419bc3ef6328615fae8d96214ff"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/SPLIT_TORUS_DIRECT_PROVENANCE_V1.json",
+      "original_sha256": "ec2e88b3f63ae80bf225534fb6f8458feb092cd777a092a1c67b264837787933",
+      "published_sha256": "ec2e88b3f63ae80bf225534fb6f8458feb092cd777a092a1c67b264837787933",
+      "git_blob": "dcb3f0dfd5c663d7879402776c741b7b0fb8383e"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RequestProject.Concrete.SplitTorusBaseChange.6d0fcf3e471a.before.txt",
+      "original_sha256": "6d0fcf3e471a68a5a4d49e2eaf50e2213ff245ae12fa785f03989c1376549ac4",
+      "published_sha256": "6d0fcf3e471a68a5a4d49e2eaf50e2213ff245ae12fa785f03989c1376549ac4",
+      "git_blob": "e419ffad6a167d3278022ddc94f9c42710e11a4d"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RequestProject.Concrete.SplitTorusBaseChange.6d0fcf3e471a.json",
+      "original_sha256": "fbeb9656d3b6ecdc0fc5d757c17d8fc7d9566fc71895e86d245ffc9ddff8f1fb",
+      "published_sha256": "fbeb9656d3b6ecdc0fc5d757c17d8fc7d9566fc71895e86d245ffc9ddff8f1fb",
+      "git_blob": "e7a9b1e8db92e371cba94d6e401a01f7fa73d9e1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Concrete/SplitTorusBaseChange.lean",
+      "candidate": "verification/restart3/probes/SplitTorusBaseChangeDirectV1.lean",
+      "receipt": "verification/restart3/probes/SplitTorusBaseChangeDirectV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

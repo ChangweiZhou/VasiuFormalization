@@ -1,0 +1,10 @@
+{
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-publication-20261027/roadmap-recovery/source-review/RequestProject/Vasiu/StandardModularActualProductionIndex.lean",
+  "original": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/source-review-provenance/StandardModularActualProductionIndex.original.txt",
+  "original_sha256": "ac115d96e76917d89f20a81753a6100b71ad9e4f208c89674109c0532a01db1d",
+  "candidate": "/workspace/scratch/cbb599bc73b9/source-drafts/p0-migration/StandardModularActualProductionIndexFiniteV1.lean",
+  "candidate_sha256": "2a31f3d2b513b1bd2bb523e13662daa0f554601e28311823b4b1a2fd33b92564",
+  "target": "RequestProject/Vasiu/StandardModularActualProductionIndex.lean",
+  "change": "Bounded same-path migration: retained-name finite hsurj plus actual supplied base/cover all-level Flat and Surjective, importing only corrected live ActualProduction. Historical finite EP, smoothTestClass equality N, K/Q allLevelIso and identity-quotient Va3/M1 assembly deliberately not exported. Does not construct selected-component SFF.",
+  "status": "source-only; not compiled"
+}

@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 456,
+  "parent_commit": "PENDING_M456",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE457.md",
+      "original_sha256": "1e724e0807fde67fd367b54ae1a21f01cfdb134d47176a214732d858959001a0",
+      "published_sha256": "1e724e0807fde67fd367b54ae1a21f01cfdb134d47176a214732d858959001a0",
+      "git_blob": "5acbc5dfb3e7a591c8d6a05bbcd633b39e59ba3f"
+    },
+    {
+      "path": "RequestProject/Verified/RootMatrixOneParameter.lean",
+      "original_sha256": "6d240281424974e60af331afc808e2a86092f9fcc71691c5298bb65a65c609c3",
+      "published_sha256": "6d240281424974e60af331afc808e2a86092f9fcc71691c5298bb65a65c609c3",
+      "git_blob": "ad2f281772a51e4cb618e269699c6ac5ff2cdf3c"
+    },
+    {
+      "path": "verification/restart3/probes/RootMatrixOneParameterNamedImportsV1.json",
+      "original_sha256": "f38e4dcd08b75116e4714cb4ea1f4ba412a17d848d60d1f38b6bd8f1cd850a75",
+      "published_sha256": "02ee5fc64d581fbe7a56517d0d6f8d6b908ee23aeac4b2bde8dae1eff935a592",
+      "git_blob": "347cddcc2c683595e0a89d3c16546cdbb618c516"
+    },
+    {
+      "path": "verification/restart3/probes/RootMatrixOneParameterNamedImportsV1.log",
+      "original_sha256": "ef52774177c31904d879bfc8d6a94b59cdfae92dd093be1f33604c566ab468e8",
+      "published_sha256": "ef52774177c31904d879bfc8d6a94b59cdfae92dd093be1f33604c566ab468e8",
+      "git_blob": "1cf754ad23861ac202aaad6f65cc5c90e184d5ad"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RootMatrixOneParameter.original.lean",
+      "original_sha256": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
+      "published_sha256": "40c3323b0f11df7c23e898cf38071b854f36fae4d34e475f39f8d46bff5e81c8",
+      "git_blob": "42e52f60fcc2c779eaadfa7c404cb01f2f4295c5"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RootMatrixOneParameterNamedImportsV1.provenance.json",
+      "original_sha256": "16f1da45dbd70bd605484afba4a1fbf3053d5e97dcdaa4072b8467de902d3370",
+      "published_sha256": "16f1da45dbd70bd605484afba4a1fbf3053d5e97dcdaa4072b8467de902d3370",
+      "git_blob": "abf8e8eb75570ef909626b00184318f56a30eeea"
+    },
+    {
+      "path": "verification/restart3/probes/RootMatrixOneParameterAxiomReadbackV1.lean",
+      "original_sha256": "9b131789096690192d62156da191385e32d0a202be708d442f69e47d8d2aefc6",
+      "published_sha256": "9b131789096690192d62156da191385e32d0a202be708d442f69e47d8d2aefc6",
+      "git_blob": "61610293ce20a294702d197f7db3499643675e8a"
+    },
+    {
+      "path": "verification/restart3/probes/RootMatrixOneParameterAxiomReadbackV1.json",
+      "original_sha256": "5f9b390d56f02e9a670098f8702930cb7c497a662f0f241a561b647823713dea",
+      "published_sha256": "a786a273242b272e0cca2a2c64188c38876504b3540127f73feca5588921ba9a",
+      "git_blob": "2e1ade1b3291c1d8e7b45bdd5d34c16d48d72648"
+    },
+    {
+      "path": "verification/restart3/probes/RootMatrixOneParameterAxiomReadbackV1.log",
+      "original_sha256": "ec76011bf659b500108c38d5b84240e9818822b993d0953539f88031c4748603",
+      "published_sha256": "ec76011bf659b500108c38d5b84240e9818822b993d0953539f88031c4748603",
+      "git_blob": "3330071bfc6fa3ac468f0cf382556c05e44bbd26"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.RootMatrixOneParameter.json",
+      "original_sha256": "797d7ac6b8c0a53cf983691a0fe6c4ccef3c475b4f1e34fa79e25ffe199606b3",
+      "published_sha256": "80a1694dee274c2ba9e55654cea1b60fed9d18bfc9e7379d0a6b8c83fc79d665",
+      "git_blob": "51050cbf87b77cd423f793e8a4848c2afd7f12d8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Verified.RootMatrixOneParameter.log",
+      "original_sha256": "a141d2a8a55d28cca3f78ea76a8aa5cdfe4f6634da658fea04ad4a6468e93fdc",
+      "published_sha256": "a141d2a8a55d28cca3f78ea76a8aa5cdfe4f6634da658fea04ad4a6468e93fdc",
+      "git_blob": "0f51a3e8d4cf0459d86c4b6bc1593e74e450a523"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Verified/RootMatrixOneParameter.lean",
+      "candidate": "verification/restart3/probes/RootMatrixOneParameterNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/RootMatrixOneParameterNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

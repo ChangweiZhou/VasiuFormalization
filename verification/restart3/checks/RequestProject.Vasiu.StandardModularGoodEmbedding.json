@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularGoodEmbedding",
+  "module": "RequestProject.Vasiu.StandardModularGoodEmbedding",
+  "source_sha256": "5217c170fdfb712b85c0c9c8d9b994046d6df71e945f947dbf766da01e725a7d",
+  "exit_code": 0,
+  "elapsed_seconds": 44.35880363700562,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularGoodEmbedding.olean",
+    "RequestProject/Vasiu/StandardModularGoodEmbedding.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGoodEmbedding.log"
+}

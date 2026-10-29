@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 657,
+  "parent_commit": "PENDING_M657",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE658.md",
+      "original_sha256": "03cefa5546e4204a1101c40072b093dac4e1272d848f082acd24b1325918cdf8",
+      "published_sha256": "03cefa5546e4204a1101c40072b093dac4e1272d848f082acd24b1325918cdf8",
+      "git_blob": "72b8f541e1276512d2a0d259e6cb6f490da47dce"
+    },
+    {
+      "path": "RequestProject/Vasiu/DeuringThreeKernelSectionTripling.lean",
+      "original_sha256": "f6c0d57e021eec9867c81918a21ca5dd7ebd5c36b5abcb4d59d4055a4f895b16",
+      "published_sha256": "f6c0d57e021eec9867c81918a21ca5dd7ebd5c36b5abcb4d59d4055a4f895b16",
+      "git_blob": "69d26729951b49a30b54b65ec1bfea5a23acd9b9"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeKernelSectionTriplingV2.json",
+      "original_sha256": "3c86bb12855bac966bec2925a18f94f8ad51272b9c8228b08eeeb0a0840f2ec4",
+      "published_sha256": "b938fd8bac1917af77fb2bcea6e5d58b1bb6183c0d342bb544dafc321c93dbd6",
+      "git_blob": "25bd9d3a01c99b9bd84f763e48e490e265e50516"
+    },
+    {
+      "path": "verification/restart3/probes/DeuringThreeKernelSectionTriplingV2.log",
+      "original_sha256": "2d769827fdec078878966f86ebaa8eba5477ca4e2db1dcbf244c9e727b8220dc",
+      "published_sha256": "2d769827fdec078878966f86ebaa8eba5477ca4e2db1dcbf244c9e727b8220dc",
+      "git_blob": "9eb928f47d68dd5c8420ae1a68c823a485947bde"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeKernelSectionTripling.json",
+      "original_sha256": "44c954f1950ff78d60af3e744ef20e63ee1905d287baccd7ef0c13ab38e1cba3",
+      "published_sha256": "fe90064e9d302fa540925be29f0bff84bff7e2c22d3f3b62068761e4b1a440e1",
+      "git_blob": "fdf205b9b542ec373359865f6402b5061ff01db1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeKernelSectionTripling.log",
+      "original_sha256": "2d769827fdec078878966f86ebaa8eba5477ca4e2db1dcbf244c9e727b8220dc",
+      "published_sha256": "2d769827fdec078878966f86ebaa8eba5477ca4e2db1dcbf244c9e727b8220dc",
+      "git_blob": "9eb928f47d68dd5c8420ae1a68c823a485947bde"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DeuringThreeKernelSectionTripling.lean",
+      "candidate": "verification/restart3/probes/DeuringThreeKernelSectionTriplingV2.lean",
+      "receipt": "verification/restart3/probes/DeuringThreeKernelSectionTriplingV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

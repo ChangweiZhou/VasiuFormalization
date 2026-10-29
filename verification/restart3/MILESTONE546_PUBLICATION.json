@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 545,
+  "parent_commit": "PENDING_M545",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE546.md",
+      "original_sha256": "5ac45d8ae6cc0c74d88847f19b3fea93cec0de24ad5e8df4c8592bacf4e2b446",
+      "published_sha256": "5ac45d8ae6cc0c74d88847f19b3fea93cec0de24ad5e8df4c8592bacf4e2b446",
+      "git_blob": "a9493497e38f1bcb8f907d8a1224f5ea8f316a6f"
+    },
+    {
+      "path": "RequestProject/Vasiu/FixedGenericArithmeticComplexUniformization.lean",
+      "original_sha256": "5d095077716b3c2837c667f708000ec7a727187c90620cf8bbc114391987d95d",
+      "published_sha256": "5d095077716b3c2837c667f708000ec7a727187c90620cf8bbc114391987d95d",
+      "git_blob": "0a5ed3c818a3abd5da678750d4d126845a5f301b"
+    },
+    {
+      "path": "verification/restart3/probes/FixedGenericArithmeticComplexUniformizationV1.json",
+      "original_sha256": "5259b744e0bd9ab3332cb2e27202b47bf1ef4e477daa2556aee594d9109f4077",
+      "published_sha256": "ec76f933387fd5c69cfd6e910ef05b9a9dd9806261143e1186b7ede2d150dc8c",
+      "git_blob": "19f00fa1664890db069acf4505bebd5b125c9432"
+    },
+    {
+      "path": "verification/restart3/probes/FixedGenericArithmeticComplexUniformizationV1.log",
+      "original_sha256": "f3a74d5b7da574b6e05781bd7be9c9e877a2d7d98a578fbbfb44af35aecb543d",
+      "published_sha256": "f3a74d5b7da574b6e05781bd7be9c9e877a2d7d98a578fbbfb44af35aecb543d",
+      "git_blob": "7b32f3cdcdbb61c08fd59c538459dd4871c4f395"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FixedGenericArithmeticComplexUniformization.json",
+      "original_sha256": "7c4e1e910c4917397f1b2c80fd185730ae6010e53e44cb958dc41d1aa2a0258e",
+      "published_sha256": "5bb8e96a50cd3fe66df9b4e3baaff30bac1a30d398c058558addd47b590aaffa",
+      "git_blob": "7198a7d26ffb9e93bebeabe73fcbb88841facda7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FixedGenericArithmeticComplexUniformization.log",
+      "original_sha256": "f3a74d5b7da574b6e05781bd7be9c9e877a2d7d98a578fbbfb44af35aecb543d",
+      "published_sha256": "f3a74d5b7da574b6e05781bd7be9c9e877a2d7d98a578fbbfb44af35aecb543d",
+      "git_blob": "7b32f3cdcdbb61c08fd59c538459dd4871c4f395"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/FixedGenericArithmeticComplexUniformization.lean",
+      "candidate": "verification/restart3/probes/FixedGenericArithmeticComplexUniformizationV1.lean",
+      "receipt": "verification/restart3/probes/FixedGenericArithmeticComplexUniformizationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 633,
+  "parent_commit": "PENDING_M633",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE634.md",
+      "original_sha256": "1cff3207cdd96e582419b0cdb671bc8cf23c1bb51647393075e8c7c406d772e1",
+      "published_sha256": "1cff3207cdd96e582419b0cdb671bc8cf23c1bb51647393075e8c7c406d772e1",
+      "git_blob": "6c2ced36892de623820636ddff69cd76cc1ca86e"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicThreeBasisNativeSingularPoint.lean",
+      "original_sha256": "5f097830e3b11ea79fd59e2004401cfc37be58ff5b2b4169cac93279e42e4ff1",
+      "published_sha256": "5f097830e3b11ea79fd59e2004401cfc37be58ff5b2b4169cac93279e42e4ff1",
+      "git_blob": "240b7a7b71c9b2486306c8d632fccb36305f7e63"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisNativeSingularPointV2.json",
+      "original_sha256": "0bab70a325551ad813f85d160d010f069c6d20e84181b3e165d6266330591991",
+      "published_sha256": "ea4ea0e74199a00fc6fae9437cee59fc816e5575c9007ab3e9dbc92f8f4ca74f",
+      "git_blob": "0e3e73bd6ca5e9aa998fba6f8343b67d592a2fca"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisNativeSingularPointV2.log",
+      "original_sha256": "a4942fbb8e53b28fcaef1e716be8d885ab9dcc890c619a19447907763bf4a1e7",
+      "published_sha256": "a4942fbb8e53b28fcaef1e716be8d885ab9dcc890c619a19447907763bf4a1e7",
+      "git_blob": "7b1a061a9e093102a99caa5126a84544fd2b92a7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisNativeSingularPoint.json",
+      "original_sha256": "0efcb085c4d257e2c729bf09eeb35d98fb85262241398674c41a8a11910dd4a4",
+      "published_sha256": "2c2a3d5b21443afec7cbd8744945b3d16cfc59f39ac82275b258f0fa9d78da08",
+      "git_blob": "91c183c072007acb0ad1217de3fbfd81ae6bbf9b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisNativeSingularPoint.log",
+      "original_sha256": "82f6c8873f091579da2f2b49f9ec0d84512c4a31b7826489e2dc2c6e8c9ee468",
+      "published_sha256": "82f6c8873f091579da2f2b49f9ec0d84512c4a31b7826489e2dc2c6e8c9ee468",
+      "git_blob": "806c8e1aebb039cd58b3cb6f4e29e17918b7ef2e"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicThreeBasisNodalNormalization.lean",
+      "original_sha256": "64b23b4d5fb937cd32beb9404688e5a804ad21f7501badf42fc9b82e69ac066a",
+      "published_sha256": "64b23b4d5fb937cd32beb9404688e5a804ad21f7501badf42fc9b82e69ac066a",
+      "git_blob": "763082bbc0b6a2000b81df858daf1db84bfcdcd6"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisNodalNormalizationV1.json",
+      "original_sha256": "98fdb88c406d431b68b59d66ef6c34a0ae31698af7c4af4ca4484b53891949a5",
+      "published_sha256": "edb5652423c68e09f7435c43314303d25c1f24b683c467f0a131e1c0d82fdec2",
+      "git_blob": "ce3193d1f3077327860ba008322e5ea9e730a4c0"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicThreeBasisNodalNormalizationV1.log",
+      "original_sha256": "8d85f5321fe15e0a029bc30737e9f148e16b14e80c7cc5c17152bf769ccda32f",
+      "published_sha256": "8d85f5321fe15e0a029bc30737e9f148e16b14e80c7cc5c17152bf769ccda32f",
+      "git_blob": "962a17482a7cc77bbca019dbcece08745320aa22"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisNodalNormalization.json",
+      "original_sha256": "48736bbcae03dedd293324b7d5350594c09b9997064120ce201fd8122d1a9c6d",
+      "published_sha256": "a32a62d405dc88abcc62270ca5d86249dbff2d82a902cf911e70b959b8db4122",
+      "git_blob": "10d0adec2007854e8d63a1cb69b408aaa4ae5127"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicThreeBasisNodalNormalization.log",
+      "original_sha256": "8d85f5321fe15e0a029bc30737e9f148e16b14e80c7cc5c17152bf769ccda32f",
+      "published_sha256": "8d85f5321fe15e0a029bc30737e9f148e16b14e80c7cc5c17152bf769ccda32f",
+      "git_blob": "962a17482a7cc77bbca019dbcece08745320aa22"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntrinsicThreeBasisNativeSingularPoint.lean",
+      "candidate": "verification/restart3/probes/IntrinsicThreeBasisNativeSingularPointV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicThreeBasisNativeSingularPointV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicThreeBasisNodalNormalization.lean",
+      "candidate": "verification/restart3/probes/IntrinsicThreeBasisNodalNormalizationV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicThreeBasisNodalNormalizationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

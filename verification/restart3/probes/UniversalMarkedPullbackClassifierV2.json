@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalMarkedPullbackClassifierV2",
+  "source_sha256": "493fa99256f7e17604ad3c5f8954b7776e81227e2e5b02c7e1d5b578d5eb8929",
+  "exit_code": 0,
+  "elapsed_seconds": 21.571518445998663,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalMarkedPullbackClassifierV2.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalMarkedPullbackClassifierV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalPrescribedBasisClassifier",
+  "module": "RequestProject.Vasiu.UniversalPrescribedBasisClassifier",
+  "source_sha256": "f6030ba37095f9827b73a2ec89af663d68d0f567144e45b208970a0f182dc8d4",
+  "exit_code": 0,
+  "elapsed_seconds": 19.87179231099435,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalPrescribedBasisClassifier.olean",
+    "RequestProject/Vasiu/UniversalPrescribedBasisClassifier.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedBasisClassifier.log"
+}

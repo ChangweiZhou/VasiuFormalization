@@ -1,0 +1,18 @@
+'VasiuICM.StandardModularAdjointCompactness.PAdic.level_isCompactOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointCompactness.PAdic.cover_mapsTo_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointCompactness.FiniteAdele.level_isCompactOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointCompactness.FiniteAdele.cover_mapsTo_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointCompactness.AwayFromP.level_isCompactOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularAdjointCompactness.AwayFromP.cover_mapsTo_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

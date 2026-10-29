@@ -1,0 +1,15 @@
+'VasiuICM.CommGroupSchemeOver.exists_moduleFinite_represents_isDrinfeldBasisOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.universalAbelianScheme_exists_moduleFinite_represents_isDrinfeldBasisOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion_finiteEtale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+VasiuICM.StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion (R : Type) [CommRing R] (n : ℕ) :
+  (VasiuICM.StandardModularUniversalProjectiveCurve.universalAbelianScheme R).torsion n =
+    VasiuICM.WeierstrassCubic.projectiveTorsionScheme (VasiuICM.StandardModularIntegralLevelThree.universalCurve R) n
+VasiuICM.StandardModularUniversalProjectiveCurve.universalAbelianScheme_addition (R : Type) [CommRing R] :
+  (VasiuICM.StandardModularUniversalProjectiveCurve.universalAbelianScheme R).mul =
+    VasiuICM.WeierstrassCubic.projectiveAddition (VasiuICM.StandardModularIntegralLevelThree.universalCurve R)

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ComplexUniformizationLevelCastReadbackV1",
+  "source_sha256": "0d9c76e67f840ac35fd4648a39c6ca17e41136d32848ddc427bbc39cab8ca3af",
+  "exit_code": 0,
+  "elapsed_seconds": 3.785137760976795,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ComplexUniformizationLevelCastReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ComplexUniformizationLevelCastReadbackV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModularCurveSL2FaithfullyFlatFixedCapV1",
+  "source_sha256": "637d71d58ef80e8a5cae68bc1864b3a4ef10358e6e27276b32db2cb44703d4d2",
+  "exit_code": 0,
+  "elapsed_seconds": 11.528533578995848,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModularCurveSL2FaithfullyFlatFixedCapV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModularCurveSL2FaithfullyFlatFixedCapV1.log"
+}

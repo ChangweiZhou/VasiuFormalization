@@ -1,3 +1,5 @@
+import Mathlib.Topology.Instances.Matrix
+import Mathlib.Topology.Algebra.MvPolynomial
 import RequestProject.Vasiu.StandardModularGL2AwayFromPLevel
 
 
@@ -26,8 +28,8 @@ namespace GeneralLinearTwoAwayFromPCompactness
 
 variable {ell : ℕ} {hell : ell.Prime}
 
-set_option synthInstance.maxHeartbeats 800000
-set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 noncomputable local instance localContinuousAdd
     (v : RationalAwayFromPPlaces ell) :
@@ -212,12 +214,28 @@ theorem polynomialEval_continuous
     (q.map (algebraMap ℚ (RationalAwayFromPAdeleRing ell hell)))).comp hcoords
   simpa [GeneralLinearCoordinate.polynomialEval] using h
 
+/-- Exact inverse-matrix readback, isolated from the continuity conversion. -/
+theorem inversePairMatrixUnit_inv_matrix (z : InversePairs (ell := ell)) :
+    (((inversePairMatrixUnit (ell := ell) (hell := hell) z)⁻¹ :
+      GeneralLinearTwoAwayFromPMatrixGroup (q := ell) (hq := hell)) :
+      Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing ell hell)) =
+    Matrix.map z.1.2 (integralRingHom (ell := ell) (hell := hell)) := rfl
+
 theorem inverseDet_continuous :
     Continuous (fun z : (InversePairs (ell := ell)) =>
       Matrix.det (((inversePairMatrixUnit (ell := ell) (hell := hell) z)⁻¹ :
         GeneralLinearTwoAwayFromPMatrixGroup (q := ell) (hq := hell)) :
           Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing ell hell))) := by
-  convert secondMatrix_continuous.matrix_det using 1
+  have hfun : (fun z : InversePairs (ell := ell) =>
+      Matrix.det (((inversePairMatrixUnit (ell := ell) (hell := hell) z)⁻¹ :
+        GeneralLinearTwoAwayFromPMatrixGroup (q := ell) (hq := hell)) :
+          Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing ell hell))) =
+      (fun z : InversePairs (ell := ell) =>
+        Matrix.det (Matrix.map z.1.2 (integralRingHom (ell := ell) (hell := hell)))) := by
+    funext z
+    exact congrArg Matrix.det (inversePairMatrixUnit_inv_matrix z)
+  rw [hfun]
+  exact (secondMatrix_continuous (ell := ell) (hell := hell)).matrix_det
 
 /-- Evaluation of a localized `GL_2` coordinate is polynomial in the first
 matrix and inverse determinant. -/
@@ -384,3 +402,11 @@ theorem standardModularCoverAwayFromPIntegralLevel_isCompactOpen
     generalLinearTwoAwayFromPIntegralLevel_isOpen (q := p) (hq := hp)⟩
 
 end VasiuICM
+
+#print axioms VasiuICM.GeneralLinearTwoAwayFromPCompactness.inversePairPoint_continuous
+
+#print axioms VasiuICM.GeneralLinearTwoAwayFromPCompactness.level_isCompact
+
+#print axioms VasiuICM.generalLinearTwoAwayFromPIntegralLevel_isCompact
+
+#print axioms VasiuICM.standardModularCoverAwayFromPIntegralLevel_isCompactOpen

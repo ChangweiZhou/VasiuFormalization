@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FpqcMorphismDescentNamedImportsV4",
+  "source_sha256": "8413d42723043fc0b972552d59929a4a2bcef6932568dff39dc7e705929d5b95",
+  "exit_code": 0,
+  "elapsed_seconds": 9.65898073000426,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FpqcMorphismDescentNamedImportsV4.lean"
+  ],
+  "log": "verification/restart3/probes/FpqcMorphismDescentNamedImportsV4.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DeuringThreeTargetElliptic",
+  "module": "RequestProject.Vasiu.DeuringThreeTargetElliptic",
+  "source_sha256": "e06a9ee576c1fc6abdd6ba302d110b3cb3517e4b873c74d172a6b9bc1ad84aac",
+  "exit_code": 0,
+  "elapsed_seconds": 3.2209114220167976,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DeuringThreeTargetElliptic.olean",
+    "RequestProject/Vasiu/DeuringThreeTargetElliptic.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DeuringThreeTargetElliptic.log"
+}

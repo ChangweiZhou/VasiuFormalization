@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularGL2PAdicCompactness",
+  "module": "RequestProject.Vasiu.StandardModularGL2PAdicCompactness",
+  "source_sha256": "41502ae884b2831ede2e8f27eb16156cb7be6ac4c9b76da82d9b485cdccefe09",
+  "exit_code": 0,
+  "elapsed_seconds": 10.932133362002787,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularGL2PAdicCompactness.olean",
+    "RequestProject/Vasiu/StandardModularGL2PAdicCompactness.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularGL2PAdicCompactness.log"
+}

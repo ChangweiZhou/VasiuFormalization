@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 731,
+  "parent_commit": "PENDING_M731",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE732.md",
+      "original_sha256": "ce1b371690c9937ca7a42b6a2c08c607626eea0ffc36314c00a08212ce84e315",
+      "published_sha256": "ce1b371690c9937ca7a42b6a2c08c607626eea0ffc36314c00a08212ce84e315",
+      "git_blob": "864bef800e523dbb4d352c5c47e3829026acb3c0"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedThreePowerFiniteEtale.lean",
+      "original_sha256": "5310fd091726f571907a208e7031701e59e8228d9dacf808ab6bcb3f499cb4e4",
+      "published_sha256": "5310fd091726f571907a208e7031701e59e8228d9dacf808ab6bcb3f499cb4e4",
+      "git_blob": "b02fd641604227837b00be6bbeae9bcec3d14bb8"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerFiniteEtaleV1.json",
+      "original_sha256": "e9d62425129196fc48971ae578b29cf9e8f8763be2bdf82520943ad9b3de524f",
+      "published_sha256": "047787792afb90f7b1e70c471005f88b77c45ad721e37b2aae83d7e97514f1dc",
+      "git_blob": "76b3a84f0867dbf009c43ae0c4da7f98a1138491"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedThreePowerFiniteEtaleV1.log",
+      "original_sha256": "d6902923f0793a782c7552fc1fbd8b0bbd97d58330c2c20c552a0e0fbfcdee2f",
+      "published_sha256": "d6902923f0793a782c7552fc1fbd8b0bbd97d58330c2c20c552a0e0fbfcdee2f",
+      "git_blob": "f665428e6df264d6e34054cf18e02caefd67c284"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerFiniteEtale.json",
+      "original_sha256": "b63ac4c21397fdfafaad77ddf71cd936368a747be5f4ed503f31264eff799ee7",
+      "published_sha256": "ca029f1ea44289ee1ce00643571362c55137250e75c53727cf504f4c255b51b6",
+      "git_blob": "9dab9f3ffa8c16fff64704ae2c7142ee6b228400"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedThreePowerFiniteEtale.log",
+      "original_sha256": "d6902923f0793a782c7552fc1fbd8b0bbd97d58330c2c20c552a0e0fbfcdee2f",
+      "published_sha256": "d6902923f0793a782c7552fc1fbd8b0bbd97d58330c2c20c552a0e0fbfcdee2f",
+      "git_blob": "f665428e6df264d6e34054cf18e02caefd67c284"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedThreePowerFiniteEtale.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedThreePowerFiniteEtaleV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedThreePowerFiniteEtaleV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

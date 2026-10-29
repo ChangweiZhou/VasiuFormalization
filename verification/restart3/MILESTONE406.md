@@ -1,0 +1,7 @@
+# M406 — Actual Cartesian descent and marked comparison uniqueness
+
+Compatible actual maps on the pullbacks of a base open cover glue to a map whose square is Cartesian whenever the local squares are Cartesian. This produces an actual isomorphism to the literal global pullback with both projection readbacks (8.72s), and retains the exact original section against the literal pullback lift (3.28s). No global isomorphism is supplied; compatibility and local Cartesian squares remain explicit inputs to this receiver.
+
+Two Cartesian maps from the same marked source to a native marked model over the same literal coefficient map are equal when both preserve the original origin and two marked sections (5.07s). Their induced native comparisons are constructed from the actual Cartesian squares. Restriction of an actual Cartesian map to a DIRECT original-family base change is also proved Cartesian with exact section readbacks (4.06s), using the genuine iterated pullback isomorphism.
+
+These checked pieces target the remaining original global universal-family comparison; that final assembly is not claimed here. Standard axioms only, fixed limits unchanged. P0 LaurentPowerMap replaces only the Mathlib aggregate import with explicit providers, retaining declaration bodies (8.17s); original bytes/hash provenance retained. Failed candidates excluded. Actual live-consumer migration, generic comparison/action, full source and healthy-regular extension remain open. Packet is local pending publication approval.

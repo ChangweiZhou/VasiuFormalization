@@ -1,0 +1,97 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 421,
+  "parent_commit": "PENDING_M421",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE422.md",
+      "original_sha256": "578fc61424d48d1dcbbc4a46fbb764b601699bd0e8c554078fb51f24a5dce10d",
+      "published_sha256": "578fc61424d48d1dcbbc4a46fbb764b601699bd0e8c554078fb51f24a5dce10d",
+      "git_blob": "1a52b11b0c343b956dfce556a56a18e8d58ff558"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntegralIntrinsicThreeTorsionLabels.lean",
+      "original_sha256": "5a74fdebda01c184fab54b2da8a9f62b1a07a6451d5cd970b2504fa334e1bb64",
+      "published_sha256": "5a74fdebda01c184fab54b2da8a9f62b1a07a6451d5cd970b2504fa334e1bb64",
+      "git_blob": "aee3b21ee1caf3751cd31f35cf3fcc0059ea1a7c"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralIntrinsicThreeTorsionLabelsV1.json",
+      "original_sha256": "ac45ffefabd895d60d203423f2258cc067c5b3805da2dbde50c7d84ed041b526",
+      "published_sha256": "b990578399d371c0087385390dae4655ac584c43a2e67391cc952eff0ca36cb5",
+      "git_blob": "072d488d5e625a6b949b64cc08b02a4fa8259bc0"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralIntrinsicThreeTorsionLabelsV1.log",
+      "original_sha256": "5cf8db9267b52474cb16cb058530ac8e0859b5dcb250ab1c5f3427a1851f7924",
+      "published_sha256": "5cf8db9267b52474cb16cb058530ac8e0859b5dcb250ab1c5f3427a1851f7924",
+      "git_blob": "38dcd18b7f551eb6c91600a0f8a7972d94b7d83f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralIntrinsicThreeTorsionLabels.json",
+      "original_sha256": "6dd3c18d151f0effa6bddb68e962094ddc64c9e018648fdbe3c3aedd1f927b2a",
+      "published_sha256": "13a82b3a78d7396b412461e02d062c2648e398bb2c6761b463a62dd650e63cd9",
+      "git_blob": "9e2adcf25785060da29186ab185c17d1b2264224"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralIntrinsicThreeTorsionLabels.log",
+      "original_sha256": "5cf8db9267b52474cb16cb058530ac8e0859b5dcb250ab1c5f3427a1851f7924",
+      "published_sha256": "5cf8db9267b52474cb16cb058530ac8e0859b5dcb250ab1c5f3427a1851f7924",
+      "git_blob": "38dcd18b7f551eb6c91600a0f8a7972d94b7d83f"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntegralThreeTorsionCoordinateKernel.lean",
+      "original_sha256": "6e995f1047a220490df3c93f1d9fc2dd9f01993be19171cd07d0aa30f595a94f",
+      "published_sha256": "6e995f1047a220490df3c93f1d9fc2dd9f01993be19171cd07d0aa30f595a94f",
+      "git_blob": "22e937cba8c587bc1a04d98a84747641520a09a1"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralThreeTorsionCoordinateKernelV1.json",
+      "original_sha256": "fea0c4159e9db60a4cac4ee7503d3a77c0ec00e498336b887392ac7236e3b987",
+      "published_sha256": "e6e9ea51acb959f1c89bd9939a47939abd241f5303e6db4b6e76eb15508ac1b6",
+      "git_blob": "c1a0e70cfae7abc2cfa6f648716de30de880d891"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralThreeTorsionCoordinateKernelV1.log",
+      "original_sha256": "237645139fb778e238067370fc5e44e86b7b45ad4e98155c7b6baa831441ae09",
+      "published_sha256": "237645139fb778e238067370fc5e44e86b7b45ad4e98155c7b6baa831441ae09",
+      "git_blob": "bfd9ebde814efd17489fb982501852e7accf96da"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntegralTorsionCombinedEvaluation.lean",
+      "original_sha256": "e33349a2cd89d8770a731c6a75cc1b92a03592031ee6f12d1cfb0498864ae2aa",
+      "published_sha256": "e33349a2cd89d8770a731c6a75cc1b92a03592031ee6f12d1cfb0498864ae2aa",
+      "git_blob": "bd4d5f29ce9f2f47fa0f1cd3d22ac14d40be07d4"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralTorsionCombinedEvaluationV1.json",
+      "original_sha256": "5f3ca3d7c7c8021e4e6b30faefcf31453ad9e0f3200a08b3bc58ce7038f7bc32",
+      "published_sha256": "953226890b134494225c8e6b5b4dab040c395707377ded41509fbdfd82d29263",
+      "git_blob": "e4631943b4d4af93557f93dfc59661233ae37461"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralTorsionCombinedEvaluationV1.log",
+      "original_sha256": "9592d8e8c92309fff1bf5b98ec52754087e74fcce39cb47d0f5646c37eb48160",
+      "published_sha256": "9592d8e8c92309fff1bf5b98ec52754087e74fcce39cb47d0f5646c37eb48160",
+      "git_blob": "9039fc7dc374daa59cd44ecf4ef53094b93c8379"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntegralIntrinsicThreeTorsionLabels.lean",
+      "candidate": "verification/restart3/probes/IntegralIntrinsicThreeTorsionLabelsV1.lean",
+      "receipt": "verification/restart3/probes/IntegralIntrinsicThreeTorsionLabelsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntegralThreeTorsionCoordinateKernel.lean",
+      "candidate": "verification/restart3/probes/IntegralThreeTorsionCoordinateKernelV1.lean",
+      "receipt": "verification/restart3/probes/IntegralThreeTorsionCoordinateKernelV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntegralTorsionCombinedEvaluation.lean",
+      "candidate": "verification/restart3/probes/IntegralTorsionCombinedEvaluationV1.lean",
+      "receipt": "verification/restart3/probes/IntegralTorsionCombinedEvaluationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

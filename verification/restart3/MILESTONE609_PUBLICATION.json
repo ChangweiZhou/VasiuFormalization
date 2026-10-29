@@ -1,0 +1,51 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 608,
+  "parent_commit": "PENDING_M608",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE609.md",
+      "original_sha256": "0422ed78454d1ca47ae63735ff11e80e0737322bc294ff6ed770e3e25f7d12d8",
+      "published_sha256": "0422ed78454d1ca47ae63735ff11e80e0737322bc294ff6ed770e3e25f7d12d8",
+      "git_blob": "1b63190c791c012d27ffa7a2454012c6a0ebc330"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeOriginalFullBasisShortResidueModel.lean",
+      "original_sha256": "f748f46d6f671bf46646d23c0fd6c3af1ab6648d8d40cb43ff9d7c69775970dd",
+      "published_sha256": "f748f46d6f671bf46646d23c0fd6c3af1ab6648d8d40cb43ff9d7c69775970dd",
+      "git_blob": "1d15c67e9936b4abbd213be6d8082598455a0b2b"
+    },
+    {
+      "path": "verification/restart3/probes/NativeOriginalFullBasisShortResidueModelV1.json",
+      "original_sha256": "3aa2a32f30dad35ed148f2c52de077ccfe5ab09328b8205b4baeba62c6ef84c8",
+      "published_sha256": "7c4c5fa23b0211385d04805792622ec951bbad61f42d4eab0c2b2b2f4dce1705",
+      "git_blob": "7cba832756f863254730598867a2ce3f34219984"
+    },
+    {
+      "path": "verification/restart3/probes/NativeOriginalFullBasisShortResidueModelV1.log",
+      "original_sha256": "236b1a1a44cf69bd93f8ebc8e2a8e9e33ae8eb81796244436783fa49eb74e5fa",
+      "published_sha256": "236b1a1a44cf69bd93f8ebc8e2a8e9e33ae8eb81796244436783fa49eb74e5fa",
+      "git_blob": "1b1aa129a0ca5c17a053e8b79318c7a93034376a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeOriginalFullBasisShortResidueModel.json",
+      "original_sha256": "f28c658b8db8d585100eadc126675126923228637a15c402ab912e91c0efa6f9",
+      "published_sha256": "3ea42d4339e54e1b3b0d18edf1a655be8662ccc3b0d2bccc727f3ccfbe9ce6f0",
+      "git_blob": "67bec8d1a9e61b144c36ea6495ed23a389c079f8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeOriginalFullBasisShortResidueModel.log",
+      "original_sha256": "236b1a1a44cf69bd93f8ebc8e2a8e9e33ae8eb81796244436783fa49eb74e5fa",
+      "published_sha256": "236b1a1a44cf69bd93f8ebc8e2a8e9e33ae8eb81796244436783fa49eb74e5fa",
+      "git_blob": "1b1aa129a0ca5c17a053e8b79318c7a93034376a"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeOriginalFullBasisShortResidueModel.lean",
+      "candidate": "verification/restart3/probes/NativeOriginalFullBasisShortResidueModelV1.lean",
+      "receipt": "verification/restart3/probes/NativeOriginalFullBasisShortResidueModelV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

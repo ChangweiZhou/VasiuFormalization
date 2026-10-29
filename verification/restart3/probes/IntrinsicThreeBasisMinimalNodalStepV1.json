@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicThreeBasisMinimalNodalStepV1",
+  "source_sha256": "950ab8baf8d155cd849951970049b0c6bf8b941047bf3fbdd37d38f8cb16de8c",
+  "exit_code": 0,
+  "elapsed_seconds": 13.778981044975808,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicThreeBasisMinimalNodalStepV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicThreeBasisMinimalNodalStepV1.log"
+}

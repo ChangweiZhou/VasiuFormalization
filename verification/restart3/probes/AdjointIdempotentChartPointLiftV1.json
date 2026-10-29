@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AdjointIdempotentChartPointLiftV1",
+  "source_sha256": "b1a377101aa58fb45f70ade49865502cc54656e7bdfd0d9a7ac0d7562e850b59",
+  "exit_code": 0,
+  "elapsed_seconds": 5.77058613000554,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AdjointIdempotentChartPointLiftV1.lean"
+  ],
+  "log": "verification/restart3/probes/AdjointIdempotentChartPointLiftV1.log"
+}

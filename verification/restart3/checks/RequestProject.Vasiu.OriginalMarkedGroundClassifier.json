@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalMarkedGroundClassifier",
+  "module": "RequestProject.Vasiu.OriginalMarkedGroundClassifier",
+  "source_sha256": "4a45581c76e55685a0a40c737ef115aec27b4b8eec122f4953b0f42ba5e803d8",
+  "exit_code": 0,
+  "elapsed_seconds": 30.46557598898653,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalMarkedGroundClassifier.olean",
+    "RequestProject/Vasiu/OriginalMarkedGroundClassifier.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedGroundClassifier.log"
+}

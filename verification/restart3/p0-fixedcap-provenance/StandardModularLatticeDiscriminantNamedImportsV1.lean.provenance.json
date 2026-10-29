@@ -1,0 +1,9 @@
+{
+  "source": "vasiu-rebuilt3-20261027/RequestProject/Vasiu/StandardModularLatticeDiscriminant.lean",
+  "original": "source-drafts/p0-migration/source-review-provenance/StandardModularLatticeDiscriminant.original.txt",
+  "original_sha256": "e9485237b3e199d30f8ffbadb3c902bcbad23fe8437e290d425c2ca399daad68",
+  "candidate": "source-drafts/p0-migration/StandardModularLatticeDiscriminantNamedImportsV1.lean",
+  "candidate_sha256": "784f6206d7d9c770631ae07021fe02455f405abf35ee098bac0fcf6c724c7d6f",
+  "change": "Only add exact Complex isAlgClosed provider; all original analytic proof bodies and hypotheses unchanged.",
+  "status": "source-only pending check"
+}

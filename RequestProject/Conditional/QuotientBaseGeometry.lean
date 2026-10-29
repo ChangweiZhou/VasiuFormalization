@@ -1,4 +1,9 @@
-import Mathlib
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
+import Mathlib.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Algebra.MvPolynomial.Eval
+import Mathlib.Algebra.Field.Rat
+import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Quotient-base geometry of Vasiu §4.3.6(3)

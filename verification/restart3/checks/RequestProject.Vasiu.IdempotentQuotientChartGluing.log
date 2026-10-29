@@ -1,0 +1,7 @@
+'VasiuICM.IdempotentQuotientChartGluing.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.IdempotentQuotientChartGluing.left_chart_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.IdempotentQuotientChartGluing.right_chart_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.IdempotentQuotientChartGluing.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.IdempotentQuotientChartGluing.glue_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.IdempotentQuotientChartGluing.glue_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.IdempotentQuotientChartGluing.point_ext' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,121 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 412,
+  "parent_commit": "PENDING_M412",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE413.md",
+      "original_sha256": "ef63508fcf0f8f3d575aff3156159bd5991d9ea3e84f47b36f3e32d24526877a",
+      "published_sha256": "ef63508fcf0f8f3d575aff3156159bd5991d9ea3e84f47b36f3e32d24526877a",
+      "git_blob": "be47863b6cc1be01f4ff462303e4c15b61bbde7c"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedGroundGlobalClassifier.lean",
+      "original_sha256": "a152feec8d5fb4b790975b1bb5d74545407bff5d89d26f253adfa1de79ca21f3",
+      "published_sha256": "a152feec8d5fb4b790975b1bb5d74545407bff5d89d26f253adfa1de79ca21f3",
+      "git_blob": "b9b98961759e663ca006b64938161f21884ee363"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedGroundGlobalClassifierV1.json",
+      "original_sha256": "e0fbd4f3dc8660bcfab05f04ad76db9aa3abbdcf31df17f3fe1cadc52aef506c",
+      "published_sha256": "192ee1e1011ed3cec97a03bb6842a94f90c520f217120be6c2dedcc14a91e3a5",
+      "git_blob": "27801b47d0ce03072edef45477d385a8e92caf92"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedGroundGlobalClassifierV1.log",
+      "original_sha256": "966c2d871fda149bfad8f4a9d9129ed2d6475cdbc66f8b5407b5983c618df02f",
+      "published_sha256": "966c2d871fda149bfad8f4a9d9129ed2d6475cdbc66f8b5407b5983c618df02f",
+      "git_blob": "493b8eb79d82f212be2208a5e7dee0de199702a3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedGroundGlobalClassifier.json",
+      "original_sha256": "bfe4cd185ea40d233a81d096d4fbf84df90e11d91f1b72712ebf39bb08189f0d",
+      "published_sha256": "bd115c3dd1ba7ba94f8e92cec6b8a376f702c18838651aee4c27b9e9692eb02b",
+      "git_blob": "3ba4dc650dc87088c39dd0faa786aaffd53f776a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedGroundGlobalClassifier.log",
+      "original_sha256": "966c2d871fda149bfad8f4a9d9129ed2d6475cdbc66f8b5407b5983c618df02f",
+      "published_sha256": "966c2d871fda149bfad8f4a9d9129ed2d6475cdbc66f8b5407b5983c618df02f",
+      "git_blob": "493b8eb79d82f212be2208a5e7dee0de199702a3"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedGroundUniversalLocalData.lean",
+      "original_sha256": "a344e1dcb848e9984ec87c349d25b61b3e07af2dcc6ee2a8b3c196a9c9e81981",
+      "published_sha256": "a344e1dcb848e9984ec87c349d25b61b3e07af2dcc6ee2a8b3c196a9c9e81981",
+      "git_blob": "7f8241e4c3f4938f0fed6efc1cd56211e1b6ec08"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedGroundUniversalLocalDataV1.json",
+      "original_sha256": "a8fa8c745d171a2827ff0b3a3e8684617000fb2876f916bf94da33d232443a34",
+      "published_sha256": "6aee89a78b556fd2e03ede4dabde54ad2281924be2ad086dae3aa6b285fba38c",
+      "git_blob": "7442f451ef12f12c25c93239146ba0a0cd922aed"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedGroundUniversalLocalDataV1.log",
+      "original_sha256": "23f7a9b897abf7ae49a9292e166c43653bb14f4367a300c087f66ff58376e38d",
+      "published_sha256": "23f7a9b897abf7ae49a9292e166c43653bb14f4367a300c087f66ff58376e38d",
+      "git_blob": "210a1674c373cdbacf14545263fff22f2a95f818"
+    },
+    {
+      "path": "RequestProject/Concrete/GeometricReductiveFibres.lean",
+      "original_sha256": "915ec36166d10f356a8e268f9bd856a054bb2090a096f860c3f19bcb0d688bb7",
+      "published_sha256": "915ec36166d10f356a8e268f9bd856a054bb2090a096f860c3f19bcb0d688bb7",
+      "git_blob": "8d5ade71801030ce58a2dff48aa4a59c05292ce3"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricReductiveFibresNamedImportsV1.json",
+      "original_sha256": "790bffb1ede02a87021dc6fa24bf5e5d482e917fe2122e2fae773c025b8089f8",
+      "published_sha256": "6e696ac0ad64aa2eeef40013272a52f1b8ffaf092b7e37901d7a410cfaa4dd3f",
+      "git_blob": "491ac6321f91b807b0b3142ce9c14513b31c42f7"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricReductiveFibresNamedImportsV1.log",
+      "original_sha256": "5c12f36adcaba07a1dd310f42db6d65b34e611b9d43c4edb5b8b232c58967a37",
+      "published_sha256": "5c12f36adcaba07a1dd310f42db6d65b34e611b9d43c4edb5b8b232c58967a37",
+      "git_blob": "5ae676094804489bc01498989354df1da070d4a7"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/GeometricReductiveFibres.json",
+      "original_sha256": "ed094a5ba9304086b968adc7a15f23b7f83ebea13bb73d958b4202f69ca039f9",
+      "published_sha256": "ed094a5ba9304086b968adc7a15f23b7f83ebea13bb73d958b4202f69ca039f9",
+      "git_blob": "9e450a6f9b714ab39e29ed36ee6270e17c1b171b"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/GeometricReductiveFibres.original.txt",
+      "original_sha256": "0cbac6d37bc9f0e76eb7622efb722ffb9cf1bd95a3b1ba5fcdade31e712cac81",
+      "published_sha256": "0cbac6d37bc9f0e76eb7622efb722ffb9cf1bd95a3b1ba5fcdade31e712cac81",
+      "git_blob": "9ab1c65a31551b14abf501c7855fe401ff631cc1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.GeometricReductiveFibres.json",
+      "original_sha256": "d251087a917fcab83cbb5e06d0e204df649a52b1bab2b7e54be2617c0c0b6624",
+      "published_sha256": "87f8bace3d8cdfc5e0e33d91944d3fbb7aac7818e2544e54ca8d4effd36faba4",
+      "git_blob": "07e1e05c122a33ac9c75c6d3204d1f6e73a60b33"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Concrete.GeometricReductiveFibres.log",
+      "original_sha256": "5c12f36adcaba07a1dd310f42db6d65b34e611b9d43c4edb5b8b232c58967a37",
+      "published_sha256": "5c12f36adcaba07a1dd310f42db6d65b34e611b9d43c4edb5b8b232c58967a37",
+      "git_blob": "5ae676094804489bc01498989354df1da070d4a7"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedGroundGlobalClassifier.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedGroundGlobalClassifierV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedGroundGlobalClassifierV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedGroundUniversalLocalData.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedGroundUniversalLocalDataV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedGroundUniversalLocalDataV1.json"
+    },
+    {
+      "source": "RequestProject/Concrete/GeometricReductiveFibres.lean",
+      "candidate": "verification/restart3/probes/GeometricReductiveFibresNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/GeometricReductiveFibresNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

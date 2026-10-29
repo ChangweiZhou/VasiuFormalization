@@ -429,7 +429,7 @@ theorem normalizationPostcomposeInv_fromNormalization {Y' : Scheme.{u}}
   apply (cancel_mono e.inv).mp
   simp [normalizationPostcomposeInv]
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- Relative normalizations before and after an isomorphic change of the
 ambient model are canonically isomorphic. -/
 noncomputable def normalizationPostcomposeIso {Y' : Scheme.{u}}
@@ -495,7 +495,7 @@ theorem normalizationGenericPrecomposeInv_fromNormalization {X' : Scheme.{u}}
         (e.hom ≫ g).fromNormalization = g.fromNormalization := by
   simp [normalizationGenericPrecomposeInv]
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- Relative normalization is invariant under replacing the specified generic
 object by an isomorphic one. -/
 noncomputable def normalizationGenericPrecomposeIso {X' : Scheme.{u}}
@@ -544,7 +544,7 @@ theorem IsNormalizationOfIn.precompose_iso {N' : Scheme.{u}} {nu : N ⟶ Y}
   obtain ⟨a, ha⟩ := h
   exact ⟨e ≪≫ a, by simp [ha]⟩
 
-set_option maxHeartbeats 1000000 in
+set_option maxHeartbeats 200000 in
 /-- If `T` is already normal in the generic object `X`, then the universal
 comparison from the normalization of an ambient scheme `Y` in `X` to any
 integral intermediate model `T` is an isomorphism. -/

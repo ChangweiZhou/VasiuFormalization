@@ -1,0 +1,86 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 581,
+  "parent_commit": "PENDING_M581",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE582.md",
+      "original_sha256": "1253ffce4af74d522f394fb1fb980eb9fdfcb29c38d2143e77f5bdb250cdb894",
+      "published_sha256": "1253ffce4af74d522f394fb1fb980eb9fdfcb29c38d2143e77f5bdb250cdb894",
+      "git_blob": "d178c61e79a0403e109273a2783d8d073df1f27d"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularGenericMapFamilyCore.lean",
+      "original_sha256": "09a73c64e9dfd8cb9b42b7c5e236977cfa754ffb38998a47dcfd72322038f89d",
+      "published_sha256": "09a73c64e9dfd8cb9b42b7c5e236977cfa754ffb38998a47dcfd72322038f89d",
+      "git_blob": "0bd4c79391d34066ff174837798afe970140b332"
+    },
+    {
+      "path": "verification/restart3/probes/ModularGenericMapFamilyCoreV2.json",
+      "original_sha256": "d72f3044f35c3800cede15c99b5325ce8f290d3467e3a9872c99839b0aeee12e",
+      "published_sha256": "f61b7b5498920df56f66290ee53af128f5f7d691ece16c2db88958a82fcd2001",
+      "git_blob": "300fc32aaa17ebf224366ef5f0669ccf1e53ab51"
+    },
+    {
+      "path": "verification/restart3/probes/ModularGenericMapFamilyCoreV2.log",
+      "original_sha256": "21cefbea2c25c79c3c87a2dc7df6618a9dd1f6becf499ee22caffbbfc6bdb6cc",
+      "published_sha256": "21cefbea2c25c79c3c87a2dc7df6618a9dd1f6becf499ee22caffbbfc6bdb6cc",
+      "git_blob": "8750ebe141db5df5404859fac3c8d7c4f22c87e2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularGenericMapFamilyCore.json",
+      "original_sha256": "bf3223fcd4b9ca49fe701fc688b3af718188493848d25b1a00a34b2e27145649",
+      "published_sha256": "d8cc019a2b70ccffc42161d178194da0ec5540474a50cf84e3207be72887e967",
+      "git_blob": "ad46fb81434d368281fad82e27bdae4c76c56a79"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularGenericMapFamilyCore.log",
+      "original_sha256": "21cefbea2c25c79c3c87a2dc7df6618a9dd1f6becf499ee22caffbbfc6bdb6cc",
+      "published_sha256": "21cefbea2c25c79c3c87a2dc7df6618a9dd1f6becf499ee22caffbbfc6bdb6cc",
+      "git_blob": "8750ebe141db5df5404859fac3c8d7c4f22c87e2"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularGenericMapBoundaryCore.lean",
+      "original_sha256": "dae1702043b4e58eee36444f6d4a2ad6abf6a3f09164c68c836743ecf232f5e3",
+      "published_sha256": "dae1702043b4e58eee36444f6d4a2ad6abf6a3f09164c68c836743ecf232f5e3",
+      "git_blob": "1b6df7edf123fed0d3a42a6b7904dfc84c0eac41"
+    },
+    {
+      "path": "verification/restart3/probes/ModularGenericMapBoundaryCoreV1.json",
+      "original_sha256": "157a930b41bc4148e1a8c51ffa1953811f9672232691e7bb5d87afee7995d2cc",
+      "published_sha256": "125a115dd86737f172aa71b27890c23ead2f8827195dc177a42b73613f143f39",
+      "git_blob": "e1c01bbd84821ee825c57544ffe7d768d3a682a5"
+    },
+    {
+      "path": "verification/restart3/probes/ModularGenericMapBoundaryCoreV1.log",
+      "original_sha256": "0a4bacb458108a961f8d6dc0d2e511a3490ecc7df872893425505e792c3d52b9",
+      "published_sha256": "0a4bacb458108a961f8d6dc0d2e511a3490ecc7df872893425505e792c3d52b9",
+      "git_blob": "1369ee0617d094a8d0c99ac05587dac681385a6a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularGenericMapBoundaryCore.json",
+      "original_sha256": "9a7a9d26005c3f6909fe6b3555fb6fa7ef95509bab08d6b3367bf10bcc28f736",
+      "published_sha256": "4c1ff4661f9394a8c970b0c889db0089171fcf677ffb21614e4710753c3b58f8",
+      "git_blob": "4291151bcc809fb5e856b27b4e1828b525895ea5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularGenericMapBoundaryCore.log",
+      "original_sha256": "0a4bacb458108a961f8d6dc0d2e511a3490ecc7df872893425505e792c3d52b9",
+      "published_sha256": "0a4bacb458108a961f8d6dc0d2e511a3490ecc7df872893425505e792c3d52b9",
+      "git_blob": "1369ee0617d094a8d0c99ac05587dac681385a6a"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/ModularGenericMapFamilyCore.lean",
+      "candidate": "verification/restart3/probes/ModularGenericMapFamilyCoreV2.lean",
+      "receipt": "verification/restart3/probes/ModularGenericMapFamilyCoreV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ModularGenericMapBoundaryCore.lean",
+      "candidate": "verification/restart3/probes/ModularGenericMapBoundaryCoreV1.lean",
+      "receipt": "verification/restart3/probes/ModularGenericMapBoundaryCoreV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

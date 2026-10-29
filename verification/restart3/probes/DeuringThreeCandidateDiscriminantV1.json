@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DeuringThreeCandidateDiscriminantV1",
+  "source_sha256": "3f4ea096eea12c55c0912ddc5df0ae10b4f69d6bd35bf8e78f4f4bbf6519b0dd",
+  "exit_code": 0,
+  "elapsed_seconds": 2.8586026809934992,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DeuringThreeCandidateDiscriminantV1.lean"
+  ],
+  "log": "verification/restart3/probes/DeuringThreeCandidateDiscriminantV1.log"
+}

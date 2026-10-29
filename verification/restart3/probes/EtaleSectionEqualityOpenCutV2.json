@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "EtaleSectionEqualityOpenCutV2",
+  "source_sha256": "d1616e137e2e0c45dbbf9515938cf1f8670064c2a2946108b67a69f6604363b5",
+  "exit_code": 0,
+  "elapsed_seconds": 11.052525970007991,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/EtaleSectionEqualityOpenCutV2.lean"
+  ],
+  "log": "verification/restart3/probes/EtaleSectionEqualityOpenCutV2.log"
+}

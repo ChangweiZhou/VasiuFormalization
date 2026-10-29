@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.RingTheory.Ideal.Operations
+import Mathlib.RingTheory.Ideal.Quotient.Defs
+import Lean.Elab.Tactic.Omega
 
 /-!
 # Quotient layers of a nilpotent ideal

@@ -1,0 +1,81 @@
+{
+  "status": "checked locally; publication blocked pending fresh approval",
+  "parent_milestone": 535,
+  "parent_commit": "PENDING_M535",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE536.md",
+      "original_sha256": "89ef6e65a4e30e42d861c5c538b4e4b983d067c0bed8601d1a1b86e3cb8d6903",
+      "published_sha256": "89ef6e65a4e30e42d861c5c538b4e4b983d067c0bed8601d1a1b86e3cb8d6903",
+      "git_blob": "b933e6785bee922ff394ea2526d1f31eccee114e"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularJLine.lean",
+      "original_sha256": "f254f1ef0d71c28cf640c494f45ed9dbaeba1dd6ce8349e05af3e15bd2a77118",
+      "published_sha256": "f254f1ef0d71c28cf640c494f45ed9dbaeba1dd6ce8349e05af3e15bd2a77118",
+      "git_blob": "4923ee2023ac2a78feb9ce84be0fb1c13d820b21"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularJLineNamedImportsV1.json",
+      "original_sha256": "143fd09d98c911cca83e721de991be0838b5802ec014bdcd91a973a7ae72e775",
+      "published_sha256": "40868241af3a8dedef7fd9b4d201749a8d2c93ec5e0a1de880bd831010ff520c",
+      "git_blob": "d2807d8b35837bdf9d415e55047c873798d9ac4b"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularJLineNamedImportsV1.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularJLine.original.txt",
+      "original_sha256": "d37b115f69b00bcaf856abc68eee53c5ab942876c0f1971b4e34fdcaaf3caf6f",
+      "published_sha256": "d37b115f69b00bcaf856abc68eee53c5ab942876c0f1971b4e34fdcaaf3caf6f",
+      "git_blob": "90c9ca038e80524680ccb6ac18362445212444e2"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/StandardModularJLineNamedImportsV1.lean.provenance.json",
+      "original_sha256": "bd4b127ee8e46054cfb1f308a90e0000d00e22ed1630219eb28e74e865e3a290",
+      "published_sha256": "cea32f881202b6a192e8f6f7b7e0a19e7849594fc70ff2583d194a3b258a7677",
+      "git_blob": "5f225475168af7ab38bd755cfa6c208568d806a2"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularJLineNamedImportsAxiomReadbackV1.lean",
+      "original_sha256": "c55f5288f17b9c0155c81656379b1decfec29e29d6f73954c63f95baf3be33ee",
+      "published_sha256": "c55f5288f17b9c0155c81656379b1decfec29e29d6f73954c63f95baf3be33ee",
+      "git_blob": "2bae209b2c3ee321b42b7373aa601b7e0b70a761"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularJLineNamedImportsAxiomReadbackV1.json",
+      "original_sha256": "ef5f360cc3cd79d032b205f72b0fe67e64afbc4abd60985cdb7ea373a930c0ff",
+      "published_sha256": "f6bc3484dfa7257926453c97eace1beb31e138aa5509a2710e655244aeebe432",
+      "git_blob": "27dd36075cfdb0baa587f77fb8a97d17f226953c"
+    },
+    {
+      "path": "verification/restart3/probes/StandardModularJLineNamedImportsAxiomReadbackV1.log",
+      "original_sha256": "eefcb4993ec573a5c510874bca3bb4a42b56c61a1d87ff69a2d698d1cc8c84de",
+      "published_sha256": "eefcb4993ec573a5c510874bca3bb4a42b56c61a1d87ff69a2d698d1cc8c84de",
+      "git_blob": "fad6c491f80daf14abb144e45299664c49933e8f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularJLine.json",
+      "original_sha256": "32e038e76b771a881c09b2834ec20e88c8b67f6330f1aa22469d346acb7fcc5c",
+      "published_sha256": "f450724a11c6fe816e66c8c98ad92bd1854f380da7f94b72e2e641af01a493ba",
+      "git_blob": "fbe0f0f4e42161a970dedddcecbac00a64c5cf40"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularJLine.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/StandardModularJLine.lean",
+      "candidate": "verification/restart3/probes/StandardModularJLineNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/StandardModularJLineNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}

@@ -1,0 +1,7 @@
+# M542 — Live exact-index generic-scheme comparison integration
+
+Replaced the same StandardModularLevelThreeGenericScheme module with two precise imports: the constructed actual period comparison and the checked ArithmeticGenericCarrier. The existing fineLevelThreeComplexUniformization declaration retains its exact type at the actual prime-to-p production index, now constructed from the new actual comparison via the proved subgroup equality. The final fixedGenericShimuraVariety_carrier_hasComplexUniformization retains its original type and proof.
+
+Eight arithmetic carrier declarations are re-exported from their checked source rather than duplicated. Four historical generic affine helper declarations are deliberately not exported here; their originals and exact migration provenance are retained. This is not a global compatibility claim. No old AdelicPeriodEquivalence duplicate declaration, broad Va3GeometricBase or ModuleVectorGroup import is introduced.
+
+Candidate14.57s and actual importer15.50s passed under unchanged fixed limits with standard axioms. The provenance's source-only status records its creation time and is superseded for this exact candidate by these receipts. Actual healthy-class semantics, full source/tower construction and arithmetic reciprocity remain separate gaps. Local checked packet only; publication blocked pending fresh approval, no remote retry or compiled artifacts.
