@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalPrescribedLimitDVRPointExtension",
+  "module": "RequestProject.Vasiu.UniversalPrescribedLimitDVRPointExtension",
+  "source_sha256": "eb3497f32e77610c6715b4275c0d701ef239be0abc93982f6049e51efd8da811",
+  "exit_code": 0,
+  "elapsed_seconds": 15.241685237007914,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalPrescribedLimitDVRPointExtension.olean",
+    "RequestProject/Vasiu/UniversalPrescribedLimitDVRPointExtension.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitDVRPointExtension.log"
+}
