@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FilteredCubicTwoChartOpenCoverV1",
+  "source_sha256": "8e20e6b210a56120dad6cf2f0e8ae36f8bf38573760700d183c7b8d6fed21748",
+  "exit_code": 0,
+  "elapsed_seconds": 5.0348244850029005,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FilteredCubicTwoChartOpenCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/FilteredCubicTwoChartOpenCoverV1.log"
+}
