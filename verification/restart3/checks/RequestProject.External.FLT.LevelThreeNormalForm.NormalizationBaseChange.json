@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.External.FLT.LevelThreeNormalForm.NormalizationBaseChange",
+  "source_sha256": "efcc270471a272f3283e0bc7484f0d0be85c51a6605f25cf0644b29488e75769",
+  "exit_code": 0,
+  "elapsed_seconds": 2.718136602998129,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/External/FLT/LevelThreeNormalForm/NormalizationBaseChange.olean",
+    "RequestProject/External/FLT/LevelThreeNormalForm/NormalizationBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.NormalizationBaseChange.log"
+}

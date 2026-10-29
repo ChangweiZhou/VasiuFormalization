@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldBasis",
+  "source_sha256": "a7b7b6609985cec33e07599a49b517d019bebc85c547d8cf6e01d4dde255b7d5",
+  "exit_code": 0,
+  "elapsed_seconds": 2.993887033997453,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldBasis.olean",
+    "RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldBasis.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldBasis.log"
+}

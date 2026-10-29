@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalNativeMarkedOverlapIsoV1",
+  "source_sha256": "fc6e203a10eb0f4072ebf36574292b6225289d4094f567052836ee4f8143260e",
+  "exit_code": 0,
+  "elapsed_seconds": 6.2726877219974995,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalNativeMarkedOverlapIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalNativeMarkedOverlapIsoV1.log"
+}

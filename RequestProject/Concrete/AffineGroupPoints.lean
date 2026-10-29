@@ -1,3 +1,7 @@
+import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.Algebra.Category.CommAlgCat.Basic
+import Mathlib.Algebra.Category.Grp.Basic
+import Mathlib.Tactic.NormNum
 import RequestProject.Concrete.AffineGroupHopf
 
 /-!
@@ -480,3 +484,7 @@ theorem exists_ne_one_points_multiplicativeGroup :
 end AffineGroupPoints
 
 end VasiuICM
+
+#print axioms VasiuICM.AffineGroupHopf.pointsFunctor
+#print axioms VasiuICM.AffineGroupHopf.Hom.pointsNatTrans
+#print axioms VasiuICM.AffineGroupPoints.exists_ne_one_points_multiplicativeGroup

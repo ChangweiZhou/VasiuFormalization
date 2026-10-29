@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.StandardModularLevelThreeClassifyingMapBaseChange",
+  "source_sha256": "eb09d1a05e7697379fa24c38196cbaca6fd51bcee4c6f85092e260e5dbada1e2",
+  "exit_code": 0,
+  "elapsed_seconds": 2.7535814739967464,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelThreeClassifyingMapBaseChange.olean",
+    "RequestProject/Vasiu/StandardModularLevelThreeClassifyingMapBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLevelThreeClassifyingMapBaseChange.log"
+}

@@ -1,0 +1,5 @@
+'VasiuICM.AffineGroupHopf.pointsFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AffineGroupHopf.Hom.pointsNatTrans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AffineGroupPoints.exists_ne_one_points_multiplicativeGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

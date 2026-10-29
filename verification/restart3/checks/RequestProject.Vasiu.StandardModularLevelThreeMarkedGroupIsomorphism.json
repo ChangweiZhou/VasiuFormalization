@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.StandardModularLevelThreeMarkedGroupIsomorphism",
+  "source_sha256": "af0d5bd9530991487d5ad9e5e7a78b8a73f2eea6ecd2422b6f1508185d61d1e2",
+  "exit_code": 0,
+  "elapsed_seconds": 2.745911607009475,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelThreeMarkedGroupIsomorphism.olean",
+    "RequestProject/Vasiu/StandardModularLevelThreeMarkedGroupIsomorphism.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLevelThreeMarkedGroupIsomorphism.log"
+}

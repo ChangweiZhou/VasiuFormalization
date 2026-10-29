@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.WeierstrassCubicVariableChangeBasisTuple",
+  "source_sha256": "3121d4d079518479da1acd470dc90b734f44bd7dd76b1170b9f8451d1ee29eb6",
+  "exit_code": 0,
+  "elapsed_seconds": 3.605426645008265,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicVariableChangeBasisTuple.olean",
+    "RequestProject/Vasiu/WeierstrassCubicVariableChangeBasisTuple.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicVariableChangeBasisTuple.log"
+}

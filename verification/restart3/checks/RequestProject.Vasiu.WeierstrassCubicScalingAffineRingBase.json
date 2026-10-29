@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.WeierstrassCubicScalingAffineRingBase",
+  "source_sha256": "5daca625ddcc20f5aed03cb72bac42aa74276c3772a76ee6fca4395010434998",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5869996959954733,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicScalingAffineRingBase.olean",
+    "RequestProject/Vasiu/WeierstrassCubicScalingAffineRingBase.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicScalingAffineRingBase.log"
+}

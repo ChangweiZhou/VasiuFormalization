@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientGraphTransport",
+  "source_sha256": "6e2b3643be2cef54300a20437263608498f71da443ebde0528b26e39a5291766",
+  "exit_code": 0,
+  "elapsed_seconds": 2.764082117995713,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicCoefficientGraphTransport.olean",
+    "RequestProject/Vasiu/WeierstrassCubicCoefficientGraphTransport.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicCoefficientGraphTransport.log"
+}

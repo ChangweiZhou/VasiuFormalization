@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections",
+  "module": "RequestProject.Vasiu.StandardModularLevelThreeCoordinatePoints",
+  "source_sha256": "f93d1196b8ec4031f1f81b7549df53315e505054716218a46953c12c14e2297d",
+  "exit_code": 0,
+  "elapsed_seconds": 9.342537902004551,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularLevelThreeCoordinatePoints.olean",
+    "RequestProject/Vasiu/StandardModularLevelThreeCoordinatePoints.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularLevelThreeCoordinatePoints.log"
+}
