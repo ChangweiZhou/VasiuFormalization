@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalGeometricPrescribedArbitraryBasisV2",
+  "source_sha256": "10b16b0739d58b6f7372447b6b443d448efa43399a8fad4399ec6677f6c6145a",
+  "exit_code": 0,
+  "elapsed_seconds": 12.37498174799839,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalGeometricPrescribedArbitraryBasisV2.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalGeometricPrescribedArbitraryBasisV2.log"
+}

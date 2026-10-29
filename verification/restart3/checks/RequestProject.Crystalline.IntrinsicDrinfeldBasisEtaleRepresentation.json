@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower",
+  "module": "RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation",
+  "source_sha256": "434b191250671c29a7766d6027951af54f0fbdf929dc8dd02efe251e6b9d30bd",
+  "exit_code": 0,
+  "elapsed_seconds": 8.77458676599781,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Crystalline/IntrinsicDrinfeldBasisEtaleRepresentation.olean",
+    "RequestProject/Crystalline/IntrinsicDrinfeldBasisEtaleRepresentation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation.log"
+}
