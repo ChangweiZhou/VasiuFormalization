@@ -1,0 +1,6 @@
+'VasiuICM.filteredCubicInfinityEvaluation_filteredCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.filteredCubicInfinityChart_eq_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.filteredCubicInfinityChart_coefficient_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.filteredCubicInfinity_coefficient_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]

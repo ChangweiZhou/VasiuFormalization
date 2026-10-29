@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "HomogeneousCubicAffineBaseChangeV2",
+  "source_sha256": "ed1a01dea361efae82422be22201d1f54b70a817025f9a886127daa309c1d7b4",
+  "exit_code": 0,
+  "elapsed_seconds": 8.813989854999818,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/HomogeneousCubicAffineBaseChangeV2.lean"
+  ],
+  "log": "verification/restart3/probes/HomogeneousCubicAffineBaseChangeV2.log"
+}
