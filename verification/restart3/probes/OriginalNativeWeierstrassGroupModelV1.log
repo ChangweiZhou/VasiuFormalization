@@ -1,0 +1,6 @@
+'VasiuICM.AbelianSchemeCore.exists_nativeWeierstrassGroupIso_of_pointedCarrierIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.nativeWeierstrassGroupModel_of_pointedNativeModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

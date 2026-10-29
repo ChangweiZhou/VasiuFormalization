@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicOriginSectionComparison",
+  "module": "RequestProject.Vasiu.WeierstrassCubicBothInfinityAlgebra",
+  "source_sha256": "8d30ed5364970e926856c2ec69b8a6d6f3db69afb577b0fb2a326f727169c72e",
+  "exit_code": 0,
+  "elapsed_seconds": 4.822926195003674,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicBothInfinityAlgebra.olean",
+    "RequestProject/Vasiu/WeierstrassCubicBothInfinityAlgebra.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicBothInfinityAlgebra.log"
+}

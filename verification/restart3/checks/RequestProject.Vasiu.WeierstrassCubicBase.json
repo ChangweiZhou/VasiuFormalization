@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularUniversalYChart",
+  "module": "RequestProject.Vasiu.WeierstrassCubicBase",
+  "source_sha256": "60e32035cbfc6a58f6e6d7065a44746ac65d1d1e9ac664f4bf187035bbdc454b",
+  "exit_code": 0,
+  "elapsed_seconds": 6.127065555003355,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicBase.olean",
+    "RequestProject/Vasiu/WeierstrassCubicBase.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicBase.log"
+}

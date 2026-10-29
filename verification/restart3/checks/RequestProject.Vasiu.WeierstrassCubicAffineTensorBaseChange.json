@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicAffineTensorBaseChange",
+  "source_sha256": "c77abe4d6f4a7d7d46956afe362abcbec889a067331c722931e7f9e645bd01ea",
+  "exit_code": 0,
+  "elapsed_seconds": 29.504874096994172,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicAffineTensorBaseChange.olean",
+    "RequestProject/Vasiu/WeierstrassCubicAffineTensorBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineTensorBaseChange.log"
+}

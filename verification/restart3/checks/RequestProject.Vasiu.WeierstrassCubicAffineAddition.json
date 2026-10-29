@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicAffineAddition",
+  "source_sha256": "9c4d3d8fe170f9699dd4ca2617d21ecd2ec9327c565976af812e6f26f3e1f24e",
+  "exit_code": 0,
+  "elapsed_seconds": 16.462341136008035,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicAffineAddition.olean",
+    "RequestProject/Vasiu/WeierstrassCubicAffineAddition.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineAddition.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularUniversalYChart",
+  "module": "RequestProject.Vasiu.WeierstrassCubicGrading",
+  "source_sha256": "9173f2e55f517f9da436a8cb12b85b62e223e90398011275042ef06ca88d5bc7",
+  "exit_code": 0,
+  "elapsed_seconds": 10.531687762995716,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicGrading.olean",
+    "RequestProject/Vasiu/WeierstrassCubicGrading.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicGrading.log"
+}

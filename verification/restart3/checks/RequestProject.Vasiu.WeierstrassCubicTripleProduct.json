@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicTripleProduct",
+  "source_sha256": "649e4bc923b4317bb0e869c162ad5774f7d35e00443501ad1ad9234aaf21fb91",
+  "exit_code": 0,
+  "elapsed_seconds": 4.406663636007579,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicTripleProduct.olean",
+    "RequestProject/Vasiu/WeierstrassCubicTripleProduct.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicTripleProduct.log"
+}

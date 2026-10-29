@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeWeierstrassGroupAxiomReadbackV1",
+  "source_sha256": "047804ac25d14891d73af50022a402d628ca8b60e75b293b2bdcb24bc238b490",
+  "exit_code": 0,
+  "elapsed_seconds": 9.284863344000769,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeWeierstrassGroupAxiomReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeWeierstrassGroupAxiomReadbackV1.log"
+}

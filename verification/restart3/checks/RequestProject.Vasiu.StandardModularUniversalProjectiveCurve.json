@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardModularUniversalYChart",
+  "module": "RequestProject.Vasiu.StandardModularUniversalProjectiveCurve",
+  "source_sha256": "921a64887ad63cae869d4f3c7f807ef3930211b686837d8c4af7d87b25befa70",
+  "exit_code": 0,
+  "elapsed_seconds": 5.979932835005457,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalProjectiveCurve.olean",
+    "RequestProject/Vasiu/StandardModularUniversalProjectiveCurve.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalProjectiveCurve.log"
+}

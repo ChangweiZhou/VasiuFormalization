@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicClearedSecantYTangentZAgreement",
+  "source_sha256": "e9f190ec8338fb8bdf3562451bad6ea68a2830b5c2f014207c5993faa3a74043",
+  "exit_code": 0,
+  "elapsed_seconds": 54.5428396579955,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicClearedSecantYTangentZAgreement.olean",
+    "RequestProject/Vasiu/WeierstrassCubicClearedSecantYTangentZAgreement.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicClearedSecantYTangentZAgreement.log"
+}

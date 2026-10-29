@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicNegationAlgebra",
+  "source_sha256": "413abd5296c28272af5734d40a658ce0da2bac6f98d6b64cfe4e2adcc20f5f96",
+  "exit_code": 0,
+  "elapsed_seconds": 25.53579454999999,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.olean",
+    "RequestProject/Vasiu/WeierstrassCubicNegationAlgebra.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicNegationAlgebra.log"
+}

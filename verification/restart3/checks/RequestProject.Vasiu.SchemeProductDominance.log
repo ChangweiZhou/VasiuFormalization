@@ -1,0 +1,16 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/SchemeProductDominance.lean:72:8: warning: This simp argument is unused:
+  pullback.lift_fst_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [p, q, pullback.map, Category.assoc, pullback.lift_fst, p̵u̵l̵l̵b̵a̵c̵k̵.̵l̵i̵f̵t̵_̵f̵s̵t̵_̵a̵s̵s̵o̵c̵,̵ ̵pullback.lift_snd,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲pullback.lift_snd_assoc, Category.comp_id, Category.id_comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/SchemeProductDominance.lean:73:26: warning: This simp argument is unused:
+  Category.id_comp
+
+Hint: Omit it from the simp argument list.
+  simp only [p, q, pullback.map, Category.assoc, pullback.lift_fst, pullback.lift_fst_assoc,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲pullback.lift_snd, pullback.lift_snd_assoc, C̵a̵t̵e̵g̵o̵r̵y̵.̵c̵o̵m̵p̵_̵i̵d̵,̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵i̵d̵_̵c̵o̵m̵p̵]̵C̲a̲t̲e̲g̲o̲r̲y̲.̲c̲o̲m̲p̲_̲i̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

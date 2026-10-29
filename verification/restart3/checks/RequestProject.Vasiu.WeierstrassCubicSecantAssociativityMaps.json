@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicSecantAssociativityMaps",
+  "source_sha256": "b0338e696f8b7717e82cd46b0561c87b34ef699a7febe240a0b899520dc4b493",
+  "exit_code": 0,
+  "elapsed_seconds": 14.498826911003562,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecantAssociativityMaps.olean",
+    "RequestProject/Vasiu/WeierstrassCubicSecantAssociativityMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicSecantAssociativityMaps.log"
+}

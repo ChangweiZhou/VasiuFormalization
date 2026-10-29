@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCommGroupScheme",
+  "module": "RequestProject.Vasiu.WeierstrassCubicSecantAssociativityAlgebra",
+  "source_sha256": "e2e049f5c70fa730b1471294a280937e1f454808d6f6dda2a69c65cdd926ea49",
+  "exit_code": 0,
+  "elapsed_seconds": 5.393141553009627,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicSecantAssociativityAlgebra.olean",
+    "RequestProject/Vasiu/WeierstrassCubicSecantAssociativityAlgebra.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicSecantAssociativityAlgebra.log"
+}
