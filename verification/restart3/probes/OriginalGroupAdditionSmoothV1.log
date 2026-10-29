@@ -1,0 +1,6 @@
+'VasiuICM.CommGroupSchemeOver.toAnthropicRelativeGroupLaw_multiplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.CommGroupSchemeOver.multiplication_isPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.multiplication_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.openPairAddition_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

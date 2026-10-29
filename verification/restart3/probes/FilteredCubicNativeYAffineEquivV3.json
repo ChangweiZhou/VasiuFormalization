@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FilteredCubicNativeYAffineEquivV3",
+  "source_sha256": "b4c5746c4ac79986c7a8e268b411e80527a24e7309c3fe49dadd5ff56366f7e1",
+  "exit_code": 0,
+  "elapsed_seconds": 7.6900780699943425,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FilteredCubicNativeYAffineEquivV3.lean"
+  ],
+  "log": "verification/restart3/probes/FilteredCubicNativeYAffineEquivV3.log"
+}

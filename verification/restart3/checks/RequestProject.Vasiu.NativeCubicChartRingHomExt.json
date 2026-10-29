@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicChartRingHomExt",
+  "module": "RequestProject.Vasiu.NativeCubicChartRingHomExt",
+  "source_sha256": "b252fa6a634303fa36a13db7c4ae2f59815dff6fe5d4a8945573634540664ca3",
+  "exit_code": 0,
+  "elapsed_seconds": 4.275961180988816,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicChartRingHomExt.olean",
+    "RequestProject/Vasiu/NativeCubicChartRingHomExt.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicChartRingHomExt.log"
+}

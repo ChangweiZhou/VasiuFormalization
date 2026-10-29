@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "WeierstrassCubicNativeOverlapRatiosV2",
+  "source_sha256": "0c29482c90902f41f2c093e486837cac3313ea318cb0a96f0f7230e05156bbcb",
+  "exit_code": 0,
+  "elapsed_seconds": 9.829244376000133,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/WeierstrassCubicNativeOverlapRatiosV2.lean"
+  ],
+  "log": "verification/restart3/probes/WeierstrassCubicNativeOverlapRatiosV2.log"
+}
