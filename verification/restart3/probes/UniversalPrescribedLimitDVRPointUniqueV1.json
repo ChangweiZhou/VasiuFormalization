@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedLimitDVRPointUniqueV1",
+  "source_sha256": "0aebd788610c9fdda6b14a3de304c404ce38d51c9d4feb7e483823f53351c0db",
+  "exit_code": 0,
+  "elapsed_seconds": 14.949539833003655,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedLimitDVRPointUniqueV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedLimitDVRPointUniqueV1.log"
+}

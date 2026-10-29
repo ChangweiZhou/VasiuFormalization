@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 745,
+  "parent_commit": "73bffe5f10c3db60b70b6f0424e58af14160f1c8",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE746.md",
+      "original_sha256": "bfb15da58bd390e79cfee02d1d6153461fde0a34031e6d414e8374717c8d9fc9",
+      "published_sha256": "bfb15da58bd390e79cfee02d1d6153461fde0a34031e6d414e8374717c8d9fc9",
+      "git_blob": "8a583ee98d83c27f0ae642f1f3b5646d87516fa2"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineSpecGenericRestrictionInjective.lean",
+      "original_sha256": "7a43feb69a257a453c4d8ce49920faf5c8b8652c36ad00949ea3bda9c5c8f0c1",
+      "published_sha256": "7a43feb69a257a453c4d8ce49920faf5c8b8652c36ad00949ea3bda9c5c8f0c1",
+      "git_blob": "8959f75894897a358a24dd086a763fa0fd034f66"
+    },
+    {
+      "path": "verification/restart3/probes/AffineSpecGenericRestrictionInjectiveV1.json",
+      "original_sha256": "48ef0d8d1e2904658e0a803ade5da5f1ac355b37feaaa3bc8ce30638ff4871f5",
+      "published_sha256": "a19ab9a56f898bacc7a0f01af1e77cd1c7641464694be2b85089c9edd8040db5",
+      "git_blob": "6b2eb29015fc29e436333c12826da79c396af5a1"
+    },
+    {
+      "path": "verification/restart3/probes/AffineSpecGenericRestrictionInjectiveV1.log",
+      "original_sha256": "a956f24eb8e6f10449c657c4a1de57dd984746cba1b51453c47f6bac47640214",
+      "published_sha256": "a956f24eb8e6f10449c657c4a1de57dd984746cba1b51453c47f6bac47640214",
+      "git_blob": "e0be5ddc70c2c2e8cd624c2074e59624b8b93367"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineSpecGenericRestrictionInjective.json",
+      "original_sha256": "2918840190f77a365858faa38ebf7fc7bd53127d977bacfc96eedffef2bdc566",
+      "published_sha256": "20e0ec4f32567d5a5eb82e7e916de06e36d2451fb0fee81c8c14bf87e045da5b",
+      "git_blob": "a0ec823f0d1509de672d7d574ef4a4629f965a9e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineSpecGenericRestrictionInjective.log",
+      "original_sha256": "6bf737b2c15d48b57f53f8a53e05c265a57512627bf2fe705f1ad55ca32b8858",
+      "published_sha256": "6bf737b2c15d48b57f53f8a53e05c265a57512627bf2fe705f1ad55ca32b8858",
+      "git_blob": "47e818bfc90088983b0e61602d13f327e7cf98da"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalPrescribedLimitDVRPointUnique.lean",
+      "original_sha256": "0aebd788610c9fdda6b14a3de304c404ce38d51c9d4feb7e483823f53351c0db",
+      "published_sha256": "0aebd788610c9fdda6b14a3de304c404ce38d51c9d4feb7e483823f53351c0db",
+      "git_blob": "3d04b8896c501e1f3b2c59df7266420326b0b7b9"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitDVRPointUniqueV1.json",
+      "original_sha256": "10c44aea407bd40de7210d082172f04f08e0d39cbd8e54f58f495caf9f2adf34",
+      "published_sha256": "caf259becc281d9774e84c63b83f6e66a35299b12a02c0f8cbf30c939eb90e2b",
+      "git_blob": "8ba9aefd298c75368dd3b116d3d4c6ab2e08ecaa"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalPrescribedLimitDVRPointUniqueV1.log",
+      "original_sha256": "dc49c0e2da5cad93b7fa25ed8f78577672635e654936c29d28af4d5596cf5dee",
+      "published_sha256": "dc49c0e2da5cad93b7fa25ed8f78577672635e654936c29d28af4d5596cf5dee",
+      "git_blob": "e9f0d281397cb52a21732bfaef7179f639dd4f01"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitDVRPointUnique.json",
+      "original_sha256": "06b73e3c5da149e58decbb5f57d47553af8d05dd8ef5ee4c320e998c9b843850",
+      "published_sha256": "a412d88509952fa2c9a1635f3ec776f41b3adf914bfd4b604db1aa5ddbe7a2d3",
+      "git_blob": "69c3752171153e1853f56c315203d681e0c9e18f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalPrescribedLimitDVRPointUnique.log",
+      "original_sha256": "dc49c0e2da5cad93b7fa25ed8f78577672635e654936c29d28af4d5596cf5dee",
+      "published_sha256": "dc49c0e2da5cad93b7fa25ed8f78577672635e654936c29d28af4d5596cf5dee",
+      "git_blob": "e9f0d281397cb52a21732bfaef7179f639dd4f01"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AffineSpecGenericRestrictionInjective.lean",
+      "candidate": "verification/restart3/probes/AffineSpecGenericRestrictionInjectiveV1.lean",
+      "receipt": "verification/restart3/probes/AffineSpecGenericRestrictionInjectiveV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/UniversalPrescribedLimitDVRPointUnique.lean",
+      "candidate": "verification/restart3/probes/UniversalPrescribedLimitDVRPointUniqueV1.lean",
+      "receipt": "verification/restart3/probes/UniversalPrescribedLimitDVRPointUniqueV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
