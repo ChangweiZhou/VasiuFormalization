@@ -1,0 +1,7 @@
+# M392 — Actual intrinsic Drinfeld basis transport
+
+For independently specified commutative group schemes over Spec R and an actual pointed over-base carrier isomorphism which preserves multiplication, intrinsic Drinfeld bases are preserved AND reflected on every test scheme. This is the repository's full ideal-sheaf predicate: equality of the product of graph-kernel ideals of all n-by-n section combinations with the literal multiplication-by-n kernel ideal. The proof uses the SAME actual base-changed carrier map for both comap equalities and its isomorphism to reflect equality. It does not replace a Drinfeld basis by merely two torsion sections, and imposes no reducedness or etaleness shortcut.
+
+Checked constituents: literal section combinations 9.62s; torsion carrier Cartesian iso 6.01s; actual torsion ideal comap 4.47s; actual graph-product divisor comap 3.86s; full basis equivalence 4.03s. Successful immutable snapshots only; standard axioms, unchanged fixed limits. Failed intermediate candidates are excluded.
+
+Remaining application: the original local native group comparison is over an actual affine neighborhood T, while the existing intrinsic predicate is indexed over Spec R. Actual restriction/base-isomorphism alignment must preserve these very ideals before claiming the final original local marked model. Marked overlap/descent, P0 migration, full source construction and healthy-regular extension remain open.

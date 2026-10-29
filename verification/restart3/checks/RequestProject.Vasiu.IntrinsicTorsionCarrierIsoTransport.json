@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicTorsionCarrierIsoTransport",
+  "module": "RequestProject.Vasiu.IntrinsicTorsionCarrierIsoTransport",
+  "source_sha256": "14fc13e9e3dc6203fd039dad8defb6ef4670e142c4b59901673f34e646cf59db",
+  "exit_code": 0,
+  "elapsed_seconds": 6.6316618580021895,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicTorsionCarrierIsoTransport.olean",
+    "RequestProject/Vasiu/IntrinsicTorsionCarrierIsoTransport.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicTorsionCarrierIsoTransport.log"
+}

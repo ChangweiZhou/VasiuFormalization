@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DrinfeldCarrierSectionCombinations",
+  "module": "RequestProject.Vasiu.DrinfeldCarrierSectionCombinations",
+  "source_sha256": "4b1aeedb76effaf4be2c1109affb0ed6409e3a6191fa82fd763f9ba9c9242663",
+  "exit_code": 0,
+  "elapsed_seconds": 8.265095698996447,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DrinfeldCarrierSectionCombinations.olean",
+    "RequestProject/Vasiu/DrinfeldCarrierSectionCombinations.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldCarrierSectionCombinations.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicDrinfeldBasisCarrierTransportV3",
+  "source_sha256": "e3da72a79aeca895e8325c541c5538487a96c81acd6dd5e41b91bc66d0eccd95",
+  "exit_code": 0,
+  "elapsed_seconds": 4.032963421996101,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicDrinfeldBasisCarrierTransportV3.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicDrinfeldBasisCarrierTransportV3.log"
+}

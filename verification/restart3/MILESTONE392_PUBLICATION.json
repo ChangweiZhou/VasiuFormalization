@@ -1,0 +1,181 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 391,
+  "parent_commit": "d16de24a3105ca1f08a920ade09f1a36af4f3e8f",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE392.md",
+      "original_sha256": "dd1f1319b607f788bbda684481922efbfb04c39fac346e47d4bdbb7086b98094",
+      "published_sha256": "dd1f1319b607f788bbda684481922efbfb04c39fac346e47d4bdbb7086b98094",
+      "git_blob": "c5964c9634319f2a339cd5e76afcf36224974932"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldCarrierSectionCombinations.lean",
+      "original_sha256": "4b1aeedb76effaf4be2c1109affb0ed6409e3a6191fa82fd763f9ba9c9242663",
+      "published_sha256": "4b1aeedb76effaf4be2c1109affb0ed6409e3a6191fa82fd763f9ba9c9242663",
+      "git_blob": "abeb11190d2b4fc1f686f809a337ae23ba15c23a"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldCarrierSectionCombinationsV1.json",
+      "original_sha256": "4b6d5a80a9e6f07fd91a7d5ad1cfb37c5f4ae375d20d63a8c4ec5419d998fb82",
+      "published_sha256": "c8c7bf062bdf27dd5122a0a9d02612f923e3eb665e2d134beda449c5331df636",
+      "git_blob": "c60770d1ce0d8812522a1c7be4bebaca75204faa"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldCarrierSectionCombinationsV1.log",
+      "original_sha256": "68b09b33c2c5425fac341a6f604aa3e2c120d221ac3ecdc813f138935cf308f0",
+      "published_sha256": "68b09b33c2c5425fac341a6f604aa3e2c120d221ac3ecdc813f138935cf308f0",
+      "git_blob": "5d0ce9ba9e6e15c1d06f512a44b43401a0e62bf4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldCarrierSectionCombinations.json",
+      "original_sha256": "c844024da18833868dd50ceb5cac91687832dd4b870b67c61f555c181aed5a18",
+      "published_sha256": "cc2cb9c40633098791ed1384037bdbf5fc6ecdd9e4140cddbbf2110d4616d00c",
+      "git_blob": "57e84eafc0d939060fe525ebe19559684077ec81"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldCarrierSectionCombinations.log",
+      "original_sha256": "1bf9109c955f570b42ee1ba7cf86ebd510644c8f8c919b84a467de29f8d713f1",
+      "published_sha256": "1bf9109c955f570b42ee1ba7cf86ebd510644c8f8c919b84a467de29f8d713f1",
+      "git_blob": "feecd538cdc683076eb387072ff4fa0f0227735d"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicTorsionCarrierIsoTransport.lean",
+      "original_sha256": "14fc13e9e3dc6203fd039dad8defb6ef4670e142c4b59901673f34e646cf59db",
+      "published_sha256": "14fc13e9e3dc6203fd039dad8defb6ef4670e142c4b59901673f34e646cf59db",
+      "git_blob": "b54e5fd26f10b32f32a4c50d2b414c0433de2d3c"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicTorsionCarrierIsoTransportV2.json",
+      "original_sha256": "368b226260bb1dc7614804712e737afdfbd46615d23c2d36b1648a5054a4cc5c",
+      "published_sha256": "be7135fed1de5d494a8669a27147619a067eb096410283b23bfe5dd5def13362",
+      "git_blob": "b557b0cf36759709a906b83cdf10623cac21f5d2"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicTorsionCarrierIsoTransportV2.log",
+      "original_sha256": "bb0b2d508e0c1e70d348efe2387bae31434df6de7bc7e27b51bc1b457befd212",
+      "published_sha256": "bb0b2d508e0c1e70d348efe2387bae31434df6de7bc7e27b51bc1b457befd212",
+      "git_blob": "9e13b9d805d3c94b41bdc777bdcf5b9ef58fed3b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicTorsionCarrierIsoTransport.json",
+      "original_sha256": "54c3b2127e36c5920ff4b3c8a166c89c841ae48062cedead17eea9fd8b7f3dc6",
+      "published_sha256": "5e09fa7a240a5cfa601c64550704b31c883fab8fbed0d1e7570300ecde2a4b07",
+      "git_blob": "f8bdd345e15746089dfdb447270f8c9fd76e8448"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicTorsionCarrierIsoTransport.log",
+      "original_sha256": "bb0b2d508e0c1e70d348efe2387bae31434df6de7bc7e27b51bc1b457befd212",
+      "published_sha256": "bb0b2d508e0c1e70d348efe2387bae31434df6de7bc7e27b51bc1b457befd212",
+      "git_blob": "9e13b9d805d3c94b41bdc777bdcf5b9ef58fed3b"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicTorsionIdealCarrierTransport.lean",
+      "original_sha256": "86443490eae131a4274d3969e80c98d571375401c474b967f4c282afaab93e73",
+      "published_sha256": "86443490eae131a4274d3969e80c98d571375401c474b967f4c282afaab93e73",
+      "git_blob": "d65ee9d96a1117a6f2cf934d26a39e613fa9bff0"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicTorsionIdealCarrierTransportV2.json",
+      "original_sha256": "e1d1e7109036aa72a48913367d50819a23c87ed83c804e320289f112aa4238fe",
+      "published_sha256": "715ffe8912d947ac057c590045ebd5571dd8ed57959e7cbf827d5817aa2c1ff4",
+      "git_blob": "00188252e09de4819bef797fed4c448eda941279"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicTorsionIdealCarrierTransportV2.log",
+      "original_sha256": "71bb6ba23efb53743421e5e0360feabfc29f150725529eca8a4df1497a6fcf76",
+      "published_sha256": "71bb6ba23efb53743421e5e0360feabfc29f150725529eca8a4df1497a6fcf76",
+      "git_blob": "20788c8ab3f3a6b7744161e26d6d854ae7a2b65b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicTorsionIdealCarrierTransport.json",
+      "original_sha256": "8f092dd2236f526ea029e83ee13e0ad93889d3bb670850ca69b6204d74cfbe6f",
+      "published_sha256": "856f21c4066735e7994cb36cb3ad4774af5cfc961c7a337a837bad972d3a3cac",
+      "git_blob": "0d1f03ece493fa65e62eea803e5535898cd79033"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicTorsionIdealCarrierTransport.log",
+      "original_sha256": "71bb6ba23efb53743421e5e0360feabfc29f150725529eca8a4df1497a6fcf76",
+      "published_sha256": "71bb6ba23efb53743421e5e0360feabfc29f150725529eca8a4df1497a6fcf76",
+      "git_blob": "20788c8ab3f3a6b7744161e26d6d854ae7a2b65b"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldCarrierBasisDivisorTransport.lean",
+      "original_sha256": "2baaf9ee0ab24017419fc39abda7aeece871bb714de1c596209117e17dd5a8fc",
+      "published_sha256": "2baaf9ee0ab24017419fc39abda7aeece871bb714de1c596209117e17dd5a8fc",
+      "git_blob": "7311bab22aa4f6a3ba7ccf30e3b88d27aadc5b3e"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldCarrierBasisDivisorTransportV2.json",
+      "original_sha256": "f3e61dd0fe0b580b77e8cf8618ddf105f27089bcbe7228fcebe287cc0f93b0b5",
+      "published_sha256": "042b152e41d9a5ebf5696af864e3635823b289a469d4258debf037df36f1c280",
+      "git_blob": "036d845f9eb09e540d27217631909c294f9effd4"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldCarrierBasisDivisorTransportV2.log",
+      "original_sha256": "28613a87edb662aff9e393118763d8d440b9f4fcb45c93152cad0926abe95ac6",
+      "published_sha256": "28613a87edb662aff9e393118763d8d440b9f4fcb45c93152cad0926abe95ac6",
+      "git_blob": "1eec4584f602c7c156e171b2c49d3468cb1477ed"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldCarrierBasisDivisorTransport.json",
+      "original_sha256": "04a1839f374d9f46195bb9176022dc754efaebe1dbde6760bd78f0e686bdf5e1",
+      "published_sha256": "6fed1e1ed9576e95426805b5b58cee47c4300db370587932de67355624ace02c",
+      "git_blob": "49de51f1931ed2708b8e87318d2cb52a5a52f326"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldCarrierBasisDivisorTransport.log",
+      "original_sha256": "28613a87edb662aff9e393118763d8d440b9f4fcb45c93152cad0926abe95ac6",
+      "published_sha256": "28613a87edb662aff9e393118763d8d440b9f4fcb45c93152cad0926abe95ac6",
+      "git_blob": "1eec4584f602c7c156e171b2c49d3468cb1477ed"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicDrinfeldBasisCarrierTransport.lean",
+      "original_sha256": "e3da72a79aeca895e8325c541c5538487a96c81acd6dd5e41b91bc66d0eccd95",
+      "published_sha256": "e3da72a79aeca895e8325c541c5538487a96c81acd6dd5e41b91bc66d0eccd95",
+      "git_blob": "419926d019ef2391f19dad963559342c265f18d5"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldBasisCarrierTransportV3.json",
+      "original_sha256": "13b9fe7e6da91f15d61ef52124d26a96425b5a31494a3dbd53b56b69cd0a18f4",
+      "published_sha256": "f8a6b8d9092b4253b687321c56c688057abdef34c20ea1a8d3e3c89153ebede4",
+      "git_blob": "96e9324a46114e5cd72578fbfdbbff7356f275f8"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldBasisCarrierTransportV3.log",
+      "original_sha256": "ae254027248ab33a167d8fdabed7d74946e41110a8e5fcb8855c923f1c779b8b",
+      "published_sha256": "ae254027248ab33a167d8fdabed7d74946e41110a8e5fcb8855c923f1c779b8b",
+      "git_blob": "ba0aaf663feaa16688f34e79e0ff2a9551c2e841"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DrinfeldCarrierSectionCombinations.lean",
+      "candidate": "verification/restart3/probes/DrinfeldCarrierSectionCombinationsV1.lean",
+      "receipt": "verification/restart3/probes/DrinfeldCarrierSectionCombinationsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicTorsionCarrierIsoTransport.lean",
+      "candidate": "verification/restart3/probes/IntrinsicTorsionCarrierIsoTransportV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicTorsionCarrierIsoTransportV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicTorsionIdealCarrierTransport.lean",
+      "candidate": "verification/restart3/probes/IntrinsicTorsionIdealCarrierTransportV2.lean",
+      "receipt": "verification/restart3/probes/IntrinsicTorsionIdealCarrierTransportV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DrinfeldCarrierBasisDivisorTransport.lean",
+      "candidate": "verification/restart3/probes/DrinfeldCarrierBasisDivisorTransportV2.lean",
+      "receipt": "verification/restart3/probes/DrinfeldCarrierBasisDivisorTransportV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicDrinfeldBasisCarrierTransport.lean",
+      "candidate": "verification/restart3/probes/IntrinsicDrinfeldBasisCarrierTransportV3.lean",
+      "receipt": "verification/restart3/probes/IntrinsicDrinfeldBasisCarrierTransportV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
