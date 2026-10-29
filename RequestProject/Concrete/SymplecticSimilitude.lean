@@ -1,4 +1,8 @@
-import Mathlib
+import Mathlib.LinearAlgebra.BilinearForm.Basic
+import Mathlib.LinearAlgebra.Prod
+import Mathlib.Algebra.Group.Subgroup.Basic
+import Mathlib.Tactic.Ring
+import Lean.Elab.Tactic.NormCast
 
 /-!
 # The group of symplectic similitudes `GSp(W, ψ)`
@@ -131,3 +135,7 @@ theorem isSimilitudeWithFactor_prod {psi₁ : LinearMap.BilinForm K W₁}
   ring
 
 end VasiuICM
+
+#print axioms VasiuICM.similitudeGroup
+#print axioms VasiuICM.directSumBilin_isAlt
+#print axioms VasiuICM.isSimilitudeWithFactor_prod

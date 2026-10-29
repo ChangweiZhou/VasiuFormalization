@@ -1,4 +1,10 @@
-import Mathlib
+import Mathlib.RingTheory.Ideal.Int
+import Mathlib.RingTheory.Localization.AtPrime.Basic
+import Mathlib.RingTheory.Localization.FractionRing
+import Mathlib.RingTheory.DedekindDomain.Dvr
+import Lean.Elab.Tactic.NormCast
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ext
 
 /-!
 # The localized base ring `ℤ_(p)`
@@ -172,3 +178,7 @@ instance instIsDedekindDomainIntLocalizedAt (p : ℕ) (hp : p.Prime) :
         (intPrimeCompl_ne_zero hp hn)) (IntLocalizedAt p hp)
 
 end VasiuICM
+
+#print axioms VasiuICM.instIsFractionRingIntLocalizedAtRat
+#print axioms VasiuICM.instIsDedekindDomainIntLocalizedAt
+#print axioms VasiuICM.intLocalizedAt_algebraMap_injective

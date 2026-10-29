@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.LinearAlgebra.BilinearForm.Basic
+import Mathlib.LinearAlgebra.Dual.Defs
+import Mathlib.Tactic.Ext
 
 /-!
 # The pairing map of a bilinear form
@@ -39,3 +41,6 @@ def alternatingPairingMap {R M : Type*} [CommRing R] [AddCommGroup M] [Module R 
     alternatingPairingMap b x y = b x y := rfl
 
 end VasiuICM
+
+#print axioms VasiuICM.alternatingPairingMap
+#print axioms VasiuICM.alternatingPairingMap_apply
