@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FilteredCubicNativePreimage",
+  "module": "RequestProject.Vasiu.FilteredCubicNativePreimage",
+  "source_sha256": "36232801e39c607f3a63ff305b12602d920cf9d831af976b4952c68d6b284d13",
+  "exit_code": 0,
+  "elapsed_seconds": 9.939025205996586,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FilteredCubicNativePreimage.olean",
+    "RequestProject/Vasiu/FilteredCubicNativePreimage.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FilteredCubicNativePreimage.log"
+}

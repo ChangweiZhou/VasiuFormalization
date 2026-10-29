@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PointedGroupMorphismDefectCancellation",
+  "module": "RequestProject.Vasiu.PointedGroupMorphismDefectCancellation",
+  "source_sha256": "6ba9bd5198bace36bb508bf118789b53e9d39796756b743cf2353239f6b1c774",
+  "exit_code": 0,
+  "elapsed_seconds": 3.3547878399986075,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PointedGroupMorphismDefectCancellation.olean",
+    "RequestProject/Vasiu/PointedGroupMorphismDefectCancellation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PointedGroupMorphismDefectCancellation.log"
+}

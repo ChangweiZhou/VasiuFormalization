@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SectionOneAxisCartesianV1",
+  "source_sha256": "e59801833d96a12fb12936d6122894efcb5dbb150d415a2dd57ebf0afbb9f187",
+  "exit_code": 0,
+  "elapsed_seconds": 4.348775343009038,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SectionOneAxisCartesianV1.lean"
+  ],
+  "log": "verification/restart3/probes/SectionOneAxisCartesianV1.log"
+}
