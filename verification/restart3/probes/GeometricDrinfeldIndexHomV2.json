@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricDrinfeldIndexHomV2",
+  "source_sha256": "d3d32c7da8d7c104a329701c8d4731fc76c2e58f08c694eff5f429fcf21ea1e9",
+  "exit_code": 0,
+  "elapsed_seconds": 9.437272254988784,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricDrinfeldIndexHomV2.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricDrinfeldIndexHomV2.log"
+}
