@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "module": "RequestProject.Crystalline.InvertibleMultiplicationEtale",
+  "source_sha256": "e72df4567a61dd0a2be12eeacd0468c106949f4b14872b77298479d3cc7cef9d",
+  "exit_code": 0,
+  "elapsed_seconds": 3.540037660000962,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Crystalline/InvertibleMultiplicationEtale.olean",
+    "RequestProject/Crystalline/InvertibleMultiplicationEtale.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Crystalline.InvertibleMultiplicationEtale.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "module": "RequestProject.Vasiu.StandardModularUniversalYChartSmooth",
+  "source_sha256": "f07a3b8d7ca919bb0f6aa9e746523427a58a34afd73fe277963ba35ede23f7ad",
+  "exit_code": 0,
+  "elapsed_seconds": 26.64915498100163,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularUniversalYChartSmooth.olean",
+    "RequestProject/Vasiu/StandardModularUniversalYChartSmooth.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalYChartSmooth.log"
+}

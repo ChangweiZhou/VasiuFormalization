@@ -1,0 +1,7 @@
+# M399 — Original intrinsic three-basis gives native affine marking
+
+Given the actual pointed native cubic comparison for an original relative-one family over Spec R, the original full intrinsic three-basis now produces actual native affine coordinates for its two sections and the complete native six-field level-three marking predicate (9.48s). The target basis and group-law compatibility are not assumed: original rigidity and the exact ideal-sheaf transport supply them. The two coordinate sections are literally the original sections postcomposed with the supplied carrier comparison. Invertibility of3 and native ellipticity remain explicit, appropriate hypotheses.
+
+All60 exact newly restored native IntrinsicThreeMarking dependency modules have successful source-hash-matched fixed-cap receipts. The attached focused bundle concerns only this named consumer, not a global build/audit. Its intentional source repairs (donor localization decomposition and reduced legacy resource options) retain the separate already-published provenance. No binaries or duplicate unchanged dependency sources are included.
+
+The original-only local marked model wrapper is still undergoing checking; marked overlap/classifier assembly and actual P0 consumer migration are not yet claimed. P0's encountered AffineGroupHopf aggregate import was narrowed without declaration changes (4.69s), with original bytes/hash provenance retained. Standard axioms for all new endpoints; unchanged fixed limits; failed candidates excluded.

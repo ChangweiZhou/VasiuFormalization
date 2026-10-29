@@ -1,4 +1,8 @@
-import Mathlib
+import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.RingTheory.Bialgebra.Hom
+import Mathlib.RingTheory.Coalgebra.Convolution
+import Mathlib.RingTheory.FiniteType
+import Mathlib.Tactic.Ext
 
 /-!
 # Affine group schemes of finite type as commutative Hopf algebras
@@ -314,3 +318,7 @@ theorem multiplicativeGroup_coord_nontrivial (k : Type u) [CommRing k] [Nontrivi
 end AffineGroupHopf
 
 end VasiuICM
+
+#print axioms VasiuICM.bialgHom_comp_antipode
+#print axioms VasiuICM.AffineGroupHopf.multiplicativeGroup
+#print axioms VasiuICM.AffineGroupHopf.Hom.comp_antipode

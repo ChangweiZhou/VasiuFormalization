@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeAffineMarking",
+  "source_sha256": "349d1b942f309fe0f54dc04add3dafd29e99481e574f5681cfa964330a7ad5d0",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5219312599947443,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeAffineMarking.olean",
+    "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeAffineMarking.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeAffineMarking.log"
+}

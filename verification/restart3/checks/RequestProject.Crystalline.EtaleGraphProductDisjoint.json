@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "module": "RequestProject.Crystalline.EtaleGraphProductDisjoint",
+  "source_sha256": "ccd4edd27e5f2b42cd4c90bee7558c08bdabf1a6a75b9006c9d7d99064ebd054",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7584353440033738,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Crystalline/EtaleGraphProductDisjoint.olean",
+    "RequestProject/Crystalline/EtaleGraphProductDisjoint.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Crystalline.EtaleGraphProductDisjoint.log"
+}

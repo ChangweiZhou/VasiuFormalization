@@ -1,0 +1,486 @@
+{
+  "scope": "ONLY 60 exact restored required modules for named native IntrinsicThreeMarking consumer; intentional checked source repairs retain separate provenance; not global audit/build",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "modules": [
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeMarking.lean",
+      "source_sha256": "e73de13e4b9c0a5fa993f8612b36bc524deeed18672b135b49e0cfbb14d1ea8c",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeAffineMarking",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeAffineMarking.lean",
+      "source_sha256": "349d1b942f309fe0f54dc04add3dafd29e99481e574f5681cfa964330a7ad5d0",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeAffineMarking.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeAffineMarking.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicOriginComplement",
+      "source": "RequestProject/Vasiu/WeierstrassCubicOriginComplement.lean",
+      "source_sha256": "c72899b5c09ca1fdd2a3149b76587dd3f34c0f8809b17bac9578f31a3ff2ae9c",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicOriginComplement.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicOriginComplement.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisDisjoint",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeBasisDisjoint.lean",
+      "source_sha256": "44c3aa41268bf4def7a7f182b33b31e686b5cc4eff388f1672551b1c25c5c3d9",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisDisjoint.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisDisjoint.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineIndependenceUnit",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineIndependenceUnit.lean",
+      "source_sha256": "06b43ca6424103dfdc593399f849b434fcbef7d9ae29fe552b39ecbe0378f273",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineIndependenceUnit.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineIndependenceUnit.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicProjectiveRelativeDimension",
+      "source": "RequestProject/Vasiu/WeierstrassCubicProjectiveRelativeDimension.lean",
+      "source_sha256": "9929b375ea6ce1a09992e399c2f69daa02e34a215a101fbea34c8027375127e7",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicProjectiveRelativeDimension.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicProjectiveRelativeDimension.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineThreeDivision",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineThreeDivision.lean",
+      "source_sha256": "8378435966b3d2e5924b92e441855d4d2315df8905d346848569b1fc6694a5a2",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineThreeDivision.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineThreeDivision.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.LevelThreeNormalForm.CoordinateTransport",
+      "source": "RequestProject/External/FLT/LevelThreeNormalForm/CoordinateTransport.lean",
+      "source_sha256": "cbe3ab9977fa229362b6d73ceafa7836908975d2beecc91c46f0cff778ace1f2",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.CoordinateTransport.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.CoordinateTransport.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicFieldPointClassification",
+      "source": "RequestProject/Vasiu/WeierstrassCubicFieldPointClassification.lean",
+      "source_sha256": "4dad1afd5003487e6aea704ea9a0295e05f3c955b9d082b6c0181cc6822972f8",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicFieldPointClassification.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicFieldPointClassification.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisConsequences",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicThreeBasisConsequences.lean",
+      "source_sha256": "fe4aefa79494e5997827e2c129ed12e4abfb96d098b8022bbf9503da7d611a5e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisConsequences.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisConsequences.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldKernelComponents",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldKernelComponents.lean",
+      "source_sha256": "a4ca0218a120a014d4624a40c1ec1cc49e59b8d5d518fc5eeae8ef75d17e9187",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldKernelComponents.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldKernelComponents.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldBasisSwap",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisSwap.lean",
+      "source_sha256": "7054ba4e744db19172e9133d49815fcdfda9d190a052f0d3b389e5c004873597",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisSwap.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisSwap.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineTangentUnit",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineTangentUnit.lean",
+      "source_sha256": "37a7b803bd1f9e1058d428e61023edd5d4a7cbc39ea5dba96014c025c74ccd6e",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineTangentUnit.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineTangentUnit.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineSmooth",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineSmooth.lean",
+      "source_sha256": "6cdb6caae7ffbf7c1dc17adf82f13d2986ea71b62144e205a2eea715d082f770",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineSmooth.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineSmooth.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.StandardModularUniversalYChartSmooth",
+      "source": "RequestProject/Vasiu/StandardModularUniversalYChartSmooth.lean",
+      "source_sha256": "f07a3b8d7ca919bb0f6aa9e746523427a58a34afd73fe277963ba35ede23f7ad",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalYChartSmooth.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalYChartSmooth.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.InvertibleMultiplicationEtale",
+      "source": "RequestProject/Crystalline/InvertibleMultiplicationEtale.lean",
+      "source_sha256": "e72df4567a61dd0a2be12eeacd0468c106949f4b14872b77298479d3cc7cef9d",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.InvertibleMultiplicationEtale.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.InvertibleMultiplicationEtale.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineTangentConverse",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineTangentConverse.lean",
+      "source_sha256": "856e818912864268db4f690ec7897e15b15b818e95c7bf23f2276c6cd09cfcc4",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineTangentConverse.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineTangentConverse.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffinePointSections",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffinePointSections.lean",
+      "source_sha256": "9913311a85ed7a6b04fc24c3eca3dc20de3858561db202a84bc1e72480e370d8",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffinePointSections.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffinePointSections.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.DivisionPolynomials",
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/DivisionPolynomials.lean",
+      "source_sha256": "cd63b866a3d5eff803a90a8f800693941e75ed113a40a16ad268c04524e2b032",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.DivisionPolynomials.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.DivisionPolynomials.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.LevelThreeNormalForm.Normalization",
+      "source": "RequestProject/External/FLT/LevelThreeNormalForm/Normalization.lean",
+      "source_sha256": "388781051754b79dba23db417b433b8f98af22c355fa703473bd0ee1766a5904",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.Normalization.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.Normalization.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.DrinfeldSectionArithmetic",
+      "source": "RequestProject/Crystalline/DrinfeldSectionArithmetic.lean",
+      "source_sha256": "8dd018f61d787dfc82fb38faf5bef73d40bb2191ea84003d2e23c985fcb04356",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.DrinfeldSectionArithmetic.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.DrinfeldSectionArithmetic.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldBasisSplit",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisSplit.lean",
+      "source_sha256": "14e20bffc20ae2871f8ad5cc8b0a49379ba16252f7378a18c62c0c98e9ef700e",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisSplit.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisSplit.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicTorsionDivisibility",
+      "source": "RequestProject/Crystalline/IntrinsicTorsionDivisibility.lean",
+      "source_sha256": "6fcbe9f88222d0294726dc836bdd446b01bf65df2f742f6f293e0010f4e55fab",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicTorsionDivisibility.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicTorsionDivisibility.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldLevelModuliDatum",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldLevelModuliDatum.lean",
+      "source_sha256": "b4eae45deb64e46ea097f61859cc38f04d48cf2e52f93781f35dcb6a0c1fe6bd",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldLevelModuliDatum.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldLevelModuliDatum.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.GeometricUnitCriterion",
+      "source": "RequestProject/Crystalline/GeometricUnitCriterion.lean",
+      "source_sha256": "1e47f37f3276e09cac6c94b3ec9d5a5d8e2b678162862e38c683e266da8edbc1",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.GeometricUnitCriterion.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.GeometricUnitCriterion.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.InvertibleMultiplicationQuasiFinite",
+      "source": "RequestProject/Crystalline/InvertibleMultiplicationQuasiFinite.lean",
+      "source_sha256": "b1714cac46035b3266d37561f2bbcd0c54737d48df7cc56a74d4972582eb863b",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.InvertibleMultiplicationQuasiFinite.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.InvertibleMultiplicationQuasiFinite.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicEtaleCriterion",
+      "source": "RequestProject/Reuse/AnthropicEtaleCriterion.lean",
+      "source_sha256": "573216fd4edef72c8b92006c9e2445920a570b61c43cb3e538ba717a0815cdf4",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicEtaleCriterion.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicEtaleCriterion.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicEtaleAffineUnitNeighborhood",
+      "source": "RequestProject/Reuse/AnthropicEtaleAffineUnitNeighborhood.lean",
+      "source_sha256": "dc0047a129f654567dadc82cd647c60e33fa301163139b2e5646ae5ba6ccf72c",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicEtaleAffineUnitNeighborhood.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicEtaleAffineUnitNeighborhood.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineSectionTangent",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineSectionTangent.lean",
+      "source_sha256": "68d12de1333b24e2e0dace64187450ef0dbbd2cee2f5d444d99d9050fe4fc6b7",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineSectionTangent.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineSectionTangent.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.UniversalCurve",
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/UniversalCurve.lean",
+      "source_sha256": "f23874da421faa748dc42ae1a79755a1a1d3aae6468babe6ca661ead9c7f5798",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.UniversalCurve.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.UniversalCurve.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.LevelThreeNormalForm.UnitTangent",
+      "source": "RequestProject/External/FLT/LevelThreeNormalForm/UnitTangent.lean",
+      "source_sha256": "5176f6ef63acbb214c6eddd7881e586650ff609cb2bb8f0b755012a371404f72",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.UnitTangent.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.UnitTangent.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.DrinfeldIndexArithmetic",
+      "source": "RequestProject/Crystalline/DrinfeldIndexArithmetic.lean",
+      "source_sha256": "b7bd55201e60e61acc3ffccbfa7a9a7918bf246cdf0c90116bb7b32f1d8b3bda",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.DrinfeldIndexArithmetic.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.DrinfeldIndexArithmetic.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicDrinfeldBasisKernel",
+      "source": "RequestProject/Reuse/AnthropicDrinfeldBasisKernel.lean",
+      "source_sha256": "35d945b8e46a475a018f20711f6bf849b7933b06437a62979c027ee38bd4e5dd",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicDrinfeldBasisKernel.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicDrinfeldBasisKernel.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.IntrinsicDrinfeldBasisKernelGeometry",
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldBasisKernelGeometry.lean",
+      "source_sha256": "650f93c27815979c66740b0a60e11bbe56fd3dc4be8b0de83bca1d8b3075216e",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisKernelGeometry.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisKernelGeometry.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.EtaleGraphProductDisjoint",
+      "source": "RequestProject/Crystalline/EtaleGraphProductDisjoint.lean",
+      "source_sha256": "ccd4edd27e5f2b42cd4c90bee7558c08bdabf1a6a75b9006c9d7d99064ebd054",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.EtaleGraphProductDisjoint.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.EtaleGraphProductDisjoint.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicDrinfeldBasisBaseChange",
+      "source": "RequestProject/Reuse/AnthropicDrinfeldBasisBaseChange.lean",
+      "source_sha256": "340264481e16a9d169ea5095910ea49a6bee0a7772b406321c3621ab96492e4f",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicDrinfeldBasisBaseChange.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicDrinfeldBasisBaseChange.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.LevelModuliPackage",
+      "source": "RequestProject/External/FLT/LevelModuliPackage.lean",
+      "source_sha256": "c2f633582cc99215997306f8bd6de43886d94d76e369e4f02352ccfae7a1fd06",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.LevelModuliPackage.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.LevelModuliPackage.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicMultiplicationQuasiFiniteField",
+      "source": "RequestProject/Reuse/AnthropicMultiplicationQuasiFiniteField.lean",
+      "source_sha256": "b805ef0217880600c472d0eea65b3bfa70a3a826c8a69e6b1842c6bc835d9105",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicMultiplicationQuasiFiniteField.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicMultiplicationQuasiFiniteField.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeGroupLawFibre",
+      "source": "RequestProject/Reuse/AnthropicRelativeGroupLawFibre.lean",
+      "source_sha256": "2c6958076bd4800000331e5539be695db9152676e61262a47c295d906ecdaf6a",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicRelativeGroupLawFibre.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicRelativeGroupLawFibre.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicAffineSectionAddition",
+      "source": "RequestProject/Vasiu/WeierstrassCubicAffineSectionAddition.lean",
+      "source_sha256": "9f1a28cf4e7adae6f3dff7d9cc2e9664d887efd2a98cdb8a335acdcefb00b466",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineSectionAddition.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicAffineSectionAddition.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSCore",
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/EDSCore.lean",
+      "source_sha256": "db3436856170947fb41a0a427afeebe8ddbef1dfabd84dd79a3ed389e066b590",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSCore.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSCore.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.LevelThreeNormalForm.CoordinateData",
+      "source": "RequestProject/External/FLT/LevelThreeNormalForm/CoordinateData.lean",
+      "source_sha256": "82ce0c36a7f4d4ad2f804a979c6c6381e6aa67d9f63c5c1468a1061f18fb7ac9",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.CoordinateData.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.LevelThreeNormalForm.CoordinateData.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Crystalline.GraphProductSupport",
+      "source": "RequestProject/Crystalline/GraphProductSupport.lean",
+      "source_sha256": "3a6bc4860885cb5d469102fc05a22b3fa0a1d503a1c9bc4d8ebba0a264b013b2",
+      "receipt": "verification/restart3/checks/RequestProject.Crystalline.GraphProductSupport.json",
+      "log": "verification/restart3/checks/RequestProject.Crystalline.GraphProductSupport.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicGraphDivisor",
+      "source": "RequestProject/Reuse/AnthropicGraphDivisor.lean",
+      "source_sha256": "fedd565bb42d548a46550081a3dd9766334e6884bda7fc3c83468148272be76f",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicGraphDivisor.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicGraphDivisor.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicDivisorProduct",
+      "source": "RequestProject/Reuse/AnthropicDivisorProduct.lean",
+      "source_sha256": "7c2cfde6a4532d4562be4a748019861d0239acf0fabaa6a2c308c99c76b77c6f",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicDivisorProduct.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicDivisorProduct.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero",
+      "source": "RequestProject/Reuse/AnthropicRelativeGroupLawSquareZero.lean",
+      "source_sha256": "a9228c54bb39e26816764931f1dcd01add6a6b1227e1b01ae27198ba603a0dbc",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicFormallyUnramifiedCompat",
+      "source": "RequestProject/Reuse/AnthropicFormallyUnramifiedCompat.lean",
+      "source_sha256": "df49b475b8c7b6c9b73ff5926b0db42d790a6aab7431a4ef2b399ea39d3eb979",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicFormallyUnramifiedCompat.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicFormallyUnramifiedCompat.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingGeometry",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingGeometry.lean",
+      "source_sha256": "49e9bd859fd3e6ebe6cb7d852fc968e8cb20830a38ea57ed9ff61d11703f214a",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingGeometry.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingGeometry.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSComplements",
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/EDSComplements.lean",
+      "source_sha256": "9b4621e84f43fc93b1d60f7844e3d11ddf37f1c2dff5172fbb103ea85a20b229",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSComplements.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSComplements.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicDivisorProductLocalization",
+      "source": "RequestProject/Reuse/AnthropicDivisorProductLocalization.lean",
+      "source_sha256": "679c6c7f611a5b4a1fc21b51292f21c57bbf7929f73bf19b65567ed78d7afa80",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicDivisorProductLocalization.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicDivisorProductLocalization.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingSecant",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingSecant.lean",
+      "source_sha256": "7fbd5c60b51cb6fee41b95db7f01baa89a5d141ed268cdade6f43161a52ce893",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingSecant.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingSecant.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTorsion",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicTorsion.lean",
+      "source_sha256": "a5c3a66f547e46f4eb6c818036e1b4d3c91b2246fc48b5fda842c897a2a68be1",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTorsion.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTorsion.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSRelations",
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/EDSRelations.lean",
+      "source_sha256": "d606b78f78aa86760186816dd869014fe3b98857ed297ba292e7c43f90b78c53",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSRelations.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSRelations.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.AnthropicDivisorProductCharts",
+      "source": "RequestProject/Reuse/AnthropicDivisorProductCharts.lean",
+      "source_sha256": "c7c92067ed8edb4671495fb0e3a8efdf289f32cf3a46f4e92f3739c173a529d5",
+      "receipt": "verification/restart3/checks/RequestProject.Reuse.AnthropicDivisorProductCharts.json",
+      "log": "verification/restart3/checks/RequestProject.Reuse.AnthropicDivisorProductCharts.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingTangent",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingTangent.lean",
+      "source_sha256": "504c68afe859042d2f4d4a13c2adc4db1c51db2c0cbc17b6f955645d2366a673",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingTangent.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingTangent.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.Compat",
+      "source": "RequestProject/External/FLT/DivisionPolynomialTorsion/Compat.lean",
+      "source_sha256": "2fd95251d189f063f8f8b7e7fcd0fadad692f57d5cfedfc682b49431639bbde7",
+      "receipt": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.Compat.json",
+      "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.Compat.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingRegularity",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingRegularity.lean",
+      "source_sha256": "5356eac46e1ad288f7cf3d3aa7b08d6ac10d5c0c426412109399407675e2a9dd",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingRegularity.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingRegularity.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingAlgebra",
+      "source": "RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingAlgebra.lean",
+      "source_sha256": "39981a3417c2bffa6d0f6626e7bbc41dce40686cfc2fcf3e9c533068676fcd9a",
+      "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingAlgebra.json",
+      "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingAlgebra.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Foundations.TripleFormulaChecks",
+      "source": "RequestProject/Foundations/TripleFormulaChecks.lean",
+      "source_sha256": "f48fc7fe3fe68040222310c73092dc9b967957394538c1a27e624c622578cc5b",
+      "receipt": "verification/restart3/checks/RequestProject.Foundations.TripleFormulaChecks.json",
+      "log": "verification/restart3/checks/RequestProject.Foundations.TripleFormulaChecks.log",
+      "exit_code": 0
+    },
+    {
+      "module": "RequestProject.Foundations.PolyNormalForm",
+      "source": "RequestProject/Foundations/PolyNormalForm.lean",
+      "source_sha256": "8a6db09b8c8c292705847429a7b8013527f745b799f08abac92189ba01cd8654",
+      "receipt": "verification/restart3/checks/RequestProject.Foundations.PolyNormalForm.json",
+      "log": "verification/restart3/checks/RequestProject.Foundations.PolyNormalForm.log",
+      "exit_code": 0
+    }
+  ]
+}

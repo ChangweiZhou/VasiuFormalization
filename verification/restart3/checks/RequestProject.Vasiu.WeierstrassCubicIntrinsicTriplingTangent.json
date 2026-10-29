@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingTangent",
+  "source_sha256": "504c68afe859042d2f4d4a13c2adc4db1c51db2c0cbc17b6f955645d2366a673",
+  "exit_code": 0,
+  "elapsed_seconds": 17.962556352998945,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingTangent.olean",
+    "RequestProject/Vasiu/WeierstrassCubicIntrinsicTriplingTangent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingTangent.log"
+}

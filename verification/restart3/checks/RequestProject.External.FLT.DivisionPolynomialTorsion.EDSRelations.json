@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeMarking",
+  "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.EDSRelations",
+  "source_sha256": "d606b78f78aa86760186816dd869014fe3b98857ed297ba292e7c43f90b78c53",
+  "exit_code": 0,
+  "elapsed_seconds": 14.310672747989884,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/External/FLT/DivisionPolynomialTorsion/EDSRelations.olean",
+    "RequestProject/External/FLT/DivisionPolynomialTorsion/EDSRelations.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSRelations.log"
+}

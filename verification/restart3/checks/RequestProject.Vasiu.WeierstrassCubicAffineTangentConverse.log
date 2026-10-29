@@ -1,0 +1,17 @@
+VasiuICM.WeierstrassCubic.AffineTangentConverse.cleared_tangent_X_of_double_eq_inverse.{u} {A : Type u} [CommRing A]
+  (W : WeierstrassCurve A) [W.IsElliptic] (f : VasiuICM.WeierstrassCubic.AffineCoordinateRing W →ₐ[A] A)
+  (hd : IsUnit (2 * f (VasiuICM.WeierstrassCubic.affineY W) + W.a₁ * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₃))
+  (he :
+    CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.affineAlgSectionPair W f f)
+        (VasiuICM.WeierstrassCubic.projectiveAddition W) =
+      CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.affineAlgSection W f)
+        (VasiuICM.WeierstrassCubic.projectiveNegation W)) :
+  (3 * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₂) *
+      (2 * f (VasiuICM.WeierstrassCubic.affineY W) + W.a₁ * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₃) ^ 2 =
+    (3 * f (VasiuICM.WeierstrassCubic.affineX W) ^ 2 + 2 * W.a₂ * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₄ -
+          W.a₁ * f (VasiuICM.WeierstrassCubic.affineY W)) ^
+        2 +
+      W.a₁ *
+          (3 * f (VasiuICM.WeierstrassCubic.affineX W) ^ 2 + 2 * W.a₂ * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₄ -
+            W.a₁ * f (VasiuICM.WeierstrassCubic.affineY W)) *
+        (2 * f (VasiuICM.WeierstrassCubic.affineY W) + W.a₁ * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₃)
