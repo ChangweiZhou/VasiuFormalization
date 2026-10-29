@@ -9,7 +9,7 @@ Only explicit inverses of the two denominators are used. In particular,
 there is no field, reducedness, characteristic, or invertibility-of-two
 hypothesis.
 -/
-set_option maxHeartbeats 1000000
+set_option maxHeartbeats 200000
 noncomputable section
 namespace VasiuICM.WeierstrassCubic.IntrinsicTriplingAlgebra
 open TripleFormula

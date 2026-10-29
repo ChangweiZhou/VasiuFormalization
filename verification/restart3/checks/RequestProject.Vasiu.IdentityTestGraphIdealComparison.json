@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IdentityTestGraphIdealComparison",
+  "module": "RequestProject.Vasiu.IdentityTestGraphIdealComparison",
+  "source_sha256": "5f5549d741b60ade691086b41d2a0ff2bb4173f59d5eb1840effd1c9a897911b",
+  "exit_code": 0,
+  "elapsed_seconds": 4.6846487049915595,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdentityTestGraphIdealComparison.olean",
+    "RequestProject/Vasiu/IdentityTestGraphIdealComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IdentityTestGraphIdealComparison.log"
+}

@@ -1,0 +1,15 @@
+{
+  "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingAlgebra",
+  "scope": "single required source only; resource settings lowered, declarations unchanged",
+  "old_sha256": "cafaa550640d0ca4245e359fd221f3e5e5df375258decf7702718640446d90e8",
+  "new_sha256": "39981a3417c2bffa6d0f6626e7bbc41dce40686cfc2fcf3e9c533068676fcd9a",
+  "changes": [
+    {
+      "option": "maxHeartbeats",
+      "old": 1000000,
+      "new": 200000
+    }
+  ],
+  "check_status": "passed",
+  "receipt": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicTriplingAlgebra.json"
+}

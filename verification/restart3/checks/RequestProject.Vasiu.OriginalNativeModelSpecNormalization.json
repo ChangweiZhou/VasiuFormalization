@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalNativeModelSpecNormalization",
+  "module": "RequestProject.Vasiu.OriginalNativeModelSpecNormalization",
+  "source_sha256": "5bf09f219c18ed1df647f782bed53198f412a3b39638ef31b6dce4bdca1dfde4",
+  "exit_code": 0,
+  "elapsed_seconds": 10.672347383995657,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalNativeModelSpecNormalization.olean",
+    "RequestProject/Vasiu/OriginalNativeModelSpecNormalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalNativeModelSpecNormalization.log"
+}

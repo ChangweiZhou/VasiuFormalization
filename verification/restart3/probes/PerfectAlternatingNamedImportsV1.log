@@ -1,0 +1,4 @@
+'VasiuICM.standardSymplecticOn_isPerfectAlternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.doubledSymplectic_not_isPerfectAlternating' depends on axioms: [propext, Quot.sound]
+'VasiuICM.IsPerfectAlternating.directSum' depends on axioms: [propext, Quot.sound]
+'VasiuICM.IsPerfectAlternating.congr' depends on axioms: [propext, Quot.sound]

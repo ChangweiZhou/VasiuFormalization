@@ -1,4 +1,11 @@
 import RequestProject.Concrete.AlternatingPairing
+import Mathlib.LinearAlgebra.Pi
+import Mathlib.LinearAlgebra.Prod
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FinCases
+import Lean.Elab.Tactic.Omega
 
 /-!
 # Perfect alternating forms — a source-faithful global definition
@@ -299,3 +306,8 @@ theorem IsPerfectAlternating.congr [CommRing R] [AddCommGroup M] [Module R M]
     simpa using hz
 
 end VasiuICM
+
+#print axioms VasiuICM.standardSymplecticOn_isPerfectAlternating
+#print axioms VasiuICM.doubledSymplectic_not_isPerfectAlternating
+#print axioms VasiuICM.IsPerfectAlternating.directSum
+#print axioms VasiuICM.IsPerfectAlternating.congr
