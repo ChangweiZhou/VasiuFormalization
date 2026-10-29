@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 397,
+  "parent_commit": "cb9da5f268667334b10399091bb0b304f4f9a040",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE398.md",
+      "original_sha256": "15ba14c8af151bd0f0d1aabcf5ca1fea430dc2ef74701b5b0850bf838331babe",
+      "published_sha256": "15ba14c8af151bd0f0d1aabcf5ca1fea430dc2ef74701b5b0850bf838331babe",
+      "git_blob": "6c372ee9b514feb593c4a8899450ea2e369cdf78"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalNativeCoefficientOverlapIso.lean",
+      "original_sha256": "b28c5ada327bed34299192d6a98a10f91950ded6b27c18cedf00961383989bd2",
+      "published_sha256": "b28c5ada327bed34299192d6a98a10f91950ded6b27c18cedf00961383989bd2",
+      "git_blob": "84ed271fb195dded83b9376685c425bb79e8fcbd"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalNativeCoefficientOverlapIsoV1.json",
+      "original_sha256": "e32a37ecdffa6f5bc63127bd871bad8d9a68f354863d72a3a68c6db7824aa890",
+      "published_sha256": "dd8b713b200a8b3ab6f126227ea3d47a5a7bb0106ff6582e07a8cb63e28343ba",
+      "git_blob": "9af94d2d355e90d97101886dc5bcb643f93e1ff4"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalNativeCoefficientOverlapIsoV1.log",
+      "original_sha256": "65546d812298e27b1a026833214db1e5aec980e82bfcc4ebe56a70199c84946d",
+      "published_sha256": "65546d812298e27b1a026833214db1e5aec980e82bfcc4ebe56a70199c84946d",
+      "git_blob": "1cbddcce207dde527f7b94d97357d676d930eba6"
+    },
+    {
+      "path": "RequestProject/Concrete/TotallyRealSourceField.lean",
+      "original_sha256": "175875cf07ee9d0483c716e5428a3e58b8945021700b04333932d980beb409a1",
+      "published_sha256": "175875cf07ee9d0483c716e5428a3e58b8945021700b04333932d980beb409a1",
+      "git_blob": "1b3ae43a10c14cfe9e262d59dcba03f94327e391"
+    },
+    {
+      "path": "verification/restart3/probes/TotallyRealSourceFieldNamedImportsV1.json",
+      "original_sha256": "63c103f474241b8538d270942862a6abfd4b297a21d338a2514a8aba7706bf1e",
+      "published_sha256": "eaead4910ea3453cc57ee3c3327d8fc5fb1db229b02bb7abb0c6290a40f61481",
+      "git_blob": "e976de22f51e8c205377f7379bf5b8924b3864e9"
+    },
+    {
+      "path": "verification/restart3/probes/TotallyRealSourceFieldNamedImportsV1.log",
+      "original_sha256": "980599c0256f75e3445fe786976a625be25b9e4d6c6a532e6d43db120705c963",
+      "published_sha256": "980599c0256f75e3445fe786976a625be25b9e4d6c6a532e6d43db120705c963",
+      "git_blob": "aa16aa7704adc90aa306d6c0d45463108b886046"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/TotallyRealSourceField.lowered-before-imports.txt",
+      "original_sha256": "7eb6d69e4cdbdcd2f0615a6a0b99ecd940aa423edd88f3777b09d51a7b866e3a",
+      "published_sha256": "7eb6d69e4cdbdcd2f0615a6a0b99ecd940aa423edd88f3777b09d51a7b866e3a",
+      "git_blob": "31af1df8b60feb1d1f5636c20a1cbfad149910a1"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/TotallyRealSourceField.json",
+      "original_sha256": "3fb77bf53d378e9b1b65ee1e051159f88c712771ff41743288d3f659cb9d0c59",
+      "published_sha256": "3fb77bf53d378e9b1b65ee1e051159f88c712771ff41743288d3f659cb9d0c59",
+      "git_blob": "640b5418068e1ee798b7a0112c92423ee22557ca"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RequestProject.Concrete.TotallyRealSourceField.c082cfb6f159.json",
+      "original_sha256": "f5dc4eeed3eea07ca5c4528767bbb60b264a347c477e064b58f87216a3740249",
+      "published_sha256": "f5dc4eeed3eea07ca5c4528767bbb60b264a347c477e064b58f87216a3740249",
+      "git_blob": "662331f7481c6d160ed1ed896f5373775efc11cd"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RequestProject.Concrete.TotallyRealSourceField.c082cfb6f159.before.txt",
+      "original_sha256": "c082cfb6f1590a1f59d84df18c0f43326612f5b2fdcfa9cd8040f85c0f4b5d56",
+      "published_sha256": "c082cfb6f1590a1f59d84df18c0f43326612f5b2fdcfa9cd8040f85c0f4b5d56",
+      "git_blob": "dad2ac4ee1c9c1a58d886d407b0a8e028d851634"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalNativeCoefficientOverlapIso.lean",
+      "candidate": "verification/restart3/probes/OriginalNativeCoefficientOverlapIsoV1.lean",
+      "receipt": "verification/restart3/probes/OriginalNativeCoefficientOverlapIsoV1.json"
+    },
+    {
+      "source": "RequestProject/Concrete/TotallyRealSourceField.lean",
+      "candidate": "verification/restart3/probes/TotallyRealSourceFieldNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/TotallyRealSourceFieldNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}

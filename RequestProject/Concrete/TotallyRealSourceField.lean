@@ -1,4 +1,12 @@
-import Mathlib
+import Mathlib.NumberTheory.NumberField.Discriminant.Different
+import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+import Mathlib.NumberTheory.RamificationInertia.Unramified
+import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.RingTheory.Etale.Locus
+import Mathlib.RingTheory.Smooth.Fiber
+import Mathlib.RingTheory.RingHom.Finite
+import Mathlib.Tactic.NormNum
+import Lean.Elab.Tactic.Omega
 import RequestProject.Concrete.LocalizedIntegers
 
 /-!
@@ -127,7 +135,7 @@ theorem ringOfIntegers_localizationAwayDiscriminant_etale
   letI : Algebra.IsUnramifiedAt ℤ P.asIdeal := hunram
   exact Algebra.IsEtaleAt.of_isUnramifiedAt_of_flat P.asIdeal
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- Localizing both `ℤ` and the ring of integers at the discriminant gives a
 finite étale algebra.  The target localization uses the image of the source
 multiplicative set, so module finiteness is the actual localization of the
@@ -177,7 +185,7 @@ noncomputable def discriminantAwayToIntLocalizedAt
   exact IsLocalization.map_units (IntLocalizedAt p hp)
     ⟨NumberField.discr F, (mem_intPrimeCompl_iff hp _).2 h⟩
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 20000 in
 /-- **Finite étaleness over the actual Target-M local base.**  If the rational
 prime `p` does not divide the discriminant of `F`, base-changing the finite
 étale discriminant-complement integral closure along
@@ -290,3 +298,7 @@ theorem finrank_pos {p : ℕ} (F : TotallyRealUnramifiedField.{u} p) :
 end TotallyRealUnramifiedField
 
 end VasiuICM
+
+#print axioms VasiuICM.ringOfIntegers_finite_etale_over_intLocalizedAt_of_discr_not_dvd
+#print axioms VasiuICM.exists_ramified_prime_of_one_lt_finrank
+#print axioms VasiuICM.TotallyRealUnramifiedField.rat
