@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Conditional.AffineTowerLimitFaithfullyFlat",
+  "module": "RequestProject.Conditional.AffineTowerLimitFaithfullyFlat",
+  "source_sha256": "510e32f064d398bffe3e1317ea54ef870e5e338703fafc76a51c484a96909c35",
+  "exit_code": 0,
+  "elapsed_seconds": 7.248351354995975,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Conditional/AffineTowerLimitFaithfullyFlat.olean",
+    "RequestProject/Conditional/AffineTowerLimitFaithfullyFlat.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Conditional.AffineTowerLimitFaithfullyFlat.log"
+}

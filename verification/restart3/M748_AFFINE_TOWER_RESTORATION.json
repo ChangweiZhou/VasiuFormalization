@@ -1,0 +1,27 @@
+{
+  "commit": "c0bda0c79e22cc5a9a279b56d2822f5c2992048d",
+  "source_only": true,
+  "files": [
+    {
+      "path": "RequestProject/Conditional/AffineTowerLimitFaithfullyFlat.lean",
+      "options": [],
+      "imports": [
+        "import RequestProject.Conditional.VasiuProEtaleCover",
+        "import RequestProject.Foundations.DirectedSystemFlatness",
+        "import Mathlib.AlgebraicGeometry.AffineTransitionLimit",
+        "import Mathlib.AlgebraicGeometry.Morphisms.Flat"
+      ],
+      "blob": "a716496b03500d871a8606fc932cd705f1d1507a"
+    },
+    {
+      "path": "RequestProject/Foundations/DirectedSystemFlatness.lean",
+      "options": [],
+      "imports": [
+        "import Mathlib.RingTheory.Flat.EquationalCriterion",
+        "import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra",
+        "import Mathlib.Data.Finset.Order"
+      ],
+      "blob": "d659657d8f29fe18c4e808376067bee842b940c8"
+    }
+  ]
+}

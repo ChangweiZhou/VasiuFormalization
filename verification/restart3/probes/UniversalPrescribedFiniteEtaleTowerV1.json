@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedFiniteEtaleTowerV1",
+  "source_sha256": "e4e01532de3b92590e3a2cc163abef5c887b8e9d4232cef7a6d39959746f5360",
+  "exit_code": 0,
+  "elapsed_seconds": 28.731979403004516,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedFiniteEtaleTowerV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedFiniteEtaleTowerV1.log"
+}
