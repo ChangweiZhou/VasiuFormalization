@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 755,
+  "parent_commit": "9c2a33fce01ba56c69a23ebd2c3f9d9835dee1fa",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE756.md",
+      "original_sha256": "1de04d51b5f8bc1984cf496a2d32021520fdd5aae7a72f575aa1c7822a6d23cd",
+      "published_sha256": "1de04d51b5f8bc1984cf496a2d32021520fdd5aae7a72f575aa1c7822a6d23cd",
+      "git_blob": "e2c2c7528478813c413ced87489b4c903664f2a2"
+    },
+    {
+      "path": "RequestProject/Vasiu/GeometricResidualThreeChangeMatrix.lean",
+      "original_sha256": "873fef01f74f5ae71f8b70cc9a55be743314c245dbdcff89f315fb8764d7414b",
+      "published_sha256": "873fef01f74f5ae71f8b70cc9a55be743314c245dbdcff89f315fb8764d7414b",
+      "git_blob": "3da640bf244df0c4ecedb24587560e8bbb01e3a7"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricResidualThreeChangeMatrixV2.json",
+      "original_sha256": "ba277f8645ec43e2e3cbc3d5704f4f54383b5b63b09b8a348ca0da8274d1e3f2",
+      "published_sha256": "6d2625ab6c47c414e4fd201864bf08ba629f8d2997a84d5f2f01661538b6efed",
+      "git_blob": "51842224bac0838d7ff0b6a660943798c4a455e5"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricResidualThreeChangeMatrixV2.log",
+      "original_sha256": "b3e410e880371aaf14f435941097d50566f36540faab5aa037442ec4889dc612",
+      "published_sha256": "b3e410e880371aaf14f435941097d50566f36540faab5aa037442ec4889dc612",
+      "git_blob": "2f2dfe0d94a0bf516afac2c54a0723f027e9bc07"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeometricResidualThreeChangeMatrix.json",
+      "original_sha256": "6ee8a40b955d168923ca70f18a5ce00157656b88317b7eec8089b826a913066b",
+      "published_sha256": "2e9901c4b5ca1fec7e5461333242af996de40acb8cb19c23bd359f2ed59af04c",
+      "git_blob": "0b5a0e3fa94b06530785e793f5e56072a57bfeaa"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeometricResidualThreeChangeMatrix.log",
+      "original_sha256": "b3e410e880371aaf14f435941097d50566f36540faab5aa037442ec4889dc612",
+      "published_sha256": "b3e410e880371aaf14f435941097d50566f36540faab5aa037442ec4889dc612",
+      "git_blob": "2f2dfe0d94a0bf516afac2c54a0723f027e9bc07"
+    },
+    {
+      "path": "RequestProject/Vasiu/GeometricPrescribedThreeBasisAlignment.lean",
+      "original_sha256": "67d55227632aa5a569f46d7464444d8869932e0578bd722bcd8bdd9d7130df7a",
+      "published_sha256": "67d55227632aa5a569f46d7464444d8869932e0578bd722bcd8bdd9d7130df7a",
+      "git_blob": "4916bb34bc30384f799a87bb3bfbe3ac181eb2d8"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricPrescribedThreeBasisAlignmentV1.json",
+      "original_sha256": "3e52ff25ec5e10b5c92657977cfeb8d4ef37d6a99bddec69db233574bc1154a1",
+      "published_sha256": "e5b349323659ac58e4b0a6aaefef7ad94514f2b8970d0f2cf407420435ba12a5",
+      "git_blob": "17df7be409652c90744693c3cfc853a12c18fcb9"
+    },
+    {
+      "path": "verification/restart3/probes/GeometricPrescribedThreeBasisAlignmentV1.log",
+      "original_sha256": "4f7bcf4d2a274b011703995d909fec1859ac7b1a39a1fc5397a3e1ef8b0fe162",
+      "published_sha256": "4f7bcf4d2a274b011703995d909fec1859ac7b1a39a1fc5397a3e1ef8b0fe162",
+      "git_blob": "4f7a12eef10d8172e0d3de6158ee543e14d9571f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeometricPrescribedThreeBasisAlignment.json",
+      "original_sha256": "eed2a852c4c4cb8b88c636ff171a12f9241880dd03a94506584d76d7a00474e8",
+      "published_sha256": "7a73502e458f11620b92c70ab2b3f281544d18a16241169f2428000035d5c431",
+      "git_blob": "5b5353b06df394385c59b3ac083e466b82c204ca"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeometricPrescribedThreeBasisAlignment.log",
+      "original_sha256": "4f7bcf4d2a274b011703995d909fec1859ac7b1a39a1fc5397a3e1ef8b0fe162",
+      "published_sha256": "4f7bcf4d2a274b011703995d909fec1859ac7b1a39a1fc5397a3e1ef8b0fe162",
+      "git_blob": "4f7a12eef10d8172e0d3de6158ee543e14d9571f"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/GeometricResidualThreeChangeMatrix.lean",
+      "candidate": "verification/restart3/probes/GeometricResidualThreeChangeMatrixV2.lean",
+      "receipt": "verification/restart3/probes/GeometricResidualThreeChangeMatrixV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/GeometricPrescribedThreeBasisAlignment.lean",
+      "candidate": "verification/restart3/probes/GeometricPrescribedThreeBasisAlignmentV1.lean",
+      "receipt": "verification/restart3/probes/GeometricPrescribedThreeBasisAlignmentV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
