@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicOriginSectionComparison",
+  "module": "RequestProject.Vasiu.StandardModularFineLevelThreeScheme",
+  "source_sha256": "26d7bbf42efa989498bcdcbe5f87173a36c09199d8d16df0162fbe5a3c2750d1",
+  "exit_code": 0,
+  "elapsed_seconds": 17.779525669000577,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularFineLevelThreeScheme.olean",
+    "RequestProject/Vasiu/StandardModularFineLevelThreeScheme.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardModularFineLevelThreeScheme.log"
+}

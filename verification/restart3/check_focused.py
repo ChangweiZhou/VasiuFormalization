@@ -35,6 +35,11 @@ for m in ordered:
     if receipt.exists() and dest.exists():
         old = json.loads(receipt.read_text())
         if old.get('source_sha256') == digest and old.get('exit_code') == 0: continue
+    # Fixed-cap guard for the particular source about to be compiled (not a global audit).
+    for opt, bound in [('maxHeartbeats', 200000), ('synthInstance.maxHeartbeats', 20000)]:
+        for match in re.finditer(r'set_option\s+' + re.escape(opt) + r'\s+(\d+)', p.read_text()):
+            if int(match.group(1)) == 0 or int(match.group(1)) > bound:
+                raise RuntimeError(f'{m}: source-local {opt}={match.group(1)} exceeds fixed {bound}; no compiler launched')
     cmd = ['timeout', '--kill-after=5s', '180', str(LEAN), '-j1', '-M6500', '-DmaxHeartbeats=200000', '-DsynthInstance.maxHeartbeats=20000', '-o', str(dest), str(p)]
     log = OUT / (m + '.log')
     start = time.monotonic()

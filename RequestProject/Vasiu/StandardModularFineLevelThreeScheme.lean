@@ -39,8 +39,8 @@ open CategoryTheory AlgebraicGeometry
 
 noncomputable section
 
-set_option synthInstance.maxHeartbeats 200000
-set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 20000
+set_option maxHeartbeats 200000
 
 abbrev PolynomialRing := MvPolynomial (Fin 2) ℚ
 
