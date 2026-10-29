@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldBasisClassifierV1",
+  "source_sha256": "97f5e7cc0a3f7b2048c1129d6948d19fe15f8350aee903d6f95443a19fd1bfe7",
+  "exit_code": 0,
+  "elapsed_seconds": 8.629341149993706,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldBasisClassifierV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldBasisClassifierV1.log"
+}
