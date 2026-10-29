@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 752,
+  "parent_commit": "cd5b2eae15a00d88e0a0d86e07e13ba1aa215451",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE753.md",
+      "original_sha256": "6fc6e6975288201f75751eabab24087905e917959aa049b1c40b2e982b660a73",
+      "published_sha256": "6fc6e6975288201f75751eabab24087905e917959aa049b1c40b2e982b660a73",
+      "git_blob": "3edced0b695624962ff68cffdec75eb777f584c4"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldAlgebraChoice.lean",
+      "original_sha256": "8816c8fa60ca02e061b7b418f67be855428e051a3ecd404387af0d6a258c2953",
+      "published_sha256": "8816c8fa60ca02e061b7b418f67be855428e051a3ecd404387af0d6a258c2953",
+      "git_blob": "d8f251aa27d0bbf1dfab43ead8b58fdb86452ecb"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldAlgebraChoiceV1.json",
+      "original_sha256": "088dbbd37b69f999dde0c14aa3d583625a181ea30db5145386322fffc1ac918f",
+      "published_sha256": "36eac841c53144f81cc0574884310999290a04a0cf9761a604c59abf8900cdbd",
+      "git_blob": "9357454330a3935e441d916321dcbf1dcef7025b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldAlgebraChoiceV1.log",
+      "original_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "published_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "git_blob": "07f01848b1aac7e582457e766873661179f3b2a7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice.json",
+      "original_sha256": "fdf346176591ff3f8c5958026294cccbec5f7f39220fe7f5f9dc6a6791a8e1ae",
+      "published_sha256": "5f3ccc6aa4b328557cf9c9f6dc4405485fe121ac479d4ab0e8edbfa13dc5a6e9",
+      "git_blob": "7e1dacc539f05ede59c83b3e5bff2e133e724178"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice.log",
+      "original_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "published_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "git_blob": "07f01848b1aac7e582457e766873661179f3b2a7"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldAlgebraChoice.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldAlgebraChoiceV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldAlgebraChoiceV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
