@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicGeometricDrinfeldBasis",
+  "module": "RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructure",
+  "source_sha256": "4aef1b4d7444d006ff328d6a2e8f4d8d375df288fae61c2603eb43e4781cc8ed",
+  "exit_code": 0,
+  "elapsed_seconds": 4.01880328200059,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/External/FLT/DivisionPolynomialTorsion/TorsionStructure.olean",
+    "RequestProject/External/FLT/DivisionPolynomialTorsion/TorsionStructure.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructure.log"
+}

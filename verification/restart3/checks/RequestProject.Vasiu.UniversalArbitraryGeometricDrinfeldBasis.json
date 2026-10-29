@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniversalArbitraryGeometricDrinfeldBasis",
+  "module": "RequestProject.Vasiu.UniversalArbitraryGeometricDrinfeldBasis",
+  "source_sha256": "b6e488e5f43e5ac07b228c10c94910f504dcfeea482e229a89ada0242bddde67",
+  "exit_code": 0,
+  "elapsed_seconds": 8.60376411199104,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniversalArbitraryGeometricDrinfeldBasis.olean",
+    "RequestProject/Vasiu/UniversalArbitraryGeometricDrinfeldBasis.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniversalArbitraryGeometricDrinfeldBasis.log"
+}

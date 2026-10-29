@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicGeometricDrinfeldBasis",
+  "module": "RequestProject.Crystalline.FiniteEtaleSchemeGeometricCardinality",
+  "source_sha256": "1d5caea63ef77206090404973c0bfdbd6884b9c90c843cdd25fff383563278bb",
+  "exit_code": 0,
+  "elapsed_seconds": 3.5161823570088018,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Crystalline/FiniteEtaleSchemeGeometricCardinality.olean",
+    "RequestProject/Crystalline/FiniteEtaleSchemeGeometricCardinality.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleSchemeGeometricCardinality.log"
+}

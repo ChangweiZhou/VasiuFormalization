@@ -1,0 +1,7 @@
+# M750 — Arbitrary invertible geometric bases on the same universal family
+
+The actual universal abelian family has an intrinsic full n Drinfeld basis above every algebraically closed coefficient point whenever n is a unit in its coefficient ring. The native provider constructs geometric torsion bases; no torsion-rank or basis premise is inserted. This is unprescribed geometric existence, not yet a basis lowering to the original universal P/Q.
+
+UniversalArbitraryGeometricDrinfeldBasis V1 checked exit 0 in 13.09 seconds; exact production importer checked exit 0 in 8.60 seconds. The exact 21-source native provider cone was rechecked successfully under the existing 180-second, 200,000-heartbeat, 20,000-synthesis-heartbeat, 6,500-MB, single-worker limits. Included source-hash receipts and restoration provenance document that named cone only, not a global build. Existing donor sources are unchanged and not duplicated in this packet. Agent interruption left no root receipt; continuation skipped exact successful modules and completed the remaining named dependencies.
+
+Prescribed lower-three alignment, compatible arbitrary-level transitions, full compact-open prime-to-p source identification, healthy-regular extension and reciprocity remain separate. No finite-level full extension property or infinite-level smoothness is claimed. Failed matrix candidate and unfinished refinements are excluded.

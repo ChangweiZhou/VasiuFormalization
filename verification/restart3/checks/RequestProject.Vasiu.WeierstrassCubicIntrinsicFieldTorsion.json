@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicGeometricDrinfeldBasis",
+  "module": "RequestProject.Vasiu.WeierstrassCubicIntrinsicFieldTorsion",
+  "source_sha256": "7432cab07ec219512c72411994937a7df6c4377776f54881b2cba026794af0ba",
+  "exit_code": 0,
+  "elapsed_seconds": 3.391461266000988,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicIntrinsicFieldTorsion.olean",
+    "RequestProject/Vasiu/WeierstrassCubicIntrinsicFieldTorsion.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicFieldTorsion.log"
+}

@@ -1,0 +1,311 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 749,
+  "parent_commit": "ef3a70d3054294fde5e18cd4a48c1237374937d9",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE750.md",
+      "original_sha256": "72d9cd6278378509d727e68eb39153768a50da59ca286d55dd4ccccfccb66386",
+      "published_sha256": "72d9cd6278378509d727e68eb39153768a50da59ca286d55dd4ccccfccb66386",
+      "git_blob": "07ec1a4e749c31db54994f9043ecc5a88cd148f5"
+    },
+    {
+      "path": "RequestProject/Vasiu/UniversalArbitraryGeometricDrinfeldBasis.lean",
+      "original_sha256": "b6e488e5f43e5ac07b228c10c94910f504dcfeea482e229a89ada0242bddde67",
+      "published_sha256": "b6e488e5f43e5ac07b228c10c94910f504dcfeea482e229a89ada0242bddde67",
+      "git_blob": "9d238bb79827b36102e21baf0409d0fda68510fe"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalArbitraryGeometricDrinfeldBasisV1.json",
+      "original_sha256": "dc60252a14ffd4eb060c8a9e262f4824ad939f2a17e9420f6f7b02f265c1bb24",
+      "published_sha256": "6c2f55ab339dcb5a93618de52c2c1729a37e147c4f8a5514e4e906ef71feba81",
+      "git_blob": "147dead166b12ae251700e20102dec936d15ca5e"
+    },
+    {
+      "path": "verification/restart3/probes/UniversalArbitraryGeometricDrinfeldBasisV1.log",
+      "original_sha256": "c4c8c0c82105f017bfdbcbb8c3be67f165b2a7397f677937069cca727eff9c10",
+      "published_sha256": "c4c8c0c82105f017bfdbcbb8c3be67f165b2a7397f677937069cca727eff9c10",
+      "git_blob": "0c09c08120181d62953143d17643bc60495b8335"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalArbitraryGeometricDrinfeldBasis.json",
+      "original_sha256": "6587a186f5047a68da101acb370fe09dfb79e378a2a10d2ecce7a1b39d7130e0",
+      "published_sha256": "7c379b279a95bc0124a70e8da5c6183aca4bf21f9a2f52f2c786081a5e90b624",
+      "git_blob": "1ee4d70b770dd9eb77252e8f9fdc1f56c9a55a40"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.UniversalArbitraryGeometricDrinfeldBasis.log",
+      "original_sha256": "c4c8c0c82105f017bfdbcbb8c3be67f165b2a7397f677937069cca727eff9c10",
+      "published_sha256": "c4c8c0c82105f017bfdbcbb8c3be67f165b2a7397f677937069cca727eff9c10",
+      "git_blob": "0c09c08120181d62953143d17643bc60495b8335"
+    },
+    {
+      "path": "verification/restart3/M750_DIRECT_GEOMETRIC_BASIS_RESTORATION.json",
+      "original_sha256": "ef6f837997ce4a8e8296c8493d88d40cf10b7d0722c39b25d9fa67ae7c1925c2",
+      "published_sha256": "ef6f837997ce4a8e8296c8493d88d40cf10b7d0722c39b25d9fa67ae7c1925c2",
+      "git_blob": "da5305701436c7181071ac5783b51e1888f9158d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicGeometricDrinfeldBasis.json",
+      "original_sha256": "fd4b1760fb15f937ea85dedd585a3fa45a282ac58af66455eb4590172f89aa50",
+      "published_sha256": "0ac36448f2bfc7d102fdbbd8fad2e39f4538919fc33706b7f916dbec93fc4148",
+      "git_blob": "f879b6f0cd45b7b045235eceba0d492f4eedbc8e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicGeometricDrinfeldBasis.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicGeometricBasisSections.json",
+      "original_sha256": "d5953fbae1e7dddb1a842da4e5c920c0e69aaf73f399ccfbbfb26524ae85d34e",
+      "published_sha256": "31445db06e0acb1af0e927dca036dd6fdc8bb49a39c4407023c75df91891ee41",
+      "git_blob": "2ff7737d823236b5cdef88ea0bbbb39874d96261"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicGeometricBasisSections.log",
+      "original_sha256": "7eb9fb9d7ca54a1ce87631a56313dcff61869abfe5817203d41153297d453244",
+      "published_sha256": "7eb9fb9d7ca54a1ce87631a56313dcff61869abfe5817203d41153297d453244",
+      "git_blob": "d5c59f45531a8a134f6afae7ac86956ad84f62ba"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicCoefficientSections.json",
+      "original_sha256": "9cc4a02b3cd694b0574d3ad1bc323537ed16eb6377847a77e37cd2553a375f9b",
+      "published_sha256": "9aca2a4af0b0e49b4d00bf1bcd6372d6f812831d4e18caca0ec58b1135de6077",
+      "git_blob": "86ff05a189137f25efe9d22b8176e98512d25d35"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicCoefficientSections.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleGeometricSectionCover.json",
+      "original_sha256": "7606b88fab35f1e3abe51bbf48627fdc12f5afebb387d7e333f26d19e6648bdd",
+      "published_sha256": "e751aea69dab3b8802b538de6e264c0e5bb3c3b4d9de4926a50f7efb07f92c50",
+      "git_blob": "f1fb1277977209661cf5cdd0c0684222d50468af"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleGeometricSectionCover.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisOfKernelBaseChange.json",
+      "original_sha256": "31500c4b837405a1226649c1884f397217184794ae5ccf360c21b6c8b26fe8c9",
+      "published_sha256": "0f04b3cdaafbd0854ceb6d247f1450c1e62956178c2edcd0af85f6cc49172435",
+      "git_blob": "3f2898685307dd370c184f4a5df5285918ef95cc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisOfKernelBaseChange.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicFieldTorsion.json",
+      "original_sha256": "c1a6d4a5c77061c60808258716583f3a4a333ad14f0b10b4d7f74231b2046cb5",
+      "published_sha256": "60325a99f8c97f662e1dfeb93211928f7f44607d8f365167bf56c0ffd2fc5592",
+      "git_blob": "60ce012b54e7e77ee5aeda5551fcee33a7ed5572"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicIntrinsicFieldTorsion.log",
+      "original_sha256": "8b54fdf167c23cae571cf763b67e20cca40a605c1e93284786eccadcc57b1ad2",
+      "published_sha256": "8b54fdf167c23cae571cf763b67e20cca40a605c1e93284786eccadcc57b1ad2",
+      "git_blob": "f0093413cdfb29e69e3677c6a1d8bd318b1b0cea"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionBasis.json",
+      "original_sha256": "b8c1c9e98385406c95cc4b757f7be35ab10300f586d2760b480bcfe14928be07",
+      "published_sha256": "d0021adb3b874fe319884a7493d99a52306273d8d9f1d96df03551e843cd4c87",
+      "git_blob": "1f53c1b2609f951db95314d8040c357bdb3e74a3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionBasis.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleSchemeGeometricCardinality.json",
+      "original_sha256": "8dfbbbf53c8b4d2dd246cae39d359b02ae07edc8f94acb00ec6b06ada6c7818e",
+      "published_sha256": "da39d7c5091f87cc564215fdcf009d8b561d4f81fe6f8ae8494531adcfaa5c9f",
+      "git_blob": "6485fe77e392deaafbdefe074a8d60bc311ccca4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleSchemeGeometricCardinality.log",
+      "original_sha256": "11a238814cd4e66138c611243f635449cb0e2115953c9d4a23dd9ea895d1c78f",
+      "published_sha256": "11a238814cd4e66138c611243f635449cb0e2115953c9d4a23dd9ea895d1c78f",
+      "git_blob": "0a6aac3c37d9238a7e24753149865b282403527f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisOfGlobalSections.json",
+      "original_sha256": "be81a74d02c69eca8bcb3e1c78d6a015c49dafb2fd74e663be7c0b925dd5644d",
+      "published_sha256": "6836a1ebcfe4487c9542a1793be3e97c478e44c6f6f3bf0a17c7cb173f065fb0",
+      "git_blob": "0c57f157fb4be1108a87872b8889974e28fd24dd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisOfGlobalSections.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicFieldPointAddition.json",
+      "original_sha256": "76cc2930a1a7bf725ab185c3ac188a775f63088e2a01630db2769360aa265c2e",
+      "published_sha256": "79751d173dd8cd7936f3577a1bc189b07b38374c6d96a2cae4d1f852d3c0be22",
+      "git_blob": "a1c38061937c5093fc04d92cdf255ecd312d38f5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicFieldPointAddition.log",
+      "original_sha256": "91678206d5b79e864658b9899deaa20f1367b32e35ce46d8756f2d8395252539",
+      "published_sha256": "91678206d5b79e864658b9899deaa20f1367b32e35ce46d8756f2d8395252539",
+      "git_blob": "3c98575fdf9dc06a6890da6f679f6c3f2dec85ce"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionCardinality.json",
+      "original_sha256": "a72e3907d57ac00bc53fe90d2be3af002d4fb626d924c2dd3a585d32bbd62640",
+      "published_sha256": "5f89e2754ddeca820bb86dd19f0e1d23e1a5510c58e1873d7abbcb7fa3b62acf",
+      "git_blob": "e9d93ddcf23a82d94385642a139961df51e5814c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionCardinality.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructure.json",
+      "original_sha256": "b0186ff51e3a34178fa4690e98ac8e96a181748b41c084e854cef52ef69675c7",
+      "published_sha256": "0a8a46051e2c1307ddfbebc9a90485a5d20297b9fc6d2047c974578f7342c54c",
+      "git_blob": "dd1fe0b64254980bf83867c932dcc51d303e5bea"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructure.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.AffineFieldSectionCardinality.json",
+      "original_sha256": "703ac9852481e75588ed3bfa1685b1b419936e0c64449c1b02b337d7782aea4a",
+      "published_sha256": "22dba5dc2d1e646b9697f2bd39140b4c6f597a05e903bcf959e128bab673962a",
+      "git_blob": "427ef9a08acbca99d659f6eeeea52bb9043ca125"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.AffineFieldSectionCardinality.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.EtaleGraphCoverIdeal.json",
+      "original_sha256": "88ab97fda24586333cda503edfafa10df5ccff75dab4d9396888c0e62c533ab5",
+      "published_sha256": "9a5b054ef6900d83bdbd8a46ccc41a118d7b460155a2f53413c2e0350299c30f",
+      "git_blob": "1cd9615a8d630a53d7dcbbd8726bf1e988f37603"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.EtaleGraphCoverIdeal.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFibers.json",
+      "original_sha256": "1f544c957832c6232a20395274620e20636b7ebb511cb1b41a0d4675a1938122",
+      "published_sha256": "e64deadfab98cb4a3acd7c66ac606daac26d875e1b82a95efc51089caa4090f1",
+      "git_blob": "cd3ab5560053142e5af134a14fd40ff0250277db"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFibers.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructurePrimePower.json",
+      "original_sha256": "b225ff5b47bdcb684b2fc2970cbe2c455405567e581ed3bfcfec1ed17b65229c",
+      "published_sha256": "e295e913a8a793b7eab4a5f3df93d6dcc8c51b1f626bba7107aa01187729e3d3",
+      "git_blob": "7423c5a4b82e93af87615b5541752b9f6b3ad36d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionStructurePrimePower.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleAlgebraGeometricCardinality.json",
+      "original_sha256": "4dccf9e98e09a362d2448cdd5f89cd53e69fc8fe119780c6c1a5a5fc403b6c77",
+      "published_sha256": "197697ca77a71843e639d7df575c6bf8eb16ea061e5bb8b40cd15dde395bc6e0",
+      "git_blob": "c896beed65f9e7eb4e8e83692eef210101f23268"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.FiniteEtaleAlgebraGeometricCardinality.log",
+      "original_sha256": "c83152e71d4bf9e69764b2d517ff3a1afcfe3b553d46a008c20bb49f48656862",
+      "published_sha256": "c83152e71d4bf9e69764b2d517ff3a1afcfe3b553d46a008c20bb49f48656862",
+      "git_blob": "6ff2b4c336bf834102b235d67a2689589e2d9b6c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.DisjointGraphProductIdeal.json",
+      "original_sha256": "362a67556830328a5e1906f7bf98203883f66842ab8725212001bab4395ef900",
+      "published_sha256": "5f56620ff6372d61e275312757d0d95456ceaa9df0d644b2aa433fdab2dc304c",
+      "git_blob": "bda2936830118f440300c1e3e5e0bbdf2fba52b1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.DisjointGraphProductIdeal.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFormula.json",
+      "original_sha256": "3d13f156517a01fb5c2be73a2e7e6f59ee348160c4ae16e517e4f10a27b5f0df",
+      "published_sha256": "f0b816fd27edee730f9ee77282b396bc0883523f2f564e53562b3e44a6ca925b",
+      "git_blob": "8df7a4a07c9b37eec8d334a8d7efc5bd12a0aaf8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFormula.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSEngine.json",
+      "original_sha256": "c0b2bd54036a6755cd0b9fd33b4224e98137753ac86b7ac4c5d913896cdc87fb",
+      "published_sha256": "1e23e4c59d1db67724ddc1ec5a9f255893f82a7d4abe317cbf925df319b58368",
+      "git_blob": "b77c24af4fad68c36b014811525d019f378c4c8d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.EDSEngine.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.SmulFormula.json",
+      "original_sha256": "29b899d8801cf7eac4150e39d59ac20f43a08a2298267287a84cb22ff71598f9",
+      "published_sha256": "966f6c4bef900db0ded7b50a56ed48540129d72c345cd8d8c0246d3646bf4d86",
+      "git_blob": "158691a285286327aa1012f8287ef36f754f9ff2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.External.FLT.DivisionPolynomialTorsion.SmulFormula.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/UniversalArbitraryGeometricDrinfeldBasis.lean",
+      "candidate": "verification/restart3/probes/UniversalArbitraryGeometricDrinfeldBasisV1.lean",
+      "receipt": "verification/restart3/probes/UniversalArbitraryGeometricDrinfeldBasisV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
