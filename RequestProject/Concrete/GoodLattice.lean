@@ -1,3 +1,5 @@
+import Mathlib.Algebra.Module.Lattice
+import Mathlib.RingTheory.Finiteness.Prod
 import RequestProject.Concrete.LocalizedIntegers
 import RequestProject.Concrete.SymplecticSimilitude
 import RequestProject.Concrete.PerfectAlternating
@@ -379,7 +381,7 @@ namespace SymplecticSpaceContext
 
 variable {p : ℕ} {hp : p.Prime}
 
-set_option maxHeartbeats 1600000 in
+set_option maxHeartbeats 200000 in
 /-- **Condition (1) of Vasiu §5.8.3 is stable under the Segre construction.**
 If `ψ₁` induces a perfect form on `L₁` and `ψ₂` induces a perfect form on `L₂`,
 then `ψ₁ ⊕ ψ₂` induces a perfect form on `L₁ × L₂`.
@@ -589,3 +591,6 @@ theorem InducesPerfectFormOnLattice.segre {ctx₁ : GoodLatticeSourceContext.{u}
 end GoodLatticeSourceContext
 
 end VasiuICM
+
+#print axioms VasiuICM.SymplecticSpaceContext.IsLattice.rationalBasis
+#print axioms VasiuICM.SymplecticSpaceContext.IsLattice.finrank_eq

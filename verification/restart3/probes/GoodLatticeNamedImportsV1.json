@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GoodLatticeNamedImportsV1",
+  "source_sha256": "0ea1772a0719a973b566ca828e01488668e8482a32b87dd87dae2db5b6694b51",
+  "exit_code": 0,
+  "elapsed_seconds": 10.407012651994592,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GoodLatticeNamedImportsV1.lean"
+  ],
+  "log": "verification/restart3/probes/GoodLatticeNamedImportsV1.log"
+}

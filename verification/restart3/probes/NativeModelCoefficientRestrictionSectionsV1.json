@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeModelCoefficientRestrictionSectionsV1",
+  "source_sha256": "359e49595b0254801fb8c3d472b2b4c6c3b589f28f3768fb930184cced456b44",
+  "exit_code": 0,
+  "elapsed_seconds": 3.738606545011862,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeModelCoefficientRestrictionSectionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeModelCoefficientRestrictionSectionsV1.log"
+}

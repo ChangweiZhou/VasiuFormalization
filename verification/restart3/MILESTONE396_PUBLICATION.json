@@ -1,0 +1,134 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 395,
+  "parent_commit": "98496369d30cb9fa7fb87da30c70784d5177125b",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE396.md",
+      "original_sha256": "62fa8d9f9fb6d70c8134b845a8875dd87e1c5e8daf639d74a5540eb43bcfac59",
+      "published_sha256": "62fa8d9f9fb6d70c8134b845a8875dd87e1c5e8daf639d74a5540eb43bcfac59",
+      "git_blob": "567c47903ee713242facac4f7daa8ac6d47cfaa9"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalNativeCoefficientModelRestriction.lean",
+      "original_sha256": "7569c4a12210e3c2e1a0e6d949c58455fb5c20355f18d5096f7bbd0c13442590",
+      "published_sha256": "7569c4a12210e3c2e1a0e6d949c58455fb5c20355f18d5096f7bbd0c13442590",
+      "git_blob": "513e993be5c27c1fbfa02d345e156be1c1770834"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalNativeCoefficientModelRestrictionV1.json",
+      "original_sha256": "9baa51e31ce7a04346c82d6fea0e4ece4e9ed1920ef3c5b683a72796cf247b38",
+      "published_sha256": "c290964837e3a6bc471e2c53aae3b43ff2ea01c751312342269926919e90bf2a",
+      "git_blob": "4973fd03564dffd71943d4062f33cbfafd1b7648"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalNativeCoefficientModelRestrictionV1.log",
+      "original_sha256": "fd49e8b2db1c40a31bdbf745ba0da6bcc0df77fd0fa2b043ce8ba32a1025a1db",
+      "published_sha256": "fd49e8b2db1c40a31bdbf745ba0da6bcc0df77fd0fa2b043ce8ba32a1025a1db",
+      "git_blob": "2d1dcf823910a1d6e4f45bb741ed0c33ee712172"
+    },
+    {
+      "path": "RequestProject/Vasiu/SectionBaseChangeLiftIteration.lean",
+      "original_sha256": "8d1db917811af678f3dba456cf7611dd55cccfd56524c400d2d2b9d0818fcf24",
+      "published_sha256": "8d1db917811af678f3dba456cf7611dd55cccfd56524c400d2d2b9d0818fcf24",
+      "git_blob": "d300c3ce340230f19c69ebaa5fbe5441d1bff9c8"
+    },
+    {
+      "path": "verification/restart3/probes/SectionBaseChangeLiftIterationV1.json",
+      "original_sha256": "25bf5299e2b14b2b5236aeed97d88987cf6959cc9dfa5c84de0d736391e6872a",
+      "published_sha256": "0eef962e087f03b41d1688d09cf6f56cae769306edf64580a054c011d2cc7239",
+      "git_blob": "2259ee975def7d0efdb4a952cc2f31d9667b7109"
+    },
+    {
+      "path": "verification/restart3/probes/SectionBaseChangeLiftIterationV1.log",
+      "original_sha256": "af55f7ab74b54c840474c18e27684e55d18d346e76e5cf6c436621b6573f701e",
+      "published_sha256": "af55f7ab74b54c840474c18e27684e55d18d346e76e5cf6c436621b6573f701e",
+      "git_blob": "1122ac36e0ef311af120e362839184fb8ca2bacb"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeModelCoefficientRestrictionSections.lean",
+      "original_sha256": "359e49595b0254801fb8c3d472b2b4c6c3b589f28f3768fb930184cced456b44",
+      "published_sha256": "359e49595b0254801fb8c3d472b2b4c6c3b589f28f3768fb930184cced456b44",
+      "git_blob": "27fc54b5b5c8db4ace22987c55c776a0c97a369b"
+    },
+    {
+      "path": "verification/restart3/probes/NativeModelCoefficientRestrictionSectionsV1.json",
+      "original_sha256": "8fda4fc423aca50a30e048dfeedc61aceed160feba80faca3f9a95cf54a35cfe",
+      "published_sha256": "a308de6d7e1f55010c2ca4557b1a82ca49f7471ac8dc3cc1219346bf408fd76b",
+      "git_blob": "623e4d72145b8b7688e0b1005943add1dabbe4d5"
+    },
+    {
+      "path": "verification/restart3/probes/NativeModelCoefficientRestrictionSectionsV1.log",
+      "original_sha256": "042314f293f7aee170867fc2ef479b012d2d214c4d5c6083f30985b4bcdda634",
+      "published_sha256": "042314f293f7aee170867fc2ef479b012d2d214c4d5c6083f30985b4bcdda634",
+      "git_blob": "bf33e48bdc65c1fe401c50561687d6b3d033b075"
+    },
+    {
+      "path": "RequestProject/Concrete/GoodLattice.lean",
+      "original_sha256": "0ea1772a0719a973b566ca828e01488668e8482a32b87dd87dae2db5b6694b51",
+      "published_sha256": "0ea1772a0719a973b566ca828e01488668e8482a32b87dd87dae2db5b6694b51",
+      "git_blob": "203f5c26b7eda738f66cf99d00e972ac11801b66"
+    },
+    {
+      "path": "verification/restart3/probes/GoodLatticeNamedImportsV1.json",
+      "original_sha256": "3d19a35bf3bf3a0786e61a13bf1d6a34fa45a41993722e21142e962f8fca5d5e",
+      "published_sha256": "fa07f264a89b426978b555acd40edebe41d46d14dd6d76ae5ea44eb0890ccc0a",
+      "git_blob": "cfe70b47169bfc81d1e4a0e5d7770bac46802ddf"
+    },
+    {
+      "path": "verification/restart3/probes/GoodLatticeNamedImportsV1.log",
+      "original_sha256": "10c0aa6eb145ffe48fbfbbca2e8b25a81d926f8c65887a42e0859d693e215929",
+      "published_sha256": "10c0aa6eb145ffe48fbfbbca2e8b25a81d926f8c65887a42e0859d693e215929",
+      "git_blob": "bdf742f9090064e194f84e7ca5f8290b3c6dae8c"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/GoodLattice.lowered-before-imports.txt",
+      "original_sha256": "552d3acc2c50075057192fb5895fa69cba4fe35bc925267684ec32dfbccd544a",
+      "published_sha256": "552d3acc2c50075057192fb5895fa69cba4fe35bc925267684ec32dfbccd544a",
+      "git_blob": "90cc1b4deaad54672db27ba4c6f35b4ef33783c9"
+    },
+    {
+      "path": "verification/restart3/p0-named-import-provenance/GoodLattice.json",
+      "original_sha256": "3f16f4d0fea6f78fd5068a586f636acfa39c4a3c77a060d76e4e3fb5898b840a",
+      "published_sha256": "3f16f4d0fea6f78fd5068a586f636acfa39c4a3c77a060d76e4e3fb5898b840a",
+      "git_blob": "b366b73b981e5a48874c399ab93dd7064531267a"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RequestProject.Concrete.GoodLattice.1d39746401d5.json",
+      "original_sha256": "200abfa0111d756e4454a0a95257950f15b422bd1f072b58b452a41643575008",
+      "published_sha256": "200abfa0111d756e4454a0a95257950f15b422bd1f072b58b452a41643575008",
+      "git_blob": "2a266880cb0919cf6283d414ddbc82ffe47fd18f"
+    },
+    {
+      "path": "verification/restart3/p0-fixedcap-provenance/RequestProject.Concrete.GoodLattice.1d39746401d5.before.txt",
+      "original_sha256": "1d39746401d5492d4c8fe1c265bed674b251f6fc0e27f4a2868a87f59f9d93c2",
+      "published_sha256": "1d39746401d5492d4c8fe1c265bed674b251f6fc0e27f4a2868a87f59f9d93c2",
+      "git_blob": "ec3479d63d16635371aebf9cdc741206b87d3db5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalNativeCoefficientModelRestriction.lean",
+      "candidate": "verification/restart3/probes/OriginalNativeCoefficientModelRestrictionV1.lean",
+      "receipt": "verification/restart3/probes/OriginalNativeCoefficientModelRestrictionV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SectionBaseChangeLiftIteration.lean",
+      "candidate": "verification/restart3/probes/SectionBaseChangeLiftIterationV1.lean",
+      "receipt": "verification/restart3/probes/SectionBaseChangeLiftIterationV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeModelCoefficientRestrictionSections.lean",
+      "candidate": "verification/restart3/probes/NativeModelCoefficientRestrictionSectionsV1.lean",
+      "receipt": "verification/restart3/probes/NativeModelCoefficientRestrictionSectionsV1.json"
+    },
+    {
+      "source": "RequestProject/Concrete/GoodLattice.lean",
+      "candidate": "verification/restart3/probes/GoodLatticeNamedImportsV1.lean",
+      "receipt": "verification/restart3/probes/GoodLatticeNamedImportsV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "User 2026-10-28 00:26:25 UTC: Approve for all publications; exact repository and branch approved in preceding request."
+}
