@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPointedGroupObjectIso",
+  "module": "RequestProject.Vasiu.OriginalPointedGroupObjectIso",
+  "source_sha256": "de5080cd02d7ee863d81591c7beaab363ebb43f054acbb8294f8b8cb96cae1fe",
+  "exit_code": 0,
+  "elapsed_seconds": 34.125368198001524,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPointedGroupObjectIso.olean",
+    "RequestProject/Vasiu/OriginalPointedGroupObjectIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPointedGroupObjectIso.log"
+}
