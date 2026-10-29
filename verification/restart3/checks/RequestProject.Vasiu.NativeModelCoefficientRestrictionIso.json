@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeModelCoefficientRestrictionIso",
+  "module": "RequestProject.Vasiu.NativeModelCoefficientRestrictionIso",
+  "source_sha256": "2a48ae0b0f8845b215823957c7f78df48ae843f47172657641a81a83c28f946a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.149572000009357,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeModelCoefficientRestrictionIso.olean",
+    "RequestProject/Vasiu/NativeModelCoefficientRestrictionIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeModelCoefficientRestrictionIso.log"
+}
