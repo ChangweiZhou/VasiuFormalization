@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DrinfeldMatrixSectionArithmetic",
+  "module": "RequestProject.Vasiu.DrinfeldMatrixSectionArithmetic",
+  "source_sha256": "69b39abfd1e329999a2138f537735c11cf41ee1c31f2e72ade1cbf09ee8a6f76",
+  "exit_code": 0,
+  "elapsed_seconds": 4.1719688680022955,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.olean",
+    "RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixSectionArithmetic.log"
+}

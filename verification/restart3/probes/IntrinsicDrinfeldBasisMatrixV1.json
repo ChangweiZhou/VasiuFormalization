@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicDrinfeldBasisMatrixV1",
+  "source_sha256": "d6f1ef042ce8be411307c58081c91b47f5db4069ee2c8539add88849bc910ba9",
+  "exit_code": 0,
+  "elapsed_seconds": 4.511111589992652,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicDrinfeldBasisMatrixV1.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicDrinfeldBasisMatrixV1.log"
+}

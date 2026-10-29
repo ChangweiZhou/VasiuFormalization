@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 750,
+  "parent_commit": "1c7c7b07f55a0e0619b37a9b3b7e03dda78f5637",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE751.md",
+      "original_sha256": "beb7fe6d980c0434197701d3dbb2549b3ee0ce0d4d0f472e91ea49a0b27f8529",
+      "published_sha256": "beb7fe6d980c0434197701d3dbb2549b3ee0ce0d4d0f472e91ea49a0b27f8529",
+      "git_blob": "02bf86b1726092be62c200d336f5b0a7949a5fe7"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldMatrixPairIndex.lean",
+      "original_sha256": "781bf7ef62a0f6f590a2e9110b9fbbc120601d6806c860100c7775f1517bea2d",
+      "published_sha256": "781bf7ef62a0f6f590a2e9110b9fbbc120601d6806c860100c7775f1517bea2d",
+      "git_blob": "feee72a224d0f57c1426b34151b5c5bf49ed0af3"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixPairIndexV2.json",
+      "original_sha256": "7016d27cfbb85bcb5a7f855c67372c4a922eabf8c477a84175febdb76f673d8b",
+      "published_sha256": "5999d22d5f1f51a3ecfbfd31c273b07231d3b4d5938c0ac0b9e4883dfc214ade",
+      "git_blob": "77c027775cd28705e332992893ea688720f911ac"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixPairIndexV2.log",
+      "original_sha256": "e14f3887828b289fc12aaf6061afb5dd12f73d7433da6d2183d4bac5abae87e9",
+      "published_sha256": "e14f3887828b289fc12aaf6061afb5dd12f73d7433da6d2183d4bac5abae87e9",
+      "git_blob": "7911a6e6858fb2bfcc911792027023c64bb32d1b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixPairIndex.json",
+      "original_sha256": "0c58ebbc081441f3d90c0779dead91ae91444626abe0f7bda0bfb3be8293446b",
+      "published_sha256": "96dc7535fe7d977f7a356470016efbd0fed5aedd252987cff03cac7603415ce2",
+      "git_blob": "ab6eccdc46ecab9ba9fb0471fbcef856f866fefe"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixPairIndex.log",
+      "original_sha256": "4b730a345d7d2098ea2b5161e728b744cab51df05add696075c860a877b0a646",
+      "published_sha256": "4b730a345d7d2098ea2b5161e728b744cab51df05add696075c860a877b0a646",
+      "git_blob": "9a646276b9207ba8334c51edaa24fa10c61bc513"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.lean",
+      "original_sha256": "69b39abfd1e329999a2138f537735c11cf41ee1c31f2e72ade1cbf09ee8a6f76",
+      "published_sha256": "69b39abfd1e329999a2138f537735c11cf41ee1c31f2e72ade1cbf09ee8a6f76",
+      "git_blob": "bd2749d73e5b3c0190a7c1e26ab0ddb817a88864"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixSectionArithmeticV1.json",
+      "original_sha256": "b6cfecbec5de1b2bfa6acb67195504c5592fd857071b53ef8930c4b964f8ed2b",
+      "published_sha256": "6650597ab217132c725c57d8668e415182810aebed2fce7c67a9e5b5d1e90a08",
+      "git_blob": "848ba66b5e21875f8df258d7c0ebb89948bfe7c1"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixSectionArithmeticV1.log",
+      "original_sha256": "91a3538c16f8daea854dfa16fd259d4da3494a141a05d9cd3b4c684ecc4dfa44",
+      "published_sha256": "91a3538c16f8daea854dfa16fd259d4da3494a141a05d9cd3b4c684ecc4dfa44",
+      "git_blob": "0da3b0859eeebef2d7d29a0bf4df6573020b0716"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixSectionArithmetic.json",
+      "original_sha256": "af2bd227a8bb807f8ff9c78db623d7dd8fa6d1baed2cb298f5e8a5edbf7e9272",
+      "published_sha256": "1df4dc5b1bf9fd43112dcb28b3bca4221eceda422f665f76a5712a6bae6b7e99",
+      "git_blob": "3ab6e40df975c9b401f25c518f5e3e35689f1242"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixSectionArithmetic.log",
+      "original_sha256": "91a3538c16f8daea854dfa16fd259d4da3494a141a05d9cd3b4c684ecc4dfa44",
+      "published_sha256": "91a3538c16f8daea854dfa16fd259d4da3494a141a05d9cd3b4c684ecc4dfa44",
+      "git_blob": "0da3b0859eeebef2d7d29a0bf4df6573020b0716"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntrinsicDrinfeldBasisMatrix.lean",
+      "original_sha256": "d6f1ef042ce8be411307c58081c91b47f5db4069ee2c8539add88849bc910ba9",
+      "published_sha256": "d6f1ef042ce8be411307c58081c91b47f5db4069ee2c8539add88849bc910ba9",
+      "git_blob": "feb3c6637bd7ac1278e0645d95d401474c3170ab"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldBasisMatrixV1.json",
+      "original_sha256": "dcc51373347b0e2a5d519ce53b582b82a6472763c3ff7ddbdf0122ef38399c73",
+      "published_sha256": "7e9f6a709a6754f6bf1578ac5f415998fb17172f96c6f3daff170f275cffa807",
+      "git_blob": "8d87d0b6aaa5d2ce57fc7fad5b75856f888fba61"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldBasisMatrixV1.log",
+      "original_sha256": "903ccc8f779bc8488657f0ba17094533ccdf01466395ce37b5e8ee1500e81cf4",
+      "published_sha256": "903ccc8f779bc8488657f0ba17094533ccdf01466395ce37b5e8ee1500e81cf4",
+      "git_blob": "313a21710030676b0bef79b2dd4005023d71e789"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicDrinfeldBasisMatrix.json",
+      "original_sha256": "40d476942f9aeaab71ba3ed38f01f03d0b050737968593189a8dde9c81cbe8ce",
+      "published_sha256": "106a250b854cb33369ed329792309deba592e8794d7bf6f5669f0126081bcdb5",
+      "git_blob": "497dc5cbe81d4884d7a2336a4264c5767c502f0d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicDrinfeldBasisMatrix.log",
+      "original_sha256": "903ccc8f779bc8488657f0ba17094533ccdf01466395ce37b5e8ee1500e81cf4",
+      "published_sha256": "903ccc8f779bc8488657f0ba17094533ccdf01466395ce37b5e8ee1500e81cf4",
+      "git_blob": "313a21710030676b0bef79b2dd4005023d71e789"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DrinfeldMatrixPairIndex.lean",
+      "candidate": "verification/restart3/probes/DrinfeldMatrixPairIndexV2.lean",
+      "receipt": "verification/restart3/probes/DrinfeldMatrixPairIndexV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.lean",
+      "candidate": "verification/restart3/probes/DrinfeldMatrixSectionArithmeticV1.lean",
+      "receipt": "verification/restart3/probes/DrinfeldMatrixSectionArithmeticV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntrinsicDrinfeldBasisMatrix.lean",
+      "candidate": "verification/restart3/probes/IntrinsicDrinfeldBasisMatrixV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicDrinfeldBasisMatrixV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
