@@ -1,0 +1,4 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/AffineCofilteredLimitSurjective.lean:20:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'VasiuICM.affineCofilteredLimit_base_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]

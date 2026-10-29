@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalPrescribedLimitCoefficientComparisonV3",
+  "source_sha256": "1c1ee58535c0904b5cf22ddef16750b256a015cf07523aafa977fa9530533cf9",
+  "exit_code": 0,
+  "elapsed_seconds": 36.11013662800542,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalPrescribedLimitCoefficientComparisonV3.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalPrescribedLimitCoefficientComparisonV3.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AffineCofilteredLimitSurjective",
+  "module": "RequestProject.Vasiu.AffineCofilteredLimitSurjective",
+  "source_sha256": "8d0c4f072276d1ce3374a47e049bbfe21ef28aa2d88baabad8739b81acd4eb38",
+  "exit_code": 0,
+  "elapsed_seconds": 6.403989712009206,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineCofilteredLimitSurjective.olean",
+    "RequestProject/Vasiu/AffineCofilteredLimitSurjective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AffineCofilteredLimitSurjective.log"
+}
