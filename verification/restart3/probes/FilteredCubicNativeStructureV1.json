@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FilteredCubicNativeStructureV1",
+  "source_sha256": "de9abd34e440fd8985cabfb7c2249ea07f941aff3abb689743dc19e2ccf38576",
+  "exit_code": 0,
+  "elapsed_seconds": 10.581108236001455,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FilteredCubicNativeStructureV1.lean"
+  ],
+  "log": "verification/restart3/probes/FilteredCubicNativeStructureV1.log"
+}
