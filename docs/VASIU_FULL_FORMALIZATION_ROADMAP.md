@@ -1,5 +1,15 @@
 # Vasiu formalization roadmap
 
+## Arbitrary-base positive H0 and local pointed elliptic models (2026-10-29)
+
+The original relative-dimension-one abelian family now has, over **any base scheme**, local free trivializations of its positive identity-divisor pushforward of order n+1 with exact finite index ULift(Fin(n+1)). Its literal canonical pushforward base-change morphism is an isomorphism for every target scheme and morphism. The actual divisor comparison preserves the effective unit and the pure-section formula. No source or target noetherianity, reducedness, base flatness, or supplied-model premise remains. These are positive-order H0 results, not an assertion about all higher cohomology.
+
+Every base point also has an actual affine open-immersion neighborhood on which the **direct original base-changed family** is isomorphic over the base to a homogeneous filtered Weierstrass cubic. The original identity maps to the native infinity section; the same coefficients have native IsElliptic and hence unit discriminant. The proof produces its noetherian pointed abelian model, proves that model's geometric connectedness, constructs actual global cubic scalar-basechange isomorphisms, and retains infinity compatibility. No scalar-basechange producer is left as a premise of the final theorem.
+
+Checked endpoints are `exists_identityDivisor_positive_local_trivialization_arbitrary_scheme`, `identityDivisor_positive_canonicalBaseChange_isIso_arbitrarySource`, `exists_identityDivisor_positive_relative_comparison_arbitrarySource`, and `exists_local_pointed_elliptic_model_arbitrarySource`. Exact focused receipts and scope notes are M373–M374 and M381; M381 is verified remote at `d94da3e1fe3dcc8f30dcf3f7eeff5ec2f34293f8`. All use unchanged compiler limits and only standard axioms. Historical sections below describing these specific gates as open are superseded by this section.
+
+**Remaining original scope:** these are local pointed scheme models, not a single global equation and not yet a comparison of the original group law with a separately defined cubic group law. The next modular consumer must still attach the actual intrinsic marking, supply the exact local marked-presentation/restriction interfaces, and realize the needed family-isomorphism descent. The independent canonical generic Shimura identification, healthy-regular extension and corrected full-tower EP remain separate. Relative dimension one does not discharge a general-dimensional abelian isogeny theorem. M1 and Target M are not claimed complete. Full EP belongs to the inverse limit; finite quotients retain only the specified extensible-pair statement.
+
 ## Actual invariant residue on principal-parts pushforward sections (2026-10-11)
 
 The original identity chart now retains one and the same regular affine parameter through its split augmentation, the original identity stalk, and the actual Taylor homomorphism. Repeated division, Taylor coefficients, and the full Taylor map commute with augmentation-preserving algebra maps carrying that regular parameter to its regular image.
@@ -1466,3 +1476,4 @@ family presentations and descent, the independent canonical generic tower
 with its prescribed action, and healthy-regular extension remain open.
 The source-faithful full/finite distinction and counterexample guards are
 preserved. M1 and Target M remain open.
+
