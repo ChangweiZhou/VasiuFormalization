@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LiftedEtaleFaithfullyFlatCoverV3",
+  "source_sha256": "d18c1dc956a3c00ae9f896046c6fe359b9608bc9f23c8ba865733c65764c739d",
+  "exit_code": 0,
+  "elapsed_seconds": 7.999780765007017,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LiftedEtaleFaithfullyFlatCoverV3.lean"
+  ],
+  "log": "verification/restart3/probes/LiftedEtaleFaithfullyFlatCoverV3.log"
+}

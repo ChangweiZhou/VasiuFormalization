@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SquareZeroFaithfullyFlatReflectionV3",
+  "source_sha256": "fa100627f0872f9d9f2ad53aa4811fa5b2cc0d4ef0bbbb107e801c3796ff5d9c",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8639335139887407,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SquareZeroFaithfullyFlatReflectionV3.lean"
+  ],
+  "log": "verification/restart3/probes/SquareZeroFaithfullyFlatReflectionV3.log"
+}

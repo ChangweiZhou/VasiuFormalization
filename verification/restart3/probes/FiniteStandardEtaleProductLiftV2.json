@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteStandardEtaleProductLiftV2",
+  "source_sha256": "d6c414b167130777751da203d9fd0208fb067b73ab4b0cd920c38e61afc6fdf3",
+  "exit_code": 0,
+  "elapsed_seconds": 5.990261558996281,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteStandardEtaleProductLiftV2.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteStandardEtaleProductLiftV2.log"
+}
