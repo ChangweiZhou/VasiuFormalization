@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OuterWeightedKernelMatrix",
+  "module": "RequestProject.Vasiu.OuterWeightedKernelMatrix",
+  "source_sha256": "e5e3a77ab20b9152e4b971abe1792479d124766062ca4214316e997ceda8cea3",
+  "exit_code": 0,
+  "elapsed_seconds": 2.2563594700186513,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OuterWeightedKernelMatrix.olean",
+    "RequestProject/Vasiu/OuterWeightedKernelMatrix.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OuterWeightedKernelMatrix.log"
+}
