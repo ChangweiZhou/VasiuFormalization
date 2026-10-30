@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1026,
+  "parent_commit": "7b0d0092c84ef0c46142d719d8ed02b5fddf1daa",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1027.md",
+      "original_sha256": "65153dd9f6462429d9eddfb1ab4646ffe9d9e5e0d8a44f1acea3ec0a5f7f81df",
+      "published_sha256": "65153dd9f6462429d9eddfb1ab4646ffe9d9e5e0d8a44f1acea3ec0a5f7f81df",
+      "git_blob": "df5602b257136621b727ee503f2c1957696c3d19"
+    },
+    {
+      "path": "RequestProject/Vasiu/GeneralLinearTwoUpperTriangularInverse.lean",
+      "original_sha256": "9565930dec7c61c288914dfdb1ec253e8054a43ce114131afcde23b45ca16633",
+      "published_sha256": "9565930dec7c61c288914dfdb1ec253e8054a43ce114131afcde23b45ca16633",
+      "git_blob": "ed328604b60557eecdf88c451586236c56f616e2"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearTwoUpperTriangularInverseV1.json",
+      "original_sha256": "cd7df41925275af5d7b70600067802ce7e9fbb8dc0070ea0dac6b1de67c79334",
+      "published_sha256": "3b3d6196d59739b07b46ecc3c3fd298614509ccb4aed55fa25e471a340e9e874",
+      "git_blob": "b8f5579c4f40336c534535eb1baeec9d8a368052"
+    },
+    {
+      "path": "verification/restart3/probes/GeneralLinearTwoUpperTriangularInverseV1.log",
+      "original_sha256": "633b94e5c04ee097055c1ab0613f6eae9b78b091c128d4470ec79a33d57bc51f",
+      "published_sha256": "633b94e5c04ee097055c1ab0613f6eae9b78b091c128d4470ec79a33d57bc51f",
+      "git_blob": "979f1454b0edbaf99a67ffe77124fba8cfca8d7a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeneralLinearTwoUpperTriangularInverse.json",
+      "original_sha256": "a81ac44e31b6353d9edee5c59ecc557df9604d378c22dd7f27cf91f9f810d1a5",
+      "published_sha256": "9438e34f8876dfb58370b1b7c8cddc33cbc6a9c1b7ae165850d4cb4238c7a416",
+      "git_blob": "d28b9a6d91bd38d71b58fcfaa7ef150bb75b5116"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GeneralLinearTwoUpperTriangularInverse.log",
+      "original_sha256": "633b94e5c04ee097055c1ab0613f6eae9b78b091c128d4470ec79a33d57bc51f",
+      "published_sha256": "633b94e5c04ee097055c1ab0613f6eae9b78b091c128d4470ec79a33d57bc51f",
+      "git_blob": "979f1454b0edbaf99a67ffe77124fba8cfca8d7a"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldUpperTriangularGeneratorPowers.lean",
+      "original_sha256": "92ea399829960ab6450f9f36f57301b90e9f773fac3f821b315224576cacba26",
+      "published_sha256": "92ea399829960ab6450f9f36f57301b90e9f773fac3f821b315224576cacba26",
+      "git_blob": "3c3b05eba6640cc301f6245bd1e95072d08a4637"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldUpperTriangularGeneratorPowersV1.json",
+      "original_sha256": "f3b3d9db234df290bbb0b60379d3f1a1919b3bc9df36077422c774dfba3a4981",
+      "published_sha256": "00cd6822669094c474e9786a93e91cdfc2c42d0e6ee28dd13d73956d8d1b1c12",
+      "git_blob": "39471707562dff88a52849c082b14a4537a424f8"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldUpperTriangularGeneratorPowersV1.log",
+      "original_sha256": "165de4f1f5f6643fff5b539f0cd6ad022dec3c54276062d04728b754f7d9abec",
+      "published_sha256": "165de4f1f5f6643fff5b539f0cd6ad022dec3c54276062d04728b754f7d9abec",
+      "git_blob": "d6785282364773c0a5dc0a8fff61c72f0b225187"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldUpperTriangularGeneratorPowers.json",
+      "original_sha256": "b3b4ae2cd1b755003f2f47cd9be9c3148216953578a6fc263562025b35787ec7",
+      "published_sha256": "c5fa32ae332f1c81a9079c9f435f819e0ac91ead8b32f6afddbbf513cf61cbcd",
+      "git_blob": "bd0c0044464a11293f601a8b340645bd4a5df463"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldUpperTriangularGeneratorPowers.log",
+      "original_sha256": "efb894c4f03a0c1b879862d1fa5ecdd13c8d9b444d8efb059141b3ab84faf95f",
+      "published_sha256": "efb894c4f03a0c1b879862d1fa5ecdd13c8d9b444d8efb059141b3ab84faf95f",
+      "git_blob": "20b88ea20974202e7dd0cfc6e3419fc05ba2912d"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/GeneralLinearTwoUpperTriangularInverse.lean",
+      "candidate": "verification/restart3/probes/GeneralLinearTwoUpperTriangularInverseV1.lean",
+      "receipt": "verification/restart3/probes/GeneralLinearTwoUpperTriangularInverseV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/DrinfeldUpperTriangularGeneratorPowers.lean",
+      "candidate": "verification/restart3/probes/DrinfeldUpperTriangularGeneratorPowersV1.lean",
+      "receipt": "verification/restart3/probes/DrinfeldUpperTriangularGeneratorPowersV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
