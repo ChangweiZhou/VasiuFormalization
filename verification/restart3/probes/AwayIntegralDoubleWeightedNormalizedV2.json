@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralDoubleWeightedNormalizedV2",
+  "source_sha256": "9c8b17e046e3e7da8959689b96c42dfc1b53461fa0d13263839ebc6a0d3de703",
+  "exit_code": 0,
+  "elapsed_seconds": 40.65659241899266,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralDoubleWeightedNormalizedV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralDoubleWeightedNormalizedV2.log"
+}

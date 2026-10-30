@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DoubleWeightedEqualModulusTransportV1",
+  "source_sha256": "0b81fa9521a20651a6c5c9b0c0f6561eea6272c5826a1c5fc27b80616a56fe4c",
+  "exit_code": 0,
+  "elapsed_seconds": 4.118165507010417,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DoubleWeightedEqualModulusTransportV1.lean"
+  ],
+  "log": "verification/restart3/probes/DoubleWeightedEqualModulusTransportV1.log"
+}
