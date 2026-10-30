@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicNestedStageSecondTransport",
+  "module": "RequestProject.Vasiu.OriginalCyclicNestedStageSecondTransport",
+  "source_sha256": "045935b94fcf954c4cc7a06333e8ffd88c13f1bfbae792829cb2d8c8651aba30",
+  "exit_code": 0,
+  "elapsed_seconds": 23.9870172200026,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicNestedStageSecondTransport.olean",
+    "RequestProject/Vasiu/OriginalCyclicNestedStageSecondTransport.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicNestedStageSecondTransport.log"
+}
