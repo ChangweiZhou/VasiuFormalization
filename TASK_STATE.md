@@ -1,5 +1,16 @@
 # Active task state
 
+## Checked scope update: original outgoing cyclic maps and native group base change (2026-10-30, M921–M934)
+
+A single original full d·(3N) intrinsic basis now produces the SAME cyclic quotient's full-three marked family, its NEW ground-algebra classifier and marked comparison, together with the full 3N basis on that same quotient (M921, commit `96ef53d8232ea6979d6adedc7f883a520580994d`). The lower basis, chosen-generator alignment, target model, torsion étaleness, kernel and coverage are produced, not supplied. The original elliptic cubic, explicit Noetherian coefficient ring, unit/bound hypotheses and Type 0 scope remain.
+
+Applying this to the literal original finite stage D_j, with j=d·(3N) and i=3N, produces the actual cyclic outgoing scheme morphism from D_j to D_i (M930, commit `b1c43e68c0dee6d915128dd3358cfc05d70e52e8`). Its named map has exact generator equations and the genuine ORIGINAL ground-ring square (M932, commit `ce97039356b2174bbdcd5e6b4b0cdc519a385169`). The classifier/coefficient map is NEW: this is not asserted to be linear over the old coordinate-ring structure. No target, classifier, compatible lower model or alignment is an extra input. Finite-stage Noetherianity is derived from the original ground assumptions, not assigned to the inverse-limit ring.
+
+The SAME cyclic quotient now commutes with arbitrary coefficient base change by an actual native group isomorphism, using the original quotient group's native baseChange structure (M934, commit `5ea08a4ac344f702e54c3b729c331a017e7c2e95`). The quotient, structural, zero, multiplication and original-section readbacks are derived; no comparison or group-compatibility premise is supplied. No flatness or Noetherianity of the coefficient map is required for this base-change result. It does not identify a replacement group or silently change the scalar action.
+
+**Remaining scope:** varying-source/level coherence for the outgoing maps, the full nonintegral adelic action, independent generic/source identifications, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain separate. The Noetherian hypothesis of the target abelian/marked-classifier construction is not removed by the unrestricted coefficient base-change comparison. No infinite-base smoothness, finite-level extension property, M1 completion or Target M completion is claimed. Only the specific outgoing-map and native quotient base-change gates above are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: original lifting and actual Noetherian cyclic abelian quotient (2026-10-30, M900–M905)
 
 The original global square-zero test-lifting theorem is now checked (M900, commit `4075a48167c9521271ee83fc48ad2945a6ca4874`). Given finite presentation of R→B, an étale faithfully flat B→A and smooth R→A, it produces the lift of the original test map B→C/I. The étale faithfully flat cover, local lift, actual overlap cocycle, Hom-Amitsur correction and descent are constructed internally. No target smoothness, projective cotangent module, pre-existing B→C action or supplied correction is assumed.
