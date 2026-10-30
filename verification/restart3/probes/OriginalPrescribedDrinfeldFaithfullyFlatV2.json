@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldFaithfullyFlatV2",
+  "source_sha256": "0f84b6c5760798832d19f7158b66ddb2dc90445e07fcaf0eee57552587bcceae",
+  "exit_code": 0,
+  "elapsed_seconds": 43.22924515401246,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldFaithfullyFlatV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldFaithfullyFlatV2.log"
+}
