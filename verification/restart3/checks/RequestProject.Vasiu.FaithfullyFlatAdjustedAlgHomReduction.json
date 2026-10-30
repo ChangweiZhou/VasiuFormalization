@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FaithfullyFlatAdjustedAlgHomReduction",
+  "module": "RequestProject.Vasiu.FaithfullyFlatAdjustedAlgHomReduction",
+  "source_sha256": "5caf78b31c231caddd5c38dfe338741d023c044b4296c5c97b9eb7d3f0ee70e3",
+  "exit_code": 0,
+  "elapsed_seconds": 5.770984692993807,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FaithfullyFlatAdjustedAlgHomReduction.olean",
+    "RequestProject/Vasiu/FaithfullyFlatAdjustedAlgHomReduction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FaithfullyFlatAdjustedAlgHomReduction.log"
+}
