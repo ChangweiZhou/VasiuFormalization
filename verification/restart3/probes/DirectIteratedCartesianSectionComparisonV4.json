@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DirectIteratedCartesianSectionComparisonV4",
+  "source_sha256": "40631eea81e75aef2baa2a78b17126b5c92233be85614e8a75a31ec7483f587c",
+  "exit_code": 0,
+  "elapsed_seconds": 6.272300733980956,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DirectIteratedCartesianSectionComparisonV4.lean"
+  ],
+  "log": "verification/restart3/probes/DirectIteratedCartesianSectionComparisonV4.log"
+}

@@ -1,0 +1,11 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/DirectIteratedCartesianSectionComparisonV4.lean:43:8: warning: This simp argument is unused:
+  sectionBaseChangeLift_fst_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵p̵u̵l̵l̵b̵a̵c̵k̵.̵c̵o̵n̵d̵i̵t̵i̵o̵n̵,̵d̵i̵r̵e̵c̵t̵I̵t̵e̵r̵a̵t̵e̵d̵C̵a̵r̵t̵e̵s̵i̵a̵n̵I̵s̵o̵_̵s̵n̵d̵_̵a̵s̵s̵o̵c̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵s̵e̵c̵t̵i̵o̵n̵B̵a̵s̵e̵C̵h̵a̵n̵g̵e̵L̵i̵f̵t̵_̵f̵s̵t̵_̵a̵s̵s̵o̵c̵]̵[̲C̲a̲t̲e̲g̲o̲r̲y̲.̲a̲s̲s̲o̲c̲,̲ ̲p̲u̲l̲l̲b̲a̲c̲k̲.̲c̲o̲n̲d̲i̲t̲i̲o̲n̲,̲ ̲d̲i̲r̲e̲c̲t̲I̲t̲e̲r̲a̲t̲e̲d̲C̲a̲r̲t̲e̲s̲i̲a̲n̲I̲s̲o̲_̲s̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.directIteratedCartesianIso_fst_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.directIteratedCartesianIso_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.directIteratedCartesianIso_section' depends on axioms: [propext, Classical.choice, Quot.sound]
