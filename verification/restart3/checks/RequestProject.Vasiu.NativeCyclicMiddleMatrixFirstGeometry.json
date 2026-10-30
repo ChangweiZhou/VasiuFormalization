@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicMiddleMatrixFirstGeometry",
+  "module": "RequestProject.Vasiu.NativeCyclicMiddleMatrixFirstGeometry",
+  "source_sha256": "ef1eb0319d7bdf25a5af68544b8b4038301b5156969799504967a0084d4ddd9d",
+  "exit_code": 0,
+  "elapsed_seconds": 32.85670369700529,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicMiddleMatrixFirstGeometry.olean",
+    "RequestProject/Vasiu/NativeCyclicMiddleMatrixFirstGeometry.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixFirstGeometry.log"
+}
