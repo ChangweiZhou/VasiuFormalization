@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCompatibleKernelActionCompositionReadbackV2",
+  "source_sha256": "7918c04d160caedc0f5a0f971b5748f8ba9c5629a935503026f2bd056d4043fd",
+  "exit_code": 0,
+  "elapsed_seconds": 8.11784038299811,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCompatibleKernelActionCompositionReadbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCompatibleKernelActionCompositionReadbackV2.log"
+}
