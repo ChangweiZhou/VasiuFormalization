@@ -1,0 +1,171 @@
+{
+  "status": "checked; publication authorized",
+  "parent_milestone": 1104,
+  "parent_commit": "81ee4f4e99bfda6c5143e9b85c824fd6eeaf91e0",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1105.md",
+      "original_sha256": "85075b23952378e34b9efbd4903ed0e5221526634d7b508c3c60202faae64aae",
+      "published_sha256": "85075b23952378e34b9efbd4903ed0e5221526634d7b508c3c60202faae64aae",
+      "git_blob": "6f6aa6f993566c7156cda4c9851bb156c59ebafd"
+    },
+    {
+      "path": "RequestProject/Vasiu/GroupDoubleCosetIntertwining.lean",
+      "original_sha256": "947ac45bffdc4d39d0508f69031df80d934b233ba10f138607a89bc1f0782ae2",
+      "published_sha256": "947ac45bffdc4d39d0508f69031df80d934b233ba10f138607a89bc1f0782ae2",
+      "git_blob": "15a22bd0bb59a7dfe6f8f3e2fc854001566abc88"
+    },
+    {
+      "path": "verification/restart3/probes/GroupDoubleCosetIntertwiningV2.json",
+      "original_sha256": "30ae92cbc1127b8ce23ed2c8258d95fb19485ccfa9cef509641fbcd25bd48a14",
+      "published_sha256": "cd938ea8aae100701a251de8ab9d29ffe81e91ae319eea446d2a6e7c42d87a75",
+      "git_blob": "dddc5472548351cbb6e3d4d6798ab6ac80a2d7a4"
+    },
+    {
+      "path": "verification/restart3/probes/GroupDoubleCosetIntertwiningV2.log",
+      "original_sha256": "30993ec436cb160c6a76e9b3ff65be4c91fac3a9d148cd9d95d345021b0f1c60",
+      "published_sha256": "30993ec436cb160c6a76e9b3ff65be4c91fac3a9d148cd9d95d345021b0f1c60",
+      "git_blob": "2791bae34d45c3469d3e9a910293afb98d69573c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GroupDoubleCosetIntertwining.json",
+      "original_sha256": "d8c06680deaf8965d7a84aa07ceb961ec6d2c825b10e79751186ccb006662d6d",
+      "published_sha256": "727cb3a1c7c970755da845cb9288ece9d29bcfe9ca0671c0f1ce1d44444df7a3",
+      "git_blob": "01027744239afa675223a2b107f7cf5f659bfea1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.GroupDoubleCosetIntertwining.log",
+      "original_sha256": "30993ec436cb160c6a76e9b3ff65be4c91fac3a9d148cd9d95d345021b0f1c60",
+      "published_sha256": "30993ec436cb160c6a76e9b3ff65be4c91fac3a9d148cd9d95d345021b0f1c60",
+      "git_blob": "2791bae34d45c3469d3e9a910293afb98d69573c"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayIntegralCyclicDoubleCoset.lean",
+      "original_sha256": "b2bcb5186ec1c8b4626efc50b78bd8e4974f8c3c4a7351eb22c7c01929a9ffa3",
+      "published_sha256": "b2bcb5186ec1c8b4626efc50b78bd8e4974f8c3c4a7351eb22c7c01929a9ffa3",
+      "git_blob": "83b83f576c025177e36f95a2421adbfe75443700"
+    },
+    {
+      "path": "verification/restart3/probes/AwayIntegralCyclicDoubleCosetV4.json",
+      "original_sha256": "1c90af1152a4285b7261ac9a2563a52db4264a1f6dd2a4000661380daf0e252b",
+      "published_sha256": "3450425740efe62f70ae05fd376de4e06325d034d7d69dadabf210a7c2905319",
+      "git_blob": "1c9ef37f682b5f5a16c95ddc01b727fc87fad005"
+    },
+    {
+      "path": "verification/restart3/probes/AwayIntegralCyclicDoubleCosetV4.log",
+      "original_sha256": "c79ee35b5cf65dd97024564074771552b53e447775df2b77eb2ec543d43e8a2a",
+      "published_sha256": "c79ee35b5cf65dd97024564074771552b53e447775df2b77eb2ec543d43e8a2a",
+      "git_blob": "4be664dea212c6434212ef055ca8064243e0a234"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralCyclicDoubleCoset.json",
+      "original_sha256": "b0e86ff6a9245047d0b7fe51950252a37dfd09a0da90b1ded299e01dcc7891c0",
+      "published_sha256": "047b5bd9ae2b1ad6bf9800d83dde4a34200c5f7974896ace4b2d6e112e5d5aa0",
+      "git_blob": "1a8eafb0f3704a5a4d009d3b63ec877a759cdf43"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralCyclicDoubleCoset.log",
+      "original_sha256": "5eff6793fee1813c4abd9f865e035b53b7418eae4c0a9c7012a0ea78440e0c7c",
+      "published_sha256": "5eff6793fee1813c4abd9f865e035b53b7418eae4c0a9c7012a0ea78440e0c7c",
+      "git_blob": "744cd908f729b6cb85085fac62eb67c1d16ee4f3"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayIntegralCyclicScalarWord.lean",
+      "original_sha256": "605a7913e8edd3936dcd057f177064af574a810f6041c5f1861c6f63c1585b71",
+      "published_sha256": "605a7913e8edd3936dcd057f177064af574a810f6041c5f1861c6f63c1585b71",
+      "git_blob": "5be2ec5099811402171bf84fcebadcf89c1cda70"
+    },
+    {
+      "path": "verification/restart3/probes/AwayIntegralCyclicScalarWordV2.json",
+      "original_sha256": "17ecb2449bb5c71146ce35de0bc7ad67ace78a3d581b9dd2a516fc3466868c3f",
+      "published_sha256": "c8f43fcfddab16fa1baca14335f5fe1efc84c87c04c10c91667fcebc201bcca3",
+      "git_blob": "99d5644cb363daca780980d5a0ebe30206685cbf"
+    },
+    {
+      "path": "verification/restart3/probes/AwayIntegralCyclicScalarWordV2.log",
+      "original_sha256": "2e10f1a332141294efa4b1d512b9b8650b927bf337caaebd537848e26147630a",
+      "published_sha256": "2e10f1a332141294efa4b1d512b9b8650b927bf337caaebd537848e26147630a",
+      "git_blob": "f4da50f6163197b5155ca0899c34b669ecb65367"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayIntegralMatrixLevelEquiv.lean",
+      "original_sha256": "a8bbc33d4fb04f477428d45f1b0ba9ff4bb56876d1208e10af09e89cdf1ef4d4",
+      "published_sha256": "a8bbc33d4fb04f477428d45f1b0ba9ff4bb56876d1208e10af09e89cdf1ef4d4",
+      "git_blob": "603b815b9499b0c5a6338158ebfb5de5773ed670"
+    },
+    {
+      "path": "verification/restart3/probes/AwayIntegralMatrixLevelEquivV1.json",
+      "original_sha256": "6ba75d594bc57608c41de7cfc7f99ded9847fc41d9a23757bbac1aa70c2e507f",
+      "published_sha256": "70e60bf2ce382859535262505bac9eefd8a14581273fc86b73a39a38f795eeb2",
+      "git_blob": "7707388b22d48eac9eafa32e51165cce6cdb7621"
+    },
+    {
+      "path": "verification/restart3/probes/AwayIntegralMatrixLevelEquivV1.log",
+      "original_sha256": "dc83b9be9b58ba4bf21189596faf6eac2fb117c43d26949d6517951c6229ce86",
+      "published_sha256": "dc83b9be9b58ba4bf21189596faf6eac2fb117c43d26949d6517951c6229ce86",
+      "git_blob": "8dc5e6a5fae59904397912017b5022f8a5052968"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralMatrixLevelEquiv.json",
+      "original_sha256": "8997caf5d05b729ea1a69cdb7d642fd95cae01785d0426ce85a2f26aaeb0060d",
+      "published_sha256": "86639ed4b9f7b7b84a20fa1b3e78eaf26a346629407cffa808532fa6e9719236",
+      "git_blob": "b6131bf3b8ee4244aad9aeb2fd3a8067382ee512"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralMatrixLevelEquiv.log",
+      "original_sha256": "dc83b9be9b58ba4bf21189596faf6eac2fb117c43d26949d6517951c6229ce86",
+      "published_sha256": "dc83b9be9b58ba4bf21189596faf6eac2fb117c43d26949d6517951c6229ce86",
+      "git_blob": "8dc5e6a5fae59904397912017b5022f8a5052968"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayRepresentedRationalDiagonalFactorization.lean",
+      "original_sha256": "8243d4d373b568c502b3d6517bf892c719a1da598ea1c7a48fd90e4f66471b8f",
+      "published_sha256": "8243d4d373b568c502b3d6517bf892c719a1da598ea1c7a48fd90e4f66471b8f",
+      "git_blob": "4bc3f50a7ff23b85e3df93a061a8a8e30a587646"
+    },
+    {
+      "path": "verification/restart3/probes/AwayRepresentedRationalDiagonalFactorizationV1.json",
+      "original_sha256": "0299a70c5b921abae322da62d7e8871efaa27b97b54833ef39396f3a2ec5ea3b",
+      "published_sha256": "ab00342368da11285b87f60893ac2618550f400fd825b20476c99c0ab2526937",
+      "git_blob": "d993d6df1caa2c295e326ddd5476fd262f907c5f"
+    },
+    {
+      "path": "verification/restart3/probes/AwayRepresentedRationalDiagonalFactorizationV1.log",
+      "original_sha256": "d66bfb1a6b14394d2bc69be5a87e619764419dd88850f03edf3f15e1bf374aaf",
+      "published_sha256": "d66bfb1a6b14394d2bc69be5a87e619764419dd88850f03edf3f15e1bf374aaf",
+      "git_blob": "b0a95d2609049126172d95fab989517df833fb32"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/GroupDoubleCosetIntertwining.lean",
+      "candidate": "verification/restart3/probes/GroupDoubleCosetIntertwiningV2.lean",
+      "receipt": "verification/restart3/probes/GroupDoubleCosetIntertwiningV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayIntegralCyclicDoubleCoset.lean",
+      "candidate": "verification/restart3/probes/AwayIntegralCyclicDoubleCosetV4.lean",
+      "receipt": "verification/restart3/probes/AwayIntegralCyclicDoubleCosetV4.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayIntegralCyclicScalarWord.lean",
+      "candidate": "verification/restart3/probes/AwayIntegralCyclicScalarWordV2.lean",
+      "receipt": "verification/restart3/probes/AwayIntegralCyclicScalarWordV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayIntegralMatrixLevelEquiv.lean",
+      "candidate": "verification/restart3/probes/AwayIntegralMatrixLevelEquivV1.lean",
+      "receipt": "verification/restart3/probes/AwayIntegralMatrixLevelEquivV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayRepresentedRationalDiagonalFactorization.lean",
+      "candidate": "verification/restart3/probes/AwayRepresentedRationalDiagonalFactorizationV1.lean",
+      "receipt": "verification/restart3/probes/AwayRepresentedRationalDiagonalFactorizationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "prepared_parent_commit": "3e8669441eba61fbe5154c3da3bb9890ec372716",
+  "prepared_status": "checked local; authorized publisher replay in progress",
+  "parent_reconciliation": "Actual remotely verified predecessor resolved after fresh publication approval; checked sources and focused receipts unchanged.",
+  "prepared_parent_note": "Logical predecessor M1104 is local; last verified remote is M1091. Resolve actual parent only after fresh authorization."
+}
