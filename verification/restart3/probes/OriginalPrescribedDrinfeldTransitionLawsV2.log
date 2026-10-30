@@ -1,0 +1,14 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalPrescribedDrinfeldTransitionLawsV2.lean:17:52: warning: This simp argument is unused:
+  Category.comp_id
+
+Hint: Omit it from the simp argument list.
+  simp only [originalPrescribedParameterMap, ̲Category.id_comp,
+      LevelModuli.PrincipalLevelTower.transition_refl,̵C̵a̵t̵e̵g̵o̵r̵y̵.̵c̵o̵m̵p̵_̵i̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldTransitionMap_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldTransitionMap_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

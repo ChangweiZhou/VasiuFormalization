@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldRingDiagramV1",
+  "source_sha256": "77284ce574623a0b4f90b86f3804c2df8a3c5a7bfe495f4e51639782a8511a14",
+  "exit_code": 0,
+  "elapsed_seconds": 15.59134158300003,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldRingDiagramV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldRingDiagramV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldRingDiagram",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldRingDiagram",
+  "source_sha256": "77284ce574623a0b4f90b86f3804c2df8a3c5a7bfe495f4e51639782a8511a14",
+  "exit_code": 0,
+  "elapsed_seconds": 13.708141306007747,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldRingDiagram.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldRingDiagram.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldRingDiagram.log"
+}
