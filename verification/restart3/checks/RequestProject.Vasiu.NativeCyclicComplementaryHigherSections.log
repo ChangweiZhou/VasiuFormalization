@@ -1,0 +1,7 @@
+'VasiuICM.WeierstrassCubic.cyclicComplementaryHigher_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.cyclicComplementaryHigher_lower_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.cyclicComplementaryHigher_lower_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

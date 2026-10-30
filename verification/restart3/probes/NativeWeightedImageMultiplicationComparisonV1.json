@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeWeightedImageMultiplicationComparisonV1",
+  "source_sha256": "da73c3b80bd9418c806dccf56f9fae6568ee10123ab06a2cc9311553388560ac",
+  "exit_code": 0,
+  "elapsed_seconds": 5.892068290995667,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeWeightedImageMultiplicationComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeWeightedImageMultiplicationComparisonV1.log"
+}
