@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 912,
+  "parent_commit": "372db1a942bb643d1e2893ac0e9185fe3746116a",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE913.md",
+      "original_sha256": "2f6edf807fff8b326463d47bccc69a194966d6eca3e44124f0d0b89d8844d223",
+      "published_sha256": "2f6edf807fff8b326463d47bccc69a194966d6eca3e44124f0d0b89d8844d223",
+      "git_blob": "25aea1977a069e765136f5150a68a734024fea89"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicQuotientTorsionEtale.lean",
+      "original_sha256": "415b079c316153a8d3c77eba88db8bd1917c1a3617aa5b85ad5dddccf6f28d4d",
+      "published_sha256": "415b079c316153a8d3c77eba88db8bd1917c1a3617aa5b85ad5dddccf6f28d4d",
+      "git_blob": "d9950dab74cbe4099ab7f3b279b76a045fc7e994"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicQuotientTorsionEtaleV2.json",
+      "original_sha256": "91dec7fcc888de45777495e5c7b7ee37f9d6d5fadf2d87d75fc95ae01c9aa9b3",
+      "published_sha256": "ff071d17b257223b11c872579e90321c723cebbb6fa51a53f6a3b70183250854",
+      "git_blob": "977162d89f8229a29caa4c8711499b105e214da4"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicQuotientTorsionEtaleV2.log",
+      "original_sha256": "c2f7098a756f68ce139fb6c0a17c51248e88fb9eb67d9462436302beb214e982",
+      "published_sha256": "c2f7098a756f68ce139fb6c0a17c51248e88fb9eb67d9462436302beb214e982",
+      "git_blob": "51461cc565aa1df3abb9de9911921821b6e1b6bf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicQuotientTorsionEtale.json",
+      "original_sha256": "cbefd6d0c792b08257b2540a4cc0fc6dd84ea02556783fc976e6689d3884407e",
+      "published_sha256": "4acd0a4c46bc8d3a8239461ee4fb9724ab02c145d67c9b53d32af4656fd04789",
+      "git_blob": "71d3dc099cfb869af5b4dda005eb05c85f0f8393"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicQuotientTorsionEtale.log",
+      "original_sha256": "c2f7098a756f68ce139fb6c0a17c51248e88fb9eb67d9462436302beb214e982",
+      "published_sha256": "c2f7098a756f68ce139fb6c0a17c51248e88fb9eb67d9462436302beb214e982",
+      "git_blob": "51461cc565aa1df3abb9de9911921821b6e1b6bf"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicQuotientTorsionEtale.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicQuotientTorsionEtaleV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicQuotientTorsionEtaleV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
