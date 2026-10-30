@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCompatibleKernelLimitMaps",
+  "module": "RequestProject.Vasiu.OriginalCompatibleKernelLimitMaps",
+  "source_sha256": "76929f8e119d98b43e9cca1748fa5dd50c50780fe27e9d2db78a0d42c4e75eb0",
+  "exit_code": 0,
+  "elapsed_seconds": 16.218807144992752,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCompatibleKernelLimitMaps.olean",
+    "RequestProject/Vasiu/OriginalCompatibleKernelLimitMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCompatibleKernelLimitMaps.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCompatibleKernelLimitActionV1",
+  "source_sha256": "db54050ab7d34336601aab57a13347a7b868cc5281129a99055bf11a6f2d48c1",
+  "exit_code": 0,
+  "elapsed_seconds": 25.51293548499234,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCompatibleKernelLimitActionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCompatibleKernelLimitActionV1.log"
+}
