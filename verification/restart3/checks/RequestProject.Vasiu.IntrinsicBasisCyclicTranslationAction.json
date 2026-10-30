@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IntrinsicBasisCyclicTranslationAction",
+  "module": "RequestProject.Vasiu.IntrinsicBasisCyclicTranslationAction",
+  "source_sha256": "f824d5756884dc4893bff34c26a323e012e1802803a2dd2f9eb34c0d5fa78d94",
+  "exit_code": 0,
+  "elapsed_seconds": 4.682154314999934,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicBasisCyclicTranslationAction.olean",
+    "RequestProject/Vasiu/IntrinsicBasisCyclicTranslationAction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IntrinsicBasisCyclicTranslationAction.log"
+}
