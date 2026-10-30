@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicNestedDegreeSecondKernelV3",
+  "source_sha256": "2b43dbbb74702b51770b3b932cf196db3ae3b8b376a9d7d8d4ed1128a699f80f",
+  "exit_code": 0,
+  "elapsed_seconds": 18.90013989902218,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicNestedDegreeSecondKernelV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicNestedDegreeSecondKernelV3.log"
+}
