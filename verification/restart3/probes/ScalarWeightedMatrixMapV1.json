@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ScalarWeightedMatrixMapV1",
+  "source_sha256": "e07821d0a57b446e8d5ac5846e3f874fdff5dee978a17b7211b38dd58522d042",
+  "exit_code": 0,
+  "elapsed_seconds": 4.2771012160228565,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ScalarWeightedMatrixMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/ScalarWeightedMatrixMapV1.log"
+}

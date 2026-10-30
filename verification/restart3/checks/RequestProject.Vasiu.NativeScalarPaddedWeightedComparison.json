@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeScalarPaddedWeightedComparison",
+  "module": "RequestProject.Vasiu.NativeScalarPaddedWeightedComparison",
+  "source_sha256": "f698211d4a9820e0791944e907e8256b42f1d3c7b8a13389e152ea89cf9e1ed1",
+  "exit_code": 0,
+  "elapsed_seconds": 73.96731686597923,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeScalarPaddedWeightedComparison.olean",
+    "RequestProject/Vasiu/NativeScalarPaddedWeightedComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeScalarPaddedWeightedComparison.log"
+}

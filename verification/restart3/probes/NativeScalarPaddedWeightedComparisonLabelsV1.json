@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeScalarPaddedWeightedComparisonLabelsV1",
+  "source_sha256": "c0f8dfd74794707ec7ee2b9b42d36047bf2111eb0c12139a0556c77e83f79694",
+  "exit_code": 0,
+  "elapsed_seconds": 73.10923947195988,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeScalarPaddedWeightedComparisonLabelsV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeScalarPaddedWeightedComparisonLabelsV1.log"
+}

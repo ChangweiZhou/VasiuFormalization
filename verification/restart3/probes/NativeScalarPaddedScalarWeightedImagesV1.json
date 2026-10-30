@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeScalarPaddedScalarWeightedImagesV1",
+  "source_sha256": "a05a0fea098dc3cb04271a96b243a4c500f0545c2bead04804c6ffb98f1df2ba",
+  "exit_code": 0,
+  "elapsed_seconds": 61.52398382598767,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeScalarPaddedScalarWeightedImagesV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeScalarPaddedScalarWeightedImagesV1.log"
+}
