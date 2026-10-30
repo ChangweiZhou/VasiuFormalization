@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RationalLocalNatUnitV1",
+  "source_sha256": "3dc710f78c4c68ff6c9d2bf3d982be6dbf049767b093b66af5ea873f4a5c672e",
+  "exit_code": 0,
+  "elapsed_seconds": 5.223358028015355,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RationalLocalNatUnitV1.lean"
+  ],
+  "log": "verification/restart3/probes/RationalLocalNatUnitV1.log"
+}

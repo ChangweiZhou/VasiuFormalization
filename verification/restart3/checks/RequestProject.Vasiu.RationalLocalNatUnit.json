@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RationalLocalNatUnit",
+  "module": "RequestProject.Vasiu.RationalLocalNatUnit",
+  "source_sha256": "3dc710f78c4c68ff6c9d2bf3d982be6dbf049767b093b66af5ea873f4a5c672e",
+  "exit_code": 0,
+  "elapsed_seconds": 5.366548412013799,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RationalLocalNatUnit.olean",
+    "RequestProject/Vasiu/RationalLocalNatUnit.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RationalLocalNatUnit.log"
+}

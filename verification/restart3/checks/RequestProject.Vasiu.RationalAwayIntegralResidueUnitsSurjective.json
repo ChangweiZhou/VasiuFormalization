@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RationalAwayIntegralResidueUnitsSurjective",
+  "module": "RequestProject.Vasiu.RationalAwayIntegralResidueUnitsSurjective",
+  "source_sha256": "dd3b3789180b3a6c5e947d26b907797341c351cc52d7b9be353e6cf7d80ae0b1",
+  "exit_code": 0,
+  "elapsed_seconds": 6.702093944011722,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RationalAwayIntegralResidueUnitsSurjective.olean",
+    "RequestProject/Vasiu/RationalAwayIntegralResidueUnitsSurjective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayIntegralResidueUnitsSurjective.log"
+}

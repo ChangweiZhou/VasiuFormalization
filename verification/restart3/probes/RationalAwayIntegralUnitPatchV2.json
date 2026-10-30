@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RationalAwayIntegralUnitPatchV2",
+  "source_sha256": "917632c860b5d16abf8b90c59f5765a716c16f45d0877238780726fdd178da7a",
+  "exit_code": 0,
+  "elapsed_seconds": 9.948896638001315,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RationalAwayIntegralUnitPatchV2.lean"
+  ],
+  "log": "verification/restart3/probes/RationalAwayIntegralUnitPatchV2.log"
+}
