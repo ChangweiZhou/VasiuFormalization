@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientCurveEq",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientCurveEq",
+  "source_sha256": "36106e498a3453b92a6a7b7887b74d97b433ca87961affe23f771169ee13fccd",
+  "exit_code": 0,
+  "elapsed_seconds": 23.81418803500128,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicQuotientCoefficientCurveEq.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicQuotientCoefficientCurveEq.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientCurveEq.log"
+}
