@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedClassifierImageOverHomV1",
+  "source_sha256": "c6ad40684dbc62e9b7ef8d2474ad4efe24def0e406862ff246b24d00104eb1cc",
+  "exit_code": 0,
+  "elapsed_seconds": 14.74114344600821,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedClassifierImageOverHomV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedClassifierImageOverHomV1.log"
+}
