@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedSubgroupQuotientTransition",
+  "module": "RequestProject.Vasiu.OriginalPrescribedSubgroupQuotientTransition",
+  "source_sha256": "18506a083d95528e3336cc48ff80b19386fbc4661a00eb8f470aacbb5526f863",
+  "exit_code": 0,
+  "elapsed_seconds": 26.622216277988628,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedSubgroupQuotientTransition.olean",
+    "RequestProject/Vasiu/OriginalPrescribedSubgroupQuotientTransition.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedSubgroupQuotientTransition.log"
+}
