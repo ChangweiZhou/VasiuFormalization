@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldNativeCyclicInputV1",
+  "source_sha256": "599626839217664b5bff0a0f0cc671a154a6c37aa2153c2dd7aae5dcea45dbc3",
+  "exit_code": 0,
+  "elapsed_seconds": 26.651738523010863,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldNativeCyclicInputV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldNativeCyclicInputV1.log"
+}
