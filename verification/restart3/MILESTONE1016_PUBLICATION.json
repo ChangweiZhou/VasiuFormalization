@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1015,
+  "parent_commit": "9eba302cf304ca6d9a93b06ca6de5f086369787c",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1016.md",
+      "original_sha256": "efd517e7c5cf1910d20eec9347b1901128e4befd405bc88df9334bb5eb2a8fbd",
+      "published_sha256": "efd517e7c5cf1910d20eec9347b1901128e4befd405bc88df9334bb5eb2a8fbd",
+      "git_blob": "ba310abe7a33a2a86cdf157505831e4a241163de"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCyclicNestedStageData.lean",
+      "original_sha256": "547dc8e0fc596a0fddfffae0414b92ba9b153dabe2ec3cd541509ebb253b182d",
+      "published_sha256": "547dc8e0fc596a0fddfffae0414b92ba9b153dabe2ec3cd541509ebb253b182d",
+      "git_blob": "e70d58d26edd431129baac29e923b648649a7e73"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicNestedStageDataV2.json",
+      "original_sha256": "40d317bfd1257069ca32bb924172b3bc6eaad8b3c7a57042c96307c265a79391",
+      "published_sha256": "b8c2c915624c8a3a4ca84e02d29cbae2183817e7dbd5d8466bf0f08259477187",
+      "git_blob": "f04f3b2c6b4259b2e44d55657f9973e2b5ce68e2"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicNestedStageDataV2.log",
+      "original_sha256": "5cff654c09792efa1afe250b2275336023547ed270ae0a871647b2c4e10b22a9",
+      "published_sha256": "5cff654c09792efa1afe250b2275336023547ed270ae0a871647b2c4e10b22a9",
+      "git_blob": "4cf2baa2fa62d0bacda4a64ab6f38a9414381f2a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicNestedStageData.json",
+      "original_sha256": "8946e3d054eb172300adcf16db955c6ca4aca67fb7e9c30dda8f646c3fec506e",
+      "published_sha256": "8716ea726c29e929cb0fa7cfa26a3e037af9c82de6edd569c40415201faf62b6",
+      "git_blob": "105b24028e4f034d84a5aff2e1d3085fb84c4285"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicNestedStageData.log",
+      "original_sha256": "5cff654c09792efa1afe250b2275336023547ed270ae0a871647b2c4e10b22a9",
+      "published_sha256": "5cff654c09792efa1afe250b2275336023547ed270ae0a871647b2c4e10b22a9",
+      "git_blob": "4cf2baa2fa62d0bacda4a64ab6f38a9414381f2a"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCyclicNestedStageNativeCurve.lean",
+      "original_sha256": "d9b65a76876caa2c0e9b33825ddcdf9f0755f5ebf9f2c0fd75df64caa4586d22",
+      "published_sha256": "d9b65a76876caa2c0e9b33825ddcdf9f0755f5ebf9f2c0fd75df64caa4586d22",
+      "git_blob": "a7b553715a74c9d91550b65b4888718e1abffbc6"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicNestedStageNativeCurveV2.json",
+      "original_sha256": "1146f84c10a47d3d24cc8fe8e3022bfe595b74c2eda69eaa068d4cab47b65092",
+      "published_sha256": "8558995401ea5a97f0974e8487905554be9a0a39d15040828b43a6b83d26167d",
+      "git_blob": "e252ef01044a03e1e5b7cc38f7ea6838c30e1172"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicNestedStageNativeCurveV2.log",
+      "original_sha256": "d830d8e3fd11cf45dceec220e7a3eeb3512f8365e27765c592c6431ef78de833",
+      "published_sha256": "d830d8e3fd11cf45dceec220e7a3eeb3512f8365e27765c592c6431ef78de833",
+      "git_blob": "a9feeac407e1a643c7e29729231b9ab6c2502a06"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicNestedStageNativeCurve.json",
+      "original_sha256": "f4c39319e0ed91821eef5c4313caebc753b10eb0115f0d7a8c2b047c814b0cf9",
+      "published_sha256": "8d0399e5787b5f21db87c835763a0322c254a365d7a6a8d340e887a09ac9e0f4",
+      "git_blob": "059d72fbbcbe2847d1e696754b54ca8bd23a109a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicNestedStageNativeCurve.log",
+      "original_sha256": "d830d8e3fd11cf45dceec220e7a3eeb3512f8365e27765c592c6431ef78de833",
+      "published_sha256": "d830d8e3fd11cf45dceec220e7a3eeb3512f8365e27765c592c6431ef78de833",
+      "git_blob": "a9feeac407e1a643c7e29729231b9ab6c2502a06"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalCyclicNestedStageData.lean",
+      "candidate": "verification/restart3/probes/OriginalCyclicNestedStageDataV2.lean",
+      "receipt": "verification/restart3/probes/OriginalCyclicNestedStageDataV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalCyclicNestedStageNativeCurve.lean",
+      "candidate": "verification/restart3/probes/OriginalCyclicNestedStageNativeCurveV2.lean",
+      "receipt": "verification/restart3/probes/OriginalCyclicNestedStageNativeCurveV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
