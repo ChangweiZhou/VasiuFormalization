@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicMutualGeneratorComparisonIso",
+  "module": "RequestProject.Vasiu.NativeCyclicMutualGeneratorComparisonIso",
+  "source_sha256": "24de70d758ac7ba2f477c74f741be640f9dadea4a8eae372176321445e809cc1",
+  "exit_code": 0,
+  "elapsed_seconds": 21.455861466994975,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicMutualGeneratorComparisonIso.olean",
+    "RequestProject/Vasiu/NativeCyclicMutualGeneratorComparisonIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMutualGeneratorComparisonIso.log"
+}
