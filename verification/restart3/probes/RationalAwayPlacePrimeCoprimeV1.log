@@ -1,0 +1,5 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/RationalAwayPlacePrimeCoprimeV1.lean:15:8: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'VasiuICM.rationalAwayPlace_prime_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.rationalAwayPlace_prime_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
