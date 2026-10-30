@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeSectionTranslationGroupHomNaturalityV1",
+  "source_sha256": "12ff1ced36c35d1bdbb48bd1780515d4b3d1ea632ab7b8627fa4d99a4d523a5f",
+  "exit_code": 0,
+  "elapsed_seconds": 4.189620193996234,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeSectionTranslationGroupHomNaturalityV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeSectionTranslationGroupHomNaturalityV1.log"
+}
