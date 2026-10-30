@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeNestedDegreeSectionComposition",
+  "module": "RequestProject.Vasiu.NativeNestedDegreeSectionComposition",
+  "source_sha256": "cd959131985864997dcf6248b7048274ca8468e9aea1162cb2dd874e86059464",
+  "exit_code": 0,
+  "elapsed_seconds": 5.175965870992513,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeNestedDegreeSectionComposition.olean",
+    "RequestProject/Vasiu/NativeNestedDegreeSectionComposition.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeNestedDegreeSectionComposition.log"
+}

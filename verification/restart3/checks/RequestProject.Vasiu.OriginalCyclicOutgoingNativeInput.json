@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicOutgoingNativeInput",
+  "module": "RequestProject.Vasiu.OriginalCyclicOutgoingNativeInput",
+  "source_sha256": "6ebb58c42eaf1aed9735270d328044205a808eb456bf5fbfe595128aac02265e",
+  "exit_code": 0,
+  "elapsed_seconds": 37.97051324901986,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicOutgoingNativeInput.olean",
+    "RequestProject/Vasiu/OriginalCyclicOutgoingNativeInput.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicOutgoingNativeInput.log"
+}

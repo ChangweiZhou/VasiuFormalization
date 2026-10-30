@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeEtaleQuotientComparisonGroupIsoV2",
+  "source_sha256": "c2a9110a5b36c7a6884e868bd08c3449bfc8ef1b53a18c80881586dd65d0b2d9",
+  "exit_code": 0,
+  "elapsed_seconds": 11.42940764100058,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeEtaleQuotientComparisonGroupIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeEtaleQuotientComparisonGroupIsoV2.log"
+}
