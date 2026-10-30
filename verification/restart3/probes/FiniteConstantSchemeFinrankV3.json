@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteConstantSchemeFinrankV3",
+  "source_sha256": "830486c95e0ba9ac0f0cf6723996888263ff4688e0b5b9a4b5afd96c33f59184",
+  "exit_code": 0,
+  "elapsed_seconds": 5.833835144992918,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteConstantSchemeFinrankV3.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteConstantSchemeFinrankV3.log"
+}
