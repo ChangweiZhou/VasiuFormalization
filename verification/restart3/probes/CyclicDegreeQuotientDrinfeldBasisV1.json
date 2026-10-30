@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CyclicDegreeQuotientDrinfeldBasisV1",
+  "source_sha256": "9654d54ca544e7114e3a7a6305f3ba3af5c43e5746895c37eb9f2efc651c0635",
+  "exit_code": 0,
+  "elapsed_seconds": 9.032709662016714,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CyclicDegreeQuotientDrinfeldBasisV1.lean"
+  ],
+  "log": "verification/restart3/probes/CyclicDegreeQuotientDrinfeldBasisV1.log"
+}
