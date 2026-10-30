@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeSchemeTranslationGraphDisjointV2",
+  "source_sha256": "986e1970b31ab91a3e55b7458e6d98497aef1feeaa912a9c2a9be3bbaf9e0d7f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.067698454979109,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeSchemeTranslationGraphDisjointV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeSchemeTranslationGraphDisjointV2.log"
+}
