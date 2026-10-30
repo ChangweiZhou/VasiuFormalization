@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCompatibleIntegralMatrixAssemblyV1",
+  "source_sha256": "0e4ebd93fb02a276cfc8fee968320609b9719578ca94d77d4d26c4624f667ed6",
+  "exit_code": 0,
+  "elapsed_seconds": 11.62698363600066,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCompatibleIntegralMatrixAssemblyV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCompatibleIntegralMatrixAssemblyV1.log"
+}

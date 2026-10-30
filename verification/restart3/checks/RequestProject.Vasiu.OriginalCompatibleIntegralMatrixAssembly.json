@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCompatibleIntegralMatrixAssembly",
+  "module": "RequestProject.Vasiu.OriginalCompatibleIntegralMatrixAssembly",
+  "source_sha256": "0e4ebd93fb02a276cfc8fee968320609b9719578ca94d77d4d26c4624f667ed6",
+  "exit_code": 0,
+  "elapsed_seconds": 12.80463595900801,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCompatibleIntegralMatrixAssembly.olean",
+    "RequestProject/Vasiu/OriginalCompatibleIntegralMatrixAssembly.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCompatibleIntegralMatrixAssembly.log"
+}

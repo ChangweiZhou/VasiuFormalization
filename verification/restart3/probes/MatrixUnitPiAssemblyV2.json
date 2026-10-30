@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MatrixUnitPiAssemblyV2",
+  "source_sha256": "d057779c51dde3cc970f64eb16b0d52e50d1127bb7769695faa019fd03ab49e1",
+  "exit_code": 0,
+  "elapsed_seconds": 2.3246349320106674,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MatrixUnitPiAssemblyV2.lean"
+  ],
+  "log": "verification/restart3/probes/MatrixUnitPiAssemblyV2.log"
+}
