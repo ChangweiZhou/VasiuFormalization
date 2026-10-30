@@ -1,0 +1,5 @@
+'VasiuICM.CommGroupSchemeOver.quotientMultiplication_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.existsUnique_quotientMultiplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.CommGroupSchemeOver.existsUnique_quotientInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
