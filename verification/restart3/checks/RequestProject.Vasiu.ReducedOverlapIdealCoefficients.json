@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ReducedOverlapIdealCoefficients",
+  "module": "RequestProject.Vasiu.ReducedOverlapIdealCoefficients",
+  "source_sha256": "9a6668334bef94cc493154aef494767ebd214d4e1a37c082a699e2ef1d901fa3",
+  "exit_code": 0,
+  "elapsed_seconds": 10.630664380005328,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ReducedOverlapIdealCoefficients.olean",
+    "RequestProject/Vasiu/ReducedOverlapIdealCoefficients.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ReducedOverlapIdealCoefficients.log"
+}
