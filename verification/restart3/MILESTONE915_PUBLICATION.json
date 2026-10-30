@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 914,
+  "parent_commit": "c189dd4fb45903ffbfd4516a3dee7394d2d06bdf",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE915.md",
+      "original_sha256": "e2c2448482d99689e05813e6243738e0c03514a4e139fc06320d959803b8d2a3",
+      "published_sha256": "e2c2448482d99689e05813e6243738e0c03514a4e139fc06320d959803b8d2a3",
+      "git_blob": "4d09a7ec561d5fe6cab3550b9cc5336e80af4d96"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicNormalizedTargetBasisNoetherian.lean",
+      "original_sha256": "a7a9723d0af47c6c5efef8367fd925acc5ec2d2fc3b7eea01a225cb37e4ad236",
+      "published_sha256": "a7a9723d0af47c6c5efef8367fd925acc5ec2d2fc3b7eea01a225cb37e4ad236",
+      "git_blob": "e1e0097caa4ef5d5679bb4092261d5c17260deb7"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicNormalizedTargetBasisNoetherianV2.json",
+      "original_sha256": "8c0fca2f2918834ec315f399c9898bef3b1638dcdce76c2f32a8c4978be430e6",
+      "published_sha256": "8d61e1c6690429a5f60aa7518614e24938cdd1cbd729cf8c3ea75021c8d58412",
+      "git_blob": "9d4ca0aaa2e0cb88097ed032b5111b383a30d75b"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicNormalizedTargetBasisNoetherianV2.log",
+      "original_sha256": "8f0a6b3cb343742e9c0d199704348d697f0b5a5eaee5c3879cb518cc0407a84f",
+      "published_sha256": "8f0a6b3cb343742e9c0d199704348d697f0b5a5eaee5c3879cb518cc0407a84f",
+      "git_blob": "548f2a3e93670802aa9dc38d3a879a67fd1198b0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedTargetBasisNoetherian.json",
+      "original_sha256": "5f2e76620ce4fdc5e218daff0b87dc117e3f2c2660c88a8a92f7dc10798f125d",
+      "published_sha256": "1d3bb3b2f832313557a5614e63224e7e1db473f8d70a60d3eee129359ad01807",
+      "git_blob": "710eea35bc2be64ef5d4b981f14beca4179dcc58"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedTargetBasisNoetherian.log",
+      "original_sha256": "8f0a6b3cb343742e9c0d199704348d697f0b5a5eaee5c3879cb518cc0407a84f",
+      "published_sha256": "8f0a6b3cb343742e9c0d199704348d697f0b5a5eaee5c3879cb518cc0407a84f",
+      "git_blob": "548f2a3e93670802aa9dc38d3a879a67fd1198b0"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicUpperBasisTargetBasisNoetherian.lean",
+      "original_sha256": "8c86bb87e94e913cec77628970c8af89e29886b461a05c3e90af729e26b060e7",
+      "published_sha256": "8c86bb87e94e913cec77628970c8af89e29886b461a05c3e90af729e26b060e7",
+      "git_blob": "9320ced1e35827aeb924e28eb6738b26fe935adc"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicUpperBasisTargetBasisNoetherianV2.json",
+      "original_sha256": "d7571e41b80bc5bc5bc50446befc7d83af6fd5770c7fdfced4f78d0c48c434b7",
+      "published_sha256": "31284523aaea2816e0995645177d499043617a2182ce376717795fb241c50e89",
+      "git_blob": "9715cb1824a97648cf3e269376c22f05351adadb"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicUpperBasisTargetBasisNoetherianV2.log",
+      "original_sha256": "4925f33948c393614b84fe3ed6c222742f64d949b9538be85675c1f4571511f0",
+      "published_sha256": "4925f33948c393614b84fe3ed6c222742f64d949b9538be85675c1f4571511f0",
+      "git_blob": "19a61e891c6752f945d06648d26d4ded70f5ffa2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicUpperBasisTargetBasisNoetherian.json",
+      "original_sha256": "42174b290f4eb74020a7ba126db3703cc944db6f2b278e133b3dba7d7ced86f3",
+      "published_sha256": "24af92141db38e96cbca1c7ad957d6d016c804e13055f2cbaeda261f25924058",
+      "git_blob": "c1b53cfd5e7d4e89ed6756a728d4cd5739405be3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicUpperBasisTargetBasisNoetherian.log",
+      "original_sha256": "4925f33948c393614b84fe3ed6c222742f64d949b9538be85675c1f4571511f0",
+      "published_sha256": "4925f33948c393614b84fe3ed6c222742f64d949b9538be85675c1f4571511f0",
+      "git_blob": "19a61e891c6752f945d06648d26d4ded70f5ffa2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicNormalizedTargetBasisNoetherian.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicNormalizedTargetBasisNoetherianV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicNormalizedTargetBasisNoetherianV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicUpperBasisTargetBasisNoetherian.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicUpperBasisTargetBasisNoetherianV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicUpperBasisTargetBasisNoetherianV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
