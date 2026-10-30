@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalTestCotangentDerivationV1",
+  "source_sha256": "22e65c5a6c1822b1fb33378d52d4a555e405a28570af37678afd238905403524",
+  "exit_code": 0,
+  "elapsed_seconds": 5.955120361002628,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalTestCotangentDerivationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalTestCotangentDerivationV1.log"
+}
