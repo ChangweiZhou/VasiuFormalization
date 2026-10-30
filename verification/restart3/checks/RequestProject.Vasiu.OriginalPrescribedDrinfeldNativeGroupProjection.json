@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeGroupProjection",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeGroupProjection",
+  "source_sha256": "9f6f48b498e786fcbd3c52d530b255aa152af76631b63f04338b88157f2d8208",
+  "exit_code": 0,
+  "elapsed_seconds": 19.82281152100768,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeGroupProjection.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeGroupProjection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeGroupProjection.log"
+}
