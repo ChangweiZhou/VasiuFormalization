@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricResidualChangeMatrixV1",
+  "source_sha256": "201195469fddf976f4847e570a7468b37683c11e6680e73c6330ac3bb5918bcd",
+  "exit_code": 0,
+  "elapsed_seconds": 8.232122349989368,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricResidualChangeMatrixV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricResidualChangeMatrixV1.log"
+}
