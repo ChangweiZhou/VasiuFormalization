@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.MiddleMatrixKernelCoefficientSpanReduction",
+  "module": "RequestProject.Vasiu.MiddleMatrixKernelCoefficientSpanReduction",
+  "source_sha256": "8f72e7a353c26230d07d3131605d014d41bd30b4f71e79fde12db9b84da7d81e",
+  "exit_code": 0,
+  "elapsed_seconds": 2.4451973690011073,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/MiddleMatrixKernelCoefficientSpanReduction.olean",
+    "RequestProject/Vasiu/MiddleMatrixKernelCoefficientSpanReduction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.MiddleMatrixKernelCoefficientSpanReduction.log"
+}
