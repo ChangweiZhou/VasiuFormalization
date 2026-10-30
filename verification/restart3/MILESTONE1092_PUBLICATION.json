@@ -1,0 +1,51 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1091,
+  "parent_commit": "3e8669441eba61fbe5154c3da3bb9890ec372716",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1092.md",
+      "original_sha256": "f272f2384b4f42ba9a67a1eecd35a7933bb2bbc5d4164bb5c6858134c00823c6",
+      "published_sha256": "f272f2384b4f42ba9a67a1eecd35a7933bb2bbc5d4164bb5c6858134c00823c6",
+      "git_blob": "23cf761fe08cb62cd2657bff34d1968fff7897ea"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicMiddleMatrixWeightedComparisonClassifier.lean",
+      "original_sha256": "9c683eef39f3a32bbf9881274e54013055258fe8995505dc06528719fcdc7985",
+      "published_sha256": "9c683eef39f3a32bbf9881274e54013055258fe8995505dc06528719fcdc7985",
+      "git_blob": "29f0b8b57a09451c28f2b1862b76c5b17ddc9d0d"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedComparisonClassifierV2.json",
+      "original_sha256": "fe97921371255a686cd77740413f498bbcc763320e133bce00b958628e78f691",
+      "published_sha256": "c3d778bdc4af2c2add23fb99d490e4cb047d20cdf71249b85f77e73c988b6b97",
+      "git_blob": "b3869f2c3135635e754ef60f02a9d69c8096aa6e"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedComparisonClassifierV2.log",
+      "original_sha256": "72f81fc5c28ef83aa6ace108cbaef4de173108f2651b3d09cab5023b97d99d23",
+      "published_sha256": "72f81fc5c28ef83aa6ace108cbaef4de173108f2651b3d09cab5023b97d99d23",
+      "git_blob": "854af79b67a5155285d9ff8e6518e45b13ea09e8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixWeightedComparisonClassifier.json",
+      "original_sha256": "70ad1c28864738bf37d7596d32bbc0bc43993ad3145b7de507b1726170aa21c4",
+      "published_sha256": "5b1c9a2221e00d649e3f59c0105c1cb9fa5c9eacdf627fde3d89a90d5e4ef881",
+      "git_blob": "3a0103784e9e45fc7308b8726a76b427a5ceff8b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixWeightedComparisonClassifier.log",
+      "original_sha256": "72f81fc5c28ef83aa6ace108cbaef4de173108f2651b3d09cab5023b97d99d23",
+      "published_sha256": "72f81fc5c28ef83aa6ace108cbaef4de173108f2651b3d09cab5023b97d99d23",
+      "git_blob": "854af79b67a5155285d9ff8e6518e45b13ea09e8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicMiddleMatrixWeightedComparisonClassifier.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedComparisonClassifierV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedComparisonClassifierV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained."
+}
