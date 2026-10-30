@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicHigherPrescribedPoint",
+  "module": "RequestProject.Vasiu.NativeCyclicHigherPrescribedPoint",
+  "source_sha256": "e00e084ad260aa8b1a5bed2aeb560fe8d4db40974d84ebc28ce5cb06676d1334",
+  "exit_code": 0,
+  "elapsed_seconds": 15.232421288994374,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicHigherPrescribedPoint.olean",
+    "RequestProject/Vasiu/NativeCyclicHigherPrescribedPoint.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherPrescribedPoint.log"
+}
