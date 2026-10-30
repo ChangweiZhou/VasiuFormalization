@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldNativeHigherImageTransitionV1",
+  "source_sha256": "5b4d7fb2d5c86587df439535d83e3a1e365de33a3f4b38008741ef6abbee0080",
+  "exit_code": 0,
+  "elapsed_seconds": 20.503819171979558,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldNativeHigherImageTransitionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldNativeHigherImageTransitionV1.log"
+}

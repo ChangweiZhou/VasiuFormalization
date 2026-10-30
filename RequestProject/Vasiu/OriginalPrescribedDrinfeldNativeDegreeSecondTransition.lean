@@ -1,0 +1,40 @@
+import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCyclicMarkingTransition
+import RequestProject.Vasiu.NativeSectionNestedMultiple
+
+/-! The actual degree-weighted SECOND outgoing level-three source label is
+[degree]([N]B), not an assumed compatibility of quotient markings. -/
+noncomputable section
+open AlgebraicGeometry CategoryTheory NeronModelInfra
+namespace VasiuICM.StandardModularUniversalProjectiveCurve
+open StandardModularIntegralLevelThree WeierstrassCubic
+variable (R : Type) [CommRing R]
+  {i j : UnitDrinfeldLevel R} (hij : i ≤ j) (hthree : 3 ∣ i.val)
+  (D : OriginalPrescribedDrinfeldAlgebra R i) (E : OriginalPrescribedDrinfeldAlgebra R j)
+  (d N M : ℕ) (hd : 0 < d) (hi : i.val = d*(3*N)) (hj : j.val = d*(3*M))
+
+include d hd hi hj
+
+theorem originalStageCyclicCoefficient_degreeLowerSecond :
+    nativeCurveIdentitySectionEquiv
+      ((originalStageNativeCurve R D).map (originalPrescribedDrinfeldTransition R hij hthree D E).toRingHom)
+      (originalStageNativeCurve R E) (originalStageNativeCurve_transition R hij hthree D E)
+      (cyclicCoefficientSection (originalStageNativeCurve R D)
+        (originalPrescribedDrinfeldTransition R hij hthree D E).toRingHom
+        ((projectiveCommGroupScheme (originalStageNativeCurve R D)).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) d
+          ((projectiveCommGroupScheme (originalStageNativeCurve R D)).toAnthropicRelativeGroupLaw.nsmul
+            (𝟙 _) N (originalStageNativeSecond R D)))) =
+    (projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) d
+      ((projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul
+        (𝟙 _) M (originalStageNativeSecond R E)) := by
+  have h : (j.val/i.val)*(d*N) = d*M := by
+    calc
+      (j.val/i.val)*(d*N) = d*((j.val/i.val)*N) := by
+        simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+      _ = d*M := congrArg (fun x => d*x)
+        (cyclicOriginalStage_quotient_mul i.val j.val d N M hd hij hi hj)
+  simpa only [CommGroupSchemeOver.native_nsmul_nested_product] using
+    (originalStageNativeCoefficient_nativeMultiple R hij hthree D E D.second E.second
+      (originalPrescribedDrinfeldTransitionMap_second R hij hthree D E) (d*N) (d*M) h)
+
+end VasiuICM.StandardModularUniversalProjectiveCurve
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalStageCyclicCoefficient_degreeLowerSecond

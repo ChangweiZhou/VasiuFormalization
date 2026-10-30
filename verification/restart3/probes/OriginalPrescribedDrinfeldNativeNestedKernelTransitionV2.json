@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldNativeNestedKernelTransitionV2",
+  "source_sha256": "805f23bf68330db1903b948afd228042f388c5892978d18d8c563438d284c71d",
+  "exit_code": 0,
+  "elapsed_seconds": 14.510971039999276,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldNativeNestedKernelTransitionV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldNativeNestedKernelTransitionV2.log"
+}

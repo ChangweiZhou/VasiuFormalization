@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeHigherImageTransition",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeHigherImageTransition",
+  "source_sha256": "5b4d7fb2d5c86587df439535d83e3a1e365de33a3f4b38008741ef6abbee0080",
+  "exit_code": 0,
+  "elapsed_seconds": 18.952202711981954,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeHigherImageTransition.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeHigherImageTransition.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeHigherImageTransition.log"
+}
