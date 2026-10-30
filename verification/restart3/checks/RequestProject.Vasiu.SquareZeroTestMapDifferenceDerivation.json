@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SquareZeroTestMapDifferenceDerivation",
+  "module": "RequestProject.Vasiu.SquareZeroTestMapDifferenceDerivation",
+  "source_sha256": "b252b30155aec3b4dcf61b58669505efa47be779d4deb8aa6ad46d94738be5cb",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8466780400194693,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SquareZeroTestMapDifferenceDerivation.olean",
+    "RequestProject/Vasiu/SquareZeroTestMapDifferenceDerivation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SquareZeroTestMapDifferenceDerivation.log"
+}
