@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldKernelAlgebraTorsorV4",
+  "source_sha256": "c1d7c85bd9e9b393727a8f338d6c71c873ba353c2977b0cd710d2348eca4ffd2",
+  "exit_code": 0,
+  "elapsed_seconds": 14.383217358001275,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldKernelAlgebraTorsorV4.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelAlgebraTorsorV4.log"
+}

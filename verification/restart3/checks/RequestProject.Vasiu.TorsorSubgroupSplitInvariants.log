@@ -1,0 +1,7 @@
+'VasiuICM.FiniteGroupQuotient.torsorLeftAlgEquiv_subgroup_equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FiniteGroupQuotient.torsorSplitFixedAlgEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.FiniteGroupQuotient.torsorSubgroupInvariantBaseChangeEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
