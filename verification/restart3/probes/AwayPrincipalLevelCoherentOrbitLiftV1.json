@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalLevelCoherentOrbitLiftV1",
+  "source_sha256": "7d17d728e872f2e674c599976a0c3fd323d17424c9452bee78151f8d75517dc3",
+  "exit_code": 0,
+  "elapsed_seconds": 11.526585841027554,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalLevelCoherentOrbitLiftV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalLevelCoherentOrbitLiftV1.log"
+}
