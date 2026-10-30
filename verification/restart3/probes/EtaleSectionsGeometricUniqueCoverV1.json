@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "EtaleSectionsGeometricUniqueCoverV1",
+  "source_sha256": "47df3c81d90879ec096f9043a61a1047068ad699dfd5a137f9c116b9ca449a8c",
+  "exit_code": 0,
+  "elapsed_seconds": 7.06199497700436,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/EtaleSectionsGeometricUniqueCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/EtaleSectionsGeometricUniqueCoverV1.log"
+}

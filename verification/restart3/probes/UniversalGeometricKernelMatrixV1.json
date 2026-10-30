@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversalGeometricKernelMatrixV1",
+  "source_sha256": "aa6b3e045566b20deb4bc838d11c9114842db3fb455469c04972a97d1edd48fb",
+  "exit_code": 0,
+  "elapsed_seconds": 8.700987152027665,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversalGeometricKernelMatrixV1.lean"
+  ],
+  "log": "verification/restart3/probes/UniversalGeometricKernelMatrixV1.log"
+}
