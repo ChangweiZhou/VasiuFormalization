@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalMarkedComparisonMatrixBaseChange",
+  "module": "RequestProject.Vasiu.OriginalMarkedComparisonMatrixBaseChange",
+  "source_sha256": "77c27e53dfadae4684f0938a589baae0d9544ae35601bcca073c306b2ac29bd2",
+  "exit_code": 0,
+  "elapsed_seconds": 16.277696076984284,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalMarkedComparisonMatrixBaseChange.olean",
+    "RequestProject/Vasiu/OriginalMarkedComparisonMatrixBaseChange.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedComparisonMatrixBaseChange.log"
+}

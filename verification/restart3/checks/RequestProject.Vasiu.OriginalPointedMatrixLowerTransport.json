@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPointedMatrixLowerTransport",
+  "module": "RequestProject.Vasiu.OriginalPointedMatrixLowerTransport",
+  "source_sha256": "df4e3c900c1e32eea2ef0f2ed9bf40e4284ca1a2161da78e613e748585771dec",
+  "exit_code": 0,
+  "elapsed_seconds": 25.31352429499384,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPointedMatrixLowerTransport.olean",
+    "RequestProject/Vasiu/OriginalPointedMatrixLowerTransport.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPointedMatrixLowerTransport.log"
+}

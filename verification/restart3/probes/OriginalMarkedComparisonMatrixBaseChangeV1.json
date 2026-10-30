@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedComparisonMatrixBaseChangeV1",
+  "source_sha256": "77c27e53dfadae4684f0938a589baae0d9544ae35601bcca073c306b2ac29bd2",
+  "exit_code": 0,
+  "elapsed_seconds": 19.49292091699317,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedComparisonMatrixBaseChangeV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedComparisonMatrixBaseChangeV1.log"
+}

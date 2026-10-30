@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPointedMorphismSectionCombinationsV2",
+  "source_sha256": "f79c0dec2c5a702054827685f7ce670d58049a4edeaad2d798ef182f7292047b",
+  "exit_code": 0,
+  "elapsed_seconds": 11.77114714399795,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPointedMorphismSectionCombinationsV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPointedMorphismSectionCombinationsV2.log"
+}
