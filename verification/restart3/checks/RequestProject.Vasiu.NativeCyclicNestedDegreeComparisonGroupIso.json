@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicNestedDegreeComparisonGroupIso",
+  "module": "RequestProject.Vasiu.NativeCyclicNestedDegreeComparisonGroupIso",
+  "source_sha256": "159859ff9309d8c5dd72c40cefabd15766c6151b4b54105f1f4766e33d1d0afb",
+  "exit_code": 0,
+  "elapsed_seconds": 45.51332798801013,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicNestedDegreeComparisonGroupIso.olean",
+    "RequestProject/Vasiu/NativeCyclicNestedDegreeComparisonGroupIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNestedDegreeComparisonGroupIso.log"
+}
