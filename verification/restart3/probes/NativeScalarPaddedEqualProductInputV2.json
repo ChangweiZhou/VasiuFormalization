@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeScalarPaddedEqualProductInputV2",
+  "source_sha256": "c139adc58c6db6a623c87dae1c0f7b5ba9ce964a4d82c87e3a0804f4d7a3a69a",
+  "exit_code": 0,
+  "elapsed_seconds": 10.939043872000184,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeScalarPaddedEqualProductInputV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeScalarPaddedEqualProductInputV2.log"
+}

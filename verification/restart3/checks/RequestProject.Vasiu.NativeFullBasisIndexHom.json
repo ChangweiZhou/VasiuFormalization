@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeFullBasisIndexHom",
+  "module": "RequestProject.Vasiu.NativeFullBasisIndexHom",
+  "source_sha256": "0a25d3a16890cc6e5c061bff928c10f711bea02f4ac1dce6a6181d0a0a56cc7c",
+  "exit_code": 0,
+  "elapsed_seconds": 9.537416683975607,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeFullBasisIndexHom.olean",
+    "RequestProject/Vasiu/NativeFullBasisIndexHom.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeFullBasisIndexHom.log"
+}

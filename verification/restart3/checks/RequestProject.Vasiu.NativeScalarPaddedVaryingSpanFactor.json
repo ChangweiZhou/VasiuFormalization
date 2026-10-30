@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeScalarPaddedVaryingSpanFactor",
+  "module": "RequestProject.Vasiu.NativeScalarPaddedVaryingSpanFactor",
+  "source_sha256": "87b5b3d3a0b7297c3de79b52b2f5230729ce806a7dffe64fd9a993d51195dabc",
+  "exit_code": 0,
+  "elapsed_seconds": 19.330130135000218,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeScalarPaddedVaryingSpanFactor.olean",
+    "RequestProject/Vasiu/NativeScalarPaddedVaryingSpanFactor.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeScalarPaddedVaryingSpanFactor.log"
+}

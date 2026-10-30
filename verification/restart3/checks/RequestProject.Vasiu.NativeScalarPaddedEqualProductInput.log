@@ -1,0 +1,35 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/NativeScalarPaddedEqualProductInput.lean:27:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.nativeScalarPadded_equalProduct_unit`:
+  [IsNoetherianRing R]
+  [NeZero e]
+  [NeZero d]
+  [NeZero b]
+  [NeZero e']
+  [NeZero d']
+  [NeZero b']
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing
+  R] [NeZero e] [NeZero d] [NeZero b] [NeZero e'] [NeZero d'] [NeZero b'] [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/NativeScalarPaddedEqualProductInput.lean:33:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.nativeScalarPadded_equalProduct_basis`:
+  [IsNoetherianRing R]
+  [NeZero e]
+  [NeZero d]
+  [NeZero b]
+  [NeZero e']
+  [NeZero d']
+  [NeZero b']
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing
+  R] [NeZero e] [NeZero d] [NeZero b] [NeZero e'] [NeZero d'] [NeZero b'] [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.WeierstrassCubic.nativeScalarPadded_equalProduct_unit' depends on axioms: [propext, Quot.sound]
+'VasiuICM.WeierstrassCubic.nativeScalarPadded_equalProduct_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.nativeScalarPaddedSourceIndexHom_equalProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
