@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicComplementaryStageCoefficientMarked",
+  "module": "RequestProject.Vasiu.OriginalCyclicComplementaryStageCoefficientMarked",
+  "source_sha256": "007d20b1d03f7391eb47a7cc448ecd820774c45dfaa1de55953ef66b29940e7d",
+  "exit_code": 0,
+  "elapsed_seconds": 16.84882570998161,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicComplementaryStageCoefficientMarked.olean",
+    "RequestProject/Vasiu/OriginalCyclicComplementaryStageCoefficientMarked.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicComplementaryStageCoefficientMarked.log"
+}
