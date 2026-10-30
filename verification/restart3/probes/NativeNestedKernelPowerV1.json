@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeNestedKernelPowerV1",
+  "source_sha256": "56583813aebd5292466fd1aa0de057323c46d55917403c5c2e090592c344d6d8",
+  "exit_code": 0,
+  "elapsed_seconds": 7.81073496301542,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeNestedKernelPowerV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeNestedKernelPowerV1.log"
+}
