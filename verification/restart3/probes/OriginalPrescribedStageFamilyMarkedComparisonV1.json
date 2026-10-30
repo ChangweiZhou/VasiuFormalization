@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageFamilyMarkedComparisonV1",
+  "source_sha256": "f9478a938f3c8b877b4991094d737d3f07be56a97d2cf228afaaed65123ca08d",
+  "exit_code": 0,
+  "elapsed_seconds": 10.412654327985365,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageFamilyMarkedComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageFamilyMarkedComparisonV1.log"
+}
