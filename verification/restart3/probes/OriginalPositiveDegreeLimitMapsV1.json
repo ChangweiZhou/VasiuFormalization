@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPositiveDegreeLimitMapsV1",
+  "source_sha256": "09f1e737ecbe86bd27d09097be539623ec32d4b3286ca9ef6723b9304389fc5c",
+  "exit_code": 0,
+  "elapsed_seconds": 37.71589954200317,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPositiveDegreeLimitMapsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPositiveDegreeLimitMapsV1.log"
+}

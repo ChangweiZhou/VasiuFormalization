@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPositiveDegreeLimitMaps",
+  "module": "RequestProject.Vasiu.OriginalPositiveDegreeLimitMaps",
+  "source_sha256": "09f1e737ecbe86bd27d09097be539623ec32d4b3286ca9ef6723b9304389fc5c",
+  "exit_code": 0,
+  "elapsed_seconds": 46.385091194009874,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPositiveDegreeLimitMaps.olean",
+    "RequestProject/Vasiu/OriginalPositiveDegreeLimitMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPositiveDegreeLimitMaps.log"
+}
