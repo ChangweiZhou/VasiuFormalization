@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SurjectiveInvariantTorsorTraceCoordinatesV2",
+  "source_sha256": "7d0a9959e603031bbecaf0441f68e049bf4db87434ea3ce1bcd613eb9efc40fd",
+  "exit_code": 0,
+  "elapsed_seconds": 3.383622214983916,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SurjectiveInvariantTorsorTraceCoordinatesV2.lean"
+  ],
+  "log": "verification/restart3/probes/SurjectiveInvariantTorsorTraceCoordinatesV2.log"
+}

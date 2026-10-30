@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 823,
+  "parent_commit": "72fb88c2146b09366232421b2837b4e4a8a904e2",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE824.md",
+      "original_sha256": "df802592ddf059407a3b035ed64ac743c57c4dabf6b8484d7da64958a7fa99ec",
+      "published_sha256": "df802592ddf059407a3b035ed64ac743c57c4dabf6b8484d7da64958a7fa99ec",
+      "git_blob": "95acb267b0a979dbb2cab23dcbdc1588a2b95c1e"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteTypeInvariantModuleFinite.lean",
+      "original_sha256": "5f394ccb7a4cc5c6799bdd5258a3f6c3e725f5aa10a9a7c65f71600575e52c14",
+      "published_sha256": "5f394ccb7a4cc5c6799bdd5258a3f6c3e725f5aa10a9a7c65f71600575e52c14",
+      "git_blob": "2c9da295647b2cdd343d5330d07caa9a71fcc767"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteTypeInvariantModuleFiniteV1.json",
+      "original_sha256": "c537b167407130d1ab541f88ce9a7c7daac9a86363c73ce0df0832f972e26415",
+      "published_sha256": "0ce25234eeee300e94d89b5c2bdaf27c36a7ed5ab2a8699416e35b86f136bb84",
+      "git_blob": "29e058d2deaaef09d0e70249f02a22a2f165f206"
+    },
+    {
+      "path": "verification/restart3/probes/FiniteTypeInvariantModuleFiniteV1.log",
+      "original_sha256": "2173ea0ba5ec03f6ada7ace53915a518b26224f2cd96a447f3a1909e1eb757c4",
+      "published_sha256": "2173ea0ba5ec03f6ada7ace53915a518b26224f2cd96a447f3a1909e1eb757c4",
+      "git_blob": "9464287b2b81f552f20d22c45d03080531e67e1c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteTypeInvariantModuleFinite.json",
+      "original_sha256": "fe9fdfc501fcc14b085f05bba3794beeb93246a521c75847900eee62dce283b4",
+      "published_sha256": "d5644003ce50f623679d44d83c1cb65225ce67b0c8af5c4648f63addc70e5637",
+      "git_blob": "423d553af8030b957178aa5c2692a033a5382d50"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FiniteTypeInvariantModuleFinite.log",
+      "original_sha256": "2173ea0ba5ec03f6ada7ace53915a518b26224f2cd96a447f3a1909e1eb757c4",
+      "published_sha256": "2173ea0ba5ec03f6ada7ace53915a518b26224f2cd96a447f3a1909e1eb757c4",
+      "git_blob": "9464287b2b81f552f20d22c45d03080531e67e1c"
+    },
+    {
+      "path": "RequestProject/Vasiu/SurjectiveInvariantTorsorTraceCoordinates.lean",
+      "original_sha256": "7d0a9959e603031bbecaf0441f68e049bf4db87434ea3ce1bcd613eb9efc40fd",
+      "published_sha256": "7d0a9959e603031bbecaf0441f68e049bf4db87434ea3ce1bcd613eb9efc40fd",
+      "git_blob": "33876ac4fbbaad6d122148c679d83a49c6fb7e13"
+    },
+    {
+      "path": "verification/restart3/probes/SurjectiveInvariantTorsorTraceCoordinatesV2.json",
+      "original_sha256": "f97d6fbf98aa3b9396b377e7571a38ffa485a3550d8f081c3f8f28728d4e80d5",
+      "published_sha256": "3ff2520031d78403c4ddf540271e672905b7292d7031ee415c5f5ad21e53ab64",
+      "git_blob": "c6ce140d9438162a53ac609419e9f3e6f10f6112"
+    },
+    {
+      "path": "verification/restart3/probes/SurjectiveInvariantTorsorTraceCoordinatesV2.log",
+      "original_sha256": "0c8064e3b56186c0373bbdc18e565aeea0403ecf8847049f1cf8c5a454cc7a3c",
+      "published_sha256": "0c8064e3b56186c0373bbdc18e565aeea0403ecf8847049f1cf8c5a454cc7a3c",
+      "git_blob": "7e1c15142b29ac2a66d087f63c7880ae39fdfa22"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SurjectiveInvariantTorsorTraceCoordinates.json",
+      "original_sha256": "a91eb2113caf9748eb867f3d9c6d884cde092bc40cda62861480c10685bbdf88",
+      "published_sha256": "672ccaa94f577d8dc5d05157b6d4b644cf154eec1e38bbe3003236a8a4edd6f1",
+      "git_blob": "2b67a6c084554b173fa32538d01c395751a84886"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SurjectiveInvariantTorsorTraceCoordinates.log",
+      "original_sha256": "09c6ca57c8cb46d07b0af84082f603d1ef286b73a139e0f22dfd2e067593f29f",
+      "published_sha256": "09c6ca57c8cb46d07b0af84082f603d1ef286b73a139e0f22dfd2e067593f29f",
+      "git_blob": "c07759920665867c01e678990188f50eb96f0153"
+    },
+    {
+      "path": "RequestProject/Vasiu/InvariantGroupTraceLinear.lean",
+      "original_sha256": "096a1a678bcff5351e97e95fae30b0ff9cf7807923fc9c3be1a4c9987d624341",
+      "published_sha256": "096a1a678bcff5351e97e95fae30b0ff9cf7807923fc9c3be1a4c9987d624341",
+      "git_blob": "f2aa12dae28558ca11b543e57e4b349d00de3ce8"
+    },
+    {
+      "path": "verification/restart3/probes/InvariantGroupTraceLinearV2.json",
+      "original_sha256": "95a374e105be40ce471cb61fe0f95c8fc82fe478f27e995b5807f48299ac9594",
+      "published_sha256": "2f3bab9b230f45b2deea5d76d4a377806867c9d0e295114aca831c89e0850e4f",
+      "git_blob": "d7bba596a569f27872bb06826fa60e159e1178ae"
+    },
+    {
+      "path": "verification/restart3/probes/InvariantGroupTraceLinearV2.log",
+      "original_sha256": "bb18fd3e25a29a8ed66dc6beda6ded379f6ae346cbb3f16fd869fe0b72dfadce",
+      "published_sha256": "bb18fd3e25a29a8ed66dc6beda6ded379f6ae346cbb3f16fd869fe0b72dfadce",
+      "git_blob": "6e7486b33f790ad66ec4732fb006e5e92c69255e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.InvariantGroupTraceLinear.json",
+      "original_sha256": "10dbecb4883360268b92edbeefeeab31476596f1bf098dd5e9dbbaf4767f250e",
+      "published_sha256": "197094ecddba14df3cb3d02b434959c5ebe199684c1680034f100bfa8d935c4f",
+      "git_blob": "97c78e58016142c5e805936e1b6cd5097ee0c4a1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.InvariantGroupTraceLinear.log",
+      "original_sha256": "bb18fd3e25a29a8ed66dc6beda6ded379f6ae346cbb3f16fd869fe0b72dfadce",
+      "published_sha256": "bb18fd3e25a29a8ed66dc6beda6ded379f6ae346cbb3f16fd869fe0b72dfadce",
+      "git_blob": "6e7486b33f790ad66ec4732fb006e5e92c69255e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/FiniteTypeInvariantModuleFinite.lean",
+      "candidate": "verification/restart3/probes/FiniteTypeInvariantModuleFiniteV1.lean",
+      "receipt": "verification/restart3/probes/FiniteTypeInvariantModuleFiniteV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SurjectiveInvariantTorsorTraceCoordinates.lean",
+      "candidate": "verification/restart3/probes/SurjectiveInvariantTorsorTraceCoordinatesV2.lean",
+      "receipt": "verification/restart3/probes/SurjectiveInvariantTorsorTraceCoordinatesV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/InvariantGroupTraceLinear.lean",
+      "candidate": "verification/restart3/probes/InvariantGroupTraceLinearV2.lean",
+      "receipt": "verification/restart3/probes/InvariantGroupTraceLinearV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
