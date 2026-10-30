@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalTestLocalLiftFaithfullyFlatDescentV2",
+  "source_sha256": "75d2e14a7648c59390dc45d4d11ef9abea6141a0f7ab076ad6b636c96493b3f3",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9155078400217462,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalTestLocalLiftFaithfullyFlatDescentV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalTestLocalLiftFaithfullyFlatDescentV2.log"
+}
