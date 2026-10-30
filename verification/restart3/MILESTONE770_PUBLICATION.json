@@ -1,0 +1,158 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 769,
+  "parent_commit": "7803b15c77d0ec94b07b147cc9789781ed3aa41a",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE770.md",
+      "original_sha256": "81b1f95adb1a2290ac45bbbebc4da8d579c7a1e0aae47046ae7c46676151dfc6",
+      "published_sha256": "81b1f95adb1a2290ac45bbbebc4da8d579c7a1e0aae47046ae7c46676151dfc6",
+      "git_blob": "bce19f3f5262185e5dc100e697b035c236b85c75"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldFiniteEtaleTower.lean",
+      "original_sha256": "48dbecdfab1625fe9538d044673b1bf9df7cec6d61413164e00af4813070d42a",
+      "published_sha256": "48dbecdfab1625fe9538d044673b1bf9df7cec6d61413164e00af4813070d42a",
+      "git_blob": "8a9f97eee104ebbe6cf5cc6a0e3eb5f6f26eafe5"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldFiniteEtaleTowerV1.json",
+      "original_sha256": "1ec6e1f21209c9c6b9654052b30801875fc42084defa4dced65cdb0173c4219e",
+      "published_sha256": "24cb748ef69e37081cfe9bdfbeedc293264256b24ac607507604ef44639a265c",
+      "git_blob": "905c3643c6257d1ecb0a481ea0101a435ee95814"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldFiniteEtaleTowerV1.log",
+      "original_sha256": "f4d9746e765b7565992061fb278e59f590aaec3527fde322087d3173c2496e6f",
+      "published_sha256": "f4d9746e765b7565992061fb278e59f590aaec3527fde322087d3173c2496e6f",
+      "git_blob": "d0219f7bb5734f4fc7f52d7366f9b8f7dc7a559a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtaleTower.json",
+      "original_sha256": "61aa21b690b19e0fbdcc6d95fd955c45c840f4e91b9b4f3bcd1748bbe72e36b7",
+      "published_sha256": "469d1da096887aa69ee520e16d72e87af682d32503fa4bd0369c542c4e338ae1",
+      "git_blob": "b546a7f466d2371cfb1b6152f1b5ffb20a36209f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtaleTower.log",
+      "original_sha256": "1a4b857bdd7db3a881d52b3bf126c620febab9b562fc504338c070bd5034346b",
+      "published_sha256": "1a4b857bdd7db3a881d52b3bf126c620febab9b562fc504338c070bd5034346b",
+      "git_blob": "b6ff64f3de94eff81ab527feddeb2042a1359889"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldOverLimitCone.lean",
+      "original_sha256": "1df929aaa5e6b8ef18e949472e7eaa603395c792ecb6357dec3b4a86fa751293",
+      "published_sha256": "1df929aaa5e6b8ef18e949472e7eaa603395c792ecb6357dec3b4a86fa751293",
+      "git_blob": "6d3510a39ee09e9b2e9604593af19ddd8b358101"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldOverLimitConeV2.json",
+      "original_sha256": "505d3b5e8b077a99c850013c8fe5766b6ecd2fd529377aaddc29fc65479e3b89",
+      "published_sha256": "d605605ef8a88a887b1d94667a5f004ab075e01d22c1459b2fa15359276a4675",
+      "git_blob": "f694b65f4d71bf5a0c3174dbdfedf5953c73cadd"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldOverLimitConeV2.log",
+      "original_sha256": "e7866ba34e1605468571352c825e97327282fa06ce795f3778443fd5ae2117c4",
+      "published_sha256": "e7866ba34e1605468571352c825e97327282fa06ce795f3778443fd5ae2117c4",
+      "git_blob": "2687dd52194b8400779769a7e35e735429b11d16"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldOverLimitCone.json",
+      "original_sha256": "5b13765b56d6efec6b6a6fc2bd2ea5f86b509dd8cad11431f00e5c0bd8075608",
+      "published_sha256": "15e9bd129bb799e2a943028bdc795ec7a5f52340ac186a8b94675e3b58b6aa16",
+      "git_blob": "06ffbff3cf6442027fe8d6c8b4e97f520458906c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldOverLimitCone.log",
+      "original_sha256": "e7866ba34e1605468571352c825e97327282fa06ce795f3778443fd5ae2117c4",
+      "published_sha256": "e7866ba34e1605468571352c825e97327282fa06ce795f3778443fd5ae2117c4",
+      "git_blob": "2687dd52194b8400779769a7e35e735429b11d16"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldLimitFlatSurjective.lean",
+      "original_sha256": "028b41162a4fa9a8f392eadb2fbe291e339591db11fbf38a27dfd7b27d351472",
+      "published_sha256": "028b41162a4fa9a8f392eadb2fbe291e339591db11fbf38a27dfd7b27d351472",
+      "git_blob": "998932a57acb99c9e2f3c5da43df548e43adbb84"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldLimitFlatSurjectiveV1.json",
+      "original_sha256": "b04efa1d6b4ab66e9c813ac23767ea8dcd1f429b375a2e4d7e8e001d3eff8bcf",
+      "published_sha256": "43f98219995d8a196246be7a3ddc8f16d5f4433e513e267603d70cdb2c3d191d",
+      "git_blob": "0f5dec7766ff2b458ad189f64a805ce61e3c334e"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldLimitFlatSurjectiveV1.log",
+      "original_sha256": "f6fcd7d4d7e7cc7e5770b0a251e01dfa1355f7b7088c2b392649c3f35cb215a0",
+      "published_sha256": "f6fcd7d4d7e7cc7e5770b0a251e01dfa1355f7b7088c2b392649c3f35cb215a0",
+      "git_blob": "c8207ea54cfdbbd1b08c1136d07133f14be50fc6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldLimitFlatSurjective.json",
+      "original_sha256": "0712cbf7fc14d186618cd4311f43386f597cc5eafd329ec1df5707e7a4dfb64b",
+      "published_sha256": "7a4c10ba264be41d48b7c35ba54389c7a8783835e4322f28071a05d5c60d9e1a",
+      "git_blob": "6f0206a245e728664d94094f9f854034966b1401"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldLimitFlatSurjective.log",
+      "original_sha256": "f6fcd7d4d7e7cc7e5770b0a251e01dfa1355f7b7088c2b392649c3f35cb215a0",
+      "published_sha256": "f6fcd7d4d7e7cc7e5770b0a251e01dfa1355f7b7088c2b392649c3f35cb215a0",
+      "git_blob": "c8207ea54cfdbbd1b08c1136d07133f14be50fc6"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldProEtaleRealization.lean",
+      "original_sha256": "74e2b81c59ed8d0fbfee9a22914697801a8bddb4d4fb5dcd67c6b945300ca557",
+      "published_sha256": "74e2b81c59ed8d0fbfee9a22914697801a8bddb4d4fb5dcd67c6b945300ca557",
+      "git_blob": "36e761df8104ce5f59a68cf179d35b4af01e5c67"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldProEtaleRealizationV1.json",
+      "original_sha256": "f057ab64cd591229a52cc21066d9e5ede692a58b288ad738da5e1ee70f0ed48e",
+      "published_sha256": "209ac849f7c07ab616060b258cea83bc2fefd665752f3cd3ca4bca90faf00f95",
+      "git_blob": "e2c1636f4ca9820fb2fe4f91186c50f14109e0b9"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldProEtaleRealizationV1.log",
+      "original_sha256": "e2db46c86760f68aab9a5c8321d8fee2872669595878f574b60eb7525d56db9e",
+      "published_sha256": "e2db46c86760f68aab9a5c8321d8fee2872669595878f574b60eb7525d56db9e",
+      "git_blob": "517730aa875c10506fd3183cd93176f50cff7663"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldProEtaleRealization.json",
+      "original_sha256": "8851f350906a45b629329782342c49ac8c04d6a3b910aeda824ee2c37e0ef5ac",
+      "published_sha256": "af83687f92742886127c0b3ea85d428f7b5738bb8b495f417987d95e2f79d087",
+      "git_blob": "f7e7579cc23dad0a8906ae0d021497ad2483c6c9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldProEtaleRealization.log",
+      "original_sha256": "e2db46c86760f68aab9a5c8321d8fee2872669595878f574b60eb7525d56db9e",
+      "published_sha256": "e2db46c86760f68aab9a5c8321d8fee2872669595878f574b60eb7525d56db9e",
+      "git_blob": "517730aa875c10506fd3183cd93176f50cff7663"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldFiniteEtaleTower.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldFiniteEtaleTowerV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldFiniteEtaleTowerV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldOverLimitCone.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldOverLimitConeV2.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldOverLimitConeV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldLimitFlatSurjective.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldLimitFlatSurjectiveV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldLimitFlatSurjectiveV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldProEtaleRealization.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldProEtaleRealizationV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldProEtaleRealizationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
