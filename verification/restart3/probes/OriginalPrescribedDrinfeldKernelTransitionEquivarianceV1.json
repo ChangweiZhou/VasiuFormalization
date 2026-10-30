@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldKernelTransitionEquivarianceV1",
+  "source_sha256": "9349163e5ba13427eaa41e45c12ae3105f902fcb9527cfa05c49e7d48ba85019",
+  "exit_code": 0,
+  "elapsed_seconds": 7.7291419999965,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldKernelTransitionEquivarianceV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelTransitionEquivarianceV1.log"
+}
