@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "RightTranslationSubgroupInvariantProductV2",
+  "source_sha256": "a185b5bddafea6f0976f51d7b977368a27dfd3e8979d39e6538a8a2b40b54dba",
+  "exit_code": 0,
+  "elapsed_seconds": 2.4608485540084075,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/RightTranslationSubgroupInvariantProductV2.lean"
+  ],
+  "log": "verification/restart3/probes/RightTranslationSubgroupInvariantProductV2.log"
+}
