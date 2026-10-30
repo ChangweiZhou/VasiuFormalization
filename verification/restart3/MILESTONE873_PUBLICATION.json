@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 872,
+  "parent_commit": "05a8fd238a91a02a7a2f2cb744f83f2b04a61942",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE873.md",
+      "original_sha256": "bf740eb1614d7d050713d239189f66bc648e3ffd68773c40216303e60bc90d4b",
+      "published_sha256": "bf740eb1614d7d050713d239189f66bc648e3ffd68773c40216303e60bc90d4b",
+      "git_blob": "feb34ec17e43b88e5ffb8cbf70b5ae3b638226d1"
+    },
+    {
+      "path": "RequestProject/Vasiu/NoetherianAffineInvariantFinitePresentation.lean",
+      "original_sha256": "9243ade52f4b13c7ea3d18e761a7657c85dd778f1ad167d499df9b688f1aaded",
+      "published_sha256": "9243ade52f4b13c7ea3d18e761a7657c85dd778f1ad167d499df9b688f1aaded",
+      "git_blob": "9da618ba045b399ba49ed428870250eb3d8a2b02"
+    },
+    {
+      "path": "verification/restart3/probes/NoetherianAffineInvariantFinitePresentationV1.json",
+      "original_sha256": "408ea924b7d464dd11f63f8b7c13e45b42e574dd08189dde841b1bd1554adf96",
+      "published_sha256": "84fef488d9d05a6178a45d8091654069f902b08b73ea9a44b4e9102d3a517540",
+      "git_blob": "6bc67b6cb0e9e668e7283f34b10f97a393410e73"
+    },
+    {
+      "path": "verification/restart3/probes/NoetherianAffineInvariantFinitePresentationV1.log",
+      "original_sha256": "d4924d2500ca23d2033eca6f4862a910f6af6e503fbc2ff2e2c62e37b80414e3",
+      "published_sha256": "d4924d2500ca23d2033eca6f4862a910f6af6e503fbc2ff2e2c62e37b80414e3",
+      "git_blob": "195e0d329fc834abd20302458c91ac5a23bbb569"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NoetherianAffineInvariantFinitePresentation.json",
+      "original_sha256": "f6852af49b5db9fdb0014467ad48cffe4c240f98d723ba676f16ddc19363bec4",
+      "published_sha256": "9bf6d43df51abb7586ed2823c1b6f440609a5d7b4e9f79feaf5199afd8c3605d",
+      "git_blob": "4ab3197d3f6746fdf28516a411e774ea633061b5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NoetherianAffineInvariantFinitePresentation.log",
+      "original_sha256": "d4924d2500ca23d2033eca6f4862a910f6af6e503fbc2ff2e2c62e37b80414e3",
+      "published_sha256": "d4924d2500ca23d2033eca6f4862a910f6af6e503fbc2ff2e2c62e37b80414e3",
+      "git_blob": "195e0d329fc834abd20302458c91ac5a23bbb569"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicQuotientNoetherianFinitePresentation.lean",
+      "original_sha256": "9453e65c493a0ef4dbeca7332d4aa4258d9f2b98fd0f3cd9b11242b1b06a7ce9",
+      "published_sha256": "9453e65c493a0ef4dbeca7332d4aa4258d9f2b98fd0f3cd9b11242b1b06a7ce9",
+      "git_blob": "63c2e4a551825fd05abcbfacce277810c8876edf"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianFinitePresentationV1.json",
+      "original_sha256": "b75844adba40077f4bffb0eb01da6f1bd66e29ec240d0516ac992b6c45ab441c",
+      "published_sha256": "aa86f5c92cc575d0a90ff3ad4df12d4d3a1278a9c706cb7f80ae9e71a7d0bedc",
+      "git_blob": "ad106983b03ee36ce2d63492b833cc589c60d979"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianFinitePresentationV1.log",
+      "original_sha256": "7f03b2ffee9a537f6a0208bff6c6c5ef20b35c06a3403377dc817cba3e8b61bc",
+      "published_sha256": "7f03b2ffee9a537f6a0208bff6c6c5ef20b35c06a3403377dc817cba3e8b61bc",
+      "git_blob": "f81b0789a7d9654cc5acaf1783a8391226e24e3b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientNoetherianFinitePresentation.json",
+      "original_sha256": "f7368dcce0306c085d98954316e7b5927dbd77457580afb85945cd4326c09e7e",
+      "published_sha256": "389b2388d08d252df1a4b0d4b21f4969e55e45baff6ee90bc6f8310e49bcf950",
+      "git_blob": "99196eac9b8fbca5d894eec126cc3921f9bb045b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientNoetherianFinitePresentation.log",
+      "original_sha256": "7f03b2ffee9a537f6a0208bff6c6c5ef20b35c06a3403377dc817cba3e8b61bc",
+      "published_sha256": "7f03b2ffee9a537f6a0208bff6c6c5ef20b35c06a3403377dc817cba3e8b61bc",
+      "git_blob": "f81b0789a7d9654cc5acaf1783a8391226e24e3b"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NoetherianAffineInvariantFinitePresentation.lean",
+      "candidate": "verification/restart3/probes/NoetherianAffineInvariantFinitePresentationV1.lean",
+      "receipt": "verification/restart3/probes/NoetherianAffineInvariantFinitePresentationV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicQuotientNoetherianFinitePresentation.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianFinitePresentationV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianFinitePresentationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
