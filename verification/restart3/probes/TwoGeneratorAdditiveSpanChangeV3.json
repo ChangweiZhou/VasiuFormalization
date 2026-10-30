@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TwoGeneratorAdditiveSpanChangeV3",
+  "source_sha256": "6611dbc27e6f9e4a90ce030ac5d0ddfad2ad225d18d11f153232f1660a963686",
+  "exit_code": 0,
+  "elapsed_seconds": 83.2238702919858,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TwoGeneratorAdditiveSpanChangeV3.lean"
+  ],
+  "log": "verification/restart3/probes/TwoGeneratorAdditiveSpanChangeV3.log"
+}
