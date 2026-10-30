@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IntrinsicCyclicInverseLabelSectionHomV2",
+  "source_sha256": "de89c099e80666001ed17c461d7fe7b7f18d4220201f8511fb642b5a9bf018fe",
+  "exit_code": 0,
+  "elapsed_seconds": 7.650622479006415,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IntrinsicCyclicInverseLabelSectionHomV2.lean"
+  ],
+  "log": "verification/restart3/probes/IntrinsicCyclicInverseLabelSectionHomV2.log"
+}
