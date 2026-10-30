@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedClassifierCartesianProjectionV2",
+  "source_sha256": "e125f7966ce4320cb78b852693c8fd855ace5d61027c52264f02c132596500b5",
+  "exit_code": 0,
+  "elapsed_seconds": 40.33107225198182,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedClassifierCartesianProjectionV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedClassifierCartesianProjectionV2.log"
+}
