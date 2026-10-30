@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SurjectiveInvariantTorsorInjectiveV1",
+  "source_sha256": "330c499d43330875d21f04ec6e05dead8e64860b1dc4c1c05f61ceae0d0d81ae",
+  "exit_code": 0,
+  "elapsed_seconds": 6.23617542500142,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SurjectiveInvariantTorsorInjectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/SurjectiveInvariantTorsorInjectiveV1.log"
+}

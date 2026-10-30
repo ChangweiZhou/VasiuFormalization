@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SurjectiveInvariantTorsorProjective",
+  "module": "RequestProject.Vasiu.SurjectiveInvariantTorsorProjective",
+  "source_sha256": "de2ac5704ece95481b659d0a7e7d26614f64a107b6f1838a82cb39094d739f2f",
+  "exit_code": 0,
+  "elapsed_seconds": 4.212534937018063,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SurjectiveInvariantTorsorProjective.olean",
+    "RequestProject/Vasiu/SurjectiveInvariantTorsorProjective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SurjectiveInvariantTorsorProjective.log"
+}
