@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.ComaximalActionComponentsInvariantTorsorSurjective",
+  "module": "RequestProject.Vasiu.ComaximalActionComponentsInvariantTorsorSurjective",
+  "source_sha256": "0a8b91d87d157da734bc33c92bd975e8d837e0735cd8a47de1ecb932bc7b973b",
+  "exit_code": 0,
+  "elapsed_seconds": 6.1116028880060185,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/ComaximalActionComponentsInvariantTorsorSurjective.olean",
+    "RequestProject/Vasiu/ComaximalActionComponentsInvariantTorsorSurjective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.ComaximalActionComponentsInvariantTorsorSurjective.log"
+}

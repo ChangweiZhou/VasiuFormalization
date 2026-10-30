@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DisjointAffineClosedRangesComaximalV2",
+  "source_sha256": "d6309209f732e9c03a43aa7fc3190fa36b2b802c4f5d5b5b5a853a90db5f7e18",
+  "exit_code": 0,
+  "elapsed_seconds": 4.242212394980015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DisjointAffineClosedRangesComaximalV2.lean"
+  ],
+  "log": "verification/restart3/probes/DisjointAffineClosedRangesComaximalV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DisjointAffineClosedRangesComaximal",
+  "module": "RequestProject.Vasiu.DisjointAffineClosedRangesComaximal",
+  "source_sha256": "d6309209f732e9c03a43aa7fc3190fa36b2b802c4f5d5b5b5a853a90db5f7e18",
+  "exit_code": 0,
+  "elapsed_seconds": 3.435640767973382,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DisjointAffineClosedRangesComaximal.olean",
+    "RequestProject/Vasiu/DisjointAffineClosedRangesComaximal.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DisjointAffineClosedRangesComaximal.log"
+}
