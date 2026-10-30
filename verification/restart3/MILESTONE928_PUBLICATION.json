@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 927,
+  "parent_commit": "8f995bfb1904a5e652ff464ef317e2559a87f7fb",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE928.md",
+      "original_sha256": "e5414c785fc1a042abae364274802ac8cbb8e206e257bfaed0c950e52365995f",
+      "published_sha256": "e5414c785fc1a042abae364274802ac8cbb8e206e257bfaed0c950e52365995f",
+      "git_blob": "96326eb8befc827c7b242736c63b81a7d6ea9e79"
+    },
+    {
+      "path": "RequestProject/Vasiu/PointedNativeSectionProjectionArithmetic.lean",
+      "original_sha256": "a893145a9d6010deb61ca47cffdc0654178b1ce40d921db0c267460c4c5c601e",
+      "published_sha256": "a893145a9d6010deb61ca47cffdc0654178b1ce40d921db0c267460c4c5c601e",
+      "git_blob": "04bbf4b72b7d7e9f354584c6c8aa8822214bd74c"
+    },
+    {
+      "path": "verification/restart3/probes/PointedNativeSectionProjectionArithmeticV1.json",
+      "original_sha256": "4554e21b6bcee73f9c987a57969d3c1670164248646d9e18420001b7afa93348",
+      "published_sha256": "f8fe0c9c3ba3583d9e867502b39e6a8924f30dc8f0d98a02bc993e31875f4190",
+      "git_blob": "d1a8ad8b374824b63857116ce693db029ce3a308"
+    },
+    {
+      "path": "verification/restart3/probes/PointedNativeSectionProjectionArithmeticV1.log",
+      "original_sha256": "1698336b09d414f0dceac8d5cfd9c9a757facdff0832f523a290145f7672b061",
+      "published_sha256": "1698336b09d414f0dceac8d5cfd9c9a757facdff0832f523a290145f7672b061",
+      "git_blob": "03abfaf7a89ebeb1176d224a01ad7f2cba3ad6c1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PointedNativeSectionProjectionArithmetic.json",
+      "original_sha256": "c32551ccad5c0bd0b92bb70fafb423e882853ca938a8e08cf68c6c8e238a6c6c",
+      "published_sha256": "b62fc9cdeb9a9ed3bf2f5850b3615c3aaa6c82b22ef43fc0f614555916b42a46",
+      "git_blob": "5144ae310d3a91120423532db2906bed6e199c35"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.PointedNativeSectionProjectionArithmetic.log",
+      "original_sha256": "e94945be5bb438f4cfc0bc9bf821459aa64006ae2b5fee7419179113cde1420b",
+      "published_sha256": "e94945be5bb438f4cfc0bc9bf821459aa64006ae2b5fee7419179113cde1420b",
+      "git_blob": "c99eca8f01cf46f4b2c8684dd8061f44cf27c190"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/PointedNativeSectionProjectionArithmetic.lean",
+      "candidate": "verification/restart3/probes/PointedNativeSectionProjectionArithmeticV1.lean",
+      "receipt": "verification/restart3/probes/PointedNativeSectionProjectionArithmeticV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
