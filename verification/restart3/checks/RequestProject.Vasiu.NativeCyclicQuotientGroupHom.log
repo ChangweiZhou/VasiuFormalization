@@ -1,0 +1,5 @@
+'VasiuICM.CommGroupSchemeOver.descendedQuotientOverHom_isMonHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.CommGroupSchemeOver.descendedQuotientGroupHom_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.descendedQuotient_mulByN' depends on axioms: [propext, Classical.choice, Quot.sound]
