@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldTransition_etale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldTransition_faithfullyFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldTransition_nativeAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
