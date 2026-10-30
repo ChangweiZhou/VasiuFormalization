@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalComplementaryStageClassifierFirstV1",
+  "source_sha256": "5e549b75f9e32db35591402da00b15b370ed21134e1f495add139795d732f225",
+  "exit_code": 0,
+  "elapsed_seconds": 16.78027132997522,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalComplementaryStageClassifierFirstV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalComplementaryStageClassifierFirstV1.log"
+}
