@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedStageMatrixCartesianProjections",
+  "module": "RequestProject.Vasiu.OriginalPrescribedStageMatrixCartesianProjections",
+  "source_sha256": "051d9a7fc282a84f0428d5055e976c47d6c79190fe1cadbc4d3ca975f0bb6c5a",
+  "exit_code": 0,
+  "elapsed_seconds": 68.66000836601597,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedStageMatrixCartesianProjections.olean",
+    "RequestProject/Vasiu/OriginalPrescribedStageMatrixCartesianProjections.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixCartesianProjections.log"
+}
