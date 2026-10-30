@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1058,
+  "parent_commit": "b9e00c441d0b62cbe7f1e7a473e8831cc879c666",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1059.md",
+      "original_sha256": "77a303e609a59aa41db268d92d2fa79a03d3ef2ef8313ca7bc66ab835665676a",
+      "published_sha256": "77a303e609a59aa41db268d92d2fa79a03d3ef2ef8313ca7bc66ab835665676a",
+      "git_blob": "b7a35c6e21f3b6ae366b5f9d5b7301af94ffda2a"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedStageMatrixPoint.lean",
+      "original_sha256": "7b3a0bfb3e912e40676414614dcf3ab1af4d2212c9a99c322055428e40d631f9",
+      "published_sha256": "7b3a0bfb3e912e40676414614dcf3ab1af4d2212c9a99c322055428e40d631f9",
+      "git_blob": "f98722b910b437e04c8f16749662e1c40537aa19"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixPointV1.json",
+      "original_sha256": "852ab61f23f20644ac295333a6bd1b54d30555c0520ad47322b0cfa607bd6fa5",
+      "published_sha256": "9816aef2bd541ae6304373d42e3dcc94ac3f423f16b96d139649a0f681e72fcc",
+      "git_blob": "9b379b3ed4c5a03bfafa4d5bcbc9c5a294f534ba"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixPointV1.log",
+      "original_sha256": "349b6ad5fb53c01d17181ae28f15dfc00c20be754d62ff26253b903aa5cb9f32",
+      "published_sha256": "349b6ad5fb53c01d17181ae28f15dfc00c20be754d62ff26253b903aa5cb9f32",
+      "git_blob": "bb4c03516a95e9e02cd3f0ad3889ebab43c1d9c6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixPoint.json",
+      "original_sha256": "30a813e5cd0e6efa8181fcc2e828cb173787244ab7ac0550041e0fdd593aad8a",
+      "published_sha256": "072b32e9e9f9ff0bb9f33879ab42d39bb238b7b8cd558e52c3a113bb9706da50",
+      "git_blob": "3efd2e9a8f777d553b0518dd3a9771af2ef07059"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixPoint.log",
+      "original_sha256": "349b6ad5fb53c01d17181ae28f15dfc00c20be754d62ff26253b903aa5cb9f32",
+      "published_sha256": "349b6ad5fb53c01d17181ae28f15dfc00c20be754d62ff26253b903aa5cb9f32",
+      "git_blob": "bb4c03516a95e9e02cd3f0ad3889ebab43c1d9c6"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedStageMatrixPoint.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedStageMatrixPointV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedStageMatrixPointV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
