@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicHigherCoefficientKernelAlignment",
+  "module": "RequestProject.Vasiu.NativeCyclicHigherCoefficientKernelAlignment",
+  "source_sha256": "d5b3bba137651f0793cf0d1e6487edf62fa5ec9c4f7ae52eb03388f5b50807f1",
+  "exit_code": 0,
+  "elapsed_seconds": 8.583068537001964,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicHigherCoefficientKernelAlignment.olean",
+    "RequestProject/Vasiu/NativeCyclicHigherCoefficientKernelAlignment.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherCoefficientKernelAlignment.log"
+}
