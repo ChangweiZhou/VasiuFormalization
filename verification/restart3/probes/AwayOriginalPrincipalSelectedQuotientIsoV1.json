@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalPrincipalSelectedQuotientIsoV1",
+  "source_sha256": "30b3586aa9ab6734b4ee9ae5949c4d8cd22372c06ecf4ee4c732fa1f773e2f22",
+  "exit_code": 0,
+  "elapsed_seconds": 18.35627186502097,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalPrincipalSelectedQuotientIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalPrincipalSelectedQuotientIsoV1.log"
+}
