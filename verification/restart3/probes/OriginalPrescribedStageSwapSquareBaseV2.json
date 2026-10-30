@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageSwapSquareBaseV2",
+  "source_sha256": "18f189da5bfa10d20cc6d64a7b0a03d0e398f9ccc86aaa70047c6b070a6e31f8",
+  "exit_code": 0,
+  "elapsed_seconds": 13.342270015011309,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageSwapSquareBaseV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageSwapSquareBaseV2.log"
+}
