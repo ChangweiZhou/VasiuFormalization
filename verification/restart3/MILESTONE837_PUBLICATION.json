@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 836,
+  "parent_commit": "c15c98b4a669c27ac857b6a53c1f4e9ee94d815b",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE837.md",
+      "original_sha256": "bcbc7db241293c13e8f07e691209194a227a4c0f9d392fb95cc8d7405b1e4a4b",
+      "published_sha256": "bcbc7db241293c13e8f07e691209194a227a4c0f9d392fb95cc8d7405b1e4a4b",
+      "git_blob": "8e2521e037e9b0bd694b2bec1b1aa860e136a93b"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineAutDisjointGraphsInvariantSurjective.lean",
+      "original_sha256": "47df8e32683447afb9106b64d13f73fb8ce028bfd26d64198657db84be6560ca",
+      "published_sha256": "47df8e32683447afb9106b64d13f73fb8ce028bfd26d64198657db84be6560ca",
+      "git_blob": "2f1824288123e758806e03f9f2e13eb8547bade2"
+    },
+    {
+      "path": "verification/restart3/probes/AffineAutDisjointGraphsInvariantSurjectiveV2.json",
+      "original_sha256": "fb9d5e02d43cf7bf25b3a9b038c5c1bcccb996e1c15adedbd346d222624c9e29",
+      "published_sha256": "d610abaf5c5ee954e7ebd714cb1329b10e0fa4ee359cc64ab0573926dc055543",
+      "git_blob": "72094025b731bc5d52661dbd71ae2eaae468bc14"
+    },
+    {
+      "path": "verification/restart3/probes/AffineAutDisjointGraphsInvariantSurjectiveV2.log",
+      "original_sha256": "79c8e01c33a71135bad2e5bf275bde0737a43c426f59a2a3b04ba438c7a7dcfa",
+      "published_sha256": "79c8e01c33a71135bad2e5bf275bde0737a43c426f59a2a3b04ba438c7a7dcfa",
+      "git_blob": "239d9fb3c6e35d283b252330b4400b90f2250ce5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineAutDisjointGraphsInvariantSurjective.json",
+      "original_sha256": "d53011577b5d031a389a49b6baed641cfc623e0afc91dd2c47aec4b07c3a04e4",
+      "published_sha256": "375a84c7241fb304a2901adb0dac0370c0712ce821d49f324a733e1c33ade155",
+      "git_blob": "2392bea3e1a828009ff1c07a96e370801c3958ad"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineAutDisjointGraphsInvariantSurjective.log",
+      "original_sha256": "79c8e01c33a71135bad2e5bf275bde0737a43c426f59a2a3b04ba438c7a7dcfa",
+      "published_sha256": "79c8e01c33a71135bad2e5bf275bde0737a43c426f59a2a3b04ba438c7a7dcfa",
+      "git_blob": "239d9fb3c6e35d283b252330b4400b90f2250ce5"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineAutDisjointGraphsInvariantFiniteEtale.lean",
+      "original_sha256": "8ddc554b350bebe59b4b61ed6d847bbde67ef9d93ab7947e54cb1d321439ab4c",
+      "published_sha256": "8ddc554b350bebe59b4b61ed6d847bbde67ef9d93ab7947e54cb1d321439ab4c",
+      "git_blob": "acbe038f7abe36457cf56fbc81144ae5279f492e"
+    },
+    {
+      "path": "verification/restart3/probes/AffineAutDisjointGraphsInvariantFiniteEtaleV2.json",
+      "original_sha256": "12893151e4ae78353ae9057c9ae24e63f7d0aedd551b28ab49b44cc3d123ae96",
+      "published_sha256": "6e26c5e1e96a72dd502a5b90c14a5020a2357e99b0ae66394fdaf2ea8208481c",
+      "git_blob": "b41ca74153a5df752ef4289c5d3252d5181da044"
+    },
+    {
+      "path": "verification/restart3/probes/AffineAutDisjointGraphsInvariantFiniteEtaleV2.log",
+      "original_sha256": "84a742daaefa312fc167622b62210373fca45af81759ff5be15734701d16998b",
+      "published_sha256": "84a742daaefa312fc167622b62210373fca45af81759ff5be15734701d16998b",
+      "git_blob": "020da3df362e4716ad89c80775f2d2d6dab47768"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineAutDisjointGraphsInvariantFiniteEtale.json",
+      "original_sha256": "f41dbd4513c2b95e35438e38e2c096dc0e5c3615d91bbc22763b619ade9443e6",
+      "published_sha256": "a51560750b7be4236511c32079d4918acaaa4a95e6e47a24cdcda821ac4bc04e",
+      "git_blob": "500b33d6f3abb78a032ab2873d9e813e67f892a5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineAutDisjointGraphsInvariantFiniteEtale.log",
+      "original_sha256": "84a742daaefa312fc167622b62210373fca45af81759ff5be15734701d16998b",
+      "published_sha256": "84a742daaefa312fc167622b62210373fca45af81759ff5be15734701d16998b",
+      "git_blob": "020da3df362e4716ad89c80775f2d2d6dab47768"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineAutInvariantQuotientGeometry.lean",
+      "original_sha256": "f9cc7c78b8ee7f2d2d21eb2400b8ac3b31d06844e1c6d7288105badae2ab7896",
+      "published_sha256": "f9cc7c78b8ee7f2d2d21eb2400b8ac3b31d06844e1c6d7288105badae2ab7896",
+      "git_blob": "480c95e32c5f91dba22232885a7e3cf1a573ba7b"
+    },
+    {
+      "path": "verification/restart3/probes/AffineAutInvariantQuotientGeometryV1.json",
+      "original_sha256": "1e630479ad24ba555499fe3c6cda6b8ad4e775a82698c7281c4debd6c1c76ec7",
+      "published_sha256": "d4c7ff4aa0afd30d5411dc54f993d0d4a9897b5f4d30fa62258bba65c240537f",
+      "git_blob": "7a053d74dbd728fc8a08eeea863e6f0dc6ecdba6"
+    },
+    {
+      "path": "verification/restart3/probes/AffineAutInvariantQuotientGeometryV1.log",
+      "original_sha256": "4d032baaa15dccdb4440b0ed08ba7dc65c5fc8e4446af36a7fad8d9051efc958",
+      "published_sha256": "4d032baaa15dccdb4440b0ed08ba7dc65c5fc8e4446af36a7fad8d9051efc958",
+      "git_blob": "bdd4501e1eae7fc03c3d5de234720b4b11ad315e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineAutInvariantQuotientGeometry.json",
+      "original_sha256": "1fb2a23126e8c3e1cff29a54731aa750c7d9d8acb04f08338e148f02cfa44933",
+      "published_sha256": "1b3fed9fc4c06124f54e6a5acb828a2e14ae8a294fa118d011359288ab9d77b8",
+      "git_blob": "c45c4a7f898e2ef6523606e3acc94299df5e9a11"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineAutInvariantQuotientGeometry.log",
+      "original_sha256": "4d032baaa15dccdb4440b0ed08ba7dc65c5fc8e4446af36a7fad8d9051efc958",
+      "published_sha256": "4d032baaa15dccdb4440b0ed08ba7dc65c5fc8e4446af36a7fad8d9051efc958",
+      "git_blob": "bdd4501e1eae7fc03c3d5de234720b4b11ad315e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AffineAutDisjointGraphsInvariantSurjective.lean",
+      "candidate": "verification/restart3/probes/AffineAutDisjointGraphsInvariantSurjectiveV2.lean",
+      "receipt": "verification/restart3/probes/AffineAutDisjointGraphsInvariantSurjectiveV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineAutDisjointGraphsInvariantFiniteEtale.lean",
+      "candidate": "verification/restart3/probes/AffineAutDisjointGraphsInvariantFiniteEtaleV2.lean",
+      "receipt": "verification/restart3/probes/AffineAutDisjointGraphsInvariantFiniteEtaleV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AffineAutInvariantQuotientGeometry.lean",
+      "candidate": "verification/restart3/probes/AffineAutInvariantQuotientGeometryV1.lean",
+      "receipt": "verification/restart3/probes/AffineAutInvariantQuotientGeometryV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

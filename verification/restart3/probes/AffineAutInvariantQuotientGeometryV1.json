@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineAutInvariantQuotientGeometryV1",
+  "source_sha256": "f9cc7c78b8ee7f2d2d21eb2400b8ac3b31d06844e1c6d7288105badae2ab7896",
+  "exit_code": 0,
+  "elapsed_seconds": 10.74388101301156,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineAutInvariantQuotientGeometryV1.lean"
+  ],
+  "log": "verification/restart3/probes/AffineAutInvariantQuotientGeometryV1.log"
+}

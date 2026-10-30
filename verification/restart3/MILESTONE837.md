@@ -1,0 +1,5 @@
+# M837 — Actual affine invariant quotient from disjoint scheme action graphs
+
+For an actual affine scheme over Spec O with a finite over-base automorphism action, the literal structural section algebra and inverse-pullback ring action produce the actual invariant quotient. Pairwise disjoint action graphs imply canonical tensor surjectivity; local finite presentation then yields a finite étale surjective projection to Spec of those invariants, with the original ground structural map and exact triangle.
+
+Ring action, finite-type algebra structure, canonical surjectivity, flatness and quotient comparison are derived, not separately supplied. This geometric receiver has explicit universe-zero scope, matching the original arithmetic tower; existing universe-general native cover/action results are unchanged. Exact successful fixed-cap receipts are required for this packet; failed drafts are excluded. No global cyclic quotient, descended elliptic group, nonintegral adelic action or healthy extension follows from this local result alone.
