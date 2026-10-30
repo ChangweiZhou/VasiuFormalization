@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 875,
+  "parent_commit": "4f938de2a4ac93b432cd6e102771127a2bf8cfae",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE876.md",
+      "original_sha256": "4d85de49a245ceb56ac3ac417d31a4b7562d3acd811c56a5b0500eff9f9b9bc6",
+      "published_sha256": "4d85de49a245ceb56ac3ac417d31a4b7562d3acd811c56a5b0500eff9f9b9bc6",
+      "git_blob": "52726206b37476b9873033758f154c01cc1b4b7f"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldCoefficientNoetherian.lean",
+      "original_sha256": "5003aa2adcaec65ccc8a239e99a19d4701065cd2dd9f66f3647ed42a2bc17171",
+      "published_sha256": "5003aa2adcaec65ccc8a239e99a19d4701065cd2dd9f66f3647ed42a2bc17171",
+      "git_blob": "14376df5e7bd970e18164838241b0a183c458b1d"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldCoefficientNoetherianV1.json",
+      "original_sha256": "a8008c8991be7f0d8b84dd4305fcac389a484178c9dfa7ef7223367d54470e1b",
+      "published_sha256": "d08b2b46a856c1f8104726a7843c1cdef421427b9b9a27fd493f0e710962efcd",
+      "git_blob": "03c5d5ff125abd8207c56141c949458857ad9d53"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldCoefficientNoetherianV1.log",
+      "original_sha256": "f521059dae60e601b354a8b008f441fc3da7d53d331fbad0d98e6c82be6922a7",
+      "published_sha256": "f521059dae60e601b354a8b008f441fc3da7d53d331fbad0d98e6c82be6922a7",
+      "git_blob": "a15d672d841e218c73a1af824d05eccbb2feda40"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldCoefficientNoetherian.json",
+      "original_sha256": "7518410395586c033abd20933a4a5457f77e692e450b99abe6eaec521463aed7",
+      "published_sha256": "71fe34f7a0d42f35306a0a8655a548edbb4bf868d41b4714604a6cec14acc6c6",
+      "git_blob": "ae6a53fb6d955c393dcc4984c50d1df19ad99748"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldCoefficientNoetherian.log",
+      "original_sha256": "f521059dae60e601b354a8b008f441fc3da7d53d331fbad0d98e6c82be6922a7",
+      "published_sha256": "f521059dae60e601b354a8b008f441fc3da7d53d331fbad0d98e6c82be6922a7",
+      "git_blob": "a15d672d841e218c73a1af824d05eccbb2feda40"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldCoefficientNoetherian.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldCoefficientNoetherianV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldCoefficientNoetherianV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
