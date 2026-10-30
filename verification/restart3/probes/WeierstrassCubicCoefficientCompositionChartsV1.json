@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "WeierstrassCubicCoefficientCompositionChartsV1",
+  "source_sha256": "e80c58a1b83044f012aba162f48b5eed8956aa3b6a407f803d5f4faaa21d77bd",
+  "exit_code": 0,
+  "elapsed_seconds": 34.80809794701054,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/WeierstrassCubicCoefficientCompositionChartsV1.lean"
+  ],
+  "log": "verification/restart3/probes/WeierstrassCubicCoefficientCompositionChartsV1.log"
+}

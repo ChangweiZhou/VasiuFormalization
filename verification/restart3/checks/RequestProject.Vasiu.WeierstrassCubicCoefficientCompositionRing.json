@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.WeierstrassCubicCoefficientCompositionRing",
+  "module": "RequestProject.Vasiu.WeierstrassCubicCoefficientCompositionRing",
+  "source_sha256": "a19de8d52a646eeb0af9a0d5731a2eedd5c3a57304d2d02991eab0fd1f838d06",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9527413549949415,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicCoefficientCompositionRing.olean",
+    "RequestProject/Vasiu/WeierstrassCubicCoefficientCompositionRing.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.WeierstrassCubicCoefficientCompositionRing.log"
+}
