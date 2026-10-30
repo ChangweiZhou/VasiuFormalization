@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 882,
+  "parent_commit": "1951b3d8d9ff44519c0583456b209cee94192be3",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE883.md",
+      "original_sha256": "eb35fb0d8256159b23f0d0a52cfc37fa392a7eafac331755188e8dcc89477efa",
+      "published_sha256": "eb35fb0d8256159b23f0d0a52cfc37fa392a7eafac331755188e8dcc89477efa",
+      "git_blob": "be3374a903b4a96904526fb6282d2188d5e0e776"
+    },
+    {
+      "path": "RequestProject/Vasiu/LiftedEtaleCoverReductionMap.lean",
+      "original_sha256": "7481da31b88086d1da9cc7e94b1fbd7ca3ffa8e0a18b4bb82baa79940c57fab7",
+      "published_sha256": "7481da31b88086d1da9cc7e94b1fbd7ca3ffa8e0a18b4bb82baa79940c57fab7",
+      "git_blob": "fc0f92ea664811cf3ceb65c7c3018ee57cbcfe8f"
+    },
+    {
+      "path": "verification/restart3/probes/LiftedEtaleCoverReductionMapV2.json",
+      "original_sha256": "d58db3578fbfdd839500bfbf68ece963406c2193952643849474ae17687edc08",
+      "published_sha256": "d0ed6c5ec906ffff59933a939b2fa16ed21c53031d38b277a35691ad434002c5",
+      "git_blob": "bf1b3e373e745b80a350effab6f86fb1203dcb19"
+    },
+    {
+      "path": "verification/restart3/probes/LiftedEtaleCoverReductionMapV2.log",
+      "original_sha256": "58617aac06b9d38091346ec87361510874b926828fc7868460c6809090b56ca2",
+      "published_sha256": "58617aac06b9d38091346ec87361510874b926828fc7868460c6809090b56ca2",
+      "git_blob": "e04b803a91ea274909848f981feb409898ec1846"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LiftedEtaleCoverReductionMap.json",
+      "original_sha256": "43e083a69ebf2bc8f6e6c5820e77d7fffa4949921cc1ebc7bec8e3d9e85731d8",
+      "published_sha256": "76fd8457623dbfd4463fc1a7bd5f8869fea0ffd524938b1cefb91472760b91d0",
+      "git_blob": "77bd6207f2c15be11ed9d1d04cdc98f5344e9ed6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LiftedEtaleCoverReductionMap.log",
+      "original_sha256": "58617aac06b9d38091346ec87361510874b926828fc7868460c6809090b56ca2",
+      "published_sha256": "58617aac06b9d38091346ec87361510874b926828fc7868460c6809090b56ca2",
+      "git_blob": "e04b803a91ea274909848f981feb409898ec1846"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSmoothSourceLocalLift.lean",
+      "original_sha256": "d642cf2161c3d52ab2aa258ac5b89f4d18cd00c492f2bd021a90be188535ea0d",
+      "published_sha256": "d642cf2161c3d52ab2aa258ac5b89f4d18cd00c492f2bd021a90be188535ea0d",
+      "git_blob": "9d33ca2e6dd78dad21b8b1ca50134cba9f679bc4"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalSmoothSourceLocalLiftV2.json",
+      "original_sha256": "18068cd522d6d16e60b0590296af138908644d280a10bdccfc353aedfa7ecfd5",
+      "published_sha256": "7a19f3a776ba562c8d07ca33b465c8e29897aa5bca72c63125d6200cdf9a3cad",
+      "git_blob": "d562c0283df144e034bbf00a61bdb361f8122ce3"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalSmoothSourceLocalLiftV2.log",
+      "original_sha256": "d82a9f3096929d999261005678105855bf0874a7ee90d6eb328c18eb4e983f30",
+      "published_sha256": "d82a9f3096929d999261005678105855bf0874a7ee90d6eb328c18eb4e983f30",
+      "git_blob": "24069597e9c129f721e6307496bbbd7035c02c95"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalSmoothSourceLocalLift.json",
+      "original_sha256": "3502b3198c0295cb2a5822dceb896c025f0c5652f490193b010e0a31db740a88",
+      "published_sha256": "82ba7fc71b31b6d921b2a12dc0d0c47546f9f786ad39220cd464dc2ff7946276",
+      "git_blob": "c0d82488b358488c2b68de7548ccf12a645210b3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalSmoothSourceLocalLift.log",
+      "original_sha256": "2b12724f77d41cb9f065df245ec3189fc000c00990dd3de7b3754b31f6974c53",
+      "published_sha256": "2b12724f77d41cb9f065df245ec3189fc000c00990dd3de7b3754b31f6974c53",
+      "git_blob": "dc3aaba7be0ec21c2052edae76058c2bdb7c429d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSmoothSourceEtaleLocalCover.lean",
+      "original_sha256": "29371a3b33eb2f7fd002df2f6a9e80bfbdb16fbfbd3f86e05e4881f2d5f1a11e",
+      "published_sha256": "29371a3b33eb2f7fd002df2f6a9e80bfbdb16fbfbd3f86e05e4881f2d5f1a11e",
+      "git_blob": "20a5825445c6c9a0c8c24216a5764d4f7c834b32"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalSmoothSourceEtaleLocalCoverV2.json",
+      "original_sha256": "a004a83968ef59faf6bb569c172e9aaab259efc1488873c6925ea1b427800f7a",
+      "published_sha256": "a6bda172f2e8713328547581efc2ee0cfe47f7d37f2be57e09d1788cf766db8b",
+      "git_blob": "b9b312914a5a6d514998bcf0b0eb4da25c6d8867"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalSmoothSourceEtaleLocalCoverV2.log",
+      "original_sha256": "c88198360372aafd4e90bf1d401822ff7978f425fc64f7dec2547c4c7d59e437",
+      "published_sha256": "c88198360372aafd4e90bf1d401822ff7978f425fc64f7dec2547c4c7d59e437",
+      "git_blob": "4078b9a796273897c87f463fb168008c2a872aac"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalSmoothSourceEtaleLocalCover.json",
+      "original_sha256": "77897426be675b79b04ff1afec94be4e1b42617618569e93e7740d25fbe89894",
+      "published_sha256": "074e9e4909193e497a6b9236dec08bdf69e87b7d0dd3aa2263a15e7ab2919fc5",
+      "git_blob": "fc231b41ae18b4fbb4e74958dbeec6110fb007f8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalSmoothSourceEtaleLocalCover.log",
+      "original_sha256": "c88198360372aafd4e90bf1d401822ff7978f425fc64f7dec2547c4c7d59e437",
+      "published_sha256": "c88198360372aafd4e90bf1d401822ff7978f425fc64f7dec2547c4c7d59e437",
+      "git_blob": "4078b9a796273897c87f463fb168008c2a872aac"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/LiftedEtaleCoverReductionMap.lean",
+      "candidate": "verification/restart3/probes/LiftedEtaleCoverReductionMapV2.lean",
+      "receipt": "verification/restart3/probes/LiftedEtaleCoverReductionMapV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalSmoothSourceLocalLift.lean",
+      "candidate": "verification/restart3/probes/OriginalSmoothSourceLocalLiftV2.lean",
+      "receipt": "verification/restart3/probes/OriginalSmoothSourceLocalLiftV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalSmoothSourceEtaleLocalCover.lean",
+      "candidate": "verification/restart3/probes/OriginalSmoothSourceEtaleLocalCoverV2.lean",
+      "receipt": "verification/restart3/probes/OriginalSmoothSourceEtaleLocalCoverV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
