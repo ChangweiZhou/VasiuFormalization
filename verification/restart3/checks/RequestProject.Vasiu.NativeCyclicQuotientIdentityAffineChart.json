@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicQuotientIdentityAffineChart",
+  "module": "RequestProject.Vasiu.NativeCyclicQuotientIdentityAffineChart",
+  "source_sha256": "7a511ee7b7d659d194452f82cb21ead88ebe7c16b7d082c9fc969167c9b3ab42",
+  "exit_code": 0,
+  "elapsed_seconds": 14.489532442996278,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicQuotientIdentityAffineChart.olean",
+    "RequestProject/Vasiu/NativeCyclicQuotientIdentityAffineChart.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicQuotientIdentityAffineChart.log"
+}

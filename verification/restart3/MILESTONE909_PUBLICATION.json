@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 908,
+  "parent_commit": "f1eb70b714ddb4d859c22db36592ea2e8abb1f45",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE909.md",
+      "original_sha256": "051ef9542009964b2251f588f69bdfb0588bb8231e89a6faf33fbac3a9761d2d",
+      "published_sha256": "051ef9542009964b2251f588f69bdfb0588bb8231e89a6faf33fbac3a9761d2d",
+      "git_blob": "cfab34f22b22996add61b8c38e030e84d64ff338"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicQuotientIdentityAffineChart.lean",
+      "original_sha256": "7a511ee7b7d659d194452f82cb21ead88ebe7c16b7d082c9fc969167c9b3ab42",
+      "published_sha256": "7a511ee7b7d659d194452f82cb21ead88ebe7c16b7d082c9fc969167c9b3ab42",
+      "git_blob": "61ef3aed673cd7dd6090aa62613928710f366f0d"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicQuotientIdentityAffineChartV2.json",
+      "original_sha256": "e71390acc55391cad7627390d3a577b629900093feb4fa687978d7eb6d8ea9a5",
+      "published_sha256": "466cedf923e798098bc986122e054bf2959546f9e095acbd75a2500d2dee41d1",
+      "git_blob": "6dbd8600900cf3ffa037d716e4db67f1297f5f6b"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicQuotientIdentityAffineChartV2.log",
+      "original_sha256": "fc760dad6ccdf2c5de36e62b30cb0e22e2b2b57e63d45cca7147e3ff4fcc273d",
+      "published_sha256": "fc760dad6ccdf2c5de36e62b30cb0e22e2b2b57e63d45cca7147e3ff4fcc273d",
+      "git_blob": "f4e9b9064491bfb72312807fd98edb1495cc11ba"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicQuotientIdentityAffineChart.json",
+      "original_sha256": "6a391086e25285ebc380bf626919e8f10e482e731ad75df47449b32e573605d4",
+      "published_sha256": "2712c045b0f94efec84104c1eead03f2445e0b1e077f4d44897b145436851993",
+      "git_blob": "15938131b315de21d50df8e3ada268ad60586481"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicQuotientIdentityAffineChart.log",
+      "original_sha256": "fc760dad6ccdf2c5de36e62b30cb0e22e2b2b57e63d45cca7147e3ff4fcc273d",
+      "published_sha256": "fc760dad6ccdf2c5de36e62b30cb0e22e2b2b57e63d45cca7147e3ff4fcc273d",
+      "git_blob": "f4e9b9064491bfb72312807fd98edb1495cc11ba"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicQuotientIdentityAffineChart.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicQuotientIdentityAffineChartV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicQuotientIdentityAffineChartV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

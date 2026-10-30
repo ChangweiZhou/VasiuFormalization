@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicQuotientIdentityAffineChartV2",
+  "source_sha256": "7a511ee7b7d659d194452f82cb21ead88ebe7c16b7d082c9fc969167c9b3ab42",
+  "exit_code": 0,
+  "elapsed_seconds": 12.3414437409956,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicQuotientIdentityAffineChartV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicQuotientIdentityAffineChartV2.log"
+}
