@@ -1,0 +1,113 @@
+{
+  "status": "checked; publication authorized",
+  "parent_milestone": 1105,
+  "parent_commit": "27be25018008686bb62714b934445dc05b7281fd",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1106.md",
+      "original_sha256": "adfbb3aaa0b33aa013b86d99727c06d834a2c85e353e1c695e49c12b5f16bf42",
+      "published_sha256": "adfbb3aaa0b33aa013b86d99727c06d834a2c85e353e1c695e49c12b5f16bf42",
+      "git_blob": "579167d720287241260b24b863bbcf9fbf5f5c97"
+    },
+    {
+      "path": "RequestProject/Vasiu/LocalDiagonalScalarUnit.lean",
+      "original_sha256": "25b5f822b287f270bc764bf74efd1078339d8d6c900545c6e5fc873688ba0feb",
+      "published_sha256": "25b5f822b287f270bc764bf74efd1078339d8d6c900545c6e5fc873688ba0feb",
+      "git_blob": "d060c1d7d046c2b2a1fc6f329e39898a11684c34"
+    },
+    {
+      "path": "verification/restart3/probes/LocalDiagonalScalarUnitV2.json",
+      "original_sha256": "414cab5aa1107b4b02fd6d6879e5e443a2756590961336238b4f6862852ac8f6",
+      "published_sha256": "ab2f5129f7ec6db02d93c4f2f1f0eb601fcffcc009b0580e1bf8b76f8f23f7ba",
+      "git_blob": "dd72b6a6352015fe5c6f2d2d51dd756b125db44b"
+    },
+    {
+      "path": "verification/restart3/probes/LocalDiagonalScalarUnitV2.log",
+      "original_sha256": "8b33d90503826d25cb8b61a43411034e7d2578688fc2052b8bf746dc2d499ce4",
+      "published_sha256": "8b33d90503826d25cb8b61a43411034e7d2578688fc2052b8bf746dc2d499ce4",
+      "git_blob": "ee4e3ba5852bbdaffb59b43141b1683cdc4eb1dd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LocalDiagonalScalarUnit.json",
+      "original_sha256": "b714265623399aa9165584433540ee0085105123c693c2862151a3c6eebfa1c0",
+      "published_sha256": "fb82c7dd562d97da91337e6a38658e541cafb77611ded3a2a5e4d32a2723f203",
+      "git_blob": "bf4297427d4eab537ead4c78d25256d0f47fe255"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.LocalDiagonalScalarUnit.log",
+      "original_sha256": "e7f6a8cd4eada107855273768da35f3b1131c2a0b61a998559aace0d97cec326",
+      "published_sha256": "e7f6a8cd4eada107855273768da35f3b1131c2a0b61a998559aace0d97cec326",
+      "git_blob": "452f669359cc789610252789066e9a3c8b6ad526"
+    },
+    {
+      "path": "RequestProject/Vasiu/RationalAwayIntegralDenominator.lean",
+      "original_sha256": "445a72b1b725a8c13a23326e4d43b0e5b94778c4b39e78aab60bd7343903b83b",
+      "published_sha256": "445a72b1b725a8c13a23326e4d43b0e5b94778c4b39e78aab60bd7343903b83b",
+      "git_blob": "126bc66e54f6d18c226ea664379878a07153e54b"
+    },
+    {
+      "path": "verification/restart3/probes/RationalAwayIntegralDenominatorV2.json",
+      "original_sha256": "9328401abb74c7e672457e02235fcbd7f99aba1cf2229323f4b53ac65a5fa3ee",
+      "published_sha256": "8e34d7789d2765f513b30846a72f97823df3541b0e2f14f4b0cd693a99685e5d",
+      "git_blob": "a47949a9f6a39755be94c7d5ed14b7d501783e44"
+    },
+    {
+      "path": "verification/restart3/probes/RationalAwayIntegralDenominatorV2.log",
+      "original_sha256": "3a02e294674faef074f82ed403531860681e4b8c0570a6579e54f5257ce54b2d",
+      "published_sha256": "3a02e294674faef074f82ed403531860681e4b8c0570a6579e54f5257ce54b2d",
+      "git_blob": "5d086f7ce40bc4b891219d4721dca04c240d7aa3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayIntegralDenominator.json",
+      "original_sha256": "c8c7eccc1b2780b82a3e708e7b0baececd75e94e7f26ee65b18d49f548ee7d69",
+      "published_sha256": "1d71e1c4198bf12dc5c815de52d2f7d9322befc3d57bdebb8a11c574ee4e38be",
+      "git_blob": "433a3211358c41fedafb85a2c7a2569f2194ace2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayIntegralDenominator.log",
+      "original_sha256": "3a02e294674faef074f82ed403531860681e4b8c0570a6579e54f5257ce54b2d",
+      "published_sha256": "3a02e294674faef074f82ed403531860681e4b8c0570a6579e54f5257ce54b2d",
+      "git_blob": "5d086f7ce40bc4b891219d4721dca04c240d7aa3"
+    },
+    {
+      "path": "RequestProject/Vasiu/RationalAwayPositiveUnitRigidity.lean",
+      "original_sha256": "16ce302225789ce366563a07304af234a4d8dbe6c2125bf1694951eaa051d229",
+      "published_sha256": "16ce302225789ce366563a07304af234a4d8dbe6c2125bf1694951eaa051d229",
+      "git_blob": "af03df0d12b0d7e5f6c08e6e4a7356f881e24a3a"
+    },
+    {
+      "path": "verification/restart3/probes/RationalAwayPositiveUnitRigidityV1.json",
+      "original_sha256": "769c46a7321ca56d7b137b5893af8cbc332dfb4412b9838ef8c463055a2cd81e",
+      "published_sha256": "d35a4c5b5915a8dfaf0677ad4bcf27a6e8a1489320f3b404bc92789e856fdf02",
+      "git_blob": "3024a98270af533c0f44b0c208b8e139509780c8"
+    },
+    {
+      "path": "verification/restart3/probes/RationalAwayPositiveUnitRigidityV1.log",
+      "original_sha256": "f597438b3060f038217496eba87caee6f6f11f3918995e884277202269cc04db",
+      "published_sha256": "f597438b3060f038217496eba87caee6f6f11f3918995e884277202269cc04db",
+      "git_blob": "e270791a66a6083163472f746f543a32f9f8e15a"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/LocalDiagonalScalarUnit.lean",
+      "candidate": "verification/restart3/probes/LocalDiagonalScalarUnitV2.lean",
+      "receipt": "verification/restart3/probes/LocalDiagonalScalarUnitV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/RationalAwayIntegralDenominator.lean",
+      "candidate": "verification/restart3/probes/RationalAwayIntegralDenominatorV2.lean",
+      "receipt": "verification/restart3/probes/RationalAwayIntegralDenominatorV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/RationalAwayPositiveUnitRigidity.lean",
+      "candidate": "verification/restart3/probes/RationalAwayPositiveUnitRigidityV1.lean",
+      "receipt": "verification/restart3/probes/RationalAwayPositiveUnitRigidityV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "prepared_parent_commit": "3e8669441eba61fbe5154c3da3bb9890ec372716",
+  "prepared_status": "checked local; authorized publisher replay in progress",
+  "parent_reconciliation": "Actual remotely verified predecessor resolved after fresh publication approval; checked sources and focused receipts unchanged.",
+  "prepared_parent_note": "Logical predecessor M1105 is local; last verified remote is M1091. Resolve actual parent only after fresh authorization."
+}
