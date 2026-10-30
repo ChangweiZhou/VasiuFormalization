@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.IdealQuotientBaseChangePushout",
+  "module": "RequestProject.Vasiu.IdealQuotientBaseChangePushout",
+  "source_sha256": "51b2968b86c8d4fbe9ffb44a9b9bef2c3e23725b2ec65e1c1d7844ca08823800",
+  "exit_code": 0,
+  "elapsed_seconds": 3.269680754019646,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/IdealQuotientBaseChangePushout.olean",
+    "RequestProject/Vasiu/IdealQuotientBaseChangePushout.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.IdealQuotientBaseChangePushout.log"
+}

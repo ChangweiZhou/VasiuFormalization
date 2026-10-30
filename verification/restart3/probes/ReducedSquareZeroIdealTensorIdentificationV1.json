@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ReducedSquareZeroIdealTensorIdentificationV1",
+  "source_sha256": "b5dc1de328517776109813c4ac637a48680b3395c579235c952077dcb60f3428",
+  "exit_code": 0,
+  "elapsed_seconds": 5.556616644986207,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ReducedSquareZeroIdealTensorIdentificationV1.lean"
+  ],
+  "log": "verification/restart3/probes/ReducedSquareZeroIdealTensorIdentificationV1.log"
+}

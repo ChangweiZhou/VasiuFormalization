@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "IdealReducedCoverFaithfullyFlatV2",
+  "source_sha256": "1da1a5f2cf70d1bd7cc41f3e4bd8613e8f0796cbc0a5a84944b61236d1293632",
+  "exit_code": 0,
+  "elapsed_seconds": 2.457416362973163,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/IdealReducedCoverFaithfullyFlatV2.lean"
+  ],
+  "log": "verification/restart3/probes/IdealReducedCoverFaithfullyFlatV2.log"
+}
