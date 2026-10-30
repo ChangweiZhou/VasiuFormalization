@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicRaisedStageMaps",
+  "module": "RequestProject.Vasiu.OriginalCyclicRaisedStageMaps",
+  "source_sha256": "dd50dfd31314b4306ee0e02a94b3f30d34c5b93427e0d243aeebd9d05ae7f066",
+  "exit_code": 0,
+  "elapsed_seconds": 23.753415652987314,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicRaisedStageMaps.olean",
+    "RequestProject/Vasiu/OriginalCyclicRaisedStageMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicRaisedStageMaps.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalThreeDivisibleDegreeRaiseV1",
+  "source_sha256": "1fdae23cce627544719b05afe2d4e7ac8087a3e3a963e2e72f9e6d45a3d0bad2",
+  "exit_code": 0,
+  "elapsed_seconds": 4.069912384002237,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalThreeDivisibleDegreeRaiseV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalThreeDivisibleDegreeRaiseV1.log"
+}
