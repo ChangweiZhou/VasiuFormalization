@@ -1,0 +1,5 @@
+# M962 — Native multiplication is the actual two-generator quotient
+
+For the native elliptic curve with an original full intrinsic d-basis and unit d, every morphism to an arbitrary scheme target invariant under the two basis-generator translations descends uniquely along the SAME multiplication-by-d map. The whole scheme-kernel cocycle is produced from the actual torsion splitting, open covers of arbitrary tests and native difference identities. Finite étale surjectivity is produced by the checked arbitrary-ring multiplication geometry.
+
+No pointwise/cardinality shortcut, supplied full-kernel cocycle, supplied splitting, separated-target or Noetherian hypothesis is added. An intermediate exact-splitting receiver is included with its premise explicit and discharged in the final full-basis theorem. Exact successful fixed-cap probe/importer bytes only; failed base/cover/rewrite predecessors excluded. The complementary cyclic quotient comparison and inverse limit-map application remain separate.
