@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalScalarBalancedMiddleFiniteWordV3",
+  "source_sha256": "c2b3b83682cb3f904b2948cdacdef9f433145397a7d8447e69be4eb314959a78",
+  "exit_code": 0,
+  "elapsed_seconds": 24.93369305500528,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalScalarBalancedMiddleFiniteWordV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalScalarBalancedMiddleFiniteWordV3.log"
+}

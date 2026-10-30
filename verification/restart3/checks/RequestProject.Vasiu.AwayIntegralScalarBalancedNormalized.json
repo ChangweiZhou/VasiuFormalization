@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIntegralScalarBalancedNormalized",
+  "module": "RequestProject.Vasiu.AwayIntegralScalarBalancedNormalized",
+  "source_sha256": "5799a1b3f3e1030cfd8fd602052bfcfe21725843e79b1e80cbb96f82c5c7e45c",
+  "exit_code": 0,
+  "elapsed_seconds": 65.33909381000558,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIntegralScalarBalancedNormalized.olean",
+    "RequestProject/Vasiu/AwayIntegralScalarBalancedNormalized.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralScalarBalancedNormalized.log"
+}

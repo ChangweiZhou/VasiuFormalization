@@ -12,8 +12,8 @@ variable {l l' j k k' i : UnitDrinfeldLevel R}
 variable (D : OriginalPrescribedDrinfeldAlgebra R l) (D' : OriginalPrescribedDrinfeldAlgebra R l')
 variable (H : OriginalPrescribedDrinfeldAlgebra R j)
 variable (E : OriginalPrescribedDrinfeldAlgebra R k) (E' : OriginalPrescribedDrinfeldAlgebra R k')
-local instance : IsNoetherianRing H.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R H
-local instance : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
+local instance originalScalarBalancedMiddleFiniteWordToken1 : IsNoetherianRing H.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R H
+local instance originalScalarBalancedMiddleFiniteWordToken2 : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
 variable (e d b e' d' b' N : ℕ)
 variable [NeZero e] [NeZero d] [NeZero b] [NeZero e'] [NeZero d'] [NeZero b'] [NeZero N]
 variable (he : 2≤e) (hd : 2≤d) (hb : 2≤b) (he' : 2≤e') (hd' : 2≤d') (hb' : 2≤b')

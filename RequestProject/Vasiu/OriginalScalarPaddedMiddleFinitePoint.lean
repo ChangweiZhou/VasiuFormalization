@@ -16,12 +16,12 @@ variable (R : Type) [CommRing R] [IsNoetherianRing R]
 variable {l j k : UnitDrinfeldLevel R} (hlj : l ≤ j) (hthreeL : 3 ∣ l.val)
 variable (D : OriginalPrescribedDrinfeldAlgebra R l) (H : OriginalPrescribedDrinfeldAlgebra R j)
 variable (E : OriginalPrescribedDrinfeldAlgebra R k)
-local instance : IsNoetherianRing D.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R D
-local instance : IsNoetherianRing H.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R H
-local instance : IsNoetherianRing E.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R E
-local instance : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
-local instance : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
-local instance : Algebra R E.carrier := outgoingSourceGroundAlgebra R E
+local instance originalScalarPaddedMiddleFinitePointToken1 : IsNoetherianRing D.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R D
+local instance originalScalarPaddedMiddleFinitePointToken2 : IsNoetherianRing H.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R H
+local instance originalScalarPaddedMiddleFinitePointToken3 : IsNoetherianRing E.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R E
+local instance originalScalarPaddedMiddleFinitePointToken4 : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
+local instance originalScalarPaddedMiddleFinitePointToken5 : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
+local instance originalScalarPaddedMiddleFinitePointToken6 : Algebra R E.carrier := outgoingSourceGroundAlgebra R E
 variable (e d N b : ℕ) [NeZero e] [NeZero d] [NeZero N] [NeZero b]
 variable (he : 2 ≤ e) (hd : 2 ≤ d) (hl : l.val=e*(3*(d*N))) (hj : j.val=l.val*(b*b))
 variable (hk : k.val=3*(d*N)) (hthree : 3 ∣ k.val)
