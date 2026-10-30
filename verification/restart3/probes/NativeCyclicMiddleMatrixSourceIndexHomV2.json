@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicMiddleMatrixSourceIndexHomV2",
+  "source_sha256": "2457c5bc55bbb1743cbee1136ccfa0f5e184143efaf4f078e41d3649778b14b4",
+  "exit_code": 0,
+  "elapsed_seconds": 21.91887733800104,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicMiddleMatrixSourceIndexHomV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicMiddleMatrixSourceIndexHomV2.log"
+}

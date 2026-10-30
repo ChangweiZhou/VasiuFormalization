@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeTranslationIndexInvariantSubgroupV3",
+  "source_sha256": "11caa40029d4af3820eebf27e2b40abea35cf1c15924397a5c43c9af65add9b9",
+  "exit_code": 0,
+  "elapsed_seconds": 4.134225240995875,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeTranslationIndexInvariantSubgroupV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeTranslationIndexInvariantSubgroupV3.log"
+}

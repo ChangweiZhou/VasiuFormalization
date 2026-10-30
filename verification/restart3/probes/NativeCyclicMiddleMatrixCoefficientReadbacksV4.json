@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicMiddleMatrixCoefficientReadbacksV4",
+  "source_sha256": "3b67ec854f70bdbb64fd7ecb9022d031aaab4a7d09a5a08201b640b92941c80a",
+  "exit_code": 0,
+  "elapsed_seconds": 9.509910994995153,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicMiddleMatrixCoefficientReadbacksV4.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicMiddleMatrixCoefficientReadbacksV4.log"
+}
