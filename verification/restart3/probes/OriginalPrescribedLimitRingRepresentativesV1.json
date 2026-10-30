@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedLimitRingRepresentativesV1",
+  "source_sha256": "1fc9e0a14c039261f9b78f87f3b0e86d7963cc8d05abf0b569ae578042bc0f57",
+  "exit_code": 0,
+  "elapsed_seconds": 11.742585165979108,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedLimitRingRepresentativesV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedLimitRingRepresentativesV1.log"
+}
