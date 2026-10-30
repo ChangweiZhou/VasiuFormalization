@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ThreefoldCompositionReadbackV1",
+  "source_sha256": "b91cffc68aa29d73dbf60989712a750e942e37367eb8a88dc3de43a897aac093",
+  "exit_code": 0,
+  "elapsed_seconds": 2.5145574969938025,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ThreefoldCompositionReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/ThreefoldCompositionReadbackV1.log"
+}

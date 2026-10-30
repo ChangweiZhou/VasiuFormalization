@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicComplementaryCompositeKernelV5",
+  "source_sha256": "3d4426a532897e92f9c99a7ff5108cc584a245b50b04077faba20eaf32909ecc",
+  "exit_code": 0,
+  "elapsed_seconds": 23.491630251985043,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicComplementaryCompositeKernelV5.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicComplementaryCompositeKernelV5.log"
+}
