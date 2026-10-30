@@ -1,0 +1,158 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 883,
+  "parent_commit": "2343bb1551ed7e97bf377d216b3cd2c0c184a4b3",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE884.md",
+      "original_sha256": "ef42893a4abe22909ac40af27f25c7926a6ae7b74c62fccc57b7d8a437c9dbc0",
+      "published_sha256": "ef42893a4abe22909ac40af27f25c7926a6ae7b74c62fccc57b7d8a437c9dbc0",
+      "git_blob": "47b7d32092894d73632e899f8204a7c281c5baaa"
+    },
+    {
+      "path": "RequestProject/Vasiu/SpecStructuralStandardSmoothTransport.lean",
+      "original_sha256": "752a7f76fa6d5a58be48499b44ff873898f36cb2b991c71d74b9c7d5003c8db4",
+      "published_sha256": "752a7f76fa6d5a58be48499b44ff873898f36cb2b991c71d74b9c7d5003c8db4",
+      "git_blob": "3c30c1a69fbfab9441ebe7694426b0a27ef9318a"
+    },
+    {
+      "path": "verification/restart3/probes/SpecStructuralStandardSmoothTransportV3.json",
+      "original_sha256": "78e8ef4b5d2c4c6ff1a22554a7609bb39ffe2beb205b63d36f0de01e7dd10058",
+      "published_sha256": "5fda800ddd18c7da9809271a2cf564adf470b42ad04de533607bd55908aa2e55",
+      "git_blob": "c545df7bde312edd2ad8821b0c95be046d902c28"
+    },
+    {
+      "path": "verification/restart3/probes/SpecStructuralStandardSmoothTransportV3.log",
+      "original_sha256": "31a80f5f1c1479fb9fbe7de8c72125e10c0e47579ac1502a155d25cd2c271474",
+      "published_sha256": "31a80f5f1c1479fb9fbe7de8c72125e10c0e47579ac1502a155d25cd2c271474",
+      "git_blob": "5ab63d2ae60e9aef449602f79e75cb44bc040be0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SpecStructuralStandardSmoothTransport.json",
+      "original_sha256": "5e650027c29715985d2778329c44981d6dc83e0e454731d693e2360e9eff7c1d",
+      "published_sha256": "d4facb08f77f1ee376122dbe7372466c63042d560ca423606454409a6bc7ccdf",
+      "git_blob": "13d3c9db05f4796f3cbd19afaee57375baa6e2b3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SpecStructuralStandardSmoothTransport.log",
+      "original_sha256": "31a80f5f1c1479fb9fbe7de8c72125e10c0e47579ac1502a155d25cd2c271474",
+      "published_sha256": "31a80f5f1c1479fb9fbe7de8c72125e10c0e47579ac1502a155d25cd2c271474",
+      "git_blob": "5ab63d2ae60e9aef449602f79e75cb44bc040be0"
+    },
+    {
+      "path": "RequestProject/Vasiu/SpecEtaleStandardTargetRelativeDimension.lean",
+      "original_sha256": "b40e249c7dae27556c695278f057931737e4814ed2334380e8d12dd632c9ea30",
+      "published_sha256": "b40e249c7dae27556c695278f057931737e4814ed2334380e8d12dd632c9ea30",
+      "git_blob": "dbd106c4192ebf2fee70d81a2b9dc7a55403afc5"
+    },
+    {
+      "path": "verification/restart3/probes/SpecEtaleStandardTargetRelativeDimensionV2.json",
+      "original_sha256": "10314154c15864ff5d190efa018f678adae8a630d721b62f0296e574c0122fef",
+      "published_sha256": "6da061b0bb9a34c135f730d656d54c48bf00410981c31acfd609c232496145e2",
+      "git_blob": "fe321add865aec38c3a149ebfae1d74717902ae3"
+    },
+    {
+      "path": "verification/restart3/probes/SpecEtaleStandardTargetRelativeDimensionV2.log",
+      "original_sha256": "2660b514b53674567dd33777b4b57a12a45885fc1a455721d658e8ab5cf28cde",
+      "published_sha256": "2660b514b53674567dd33777b4b57a12a45885fc1a455721d658e8ab5cf28cde",
+      "git_blob": "ff12cb1120d411dc6c52dfd3660c0667c895fbda"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SpecEtaleStandardTargetRelativeDimension.json",
+      "original_sha256": "16c3a60069aa63d61ebada5e1cf306ccf671b6c8041fd3a72c72c48f7d0f8b50",
+      "published_sha256": "a0be1458603fe609295f064e311abaf6af083066d0f3f1048c2c2084af2e6744",
+      "git_blob": "4b2328a7fed7c7877eb3446cdb8afa0639b78ca7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SpecEtaleStandardTargetRelativeDimension.log",
+      "original_sha256": "2660b514b53674567dd33777b4b57a12a45885fc1a455721d658e8ab5cf28cde",
+      "published_sha256": "2660b514b53674567dd33777b4b57a12a45885fc1a455721d658e8ab5cf28cde",
+      "git_blob": "ff12cb1120d411dc6c52dfd3660c0667c895fbda"
+    },
+    {
+      "path": "RequestProject/Vasiu/EtaleSourceStandardChartRelativeDimension.lean",
+      "original_sha256": "5a44456efeff4af0218039e0791f41b6ef3d5d552e2ac0e9b28ba12be7af970a",
+      "published_sha256": "5a44456efeff4af0218039e0791f41b6ef3d5d552e2ac0e9b28ba12be7af970a",
+      "git_blob": "25c060c3a2ef9ffeba2f904a03d1ceee2f5aab3d"
+    },
+    {
+      "path": "verification/restart3/probes/EtaleSourceStandardChartRelativeDimensionV2.json",
+      "original_sha256": "ce4abb1f9909e489476468bc78f3b4239638f12b625f21e6aefb144856762dd0",
+      "published_sha256": "9df6387b4ed46375e130b4d9a9343726fcb4856e60fc2c765c628a18c113e105",
+      "git_blob": "7b507ba1711d5aad08428947df2e11ba57f7abb5"
+    },
+    {
+      "path": "verification/restart3/probes/EtaleSourceStandardChartRelativeDimensionV2.log",
+      "original_sha256": "0610c729b27ba5de4855f11556cc8e4bdcf39637832b6487d041a39ba02996e5",
+      "published_sha256": "0610c729b27ba5de4855f11556cc8e4bdcf39637832b6487d041a39ba02996e5",
+      "git_blob": "32683eeb7bc343a25b6de31317b028c7ada7f0c2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.EtaleSourceStandardChartRelativeDimension.json",
+      "original_sha256": "92ef4b126dbf0b9b423bd6a0e9f3956709c5a4dad3f46926f0cd2d65ac740caa",
+      "published_sha256": "4498252d5cb735040ba97366d0dd7b2a538647ee617687cd5cef42d9cfac04fe",
+      "git_blob": "34db3fcc520dfdc2e51305941094811458793268"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.EtaleSourceStandardChartRelativeDimension.log",
+      "original_sha256": "0610c729b27ba5de4855f11556cc8e4bdcf39637832b6487d041a39ba02996e5",
+      "published_sha256": "0610c729b27ba5de4855f11556cc8e4bdcf39637832b6487d041a39ba02996e5",
+      "git_blob": "32683eeb7bc343a25b6de31317b028c7ada7f0c2"
+    },
+    {
+      "path": "RequestProject/Vasiu/SmoothRelativeDimensionEtaleSourceDescent.lean",
+      "original_sha256": "5a52bb6a8d9768d2e1be9c55bf13a85382a162631f6c6ffabab5804311861a0b",
+      "published_sha256": "5a52bb6a8d9768d2e1be9c55bf13a85382a162631f6c6ffabab5804311861a0b",
+      "git_blob": "4d0b2d0e1efd3c4acae498e92d96e035ae43f278"
+    },
+    {
+      "path": "verification/restart3/probes/SmoothRelativeDimensionEtaleSourceDescentV2.json",
+      "original_sha256": "3ac59703f78ebdd9e059c6cb53dc2cc5ccab8be5fe486e041d3859505fbb6900",
+      "published_sha256": "895c2b95168322df5a7fd7e13dc77c8fe583a11b534138bd0fce6b1f0f6f1943",
+      "git_blob": "29c97be5fcc3998c8168687989aaddf40fb02ca0"
+    },
+    {
+      "path": "verification/restart3/probes/SmoothRelativeDimensionEtaleSourceDescentV2.log",
+      "original_sha256": "f0908e54d8bcba4c42aa5acfb3c4fe24843dd1e32b76af1d24bd7d9bf709f0d6",
+      "published_sha256": "f0908e54d8bcba4c42aa5acfb3c4fe24843dd1e32b76af1d24bd7d9bf709f0d6",
+      "git_blob": "82a16b4ab17873e12fef65ca6dca125f5b01e5cb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SmoothRelativeDimensionEtaleSourceDescent.json",
+      "original_sha256": "3348f0f51d6852d104d0bfab0fc2e1aed8f9447d8fbcd941d03826ca4333450c",
+      "published_sha256": "94e90fb335924702c5b978c7e11bbbcbd5e496e36bbff6175f21770fa8679c02",
+      "git_blob": "684ec312df1b79cbcadf0feff00792ab94633bbe"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SmoothRelativeDimensionEtaleSourceDescent.log",
+      "original_sha256": "f0908e54d8bcba4c42aa5acfb3c4fe24843dd1e32b76af1d24bd7d9bf709f0d6",
+      "published_sha256": "f0908e54d8bcba4c42aa5acfb3c4fe24843dd1e32b76af1d24bd7d9bf709f0d6",
+      "git_blob": "82a16b4ab17873e12fef65ca6dca125f5b01e5cb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SpecStructuralStandardSmoothTransport.lean",
+      "candidate": "verification/restart3/probes/SpecStructuralStandardSmoothTransportV3.lean",
+      "receipt": "verification/restart3/probes/SpecStructuralStandardSmoothTransportV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SpecEtaleStandardTargetRelativeDimension.lean",
+      "candidate": "verification/restart3/probes/SpecEtaleStandardTargetRelativeDimensionV2.lean",
+      "receipt": "verification/restart3/probes/SpecEtaleStandardTargetRelativeDimensionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/EtaleSourceStandardChartRelativeDimension.lean",
+      "candidate": "verification/restart3/probes/EtaleSourceStandardChartRelativeDimensionV2.lean",
+      "receipt": "verification/restart3/probes/EtaleSourceStandardChartRelativeDimensionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SmoothRelativeDimensionEtaleSourceDescent.lean",
+      "candidate": "verification/restart3/probes/SmoothRelativeDimensionEtaleSourceDescentV2.lean",
+      "receipt": "verification/restart3/probes/SmoothRelativeDimensionEtaleSourceDescentV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
