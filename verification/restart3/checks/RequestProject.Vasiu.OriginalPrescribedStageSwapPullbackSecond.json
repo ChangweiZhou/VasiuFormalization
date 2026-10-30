@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedStageSwapPullbackSecond",
+  "module": "RequestProject.Vasiu.OriginalPrescribedStageSwapPullbackSecond",
+  "source_sha256": "3e756ece959cdf88f64a99299e6579db797970564aa2d4d45791ac322617af13",
+  "exit_code": 0,
+  "elapsed_seconds": 13.38733571197372,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedStageSwapPullbackSecond.olean",
+    "RequestProject/Vasiu/OriginalPrescribedStageSwapPullbackSecond.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageSwapPullbackSecond.log"
+}
