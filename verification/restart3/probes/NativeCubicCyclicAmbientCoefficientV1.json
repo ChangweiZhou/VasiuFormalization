@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicAmbientCoefficientV1",
+  "source_sha256": "e395c4c6fe4c8ba4b4d6703305da31358fdb69abba1af1d721205380a491e04a",
+  "exit_code": 0,
+  "elapsed_seconds": 5.7208065669983625,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicAmbientCoefficientV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicAmbientCoefficientV1.log"
+}
