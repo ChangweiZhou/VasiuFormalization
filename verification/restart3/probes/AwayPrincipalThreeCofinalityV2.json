@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalThreeCofinalityV2",
+  "source_sha256": "e4fedc283bd208883dac9ca88e88356585b0c9d65fe0fc2e9be4bf09327854f3",
+  "exit_code": 0,
+  "elapsed_seconds": 7.453579587978311,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalThreeCofinalityV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalThreeCofinalityV2.log"
+}
