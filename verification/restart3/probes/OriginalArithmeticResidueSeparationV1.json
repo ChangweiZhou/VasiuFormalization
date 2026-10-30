@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalArithmeticResidueSeparationV1",
+  "source_sha256": "6cc559d3cfd0fffa0bf0c93ae34553748084111a954e71a4dccdbfdc88146d7d",
+  "exit_code": 0,
+  "elapsed_seconds": 8.726711099006934,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalArithmeticResidueSeparationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalArithmeticResidueSeparationV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RationalAwayIntegralPowerSeparation",
+  "module": "RequestProject.Vasiu.RationalAwayIntegralPowerSeparation",
+  "source_sha256": "444470a8e318e53d52c690b73bfb86ff299185346adc6e1ebdf5217fa043c4d1",
+  "exit_code": 0,
+  "elapsed_seconds": 5.6566830149968155,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RationalAwayIntegralPowerSeparation.olean",
+    "RequestProject/Vasiu/RationalAwayIntegralPowerSeparation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayIntegralPowerSeparation.log"
+}
