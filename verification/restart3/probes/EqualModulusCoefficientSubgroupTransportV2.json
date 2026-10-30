@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "EqualModulusCoefficientSubgroupTransportV2",
+  "source_sha256": "e340e059688df8164d89ab05be7dd38cacaaa9f73b3d29d9382a0ff512d5d4a7",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0074197560024913,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/EqualModulusCoefficientSubgroupTransportV2.lean"
+  ],
+  "log": "verification/restart3/probes/EqualModulusCoefficientSubgroupTransportV2.log"
+}
