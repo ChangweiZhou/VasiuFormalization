@@ -1,0 +1,12 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra.coefficientFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra.first_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra.lifting_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

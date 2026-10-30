@@ -1,0 +1,394 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 757,
+  "parent_commit": "295be60a0cb1581e949202fbc60c302cb5542d42",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE758.md",
+      "original_sha256": "539398486f40175beccd39d5435000ce9fdaaee88c2845161f91d629ee9a29f8",
+      "published_sha256": "539398486f40175beccd39d5435000ce9fdaaee88c2845161f91d629ee9a29f8",
+      "git_blob": "a42249eb01ee1da2beef33b4ec377d3b86aa230d"
+    },
+    {
+      "path": "verification/restart3/M758_AFFECTED_NAMED_CONE.json",
+      "original_sha256": "390331852af8653e6907d72a5cf2f9841f9b2874171cc35c9cd932d5b685a67b",
+      "published_sha256": "390331852af8653e6907d72a5cf2f9841f9b2874171cc35c9cd932d5b685a67b",
+      "git_blob": "20a093e0a561de23e9b162785a64f51d35d8058d"
+    },
+    {
+      "path": "RequestProject/Crystalline/IntrinsicDrinfeldLevelLowering.lean",
+      "original_sha256": "2b23053d7a72ff31bca6a602c3322a2cea8b06aa276d54d46c1601509726d24a",
+      "published_sha256": "2b23053d7a72ff31bca6a602c3322a2cea8b06aa276d54d46c1601509726d24a",
+      "git_blob": "929d583a792f907e0c3e87e5994569f951b12435"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLevelLoweringSchemeTestV1.json",
+      "original_sha256": "60a17180575478410df96d4ddb6ec707a8956d477c1e72ea712050caf39be920",
+      "published_sha256": "f1468e9ce56c969115ad272464adbc7636afe24a8417c7ae3f7490929053fa48",
+      "git_blob": "2196a569ec1914d5f3737bb8dd3b307c207d0394"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLevelLoweringSchemeTestV1.log",
+      "original_sha256": "c6b8a29d5089501e601dc419c7aac8933d676ab091f020b76758d34fc72a3b2d",
+      "published_sha256": "c6b8a29d5089501e601dc419c7aac8933d676ab091f020b76758d34fc72a3b2d",
+      "git_blob": "bc396a4108be64494772fed3092e74e20ce7c55f"
+    },
+    {
+      "path": "RequestProject/Crystalline/IntrinsicDrinfeldLevelForget.lean",
+      "original_sha256": "11801e484edd2de231f0938585fd8247c475e1173186955e8f781b314a91c724",
+      "published_sha256": "11801e484edd2de231f0938585fd8247c475e1173186955e8f781b314a91c724",
+      "git_blob": "63971930a9974c2010dc17898fff672a5a7d8459"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLevelForgetSchemeTestV1.json",
+      "original_sha256": "92b34d14dfd4a52591c3ffeaac12cc9a2bffd0e1329f6ab4dadc464691936a50",
+      "published_sha256": "f1b7c2da562b952babf60d5c40d26c27f287aea34ed39272921f8726c8832965",
+      "git_blob": "9c5152663e528a28f41d1c9a37778b6c9231d57d"
+    },
+    {
+      "path": "verification/restart3/probes/IntrinsicDrinfeldLevelForgetSchemeTestV1.log",
+      "original_sha256": "8fc557b181c7fa45100fe096defe752397262b6dccb84d61f7890f8f1c173096",
+      "published_sha256": "8fc557b181c7fa45100fe096defe752397262b6dccb84d61f7890f8f1c173096",
+      "git_blob": "ec13b77873f68b7068d55da4cac417d8c4d2dda0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisCoverCriterion.json",
+      "original_sha256": "bcc815d837ad0b714ab0b358f94e59cda387ac6b20fe739a476c18f4718cac89",
+      "published_sha256": "b74adad5317511490dd2085eac4dd43050bc7e10f0053e4327f22e0a969191ce",
+      "git_blob": "90441c4ad66a21a329e13482990609c8e2ac7759"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisCoverCriterion.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtale.json",
+      "original_sha256": "4ff8b541b2969c3e45d31e09955fe49684e373749bac6aafac1b933edd75fed1",
+      "published_sha256": "803837e97b2ca257c290adb09ce3343a7fa01a8495ee471f8873bdfbd5960fc8",
+      "git_blob": "396f6e1b9b1fb0fec97a68cc75172993e4cbba92"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtale.log",
+      "original_sha256": "182d86ec93d721f98242d556b6cd393432128e061456ad8f990676185fc73dfc",
+      "published_sha256": "182d86ec93d721f98242d556b6cd393432128e061456ad8f990676185fc73dfc",
+      "git_blob": "957c1f4aab2e8174ae883c8baceb065b8d63f937"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation.json",
+      "original_sha256": "3b3f40b8bc6b65b80070fd62dbf623eae077006f21f2c943a2d92f0c4be1c3e0",
+      "published_sha256": "75e6cef7f142666578e3bab839b9cdd702b6542bd0134a0c3ee3883a7d6eba23",
+      "git_blob": "10150a1759109ecd470d2fb5f46f735837f26d0b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldEtaleModuliPackage.json",
+      "original_sha256": "7367fce0bb89a7e2f3b47f0ae8d02ae8ddfa5574a55b0a2505928d1f56e8b20f",
+      "published_sha256": "0e262117518e2785e22574bfd7ac07511fac8e4e1de0ef80ae1499267b5c53d1",
+      "git_blob": "5b6369f9ff871e5397aacca3dda39d01993104df"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldEtaleModuliPackage.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldLevelForget.json",
+      "original_sha256": "d24f3dfa71d5888b88901c20b1cef0b457c066f8af8c64c3e5f7dad8f6f3dc31",
+      "published_sha256": "b58347f4d3accbd916e5178af2ad86b09070df57d3f4d4fd0743ddb55d3d2b49",
+      "git_blob": "99a70dd5bbe935f7ee42b62f27406789f578950e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldLevelForget.log",
+      "original_sha256": "986aaabc2652b970c9fc6f782873f195721cfb4158818d4701e563ecee870a94",
+      "published_sha256": "986aaabc2652b970c9fc6f782873f195721cfb4158818d4701e563ecee870a94",
+      "git_blob": "757ede952247178443fe1ce0b2a589605c98ca56"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldPairBaseChange.json",
+      "original_sha256": "f979350046db645ee24267a4b396961413e355b42f0008136053e9dc9e2d70ff",
+      "published_sha256": "f70d2ee873e70fcbddebcc3ea623e66b79a2ebf414f771e2ac1d0b3484b85904",
+      "git_blob": "3a8afa384436a00579a00d15b38682eebd2e90b3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldPairBaseChange.log",
+      "original_sha256": "ac20f0c5e2d3ab3b3c50626232ad8fb04454c3c1d37bbca43845f6f6b6abf32a",
+      "published_sha256": "ac20f0c5e2d3ab3b3c50626232ad8fb04454c3c1d37bbca43845f6f6b6abf32a",
+      "git_blob": "377239178551ada54ab102c8b25fc33258dc11e3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldPairSections.json",
+      "original_sha256": "ff723e93af64b4bdbd0e06270d3cb43173ef562032ffb9304292337ba3db458a",
+      "published_sha256": "b856d14fb45f2a6e70fbdc8863fc6a48da03ff7ce9dbc35e51ae00a3f661a8ac",
+      "git_blob": "74f2fc54cb7aa6634e1dabf5b8f98c615e67b9ec"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldPairSections.log",
+      "original_sha256": "0a40aa10f28b33c3218eb8b5921110a380a2364430566ee78b1335798df62592",
+      "published_sha256": "0a40aa10f28b33c3218eb8b5921110a380a2364430566ee78b1335798df62592",
+      "git_blob": "add8e931223789351243d5eb7b754d7605aebd2a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalDrinfeldPrescribedThreeRefinement.json",
+      "original_sha256": "a8a13b3a96b6ca154904ebc24d7246ea3395ff30d838deb02b964aed9e73d55c",
+      "published_sha256": "bd831cd6207a0e4b023c3d8f81e06874b02011086048d0bb6e12705a7b28d3eb",
+      "git_blob": "ecea7c80bc761b3eb4a45fb32cdbae758e138b8a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalDrinfeldPrescribedThreeRefinement.log",
+      "original_sha256": "27f4ec7a32e20659d438942e9f14565fcc8a51071b45982cb4a0c186d64045df",
+      "published_sha256": "27f4ec7a32e20659d438942e9f14565fcc8a51071b45982cb4a0c186d64045df",
+      "git_blob": "b634cfc7c6851c994904c2ad058aa0d057ea4c16"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice.json",
+      "original_sha256": "f55b62bbe95bc848aa65c05cb2dee88e87d97eac352d311c3ffebf0f44fc5919",
+      "published_sha256": "a1c53355122d6e05e311343d50d102c0d3160107d689530c49a4dade9226a669",
+      "git_blob": "b2e9b2112515c8f590c4c6e06b4cd2a6ea480a9c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice.log",
+      "original_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "published_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "git_blob": "07f01848b1aac7e582457e766873661179f3b2a7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier.json",
+      "original_sha256": "7aedfe0bca974754b218f6c9e8674a694f5d6313d64467782560a212a7767473",
+      "published_sha256": "b9205cb6bc8332e752aa5bea0c09dc9ae82d970136907e5e9d220d49468635b0",
+      "git_blob": "c25046bbccecbb3e48f04dd9504e4d1ade5edc62"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier.log",
+      "original_sha256": "f4765ad07cde1cc6df5a10391ef90fa9995b34a044c3f9b156eaf91df833e317",
+      "published_sha256": "f4765ad07cde1cc6df5a10391ef90fa9995b34a044c3f9b156eaf91df833e317",
+      "git_blob": "83e80e7f148c67ee2eea86e25f121854e4ac5d61"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower.json",
+      "original_sha256": "7f6ff22d0dee2e0c0e77e96ebd24b0d619f577bc5a5d11d3861507ab7cc59663",
+      "published_sha256": "d67ceea5e4a90b2ce8cd8bdefb46efdacb3917a010f49a79006fc06febf7fa59",
+      "git_blob": "e3da9dddb4efcc7d6fa590092c8951f193f0eac9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalDrinfeldTower.json",
+      "original_sha256": "c7c9d4119adb69fd660efdd07bc5bfbe68af82a171c5b8cda3620b5f7bd36427",
+      "published_sha256": "a98fb1102c370cfc09e25e72d9f97a4d74194346d988b813a41323b3547188bb",
+      "git_blob": "87e939185b0b38d147257aaabba1c0442ddaa3dd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.StandardModularUniversalDrinfeldTower.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldLevelLowering.json",
+      "original_sha256": "9a2d0478e298752eec16d0f46f19ba336934f75ac38181f9de32961895adb51f",
+      "published_sha256": "e1b8a4268c13c27cd8aa2ecbd4723f63f6eddae80f1c424d5839de59170ccaa4",
+      "git_blob": "e3f52b63babf27df1e0b6d8a024dbb34b84be2a3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Crystalline.IntrinsicDrinfeldLevelLowering.log",
+      "original_sha256": "c6b8a29d5089501e601dc419c7aac8933d676ab091f020b76758d34fc72a3b2d",
+      "published_sha256": "c6b8a29d5089501e601dc419c7aac8933d676ab091f020b76758d34fc72a3b2d",
+      "git_blob": "bc396a4108be64494772fed3092e74e20ce7c55f"
+    },
+    {
+      "path": "verification/restart3/provenance/M758_lower_scheme_test/EXACT_RENAME_VERIFICATION.json",
+      "original_sha256": "fe575587fe345117688532cedb6ae56c24c17ca52411c05503912654402fe4d6",
+      "published_sha256": "fe575587fe345117688532cedb6ae56c24c17ca52411c05503912654402fe4d6",
+      "git_blob": "fd277891cdc69fc6e5c14638004ee1edd9483cfd"
+    },
+    {
+      "path": "verification/restart3/provenance/M758_lower_scheme_test/IntrinsicDrinfeldLevelForget.original.lean",
+      "original_sha256": "ad5e58f7a14aa7d743da18742a34288e98004299e598be5b884df51a6caf14e7",
+      "published_sha256": "ad5e58f7a14aa7d743da18742a34288e98004299e598be5b884df51a6caf14e7",
+      "git_blob": "ea5170c6bf6bef510de1e6be8845b25fa55162c7"
+    },
+    {
+      "path": "verification/restart3/provenance/M758_lower_scheme_test/IntrinsicDrinfeldLevelLowering.original.lean",
+      "original_sha256": "a26bf2f5947171750674f7d466f3291d86ce13e192ca6aeba1e3af78b9455ba5",
+      "published_sha256": "a26bf2f5947171750674f7d466f3291d86ce13e192ca6aeba1e3af78b9455ba5",
+      "git_blob": "d49ca086beaab387579439ae0cb308b1b1caa38a"
+    },
+    {
+      "path": "verification/restart3/provenance/M758_lower_scheme_test/manifest.json",
+      "original_sha256": "da1374947389998c86b82e35a26871613b07c8f01e15d6068956d7210481299a",
+      "published_sha256": "da1374947389998c86b82e35a26871613b07c8f01e15d6068956d7210481299a",
+      "git_blob": "e35cbfdb4cb917e9d9c72450b73f2b28a87f9899"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldBasisCoverCriterion.json",
+      "original_sha256": "69d6979141cae4ef4c9f619e1f4ece50d0b50adb8c426f1bb04a5cc443440f97",
+      "published_sha256": "925a68b77d9789c2dfdd99658109200742dbed609a278c7de70fbb2797c2b502",
+      "git_blob": "739647a7e3315923cec26edcdec66f26721ce81a"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldBasisCoverCriterion.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtale.json",
+      "original_sha256": "0980c4353a20b98278f59415952846681446db46cc440452f0674a408b36beff",
+      "published_sha256": "d876d66cd5d54b6f70365ec04ffee6a33fd51152361058cfe8ce9bdf42f45b0c",
+      "git_blob": "734c92145b62491689ce129b9af3297f93a84ce7"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtale.log",
+      "original_sha256": "182d86ec93d721f98242d556b6cd393432128e061456ad8f990676185fc73dfc",
+      "published_sha256": "182d86ec93d721f98242d556b6cd393432128e061456ad8f990676185fc73dfc",
+      "git_blob": "957c1f4aab2e8174ae883c8baceb065b8d63f937"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation.json",
+      "original_sha256": "e5a4db77fb01148ad96c2fb817218f302607669402208daabfc81dac8089d073",
+      "published_sha256": "ce3b46805146eb1dcc7dacb780ea7022ad9a167e741c9ba2ba8cab05da4ecc79",
+      "git_blob": "c6f16ebfea7f9ec1ff04e61da83173ff040625b4"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldEtaleModuliPackage.json",
+      "original_sha256": "b36e33ff9b4b51e6aac00591d5370b9b827ca6a4f9df6d97cf4920a5f02beb0d",
+      "published_sha256": "63eadcafb20c63fc77dacf94df551899cd7039b98b6a4dd98fea39334ea9b457",
+      "git_blob": "e56595bbbbfd8e991f40e14220fdc2f734ae6e55"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldEtaleModuliPackage.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldLevelForget.json",
+      "original_sha256": "ae4b5bfae21088311ae7260921e3810c5abda8fc1ef789eaf480bbf567b66810",
+      "published_sha256": "b9a699edcd7de918ae4ff3a820ad68ff8d33df3c5ee1ffc568b9bfd7838cff1c",
+      "git_blob": "d6a408e7ef29cd1ff2cb366a3244071c7993dca5"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldLevelForget.log",
+      "original_sha256": "90bee485607e9696d9edf918a491ff4505d124d4131c92647e20cdc4896777d8",
+      "published_sha256": "90bee485607e9696d9edf918a491ff4505d124d4131c92647e20cdc4896777d8",
+      "git_blob": "f5a4b84de98c9d05934d7ea36e3e03b43b39e73d"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldPairBaseChange.json",
+      "original_sha256": "fa0e35ebb1202b04b57f2bda4bce31893068b4d118b00f225c5e51e48c509f01",
+      "published_sha256": "76de59b564f65035dedb0eb16b66ba6656f4549a9750cd3d483ee60e2a5d273f",
+      "git_blob": "64700ed88d3c1f834e158458ab78d471a63bdd31"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldPairBaseChange.log",
+      "original_sha256": "ac20f0c5e2d3ab3b3c50626232ad8fb04454c3c1d37bbca43845f6f6b6abf32a",
+      "published_sha256": "ac20f0c5e2d3ab3b3c50626232ad8fb04454c3c1d37bbca43845f6f6b6abf32a",
+      "git_blob": "377239178551ada54ab102c8b25fc33258dc11e3"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldPairSections.json",
+      "original_sha256": "a74da97ae46b8ad21c712b7cab2107fd3bcdbafb5299a7c119f9784df33e5f48",
+      "published_sha256": "1ddf1d6d7dda452c82b7069e87c0a9953facf2199c2c0fb75586879fa66318a2",
+      "git_blob": "8ca6fb104dd8053e16a6fc754019c9cbde77a113"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Crystalline.IntrinsicDrinfeldPairSections.log",
+      "original_sha256": "0a40aa10f28b33c3218eb8b5921110a380a2364430566ee78b1335798df62592",
+      "published_sha256": "0a40aa10f28b33c3218eb8b5921110a380a2364430566ee78b1335798df62592",
+      "git_blob": "add8e931223789351243d5eb7b754d7605aebd2a"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.OriginalDrinfeldPrescribedThreeRefinement.json",
+      "original_sha256": "ab27f9620bd53f760db45448e9d496ec1f58026054832250db5afa97a9fdd9a6",
+      "published_sha256": "b9eeb2b669db4aa5da7bb1b7a0473fd7521820f27cf2e294da8a567115f4d73f",
+      "git_blob": "b20ec055e37acb8de0244d61329cd58f480a56f4"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.OriginalDrinfeldPrescribedThreeRefinement.log",
+      "original_sha256": "27f4ec7a32e20659d438942e9f14565fcc8a51071b45982cb4a0c186d64045df",
+      "published_sha256": "27f4ec7a32e20659d438942e9f14565fcc8a51071b45982cb4a0c186d64045df",
+      "git_blob": "b634cfc7c6851c994904c2ad058aa0d057ea4c16"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice.json",
+      "original_sha256": "fdf346176591ff3f8c5958026294cccbec5f7f39220fe7f5f9dc6a6791a8e1ae",
+      "published_sha256": "5f3ccc6aa4b328557cf9c9f6dc4405485fe121ac479d4ab0e8edbfa13dc5a6e9",
+      "git_blob": "7e1dacc539f05ede59c83b3e5bff2e133e724178"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice.log",
+      "original_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "published_sha256": "1d0694ad27bd22c0da56244c220cff07581178b729d94042db01d5e933d0255b",
+      "git_blob": "07f01848b1aac7e582457e766873661179f3b2a7"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier.json",
+      "original_sha256": "54716051c7d60627e95404f837af8af803225253805fada51bd1c85fa61d6b2b",
+      "published_sha256": "6562979cf01b17da6b14923e92171c90dc5129a142f2b4dda76f757ce22c5f92",
+      "git_blob": "effc145047cf92290c3ae412e4c3598060f96113"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier.log",
+      "original_sha256": "f4765ad07cde1cc6df5a10391ef90fa9995b34a044c3f9b156eaf91df833e317",
+      "published_sha256": "f4765ad07cde1cc6df5a10391ef90fa9995b34a044c3f9b156eaf91df833e317",
+      "git_blob": "83e80e7f148c67ee2eea86e25f121854e4ac5d61"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower.json",
+      "original_sha256": "14d78024612481e896fc009f9e2471d87a3893ae37126a481238fbd3d51cc6da",
+      "published_sha256": "dabca6c1610650d6567fc01696ec02c4e879890a0839f0f6fc3f85551ddfb1c6",
+      "git_blob": "41037e9730bc895bc5109650c91afdadde5fcb35"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.StandardModularUniversalDrinfeldTower.json",
+      "original_sha256": "f2f628984fcfa199bd782c450d54ba0eb31fa3e393f4f0a0eab8424825b759d6",
+      "published_sha256": "83bede48d99da8b27ef78faf8fbe712d13f7982e98e67e7e02ed67be48cd2685",
+      "git_blob": "f757eee0650632ee2a8c5e5d961de7632fb04a11"
+    },
+    {
+      "path": "verification/restart3/history/M758_before_scheme_test_rename/RequestProject.Vasiu.StandardModularUniversalDrinfeldTower.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldLevelLowering.lean",
+      "candidate": "verification/restart3/probes/IntrinsicDrinfeldLevelLoweringSchemeTestV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicDrinfeldLevelLoweringSchemeTestV1.json"
+    },
+    {
+      "source": "RequestProject/Crystalline/IntrinsicDrinfeldLevelForget.lean",
+      "candidate": "verification/restart3/probes/IntrinsicDrinfeldLevelForgetSchemeTestV1.lean",
+      "receipt": "verification/restart3/probes/IntrinsicDrinfeldLevelForgetSchemeTestV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

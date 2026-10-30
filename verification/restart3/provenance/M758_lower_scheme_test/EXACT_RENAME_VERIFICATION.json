@@ -1,0 +1,24 @@
+[
+  {
+    "source": "RequestProject/Crystalline/IntrinsicDrinfeldLevelLowering.lean",
+    "candidate": "IntrinsicDrinfeldLevelLoweringSchemeTestV1",
+    "only_body_change": [
+      "IsDrinfeldBasisOver.lower [",
+      "IsDrinfeldBasisOver.lower_schemeTest ["
+    ],
+    "axiom_prints_added": true,
+    "original_sha256": "a26bf2f5947171750674f7d466f3291d86ce13e192ca6aeba1e3af78b9455ba5",
+    "replacement_sha256": "2b23053d7a72ff31bca6a602c3322a2cea8b06aa276d54d46c1601509726d24a"
+  },
+  {
+    "source": "RequestProject/Crystalline/IntrinsicDrinfeldLevelForget.lean",
+    "candidate": "IntrinsicDrinfeldLevelForgetSchemeTestV1",
+    "only_body_change": [
+      "x.2.lower G _ hm hn hmn",
+      "x.2.lower_schemeTest G _ hm hn hmn"
+    ],
+    "axiom_prints_added": true,
+    "original_sha256": "ad5e58f7a14aa7d743da18742a34288e98004299e598be5b884df51a6caf14e7",
+    "replacement_sha256": "11801e484edd2de231f0938585fd8247c475e1173186955e8f781b314a91c724"
+  }
+]

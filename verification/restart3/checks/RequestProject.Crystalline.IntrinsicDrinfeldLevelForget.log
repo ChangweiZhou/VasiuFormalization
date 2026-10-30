@@ -5,3 +5,8 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsSeparated G.hom] [SmoothOfRelativeDimension 1 G.hom] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.CommGroupSchemeOver.drinfeldPointLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.drinfeldPointLower_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.drinfeldPointLower_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.drinfeldPointLower_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.drinfeldModuliForget' depends on axioms: [propext, Classical.choice, Quot.sound]

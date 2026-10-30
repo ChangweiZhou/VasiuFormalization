@@ -1,0 +1,22 @@
+{
+  "roots": [
+    "RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower",
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier"
+  ],
+  "changed_provider": "RequestProject.Crystalline.IntrinsicDrinfeldLevelLowering",
+  "affected": [
+    "RequestProject.Crystalline.IntrinsicDrinfeldBasisCoverCriterion",
+    "RequestProject.Crystalline.IntrinsicDrinfeldBasisEtale",
+    "RequestProject.Crystalline.IntrinsicDrinfeldBasisEtaleRepresentation",
+    "RequestProject.Crystalline.IntrinsicDrinfeldEtaleModuliPackage",
+    "RequestProject.Crystalline.IntrinsicDrinfeldLevelForget",
+    "RequestProject.Crystalline.IntrinsicDrinfeldPairBaseChange",
+    "RequestProject.Crystalline.IntrinsicDrinfeldPairSections",
+    "RequestProject.Vasiu.OriginalDrinfeldPrescribedThreeRefinement",
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice",
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier",
+    "RequestProject.Vasiu.StandardModularUniversalDrinfeldEtaleTower",
+    "RequestProject.Vasiu.StandardModularUniversalDrinfeldTower"
+  ],
+  "scope": "Only transitive dependents inside two named live importer cones; no repository traversal"
+}

@@ -47,7 +47,7 @@ def torsionSectionToIdeal (m : ℕ) (P : SchemeHomOver t G.hom)
   · rw [Category.assoc, G.torsionSectionToIdeal_over, graphOver_snd]
 
 /-- Divisibility of positive levels preserves the genuine divisor basis condition. -/
-theorem IsDrinfeldBasisOver.lower [SmoothOfRelativeDimension 1 G.hom]
+theorem IsDrinfeldBasisOver.lower_schemeTest [SmoothOfRelativeDimension 1 G.hom]
     {m n : ℕ} [Etale (G.torsion m).hom] [Etale (G.torsion n).hom]
     (hm : 2 ≤ m) (hn : 2 ≤ n) (hmn : m ∣ n)
     {P Q : SchemeHomOver t G.hom} (h : G.IsDrinfeldBasisOver n t P Q) :
@@ -144,3 +144,5 @@ theorem IsDrinfeldBasisOver.lower [SmoothOfRelativeDimension 1 G.hom]
     (G.torsionIdealOver m t) b hb hdisj hcover
 
 end VasiuICM.CommGroupSchemeOver
+
+#print axioms VasiuICM.CommGroupSchemeOver.IsDrinfeldBasisOver.lower_schemeTest

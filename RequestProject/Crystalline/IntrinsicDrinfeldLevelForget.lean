@@ -41,7 +41,7 @@ def drinfeldPointLower {m n : ℕ} [Etale (G.torsion m).hom] [Etale (G.torsion n
     G.DrinfeldPoints m T :=
   ⟨(G.toAnthropicRelativeGroupLaw.nsmul _ (n / m) x.1.1,
     G.toAnthropicRelativeGroupLaw.nsmul _ (n / m) x.1.2),
-    x.2.lower G _ hm hn hmn⟩
+    x.2.lower_schemeTest G _ hm hn hmn⟩
 
 theorem drinfeldPointLower_map {m n : ℕ}
     [Etale (G.torsion m).hom] [Etale (G.torsion n).hom]
@@ -93,3 +93,9 @@ def drinfeldModuliForget (j₀ : R) {m n : ℕ}
   forget_map := G.drinfeldPointLower_map hm hn hmn
 
 end VasiuICM.CommGroupSchemeOver
+
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldPointLower
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldPointLower_map
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldPointLower_self
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldPointLower_comp
+#print axioms VasiuICM.CommGroupSchemeOver.drinfeldModuliForget
