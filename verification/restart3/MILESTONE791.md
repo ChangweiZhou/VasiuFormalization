@@ -1,0 +1,7 @@
+# M791 — Actual represented principal-three limit action and faithful residual embedding
+
+The ORIGINAL represented principal-three away-integral subgroup acts by an actual group homomorphism into automorphisms over the SAME literal original affine limit base. The construction composes the produced all-original-index residual hom with the already checked compatible-kernel action; over-ground compatibility is proved. Separately the residual hom is injective: actual original-index scalar separation detects lifted matrix entries, then the native integral matrix map and represented-point equivalence detect the original group element.
+
+AwayPrincipalThreeOriginalLimitAction V3 probe14.49s; OriginalArithmeticMatrixResidueSeparation V1 probe5.32s/import18.14s; AwayPrincipalThreeCompatibleKernelInjective V1 probe10.07s. Exact successful importer receipts are retained with the packet. All standard axioms and unchanged 180s/200000 heartbeats/20000 synthesis/6500MB/single-worker caps. Earlier final projection candidates hit bounded synthesis/definitional-equality limits and are excluded; V3 contains only the independently successful action and over-ground law.
+
+Residual-hom injectivity is NOT asserted as faithfulness of the geometric action. Explicit stage-projection readback, residual-hom surjectivity/topological equivalence, full nonintegral adelic action, arbitrary compact-open source and healthy extension remain separate.
