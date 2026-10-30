@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicHigherSourceGroupIsoV1",
+  "source_sha256": "2ef75f1eee21c7cfb779ca9a750a7f570ff1dd5c6c46eacae2b1f9501dca2508",
+  "exit_code": 0,
+  "elapsed_seconds": 18.183691237005405,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicHigherSourceGroupIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicHigherSourceGroupIsoV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeGroupObjectIsoBasisAlignment",
+  "module": "RequestProject.Vasiu.NativeGroupObjectIsoBasisAlignment",
+  "source_sha256": "78bcb0b9895af46ceca720cab047c80f02759f54bda25e87d261642ad5638348",
+  "exit_code": 0,
+  "elapsed_seconds": 3.854824358015321,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeGroupObjectIsoBasisAlignment.olean",
+    "RequestProject/Vasiu/NativeGroupObjectIsoBasisAlignment.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeGroupObjectIsoBasisAlignment.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalScalarPaddedMatrixPrefixNativeBasisV2",
+  "source_sha256": "722170e0b57df5e42c6e5f460340334d3b908ecb046c4b6e4e563fc25dba0a0d",
+  "exit_code": 0,
+  "elapsed_seconds": 33.89978766196873,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalScalarPaddedMatrixPrefixNativeBasisV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalScalarPaddedMatrixPrefixNativeBasisV2.log"
+}

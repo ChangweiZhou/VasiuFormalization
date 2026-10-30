@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ClassifierNativeSourceIsoSectionV1",
+  "source_sha256": "e30a05afa9da42b99c5246293f9098a9e4720140c792b309fdd6c59f70aed842",
+  "exit_code": 0,
+  "elapsed_seconds": 26.954774588986766,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ClassifierNativeSourceIsoSectionV1.lean"
+  ],
+  "log": "verification/restart3/probes/ClassifierNativeSourceIsoSectionV1.log"
+}
