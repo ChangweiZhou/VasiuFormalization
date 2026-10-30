@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DrinfeldMatrixSectionCompositionV2",
+  "source_sha256": "d321b12426721664a5962ae454b9b0d309e4beaac531c861ce15ee4d114b6ad8",
+  "exit_code": 0,
+  "elapsed_seconds": 8.117770518001635,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DrinfeldMatrixSectionCompositionV2.lean"
+  ],
+  "log": "verification/restart3/probes/DrinfeldMatrixSectionCompositionV2.log"
+}

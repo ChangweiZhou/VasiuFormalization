@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldKernelMapOverTransitionV3",
+  "source_sha256": "d69c0ff448fffd81ba9fbc6af5380d090450c6d8815d6a8e861e5dffa53e0ce4",
+  "exit_code": 0,
+  "elapsed_seconds": 10.45311341600609,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldKernelMapOverTransitionV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelMapOverTransitionV3.log"
+}
