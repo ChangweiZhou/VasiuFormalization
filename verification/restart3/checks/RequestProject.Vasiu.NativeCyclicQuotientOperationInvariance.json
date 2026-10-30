@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicQuotientOperationInvariance",
+  "module": "RequestProject.Vasiu.NativeCyclicQuotientOperationInvariance",
+  "source_sha256": "bf317124128738d34198f4c78b978c8b466d2e4ca0625016048ddf4042ed76c2",
+  "exit_code": 0,
+  "elapsed_seconds": 6.087508275988512,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicQuotientOperationInvariance.olean",
+    "RequestProject/Vasiu/NativeCyclicQuotientOperationInvariance.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicQuotientOperationInvariance.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeTranslationTensorMultiplicationV1",
+  "source_sha256": "51abe44b8ac050691d1e3a60f0473c1ea6c5b2790e53d11b74e965b87554d2ce",
+  "exit_code": 0,
+  "elapsed_seconds": 2.6656588689947966,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeTranslationTensorMultiplicationV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeTranslationTensorMultiplicationV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.KernelRelationBinaryInvariant",
+  "module": "RequestProject.Vasiu.KernelRelationBinaryInvariant",
+  "source_sha256": "df11f44d29512767249bb5522760d9922082cf7c779a467bac4e4a7dc304e65c",
+  "exit_code": 0,
+  "elapsed_seconds": 4.293825576984091,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/KernelRelationBinaryInvariant.olean",
+    "RequestProject/Vasiu/KernelRelationBinaryInvariant.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.KernelRelationBinaryInvariant.log"
+}
