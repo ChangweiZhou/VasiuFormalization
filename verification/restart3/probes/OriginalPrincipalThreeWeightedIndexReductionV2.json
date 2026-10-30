@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalThreeWeightedIndexReductionV2",
+  "source_sha256": "b07d29468d051bdf7a2800f4a00291f3891acd693adea89c7cf974f4b3971ce3",
+  "exit_code": 0,
+  "elapsed_seconds": 18.12556683801813,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalThreeWeightedIndexReductionV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalThreeWeightedIndexReductionV2.log"
+}
