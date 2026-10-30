@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 917,
+  "parent_commit": "ae0bd7539742fe963d9f6484a488ba7a9f889dac",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE918.md",
+      "original_sha256": "6234b2c2d17c8dc1c977b17441a9507e4201191f09ab194ca0f0f2ff82d1b2b2",
+      "published_sha256": "6234b2c2d17c8dc1c977b17441a9507e4201191f09ab194ca0f0f2ff82d1b2b2",
+      "git_blob": "27afa2d5a07e374160c4c9295d1ae66376ca65d7"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicNormalizedThreeMarkedFamily.lean",
+      "original_sha256": "f07090de1cf5a47d94f12067cba655c82a5493130b898b1fa66d1e1597320026",
+      "published_sha256": "f07090de1cf5a47d94f12067cba655c82a5493130b898b1fa66d1e1597320026",
+      "git_blob": "600f0f8a3ff95716db7e755bb829a2b9ec79a141"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicNormalizedThreeMarkedFamilyV1.json",
+      "original_sha256": "ff937fc2f273d12a3d520b2a7ad3ceeca250f3c48dd88b9255bda3dcb4a82ec0",
+      "published_sha256": "dc6befbc9b9e3685b19d9f53c704fdd786aa82b6f26dd1c240504191ed1cf989",
+      "git_blob": "4767f688d3431512c13c2b2583ea8d55f0378964"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicNormalizedThreeMarkedFamilyV1.log",
+      "original_sha256": "c5afe396682e94594ed586a7c8350904df1f420d87c532b2793ea898c8758785",
+      "published_sha256": "c5afe396682e94594ed586a7c8350904df1f420d87c532b2793ea898c8758785",
+      "git_blob": "bc94965d17454582fc2c538e075a94cacf3077e8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedThreeMarkedFamily.json",
+      "original_sha256": "cfc4eccb3ad64f074fbfc60962dd8a005e7762484740f31bbea4c61e6cebf163",
+      "published_sha256": "039ac9c6378713286c3a9cb55ea49da44e05fad5867b726a20b3f47bd7899c37",
+      "git_blob": "9d7d37cfc7d08860f39735d07cfb325337baa0f3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedThreeMarkedFamily.log",
+      "original_sha256": "c5afe396682e94594ed586a7c8350904df1f420d87c532b2793ea898c8758785",
+      "published_sha256": "c5afe396682e94594ed586a7c8350904df1f420d87c532b2793ea898c8758785",
+      "git_blob": "bc94965d17454582fc2c538e075a94cacf3077e8"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicNormalizedThreeClassifier.lean",
+      "original_sha256": "10113cc73116904081688bc2901a036b93641d745af3265f17409ced1e0ca83d",
+      "published_sha256": "10113cc73116904081688bc2901a036b93641d745af3265f17409ced1e0ca83d",
+      "git_blob": "42b96c6cbdd5eea8552338585909f92809108a27"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicNormalizedThreeClassifierV2.json",
+      "original_sha256": "ea818f89ed3b59001a07611e64ed0bcb3cbacd6d049cb84ef3d288d3fc410683",
+      "published_sha256": "e29f30a0f4babe33c2b00d80c8fc8dce811830bed3c233b3bdc2eac0f685e18e",
+      "git_blob": "96544be0ae6ba68a8a644e16b4c61202d50dc711"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicNormalizedThreeClassifierV2.log",
+      "original_sha256": "e7106670556b13a98ec024f230d2301d54cdec016a25f03ff750887862c3448b",
+      "published_sha256": "e7106670556b13a98ec024f230d2301d54cdec016a25f03ff750887862c3448b",
+      "git_blob": "40fa289a8c4ed7fefcfe28c48ab2062e6a783cca"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedThreeClassifier.json",
+      "original_sha256": "8006de82af2cf8224170c03c6a376eb2ab52f9e63db20042ca0b5eebaae5f4f1",
+      "published_sha256": "e2f29c011079bef509be3445ceb9b240adeed2a12c158c85fdc59119facbf9fa",
+      "git_blob": "f5b992cccaf033e8841a1e94d3bf9712a2e53675"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedThreeClassifier.log",
+      "original_sha256": "e7106670556b13a98ec024f230d2301d54cdec016a25f03ff750887862c3448b",
+      "published_sha256": "e7106670556b13a98ec024f230d2301d54cdec016a25f03ff750887862c3448b",
+      "git_blob": "40fa289a8c4ed7fefcfe28c48ab2062e6a783cca"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicNormalizedThreeMarkedFamily.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicNormalizedThreeMarkedFamilyV1.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicNormalizedThreeMarkedFamilyV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicNormalizedThreeClassifier.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicNormalizedThreeClassifierV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicNormalizedThreeClassifierV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
