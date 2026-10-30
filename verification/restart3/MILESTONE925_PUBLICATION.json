@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 924,
+  "parent_commit": "6a12d54da5c4475ec071e16cbec6a39552c5feee",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE925.md",
+      "original_sha256": "651e4209c86f1d5ea679d1d7ad858834c4443a92ecd65bf101cc777605d00209",
+      "published_sha256": "651e4209c86f1d5ea679d1d7ad858834c4443a92ecd65bf101cc777605d00209",
+      "git_blob": "770f4621eb83cd9e63f9a1cd10113ea26a0e8da7"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedClassifierPrescribedPoint.lean",
+      "original_sha256": "91c4a00923332ec962399dc1af51dc9d0d0fda2cc955c0eafc3932abb8b2941c",
+      "published_sha256": "91c4a00923332ec962399dc1af51dc9d0d0fda2cc955c0eafc3932abb8b2941c",
+      "git_blob": "3480010be4e622e0a73f90d39685ae50424ede3e"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedClassifierPrescribedPointV1.json",
+      "original_sha256": "e0d9c49f279b219a0c2018398d1bad4e425734c8bfee0e29babc970fc0896ab2",
+      "published_sha256": "633a9717d36dfcb7fb10824244002f59cc2b4b1a9f961a1d0e9f27963339b793",
+      "git_blob": "43a7ae08822ce55fe32f8951f30ca7d20b3213f0"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedClassifierPrescribedPointV1.log",
+      "original_sha256": "86b70e113cdfd195dac9a922aac99fed127202d863c528007ebb6124b79fa68a",
+      "published_sha256": "86b70e113cdfd195dac9a922aac99fed127202d863c528007ebb6124b79fa68a",
+      "git_blob": "4537d55536a72e0c6da151ad99566733b09e403b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierPrescribedPoint.json",
+      "original_sha256": "d023f43315968a584e32d2beaee41cb6609817ec3703f60a640f336b765ef460",
+      "published_sha256": "faca38de31f0e26781bf2ed5ca8c6cb5f96dd418ce647fa9737596b5b69ca26c",
+      "git_blob": "7496aa6fef1cd6b06ca583a227a8a5b6e514d4b9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierPrescribedPoint.log",
+      "original_sha256": "86b70e113cdfd195dac9a922aac99fed127202d863c528007ebb6124b79fa68a",
+      "published_sha256": "86b70e113cdfd195dac9a922aac99fed127202d863c528007ebb6124b79fa68a",
+      "git_blob": "4537d55536a72e0c6da151ad99566733b09e403b"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicHigherMarkedFamilyData.lean",
+      "original_sha256": "7a2402223c761e0fb104f0ae40c464247597241c74c198dbfc1dd191631cef2f",
+      "published_sha256": "7a2402223c761e0fb104f0ae40c464247597241c74c198dbfc1dd191631cef2f",
+      "git_blob": "91bbf1e1ad34247dd9a90b9e34bf1fb9c788a85b"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicHigherMarkedFamilyDataV1.json",
+      "original_sha256": "58f340ec5c8df831a7fabb9804387436984cb659a866be973e11f280b52947f4",
+      "published_sha256": "6cf8766da7c31da85baf945b1147c8b7ce51ce5d3c80a2572e6a341ceb414fb3",
+      "git_blob": "9ec97bc192bd192a9f4de1bac937b2a0e24c1c63"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicHigherMarkedFamilyDataV1.log",
+      "original_sha256": "b5e30cdf0af260e0df6751d06b5bbee63b3b8a351efa87e00572a75564611c82",
+      "published_sha256": "b5e30cdf0af260e0df6751d06b5bbee63b3b8a351efa87e00572a75564611c82",
+      "git_blob": "9e8134205386e4d74faa7bc83ec8f00e01a247a6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherMarkedFamilyData.json",
+      "original_sha256": "59ac0d44e6154fabdf1bc0e8c7f2a04d0e89abce5738952ca438388691061b27",
+      "published_sha256": "fbb29c1886afe16f3f424bfec7ca78311d7a7ddc327251143663e74de0230a48",
+      "git_blob": "1e347b7cb328ad4241b6d7cd3656b10110768f64"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherMarkedFamilyData.log",
+      "original_sha256": "b5e30cdf0af260e0df6751d06b5bbee63b3b8a351efa87e00572a75564611c82",
+      "published_sha256": "b5e30cdf0af260e0df6751d06b5bbee63b3b8a351efa87e00572a75564611c82",
+      "git_blob": "9e8134205386e4d74faa7bc83ec8f00e01a247a6"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedClassifierPrescribedPoint.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedClassifierPrescribedPointV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedClassifierPrescribedPointV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicHigherMarkedFamilyData.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicHigherMarkedFamilyDataV1.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicHigherMarkedFamilyDataV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
