@@ -1,0 +1,50 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:29:73: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵weightedMatrixThreeGeneratorSpan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:29:75: warning: This simp argument is unused:
+  weightedMatrixThreeGeneratorSpan
+
+Hint: Omit it from the simp argument list.
+  simp [H,̵w̵e̵i̵g̵h̵t̵e̵d̵M̵a̵t̵r̵i̵x̵T̵h̵r̵e̵e̵G̵e̵n̵e̵r̵a̵t̵o̵r̵S̵p̵a̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:30:75: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵weightedMatrixThreeGeneratorSpan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:30:77: warning: This simp argument is unused:
+  weightedMatrixThreeGeneratorSpan
+
+Hint: Omit it from the simp argument list.
+  simp [H,̵w̵e̵i̵g̵h̵t̵e̵d̵M̵a̵t̵r̵i̵x̵T̵h̵r̵e̵e̵G̵e̵n̵e̵r̵a̵t̵o̵r̵S̵p̵a̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:32:41: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵weightedMatrixThreeGeneratorSpan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:32:43: warning: This simp argument is unused:
+  weightedMatrixThreeGeneratorSpan
+
+Hint: Omit it from the simp argument list.
+  simp [H,̵w̵e̵i̵g̵h̵t̵e̵d̵M̵a̵t̵r̵i̵x̵T̵h̵r̵e̵e̵G̵e̵n̵e̵r̵a̵t̵o̵r̵S̵p̵a̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoThreeGeneratorImageV1.lean:53:33: warning: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  simp [nsmul_eq_mul,̵Z̵M̵o̵d̵.̵n̵a̵t̵C̵a̵s̵t̵_̵z̵m̵o̵d̵_̵v̵a̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.weightedMatrixThreeGeneratorSpan_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]

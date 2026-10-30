@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeMultiplicationTranslationLiftV1",
+  "source_sha256": "d89c2131062450e44d2d843f95d258d4ee7dcddf717096e552cfbf8f400a9a63",
+  "exit_code": 0,
+  "elapsed_seconds": 3.7308210189803503,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeMultiplicationTranslationLiftV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeMultiplicationTranslationLiftV1.log"
+}

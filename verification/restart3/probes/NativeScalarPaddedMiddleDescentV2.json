@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeScalarPaddedMiddleDescentV2",
+  "source_sha256": "1bcaa827ba62fe9a271af2c2d23b0d9a5276b9373df970512d67d6f409ef82ba",
+  "exit_code": 0,
+  "elapsed_seconds": 18.169316506013274,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeScalarPaddedMiddleDescentV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeScalarPaddedMiddleDescentV2.log"
+}
