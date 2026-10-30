@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 904,
+  "parent_commit": "b9315db7e39e5b18ae1b80b45ecd2be8e20cadf5",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE905.md",
+      "original_sha256": "a90f1f9b712fb46897a63976152ab3e8771712189efb1084d5c2ca713bb7720a",
+      "published_sha256": "a90f1f9b712fb46897a63976152ab3e8771712189efb1084d5c2ca713bb7720a",
+      "git_blob": "efc9bf800960976ad77755684c977f9ce9450d63"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicQuotientNoetherianAbelianScheme.lean",
+      "original_sha256": "2e412ecd36976b3679ed0da3035e9abdc2abd1803a47e42abd384f4dd534bae0",
+      "published_sha256": "2e412ecd36976b3679ed0da3035e9abdc2abd1803a47e42abd384f4dd534bae0",
+      "git_blob": "bc4e3b417c50487de8904c0c17583518c32ffe20"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianAbelianSchemeV1.json",
+      "original_sha256": "b6f318969926dd67aee34e1997561cc51fc03f43e49cd37739f233ce4122f8a5",
+      "published_sha256": "0f694380e446de38abc980c4afe79972b5532921c00deb0982a401269c4baca4",
+      "git_blob": "5a4089c4b30e800415f4389f2e40ff4830488fd2"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianAbelianSchemeV1.log",
+      "original_sha256": "6bee15dcdef9e2d2a832baa3bdc1a8ca8174747a8a45a0b3e5ae8879b9953367",
+      "published_sha256": "6bee15dcdef9e2d2a832baa3bdc1a8ca8174747a8a45a0b3e5ae8879b9953367",
+      "git_blob": "c6166613b9b70aebea08f944021ea501b0927f62"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientNoetherianAbelianScheme.json",
+      "original_sha256": "bb4e6260bf5f071faaa959d63e3f1eab792162d06ac8472cfa71c1cf3b71c21d",
+      "published_sha256": "87d6ef1bb5d1474d9759eaa8d54b5703c21b1d45b144042eee3162972dc15466",
+      "git_blob": "8fd5aacf1873d196e08b5b574e6ed82aa57f0e35"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientNoetherianAbelianScheme.log",
+      "original_sha256": "6bee15dcdef9e2d2a832baa3bdc1a8ca8174747a8a45a0b3e5ae8879b9953367",
+      "published_sha256": "6bee15dcdef9e2d2a832baa3bdc1a8ca8174747a8a45a0b3e5ae8879b9953367",
+      "git_blob": "c6166613b9b70aebea08f944021ea501b0927f62"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicQuotientNoetherianAbelianScheme.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianAbelianSchemeV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicQuotientNoetherianAbelianSchemeV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
