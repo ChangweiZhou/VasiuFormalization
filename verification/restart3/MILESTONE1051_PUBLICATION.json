@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1050,
+  "parent_commit": "26f60234430d8dd938eeac4a9b1abebc2c155060",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1051.md",
+      "original_sha256": "7ef955faad67998aa8d69feb03531e4a3ca0df5b5bf9d4f6352d528321191892",
+      "published_sha256": "7ef955faad67998aa8d69feb03531e4a3ca0df5b5bf9d4f6352d528321191892",
+      "git_blob": "aa7d7ae5f9338af1322f9fc88eba7312532da4f5"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldMatrixSectionBaseEquality.lean",
+      "original_sha256": "b2bda7efebb3fc890398cef9a59c7db84497db677204e2d74b1ecdab35026140",
+      "published_sha256": "b2bda7efebb3fc890398cef9a59c7db84497db677204e2d74b1ecdab35026140",
+      "git_blob": "debdd16f79ea9b173033d0cf2c98039ca1db3b09"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixSectionBaseEqualityV1.json",
+      "original_sha256": "03abfb1c726420a6b47bb90c7e702a677965d1a0a23dae2990ee28c2c7eb6c6a",
+      "published_sha256": "bcd76717b96e905c8d5c0cd9dde15efa1f1607c204ff8236783f16933ccdb2d8",
+      "git_blob": "afc2d291d94f0e2c2a912d510b596fc5099a3f04"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixSectionBaseEqualityV1.log",
+      "original_sha256": "15b8e0a099e518f11b295c899f04aeecb366b83461eed8ffaa53ce18c7cb74fc",
+      "published_sha256": "15b8e0a099e518f11b295c899f04aeecb366b83461eed8ffaa53ce18c7cb74fc",
+      "git_blob": "4023f41eade4aa94cb80ebeb18d794b70c43cf3a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixSectionBaseEquality.json",
+      "original_sha256": "68cdbb7360214f9f1a489cfdcfca80964f2904115fbfb867e69397bed1a284b9",
+      "published_sha256": "0fdae559b1bfeef3971e25f024700b7f8a583cb8386c41cb4eb74771b198df85",
+      "git_blob": "d734c04907af81d0134f5cde63629b77e61c3189"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixSectionBaseEquality.log",
+      "original_sha256": "126e5ff1ad6e1fd38e91bd5c9c0a5bb3a057b9c01ae7ed048d53741d4f568857",
+      "published_sha256": "126e5ff1ad6e1fd38e91bd5c9c0a5bb3a057b9c01ae7ed048d53741d4f568857",
+      "git_blob": "40dcd5e5aa9b5a2864ed7fcdf05339695f823920"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalStageIntrinsicMatrixClassifierProjection.lean",
+      "original_sha256": "fbc99cfaf977fe5c66d1b4a372a4307fef04728efc86aee4dae820cf584cac61",
+      "published_sha256": "fbc99cfaf977fe5c66d1b4a372a4307fef04728efc86aee4dae820cf584cac61",
+      "git_blob": "62b4b7dad276d74c20e3afb0f6118c0ea303b1d7"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalStageIntrinsicMatrixClassifierProjectionV1.json",
+      "original_sha256": "7b7db59f68fa3871e5603c8cf67d768d7e5cb93175529a36413b999919d9705f",
+      "published_sha256": "3062d34a4fdc838c7b7e816694f9e1d95724255d08ac99e48ba689e1c7f13abc",
+      "git_blob": "9db880e642220db5494ea73ddbf0ecc388f72956"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalStageIntrinsicMatrixClassifierProjectionV1.log",
+      "original_sha256": "b31737ceb9301e75af7ccd8773b7101400b9eb2e2632cdf58d193be55dda8fe0",
+      "published_sha256": "b31737ceb9301e75af7ccd8773b7101400b9eb2e2632cdf58d193be55dda8fe0",
+      "git_blob": "6336a9f47d9583dd6ab3769a221f7a9e155093f7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalStageIntrinsicMatrixClassifierProjection.json",
+      "original_sha256": "4a163ce7b161da1935d6ee1a0612dceb8eba0494ba442de7ab2981ef164e87a2",
+      "published_sha256": "b187b5fe468461b533ab7fc3a6eeec7b3aa4d36c15894651d28db3b96a55c161",
+      "git_blob": "ee4e4a4d400c72b18fa0980d097977f635d7f3f4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalStageIntrinsicMatrixClassifierProjection.log",
+      "original_sha256": "b31737ceb9301e75af7ccd8773b7101400b9eb2e2632cdf58d193be55dda8fe0",
+      "published_sha256": "b31737ceb9301e75af7ccd8773b7101400b9eb2e2632cdf58d193be55dda8fe0",
+      "git_blob": "6336a9f47d9583dd6ab3769a221f7a9e155093f7"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DrinfeldMatrixSectionBaseEquality.lean",
+      "candidate": "verification/restart3/probes/DrinfeldMatrixSectionBaseEqualityV1.lean",
+      "receipt": "verification/restart3/probes/DrinfeldMatrixSectionBaseEqualityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalStageIntrinsicMatrixClassifierProjection.lean",
+      "candidate": "verification/restart3/probes/OriginalStageIntrinsicMatrixClassifierProjectionV1.lean",
+      "receipt": "verification/restart3/probes/OriginalStageIntrinsicMatrixClassifierProjectionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
