@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeGroupSectionTranslation",
+  "module": "RequestProject.Vasiu.NativeGroupSectionTranslation",
+  "source_sha256": "30d32b7e3a91de5aa3dcb0a82e18e9f500e48d8869ed5f243242bd02924ab63f",
+  "exit_code": 0,
+  "elapsed_seconds": 5.404362065019086,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeGroupSectionTranslation.olean",
+    "RequestProject/Vasiu/NativeGroupSectionTranslation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeGroupSectionTranslation.log"
+}
