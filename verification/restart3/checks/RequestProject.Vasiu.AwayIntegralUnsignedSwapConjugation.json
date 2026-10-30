@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIntegralUnsignedSwapConjugation",
+  "module": "RequestProject.Vasiu.AwayIntegralUnsignedSwapConjugation",
+  "source_sha256": "67b20d08c2b02af88e9f0492bb1d38d8d7d53297b6bb3091b600b7c8a48cf9c3",
+  "exit_code": 0,
+  "elapsed_seconds": 14.137977941019926,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIntegralUnsignedSwapConjugation.olean",
+    "RequestProject/Vasiu/AwayIntegralUnsignedSwapConjugation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralUnsignedSwapConjugation.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalThreeUnsignedSwapInvolutionV1",
+  "source_sha256": "fd1d85a1d98045a678b26a51f60209673f3111dbc8371f290c70915d6bfcbab6",
+  "exit_code": 0,
+  "elapsed_seconds": 9.393424801004585,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalThreeUnsignedSwapInvolutionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalThreeUnsignedSwapInvolutionV1.log"
+}
