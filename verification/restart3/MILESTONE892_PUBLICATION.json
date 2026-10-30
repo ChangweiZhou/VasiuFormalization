@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 891,
+  "parent_commit": "55a38c131d3d01e65da4cb3c267d7fd5db661562",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE892.md",
+      "original_sha256": "75988bc3c8e7fe20a42a4e5dcbeccae7cff6d4e2c6509cbab80d736d3d8b4603",
+      "published_sha256": "75988bc3c8e7fe20a42a4e5dcbeccae7cff6d4e2c6509cbab80d736d3d8b4603",
+      "git_blob": "0d79c7ff98b6a10790a8b39e09a1951d1475a56b"
+    },
+    {
+      "path": "RequestProject/Vasiu/AmitsurCoefficientMapNaturality.lean",
+      "original_sha256": "d94b540fcd54cb0d7d1b96a0a4fc9bc7cd800840eeab68453de14ca36f80f48f",
+      "published_sha256": "d94b540fcd54cb0d7d1b96a0a4fc9bc7cd800840eeab68453de14ca36f80f48f",
+      "git_blob": "1693a9edd392a39e550e11902c12a6f0160dfc35"
+    },
+    {
+      "path": "verification/restart3/probes/AmitsurCoefficientMapNaturalityV1.json",
+      "original_sha256": "7ae6deda65e30c3527293e04dc607f1822064f92400cec77240aeac0ea8e81f8",
+      "published_sha256": "5f0ec85b3d53aada217485e0b880bc88d5e6bded67a60cbfe2d31e9004e0b56d",
+      "git_blob": "91a4e0e3370fe236aa4ab7b9f47b86f4cebb3925"
+    },
+    {
+      "path": "verification/restart3/probes/AmitsurCoefficientMapNaturalityV1.log",
+      "original_sha256": "e8209c5fea6ccfd88f7a316ce632b32918b206118edda9b976300d514a80394b",
+      "published_sha256": "e8209c5fea6ccfd88f7a316ce632b32918b206118edda9b976300d514a80394b",
+      "git_blob": "0b087ff01f3a3b8ad87f2be89df7fc91d9dcc66c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AmitsurCoefficientMapNaturality.json",
+      "original_sha256": "3f38f03f398050648c998c3b0ceb87f831affa553263f3aa9841fe0b13d7a5ac",
+      "published_sha256": "b7b5b5d7b5331be86a70f24a94465246dbed28959136edcf284eb2500b6f8835",
+      "git_blob": "829be7b127afb5d8bf250ec95050a48605b73a2c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AmitsurCoefficientMapNaturality.log",
+      "original_sha256": "e8209c5fea6ccfd88f7a316ce632b32918b206118edda9b976300d514a80394b",
+      "published_sha256": "e8209c5fea6ccfd88f7a316ce632b32918b206118edda9b976300d514a80394b",
+      "git_blob": "0b087ff01f3a3b8ad87f2be89df7fc91d9dcc66c"
+    },
+    {
+      "path": "RequestProject/Vasiu/ReducedOverlapDifferenceCocycle.lean",
+      "original_sha256": "f9667c1174a1aa8d4198efecef7136f57db32328d5fbda00a79d20b896e9bf69",
+      "published_sha256": "f9667c1174a1aa8d4198efecef7136f57db32328d5fbda00a79d20b896e9bf69",
+      "git_blob": "ea3a8ea7a1e5b5512eb8c1989f38645dbcd831b8"
+    },
+    {
+      "path": "verification/restart3/probes/ReducedOverlapDifferenceCocycleV1.json",
+      "original_sha256": "060e1760cdefbd22ebf8fe9a4e12e04d9796bb3bb191f32422ad5d7a06eae187",
+      "published_sha256": "19d60808a92dbc87e6a50b8277fa96e5b037e7778da4605726426abad512e267",
+      "git_blob": "1cc2c1466831fa42d0d7fbfda068373e7ac51da3"
+    },
+    {
+      "path": "verification/restart3/probes/ReducedOverlapDifferenceCocycleV1.log",
+      "original_sha256": "662252a969b2bdf779de32dae1c27861baf8d38d83923a1f10cdb1150a67a5dd",
+      "published_sha256": "662252a969b2bdf779de32dae1c27861baf8d38d83923a1f10cdb1150a67a5dd",
+      "git_blob": "c6371c0b9675a6464286df942de287cf91e4071a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ReducedOverlapDifferenceCocycle.json",
+      "original_sha256": "3e34f8c9c650600e18b975ea9034118147a5cd22610954a04cc07bea957b901b",
+      "published_sha256": "280132317f0cfca1f646345475d6f24f482a1fe500b5a962e533a30deb1b3d03",
+      "git_blob": "436129258add0ea3f6cd03aa04537eb60ae2ae10"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ReducedOverlapDifferenceCocycle.log",
+      "original_sha256": "662252a969b2bdf779de32dae1c27861baf8d38d83923a1f10cdb1150a67a5dd",
+      "published_sha256": "662252a969b2bdf779de32dae1c27861baf8d38d83923a1f10cdb1150a67a5dd",
+      "git_blob": "c6371c0b9675a6464286df942de287cf91e4071a"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AmitsurCoefficientMapNaturality.lean",
+      "candidate": "verification/restart3/probes/AmitsurCoefficientMapNaturalityV1.lean",
+      "receipt": "verification/restart3/probes/AmitsurCoefficientMapNaturalityV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ReducedOverlapDifferenceCocycle.lean",
+      "candidate": "verification/restart3/probes/ReducedOverlapDifferenceCocycleV1.lean",
+      "receipt": "verification/restart3/probes/ReducedOverlapDifferenceCocycleV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
