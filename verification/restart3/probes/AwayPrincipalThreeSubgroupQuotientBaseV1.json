@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalThreeSubgroupQuotientBaseV1",
+  "source_sha256": "e4082008d9911ddf69de2ccd8faecdefbdf021a25304c79088b4023315bab784",
+  "exit_code": 0,
+  "elapsed_seconds": 76.55307290700148,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalThreeSubgroupQuotientBaseV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalThreeSubgroupQuotientBaseV1.log"
+}

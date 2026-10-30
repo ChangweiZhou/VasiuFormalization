@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedSubgroupQuotientBaseGeometry",
+  "module": "RequestProject.Vasiu.OriginalPrescribedSubgroupQuotientBaseGeometry",
+  "source_sha256": "6a0d4364c569f04200d4af14a13abd50f4d76e4636d7589b0b09d5248676aef0",
+  "exit_code": 0,
+  "elapsed_seconds": 9.459807692997856,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedSubgroupQuotientBaseGeometry.olean",
+    "RequestProject/Vasiu/OriginalPrescribedSubgroupQuotientBaseGeometry.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedSubgroupQuotientBaseGeometry.log"
+}
