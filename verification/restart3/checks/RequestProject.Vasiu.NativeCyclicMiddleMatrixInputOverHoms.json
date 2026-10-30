@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicMiddleMatrixInputOverHoms",
+  "module": "RequestProject.Vasiu.NativeCyclicMiddleMatrixInputOverHoms",
+  "source_sha256": "f3ce28a9e9b273901aeff9b2f80b5f7f0684d210d9d7bd2a9465281d56df7ad1",
+  "exit_code": 0,
+  "elapsed_seconds": 24.205190822016448,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicMiddleMatrixInputOverHoms.olean",
+    "RequestProject/Vasiu/NativeCyclicMiddleMatrixInputOverHoms.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixInputOverHoms.log"
+}

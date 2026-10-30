@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicMiddleMatrixInputOverHomsV1",
+  "source_sha256": "f3ce28a9e9b273901aeff9b2f80b5f7f0684d210d9d7bd2a9465281d56df7ad1",
+  "exit_code": 0,
+  "elapsed_seconds": 29.8634458000015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicMiddleMatrixInputOverHomsV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicMiddleMatrixInputOverHomsV1.log"
+}
