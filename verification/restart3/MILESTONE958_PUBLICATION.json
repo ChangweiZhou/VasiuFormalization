@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 957,
+  "parent_commit": "31558e880ee3ac203e350fcbd990bfb32f036dbf",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE958.md",
+      "original_sha256": "bea1156758e0e5b223ece6c1c1dbdafcfd80de5e871e92082cd689f487ad2c2a",
+      "published_sha256": "bea1156758e0e5b223ece6c1c1dbdafcfd80de5e871e92082cd689f487ad2c2a",
+      "git_blob": "6401b9f378db3069fea2959294ddd2c2c02dda98"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeInvertibleMultiplicationRingFiniteEtale.lean",
+      "original_sha256": "4a7da245de39e24b10778e76b8cd0950c2f5e3b68e822422b8de334fa703a756",
+      "published_sha256": "4a7da245de39e24b10778e76b8cd0950c2f5e3b68e822422b8de334fa703a756",
+      "git_blob": "48a46a32a73cee9fae91b1b460415b826d78a476"
+    },
+    {
+      "path": "verification/restart3/probes/NativeInvertibleMultiplicationRingFiniteEtaleV1.json",
+      "original_sha256": "12d19b3cc910eacd377139c5753dd3ee6fe12764f4cba1d1555d190887af71eb",
+      "published_sha256": "28740be68de2d21faf483686d9d26b8562db2f3de7056af8504eb2d641ec3d8a",
+      "git_blob": "2c7d5203857be5323beb5f634d6bfa5b2eff709f"
+    },
+    {
+      "path": "verification/restart3/probes/NativeInvertibleMultiplicationRingFiniteEtaleV1.log",
+      "original_sha256": "39fa3034df6dc748bcb106211d5271912911480e075c8951211a16e3fe8c3a2e",
+      "published_sha256": "39fa3034df6dc748bcb106211d5271912911480e075c8951211a16e3fe8c3a2e",
+      "git_blob": "ff5ea614e8e36162642833a0d7aef80e151d775c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeInvertibleMultiplicationRingFiniteEtale.json",
+      "original_sha256": "6d3155d4653b1323a9d955594208a31b05bd9a3c84f9fd52aeccb828afd7f9f6",
+      "published_sha256": "df2d9efa0d28ee43368df7bee767e89a9b90e84e21da8b288c4f29a2cd8fae65",
+      "git_blob": "be1834036d16805f78370da3692be4d762f75c58"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeInvertibleMultiplicationRingFiniteEtale.log",
+      "original_sha256": "39fa3034df6dc748bcb106211d5271912911480e075c8951211a16e3fe8c3a2e",
+      "published_sha256": "39fa3034df6dc748bcb106211d5271912911480e075c8951211a16e3fe8c3a2e",
+      "git_blob": "ff5ea614e8e36162642833a0d7aef80e151d775c"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeInvertibleMultiplicationRingSurjective.lean",
+      "original_sha256": "f55ce08a8e9031dc4bdfd3362293d20a526c0c89e26a0b0de1eabda8695c5bce",
+      "published_sha256": "f55ce08a8e9031dc4bdfd3362293d20a526c0c89e26a0b0de1eabda8695c5bce",
+      "git_blob": "f28032f3d5b30afb4f1f00a3ad261579c845e2b3"
+    },
+    {
+      "path": "verification/restart3/probes/NativeInvertibleMultiplicationRingSurjectiveV1.json",
+      "original_sha256": "152dccc6cd7c54be15bd1bfed2152ec39ae9c1610739322829dcd017e15b3145",
+      "published_sha256": "950934a0598e39c90c4e62ae8b4c1ec5a945f51167581ca5ccf9a973c8c0b564",
+      "git_blob": "a18b272527ed5090d4241457dbf4a91ce8d1a962"
+    },
+    {
+      "path": "verification/restart3/probes/NativeInvertibleMultiplicationRingSurjectiveV1.log",
+      "original_sha256": "ff75db8dd827044fbe35814ae80128a789681c3e19343df8f962e9cfc59a04c7",
+      "published_sha256": "ff75db8dd827044fbe35814ae80128a789681c3e19343df8f962e9cfc59a04c7",
+      "git_blob": "1795451a00ce5fd632f12ea4dbff1176c40c3b0e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeInvertibleMultiplicationRingSurjective.json",
+      "original_sha256": "2e8448219dfda1ce611da30c548f5451df776418732ce09cb858ec54331618f2",
+      "published_sha256": "1d99686bbd438d9caf33ed05a43d6443f11138f3f6ead01d58c3b98a130bdfc2",
+      "git_blob": "468ec8795ade05420e139f23c2129cfb14c93005"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeInvertibleMultiplicationRingSurjective.log",
+      "original_sha256": "ff75db8dd827044fbe35814ae80128a789681c3e19343df8f962e9cfc59a04c7",
+      "published_sha256": "ff75db8dd827044fbe35814ae80128a789681c3e19343df8f962e9cfc59a04c7",
+      "git_blob": "1795451a00ce5fd632f12ea4dbff1176c40c3b0e"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeInvertibleMultiplicationRingFiniteEtale.lean",
+      "candidate": "verification/restart3/probes/NativeInvertibleMultiplicationRingFiniteEtaleV1.lean",
+      "receipt": "verification/restart3/probes/NativeInvertibleMultiplicationRingFiniteEtaleV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeInvertibleMultiplicationRingSurjective.lean",
+      "candidate": "verification/restart3/probes/NativeInvertibleMultiplicationRingSurjectiveV1.lean",
+      "receipt": "verification/restart3/probes/NativeInvertibleMultiplicationRingSurjectiveV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

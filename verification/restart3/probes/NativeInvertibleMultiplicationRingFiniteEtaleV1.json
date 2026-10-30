@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeInvertibleMultiplicationRingFiniteEtaleV1",
+  "source_sha256": "4a7da245de39e24b10778e76b8cd0950c2f5e3b68e822422b8de334fa703a756",
+  "exit_code": 0,
+  "elapsed_seconds": 12.520016443013446,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeInvertibleMultiplicationRingFiniteEtaleV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeInvertibleMultiplicationRingFiniteEtaleV1.log"
+}
