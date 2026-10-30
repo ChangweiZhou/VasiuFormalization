@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicSwapFiniteRelationV1",
+  "source_sha256": "a435c42546649b642bd3f154717ac2d68f87e77607582f578932a9703aff2f8e",
+  "exit_code": 0,
+  "elapsed_seconds": 12.706622246012557,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicSwapFiniteRelationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicSwapFiniteRelationV1.log"
+}

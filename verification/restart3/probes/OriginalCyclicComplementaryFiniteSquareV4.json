@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicComplementaryFiniteSquareV4",
+  "source_sha256": "9d56dd82f6c9efe3698f619dc938b260dc486db572c1c7b6c622cba720a73b9c",
+  "exit_code": 0,
+  "elapsed_seconds": 26.663223253010074,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicComplementaryFiniteSquareV4.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicComplementaryFiniteSquareV4.log"
+}
