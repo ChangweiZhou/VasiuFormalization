@@ -1,0 +1,6 @@
+'VasiuICM.WeierstrassCubic.cyclicMiddleMatrix_exists_prescribedPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.cyclicMiddleMatrixPrescribedPoint_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

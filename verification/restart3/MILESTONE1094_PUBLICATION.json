@@ -1,0 +1,125 @@
+{
+  "status": "checked; publication authorized",
+  "parent_milestone": 1093,
+  "parent_commit": "e19ebfaa83e18088a518f34f48358182029272c4",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1094.md",
+      "original_sha256": "0cb9b756c49d5899632193b20c8b9b0380620ae20ce8a0a7b194119cc4d980d8",
+      "published_sha256": "0cb9b756c49d5899632193b20c8b9b0380620ae20ce8a0a7b194119cc4d980d8",
+      "git_blob": "a9abbd10167af429f4377cfccb233427cb1a4e99"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicMiddleMatrixPrescribedPoint.lean",
+      "original_sha256": "d31b0dd642db187a6d79005df564e04117d18e918a0bc987ac77eccd6fd2ac12",
+      "published_sha256": "d31b0dd642db187a6d79005df564e04117d18e918a0bc987ac77eccd6fd2ac12",
+      "git_blob": "34d239359d302127dd6fe75b8969f892113c54cb"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicMiddleMatrixPrescribedPointV2.json",
+      "original_sha256": "ad215743fe2cc1773eb8c305d9b617b533460d23e8a17ced3ccddda7f617e75d",
+      "published_sha256": "bb3521cbf27d3fae9f61a9c8cbaf1922bb247e1b9be60991eaaf7d6ae323f89e",
+      "git_blob": "db68d3e85e741e0333947cbd59495187b1200de7"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicMiddleMatrixPrescribedPointV2.log",
+      "original_sha256": "c1ffca9d020315cb057f7e36990011991999922485f213174620f5763c2e1e84",
+      "published_sha256": "c1ffca9d020315cb057f7e36990011991999922485f213174620f5763c2e1e84",
+      "git_blob": "188dc5411299c0532d114694af2725df69cf0e99"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixPrescribedPoint.json",
+      "original_sha256": "0637ae7469c84c799ff72357c34e9ef997e0d8f8479b029a6a57fb7c08e5bfd2",
+      "published_sha256": "1f25a3ae69c419eb2db3c4de1810cddef9624a8b940e12dd6d482dd95fb736bd",
+      "git_blob": "66c0ad80632b8aaab9e1f2904b3a6934d0e64419"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixPrescribedPoint.log",
+      "original_sha256": "c1ffca9d020315cb057f7e36990011991999922485f213174620f5763c2e1e84",
+      "published_sha256": "c1ffca9d020315cb057f7e36990011991999922485f213174620f5763c2e1e84",
+      "git_blob": "188dc5411299c0532d114694af2725df69cf0e99"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicMiddleMatrixWeightedPrescribedPoint.lean",
+      "original_sha256": "6a4d826cb683801cbfecb095fa793206dff1e5be4a998fec03128c7802becc69",
+      "published_sha256": "6a4d826cb683801cbfecb095fa793206dff1e5be4a998fec03128c7802becc69",
+      "git_blob": "00eb88824b2b4a70adefd844b52a93f1b0eb7dc7"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedPrescribedPointV2.json",
+      "original_sha256": "5ebc17938f2c3f4c8870946f8dcf6053b7a5aac31c78bc3a8d86e26ba258a107",
+      "published_sha256": "c4c20d826ed3bb204c99a3722cfd0bd569c7949604ab2fdb17ba856c5a42dbdd",
+      "git_blob": "33babe56a73fab6dae813aff024de1af77bd82d8"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedPrescribedPointV2.log",
+      "original_sha256": "68633e2edca3c0f58bd39d0d2cf151629fbc548706148726b0dfddfd0f98bc8e",
+      "published_sha256": "68633e2edca3c0f58bd39d0d2cf151629fbc548706148726b0dfddfd0f98bc8e",
+      "git_blob": "d865557da064dfcdb5a7ad815d88a4fb49194871"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixWeightedPrescribedPoint.json",
+      "original_sha256": "156f0d0185cead895a486431f7ee0d8f188c4ca1a02011a60f1fe2e800bf089b",
+      "published_sha256": "9041bc247fbc9a6fad69d942a87c311427bd98fd75966d15b807f4333eb0eb0a",
+      "git_blob": "dbaaf08132fb8cab7e1d60e9b212a5545aa26a9a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixWeightedPrescribedPoint.log",
+      "original_sha256": "68633e2edca3c0f58bd39d0d2cf151629fbc548706148726b0dfddfd0f98bc8e",
+      "published_sha256": "68633e2edca3c0f58bd39d0d2cf151629fbc548706148726b0dfddfd0f98bc8e",
+      "git_blob": "d865557da064dfcdb5a7ad815d88a4fb49194871"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCyclicMiddlePrescribedPoint.lean",
+      "original_sha256": "48d7baecf11e00eef97cfc6c26b8a732a4f52342f2b2a6a6960898f9c37d3e9e",
+      "published_sha256": "48d7baecf11e00eef97cfc6c26b8a732a4f52342f2b2a6a6960898f9c37d3e9e",
+      "git_blob": "4660813bc6d3820d249e7bafd43808376146fc08"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicMiddlePrescribedPointV2.json",
+      "original_sha256": "2e22ebc9c1827cdd619d59d70952c81f6918dc90c1b0ca58d89e012910ba1d8c",
+      "published_sha256": "23a939c3651a538623e5a03d2536dc6679cf75a6344439a0b17fd708f9b95a22",
+      "git_blob": "37e25a0d34ea7e2205213a1d081e836e8d4a876e"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicMiddlePrescribedPointV2.log",
+      "original_sha256": "dd4767d02575af64ba35fb26cb8eea836d33cc90504c3e30e2a7a3a699765e1e",
+      "published_sha256": "dd4767d02575af64ba35fb26cb8eea836d33cc90504c3e30e2a7a3a699765e1e",
+      "git_blob": "ef0f96810994dcb80b0f15115acf326888c58c44"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicMiddlePrescribedPoint.json",
+      "original_sha256": "4d217aa752e31ecf41fcee4addfeec60eef3f8d50526c6dedb789d8efe31811b",
+      "published_sha256": "57b40a2fc7fb771e00199647e28f1fd887b9ef214e3cb3df63f6fe36bf1a165a",
+      "git_blob": "060511e4196adc251552f0c6f4396895079c3c76"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicMiddlePrescribedPoint.log",
+      "original_sha256": "dd4767d02575af64ba35fb26cb8eea836d33cc90504c3e30e2a7a3a699765e1e",
+      "published_sha256": "dd4767d02575af64ba35fb26cb8eea836d33cc90504c3e30e2a7a3a699765e1e",
+      "git_blob": "ef0f96810994dcb80b0f15115acf326888c58c44"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicMiddleMatrixPrescribedPoint.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicMiddleMatrixPrescribedPointV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicMiddleMatrixPrescribedPointV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicMiddleMatrixWeightedPrescribedPoint.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedPrescribedPointV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedPrescribedPointV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalCyclicMiddlePrescribedPoint.lean",
+      "candidate": "verification/restart3/probes/OriginalCyclicMiddlePrescribedPointV2.lean",
+      "receipt": "verification/restart3/probes/OriginalCyclicMiddlePrescribedPointV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "prepared_parent_commit": "3e8669441eba61fbe5154c3da3bb9890ec372716",
+  "prepared_status": "checked local only; publication blocked pending fresh authorization",
+  "parent_reconciliation": "Actual remotely verified predecessor resolved after fresh publication approval; checked sources and focused receipts unchanged.",
+  "prepared_parent_note": "Logical predecessor M1093 is checked local only; parent_commit records last verified remote M1091. Resolve actual fast-forward parent only after new authorization."
+}

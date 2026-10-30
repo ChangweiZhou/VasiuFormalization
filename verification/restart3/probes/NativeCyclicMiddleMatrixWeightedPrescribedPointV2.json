@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicMiddleMatrixWeightedPrescribedPointV2",
+  "source_sha256": "6a4d826cb683801cbfecb095fa793206dff1e5be4a998fec03128c7802becc69",
+  "exit_code": 0,
+  "elapsed_seconds": 46.18295561999548,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedPrescribedPointV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicMiddleMatrixWeightedPrescribedPointV2.log"
+}
