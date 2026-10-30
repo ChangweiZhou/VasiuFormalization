@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 774,
+  "parent_commit": "c6fe7d7bc4624b127f56053d2e7c7838df06cd4d",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE775.md",
+      "original_sha256": "9f78dcd4f7d9aff346fec7c501edb6e14538c99797d89b064cf5457a5761b6c9",
+      "published_sha256": "9f78dcd4f7d9aff346fec7c501edb6e14538c99797d89b064cf5457a5761b6c9",
+      "git_blob": "a1e281334a533ed2a1e5ed14fa0499d8581cdd27"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDrinfeldKernelActionMap.lean",
+      "original_sha256": "d8d86c8454922a68bfe2ce925cfb96cb2a8c9bdfd20c8784b7ee1d9eaeb6f179",
+      "published_sha256": "d8d86c8454922a68bfe2ce925cfb96cb2a8c9bdfd20c8784b7ee1d9eaeb6f179",
+      "git_blob": "a5f63ca1a304487174480b2175da38c770ffdb10"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelActionMapV2.json",
+      "original_sha256": "6162572da8b39cc9716773b09432bf29fcb6bbdbded9118e32f9910330632b24",
+      "published_sha256": "fdf34dd832a04202769037e2dd9a0521dea0b34ad5ef2da1cee1f1c0b635d032",
+      "git_blob": "a09035274078d18f712ecc345f9d733297522445"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelActionMapV2.log",
+      "original_sha256": "7972fde5f66e48100b55796972884957bb0e70214cf671de236019013c2bd657",
+      "published_sha256": "7972fde5f66e48100b55796972884957bb0e70214cf671de236019013c2bd657",
+      "git_blob": "d6044556687be92d972212e0b47f673867a5157e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelActionMap.json",
+      "original_sha256": "5b0e1f31724a8ab53bab301e55db48d20a183e5a1faf293ba35ee486bb31d931",
+      "published_sha256": "b1e647af6f955923544b9c4ad6eb7d5a0c6cc1e0cf0b5b7b96b9cd97f12061e0",
+      "git_blob": "7334aef09a9cafe11b0734a649001960b1a0bb0b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelActionMap.log",
+      "original_sha256": "7972fde5f66e48100b55796972884957bb0e70214cf671de236019013c2bd657",
+      "published_sha256": "7972fde5f66e48100b55796972884957bb0e70214cf671de236019013c2bd657",
+      "git_blob": "d6044556687be92d972212e0b47f673867a5157e"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayPrincipalLevelDivisibility.lean",
+      "original_sha256": "14fa2d5baa2197feb9996ebb86d91c3af267618d0e42b83041156b7787899dee",
+      "published_sha256": "14fa2d5baa2197feb9996ebb86d91c3af267618d0e42b83041156b7787899dee",
+      "git_blob": "993eef1879d51ad32d0a15fb7025064e3d7832de"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalLevelDivisibilityV4.json",
+      "original_sha256": "c08fa46e04b9ea92065860cf8797e6e94e29d8c5dc4063d81381ae3e83026a7a",
+      "published_sha256": "4d3556401995a6d73b48c5a80ac5621565a15c20ab2608f501101fd8da514b30",
+      "git_blob": "6ddbcbaedcaf394d2c43b6e386775602d75b4fdd"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalLevelDivisibilityV4.log",
+      "original_sha256": "0a3e5c970b67e9627cddcdb48a28cd71ea670726945d4f65314bf01009ad0596",
+      "published_sha256": "0a3e5c970b67e9627cddcdb48a28cd71ea670726945d4f65314bf01009ad0596",
+      "git_blob": "ffb6da8ec5cfe640320e07e3b04cfac8a7c701bb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalLevelDivisibility.json",
+      "original_sha256": "e30ee23ac722f889a53f2f5653ce4a467233e8b8b33b8c74aff236bbf349179b",
+      "published_sha256": "4f9ea955d1cd7125496e5b256a40cbc337d3adbee1d752dd2e60b589d066a484",
+      "git_blob": "49fd7d19101b05b8663f47ffbc2af877c7f0a924"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalLevelDivisibility.log",
+      "original_sha256": "0a3e5c970b67e9627cddcdb48a28cd71ea670726945d4f65314bf01009ad0596",
+      "published_sha256": "0a3e5c970b67e9627cddcdb48a28cd71ea670726945d4f65314bf01009ad0596",
+      "git_blob": "ffb6da8ec5cfe640320e07e3b04cfac8a7c701bb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDrinfeldKernelActionMap.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelActionMapV2.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDrinfeldKernelActionMapV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayPrincipalLevelDivisibility.lean",
+      "candidate": "verification/restart3/probes/AwayPrincipalLevelDivisibilityV4.lean",
+      "receipt": "verification/restart3/probes/AwayPrincipalLevelDivisibilityV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
