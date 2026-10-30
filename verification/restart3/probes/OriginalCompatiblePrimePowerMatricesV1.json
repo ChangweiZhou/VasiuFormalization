@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCompatiblePrimePowerMatricesV1",
+  "source_sha256": "c15fdecde5b59039119f5ddb370d96853f71728112a5d435d866f496bbb33fbe",
+  "exit_code": 0,
+  "elapsed_seconds": 7.345400599995628,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCompatiblePrimePowerMatricesV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCompatiblePrimePowerMatricesV1.log"
+}
