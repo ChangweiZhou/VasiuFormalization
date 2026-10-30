@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicKernelReindexCoefficientClassifier",
+  "module": "RequestProject.Vasiu.OriginalCyclicKernelReindexCoefficientClassifier",
+  "source_sha256": "f5bbdcd68e7362d8b0ed2caa2a1710e6b77dbadfbdc6a0ceeb74d55050d2fd0b",
+  "exit_code": 0,
+  "elapsed_seconds": 56.46349373200792,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicKernelReindexCoefficientClassifier.olean",
+    "RequestProject/Vasiu/OriginalCyclicKernelReindexCoefficientClassifier.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicKernelReindexCoefficientClassifier.log"
+}
