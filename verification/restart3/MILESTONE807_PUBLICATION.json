@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 806,
+  "parent_commit": "3f145264ce2285dadd41f3d955b9ff0761ed491d",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE807.md",
+      "original_sha256": "1a8ef17cfa580c6fc6ebf7b79e2863d11b561261ea97dd0fa31d60427e63f4dc",
+      "published_sha256": "1a8ef17cfa580c6fc6ebf7b79e2863d11b561261ea97dd0fa31d60427e63f4dc",
+      "git_blob": "bcbfb87eefaf5b787abcc8c89f4c4e9215a44cbe"
+    },
+    {
+      "path": "RequestProject/Vasiu/DiagonalIdealTensorMap.lean",
+      "original_sha256": "690b112d202512f38a6b0460587d1fe3e2bc792dc7e20655001707b446e6495e",
+      "published_sha256": "690b112d202512f38a6b0460587d1fe3e2bc792dc7e20655001707b446e6495e",
+      "git_blob": "6d4aa2ddfa0f270a81d81dd58d459de540684b8c"
+    },
+    {
+      "path": "verification/restart3/probes/DiagonalIdealTensorMapV3.json",
+      "original_sha256": "96c81d2345023e056b9b625c66861fae555867e4d8548de746a7a449a3edcd95",
+      "published_sha256": "620c6a678dad022481ff421340e16ec96c9307dddb9af907d4b8cdb984fda810",
+      "git_blob": "055353c609f66c13f2b15d9ed2adff5bf778713d"
+    },
+    {
+      "path": "verification/restart3/probes/DiagonalIdealTensorMapV3.log",
+      "original_sha256": "a8b029f725e13a869c00a38bee4b06b8f1a4adc0938b8a4b299723394ab1c765",
+      "published_sha256": "a8b029f725e13a869c00a38bee4b06b8f1a4adc0938b8a4b299723394ab1c765",
+      "git_blob": "a2b167c16f39959e2d58e1517c0c1e26be2bd75b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DiagonalIdealTensorMap.json",
+      "original_sha256": "9e0b214125a81880576168a56f2d7a43f13b0a42ba903df43727448d543d5501",
+      "published_sha256": "0c71fe0cdfc105ef92f578c793bede15dc79759ff8f658cc1b90d21e2f3bd37b",
+      "git_blob": "c533fb6a6c169dd2c95320b48babb5f638dd4917"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DiagonalIdealTensorMap.log",
+      "original_sha256": "a8b029f725e13a869c00a38bee4b06b8f1a4adc0938b8a4b299723394ab1c765",
+      "published_sha256": "a8b029f725e13a869c00a38bee4b06b8f1a4adc0938b8a4b299723394ab1c765",
+      "git_blob": "a2b167c16f39959e2d58e1517c0c1e26be2bd75b"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedDiagonalStageFlat.lean",
+      "original_sha256": "e550d838dffe207b8228a8f87c1dfee0e22e50d8917ce50e6b39eb50195cda3d",
+      "published_sha256": "e550d838dffe207b8228a8f87c1dfee0e22e50d8917ce50e6b39eb50195cda3d",
+      "git_blob": "22523a49142b2d34b0a0c0625cc30d6fc578e527"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDiagonalStageFlatV1.json",
+      "original_sha256": "067f3ab3d45483495d9d799f6a6174d74eea599a62682236bb8683114619dd8f",
+      "published_sha256": "690544ba584fd08f175a04d01380b7d9fdebfda902f5bc30bf34a3684c9c42b2",
+      "git_blob": "2f939336b627eb9e2b567c0c8ca99bf00185593a"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedDiagonalStageFlatV1.log",
+      "original_sha256": "3e8cebeaaea4f5b40a1116d4f787ce18760ee87e778a2c54cc71184d907c0936",
+      "published_sha256": "3e8cebeaaea4f5b40a1116d4f787ce18760ee87e778a2c54cc71184d907c0936",
+      "git_blob": "f5f9451387f0658acdc147750c4bfc80f635a451"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDiagonalStageFlat.json",
+      "original_sha256": "cadfc1483d389fde952fc2216569feca02eb4d2d4e068a309407334490158e4d",
+      "published_sha256": "03e7954aa865f24f8e6d5e0034fe4450109589863ec86b2f8141e035c97ea662",
+      "git_blob": "4439200294fd50fa64f8e799786ed3496260b8be"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDiagonalStageFlat.log",
+      "original_sha256": "3e8cebeaaea4f5b40a1116d4f787ce18760ee87e778a2c54cc71184d907c0936",
+      "published_sha256": "3e8cebeaaea4f5b40a1116d4f787ce18760ee87e778a2c54cc71184d907c0936",
+      "git_blob": "f5f9451387f0658acdc147750c4bfc80f635a451"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DiagonalIdealTensorMap.lean",
+      "candidate": "verification/restart3/probes/DiagonalIdealTensorMapV3.lean",
+      "receipt": "verification/restart3/probes/DiagonalIdealTensorMapV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedDiagonalStageFlat.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedDiagonalStageFlatV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedDiagonalStageFlatV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

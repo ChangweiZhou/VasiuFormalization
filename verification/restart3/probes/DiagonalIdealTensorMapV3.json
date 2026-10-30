@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DiagonalIdealTensorMapV3",
+  "source_sha256": "690b112d202512f38a6b0460587d1fe3e2bc792dc7e20655001707b446e6495e",
+  "exit_code": 0,
+  "elapsed_seconds": 2.2515920709993225,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DiagonalIdealTensorMapV3.lean"
+  ],
+  "log": "verification/restart3/probes/DiagonalIdealTensorMapV3.log"
+}
