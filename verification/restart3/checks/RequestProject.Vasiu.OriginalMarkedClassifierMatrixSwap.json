@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalMarkedClassifierMatrixSwap",
+  "module": "RequestProject.Vasiu.OriginalMarkedClassifierMatrixSwap",
+  "source_sha256": "8ae34b5a3c8a31b847af7bdcee5378c694400cc28d4c4130f0adab0e0a53249b",
+  "exit_code": 0,
+  "elapsed_seconds": 23.413739359995816,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalMarkedClassifierMatrixSwap.olean",
+    "RequestProject/Vasiu/OriginalMarkedClassifierMatrixSwap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierMatrixSwap.log"
+}

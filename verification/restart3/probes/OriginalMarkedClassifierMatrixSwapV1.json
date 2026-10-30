@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedClassifierMatrixSwapV1",
+  "source_sha256": "8ae34b5a3c8a31b847af7bdcee5378c694400cc28d4c4130f0adab0e0a53249b",
+  "exit_code": 0,
+  "elapsed_seconds": 32.12137842801167,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedClassifierMatrixSwapV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedClassifierMatrixSwapV1.log"
+}
