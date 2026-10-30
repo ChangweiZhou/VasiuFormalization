@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalStageNativeSection_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalStageTransition_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalStageTransition_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCoefficientTriangle",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCoefficientTriangle",
+  "source_sha256": "0ad5a260aad8109fe6404c0034343cc7d1cfd123502a1afb5bbb811395d3678c",
+  "exit_code": 0,
+  "elapsed_seconds": 9.628236326010665,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeCoefficientTriangle.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeCoefficientTriangle.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCoefficientTriangle.log"
+}
