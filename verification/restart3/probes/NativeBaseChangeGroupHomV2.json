@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeBaseChangeGroupHomV2",
+  "source_sha256": "fc26f235eaba7bea5430e0bc1d592a7439fbdc669106ad4c5b96e1cc7d9a2829",
+  "exit_code": 0,
+  "elapsed_seconds": 6.308315444010077,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeBaseChangeGroupHomV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeBaseChangeGroupHomV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeGroupCoefficientLift",
+  "module": "RequestProject.Vasiu.NativeGroupCoefficientLift",
+  "source_sha256": "ce964da6fa3830361bc339ec75c6f435ea8ca9465d86605f0c5ed01feabbc65b",
+  "exit_code": 0,
+  "elapsed_seconds": 5.330330728989793,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeGroupCoefficientLift.olean",
+    "RequestProject/Vasiu/NativeGroupCoefficientLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeGroupCoefficientLift.log"
+}
