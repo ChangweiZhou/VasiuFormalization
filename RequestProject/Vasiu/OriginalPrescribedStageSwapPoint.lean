@@ -13,7 +13,7 @@ namespace VasiuICM.StandardModularUniversalProjectiveCurve
 open StandardModularIntegralLevelThree
 variable (R : Type) [CommRing R] {i : UnitDrinfeldLevel R}
   (D : OriginalPrescribedDrinfeldAlgebra R i)
-local instance : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
+local instance originalStageSwapGroundAlgebra : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
 
 theorem originalStageSwap_exists_point :
     ∃ l : Spec (.of D.carrier) ⟶ Spec (.of D.carrier),

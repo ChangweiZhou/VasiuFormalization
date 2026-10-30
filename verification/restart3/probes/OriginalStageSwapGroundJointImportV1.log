@@ -1,0 +1,15 @@
+VasiuICM.StandardModularUniversalProjectiveCurve.originalStageSwapMap_ground (R : Type) [CommRing R]
+  {i : VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R}
+  (D : VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra R i) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.StandardModularUniversalProjectiveCurve.originalStageSwapMap R D)
+      (CategoryTheory.CategoryStruct.comp D.baseMap
+        (AlgebraicGeometry.Spec.map
+          (CommRingCat.ofHom (algebraMap R (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R))))) =
+    CategoryTheory.CategoryStruct.comp D.baseMap
+      (AlgebraicGeometry.Spec.map
+        (CommRingCat.ofHom (algebraMap R (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R))))
+VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicOutgoingGroundTransition (R : Type) [CommRing R]
+  {i j : VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R} (hij : i ≤ j) (hthree : 3 ∣ i.val)
+  (D : VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra R i)
+  (E : VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra R j) :
+  D.carrier →ₐ[R] E.carrier
