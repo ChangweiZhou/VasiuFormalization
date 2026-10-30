@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldGeometricSubgroupOrbitV1",
+  "source_sha256": "0c6ee23647a3c5f922938428606659c3becce5c73135f6e60628a35924811a3d",
+  "exit_code": 0,
+  "elapsed_seconds": 10.124528931017267,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldGeometricSubgroupOrbitV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldGeometricSubgroupOrbitV1.log"
+}
