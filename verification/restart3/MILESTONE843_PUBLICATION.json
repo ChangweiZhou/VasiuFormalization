@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 842,
+  "parent_commit": "02c6fc33be506b6559504a1efd806288a9822feb",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE843.md",
+      "original_sha256": "14e715c1ccf8769fdf89e1ef7934f7607c2ea749dff9054fd56c022f508d9f8a",
+      "published_sha256": "14e715c1ccf8769fdf89e1ef7934f7607c2ea749dff9054fd56c022f508d9f8a",
+      "git_blob": "fcae75f7bd7549d41d6d0bf98539737bc3222a3f"
+    },
+    {
+      "path": "RequestProject/Vasiu/SaturatedOpenGraphIso.lean",
+      "original_sha256": "2c5eca20c6c04bb43c1ecc8e602c9776051fff3016c7fa351b05be908715d5dd",
+      "published_sha256": "2c5eca20c6c04bb43c1ecc8e602c9776051fff3016c7fa351b05be908715d5dd",
+      "git_blob": "9501cee82f120a3544263ccf7a28edf5cfdb2964"
+    },
+    {
+      "path": "verification/restart3/probes/SaturatedOpenGraphIsoV1.json",
+      "original_sha256": "33ebd4d4e04fc4a5514cc2f20f1176ec4741ee4276395da5ea3e6e78886d9d07",
+      "published_sha256": "08b1f3a731f50e6afbb39161d8e2bf43064fb47c4b7065fe00afe45b42b11eea",
+      "git_blob": "566496879710fcd7b1d23fda2bd8e1d361cfc7ee"
+    },
+    {
+      "path": "verification/restart3/probes/SaturatedOpenGraphIsoV1.log",
+      "original_sha256": "007be3a41fdc126eac57427ebd790dad0325286df72cf5422a193adb6b1005f4",
+      "published_sha256": "007be3a41fdc126eac57427ebd790dad0325286df72cf5422a193adb6b1005f4",
+      "git_blob": "be4d0ef5f76c23b15147628ec257ac9a7f86fb60"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SaturatedOpenGraphIso.json",
+      "original_sha256": "fe9398e81c0332b8a168ef2a4b2329a8fd1ea694bdd2494956f7193c3d577635",
+      "published_sha256": "d7d54d42175d848c3e8601dee83c951ecb1415130e517959d1050706162f5ebf",
+      "git_blob": "34329fde228e6152007a5fa1f1a7afb7edb43e54"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SaturatedOpenGraphIso.log",
+      "original_sha256": "007be3a41fdc126eac57427ebd790dad0325286df72cf5422a193adb6b1005f4",
+      "published_sha256": "007be3a41fdc126eac57427ebd790dad0325286df72cf5422a193adb6b1005f4",
+      "git_blob": "be4d0ef5f76c23b15147628ec257ac9a7f86fb60"
+    },
+    {
+      "path": "RequestProject/Vasiu/SaturatedOpenQuotientDescent.lean",
+      "original_sha256": "13bcbc113e3d9a57bd69179a09de07fc17265f0ceaa52fe94a9f606386dcc2b1",
+      "published_sha256": "13bcbc113e3d9a57bd69179a09de07fc17265f0ceaa52fe94a9f606386dcc2b1",
+      "git_blob": "34be207648778007190704985c1abee85df85057"
+    },
+    {
+      "path": "verification/restart3/probes/SaturatedOpenQuotientDescentV2.json",
+      "original_sha256": "26213a177f70fa2f9b22088e852c435dd57152cbcc598957720b711e85b5fd9d",
+      "published_sha256": "560c8dbd4e9961d58008019e20e8fd1f45b91f46141415e4cca9a85729df6c60",
+      "git_blob": "d7b2ea5d894dd5acea3aeddbc4d84b26ac716885"
+    },
+    {
+      "path": "verification/restart3/probes/SaturatedOpenQuotientDescentV2.log",
+      "original_sha256": "fd3fe0bf7edba12abdd8be7778a83ecd2a53916ab394f613a47e7cecdab2637f",
+      "published_sha256": "fd3fe0bf7edba12abdd8be7778a83ecd2a53916ab394f613a47e7cecdab2637f",
+      "git_blob": "588b3644441cc0fd3cf42ea4cc70d95508a8d2cc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SaturatedOpenQuotientDescent.json",
+      "original_sha256": "d6c021778e8441da8df4f146cf5adb46d5664b835579c7a6721e29f54bdb5bce",
+      "published_sha256": "9e459aadc4cc3f36c5999065d988019159409997825cdb35912af7b7f47c3f9a",
+      "git_blob": "ac7f73afd752c09561e9d8b69b8e0f991dd1fa88"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SaturatedOpenQuotientDescent.log",
+      "original_sha256": "fd3fe0bf7edba12abdd8be7778a83ecd2a53916ab394f613a47e7cecdab2637f",
+      "published_sha256": "fd3fe0bf7edba12abdd8be7778a83ecd2a53916ab394f613a47e7cecdab2637f",
+      "git_blob": "588b3644441cc0fd3cf42ea4cc70d95508a8d2cc"
+    },
+    {
+      "path": "RequestProject/Vasiu/TwoOpenChartGluingOver.lean",
+      "original_sha256": "7e82fa6313846e61f011a1273f514d1db2dc2eb4a6a3cfa2087529505ba98dc1",
+      "published_sha256": "7e82fa6313846e61f011a1273f514d1db2dc2eb4a6a3cfa2087529505ba98dc1",
+      "git_blob": "ca6ceccfa7e070bdd921cfe1101c20a7c7538fd7"
+    },
+    {
+      "path": "verification/restart3/probes/TwoOpenChartGluingOverV2.json",
+      "original_sha256": "7f9156bb438f89cfcc504c7c01e6f0d5703aa0417bdaa61ff93c230a4ca42e25",
+      "published_sha256": "f3bc5f5d0cf651d722ef0b135684a7492b089e556894900ff4dbef23c66f6968",
+      "git_blob": "04ae76086d0c28a24ef3fba031af021966f6b547"
+    },
+    {
+      "path": "verification/restart3/probes/TwoOpenChartGluingOverV2.log",
+      "original_sha256": "7572b5caa7447f12a7ae8d02c1c32f3448882c0e24611e3c4b0da63a17fb27e3",
+      "published_sha256": "7572b5caa7447f12a7ae8d02c1c32f3448882c0e24611e3c4b0da63a17fb27e3",
+      "git_blob": "80288f960fc542a990664e83b0bd023a599a8042"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TwoOpenChartGluingOver.json",
+      "original_sha256": "5047de780bdd162464fcee58ccc748c8e8d18ba7f9a03c527525437f474a3cf2",
+      "published_sha256": "2845dab043c7f439fa486bfe06f5dc8c95522cc2fa300f91beb0e8646f509765",
+      "git_blob": "92ff99800fc6f95f3cc73df66d0409e13df9673d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TwoOpenChartGluingOver.log",
+      "original_sha256": "7572b5caa7447f12a7ae8d02c1c32f3448882c0e24611e3c4b0da63a17fb27e3",
+      "published_sha256": "7572b5caa7447f12a7ae8d02c1c32f3448882c0e24611e3c4b0da63a17fb27e3",
+      "git_blob": "80288f960fc542a990664e83b0bd023a599a8042"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SaturatedOpenGraphIso.lean",
+      "candidate": "verification/restart3/probes/SaturatedOpenGraphIsoV1.lean",
+      "receipt": "verification/restart3/probes/SaturatedOpenGraphIsoV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/SaturatedOpenQuotientDescent.lean",
+      "candidate": "verification/restart3/probes/SaturatedOpenQuotientDescentV2.lean",
+      "receipt": "verification/restart3/probes/SaturatedOpenQuotientDescentV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/TwoOpenChartGluingOver.lean",
+      "candidate": "verification/restart3/probes/TwoOpenChartGluingOverV2.lean",
+      "receipt": "verification/restart3/probes/TwoOpenChartGluingOverV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

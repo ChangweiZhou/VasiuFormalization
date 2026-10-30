@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SaturatedOpenGraphIso",
+  "module": "RequestProject.Vasiu.SaturatedOpenGraphIso",
+  "source_sha256": "2c5eca20c6c04bb43c1ecc8e602c9776051fff3016c7fa351b05be908715d5dd",
+  "exit_code": 0,
+  "elapsed_seconds": 6.153116767003667,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SaturatedOpenGraphIso.olean",
+    "RequestProject/Vasiu/SaturatedOpenGraphIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SaturatedOpenGraphIso.log"
+}

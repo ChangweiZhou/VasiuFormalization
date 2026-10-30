@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SaturatedOpenQuotientDescentV2",
+  "source_sha256": "13bcbc113e3d9a57bd69179a09de07fc17265f0ceaa52fe94a9f606386dcc2b1",
+  "exit_code": 0,
+  "elapsed_seconds": 5.831251008989057,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SaturatedOpenQuotientDescentV2.lean"
+  ],
+  "log": "verification/restart3/probes/SaturatedOpenQuotientDescentV2.log"
+}
