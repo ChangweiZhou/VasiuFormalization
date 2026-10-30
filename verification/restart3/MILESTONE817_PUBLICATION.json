@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 816,
+  "parent_commit": "c2ad8d176fc45d3069be59a1e03e2068b631609a",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE817.md",
+      "original_sha256": "1e1fdaeafc177945113848122a47ca85da56721f808ab49ed2feb1cbe89b7128",
+      "published_sha256": "1e1fdaeafc177945113848122a47ca85da56721f808ab49ed2feb1cbe89b7128",
+      "git_blob": "fac16d316fd71ba0fdc283d0e62e79265266b133"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalLimitGeometricStageOrbits.lean",
+      "original_sha256": "f7f571147a8276eca7191126a82fda1f3d21f22174b7c51a4d93c39a94c7e22e",
+      "published_sha256": "f7f571147a8276eca7191126a82fda1f3d21f22174b7c51a4d93c39a94c7e22e",
+      "git_blob": "efa262848b8f0b96777e5a17a353a000c94b74fe"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalLimitGeometricStageOrbitsV2.json",
+      "original_sha256": "286f0ecf0af07642d2e562e8710936804175466317afc48005e1b46da313f4ca",
+      "published_sha256": "25bf1772bf758493ed0b2d995b4c4b4c18d1dce3ee601eb72c15ad77a92d5eda",
+      "git_blob": "306122ed971b60f9813f7d20f01466843b143a65"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalLimitGeometricStageOrbitsV2.log",
+      "original_sha256": "5e9804a69757dee1877ce990eaafd796d23b54f6b11e636f149c57997a65a936",
+      "published_sha256": "5e9804a69757dee1877ce990eaafd796d23b54f6b11e636f149c57997a65a936",
+      "git_blob": "36bfb1d020657f4c024c186bfe8ef3d1f0998e50"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalLimitGeometricStageOrbits.json",
+      "original_sha256": "ad83a2b79122f5940c6346da8f731fc18717ce4cae0111da448efc86d7030381",
+      "published_sha256": "18035ebaf75a3445184c93364d8d6a99c21c8ad755dc27f8d3d9ceb8a32b3abf",
+      "git_blob": "2bfa50ab5c935e929a986f607391bc6fefcd537b"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalLimitGeometricStageOrbits.log",
+      "original_sha256": "deefd88e35c9d77e1042d17cf4483ce5817aca714b001ed0942793e747b905fb",
+      "published_sha256": "deefd88e35c9d77e1042d17cf4483ce5817aca714b001ed0942793e747b905fb",
+      "git_blob": "114bbe059c90d78330139085c4fe92d7a6faddeb"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalLimitGeometricCoherentOrbit.lean",
+      "original_sha256": "6e651e51945f942c979ab24b3e06359f51f8480e0300f9edd9d6bb24db211a55",
+      "published_sha256": "6e651e51945f942c979ab24b3e06359f51f8480e0300f9edd9d6bb24db211a55",
+      "git_blob": "5f62087c635e7117fd7b1700343f71d80b8ac7fb"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalLimitGeometricCoherentOrbitV3.json",
+      "original_sha256": "9db1c392ce06a9ffa78930b8dbe0d4f9ce0cecaeaa845f329702d5f57f57fde4",
+      "published_sha256": "d746be3e2d9c7095fcb533a14e95ba6ce5a1cf2fc4f1da685640c72d4e562270",
+      "git_blob": "3717add2d80dae3bdad3763144e36c3c1945ab7e"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalLimitGeometricCoherentOrbitV3.log",
+      "original_sha256": "8c4b6b61a6d73a04f4bcaab726d051ba3ed8f320d67440bfe906450f288fdbba",
+      "published_sha256": "8c4b6b61a6d73a04f4bcaab726d051ba3ed8f320d67440bfe906450f288fdbba",
+      "git_blob": "d1b4cf53c77aefe3c95e2fdd4e99decafa1b4690"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalLimitGeometricCoherentOrbit.json",
+      "original_sha256": "45f521e20ef3a6d02e3740dac3f23aa43a88e9b3472cd547b7535c39922c9a49",
+      "published_sha256": "e0d401152a74de05837f732f33f7a8b5e2d2cc371fc4e1626d08818850a0eb8f",
+      "git_blob": "253942c7da2607066c11dcba3c51f1b4334b3f6c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalLimitGeometricCoherentOrbit.log",
+      "original_sha256": "8c4b6b61a6d73a04f4bcaab726d051ba3ed8f320d67440bfe906450f288fdbba",
+      "published_sha256": "8c4b6b61a6d73a04f4bcaab726d051ba3ed8f320d67440bfe906450f288fdbba",
+      "git_blob": "d1b4cf53c77aefe3c95e2fdd4e99decafa1b4690"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalLimitGeometricStageOrbits.lean",
+      "candidate": "verification/restart3/probes/OriginalLimitGeometricStageOrbitsV2.lean",
+      "receipt": "verification/restart3/probes/OriginalLimitGeometricStageOrbitsV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalLimitGeometricCoherentOrbit.lean",
+      "candidate": "verification/restart3/probes/OriginalLimitGeometricCoherentOrbitV3.lean",
+      "receipt": "verification/restart3/probes/OriginalLimitGeometricCoherentOrbitV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

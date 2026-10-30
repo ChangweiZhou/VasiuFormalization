@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalLimitGeometricStageOrbits",
+  "module": "RequestProject.Vasiu.OriginalLimitGeometricStageOrbits",
+  "source_sha256": "f7f571147a8276eca7191126a82fda1f3d21f22174b7c51a4d93c39a94c7e22e",
+  "exit_code": 0,
+  "elapsed_seconds": 13.82613099401351,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalLimitGeometricStageOrbits.olean",
+    "RequestProject/Vasiu/OriginalLimitGeometricStageOrbits.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalLimitGeometricStageOrbits.log"
+}
