@@ -1,0 +1,36 @@
+{
+  "status": "documentation reviewed; publication queued",
+  "parent_milestone": 1064,
+  "parent_commit": "0f002d62a9f91a0e14236da4980f42644bbfe4dc",
+  "files": [
+    {
+      "path": "CURRENT_FRONTIER.md",
+      "original_sha256": "54f2cc1c2acb897e02bdef424f65640c01bb6a3a6ae3e50086b79b0e2ab3a36b",
+      "published_sha256": "54f2cc1c2acb897e02bdef424f65640c01bb6a3a6ae3e50086b79b0e2ab3a36b",
+      "git_blob": "17fcc309d65c255905112a46cf1d9dab307b5015"
+    },
+    {
+      "path": "TASK_STATE.md",
+      "original_sha256": "eeaa0d16ab09d488e98f8928eeab47d54aed642652c0753a52ff678404422201",
+      "published_sha256": "eeaa0d16ab09d488e98f8928eeab47d54aed642652c0753a52ff678404422201",
+      "git_blob": "6ad8b0d9dc434bb88e75d21bee0772aaf5ec8de3"
+    },
+    {
+      "path": "verification/restart3/MILESTONE1065_DOC_REVIEW.json",
+      "original_sha256": "541627e240146416a2aca4096780e3b6ba56479ad39bf2164b17e6f62c41cc83",
+      "published_sha256": "541627e240146416a2aca4096780e3b6ba56479ad39bf2164b17e6f62c41cc83",
+      "git_blob": "93fb1878d9bb7876e5418bd4e7843be3a6940845"
+    },
+    {
+      "path": "verification/restart3/MILESTONE1065.md",
+      "original_sha256": "3fe7dfa21d3300b17d06f5760b56572fb690929b84e4b83636c58a22f55a3405",
+      "published_sha256": "3fe7dfa21d3300b17d06f5760b56572fb690929b84e4b83636c58a22f55a3405",
+      "git_blob": "6d19debcde3c5afea3d3b2a559954eecc7f0e308"
+    }
+  ],
+  "source_candidate_matches": [],
+  "scope": "Reviewed additive docs only; historical bytes retained.",
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

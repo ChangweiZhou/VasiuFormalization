@@ -1,5 +1,18 @@
 # Current frontier
 
+## Checked scope update: degree-group image and restricted S/D relations (2026-10-30, M1032–M1057)
+
+**Publication state:** the checked backlog is now published and verified after renewed exact-destination approval. The SAME-limit S relation is verified at M1056 (`f10bcafdf49db393c39139d7ed97dc386c97b738`), and the restricted D relation at M1057 (`541443d1d84d17d8ccbe17a31c092dc50d6ffe36`). Earlier milestone notes recording cache-only status remain preserved as historical records; this paragraph records their subsequent publication.
+
+The actual positive invertible-degree action extends through its group completion to automorphisms of the SAME original limit over the original ground (M1032, commit `36d3767dd310608404f65f25398989850055138e`). The original Noetherian ground hypothesis and degree units in CoordinateRing R remain explicit. The construction uses the commuting image subgroup, not a commutative-group structure on all automorphisms. Generator, fraction and S-T-S inverse readbacks are proved. The arithmetic degree group injects into rational units, with fraction a/b and equivalence to its actual image (M1043, commit `a6487a88ab218564b4a36b30f5e855fa318a3c4b`). This is not geometric action faithfulness or identification with all positive p-units/full adelic group.
+
+Checked and published M1056 proves A_g followed by S = S followed by A_(JgJ) on the SAME original limit for the actual original principal-three action. The represented conjugation/residue and finite-stage square inputs are produced, not supplied. The original carrier and arithmetic ground are retained; this is not a rational-only or old-CoordinateRing-linear substitute.
+
+Checked and published M1057 proves A_g followed by T_d = T_d followed by A_g′ from the literal integral relation Dg′=gD, D=diag(1,d), with BOTH g and g′ in the actual original represented principal-three subgroup. The arithmetic base, prime p≥5, degree d≥2 and unit d in the original CoordinateRing remain explicit. All finite-stage geometric comparisons, marking/classifier equations and finite relations are produced. This does NOT assert that D normalizes the entire principal-three subgroup, and does not invert d in the integral matrix relation. The cyclic map preserves the original ground rather than the old coordinate-ring structure.
+
+**Remaining scope:** extension from principal-three K3 to the full represented integral GL2 action, full nonintegral adelic word independence/composition/action, independent generic/source identification, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. No full source, M1 or Target M completion is claimed. Only the degree-image and restricted S/D relations explicitly described above are advanced; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: actual cyclic degree multiplication on the original inverse limit (2026-10-30, M1024)
 
 On the SAME original affine inverse limit, the original cyclic outgoing maps now satisfy T_e followed by T_d = T_(e*d) (M1024, commit `357d1bc3f79523dd36aa0147fee048d0ad0ae231`). The corresponding original finite-stage outgoing composition equals the direct product-degree map. The exact chosen-index, transition-normalized finite relation is produced internally before passing to the limit; it is not an extra hypothesis. Coefficient comparisons, full-three and ordered higher marking alignment, and classifier equations are likewise proved through the checked whole-family transport route, with the SAME quotients preserved by proved equalities.
