@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicNestedStageFirstAliasV1",
+  "source_sha256": "bdb51098376102cdf3eca6d7c0eb9d664ab9e5ebc3aded681ac1d926e63ac6b0",
+  "exit_code": 0,
+  "elapsed_seconds": 30.39371117000701,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicNestedStageFirstAliasV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicNestedStageFirstAliasV1.log"
+}
