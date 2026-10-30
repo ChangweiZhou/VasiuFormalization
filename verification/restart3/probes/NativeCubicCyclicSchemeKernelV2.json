@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicSchemeKernelV2",
+  "source_sha256": "5511eeeb749afca4ffa71716707f2581ca7830b6b74127f2486602e5bf76add4",
+  "exit_code": 0,
+  "elapsed_seconds": 20.667552898987196,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicSchemeKernelV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicSchemeKernelV2.log"
+}

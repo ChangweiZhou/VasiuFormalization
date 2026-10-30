@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeGroupZeroTranslationV1",
+  "source_sha256": "e9bf0e9d76d6bc2a03bf77a5a756a670d658994f6dbb01e774ca70dab4d34e66",
+  "exit_code": 0,
+  "elapsed_seconds": 3.4671435549971648,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeGroupZeroTranslationV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeGroupZeroTranslationV1.log"
+}

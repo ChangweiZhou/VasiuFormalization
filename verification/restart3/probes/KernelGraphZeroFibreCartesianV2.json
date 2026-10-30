@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "KernelGraphZeroFibreCartesianV2",
+  "source_sha256": "e528f16ad7faf0caadf59f02fefacfadf769eed49b1b30a7f723503c9392d56d",
+  "exit_code": 0,
+  "elapsed_seconds": 4.6128844560007565,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/KernelGraphZeroFibreCartesianV2.lean"
+  ],
+  "log": "verification/restart3/probes/KernelGraphZeroFibreCartesianV2.log"
+}
