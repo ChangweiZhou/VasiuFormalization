@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 782,
+  "parent_commit": "234bf6dc5525e7b8cf7a8ce6a252193ba12c41aa",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE783.md",
+      "original_sha256": "b408bf8a93374ee226a7367aa6548c945c93e65875dc9df7a165f1b130fb73a9",
+      "published_sha256": "b408bf8a93374ee226a7367aa6548c945c93e65875dc9df7a165f1b130fb73a9",
+      "git_blob": "9f6b42fdccf307057ea10316cc7e5dd2126232a0"
+    },
+    {
+      "path": "RequestProject/Vasiu/RationalAwayPrimePowerResidue.lean",
+      "original_sha256": "4ebe95a5bb77dea6defe860dcbf37abcf4a679363da1ed2eeb8b0f739578906c",
+      "published_sha256": "4ebe95a5bb77dea6defe860dcbf37abcf4a679363da1ed2eeb8b0f739578906c",
+      "git_blob": "4f224b5514120fada5956e962b6fca377951cff8"
+    },
+    {
+      "path": "verification/restart3/probes/RationalAwayPrimePowerResidueV3.json",
+      "original_sha256": "ba37b1ef7ac40ba364ade93efa99f93fe116e35a995abe77b51ce62fe110276a",
+      "published_sha256": "747e825c0cb734a93788db347a9b0d9e599519cb2427bbba12c57a30101628ff",
+      "git_blob": "0a9a3c7d03b5e0858dda5bb017813c52edf762b0"
+    },
+    {
+      "path": "verification/restart3/probes/RationalAwayPrimePowerResidueV3.log",
+      "original_sha256": "bee7767c5b00f9750be7811097ba8aa9dee9e1d4ecfe8790b2bf800d46adff20",
+      "published_sha256": "bee7767c5b00f9750be7811097ba8aa9dee9e1d4ecfe8790b2bf800d46adff20",
+      "git_blob": "f835589b0925110eb48a646e7967d42de7ae3754"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayPrimePowerResidue.json",
+      "original_sha256": "3d37751fe7adb3b9977ad1b3f512d2456fec3168076b1e5cc702ea729545f36c",
+      "published_sha256": "67da518e7a25e19bbff64d3ddd72897e5e40f4ed46dc8802d22360aa545b4c9b",
+      "git_blob": "cf45fac11bd9e8a64fac5bf359e99bc5df6c5ec2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayPrimePowerResidue.log",
+      "original_sha256": "2893239301293018c16d220d80d3fc66e7169b2a21878944c4dca5a444caa230",
+      "published_sha256": "2893239301293018c16d220d80d3fc66e7169b2a21878944c4dca5a444caa230",
+      "git_blob": "9ad48ff5e6ca21f0858e2761e8a94b2b78bc16b7"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularPrimeBaseResiduePrimeZero.lean",
+      "original_sha256": "5755431e054ac78f2da60d37f53f9a2b34e9bd7091055166470b6d485f60bf15",
+      "published_sha256": "5755431e054ac78f2da60d37f53f9a2b34e9bd7091055166470b6d485f60bf15",
+      "git_blob": "f4c79fe36715ce805b631414ea99d35b415066fb"
+    },
+    {
+      "path": "verification/restart3/probes/ModularPrimeBaseResiduePrimeZeroV1.json",
+      "original_sha256": "c79d56841f8ed2dbb7e6dc96de542fba79fdb7545b2e92d10590ba2356610927",
+      "published_sha256": "22ad5597a66734bce2d13602cc3bb4a8b3ada67c403a5b93927f433694364bbf",
+      "git_blob": "bed63b7d5037495d41b974a99375200fcb79be72"
+    },
+    {
+      "path": "verification/restart3/probes/ModularPrimeBaseResiduePrimeZeroV1.log",
+      "original_sha256": "2d9b7bbc268fca4998899e22b92468af4145824e3c24d86c2f3dba5edf29ff7f",
+      "published_sha256": "2d9b7bbc268fca4998899e22b92468af4145824e3c24d86c2f3dba5edf29ff7f",
+      "git_blob": "6d39ce64ab2085a8f00ca75f3225724ed5034574"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularPrimeBaseResiduePrimeZero.json",
+      "original_sha256": "26839777c0798470657d5d29407495761b77ee3a442a24a14113855ff852cd5a",
+      "published_sha256": "5ce5b8f47a1b9488160d095bdf8bd59080c0424627b9eba85ef5b759c9ea7210",
+      "git_blob": "ee21ca0a0df46d81d48a5aca93d8ae3f32c358b6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularPrimeBaseResiduePrimeZero.log",
+      "original_sha256": "2d9b7bbc268fca4998899e22b92468af4145824e3c24d86c2f3dba5edf29ff7f",
+      "published_sha256": "2d9b7bbc268fca4998899e22b92468af4145824e3c24d86c2f3dba5edf29ff7f",
+      "git_blob": "6d39ce64ab2085a8f00ca75f3225724ed5034574"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/RationalAwayPrimePowerResidue.lean",
+      "candidate": "verification/restart3/probes/RationalAwayPrimePowerResidueV3.lean",
+      "receipt": "verification/restart3/probes/RationalAwayPrimePowerResidueV3.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ModularPrimeBaseResiduePrimeZero.lean",
+      "candidate": "verification/restart3/probes/ModularPrimeBaseResiduePrimeZeroV1.lean",
+      "receipt": "verification/restart3/probes/ModularPrimeBaseResiduePrimeZeroV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

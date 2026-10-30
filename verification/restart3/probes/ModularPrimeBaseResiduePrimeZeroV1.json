@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "ModularPrimeBaseResiduePrimeZeroV1",
+  "source_sha256": "5755431e054ac78f2da60d37f53f9a2b34e9bd7091055166470b6d485f60bf15",
+  "exit_code": 0,
+  "elapsed_seconds": 9.740185563015984,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/ModularPrimeBaseResiduePrimeZeroV1.lean"
+  ],
+  "log": "verification/restart3/probes/ModularPrimeBaseResiduePrimeZeroV1.log"
+}
