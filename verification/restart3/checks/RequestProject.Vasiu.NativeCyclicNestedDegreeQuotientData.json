@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicNestedDegreeQuotientData",
+  "module": "RequestProject.Vasiu.NativeCyclicNestedDegreeQuotientData",
+  "source_sha256": "fc5808e7368fca499e76332493872acfa1981b6fcbf4834741d62efbb4c1253e",
+  "exit_code": 0,
+  "elapsed_seconds": 27.628687716001878,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicNestedDegreeQuotientData.olean",
+    "RequestProject/Vasiu/NativeCyclicNestedDegreeQuotientData.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNestedDegreeQuotientData.log"
+}
