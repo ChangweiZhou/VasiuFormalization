@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicComplementaryStageCoefficientHigherV4",
+  "source_sha256": "a0c2b8f1d198cee639e46531e07aa9c70125c1da7ba4ee5d497311a8291edc4d",
+  "exit_code": 0,
+  "elapsed_seconds": 33.11648259402136,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicComplementaryStageCoefficientHigherV4.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicComplementaryStageCoefficientHigherV4.log"
+}
