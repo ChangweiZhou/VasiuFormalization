@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicComplementaryComparisonGroupIsoV1",
+  "source_sha256": "6680cf4dc26133ef1364da857f5b2f260f39af2921c80de7e8249bd633c559b6",
+  "exit_code": 0,
+  "elapsed_seconds": 24.026956271001836,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicComplementaryComparisonGroupIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicComplementaryComparisonGroupIsoV1.log"
+}
