@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageMatrixIdentityV1",
+  "source_sha256": "01b491963ab39c3e3e109c06f9fa20789cb8e31db31012d7c6cc99a1c8a42dc0",
+  "exit_code": 0,
+  "elapsed_seconds": 42.149261276004836,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageMatrixIdentityV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageMatrixIdentityV1.log"
+}
