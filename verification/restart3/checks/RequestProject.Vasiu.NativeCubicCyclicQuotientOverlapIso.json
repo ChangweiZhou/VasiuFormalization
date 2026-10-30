@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicQuotientOverlapIso",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicQuotientOverlapIso",
+  "source_sha256": "1256bf600618191e5fca9c3cc9ad41a0eb3cc0ccc2c7f4d4d4f7c7a75b405de7",
+  "exit_code": 0,
+  "elapsed_seconds": 18.62092719398788,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicQuotientOverlapIso.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicQuotientOverlapIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientOverlapIso.log"
+}
