@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicUpperBasisThreeDegreeLowerV1",
+  "source_sha256": "f69bbad2d2a6c66ffa02779c82ae7f28534842d91a957d48b33d656be485b51c",
+  "exit_code": 0,
+  "elapsed_seconds": 8.740033886017045,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicUpperBasisThreeDegreeLowerV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicUpperBasisThreeDegreeLowerV1.log"
+}
