@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicTwoAffineCoverV3",
+  "source_sha256": "721b2f44e6d04e88d47621d2e97cb866cc4f2ee6607d7186d0a46c43f2d5771e",
+  "exit_code": 0,
+  "elapsed_seconds": 8.995957929000724,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicTwoAffineCoverV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicTwoAffineCoverV3.log"
+}

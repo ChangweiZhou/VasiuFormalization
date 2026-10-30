@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicComplementAffineV3",
+  "source_sha256": "4654ebdbad705fe7966b31d61a3043ad59b5b4ae6899b8ec5d15d1180251b2f6",
+  "exit_code": 0,
+  "elapsed_seconds": 8.42493039299734,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicComplementAffineV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicComplementAffineV3.log"
+}
