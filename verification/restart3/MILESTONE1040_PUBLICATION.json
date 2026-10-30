@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1039,
+  "parent_commit": "c344fd3f297afeede2bf3a188736e2c247c02ca5",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1040.md",
+      "original_sha256": "aae44440a8e1dbef2719cf1be1d5d6b38b323e58099fb8847665713656ca239f",
+      "published_sha256": "aae44440a8e1dbef2719cf1be1d5d6b38b323e58099fb8847665713656ca239f",
+      "git_blob": "8d99ac9017551eac1c65b725cca22b0581a203b3"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicHigherReindexClassifier.lean",
+      "original_sha256": "3e1fafcc60199fe26daf99513bf48b2631a389939a8311b4f52cc2a85756b64f",
+      "published_sha256": "3e1fafcc60199fe26daf99513bf48b2631a389939a8311b4f52cc2a85756b64f",
+      "git_blob": "b05a7c4955a8cf4cb4007589e3829819a4a9d133"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicHigherReindexClassifierV3.json",
+      "original_sha256": "ea5e606f2fdc2d69df9d3d7eac76e5406407257d275684dfe82616a264ec63ef",
+      "published_sha256": "046e3568384834649f56d86ea1baf7df7aa72fc6f1e136a4c5a9a2ce2df12218",
+      "git_blob": "c4ab8dcc4154a025f1ee61d895973f6848029684"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicHigherReindexClassifierV3.log",
+      "original_sha256": "bc625352544ee8203783a0dad56d910c813f827aedfd4bc6528f6056bfdd1c8d",
+      "published_sha256": "bc625352544ee8203783a0dad56d910c813f827aedfd4bc6528f6056bfdd1c8d",
+      "git_blob": "7981b0416c4100a79a8d87cc0a8de34b7fde4d22"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherReindexClassifier.json",
+      "original_sha256": "15525129ec941ceb32dbb81313feebac1f566c114fef1ec2e42890fca1a8b07e",
+      "published_sha256": "505a543565fe14f43d3403948e61c7f8416a47dbdd9dbb467cbaac45931046ae",
+      "git_blob": "1fd6e4e7d159d60bc8e2065a74310f4ff6f29d09"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherReindexClassifier.log",
+      "original_sha256": "bc625352544ee8203783a0dad56d910c813f827aedfd4bc6528f6056bfdd1c8d",
+      "published_sha256": "bc625352544ee8203783a0dad56d910c813f827aedfd4bc6528f6056bfdd1c8d",
+      "git_blob": "7981b0416c4100a79a8d87cc0a8de34b7fde4d22"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicHigherReindexClassifier.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicHigherReindexClassifierV3.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicHigherReindexClassifierV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
