@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedStageSwapAlgebra",
+  "module": "RequestProject.Vasiu.OriginalPrescribedStageSwapAlgebra",
+  "source_sha256": "1c27d22854abd644cd76c4c555c7d9ba22100e0617a0a362a2e5796f882b796d",
+  "exit_code": 0,
+  "elapsed_seconds": 25.685546060994966,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedStageSwapAlgebra.olean",
+    "RequestProject/Vasiu/OriginalPrescribedStageSwapAlgebra.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageSwapAlgebra.log"
+}
