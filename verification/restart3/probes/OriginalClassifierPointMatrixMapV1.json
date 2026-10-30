@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalClassifierPointMatrixMapV1",
+  "source_sha256": "0d6fe829139869e460e0f30d682daf6db1e8e8248db49b81f31b66e43d229a54",
+  "exit_code": 0,
+  "elapsed_seconds": 62.73088331698091,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalClassifierPointMatrixMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalClassifierPointMatrixMapV1.log"
+}

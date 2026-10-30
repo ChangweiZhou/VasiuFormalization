@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedPointEqualityReceiver",
+  "module": "RequestProject.Vasiu.OriginalPrescribedPointEqualityReceiver",
+  "source_sha256": "0c16f1107b2c5a14eb95fd781b6c9cab0c7e46cbc7eebc2417e091a4cdb3ca39",
+  "exit_code": 0,
+  "elapsed_seconds": 12.387921771995025,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedPointEqualityReceiver.olean",
+    "RequestProject/Vasiu/OriginalPrescribedPointEqualityReceiver.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedPointEqualityReceiver.log"
+}
