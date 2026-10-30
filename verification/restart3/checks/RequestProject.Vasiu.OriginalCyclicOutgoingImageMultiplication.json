@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicOutgoingImageMultiplication",
+  "module": "RequestProject.Vasiu.OriginalCyclicOutgoingImageMultiplication",
+  "source_sha256": "21a84c47200e595f282eb09f6086e3eb60e89485e4c9b88c17657abddba564a8",
+  "exit_code": 0,
+  "elapsed_seconds": 16.1679264800041,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicOutgoingImageMultiplication.olean",
+    "RequestProject/Vasiu/OriginalCyclicOutgoingImageMultiplication.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicOutgoingImageMultiplication.log"
+}
