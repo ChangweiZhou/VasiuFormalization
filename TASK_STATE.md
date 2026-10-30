@@ -1,5 +1,16 @@
 # Active task state
 
+## Checked scope update: actual cyclic outgoing map on the original inverse limit (2026-10-30, M954–M956)
+
+The chosen original finite-stage cyclic outgoing maps now commute with the ORIGINAL source and target level transitions (M954, commit `7f09c17a7888b335ead1fdd08389eb43f239641b`). Both higher generators are transported with the actual index ratio. The curve, native quotient group, full-three marking, higher labels, new coefficient classifier and point-specification comparisons are produced internally, not supplied as alignment or comparison hypotheses. This supersedes the finite-stage varying-source coherence gap stated in the M935 update, and only that gap.
+
+These outgoing maps preserve the original arithmetic ground, not the old coordinate-ring point. The original Noetherian ground, unit-level, degree/bound and index-equation hypotheses remain explicit. No Noetherianity or smoothness is assigned to the infinite-level coefficient ring.
+
+The actual cyclic outgoing morphism on the SAME original inverse limit is now constructed (M956, commit `cb5f3c9318186db82a085958128388ffc45ea516`). Its cone is produced from the original degree-raised indices and compatible finite-stage outgoing maps, not supplied or replaced by another tower. The exact projection equations, uniqueness and ORIGINAL arithmetic-ground square are proved. The original coefficient ground is Noetherian, d is a unit in CoordinateRing R and d≥2; no Noetherianity of the limit ring or linearity over the old coordinate-ring point is asserted.
+
+**Remaining scope:** invertibility and composition/action laws for this actual limit map, the full nonintegral adelic action, independent generic/source identifications, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. No full source, M1 or Target M completion is claimed. Only the specific cyclic finite-stage coherence and same-limit morphism gates above are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: original outgoing cyclic maps and native group base change (2026-10-30, M921–M934)
 
 A single original full d·(3N) intrinsic basis now produces the SAME cyclic quotient's full-three marked family, its NEW ground-algebra classifier and marked comparison, together with the full 3N basis on that same quotient (M921, commit `96ef53d8232ea6979d6adedc7f883a520580994d`). The lower basis, chosen-generator alignment, target model, torsion étaleness, kernel and coverage are produced, not supplied. The original elliptic cubic, explicit Noetherian coefficient ring, unit/bound hypotheses and Type 0 scope remain.
