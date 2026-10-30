@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1067,
+  "parent_commit": "7a085cee8dac94a7afa0f5d664574a79f8112d0d",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1068.md",
+      "original_sha256": "5855131fb690a1ec61ca5289a38883ce71ffd2027e5e544b0d52e9bb7ae3e807",
+      "published_sha256": "5855131fb690a1ec61ca5289a38883ce71ffd2027e5e544b0d52e9bb7ae3e807",
+      "git_blob": "402c2072ddf9a710cb65f7dd11510099bf0e547c"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedStageMatrixClassifierInputs.lean",
+      "original_sha256": "82a54bd36d0185b8f2f09f6261230f1783f36837c976586e2a6f891e4f42cf79",
+      "published_sha256": "82a54bd36d0185b8f2f09f6261230f1783f36837c976586e2a6f891e4f42cf79",
+      "git_blob": "32a9a9e764264acf5c763e98061b63f0fc5aae69"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixClassifierInputsV2.json",
+      "original_sha256": "1c3e667cdb556f32851d3214d52d4cee4f94c7b30581fa35c7fb04b027b34286",
+      "published_sha256": "e97c0de18d9595cbcdcddd972128be6390b493f5aaccbc4e53c390c8e76b731f",
+      "git_blob": "9c2a829928b44ed42de8c80c562223a1252a05e0"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixClassifierInputsV2.log",
+      "original_sha256": "5c7219b749c18c475662cd5f59ee5eee47d79903e96531b66a5efff0c481114d",
+      "published_sha256": "5c7219b749c18c475662cd5f59ee5eee47d79903e96531b66a5efff0c481114d",
+      "git_blob": "97f7b0874b20f41d3053528b6099f9ee982c087e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixClassifierInputs.json",
+      "original_sha256": "86847d230e8f99a6bb0428ea6233b82f87060df0cee68e0d952b03dbf1d73038",
+      "published_sha256": "365ec99a1834adfff2c22d8edebe628bcb31e4aed71f6a102dfa83503f6bc696",
+      "git_blob": "46eff54237d81457254070f3ba4b8934d0adca2a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixClassifierInputs.log",
+      "original_sha256": "5c7219b749c18c475662cd5f59ee5eee47d79903e96531b66a5efff0c481114d",
+      "published_sha256": "5c7219b749c18c475662cd5f59ee5eee47d79903e96531b66a5efff0c481114d",
+      "git_blob": "97f7b0874b20f41d3053528b6099f9ee982c087e"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedStageMatrixCompositionReadbacks.lean",
+      "original_sha256": "b7b64864abe5f5a6574b7aa5fcae8e069c71ccbabcff60665bf9497c1ccc6347",
+      "published_sha256": "b7b64864abe5f5a6574b7aa5fcae8e069c71ccbabcff60665bf9497c1ccc6347",
+      "git_blob": "7ee75f67e7876da0d988338f113b58be38389cac"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixCompositionReadbacksV1.json",
+      "original_sha256": "bea552a29eba0e212e368a47b89f87f45d585d7ed0664c42dfa928a57188879b",
+      "published_sha256": "9d4853dda3f886854e30cf62594866942039f189f315739196498d358835d7f4",
+      "git_blob": "7b5bc096bba5a703a90f5ad225e5c59fceee7199"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixCompositionReadbacksV1.log",
+      "original_sha256": "261a5d74ca71b058cc4801f3082ddf7c2d0bdac6388435a7b75da84c139c58a8",
+      "published_sha256": "261a5d74ca71b058cc4801f3082ddf7c2d0bdac6388435a7b75da84c139c58a8",
+      "git_blob": "f10557e6d812b0b4ec7a3dc095202bab352b0efe"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixCompositionReadbacks.json",
+      "original_sha256": "909c0e12530be2e090053d52dcadf218f30bc4dff59c945fd9d9a7913c80e62c",
+      "published_sha256": "ee5bf8f6f8f579e485be28326d3cbdec298206563ce440f0e1bd02a2ede10dd1",
+      "git_blob": "e046ba1526b411fafd46199ff6cb102ca8391f9d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixCompositionReadbacks.log",
+      "original_sha256": "261a5d74ca71b058cc4801f3082ddf7c2d0bdac6388435a7b75da84c139c58a8",
+      "published_sha256": "261a5d74ca71b058cc4801f3082ddf7c2d0bdac6388435a7b75da84c139c58a8",
+      "git_blob": "f10557e6d812b0b4ec7a3dc095202bab352b0efe"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedStageMatrixMultiplication.lean",
+      "original_sha256": "bcaa52a9b6282053ee3804743d78d5e198d4d6459ad991ece05dc75a02eaf71a",
+      "published_sha256": "bcaa52a9b6282053ee3804743d78d5e198d4d6459ad991ece05dc75a02eaf71a",
+      "git_blob": "1593d0a15f77c23ad069741c8872ecdafaa66c8f"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixMultiplicationV1.json",
+      "original_sha256": "7d724b44974a1005f602fbe5a14f6fb13cdbd7120a4de773261b519a43c17a51",
+      "published_sha256": "c890b653f2a42d5bcca1d9851139b81a8a7353c8ed8caff1d8ce2231668b9b64",
+      "git_blob": "e3bdf90c326dd1edb288fbe68f460bdb0c9fa78b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedStageMatrixMultiplicationV1.log",
+      "original_sha256": "10581ef18f407645339b4b85e9123b50b60cd53f83098f3bee69e121be88ed68",
+      "published_sha256": "10581ef18f407645339b4b85e9123b50b60cd53f83098f3bee69e121be88ed68",
+      "git_blob": "7252c1f2032032d42733abe2fc4a9a4c07d64d78"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixMultiplication.json",
+      "original_sha256": "6efca51a24cc771afd3b6f540a54af4b007fdbb6c1027c9da00040256ae48986",
+      "published_sha256": "d5594000f779cfa5303b4ecc380f2844bfd7fed2f129eee9ea621d3ff17bc510",
+      "git_blob": "c3a7713e80cdc87c164dbbc0cb0bf74bdbafd19d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixMultiplication.log",
+      "original_sha256": "10581ef18f407645339b4b85e9123b50b60cd53f83098f3bee69e121be88ed68",
+      "published_sha256": "10581ef18f407645339b4b85e9123b50b60cd53f83098f3bee69e121be88ed68",
+      "git_blob": "7252c1f2032032d42733abe2fc4a9a4c07d64d78"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedStageMatrixClassifierInputs.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedStageMatrixClassifierInputsV2.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedStageMatrixClassifierInputsV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedStageMatrixCompositionReadbacks.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedStageMatrixCompositionReadbacksV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedStageMatrixCompositionReadbacksV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedStageMatrixMultiplication.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedStageMatrixMultiplicationV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedStageMatrixMultiplicationV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
