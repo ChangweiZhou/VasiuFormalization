@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DirectIteratedAbelianBaseChangeSectionV2",
+  "source_sha256": "67c2d4f4ce0c425b34cbe920d5cb723073691886834dbb398fc5acbe6eb35f8b",
+  "exit_code": 0,
+  "elapsed_seconds": 9.140358996985015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DirectIteratedAbelianBaseChangeSectionV2.lean"
+  ],
+  "log": "verification/restart3/probes/DirectIteratedAbelianBaseChangeSectionV2.log"
+}

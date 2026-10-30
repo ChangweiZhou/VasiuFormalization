@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageSwapPullbackOriginV2",
+  "source_sha256": "c9231f7ffd27a335226fa66b2b1b53409e8e01cf3ed8fcb388ea256ab2bbd2de",
+  "exit_code": 0,
+  "elapsed_seconds": 23.837293282995233,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageSwapPullbackOriginV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageSwapPullbackOriginV2.log"
+}

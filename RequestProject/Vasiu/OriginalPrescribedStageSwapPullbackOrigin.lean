@@ -1,0 +1,29 @@
+import RequestProject.Vasiu.OriginalPrescribedStageSwapPullbackIso
+import RequestProject.Vasiu.DirectIteratedAbelianBaseChangeOrigin
+
+/-! Literal original marks and higher sections of the actual swap pullback
+comparison. Swapping these readbacks a second time recovers the original data. -/
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
+namespace VasiuICM.StandardModularUniversalProjectiveCurve
+open StandardModularIntegralLevelThree AbelianSchemeCore WeierstrassCubic
+variable (R : Type) [CommRing R] {i : UnitDrinfeldLevel R}
+  (D : OriginalPrescribedDrinfeldAlgebra R i)
+local instance originalSwapPullbackOriginGround : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
+
+ theorem originalStageSwapPullbackIso_origin :
+    (originalStageMarkedFamily R D).family.one ≫ (originalStageSwapPullbackIso R D).hom =
+      ((originalStageMarkedFamily R D).baseChange (originalStageSwapAlgebra R D).toRingHom).family.one := by
+  rw [originalStageSwapPullbackIso,Iso.trans_hom,← Category.assoc]
+  change ((originalStageMarkedFamily R D).swap.family.one ≫
+    (OriginalMarkedFamily.classifierPullbackIso R (originalStageMarkedFamily R D).swap).hom) ≫ _ = _
+  rw [(OriginalMarkedFamily.classifierPullbackIso_spec R (originalStageMarkedFamily R D).swap).2.1]
+  exact AbelianSchemeCore.directIteratedBaseChangeIso_origin (universalAbelianScheme R)
+    (originalStageCoefficientMap R D)
+    (Spec.map (CommRingCat.ofHom (originalStageSwapAlgebra R D).toRingHom))
+    (Spec.map (CommRingCat.ofHom (OriginalMarkedFamily.classifierAlgHom R
+      (originalStageMarkedFamily R D).swap).toRingHom))
+    (originalStageSwap_classifier_square R D)
+
+end VasiuICM.StandardModularUniversalProjectiveCurve
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalStageSwapPullbackIso_origin

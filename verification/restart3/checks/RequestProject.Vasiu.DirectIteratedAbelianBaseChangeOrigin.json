@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.DirectIteratedAbelianBaseChangeOrigin",
+  "module": "RequestProject.Vasiu.DirectIteratedAbelianBaseChangeOrigin",
+  "source_sha256": "afd7fe6b92d9ad77571023edd83ef9b8a4abe2a8345fe413c6fd9221ced7d398",
+  "exit_code": 0,
+  "elapsed_seconds": 5.4465295310074,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/DirectIteratedAbelianBaseChangeOrigin.olean",
+    "RequestProject/Vasiu/DirectIteratedAbelianBaseChangeOrigin.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.DirectIteratedAbelianBaseChangeOrigin.log"
+}
