@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicComplementaryQuotientData",
+  "module": "RequestProject.Vasiu.NativeCyclicComplementaryQuotientData",
+  "source_sha256": "052435c6f39306d26da245f372dad1575719ee6957a9410797db19be596ca264",
+  "exit_code": 0,
+  "elapsed_seconds": 26.966681724006776,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicComplementaryQuotientData.olean",
+    "RequestProject/Vasiu/NativeCyclicComplementaryQuotientData.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryQuotientData.log"
+}
