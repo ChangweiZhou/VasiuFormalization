@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedStageMatrixTransitionIso",
+  "module": "RequestProject.Vasiu.OriginalPrescribedStageMatrixTransitionIso",
+  "source_sha256": "c55d303747f8db73216fbc5319f10f5b7ff4f2b3b8fb6a24ae088ee4138e0126",
+  "exit_code": 0,
+  "elapsed_seconds": 16.096415466978215,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedStageMatrixTransitionIso.olean",
+    "RequestProject/Vasiu/OriginalPrescribedStageMatrixTransitionIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedStageMatrixTransitionIso.log"
+}
