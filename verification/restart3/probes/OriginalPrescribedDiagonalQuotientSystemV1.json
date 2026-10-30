@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDiagonalQuotientSystemV1",
+  "source_sha256": "e42f22210317821180893fce47ed7c61d4341f6765e7bf2608e80bf0a8abf247",
+  "exit_code": 0,
+  "elapsed_seconds": 35.429249054024694,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDiagonalQuotientSystemV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDiagonalQuotientSystemV1.log"
+}
