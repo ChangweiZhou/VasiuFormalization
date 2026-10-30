@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TorsorSubgroupInvariantFiniteEtaleV1",
+  "source_sha256": "ec31e29654f87309fff2ecd2bed2b08a3e52b7ab5dcbefb1139c029bee419c7e",
+  "exit_code": 0,
+  "elapsed_seconds": 7.02235091800685,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TorsorSubgroupInvariantFiniteEtaleV1.lean"
+  ],
+  "log": "verification/restart3/probes/TorsorSubgroupInvariantFiniteEtaleV1.log"
+}
