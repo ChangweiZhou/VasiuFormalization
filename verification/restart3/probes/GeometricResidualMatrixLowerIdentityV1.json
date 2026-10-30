@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "GeometricResidualMatrixLowerIdentityV1",
+  "source_sha256": "63c90a69329aefac034ca335646acb13276936b664c5341d00024ef3195342bf",
+  "exit_code": 0,
+  "elapsed_seconds": 7.873621753999032,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/GeometricResidualMatrixLowerIdentityV1.lean"
+  ],
+  "log": "verification/restart3/probes/GeometricResidualMatrixLowerIdentityV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DrinfeldReductionKernelSectionReadbackV2",
+  "source_sha256": "ba2b472152093f62b5110f1d34d1e137433da03a3fee01cf193bcdcf03e7384f",
+  "exit_code": 0,
+  "elapsed_seconds": 6.5412636830005795,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DrinfeldReductionKernelSectionReadbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/DrinfeldReductionKernelSectionReadbackV2.log"
+}
