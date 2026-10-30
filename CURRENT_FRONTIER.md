@@ -1,5 +1,14 @@
 # Current frontier
 
+## Checked scope update: actual cyclic automorphism of the original inverse limit (2026-10-30, M1005)
+
+The original finite-stage four-map outgoing/swap composite now equals the actual ORIGINAL level transition. The twice-degree-raised index specialization produces the required finite T-S relation, instead of retaining it as a hypothesis. On the SAME original affine inverse limit, the original cyclic outgoing morphism T is consequently an actual isomorphism with inverse S followed by T followed by S (M1005, commit `3b8ab462b03da6cc96045316a13e08e101d8a414`). Both inverse laws and the isomorphism over the original arithmetic ground are proved. This uses the already proved SAME-limit S involution, not an action on a replacement carrier.
+
+The original Noetherian ground R, degree d≥2 and unit(d : CoordinateRing R) hypotheses remain explicit. The infinite-level base is not assumed Noetherian or smooth, and T is not asserted linear over the OLD CoordinateRing point. The finite relation, target comparisons, marking alignment and inverse are produced; no finite T-S relation or inverse premise remains in the actual endpoint. This supersedes the finite T-S/cyclic-inverse gaps in the M989 status update, not every remaining action obligation.
+
+**Remaining scope:** full nonintegral adelic group composition and relations, independent generic/source identification, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. No full adelic action, full source, M1 or Target M completion is claimed. Only the specific finite T-S relation and SAME-limit cyclic automorphism gates above are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: actual S involution and marked complementary quotient comparison (2026-10-30, M982–M988)
 
 The exchanged-marking map S is now an actual involutive isomorphism of the SAME original inverse limit (M985, commit `3db4acb443ef94df024dc7d46884582281bda0cc`). The finite-stage coefficient and both generator equations after the two classifier changes are proved, yielding S²=id through the original limit projections. Its inverse is literally S. Only the original commutative-ring hypothesis is retained: no Noetherianity, alternate carrier, rational-only action, old CoordinateRing linearity or supplied inverse is introduced. This closes the S-involution gate, not invertibility of the cyclic outgoing map T or a full adelic action.
