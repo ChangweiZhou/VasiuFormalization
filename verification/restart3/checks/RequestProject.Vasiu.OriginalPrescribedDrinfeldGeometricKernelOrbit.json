@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricKernelOrbit",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricKernelOrbit",
+  "source_sha256": "3887495dc57d67efd4a3d9e8db85ff0a214b4250b4bc08f1b75cf98cfdaa2c05",
+  "exit_code": 0,
+  "elapsed_seconds": 8.991771646979032,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldGeometricKernelOrbit.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldGeometricKernelOrbit.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricKernelOrbit.log"
+}
