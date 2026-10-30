@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicQuotientProjectionOverHomV1",
+  "source_sha256": "4838ac6272693d2fd17e13f551adde6de4f547815b7e11307d0b30e554774331",
+  "exit_code": 0,
+  "elapsed_seconds": 8.718399992008926,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicQuotientProjectionOverHomV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicQuotientProjectionOverHomV1.log"
+}

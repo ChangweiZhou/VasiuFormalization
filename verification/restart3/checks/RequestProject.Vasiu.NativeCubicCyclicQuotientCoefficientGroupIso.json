@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientGroupIso",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientGroupIso",
+  "source_sha256": "757b8a0bee1548cec6212f51229a28ba63acd88eb03174f84225f41c2fff5baa",
+  "exit_code": 0,
+  "elapsed_seconds": 27.26076471299166,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicQuotientCoefficientGroupIso.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicQuotientCoefficientGroupIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientGroupIso.log"
+}
