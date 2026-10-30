@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayCompactOpenBelowThreeOriginalQuotientV1",
+  "source_sha256": "0c7e01bfaec9c0a340c7615e397daf1630f5c368a1ea65a3f736bd56b562bd14",
+  "exit_code": 0,
+  "elapsed_seconds": 20.969947047997266,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayCompactOpenBelowThreeOriginalQuotientV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayCompactOpenBelowThreeOriginalQuotientV1.log"
+}
