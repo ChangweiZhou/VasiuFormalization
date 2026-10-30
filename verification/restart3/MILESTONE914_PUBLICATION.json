@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 913,
+  "parent_commit": "a66eff037462428f07d0fbf74505c6beccbcaa89",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE914.md",
+      "original_sha256": "5709bc3f68567d22d724f79a7fbf687e966972222c437edc5fe236677ac2361a",
+      "published_sha256": "5709bc3f68567d22d724f79a7fbf687e966972222c437edc5fe236677ac2361a",
+      "git_blob": "8824701a579f6e170721c3164f9f5c1702aeb7f7"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedClassifierMultiplicationReadback.lean",
+      "original_sha256": "1a0f35da5b9707599230438de4fa218cce4581aebda125365c51494e7a104dc9",
+      "published_sha256": "1a0f35da5b9707599230438de4fa218cce4581aebda125365c51494e7a104dc9",
+      "git_blob": "2e6cb47c8737c07bee2cee80f30336821850c201"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedClassifierMultiplicationReadbackV1.json",
+      "original_sha256": "4927d32db6a79190683da0757ea3e33d3ce04a3640b1bb2a1dba491dae635891",
+      "published_sha256": "29f9e16688ea46260181241a34197cb09761c86eed57f8b1faa3fcef8958a076",
+      "git_blob": "0eaf300e97376cf7648976be623cb2be4737bf4b"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedClassifierMultiplicationReadbackV1.log",
+      "original_sha256": "b31a2750f7b63a2cc49705b52a41e3cdabbd019686f0b3bd3016be104f7ba5da",
+      "published_sha256": "b31a2750f7b63a2cc49705b52a41e3cdabbd019686f0b3bd3016be104f7ba5da",
+      "git_blob": "bcb8baa4d1251b406477b8c51bede3b4b0867a27"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierMultiplicationReadback.json",
+      "original_sha256": "e4dc4d6f00b1b23960e2ccadedfff5429f245b79ce1337dd07795327b71a37b9",
+      "published_sha256": "0116ce76be3caae294b6d51b02e8887f615e5c4864f97f31cffcdac7ef7a6368",
+      "git_blob": "9a40775d62a96390d170dae2d2a5c20175289fb8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierMultiplicationReadback.log",
+      "original_sha256": "b31a2750f7b63a2cc49705b52a41e3cdabbd019686f0b3bd3016be104f7ba5da",
+      "published_sha256": "b31a2750f7b63a2cc49705b52a41e3cdabbd019686f0b3bd3016be104f7ba5da",
+      "git_blob": "bcb8baa4d1251b406477b8c51bede3b4b0867a27"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedClassifierMultiplicationReadback.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedClassifierMultiplicationReadbackV1.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedClassifierMultiplicationReadbackV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
