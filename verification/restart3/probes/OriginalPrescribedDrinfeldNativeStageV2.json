@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldNativeStageV2",
+  "source_sha256": "2301c5bc9ac96767f94f47f5ae6f360661ecf4b4c7ba7a128e063fad19fe8a52",
+  "exit_code": 0,
+  "elapsed_seconds": 11.377276432001963,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldNativeStageV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldNativeStageV2.log"
+}
