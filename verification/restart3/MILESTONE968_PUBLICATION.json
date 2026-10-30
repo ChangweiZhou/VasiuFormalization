@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 967,
+  "parent_commit": "ebcbc5b1c357684de0e3fa77a89879759a828256",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE968.md",
+      "original_sha256": "ec415b03dcef5446b276518f60c6dfd64d79f51201b5fa900b1ced32e4e49f89",
+      "published_sha256": "ec415b03dcef5446b276518f60c6dfd64d79f51201b5fa900b1ced32e4e49f89",
+      "git_blob": "dd885500618b63e33c7328b55cf2b260673d8b0f"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedSwapLimitCone.lean",
+      "original_sha256": "bba70ecfa8368cd69c95af72fdd74fcf03d71067fce05634857f050a4437a50c",
+      "published_sha256": "bba70ecfa8368cd69c95af72fdd74fcf03d71067fce05634857f050a4437a50c",
+      "git_blob": "09b0496e1a34548c2b092836210a4a26f5e4ffb1"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedSwapLimitConeV1.json",
+      "original_sha256": "2990c682b29dca0710727d234688bc8f10d3811fb57344cd43ed6cfb3e5853cc",
+      "published_sha256": "a985a0e87c4caf28b966188a829fabc277f2d239483fa7c5c4047d0f9806cf7f",
+      "git_blob": "4fe6018dbd08183db08095956b92d2aaa0c8eb4f"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedSwapLimitConeV1.log",
+      "original_sha256": "c7865361f7cbf4ff2e63e7088d030113c308e3dfb0c62c5113fe601baf2ae15b",
+      "published_sha256": "c7865361f7cbf4ff2e63e7088d030113c308e3dfb0c62c5113fe601baf2ae15b",
+      "git_blob": "ea1fdb9ea48223f3f8568fab8911319a5114fd7d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedSwapLimitCone.json",
+      "original_sha256": "969b6acc290407be40b0563499f58e4e5cf8e20efe489be1882938daf8461a07",
+      "published_sha256": "372981759d4b1bc3f1be8c91ee5c1ef605c2deae4db1b32f4516921df0451d8a",
+      "git_blob": "2b8f089dfeaafd6eb6aacdfc53478637759fab58"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedSwapLimitCone.log",
+      "original_sha256": "c7865361f7cbf4ff2e63e7088d030113c308e3dfb0c62c5113fe601baf2ae15b",
+      "published_sha256": "c7865361f7cbf4ff2e63e7088d030113c308e3dfb0c62c5113fe601baf2ae15b",
+      "git_blob": "ea1fdb9ea48223f3f8568fab8911319a5114fd7d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedSwapLimitMap.lean",
+      "original_sha256": "907b718feeec11aa62a3665c06431bee27fbce61e57469421865e6095d746c2a",
+      "published_sha256": "907b718feeec11aa62a3665c06431bee27fbce61e57469421865e6095d746c2a",
+      "git_blob": "f2e7782eda406647b7482ed62204b34f03926b07"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedSwapLimitMapV1.json",
+      "original_sha256": "acf381bfd3db35936e7ffd310685e07dd3e4968d64ad86ebe0f753999f9a8c7f",
+      "published_sha256": "5b6c84ec12d31fd0d0a15e1afb45a692d606b6b218c54b00e39d05285cb11545",
+      "git_blob": "a7e44773486508253f17612082e8b10f243b556a"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalPrescribedSwapLimitMapV1.log",
+      "original_sha256": "fef4ceae95f44d8a231267e5458293708e94ff8ca84524106782dd3005680574",
+      "published_sha256": "fef4ceae95f44d8a231267e5458293708e94ff8ca84524106782dd3005680574",
+      "git_blob": "b1dcb96697078b1070d330f17d8243b97e0b2cdc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedSwapLimitMap.json",
+      "original_sha256": "a88d51c8bbf524ed0d899539894bd1e591a557c5fb5332cda9e047e48f0c130f",
+      "published_sha256": "d873163b4aa8b307b0c498e520557111af1c71c89dee0d6da68c3fd2b28ef4bb",
+      "git_blob": "b6fabb5168d9ba76b327e95303cecb502f9ea54d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedSwapLimitMap.log",
+      "original_sha256": "fef4ceae95f44d8a231267e5458293708e94ff8ca84524106782dd3005680574",
+      "published_sha256": "fef4ceae95f44d8a231267e5458293708e94ff8ca84524106782dd3005680574",
+      "git_blob": "b1dcb96697078b1070d330f17d8243b97e0b2cdc"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedSwapLimitCone.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedSwapLimitConeV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedSwapLimitConeV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalPrescribedSwapLimitMap.lean",
+      "candidate": "verification/restart3/probes/OriginalPrescribedSwapLimitMapV1.lean",
+      "receipt": "verification/restart3/probes/OriginalPrescribedSwapLimitMapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
