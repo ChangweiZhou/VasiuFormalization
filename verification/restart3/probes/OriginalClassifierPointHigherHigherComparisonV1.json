@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalClassifierPointHigherHigherComparisonV1",
+  "source_sha256": "ccddcb51db2b39784f81d04654ffec70cee38b9864fe8f069607155203520b22",
+  "exit_code": 0,
+  "elapsed_seconds": 35.32256933301687,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalClassifierPointHigherHigherComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalClassifierPointHigherHigherComparisonV1.log"
+}
