@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralLevelOriginalLimitMapV2",
+  "source_sha256": "9b4bc57878dab8f6edab8d098c01b3c966e249ffc08e5cefb29d5b6ce431e7df",
+  "exit_code": 0,
+  "elapsed_seconds": 64.63465379801346,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralLevelOriginalLimitMapV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralLevelOriginalLimitMapV2.log"
+}

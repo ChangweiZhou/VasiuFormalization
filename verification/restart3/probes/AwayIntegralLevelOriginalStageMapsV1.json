@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralLevelOriginalStageMapsV1",
+  "source_sha256": "3788a9d393f1539c533758b8f7e73c5f9e0e14122aacdc35f66fbf7204665f38",
+  "exit_code": 0,
+  "elapsed_seconds": 63.01327720898553,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralLevelOriginalStageMapsV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralLevelOriginalStageMapsV1.log"
+}
