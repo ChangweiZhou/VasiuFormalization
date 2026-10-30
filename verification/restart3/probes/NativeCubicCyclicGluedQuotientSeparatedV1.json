@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicGluedQuotientSeparatedV1",
+  "source_sha256": "f03a2ce631515610547e9719d4e26d3a7eea79646aa06282d6282490c1d94d08",
+  "exit_code": 0,
+  "elapsed_seconds": 10.33009156701155,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicGluedQuotientSeparatedV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicGluedQuotientSeparatedV1.log"
+}

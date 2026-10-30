@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniversallyClosedOfFiniteOpenCoverV2",
+  "source_sha256": "8def96de5b6a3e186c24979296c6f660de9aca83cad10d40f453868ec1041b50",
+  "exit_code": 0,
+  "elapsed_seconds": 3.02878551298636,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniversallyClosedOfFiniteOpenCoverV2.lean"
+  ],
+  "log": "verification/restart3/probes/UniversallyClosedOfFiniteOpenCoverV2.log"
+}
