@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicMultiplicationInvariantV1",
+  "source_sha256": "88d8c272d6e2aff669e9127c11e2c5abb717fd81246a46b2fc28c5fb02200a1c",
+  "exit_code": 0,
+  "elapsed_seconds": 9.421527113998309,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicMultiplicationInvariantV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicMultiplicationInvariantV1.log"
+}

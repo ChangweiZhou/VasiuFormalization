@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicDualGroupHom",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicDualGroupHom",
+  "source_sha256": "16d452ea38ffbe29588456bcc27a0928be6c053fc0e4008e1081201a710779fd",
+  "exit_code": 0,
+  "elapsed_seconds": 14.128727901988896,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicDualGroupHom.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicDualGroupHom.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicDualGroupHom.log"
+}

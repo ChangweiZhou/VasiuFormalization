@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeGroupHomCancelCoverV1",
+  "source_sha256": "177e3bc0c6ecc0f8895c7b886bae50b0052c284c02be4adccd36c2467e58d7f2",
+  "exit_code": 0,
+  "elapsed_seconds": 5.6328942789987195,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeGroupHomCancelCoverV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeGroupHomCancelCoverV1.log"
+}
