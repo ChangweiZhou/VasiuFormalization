@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldSubgroupQuotientDescentV1",
+  "source_sha256": "7b2a67b820306ee0ae401f805db74f3cbd5f778060474c7c3c9ce6b877e80fa7",
+  "exit_code": 0,
+  "elapsed_seconds": 14.005696861015167,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldSubgroupQuotientDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldSubgroupQuotientDescentV1.log"
+}
