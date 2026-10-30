@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicNormalizedTargetLabelCoverageV4",
+  "source_sha256": "5306bccda3eecae850b4cd09373157eadf472936f6c217deb26075820f29c081",
+  "exit_code": 0,
+  "elapsed_seconds": 10.213163403008366,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicNormalizedTargetLabelCoverageV4.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicNormalizedTargetLabelCoverageV4.log"
+}

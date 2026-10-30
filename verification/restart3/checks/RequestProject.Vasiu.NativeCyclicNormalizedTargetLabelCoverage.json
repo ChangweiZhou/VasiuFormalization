@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicNormalizedTargetLabelCoverage",
+  "module": "RequestProject.Vasiu.NativeCyclicNormalizedTargetLabelCoverage",
+  "source_sha256": "5306bccda3eecae850b4cd09373157eadf472936f6c217deb26075820f29c081",
+  "exit_code": 0,
+  "elapsed_seconds": 10.512953466997715,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicNormalizedTargetLabelCoverage.olean",
+    "RequestProject/Vasiu/NativeCyclicNormalizedTargetLabelCoverage.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicNormalizedTargetLabelCoverage.log"
+}
