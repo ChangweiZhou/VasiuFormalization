@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 868,
+  "parent_commit": "20bd06aec8d1c24131768e8ed5b7b07b79b53ade",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE869.md",
+      "original_sha256": "a4e95dc4d6031e71860ce685ba84adeb056dd570c5a95e502c66bd38be544428",
+      "published_sha256": "a4e95dc4d6031e71860ce685ba84adeb056dd570c5a95e502c66bd38be544428",
+      "git_blob": "30346f24966f4b01e3325585e8797905f413b06a"
+    },
+    {
+      "path": "RequestProject/Vasiu/SquareZeroTestMapLiftCorrection.lean",
+      "original_sha256": "92dd3fc1e907fa6c18ac7c216039e0ff9e5a8feda39123b60a7289c1f811e8c2",
+      "published_sha256": "92dd3fc1e907fa6c18ac7c216039e0ff9e5a8feda39123b60a7289c1f811e8c2",
+      "git_blob": "a86b8f485e5dca8f26bdb07196e2bb49c6890223"
+    },
+    {
+      "path": "verification/restart3/probes/SquareZeroTestMapLiftCorrectionV2.json",
+      "original_sha256": "58655ac658e08d36cc6ff663cc73d2d30bafe61a38168923bc1cb9c5d5508b13",
+      "published_sha256": "42cad6d0be7674e9f7e9f0d5f4e02f1c53c76ef5fef978ec62b41fd128614e98",
+      "git_blob": "a8b30d51e7ec49b34b6ccfde59828252b308e27c"
+    },
+    {
+      "path": "verification/restart3/probes/SquareZeroTestMapLiftCorrectionV2.log",
+      "original_sha256": "495419e920104839411e00a111ea640cdfe6fe9fc7ba6f494f5986209e66abe4",
+      "published_sha256": "495419e920104839411e00a111ea640cdfe6fe9fc7ba6f494f5986209e66abe4",
+      "git_blob": "afe3adb56be43833299497405249160ab6c57185"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SquareZeroTestMapLiftCorrection.json",
+      "original_sha256": "3d6ce23918c95fea6aaa00e1ad937b492ba337c82511f7eadd5d35c19469ee50",
+      "published_sha256": "659aa72fcf490007b5b7ab7496949b1c10412ee4cadca0b255a012b2ff9a7744",
+      "git_blob": "e60f603ecaf539eac54bacebc0a084a471820a5d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SquareZeroTestMapLiftCorrection.log",
+      "original_sha256": "495419e920104839411e00a111ea640cdfe6fe9fc7ba6f494f5986209e66abe4",
+      "published_sha256": "495419e920104839411e00a111ea640cdfe6fe9fc7ba6f494f5986209e66abe4",
+      "git_blob": "afe3adb56be43833299497405249160ab6c57185"
+    },
+    {
+      "path": "RequestProject/Vasiu/FlatIdealTensorIdentification.lean",
+      "original_sha256": "83397f946fdc0cbee50b1cb7760649bf1e904ed8e38e1ced7ecf02af6d0e70f9",
+      "published_sha256": "83397f946fdc0cbee50b1cb7760649bf1e904ed8e38e1ced7ecf02af6d0e70f9",
+      "git_blob": "682584e6aa488dccf997b5c2f9f5dab957c7c07a"
+    },
+    {
+      "path": "verification/restart3/probes/FlatIdealTensorIdentificationV2.json",
+      "original_sha256": "06dc61430d7e2f38a088d6d1a753c7ec21ea66df7e512248607a7103583ae99b",
+      "published_sha256": "272843d5ff62ed7fecee786c90024639aafafdbd574171e7ecfa541ba71a4e2c",
+      "git_blob": "55c00af2cdfef18d8130563681f2e0f38867dec6"
+    },
+    {
+      "path": "verification/restart3/probes/FlatIdealTensorIdentificationV2.log",
+      "original_sha256": "d777a2619653a9350a5d09317ac826d87ae1053beb779384c1c11215ef0812d6",
+      "published_sha256": "d777a2619653a9350a5d09317ac826d87ae1053beb779384c1c11215ef0812d6",
+      "git_blob": "959dbdd22dd7673f71b4b53d4bbb3e411e709da9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FlatIdealTensorIdentification.json",
+      "original_sha256": "eed85afc54af0d00ac566a40ac5d6282e87f20758d2139971777f1c473982b6a",
+      "published_sha256": "4978e0cb559e6468f6c77a743e7d55937df8946c14a24f5acca4ec420e050fca",
+      "git_blob": "bd2228b2cdc96ff9398fdd72ea36d8195dc1d3b7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FlatIdealTensorIdentification.log",
+      "original_sha256": "d777a2619653a9350a5d09317ac826d87ae1053beb779384c1c11215ef0812d6",
+      "published_sha256": "d777a2619653a9350a5d09317ac826d87ae1053beb779384c1c11215ef0812d6",
+      "git_blob": "959dbdd22dd7673f71b4b53d4bbb3e411e709da9"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SquareZeroTestMapLiftCorrection.lean",
+      "candidate": "verification/restart3/probes/SquareZeroTestMapLiftCorrectionV2.lean",
+      "receipt": "verification/restart3/probes/SquareZeroTestMapLiftCorrectionV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FlatIdealTensorIdentification.lean",
+      "candidate": "verification/restart3/probes/FlatIdealTensorIdentificationV2.lean",
+      "receipt": "verification/restart3/probes/FlatIdealTensorIdentificationV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
