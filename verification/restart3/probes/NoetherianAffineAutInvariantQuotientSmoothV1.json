@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NoetherianAffineAutInvariantQuotientSmoothV1",
+  "source_sha256": "fc2816303a410b8f535eb0d1d313d12422b4e087587988e7e6e778203b31a429",
+  "exit_code": 0,
+  "elapsed_seconds": 6.428301983978599,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NoetherianAffineAutInvariantQuotientSmoothV1.lean"
+  ],
+  "log": "verification/restart3/probes/NoetherianAffineAutInvariantQuotientSmoothV1.log"
+}
