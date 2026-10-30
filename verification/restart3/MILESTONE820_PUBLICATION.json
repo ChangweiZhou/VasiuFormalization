@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 819,
+  "parent_commit": "6fdf85104c67bd9e83f7402287e4c66d3217e15c",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE820.md",
+      "original_sha256": "a0773db730b1a2583048afd946ee2ace210a77582f79dbc94e52926c30a75424",
+      "published_sha256": "a0773db730b1a2583048afd946ee2ace210a77582f79dbc94e52926c30a75424",
+      "git_blob": "7557ccd53aaa15fdf9eff0de35bfd12bb0e706d3"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayPrincipalLevelOriginalLimitQuotientDescent.lean",
+      "original_sha256": "1b676803de0326018eb2a3ad8b8ffeee9c068a3c3cd8dba226725c180fb0adfe",
+      "published_sha256": "1b676803de0326018eb2a3ad8b8ffeee9c068a3c3cd8dba226725c180fb0adfe",
+      "git_blob": "dbd3e5622391579f1ed389f7c8184bad88121e86"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalLevelOriginalLimitQuotientDescentV2.json",
+      "original_sha256": "3f76dd3f7e53ab5382842bbc0d89b8472d2006a470695c2f0115972038a1259e",
+      "published_sha256": "45ea52fe48b8683a6f9fef2a82697d81e6bd1bf1007c96373f918478e1014b64",
+      "git_blob": "9c6fa7edadbe2c0045ebb4271c58f1f9983c847e"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalLevelOriginalLimitQuotientDescentV2.log",
+      "original_sha256": "c23b60a545a9a7f1081a42f571adde82c14ab9cecc893be28f781a3f8e9e22ef",
+      "published_sha256": "c23b60a545a9a7f1081a42f571adde82c14ab9cecc893be28f781a3f8e9e22ef",
+      "git_blob": "01a334308cc583efc57ced0df1f01a99d87a95c5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalLevelOriginalLimitQuotientDescent.json",
+      "original_sha256": "d6b7afc2fcb637acec872e11b5c441d0ee3bfcf1753e8a099a585eea6b35d535",
+      "published_sha256": "7feced00caedea6368e88be7055ee586638d3b7bba3eb66a7dbfb85c1b6a78c8",
+      "git_blob": "7f6a9070203dcfae1805881381be952ec6044eea"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalLevelOriginalLimitQuotientDescent.log",
+      "original_sha256": "c23b60a545a9a7f1081a42f571adde82c14ab9cecc893be28f781a3f8e9e22ef",
+      "published_sha256": "c23b60a545a9a7f1081a42f571adde82c14ab9cecc893be28f781a3f8e9e22ef",
+      "git_blob": "01a334308cc583efc57ced0df1f01a99d87a95c5"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AwayPrincipalLevelOriginalLimitQuotientDescent.lean",
+      "candidate": "verification/restart3/probes/AwayPrincipalLevelOriginalLimitQuotientDescentV2.lean",
+      "receipt": "verification/restart3/probes/AwayPrincipalLevelOriginalLimitQuotientDescentV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
