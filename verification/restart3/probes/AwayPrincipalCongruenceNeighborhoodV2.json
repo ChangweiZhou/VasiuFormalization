@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalCongruenceNeighborhoodV2",
+  "source_sha256": "88b944ae3d08761368da1b68b61fb81407e364ba46eb1923bdbee5fe0ff71a55",
+  "exit_code": 0,
+  "elapsed_seconds": 4.993670695985202,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalCongruenceNeighborhoodV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalCongruenceNeighborhoodV2.log"
+}
