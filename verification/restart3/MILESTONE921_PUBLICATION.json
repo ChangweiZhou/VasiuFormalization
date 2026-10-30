@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 920,
+  "parent_commit": "bbf4d3aa2b151bc435fa7a04f1d64152adb69f59",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE921.md",
+      "original_sha256": "b1c0684700050174b17093c27293e9c7d47eb92686473dcdc4f75604c05ba8f1",
+      "published_sha256": "b1c0684700050174b17093c27293e9c7d47eb92686473dcdc4f75604c05ba8f1",
+      "git_blob": "2841d97f766c8d08a135eb60b20081d5a05b9f79"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicUpperThreeClassifier.lean",
+      "original_sha256": "0bc1a86cfb2c6a7cc844b53ef6ba2bb4960cdee278248d52c3002cb5e083423e",
+      "published_sha256": "0bc1a86cfb2c6a7cc844b53ef6ba2bb4960cdee278248d52c3002cb5e083423e",
+      "git_blob": "6afdecfb5a9ee4ad1a72928361d9c2b3b596443f"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicUpperThreeClassifierV2.json",
+      "original_sha256": "423fb3fb7d006ef385aac6bcb8abe3be83021171bba271ee29f972128f22160e",
+      "published_sha256": "7fb93a93fc73c2926093e574971090e35b9e389d99a06fd06bdac94e455b74f4",
+      "git_blob": "d5615a06bc71ae77d7b2906fa8a201871c23bf31"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicUpperThreeClassifierV2.log",
+      "original_sha256": "942fc6915afffb46e827e607b27860cf8910ed020fc7309824d0895a00aef9d4",
+      "published_sha256": "942fc6915afffb46e827e607b27860cf8910ed020fc7309824d0895a00aef9d4",
+      "git_blob": "e86e694de5e56094e005822f79971e35326088c9"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicUpperThreeClassifier.json",
+      "original_sha256": "f73919f6251efc97ad10ace8b19132268f5d9bf4514e399f74adfc507450ac0c",
+      "published_sha256": "6939697fbbea5d2be061f77f21f9bdc78014e4e1495b02bca42bdad3462ad9eb",
+      "git_blob": "67ef0ea0f0e513ac921c196a4aab21e5d580cfe3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicUpperThreeClassifier.log",
+      "original_sha256": "942fc6915afffb46e827e607b27860cf8910ed020fc7309824d0895a00aef9d4",
+      "published_sha256": "942fc6915afffb46e827e607b27860cf8910ed020fc7309824d0895a00aef9d4",
+      "git_blob": "e86e694de5e56094e005822f79971e35326088c9"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicSameThreeMarkedHigherBasis.lean",
+      "original_sha256": "aa21c17bf5b7ce0cebc3b7c2e4e83b36138106d25ef2c7f060ebe39d83e1b2f8",
+      "published_sha256": "aa21c17bf5b7ce0cebc3b7c2e4e83b36138106d25ef2c7f060ebe39d83e1b2f8",
+      "git_blob": "e856b1c4b9c6750cdaa23b4fa9574641d02852fd"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicSameThreeMarkedHigherBasisV1.json",
+      "original_sha256": "7dc8365965974cee1aed2c4a3c86668686b7145201655d395d15ce971e582d4d",
+      "published_sha256": "b59d83df2e14602aa3f6c1a32ff30913a62cd9c814d94416b04e55fe8f79c91c",
+      "git_blob": "6b43f4bdd6e3e8d12811c7d1ac92d297cc6e012c"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicSameThreeMarkedHigherBasisV1.log",
+      "original_sha256": "05c3ec5686be4b01ef78a83b0a939a099358dc7e53850ea892228785e7b1b1b0",
+      "published_sha256": "05c3ec5686be4b01ef78a83b0a939a099358dc7e53850ea892228785e7b1b1b0",
+      "git_blob": "e141d9c7f04eaa2d1f7c63c1aae2c3db36ca9c1c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicSameThreeMarkedHigherBasis.json",
+      "original_sha256": "28b01601b0f30474b46fadfc2a427e70210c2efd382c27d7b7feeed077371f5d",
+      "published_sha256": "2b930636b03d02a2068a536fd7533b806cb4b7a7b3c2f67dd60f8217f00d3606",
+      "git_blob": "918e5ec8e396931b67f573f29e346154bc61fae7"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicSameThreeMarkedHigherBasis.log",
+      "original_sha256": "05c3ec5686be4b01ef78a83b0a939a099358dc7e53850ea892228785e7b1b1b0",
+      "published_sha256": "05c3ec5686be4b01ef78a83b0a939a099358dc7e53850ea892228785e7b1b1b0",
+      "git_blob": "e141d9c7f04eaa2d1f7c63c1aae2c3db36ca9c1c"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicUpperThreeClassifier.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicUpperThreeClassifierV2.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicUpperThreeClassifierV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicSameThreeMarkedHigherBasis.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicSameThreeMarkedHigherBasisV1.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicSameThreeMarkedHigherBasisV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

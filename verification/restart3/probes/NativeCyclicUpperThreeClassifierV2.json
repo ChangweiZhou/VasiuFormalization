@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicUpperThreeClassifierV2",
+  "source_sha256": "0bc1a86cfb2c6a7cc844b53ef6ba2bb4960cdee278248d52c3002cb5e083423e",
+  "exit_code": 0,
+  "elapsed_seconds": 28.801094102993375,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicUpperThreeClassifierV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicUpperThreeClassifierV2.log"
+}
