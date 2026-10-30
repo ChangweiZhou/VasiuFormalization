@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayFinitePrimeProductV2",
+  "source_sha256": "13e4796f655498b7dec3d2ff09fcff078119012b67abdbe4d54aad74a2893a96",
+  "exit_code": 0,
+  "elapsed_seconds": 7.016403629007982,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayFinitePrimeProductV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayFinitePrimeProductV2.log"
+}

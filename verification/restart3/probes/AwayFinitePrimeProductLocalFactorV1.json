@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayFinitePrimeProductLocalFactorV1",
+  "source_sha256": "b4a81c81237c93f64b4c030323008a822fbf0554f91d0ee3f3e18a88f0f0544e",
+  "exit_code": 0,
+  "elapsed_seconds": 12.028640926000662,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayFinitePrimeProductLocalFactorV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayFinitePrimeProductLocalFactorV1.log"
+}
