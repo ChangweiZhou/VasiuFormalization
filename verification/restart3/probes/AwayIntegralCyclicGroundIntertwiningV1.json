@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralCyclicGroundIntertwiningV1",
+  "source_sha256": "e434afb01c8fbb4140f6c4a5bbf67b2471bfb97ceb693d520c650d7b18ff9886",
+  "exit_code": 0,
+  "elapsed_seconds": 15.978234678012086,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralCyclicGroundIntertwiningV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralCyclicGroundIntertwiningV1.log"
+}
