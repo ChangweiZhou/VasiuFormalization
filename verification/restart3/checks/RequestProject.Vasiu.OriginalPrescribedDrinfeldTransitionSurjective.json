@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective",
+  "source_sha256": "0db201d8765dd07f83bbed29762c8ac718659d0f05e6f2d32c06af318e0147bc",
+  "exit_code": 0,
+  "elapsed_seconds": 13.235051180003211,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionSurjective.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionSurjective.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective.log"
+}

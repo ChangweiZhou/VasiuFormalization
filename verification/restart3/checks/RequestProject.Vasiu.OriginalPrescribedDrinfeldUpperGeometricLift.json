@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldUpperGeometricLift",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldUpperGeometricLift",
+  "source_sha256": "ddccb401310c44b2ce65f3b65486eaffb1997e8e1c8367879b866e94ce033e79",
+  "exit_code": 0,
+  "elapsed_seconds": 9.797306491993368,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldUpperGeometricLift.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldUpperGeometricLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldUpperGeometricLift.log"
+}

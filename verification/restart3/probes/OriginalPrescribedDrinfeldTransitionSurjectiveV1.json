@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldTransitionSurjectiveV1",
+  "source_sha256": "0db201d8765dd07f83bbed29762c8ac718659d0f05e6f2d32c06af318e0147bc",
+  "exit_code": 0,
+  "elapsed_seconds": 9.479824912996264,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldTransitionSurjectiveV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldTransitionSurjectiveV1.log"
+}
