@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SquareZeroLiftDifferenceCocycleV1",
+  "source_sha256": "67603f7eaaaefb8ac6ab5a110388ee88aaecc29877cf51717ab1537a912c6190",
+  "exit_code": 0,
+  "elapsed_seconds": 1.9622300220071338,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SquareZeroLiftDifferenceCocycleV1.lean"
+  ],
+  "log": "verification/restart3/probes/SquareZeroLiftDifferenceCocycleV1.log"
+}

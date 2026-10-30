@@ -1,0 +1,4 @@
+'VasiuICM.FlatHomBaseChange.homTensorMap_precomp' depends on axioms: [propext, Quot.sound]
+'VasiuICM.FlatHomBaseChange.homTensorMap_bijective_of_finite_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
