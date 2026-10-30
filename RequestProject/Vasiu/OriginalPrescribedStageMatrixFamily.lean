@@ -1,0 +1,31 @@
+import RequestProject.Vasiu.OriginalMarkedFamilyMatrix
+import RequestProject.Vasiu.OriginalPrescribedStageMarkedFamily
+
+/-! Matrix re-marking at an arbitrary original invertible level. The
+full-three matrix is the actual reduction of the same higher-level matrix. -/
+noncomputable section
+open AlgebraicGeometry CategoryTheory NeronModelInfra
+namespace VasiuICM.StandardModularUniversalProjectiveCurve
+open StandardModularIntegralLevelThree
+variable (R : Type) [CommRing R] {j : UnitDrinfeldLevel R}
+  (D : OriginalPrescribedDrinfeldAlgebra R j)
+local instance stageMatrixLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+
+def originalStageMatrixMarkedFamily (hthree : 3 ∣ j.val)
+    (A : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val)) : OriginalMarkedFamily D.carrier :=
+  (originalStageMarkedFamily R D).matrix (Matrix.GeneralLinearGroup.map (ZMod.castHom hthree (ZMod 3)) A)
+
+def originalStageMatrixFirst (A : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val)) :
+    SchemeHomOver (𝟙 (Spec (CommRingCat.of D.carrier))) (originalStageMarkedFamily R D).family.hom :=
+  (originalStageMarkedFamily R D).family.toCommGroupSchemeOver.matrixFirstSection (𝟙 _)
+    (originalStageIntrinsicFirst R D) (originalStageIntrinsicSecond R D) A.val
+
+def originalStageMatrixSecond (A : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val)) :
+    SchemeHomOver (𝟙 (Spec (CommRingCat.of D.carrier))) (originalStageMarkedFamily R D).family.hom :=
+  (originalStageMarkedFamily R D).family.toCommGroupSchemeOver.matrixSecondSection (𝟙 _)
+    (originalStageIntrinsicFirst R D) (originalStageIntrinsicSecond R D) A.val
+
+end VasiuICM.StandardModularUniversalProjectiveCurve
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalStageMatrixMarkedFamily
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalStageMatrixFirst
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalStageMatrixSecond
