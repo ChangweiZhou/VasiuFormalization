@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayAdelicFiniteDiagonalDataV1",
+  "source_sha256": "773164fb9fc91faafd9a7925513aa7d6fcb6bc8e4bf6438766a920628edf845d",
+  "exit_code": 0,
+  "elapsed_seconds": 10.770823874976486,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayAdelicFiniteDiagonalDataV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayAdelicFiniteDiagonalDataV1.log"
+}

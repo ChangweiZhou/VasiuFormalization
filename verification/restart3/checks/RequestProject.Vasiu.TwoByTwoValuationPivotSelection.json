@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.TwoByTwoValuationPivotSelection",
+  "module": "RequestProject.Vasiu.TwoByTwoValuationPivotSelection",
+  "source_sha256": "86f1ea3e8a95bea2908c72a41cb4c283e375eedbec263bf4503b551fb826995e",
+  "exit_code": 0,
+  "elapsed_seconds": 11.774770990014076,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/TwoByTwoValuationPivotSelection.olean",
+    "RequestProject/Vasiu/TwoByTwoValuationPivotSelection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.TwoByTwoValuationPivotSelection.log"
+}

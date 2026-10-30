@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.TwoByTwoIntegralPivotElimination",
+  "module": "RequestProject.Vasiu.TwoByTwoIntegralPivotElimination",
+  "source_sha256": "d4a7dd220f90d44868fb799c6686a13d2f929f0339d3c65099c6f8c5ddac98d8",
+  "exit_code": 0,
+  "elapsed_seconds": 4.604362060985295,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/TwoByTwoIntegralPivotElimination.olean",
+    "RequestProject/Vasiu/TwoByTwoIntegralPivotElimination.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.TwoByTwoIntegralPivotElimination.log"
+}
