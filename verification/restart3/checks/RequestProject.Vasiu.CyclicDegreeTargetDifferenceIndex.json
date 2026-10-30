@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.CyclicDegreeTargetDifferenceIndex",
+  "module": "RequestProject.Vasiu.CyclicDegreeTargetDifferenceIndex",
+  "source_sha256": "5e2512dfa7a985f4a45c2e66d5847cdcfcbf12b307ea71b997b9ba316a36036e",
+  "exit_code": 0,
+  "elapsed_seconds": 4.186654174001887,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/CyclicDegreeTargetDifferenceIndex.olean",
+    "RequestProject/Vasiu/CyclicDegreeTargetDifferenceIndex.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.CyclicDegreeTargetDifferenceIndex.log"
+}

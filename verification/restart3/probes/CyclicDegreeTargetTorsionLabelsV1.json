@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CyclicDegreeTargetTorsionLabelsV1",
+  "source_sha256": "b8dc4df2c5d8b2623d501639497fcc2efb7f1177802396a5b82838d9d90f3f2e",
+  "exit_code": 0,
+  "elapsed_seconds": 6.2306729379924946,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CyclicDegreeTargetTorsionLabelsV1.lean"
+  ],
+  "log": "verification/restart3/probes/CyclicDegreeTargetTorsionLabelsV1.log"
+}
