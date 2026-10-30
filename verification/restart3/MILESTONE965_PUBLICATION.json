@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 964,
+  "parent_commit": "84821eaf0dab6b52c468ef20c26998eef23dfbc6",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE965.md",
+      "original_sha256": "8386e1cd39329dc6f0742c323afe97df5fa952c847b1748364aa062d0546bfbd",
+      "published_sha256": "8386e1cd39329dc6f0742c323afe97df5fa952c847b1748364aa062d0546bfbd",
+      "git_blob": "91cd807d5bd5645e6ecc64e5ca8adbff83075e9d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalMarkedClassifierNativeCurve.lean",
+      "original_sha256": "b7c6e52b49dc347440d5ad4569f3ef2137a6f449b563fc467aeec12b8ce86a01",
+      "published_sha256": "b7c6e52b49dc347440d5ad4569f3ef2137a6f449b563fc467aeec12b8ce86a01",
+      "git_blob": "480328ad91e05f156a44b295468c262f43b53ea6"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedClassifierNativeCurveV2.json",
+      "original_sha256": "debc7128a7e7427ae3f2800896b7505137c7b380a411029157fe30df9b9f8bd1",
+      "published_sha256": "b1d5b614744810a50eb5bbb3732484281d61023f4cf6f5ea2565ccf72a615409",
+      "git_blob": "137e2c18a65776e114aa1cc05d9ae97049ca7f28"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalMarkedClassifierNativeCurveV2.log",
+      "original_sha256": "f14eb8fb45a20f4273d9619259b4b9c7d0b1015d8a7ce5a98ecab21dbc2951b6",
+      "published_sha256": "f14eb8fb45a20f4273d9619259b4b9c7d0b1015d8a7ce5a98ecab21dbc2951b6",
+      "git_blob": "01afbcbc7f0f8d83bf70ed622410a21f02c118ed"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierNativeCurve.json",
+      "original_sha256": "f6bd92f2bd0a119db468ad8842bd12b416b926e7d04cc1d5dbf1fed1b25d322b",
+      "published_sha256": "3b700638f829560cca816e91ee399cf7cb3400322af002060b9febf3eec067bd",
+      "git_blob": "042871cfb69c13a567c4d9c89f89318fee2ebdbd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierNativeCurve.log",
+      "original_sha256": "f14eb8fb45a20f4273d9619259b4b9c7d0b1015d8a7ce5a98ecab21dbc2951b6",
+      "published_sha256": "f14eb8fb45a20f4273d9619259b4b9c7d0b1015d8a7ce5a98ecab21dbc2951b6",
+      "git_blob": "01afbcbc7f0f8d83bf70ed622410a21f02c118ed"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalMarkedClassifierNativeCurve.lean",
+      "candidate": "verification/restart3/probes/OriginalMarkedClassifierNativeCurveV2.lean",
+      "receipt": "verification/restart3/probes/OriginalMarkedClassifierNativeCurveV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
