@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.StandardEtalePresentationQuotientLift",
+  "module": "RequestProject.Vasiu.StandardEtalePresentationQuotientLift",
+  "source_sha256": "d0b82f32ad24b8e4b2addb1dc95697cd85d93db8c4a4bea54a80632bbd264fa7",
+  "exit_code": 0,
+  "elapsed_seconds": 3.1750862229964696,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/StandardEtalePresentationQuotientLift.olean",
+    "RequestProject/Vasiu/StandardEtalePresentationQuotientLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.StandardEtalePresentationQuotientLift.log"
+}
