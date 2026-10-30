@@ -1,0 +1,22 @@
+theorem VasiuICM.WeierstrassCubic.nativeCyclicInverseSection_image_sourceZero : ∀ {R : Type} [inst : CommRing R]
+  (W : WeierstrassCurve R) [inst_1 : W.IsElliptic] (d : ℕ) [inst_2 : NeZero d] (hu : IsUnit ↑d)
+  (P Q :
+    SchemeHomOver (𝟙 (Spec { carrier := R, commRing := inst }))
+      (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).hom)
+  (hd : 2 ≤ d)
+  (hb :
+    (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).IsDrinfeldBasisOver d
+      (𝟙 (Spec { carrier := R, commRing := inst })) P Q)
+  (c : Multiplicative (ZMod d)),
+  (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).sectionImageZero
+    (VasiuICM.WeierstrassCubic.nativeCyclicInverseSectionHom W d P Q hd hb)
+    (VasiuICM.WeierstrassCubic.nativeCyclicGluedQuotientProjection W d hu P Q hd hb) c :=
+fun {R} [CommRing R] W [W.IsElliptic] d [NeZero d] hu P Q hd hb c =>
+  VasiuICM.CommGroupSchemeOver.quotientInvariantSection_image_zero
+    (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W)
+    (VasiuICM.WeierstrassCubic.nativeCyclicInverseSectionHom W d P Q hd hb)
+    (VasiuICM.WeierstrassCubic.nativeCyclicGluedQuotientProjection W d hu P Q hd hb)
+    (VasiuICM.WeierstrassCubic.nativeCyclicInverseSectionHom_quotient_invariant W d hu P Q hd hb) c
+'VasiuICM.WeierstrassCubic.nativeCyclicInverseSection_image_sourceZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
