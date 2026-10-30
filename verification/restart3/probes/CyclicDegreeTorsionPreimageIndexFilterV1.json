@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CyclicDegreeTorsionPreimageIndexFilterV1",
+  "source_sha256": "a15f7389bb2eb73f3e2e2bd189b330932ed46faf9d9d5db041ca08213b40df39",
+  "exit_code": 0,
+  "elapsed_seconds": 9.5962443180033,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CyclicDegreeTorsionPreimageIndexFilterV1.lean"
+  ],
+  "log": "verification/restart3/probes/CyclicDegreeTorsionPreimageIndexFilterV1.log"
+}
