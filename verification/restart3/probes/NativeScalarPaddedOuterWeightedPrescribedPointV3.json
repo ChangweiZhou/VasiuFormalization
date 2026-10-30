@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeScalarPaddedOuterWeightedPrescribedPointV3",
+  "source_sha256": "4adf40a316cbdafeb7480c9cf1f03cc2dd14abf0833d22278fcc063668bd0eaf",
+  "exit_code": 0,
+  "elapsed_seconds": 116.57496846897993,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeScalarPaddedOuterWeightedPrescribedPointV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeScalarPaddedOuterWeightedPrescribedPointV3.log"
+}
