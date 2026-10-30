@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicWeightedMatrixImageRelation",
+  "module": "RequestProject.Vasiu.NativeCyclicWeightedMatrixImageRelation",
+  "source_sha256": "f4d841ac8745f7a91f25e24723530a764a47d1483fc2e17c1e94ae5ff391c370",
+  "exit_code": 0,
+  "elapsed_seconds": 6.2090364409959875,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicWeightedMatrixImageRelation.olean",
+    "RequestProject/Vasiu/NativeCyclicWeightedMatrixImageRelation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicWeightedMatrixImageRelation.log"
+}
