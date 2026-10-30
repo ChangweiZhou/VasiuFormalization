@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1047,
+  "parent_commit": "2b059b53db3ff74f7dd9b3ac3bded034921be770",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1048.md",
+      "original_sha256": "73884e3cb5a7d08858e5370f3f17d7ee88fd01c55dab9f12ad59c4a238c5b532",
+      "published_sha256": "73884e3cb5a7d08858e5370f3f17d7ee88fd01c55dab9f12ad59c4a238c5b532",
+      "git_blob": "cd57a1abf992092494ccfcc7a3ca188def5fb603"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalCyclicLimitIntertwiningReceiver.lean",
+      "original_sha256": "b1184a247a7fe9eeb81d482c8615040203791fc656903004dadbc6137a5eb403",
+      "published_sha256": "b1184a247a7fe9eeb81d482c8615040203791fc656903004dadbc6137a5eb403",
+      "git_blob": "a83f8978f96273641f9b19a2e5ccab930bab838a"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicLimitIntertwiningReceiverV2.json",
+      "original_sha256": "8abcbbaa89bfde99851249aa82fd779aa26bb81d2bacdbff2fb1d2648d8e339b",
+      "published_sha256": "a8ddbbd66d8f8947f1d9553f54b0a2bc7b0b5391519ca21a463133f33697ea60",
+      "git_blob": "1d824f9098c263e40414ea6a095af7f5c3665544"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalCyclicLimitIntertwiningReceiverV2.log",
+      "original_sha256": "7f02045c567ffbb066b9ebb2a58c72e5a76e968dc29684d3fd1e7f63fd046a9a",
+      "published_sha256": "7f02045c567ffbb066b9ebb2a58c72e5a76e968dc29684d3fd1e7f63fd046a9a",
+      "git_blob": "06e788c1b4ba45110bc2a26b2900cb7bac4fb964"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicLimitIntertwiningReceiver.json",
+      "original_sha256": "381643540e8b359261e91fcacbaef27859aeada72507a9e7df19199a025aa282",
+      "published_sha256": "1fdf6e6b91bc2387f1d40255008d373c598c4732fb3c1b1c49c2ff124bc5e4dc",
+      "git_blob": "e3f9dc91d530ac194460968dabc279226c84f25c"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicLimitIntertwiningReceiver.log",
+      "original_sha256": "7f02045c567ffbb066b9ebb2a58c72e5a76e968dc29684d3fd1e7f63fd046a9a",
+      "published_sha256": "7f02045c567ffbb066b9ebb2a58c72e5a76e968dc29684d3fd1e7f63fd046a9a",
+      "git_blob": "06e788c1b4ba45110bc2a26b2900cb7bac4fb964"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayPrincipalThreeCyclicIntertwiningReceiver.lean",
+      "original_sha256": "c8ba317a375b26e3f50090761b35cc8e07fa26d39f01fad555c104265a5f27b0",
+      "published_sha256": "c8ba317a375b26e3f50090761b35cc8e07fa26d39f01fad555c104265a5f27b0",
+      "git_blob": "0c9c0150b163af54474c772480052b5b53b01fd8"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeCyclicIntertwiningReceiverV2.json",
+      "original_sha256": "ad7149664d66c06571fc5536a32823ce45478264cb55787063f5a2dd492b9ee1",
+      "published_sha256": "0b2303458f62a43819540696cfd36c86d1adfc2365616e2f2b0bb0b55d16b924",
+      "git_blob": "1ff9d9301330fd415f43b7d16d05b9b2dd964c3a"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeCyclicIntertwiningReceiverV2.log",
+      "original_sha256": "ffd4ed097e38efd57d19e0a27e4a5baa6da7948b30d980e7c92af0b66f9c6351",
+      "published_sha256": "ffd4ed097e38efd57d19e0a27e4a5baa6da7948b30d980e7c92af0b66f9c6351",
+      "git_blob": "c131657f8d9fa16e9622c7bbf813fb74171e5caa"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeCyclicIntertwiningReceiver.json",
+      "original_sha256": "c1372d731ac74496100a9495eb6ccec74da94fde1977f39e06c60715172c5ea7",
+      "published_sha256": "75685fe9d33fc1c5d55f59392aea61d2a802045166cf6bfcc3de84fb596a4cb9",
+      "git_blob": "0de89e18bd286c441c06a8c843f046213b11c2af"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeCyclicIntertwiningReceiver.log",
+      "original_sha256": "ffd4ed097e38efd57d19e0a27e4a5baa6da7948b30d980e7c92af0b66f9c6351",
+      "published_sha256": "ffd4ed097e38efd57d19e0a27e4a5baa6da7948b30d980e7c92af0b66f9c6351",
+      "git_blob": "c131657f8d9fa16e9622c7bbf813fb74171e5caa"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OriginalCyclicLimitIntertwiningReceiver.lean",
+      "candidate": "verification/restart3/probes/OriginalCyclicLimitIntertwiningReceiverV2.lean",
+      "receipt": "verification/restart3/probes/OriginalCyclicLimitIntertwiningReceiverV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayPrincipalThreeCyclicIntertwiningReceiver.lean",
+      "candidate": "verification/restart3/probes/AwayPrincipalThreeCyclicIntertwiningReceiverV2.lean",
+      "receipt": "verification/restart3/probes/AwayPrincipalThreeCyclicIntertwiningReceiverV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
