@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayAdelicMatrixFiniteBadPlaces",
+  "module": "RequestProject.Vasiu.AwayAdelicMatrixFiniteBadPlaces",
+  "source_sha256": "4a5e296bf5504edd3aafdcde6987150b950a8ea17f5394b0d9b40717fa5bea82",
+  "exit_code": 0,
+  "elapsed_seconds": 5.079058021015953,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayAdelicMatrixFiniteBadPlaces.olean",
+    "RequestProject/Vasiu/AwayAdelicMatrixFiniteBadPlaces.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayAdelicMatrixFiniteBadPlaces.log"
+}
