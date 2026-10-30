@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeGeometricallyConnectedSourceDescent",
+  "module": "RequestProject.Vasiu.NativeGeometricallyConnectedSourceDescent",
+  "source_sha256": "fc0dfc6ab2ac8d29fd14dda9418910eb94b569392d04221b07eb539beeb1947d",
+  "exit_code": 0,
+  "elapsed_seconds": 3.9738475409976672,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeGeometricallyConnectedSourceDescent.olean",
+    "RequestProject/Vasiu/NativeGeometricallyConnectedSourceDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeGeometricallyConnectedSourceDescent.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicQuotientGeometricConnectedness",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicQuotientGeometricConnectedness",
+  "source_sha256": "838ab364345c588077d196230ad3d30585f8c3824a6bb33b83798faf198166da",
+  "exit_code": 0,
+  "elapsed_seconds": 7.609782952000387,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicQuotientGeometricConnectedness.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicQuotientGeometricConnectedness.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientGeometricConnectedness.log"
+}
