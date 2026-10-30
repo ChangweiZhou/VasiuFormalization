@@ -1,0 +1,263 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 862,
+  "parent_commit": "f76dcfe6b9e8bc71791c87280cc23cacc4dc7d29",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE863.md",
+      "original_sha256": "fb9dd70312cc1d85fcb858e98eb689047b3c352c23a10f4ff52a8c43099d0a6d",
+      "published_sha256": "fb9dd70312cc1d85fcb858e98eb689047b3c352c23a10f4ff52a8c43099d0a6d",
+      "git_blob": "f1a2d6235d15a03b5607b00d0c013ad3392645b0"
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenChartFibreProductCover.lean",
+      "original_sha256": "3ffb271bd24554b6703c4f037980155c7c6e06cdfeaaf4fae7a7fcd6db94597a",
+      "published_sha256": "3ffb271bd24554b6703c4f037980155c7c6e06cdfeaaf4fae7a7fcd6db94597a",
+      "git_blob": "9c8703b9ef5b2b1b904d20132b2e9854b47b24ce"
+    },
+    {
+      "path": "verification/restart3/probes/OpenChartFibreProductCoverV2.json",
+      "original_sha256": "942099ee375e5d905d4899a6ac8b50ce0b219fe656778978f8d72dc7b342074c",
+      "published_sha256": "940007c187b792ab4b7fac6ee55392f76feb750a09be691d2d9b08ab57c0e299",
+      "git_blob": "abf90788301e63c19c5fd9f49ef31f97e9b2f4f5"
+    },
+    {
+      "path": "verification/restart3/probes/OpenChartFibreProductCoverV2.log",
+      "original_sha256": "957ab4b4188e2e9543e12c836d6d6e6c73465ef61eb6a21f5ecf0d4c1d8a73c4",
+      "published_sha256": "957ab4b4188e2e9543e12c836d6d6e6c73465ef61eb6a21f5ecf0d4c1d8a73c4",
+      "git_blob": "0237add9efcfbb6f5b8b98f826e90eac0933c68d"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreProductCover.json",
+      "original_sha256": "dbe97b8bbb5b9b58f37733038a6a8bcf4b1e327ffe58cc37a5a7c4773da01b25",
+      "published_sha256": "38099d4557610f12e832b30f4a246cd91829aafb0a026d57238ec34197255cdd",
+      "git_blob": "77c5bf91d3d9f239a46a6e200fb76ef6236890b0"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreProductCover.log",
+      "original_sha256": "957ab4b4188e2e9543e12c836d6d6e6c73465ef61eb6a21f5ecf0d4c1d8a73c4",
+      "published_sha256": "957ab4b4188e2e9543e12c836d6d6e6c73465ef61eb6a21f5ecf0d4c1d8a73c4",
+      "git_blob": "0237add9efcfbb6f5b8b98f826e90eac0933c68d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenChartFibreGraphsCover.lean",
+      "original_sha256": "c3c9b564082a47c210b36921ad234a6a429fda525d22db58e7d1eb77a93f99c4",
+      "published_sha256": "c3c9b564082a47c210b36921ad234a6a429fda525d22db58e7d1eb77a93f99c4",
+      "git_blob": "ee31d694938d9e2451f37c6d11c5b69c028af0aa"
+    },
+    {
+      "path": "verification/restart3/probes/OpenChartFibreGraphsCoverV2.json",
+      "original_sha256": "1b30fbb2156be57e23924344a03a07024c3d5d262e5ff423bf71ee07164bb3bc",
+      "published_sha256": "1253b18303ae41952851e82a88425cf4abfbc2815188d5453ace54b61c06520b",
+      "git_blob": "599951830a5835cbb0f00a875374f6c5cb2c8b15"
+    },
+    {
+      "path": "verification/restart3/probes/OpenChartFibreGraphsCoverV2.log",
+      "original_sha256": "4a62aebcc5912570cbddcbfd9f076195ddbcefb84018b64af74ff718182572ea",
+      "published_sha256": "4a62aebcc5912570cbddcbfd9f076195ddbcefb84018b64af74ff718182572ea",
+      "git_blob": "1e8db15bf2566abd5fe722c16109ae4fd5c74b9a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreGraphsCover.json",
+      "original_sha256": "3912c59bd038ba57a6088edc17a34dbab1efca97fea5d69a896751fb3ec8b437",
+      "published_sha256": "fa8a64c7e3014b5ba83d67cbb3ecc40d30a5cdbb58c64a449b9c2312612147e2",
+      "git_blob": "204ecf738f37faeaa587a3d92f13c39bd6cb3027"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreGraphsCover.log",
+      "original_sha256": "4a62aebcc5912570cbddcbfd9f076195ddbcefb84018b64af74ff718182572ea",
+      "published_sha256": "4a62aebcc5912570cbddcbfd9f076195ddbcefb84018b64af74ff718182572ea",
+      "git_blob": "1e8db15bf2566abd5fe722c16109ae4fd5c74b9a"
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenChartFibreGraphsIso.lean",
+      "original_sha256": "b503563a60a69fed6b063745a92a2f3f7f2971c489289599af5090e098a10060",
+      "published_sha256": "b503563a60a69fed6b063745a92a2f3f7f2971c489289599af5090e098a10060",
+      "git_blob": "5c7889efa7e32c83a6059a779a8a33f907cb9cff"
+    },
+    {
+      "path": "verification/restart3/probes/OpenChartFibreGraphsIsoV1.json",
+      "original_sha256": "bc6a2acd2fedd8e68d81faa99c1d6ffef9f1b094cf72a74a805471147d5fdae0",
+      "published_sha256": "5f0d5d43fbdd62c90de486be8151cbdc2692a3843e03c5f0d59ee5b6d08635a4",
+      "git_blob": "e3168fccdcfc0e21aa6bc13a0638360bd5fae872"
+    },
+    {
+      "path": "verification/restart3/probes/OpenChartFibreGraphsIsoV1.log",
+      "original_sha256": "49368f93600acf1d98856a8b3d5cebab05591fae07a4f749b2dc3e86d57311a4",
+      "published_sha256": "49368f93600acf1d98856a8b3d5cebab05591fae07a4f749b2dc3e86d57311a4",
+      "git_blob": "cc01bde52a2f1bc540ffa8594f073bbb45d54c6e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreGraphsIso.json",
+      "original_sha256": "f4b092bb32eedc0a0033871b437193b29c6b38f0553e05f8c5cd333615cb852a",
+      "published_sha256": "2476db8c75e7e124b555ecc17b16c72baa36efd0b47d0f0d8bc5cf16a1c6765f",
+      "git_blob": "d8d4cb2e857a96facb804dee451e8f3f40c4f46a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreGraphsIso.log",
+      "original_sha256": "49368f93600acf1d98856a8b3d5cebab05591fae07a4f749b2dc3e86d57311a4",
+      "published_sha256": "49368f93600acf1d98856a8b3d5cebab05591fae07a4f749b2dc3e86d57311a4",
+      "git_blob": "cc01bde52a2f1bc540ffa8594f073bbb45d54c6e"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicGluedNativeCharts.lean",
+      "original_sha256": "ba9fde9484908c2ebe5353fa535d51061a0df61d10aac1e063d9dddb31234b38",
+      "published_sha256": "ba9fde9484908c2ebe5353fa535d51061a0df61d10aac1e063d9dddb31234b38",
+      "git_blob": "95db23b8f8ca8b3fcdd3b12fbb5dec544950e8f0"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicGluedNativeChartsV1.json",
+      "original_sha256": "203f12c5f758b9c5aa1c9ef48bd80b0e99d3a8972fc39e4dea3c480a7ca42938",
+      "published_sha256": "d62bff4aed51ff8f680740a8343a30b7e3a0b2f83e2479ef765b5699c410261c",
+      "git_blob": "f90d590ffce128d58e5d29619463a002b33d0649"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicGluedNativeChartsV1.log",
+      "original_sha256": "e7af9a8d0a6dbe2133c652feaa5272999616d55695230cabdf6d11c2bd1d55a2",
+      "published_sha256": "e7af9a8d0a6dbe2133c652feaa5272999616d55695230cabdf6d11c2bd1d55a2",
+      "git_blob": "aeb51b91f2e969beda364d676c02c33f43cbdb50"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedNativeCharts.json",
+      "original_sha256": "071bec4ba882134276739026417e561ad52b5d135707b4f09aeffcee77b15942",
+      "published_sha256": "d2734b9b77f6924f445ab942a0f1d6f066a89f9a0773f8bc37cd032a1e4bc65a",
+      "git_blob": "5b434feb003a0cc5dec31dbb04ad498887ce3520"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedNativeCharts.log",
+      "original_sha256": "e7af9a8d0a6dbe2133c652feaa5272999616d55695230cabdf6d11c2bd1d55a2",
+      "published_sha256": "e7af9a8d0a6dbe2133c652feaa5272999616d55695230cabdf6d11c2bd1d55a2",
+      "git_blob": "aeb51b91f2e969beda364d676c02c33f43cbdb50"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicGluedFibreGraphs.lean",
+      "original_sha256": "64341a91b2172c2aa38fe644b44c75d8ea4562f85f329eb9e4bee8253a843b87",
+      "published_sha256": "64341a91b2172c2aa38fe644b44c75d8ea4562f85f329eb9e4bee8253a843b87",
+      "git_blob": "1d230ea30b05d66647426db6bc6924156ecae605"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicGluedFibreGraphsV1.json",
+      "original_sha256": "c6b43d92e1f07c2a478a6b0d236e24b7509f9048ae3212896f8d698d27cd6ac3",
+      "published_sha256": "90223855bf12c584bb83847b7add40193b9b078ee42eabab2ec9e489fba6e1b4",
+      "git_blob": "282ffab3166370dbf0b0aae0fd7720d7670eb5e7"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicGluedFibreGraphsV1.log",
+      "original_sha256": "119c2032d83563c8a85270e91c1509d4c397f4017fb3f535228bb52d869075aa",
+      "published_sha256": "119c2032d83563c8a85270e91c1509d4c397f4017fb3f535228bb52d869075aa",
+      "git_blob": "4c1be3d59590da9e06896629c987add65bca3be6"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedFibreGraphs.json",
+      "original_sha256": "8de40b66b4614454f7224d716d6986837ca1f7d403300890b0dd34e6c6ac55ee",
+      "published_sha256": "6bc23c834c3c580c0945de8a6e7507cc6f388e3ecc0f3429d55d78d0272b6363",
+      "git_blob": "04293b33e9748282a08412726d664e7a72f758fb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedFibreGraphs.log",
+      "original_sha256": "119c2032d83563c8a85270e91c1509d4c397f4017fb3f535228bb52d869075aa",
+      "published_sha256": "119c2032d83563c8a85270e91c1509d4c397f4017fb3f535228bb52d869075aa",
+      "git_blob": "4c1be3d59590da9e06896629c987add65bca3be6"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicFibreGraphComparison.lean",
+      "original_sha256": "d30a63d10fc2a9ae6f811e85efd898b3f406d7c16db366d0e02cb147ad3311e7",
+      "published_sha256": "d30a63d10fc2a9ae6f811e85efd898b3f406d7c16db366d0e02cb147ad3311e7",
+      "git_blob": "03cf2f558c3f4b9bf47a06536ff1ed55981a001c"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicFibreGraphComparisonV1.json",
+      "original_sha256": "bfad7b200b80d7c2336b6c8019b9856982abd3f4de740178507c94975a5b9550",
+      "published_sha256": "fb46f5251b5e959c866a9c1593e6ed72f137d55e71a82b2891d8065e2d59c80e",
+      "git_blob": "6f32613e12f256b80d1e163717328fcbac50f344"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicFibreGraphComparisonV1.log",
+      "original_sha256": "c8b57f9758e9dea77252facc4c793b1b8a6536d6b8eb5e8dc02e67def57264b2",
+      "published_sha256": "c8b57f9758e9dea77252facc4c793b1b8a6536d6b8eb5e8dc02e67def57264b2",
+      "git_blob": "5697d45ebb6f1dd8cd567a8a95445ee9c6078812"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicFibreGraphComparison.json",
+      "original_sha256": "4c9525653a599da80e21897649fca0f14a2909c171041503ba8ccb50f910e7df",
+      "published_sha256": "83d2cb1a1e6f5a587f83a34342f30614c18c090eafc73d0404dfb37f0b1ef255",
+      "git_blob": "4485f1a39dfd246160a0902b52a5a6ad476eb3bd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicFibreGraphComparison.log",
+      "original_sha256": "6cc8e638e56083ef3d7f8f0bf7ab1c982705f9aae1b9a00229b30ffe8c4fd468",
+      "published_sha256": "6cc8e638e56083ef3d7f8f0bf7ab1c982705f9aae1b9a00229b30ffe8c4fd468",
+      "git_blob": "11f15afe229763b33acef4b9d09c68f55ae8a2a9"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicGluedQuotientGraphIso.lean",
+      "original_sha256": "4a724b0b9752e95613de16c1857e58b67eb9f6a6756be34cf35542f2a3925c85",
+      "published_sha256": "4a724b0b9752e95613de16c1857e58b67eb9f6a6756be34cf35542f2a3925c85",
+      "git_blob": "a0f023f5056a0af4b240332038538289ecf31ac6"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicGluedQuotientGraphIsoV1.json",
+      "original_sha256": "229cbb10ea5c1f7c89037140459cf02f4aa7f7e79ed322a627a911f006c9af7a",
+      "published_sha256": "07df58d4ffc13fe1240d9321c058c0040f0d135b81a2cf52e0a16184ccf4697a",
+      "git_blob": "4080392fa7cf01b462c869ca1e8e8e9e47cf26b1"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicGluedQuotientGraphIsoV1.log",
+      "original_sha256": "df1cc8edb228c020715ee3a6ca59a298158f6a31534990be0ccb854b773c0171",
+      "published_sha256": "df1cc8edb228c020715ee3a6ca59a298158f6a31534990be0ccb854b773c0171",
+      "git_blob": "1cdb591bfaad3695d806c2aeba6581089b71bc71"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedQuotientGraphIso.json",
+      "original_sha256": "e901836b597b15c88a9643d1382838dc1e5a80872208f2fd831bd834ff3d9541",
+      "published_sha256": "d30deea913980d46fa0aa95a2e4bccfbde0073fa090d6e5af91f7b4306650fe1",
+      "git_blob": "28f1c18622eb7ada755d4ea0b16f2cb7858324bb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedQuotientGraphIso.log",
+      "original_sha256": "df1cc8edb228c020715ee3a6ca59a298158f6a31534990be0ccb854b773c0171",
+      "published_sha256": "df1cc8edb228c020715ee3a6ca59a298158f6a31534990be0ccb854b773c0171",
+      "git_blob": "1cdb591bfaad3695d806c2aeba6581089b71bc71"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OpenChartFibreProductCover.lean",
+      "candidate": "verification/restart3/probes/OpenChartFibreProductCoverV2.lean",
+      "receipt": "verification/restart3/probes/OpenChartFibreProductCoverV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OpenChartFibreGraphsCover.lean",
+      "candidate": "verification/restart3/probes/OpenChartFibreGraphsCoverV2.lean",
+      "receipt": "verification/restart3/probes/OpenChartFibreGraphsCoverV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OpenChartFibreGraphsIso.lean",
+      "candidate": "verification/restart3/probes/OpenChartFibreGraphsIsoV1.lean",
+      "receipt": "verification/restart3/probes/OpenChartFibreGraphsIsoV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicGluedNativeCharts.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicGluedNativeChartsV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicGluedNativeChartsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicGluedFibreGraphs.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicGluedFibreGraphsV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicGluedFibreGraphsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicFibreGraphComparison.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicFibreGraphComparisonV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicFibreGraphComparisonV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicGluedQuotientGraphIso.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicGluedQuotientGraphIsoV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicGluedQuotientGraphIsoV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

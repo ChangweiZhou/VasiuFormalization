@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OpenChartFibreGraphsIso",
+  "module": "RequestProject.Vasiu.OpenChartFibreGraphsIso",
+  "source_sha256": "b503563a60a69fed6b063745a92a2f3f7f2971c489289599af5090e098a10060",
+  "exit_code": 0,
+  "elapsed_seconds": 5.864131302019814,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OpenChartFibreGraphsIso.olean",
+    "RequestProject/Vasiu/OpenChartFibreGraphsIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OpenChartFibreGraphsIso.log"
+}

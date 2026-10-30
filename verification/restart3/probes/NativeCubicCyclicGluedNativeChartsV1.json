@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicGluedNativeChartsV1",
+  "source_sha256": "ba9fde9484908c2ebe5353fa535d51061a0df61d10aac1e063d9dddb31234b38",
+  "exit_code": 0,
+  "elapsed_seconds": 11.598378908995073,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicGluedNativeChartsV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicGluedNativeChartsV1.log"
+}

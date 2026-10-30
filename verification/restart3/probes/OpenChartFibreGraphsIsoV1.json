@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OpenChartFibreGraphsIsoV1",
+  "source_sha256": "b503563a60a69fed6b063745a92a2f3f7f2971c489289599af5090e098a10060",
+  "exit_code": 0,
+  "elapsed_seconds": 6.078316851024283,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OpenChartFibreGraphsIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/OpenChartFibreGraphsIsoV1.log"
+}

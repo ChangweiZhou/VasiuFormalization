@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicGluedNativeCharts",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicGluedNativeCharts",
+  "source_sha256": "ba9fde9484908c2ebe5353fa535d51061a0df61d10aac1e063d9dddb31234b38",
+  "exit_code": 0,
+  "elapsed_seconds": 11.735018017003313,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicGluedNativeCharts.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicGluedNativeCharts.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicGluedNativeCharts.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicFibreGraphComparison",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicFibreGraphComparison",
+  "source_sha256": "d30a63d10fc2a9ae6f811e85efd898b3f406d7c16db366d0e02cb147ad3311e7",
+  "exit_code": 0,
+  "elapsed_seconds": 7.300492759997724,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicFibreGraphComparison.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicFibreGraphComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicFibreGraphComparison.log"
+}
