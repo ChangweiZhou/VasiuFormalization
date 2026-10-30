@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicOutgoingMatrixPoint",
+  "module": "RequestProject.Vasiu.OriginalCyclicOutgoingMatrixPoint",
+  "source_sha256": "a259e992608756b48ff37f406504075ef57d0279d7a16ff1e7c843b79fd4a826",
+  "exit_code": 0,
+  "elapsed_seconds": 42.152026280004065,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicOutgoingMatrixPoint.olean",
+    "RequestProject/Vasiu/OriginalCyclicOutgoingMatrixPoint.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicOutgoingMatrixPoint.log"
+}
