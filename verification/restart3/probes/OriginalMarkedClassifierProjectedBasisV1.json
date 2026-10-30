@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedClassifierProjectedBasisV1",
+  "source_sha256": "73b633317a249eaea01615898868a9711e92f8005c3a6bfd0a9d7a8a2bcc5b4b",
+  "exit_code": 0,
+  "elapsed_seconds": 59.137590458005434,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedClassifierProjectedBasisV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedClassifierProjectedBasisV1.log"
+}
