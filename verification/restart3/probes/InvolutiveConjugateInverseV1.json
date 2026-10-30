@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "InvolutiveConjugateInverseV1",
+  "source_sha256": "080e29085c89bff69cd27024efa04de24fb81318ffba90a19c46f6a5ea6bc15d",
+  "exit_code": 0,
+  "elapsed_seconds": 1.6237890539923683,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/InvolutiveConjugateInverseV1.lean"
+  ],
+  "log": "verification/restart3/probes/InvolutiveConjugateInverseV1.log"
+}
