@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicSourceOpenCoverV3",
+  "source_sha256": "143f62ae3c0359bf2689ec8dd028b5121ee0a4e89e31e8edd7588d05c9af4097",
+  "exit_code": 0,
+  "elapsed_seconds": 9.669873942999402,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicSourceOpenCoverV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicSourceOpenCoverV3.log"
+}

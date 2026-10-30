@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 845,
+  "parent_commit": "62192c1da1221902f5f2ecf0fd6a811bdc818515",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE846.md",
+      "original_sha256": "48ab7b8f367580130d89b4b2bd8aab5142f36424c88cf0394d4e489e251fe18e",
+      "published_sha256": "48ab7b8f367580130d89b4b2bd8aab5142f36424c88cf0394d4e489e251fe18e",
+      "git_blob": "86857ae10e6dbec1ceb76d2801e9c269050a635e"
+    },
+    {
+      "path": "RequestProject/Vasiu/OpenCoverToTwoChartGlue.lean",
+      "original_sha256": "032abc9d551e3808ff14e6dfb933390ec069a112c909b7e3a54caa55d55b83f0",
+      "published_sha256": "032abc9d551e3808ff14e6dfb933390ec069a112c909b7e3a54caa55d55b83f0",
+      "git_blob": "46166b5723cccaef4440df66e86253e2ef4f583f"
+    },
+    {
+      "path": "verification/restart3/probes/OpenCoverToTwoChartGlueV2.json",
+      "original_sha256": "85669c371cabb22738fecd3876e137403548b252330303a8d0108d33e3415bcd",
+      "published_sha256": "6e670864bab1b9cd7ede9b99ebec01bf34b22c341d48c51c5c11c039c7f41a1e",
+      "git_blob": "e73bb0f238a40648b1014ad3a5b010dcd7dda5a4"
+    },
+    {
+      "path": "verification/restart3/probes/OpenCoverToTwoChartGlueV2.log",
+      "original_sha256": "10671bd0eda3ced1e3aa8661838b7b7f322796004d1b3964fd82b624f05dad29",
+      "published_sha256": "10671bd0eda3ced1e3aa8661838b7b7f322796004d1b3964fd82b624f05dad29",
+      "git_blob": "450e9fd49d26b9d40c9dbc2022fb48027eb9e727"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenCoverToTwoChartGlue.json",
+      "original_sha256": "8ca1ec9cf91561b893dbc3c518f61fd6dd3284503f9b4dbcc8958b84f6dedf5f",
+      "published_sha256": "70dcb8b6d92c698af9e51f2c51d9a6d24ecfb33a0b72b0273cfef0a2479ef188",
+      "git_blob": "f26e12919c86c02baca6e7a7792019318cbac597"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OpenCoverToTwoChartGlue.log",
+      "original_sha256": "10671bd0eda3ced1e3aa8661838b7b7f322796004d1b3964fd82b624f05dad29",
+      "published_sha256": "10671bd0eda3ced1e3aa8661838b7b7f322796004d1b3964fd82b624f05dad29",
+      "git_blob": "450e9fd49d26b9d40c9dbc2022fb48027eb9e727"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicSourceOpenCover.lean",
+      "original_sha256": "143f62ae3c0359bf2689ec8dd028b5121ee0a4e89e31e8edd7588d05c9af4097",
+      "published_sha256": "143f62ae3c0359bf2689ec8dd028b5121ee0a4e89e31e8edd7588d05c9af4097",
+      "git_blob": "b57d6e387e35a8a6bb32bbad8b9a6b5a47e866fb"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicSourceOpenCoverV3.json",
+      "original_sha256": "dd84d831098692d8973b01efbc034310c16f1bd7d657cb4f82608e65f33d0bac",
+      "published_sha256": "9ea6cab4e7342307a7aea8367c1ff2de2cc2501fd3867cffea4cfed065fbe85e",
+      "git_blob": "0337034e3031b1349f5a48d71a320e648ada9b93"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicSourceOpenCoverV3.log",
+      "original_sha256": "e8276deef106d3f55e86067b316b7b9b897c1caa0dfeeafa84ac6b837496eb59",
+      "published_sha256": "e8276deef106d3f55e86067b316b7b9b897c1caa0dfeeafa84ac6b837496eb59",
+      "git_blob": "c2e7e58af6275d23b5583898f799c0c1f222a0c2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicSourceOpenCover.json",
+      "original_sha256": "d6acca8987e6058314989a1875397d3fa8a6bf8892451552c00251fe24d82d87",
+      "published_sha256": "dc408bd8029a0d6178cf8c2a7087d469735b9f55abf1730f674355d36885795c",
+      "git_blob": "131fc21c1b6e1d13ac9f052d246ce0297e186ac4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicSourceOpenCover.log",
+      "original_sha256": "e8276deef106d3f55e86067b316b7b9b897c1caa0dfeeafa84ac6b837496eb59",
+      "published_sha256": "e8276deef106d3f55e86067b316b7b9b897c1caa0dfeeafa84ac6b837496eb59",
+      "git_blob": "c2e7e58af6275d23b5583898f799c0c1f222a0c2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/OpenCoverToTwoChartGlue.lean",
+      "candidate": "verification/restart3/probes/OpenCoverToTwoChartGlueV2.lean",
+      "receipt": "verification/restart3/probes/OpenCoverToTwoChartGlueV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicSourceOpenCover.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicSourceOpenCoverV3.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicSourceOpenCoverV3.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
