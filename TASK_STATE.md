@@ -1,5 +1,16 @@
 # Active task state
 
+## Checked scope update: original lifting and actual Noetherian cyclic abelian quotient (2026-10-30, M900–M905)
+
+The original global square-zero test-lifting theorem is now checked (M900, commit `4075a48167c9521271ee83fc48ad2945a6ca4874`). Given finite presentation of R→B, an étale faithfully flat B→A and smooth R→A, it produces the lift of the original test map B→C/I. The étale faithfully flat cover, local lift, actual overlap cocycle, Hom-Amitsur correction and descent are constructed internally. No target smoothness, projective cotangent module, pre-existing B→C action or supplied correction is assumed.
+
+The native general `Algebra.Smooth` descent theorem is now checked (M901): finite presentation of the target algebra together with an étale faithfully flat smooth source yields smoothness, using the produced lifting rather than a projective-cotangent shortcut. Applying it to the actual invariant chart algebras proves the SAME glued cyclic target smooth over the original explicitly Noetherian coefficient ring R (M903, commit `3069e55b5817fedf742a88d7570520ce990bc3db`).
+
+The SAME target now has a produced `AbelianSchemeCore` and relative dimension one, with literal original group, carrier and structural-map readbacks (M905, commit `e1c4abfd5676c202762b287f23e21bba1a8cee5b`). The original elliptic cubic, n ≥ 2, invertible n, full intrinsic basis, Type 0 scope and Noetherian R remain explicit. No target smoothness, target abelian model, chart-freeness or descent result is supplied as an extra input. This closes the previously pending target-smoothness and abelian relative-one gates precisely over the stated Noetherian base.
+
+**Remaining scope:** extending these conclusions to unrestricted or inverse-limit coefficient bases, the final native coefficient base-change comparison, the full nonintegral adelic action, independent source/generic identifications, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain separate. No infinite-base smoothness, finite-level extension property, M1 completion or Target M completion is claimed. Only the named test-lifting and Noetherian cyclic target geometry gates are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: actual global cyclic quotient map and group (2026-10-30, M860–M873)
 
 Starting with the original native elliptic cubic, n ≥ 2, invertible n and the original full intrinsic basis (the checked construction is Type 0), the actual stable affine charts and their invariant quotients have been glued over the SAME coefficient base. The original cubic now maps to that SAME produced target by a genuinely finite étale surjective morphism, with literal native chart and base readbacks and no supplied global map, cartesian squares or finiteness premises (M860, commit `11669b90a0f12b9203876caaa60867ce46fcc6be`).
