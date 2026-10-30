@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicHigherMarkedHomDivisibility",
+  "module": "RequestProject.Vasiu.NativeCyclicHigherMarkedHomDivisibility",
+  "source_sha256": "23833bbbb201dded3fb4d4352b7c4352fd6e8c64d332cd7ded64e24aed0f6e1f",
+  "exit_code": 0,
+  "elapsed_seconds": 8.647147749987198,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicHigherMarkedHomDivisibility.olean",
+    "RequestProject/Vasiu/NativeCyclicHigherMarkedHomDivisibility.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicHigherMarkedHomDivisibility.log"
+}
