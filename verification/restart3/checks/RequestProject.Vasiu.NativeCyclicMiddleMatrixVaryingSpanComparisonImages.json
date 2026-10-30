@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicMiddleMatrixVaryingSpanComparisonImages",
+  "module": "RequestProject.Vasiu.NativeCyclicMiddleMatrixVaryingSpanComparisonImages",
+  "source_sha256": "dda4a2c5dacc06ba4a2ffe69b70f0b38774363463c81d6a3a8ee9c3b4a78e232",
+  "exit_code": 0,
+  "elapsed_seconds": 59.71365791099379,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicMiddleMatrixVaryingSpanComparisonImages.olean",
+    "RequestProject/Vasiu/NativeCyclicMiddleMatrixVaryingSpanComparisonImages.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixVaryingSpanComparisonImages.log"
+}

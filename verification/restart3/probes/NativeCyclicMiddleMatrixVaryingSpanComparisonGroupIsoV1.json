@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicMiddleMatrixVaryingSpanComparisonGroupIsoV1",
+  "source_sha256": "ab527acdbd219d33036b5895013336104ee74e3236ccbbf4f9e181a3bfcced50",
+  "exit_code": 0,
+  "elapsed_seconds": 38.44394959899364,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicMiddleMatrixVaryingSpanComparisonGroupIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicMiddleMatrixVaryingSpanComparisonGroupIsoV1.log"
+}
