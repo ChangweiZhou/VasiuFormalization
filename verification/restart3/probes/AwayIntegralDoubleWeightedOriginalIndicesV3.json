@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralDoubleWeightedOriginalIndicesV3",
+  "source_sha256": "50a9859b641f15c22e5b0dba3c87df9c898c6b99e3e96e83923881a5fbc73aa8",
+  "exit_code": 0,
+  "elapsed_seconds": 12.965899413975421,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralDoubleWeightedOriginalIndicesV3.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralDoubleWeightedOriginalIndicesV3.log"
+}
