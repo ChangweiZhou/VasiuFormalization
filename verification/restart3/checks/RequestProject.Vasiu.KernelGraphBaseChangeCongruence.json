@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.KernelGraphBaseChangeCongruence",
+  "module": "RequestProject.Vasiu.KernelGraphBaseChangeCongruence",
+  "source_sha256": "3cbe3c95802c52a5161783467c070d24d4032135046badb68c7d792694d6297a",
+  "exit_code": 0,
+  "elapsed_seconds": 6.475117638998199,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/KernelGraphBaseChangeCongruence.olean",
+    "RequestProject/Vasiu/KernelGraphBaseChangeCongruence.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.KernelGraphBaseChangeCongruence.log"
+}

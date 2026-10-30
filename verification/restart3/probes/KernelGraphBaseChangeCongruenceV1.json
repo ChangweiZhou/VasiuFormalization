@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "KernelGraphBaseChangeCongruenceV1",
+  "source_sha256": "3cbe3c95802c52a5161783467c070d24d4032135046badb68c7d792694d6297a",
+  "exit_code": 0,
+  "elapsed_seconds": 12.265318338992074,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/KernelGraphBaseChangeCongruenceV1.lean"
+  ],
+  "log": "verification/restart3/probes/KernelGraphBaseChangeCongruenceV1.log"
+}
