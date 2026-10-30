@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicLocalGluingMapsV3",
+  "source_sha256": "f8ad67417f9ee218e1e9b95eed477bfb721a5f60a411542c60a3ec3ce64708b2",
+  "exit_code": 0,
+  "elapsed_seconds": 19.918053568981122,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicLocalGluingMapsV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicLocalGluingMapsV3.log"
+}

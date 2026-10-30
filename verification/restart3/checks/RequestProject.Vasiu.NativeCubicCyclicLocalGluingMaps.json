@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicLocalGluingMaps",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicLocalGluingMaps",
+  "source_sha256": "f8ad67417f9ee218e1e9b95eed477bfb721a5f60a411542c60a3ec3ce64708b2",
+  "exit_code": 0,
+  "elapsed_seconds": 17.349354031990515,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicLocalGluingMaps.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicLocalGluingMaps.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicLocalGluingMaps.log"
+}

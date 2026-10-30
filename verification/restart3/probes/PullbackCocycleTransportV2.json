@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PullbackCocycleTransportV2",
+  "source_sha256": "73ad3eebfdc9d1e1c6c71dd6a9345d5a08fed5c09834992b4e6e00b35e7b7d3c",
+  "exit_code": 0,
+  "elapsed_seconds": 3.361742018983932,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PullbackCocycleTransportV2.lean"
+  ],
+  "log": "verification/restart3/probes/PullbackCocycleTransportV2.log"
+}
