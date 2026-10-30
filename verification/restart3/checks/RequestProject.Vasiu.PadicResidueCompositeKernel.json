@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PadicResidueCompositeKernel",
+  "module": "RequestProject.Vasiu.PadicResidueCompositeKernel",
+  "source_sha256": "a3dfa0e17069f7fc81daea2ad07f73e96d28268db30a4af03056c0c6c5621ee5",
+  "exit_code": 0,
+  "elapsed_seconds": 2.4810197710176,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PadicResidueCompositeKernel.olean",
+    "RequestProject/Vasiu/PadicResidueCompositeKernel.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PadicResidueCompositeKernel.log"
+}

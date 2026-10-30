@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RationalAwayIntegralPadicEval",
+  "module": "RequestProject.Vasiu.RationalAwayIntegralPadicEval",
+  "source_sha256": "bd65deab55d12bb88a0ff24ea3d857adc4b5177e649ff2395c8641ba7a832a3e",
+  "exit_code": 0,
+  "elapsed_seconds": 7.623189634003211,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RationalAwayIntegralPadicEval.olean",
+    "RequestProject/Vasiu/RationalAwayIntegralPadicEval.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayIntegralPadicEval.log"
+}
