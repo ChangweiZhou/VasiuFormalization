@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalTestCorrectedOverlapEqualityV1",
+  "source_sha256": "c8ee69c398d7dbbc5154d71c3eb7779c15f6ba76f1df2da201632dd2542c082e",
+  "exit_code": 0,
+  "elapsed_seconds": 4.61496966300183,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalTestCorrectedOverlapEqualityV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalTestCorrectedOverlapEqualityV1.log"
+}
