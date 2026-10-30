@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralLevelOriginalPrincipalThreeStageV1",
+  "source_sha256": "8fc24a190d7758881e7c9a8b72ff68aee04a95592e80c57e4143eca51b66c96c",
+  "exit_code": 0,
+  "elapsed_seconds": 26.52565943900845,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralLevelOriginalPrincipalThreeStageV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralLevelOriginalPrincipalThreeStageV1.log"
+}
