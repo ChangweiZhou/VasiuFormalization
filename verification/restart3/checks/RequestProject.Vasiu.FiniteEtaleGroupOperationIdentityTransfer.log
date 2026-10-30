@@ -1,0 +1,38 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteEtaleGroupOperationIdentityTransfer.lean:20:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.quotient_oneSectionLift_comparison`:
+  [Etale q]
+  [Surjective q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Etale q] [Surjective q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteEtaleGroupOperationIdentityTransfer.lean:27:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteEtaleGroupOperationIdentityTransfer.lean:31:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.quotient_sectionOneLift_comparison`:
+  [Etale q]
+  [Surjective q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Etale q] [Surjective q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteEtaleGroupOperationIdentityTransfer.lean:38:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteEtaleGroupOperationIdentityTransfer.lean:42:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.quotient_invLeftLift_comparison`:
+  [Etale q]
+  [Surjective q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Etale q] [Surjective q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteEtaleGroupOperationIdentityTransfer.lean:52:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.quotient_invRightLift_comparison`:
+  [Etale q]
+  [Surjective q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Etale q] [Surjective q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.quotient_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.quotient_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.quotient_inv_mul_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.quotient_mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

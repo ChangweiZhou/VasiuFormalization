@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicQuotientCommGroupV1",
+  "source_sha256": "6638202eda7ad3c5ef4be6244a4c65cdff201aaf5a15c1a595f7ea2419c08076",
+  "exit_code": 0,
+  "elapsed_seconds": 6.0017833929741755,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicQuotientCommGroupV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicQuotientCommGroupV1.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FiniteEtaleGroupAssociativityTransferV3",
+  "source_sha256": "8d7dabfcaf9d708f0c75769968b1b4943ebbe7eb8a4bb0d27f33f8a8b16028fc",
+  "exit_code": 0,
+  "elapsed_seconds": 8.779581222013803,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FiniteEtaleGroupAssociativityTransferV3.lean"
+  ],
+  "log": "verification/restart3/probes/FiniteEtaleGroupAssociativityTransferV3.log"
+}
