@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FaithfullyFlatHomAmitsurCorrectionV1",
+  "source_sha256": "111b73b971c69b05fdfcc47e299f41c114fd76ef5831bb9f76d9506d7da99d25",
+  "exit_code": 0,
+  "elapsed_seconds": 3.482412637997186,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FaithfullyFlatHomAmitsurCorrectionV1.lean"
+  ],
+  "log": "verification/restart3/probes/FaithfullyFlatHomAmitsurCorrectionV1.log"
+}
