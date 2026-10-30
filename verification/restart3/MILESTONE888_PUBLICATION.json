@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 887,
+  "parent_commit": "90c2feeb48c2384ef01aa3d694d373c2cf8a208f",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE888.md",
+      "original_sha256": "3d2f96f281fefcd5dea3d2c6254d158e674bd666a139332d32a608a28afa85fa",
+      "published_sha256": "3d2f96f281fefcd5dea3d2c6254d158e674bd666a139332d32a608a28afa85fa",
+      "git_blob": "038d3ab623c918ab859d6cc8a44be25a0b8b16bc"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjustedAlgHomReductionFunctorial.lean",
+      "original_sha256": "f3ad2de7547b94ab5ede669967e57d9c40c377626e7d2faf9883b969c35dfaa5",
+      "published_sha256": "f3ad2de7547b94ab5ede669967e57d9c40c377626e7d2faf9883b969c35dfaa5",
+      "git_blob": "0e8968ed7a191da564acda4226e78156b139a431"
+    },
+    {
+      "path": "verification/restart3/probes/AdjustedAlgHomReductionFunctorialV1.json",
+      "original_sha256": "2cff1402f6bb9fedf79d95245f82416b2803e6c72b14624ec140b2044496b6b6",
+      "published_sha256": "983a7d204a10f07fb6eecac5c7064b2203aac24ad0cae4a3a2ddd5f5cdf438b8",
+      "git_blob": "4184fe0f8d4c8ed0c1ee21264a8409a1d0d3071f"
+    },
+    {
+      "path": "verification/restart3/probes/AdjustedAlgHomReductionFunctorialV1.log",
+      "original_sha256": "2fde94dc57a31ee4283421a723d257055e1b4fcd978e120bff1dfe89a16f8917",
+      "published_sha256": "2fde94dc57a31ee4283421a723d257055e1b4fcd978e120bff1dfe89a16f8917",
+      "git_blob": "c98a413ad20100b8bd3f6e7dfabe1ba95d0971f4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjustedAlgHomReductionFunctorial.json",
+      "original_sha256": "87666fb2bacd9af6b7066cfca025e7f24f559b8b4b351b25447db2d49a5b0b34",
+      "published_sha256": "4259a63637adb993b1f19533c73dd3b4f5c4e2a7ab9d96d9397a2cf4120b28e9",
+      "git_blob": "0690d858e7fd89c290b4aa9f32bc6b88dfb6a946"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjustedAlgHomReductionFunctorial.log",
+      "original_sha256": "2fde94dc57a31ee4283421a723d257055e1b4fcd978e120bff1dfe89a16f8917",
+      "published_sha256": "2fde94dc57a31ee4283421a723d257055e1b4fcd978e120bff1dfe89a16f8917",
+      "git_blob": "c98a413ad20100b8bd3f6e7dfabe1ba95d0971f4"
+    },
+    {
+      "path": "RequestProject/Vasiu/AdjustedAlgHomTensorOverlapReduction.lean",
+      "original_sha256": "5a6d0649d5bdbdf96831c9c19fd64e62870cc7a9d9c3cea34bc40a3d54da4d49",
+      "published_sha256": "5a6d0649d5bdbdf96831c9c19fd64e62870cc7a9d9c3cea34bc40a3d54da4d49",
+      "git_blob": "8b0406f9f04101a23c84205e17e9428137c80fed"
+    },
+    {
+      "path": "verification/restart3/probes/AdjustedAlgHomTensorOverlapReductionV1.json",
+      "original_sha256": "6a972338ed76549daacc1cf033023f1b6403d39301b2bc4e96997a687a59fe5c",
+      "published_sha256": "0c09e6360f5d2810185e09c636720e5f3fb684a6ff1e05a8537d16e9a38c6577",
+      "git_blob": "669c5babb6dbecf41d5a64b0ffb381bb91feb83c"
+    },
+    {
+      "path": "verification/restart3/probes/AdjustedAlgHomTensorOverlapReductionV1.log",
+      "original_sha256": "3aadb90c6ac1cc184cbe951a1bc879673469277f8f591fc1b606f7817f49cbc2",
+      "published_sha256": "3aadb90c6ac1cc184cbe951a1bc879673469277f8f591fc1b606f7817f49cbc2",
+      "git_blob": "2b1639617e419adfb66e624d29087e354c62a3e1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjustedAlgHomTensorOverlapReduction.json",
+      "original_sha256": "43117154bd2c80e6020ffc2c74c233b7e28e87c1725d908d21988d268b2f1781",
+      "published_sha256": "ffc3aa4efb0df5781cf470babe2dd625764552f144be79fde3a6637cdfc3122a",
+      "git_blob": "2deb2bb8e2bde8ddb74e4293eb74e175ae01acd4"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AdjustedAlgHomTensorOverlapReduction.log",
+      "original_sha256": "3aadb90c6ac1cc184cbe951a1bc879673469277f8f591fc1b606f7817f49cbc2",
+      "published_sha256": "3aadb90c6ac1cc184cbe951a1bc879673469277f8f591fc1b606f7817f49cbc2",
+      "git_blob": "2b1639617e419adfb66e624d29087e354c62a3e1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AdjustedAlgHomReductionFunctorial.lean",
+      "candidate": "verification/restart3/probes/AdjustedAlgHomReductionFunctorialV1.lean",
+      "receipt": "verification/restart3/probes/AdjustedAlgHomReductionFunctorialV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AdjustedAlgHomTensorOverlapReduction.lean",
+      "candidate": "verification/restart3/probes/AdjustedAlgHomTensorOverlapReductionV1.lean",
+      "receipt": "verification/restart3/probes/AdjustedAlgHomTensorOverlapReductionV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
