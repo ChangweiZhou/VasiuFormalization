@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "WeightedMatrixTwoKernelPreimageV2",
+  "source_sha256": "bcb9f5615f71e517b0d72a1fd2b60cf839ca2e83d40c6e2c9f8995baee263d85",
+  "exit_code": 0,
+  "elapsed_seconds": 3.2827011620101985,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/WeightedMatrixTwoKernelPreimageV2.lean"
+  ],
+  "log": "verification/restart3/probes/WeightedMatrixTwoKernelPreimageV2.log"
+}

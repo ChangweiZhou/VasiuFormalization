@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "DrinfeldMatrixPairAddHomV1",
+  "source_sha256": "a0a36408abb2c547fa5dc1845fef8ca33de4f815ac5524eb052c85862c4a181c",
+  "exit_code": 0,
+  "elapsed_seconds": 2.6933479589933995,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/DrinfeldMatrixPairAddHomV1.lean"
+  ],
+  "log": "verification/restart3/probes/DrinfeldMatrixPairAddHomV1.log"
+}

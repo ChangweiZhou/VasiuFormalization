@@ -1,0 +1,29 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoFiniteImageV2.lean:29:90: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵fullMiddleMatrixCoefficientSpan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoFiniteImageV2.lean:29:92: warning: This simp argument is unused:
+  fullMiddleMatrixCoefficientSpan
+
+Hint: Omit it from the simp argument list.
+  simp [H,̵f̵u̵l̵l̵M̵i̵d̵d̵l̵e̵M̵a̵t̵r̵i̵x̵C̵o̵e̵f̵f̵i̵c̵i̵e̵n̵t̵S̵p̵a̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoFiniteImageV2.lean:31:41: warning: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  simp [H̵,̵fullMiddleMatrixCoefficientSpan]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/WeightedMatrixTwoFiniteImageV2.lean:31:43: warning: This simp argument is unused:
+  fullMiddleMatrixCoefficientSpan
+
+Hint: Omit it from the simp argument list.
+  simp [H,̵f̵u̵l̵l̵M̵i̵d̵d̵l̵e̵M̵a̵t̵r̵i̵x̵C̵o̵e̵f̵f̵i̵c̵i̵e̵n̵t̵S̵p̵a̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.fullMiddleMatrixCoefficientSpan_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
