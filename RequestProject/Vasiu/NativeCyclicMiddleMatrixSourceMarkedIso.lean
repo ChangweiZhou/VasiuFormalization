@@ -1,0 +1,77 @@
+import RequestProject.Vasiu.NativeCyclicHigherSourceIsoLabels
+import RequestProject.Vasiu.ClassifierNativeSourceIsoSection
+import RequestProject.Vasiu.NativeCyclicMiddleMatrixNormalizedInput
+
+/-! Actual source-group-isomorphism naturality through the first quotient,
+its arbitrary middle re-marking, and its classifier-native model. -/
+noncomputable section
+open AlgebraicGeometry CategoryTheory NeronModelInfra
+open scoped CategoryTheory.MonObj
+namespace VasiuICM.WeierstrassCubic
+open OriginalMarkedFamily
+variable (R0 : Type) [CommRing R0]
+variable {R : Type} [CommRing R] [IsNoetherianRing R] [Algebra R0 R]
+variable (W V : WeierstrassCurve R) [W.IsElliptic] [V.IsElliptic]
+variable (e d N : ℕ) [NeZero e] [NeZero d] [NeZero N] (he : 2≤e)
+variable (hu : IsUnit ((e*(3*(d*N)):ℕ):R))
+variable (A B : SchemeHomOver (𝟙 (Spec (.of R))) (projectiveCommGroupScheme W).hom)
+variable (A' B' : SchemeHomOver (𝟙 (Spec (.of R))) (projectiveCommGroupScheme V).hom)
+variable (hb : (projectiveCommGroupScheme W).IsDrinfeldBasisOver (e*(3*(d*N))) (𝟙 _) A B)
+variable (hb' : (projectiveCommGroupScheme V).IsDrinfeldBasisOver (e*(3*(d*N))) (𝟙 _) A' B')
+variable (E : Grp.mk (projectiveCommGroupScheme W).overObj ≅ Grp.mk (projectiveCommGroupScheme V).overObj)
+variable (hA : schemeHomOverToOverHom A ≫ E.hom.hom.hom=schemeHomOverToOverHom A')
+variable (hB : schemeHomOverToOverHom B ≫ E.hom.hom.hom=schemeHomOverToOverHom B')
+variable (C : Matrix.GeneralLinearGroup (Fin 2) (ZMod (3*(d*N))))
+local notation "MW" => cyclicMiddleMatrixMarkedSource W e d N he hu A B hb C
+local notation "MV" => cyclicMiddleMatrixMarkedSource V e d N he hu A' B' hb' C
+local notation "UW" => cyclicMiddleMatrixFirst W e d N he hu A B hb C
+local notation "VW" => cyclicMiddleMatrixSecond W e d N he hu A B hb C
+local notation "UV" => cyclicMiddleMatrixFirst V e d N he hu A' B' hb' C
+local notation "VV" => cyclicMiddleMatrixSecond V e d N he hu A' B' hb' C
+def cyclicMiddleMatrixSourceMarkedIso :
+    Grp.mk (AbelianSchemeCore.toCommGroupSchemeOver (OriginalMarkedFamily.family MW)).overObj ≅
+      Grp.mk (AbelianSchemeCore.toCommGroupSchemeOver (OriginalMarkedFamily.family MV)).overObj :=
+  nativeCyclicHigherSourceGroupIso W V e (d*N) he hu A B A' B' hb hb' E hA
+local notation "E1" => cyclicMiddleMatrixSourceMarkedIso W V e d N he hu A B A' B' hb hb' E hA C
+
+theorem cyclicMiddleMatrixSourceMarkedIso_hom_left :
+    (E1).hom.hom.hom.left =
+      (nativeCyclicHigherSourceIso W V e (d*N) he hu A B A' B' hb hb' E hA).hom := rfl
+
+include hA in
+theorem cyclicMiddleMatrixSourceIso_firstQuotient_first :
+    schemeHomOverToOverHom (nativeCyclicHigherMarkedFirst W e (d*N) he hu A B hb) ≫ (E1).hom.hom.hom =
+      schemeHomOverToOverHom (nativeCyclicHigherMarkedFirst V e (d*N) he hu A' B' hb') := by
+  apply Over.OverMorphism.ext
+  change _ ≫ (E1).hom.hom.hom.left = _
+  rw [cyclicMiddleMatrixSourceMarkedIso_hom_left]
+  exact nativeCyclicHigherSourceIso_higher_first W V e (d*N) he hu A B A' B' hb hb' E hA
+
+include hA hB in
+theorem cyclicMiddleMatrixSourceIso_firstQuotient_second :
+    schemeHomOverToOverHom (nativeCyclicHigherMarkedSecond W e (d*N) he hu A B hb) ≫ (E1).hom.hom.hom =
+      schemeHomOverToOverHom (nativeCyclicHigherMarkedSecond V e (d*N) he hu A' B' hb') := by
+  apply Over.OverMorphism.ext
+  change _ ≫ (E1).hom.hom.hom.left = _
+  rw [cyclicMiddleMatrixSourceMarkedIso_hom_left]
+  exact nativeCyclicHigherSourceIso_higher_second W V e (d*N) he hu A B A' B' hb hb' E hA hB
+
+include hA hB in
+theorem cyclicMiddleMatrixSourceIso_middle_first :
+    schemeHomOverToOverHom UW ≫ (E1).hom.hom.hom=schemeHomOverToOverHom UV := by
+  simp only [cyclicMiddleMatrixFirst,CommGroupSchemeOver.matrixFirstSection,
+    CommGroupSchemeOver.toAnthropicRelativeGroupLaw_linComb,MonObj.mul_comp,MonObj.pow_comp,
+    cyclicMiddleMatrixSourceIso_firstQuotient_first W V e d N he hu A B A' B' hb hb' E hA C,
+    cyclicMiddleMatrixSourceIso_firstQuotient_second W V e d N he hu A B A' B' hb hb' E hA hB C]
+
+include hA hB in
+theorem cyclicMiddleMatrixSourceIso_middle_second :
+    schemeHomOverToOverHom VW ≫ (E1).hom.hom.hom=schemeHomOverToOverHom VV := by
+  simp only [cyclicMiddleMatrixSecond,CommGroupSchemeOver.matrixSecondSection,
+    CommGroupSchemeOver.toAnthropicRelativeGroupLaw_linComb,MonObj.mul_comp,MonObj.pow_comp,
+    cyclicMiddleMatrixSourceIso_firstQuotient_first W V e d N he hu A B A' B' hb hb' E hA C,
+    cyclicMiddleMatrixSourceIso_firstQuotient_second W V e d N he hu A B A' B' hb hb' E hA hB C]
+
+end VasiuICM.WeierstrassCubic
+#print axioms VasiuICM.WeierstrassCubic.cyclicMiddleMatrixSourceIso_middle_first
+#print axioms VasiuICM.WeierstrassCubic.cyclicMiddleMatrixSourceIso_middle_second

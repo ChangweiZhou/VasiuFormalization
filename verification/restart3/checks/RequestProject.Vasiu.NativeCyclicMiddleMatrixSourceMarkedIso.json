@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicMiddleMatrixSourceMarkedIso",
+  "module": "RequestProject.Vasiu.NativeCyclicMiddleMatrixSourceMarkedIso",
+  "source_sha256": "d6d43ff3a5c9728aaf324e2bd6d52b19e6de337c85157de5b2919352447ee22c",
+  "exit_code": 0,
+  "elapsed_seconds": 19.056061984039843,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicMiddleMatrixSourceMarkedIso.olean",
+    "RequestProject/Vasiu/NativeCyclicMiddleMatrixSourceMarkedIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicMiddleMatrixSourceMarkedIso.log"
+}
