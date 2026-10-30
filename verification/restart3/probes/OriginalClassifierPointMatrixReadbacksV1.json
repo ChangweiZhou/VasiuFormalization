@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalClassifierPointMatrixReadbacksV1",
+  "source_sha256": "af1dc3009e5717bd80e606874d24f6c0c6b933f0d6abd103d40b22d6eb28c103",
+  "exit_code": 0,
+  "elapsed_seconds": 42.24348471601843,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalClassifierPointMatrixReadbacksV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalClassifierPointMatrixReadbacksV1.log"
+}

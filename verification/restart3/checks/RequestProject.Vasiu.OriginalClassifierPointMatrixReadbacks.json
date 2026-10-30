@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks",
+  "module": "RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks",
+  "source_sha256": "af1dc3009e5717bd80e606874d24f6c0c6b933f0d6abd103d40b22d6eb28c103",
+  "exit_code": 0,
+  "elapsed_seconds": 49.04686837599729,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalClassifierPointMatrixReadbacks.olean",
+    "RequestProject/Vasiu/OriginalClassifierPointMatrixReadbacks.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks.log"
+}
