@@ -1,5 +1,14 @@
 # Current frontier
 
+## Checked scope update: actual cyclic degree multiplication on the original inverse limit (2026-10-30, M1024)
+
+On the SAME original affine inverse limit, the original cyclic outgoing maps now satisfy T_e followed by T_d = T_(e*d) (M1024, commit `357d1bc3f79523dd36aa0147fee048d0ad0ae231`). The corresponding original finite-stage outgoing composition equals the direct product-degree map. The exact chosen-index, transition-normalized finite relation is produced internally before passing to the limit; it is not an extra hypothesis. Coefficient comparisons, full-three and ordered higher marking alignment, and classifier equations are likewise proved through the checked whole-family transport route, with the SAME quotients preserved by proved equalities.
+
+The original Noetherian ground R, degree bounds e,d≥2 and units (e : CoordinateRing R), (d : CoordinateRing R) remain explicit. Neither Noetherianity of the infinite-level base nor linearity over the old CoordinateRing point is assumed. This adds the cyclic degree-multiplication law to the actual cyclic automorphisms and S involution already checked; it does not by itself construct an arbitrary adelic group action.
+
+**Remaining scope:** arbitrary mixed adelic-word independence and the remaining full nonintegral adelic group relations/action, independent generic/source identification, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. No full source, M1 or Target M completion is claimed. Only the specific finite-stage and SAME-limit cyclic degree-multiplication gates above are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: actual cyclic automorphism of the original inverse limit (2026-10-30, M1005)
 
 The original finite-stage four-map outgoing/swap composite now equals the actual ORIGINAL level transition. The twice-degree-raised index specialization produces the required finite T-S relation, instead of retaining it as a hypothesis. On the SAME original affine inverse limit, the original cyclic outgoing morphism T is consequently an actual isomorphism with inverse S followed by T followed by S (M1005, commit `3b8ab462b03da6cc96045316a13e08e101d8a414`). Both inverse laws and the isomorphism over the original arithmetic ground are proved. This uses the already proved SAME-limit S involution, not an action on a replacement carrier.
