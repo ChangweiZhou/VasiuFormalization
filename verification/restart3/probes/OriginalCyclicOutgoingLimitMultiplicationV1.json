@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicOutgoingLimitMultiplicationV1",
+  "source_sha256": "b1f9ca9f2b3ecb4e9bd168c3f7862a3b78e5ca525506c094acbf3d1083c541fe",
+  "exit_code": 0,
+  "elapsed_seconds": 18.320902281993767,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicOutgoingLimitMultiplicationV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicOutgoingLimitMultiplicationV1.log"
+}

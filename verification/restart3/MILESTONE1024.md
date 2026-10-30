@@ -1,0 +1,7 @@
+# M1024 — Actual finite-stage and same-limit cyclic degree multiplication
+
+On the SAME original affine inverse limit, the original cyclic outgoing maps satisfy T_e followed by T_d = T_(e*d). The original finite-stage outgoing composition equals the direct product-degree map; the exact chosen-index transition-normalized relation is produced, then the limit theorem is applied. No finite relation, coefficient comparison or marking-alignment premise remains supplied in the actual endpoint.
+
+The original-stage coefficient group comparison preserves full-three and ordered higher markings and classifiers by the checked whole-family transport route. Original Noetherian ground, degree bounds e,d≥2 and unit degrees in CoordinateRing R remain explicit. No infinite-base Noetherianity or old CoordinateRing-linearity is assumed. This proves cyclic degree multiplication, not arbitrary mixed adelic-word independence, full Γ action, independent generic/source identification, healthy extension or reciprocity.
+
+Exact clean pairs: OriginalCyclicNestedStageCoefficientMarkedV3 22.19/24.60s; HigherV3 43.78/51.72s; ClassifierV2 66.39/48.15s (same prefix); OriginalCyclicNestedFiniteProductV1 38.46/25.48s; OriginalCyclicProductFiniteRelationV1 25.51/20.06s; OriginalCyclicOutgoingLimitMultiplicationV1 18.32/21.56s. Failed direct section-conversion cone and diagnostics excluded. Caps unchanged throughout.

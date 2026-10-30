@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicNestedStageCoefficientClassifierV2",
+  "source_sha256": "efb0182c6acc77e829241061cc1ae31a4ee0fcd68f3341e3b4216785db472e28",
+  "exit_code": 0,
+  "elapsed_seconds": 66.39019609199022,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicNestedStageCoefficientClassifierV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicNestedStageCoefficientClassifierV2.log"
+}
