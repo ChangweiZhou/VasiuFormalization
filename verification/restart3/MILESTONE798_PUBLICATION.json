@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 797,
+  "parent_commit": "ce081bab86e5aa53428deecff10c0175f4228141",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE798.md",
+      "original_sha256": "6e02a6e24677fbe976ffe0a5c28200815386e4846f933dabb035a5ee54cc8d12",
+      "published_sha256": "6e02a6e24677fbe976ffe0a5c28200815386e4846f933dabb035a5ee54cc8d12",
+      "git_blob": "6f1cfdad682cdf6cd3f771e4984ddc9a43dca318"
+    },
+    {
+      "path": "RequestProject/Vasiu/AffineTorsorGraphAlgebra.lean",
+      "original_sha256": "75f4e04e9fda023a3b5b09927c680e1c0497da4a7eae44eafb2c2d88f936bcbc",
+      "published_sha256": "75f4e04e9fda023a3b5b09927c680e1c0497da4a7eae44eafb2c2d88f936bcbc",
+      "git_blob": "c5d3b38c483b23579af2a7ee9bf3c90a981cb9cc"
+    },
+    {
+      "path": "verification/restart3/probes/AffineTorsorGraphAlgebraV4.json",
+      "original_sha256": "7473ec069908f4a831838e0facb2e48f62d542fa047463117b6a2015ab2be238",
+      "published_sha256": "1f20f4047eae95e7e8f4474774c553bf798bc3b4116f6823868f343820bc46fe",
+      "git_blob": "713eaf2e57809545f457818a89d0e02894e3ae04"
+    },
+    {
+      "path": "verification/restart3/probes/AffineTorsorGraphAlgebraV4.log",
+      "original_sha256": "626ecba27ea1475c1fbeb96a732c6818a88e9765c0e34b3f3c469e6fd4d40361",
+      "published_sha256": "626ecba27ea1475c1fbeb96a732c6818a88e9765c0e34b3f3c469e6fd4d40361",
+      "git_blob": "c78cbf995993337b048a74d026df275349bd4a94"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineTorsorGraphAlgebra.json",
+      "original_sha256": "21336ef45c1aaf9247acff9c55451a2d94ebc6a6195626f9834001d5846c9700",
+      "published_sha256": "7b5b99e31ae0d51addfd77e722db3cc5c0677598d9360ef5b5253665d5df5cf1",
+      "git_blob": "4ddbff70d4974ac85f7bce9a912b32862ad2e11f"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AffineTorsorGraphAlgebra.log",
+      "original_sha256": "2110ab121432506592e9a152901f3b72aff0d73696579ae50c3ee25c86959cb5",
+      "published_sha256": "2110ab121432506592e9a152901f3b72aff0d73696579ae50c3ee25c86959cb5",
+      "git_blob": "1060f9137219df1167fd022d0929320936c540d6"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AffineTorsorGraphAlgebra.lean",
+      "candidate": "verification/restart3/probes/AffineTorsorGraphAlgebraV4.lean",
+      "receipt": "verification/restart3/probes/AffineTorsorGraphAlgebraV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
