@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom",
+  "module": "RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom",
+  "source_sha256": "59de37affa0e420b72fcf43253357f191d7d092eae0b7fea3789a927fc0b2606",
+  "exit_code": 0,
+  "elapsed_seconds": 10.900189820997184,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayPrincipalThreeCompatibleKernelHom.olean",
+    "RequestProject/Vasiu/AwayPrincipalThreeCompatibleKernelHom.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom.log"
+}

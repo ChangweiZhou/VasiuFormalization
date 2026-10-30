@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalThreeResidueHomV1",
+  "source_sha256": "b6c8d37b2c976b593299fa2b08a7104620cab50de92e3d7cd200a32123dc3996",
+  "exit_code": 0,
+  "elapsed_seconds": 8.693905052001355,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalThreeResidueHomV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalThreeResidueHomV1.log"
+}

@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 787,
+  "parent_commit": "b7b8bbcb599f20f548b80702bcffbe16af08cf16",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE788.md",
+      "original_sha256": "44ef7f08a8a38d4df391b2985d05be6f7dc49aefde691d1bd32ba6721ac1c4d4",
+      "published_sha256": "44ef7f08a8a38d4df391b2985d05be6f7dc49aefde691d1bd32ba6721ac1c4d4",
+      "git_blob": "327d7592b4cc04bcdbda6446bc88a9ed559e9b3f"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayPrincipalThreeResidueHom.lean",
+      "original_sha256": "b6c8d37b2c976b593299fa2b08a7104620cab50de92e3d7cd200a32123dc3996",
+      "published_sha256": "b6c8d37b2c976b593299fa2b08a7104620cab50de92e3d7cd200a32123dc3996",
+      "git_blob": "e0a92ce48ec92131750bf1e3fcb14c396d2edac8"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeResidueHomV1.json",
+      "original_sha256": "be1c5d38a648e8dbd1fcbde81da084f45b213c3ca66894a013b49ff17b3d5455",
+      "published_sha256": "05a28496d57a559af273d39a958f7f1ed304d51f674140d258497f36d6e241a9",
+      "git_blob": "6a5ea83da8937925cca53db34b1a75fb06966478"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeResidueHomV1.log",
+      "original_sha256": "a700254381de0c8c3e51bc226d69856e35b96c205dc7817e4dcf9b9e1becf68c",
+      "published_sha256": "a700254381de0c8c3e51bc226d69856e35b96c205dc7817e4dcf9b9e1becf68c",
+      "git_blob": "39def3f3d8a8fa78fd1874ac10791753d1b6cfc5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeResidueHom.json",
+      "original_sha256": "6f31cab37e5f7c306aac48744b2d1ed27f0e505914dbcc8beca2961bf55ad820",
+      "published_sha256": "8284c2ee38ffd96d6e49807a72333d1a1472601488e4685da649b3b23e6aab50",
+      "git_blob": "346326fdbe024545ee31cde8b6652f28673e2fcf"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeResidueHom.log",
+      "original_sha256": "a700254381de0c8c3e51bc226d69856e35b96c205dc7817e4dcf9b9e1becf68c",
+      "published_sha256": "a700254381de0c8c3e51bc226d69856e35b96c205dc7817e4dcf9b9e1becf68c",
+      "git_blob": "39def3f3d8a8fa78fd1874ac10791753d1b6cfc5"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayPrincipalThreeCompatibleKernelHom.lean",
+      "original_sha256": "59de37affa0e420b72fcf43253357f191d7d092eae0b7fea3789a927fc0b2606",
+      "published_sha256": "59de37affa0e420b72fcf43253357f191d7d092eae0b7fea3789a927fc0b2606",
+      "git_blob": "65f2a284a3063f20a967ac66950223ff4f8d384e"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeCompatibleKernelHomV4.json",
+      "original_sha256": "918ef1d8e1da097af6fd21fdb096c3403ddae4967d86ca4bf14f7262fdccdb66",
+      "published_sha256": "50b7b3cfc3c484169ff94b92f510230d6dc456f7225e520c1d72cd50b828551f",
+      "git_blob": "6a8792d84f7278e57d7d6d368c31741fcc9e79c5"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeCompatibleKernelHomV4.log",
+      "original_sha256": "f64d8dbe39455dcd3d676ffeffc20e00a7048990b1454609a0a586cb6c689ab1",
+      "published_sha256": "f64d8dbe39455dcd3d676ffeffc20e00a7048990b1454609a0a586cb6c689ab1",
+      "git_blob": "8e2f035396fbef536e410d7661ce23b4ce97afad"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom.json",
+      "original_sha256": "a6ab3fa264a1263c6bebaa8820b9fd6e2844da161892200c63b775e0981ea2ad",
+      "published_sha256": "573d8b4ee8df00c9a06cdaf6573a13914dce15b05ecc176d7772cb233e232934",
+      "git_blob": "b21b22eeaa5c4aadfbbbe0a9d59138b1bcd5a450"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom.log",
+      "original_sha256": "f64d8dbe39455dcd3d676ffeffc20e00a7048990b1454609a0a586cb6c689ab1",
+      "published_sha256": "f64d8dbe39455dcd3d676ffeffc20e00a7048990b1454609a0a586cb6c689ab1",
+      "git_blob": "8e2f035396fbef536e410d7661ce23b4ce97afad"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AwayPrincipalThreeResidueHom.lean",
+      "candidate": "verification/restart3/probes/AwayPrincipalThreeResidueHomV1.lean",
+      "receipt": "verification/restart3/probes/AwayPrincipalThreeResidueHomV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/AwayPrincipalThreeCompatibleKernelHom.lean",
+      "candidate": "verification/restart3/probes/AwayPrincipalThreeCompatibleKernelHomV4.lean",
+      "receipt": "verification/restart3/probes/AwayPrincipalThreeCompatibleKernelHomV4.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
