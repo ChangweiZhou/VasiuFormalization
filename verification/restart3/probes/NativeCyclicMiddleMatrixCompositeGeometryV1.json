@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCyclicMiddleMatrixCompositeGeometryV1",
+  "source_sha256": "249e7cf932f2d9bd081c218e0b986180ad0b8d6fe902ad48ea2f616de1cafbd3",
+  "exit_code": 0,
+  "elapsed_seconds": 17.844277196010808,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCyclicMiddleMatrixCompositeGeometryV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCyclicMiddleMatrixCompositeGeometryV1.log"
+}

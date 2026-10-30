@@ -1,0 +1,9 @@
+'VasiuICM.WeierstrassCubic.cyclicMiddleMatrixSpanComparisonIso_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.cyclicMiddleMatrixSpanComparisonGroupIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.WeierstrassCubic.cyclicMiddleMatrixSpanComparisonGroupIso_hom_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
