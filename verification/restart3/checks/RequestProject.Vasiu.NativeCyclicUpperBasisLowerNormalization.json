@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicUpperBasisLowerNormalization",
+  "module": "RequestProject.Vasiu.NativeCyclicUpperBasisLowerNormalization",
+  "source_sha256": "d4fd22ba6156ba83335243f2da9254e40a3403424c042a63c239873353bd7ccb",
+  "exit_code": 0,
+  "elapsed_seconds": 11.261672399996314,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicUpperBasisLowerNormalization.olean",
+    "RequestProject/Vasiu/NativeCyclicUpperBasisLowerNormalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicUpperBasisLowerNormalization.log"
+}
