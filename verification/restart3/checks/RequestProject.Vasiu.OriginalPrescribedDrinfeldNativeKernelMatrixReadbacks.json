@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeKernelMatrixReadbacks",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeKernelMatrixReadbacks",
+  "source_sha256": "fb06b4744892d022415656d8fa9bfbe33503b3a4d9238f1d4100444ae0951815",
+  "exit_code": 0,
+  "elapsed_seconds": 15.996089138003299,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeKernelMatrixReadbacks.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldNativeKernelMatrixReadbacks.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeKernelMatrixReadbacks.log"
+}
