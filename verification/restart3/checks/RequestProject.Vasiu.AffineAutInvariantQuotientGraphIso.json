@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AffineAutInvariantQuotientGraphIso",
+  "module": "RequestProject.Vasiu.AffineAutInvariantQuotientGraphIso",
+  "source_sha256": "23862f60a942d3a11208ce8cb807fe24ed820e4bdba72a0a681b6fa7fbbe8fde",
+  "exit_code": 0,
+  "elapsed_seconds": 6.249553799978457,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AffineAutInvariantQuotientGraphIso.olean",
+    "RequestProject/Vasiu/AffineAutInvariantQuotientGraphIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AffineAutInvariantQuotientGraphIso.log"
+}

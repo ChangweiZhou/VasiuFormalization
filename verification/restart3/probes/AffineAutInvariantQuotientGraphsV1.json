@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AffineAutInvariantQuotientGraphsV1",
+  "source_sha256": "97d88cedded9d046de2213876316fc4e69c90bf327d28beb440d5aeccee4ec79",
+  "exit_code": 0,
+  "elapsed_seconds": 4.22532759301248,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AffineAutInvariantQuotientGraphsV1.lean"
+  ],
+  "log": "verification/restart3/probes/AffineAutInvariantQuotientGraphsV1.log"
+}
