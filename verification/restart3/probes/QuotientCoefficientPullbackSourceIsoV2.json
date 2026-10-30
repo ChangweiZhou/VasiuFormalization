@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "QuotientCoefficientPullbackSourceIsoV2",
+  "source_sha256": "2976c8a18522f21299c8d82bb4118cb28761b97e0cb096c84e3cdae24275b4af",
+  "exit_code": 0,
+  "elapsed_seconds": 5.32028714302578,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/QuotientCoefficientPullbackSourceIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/QuotientCoefficientPullbackSourceIsoV2.log"
+}
