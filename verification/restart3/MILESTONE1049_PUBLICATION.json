@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 1048,
+  "parent_commit": "375dbad983eabd0dfeab5e0e29ed867e11c93653",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE1049.md",
+      "original_sha256": "571fbceee38d6772e454448abd1c2bfe2191d2ea84193e2d4fec76fe75eb705b",
+      "published_sha256": "571fbceee38d6772e454448abd1c2bfe2191d2ea84193e2d4fec76fe75eb705b",
+      "git_blob": "d1b00123f836ec80ebc8c5f11b1d524f07283ebf"
+    },
+    {
+      "path": "RequestProject/Vasiu/DrinfeldMatrixUnsignedSwap.lean",
+      "original_sha256": "55c8a2ec08838b71fed801aa21eb1551bcbc01326b76fd034cfeb12d34b6177f",
+      "published_sha256": "55c8a2ec08838b71fed801aa21eb1551bcbc01326b76fd034cfeb12d34b6177f",
+      "git_blob": "d3ce4f4aa738a23119b5ad0277f3be78fa070956"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixUnsignedSwapV1.json",
+      "original_sha256": "f9bc505fd0e8222c767c2a46ddcab0698e8344c677555de3cb1e11464c5c8d23",
+      "published_sha256": "f23acc0c774a5880f1ae115bd5d0231bebb8f0ffc8318bb753e12aff9a7a8d76",
+      "git_blob": "48129bc615c8eb4d0fd6b09522724f132d023f7d"
+    },
+    {
+      "path": "verification/restart3/probes/DrinfeldMatrixUnsignedSwapV1.log",
+      "original_sha256": "40badf4a752205ab24c371a8013e707cc3e4994f12dc072201cdc270837c7164",
+      "published_sha256": "40badf4a752205ab24c371a8013e707cc3e4994f12dc072201cdc270837c7164",
+      "git_blob": "125874a3a452d47daeb3f8bf4507eaeab355e554"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixUnsignedSwap.json",
+      "original_sha256": "2c1f8a4b0f86b58aeae30fa86d0e3b07a0262613331e1de609c6d36639386226",
+      "published_sha256": "2cd05e8e856a737296cfd97a1819181a213d013c286e1218f07ac03a310c5bf1",
+      "git_blob": "cb18dc2f6fb5592b758a971123908cf7d7f79870"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.DrinfeldMatrixUnsignedSwap.log",
+      "original_sha256": "665947158afd563530cbf65b2cfc7f0978a41f219a641ea59d7b11da28192e4d",
+      "published_sha256": "665947158afd563530cbf65b2cfc7f0978a41f219a641ea59d7b11da28192e4d",
+      "git_blob": "c905c5646322ff65d745da7f51b874989bb5703d"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalClassifierPointMatrixSwap.lean",
+      "original_sha256": "27c16fd4e898769255656666471b119827e967027ed3eb92f6aca13ea08a16a7",
+      "published_sha256": "27c16fd4e898769255656666471b119827e967027ed3eb92f6aca13ea08a16a7",
+      "git_blob": "f1ebaadfdee65158f836e45db9c9af2b7a522739"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalClassifierPointMatrixSwapV1.json",
+      "original_sha256": "261e6bd4819a5a8cec990abbd38a0a72e1149f872ca38caa4a6de53e1b2fea88",
+      "published_sha256": "068c1c1a83cf906ff85bccf75d101d9da426d71df5894fd47a527000c52e2251",
+      "git_blob": "742aa20bf8665483644fac8fee9196c88109cb3e"
+    },
+    {
+      "path": "verification/restart3/probes/OriginalClassifierPointMatrixSwapV1.log",
+      "original_sha256": "ef38f23cb6f600f83c336f5a9820b96a2cf81bf35f4d5c7b81a207987d61dd97",
+      "published_sha256": "ef38f23cb6f600f83c336f5a9820b96a2cf81bf35f4d5c7b81a207987d61dd97",
+      "git_blob": "04057d8756445050522c808c73c687b97c6bd7d8"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalClassifierPointMatrixSwap.json",
+      "original_sha256": "d7398443b0b693fe1e5a4340f49f559ede1068cbe3972db70ea54d4d23183622",
+      "published_sha256": "90c327218a60e210b82d6a6a5bec41041eee7972323763251b2de2da664fdd7d",
+      "git_blob": "bfdadf44a480aa8bacb6ae2bd65aae206d31d111"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.OriginalClassifierPointMatrixSwap.log",
+      "original_sha256": "ef38f23cb6f600f83c336f5a9820b96a2cf81bf35f4d5c7b81a207987d61dd97",
+      "published_sha256": "ef38f23cb6f600f83c336f5a9820b96a2cf81bf35f4d5c7b81a207987d61dd97",
+      "git_blob": "04057d8756445050522c808c73c687b97c6bd7d8"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/DrinfeldMatrixUnsignedSwap.lean",
+      "candidate": "verification/restart3/probes/DrinfeldMatrixUnsignedSwapV1.lean",
+      "receipt": "verification/restart3/probes/DrinfeldMatrixUnsignedSwapV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/OriginalClassifierPointMatrixSwap.lean",
+      "candidate": "verification/restart3/probes/OriginalClassifierPointMatrixSwapV1.lean",
+      "receipt": "verification/restart3/probes/OriginalClassifierPointMatrixSwapV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
