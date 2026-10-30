@@ -1,0 +1,8 @@
+'VasiuICM.CommGroupSchemeOver.matrixFirstSection_doubleWeighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.CommGroupSchemeOver.matrixSecondSection_doubleWeighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.CommGroupSchemeOver.matrixFirstSection_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.CommGroupSchemeOver.matrixSecondSection_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
