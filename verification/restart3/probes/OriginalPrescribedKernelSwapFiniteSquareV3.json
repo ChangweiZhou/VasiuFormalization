@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedKernelSwapFiniteSquareV3",
+  "source_sha256": "d858aaeb6d68a68f875f9b7092fdfabb3e13d4131af625500d53130db7295f73",
+  "exit_code": 0,
+  "elapsed_seconds": 26.78669625800103,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedKernelSwapFiniteSquareV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedKernelSwapFiniteSquareV3.log"
+}

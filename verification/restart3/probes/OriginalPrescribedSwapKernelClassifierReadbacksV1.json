@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedSwapKernelClassifierReadbacksV1",
+  "source_sha256": "6295e39f767a2c3ac459f618742039d359bbe72f1b7ae1c7337a02df201e76ff",
+  "exit_code": 0,
+  "elapsed_seconds": 39.043498113023816,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedSwapKernelClassifierReadbacksV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedSwapKernelClassifierReadbacksV1.log"
+}
