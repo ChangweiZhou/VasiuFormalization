@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalClassifierPointNativeSectionLiteralV1",
+  "source_sha256": "2d40fb8ee1da95652e07523c49a98a3ef913f8d3a490664b4831a6dbc4749077",
+  "exit_code": 0,
+  "elapsed_seconds": 26.68297951700515,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalClassifierPointNativeSectionLiteralV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalClassifierPointNativeSectionLiteralV1.log"
+}
