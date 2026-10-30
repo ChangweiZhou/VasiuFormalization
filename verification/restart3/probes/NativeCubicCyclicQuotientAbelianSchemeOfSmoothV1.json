@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1",
+  "source_sha256": "7c7544b8997ec28cc23058e31acc7f035e6ee2b5f1bc5a1a80d819c5e06f3cfc",
+  "exit_code": 0,
+  "elapsed_seconds": 20.241158245014958,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1.log"
+}

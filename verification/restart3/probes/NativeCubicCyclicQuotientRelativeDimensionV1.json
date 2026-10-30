@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicQuotientRelativeDimensionV1",
+  "source_sha256": "a52332b8c18bc8039b7861e44af82add2f4895371f350a9df4c72ff2afe3117f",
+  "exit_code": 0,
+  "elapsed_seconds": 9.889162084000418,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicQuotientRelativeDimensionV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicQuotientRelativeDimensionV1.log"
+}

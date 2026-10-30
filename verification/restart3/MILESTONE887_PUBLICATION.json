@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 886,
+  "parent_commit": "83c33b20c81766335e4e892a33496c14bbef2520",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE887.md",
+      "original_sha256": "5cb4149a8fdb23d277c305f17e3a1689bc1da57adbb867e98d2cd38a7e7ea8c0",
+      "published_sha256": "5cb4149a8fdb23d277c305f17e3a1689bc1da57adbb867e98d2cd38a7e7ea8c0",
+      "git_blob": "2b7cd4a7e54a473d24d884c6b43a66cd98dbf09c"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicQuotientRelativeDimension.lean",
+      "original_sha256": "a52332b8c18bc8039b7861e44af82add2f4895371f350a9df4c72ff2afe3117f",
+      "published_sha256": "a52332b8c18bc8039b7861e44af82add2f4895371f350a9df4c72ff2afe3117f",
+      "git_blob": "ec4817e2b9d707cf1ab957823988b974cd9ba19a"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientRelativeDimensionV1.json",
+      "original_sha256": "b2e86b75ec2edd6650f53d0fc560cbe45c892c66d48728c857fa8a86d7a7bd32",
+      "published_sha256": "f85a8941fdbdef6de02bbf9cc0e1308beea3cf486b1193b0666924b1bab77ab6",
+      "git_blob": "903718f2c6f74033d7a9fd05a404a195dc6c9bad"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientRelativeDimensionV1.log",
+      "original_sha256": "800d21914107c6ed4b94d382e69c3e3112118df295bbc9c51636d11fc094a15b",
+      "published_sha256": "800d21914107c6ed4b94d382e69c3e3112118df295bbc9c51636d11fc094a15b",
+      "git_blob": "57238de7cba5b369d1e8270c0a9dec5e07c2bcbd"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientRelativeDimension.json",
+      "original_sha256": "7e171cf86a2affc051b32c491c56fb407cdece44a54132b52202d0ee529a3400",
+      "published_sha256": "6d82d144d8c6fa6a5c1bd558210b88265f30de0a867a761b1c0d49a4837bba97",
+      "git_blob": "2f803a10c4b9a3dfbfb21c1e72fc7aa36c04497a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientRelativeDimension.log",
+      "original_sha256": "800d21914107c6ed4b94d382e69c3e3112118df295bbc9c51636d11fc094a15b",
+      "published_sha256": "800d21914107c6ed4b94d382e69c3e3112118df295bbc9c51636d11fc094a15b",
+      "git_blob": "57238de7cba5b369d1e8270c0a9dec5e07c2bcbd"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCubicCyclicQuotientAbelianSchemeOfSmooth.lean",
+      "original_sha256": "7c7544b8997ec28cc23058e31acc7f035e6ee2b5f1bc5a1a80d819c5e06f3cfc",
+      "published_sha256": "7c7544b8997ec28cc23058e31acc7f035e6ee2b5f1bc5a1a80d819c5e06f3cfc",
+      "git_blob": "293e3486fcdb93b1f6b61cb55fc3eda3e159c843"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1.json",
+      "original_sha256": "ca86865174c500964cc2f54d3699fac63474581ab177966846beb0870b51cb6e",
+      "published_sha256": "98cf8f212e91916a9ae2635d12f57dadd11f69dbe664a376e9b68d26360e9c4e",
+      "git_blob": "859aa90c98340d295ddeb3131e79e2d93193a4ae"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1.log",
+      "original_sha256": "641a2d848aca9de692f264bfa9d9d9d2663a1fd0f3878637f90f42840ab415fb",
+      "published_sha256": "641a2d848aca9de692f264bfa9d9d9d2663a1fd0f3878637f90f42840ab415fb",
+      "git_blob": "1ef2661a872911c20548de73ff66717fb3b79dfb"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientAbelianSchemeOfSmooth.json",
+      "original_sha256": "1d67a1fcbc8f6565d22d12ffe3f6e9feceb3a19cb3fc7aea97d1f67f078b2066",
+      "published_sha256": "6c85444eaf674574301b8e1b0c708cfa71964d8ce434c2171a8212505279888c",
+      "git_blob": "b6a9960f7b720e45732fbac81326f06636de5e70"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicQuotientAbelianSchemeOfSmooth.log",
+      "original_sha256": "641a2d848aca9de692f264bfa9d9d9d2663a1fd0f3878637f90f42840ab415fb",
+      "published_sha256": "641a2d848aca9de692f264bfa9d9d9d2663a1fd0f3878637f90f42840ab415fb",
+      "git_blob": "1ef2661a872911c20548de73ff66717fb3b79dfb"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicQuotientRelativeDimension.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicQuotientRelativeDimensionV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicQuotientRelativeDimensionV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCubicCyclicQuotientAbelianSchemeOfSmooth.lean",
+      "candidate": "verification/restart3/probes/NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1.lean",
+      "receipt": "verification/restart3/probes/NativeCubicCyclicQuotientAbelianSchemeOfSmoothV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
