@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralMatrixResidueV1",
+  "source_sha256": "bffd1e7b0c4c76b6c975e88ea71460fed101226b56b7b460d400918876ae25f2",
+  "exit_code": 0,
+  "elapsed_seconds": 9.23635247797938,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralMatrixResidueV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralMatrixResidueV1.log"
+}
