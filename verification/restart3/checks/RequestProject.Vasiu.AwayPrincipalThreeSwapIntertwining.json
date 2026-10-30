@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayPrincipalThreeSwapIntertwining",
+  "module": "RequestProject.Vasiu.AwayPrincipalThreeSwapIntertwining",
+  "source_sha256": "fa59b76ee9d913b9405fe949f3b78aef6118361b74fd0a48a25ad5cc1efebc55",
+  "exit_code": 0,
+  "elapsed_seconds": 35.44966198899783,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayPrincipalThreeSwapIntertwining.olean",
+    "RequestProject/Vasiu/AwayPrincipalThreeSwapIntertwining.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeSwapIntertwining.log"
+}

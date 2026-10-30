@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalSwapLimitIntertwining",
+  "module": "RequestProject.Vasiu.OriginalSwapLimitIntertwining",
+  "source_sha256": "6a6f8b5f4d45c74bec18415ada7c38699f5b156606b56970b2066171ad872182",
+  "exit_code": 0,
+  "elapsed_seconds": 18.921047615993302,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalSwapLimitIntertwining.olean",
+    "RequestProject/Vasiu/OriginalSwapLimitIntertwining.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalSwapLimitIntertwining.log"
+}
