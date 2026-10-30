@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicCyclicOverlapRestrictionV1",
+  "source_sha256": "ec58bdb94336a1a7ed1858e365d89eb9c3a641eb7d003b9ea1d6d8b31760d6c3",
+  "exit_code": 0,
+  "elapsed_seconds": 22.122214360017097,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicCyclicOverlapRestrictionV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicCyclicOverlapRestrictionV1.log"
+}

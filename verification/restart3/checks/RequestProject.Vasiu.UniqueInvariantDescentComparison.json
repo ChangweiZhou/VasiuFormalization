@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.UniqueInvariantDescentComparison",
+  "module": "RequestProject.Vasiu.UniqueInvariantDescentComparison",
+  "source_sha256": "a6fd8a39d1bbbccd9d0bc9c95e0a43e0346f7690c389335ec1460bd3fd17d7ee",
+  "exit_code": 0,
+  "elapsed_seconds": 1.5200717659899965,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/UniqueInvariantDescentComparison.olean",
+    "RequestProject/Vasiu/UniqueInvariantDescentComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.UniqueInvariantDescentComparison.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "UniqueInvariantDescentComparisonV2",
+  "source_sha256": "a6fd8a39d1bbbccd9d0bc9c95e0a43e0346f7690c389335ec1460bd3fd17d7ee",
+  "exit_code": 0,
+  "elapsed_seconds": 2.415011806995608,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/UniqueInvariantDescentComparisonV2.lean"
+  ],
+  "log": "verification/restart3/probes/UniqueInvariantDescentComparisonV2.log"
+}
