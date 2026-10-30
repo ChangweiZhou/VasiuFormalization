@@ -1,0 +1,88 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 793,
+  "parent_commit": "8435d7ffeabcbb081b3b353a3944b12cbe8880ea",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE794.md",
+      "original_sha256": "f291fc4346609f64fb535da4c2dfa6a9ab53737df64760f031b7cdc4b29c24da",
+      "published_sha256": "f291fc4346609f64fb535da4c2dfa6a9ab53737df64760f031b7cdc4b29c24da",
+      "git_blob": "3710aeb121d9a894d03d21edf2099c5496469535"
+    },
+    {
+      "path": "RequestProject/Vasiu/TensorInvariantActionEqualizer.lean",
+      "original_sha256": "6d27e3f1c5f0d435773661f2be93f6019b8eb63b5b66146d45896c539cf2f7e0",
+      "published_sha256": "6d27e3f1c5f0d435773661f2be93f6019b8eb63b5b66146d45896c539cf2f7e0",
+      "git_blob": "aeb270e6b0a76cc17cd6b6864a3646388b3fd1dd"
+    },
+    {
+      "path": "verification/restart3/probes/TensorInvariantActionEqualizerV1.json",
+      "original_sha256": "8a920ee05c312b3e9566ab8db21607f436a35cc5109f1cd4fa8fe3e664505e82",
+      "published_sha256": "7cc0ff27c972b160d65c199dcc43a4bf4997c5f5479fbd7392d49ad6a3374a83",
+      "git_blob": "de49217b6e42e64c052b69ec8de9bddca0e318b6"
+    },
+    {
+      "path": "verification/restart3/probes/TensorInvariantActionEqualizerV1.log",
+      "original_sha256": "6c58c9d2543793786f09640b3282159bc128cae2709e7c4a0567076638159a5d",
+      "published_sha256": "6c58c9d2543793786f09640b3282159bc128cae2709e7c4a0567076638159a5d",
+      "git_blob": "48bf43f44d886219e097f611f9667aaa7db7f397"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorInvariantActionEqualizer.json",
+      "original_sha256": "69a78f5135ccfb73dec6d6d97c554c9de34ad137e0a3fd23b8d08066113ba70d",
+      "published_sha256": "6142bc63c6fdc34c15c926ef3284f7d8cec486af24f099cf07425238e3705027",
+      "git_blob": "d98a67c71d7f0c1a4e9635a61cf297b8e400be3a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.TensorInvariantActionEqualizer.log",
+      "original_sha256": "a184d43535f684ac3a9c215fe45e41282a9a9dc6d7b8b87c9bfc52f5114c56cf",
+      "published_sha256": "a184d43535f684ac3a9c215fe45e41282a9a9dc6d7b8b87c9bfc52f5114c56cf",
+      "git_blob": "86739c112bcf5f04d9eac456da2220d2515f89ee"
+    },
+    {
+      "path": "RequestProject/Vasiu/FlatTensorInvariantAlgebra.lean",
+      "original_sha256": "1bf1cbce1d45dc324c2d66d8bbcd2b10064a3a0852d0024fb2ed141817cb0785",
+      "published_sha256": "1bf1cbce1d45dc324c2d66d8bbcd2b10064a3a0852d0024fb2ed141817cb0785",
+      "git_blob": "c75504c735689c0079bc0781063d1fe1a9431c9c"
+    },
+    {
+      "path": "verification/restart3/probes/FlatTensorInvariantAlgebraV2.json",
+      "original_sha256": "6c67dc0ecd1d0394bc89dc19f3e7e25b46651c0a6275590edb1957feb1ae10c3",
+      "published_sha256": "11e7351f44e8d6031395b259529d7a72d48a07aa90087cb3d08bbb9adb8b86ea",
+      "git_blob": "dd763151061bfb42572ae0cf917747b79399153d"
+    },
+    {
+      "path": "verification/restart3/probes/FlatTensorInvariantAlgebraV2.log",
+      "original_sha256": "1bf3e84c925f65e171352d99772f48abeabf4c346a69684b5528fb2c339b495c",
+      "published_sha256": "1bf3e84c925f65e171352d99772f48abeabf4c346a69684b5528fb2c339b495c",
+      "git_blob": "e6dde63fe7209ac7d307a7e003fd2ae905807ff2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FlatTensorInvariantAlgebra.json",
+      "original_sha256": "ed373bfacca26a5d8983aba555cc12e678999310da872ba16a7d9fda87da99dd",
+      "published_sha256": "6fb215a5aff8de99c1e1a90fd50c53f9bbe16659441e5d1453b8e0c71dd378b3",
+      "git_blob": "e387fbd6732f3949f96a37cc2a84e5d7fdcd9249"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.FlatTensorInvariantAlgebra.log",
+      "original_sha256": "1bf3e84c925f65e171352d99772f48abeabf4c346a69684b5528fb2c339b495c",
+      "published_sha256": "1bf3e84c925f65e171352d99772f48abeabf4c346a69684b5528fb2c339b495c",
+      "git_blob": "e6dde63fe7209ac7d307a7e003fd2ae905807ff2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/TensorInvariantActionEqualizer.lean",
+      "candidate": "verification/restart3/probes/TensorInvariantActionEqualizerV1.lean",
+      "receipt": "verification/restart3/probes/TensorInvariantActionEqualizerV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/FlatTensorInvariantAlgebra.lean",
+      "candidate": "verification/restart3/probes/FlatTensorInvariantAlgebraV2.lean",
+      "receipt": "verification/restart3/probes/FlatTensorInvariantAlgebraV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "TensorInvariantActionEqualizerV1",
+  "source_sha256": "6d27e3f1c5f0d435773661f2be93f6019b8eb63b5b66146d45896c539cf2f7e0",
+  "exit_code": 0,
+  "elapsed_seconds": 12.292164061014773,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/TensorInvariantActionEqualizerV1.lean"
+  ],
+  "log": "verification/restart3/probes/TensorInvariantActionEqualizerV1.log"
+}
