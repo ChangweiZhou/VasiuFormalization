@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalMarkedClassifierNativeSectionHom",
+  "module": "RequestProject.Vasiu.OriginalMarkedClassifierNativeSectionHom",
+  "source_sha256": "314367b40b052530666f6d060bc9b4a12cd1104d2dd2fb1208ef7f2fb5fa0b9b",
+  "exit_code": 0,
+  "elapsed_seconds": 17.33412125997711,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalMarkedClassifierNativeSectionHom.olean",
+    "RequestProject/Vasiu/OriginalMarkedClassifierNativeSectionHom.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalMarkedClassifierNativeSectionHom.log"
+}

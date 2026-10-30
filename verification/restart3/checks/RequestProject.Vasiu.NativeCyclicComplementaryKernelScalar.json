@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCyclicComplementaryKernelScalar",
+  "module": "RequestProject.Vasiu.NativeCyclicComplementaryKernelScalar",
+  "source_sha256": "6ae84624fe6bc1a939801151601be4537bd5fa0a97d7a1884b3348d594801884",
+  "exit_code": 0,
+  "elapsed_seconds": 19.50570414599497,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCyclicComplementaryKernelScalar.olean",
+    "RequestProject/Vasiu/NativeCyclicComplementaryKernelScalar.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryKernelScalar.log"
+}
