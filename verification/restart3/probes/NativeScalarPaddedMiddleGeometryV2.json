@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeScalarPaddedMiddleGeometryV2",
+  "source_sha256": "96b85e07ebf1498923f5ba28834ae77e4705bbe3852f97b487f065d6be993dcb",
+  "exit_code": 0,
+  "elapsed_seconds": 53.25876633904409,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeScalarPaddedMiddleGeometryV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeScalarPaddedMiddleGeometryV2.log"
+}

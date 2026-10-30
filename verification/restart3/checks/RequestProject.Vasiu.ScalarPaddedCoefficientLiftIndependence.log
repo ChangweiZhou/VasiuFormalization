@@ -1,0 +1,12 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/ScalarPaddedCoefficientLiftIndependence.lean:16:41: warning: This simp argument is unused:
+  scalarPaddedCoefficientSpan
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵s̵c̵a̵l̵a̵r̵P̵a̵d̵d̵e̵d̵C̵o̵e̵f̵f̵i̵c̵i̵e̵n̵t̵S̵p̵a̵n̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/ScalarPaddedCoefficientLiftIndependence.lean:19:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'VasiuICM.scalarPaddedCoefficientSpan_lift_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.scalarPaddedCoefficientSpan_full_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
