@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.SaturatedOpenQuotientRestriction",
+  "module": "RequestProject.Vasiu.SaturatedOpenQuotientRestriction",
+  "source_sha256": "2e448acccceb213e5308f0d5e028af8cf28f8773e9cccf8509f0bf9d0e51e78f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.352584310021484,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/SaturatedOpenQuotientRestriction.olean",
+    "RequestProject/Vasiu/SaturatedOpenQuotientRestriction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.SaturatedOpenQuotientRestriction.log"
+}

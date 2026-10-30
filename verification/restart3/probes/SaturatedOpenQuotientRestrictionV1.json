@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SaturatedOpenQuotientRestrictionV1",
+  "source_sha256": "2e448acccceb213e5308f0d5e028af8cf28f8773e9cccf8509f0bf9d0e51e78f",
+  "exit_code": 0,
+  "elapsed_seconds": 7.725690264982404,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SaturatedOpenQuotientRestrictionV1.lean"
+  ],
+  "log": "verification/restart3/probes/SaturatedOpenQuotientRestrictionV1.log"
+}

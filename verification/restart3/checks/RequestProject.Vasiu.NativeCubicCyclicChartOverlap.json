@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicCyclicChartOverlap",
+  "module": "RequestProject.Vasiu.NativeCubicCyclicChartOverlap",
+  "source_sha256": "406d6c857dfd2884951da32467de9f27f85212634d3adb6951c872a9b14a3b33",
+  "exit_code": 0,
+  "elapsed_seconds": 12.379518268979155,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicCyclicChartOverlap.olean",
+    "RequestProject/Vasiu/NativeCubicCyclicChartOverlap.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicCyclicChartOverlap.log"
+}
