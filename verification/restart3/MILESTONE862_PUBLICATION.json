@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 861,
+  "parent_commit": "a4b870508f43840c6a0c353fcbe6040ed5f8539c",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE862.md",
+      "original_sha256": "32c53fb8a5aeac2e0c69700a7df692b86280812983d190261d41f2df8b518612",
+      "published_sha256": "32c53fb8a5aeac2e0c69700a7df692b86280812983d190261d41f2df8b518612",
+      "git_blob": "f3274b2ccc3a0b24e39aafde8bb6b8d8f965de64"
+    },
+    {
+      "path": "RequestProject/Vasiu/SquareZeroTestCotangentCoefficient.lean",
+      "original_sha256": "0336adbc273871f567bd32e709ab6b9d95c1859eb305cfaa3f45d7c6b36a9d3c",
+      "published_sha256": "0336adbc273871f567bd32e709ab6b9d95c1859eb305cfaa3f45d7c6b36a9d3c",
+      "git_blob": "1822303b13f7cea2406f1086ee935a7ee98f2a7a"
+    },
+    {
+      "path": "verification/restart3/probes/SquareZeroTestCotangentCoefficientV2.json",
+      "original_sha256": "d28d398e9d7aa5a6a1b3b17c67e1235a100d1b3b8c87f910442e08c98dcd83e8",
+      "published_sha256": "568c2fff25d7b638321a38702ac08883375bfb5274f2c6396aaf1dcee84d228c",
+      "git_blob": "24d9e0d122830d9c479649e85ac2a9a0b49fc946"
+    },
+    {
+      "path": "verification/restart3/probes/SquareZeroTestCotangentCoefficientV2.log",
+      "original_sha256": "aa2544684cb92e6c8647a1f5959b196f97972cd54b1b43ab78230bf3dc9ac98a",
+      "published_sha256": "aa2544684cb92e6c8647a1f5959b196f97972cd54b1b43ab78230bf3dc9ac98a",
+      "git_blob": "7ff10d947e27124720cdb5058d3a7dc5bc3d82cc"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SquareZeroTestCotangentCoefficient.json",
+      "original_sha256": "dc57cdaf564a8aa78c7824063049c27e66746f817beea3fc6c0e3e846539fc34",
+      "published_sha256": "5b7fdb86a574a1f9606bcacbfb02adf0ab460d1a2bf1dd432c6915c1dc52a0ad",
+      "git_blob": "206b6704947e61495a377d179edc31c0bc986b70"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.SquareZeroTestCotangentCoefficient.log",
+      "original_sha256": "aa2544684cb92e6c8647a1f5959b196f97972cd54b1b43ab78230bf3dc9ac98a",
+      "published_sha256": "aa2544684cb92e6c8647a1f5959b196f97972cd54b1b43ab78230bf3dc9ac98a",
+      "git_blob": "7ff10d947e27124720cdb5058d3a7dc5bc3d82cc"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/SquareZeroTestCotangentCoefficient.lean",
+      "candidate": "verification/restart3/probes/SquareZeroTestCotangentCoefficientV2.lean",
+      "receipt": "verification/restart3/probes/SquareZeroTestCotangentCoefficientV2.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}

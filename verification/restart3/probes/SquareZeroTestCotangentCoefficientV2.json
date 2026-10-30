@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "SquareZeroTestCotangentCoefficientV2",
+  "source_sha256": "0336adbc273871f567bd32e709ab6b9d95c1859eb305cfaa3f45d7c6b36a9d3c",
+  "exit_code": 0,
+  "elapsed_seconds": 4.5585441069852095,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/SquareZeroTestCotangentCoefficientV2.lean"
+  ],
+  "log": "verification/restart3/probes/SquareZeroTestCotangentCoefficientV2.log"
+}
