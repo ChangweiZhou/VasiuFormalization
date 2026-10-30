@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrincipalThreeNormalizedIndexResiduesV1",
+  "source_sha256": "712e3578153b691dbceefc405cc3285779761abf0a1596cbbab595c729633ede",
+  "exit_code": 0,
+  "elapsed_seconds": 13.02964946301654,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrincipalThreeNormalizedIndexResiduesV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrincipalThreeNormalizedIndexResiduesV1.log"
+}
