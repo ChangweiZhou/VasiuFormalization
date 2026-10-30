@@ -1,0 +1,3 @@
+# M989 — Reviewed S involution and complementary comparison status
+
+Documentation only: additive checked status for M985 actual same-limit S involution and M982–988 actual complementary finite-family scheme/group/marking comparison. Composite projection followed by comparison equals [d]; original complementary Noetherian/unit/upper-basis/index hypotheses retained. Finite T-S identification/square, cyclic T inverse, full adelic action, independent source, healthy extension and reciprocity remain open. All historical bytes preserved; no mathematical source edits. Exact main review approved before freeze.

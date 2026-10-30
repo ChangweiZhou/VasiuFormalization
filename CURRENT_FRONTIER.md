@@ -1,5 +1,16 @@
 # Current frontier
 
+## Checked scope update: actual S involution and marked complementary quotient comparison (2026-10-30, M982–M988)
+
+The exchanged-marking map S is now an actual involutive isomorphism of the SAME original inverse limit (M985, commit `3db4acb443ef94df024dc7d46884582281bda0cc`). The finite-stage coefficient and both generator equations after the two classifier changes are proved, yielding S²=id through the original limit projections. Its inverse is literally S. Only the original commutative-ring hypothesis is retained: no Noetherianity, alternate carrier, rational-only action, old CoordinateRing linearity or supplied inverse is introduced. This closes the S-involution gate, not invertibility of the cyclic outgoing map T or a full adelic action.
+
+The SAME normalized complementary double cyclic quotient is genuinely isomorphic to the ORIGINAL curve, and the composite projection followed by this comparison is literal multiplication [d] (M982, commit `dfb6991ba9d1cd108a48a73a94be8f16912a71d9`). Both factors and inverse laws are constructed by actual descent, not supplied. This same comparison is a native group isomorphism with structural and origin compatibility derived (M983, commit `07fe45baf3b7aad95fbd6e9fb022f645799c8c6f`). The original Noetherian coefficient, unit, full-upper-basis and index hypotheses remain; this finite-family construction does not assert Noetherianity of the limit ring.
+
+The produced higher sections map under that SAME comparison to literal [d*d]A and [d*d]B (M987, commit `e8f7092d1b9ce9dd3df31f7e0e6290c4b4eac9a1`). The final ordered full-three markings consequently map to [N]([d*d]A) and [N]([d*d]B) on the ORIGINAL curve (M988, commit `f3de3ffbfc253ca5c705b1942552e0852d1b1e8d`). Higher bases, lowering laws and marking alignment are produced, not extra assumptions. These are finite-family group/marking readbacks, not yet the original outgoing/S coefficient-stage identification.
+
+**Remaining scope:** the actual finite T-S square and its coefficient-stage identification, the SAME-limit cyclic T inverse, full nonintegral adelic composition/action laws, independent generic/source identifications, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. No full source, M1 or Target M completion is claimed. Only the specific S-involution and complementary finite-family group/marking gates above are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: actual cyclic outgoing map on the original inverse limit (2026-10-30, M954–M956)
 
 The chosen original finite-stage cyclic outgoing maps now commute with the ORIGINAL source and target level transitions (M954, commit `7f09c17a7888b335ead1fdd08389eb43f239641b`). Both higher generators are transported with the actual index ratio. The curve, native quotient group, full-three marking, higher labels, new coefficient classifier and point-specification comparisons are produced internally, not supplied as alignment or comparison hypotheses. This supersedes the finite-stage varying-source coherence gap stated in the M935 update, and only that gap.
