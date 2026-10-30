@@ -1,5 +1,16 @@
 # Current frontier
 
+## Checked scope update: whole represented integral action and exact restrictions (2026-10-30, M1074–M1075)
+
+The EXISTING whole represented integral GL2 subgroup now acts through native automorphisms over the ORIGINAL arithmetic ground on the SAME original inverse limit (M1074, commit `a02cac76d3c4f5eae5b4c4a1af6405a6f681e944`). Actual arbitrary-matrix finite-stage identity and multiplication, inverse-residue arithmetic and literal limit-projection extensionality produce the identity and contravariant multiplication laws. The native AutOver construction uses these proved laws and the proved ground square, not a supplied action or compatibility premise. Its projection readbacks are the constructed original-stage matrix maps; no replacement carrier or scalar structure is used.
+
+This whole-integral action restricts EXACTLY to the previously constructed principal-three K3 action, and the actual represented unsigned swap J acts by the previously constructed S map (M1075, commit `de7459d30bda802a76e3ebd1e2f40b0c857a03e8`). The finite-stage equalities and literal limit projections are produced, not assumed. These comparisons concern the SAME underlying scheme morphisms over the original ground; they do not silently identify the earlier coordinate-linear automorphism type with the new ground-linear type.
+
+This closes the K3-to-whole-represented-integral-action gap recorded in M1065 and the exact K3/J restriction gates. It neither asserts linearity over the OLD CoordinateRing point nor assigns Noetherianity or smoothness to the infinite-level base. The earlier explicit hypotheses for cyclic degree maps and restricted D intertwining remain unchanged.
+
+**Remaining scope:** full nonintegral adelic word independence/composition/action, independent generic/source identification, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. No full adelic action, full source, M1 or Target M completion is claimed. Only the specific whole-integral action and exact restriction gates above are superseded; all historical text below is preserved verbatim.
+
+
 ## Checked scope update: degree-group image and restricted S/D relations (2026-10-30, M1032–M1057)
 
 **Publication state:** the checked backlog is now published and verified after renewed exact-destination approval. The SAME-limit S relation is verified at M1056 (`f10bcafdf49db393c39139d7ed97dc386c97b738`), and the restricted D relation at M1057 (`541443d1d84d17d8ccbe17a31c092dc50d6ffe36`). Earlier milestone notes recording cache-only status remain preserved as historical records; this paragraph records their subsequent publication.
