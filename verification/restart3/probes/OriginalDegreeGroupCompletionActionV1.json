@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalDegreeGroupCompletionActionV1",
+  "source_sha256": "40d2e78f071c107084b77cb052d6306877bb52e9978c7ea813385dc6813d37b3",
+  "exit_code": 0,
+  "elapsed_seconds": 60.08833370701177,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalDegreeGroupCompletionActionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalDegreeGroupCompletionActionV1.log"
+}
