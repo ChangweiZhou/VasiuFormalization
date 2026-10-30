@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCompatibleLocalMatrixReconstructionV1",
+  "source_sha256": "b42984f25bbba2ed8509c0c9e79f918ad4ab95bed30067570202e9e96821d899",
+  "exit_code": 0,
+  "elapsed_seconds": 6.963874118984677,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCompatibleLocalMatrixReconstructionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCompatibleLocalMatrixReconstructionV1.log"
+}

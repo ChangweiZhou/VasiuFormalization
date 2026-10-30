@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCompatibleCommonResidueV1",
+  "source_sha256": "80f7f0d9e8f5580b6f598700bbbccdb5dbcd367e70a3702341946ebc33a160f5",
+  "exit_code": 0,
+  "elapsed_seconds": 5.140801069006557,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCompatibleCommonResidueV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCompatibleCommonResidueV1.log"
+}

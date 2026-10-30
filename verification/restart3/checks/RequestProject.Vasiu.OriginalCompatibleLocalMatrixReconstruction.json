@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCompatibleLocalMatrixReconstruction",
+  "module": "RequestProject.Vasiu.OriginalCompatibleLocalMatrixReconstruction",
+  "source_sha256": "b42984f25bbba2ed8509c0c9e79f918ad4ab95bed30067570202e9e96821d899",
+  "exit_code": 0,
+  "elapsed_seconds": 18.43242874898715,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCompatibleLocalMatrixReconstruction.olean",
+    "RequestProject/Vasiu/OriginalCompatibleLocalMatrixReconstruction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCompatibleLocalMatrixReconstruction.log"
+}
