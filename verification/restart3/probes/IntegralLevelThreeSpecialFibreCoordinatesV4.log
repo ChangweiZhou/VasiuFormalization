@@ -1,0 +1,15 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralLevelThreeSpecialFibreCoordinatesV4.lean:20:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/IntegralLevelThreeSpecialFibreCoordinatesV4.lean:28:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'VasiuICM.StandardModularIntegralLevelThree.specialFibre_coordinate_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularIntegralLevelThree.specialFibre_coordinate_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularIntegralLevelThree.exists_specialFibre_coordinate_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

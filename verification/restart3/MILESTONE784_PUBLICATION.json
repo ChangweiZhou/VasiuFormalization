@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 783,
+  "parent_commit": "23880e63ca7ac28943260bbc65e460ee4a57cd4d",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE784.md",
+      "original_sha256": "30d2df07c85a71b9854bd49a03e052a157164b58ed7528d020b8b959331861ff",
+      "published_sha256": "30d2df07c85a71b9854bd49a03e052a157164b58ed7528d020b8b959331861ff",
+      "git_blob": "5fdeefc59899056ca29fe4f3c1c090c8fa98f3db"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntegralLevelThreeSpecialFibreCoordinates.lean",
+      "original_sha256": "445345b508d1d9ad3f4e98118db86f942d4bf6446da50337c9980f77d249ed85",
+      "published_sha256": "445345b508d1d9ad3f4e98118db86f942d4bf6446da50337c9980f77d249ed85",
+      "git_blob": "99e619e840d07d681f743f07d8098855fe5cf622"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralLevelThreeSpecialFibreCoordinatesV4.json",
+      "original_sha256": "0c1e4df278f4d5d08cbfcfcb4992325599dfc126da5c32cd73b4be8a65144db5",
+      "published_sha256": "c9ab40a17e7872325e5c30145a8c38eacf2788f986266d1e8731a5d8dbb60eaf",
+      "git_blob": "d34744953ba323ddb50352d59e6252050a685c7c"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralLevelThreeSpecialFibreCoordinatesV4.log",
+      "original_sha256": "ca78d416af4d53ef58f75a7285522fbeedf07dc695e80caa3ff321f325dc6b52",
+      "published_sha256": "ca78d416af4d53ef58f75a7285522fbeedf07dc695e80caa3ff321f325dc6b52",
+      "git_blob": "ebc8250f72ac6f7bd3936b8a3f60e1fd112df983"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralLevelThreeSpecialFibreCoordinates.json",
+      "original_sha256": "62329f71e83c0ce3fc5ec1adda373af31adbddf6e4700be4047c5c06a221bd39",
+      "published_sha256": "f6bdad7c9402a707eb6131821acc54d9ea7af23aa503bff08620548a2ffd12ee",
+      "git_blob": "82bd48e85f67f7db1b5b58e0aff644d84c1f9b58"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralLevelThreeSpecialFibreCoordinates.log",
+      "original_sha256": "78a6a11c06b919081d3f548c7c7a69bb9073410885909af48bc4819e7be97303",
+      "published_sha256": "78a6a11c06b919081d3f548c7c7a69bb9073410885909af48bc4819e7be97303",
+      "git_blob": "d65196ead111e8331fcd624128a7fec020268c32"
+    },
+    {
+      "path": "RequestProject/Vasiu/IntegralLevelThreeGeometricEvaluation.lean",
+      "original_sha256": "e2add0ca4f6fe9e189a034e30f8663689446717022dcf72b2fe1b69b5104a1d3",
+      "published_sha256": "e2add0ca4f6fe9e189a034e30f8663689446717022dcf72b2fe1b69b5104a1d3",
+      "git_blob": "730543ae2fee6c212d490ae5b67cbf8dc8294e50"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralLevelThreeGeometricEvaluationV2.json",
+      "original_sha256": "f302cd520c7c62be3c5c87bf281a70866e4809922de646765d2236bec95fe933",
+      "published_sha256": "abea4ca7531040d9b567593f9f5f77aa7ac4921f05f27e2f448163610c9c137f",
+      "git_blob": "5e8863e8c1c8f7ec6e7bf1735bac3b5710441c4d"
+    },
+    {
+      "path": "verification/restart3/probes/IntegralLevelThreeGeometricEvaluationV2.log",
+      "original_sha256": "d47867e5f7f7a7cc542e4c9a8c0485a38f8fe3b0621176c961a94e3998e55bb2",
+      "published_sha256": "d47867e5f7f7a7cc542e4c9a8c0485a38f8fe3b0621176c961a94e3998e55bb2",
+      "git_blob": "8e66fa59f594c56482f9f3b442f2488512c8027a"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralLevelThreeGeometricEvaluation.json",
+      "original_sha256": "bc2491ccda20ef6533d17f48a55b7953eb55caae8e8b5bf2b9e9e32b738859d2",
+      "published_sha256": "a1ac308aedf2a149ed6ef731ed7d704311e782512a3e94e247f26dbb2d52f280",
+      "git_blob": "86178d8ece2543ec2b4f4ff8b1ebac7c4041f8a5"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.IntegralLevelThreeGeometricEvaluation.log",
+      "original_sha256": "d47867e5f7f7a7cc542e4c9a8c0485a38f8fe3b0621176c961a94e3998e55bb2",
+      "published_sha256": "d47867e5f7f7a7cc542e4c9a8c0485a38f8fe3b0621176c961a94e3998e55bb2",
+      "git_blob": "8e66fa59f594c56482f9f3b442f2488512c8027a"
+    },
+    {
+      "path": "RequestProject/Vasiu/ModularCoordinateUnitIndexConverse.lean",
+      "original_sha256": "9b2025d334d38d75f3264f4f8ecf7df49dbdfbb3487c3626c5fad2bc5befe7e1",
+      "published_sha256": "9b2025d334d38d75f3264f4f8ecf7df49dbdfbb3487c3626c5fad2bc5befe7e1",
+      "git_blob": "96b19fa5f47047c8d1a41f6b9818c7752b30bb7d"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCoordinateUnitIndexConverseV1.json",
+      "original_sha256": "9359d00bcf6090f3e695c6a944d6056601577ac6a44cb5a3068aea5d74ed2ea5",
+      "published_sha256": "2ce2a98166d17bc9c0a7ae7b178c05f85aca40267e3240d7038a8ce46cd055fa",
+      "git_blob": "c7d575430464339e961fe9480d2bbd31c53584dd"
+    },
+    {
+      "path": "verification/restart3/probes/ModularCoordinateUnitIndexConverseV1.log",
+      "original_sha256": "4c6b09fcba770f4205ef0362afab9e694959db4f3ad993cabc887c7a982ea5a6",
+      "published_sha256": "4c6b09fcba770f4205ef0362afab9e694959db4f3ad993cabc887c7a982ea5a6",
+      "git_blob": "9fc70dd36c6e3dbbb7a8b49b4fb0615563a02bb2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCoordinateUnitIndexConverse.json",
+      "original_sha256": "273c8de6b9755319d88ccd5a3f4f2b621ea3f19fc9ef7c8b75dbb314d42ac390",
+      "published_sha256": "c1e61fbde18f83fff21af714ff543492a3d02c8c7fd127c2c8c6e0f1b07c9d06",
+      "git_blob": "e9a15d4d639b3083156a885369cf3bcd792f85e2"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.ModularCoordinateUnitIndexConverse.log",
+      "original_sha256": "4c6b09fcba770f4205ef0362afab9e694959db4f3ad993cabc887c7a982ea5a6",
+      "published_sha256": "4c6b09fcba770f4205ef0362afab9e694959db4f3ad993cabc887c7a982ea5a6",
+      "git_blob": "9fc70dd36c6e3dbbb7a8b49b4fb0615563a02bb2"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/IntegralLevelThreeSpecialFibreCoordinates.lean",
+      "candidate": "verification/restart3/probes/IntegralLevelThreeSpecialFibreCoordinatesV4.lean",
+      "receipt": "verification/restart3/probes/IntegralLevelThreeSpecialFibreCoordinatesV4.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/IntegralLevelThreeGeometricEvaluation.lean",
+      "candidate": "verification/restart3/probes/IntegralLevelThreeGeometricEvaluationV2.lean",
+      "receipt": "verification/restart3/probes/IntegralLevelThreeGeometricEvaluationV2.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/ModularCoordinateUnitIndexConverse.lean",
+      "candidate": "verification/restart3/probes/ModularCoordinateUnitIndexConverseV1.lean",
+      "receipt": "verification/restart3/probes/ModularCoordinateUnitIndexConverseV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
