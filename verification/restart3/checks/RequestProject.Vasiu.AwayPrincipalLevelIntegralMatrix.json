@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayPrincipalLevelIntegralMatrix",
+  "module": "RequestProject.Vasiu.AwayPrincipalLevelIntegralMatrix",
+  "source_sha256": "1b78928cdd5845889d30d22050e4c28822bb9d7f1d833d71e19dfe00c8421f4e",
+  "exit_code": 0,
+  "elapsed_seconds": 6.619678875984391,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayPrincipalLevelIntegralMatrix.olean",
+    "RequestProject/Vasiu/AwayPrincipalLevelIntegralMatrix.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalLevelIntegralMatrix.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalLevelIntegralMatrixV1",
+  "source_sha256": "1b78928cdd5845889d30d22050e4c28822bb9d7f1d833d71e19dfe00c8421f4e",
+  "exit_code": 0,
+  "elapsed_seconds": 18.283181279985,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalLevelIntegralMatrixV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalLevelIntegralMatrixV1.log"
+}
