@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalScalarPaddedMiddleFinitePointV1",
+  "source_sha256": "3c17b01a89e1ce6d4905ebad88b17324c43c05084c859c83f8243fafa4ba5fc2",
+  "exit_code": 0,
+  "elapsed_seconds": 22.03853988199262,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalScalarPaddedMiddleFinitePointV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalScalarPaddedMiddleFinitePointV1.log"
+}

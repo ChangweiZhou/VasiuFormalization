@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalScalarPaddedMiddleStageInput",
+  "module": "RequestProject.Vasiu.OriginalScalarPaddedMiddleStageInput",
+  "source_sha256": "3cf9725c1ec9ba5add11d042f74a304d8b1a1bebc81aa40e66671554ee396e83",
+  "exit_code": 0,
+  "elapsed_seconds": 45.558732007979415,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalScalarPaddedMiddleStageInput.olean",
+    "RequestProject/Vasiu/OriginalScalarPaddedMiddleStageInput.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalScalarPaddedMiddleStageInput.log"
+}

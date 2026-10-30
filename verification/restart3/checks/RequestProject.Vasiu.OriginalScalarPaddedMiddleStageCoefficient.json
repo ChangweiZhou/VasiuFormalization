@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalScalarPaddedMiddleStageCoefficient",
+  "module": "RequestProject.Vasiu.OriginalScalarPaddedMiddleStageCoefficient",
+  "source_sha256": "5e5663ad945e857c14934e4f40c08a0c90924a55763fbed30f0832c1a6164576",
+  "exit_code": 0,
+  "elapsed_seconds": 47.08293605298968,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalScalarPaddedMiddleStageCoefficient.olean",
+    "RequestProject/Vasiu/OriginalScalarPaddedMiddleStageCoefficient.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalScalarPaddedMiddleStageCoefficient.log"
+}
