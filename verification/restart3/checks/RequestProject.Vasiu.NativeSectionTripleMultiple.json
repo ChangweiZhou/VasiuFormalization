@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeSectionTripleMultiple",
+  "module": "RequestProject.Vasiu.NativeSectionTripleMultiple",
+  "source_sha256": "9c92342d3f1e8192db3ce09fca0b0f3e47113081f2653b1b74f8d19d8a7cad93",
+  "exit_code": 0,
+  "elapsed_seconds": 3.8601127959846053,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeSectionTripleMultiple.olean",
+    "RequestProject/Vasiu/NativeSectionTripleMultiple.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeSectionTripleMultiple.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedDrinfeldNativeCoefficientMultiplesV1",
+  "source_sha256": "dbfe6ac7a13513985a0b125363326f8bc41b8e6b5010a5528d81ef9089c3d64e",
+  "exit_code": 0,
+  "elapsed_seconds": 15.127757752983598,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedDrinfeldNativeCoefficientMultiplesV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedDrinfeldNativeCoefficientMultiplesV1.log"
+}
