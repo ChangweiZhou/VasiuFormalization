@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicOutgoingImageSectionsV1",
+  "source_sha256": "80fdf835e334d8ebf5502fee1866e69afa720be17d9e1924053a952efe3257eb",
+  "exit_code": 0,
+  "elapsed_seconds": 41.48301092599286,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicOutgoingImageSectionsV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicOutgoingImageSectionsV1.log"
+}
