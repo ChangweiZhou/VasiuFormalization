@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPrincipalThreeCyclicOriginalFiniteIntertwiningV3",
+  "source_sha256": "b2bbe923d3621a55f4b5cff025dcd91de5734cc19567bdaf53fd85061be6d311",
+  "exit_code": 0,
+  "elapsed_seconds": 19.27983369200956,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPrincipalThreeCyclicOriginalFiniteIntertwiningV3.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPrincipalThreeCyclicOriginalFiniteIntertwiningV3.log"
+}
