@@ -1,0 +1,123 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 981,
+  "parent_commit": "161a5bf784178d46ef5f61c0f4bc0755078575e2",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE982.md",
+      "original_sha256": "f3b31ca70e585f31cb49ee69b0d22463c97b5dff31031748751366f3c7644ad3",
+      "published_sha256": "f3b31ca70e585f31cb49ee69b0d22463c97b5dff31031748751366f3c7644ad3",
+      "git_blob": "ea9b5eec2c35e5da727a2d428b2e874ceddfbb03"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicComplementaryCompositeGeometry.lean",
+      "original_sha256": "15a4cc8c18f948f3572aa3590387891a3ff5b4a0d9c646cda5115219ffafc831",
+      "published_sha256": "15a4cc8c18f948f3572aa3590387891a3ff5b4a0d9c646cda5115219ffafc831",
+      "git_blob": "e9c69daba5bfee01d88b26d6cdcb26e763457640"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicComplementaryCompositeGeometryV1.json",
+      "original_sha256": "2277c684a116bf5a3991641b6a6e5c834c483afe1ec031d1551bb256816e9150",
+      "published_sha256": "d1d2c1e25d9e04f5d89ea3c5863d66c056d20841f0b708554d11a19ae6703f26",
+      "git_blob": "673086c305e61e0bb2412705c37a29645cf298d0"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicComplementaryCompositeGeometryV1.log",
+      "original_sha256": "4f5914eecb53caa42e1eebdccd8fc735d19cba8400d1dce5231d3f65ae5ef54b",
+      "published_sha256": "4f5914eecb53caa42e1eebdccd8fc735d19cba8400d1dce5231d3f65ae5ef54b",
+      "git_blob": "19359ef394fc7eb9c7edcfa1aefffef61dfbc67e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryCompositeGeometry.json",
+      "original_sha256": "0f742a075e04c34a66b5b3e18fedc5a1eee5b18c25c787e6236bfea6a50afa28",
+      "published_sha256": "ff974c4cbec11864a527209adb5b586c3970e639b114c1bd248e27c5e84b2080",
+      "git_blob": "d777db77054a29b04ec4906ae227b872fa26ca92"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryCompositeGeometry.log",
+      "original_sha256": "4f5914eecb53caa42e1eebdccd8fc735d19cba8400d1dce5231d3f65ae5ef54b",
+      "published_sha256": "4f5914eecb53caa42e1eebdccd8fc735d19cba8400d1dce5231d3f65ae5ef54b",
+      "git_blob": "19359ef394fc7eb9c7edcfa1aefffef61dfbc67e"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicComplementaryFactors.lean",
+      "original_sha256": "fe71903845bf5f0453fa53325e8b20e1c4c7f837cdef694b5afffa0741b8a42d",
+      "published_sha256": "fe71903845bf5f0453fa53325e8b20e1c4c7f837cdef694b5afffa0741b8a42d",
+      "git_blob": "73254af2209667080831d7051ff99abd3c0fe6a7"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicComplementaryFactorsV1.json",
+      "original_sha256": "d94d4e46ca1feee229c15fce11216845589657ce0bf84282c55b0a4dc8ca4bf3",
+      "published_sha256": "5eb562810e9497d7363cda1175b21254be3fdaa69aacc587eb0e0f696e29a1ce",
+      "git_blob": "becfb1ff393613dadcc8f181658401467ba3944e"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicComplementaryFactorsV1.log",
+      "original_sha256": "2808e8c7b802d07a5a99ad4c8d9fc50678366cf1b6cee4591342d6dee9af55b1",
+      "published_sha256": "2808e8c7b802d07a5a99ad4c8d9fc50678366cf1b6cee4591342d6dee9af55b1",
+      "git_blob": "c91a8d04066c5ddff775e99a1fb6bac0da002042"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryFactors.json",
+      "original_sha256": "af35451d77e2fe00c2129a16968b2a8aaed252d4487d81d65c8a541c46b3179d",
+      "published_sha256": "7f88a4afe6a8754e259561d0f7fec4d8bcc3c4b1b07a0fefc667c166bad4235a",
+      "git_blob": "5ee61778f01638b49693536690bfd25f6582e278"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryFactors.log",
+      "original_sha256": "2808e8c7b802d07a5a99ad4c8d9fc50678366cf1b6cee4591342d6dee9af55b1",
+      "published_sha256": "2808e8c7b802d07a5a99ad4c8d9fc50678366cf1b6cee4591342d6dee9af55b1",
+      "git_blob": "c91a8d04066c5ddff775e99a1fb6bac0da002042"
+    },
+    {
+      "path": "RequestProject/Vasiu/NativeCyclicComplementaryComparisonIso.lean",
+      "original_sha256": "ebd7abaa050726d887ec440d189766df2703b9a7fc1deb5b2563fed9f2cf6fa0",
+      "published_sha256": "ebd7abaa050726d887ec440d189766df2703b9a7fc1deb5b2563fed9f2cf6fa0",
+      "git_blob": "593b6657d79d878b3acb589840b97a3dc1966bf1"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicComplementaryComparisonIsoV1.json",
+      "original_sha256": "79eb1beabbb7c08a6f35bbabadbf4ba59e29e5a9931b476a93649b183690c527",
+      "published_sha256": "147f27aa66440664d530f96b99030123f5b21c290d9b2ef1d970bebbba8134f5",
+      "git_blob": "9786256887adae73dddfcf1c114d553be75669ab"
+    },
+    {
+      "path": "verification/restart3/probes/NativeCyclicComplementaryComparisonIsoV1.log",
+      "original_sha256": "966a9707e960ecd131d43dbb6862861b7114bc45dc9e72233ee3ec59f15dc998",
+      "published_sha256": "966a9707e960ecd131d43dbb6862861b7114bc45dc9e72233ee3ec59f15dc998",
+      "git_blob": "a07418f83238ae8a6e1b96e6f6005940c90068f1"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryComparisonIso.json",
+      "original_sha256": "af3a2a2ad3eec02adf35e4c2f7147d635c074036f324f3d00b9b5b95330beb72",
+      "published_sha256": "3ca280c0cd0d09fe638cf8025f2210f79aad38a48ff78dcc2e31e5073d1a57b9",
+      "git_blob": "f0de991b02619d03090e2021a5650823bff3d45e"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.NativeCyclicComplementaryComparisonIso.log",
+      "original_sha256": "966a9707e960ecd131d43dbb6862861b7114bc45dc9e72233ee3ec59f15dc998",
+      "published_sha256": "966a9707e960ecd131d43dbb6862861b7114bc45dc9e72233ee3ec59f15dc998",
+      "git_blob": "a07418f83238ae8a6e1b96e6f6005940c90068f1"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicComplementaryCompositeGeometry.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicComplementaryCompositeGeometryV1.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicComplementaryCompositeGeometryV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicComplementaryFactors.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicComplementaryFactorsV1.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicComplementaryFactorsV1.json"
+    },
+    {
+      "source": "RequestProject/Vasiu/NativeCyclicComplementaryComparisonIso.lean",
+      "candidate": "verification/restart3/probes/NativeCyclicComplementaryComparisonIsoV1.lean",
+      "receipt": "verification/restart3/probes/NativeCyclicComplementaryComparisonIsoV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
