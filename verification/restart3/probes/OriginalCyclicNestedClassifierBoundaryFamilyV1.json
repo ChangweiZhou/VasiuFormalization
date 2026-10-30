@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicNestedClassifierBoundaryFamilyV1",
+  "source_sha256": "017db67b30a71bd2e4f03b968009bf142f56c8b5689d1a42de79c3fa28bf0654",
+  "exit_code": 0,
+  "elapsed_seconds": 32.80843166599516,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicNestedClassifierBoundaryFamilyV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicNestedClassifierBoundaryFamilyV1.log"
+}

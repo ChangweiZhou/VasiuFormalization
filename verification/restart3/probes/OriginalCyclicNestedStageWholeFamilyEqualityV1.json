@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalCyclicNestedStageWholeFamilyEqualityV1",
+  "source_sha256": "065cc513573a33343765b276e6cc558be4ef8e0645e69a4fe7a7bf8861404e59",
+  "exit_code": 0,
+  "elapsed_seconds": 42.33007230400108,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalCyclicNestedStageWholeFamilyEqualityV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalCyclicNestedStageWholeFamilyEqualityV1.log"
+}
