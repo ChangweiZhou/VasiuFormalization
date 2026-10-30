@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FlatDiagonalAutomorphismGraphV1",
+  "source_sha256": "c2a3346027be02f3d5f370909d6ffc7e648c40557e5f5814892b730c4ef094c2",
+  "exit_code": 0,
+  "elapsed_seconds": 5.647252312017372,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FlatDiagonalAutomorphismGraphV1.lean"
+  ],
+  "log": "verification/restart3/probes/FlatDiagonalAutomorphismGraphV1.log"
+}

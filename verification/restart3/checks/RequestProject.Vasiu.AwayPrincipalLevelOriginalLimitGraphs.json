@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayPrincipalLevelOriginalLimitGraphs",
+  "module": "RequestProject.Vasiu.AwayPrincipalLevelOriginalLimitGraphs",
+  "source_sha256": "2a24ceab810704b273b5ade1d94b17e499599cb7521b667d3785778fee0c6597",
+  "exit_code": 0,
+  "elapsed_seconds": 21.077286851010285,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayPrincipalLevelOriginalLimitGraphs.olean",
+    "RequestProject/Vasiu/AwayPrincipalLevelOriginalLimitGraphs.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalLevelOriginalLimitGraphs.log"
+}
