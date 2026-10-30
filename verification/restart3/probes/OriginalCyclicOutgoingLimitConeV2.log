@@ -1,0 +1,6 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicOutgoingLimitLeg_compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicOutgoingLimitCone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
