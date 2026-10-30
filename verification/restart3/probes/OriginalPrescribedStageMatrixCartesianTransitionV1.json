@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageMatrixCartesianTransitionV1",
+  "source_sha256": "9ec7c07b5b296fafc9124cc7c446ea762d66f0aba8ddbfc7d41d84550814500b",
+  "exit_code": 0,
+  "elapsed_seconds": 32.165952460985864,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageMatrixCartesianTransitionV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageMatrixCartesianTransitionV1.log"
+}

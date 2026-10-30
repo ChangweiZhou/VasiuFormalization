@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageTransitionRawMatricesV1",
+  "source_sha256": "b573be5c5395a19bfb7b204214f0909185551e655b0a71ad571e117415262573",
+  "exit_code": 0,
+  "elapsed_seconds": 17.812162182992324,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageTransitionRawMatricesV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageTransitionRawMatricesV1.log"
+}
