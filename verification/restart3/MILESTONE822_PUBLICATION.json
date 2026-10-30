@@ -1,0 +1,53 @@
+{
+  "status": "checked; approved publication queued",
+  "parent_milestone": 821,
+  "parent_commit": "f5d200a54c455c61caff12c3579d95a8db9c38ee",
+  "files": [
+    {
+      "path": "verification/restart3/MILESTONE822.md",
+      "original_sha256": "f34d64269334b1fe5213edae79504554b8b8c87031905aa21e31e78e2d4eb6dc",
+      "published_sha256": "f34d64269334b1fe5213edae79504554b8b8c87031905aa21e31e78e2d4eb6dc",
+      "git_blob": "c8c95fff09db47d7a9e7f8bf7736f3c76f0f3cc9"
+    },
+    {
+      "path": "RequestProject/Vasiu/AwayPrincipalThreeSubgroupQuotientChoiceIso.lean",
+      "original_sha256": "c0fc44eb341bff6c9a6b48dc90dc540094a4d7b43c96df138100117a74f7904d",
+      "published_sha256": "c0fc44eb341bff6c9a6b48dc90dc540094a4d7b43c96df138100117a74f7904d",
+      "git_blob": "05175a8ed944967e8430aa1ab2d77f0b4f08fb33"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeSubgroupQuotientChoiceIsoV1.json",
+      "original_sha256": "202dd754350b585a78f3753b6fc8af5f985a37f436e6d58567ce9999b027cadf",
+      "published_sha256": "2871d816a9ec3d9f7270ebe816d573859274aa29641a82e47959a0a13cf7ec04",
+      "git_blob": "f1270a87613fd6ac74eca3f89e01995db098873e"
+    },
+    {
+      "path": "verification/restart3/probes/AwayPrincipalThreeSubgroupQuotientChoiceIsoV1.log",
+      "original_sha256": "9c2f111df76816f2a30e0288e42cd57602bab04171fffce234dc2ac8f496b2cd",
+      "published_sha256": "9c2f111df76816f2a30e0288e42cd57602bab04171fffce234dc2ac8f496b2cd",
+      "git_blob": "e4d0faeaf2091f7530db493f9b6bf0172a853d71"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeSubgroupQuotientChoiceIso.json",
+      "original_sha256": "cd24c32435b96146c94b00ad25c336d12224c49686a4e6cc1cdee3e33c1ee522",
+      "published_sha256": "fa7d4e8a4962b8840b4378a2a14fe76d77e54bc651049ecaab8b7e88f0a1ab0b",
+      "git_blob": "a0d6b13c4e23ed9603da05edbe09e47b27af34c3"
+    },
+    {
+      "path": "verification/restart3/checks/RequestProject.Vasiu.AwayPrincipalThreeSubgroupQuotientChoiceIso.log",
+      "original_sha256": "9c2f111df76816f2a30e0288e42cd57602bab04171fffce234dc2ac8f496b2cd",
+      "published_sha256": "9c2f111df76816f2a30e0288e42cd57602bab04171fffce234dc2ac8f496b2cd",
+      "git_blob": "e4d0faeaf2091f7530db493f9b6bf0172a853d71"
+    }
+  ],
+  "source_candidate_matches": [
+    {
+      "source": "RequestProject/Vasiu/AwayPrincipalThreeSubgroupQuotientChoiceIso.lean",
+      "candidate": "verification/restart3/probes/AwayPrincipalThreeSubgroupQuotientChoiceIsoV1.lean",
+      "receipt": "verification/restart3/probes/AwayPrincipalThreeSubgroupQuotientChoiceIsoV1.json"
+    }
+  ],
+  "normalization": "Only JSON metadata runtime-root prefixes normalized; Lean, scripts and logs unchanged. Original and published hashes retained.",
+  "parent_note": "Actual verified normal-fast-forward predecessor resolved at publication. Original frozen manifest retained in local packet.",
+  "publication_authorization": "Renewed destination-specific user authorization received 2026-10-29; existing Vasiu repository and branch only."
+}
