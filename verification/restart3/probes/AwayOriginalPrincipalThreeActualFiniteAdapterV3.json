@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalPrincipalThreeActualFiniteAdapterV3",
+  "source_sha256": "9af360c465353202cb8d3537659662270b0d1fa32b956d4fe5a44aaaae839c6c",
+  "exit_code": 0,
+  "elapsed_seconds": 51.47026639099931,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalPrincipalThreeActualFiniteAdapterV3.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalPrincipalThreeActualFiniteAdapterV3.log"
+}
