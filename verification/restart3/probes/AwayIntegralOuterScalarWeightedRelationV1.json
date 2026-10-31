@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralOuterScalarWeightedRelationV1",
+  "source_sha256": "8f2638bb861c5c9c94c3b880fd18bf5186a6ab370bf37ae904becdacb302df07",
+  "exit_code": 0,
+  "elapsed_seconds": 14.387694273027591,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralOuterScalarWeightedRelationV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralOuterScalarWeightedRelationV1.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIntegralOuterScalarWeightedRelation",
+  "module": "RequestProject.Vasiu.AwayIntegralOuterScalarWeightedRelation",
+  "source_sha256": "8f2638bb861c5c9c94c3b880fd18bf5186a6ab370bf37ae904becdacb302df07",
+  "exit_code": 0,
+  "elapsed_seconds": 11.928791845042724,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIntegralOuterScalarWeightedRelation.olean",
+    "RequestProject/Vasiu/AwayIntegralOuterScalarWeightedRelation.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralOuterScalarWeightedRelation.log"
+}
