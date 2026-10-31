@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OpenLocalSchemeMapDescentV1",
+  "source_sha256": "a1d51475ed754f1ced08589b2e53eeaa8c7fc4d40dd24fb5d9ee5d9cd1a19b9d",
+  "exit_code": 0,
+  "elapsed_seconds": 4.7382939900271595,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OpenLocalSchemeMapDescentV1.lean"
+  ],
+  "log": "verification/restart3/probes/OpenLocalSchemeMapDescentV1.log"
+}

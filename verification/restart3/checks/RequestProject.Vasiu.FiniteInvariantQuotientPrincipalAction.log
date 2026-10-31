@@ -1,0 +1,33 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteInvariantQuotientPrincipalAction.lean:34:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.FiniteGroupQuotient.invariantPrincipalSourceInclusion_range`:
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteInvariantQuotientPrincipalAction.lean:42:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.FiniteGroupQuotient.invariantPrincipalTargetInclusion_range`:
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteInvariantQuotientPrincipalAction.lean:67:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.FiniteGroupQuotient.invariantPrincipalInclusion_original_square`:
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/FiniteInvariantQuotientPrincipalAction.lean:140:11: warning: automatically included section variable(s) unused in theorem `VasiuICM.FiniteGroupQuotient.invariantPrincipalTargetOpenLift_fac`:
+  [Finite G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.FiniteGroupQuotient.invariantPrincipalExactArrowIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FiniteGroupQuotient.invariantPrincipalAction_original_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FiniteGroupQuotient.invariantPrincipalTargetOpenLift_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

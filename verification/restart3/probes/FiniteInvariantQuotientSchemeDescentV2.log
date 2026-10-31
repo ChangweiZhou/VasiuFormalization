@@ -1,0 +1,6 @@
+'VasiuICM.FiniteGroupQuotient.invariantMap_exists_principal_affine_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.FiniteGroupQuotient.quotientProj_descent_arbitrary_scheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
