@@ -1,3 +1,9 @@
+## M1156 — Actual full away-action equivariance on ORIGINAL Shimura tower checked
+
+The existing original tower period map now intertwines EVERY represented prime-to-p parameter of the independently constructed native action with literal adelic right translation, inverse parameter explicit. Identity-at-p group lift and integral/positive/scalar corrections are proved on original rings; scalar a/b retained in actual normalform. NormalformV3 passed36.27/import36.13; original quotient wrapperV1 passed17.12, standard axioms only. No action by transport.
+
+This closes the full action-equivariance gap for the well-defined original map, NOT its bijectivity or Target M. Next original source identification: actual new classifier alignment with existing K3 analytic classifier and finite higher bijections. Higher EP/arithmetic descent/M1/TargetM remain open.
+
 ## M1155 — Full-integral equivariance and scalar/kernel invariance checked
 
 Actual canonical original period point intertwines arbitrary full-integral right multiplication with independent native integral action, including full represented readback. Restriction-kernel factors act trivially by proof; actual full rational scalars preserve period point via rational descent and Hodge conjugation. Exact V2 probes44.45s/16.12s, standard axioms, necessary importers42.81s/15.63s. Full positive importer34.35s.

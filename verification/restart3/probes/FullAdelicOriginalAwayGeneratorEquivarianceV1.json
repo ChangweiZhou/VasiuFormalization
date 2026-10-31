@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FullAdelicOriginalAwayGeneratorEquivarianceV1",
+  "source_sha256": "108f97b6c6055cd9c33d6d1a41bacc7503efa5fd3cba24c37df4e541aea81866",
+  "exit_code": 0,
+  "elapsed_seconds": 25.387716240016744,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FullAdelicOriginalAwayGeneratorEquivarianceV1.lean"
+  ],
+  "log": "verification/restart3/probes/FullAdelicOriginalAwayGeneratorEquivarianceV1.log"
+}

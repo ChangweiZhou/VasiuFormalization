@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayMatrixFullLift",
+  "module": "RequestProject.Vasiu.AwayMatrixFullLift",
+  "source_sha256": "d897fadb53bf170e9a2d9257f28913cce34022bf2dfc1db6756ca9358d6c4f3a",
+  "exit_code": 0,
+  "elapsed_seconds": 13.419510381005239,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayMatrixFullLift.olean",
+    "RequestProject/Vasiu/AwayMatrixFullLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayMatrixFullLift.log"
+}

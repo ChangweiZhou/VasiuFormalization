@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FullAdelicOriginalAwayNormalFormEquivarianceV3",
+  "source_sha256": "5828af7ad324e92217dc474cc1ae2d75e57bb3e9822b290c02ed7169e081bed1",
+  "exit_code": 0,
+  "elapsed_seconds": 36.271563027985394,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FullAdelicOriginalAwayNormalFormEquivarianceV3.lean"
+  ],
+  "log": "verification/restart3/probes/FullAdelicOriginalAwayNormalFormEquivarianceV3.log"
+}

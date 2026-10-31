@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayFullLocalCorrectionV2",
+  "source_sha256": "4430def4fb61df48bf97a92164dec27a3ed0beed3d926777a06ab08424667530",
+  "exit_code": 0,
+  "elapsed_seconds": 6.659617027034983,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayFullLocalCorrectionV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayFullLocalCorrectionV2.log"
+}

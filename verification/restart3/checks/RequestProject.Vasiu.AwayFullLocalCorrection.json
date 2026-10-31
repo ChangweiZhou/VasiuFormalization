@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayFullLocalCorrection",
+  "module": "RequestProject.Vasiu.AwayFullLocalCorrection",
+  "source_sha256": "4430def4fb61df48bf97a92164dec27a3ed0beed3d926777a06ab08424667530",
+  "exit_code": 0,
+  "elapsed_seconds": 6.863151093013585,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayFullLocalCorrection.olean",
+    "RequestProject/Vasiu/AwayFullLocalCorrection.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayFullLocalCorrection.log"
+}
