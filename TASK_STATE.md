@@ -1,3 +1,9 @@
+## M1155 — Full-integral equivariance and scalar/kernel invariance checked
+
+Actual canonical original period point intertwines arbitrary full-integral right multiplication with independent native integral action, including full represented readback. Restriction-kernel factors act trivially by proof; actual full rational scalars preserve period point via rational descent and Hodge conjugation. Exact V2 probes44.45s/16.12s, standard axioms, necessary importers42.81s/15.63s. Full positive importer34.35s.
+
+Next literal identity-at-p group lift and scalar/positive correction checks, then full normalform/tower equivariance. No full source bijection; EP/arithmetic/M1/TargetM remain open.
+
 ## M1154 — Original finite-level quotient descent and tower compatibility checked
 
 Actual original stage points depend only on marking residue; genuine full principal congruence gives right invariance and descent to existing principal-level ComplexShimuraPoints. Their maps agree with literal finite projections of original tower map and original transitions. Terminal compatibility passed26.78s; standard axioms throughout, dependencies imported. Kernel-memory issue in first residue candidate fixed by named literal-family/section lemmas, not cap increase.

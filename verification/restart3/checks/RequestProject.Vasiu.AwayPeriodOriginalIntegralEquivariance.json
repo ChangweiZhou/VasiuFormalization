@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayPeriodOriginalIntegralEquivariance",
+  "module": "RequestProject.Vasiu.AwayPeriodOriginalIntegralEquivariance",
+  "source_sha256": "372ca63c4106ab4b4dba5b30f4988c3fc912fef6900755d81455dd003461a657",
+  "exit_code": 0,
+  "elapsed_seconds": 31.08198482496664,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayPeriodOriginalIntegralEquivariance.olean",
+    "RequestProject/Vasiu/AwayPeriodOriginalIntegralEquivariance.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayPeriodOriginalIntegralEquivariance.log"
+}
