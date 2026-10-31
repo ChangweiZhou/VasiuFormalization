@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FiniteInvariantQuotientOrbitFibers",
+  "module": "RequestProject.Vasiu.FiniteInvariantQuotientOrbitFibers",
+  "source_sha256": "23c1b4fb2d0c48cd9395cdc9fb2b4eb6e52b4da88bd3c941106a7d90a488d3e5",
+  "exit_code": 0,
+  "elapsed_seconds": 5.114766554965172,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FiniteInvariantQuotientOrbitFibers.olean",
+    "RequestProject/Vasiu/FiniteInvariantQuotientOrbitFibers.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FiniteInvariantQuotientOrbitFibers.log"
+}
