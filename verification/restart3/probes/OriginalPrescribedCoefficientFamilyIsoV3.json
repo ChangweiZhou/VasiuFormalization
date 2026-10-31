@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedCoefficientFamilyIsoV3",
+  "source_sha256": "6567b8314ed7e56755b17a8ce0ebd9ef1a7eeed5787549197cb3faf4138acec4",
+  "exit_code": 0,
+  "elapsed_seconds": 33.484466284979135,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedCoefficientFamilyIsoV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedCoefficientFamilyIsoV3.log"
+}

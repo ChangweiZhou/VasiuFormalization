@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIndependentRationalIntegralEquivarianceV4",
+  "source_sha256": "a30c8e3d1c55d5c107b5c1218ca044fbbbe9ce2b03630f0d07d7f5e6d5964109",
+  "exit_code": 0,
+  "elapsed_seconds": 57.59007506305352,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIndependentRationalIntegralEquivarianceV4.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIndependentRationalIntegralEquivarianceV4.log"
+}

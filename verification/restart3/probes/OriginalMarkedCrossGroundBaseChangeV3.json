@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedCrossGroundBaseChangeV3",
+  "source_sha256": "13a63416dfa0fe5a0d70bf3c308b18644fa03c7388e3ec6c3120394e92df83f7",
+  "exit_code": 0,
+  "elapsed_seconds": 20.430045241024345,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedCrossGroundBaseChangeV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedCrossGroundBaseChangeV3.log"
+}

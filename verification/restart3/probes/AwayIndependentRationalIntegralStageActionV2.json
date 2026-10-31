@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIndependentRationalIntegralStageActionV2",
+  "source_sha256": "6d7a4cb12b9d8419e0918b50a601fc15b129ca48298d9a60cd380f0b0226bdd1",
+  "exit_code": 0,
+  "elapsed_seconds": 40.294806186982896,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIndependentRationalIntegralStageActionV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIndependentRationalIntegralStageActionV2.log"
+}

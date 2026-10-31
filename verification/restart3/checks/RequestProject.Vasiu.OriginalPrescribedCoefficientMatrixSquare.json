@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedCoefficientMatrixSquare",
+  "module": "RequestProject.Vasiu.OriginalPrescribedCoefficientMatrixSquare",
+  "source_sha256": "44fd453f94b82076eb9f4d250e9887791cc4e9601b105539a494249e4ee86cfb",
+  "exit_code": 0,
+  "elapsed_seconds": 15.751096240011975,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedCoefficientMatrixSquare.olean",
+    "RequestProject/Vasiu/OriginalPrescribedCoefficientMatrixSquare.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedCoefficientMatrixSquare.log"
+}
