@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PositiveDiagonalPeriodTraceIdentity",
+  "module": "RequestProject.Vasiu.PositiveDiagonalPeriodTraceIdentity",
+  "source_sha256": "42fb1e427b26dd76b7c5cd5d883c7abbf8140a172b0df3b1c1676a1edfd4d4ee",
+  "exit_code": 0,
+  "elapsed_seconds": 8.474012477032375,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PositiveDiagonalPeriodTraceIdentity.olean",
+    "RequestProject/Vasiu/PositiveDiagonalPeriodTraceIdentity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PositiveDiagonalPeriodTraceIdentity.log"
+}
