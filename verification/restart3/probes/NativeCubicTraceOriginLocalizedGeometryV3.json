@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicTraceOriginLocalizedGeometryV3",
+  "source_sha256": "aa51f0547cc7826eb1997adb2f038052d4d83fa87e46d46ac1320fff299e2ffd",
+  "exit_code": 0,
+  "elapsed_seconds": 9.371830073010642,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicTraceOriginLocalizedGeometryV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicTraceOriginLocalizedGeometryV3.log"
+}

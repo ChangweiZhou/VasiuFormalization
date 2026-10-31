@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicTraceOriginTargetChart",
+  "module": "RequestProject.Vasiu.NativeCubicTraceOriginTargetChart",
+  "source_sha256": "c81fd83fa30120fcfccd96f5c786a1bf771e776a79e1ca0e26b572fb887fa253",
+  "exit_code": 0,
+  "elapsed_seconds": 6.722153819981031,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicTraceOriginTargetChart.olean",
+    "RequestProject/Vasiu/NativeCubicTraceOriginTargetChart.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicTraceOriginTargetChart.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PositiveDiagonalNativeTracePointReadbackV1",
+  "source_sha256": "9eb3a1e1b3bade1c3ae9bdad6aaa85b3214ed78e8b7b761ed69f9b0acfaf4d34",
+  "exit_code": 0,
+  "elapsed_seconds": 24.661176263005473,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PositiveDiagonalNativeTracePointReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/PositiveDiagonalNativeTracePointReadbackV1.log"
+}

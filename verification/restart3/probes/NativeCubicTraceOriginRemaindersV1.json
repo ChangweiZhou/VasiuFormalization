@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicTraceOriginRemaindersV1",
+  "source_sha256": "ed9281bc5ab9e1a2b47d982bc6129a2ae4a48f309516366f8e9d6d4f639b537d",
+  "exit_code": 0,
+  "elapsed_seconds": 8.70223719702335,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicTraceOriginRemaindersV1.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicTraceOriginRemaindersV1.log"
+}

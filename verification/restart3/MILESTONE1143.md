@@ -1,0 +1,9 @@
+# M1143 — Original pointed group morphism and global period/label comparison
+
+The original finite trace scheme morphism now preserves the ACTUAL original origin. The nonzero-kernel translated regular neighborhood is produced; the second original localization has denominator L=D+u³B with origin value1. Literal target Y-chart coordinates vanish at origin and satisfy the target equation by injective original generic evaluation. Original pole-coordinate identities, zero-summand splitting and exact generic gluing prove pointedness without supplying it as a premise.
+
+Existing geometric rigidity then proves compatibility with the ORIGINAL native group law and every multiplication-by-n. The independently proved actual regular-open period readback globalizes by translated-open complex-point existence and native group cancellation. No analytic continuity, dense-locus shortcut to zero, transported group law, or supplied pointwise period comparison is used.
+
+The final package takes ONLY J,d,d>0 and constructs the original over-complex scheme morphism, exact generic trace formula, origin/group compatibility and z↦dz on ALL original complex point sections. Literal point-level cyclic kernel, point surjectivity and ordered first/second higher-label readbacks retain the native multiplication-by-d after the second image. These remain POINT/SECTION statements, not a scheme-theoretic kernel or degree assertion.
+
+All listed exact sources match successful immutable fixed-cap standard-axiom probes; intermediate importers are genuinely needed. The final package is probe-only. Prior shift-existence and regular-readback endpoints receive their first necessary importers. Failed candidates and compiled artifacts excluded. Finiteness/flatness, scheme-theoretic kernel and native cyclic quotient identification, explicit inverse-diagonal/right-action convention, healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain unclaimed here.

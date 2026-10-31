@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PositiveDiagonalNativeTracePointedExtensionV2",
+  "source_sha256": "14e8a2fcc840e1d7d5e06962bcaa571b0854aea39d0229f7b3c39780f1238e0e",
+  "exit_code": 0,
+  "elapsed_seconds": 41.545055873983074,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PositiveDiagonalNativeTracePointedExtensionV2.lean"
+  ],
+  "log": "verification/restart3/probes/PositiveDiagonalNativeTracePointedExtensionV2.log"
+}

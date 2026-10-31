@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicTraceOriginLocalFormulaV2",
+  "source_sha256": "19e17bd8a2972cc7d125f636faf788894b5c7899617f26bef1d0867a1e107761",
+  "exit_code": 0,
+  "elapsed_seconds": 6.595497685018927,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicTraceOriginLocalFormulaV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicTraceOriginLocalFormulaV2.log"
+}
