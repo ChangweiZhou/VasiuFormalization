@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalScalarPaddedOuterActualPointV2",
+  "source_sha256": "05b21ac14712e6d3b9a1d70ff1bd3a41eee5297aa661941459d7196a44a19e5a",
+  "exit_code": 0,
+  "elapsed_seconds": 49.60987494600704,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalScalarPaddedOuterActualPointV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalScalarPaddedOuterActualPointV2.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "CyclicMiddleMatrixEqualInputOuterReadbacksV1",
+  "source_sha256": "6150a1b39fd90133d4befd5db543634dd03466a7a9ca06cd500a860fb0e45a4f",
+  "exit_code": 0,
+  "elapsed_seconds": 42.082342392008286,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/CyclicMiddleMatrixEqualInputOuterReadbacksV1.lean"
+  ],
+  "log": "verification/restart3/probes/CyclicMiddleMatrixEqualInputOuterReadbacksV1.log"
+}
