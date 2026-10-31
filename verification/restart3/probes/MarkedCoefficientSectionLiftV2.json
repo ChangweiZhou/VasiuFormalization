@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "MarkedCoefficientSectionLiftV2",
+  "source_sha256": "66f72c6a93d8dca8154a80d967284008a4bec67c56fd686bc5aa55c9ae35ee37",
+  "exit_code": 0,
+  "elapsed_seconds": 9.072569335985463,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/MarkedCoefficientSectionLiftV2.lean"
+  ],
+  "log": "verification/restart3/probes/MarkedCoefficientSectionLiftV2.log"
+}

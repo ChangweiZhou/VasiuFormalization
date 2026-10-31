@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayRationalPrescribedDrinfeldDiagram",
+  "module": "RequestProject.Vasiu.AwayRationalPrescribedDrinfeldDiagram",
+  "source_sha256": "a240ac68bf2fa0f7dd084485f54d86033f0b4d79f7d6e526aba861269f562f44",
+  "exit_code": 0,
+  "elapsed_seconds": 32.28257241699612,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayRationalPrescribedDrinfeldDiagram.olean",
+    "RequestProject/Vasiu/AwayRationalPrescribedDrinfeldDiagram.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayRationalPrescribedDrinfeldDiagram.log"
+}
