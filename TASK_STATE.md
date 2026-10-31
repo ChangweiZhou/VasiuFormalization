@@ -1,3 +1,15 @@
+# Current verified Vasiu scope — M1144 checked local (2026-10-31)
+
+The ORIGINAL period cubics now have a produced positive-diagonal over-ℂ scheme morphism with exact generic trace, original origin preservation, native group law, GLOBAL z↦dz point-section readback, literal cyclic point-kernel/point-surjectivity and ordered higher-label readbacks (M1138–M1143). The SAME produced morphism is now proved finite, flat and surjective (M1144), deriving nonclosed generic image from actual distinct section images rather than assuming nonconstancy.
+
+The inverse-diagonal convention is explicit: D=diag(1,d), the inverse rational conjugate has period dτ, and right translation by D normalizes [J,1] to [J_d,1] in the actual full analytic tower. The native away matrix parameter is D⁻¹. This is only the normalized identity-adelic representative, not arbitrary representative equivariance or canonical cyclic quotient identification.
+
+Immediate genuine gap: actual scheme-theoretic cyclic kernel and native canonical quotient comparison. Work uses actual origin-coordinate ideal equality and an open identity chart, not point cardinality/reducedness assumptions. Targeted source inspection also confirms the old analytic adelic classifier is only residual level THREE; an actual all-level analytic map into the original inverse-limit Drinfeld scheme still needs produced higher-period bases and finite-stage compatibility. Algebraic full rational GL2 action and equivariant generic comparison are checked (M1133–M1137), exact K3 adapter checked (M1139), but these do not substitute for analytic full-source identification.
+
+Higher-dimensional healthy-regular EP, canonical arithmetic descent/reciprocity, M1 and Target M remain open. Original full DVR extension is not substituted for healthy-regular EP. Fixed-cap focused checks only, no retired global audit/build. Last verified remote is M1143 7bd543e83a00d4e7c6dbab63ddbe6f84d1b4db77; M1144 is checked local until publisher confirmation. Historical entries below preserve their historical status.
+
+---
+
 # Current verified Vasiu scope — M1141 checked local (2026-10-31)
 
 The independently constructed numerical prime-to-p rational moduli limit has its OWN native full represented GL2 algebraic action, and the SAME original full arithmetic model has a genuine equivariant generic-fibre comparison (M1133–M1137). Exact principal-three projection and corrected actual finite-adjoint target compatibility are now proved (M1139), not assumed.
