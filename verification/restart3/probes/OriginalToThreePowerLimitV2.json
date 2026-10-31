@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalToThreePowerLimitV2",
+  "source_sha256": "9d534b99c01e97e603544921c252c49e688878e6f5417c5c5368e50ba9f487fa",
+  "exit_code": 0,
+  "elapsed_seconds": 14.112326746981125,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalToThreePowerLimitV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalToThreePowerLimitV2.log"
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalToThreePowerLimit",
+  "module": "RequestProject.Vasiu.OriginalToThreePowerLimit",
+  "source_sha256": "9d534b99c01e97e603544921c252c49e688878e6f5417c5c5368e50ba9f487fa",
+  "exit_code": 0,
+  "elapsed_seconds": 11.992460148001555,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalToThreePowerLimit.olean",
+    "RequestProject/Vasiu/OriginalToThreePowerLimit.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalToThreePowerLimit.log"
+}

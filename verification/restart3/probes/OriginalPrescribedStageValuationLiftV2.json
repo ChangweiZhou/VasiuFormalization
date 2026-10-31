@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalPrescribedStageValuationLiftV2",
+  "source_sha256": "b0aa814f8f4ed27e64c2bc62ee9e4ea65d17d35e8e72906836b2a81c7bf1f4e4",
+  "exit_code": 0,
+  "elapsed_seconds": 6.851345755974762,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalPrescribedStageValuationLiftV2.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalPrescribedStageValuationLiftV2.log"
+}

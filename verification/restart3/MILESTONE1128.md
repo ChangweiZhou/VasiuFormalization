@@ -1,0 +1,7 @@
+# M1128 — Unique DVR extension for the ORIGINAL full limit
+
+The original prescribed full divisibility limit now has a genuine unique extension of every over-ground fraction-field point over a DVR with 2 and 3 invertible. No good-reduction, integral coefficient, stage lift, or infinite-level extension premise is supplied.
+
+Actual original stages at 3^(r+1) classify their genuine prescribed three-power bases, and all transition/readback equations are proved. The resulting original-full-limit to three-power-limit restriction map preserves the exact coefficient map. It is NOT claimed an isomorphism and no false three-power cofinality is used. Existing checked good reduction supplies integral coefficients from the restricted point. Properness of EVERY original finite stage supplies its unique valuation lift; uniqueness proves compatibility across the ORIGINAL divisibility index, and the SAME original native limit glues these lifts. Affine generic-restriction injectivity proves final uniqueness.
+
+The final unique-DVR endpoint is terminal probe-only; all intermediate modules have necessary consumer importer receipts. Fixed caps unchanged; source/probe bytes match, successful logs use only standard axioms, failed candidates excluded. This is DVR extension only, not arbitrary healthy-regular scheme EP. Independent full generic Shimura tower/action identification, higher-dimensional EP, arithmetic descent/reciprocity, M1 and Target M remain open.
