@@ -1,3 +1,15 @@
+# Current verified Vasiu scope — M1137 checked local (2026-10-31)
+
+The SAME original full arithmetic model has its genuine arithmetic generic fibre identified with an independently constructed numerical prime-to-p rational moduli Spec-colimit, preserving actual ground, coefficient base and every original stage projection (M1133). The rational target now has its OWN full represented prime-to-p adelic GL2 algebraic action, defined as words of native rational integral and cyclic generators. Actual original matrix/cyclic coefficient squares prove generator equivariance (M1135–1136); the faithful genuine generic iso proves independence, arbitrary multiplication and full equivariance (M1137). Integral and positive-generator restrictions are exact theorems. No geometric action is defined by transporting the integral action.
+
+This is not full Target M or M1. Remaining obligations include genuine analytic/canonical-source Hecke identification (in particular finite-index period isogeny algebraization and explicit inverse-diagonal/right-translation convention), exact source-faithful finite consumer/projection adapters, higher-dimensional healthy-regular EP, and canonical arithmetic descent/reciprocity. Original full DVR extension is proved, but DVR testing is not substituted for healthy-regular EP. Existing K3 finite generic comparison is available; its remaining adapter is not a new finite-model construction.
+
+The concrete analytic route uses the finite translated Weierstrass-P trace, local pole cancellation, periodicity and Liouville, then invariant rational coordinates satisfying the target equation and the already-existing proper-curve extension theorem. Additive point-group uniformization alone is insufficient for scheme Hecke compatibility. Uncompiled analytic drafts are not checked results.
+
+All current checks are immutable focused fixed-cap Lean checks and genuinely necessary importer builds. No whole-project build or retired global audit subsystem is used. Latest verified remote predecessor: M1136 0b7ea71a7399ff9fd098c25b561ba3414c5c0574. M1137 is checked local until the sole publisher records exact remote verification. Historical entries below retain their historical status.
+
+---
+
 # Active task state
 
 ## Checked scope update: arithmetic tower, original DVR extension, and independent rational stage comparisons (2026-10-31, M1127–M1131)
