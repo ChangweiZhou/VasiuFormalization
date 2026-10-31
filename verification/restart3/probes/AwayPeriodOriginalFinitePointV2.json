@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPeriodOriginalFinitePointV2",
+  "source_sha256": "08b41e5cd08a0be98e2cb8c0636e5f8902948fac342691c315114b6d35c60dd3",
+  "exit_code": 0,
+  "elapsed_seconds": 28.488898021983914,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPeriodOriginalFinitePointV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPeriodOriginalFinitePointV2.log"
+}

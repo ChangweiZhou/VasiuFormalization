@@ -1,3 +1,13 @@
+# Current verified Vasiu scope — M1146 checked local (2026-10-31)
+
+Actual arbitrary away-integral marked period bases now satisfy the ORIGINAL native graph-ideal Drinfeld condition and produce points of the ORIGINAL prescribed finite-stage algebras with both generator and base readbacks. Coherent original limit points and arbitrary-k equivariance remain in progress.
+
+The actual localized origin kernel fiber is Spec C with literal source projection and open local-to-global map. Killed-section translations transfer an open identity chart to every actual kernel section; finite field-scheme open labeled sections give an isomorphism. These checked helpers do not yet complete unconditional global origin-chart assembly/kernel splitting or native cyclic quotient comparison.
+
+Last verified remote M1145 ed46607611df24bd6e196c55769536e67e63095d; M1146 local pending publication. Higher-dimensional healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open. Fixed caps unchanged; failed candidates excluded. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1145 checked local (2026-10-31)
 
 Explicit all-level original period torsion equivalences and arbitrary away-integral matrix ordered markings now have exact lowering laws. The positive-diagonal point kernel has a literal injective exhaustive Fin d enumeration. The actual original local trace origin coordinate ideal equals the original augmentation kernel after the produced coefficient localization. These statements do NOT yet assert global scheme-kernel splitting; the original local scheme-fiber, translated-open cover and native quotient comparison remain in progress.

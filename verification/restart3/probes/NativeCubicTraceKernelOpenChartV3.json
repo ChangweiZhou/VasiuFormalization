@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicTraceKernelOpenChartV3",
+  "source_sha256": "0c576b8f5df812511d989839a86a9281843c70f81b7878501435bcab36179f93",
+  "exit_code": 0,
+  "elapsed_seconds": 6.0598386760102585,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicTraceKernelOpenChartV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicTraceKernelOpenChartV3.log"
+}
