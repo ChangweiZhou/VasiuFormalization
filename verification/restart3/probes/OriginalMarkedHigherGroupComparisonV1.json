@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedHigherGroupComparisonV1",
+  "source_sha256": "a1cff1b632e019f4a4302375536b72fe56955023fa664dda67abc40220d30f34",
+  "exit_code": 0,
+  "elapsed_seconds": 9.911513510043733,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedHigherGroupComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedHigherGroupComparisonV1.log"
+}

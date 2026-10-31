@@ -1,3 +1,9 @@
+## M1151 — Original arbitrary-marking positive finite-stage equality checked
+
+The actual original cyclic finite-stage map on every produced period point now equals the produced target original period point, with the SAME E and k′ giving kD=ZDk′. All source/group/higher-marking/classifier comparisons are produced; no supplied final comparison premise. Final exact V2 probe passed 25.79s with standard axioms only. Source/classifier bridges have necessary successful importers. Final stage module is probe-only at freeze.
+
+This is finite-stage: normalization can depend on level. Full-finite factorization independence and full analytic source identification remain next; away-only overlaps are not assumed integral. Healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.
+
 # Current verified Vasiu scope — M1150 checked local (2026-10-31)
 
 The SAME original higher native quotient with actual diagonal-unit period marking now has exact native group, projection and both ordered target readbacks, retaining the reduced determinant unit and literal degree-weighted second section. Actual finite marking diagonalization is upgraded to an original native group isomorphism by pointed rigidity.

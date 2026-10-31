@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayPeriodPositiveSourceNormalization",
+  "module": "RequestProject.Vasiu.AwayPeriodPositiveSourceNormalization",
+  "source_sha256": "f6463edb9130482bbe346a449ee31de2a93daa7b626a465f82d3942d6aa33fce",
+  "exit_code": 0,
+  "elapsed_seconds": 16.403507068986073,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayPeriodPositiveSourceNormalization.olean",
+    "RequestProject/Vasiu/AwayPeriodPositiveSourceNormalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayPeriodPositiveSourceNormalization.log"
+}

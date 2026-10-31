@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPeriodClassifierNativeHigherComparisonV4",
+  "source_sha256": "baa19790aca9b0e40270b488e79f3d67e1522053016d72efc1f8c62b203ef8b6",
+  "exit_code": 0,
+  "elapsed_seconds": 32.80568508297438,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPeriodClassifierNativeHigherComparisonV4.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPeriodClassifierNativeHigherComparisonV4.log"
+}
