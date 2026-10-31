@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PeriodNativeRegularCoordinateReadback",
+  "module": "RequestProject.Vasiu.PeriodNativeRegularCoordinateReadback",
+  "source_sha256": "a6927cd6a7705b4f3c0a3cc8c7ba5b7f4bbeb4e6b004e4f1ec9e754fbeb4981d",
+  "exit_code": 0,
+  "elapsed_seconds": 8.997582753014285,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PeriodNativeRegularCoordinateReadback.olean",
+    "RequestProject/Vasiu/PeriodNativeRegularCoordinateReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PeriodNativeRegularCoordinateReadback.log"
+}

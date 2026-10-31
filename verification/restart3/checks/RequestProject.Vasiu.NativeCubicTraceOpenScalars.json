@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeCubicTraceOpenScalars",
+  "module": "RequestProject.Vasiu.NativeCubicTraceOpenScalars",
+  "source_sha256": "b3cd286c6964adef5fc880860746827c7edc36c95187997553c613fb8c39bac6",
+  "exit_code": 0,
+  "elapsed_seconds": 7.3331550400471315,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeCubicTraceOpenScalars.olean",
+    "RequestProject/Vasiu/NativeCubicTraceOpenScalars.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeCubicTraceOpenScalars.log"
+}

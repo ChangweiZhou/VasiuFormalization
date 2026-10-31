@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PositiveDiagonalPeriodFinitePoleLocus",
+  "module": "RequestProject.Vasiu.PositiveDiagonalPeriodFinitePoleLocus",
+  "source_sha256": "8ac09324c99c56b4aa6684d03ea959fbf4aa2d2860a7e634caf183913433c4d4",
+  "exit_code": 0,
+  "elapsed_seconds": 5.0131438199896365,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PositiveDiagonalPeriodFinitePoleLocus.olean",
+    "RequestProject/Vasiu/PositiveDiagonalPeriodFinitePoleLocus.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PositiveDiagonalPeriodFinitePoleLocus.log"
+}

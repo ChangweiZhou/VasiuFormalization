@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodNativeSectionUniformizationV2",
+  "source_sha256": "0ea4bc5cf906d8544de56359f411a83c7093fe10626ba3674d644585ec445772",
+  "exit_code": 0,
+  "elapsed_seconds": 11.8919149019639,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodNativeSectionUniformizationV2.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodNativeSectionUniformizationV2.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeCubicTraceCommonAffineOpenV3",
+  "source_sha256": "4e1f810b50084f2b65c49a9e8a24186081dc89875dd4243ff4686a90bed58992",
+  "exit_code": 0,
+  "elapsed_seconds": 6.168018691998441,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeCubicTraceCommonAffineOpenV3.lean"
+  ],
+  "log": "verification/restart3/probes/NativeCubicTraceCommonAffineOpenV3.log"
+}

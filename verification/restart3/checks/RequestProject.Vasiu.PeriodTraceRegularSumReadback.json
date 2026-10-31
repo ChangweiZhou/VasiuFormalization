@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PeriodTraceRegularSumReadback",
+  "module": "RequestProject.Vasiu.PeriodTraceRegularSumReadback",
+  "source_sha256": "2da89febf122428123889b30e7385dacb094be6f8481dfba1e8a4ad182ea457a",
+  "exit_code": 0,
+  "elapsed_seconds": 5.935187906958163,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PeriodTraceRegularSumReadback.olean",
+    "RequestProject/Vasiu/PeriodTraceRegularSumReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PeriodTraceRegularSumReadback.log"
+}

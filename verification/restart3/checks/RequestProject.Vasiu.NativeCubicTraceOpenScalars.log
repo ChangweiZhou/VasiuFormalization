@@ -1,0 +1,22 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/NativeCubicTraceOpenScalars.lean:19:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.traceOpenBaseMap_finiteType`:
+  [W.IsElliptic]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [W.IsElliptic] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/NativeCubicTraceOpenScalars.lean:44:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.traceOpen_isDomain`:
+  [W.IsElliptic]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [W.IsElliptic] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/NativeCubicTraceOpenScalars.lean:51:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.WeierstrassCubic.traceOpenBaseMap_generic`:
+  [W.IsElliptic]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [W.IsElliptic] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.WeierstrassCubic.traceOpenBaseMap_finiteType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.traceOpenAlgPointSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.traceOpen_isDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.WeierstrassCubic.traceOpenBaseMap_generic' depends on axioms: [propext, Classical.choice, Quot.sound]

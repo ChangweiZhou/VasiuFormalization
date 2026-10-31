@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodTraceRegularResidualTransferV1",
+  "source_sha256": "7f93d0abaf4bbbfc2902560fa3fab7f1f3b9d1afc18b745e03687a6b115dee92",
+  "exit_code": 0,
+  "elapsed_seconds": 10.214363239996601,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodTraceRegularResidualTransferV1.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodTraceRegularResidualTransferV1.log"
+}
