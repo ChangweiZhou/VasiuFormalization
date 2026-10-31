@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodArbitraryMatrixMarkingV1",
+  "source_sha256": "9fdc6548044df562799a9fd45463477e3417003bc96fe97774a15b5730e831e4",
+  "exit_code": 0,
+  "elapsed_seconds": 21.265246097987983,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodArbitraryMatrixMarkingV1.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodArbitraryMatrixMarkingV1.log"
+}

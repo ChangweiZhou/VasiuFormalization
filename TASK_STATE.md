@@ -1,3 +1,13 @@
+# Current verified Vasiu scope — M1145 checked local (2026-10-31)
+
+Explicit all-level original period torsion equivalences and arbitrary away-integral matrix ordered markings now have exact lowering laws. The positive-diagonal point kernel has a literal injective exhaustive Fin d enumeration. The actual original local trace origin coordinate ideal equals the original augmentation kernel after the produced coefficient localization. These statements do NOT yet assert global scheme-kernel splitting; the original local scheme-fiber, translated-open cover and native quotient comparison remain in progress.
+
+The original all-level Drinfeld classifier producer is being built from these genuine period bases, not supplied as an analytic-to-source premise. Existing M1144 finite-flat-surjective original period morphism and normalized diagonal/right-action convention remain verified. Arbitrary analytic full-source identification/equivariance, healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.
+
+Last verified remote M1144 2ca484607347ddc53525c48aa82f8a4142a3212c. M1145 remains local until sole publisher verifies it. Fixed-cap focused checks only. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1144 checked local (2026-10-31)
 
 The ORIGINAL period cubics now have a produced positive-diagonal over-ℂ scheme morphism with exact generic trace, original origin preservation, native group law, GLOBAL z↦dz point-section readback, literal cyclic point-kernel/point-surjectivity and ordered higher-label readbacks (M1138–M1143). The SAME produced morphism is now proved finite, flat and surjective (M1144), deriving nonclosed generic image from actual distinct section images rather than assuming nonconstancy.
