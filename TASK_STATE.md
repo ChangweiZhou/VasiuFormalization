@@ -1,5 +1,13 @@
 # Active task state
 
+## Checked scope update: all compact-open quotients and original full-level limit (2026-10-31, M1126)
+
+Checked-local M1126 constructs genuine quotients of the SAME original limit by EVERY compact open of the existing full represented away group. Actual normal cores inside U and genuine finite U/N actions produce nonfree invariant quotients; the proved arbitrary-scheme universal property and successive quotient theorem supply the exact full-action quotients. The complete FiniteLevelSystem is constructed without supplied quotient/freeness/descent hypotheses. Its actual cone has the SAME original apex and literal quotient projections; both IsLimit and the exact all-level universal property are checked. Canonical comparisons, transition naturality, all legs and uniqueness are produced from the old below-K(3) tower and original principal cofinality.
+
+This supersedes only the all-compact-open quotient and same-limit gaps in earlier entries. Checked-local M1125 also closes nonfree finite invariant descent to arbitrary scheme targets without flatness or separatedness. Last verified REMOTE remains M1122 `668bd07c2fa3c3f820633db92b621f489256553c`; M1123 onward are held locally after denied create_commit pending new authorization.
+
+**Remaining scope:** finite-level geometric/pro-etale presentation interfaces; independently specified generic Shimura source/action identification (not the model's own generic fibre with identity iso); genuine healthy-regular extension; arithmetic descent/reciprocity; M1 and Target M. No Noetherianity/smoothness of the infinite-level base, arbitrary-level smoothness/etaleness, or full target completion is claimed. All historical entries below remain preserved.
+
 ## Checked scope update: full represented algebraic action (2026-10-31, M1122)
 
 The EXISTING full represented prime-to-p away-adelic GL2 group now acts by native automorphisms of the SAME original inverse-limit scheme over the ORIGINAL arithmetic ground. Published M1122 commit `668bd07c2fa3c3f820633db92b621f489256553c` is exact-remote verified. Actual inverse rational normal forms, genuine outer-unit matrix cancellation, rational scalar clearing and the checked positive-degree original word comparison prove choice-independence and arbitrary multiplication. Identity is proved from the trivial normal form. Transport uses the existing represented-affine-points multiplicative equivalence, not a substitute carrier. The action restricts exactly to the previously constructed whole represented integral action.

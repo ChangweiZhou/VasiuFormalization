@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalFullLevelLimitReceiverV2",
+  "source_sha256": "f6e5044e9570c26cfcec702c72ba135e15c78e5cd082b80c101054c421c69c84",
+  "exit_code": 0,
+  "elapsed_seconds": 40.134716077009216,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalFullLevelLimitReceiverV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalFullLevelLimitReceiverV2.log"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalCompactOpenResidualActionV2",
+  "source_sha256": "70885bae642c2caf88bc48e64f10ab030d09c668f24e9476f817b27a28435016",
+  "exit_code": 0,
+  "elapsed_seconds": 32.33105480996892,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalCompactOpenResidualActionV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalCompactOpenResidualActionV2.log"
+}

@@ -1,0 +1,9 @@
+# M1126 — All compact-open quotients and the SAME original limit
+
+For EVERY compact open U of the EXISTING represented away-adelic group, the construction produces an actual normal finite-index core inside U below K(3), descends the full action to its unchanged original affine quotient, and constructs the residual finite U/N invariant quotient. The nonfree all-scheme descent theorem supplies its genuine universal property. Proven successive-quotient composition yields a FiniteLevelQuotient for the full represented action at U; no core, action, quotient, freeness or categorical-descent premise is supplied.
+
+The resulting full FiniteLevelSystem has the SAME original prescribed limit as its limit, with the literal produced quotient projections. Comparisons with the old below-K(3) tower are canonical quotient isomorphisms; their transition naturality is proved. The old universal lift produces the all-level lift, and original principal cofinality proves every arbitrary-U projection equation and uniqueness. Both native IsLimit and the exact source-interface universal property are checked. No replacement inverse limit or independent generic object is substituted.
+
+The actual full-limit specialization is terminal probe-only; all preceding named modules have genuine consumer importer receipts. Fixed caps unchanged, standard axioms only, immutable source/probe hashes matched, failed candidates excluded.
+
+This closes the all-compact-open quotient and same-limit presentation gap. Remaining: finite-level geometric/pro-etale presentation interfaces, independently specified generic Shimura source/action identification, healthy-regular extension, arithmetic descent/reciprocity, M1 and Target M. No generic-source or EP completion is claimed. Publication is held after M1123 denial; logical predecessor M1125, actual last remote M1122.
