@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalRationalNormalFormMatrixV1",
+  "source_sha256": "eac1e2af3a26d7d175caa764cea1ac326cb6a639112d3c816b945fac266666b3",
+  "exit_code": 0,
+  "elapsed_seconds": 6.657118769013323,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalRationalNormalFormMatrixV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalRationalNormalFormMatrixV1.log"
+}

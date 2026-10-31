@@ -1,0 +1,15 @@
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PositiveRationalMatrixScalarClearingV3.lean:23:31: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PositiveRationalMatrixScalarClearingV3.lean:26:31: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PositiveRationalMatrixScalarClearingV3.lean:23:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/PositiveRationalMatrixScalarClearingV3.lean:26:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'VasiuICM.positiveRationalMatrixScalarClearing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.orderedMatrix_scalar_mul' depends on axioms: [propext, Quot.sound]
+'VasiuICM.orderedMatrix_rationalScalar_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

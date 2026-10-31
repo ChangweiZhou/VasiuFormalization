@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalRationalNormalFormDataV2",
+  "source_sha256": "51ed27de2f9c19843d91d57b5e2943c33d0e6a6789cdfcf23bbcc5ec013f7fe8",
+  "exit_code": 0,
+  "elapsed_seconds": 20.24534677900374,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalRationalNormalFormDataV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalRationalNormalFormDataV2.log"
+}
