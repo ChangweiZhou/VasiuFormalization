@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodNativeVariableChangeReadbackV2",
+  "source_sha256": "7db9fafcb2615888c938c25d504eaa0dd0cd27948913f29ee20cf73eef93fbfc",
+  "exit_code": 0,
+  "elapsed_seconds": 12.32741015899228,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodNativeVariableChangeReadbackV2.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodNativeVariableChangeReadbackV2.log"
+}

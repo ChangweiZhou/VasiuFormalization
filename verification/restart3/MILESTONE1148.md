@@ -1,0 +1,9 @@
+# M1148 — Original native cyclic quotient comparison and arbitrary integral equivariance
+
+The SAME produced original positive-diagonal morphism now satisfies unique descent for every scheme map invariant under the actual first period generator. This follows from its actual split scheme kernel and finite faithfully flat geometry. The ORIGINAL native cyclic glued quotient is isomorphic to the ORIGINAL dτ cubic, with both exact projection equations. The comparison respects both original group laws via descent along the known native quotient; no group law is transported. Original d≥2 cyclic-quotient hypotheses remain explicit.
+
+Actual arbitrary away-integral marked original finite/limit period points now intertwine the independently defined original integral action, with the inverse right parameter explicit. This holds at every marking k, not just identity. Actual native variable-change maps transport all period point sections and level labels; integral Hodge changes produce the corresponding original scheme isomorphism.
+
+The finite lifting arithmetic retains determinant units correctly: an arbitrary residual GL2 matrix is an SL2(Z) reduction times a RIGHT diagonal unit, not necessarily a GL2(Z) reduction. Exact diagonal-unit first and second labels are proved. These prepare, but do not yet claim, arbitrary-marked positive diagonal equivariance or complete full-adelic analytic descent.
+
+All exact successful fixed-cap probes/importers are included as appropriate. Probe-only terminal modules at freeze: PositiveDiagonalNativeCyclicGroupComparison, AwayPeriodOriginalIntegralEquivariance, PeriodNativeIntegralCovariance, IntegralSpecialLinearRightDiagonalLift, PeriodDiagonalUnitMarking. Failed candidates and compiled artifacts are excluded. Healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.

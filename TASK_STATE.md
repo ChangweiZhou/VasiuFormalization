@@ -1,3 +1,13 @@
+# Current verified Vasiu scope — M1148 checked local (2026-10-31)
+
+The ORIGINAL native cyclic quotient is now isomorphic to the ORIGINAL dτ period cubic, preserving both original group laws and both literal quotient projection equations. The produced trace morphism satisfies arbitrary-test invariant descent via its actual scheme kernel and finite faithfully flat geometry. Original d≥2 quotient hypotheses are retained.
+
+Actual arbitrary-marked original finite and inverse-limit period points intertwine the independently defined integral action with the correct inverse right parameter. Native variable-change maps have all-level section readbacks; integral Hodge changes give genuine original scheme isomorphisms. Finite arbitrary residue matrices lift as SL2(Z) times a right diagonal UNIT (not an unjustified GL2(Z) lift), with exact ordered unit-label formulas.
+
+Higher marked native quotient compatibility and arbitrary-k positive diagonal comparison are next. Full analytic factorization/descent, healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open. Last verified remote M1147 fb83accf7f93d302a1c97e193d4848ecd63b4286; M1148 local pending publisher verification. Fixed caps unchanged, failed candidates excluded. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1147 checked local (2026-10-31)
 
 The SAME original positive-diagonal period morphism now has its literal scheme-theoretic kernel split as d copies of Spec C, with original k/d section labels and exact source/base projections. Original origin-coordinate ideals produce an open identity chart; translations and finite field-scheme section coverage prove the actual scheme isomorphism. No reduced-kernel replacement or point-cardinality inference is used.

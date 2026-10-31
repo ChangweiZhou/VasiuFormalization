@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalRationalClassifierMatrixPoint",
+  "module": "RequestProject.Vasiu.OriginalRationalClassifierMatrixPoint",
+  "source_sha256": "b0dca3c9ae28b21404d423576640ad2ede265fada790d626d6755b3531f5900f",
+  "exit_code": 0,
+  "elapsed_seconds": 14.153477577958256,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalRationalClassifierMatrixPoint.olean",
+    "RequestProject/Vasiu/OriginalRationalClassifierMatrixPoint.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalRationalClassifierMatrixPoint.log"
+}

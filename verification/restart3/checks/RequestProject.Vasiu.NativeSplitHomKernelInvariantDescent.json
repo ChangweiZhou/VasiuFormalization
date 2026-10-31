@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.NativeSplitHomKernelInvariantDescent",
+  "module": "RequestProject.Vasiu.NativeSplitHomKernelInvariantDescent",
+  "source_sha256": "d5aa50ee3963d235c4961c8d00a8f443bf69fe1b77becf086b073a828e40d3a3",
+  "exit_code": 0,
+  "elapsed_seconds": 7.557891780976206,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/NativeSplitHomKernelInvariantDescent.olean",
+    "RequestProject/Vasiu/NativeSplitHomKernelInvariantDescent.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.NativeSplitHomKernelInvariantDescent.log"
+}
