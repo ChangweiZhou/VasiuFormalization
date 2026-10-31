@@ -1,3 +1,15 @@
+# Current verified Vasiu scope — M1141 checked local (2026-10-31)
+
+The independently constructed numerical prime-to-p rational moduli limit has its OWN native full represented GL2 algebraic action, and the SAME original full arithmetic model has a genuine equivariant generic-fibre comparison (M1133–M1137). Exact principal-three projection and corrected actual finite-adjoint target compatibility are now proved (M1139), not assumed.
+
+The finite positive-diagonal analytic-to-algebraic gap has advanced substantively: actual finite translated ℘ trace equals d²℘_{dτ}(dz), with differentiated normalized target equation (M1138). Actual native translations, produced common affine open, original structural scalars and all complex-point readbacks prove this equation in the SAME original source function field, with only J,d,d>0 inputs (M1140). The existing proper-target theorem now produces an actual over-ℂ scheme morphism from the ORIGINAL model J to model dτ, retaining the exact original generic trace formula (M1141).
+
+This is not yet an isogeny/Hecke identification. Origin pointedness, full pointwise period readback, group law, degree/kernel and explicit inverse-diagonal/right-action convention remain to be proved. The original-origin local Y-chart route is active; completed local formulas do not by themselves assert pointedness. Higher-dimensional healthy-regular EP, canonical arithmetic descent/reciprocity, M1 and Target M remain open. Original full DVR extension is proved, not substituted for healthy-regular EP.
+
+Only immutable focused fixed-cap checks and genuinely necessary importers are used. Latest verified remote is M1140 a3c70c160e460fe2fa1ba7128e02615c08ed0818; M1141 is checked local until the sole publisher confirms remote verification. The initially denied M1140 stale-header packet was preserved and replaced only after a header-only exact source correction and successful fresh probe/importer; the corrected artifact was accepted and remotely verified. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1137 checked local (2026-10-31)
 
 The SAME original full arithmetic model has its genuine arithmetic generic fibre identified with an independently constructed numerical prime-to-p rational moduli Spec-colimit, preserving actual ground, coefficient base and every original stage projection (M1133). The rational target now has its OWN full represented prime-to-p adelic GL2 algebraic action, defined as words of native rational integral and cyclic generators. Actual original matrix/cyclic coefficient squares prove generator equivariance (M1135–1136); the faithful genuine generic iso proves independence, arbitrary multiplication and full equivariance (M1137). Integral and positive-generator restrictions are exact theorems. No geometric action is defined by transporting the integral action.
