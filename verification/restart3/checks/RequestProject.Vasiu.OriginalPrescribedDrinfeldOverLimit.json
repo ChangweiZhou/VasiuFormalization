@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalPrescribedDrinfeldOverLimit",
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldOverLimit",
+  "source_sha256": "9c1b9357c2ee8001e18406b1ce45440047824a5b523b5f8448b42aa149b5739d",
+  "exit_code": 0,
+  "elapsed_seconds": 7.218297167040873,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldOverLimit.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldOverLimit.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalPrescribedDrinfeldOverLimit.log"
+}

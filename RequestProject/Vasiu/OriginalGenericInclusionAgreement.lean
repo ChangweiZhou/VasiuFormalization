@@ -1,0 +1,25 @@
+import RequestProject.Vasiu.OriginalGenericBaseRatEquiv
+
+/-! The literal arithmetic AtPrime inclusion and the generic Ore inclusion
+are the same morphism. No arithmetic algebra structure is replaced. -/
+noncomputable section
+open CategoryTheory AlgebraicGeometry
+namespace VasiuICM
+open ModularCurveLiteralSemantics StandardModularLevelThreeGenericScheme
+variable (p : ℕ) (hp : p.Prime)
+
+theorem originalGenericInclusion_eq :
+    Spec.map (CommRingCat.ofHom (algebraMap (basePrime p hp).localRing
+      (FractionRing (basePrime p hp).localRing))) =
+      ICMGeometry.genericInclusion (basePrime p hp).localRing := by
+  unfold ICMGeometry.genericInclusion
+  apply congrArg (fun f : (basePrime p hp).localRing →+*
+      FractionRing (basePrime p hp).localRing => Spec.map (CommRingCat.ofHom f))
+  ext x
+  simp [instAlgebraAtPrimeFractionRing]
+  convert rfl
+  exact Algebra.algebra_ext OreLocalization.instAlgebra
+    OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl)
+
+end VasiuICM
+#print axioms VasiuICM.originalGenericInclusion_eq

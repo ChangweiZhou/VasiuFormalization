@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIndependentRationalLimitReindexIsoV1",
+  "source_sha256": "409e9a023d5fab2ab65a0792772b92cae60b6e4fd5c93e5e515c38d44379bf6f",
+  "exit_code": 0,
+  "elapsed_seconds": 28.31996280903695,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIndependentRationalLimitReindexIsoV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIndependentRationalLimitReindexIsoV1.log"
+}

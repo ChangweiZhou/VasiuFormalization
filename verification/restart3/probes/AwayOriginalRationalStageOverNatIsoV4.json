@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalRationalStageOverNatIsoV4",
+  "source_sha256": "121c25a1006260b7eb5833f2a17bf89768873f29c49edddc96206f4a02e6a061",
+  "exit_code": 0,
+  "elapsed_seconds": 15.045017969969194,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalRationalStageOverNatIsoV4.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalRationalStageOverNatIsoV4.log"
+}

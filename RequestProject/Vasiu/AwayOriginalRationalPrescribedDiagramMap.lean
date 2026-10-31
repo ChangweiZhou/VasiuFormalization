@@ -9,7 +9,7 @@ namespace VasiuICM
 open ModularCurveLiteralSemantics StandardModularUniversalProjectiveCurve
 open StandardModularLevelThreeGenericScheme
 variable (p : ℕ) (hp : p.Prime)
-local instance : Algebra (basePrime p hp).localRing ℚ := (localRingToRat p hp).toAlgebra
+local instance awayRationalDiagramMapLocalAlgebra : Algebra (basePrime p hp).localRing ℚ := (localRingToRat p hp).toAlgebra
 
 /-- The natural transformation consists of the actual produced stage maps. -/
 def awayOriginalRationalPrescribedDiagramMap :

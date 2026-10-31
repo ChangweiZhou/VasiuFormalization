@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalFullArithmeticGenericIsoV2",
+  "source_sha256": "130b5167cf6759a7ad84c950039867f1455997a1e7640ec41fc8611202ed3da5",
+  "exit_code": 0,
+  "elapsed_seconds": 31.95969279599376,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalFullArithmeticGenericIsoV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalFullArithmeticGenericIsoV2.log"
+}

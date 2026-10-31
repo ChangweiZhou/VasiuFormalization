@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIndependentRationalLimitReindexIso",
+  "module": "RequestProject.Vasiu.AwayIndependentRationalLimitReindexIso",
+  "source_sha256": "409e9a023d5fab2ab65a0792772b92cae60b6e4fd5c93e5e515c38d44379bf6f",
+  "exit_code": 0,
+  "elapsed_seconds": 34.875461585994344,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIndependentRationalLimitReindexIso.olean",
+    "RequestProject/Vasiu/AwayIndependentRationalLimitReindexIso.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIndependentRationalLimitReindexIso.log"
+}
