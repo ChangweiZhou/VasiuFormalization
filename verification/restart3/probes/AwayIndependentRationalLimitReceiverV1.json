@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIndependentRationalLimitReceiverV1",
+  "source_sha256": "de9582ee1d3f0a47461c2792621f2a4662b4b466c5b6dee71fc7ba8f0f6c3f5d",
+  "exit_code": 0,
+  "elapsed_seconds": 14.778506283008028,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIndependentRationalLimitReceiverV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIndependentRationalLimitReceiverV1.log"
+}

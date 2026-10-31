@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalNativeSectionCrossGroundV1",
+  "source_sha256": "543fbf8114e7fd3c93a4d7dc5b69a7176af2081f342b441e4f1f4776af374785",
+  "exit_code": 0,
+  "elapsed_seconds": 22.81236102397088,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalNativeSectionCrossGroundV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalNativeSectionCrossGroundV1.log"
+}

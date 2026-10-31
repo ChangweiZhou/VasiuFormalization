@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIndependentRationalLimitReceiver",
+  "module": "RequestProject.Vasiu.AwayIndependentRationalLimitReceiver",
+  "source_sha256": "de9582ee1d3f0a47461c2792621f2a4662b4b466c5b6dee71fc7ba8f0f6c3f5d",
+  "exit_code": 0,
+  "elapsed_seconds": 14.01758985494962,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIndependentRationalLimitReceiver.olean",
+    "RequestProject/Vasiu/AwayIndependentRationalLimitReceiver.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIndependentRationalLimitReceiver.log"
+}

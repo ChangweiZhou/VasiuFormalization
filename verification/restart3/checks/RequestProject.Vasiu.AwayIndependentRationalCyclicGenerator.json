@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIndependentRationalCyclicGenerator",
+  "module": "RequestProject.Vasiu.AwayIndependentRationalCyclicGenerator",
+  "source_sha256": "0d75fc631e1e1b207ff286683a28531ada0ff4b51c2d6b02e94918e492f624bc",
+  "exit_code": 0,
+  "elapsed_seconds": 33.200528930989094,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIndependentRationalCyclicGenerator.olean",
+    "RequestProject/Vasiu/AwayIndependentRationalCyclicGenerator.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIndependentRationalCyclicGenerator.log"
+}

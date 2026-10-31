@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalCyclicOutgoingCrossGroundComparison",
+  "module": "RequestProject.Vasiu.OriginalCyclicOutgoingCrossGroundComparison",
+  "source_sha256": "894034ed3ce40e49ca101f136f609ae5ad6beb7484891a85fed247c8e5d8fe45",
+  "exit_code": 0,
+  "elapsed_seconds": 37.77371352602495,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCyclicOutgoingCrossGroundComparison.olean",
+    "RequestProject/Vasiu/OriginalCyclicOutgoingCrossGroundComparison.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalCyclicOutgoingCrossGroundComparison.log"
+}
