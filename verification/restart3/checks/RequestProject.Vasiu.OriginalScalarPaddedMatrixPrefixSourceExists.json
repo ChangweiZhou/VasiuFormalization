@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixSourceExists",
+  "module": "RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixSourceExists",
+  "source_sha256": "add05b8755f1ee5141e0ef6da09bb355d4827ca9b90a5d72b91bec1a4a9190c1",
+  "exit_code": 0,
+  "elapsed_seconds": 17.779136819997802,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalScalarPaddedMatrixPrefixSourceExists.olean",
+    "RequestProject/Vasiu/OriginalScalarPaddedMatrixPrefixSourceExists.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixSourceExists.log"
+}

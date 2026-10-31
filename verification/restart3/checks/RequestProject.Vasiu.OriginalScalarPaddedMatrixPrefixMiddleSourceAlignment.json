@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixMiddleSourceAlignment",
+  "module": "RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixMiddleSourceAlignment",
+  "source_sha256": "10ca8a24e2f8ee362f4ffed365fcf72dbbd7478f3b990feaf2e1f5375719333f",
+  "exit_code": 0,
+  "elapsed_seconds": 28.853703433007468,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalScalarPaddedMatrixPrefixMiddleSourceAlignment.olean",
+    "RequestProject/Vasiu/OriginalScalarPaddedMatrixPrefixMiddleSourceAlignment.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixMiddleSourceAlignment.log"
+}

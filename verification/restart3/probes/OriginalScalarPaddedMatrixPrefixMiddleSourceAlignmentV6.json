@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalScalarPaddedMatrixPrefixMiddleSourceAlignmentV6",
+  "source_sha256": "10ca8a24e2f8ee362f4ffed365fcf72dbbd7478f3b990feaf2e1f5375719333f",
+  "exit_code": 0,
+  "elapsed_seconds": 43.42927455401514,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalScalarPaddedMatrixPrefixMiddleSourceAlignmentV6.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalScalarPaddedMatrixPrefixMiddleSourceAlignmentV6.log"
+}

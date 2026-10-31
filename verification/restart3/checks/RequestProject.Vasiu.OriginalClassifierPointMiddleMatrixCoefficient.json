@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.OriginalClassifierPointMiddleMatrixCoefficient",
+  "module": "RequestProject.Vasiu.OriginalClassifierPointMiddleMatrixCoefficient",
+  "source_sha256": "caeeb570306253966dd07bb0c13f1d116775ea15cd7e517af0df2f9542fdc7a2",
+  "exit_code": 0,
+  "elapsed_seconds": 67.56124682002701,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/OriginalClassifierPointMiddleMatrixCoefficient.olean",
+    "RequestProject/Vasiu/OriginalClassifierPointMiddleMatrixCoefficient.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.OriginalClassifierPointMiddleMatrixCoefficient.log"
+}
