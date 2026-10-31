@@ -1,3 +1,13 @@
+# Current verified Vasiu scope — M1150 checked local (2026-10-31)
+
+The SAME original higher native quotient with actual diagonal-unit period marking now has exact native group, projection and both ordered target readbacks, retaining the reduced determinant unit and literal degree-weighted second section. Actual finite marking diagonalization is upgraded to an original native group isomorphism by pointed rigidity.
+
+Exact original integral-product divisibility proves D⁻¹gD integral with the correct low residue WHEN g has the produced-kind diagonal high residue; no global normalization of the integral subgroup is assumed. The direct ORIGINAL cyclic outgoing map now has its coefficient and both section readbacks at actual classifier points. Unconditional source normalization, arbitrary-marked positive stage equality and full analytic descent are next; higher healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.
+
+Last verified remote M1149 699d9832daa971ab1ceb0c636b8d268d4973401e; M1150 local pending publisher. Fixed caps unchanged, failed candidates excluded. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1149 checked local (2026-10-31)
 
 The SAME original higher native cyclic quotient now has a native group comparison to the original dτ model with both actual ordered output markings: first target label and literal [d]-after-image second target label. No same-kernel or point-cardinality substitute is used. Degree one is independently proved an actual scheme isomorphism.

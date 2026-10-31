@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodNativeFiniteDiagonalizationGroupV1",
+  "source_sha256": "66e6ffda329ebbe13cf190c2c5a757f56abab58a57984905dedbf9cf4f23e4e8",
+  "exit_code": 0,
+  "elapsed_seconds": 24.317277644004207,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodNativeFiniteDiagonalizationGroupV1.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodNativeFiniteDiagonalizationGroupV1.log"
+}

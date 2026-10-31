@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PositiveDiagonalNativeUnitHigherMarkedReadbackV1",
+  "source_sha256": "7161176c06a8bafdbc48e79f5a48393ef36798b8684f1fbcfffe1b2521165a78",
+  "exit_code": 0,
+  "elapsed_seconds": 19.058542250015307,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PositiveDiagonalNativeUnitHigherMarkedReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/PositiveDiagonalNativeUnitHigherMarkedReadbackV1.log"
+}

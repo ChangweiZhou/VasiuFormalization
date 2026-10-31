@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PeriodNativeFiniteDiagonalization",
+  "module": "RequestProject.Vasiu.PeriodNativeFiniteDiagonalization",
+  "source_sha256": "70c0fa544de45f10d59472f3924857ba5aba50ad34f1ef3f4f69fb8ee26eb7b1",
+  "exit_code": 0,
+  "elapsed_seconds": 8.410916496010032,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PeriodNativeFiniteDiagonalization.olean",
+    "RequestProject/Vasiu/PeriodNativeFiniteDiagonalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PeriodNativeFiniteDiagonalization.log"
+}
