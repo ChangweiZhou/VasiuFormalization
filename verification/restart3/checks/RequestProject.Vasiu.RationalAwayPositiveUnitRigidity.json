@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.RationalAwayPositiveUnitRigidity",
+  "module": "RequestProject.Vasiu.RationalAwayPositiveUnitRigidity",
+  "source_sha256": "16ce302225789ce366563a07304af234a4d8dbe6c2125bf1694951eaa051d229",
+  "exit_code": 0,
+  "elapsed_seconds": 3.867680709983688,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/RationalAwayPositiveUnitRigidity.olean",
+    "RequestProject/Vasiu/RationalAwayPositiveUnitRigidity.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.RationalAwayPositiveUnitRigidity.log"
+}

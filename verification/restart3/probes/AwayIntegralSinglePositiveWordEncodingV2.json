@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayIntegralSinglePositiveWordEncodingV2",
+  "source_sha256": "603dd3603c21b29e48c73321e48930c49f249bb48e20193771b8f4cc6709386e",
+  "exit_code": 0,
+  "elapsed_seconds": 100.64078658103244,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayIntegralSinglePositiveWordEncodingV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayIntegralSinglePositiveWordEncodingV2.log"
+}
