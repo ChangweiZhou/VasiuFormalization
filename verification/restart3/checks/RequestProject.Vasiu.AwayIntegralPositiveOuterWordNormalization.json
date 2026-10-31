@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.AwayIntegralPositiveOuterWordNormalization",
+  "module": "RequestProject.Vasiu.AwayIntegralPositiveOuterWordNormalization",
+  "source_sha256": "108fa63fc1fd889329c7ee7376b309a90db9d055a5e5c27c7470c37d3f4df6c5",
+  "exit_code": 0,
+  "elapsed_seconds": 30.736233653035015,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/AwayIntegralPositiveOuterWordNormalization.olean",
+    "RequestProject/Vasiu/AwayIntegralPositiveOuterWordNormalization.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.AwayIntegralPositiveOuterWordNormalization.log"
+}
