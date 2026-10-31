@@ -1,5 +1,15 @@
 # Active task state
 
+## Checked scope update: full represented algebraic action (2026-10-31, M1122)
+
+The EXISTING full represented prime-to-p away-adelic GL2 group now acts by native automorphisms of the SAME original inverse-limit scheme over the ORIGINAL arithmetic ground. Published M1122 commit `668bd07c2fa3c3f820633db92b621f489256553c` is exact-remote verified. Actual inverse rational normal forms, genuine outer-unit matrix cancellation, rational scalar clearing and the checked positive-degree original word comparison prove choice-independence and arbitrary multiplication. Identity is proved from the trivial normal form. Transport uses the existing represented-affine-points multiplicative equivalence, not a substitute carrier. The action restricts exactly to the previously constructed whole represented integral action.
+
+This closes the algebraic full nonintegral action, normal-form word-independence and arbitrary composition gap recorded below. The action fixes the original arithmetic ground; no old-CoordinateRing linearity, Noetherianity or smoothness of the infinite-level base is asserted. All accepted endpoints were checked with unchanged fixed caps and standard axioms only.
+
+The full-action quotient interface for the existing compact opens below K(3) is also checked locally (M1123): its unchanged quotient schemes and projections satisfy the actual all-scheme universal property for the new full action, and the induced structure maps agree with the original arithmetic maps. A duplicate matrix-unit helper exposed by this integration was removed in favor of its canonical existing definition; all nine affected action consumers were rechecked.
+
+**Remaining scope:** extension to ALL compact opens and its genuine all-scheme quotient universal property/limit presentation, independent generic Shimura source identification, higher-dimensional healthy-regular extension and arithmetic descent/reciprocity remain open. Finite possibly nonfree quotient actions must not be assigned freeness or arbitrary-target descent merely from their affine invariant rings. No full continuous-source, M1 or Target M completion is claimed. Only the explicit algebraic action gap above is superseded; all historical text below is preserved.
+
 ## Checked scope update: whole represented integral action and exact restrictions (2026-10-30, M1074–M1075)
 
 The EXISTING whole represented integral GL2 subgroup now acts through native automorphisms over the ORIGINAL arithmetic ground on the SAME original inverse limit (M1074, commit `a02cac76d3c4f5eae5b4c4a1af6405a6f681e944`). Actual arbitrary-matrix finite-stage identity and multiplication, inverse-residue arithmetic and literal limit-projection extensionality produce the identity and contravariant multiplication laws. The native AutOver construction uses these proved laws and the proved ground square, not a supplied action or compatibility premise. Its projection readbacks are the constructed original-stage matrix maps; no replacement carrier or scalar structure is used.

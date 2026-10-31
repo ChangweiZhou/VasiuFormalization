@@ -1,24 +1,13 @@
+import RequestProject.Vasiu.MatrixUnitPiAssembly
 import RequestProject.Vasiu.AwayAdelicLocalIntegralMatrix
 import RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness
 
 /-! Assemble actual local integral GL2 factors into the EXISTING integral
-adelic matrix subgroup, retaining both inverses and exact local readbacks. -/
+adelic matrix subgroup, retaining both inverses and exact local readbacks. The canonical pointwise
+unit assembler is imported, not redeclared, so this module interoperates
+with the original compact-open quotient tower. -/
 noncomputable section
 namespace VasiuICM
-
-def matrixUnitPi {ι : Type*} (R : ι → Type*) [∀ i, CommRing (R i)]
-    (G : ∀ i, Matrix.GeneralLinearGroup (Fin 2) (R i)) :
-    Matrix.GeneralLinearGroup (Fin 2) (∀ i, R i) where
-  val := fun a b i => (G i).val a b
-  inv := fun a b i => ((G i)⁻¹).val a b
-  val_inv := by
-    ext a b i
-    by_cases hab : a=b <;> simpa [Matrix.mul_apply, Matrix.one_apply, hab] using
-      congrArg (fun M => M a b) (G i).val_inv
-  inv_val := by
-    ext a b i
-    by_cases hab : a=b <;> simpa [Matrix.mul_apply, Matrix.one_apply, hab] using
-      congrArg (fun M => M a b) (G i).inv_val
 
 variable (p : ℕ) (hp : p.Prime)
 variable (L : ∀ v : RationalAwayFromPPlaces p,

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayOriginalRepresentedPositiveDegreeReadbackV1",
+  "source_sha256": "0652f2478f5f4b18c3b649b2afeb442adc666dcf47c1b9ca9c08d57db1838a43",
+  "exit_code": 0,
+  "elapsed_seconds": 28.727230575983413,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayOriginalRepresentedPositiveDegreeReadbackV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayOriginalRepresentedPositiveDegreeReadbackV1.log"
+}
