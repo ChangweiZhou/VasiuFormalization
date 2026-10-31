@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayRationalPrescribedIndexComparisonV1",
+  "source_sha256": "29b40f0aaffa56e9154384f51d8fea52a7ec0a1b8dedf0b6f70677cf1f959dcc",
+  "exit_code": 0,
+  "elapsed_seconds": 9.530426322948188,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayRationalPrescribedIndexComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/AwayRationalPrescribedIndexComparisonV1.log"
+}
