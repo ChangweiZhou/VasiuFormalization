@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PositiveDiagonalNativeTraceExtension",
+  "module": "RequestProject.Vasiu.PositiveDiagonalNativeTraceExtension",
+  "source_sha256": "44395f89d1bf4d97a162dde13599fd2bbc372f4ceda1a03b709ae1b7c1a4c19c",
+  "exit_code": 0,
+  "elapsed_seconds": 15.296811043983325,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PositiveDiagonalNativeTraceExtension.olean",
+    "RequestProject/Vasiu/PositiveDiagonalNativeTraceExtension.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PositiveDiagonalNativeTraceExtension.log"
+}
