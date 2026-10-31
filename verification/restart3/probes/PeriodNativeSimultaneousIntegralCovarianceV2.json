@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PeriodNativeSimultaneousIntegralCovarianceV2",
+  "source_sha256": "95581f540c7e1fc3ba215c0e71e020ac8bb5c3e0ccc6206d715bc320878d6ae5",
+  "exit_code": 0,
+  "elapsed_seconds": 10.691248044022359,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PeriodNativeSimultaneousIntegralCovarianceV2.lean"
+  ],
+  "log": "verification/restart3/probes/PeriodNativeSimultaneousIntegralCovarianceV2.log"
+}

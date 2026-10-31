@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PositiveDiagonalNativeHigherMarkedReadback",
+  "module": "RequestProject.Vasiu.PositiveDiagonalNativeHigherMarkedReadback",
+  "source_sha256": "a8d5540a371d562c3c7b0114651f91f421f11954b6efd3fc882fc54a88a050d9",
+  "exit_code": 0,
+  "elapsed_seconds": 21.901105269032996,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PositiveDiagonalNativeHigherMarkedReadback.olean",
+    "RequestProject/Vasiu/PositiveDiagonalNativeHigherMarkedReadback.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PositiveDiagonalNativeHigherMarkedReadback.log"
+}

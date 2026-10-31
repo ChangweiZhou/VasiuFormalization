@@ -1,0 +1,9 @@
+# M1149 — Actual ordered higher quotient markings and finite marking normalization
+
+The SAME original higher native cyclic quotient of the identity-marked period cubic is compared to the original dτ model as a native group scheme. Its actual higher kernel labels lower to the genuine first/second period sections. Both output marking readbacks are proved: the first is the target first label and the literal degree-weighted second is [d] AFTER the quotient image, yielding the target second label. No same-kernel/cardinality shortcut replaces this ordered statement.
+
+A single produced original native isomorphism now gives simultaneous ALL-level integral marking covariance, including the negative determinant case via an actual central negation isomorphism. Any actual finite GL2 marking is geometrically diagonalized on an integral Hodge translate with the remaining right determinant unit retained, using the checked SL2 lift. These are actual source curve maps and label equalities, not merely equal residual-three classifiers.
+
+Unit reindexing of the first torsion generator preserves arbitrary-test translation invariants; the original positive morphism therefore has the actual unit-generator descent property. Degree one is treated separately as an actual scheme isomorphism, rather than misusing d≥2 native cyclic quotient hypotheses. The combined arbitrary-marked positive diagonal action comparison and complete full-adelic analytic descent remain to assemble.
+
+All exact sources match successful fixed-cap probes/importers. Probe-only endpoints: PositiveDiagonalNativeHigherGroupComparison, PeriodNativeFiniteDiagonalization, PositiveDiagonalNativeUnitInvariantDescent, PositiveDiagonalNativeDegreeOne. Failed candidates and compiled artifacts excluded. Healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.

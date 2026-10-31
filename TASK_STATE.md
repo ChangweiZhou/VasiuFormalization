@@ -1,3 +1,13 @@
+# Current verified Vasiu scope — M1149 checked local (2026-10-31)
+
+The SAME original higher native cyclic quotient now has a native group comparison to the original dτ model with both actual ordered output markings: first target label and literal [d]-after-image second target label. No same-kernel or point-cardinality substitute is used. Degree one is independently proved an actual scheme isomorphism.
+
+A single original native isomorphism handles simultaneous all-level integral marking changes, including negative determinant by actual central negation. Every finite GL2 marking is geometrically diagonalized on a produced integral Hodge translate, retaining its right determinant unit. Unit reindexing of the original first torsion generator now has actual arbitrary-test descent. These feed the remaining arbitrary-marked positive diagonal comparison, not a claimed full action yet.
+
+Full analytic factorization/descent, healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open. Last verified remote M1148 b91d390bc53ebfe01ede985ea2720bba9219e654; M1149 checked local pending publisher. Fixed caps unchanged; failed candidates excluded. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1148 checked local (2026-10-31)
 
 The ORIGINAL native cyclic quotient is now isomorphic to the ORIGINAL dτ period cubic, preserving both original group laws and both literal quotient projection equations. The produced trace morphism satisfies arbitrary-test invariant descent via its actual scheme kernel and finite faithfully flat geometry. Original d≥2 quotient hypotheses are retained.

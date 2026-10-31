@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.PeriodNativeSimultaneousIntegralCovariance",
+  "module": "RequestProject.Vasiu.PeriodNativeSimultaneousIntegralCovariance",
+  "source_sha256": "95581f540c7e1fc3ba215c0e71e020ac8bb5c3e0ccc6206d715bc320878d6ae5",
+  "exit_code": 0,
+  "elapsed_seconds": 10.474467766005546,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/PeriodNativeSimultaneousIntegralCovariance.olean",
+    "RequestProject/Vasiu/PeriodNativeSimultaneousIntegralCovariance.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.PeriodNativeSimultaneousIntegralCovariance.log"
+}

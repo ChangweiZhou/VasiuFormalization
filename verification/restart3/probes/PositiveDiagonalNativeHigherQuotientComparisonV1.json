@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "PositiveDiagonalNativeHigherQuotientComparisonV1",
+  "source_sha256": "1a91993c58d2cc9cbb7e5051b057007f892ab550b3e588a8fad724bbd266cfd9",
+  "exit_code": 0,
+  "elapsed_seconds": 12.84590220800601,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/PositiveDiagonalNativeHigherQuotientComparisonV1.lean"
+  ],
+  "log": "verification/restart3/probes/PositiveDiagonalNativeHigherQuotientComparisonV1.log"
+}
