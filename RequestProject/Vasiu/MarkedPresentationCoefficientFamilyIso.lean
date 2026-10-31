@@ -46,14 +46,14 @@ open WeierstrassCubic
 variable {A B : Type} [CommRing A] [CommRing B]
 variable (P : MarkedPresentation A) (f : A →+* B)
 
-@[reassoc] theorem firstSection_coefficient :
+@[reassoc] theorem firstSection_coefficientFamily :
     (P.map f).firstSection ≫ projectiveCoefficientMap P.curve f =
       Spec.map (CommRingCat.ofHom f) ≫ P.firstSection := by
   apply affineAlgSection_coefficient_of_coordinates
   · simp [firstSection, map, affineEquationAlgHom_X]
   · simp [firstSection, map, affineEquationAlgHom_Y]
 
-@[reassoc] theorem secondSection_coefficient :
+@[reassoc] theorem secondSection_coefficientFamily :
     (P.map f).secondSection ≫ projectiveCoefficientMap P.curve f =
       Spec.map (CommRingCat.ofHom f) ≫ P.secondSection := by
   apply affineAlgSection_coefficient_of_coordinates
@@ -78,7 +78,7 @@ def coefficientFamilyIso :
   apply pullback.hom_ext
   · simp only [Category.assoc, coefficientFamilyIso,
       IsPullback.isoPullback_hom_fst, sectionBaseChangeLift_fst]
-    exact P.firstSection_coefficient f
+    exact P.firstSection_coefficientFamily f
   · simp only [Category.assoc, coefficientFamilyIso_over,
       sectionBaseChangeLift_snd]
     exact affineAlgSection_over _ _
@@ -90,7 +90,7 @@ def coefficientFamilyIso :
   apply pullback.hom_ext
   · simp only [Category.assoc, coefficientFamilyIso,
       IsPullback.isoPullback_hom_fst, sectionBaseChangeLift_fst]
-    exact P.secondSection_coefficient f
+    exact P.secondSection_coefficientFamily f
   · simp only [Category.assoc, coefficientFamilyIso_over,
       sectionBaseChangeLift_snd]
     exact affineAlgSection_over _ _

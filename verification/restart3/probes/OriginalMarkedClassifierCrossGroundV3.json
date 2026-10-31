@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalMarkedClassifierCrossGroundV3",
+  "source_sha256": "e247a805b059faf6fabc358a76c931c60ff2613ddb32071099f211f97601a4fb",
+  "exit_code": 0,
+  "elapsed_seconds": 69.63828793296125,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalMarkedClassifierCrossGroundV3.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalMarkedClassifierCrossGroundV3.log"
+}

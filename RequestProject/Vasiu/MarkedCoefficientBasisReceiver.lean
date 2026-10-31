@@ -27,14 +27,14 @@ def coefficientCarrierMap : projectiveScheme Q.curve ⟶ projectiveScheme P.curv
       Spec.map (CommRingCat.ofHom f) ≫ P.firstSection := by
   subst Q
   simpa [coefficientCarrierMap, coefficientFamilyIsoOfEq, coefficientFamilyIso] using
-    P.firstSection_coefficient f
+    P.firstSection_coefficientFamily f
 
 @[reassoc] theorem coefficientCarrierMap_second :
     Q.secondSection ≫ P.coefficientCarrierMap f Q h =
       Spec.map (CommRingCat.ofHom f) ≫ P.secondSection := by
   subst Q
   simpa [coefficientCarrierMap, coefficientFamilyIsoOfEq, coefficientFamilyIso] using
-    P.secondSection_coefficient f
+    P.secondSection_coefficientFamily f
 
 variable {X : Scheme} (t : X ⟶ Spec (.of B))
 def coefficientProjectSection (s : SchemeHomOver t (structureMorphism Q.curve)) :
