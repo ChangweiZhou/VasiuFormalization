@@ -1,0 +1,7 @@
+# M1147 — Literal original finite scheme kernel and coherent marked period points
+
+The SAME original positive-diagonal morphism now has its ACTUAL scheme-theoretic kernel identified with the coproduct of d copies of Spec C, labeled by the original sections k/d. The identity chart is produced from original trace-coordinate ideals and genuine original open neighborhoods; every translated kernel section is open. Original finite scheme-point coverage and actual section disjointness give an isomorphism with literal source/base projections. No reduced-kernel replacement, point-cardinality inference or new étaleness assumption occurs.
+
+The actual arbitrary-marked original finite Drinfeld points now form a coherent system and produce a point of the original inverse limit. Explicit arbitrary matrix column multiplication, actual marked identity comparison and rational classifier matrix section readbacks are checked toward integral equivariance. A separate arbitrary-test fpqc descent helper for a split native hom kernel is proved. Native cyclic quotient identification and arbitrary-k positive action comparison are next, not claimed here.
+
+Successful fixed-cap exact probes and necessary importers only. Terminal modules are clearly recorded probe-only in the manifest. Failed candidates, compiled artifacts and unfinished drafts excluded. Healthy-regular higher-dimensional EP, arithmetic descent/reciprocity, M1 and Target M remain open.

@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "NativeSplitHomKernelInvariantDescentV2",
+  "source_sha256": "d5aa50ee3963d235c4961c8d00a8f443bf69fe1b77becf086b073a828e40d3a3",
+  "exit_code": 0,
+  "elapsed_seconds": 7.33170074300142,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/NativeSplitHomKernelInvariantDescentV2.lean"
+  ],
+  "log": "verification/restart3/probes/NativeSplitHomKernelInvariantDescentV2.log"
+}

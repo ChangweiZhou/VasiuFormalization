@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "AwayPeriodMarkedFamilyMultiplicationV2",
+  "source_sha256": "75e2bcf228f92e3bf1ff790a19e1d190ad9586644dc8ca81fffd3e348e9f334f",
+  "exit_code": 0,
+  "elapsed_seconds": 22.404893820988946,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/AwayPeriodMarkedFamilyMultiplicationV2.lean"
+  ],
+  "log": "verification/restart3/probes/AwayPeriodMarkedFamilyMultiplicationV2.log"
+}

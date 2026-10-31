@@ -1,3 +1,13 @@
+# Current verified Vasiu scope — M1147 checked local (2026-10-31)
+
+The SAME original positive-diagonal period morphism now has its literal scheme-theoretic kernel split as d copies of Spec C, with original k/d section labels and exact source/base projections. Original origin-coordinate ideals produce an open identity chart; translations and finite field-scheme section coverage prove the actual scheme isomorphism. No reduced-kernel replacement or point-cardinality inference is used.
+
+Actual arbitrary away-integral marked original finite Drinfeld points now form a coherent system and produce an original inverse-limit point. Actual matrix-column multiplication and marked classifier comparison are checked toward arbitrary integral equivariance. Native generator invariant descent, canonical cyclic quotient comparison, higher ordered markings and arbitrary-k positive comparison are next.
+
+Last verified remote M1146 efe8a91b1af709eb0c5cecb182cb7121c1121f8b; M1147 local until publisher verifies. Full analytic factorization descent, healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open. Fixed caps unchanged; failed candidates excluded. Historical entries below retain historical status.
+
+---
+
 # Current verified Vasiu scope — M1146 checked local (2026-10-31)
 
 Actual arbitrary away-integral marked period bases now satisfy the ORIGINAL native graph-ideal Drinfeld condition and produce points of the ORIGINAL prescribed finite-stage algebras with both generator and base readbacks. Coherent original limit points and arbitrary-k equivariance remain in progress.

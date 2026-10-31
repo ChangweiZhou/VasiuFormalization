@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FiniteGeometricFieldOpenLabeledScheme",
+  "module": "RequestProject.Vasiu.FiniteGeometricFieldOpenLabeledScheme",
+  "source_sha256": "c6d5c1d8cb489149111e2f8049dd33ed158ae7f6c18b769b3aa07589221301a7",
+  "exit_code": 0,
+  "elapsed_seconds": 4.6939314029878005,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FiniteGeometricFieldOpenLabeledScheme.olean",
+    "RequestProject/Vasiu/FiniteGeometricFieldOpenLabeledScheme.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FiniteGeometricFieldOpenLabeledScheme.log"
+}
