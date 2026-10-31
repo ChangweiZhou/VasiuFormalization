@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "FullPositiveNormalizationLiftV3",
+  "source_sha256": "4c0c9c8b50f3d9be2f523c165d8947ba05bc76886b38ac22c5c496b82644b90b",
+  "exit_code": 0,
+  "elapsed_seconds": 9.313092136988416,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/FullPositiveNormalizationLiftV3.lean"
+  ],
+  "log": "verification/restart3/probes/FullPositiveNormalizationLiftV3.log"
+}

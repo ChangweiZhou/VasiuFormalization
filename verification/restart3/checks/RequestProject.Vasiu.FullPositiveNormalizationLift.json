@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FullPositiveNormalizationLift",
+  "module": "RequestProject.Vasiu.FullPositiveNormalizationLift",
+  "source_sha256": "4c0c9c8b50f3d9be2f523c165d8947ba05bc76886b38ac22c5c496b82644b90b",
+  "exit_code": 0,
+  "elapsed_seconds": 9.112760022981092,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FullPositiveNormalizationLift.olean",
+    "RequestProject/Vasiu/FullPositiveNormalizationLift.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FullPositiveNormalizationLift.log"
+}

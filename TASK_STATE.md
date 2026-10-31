@@ -1,3 +1,9 @@
+## M1153 — Actual positive equivariance for arbitrary full representatives checked
+
+Canonical ORIGINAL limit period points intertwine actual positive cyclic/degree-one action with full rational diagonal right translation, at EVERY full finite-adelic representative. SAME stagewise away normalization lifts to genuine full-integral factor; p integrality proved for matrix and inverse using coprimality. Exact final V1 probe passed30.92s, standard axioms. Terminal probe-only; dependencies imported.
+
+Next: integral generators and p-supported restriction-kernel invariance for literal away action, finite-level quotient descent, then full action identification. EP/arithmetic/M1/TargetM remain open.
+
 ## M1152 — Original full-tower period map checked
 
 Actual finite/limit simultaneous integral covariance and genuine full-finite factorization independence now yield a well-defined map from the existing ComplexShimuraTowerPoints to the original away limit. Exact tower wrapper passed25.80s; dependencies imported. No away-only integral intersection, transported action, or bijection claimed. Next: actual finite-level right-principal descent and positive-action p-component integrality lift. Full analytic identification, higher EP/arithmetic descent/M1/TargetM remain open.
