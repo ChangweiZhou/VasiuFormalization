@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "OriginalShimuraTowerPeriodMapV1",
+  "source_sha256": "ed0b586f78b4795d8cd1ef53be99ae7750807ffe3ba71ab02c912f0f64046782",
+  "exit_code": 0,
+  "elapsed_seconds": 25.800929820979945,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/OriginalShimuraTowerPeriodMapV1.lean"
+  ],
+  "log": "verification/restart3/probes/OriginalShimuraTowerPeriodMapV1.log"
+}

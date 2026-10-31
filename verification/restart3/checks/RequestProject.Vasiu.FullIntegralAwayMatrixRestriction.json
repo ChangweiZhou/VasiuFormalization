@@ -1,0 +1,23 @@
+{
+  "scope": "rebuilt-focused-dependency-check-not-recovered415",
+  "baseline_commit": "8249b3218ce9966096a94438887cdf3ef49ab16c",
+  "target": "RequestProject.Vasiu.FullIntegralAwayMatrixRestriction",
+  "module": "RequestProject.Vasiu.FullIntegralAwayMatrixRestriction",
+  "source_sha256": "b58b709fb9cea043c1b6a4b578ab9adef812bb26898612a1089259a1d2a622fc",
+  "exit_code": 0,
+  "elapsed_seconds": 7.331260488019325,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    ".lake/build/lib/lean/RequestProject/Vasiu/FullIntegralAwayMatrixRestriction.olean",
+    "RequestProject/Vasiu/FullIntegralAwayMatrixRestriction.lean"
+  ],
+  "log": "verification/restart3/checks/RequestProject.Vasiu.FullIntegralAwayMatrixRestriction.log"
+}

@@ -1,3 +1,7 @@
+## M1152 — Original full-tower period map checked
+
+Actual finite/limit simultaneous integral covariance and genuine full-finite factorization independence now yield a well-defined map from the existing ComplexShimuraTowerPoints to the original away limit. Exact tower wrapper passed25.80s; dependencies imported. No away-only integral intersection, transported action, or bijection claimed. Next: actual finite-level right-principal descent and positive-action p-component integrality lift. Full analytic identification, higher EP/arithmetic descent/M1/TargetM remain open.
+
 ## M1151 — Original arbitrary-marking positive finite-stage equality checked
 
 The actual original cyclic finite-stage map on every produced period point now equals the produced target original period point, with the SAME E and k′ giving kD=ZDk′. All source/group/higher-marking/classifier comparisons are produced; no supplied final comparison premise. Final exact V2 probe passed 25.79s with standard axioms only. Source/classifier bridges have necessary successful importers. Final stage module is probe-only at freeze.
