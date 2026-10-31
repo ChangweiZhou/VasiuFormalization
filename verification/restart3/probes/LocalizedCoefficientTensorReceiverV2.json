@@ -1,0 +1,19 @@
+{
+  "scope": "single immutable focused candidate after M99 executor reset",
+  "name": "LocalizedCoefficientTensorReceiverV2",
+  "source_sha256": "28542df3e3d7093daf3d57bf37aa2fccd3455e2777d5397f92e5295f8a2afdf3",
+  "exit_code": 0,
+  "elapsed_seconds": 5.783818901050836,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart3/probes/LocalizedCoefficientTensorReceiverV2.lean"
+  ],
+  "log": "verification/restart3/probes/LocalizedCoefficientTensorReceiverV2.log"
+}

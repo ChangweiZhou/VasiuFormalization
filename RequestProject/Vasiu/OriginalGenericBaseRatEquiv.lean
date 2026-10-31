@@ -1,0 +1,57 @@
+import RequestProject.Vasiu.StandardModularArithmeticGenericCarrier
+
+noncomputable section
+namespace VasiuICM.StandardModularLevelThreeGenericScheme
+open ModularCurveLiteralSemantics StandardModularVa3ComparisonBase
+
+/-- Abstract fraction-field lift. A typed AlgHom fixes coercion inference. -/
+def rationalFractionLiftAlgEquiv (R : Type) [CommRing R] [IsDomain R]
+    [CharZero R] [Algebra R ℚ] [FaithfulSMul R ℚ] : FractionRing R ≃ₐ[R] ℚ := by
+  let f : FractionRing R →ₐ[R] ℚ :=
+    { toRingHom := IsFractionRing.lift (FaithfulSMul.algebraMap_injective R ℚ)
+      commutes' := fun x => IsFractionRing.lift_algebraMap
+        (FaithfulSMul.algebraMap_injective R ℚ) x }
+  refine AlgEquiv.ofBijective f ⟨?_, ?_⟩
+  · exact f.toRingHom.injective
+  · intro q
+    refine ⟨(q : FractionRing R), ?_⟩
+    exact map_ratCast f.toRingHom q
+
+variable (p : ℕ) (hp : p.Prime)
+local instance originalLocalRatAlgebra : Algebra (basePrime p hp).localRing ℚ :=
+  (localRingToRat p hp).toAlgebra
+local instance originalLocalRatFaithful : FaithfulSMul (basePrime p hp).localRing ℚ :=
+  (faithfulSMul_iff_algebraMap_injective _ _).mpr (localRingToRat_injective p hp)
+local instance originalLocalCharZero : CharZero (basePrime p hp).localRing := by
+  refine ⟨fun m n h => ?_⟩
+  have hq : (m : ℚ) = (n : ℚ) := by
+    simpa only [map_natCast] using congrArg (localRingToRat p hp) h
+  exact Nat.cast_injective hq
+
+/-- The actual specified generic-base map, bundled as an algebra equivalence. -/
+def originalGenericBaseRatEquiv :
+    FractionRing (basePrime p hp).localRing ≃ₐ[(basePrime p hp).localRing] ℚ :=
+by
+  -- This is the existing AtPrime/Ore algebra diamond, resolved by equality;
+  -- the result's algebra remains the original arithmetic AtPrime algebra.
+  convert rationalFractionLiftAlgEquiv (basePrime p hp).localRing using 1
+  ext
+  simp [instAlgebraAtPrimeFractionRing]
+  convert rfl
+  exact Algebra.algebra_ext OreLocalization.instAlgebra
+    OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl)
+
+@[simp] theorem originalGenericBaseRatEquiv_apply
+    (x : FractionRing (basePrime p hp).localRing) :
+    originalGenericBaseRatEquiv p hp x = genericBaseToRat p hp x := by
+  -- Do not require cast transport of the bundled AlgEquiv to be definitional.
+  -- Every element of K is the rational cast of its image under the fixed map.
+  have hx : ((genericBaseToRat p hp x : ℚ) : FractionRing (basePrime p hp).localRing) = x := by
+    apply (genericBaseToRat p hp).injective
+    exact map_ratCast (genericBaseToRat p hp) (genericBaseToRat p hp x)
+  rw [← hx]
+  simp only [map_ratCast, Rat.cast_id]
+
+end VasiuICM.StandardModularLevelThreeGenericScheme
+#print axioms VasiuICM.StandardModularLevelThreeGenericScheme.originalGenericBaseRatEquiv
+#print axioms VasiuICM.StandardModularLevelThreeGenericScheme.originalGenericBaseRatEquiv_apply
