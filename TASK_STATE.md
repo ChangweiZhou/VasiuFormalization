@@ -1,3 +1,9 @@
+## M1154 — Original finite-level quotient descent and tower compatibility checked
+
+Actual original stage points depend only on marking residue; genuine full principal congruence gives right invariance and descent to existing principal-level ComplexShimuraPoints. Their maps agree with literal finite projections of original tower map and original transitions. Terminal compatibility passed26.78s; standard axioms throughout, dependencies imported. Kernel-memory issue in first residue candidate fixed by named literal-family/section lemmas, not cap increase.
+
+Next: literal away group lift with identity at p, integral/scalar corrections and full normalform action identification. No bijection yet; EP/arithmetic/M1/TargetM remain open.
+
 ## M1153 — Actual positive equivariance for arbitrary full representatives checked
 
 Canonical ORIGINAL limit period points intertwine actual positive cyclic/degree-one action with full rational diagonal right translation, at EVERY full finite-adelic representative. SAME stagewise away normalization lifts to genuine full-integral factor; p integrality proved for matrix and inverse using coprimality. Exact final V1 probe passed30.92s, standard axioms. Terminal probe-only; dependencies imported.
