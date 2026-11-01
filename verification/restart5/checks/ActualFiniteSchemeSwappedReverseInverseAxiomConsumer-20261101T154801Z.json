@@ -1,0 +1,22 @@
+{
+  "start_utc": "2026-11-01T15:48:01.987878+00:00",
+  "source": "/tmp/vasiu-normalization/ActualFiniteSchemeSwappedReverseInverseAxioms.lean",
+  "source_sha256": "7031687d8e0ad9a93114af2dd79a7ef2c7a9e0c8bf0e36d159ce43fdb0f3e74f",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-normalization/ActualFiniteSchemeSwappedReverseInverseAxioms.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T15:48:27.404138+00:00",
+  "log_sha256": "fdc0dc319a6004cdf4ce859c8605b779ec24d90c8942e78ec06ef643ed50e38f"
+}

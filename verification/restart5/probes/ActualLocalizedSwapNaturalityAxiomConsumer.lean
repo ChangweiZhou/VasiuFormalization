@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualLocalizedSwapNaturality
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedSwap_full
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedSwap_transition

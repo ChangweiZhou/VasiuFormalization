@@ -1,0 +1,22 @@
+import took 3.56s
+'VasiuICM.literalDoublePullback_fst_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.27s
+cumulative profiling times:
+	attribute application 0.0402ms
+	blocked (unaccounted) 44.7ms
+	congr simp thm 0.591ms
+	elaboration 1.31s
+	fix level params 1.63ms
+	import 3.56s
+	initialization 56.3ms
+	instantiate metavars 0.123ms
+	interpretation 483ms
+	let-to-have transformation 0.0739ms
+	linting 4.03ms
+	parsing 1.84ms
+	process pre-definitions 0.71ms
+	share common exprs 0.373ms
+	simp 10.8ms
+	tactic execution 4.62ms
+	type checking 2.33ms
+	typeclass inference 28.5ms

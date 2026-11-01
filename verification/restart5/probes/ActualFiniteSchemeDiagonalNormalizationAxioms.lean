@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.ActualFiniteSchemeDiagonalNormalization
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalDiagonalIso_eq

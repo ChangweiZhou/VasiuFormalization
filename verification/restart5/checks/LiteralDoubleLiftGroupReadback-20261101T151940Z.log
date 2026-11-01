@@ -1,0 +1,26 @@
+import took 3.68s
+'VasiuICM.TwoPatchGroupReflection.Readback.literalDoubleLiftMap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.25s
+'VasiuICM.TwoPatchGroupReflection.Readback.literalDoubleLiftReadback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.27s
+cumulative profiling times:
+	attribute application 0.0289ms
+	blocked (unaccounted) 63.1ms
+	elaboration 2.59s
+	fix level params 0.106ms
+	import 3.68s
+	initialization 103ms
+	instantiate metavars 0.0613ms
+	interpretation 350ms
+	let-to-have transformation 0.102ms
+	linting 14.4ms
+	parsing 2.31ms
+	process pre-definitions 1.17ms
+	share common exprs 0.538ms
+	tactic execution 12.9ms
+	type checking 6.79ms
+	typeclass inference 31.3ms

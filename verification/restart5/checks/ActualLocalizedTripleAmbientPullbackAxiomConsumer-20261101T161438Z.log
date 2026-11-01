@@ -1,0 +1,16 @@
+import took 2.86s
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageTriple_ambient_isPushout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.7s
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageTriple_ambient_isPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.61s
+cumulative profiling times:
+	elaboration 11.3s
+	import 2.86s
+	initialization 124ms
+	interpretation 313ms
+	linting 7.87ms
+	parsing 0.176ms

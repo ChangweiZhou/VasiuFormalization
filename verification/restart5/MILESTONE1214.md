@@ -1,0 +1,7 @@
+# M1214 — exact same-stage square/swap localization normalization
+
+Genuine stage and full-ring algebra equivalences identify localization at s*s with localization at s, and exchange s*t with t*s. Their exact maps identify both original diagonal product legs and exchange both ordered product legs. Full-ring comparison and arbitrary actual Under-transition squares commute; swapping twice is the identity. Original coefficient ring, admissible index, stages and literal localization rings are unchanged; no new index, model, Noetherian assumption or coherence premise is supplied.
+
+Two small generic helpers are checked for the next separate group-compatibility step: the existing literal double lift equals the group-derived lift by rfl and carries all operation readbacks; the exact pair map is epi from an actual flat-surjective Cartesian square. No concrete group-model record conversion is used.
+
+All scalar modules have named exports and independent standard-axiom consumers. Generic helpers have focused standard-axiom checks and necessary named exports. No added axioms, sorry, cap increases or external code. Pending: Spec readbacks, actual diagonal/order q2 normalization and canonical group reflection. M1213 cocycle remains honestly terminal probe-only; global gluing, all-U extension and purity remain separate. Logical predecessor M1213; remote M1156 verified, expanded consolidation separately denied pending approval.

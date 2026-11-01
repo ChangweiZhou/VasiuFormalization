@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Reuse.LiteralDoubleLiftGroupReadback",
+  "start_utc": "2026-11-01T15:19:47.463462+00:00",
+  "source_sha256": "2a7f671802a484b5e81261ea50b5c5afd20ccc0151dd79bf7bfb1211bf01bc5a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LiteralDoubleLiftGroupReadback.olean",
+    "RequestProject/Reuse/LiteralDoubleLiftGroupReadback.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LiteralSchemeTargetLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralSchemeTargetLift.olean",
+        "bytes": 167888,
+        "sha256": "9827e262f9eafd9464a5b4a82dd3ed0835fd9553ca660014d66f43843a2bdfa8"
+      }
+    ],
+    "RequestProject.Reuse.GroupReadbackTargetLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupReadbackTargetLift.olean",
+        "bytes": 170952,
+        "sha256": "4eb8c99efbc6f677349d354f9ba51ef4fde5907e67f140b8c5889f3d24d9073f"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T15:19:54.586249+00:00",
+  "log_sha256": "c43360e7681890b5454f6886ba21fd4fb547d4dffc66e169e829c21dde0547f4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralDoubleLiftGroupReadback.olean",
+      "bytes": 55448,
+      "sha256": "69611e9aef06edd135ad8eea57ba4d854d08c51773fdcac2c6f7d1a24df45bae"
+    }
+  ]
+}

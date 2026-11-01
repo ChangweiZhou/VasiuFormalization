@@ -1,0 +1,186 @@
+{
+  "created_at_utc": "2026-11-01T15:39:00.772780+00:00",
+  "status": "checked-local; private backup; GitHub blocked",
+  "parent_milestone": 1214,
+  "parent_commit": "2b51888f6e779eda387fedead8a0914b063ce5ed",
+  "modules": [
+    "RequestProject.Vasiu.ActualLocalizedSquareSpec",
+    "RequestProject.Vasiu.ActualLocalizedSquareSpecNaturality",
+    "RequestProject.Vasiu.ActualLocalizedSwapSpec",
+    "RequestProject.Vasiu.ActualLocalizedSwapSpecNaturality",
+    "RequestProject.Reuse.LiteralDiagonalPullbackUniqueness",
+    "RequestProject.Vasiu.ActualFiniteSchemeDiagonalLegs",
+    "RequestProject.Vasiu.ActualFiniteSchemeDiagonalNormalization"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/LiteralDiagonalPullbackUniqueness.lean",
+      "original_sha256": "a0cd9b1d4b4a8146301f4fc61d15108fc00ef0343bc276caa98364f06d7cb46c"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteSchemeDiagonalLegs.lean",
+      "original_sha256": "53d82e2c605f20bb0f0edeab14ef4509aa859641df7834e33dbb3ca01630197b"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteSchemeDiagonalNormalization.lean",
+      "original_sha256": "adfa7a4370b3e66f36f79dd7f3b1e120e2f8155eec65b4f142c76fee50e37560"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedSquareSpec.lean",
+      "original_sha256": "0ceda2e890ceff64d23d2e8ed6523efb90f111ef0a58688f08d726efdf708b93"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedSquareSpecNaturality.lean",
+      "original_sha256": "8d3bb0a25ef3a253c8182a03ea2f86f2ae91aa2b8e185b2804622121989b87b7"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedSwapSpec.lean",
+      "original_sha256": "8554bfd2e678a12b31622575bce325963bece06d695b7ab4dee3ada7eb862365"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedSwapSpecNaturality.lean",
+      "original_sha256": "ab50bd9e679884b70a1e6785555f424543d6e0d8fc2227f0c559cd9956d2502a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1215.md",
+      "original_sha256": "e0ff2b09b59e94ff8ceabc6526a45dd956ca6ce6f54e1588278569e1815fda75"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSchemeDiagonalLegsAxiomConsumer-20261101T153501Z.json",
+      "original_sha256": "6a718bfb56bb894b5e97cadfaffe0dc24411a11e9dda31feaad283555410c760"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSchemeDiagonalLegsAxiomConsumer-20261101T153501Z.log",
+      "original_sha256": "22188864ffaf045cf9e08cedd61c1c86e72574da8bd4134da4075ecac16b25a8"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSchemeDiagonalNormalizationAxiomConsumer-20261101T153814Z.json",
+      "original_sha256": "e4dbbbb8ba97f890cf9121af88bae5f405c58f5620fd2d1e34bbf52d5cdbf2a1"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSchemeDiagonalNormalizationAxiomConsumer-20261101T153814Z.log",
+      "original_sha256": "45e4b181b88c22d5faa40f02872873184d44cd9f958af07fbbd457d194bfe8fb"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSquareSpecAxiomConsumer-20261101T153001Z.json",
+      "original_sha256": "1ccdaf82fc2de6d04eb2d8a4a098d508288dfdbfaf470bac1ee5ce9889886d2d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSquareSpecAxiomConsumer-20261101T153001Z.log",
+      "original_sha256": "57a5d308cb1b65e49770993561231cc0663ef0b77c37e9343917bd3b1b7cbc66"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSquareSpecNaturalityAxiomConsumer-20261101T153155Z.json",
+      "original_sha256": "70a2fa856c7dce058328aa7d4eb6c9253bb360b0c08da3b2c720ed693eb1889d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSquareSpecNaturalityAxiomConsumer-20261101T153155Z.log",
+      "original_sha256": "3835f09922b6204362b2e91a7fe8aadd7b0a17b55f2ea37619f01db732180173"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSwapSpecAxiomConsumer-20261101T153230Z.json",
+      "original_sha256": "9a63f1536022ca1ab7c9f01537387351af7fe0b70097c17c4a998523f85ed54a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSwapSpecAxiomConsumer-20261101T153230Z.log",
+      "original_sha256": "b920bfc4a10b520229bbd8c7cac46742bfdef3fe71117fd1c15568c73c9d9d35"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSwapSpecNaturalityAxiomConsumer-20261101T153338Z.json",
+      "original_sha256": "629668955c34e5efeb9c8ff7c48808cf47c5a04b8fa637aa14f726145d2e2396"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedSwapSpecNaturalityAxiomConsumer-20261101T153338Z.log",
+      "original_sha256": "2285f929c9e56354389707385a4f35d70d1a3190728648856f38597e9e2dbf19"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralDiagonalPullbackUniqueness-20261101T153425Z.json",
+      "original_sha256": "80695d8215a66cf6bee53aeaf579928f8bfd4cf9da47b93490f266c941655760"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralDiagonalPullbackUniqueness-20261101T153425Z.log",
+      "original_sha256": "0b52417eb8654b6a5dce1ab8883add34af25c9373f6106056f7281318048db95"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralDiagonalPullbackUniqueness.json",
+      "original_sha256": "669cb6cc7dd22bdc921b8095fe1d852431f0b9e41542ae32baeccb519bccd327"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralDiagonalPullbackUniqueness.log",
+      "original_sha256": "7378ecc294f0f34900a7561d75546596b2a4fa335260e8e803d6e017a8436da4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSchemeDiagonalLegs.json",
+      "original_sha256": "bcf9ea8e3b28539b77961de212dab37111284264b24fc01ed5894a43bf15db39"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSchemeDiagonalLegs.log",
+      "original_sha256": "608549164206171a97bd513b28b0d89d67ebea1d23a5e0eb3e6da5c22fc1b208"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSchemeDiagonalNormalization.json",
+      "original_sha256": "1f92835e66347f8986736b1d3d4714cf806182e86a9a762d74f47a7dc92c6935"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSchemeDiagonalNormalization.log",
+      "original_sha256": "324b8f984c5f90eb47dad41931d936154c57a6bfffb39c70234369db0ed4985b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSquareSpec.json",
+      "original_sha256": "8130a47abc2ffb22134cbc94f369fa6f106078f5dc5f08358c3e5679631dded6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSquareSpec.log",
+      "original_sha256": "5151a07994efe45a0e34306fb6ed9df8727bc33baad54d3887c0deb9d7b46cd9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSquareSpecNaturality.json",
+      "original_sha256": "c63479fe500cf4881e39ec1cb6055bf629297487a3033240c4498d7a117bdece"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSquareSpecNaturality.log",
+      "original_sha256": "87419154dfada2f56f3b6de48cbdb4c3f6885c92ce08a93af5702c506ab81be2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSwapSpec.json",
+      "original_sha256": "42c4ced36de640afe1439a85c736fa6df6ca59c38e68f59278107048d8299b0d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSwapSpec.log",
+      "original_sha256": "02eaf62d8ecbcf02263784c835ccd16093409ec4d96d06e020569412d084a555"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSwapSpecNaturality.json",
+      "original_sha256": "2740b552311c5be955b3df3654b96964f73d3cf0b117cbd0d76648652712ce97"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedSwapSpecNaturality.log",
+      "original_sha256": "00e293076ad8c4df84dbdeff0b9162d407f0343c1c012b1e1d240fa49b100459"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteSchemeDiagonalLegsAxioms.lean",
+      "original_sha256": "b82cb0e7bdcd3ea5ef21503030d910499f642141a4b0d561c453f2169009d676"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteSchemeDiagonalNormalizationAxioms.lean",
+      "original_sha256": "db67fd60cff71884e44fc13cc507560941d7fa4849e57b73b3256d3cef31095c"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedSquareSpecAxiomConsumer.lean",
+      "original_sha256": "caec1a1054900774731cea8c08d3091b343f12c6558ba51e4629ae622d7f64d5"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedSquareSpecNaturalityAxiomConsumer.lean",
+      "original_sha256": "b4163c02f74ba0a6adf0debe337ab6acb426aaa9ff029410284721e36963bf21"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedSwapSpecAxiomConsumer.lean",
+      "original_sha256": "a5c54c89619d7ef82073480b4f271fb5d48000cb50944303be47e27a1dbfd589"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedSwapSpecNaturalityAxiomConsumer.lean",
+      "original_sha256": "33b07fb0fc180a6901c82c600a3552823de023a1bbd1739f29b68a879d561188"
+    }
+  ]
+}

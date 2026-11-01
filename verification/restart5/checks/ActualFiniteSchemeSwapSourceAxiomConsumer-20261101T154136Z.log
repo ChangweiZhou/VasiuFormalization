@@ -1,0 +1,36 @@
+import took 6.88s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapStage_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.3s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapStage_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.67s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapFull_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 11.4s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapFull_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.7s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapFull_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.55s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwap_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.18s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapOriginalMap_ground' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.86s
+cumulative profiling times:
+	elaboration 63.6s
+	import 6.88s
+	initialization 124ms
+	interpretation 466ms
+	linting 3.12ms
+	parsing 1.92ms

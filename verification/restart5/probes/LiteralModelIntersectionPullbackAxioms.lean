@@ -1,0 +1,2 @@
+import RequestProject.Reuse.LiteralModelIntersectionPullback
+#print axioms VasiuICM.literalModelIntersection_isPullback

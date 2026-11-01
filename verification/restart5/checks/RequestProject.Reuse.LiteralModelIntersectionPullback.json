@@ -1,0 +1,41 @@
+{
+  "module": "RequestProject.Reuse.LiteralModelIntersectionPullback",
+  "start_utc": "2026-11-01T16:16:03.447774+00:00",
+  "source_sha256": "062880c4c3bd8e4451d0fb84e390ffffa68fa66f3fb93f7d924f4701955ee859",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LiteralModelIntersectionPullback.olean",
+    "RequestProject/Reuse/LiteralModelIntersectionPullback.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LiteralSchemeTargetLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralSchemeTargetLift.olean",
+        "bytes": 167888,
+        "sha256": "9827e262f9eafd9464a5b4a82dd3ed0835fd9553ca660014d66f43843a2bdfa8"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T16:16:09.477609+00:00",
+  "log_sha256": "f28bc4d5f1dee5f9fd3b5eab987b4aae9fb0c036ba99c0c0157950cb21da310f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralModelIntersectionPullback.olean",
+      "bytes": 178904,
+      "sha256": "6404c16fce81ca99cbc09c2c60c5c11f2d7f95b979983d0b29e245701dbe4af9"
+    }
+  ]
+}

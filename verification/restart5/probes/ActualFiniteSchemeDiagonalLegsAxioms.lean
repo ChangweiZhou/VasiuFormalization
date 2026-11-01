@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.ActualFiniteSchemeDiagonalLegs
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeDiagonalStageLeg_eq
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeDiagonalFullLeg_eq
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeDiagonalRestriction_eq

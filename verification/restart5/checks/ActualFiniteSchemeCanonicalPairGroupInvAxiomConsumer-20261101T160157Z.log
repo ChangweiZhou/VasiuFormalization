@@ -1,0 +1,12 @@
+import took 12.1s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalPairIso_literal_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 12.2s
+cumulative profiling times:
+	elaboration 12.2s
+	import 12.1s
+	initialization 194ms
+	interpretation 576ms
+	linting 2.24ms
+	parsing 0.172ms

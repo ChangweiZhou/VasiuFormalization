@@ -1,0 +1,40 @@
+import took 10.9s
+.olean serialization took 132s
+elaboration took 102ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 1.2s
+tactic execution of Lean.Parser.Tactic.refine took 145ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 1.3s
+congr simp thm took 1.11s
+congr simp thm took 2.15s
+congr simp thm took 1.94s
+simp took 3.36s
+congr simp thm took 1.3s
+simp took 1.34s
+congr simp thm took 1.32s
+simp took 1.51s
+elaboration took 1.01s
+type checking took 141ms
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTriplePair13Iso_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.1s
+cumulative profiling times:
+	.olean serialization 132s
+	attribute application 0.116ms
+	blocked (unaccounted) 19.3s
+	congr simp thm 7.86s
+	elaboration 11.4s
+	fix level params 2.2ms
+	import 10.9s
+	initialization 143ms
+	instantiate metavars 21.9ms
+	interpretation 647ms
+	let-to-have transformation 0.241ms
+	linting 13.4ms
+	parsing 15.2ms
+	process pre-definitions 13.6ms
+	share common exprs 13.2ms
+	simp 6.38s
+	tactic execution 3.29s
+	type checking 142ms
+	typeclass inference 786ms

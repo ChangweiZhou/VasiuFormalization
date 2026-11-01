@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualLocalizedTripleAmbientPullback
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageTriple_ambient_isPushout
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageTriple_ambient_isPullback

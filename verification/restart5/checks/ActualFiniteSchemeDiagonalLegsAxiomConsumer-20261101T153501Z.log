@@ -1,0 +1,21 @@
+interpretation of positivity took 111ms
+import took 7.59s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeDiagonalStageLeg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.2s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeDiagonalFullLeg_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 15.8s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeDiagonalRestriction_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 17.7s
+cumulative profiling times:
+	elaboration 43.8s
+	import 7.59s
+	initialization 136ms
+	interpretation 652ms
+	linting 1.5ms
+	parsing 1.36ms

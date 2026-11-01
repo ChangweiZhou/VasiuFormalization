@@ -1,0 +1,42 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedSwapInvolutive",
+  "start_utc": "2026-11-01T15:25:37.041539+00:00",
+  "source_sha256": "3a869362d887ae6d0983fae5e78bebb25a470a150e062fdc789cb351d196ca37",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedSwapInvolutive.olean",
+    "RequestProject/Vasiu/ActualLocalizedSwapInvolutive.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedSwapEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedSwapEquiv.olean",
+        "bytes": 97560,
+        "sha256": "23b833026a99f51758ef2c20ca1b7a35c47b2f9850dcdea17a14067f4ff3d44e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T15:25:45.372818+00:00",
+  "log_sha256": "7ebfafe5e40a746bd107b07264811bb55e271936e5d3c0c95c625683ea8dc716",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedSwapInvolutive.olean",
+      "bytes": 105808,
+      "sha256": "6d5fe0f054b0ddb55b634702fdc56dbf0c44c33029f2d91d9b62912d17ff476e"
+    }
+  ]
+}

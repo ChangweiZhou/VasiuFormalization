@@ -1,0 +1,39 @@
+import took 7.89s
+.olean serialization took 109s
+elaboration took 121ms
+elaboration took 125ms
+congr simp thm took 3.39s
+simp took 3.9s
+tactic execution of Lean.Parser.Tactic.simpa took 440ms
+tactic execution of Lean.Parser.Tactic.simpa took 479ms
+elaboration took 2.37s
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 2.33s
+typeclass inference of CategoryTheory.Epi took 494ms
+tactic execution of Lean.Parser.Tactic.exact took 829ms
+elaboration took 1.8s
+type checking took 123ms
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalPairIso_literal_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 14.6s
+cumulative profiling times:
+	.olean serialization 109s
+	attribute application 0.119ms
+	blocked (unaccounted) 5.93s
+	congr simp thm 3.39s
+	elaboration 19s
+	fix level params 1.35ms
+	import 7.89s
+	initialization 209ms
+	instantiate metavars 3.39ms
+	interpretation 734ms
+	let-to-have transformation 1.36ms
+	linting 19.7ms
+	parsing 10.6ms
+	process pre-definitions 13.2ms
+	share common exprs 15.9ms
+	simp 4.08s
+	tactic execution 4.25s
+	type checking 123ms
+	typeclass inference 1.28s

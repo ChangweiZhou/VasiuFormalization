@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.ActualLocalizedTripleDuplicateAway
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageTriple_duplicate_away

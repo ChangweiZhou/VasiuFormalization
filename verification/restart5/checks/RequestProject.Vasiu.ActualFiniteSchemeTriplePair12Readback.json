@@ -1,0 +1,70 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSchemeTriplePair12Readback",
+  "start_utc": "2026-11-01T14:50:25.904921+00:00",
+  "source_sha256": "da8c467f7b21f19a484f852e7d0b546ae0b8897ca62cf2d54533499717e9e2fd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTriplePair12Readback.olean",
+    "RequestProject/Vasiu/ActualFiniteSchemeTriplePair12Readback.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.GroundRouteReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GroundRouteReadback.olean",
+        "bytes": 51928,
+        "sha256": "fc17c29798c060489619d5a3d0849ad3bf1eefecae224ccbb93f8ac040b574f9"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteSchemeTriplePair12": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTriplePair12.olean",
+        "bytes": 149992,
+        "sha256": "4d5883f3dcb9b32e008449e6f73d7ccd20f9ebc5d84f82a386d918dbbd0ca856"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteSchemeTripleReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTripleReadbacks.olean",
+        "bytes": 39824,
+        "sha256": "f133c9bca4ea93be4691660ea8e10a3e0786f548569ddcc8b422c97519b9604f"
+      }
+    ],
+    "RequestProject.Reuse.LiteralDoublePullbackReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralDoublePullbackReadback.olean",
+        "bytes": 62912,
+        "sha256": "4a3687964e51f13d168cba7025bf692d759e2216ae894d5ef2346a28f0f9cc95"
+      }
+    ],
+    "RequestProject.Reuse.LiteralSchemeOverlapReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralSchemeOverlapReadback.olean",
+        "bytes": 109888,
+        "sha256": "a5ac48faeeac0e6a55d121e0fe9ff278831cfe93a5603197e043b9d16696b45f"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T14:53:24.634335+00:00",
+  "log_sha256": "511bc6e093e0c24b613fee13960b7e248c91c4756ac20f81514daeb6af865894",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTriplePair12Readback.olean",
+      "bytes": 312632,
+      "sha256": "496ad6ae2ccf677ab7f38e0d112e4b496d83c074881da3b447e06279ebf9376e"
+    }
+  ]
+}

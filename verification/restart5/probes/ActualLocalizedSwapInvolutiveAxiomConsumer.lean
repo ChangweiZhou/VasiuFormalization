@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualLocalizedSwapInvolutive
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageSwap_involutive
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullSwap_involutive

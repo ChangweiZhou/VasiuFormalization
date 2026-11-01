@@ -1,0 +1,49 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSchemeSwappedReverseInverse",
+  "start_utc": "2026-11-01T15:46:03.980061+00:00",
+  "source_sha256": "bf2779ef1b6b8c53ca46483a2c1d0558c128c531de27db6dce439ad3a5080abe",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeSwappedReverseInverse.olean",
+    "RequestProject/Vasiu/ActualFiniteSchemeSwappedReverseInverse.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteSchemeSwappedReverseReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeSwappedReverseReadback.olean",
+        "bytes": 278632,
+        "sha256": "34cb2b4b27db11b4ec5e55f8c9dff404efb85d2ddbd1b08fa79435aa3752f0f2"
+      }
+    ],
+    "RequestProject.Reuse.IsoConjugationReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IsoConjugationReadback.olean",
+        "bytes": 59704,
+        "sha256": "d009c04978ab565c8ee5cc50d61b9c750a395009d035724ec59b5367dafcfea3"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T15:48:01.866761+00:00",
+  "log_sha256": "cad9ca2d6b9c0ed7bca2672d0f667d737f7208076927155e68c0d05a2ccbc1a5",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeSwappedReverseInverse.olean",
+      "bytes": 113064,
+      "sha256": "1a1c5e5e1b85fdd845f75aee80287379f7c198a7d02a0c2777bdcf018057f6b8"
+    }
+  ]
+}

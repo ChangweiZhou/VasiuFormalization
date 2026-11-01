@@ -1,0 +1,26 @@
+import took 4.11s
+'VasiuICM.LiteralNormalizedOverlap.readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.28s
+'CategoryTheory.three_iso_cocycle_of_readbacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0985ms
+	blocked (unaccounted) 195ms
+	compilation (IR) 5.75ms
+	compilation (LCNF base) 11.2ms
+	compilation (LCNF mono) 3.68ms
+	congr simp thm 1.39ms
+	elaboration 1.37s
+	fix level params 0.448ms
+	import 4.11s
+	initialization 160ms
+	instantiate metavars 0.49ms
+	interpretation 350ms
+	let-to-have transformation 0.119ms
+	linting 11.4ms
+	parsing 4.39ms
+	process pre-definitions 6.36ms
+	share common exprs 1.16ms
+	simp 14.8ms
+	tactic execution 68.6ms
+	type checking 10.4ms
+	typeclass inference 84.8ms

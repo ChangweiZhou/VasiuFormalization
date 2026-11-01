@@ -1,0 +1,22 @@
+import took 4.77s
+'VasiuICM.LiteralNormalization.diagonal_iso_eq_congrHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.5s
+cumulative profiling times:
+	attribute application 0.0196ms
+	blocked (unaccounted) 95.9ms
+	congr simp thm 1.45ms
+	elaboration 1.53s
+	fix level params 0.983ms
+	import 4.77s
+	initialization 181ms
+	instantiate metavars 0.0814ms
+	interpretation 409ms
+	let-to-have transformation 0.0599ms
+	linting 6.44ms
+	parsing 1.4ms
+	process pre-definitions 1.2ms
+	share common exprs 1.67ms
+	simp 30.5ms
+	tactic execution 27.7ms
+	type checking 4.51ms
+	typeclass inference 26.1ms

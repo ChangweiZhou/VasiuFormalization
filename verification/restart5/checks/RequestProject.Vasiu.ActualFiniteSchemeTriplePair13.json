@@ -1,0 +1,56 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSchemeTriplePair13",
+  "start_utc": "2026-11-01T14:47:15.850860+00:00",
+  "source_sha256": "33c4fc67fdfe11762dbb84d6a24a9d1bc30b67e6a79daed9d6c96260b1bdc2eb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTriplePair13.olean",
+    "RequestProject/Vasiu/ActualFiniteSchemeTriplePair13.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteSchemeCanonicalPairIdentification": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeCanonicalPairIdentification.olean",
+        "bytes": 39088,
+        "sha256": "cd5874745229d0dcf212a1a8f691f9fac7b064b5ee977209f1057b12ead60392"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteTripleScalarSource": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteTripleScalarSource.olean",
+        "bytes": 222176,
+        "sha256": "4fdeff56387d31257d320f0743a7752a9c770edd073c88198f6bd05a99df47a6"
+      }
+    ],
+    "RequestProject.Reuse.LiteralNormalizedOverlap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralNormalizedOverlap.olean",
+        "bytes": 106056,
+        "sha256": "e27eb5603b4e17b41d5218bc9dbbc1a2cc2a01b7d01da7a226e09fc5d60ebde2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T14:47:22.285170+00:00",
+  "log_sha256": "98aba42e46248d03df744c1467d920ecb9ea94f281944df21d70bc1027ef72b4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTriplePair13.olean",
+      "bytes": 166360,
+      "sha256": "d6be45ce92dd030696e4885c12deeccaa8b4727170bcc391729cade99d9a6071"
+    }
+  ]
+}

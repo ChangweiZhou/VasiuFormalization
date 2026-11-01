@@ -1,0 +1,24 @@
+import took 4.57s
+.olean serialization took 611ms
+tactic execution of Lean.Parser.Tactic.change took 123ms
+interpretation of _private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.unusedTacticLinter._lam_0._boxed took 106ms
+cumulative profiling times:
+	.olean serialization 611ms
+	attribute application 3.69ms
+	compilation (IR) 5.7ms
+	compilation (LCNF base) 39.9ms
+	compilation (LCNF mono) 13.3ms
+	elaboration 366ms
+	fix level params 0.384ms
+	import 4.57s
+	initialization 80.6ms
+	instantiate metavars 0.28ms
+	interpretation 593ms
+	let-to-have transformation 0.35ms
+	linting 14.7ms
+	parsing 8.33ms
+	process pre-definitions 14.9ms
+	share common exprs 6.66ms
+	tactic execution 659ms
+	type checking 202ms
+	typeclass inference 1.42s
