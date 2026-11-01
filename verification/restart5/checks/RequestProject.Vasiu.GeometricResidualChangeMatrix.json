@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.GeometricResidualChangeMatrix",
+  "start_utc": "2026-11-01T03:54:56.867309+00:00",
+  "source_sha256": "201195469fddf976f4847e570a7468b37683c11e6680e73c6330ac3bb5918bcd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/GeometricResidualChangeMatrix.olean",
+    "RequestProject/Vasiu/GeometricResidualChangeMatrix.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.GeometricDrinfeldIndexHom": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/GeometricDrinfeldIndexHom.olean",
+        "bytes": 116824,
+        "sha256": "ae393a52054a9046710d7493948d14042e9d51d3276028d2df9f61e568afaf67"
+      }
+    ],
+    "RequestProject.Vasiu.ResidualModularIndexMatrix": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ResidualModularIndexMatrix.olean",
+        "bytes": 153704,
+        "sha256": "27887671a4883eb1257c2bb26f4d1d8fc0d9ba3394050952a4236b97f968db25"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:55:06.520935+00:00",
+  "log_sha256": "4399964f4b8fd309f803f99fd48cc06f02eab6d347a67e6a310fb10af25f7f01",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/GeometricResidualChangeMatrix.olean",
+      "bytes": 250608,
+      "sha256": "e05ca6c76d0aa4de3e8b653bedb52f4320e957fd3cc03cdb505726f24192de95"
+    }
+  ]
+}

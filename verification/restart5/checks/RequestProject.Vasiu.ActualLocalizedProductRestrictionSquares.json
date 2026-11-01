@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedProductRestrictionSquares",
+  "start_utc": "2026-11-01T07:16:56.272793+00:00",
+  "source_sha256": "06509f57764942b84ec2b006156282e4d06e9a596cbf3810f83f0c97fd1bc3f8",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProductRestrictionSquares.olean",
+    "RequestProject/Vasiu/ActualLocalizedProductRestrictionSquares.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedProductBaseChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProductBaseChange.olean",
+        "bytes": 149152,
+        "sha256": "bdc3e4996aa84aab6af8603f834bab123114ea3548f7a2f1f676147de8a9afc5"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalActualStageProjectionFpqc": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageProjectionFpqc.olean",
+        "bytes": 93424,
+        "sha256": "7377ebc0b5cc0356f1e953f83716dbb5cb215bfc57cd505c1725c4bf87f8e6c6"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:17:33.183956+00:00",
+  "log_sha256": "a783faf593ec4487bfdfc3de445e792e226db499397f2750183046086e2fe045",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProductRestrictionSquares.olean",
+      "bytes": 169264,
+      "sha256": "daa7e4a6e14f114ca9411431140c59afe668e120cbbd28b77bd9142eb5d5d496"
+    }
+  ]
+}

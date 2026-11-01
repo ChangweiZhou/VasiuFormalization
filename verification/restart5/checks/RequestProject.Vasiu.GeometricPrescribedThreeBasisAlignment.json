@@ -1,0 +1,62 @@
+{
+  "module": "RequestProject.Vasiu.GeometricPrescribedThreeBasisAlignment",
+  "start_utc": "2026-11-01T03:57:29.734053+00:00",
+  "source_sha256": "67d55227632aa5a569f46d7464444d8869932e0578bd722bcd8bdd9d7130df7a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/GeometricPrescribedThreeBasisAlignment.olean",
+    "RequestProject/Vasiu/GeometricPrescribedThreeBasisAlignment.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.GeometricResidualThreeChangeMatrix": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/GeometricResidualThreeChangeMatrix.olean",
+        "bytes": 235776,
+        "sha256": "54ba9f0a566cbc031d2a9e7b11645ba78c6bad015ab6c4487583b0e106c2118b"
+      }
+    ],
+    "RequestProject.Vasiu.IntegralMatrixResidualSectionReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/IntegralMatrixResidualSectionReadback.olean",
+        "bytes": 95056,
+        "sha256": "5200623edc946d3f4a78995f3d690d5b19d4bb95605c2ed0fd16b18830a17a6b"
+      }
+    ],
+    "RequestProject.Vasiu.IntrinsicDrinfeldBasisMatrix": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicDrinfeldBasisMatrix.olean",
+        "bytes": 113472,
+        "sha256": "7969f1dd6b90377e021dfbd2c0e6b8ffc549145b2e2c1fdfdbb5b3ae37304025"
+      }
+    ],
+    "RequestProject.Vasiu.IntrinsicDrinfeldLowerBasis": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicDrinfeldLowerBasis.olean",
+        "bytes": 356224,
+        "sha256": "bff5e00e96a936e4585a41dc88a2bdcee79510eac36591d0bd3483d55e5185ab"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:57:38.218557+00:00",
+  "log_sha256": "4f7bcf4d2a274b011703995d909fec1859ac7b1a39a1fc5397a3e1ef8b0fe162",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/GeometricPrescribedThreeBasisAlignment.olean",
+      "bytes": 104928,
+      "sha256": "89c8033a53672b5cc67b3f79a66157a5d315752ee861870ec470dbb6b8f947dc"
+    }
+  ]
+}

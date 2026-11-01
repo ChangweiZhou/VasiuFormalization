@@ -1,0 +1,17 @@
+/tmp/vasiu-ep-focused-20261101/ActualStageAtlasBaseChangeV3Probe.lean:101:15: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵I̵s̵P̵u̵l̵l̵b̵a̵c̵k̵.̵i̵s̵o̵P̵u̵l̵l̵b̵a̵c̵k̵_̵h̵o̵m̵_̵f̵s̵t̵_̵a̵s̵s̵o̵c̵,̵[̲I̲s̲P̲u̲l̲l̲b̲a̲c̲k̲.̲i̲s̲o̲P̲u̲l̲l̲b̲a̲c̲k̲_̲h̲o̲m̲_̲f̲s̲t̲_̲a̲s̲s̲o̲c̲,̲ IsPullback.isoPullback_hom_snd_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.ActualStageAtlas.RingDiagram.stageChartPullbackIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ActualStageAtlas.RingDiagram.stageChartPullbackIso_inv_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ActualStageAtlas.RingDiagram.stageChartPullbackIso_inv_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.ActualStageAtlas.RingDiagram.exists_stageGluedBaseChangeIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

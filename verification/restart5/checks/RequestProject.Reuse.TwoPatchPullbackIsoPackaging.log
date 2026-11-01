@@ -1,0 +1,17 @@
+RequestProject/Reuse/TwoPatchPullbackIsoPackaging.lean:33:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.twoPatchLiftForward_full`:
+  [Epi PX]
+  [Epi PY]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Epi PX] [Epi PY] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/TwoPatchPullbackIsoPackaging.lean:41:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.twoPatchLiftInverse_full`:
+  [Epi PX]
+  [Epi PY]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Epi PX] [Epi PY] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.twoPatchLiftForward_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.twoPatchLiftInverse_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.twoPatchPullbackIso' depends on axioms: [propext, Classical.choice, Quot.sound]

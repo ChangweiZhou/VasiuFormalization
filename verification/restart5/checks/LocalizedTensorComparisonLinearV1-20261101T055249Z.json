@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-11-01T05:52:49.135502+00:00",
+  "source": "/tmp/vasiu-localized-diagram/LocalizedTensorComparisonLinearV1.lean",
+  "source_sha256": "7a1233b3d0577796b8213c39e9298863c29e9f80d985eac1d69e70ccc7ac88bc",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-localized-diagram/LocalizedTensorComparisonLinearV1.lean"
+  ],
+  "mode": "probe-only",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T05:52:51.866357+00:00",
+  "log_sha256": "415badfa72db6827da2d465f29af246ff8c7f715c4c1596854a7db7fe3b39b3b"
+}

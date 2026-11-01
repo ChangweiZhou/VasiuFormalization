@@ -1,0 +1,98 @@
+{
+  "module": "RequestProject.Vasiu.OriginalActualStageTensorComparison",
+  "start_utc": "2026-11-01T04:03:35.913190+00:00",
+  "source_sha256": "df6b3f103634ed832015f31d3c4973d6123cd20153a399987ad1244da7c1a06d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageTensorComparison.olean",
+    "RequestProject/Vasiu/OriginalActualStageTensorComparison.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalActualStageBaseChangeColimit": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageBaseChangeColimit.olean",
+        "bytes": 243016,
+        "sha256": "bc1b79eecddedb158a864203665f8bc068d42cd6a14bdccf1fa22f08b74c1f85"
+      }
+    ],
+    "Mathlib.RingTheory.TensorProduct.Maps": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.ilean",
+        "bytes": 83663,
+        "sha256": "503dce2ea9b400b6790b65a3c18107376d1a701e19bac10d0312e51b8e6cae74"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.ilean.hash",
+        "bytes": 16,
+        "sha256": "7a5f6fa420604299e607ebbb0991e83fc6b8b95f9b9070fc7d5901380d64f7eb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.ir",
+        "bytes": 75000,
+        "sha256": "336ff9fe6bdff8fb86a03ea68426e3bf64309ffc1716818bdf4e43e951e7470b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.ir.hash",
+        "bytes": 16,
+        "sha256": "246858ef25aecb4d09c41cefdb19f8471790f8f9b925e5bcce3c87baf3479742"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean",
+        "bytes": 2647096,
+        "sha256": "5772e88a3a67ee6457265dca9d3575f506d98bfcab709061fc9e5ab4b903ddd5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.hash",
+        "bytes": 16,
+        "sha256": "dcf68f3fd6ada567cc509c933ec9a1933b905b508a5cab500153a450add30647"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.private",
+        "bytes": 2440224,
+        "sha256": "c86fcba1bb4a08b3ff4ca9b1f8f9c5db24b677ec7df9414ea6c32eee056dae1b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.private.hash",
+        "bytes": 16,
+        "sha256": "92843fbd36f1e858a6eec3eb332cd6684562ac1a5b6c6ea3562ef7b1589a062f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.server",
+        "bytes": 37528,
+        "sha256": "85c05f427fc7f1593544c3b5ee413bcdbd67653d01d8f813d8ad2026ec61b52a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c7b356bec53c664173c624efadd5f3ef9d73c1ed3dfb47d51e89fdba332b10f5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.trace",
+        "bytes": 247,
+        "sha256": "4857114a650b561b14eb47af30503fb7bc920c291466806ef31bd2e45ca59dc7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T04:03:57.069516+00:00",
+  "log_sha256": "01a1380236c938081e246a9151abff00d54ffd989a1225023f505fb2933c4431",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageTensorComparison.olean",
+      "bytes": 241920,
+      "sha256": "0394c1ec54dad38c271abcad15cb989af45c7548caf1171bf02b84d252c4e0fa"
+    }
+  ]
+}

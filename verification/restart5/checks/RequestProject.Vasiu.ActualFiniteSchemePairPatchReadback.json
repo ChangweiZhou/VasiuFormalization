@@ -1,0 +1,56 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSchemePairPatchReadback",
+  "start_utc": "2026-11-01T14:12:54.157048+00:00",
+  "source_sha256": "844e845d061b8c49cf75d90b81dc57d33e208fc4cb7b5216ae9977d155061c92",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemePairPatchReadback.olean",
+    "RequestProject/Vasiu/ActualFiniteSchemePairPatchReadback.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteSchemePairLeftIdentification": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemePairLeftIdentification.olean",
+        "bytes": 134768,
+        "sha256": "98a3dce9063f301107e2a0214177ce515d068538ac5ee03fe06cb3d15bea0669"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteSchemePairRightIdentification": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemePairRightIdentification.olean",
+        "bytes": 134808,
+        "sha256": "1a845f4793d17e3f3875c865259735b1be09ef1228cc0f121dbbd7126582bf63"
+      }
+    ],
+    "RequestProject.Reuse.OpaqueReadbackTransport": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OpaqueReadbackTransport.olean",
+        "bytes": 52016,
+        "sha256": "8de15323310c3409cd8304bc2a6ca265c24ad7b9a8c4bc329e8b0d54ce3738cd"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T14:14:39.157305+00:00",
+  "log_sha256": "12ac0c53b25fb7784f0fdb81ac35b48373c7afe55bf9a0e0bcf4ebdad49e3a3a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemePairPatchReadback.olean",
+      "bytes": 111592,
+      "sha256": "fa99c92730891dbe0bc51aa626e402743f993e9fc26b70189641dff5fbaeb486"
+    }
+  ]
+}

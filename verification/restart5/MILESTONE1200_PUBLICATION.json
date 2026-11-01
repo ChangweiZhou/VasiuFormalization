@@ -1,0 +1,90 @@
+{
+  "created_at_utc": "2026-11-01T05:17:38.721190+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1199,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageAbelianModel"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageAbelianModel"
+  ],
+  "reused_existing_modules": [
+    "RequestProject.Vasiu.GeometricallyConnectedCarrierComparison",
+    "RequestProject.Vasiu.GeometricallyConnectedSurjectiveDescent"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/GeometricallyConnectedCarrierComparison.lean",
+      "original_sha256": "605d0d8ddd7c74afc93de4a2eca4d4793f13847956039452f2b3db2e250ecfd9"
+    },
+    {
+      "path": "RequestProject/Vasiu/GeometricallyConnectedSurjectiveDescent.lean",
+      "original_sha256": "ca47fc14afbeed17c0ab0739fa61bde7beb165e3b5f7124da18e19757fb536f0"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageAbelianModel.lean",
+      "original_sha256": "67fa541b5f6e0d7c42761e3e6f39814c06d5dfb5180868fed5677e0c55f0dba1"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageCompatibleCommGroup.lean",
+      "original_sha256": "a4d3fe8c0b625595cdc9a62ab35d1b953260667bbeee7fe3c5a2d0212812cce7"
+    },
+    {
+      "path": "verification/restart5/AFTER_ACTUAL_ABELIAN_DESCENT.json",
+      "original_sha256": "0c14b7977045b1c7583aefc17d52869f68a5d8127ed7b108b9f3e1faf1ff7715"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1200.md",
+      "original_sha256": "26d6e2f838c93a074fa8f90a4839d83069973642743c16d169edf4c22520ae7a"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageAbelianModelV2-20261101T051638Z.json",
+      "original_sha256": "fe8b533a4bed5463b0cf4656aa8a7405a061f7a7dd6630eddca27d2641bf25e3"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageAbelianModelV2-20261101T051638Z.log",
+      "original_sha256": "29eb48647eb4a2292fc6b1c536937cf8eecdd720ae77c919c7fe2abc47b9a8b9"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageCompatibleCommGroupV1-20261101T051242Z.json",
+      "original_sha256": "cff4fc6c3c0fdb8460f93567d32222122b5f22b6a08bd174134c392112adaefc"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageCompatibleCommGroupV1-20261101T051242Z.log",
+      "original_sha256": "c4088eba9cb26d1cdab31fbc7cd971adb33689acc5913059a3be3ccd28252d62"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.GeometricallyConnectedCarrierComparison.json",
+      "original_sha256": "f188b5f78b0b2ee36fd7f2d041706eb14c98b38cdd2fe1313da941e8bca76a32"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.GeometricallyConnectedCarrierComparison.log",
+      "original_sha256": "c667491487b886a6e7742eb997b3ad51c547981c495d2e241c4a8647dda14943"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.GeometricallyConnectedSurjectiveDescent.json",
+      "original_sha256": "3e070e8a764a7779d0ed0590581e28168ffa65ceb010dbc053f540f2af91f604"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.GeometricallyConnectedSurjectiveDescent.log",
+      "original_sha256": "15e36995f875bb721a059106c1c92b1fcc33fb9a01dd11696d856b2371816c4f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageCompatibleCommGroup.json",
+      "original_sha256": "d146280e137e0a75e60e178d9861e2c1f961a2952cd2019bb3e52b09b2ba5c5c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageCompatibleCommGroup.log",
+      "original_sha256": "c4088eba9cb26d1cdab31fbc7cd971adb33689acc5913059a3be3ccd28252d62"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageAbelianModelV2Probe.lean",
+      "original_sha256": "67fa541b5f6e0d7c42761e3e6f39814c06d5dfb5180868fed5677e0c55f0dba1"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageCompatibleCommGroupV1Probe.lean",
+      "original_sha256": "a4d3fe8c0b625595cdc9a62ab35d1b953260667bbeee7fe3c5a2d0212812cce7"
+    }
+  ]
+}

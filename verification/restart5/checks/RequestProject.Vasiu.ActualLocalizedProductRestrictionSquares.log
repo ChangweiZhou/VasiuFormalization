@@ -1,0 +1,9 @@
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedProductLeft_isPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedProductRight_isPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedProductFullProjection_fpqc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

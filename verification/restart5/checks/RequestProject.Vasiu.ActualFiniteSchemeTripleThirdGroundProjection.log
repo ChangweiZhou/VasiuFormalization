@@ -1,0 +1,23 @@
+import took 4.92s
+.olean serialization took 49.6s
+interpretation of _private.Mathlib.Tactic.Linter.Header.0.Mathlib.Linter.Style.header.headerLinter._lam_1._boxed took 136ms
+elaboration took 156ms
+interpretation of _private.Mathlib.Tactic.Linter.Style.0.Mathlib.Linter.Style.setOption.setOptionLinter._lam_0._boxed took 112ms
+elaboration took 126ms
+elaboration took 459ms
+cumulative profiling times:
+	.olean serialization 49.6s
+	attribute application 0.0525ms
+	elaboration 829ms
+	fix level params 0.158ms
+	import 4.92s
+	initialization 116ms
+	instantiate metavars 0.0812ms
+	interpretation 962ms
+	let-to-have transformation 1.55ms
+	linting 28.9ms
+	parsing 4.27ms
+	process pre-definitions 4.06ms
+	share common exprs 2.04ms
+	type checking 97.2ms
+	typeclass inference 565ms

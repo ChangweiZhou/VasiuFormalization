@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricPoint",
+  "start_utc": "2026-11-01T03:57:50.222133+00:00",
+  "source_sha256": "fb2808acd4e61744597e1249186f0fb733e92ab6886fa9ba4ff07eb55e3a3836",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldGeometricPoint.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldGeometricPoint.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldBasisClassifier.olean",
+        "bytes": 205624,
+        "sha256": "d8b8fecb33c89165039c8c1cca36ec7ecfb3b919a008f7d05bfa9581cfa613a7"
+      }
+    ],
+    "RequestProject.Vasiu.UniversalGeometricPrescribedArbitraryBasis": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/UniversalGeometricPrescribedArbitraryBasis.olean",
+        "bytes": 214032,
+        "sha256": "44f9f472882d2cfa052d2fa6b91188d7c196abb459b3011395b25a9c29fc9f22"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:58:02.856450+00:00",
+  "log_sha256": "d2b0150691106a753b06ef012590193bd7b898d36635de9d9c281797b14c9b66",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldGeometricPoint.olean",
+      "bytes": 139264,
+      "sha256": "e34fc98ff59d39c846e21224968a6d882b0975c747dfdcca1834aacaf8339a62"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "repository": "ChangweiZhou/VasiuFormalization",
+  "code_commit": "2b51888f6e779eda387fedead8a0914b063ce5ed",
+  "Va3_source_ref": "main at fetch, then exact immutable blob reread",
+  "files": [
+    {
+      "path": "Va3.tex",
+      "git_blob": "caea0e1cde70a2cd7615aa00740bce342995d380",
+      "expected_git_blob": "caea0e1cde70a2cd7615aa00740bce342995d380",
+      "matches": true,
+      "sha256": "ef2729ea953ee4fd6c1b5b9018503d7a39ba4a929561e9b930d77de29680f313"
+    },
+    {
+      "path": "IntegralCanonicalModelGeometry.lean",
+      "git_blob": "7ca3b53617ac97a629e48f0f838341f78616ffe0",
+      "expected_git_blob": "7ca3b53617ac97a629e48f0f838341f78616ffe0",
+      "matches": true,
+      "sha256": "5dac42c93e73b6e6c1a745c4c624f20362d4d9bd169197f01fecf6a3db1b7d98"
+    },
+    {
+      "path": "CorrectedPreabelianTransferDataCore.lean",
+      "git_blob": "de2e7690f186f5581a4e3460bb09d72c9f06dea3",
+      "expected_git_blob": "de2e7690f186f5581a4e3460bb09d72c9f06dea3",
+      "matches": true,
+      "sha256": "6059469301d5df9b0df242d5c79803bf03937813bc291ef36a4a344a32c11bfe"
+    },
+    {
+      "path": "StandardModularActualFiniteProduction.lean",
+      "git_blob": "f4a44871b820c3702ee6e28daa07670ed7302c8e",
+      "expected_git_blob": "f4a44871b820c3702ee6e28daa07670ed7302c8e",
+      "matches": true,
+      "sha256": "409d38e46e0d749c4274ef238907170c287103a6ee56b71ac9e9a659817f8917"
+    },
+    {
+      "path": "M1FiniteTransfer.lean",
+      "git_blob": "f28db58994079254b1796bfa7fdcb68a80e21842",
+      "expected_git_blob": "f28db58994079254b1796bfa7fdcb68a80e21842",
+      "matches": true,
+      "sha256": "875f61e29b6f795395c1a68d950e0318613f0b0b6bfe4df4bd0e293b66dcc3ae"
+    },
+    {
+      "path": "StandardModularFiniteTransferData.lean",
+      "git_blob": "c25555fd512bc891bdb3777ca4eb61b631348053",
+      "expected_git_blob": "c25555fd512bc891bdb3777ca4eb61b631348053",
+      "matches": true,
+      "sha256": "ec353de9e08cb366e5e2da9a0e5fa3ab2678fe9bb30ca20811657fcab43d6bf8"
+    },
+    {
+      "path": "FullPrimeToPCanonicalModel.lean",
+      "git_blob": "77726fea0330f3da4330520b0bb9f330b95baad3",
+      "expected_git_blob": "77726fea0330f3da4330520b0bb9f330b95baad3",
+      "matches": true,
+      "sha256": "e5e8c14db12db2776b09e9643147f9c1c96541524be07b7296a30bd9383f1b7a"
+    },
+    {
+      "path": "ExtensiblePairExtension.lean",
+      "git_blob": "cd9c14f96f80998a57809355ef1904b378a41c75",
+      "expected_git_blob": "cd9c14f96f80998a57809355ef1904b378a41c75",
+      "matches": true,
+      "sha256": "4abd8f0fd308db16a0d47d06e737da487459fb3b3b9ad36212c20a086e0d303b"
+    }
+  ]
+}

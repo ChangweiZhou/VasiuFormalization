@@ -1,0 +1,14 @@
+RequestProject/Vasiu/OriginalActualAtlasFiniteLabels.lean:114:4: warning: 'change
+  letI := A.hom.sectionsAlgebra (V (e.symm n)).1
+  Algebra.FinitePresentation R Γ(A.carrier, (V (e.symm n)).1)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'VasiuICM.AbelianSchemeCore.nonempty_originalActualAtlasFiniteLabels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.OriginalActualAtlasFiniteLabels.tripleLabel_gluing_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.AbelianSchemeCore.OriginalActualAtlasFiniteLabels.W_iSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

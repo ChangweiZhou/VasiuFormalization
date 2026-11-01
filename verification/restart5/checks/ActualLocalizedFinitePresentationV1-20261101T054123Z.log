@@ -1,0 +1,6 @@
+/tmp/vasiu-localized-fp/ActualLocalizedFinitePresentationV1Probe.lean:22:11: warning: unused variable `actualLocalizedFinitePresentationGroundInstance`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalized_exists_actualStage_finitePresentation_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

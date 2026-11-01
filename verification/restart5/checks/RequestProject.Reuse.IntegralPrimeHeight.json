@@ -1,0 +1,170 @@
+{
+  "module": "RequestProject.Reuse.IntegralPrimeHeight",
+  "start_utc": "2026-11-01T05:26:52.511288+00:00",
+  "source_sha256": "2bc516f06540d1abd65734e03cbec3fad1170332cf16f45cf6c0ff87165e7cfe",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IntegralPrimeHeight.olean",
+    "RequestProject/Reuse/IntegralPrimeHeight.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Ideal.Height": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.ir",
+        "bytes": 1744,
+        "sha256": "4f3b055f3538bf3d5742abe2ed351cb1880a440d492fd9e80e5b84ea163e405c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean",
+        "bytes": 154136,
+        "sha256": "9a0820b7686612c3419c589207174a007f86257436198c0582f6abef88292fb5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean.private",
+        "bytes": 577352,
+        "sha256": "21511b494ff1c3ba386da6964490c28934c5e4ea30182eb158fa3af6d1ab9e33"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean.server",
+        "bytes": 17416,
+        "sha256": "6f34b978ee26d22113f07c013da2247f2fe39af92aba24e30682d38e7ae0b7fa"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.GoingUp": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.ilean",
+        "bytes": 65481,
+        "sha256": "f8fc900df9130f9fce9ef52463a2b131aa020e5f69bc4596021ec3ea17793b93"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.ilean.hash",
+        "bytes": 16,
+        "sha256": "dd8e85ea4ac1e720d4db806077220c155dfd3ab60f9bad6b8343ab449d352cc5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.ir",
+        "bytes": 1392,
+        "sha256": "d03ca558ad3b9c08d127be4bd59e97e01898cc53f6a7b5a6964f6066af60ce05"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.ir.hash",
+        "bytes": 16,
+        "sha256": "f9ee7d9cd4e3a467099632000315b4fc16b52946debc42e4b4b86932da3d81cc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.olean",
+        "bytes": 209216,
+        "sha256": "4ff33914a051ef91dbfa6181ed7d2990440a697c8c71c278b3512d9f0de19010"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.olean.hash",
+        "bytes": 16,
+        "sha256": "89e86e9990515e077db29532af61e8b37a8cf1207af2e890db6417b8695199b0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.olean.private",
+        "bytes": 651672,
+        "sha256": "36e060c3d66ed5b480dae0a37309908987cc1d8ac045a8b6fb37121682dd9bcd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.olean.private.hash",
+        "bytes": 16,
+        "sha256": "f8160ae0b2508c3b363428916061ac7e6121eea3f8ee3c8d4b941829df0cf72e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.olean.server",
+        "bytes": 16016,
+        "sha256": "d0b95974f6b7397319e4c7752f20bbc7a6a1fe66afb0b9d77cac43835c9ef0dc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.olean.server.hash",
+        "bytes": 16,
+        "sha256": "875f59db2c5b6f3daa2646095ea2f51d5a58a07f6d6c632a03ce9452b8401dbd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/GoingUp.trace",
+        "bytes": 247,
+        "sha256": "3345e869bb74fd7487b7ded832410e38bbae5e5aa704c33956bc7b5c737cc1d4"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.StructureSheaf": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.ilean",
+        "bytes": 241401,
+        "sha256": "3ed2a3c1c9044faff884887717e462b62b8ea33cb03b885742db967417778650"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.ilean.hash",
+        "bytes": 16,
+        "sha256": "3e720b6f33bdea052eb4a17d62371c8d4fdfd107424d245f81765dbd2a4eeba3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.ir",
+        "bytes": 63784,
+        "sha256": "9e19ea87bf88f2da9b11c693f3b5c6e640e7ac05bf5f250d4fdd8a82efe1e1a5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.ir.hash",
+        "bytes": 16,
+        "sha256": "1058159fe36a21b5e9d0185834225147df18933b1b80f49f91bf50d6de124a6a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.olean",
+        "bytes": 1086992,
+        "sha256": "afd32e2919f5dc61f74b10b750a9853cabeaf1232120927183df0d1edaf2c5f7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.olean.hash",
+        "bytes": 16,
+        "sha256": "f80f2ed7f250351a59e221a2890669d988788e5ba7e66a4193e693ca4b09f6a1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.olean.private",
+        "bytes": 3207808,
+        "sha256": "e01aee57d42d8d6aeded80dc3bfceb578748ec0bc46b4c47dfc9cda4c7a2f8f6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.olean.private.hash",
+        "bytes": 16,
+        "sha256": "2a0228d7380162a935103ab4e941533ed63df32d1a3ed7ab6cf086d148bdbf36"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.olean.server",
+        "bytes": 43384,
+        "sha256": "6ddc7fe3670679dec8acf731bb0dd80c6bcfd6dc70db7e1945b363c7af31c603"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.olean.server.hash",
+        "bytes": 16,
+        "sha256": "fbb8558658042ab10594c034f443ee9344b26827a951485489ac29213d76e45e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/StructureSheaf.trace",
+        "bytes": 247,
+        "sha256": "8fac0ab058bf344b9a595a7b01c0fd2dfd0169e2d06d1f1921ec29514571848b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T05:26:56.937533+00:00",
+  "log_sha256": "c69b45a0a1c206e08190624f6f07f6da211801007eeeb0bc012b265853bfb0ab",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/IntegralPrimeHeight.olean",
+      "bytes": 100648,
+      "sha256": "1f1e403b6b4ee57e65b061607b7ee5362e395929f3ba5e1c9af199463452f4da"
+    }
+  ]
+}

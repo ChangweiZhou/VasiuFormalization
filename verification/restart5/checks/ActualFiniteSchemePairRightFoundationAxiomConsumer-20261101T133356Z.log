@@ -1,0 +1,16 @@
+import took 5.3s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePatchPairRight_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.46s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePatchPairRightOriginalMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.58s
+cumulative profiling times:
+	elaboration 15s
+	import 5.3s
+	initialization 66.2ms
+	interpretation 390ms
+	linting 1.55ms
+	parsing 0.198ms

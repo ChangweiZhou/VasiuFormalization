@@ -1,0 +1,69 @@
+{
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtaleTower",
+  "start_utc": "2026-11-01T03:58:19.514513+00:00",
+  "source_sha256": "48dbecdfab1625fe9538d044673b1bf9df7cec6d61413164e00af4813070d42a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldFiniteEtaleTower.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldFiniteEtaleTower.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Concrete.FiniteEtaleTower": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Concrete/FiniteEtaleTower.olean",
+        "bytes": 553128,
+        "sha256": "5286f27773fdda58a0599c8037bc9e6c378c6cea60342c79ba2d3fa909ca5e55"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldRingDiagram": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldRingDiagram.olean",
+        "bytes": 107664,
+        "sha256": "c50fa1e15cb1ebbcb80c9394f2a47a87096118289473a1cbe868c63a6d73baf2"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionFiniteEtale": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionFiniteEtale.olean",
+        "bytes": 72520,
+        "sha256": "1181fc60f7a9f1174e1ba7b7c98f641b777103ca1b7c188dba04678cc0652d6c"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionSurjective.olean",
+        "bytes": 60768,
+        "sha256": "63d4e1f907954d16b553a4f2db7e1735054a25af087235a1e12c4da6a2123258"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldSurjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldSurjective.olean",
+        "bytes": 60736,
+        "sha256": "9b16a738344c8b7dd6196b9e9a621105ca9b1c60817ec1929f3c488b7346212b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:58:45.605283+00:00",
+  "log_sha256": "4661a816f65c459f0ba72d733b41b26368349bcddc35ffbb91569c6cbfb5b126",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldFiniteEtaleTower.olean",
+      "bytes": 103216,
+      "sha256": "6121177f59be142f2b84c15247ec680f7c9181be7d36b9b0af3db2fa547efbac"
+    }
+  ]
+}

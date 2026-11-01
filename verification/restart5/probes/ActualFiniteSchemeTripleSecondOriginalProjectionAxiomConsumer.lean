@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualFiniteSchemeTripleSecondOriginalProjection
+
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleSecondOriginalMap_original

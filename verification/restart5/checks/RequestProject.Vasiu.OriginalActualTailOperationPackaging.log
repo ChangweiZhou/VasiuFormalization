@@ -1,0 +1,8 @@
+RequestProject/Vasiu/OriginalActualTailOperationPackaging.lean:46:69: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵T̵a̵i̵l̵I̵d̵e̵n̵t̵i̵t̵y̵S̵o̵u̵r̵c̵e̵S̵e̵c̵t̵i̵o̵n̵,̵o̵r̵i̵g̵i̵n̵a̵l̵O̵p̵e̵r̵a̵t̵i̵o̵n̵S̵t̵r̵u̵c̵t̵u̵r̵e̵,̵C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵β̵]̵[̲a̲c̲t̲u̲a̲l̲T̲a̲i̲l̲I̲d̲e̲n̲t̲i̲t̲y̲S̲o̲u̲r̲c̲e̲S̲e̲c̲t̲i̲o̲n̲,̲ ̲o̲r̲i̲g̲i̲n̲a̲l̲O̲p̲e̲r̲a̲t̲i̲o̲n̲S̲t̲r̲u̲c̲t̲u̲r̲e̲,̲ ̲β̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.actualTail_operations_of_fixed_maps' depends on axioms: [propext, Classical.choice, Quot.sound]

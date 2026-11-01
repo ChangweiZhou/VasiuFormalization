@@ -1,0 +1,69 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedAbelianModel",
+  "start_utc": "2026-11-01T07:25:31.006164+00:00",
+  "source_sha256": "f17b450b25138fc1c59ce2d6378c69b5c07b484ac59f3630d245351db82ae8c1",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedAbelianModel.olean",
+    "RequestProject/Vasiu/ActualLocalizedAbelianModel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedCompatibleOperations": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedCompatibleOperations.olean",
+        "bytes": 184272,
+        "sha256": "527c1a9378b185777e97dedd1db2a8feab11195bdd38e2773d72c07723b8dfd1"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedRefinedGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedGeometry.olean",
+        "bytes": 193880,
+        "sha256": "3c489f5f385c4e161d574d96d66f4da978425f0fb763ef45868797b3a31c84a2"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedProperSmoothConnected": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProperSmoothConnected.olean",
+        "bytes": 329848,
+        "sha256": "bf6af3a211d43813ffccb84ba26726aa9478cafb2aac50886c30e1b76472138c"
+      }
+    ],
+    "RequestProject.Reuse.GenericCompatibleAbelianModel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericCompatibleAbelianModel.olean",
+        "bytes": 193520,
+        "sha256": "7984293968bbf48fe21fafa6ce81ca20de9c404e8ac60d16d524c03279792a1e"
+      }
+    ],
+    "RequestProject.Reuse.LocalizedRefinedModelReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedRefinedModelReadbacks.olean",
+        "bytes": 69464,
+        "sha256": "711c21c238f327bef7d920cef1750992221625bbc3254e15fb08ecae17806346"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:27:23.449200+00:00",
+  "log_sha256": "9d828b935cf85de6caf7c7316552de2ce25b117dbefa9a2688c2ffe5db358d9d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedAbelianModel.olean",
+      "bytes": 1220216,
+      "sha256": "d89d67ba682fe200df3d8de920c811aea676850d5bab15038bf1cc29208e0547"
+    }
+  ]
+}

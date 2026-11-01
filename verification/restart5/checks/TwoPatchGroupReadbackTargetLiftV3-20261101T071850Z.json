@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-11-01T07:18:50.073344+00:00",
+  "source": "/tmp/vasiu-two-patch/GroupReadbackTargetLiftV3CheckedCandidate.lean",
+  "source_sha256": "3a89815913620ed65050a0fd8e74e6cbb7ff61783531a15040427a8d85459e62",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-two-patch/GroupReadbackTargetLiftV3CheckedCandidate.lean"
+  ],
+  "mode": "probe-only",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:18:56.930788+00:00",
+  "log_sha256": "7f0478548f7bf0c4e1c2cffa3da65cb7f343a3277f5cab28296bf69f233da7f7"
+}

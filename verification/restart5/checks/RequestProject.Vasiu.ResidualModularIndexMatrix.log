@@ -1,0 +1,4 @@
+'VasiuICM.ResidualMatrixIndex.indexHom_matrix_of_columns' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ResidualMatrixIndex.isUnit_matrix_of_indexHom_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

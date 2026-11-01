@@ -1,0 +1,36 @@
+RequestProject/Vasiu/LocalizedTailMapTransport.lean:32:6: warning: This simp argument is unused:
+  localizedObjectBaseChangeIso_fst_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Category.assoc, hPfst, localizedObjectBaseChangeIso_fst, l̵o̵c̵a̵l̵i̵z̵e̵d̵O̵b̵j̵e̵c̵t̵B̵a̵s̵e̵C̵h̵a̵n̵g̵e̵I̵s̵o̵_̵f̵s̵t̵_̵a̵s̵s̵o̵c̵,̵ ̵localizedTailPullbackMap,
+      pullback.map, pullback.lift_fst, Category.comp_id]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/LocalizedTailMapTransport.lean:36:20: warning: This simp argument is unused:
+  pullback.lift_snd
+
+Hint: Omit it from the simp argument list.
+  simp only [Category.assoc, hPsnd, localizedObjectBaseChangeIso_snd_assoc,
+      localizedObjectBaseChangeIso_snd, localizedTailPullbackMap, pullback.map,
+  ̲  ̲ ̲ ̲p̵u̵l̵l̵b̵a̵c̵k̵.̵l̵i̵f̵t̵_̵s̵n̵d̵,̵ ̵pullback.lift_snd_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/LocalizedTailMapTransport.lean:37:15: warning: This simp argument is unused:
+  ← Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [←̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵ ̵ha, Category.assoc]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/LocalizedTailMapTransport.lean:37:37: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [← Category.assoc, ha,̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.localizedTailComparison_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.localizedTailFixedMap_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.localizedTailFixedMap_full_readback' depends on axioms: [propext, Classical.choice, Quot.sound]

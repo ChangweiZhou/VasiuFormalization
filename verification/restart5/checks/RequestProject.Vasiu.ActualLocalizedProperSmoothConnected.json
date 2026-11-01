@@ -1,0 +1,69 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedProperSmoothConnected",
+  "start_utc": "2026-11-01T06:46:41.523804+00:00",
+  "source_sha256": "25a700787f5c9ea3bacb72f8522b90e8be96bd0bc0106c651107059387679cb9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProperSmoothConnected.olean",
+    "RequestProject/Vasiu/ActualLocalizedProperSmoothConnected.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedSchemeModel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedSchemeModel.olean",
+        "bytes": 290152,
+        "sha256": "feb8b976d033a0ddc496efc4f9303535415ad0e780517a932813524b92adc0ef"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedFaithfullyFlat": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedFaithfullyFlat.olean",
+        "bytes": 113936,
+        "sha256": "c6946616928b1b609040a20dd55b40e08df6be8bce623f8633135ea496c3c81b"
+      }
+    ],
+    "RequestProject.Reuse.FaithfulAffineBaseProperness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FaithfulAffineBaseProperness.olean",
+        "bytes": 77752,
+        "sha256": "3fe94abd7adff2544cf7782cdf02aced1135b2ffb48bded31cc487fba9a6a4df"
+      }
+    ],
+    "RequestProject.Reuse.FaithfulAffineBaseSmoothness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FaithfulAffineBaseSmoothness.olean",
+        "bytes": 74992,
+        "sha256": "6ff0816281feab61e9effbc21662ea0bca9c8e35fa9fcb1c9b96d5c6ea1506d8"
+      }
+    ],
+    "RequestProject.Reuse.FaithfulAffineBaseConnected": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FaithfulAffineBaseConnected.olean",
+        "bytes": 61600,
+        "sha256": "d92a75c4c0d64651a34e650f6d949bf22c3d83f0ce60f43d7a18029f24025140"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T06:46:59.047493+00:00",
+  "log_sha256": "d986f5d139c1bfaadb4f2aee20d4a1cfdfa0c8f13104bf2820caca96cfb513d0",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProperSmoothConnected.olean",
+      "bytes": 329848,
+      "sha256": "bf6af3a211d43813ffccb84ba26726aa9478cafb2aac50886c30e1b76472138c"
+    }
+  ]
+}

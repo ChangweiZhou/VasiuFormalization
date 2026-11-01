@@ -1,0 +1,277 @@
+{
+  "module": "Mathlib.RingTheory.Finiteness.Descent",
+  "start_utc": "2026-11-01T04:54:00.659205+00:00",
+  "source_sha256": "bd91d2fee10fe91b19a929772e6565272785f7a28765d54bfd39d6d7021cedc5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean",
+    ".lake/packages/mathlib/Mathlib/RingTheory/Finiteness/Descent.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.FinitePresentation": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.ilean",
+        "bytes": 71633,
+        "sha256": "4d955214de091328b6e1385c2d8d931198747a3a769fb0954e9c739c4ff4cc69"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.ilean.hash",
+        "bytes": 16,
+        "sha256": "46a1e0ab476e1d16d8b3c23531b386889c6b59e8af84d8204660d239fdd5f7d0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.ir",
+        "bytes": 1800,
+        "sha256": "46be64261f7d61ae45056d6cc1df6a64a03b68f7dea4fbb751600a9f2274bf31"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.ir.hash",
+        "bytes": 16,
+        "sha256": "4492424744fff31a8a1683c6267a90926641c024d4e90cacef2cfda1c49e6fcc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean",
+        "bytes": 168944,
+        "sha256": "36d25298fa712ccf701f29cd4bdaf7d9aec95d7e82b676f540931352614fb0b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.hash",
+        "bytes": 16,
+        "sha256": "f1f66110d223673d0559cd63ca04e35c21301d9c05edea3ff7778f95c7f9e0ab"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.private",
+        "bytes": 1448352,
+        "sha256": "15d6ce8f3f71da4c5d953160c5fa25afbbed82ccc96b6e1459bdeb9ce7eb106b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.private.hash",
+        "bytes": 16,
+        "sha256": "c551a54a8f20e4306e34dd77874a3225e34005ccbaefbf7059fd1da298c409ea"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.server",
+        "bytes": 15528,
+        "sha256": "778b11558e584457392a619446bb391b833cc1be4555ab096d8641653c66696f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.server.hash",
+        "bytes": 16,
+        "sha256": "50f1f113b003ce1ee55650c0295498d4b6a4a50f7c133e5a770fa588b883670e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.trace",
+        "bytes": 247,
+        "sha256": "0a539e6a8fb9a2e058fef05eccb412c43b04d0c1ad48d1ea8e02b414d3694e6f"
+      }
+    ],
+    "Mathlib.RingTheory.FiniteStability": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.ilean",
+        "bytes": 7000,
+        "sha256": "2a86285c9cfea136a1d9bf5b2ae3c7d3dd38c8be06609e18061a6147bd37ae85"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.ilean.hash",
+        "bytes": 16,
+        "sha256": "a9db9598e74ac4483d1f1121745ebd8e4f01a5440551fc87a943ce51cf8264aa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.ir",
+        "bytes": 1384,
+        "sha256": "6d9b996172580b3ad8ce9848c01f37149dd659e82f8048678d169988472f7d66"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.ir.hash",
+        "bytes": 16,
+        "sha256": "d1b85557dd4828a510d4cfcb7a5fbedc9d712ccef8f4169311d63bd92eb5595b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.olean",
+        "bytes": 63992,
+        "sha256": "7c118112b7ee8167e9bf7d746d51e7ca6289178f0b37d9f968fae8debacc6237"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.olean.hash",
+        "bytes": 16,
+        "sha256": "0a2c8a6ad6efadf3b941d9d1bc2e8ecc47ed00ef1444645e11c5bd6de46732ef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.olean.private",
+        "bytes": 154944,
+        "sha256": "4884d58441270c147a6b867c8494980a4b5b27987ca35400b07482e776b00c1a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.olean.private.hash",
+        "bytes": 16,
+        "sha256": "8fda780fa119686e26931592942ca00f80530b27a99424837f50ebc46d5b789b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.olean.server",
+        "bytes": 3320,
+        "sha256": "fe01862f6556a96a30d3480522f63a87cdf2ffc3e59b333048942f43a93039fe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.olean.server.hash",
+        "bytes": 16,
+        "sha256": "39a61b3d132143a55e16065f561a700ad7bdf90ab778218438d066dacb7b8c18"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteStability.trace",
+        "bytes": 247,
+        "sha256": "ad02f3c5c35518f4bfae22af9515c14ad7ef81c4d3c0b5d4ed8ccc9bfed787fd"
+      }
+    ],
+    "Mathlib.RingTheory.RingHom.FinitePresentation": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.ilean",
+        "bytes": 26867,
+        "sha256": "538bea0d85450b29831ad0250102fafcdc937c04e843f59b08fb525947d72ead"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.ilean.hash",
+        "bytes": 16,
+        "sha256": "dc2dffba2736570d76763eaf911627fb8df0dfd47f87c17a818131d5e1e6eab0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.ir",
+        "bytes": 1408,
+        "sha256": "d0bb4714fc5724c8ec8fe5eda7011653ba5e21e3c9372f9edbd41b53fdc1d2cd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.ir.hash",
+        "bytes": 16,
+        "sha256": "4d6a480422206259cc3f23275b7bad41c0fc8f6053c59f58c473fa1c987935a4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.olean",
+        "bytes": 73992,
+        "sha256": "886dde4d3be7cba2f64f3df56f77119f1f289e0a8e3a7967d63b871be2dcc169"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.olean.hash",
+        "bytes": 16,
+        "sha256": "1fdf109c1c4e3c2bcfe72a0a036393b42bff86dc802ff91490bf9c600f94393e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.olean.private",
+        "bytes": 364432,
+        "sha256": "322bb2b7154e4667c5b720811376b392c0f0d54f4603213046627229c60bd82f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.olean.private.hash",
+        "bytes": 16,
+        "sha256": "d280ee75240ab138e9f2d7ec2c75317d237d294f45d46466dfdab5849d64b766"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.olean.server",
+        "bytes": 6680,
+        "sha256": "653e5197cdca2803ca43464e03a6331a6e835e43538c77888d3c4f1fc41156d0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.olean.server.hash",
+        "bytes": 16,
+        "sha256": "bba47510b825bd85e37cfb3930c34527cdacc0a01c34ae18d3b851619d60108d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FinitePresentation.trace",
+        "bytes": 247,
+        "sha256": "8cb2385f21caf12d439ff9ba5869eb2c057a7567629417cc4c5a4e91e14325d5"
+      }
+    ],
+    "Mathlib.RingTheory.RingHom.FaithfullyFlat": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.ilean",
+        "bytes": 10160,
+        "sha256": "d9a099df0a22c66a0076406466199a5de13d0c804d02738adb96f065496898cb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.ilean.hash",
+        "bytes": 16,
+        "sha256": "76d0472633b98bcada0a72770ea69992548a6a2a9d9ec8fd67bc326919f99a88"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.ir",
+        "bytes": 1024,
+        "sha256": "ceb946720e53d7c0da57541b40ec42c84b037c2f1eab0668ac09f77192b9b684"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.ir.hash",
+        "bytes": 16,
+        "sha256": "10f039fda8f3d0921d094e472586ca47a715bcc5a4e5b23f3213e5b3d8ff2baa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.olean",
+        "bytes": 63328,
+        "sha256": "5238dfdb28879a9d9742c3d4f0f9bfd0b7a2468d473ff068c8d8c12b673640e5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.olean.hash",
+        "bytes": 16,
+        "sha256": "e130ceeeb17208bb47b0a114473bb411a7ef2d674f2a47cd255be424882524e3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.olean.private",
+        "bytes": 87880,
+        "sha256": "9f533bc2dd4cf0004ac3104c15016ab5e8d5ef2a5efc34f8fb071ec8c145b3c3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.olean.private.hash",
+        "bytes": 16,
+        "sha256": "322f6b42e6c158f5c7a18676e2ef4bd9f84bfe73e36ae86eaf20d0c41268353f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.olean.server",
+        "bytes": 5248,
+        "sha256": "c60657f122cc1148d175a158c4ea98e347e84785f27160a903cb5f5535aa2d98"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.olean.server.hash",
+        "bytes": 16,
+        "sha256": "376f9ea224e93618dee6d7b1675d6d318e7b3c92761ffa0a16d2eaf7892c33ff"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/FaithfullyFlat.trace",
+        "bytes": 247,
+        "sha256": "e28565efce01468d74ba8cd113c999f5be29b8edc726b647145aec3fee4ec900"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T04:54:08.576359+00:00",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "artifacts": [
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.ir",
+      "bytes": 1328,
+      "sha256": "bb15b2023a3925778d00af019d7880af8858e430b51d9ccec3fc2251f52c03a0"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean",
+      "bytes": 69368,
+      "sha256": "43f8869d39142e26dcd9ab39c7a80af57e4d31b42414b32f7620eaf3b689e471"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean.private",
+      "bytes": 499136,
+      "sha256": "41c7390c69c61d047e5ac53ff0cb6f97a2bb2f6eac1bec2935967baca904f25d"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean.server",
+      "bytes": 4784,
+      "sha256": "fcaa7e53fb414ab2c9421575c3e64e98b17401e6218395a3572153284a46a034"
+    }
+  ]
+}

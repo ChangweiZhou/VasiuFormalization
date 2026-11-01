@@ -1,0 +1,21 @@
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.one_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.mul_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.inv_mul_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.mul_inv_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.mul_assoc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.GenericCompatibleOperations.CompatibleOperations.toCommGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

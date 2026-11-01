@@ -1,0 +1,36 @@
+import took 3.78s
+congr simp thm took 1.84s
+simp took 1.08s
+elaboration took 5.68s
+type checking took 122ms
+typeclass inference of AlgebraicGeometry.LocallyOfFinitePresentation took 183ms
+typeclass inference of AlgebraicGeometry.LocallyOfFinitePresentation took 184ms
+tactic execution of Lean.Parser.Tactic.obtain took 117ms
+elaboration took 287ms
+'VasiuICM.ActualStageAtlas.nonempty_actualPairSchemeOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.28s
+'VasiuICM.ActualStageAtlas.exists_actualPairSchemeOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 6.92s
+cumulative profiling times:
+	attribute application 0.186ms
+	blocked (unaccounted) 2.01s
+	compilation (IR) 21ms
+	compilation (LCNF base) 26.6ms
+	compilation (LCNF mono) 15.3ms
+	congr simp thm 1.84s
+	dsimp 19.6ms
+	elaboration 20.5s
+	fix level params 0.696ms
+	import 3.78s
+	initialization 84.4ms
+	instantiate metavars 6.45ms
+	interpretation 413ms
+	let-to-have transformation 0.457ms
+	linting 13.2ms
+	parsing 6.48ms
+	process pre-definitions 10.9ms
+	share common exprs 5.24ms
+	simp 1.08s
+	tactic execution 183ms
+	type checking 1.01s
+	typeclass inference 1.9s

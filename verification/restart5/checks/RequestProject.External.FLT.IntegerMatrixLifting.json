@@ -1,0 +1,547 @@
+{
+  "module": "RequestProject.External.FLT.IntegerMatrixLifting",
+  "start_utc": "2026-11-01T03:55:10.699021+00:00",
+  "source_sha256": "16b460aeb7d23842485b0fce4dbc6247b6106b166a488a672dc1ed504dee79cf",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/External/FLT/IntegerMatrixLifting.olean",
+    "RequestProject/External/FLT/IntegerMatrixLifting.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.ilean",
+        "bytes": 63026,
+        "sha256": "1ea6640cbb944ead2615b7efe02a2d876c3c01f7740d4307b0c97479935637c3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.ilean.hash",
+        "bytes": 16,
+        "sha256": "7246a3a09cf60f8b3b8bd52671526540c7829f1ae91c262e3fbec4b93ce6558d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.ir",
+        "bytes": 99848,
+        "sha256": "acff2c6fb3655bc740ff6124e977b35c03a74b96f1c68aa23664de75466c40f3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.ir.hash",
+        "bytes": 16,
+        "sha256": "6bb9b16f6b2be452759ea79af9964c6ed22b4292e0b5ef2ff84c8576a01b7d80"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean",
+        "bytes": 578424,
+        "sha256": "26fee89d2e835a6cffea2eb7bd3fa4727cb85444a7a42ef4262e6901892efe42"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.hash",
+        "bytes": 16,
+        "sha256": "094a48313c10d3fc06549848d71dfd405707b37053f9cbba794e7500903716dc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.private",
+        "bytes": 1164120,
+        "sha256": "c86792cc441d2e838777bf0c07c907c9cc57bac342a075d92c5360fb01023ab1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.private.hash",
+        "bytes": 16,
+        "sha256": "f54f00f7446899622c078ab38e41f5cddd774ea5767cbb4698a0948c7381d0f4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.server",
+        "bytes": 24088,
+        "sha256": "44e6cd72c1f4c5d4dbf0f45e3769936c7e075c64d3501673409b21e135e632d0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.server.hash",
+        "bytes": 16,
+        "sha256": "197e9c6d9b91da77a72cfe81c43a3a31837744d249144abb5f6e6127701e4386"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.trace",
+        "bytes": 247,
+        "sha256": "355ad9cf46e3fab469b441014eafb3c68843916d1002f195babfa6f34b99274c"
+      }
+    ],
+    "Mathlib.Data.ZMod.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.ilean",
+        "bytes": 143694,
+        "sha256": "d7b088a4eaee986c41237e92853070d4bf3ed2184e594d7e982c5c34149d5177"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "160d0130799a5a41cbf02198eaa5f9de5285b871351d01c38a20d5fe84cb6722"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.ir",
+        "bytes": 39472,
+        "sha256": "647d3e81607f13f89db2f6311d04af278e5c2335f2faccff71fdae47aca686bd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "922d877dbf101ddcca88520ce8191e187568755f432b6f1377b6698acc95f475"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean",
+        "bytes": 503088,
+        "sha256": "ad7972005732d6ec5961cc414c214b99c203eda32c6c9380cc5d58bd9f738693"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "3886615bedb69d4693b7d4bce8be327cbaf3bd47c53bf8bc911a7e68d3b0904c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean.private",
+        "bytes": 1205712,
+        "sha256": "c5520a17a124ff680f1c9fbf442161c4d362f42a4fc2f3366be0b59296831ef6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "40bfe69d82a63df5d354651cb385e64d83adeddcb8079b9983017a4d812beedb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean.server",
+        "bytes": 58584,
+        "sha256": "6e3e88f7e1f5f2955419ecfeaf70eebfd232283307d76bc8e80e584624a39f73"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2ba79fceae3adb9e259a4aa42e1cf9c788fcb39e8546cacc13dc25f810a754fe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.trace",
+        "bytes": 247,
+        "sha256": "c6d5ecd1dfdc3bc7e68d1c06e99850890ecec911e547d50ead5d76a701cf2eda"
+      }
+    ],
+    "Mathlib.NumberTheory.ModularForms.CongruenceSubgroups": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.ilean",
+        "bytes": 60750,
+        "sha256": "8efe021a4552db259563bba3ea9bd72bd14c8549f07805dd5860073db2901c24"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.ilean.hash",
+        "bytes": 16,
+        "sha256": "3915795b754415497c1522576b94f5eee79e195d3e81c429b5dfd0c56c9ca13b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.ir",
+        "bytes": 149712,
+        "sha256": "ead09363a119addf2647cf7398a8f9d5e321c2f18f97681d116e41cefdd5f036"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.ir.hash",
+        "bytes": 16,
+        "sha256": "5d938a127522487cf8774304d335618b7829afdce11e1323822eda06adbfa1ad"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.olean",
+        "bytes": 196400,
+        "sha256": "250028ba03d8b5b1da04a6ea0e487c8d57783f9424ba2583722a118299efca8c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.olean.hash",
+        "bytes": 16,
+        "sha256": "b6d3e1ddb8d861e4b5ad1f8bb17af18f2c3df778fe54f46e7821c517807d0c18"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.olean.private",
+        "bytes": 1046680,
+        "sha256": "3676421e2ff5feccbac65af534fc9ac355bce6ec94aa08a951736803f913f9bb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.olean.private.hash",
+        "bytes": 16,
+        "sha256": "ab48748d137a130ad1d9e8c4b70220a645cafa36cd8acd1543e8a71109fe387e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.olean.server",
+        "bytes": 14912,
+        "sha256": "2410cf24411dff8f135564acccb540e17ed18d767c45f591f9990270d1c6df5a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.olean.server.hash",
+        "bytes": 16,
+        "sha256": "af4d548157916fcaab6eafa6818ee026f20ab0b828a7eec27df534f3175a2540"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.trace",
+        "bytes": 247,
+        "sha256": "243969835c6d9b8282263df350429878d17506035439d9eea1d34c4d72c04481"
+      }
+    ],
+    "Mathlib.Data.Int.GCD": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.ilean",
+        "bytes": 34128,
+        "sha256": "a7012527f70cd4c81d17354dc38737a41c01fea7ad1c337d8d91be95001ede4e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.ilean.hash",
+        "bytes": 16,
+        "sha256": "999bf72ff2e91ea4598cc0372dd3256d62dee8556366d858d17d84d20c3d7995"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.ir",
+        "bytes": 13576,
+        "sha256": "3db57aaa7208d03cdaeff35b3c47645d07085a66186d5aa9ab33f1bcf9d9f815"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.ir.hash",
+        "bytes": 16,
+        "sha256": "7d46096a60393d453445415b553110c0599ee44d132945afa69b2348f8d184d8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean",
+        "bytes": 129144,
+        "sha256": "4de69c8fa59d55699327695d98d628e568d9a182ab5f1ab33dee28f43e330b98"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean.hash",
+        "bytes": 16,
+        "sha256": "0f15923e970cd9a12cb67870cb1d238d3d1923eb41302976db354647459d8797"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean.private",
+        "bytes": 421568,
+        "sha256": "072b6ed324ec7bf201789c3e867f1b04723b6c2a058ed65c01c814d38c14871b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean.private.hash",
+        "bytes": 16,
+        "sha256": "d394fff007739ba0db0825ddc80b7a48754b915f7a354aa76bd676c9a7f0bb84"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean.server",
+        "bytes": 16368,
+        "sha256": "40e64c218b2b0b65601a2f262e84fedb2cace5b03a43fd1b431d6819d024c116"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.olean.server.hash",
+        "bytes": 16,
+        "sha256": "cca6caa7c91940e84dd515fa22f7c4855906553387f49377bbf4bc37c44a5bcf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Int/GCD.trace",
+        "bytes": 247,
+        "sha256": "553081d2854a67e767b4f66f7ffc4bd5e152b4518862671ac7075f9c48d1f63c"
+      }
+    ],
+    "Mathlib.Tactic.Ext": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ilean",
+        "bytes": 131,
+        "sha256": "a1e7664f95066ff01d243e2c4efabda6f5588a5e3149e150315a14eb622f4a89"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ilean.hash",
+        "bytes": 16,
+        "sha256": "28734049fe4b1ec5a0156b16854ae0fbefe3ba574a919ed88e6da47a6f9b3f68"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ir",
+        "bytes": 1520,
+        "sha256": "06af6dd36699ee57c747d0cf39a495055f621cbb8a88cfaf831256b88de0d17d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ir.hash",
+        "bytes": 16,
+        "sha256": "abdb4acfe135f6bc9bf0a8125469275b498425d32b124156a51f4b4bf0b553d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean",
+        "bytes": 26312,
+        "sha256": "dcf2f5579d023ab407bf78fbfb3e71c70dffa01c01923a819accfc7cec50e6d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.hash",
+        "bytes": 16,
+        "sha256": "652cd91aacf1ab7a1c34814d7246ae2de1244d1fd440a50742aa9b4cf5564a0a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.private",
+        "bytes": 2896,
+        "sha256": "4b3c0609244ee71f2ebd9fe102c13f9c33302fca007667e8d0a65dad2e0bf134"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.private.hash",
+        "bytes": 16,
+        "sha256": "597ddd71e5309ac3df41cc5386359c23c02a2a245d7165fbf164726a2df92040"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.server",
+        "bytes": 2864,
+        "sha256": "f4555733a450da329c694f521b76b701227748f1ac6cd226bd1985da870edb70"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.server.hash",
+        "bytes": 16,
+        "sha256": "4dcfc57e33f66fb7916eff54b85e1008dcf3bf08ca2b9a443f367789144f9e9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.trace",
+        "bytes": 247,
+        "sha256": "1b59daf3b5b8f23203305fdaf555c9f2358c2c57569c4ae7a1a4d5e95a626d49"
+      }
+    ],
+    "Mathlib.Tactic.FinCases": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.ilean",
+        "bytes": 8459,
+        "sha256": "22af8de5e4531bb1e65271632cc9b98703b41d28fc0b27c9760e5f9df71fb37b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.ilean.hash",
+        "bytes": 16,
+        "sha256": "ef5c206d78b9171735e40f3bdd464760d03cb66be4ece9a79f55457fd8655da6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.ir",
+        "bytes": 106352,
+        "sha256": "c1a9d531d73244df928a637186d2386b185583332ea8b85d419c8a86976495d5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.ir.hash",
+        "bytes": 16,
+        "sha256": "dd1b55c44dd4d3a6234c63233c1758f9e23e48a3859b8e2feb5c13f429759b77"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean",
+        "bytes": 169680,
+        "sha256": "4ebaf8f447b079a72f4dad99b153664f8e00047f822e1b3aa86a5b2b2094704a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean.hash",
+        "bytes": 16,
+        "sha256": "828f73ad341fb211f1e62c3421c00d768f7351ebf033d7d8ded07313c084baa1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean.private",
+        "bytes": 304112,
+        "sha256": "7ee65d883aa3e1baca3c446724c9c18834f734571d8e8ffe0fd2f4cdb32379d1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean.private.hash",
+        "bytes": 16,
+        "sha256": "4d589312223b4e88ba0f39bd2b950f82809ecaeac1f46cddb462e6cd2fa9e468"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean.server",
+        "bytes": 6392,
+        "sha256": "147db2fc62d26c49bee0987945865d23b25787a3e188ab217d4043691404e1a8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean.server.hash",
+        "bytes": 16,
+        "sha256": "0fd43bf05def64a251e65cb827d155442546b0114220232785bf148c7ba5dbc6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.trace",
+        "bytes": 247,
+        "sha256": "1a78e715138110e39b8a63aed0cdef0aed01627d1a128a78ea672879405e7527"
+      }
+    ],
+    "Mathlib.Tactic.Ring": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ilean",
+        "bytes": 233,
+        "sha256": "beac1b5e328b3bf47fcbe0f2e830240cfbdb748dacd0f53fbd2f303b8db9a295"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ilean.hash",
+        "bytes": 16,
+        "sha256": "204dd2e6f126952eb7100a68e2c553bc06d27364b45050b06cdda6e27d83a54c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ir",
+        "bytes": 1224,
+        "sha256": "bc2edfb6f01a6327968bc6204fb279d939e31e3c64c97c0a08b407bc8e65ce45"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ir.hash",
+        "bytes": 16,
+        "sha256": "8ccf94587266a0baf6ea02a35e98bb69ef2a512cb6eef3bd6d25e92d0ea681e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean",
+        "bytes": 35856,
+        "sha256": "cd036a8987e01698b5d2e3ef07f2e59a61202e395395e5b73103819eaf537ece"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.hash",
+        "bytes": 16,
+        "sha256": "7f397c169ab81ce200f30f984e7d04393a3cc752a514d57e122955a7d7829f40"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.private",
+        "bytes": 96,
+        "sha256": "c91d2d7bcf8e4a8e3b9955cb374e2a44e5b423d09e960581033dcbaffa68fd71"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.private.hash",
+        "bytes": 16,
+        "sha256": "992a100b5c5778183b7288f5cdccfd6f6eb2a074f4e9bf6dcdfefd14bdbf63b3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.server",
+        "bytes": 96,
+        "sha256": "e43674ccc300f7efa33b718acada75411786f83e9860473caf28f5cac86b3b14"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6dddf4f5445ffe4d15d678497d0f5705ce1dc2f5d988d6a9fc4344c822b733d3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.trace",
+        "bytes": 247,
+        "sha256": "91bcd836a491974b3ed360f943b5d59b5d8029735a0081a3ee98b636313fa182"
+      }
+    ],
+    "Mathlib.Tactic.LinearCombination": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ilean",
+        "bytes": 24650,
+        "sha256": "ccf66cbebded7f8c134f5c2e26aba5532a4769a0c35f4b8ed57de979fd5b9da6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ilean.hash",
+        "bytes": 16,
+        "sha256": "8377b0aec5c605d9e1424f37cbaa160e3fe5f7f381be147fecb41ac0abfc0e43"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ir",
+        "bytes": 400432,
+        "sha256": "db555041335a8ba01211c7f4b7f678c501c152564308014c64ea8fa57068a695"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ir.hash",
+        "bytes": 16,
+        "sha256": "f0a3a74b199ce1ce5e85aa157af16a1b1c3cb9ee261873c7b0d3488e01ba1ccd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean",
+        "bytes": 474112,
+        "sha256": "cabdf1fcd9be12a16cfa61fb315852f806740b3275ecf980aad742d3ad65f1e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.hash",
+        "bytes": 16,
+        "sha256": "acb7367c04e4c6b8f318e4a79c9aa6d8811f4861c565bf56cb7ad2b7701202e6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.private",
+        "bytes": 784864,
+        "sha256": "0d318a9e651ffa077b8e1857e2f502994ca92ee60176ecf062d7a00e4f5c6c3d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.private.hash",
+        "bytes": 16,
+        "sha256": "45bf81dd461be855220fa5f5f7a365f4eceff36573bad50f7ad852d1f9aaab3b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.server",
+        "bytes": 12208,
+        "sha256": "7347cabc6a1dffe722e6e1356673fcab47f2d95bc4ce0f8042680980ddfa60e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.server.hash",
+        "bytes": 16,
+        "sha256": "f8a447146166b1e8d252debea3e0889169f48b5a8c76ec719c89aef4a70060e4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.trace",
+        "bytes": 247,
+        "sha256": "233bf42d1d7c0900eed1341287e85fa818e78ec328115e478abbc3b1158d0de5"
+      }
+    ],
+    "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.ilean",
+        "bytes": 50044,
+        "sha256": "3730ade941cc02f3af405b7168fc996d12b808f200c828487ce0503f0e9f4880"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.ilean.hash",
+        "bytes": 16,
+        "sha256": "24306f3fda5ecdeb70723fd13fd7e6d30bbe4506a3143c8f720484996935f5a8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.ir",
+        "bytes": 63776,
+        "sha256": "83f4d7fa82ff7e885350aada1d1637ad5270cb6897669ae5e20c6d677ed5f127"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.ir.hash",
+        "bytes": 16,
+        "sha256": "1d2c7851ea3bce0229d1d15a8f17d210a473e90a693724850765c5d8fa920956"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean",
+        "bytes": 526152,
+        "sha256": "88b7282e7f2d1e5541fb5d58c592edccebfc2987ce1efc35cb923f582c8f0ff8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.hash",
+        "bytes": 16,
+        "sha256": "8d9a9f9f77b3406bbb1423fb8bdae0a408f296751f3014b8ee1cb1156b8903c3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.private",
+        "bytes": 336792,
+        "sha256": "8877f818e1296a41952f279c8be29ab65fd78f340c03dab669ea4ac41a2f1449"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.private.hash",
+        "bytes": 16,
+        "sha256": "f4656b40562456b0f9b386b0498d7442e09779d9cf84b67f25b3490670278895"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.server",
+        "bytes": 21208,
+        "sha256": "3286cc47caa0dfb077b7a756b64323dc0fa32a84b7a914b326238f7d2eab3087"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.olean.server.hash",
+        "bytes": 16,
+        "sha256": "76a36c828453be76aeab3db80c1fcf1c01dfccf65a074ca6320b17f88a99778a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.trace",
+        "bytes": 247,
+        "sha256": "3b6e0a182219b4871f65463032ca49541892db781402c2c729cee5df70b17837"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:55:14.962475+00:00",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/External/FLT/IntegerMatrixLifting.olean",
+      "bytes": 724840,
+      "sha256": "5deedb049452c2e02706a3a4587ffc24f007f5b5e440497b904552f5cfb55e61"
+    }
+  ]
+}

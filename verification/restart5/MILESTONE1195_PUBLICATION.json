@@ -1,0 +1,109 @@
+{
+  "created_at_utc": "2026-11-01T04:51:02.482705+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1194,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Reuse.FaithfulFlatKaehlerProjectiveDescent",
+    "RequestProject.Reuse.FaithfulFlatConormalInjectivity",
+    "RequestProject.Reuse.FaithfulFlatCotangentBaseChange",
+    "RequestProject.Reuse.FaithfulFlatSmoothDescent"
+  ],
+  "probe_only": [
+    "RequestProject.Reuse.FaithfulFlatSmoothDescent"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FaithfulFlatConormalInjectivity.lean",
+      "original_sha256": "efeadef6f5e8db99154dc2a4d30a0a0a7d287623ca83aec8a800d6ce5c441b1a"
+    },
+    {
+      "path": "RequestProject/Reuse/FaithfulFlatCotangentBaseChange.lean",
+      "original_sha256": "2d5f059ead83855c62e872be5af72cfedda545e48ea849909ac2ba1d75d77ab8"
+    },
+    {
+      "path": "RequestProject/Reuse/FaithfulFlatKaehlerProjectiveDescent.lean",
+      "original_sha256": "3e9027c814702b47cc62f76455fff9f17894c19037722867b207efc270307d24"
+    },
+    {
+      "path": "RequestProject/Reuse/FaithfulFlatSmoothDescent.lean",
+      "original_sha256": "1cca12701df228d4aba78505a2f6a561b6daf7d8e63f30e74c9f3a68ad99367c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1195.md",
+      "original_sha256": "80cadeff69044edf532f79741280a756c13e6ef7a64a9cd4a2e0c5d6d903e8e2"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatConormalInjectivityV2-20261101T044920Z.json",
+      "original_sha256": "9691d279b2dbbefc402cd3b8391accc588a66b8b9a815e95b89a58fdcdfe6797"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatConormalInjectivityV2-20261101T044920Z.log",
+      "original_sha256": "01123981e584e9ee111fbd515fe7233d449be40e75a03d546374125530eb1ca4"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatCotangentBaseChangeV3-20261101T045004Z.json",
+      "original_sha256": "c79abe0aa76e6f8dae504adbb569ccc6f6bb5e1a9bbdff01853a5ee97e9f9489"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatCotangentBaseChangeV3-20261101T045004Z.log",
+      "original_sha256": "50307c743881ab828dd2d8615fe7d45b39cdc70170235646aa6c4d08f0eea543"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatKaehlerProjectiveDescentV3-20261101T044842Z.json",
+      "original_sha256": "603f4e358a2a438564654c42404e34fcc663ca527874e8a8eb1d49f6d8d37f72"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatKaehlerProjectiveDescentV3-20261101T044842Z.log",
+      "original_sha256": "34c4e6a19792d258be2eadbe2dcd484bc7f51718ab91b7266c03dd4755089ca9"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatSmoothDescentV2-20261101T045036Z.json",
+      "original_sha256": "e338d785a79b4f65e7ebf44a6cb31aec94d257e9c938f736f121a4277d037d6e"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulFlatSmoothDescentV2-20261101T045036Z.log",
+      "original_sha256": "e6822e321f7997a855019ac82116e32cf3e74db25caf25cf64564f183ca735e1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulFlatConormalInjectivity.json",
+      "original_sha256": "f7a9b833976f1414ee1d1a62a718453b34c7e960f8f1746560422ac3648e4b37"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulFlatConormalInjectivity.log",
+      "original_sha256": "01123981e584e9ee111fbd515fe7233d449be40e75a03d546374125530eb1ca4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulFlatCotangentBaseChange.json",
+      "original_sha256": "428ecea2d8eae3ac11a6e715c2b2c81b9a3489b69be966954a398d22c6781021"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulFlatCotangentBaseChange.log",
+      "original_sha256": "50307c743881ab828dd2d8615fe7d45b39cdc70170235646aa6c4d08f0eea543"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulFlatKaehlerProjectiveDescent.json",
+      "original_sha256": "9d859e1fed4979b5be31df275356e9963999ec18e9f2921d379ac43c5e9772c2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulFlatKaehlerProjectiveDescent.log",
+      "original_sha256": "34c4e6a19792d258be2eadbe2dcd484bc7f51718ab91b7266c03dd4755089ca9"
+    },
+    {
+      "path": "verification/restart5/probes/FaithfulFlatConormalInjectivityV2Probe.lean",
+      "original_sha256": "efeadef6f5e8db99154dc2a4d30a0a0a7d287623ca83aec8a800d6ce5c441b1a"
+    },
+    {
+      "path": "verification/restart5/probes/FaithfulFlatCotangentBaseChangeV3Probe.lean",
+      "original_sha256": "2d5f059ead83855c62e872be5af72cfedda545e48ea849909ac2ba1d75d77ab8"
+    },
+    {
+      "path": "verification/restart5/probes/FaithfulFlatKaehlerProjectiveDescentV3Probe.lean",
+      "original_sha256": "3e9027c814702b47cc62f76455fff9f17894c19037722867b207efc270307d24"
+    },
+    {
+      "path": "verification/restart5/probes/FaithfulFlatSmoothDescentV2Probe.lean",
+      "original_sha256": "1cca12701df228d4aba78505a2f6a561b6daf7d8e63f30e74c9f3a68ad99367c"
+    }
+  ]
+}

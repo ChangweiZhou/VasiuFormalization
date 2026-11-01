@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedTripleLegs",
+  "start_utc": "2026-11-01T07:45:27.470149+00:00",
+  "source_sha256": "5a3bc4515d2045edc01c619f73ad280229dba6b95af7c2c62b4e3c5798c2041e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedTripleLegs.olean",
+    "RequestProject/Vasiu/ActualLocalizedTripleLegs.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.ChosenAwayFactorMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ChosenAwayFactorMap.olean",
+        "bytes": 58392,
+        "sha256": "01f6783b08a180f9eeac6aba0d3ce80f0b65592ab9b35bc4ed9bc35113279091"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedProductLegs": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProductLegs.olean",
+        "bytes": 170544,
+        "sha256": "be6cccaffc904321f4b046404361eedde4e87dbc7fc267c38af4c2d7f16e420b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:45:55.362998+00:00",
+  "log_sha256": "5b584f14e10eba9be54123d916576e265a12f1fe337e2e535327c12256fd3f0d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedTripleLegs.olean",
+      "bytes": 217608,
+      "sha256": "81162e99b05b98d2207f7b91bb46016d4e83eaae380d15e24a6ce841a9bd841a"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective",
+  "start_utc": "2026-11-01T03:56:55.496043+00:00",
+  "source_sha256": "0db201d8765dd07f83bbed29762c8ac718659d0f05e6f2d32c06af318e0147bc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionSurjective.olean",
+    "RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionSurjective.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionGeometricLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionGeometricLift.olean",
+        "bytes": 115312,
+        "sha256": "e0d44a029ff25d19fecf7528cc13a130545de3ab1b36c8c13c94f3e2fe657060"
+      }
+    ],
+    "RequestProject.Vasiu.SurjectiveOfAlgebraicClosedAffineSpecializations": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/SurjectiveOfAlgebraicClosedAffineSpecializations.olean",
+        "bytes": 109584,
+        "sha256": "80f612f7c1adb4c5d2e45279fa61d0f6fc997c66d6c0615cbc52c86f3c45482c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:57:06.098852+00:00",
+  "log_sha256": "00c31079632ca8c98d09da8cea7381b38069e496aa6f105f410dd68653749d4a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionSurjective.olean",
+      "bytes": 60768,
+      "sha256": "63d4e1f907954d16b553a4f2db7e1735054a25af087235a1e12c4da6a2123258"
+    }
+  ]
+}

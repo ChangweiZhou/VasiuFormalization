@@ -1,0 +1,177 @@
+{
+  "module": "RequestProject.Reuse.NativeSmoothFpqcDescent",
+  "start_utc": "2026-11-01T04:54:43.475253+00:00",
+  "source_sha256": "b8681e5cca77fa2c7c01e9d03c5cd6639d97b6df7c75ea7b7bcb8a6e76cd8293",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NativeSmoothFpqcDescent.olean",
+    "RequestProject/Reuse/NativeSmoothFpqcDescent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FaithfulFlatSmoothDescent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FaithfulFlatSmoothDescent.olean",
+        "bytes": 61936,
+        "sha256": "61c63c22ddccbd23bd5ac6befd613c0b22a4ef97ce6e896151c156dfbb0f99d2"
+      }
+    ],
+    "Mathlib.RingTheory.Finiteness.Descent": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.ir",
+        "bytes": 1328,
+        "sha256": "bb15b2023a3925778d00af019d7880af8858e430b51d9ccec3fc2251f52c03a0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean",
+        "bytes": 69368,
+        "sha256": "43f8869d39142e26dcd9ab39c7a80af57e4d31b42414b32f7620eaf3b689e471"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean.private",
+        "bytes": 499136,
+        "sha256": "41c7390c69c61d047e5ac53ff0cb6f97a2bb2f6eac1bec2935967baca904f25d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Finiteness/Descent.olean.server",
+        "bytes": 4784,
+        "sha256": "fcaa7e53fb414ab2c9421575c3e64e98b17401e6218395a3572153284a46a034"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.Smooth": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ilean",
+        "bytes": 75843,
+        "sha256": "00a3e2c58a9d8e3c65eda8ef9de91dc8236eb9076e052c1704de6e36ebc22533"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ilean.hash",
+        "bytes": 16,
+        "sha256": "f92a1fce526fc45094066d4e779283f2d0adc992ae9b07d6679364b9d00f38ed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ir",
+        "bytes": 3568,
+        "sha256": "a65034b84155d37c90ad24206c5ef989155a83623a7fd5c4adabc3d23058f1d8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ir.hash",
+        "bytes": 16,
+        "sha256": "bf9e59762ed758ad05d7fcbfff3221890ec8df52c49bfc17e89254ff7b5201ab"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean",
+        "bytes": 153576,
+        "sha256": "f18e48914e52933156ab930395c35481e8f3cf2e7a9d4e5a669563a34c7694ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.hash",
+        "bytes": 16,
+        "sha256": "9c201845a005049b9448a8dc37338dd9e058037321f319e2c66e85ac3e913923"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.private",
+        "bytes": 953088,
+        "sha256": "162d74a5ce37d061ffa46a3bbc7719d86f785a4b19f4eb86ebf02b79c3ca58d6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a750dab6f76393b0515e360cb83a1f3f86ac223cca8c1f09b4428aa03c87af9b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.server",
+        "bytes": 17664,
+        "sha256": "5a156d64587853e104b79e528ba7b8901fd498ff0a3325f98b80dfc9d032966b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6cc3208e1b6fe14e271a4e941682b42946b1edecad0081b4a108b4dba4b815c8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.trace",
+        "bytes": 247,
+        "sha256": "94fab33f2bede942013d5fe36cc8d26a334a2a674c3a72c7d9ff2a093bb8b7cb"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.Descent": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.ilean",
+        "bytes": 33032,
+        "sha256": "52cab09c7eea3cc3dbfe9d9d53690a232c48391fc431dd95136ab83f52ce923b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.ilean.hash",
+        "bytes": 16,
+        "sha256": "4a6169c13952ba43fa53959e843c8960e495bd2c90194ec7338fbb394dfcb74b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.ir",
+        "bytes": 1432,
+        "sha256": "afc9043a218cbb3a4e7106632f249888e9c6804a3dfc485d27ca7b56f222c117"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.ir.hash",
+        "bytes": 16,
+        "sha256": "ef16a5d2bf67e11c5801a84c4ded3903ea0cd56ed2e781ef536c0ad3223d3fcc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.olean",
+        "bytes": 84864,
+        "sha256": "b1d555b2a7d26a115e3abc957e40047bd8879b693844a425eb94ee1413b68fef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.olean.hash",
+        "bytes": 16,
+        "sha256": "f9ce6400dbdcd3bbd92256f321396c3a316af9bf94ee930b32948cd0ebe274ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.olean.private",
+        "bytes": 329224,
+        "sha256": "9e3571edd31a53fabae880b648afaa111777fbc570ffe924a0b93aac6fc5b69e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0706818a16ac76adce5d46487d8b9564a14644604a956494e561cdce1e82b307"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.olean.server",
+        "bytes": 7960,
+        "sha256": "11a9facceb9572f0098708862dda165be36c26415a17bfc74a7d72e2aac2f42f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.olean.server.hash",
+        "bytes": 16,
+        "sha256": "340a57336666ca45ad80355dafe3a6167d9cccee53054a9a71a16a1a57c23f34"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Descent.trace",
+        "bytes": 247,
+        "sha256": "5891a1204bf869e1bab994d3efbdc55166c0217d939ae97087efc7fa6f835066"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T04:54:52.242151+00:00",
+  "log_sha256": "84de336487dcdbd7ebd70b7374c1cccd31dc9f052bfd26e2cc4358b291d8516e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeSmoothFpqcDescent.olean",
+      "bytes": 85728,
+      "sha256": "8cefc39b8914085470d35cdcaff03efefb1977285d6fe8bbf63d45aefe7317d3"
+    }
+  ]
+}

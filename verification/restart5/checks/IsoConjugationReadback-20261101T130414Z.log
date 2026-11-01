@@ -1,0 +1,22 @@
+import took 3.59s
+'CategoryTheory.conjugatedIso_hom_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.iso_inv_readback_of_hom' depends on axioms: [propext]
+cumulative profiling times:
+	attribute application 0.0259ms
+	blocked (unaccounted) 60.6ms
+	congr simp thm 0.716ms
+	elaboration 27.8ms
+	fix level params 0.184ms
+	import 3.59s
+	initialization 158ms
+	instantiate metavars 0.0547ms
+	interpretation 265ms
+	let-to-have transformation 0.107ms
+	linting 7.48ms
+	parsing 1.4ms
+	process pre-definitions 0.662ms
+	share common exprs 0.241ms
+	simp 10.7ms
+	tactic execution 12.5ms
+	type checking 2.57ms
+	typeclass inference 10.6ms

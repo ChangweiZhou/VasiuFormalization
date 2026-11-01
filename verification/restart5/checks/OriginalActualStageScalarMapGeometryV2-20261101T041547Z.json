@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-11-01T04:15:47.379779+00:00",
+  "source": "/tmp/vasiu-ep-focused-20261101/OriginalActualStageScalarMapGeometryV2Probe.lean",
+  "source_sha256": "f2c193113512b330671e3c8164657cb5f891bb442888b41cbe704f03b146f553",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-ep-focused-20261101/OriginalActualStageScalarMapGeometryV2Probe.lean"
+  ],
+  "mode": "probe-only",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T04:16:21.428856+00:00",
+  "log_sha256": "e796354e6963826712d3f1b1c56451318650a7b53375a0d7029d917b604dfad0"
+}

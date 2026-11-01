@@ -1,0 +1,16 @@
+import took 5.53s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirst_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.31s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirstOriginalMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.59s
+cumulative profiling times:
+	elaboration 16.9s
+	import 5.53s
+	initialization 85ms
+	interpretation 374ms
+	linting 1.04ms
+	parsing 0.769ms

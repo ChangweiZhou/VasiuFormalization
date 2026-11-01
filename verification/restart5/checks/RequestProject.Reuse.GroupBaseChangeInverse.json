@@ -1,0 +1,41 @@
+{
+  "module": "RequestProject.Reuse.GroupBaseChangeInverse",
+  "start_utc": "2026-11-01T07:01:04.958762+00:00",
+  "source_sha256": "8a7e5702f92c469dbf35602dfc1577ea9eba9fd11dd06d69a759689535700fd2",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GroupBaseChangeInverse.olean",
+    "RequestProject/Reuse/GroupBaseChangeInverse.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Crystalline.MultiplicationByN": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/MultiplicationByN.olean",
+        "bytes": 332704,
+        "sha256": "0a14fad1e4317f946daa81cc8e8d80ad8b90f40cf1a3afca0830de50bfc399b7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:01:09.666209+00:00",
+  "log_sha256": "171a03b5d07d506a3f26e52219b6a7ffb33b586293bd2827a77a47b1b8c858be",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupBaseChangeInverse.olean",
+      "bytes": 73992,
+      "sha256": "7235a8f0790fe4c75ff0d8695a2c57eb854babe117a1c6031016ac3658515594"
+    }
+  ]
+}

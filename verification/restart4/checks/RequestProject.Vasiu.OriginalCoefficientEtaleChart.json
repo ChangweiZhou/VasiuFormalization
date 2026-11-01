@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-31T15:36:27.639295+00:00",
+  "finished_at_utc": "2026-10-31T15:36:35.665837+00:00",
+  "scope": "named necessary dependency importer; runtime4 pinned official restoration",
+  "module": "RequestProject.Vasiu.OriginalCoefficientEtaleChart",
+  "source_sha256": "6b8e712e546ac566d3895e13a0e3436f30632ce2a5b90cb7f350864ad41096cb",
+  "exit_code": 0,
+  "accepted": true,
+  "elapsed_seconds": 8.0265525169998,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientEtaleChart.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/RequestProject/Vasiu/OriginalCoefficientEtaleChart.lean"
+  ],
+  "log": "verification/restart4/checks/RequestProject.Vasiu.OriginalCoefficientEtaleChart.log"
+}

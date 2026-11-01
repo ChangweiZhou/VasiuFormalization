@@ -1,0 +1,19 @@
+import took 4.15s
+.olean serialization took 49.7s
+elaboration took 388ms
+cumulative profiling times:
+	.olean serialization 49.7s
+	attribute application 0.0199ms
+	elaboration 620ms
+	fix level params 0.163ms
+	import 4.15s
+	initialization 69.3ms
+	instantiate metavars 0.172ms
+	interpretation 375ms
+	let-to-have transformation 0.663ms
+	linting 4.47ms
+	parsing 2.7ms
+	process pre-definitions 1.04ms
+	share common exprs 2ms
+	type checking 45.9ms
+	typeclass inference 350ms

@@ -1,0 +1,69 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedSchemeModel",
+  "start_utc": "2026-11-01T06:29:19.791399+00:00",
+  "source_sha256": "d822abfff05a8a21952f7b432ba13d46c54dc3d0ef23df1e631e438d2f3a8dc1",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedSchemeModel.olean",
+    "RequestProject/Vasiu/ActualLocalizedSchemeModel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedFiniteCover": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedFiniteCover.olean",
+        "bytes": 211920,
+        "sha256": "a7fa8d19348051365ca70e616294b5482260cff9a24c9300bd318c2816f4ca85"
+      }
+    ],
+    "RequestProject.Reuse.ActualStageAtlasIntersectionPushout": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasIntersectionPushout.olean",
+        "bytes": 250560,
+        "sha256": "fc644dc9df98ead2938c876dd385a48e3728bdc9409445e96668bcc73e009cbe"
+      }
+    ],
+    "RequestProject.Reuse.ActualStageAtlasBaseChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasBaseChange.olean",
+        "bytes": 701368,
+        "sha256": "4183a7732c71cb9fc87e159aa11afa165f72414db117bf76956512fd1c59a0cb"
+      }
+    ],
+    "RequestProject.Reuse.ActualStageAtlasFinitePresentation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasFinitePresentation.olean",
+        "bytes": 327432,
+        "sha256": "183a01ee88ae86d3cb9ca94134b45db60c806ee1f384c6bcb66feb10a12d0f40"
+      }
+    ],
+    "RequestProject.Reuse.ActualStageAtlasSeparated": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasSeparated.olean",
+        "bytes": 396872,
+        "sha256": "fe476c99c27f4a74590f091c9b279b83c8dae6da48e1a11769353c799fdf9bfc"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T06:29:35.206302+00:00",
+  "log_sha256": "2340def0e5b8b8968952f8442d0fb9d3e4d42b21ddab78584b3ff577c30d9518",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedSchemeModel.olean",
+      "bytes": 290152,
+      "sha256": "feb8b976d033a0ddc496efc4f9303535415ad0e780517a932813524b92adc0ef"
+    }
+  ]
+}

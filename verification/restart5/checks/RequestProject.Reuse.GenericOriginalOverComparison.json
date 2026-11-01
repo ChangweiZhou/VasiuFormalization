@@ -1,0 +1,98 @@
+{
+  "module": "RequestProject.Reuse.GenericOriginalOverComparison",
+  "start_utc": "2026-11-01T12:25:20.420690+00:00",
+  "source_sha256": "e8627ba257d182c2e587957e0b9c022799c8fdd25563be0523e846533d20b110",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GenericOriginalOverComparison.olean",
+    "RequestProject/Reuse/GenericOriginalOverComparison.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedRefinedGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedGeometry.olean",
+        "bytes": 193880,
+        "sha256": "3c489f5f385c4e161d574d96d66f4da978425f0fb763ef45868797b3a31c84a2"
+      }
+    ],
+    "Mathlib.CategoryTheory.Comma.Over.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.ilean",
+        "bytes": 168933,
+        "sha256": "1c199bfef2f6b59a21d5d855f58de4861801699bfc21380773b0fb4624d3937b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "afcd7c464b08068ec49a555240d6e3d28ed3eaa9bf0d51c7e1f1fbc0603a9b1d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.ir",
+        "bytes": 166472,
+        "sha256": "5ce9a9ffc514a53a271b74b2d7b5304697eb9a4b39b116eec4a0496e7e620481"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "7c32e99176e4e141a227cb1b7a4c62606b349ae4c26140df20e2d653b741f868"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.olean",
+        "bytes": 2561688,
+        "sha256": "0601f8068adc505010d44e2620aed771f03178d35668388d59eb7f56f690077c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "48c8146a87528adb550b1a51ca823e1bbec62350c69024c65bc838169945fef2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.olean.private",
+        "bytes": 1710072,
+        "sha256": "10d99aa514531fa3d65d7c21c93825f10aa4c8d20d254aa7d8388e767839f607"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "bed3b4cfc5f5193da9f4e9adfcbfe6a4fa5562952cecf4e01fd079f7e2d12334"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.olean.server",
+        "bytes": 80968,
+        "sha256": "e99c9017f34ffcb6acc08baf972a7d399cf9b3b563b781d3f3683319ec312f4e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "19065555b5c1d2330e1ad629e2864fa22c967c5c2115a1398773311232d50a6e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Comma/Over/Basic.trace",
+        "bytes": 247,
+        "sha256": "f9bea8013d721354c95268f91c956e4735fc8807314140caeb73ef5ef9af7443"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T12:25:39.956346+00:00",
+  "log_sha256": "7c4c5eabab34b8f47b4a5fd1412f702c56b04e73b7de1267347657d573a2ebcb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericOriginalOverComparison.olean",
+      "bytes": 119352,
+      "sha256": "b5e7b7eeec53c63cf512df708babf21ae4a96f4fb7dd1389d0c2421f0c46dd25"
+    }
+  ]
+}

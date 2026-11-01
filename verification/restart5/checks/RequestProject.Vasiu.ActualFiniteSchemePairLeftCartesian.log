@@ -1,0 +1,24 @@
+import took 4.51s
+.olean serialization took 36.4s
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 965ms
+elaboration took 411ms
+type checking took 150ms
+cumulative profiling times:
+	.olean serialization 36.4s
+	attribute application 0.106ms
+	congr simp thm 22ms
+	elaboration 624ms
+	fix level params 0.279ms
+	import 4.51s
+	initialization 77.1ms
+	instantiate metavars 0.504ms
+	interpretation 401ms
+	let-to-have transformation 0.43ms
+	linting 5.96ms
+	parsing 3.36ms
+	process pre-definitions 2.65ms
+	share common exprs 1.88ms
+	simp 53.8ms
+	tactic execution 1.06s
+	type checking 150ms
+	typeclass inference 453ms

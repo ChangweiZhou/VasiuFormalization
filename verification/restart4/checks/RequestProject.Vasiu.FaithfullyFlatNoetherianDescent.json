@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-31T15:06:27.664766+00:00",
+  "finished_at_utc": "2026-10-31T15:06:29.913498+00:00",
+  "scope": "named necessary dependency importer; runtime4 pinned official restoration",
+  "module": "RequestProject.Vasiu.FaithfullyFlatNoetherianDescent",
+  "source_sha256": "d26f175b247517029c7740cca5bf5a3315e5c37bbeadda7a9140b50dace63d42",
+  "exit_code": 0,
+  "accepted": true,
+  "elapsed_seconds": 2.2487386310003785,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/.lake/build/lib/lean/RequestProject/Vasiu/FaithfullyFlatNoetherianDescent.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/RequestProject/Vasiu/FaithfullyFlatNoetherianDescent.lean"
+  ],
+  "log": "verification/restart4/checks/RequestProject.Vasiu.FaithfullyFlatNoetherianDescent.log"
+}

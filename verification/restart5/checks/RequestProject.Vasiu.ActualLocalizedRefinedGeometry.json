@@ -1,0 +1,162 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedRefinedGeometry",
+  "start_utc": "2026-11-01T06:46:11.617236+00:00",
+  "source_sha256": "158c4240a0395c5ed30ee56854ab3fa0c24f227e70fcf103592a1450ea23a485",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedGeometry.olean",
+    "RequestProject/Vasiu/ActualLocalizedRefinedGeometry.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedRefinedFullScalars": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedFullScalars.olean",
+        "bytes": 166960,
+        "sha256": "7a0a4b4d86022d61694678207b3523ad715e630cd02b8144881c43c7556c5863"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalActualStageProjectionFpqc": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageProjectionFpqc.olean",
+        "bytes": 93424,
+        "sha256": "7377ebc0b5cc0356f1e953f83716dbb5cb215bfc57cd505c1725c4bf87f8e6c6"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.Proper": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ilean",
+        "bytes": 29948,
+        "sha256": "7546b5d9a0faa6e3313cc4ca514467d012a2c668b27ca69f88fc11cd524abb1e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ilean.hash",
+        "bytes": 16,
+        "sha256": "00a60f6ade66a73a0f75beeb8b562ab3f2036efd2134415cd59c94e2f0bec238"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ir",
+        "bytes": 1152,
+        "sha256": "282bc2ec34bf4379b7f55538f79f3aac6c2e4583c77fe8284b68fa4852e34fae"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ir.hash",
+        "bytes": 16,
+        "sha256": "0842ab90fabfc56e569927f499c57f0230eaddbfced6c9058bde51ce92db482b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean",
+        "bytes": 107952,
+        "sha256": "509f4f754ea241f5a86ee0e3f7508ac8f02e837e35056dafb98a52574dfff17d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.hash",
+        "bytes": 16,
+        "sha256": "3f5e936c5e0b24d9a636c0feba8632d2b519b21c1f12a0c34d7f9729245e201b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.private",
+        "bytes": 145280,
+        "sha256": "ee86fedf5d90b0abb4093bb76bf3e6447c136eb1036d40113f1f91718a3ace27"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.private.hash",
+        "bytes": 16,
+        "sha256": "4895ac43fe03233fb6fc74eebf51f65013c3841a18df4b4582fea3b2165c7c0c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.server",
+        "bytes": 10568,
+        "sha256": "81ad385dc0d58ef97abb0c05f622e42b1a6966fbccf22c1a0d3134aa55a77475"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.server.hash",
+        "bytes": 16,
+        "sha256": "b15939ade5456502757f8a90ffd411ff1cd7ad78337f46fa1de139be278daa65"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.trace",
+        "bytes": 247,
+        "sha256": "c3e3e3ebc9309c7e88d3257aacd47f8f361a017af1a470a5c93f7f55c7ad2b43"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.Smooth": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ilean",
+        "bytes": 75843,
+        "sha256": "00a3e2c58a9d8e3c65eda8ef9de91dc8236eb9076e052c1704de6e36ebc22533"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ilean.hash",
+        "bytes": 16,
+        "sha256": "f92a1fce526fc45094066d4e779283f2d0adc992ae9b07d6679364b9d00f38ed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ir",
+        "bytes": 3568,
+        "sha256": "a65034b84155d37c90ad24206c5ef989155a83623a7fd5c4adabc3d23058f1d8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ir.hash",
+        "bytes": 16,
+        "sha256": "bf9e59762ed758ad05d7fcbfff3221890ec8df52c49bfc17e89254ff7b5201ab"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean",
+        "bytes": 153576,
+        "sha256": "f18e48914e52933156ab930395c35481e8f3cf2e7a9d4e5a669563a34c7694ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.hash",
+        "bytes": 16,
+        "sha256": "9c201845a005049b9448a8dc37338dd9e058037321f319e2c66e85ac3e913923"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.private",
+        "bytes": 953088,
+        "sha256": "162d74a5ce37d061ffa46a3bbc7719d86f785a4b19f4eb86ebf02b79c3ca58d6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a750dab6f76393b0515e360cb83a1f3f86ac223cca8c1f09b4428aa03c87af9b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.server",
+        "bytes": 17664,
+        "sha256": "5a156d64587853e104b79e528ba7b8901fd498ff0a3325f98b80dfc9d032966b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6cc3208e1b6fe14e271a4e941682b42946b1edecad0081b4a108b4dba4b815c8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.trace",
+        "bytes": 247,
+        "sha256": "94fab33f2bede942013d5fe36cc8d26a334a2a674c3a72c7d9ff2a093bb8b7cb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T06:46:29.707518+00:00",
+  "log_sha256": "8e250527862d80b3ce22faf5030a3b4542ed8e061cc040f976346cd2b48dd485",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedGeometry.olean",
+      "bytes": 193880,
+      "sha256": "3c489f5f385c4e161d574d96d66f4da978425f0fb763ef45868797b3a31c84a2"
+    }
+  ]
+}

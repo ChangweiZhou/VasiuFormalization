@@ -1,0 +1,41 @@
+{
+  "module": "RequestProject.Vasiu.ActualPairSchemeOverlapOriginalReadbacks",
+  "start_utc": "2026-11-01T12:36:53.392288+00:00",
+  "source_sha256": "9be3a5e6bf0339b22eb08d263b29e6df9317fd7b3f47180c9327bf919a7b0809",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualPairSchemeOverlapOriginalReadbacks.olean",
+    "RequestProject/Vasiu/ActualPairSchemeOverlapOriginalReadbacks.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualPairSchemeOverlap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualPairSchemeOverlap.olean",
+        "bytes": 1264288,
+        "sha256": "d7cfefa6885b191e9c203d9514de6f8f7b7fb0c9e491f7b55bbeaedb0d43b4ad"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T12:37:32.924628+00:00",
+  "log_sha256": "df3fe51d06c0a7f7ccb14718ec22f696447c481efce7631504fae0b084522664",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualPairSchemeOverlapOriginalReadbacks.olean",
+      "bytes": 182840,
+      "sha256": "4beddd71546aba0b1d982b0a86ff00d4fafb7f5f7566ac119b07a1d9d94a93ac"
+    }
+  ]
+}

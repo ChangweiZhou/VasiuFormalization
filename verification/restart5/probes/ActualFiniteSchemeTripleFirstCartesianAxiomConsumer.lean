@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualFiniteSchemeTripleFirstCartesian
+
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirstOriginalMap_cartesian

@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Reuse.OriginalPrescribedLimitDVRRingHomExtension",
+  "start_utc": "2026-11-01T03:06:36.039175+00:00",
+  "source_sha256": "3a9e2fdd63fa8646f74a5eb3ea684dbbc3911152f102bd3af3070fcf4d1d8ce5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OriginalPrescribedLimitDVRRingHomExtension.olean",
+    "RequestProject/Reuse/OriginalPrescribedLimitDVRRingHomExtension.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalPrescribedLimitDVRPointExtension": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedLimitDVRPointExtension.olean",
+        "bytes": 111984,
+        "sha256": "8bbf25a2464b937ceff372fe132db57e254c07e0584c2932fda73845025a660a"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalPrescribedLimitIntegral": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedLimitIntegral.olean",
+        "bytes": 116376,
+        "sha256": "9988a805dd944b696d8fc929ec476d6e25d8968396b888f118eb33a1d7f26707"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:06:52.267622+00:00",
+  "log_sha256": "03fee7a55312d30f662f8946530ca974687e004153dff7cc13b09de6c89b254d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalPrescribedLimitDVRRingHomExtension.olean",
+      "bytes": 139800,
+      "sha256": "fd72148390aa1b15f9af4a5501732ca0e5872f65d0f12b2410e2ba3662919be2"
+    }
+  ]
+}

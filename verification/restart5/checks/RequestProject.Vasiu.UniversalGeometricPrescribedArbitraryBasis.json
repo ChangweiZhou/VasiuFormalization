@@ -1,0 +1,69 @@
+{
+  "module": "RequestProject.Vasiu.UniversalGeometricPrescribedArbitraryBasis",
+  "start_utc": "2026-11-01T03:57:38.319143+00:00",
+  "source_sha256": "10b16b0739d58b6f7372447b6b443d448efa43399a8fad4399ec6677f6c6145a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/UniversalGeometricPrescribedArbitraryBasis.olean",
+    "RequestProject/Vasiu/UniversalGeometricPrescribedArbitraryBasis.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.IntrinsicDrinfeldBasisTestNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicDrinfeldBasisTestNaturality.olean",
+        "bytes": 122312,
+        "sha256": "2bd86c829e391b4eaa3a29a76ee9d178cd2a26f61d8f9eb795129e6f44890388"
+      }
+    ],
+    "RequestProject.Vasiu.UniversalArbitraryGeometricDrinfeldBasis": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/UniversalArbitraryGeometricDrinfeldBasis.olean",
+        "bytes": 78408,
+        "sha256": "7b49f5a24d02525db3ebb5eee177c15a7c9397ca32ab03c797f6884a6a2dda35"
+      }
+    ],
+    "RequestProject.Vasiu.GeometricPrescribedThreeBasisAlignment": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/GeometricPrescribedThreeBasisAlignment.olean",
+        "bytes": 104928,
+        "sha256": "89c8033a53672b5cc67b3f79a66157a5d315752ee861870ec470dbb6b8f947dc"
+      }
+    ],
+    "RequestProject.Vasiu.IntrinsicDrinfeldLowerBasisAffineTest": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/IntrinsicDrinfeldLowerBasisAffineTest.olean",
+        "bytes": 88376,
+        "sha256": "ceb90ab23a959c8a28e29f8db0841d4d07a00ac584596cdb0d2a1ea9fe865a87"
+      }
+    ],
+    "RequestProject.Vasiu.IntegralUniversalIntrinsicDrinfeldBasis": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/IntegralUniversalIntrinsicDrinfeldBasis.olean",
+        "bytes": 329528,
+        "sha256": "c50fc9ce204ee81d46762d080396f8a43bc61b7d219e62a475bb3bcbb96ccc70"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:57:50.136648+00:00",
+  "log_sha256": "0ad5221e940f4ab96a499f45c082ea4b15c5047d33e7f7dcd640e340261efc55",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/UniversalGeometricPrescribedArbitraryBasis.olean",
+      "bytes": 214032,
+      "sha256": "44f9f472882d2cfa052d2fa6b91188d7c196abb459b3011395b25a9c29fc9f22"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "module": "RequestProject.Reuse.LocalizedTensorComparisonLinear",
+  "start_utc": "2026-11-01T05:52:51.929838+00:00",
+  "source_sha256": "7a1233b3d0577796b8213c39e9298863c29e9f80d985eac1d69e70ccc7ac88bc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalizedTensorComparisonLinear.olean",
+    "RequestProject/Reuse/LocalizedTensorComparisonLinear.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalizedTensorComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedTensorComparison.olean",
+        "bytes": 676264,
+        "sha256": "85fd2aad70431edf07d62a9072b34c455a46a171360334cdc5ed720767259242"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T05:52:55.049326+00:00",
+  "log_sha256": "415badfa72db6827da2d465f29af246ff8c7f715c4c1596854a7db7fe3b39b3b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedTensorComparisonLinear.olean",
+      "bytes": 154032,
+      "sha256": "f873a8846f2434f4490fccc1b791ec5fa67744e4d83b4ab2c52006f4ec7518c5"
+    }
+  ]
+}

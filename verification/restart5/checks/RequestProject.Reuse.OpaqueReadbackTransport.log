@@ -1,0 +1,20 @@
+import took 1.66s
+'VasiuICM.OpaqueReadbackTransport.of_maps_eq' does not depend on any axioms
+'VasiuICM.OpaqueReadbackTransport.ground_of_epi' does not depend on any axioms
+cumulative profiling times:
+	.olean serialization 52.1ms
+	attribute application 0.0273ms
+	blocked (unaccounted) 22.4ms
+	elaboration 26.1ms
+	fix level params 0.0988ms
+	import 1.66s
+	initialization 64.6ms
+	instantiate metavars 0.0455ms
+	interpretation 181ms
+	let-to-have transformation 0.0658ms
+	linting 2.72ms
+	parsing 2.78ms
+	process pre-definitions 0.387ms
+	share common exprs 0.28ms
+	type checking 1.01ms
+	typeclass inference 8.81ms

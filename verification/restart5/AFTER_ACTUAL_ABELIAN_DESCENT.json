@@ -1,0 +1,42 @@
+{
+  "utc": "2026-11-01T05:17:38.720661+00:00",
+  "status": "M1200 terminal checked; compiler idle; no broad purity expansion authorized",
+  "preserves": "Original M1, Target M, T, coverAllLevel_healthy, actual rings and extensible-pair quantifiers unchanged",
+  "closed_since_old_plan": [
+    "actual-stage finite-presentation algebra object/maps/equalities, not FG subalgebra surrogate",
+    "arbitrary-dimensional finite affine atlas and exact literal scheme pullback model",
+    "same-stage properness and native Smooth descent",
+    "original group operations at one actual refinement, all six laws at same operationstage",
+    "compatible properSmooth commutative group preserving original full iso and unit/inverse/multiplication readbacks",
+    "same-stage genuinely geometrically connected fibres and arbitrary-dimensional AbelianSchemeCore model with full original group readbacks"
+  ],
+  "existing_connectedness_route": "Exact genuine geometric fibre predicate descended via existing of_surjective_baseChange/of_carrier_iso. M1200 preserves same stage/carrier/operations and packages genuine AbelianSchemeCore.",
+  "old_plan_corrections": [
+    "The old limitations claiming complete original-stage descent requires abelian relative dimension1 or lacks arbitrary-dimensional actual-stage scheme/group descent are superseded by checked M1192\u2013M1200.",
+    "No claim that these results already descend arbitrary open/extensible pairs or prove purity."
+  ],
+  "remaining_gates": [
+    {
+      "gate": "arbitrary actual extensible-open abelian objects",
+      "exact_missing": "Current result takes A over Spec of the full original ring. Healthiness quantifies arbitrary abelian schemes over extensible opens U. Must locally descend actual U\u2192X and A_U, preserve the actual pair and codimension/regularity hypotheses, then glue using uniqueness; cannot assume all opens quasi-compact or replace U by the full affine base."
+    },
+    {
+      "gate": "source-faithful finite-stage universal abelian purity",
+      "exact_missing": "An independently proved extension/uniqueness theorem for every abelian scheme on every genuine extensible pair under correct regularity/ramification hypotheses. Corrected Vasiu\u2013Zink route required; no older invalid higher-dimensional p-divisible torsor induction, no relative-dimension-one surrogate."
+    },
+    {
+      "gate": "actual arithmetic hypotheses",
+      "exact_missing": "Retain and prove exact unramified arithmetic localization/ramification e=1 and p>=5 where used. Units2,3 alone do not establish e<p-1."
+    },
+    {
+      "gate": "full pro-etale cover/test inclusion",
+      "exact_missing": "Transfer finite-stage purity to intended full model with exact source component/local semantics and genuine independent T-membership/coverAllLevel_healthy. Stalk Noetherianity alone is not locally Noetherian neighborhoods; do not replace healthy regular with full SmoothLFP."
+    },
+    {
+      "gate": "original production consumers",
+      "exact_missing": "M1180 still assumes T-membership implies actual flat/domain/Noetherian/integrally-closed stalks; finite-pair EP still requires Va3ExtensiblePairDescent T. These premises are not discharged by arbitrary-dimensional full-affine abelian model descent."
+    }
+  ],
+  "next_scope_decision": "No broad purity framework started. Smallest proposed next reuse audit is exact open/pair finite-presentation descent versus existing trusted atlas/open-immersion infrastructure, retaining arbitrary-dimensional abelian scheme. Finite-stage purity itself remains substantive missing formalization even if open descent succeeds.",
+  "primary_correction_reference": "purity-source-plan/BOUNDED_PLAN.json and preserved Va3.tex/Vasiu-Zink2010 references"
+}

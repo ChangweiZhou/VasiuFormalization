@@ -1,0 +1,17 @@
+/tmp/vasiu-localized-fp/ActualStageNoetherianPrincipalCoverV1Probe.lean:60:4: warning: This simp argument is unused:
+  Finset.mem_coe
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.mem_compl_iff, PrimeSpectrum.mem_zeroLocus, Set.not_subset,
+      F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵c̵o̵e̵,̵ ̵PrimeSpectrum.mem_basicOpen, SetLike.mem_coe]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualStageRing_noetherian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualStageOpen_finite_principal_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualStageOpen_finite_principal_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

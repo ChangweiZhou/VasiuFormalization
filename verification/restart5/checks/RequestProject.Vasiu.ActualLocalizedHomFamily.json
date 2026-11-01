@@ -1,0 +1,98 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedHomFamily",
+  "start_utc": "2026-11-01T06:40:00.551923+00:00",
+  "source_sha256": "427c03d791d3fd7282be5d7acc028609053ef70550095256f5883dafad37f7e5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedHomFamily.olean",
+    "RequestProject/Vasiu/ActualLocalizedHomFamily.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.LocalizedActualTailHomFamily": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/LocalizedActualTailHomFamily.olean",
+        "bytes": 198008,
+        "sha256": "167d9409c7a009a44efc3ceae5d6b07205a34712aa728fd76b8469dac91c35aa"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.ilean",
+        "bytes": 20408,
+        "sha256": "0d0d9ba90ef249b83085f888b3a28d0240d8a12a048a438611ae683acce1cff8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.ilean.hash",
+        "bytes": 16,
+        "sha256": "d66c8e57bd197040798c505d5279935ab69e69fb51956573d03c856f706b1eb8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.ir",
+        "bytes": 1048,
+        "sha256": "2867a32753fb4bb9fe16ceb64425643f624f1cad8324d4934cbfe37626555235"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.ir.hash",
+        "bytes": 16,
+        "sha256": "3e99b8def656a06d8311a17ad7bdf502736a2d1967726b4f75c81ee96e43f40b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.olean",
+        "bytes": 89096,
+        "sha256": "7a8479155fca18c1de29dd65557598435f5e9fcc09070ecdc4064cc1705de2a7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.olean.hash",
+        "bytes": 16,
+        "sha256": "fb996bcdaefaab2c6302e4c1d94d6dd87d586d44c7e63617b812f0525146fb7f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.olean.private",
+        "bytes": 301440,
+        "sha256": "21216f152037334c76cc1d6d8d7efc43d0100a1be89b7aa6b09d871daaa72019"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.olean.private.hash",
+        "bytes": 16,
+        "sha256": "2514023f7c3c0725395b3c3694d21d5eeea6b6a0aac47e8052d7027bf91156e5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.olean.server",
+        "bytes": 5080,
+        "sha256": "45bfab04f9c87ed9401219d4f015d21823da5804e642d5d8326f2d0eb6c6af29"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2ab2652a16caa03a5bda322b6fe7aadc76b32a1d29900f3333df21f0bd5a7f9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.trace",
+        "bytes": 247,
+        "sha256": "0cb1c7a98d490343ce58c300c299fcd1f1436ca1a66e5858f5b601d07f7f9f28"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T06:40:12.745853+00:00",
+  "log_sha256": "4dca391c209fc56747639cebd503795c0aa560eef69f04f011a4a23291173229",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedHomFamily.olean",
+      "bytes": 155152,
+      "sha256": "a2af82d1b008aaf1f8d8ae92e71110ec50762fff7ab474e6505ac63edefe228d"
+    }
+  ]
+}

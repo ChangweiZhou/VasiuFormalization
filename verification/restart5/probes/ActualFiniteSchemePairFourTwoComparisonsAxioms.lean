@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualFiniteSchemePairFourTwoComparisons
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePairLeftFourTwoIso
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePairRightFourTwoIso

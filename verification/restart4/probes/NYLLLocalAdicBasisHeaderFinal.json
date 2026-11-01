@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-10-31T15:23:26.799727+00:00",
+  "finished_at_utc": "2026-10-31T15:23:31.318598+00:00",
+  "scope": "single immutable focused candidate after runtime4 official restoration",
+  "name": "NYLLLocalAdicBasisHeaderFinal",
+  "source_sha256": "cd38c66990bad26da934e8f758138462e30e369f381857951bbd9a2f745efd86",
+  "exit_code": 0,
+  "elapsed_seconds": 4.519033088000469,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/verification/restart4/probes/NYLLLocalAdicBasisHeaderFinal.lean"
+  ],
+  "log": "verification/restart4/probes/NYLLLocalAdicBasisHeaderFinal.log"
+}

@@ -1,0 +1,12 @@
+import took 8.36s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleSecondOriginalMap_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.99s
+cumulative profiling times:
+	elaboration 8.99s
+	import 8.36s
+	initialization 97.6ms
+	interpretation 461ms
+	linting 2.01ms
+	parsing 0.287ms

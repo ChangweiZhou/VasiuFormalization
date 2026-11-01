@@ -1,0 +1,242 @@
+{
+  "module": "Mathlib.RingTheory.Ideal.Height",
+  "start_utc": "2026-11-01T05:25:39.863494+00:00",
+  "source_sha256": "9b270bd46558090b272d6c2465bbe20d1c14a8f21b41625655160574629df004",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean",
+    ".lake/packages/mathlib/Mathlib/RingTheory/Ideal/Height.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.Algebra.Module.SpanRank": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/SpanRank.ir",
+        "bytes": 1560,
+        "sha256": "ee8614e5e9f4bcac5a0323bf1719461c31c75697c5e706adc5362615b9a1bfed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/SpanRank.olean",
+        "bytes": 154016,
+        "sha256": "a35c6c71228986c6e36fed320fe379c9e10faf170acc839a76bfd9b3fe822694"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/SpanRank.olean.private",
+        "bytes": 430128,
+        "sha256": "9a3e00a925ca2556c9ce2c418c2c7799e48c8851d962b9014a925a8e861e6a61"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/SpanRank.olean.server",
+        "bytes": 15384,
+        "sha256": "6f9e25ffe0ab2710fd4e63849a683067beac45e4f0b9dc72ca5e7f2eedf3a6be"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.MinimalPrime.Localization": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.ilean",
+        "bytes": 30766,
+        "sha256": "b44013d72adbd91eb253a488e7fcd6ec4b335aa8aa94c94553fa9af2b41b7c99"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.ilean.hash",
+        "bytes": 16,
+        "sha256": "e8466f4fbbf7c390b04a3dfabc84ac46cd24e28f1093223f0c6d2100d52f4116"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.ir",
+        "bytes": 1320,
+        "sha256": "750c97bbd6c0e8b86ae742fee472d2f45ef6d64d10ee7d7a641ce815b9650bef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.ir.hash",
+        "bytes": 16,
+        "sha256": "1105300ed77db6bdb05b33a223e5dbc5731fa4b6fb9d995fe99ca7b39de1aba2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.olean",
+        "bytes": 99632,
+        "sha256": "78fba86f0fbe0bcb503822bc68ef174c86678b46164a63573850f1995f95c44e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.olean.hash",
+        "bytes": 16,
+        "sha256": "6370f60847317629dd61cc27045b169c6a58ffb0e5bdf5f2410761971e1faac6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.olean.private",
+        "bytes": 448392,
+        "sha256": "aec82fd7cf76c295a036c81066e228918daf4b7df2f36833aa19b69e480dd8c1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.olean.private.hash",
+        "bytes": 16,
+        "sha256": "97ad0b7ab6210db7135fc311b4aeadd7007b42c48580c21da23bec278e25b634"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.olean.server",
+        "bytes": 7136,
+        "sha256": "1f5c6359813fda4d215e0c53b93246ca0cea0220ee80fa90436c63f17db57f69"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.olean.server.hash",
+        "bytes": 16,
+        "sha256": "ca5d09ddc7d15e209854e6fe7426ceb6aef21170e2659719a3d0c0bee76b4750"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Localization.trace",
+        "bytes": 247,
+        "sha256": "561585c77c360ac1db76c8e5a62d68aeb7db5a76820e6e07e058fc5236dffbfc"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.ilean",
+        "bytes": 6353,
+        "sha256": "585f7d3dbb5216d2e1ab1990a073766056b8811826302e114b358d34f7ad9efe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.ilean.hash",
+        "bytes": 16,
+        "sha256": "3367abeaa43c9b8c8597db1a301ecf8675130662a65e0bb39559687aba18cb15"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.ir",
+        "bytes": 1288,
+        "sha256": "e7eaac99c3e7d8737c2a2c93d488c7f600b0ec4f39a4d862609ea758505fe780"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.ir.hash",
+        "bytes": 16,
+        "sha256": "d53c9da44a0f25cb202aa0a8197fa320db0333de6775606d349fff9dbdf8101c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.olean",
+        "bytes": 41608,
+        "sha256": "9d58f200f880f59ba0f2a001fac0a17aa68e655b3de60507b59a87263af7e547"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.olean.hash",
+        "bytes": 16,
+        "sha256": "3ce8033855928043cd937b0816046150206d8da607670a6f62546f8d67728d21"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.olean.private",
+        "bytes": 85832,
+        "sha256": "bf115de5be1ebc2b0981ba30a251203af482b1537a71f933207129d4103edb7c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1b831b782ae94093b9bc920ca24755dfc1125ef4d44d330056ebf3addea8ff3e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.olean.server",
+        "bytes": 3080,
+        "sha256": "6cfcf959a7930c62c5f664d45d225673bb11fe4ac099b8660e1cc48950a2d47a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.olean.server.hash",
+        "bytes": 16,
+        "sha256": "183b939217560c8a41596e89368b7b6d1050b45559f80a086c0b6919b14c0dea"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/MinimalPrime/Noetherian.trace",
+        "bytes": 247,
+        "sha256": "0072836ac718a22ce73b94be8a22702c9c203c5d10b432070668a2d5cee88c4d"
+      }
+    ],
+    "Mathlib.RingTheory.Spectrum.Prime.Topology": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.ilean",
+        "bytes": 228905,
+        "sha256": "b90f44d41d3ab293a05260329f619302f1bfcffe6c4659b22c634dace290046a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.ilean.hash",
+        "bytes": 16,
+        "sha256": "be25eaaf1febbaa40dbd26b4407ed455dfced64a943bd04879de61e953ac8f61"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.ir",
+        "bytes": 57160,
+        "sha256": "3bd4fab3a821e40969ff736f0d97a6767562abaedcb6c4a1801c3e627142a80c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.ir.hash",
+        "bytes": 16,
+        "sha256": "5b440e9737ac659911b92280557a61af8ba1695c34d6c466dc6573a0c4dc9ec6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.olean",
+        "bytes": 577752,
+        "sha256": "d0f8178fe8556ad29922a36993784e6099080483e26afd9458e1d757c1912ebc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.olean.hash",
+        "bytes": 16,
+        "sha256": "52100b03ced3b8df178fe0cee4c81adad570956f235d225be69a6a128956c8d4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.olean.private",
+        "bytes": 2036584,
+        "sha256": "9a5913339df79ade97441266508b4f5e54262970a48e1e3a540ab8cde81e4f9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.olean.private.hash",
+        "bytes": 16,
+        "sha256": "05daa7bc64af8e09ddee443a9b3fd8d0a1d7f90f0e0a2a4a47afe5b745b22c07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.olean.server",
+        "bytes": 49456,
+        "sha256": "b77265b2b8be553420ed292ed8bda1559eb0d1210f354fed3a009b5cfad8f316"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.olean.server.hash",
+        "bytes": 16,
+        "sha256": "69e92f98c27c6da86a9d449c78e5cd95a585cd3fe01f6939d6f676ad1aed46a0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Topology.trace",
+        "bytes": 247,
+        "sha256": "2e2d2b13cf02d1f6e3eaea30057371072f12f730aa17f06c01307ac9aeb7c49e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T05:25:46.192727+00:00",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "artifacts": [
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.ir",
+      "bytes": 1744,
+      "sha256": "4f3b055f3538bf3d5742abe2ed351cb1880a440d492fd9e80e5b84ea163e405c"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean",
+      "bytes": 154136,
+      "sha256": "9a0820b7686612c3419c589207174a007f86257436198c0582f6abef88292fb5"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean.private",
+      "bytes": 577352,
+      "sha256": "21511b494ff1c3ba386da6964490c28934c5e4ea30182eb158fa3af6d1ab9e33"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Height.olean.server",
+      "bytes": 17416,
+      "sha256": "6f34b978ee26d22113f07c013da2247f2fe39af92aba24e30682d38e7ae0b7fa"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.DrinfeldMatrixSectionArithmetic",
+  "start_utc": "2026-11-01T03:55:18.977219+00:00",
+  "source_sha256": "69b39abfd1e329999a2138f537735c11cf41ee1c31f2e72ade1cbf09ee8a6f76",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.olean",
+    "RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.DrinfeldMatrixPairIndex": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/DrinfeldMatrixPairIndex.olean",
+        "bytes": 206216,
+        "sha256": "cf78961812d4631c6538ccdd1eb4bdfca2f2fd4ecc2093fa8eac8d712476d37d"
+      }
+    ],
+    "RequestProject.Crystalline.DrinfeldSectionArithmetic": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/DrinfeldSectionArithmetic.olean",
+        "bytes": 392256,
+        "sha256": "e48be1682a6199ddc40dd7ce4e08bb7ec059d59387791a7c677a508845d359a5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:55:23.968889+00:00",
+  "log_sha256": "91a3538c16f8daea854dfa16fd259d4da3494a141a05d9cd3b4c684ecc4dfa44",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/DrinfeldMatrixSectionArithmetic.olean",
+      "bytes": 126784,
+      "sha256": "233506d2875cf71f748972d5a12f6b5fdeb8afc1e870c8aac2eecfb097cfde4a"
+    }
+  ]
+}

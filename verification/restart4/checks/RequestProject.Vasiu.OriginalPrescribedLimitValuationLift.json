@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-31T16:02:46.763991+00:00",
+  "finished_at_utc": "2026-10-31T16:03:06.789982+00:00",
+  "scope": "named necessary dependency importer; runtime4 pinned official restoration",
+  "module": "RequestProject.Vasiu.OriginalPrescribedLimitValuationLift",
+  "source_sha256": "a92a2ed6c8485f50d3c9b93284efe944b963258cb6d8e787139cb7d4da02b9d9",
+  "exit_code": 0,
+  "accepted": true,
+  "elapsed_seconds": 20.02600013600022,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedLimitValuationLift.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/RequestProject/Vasiu/OriginalPrescribedLimitValuationLift.lean"
+  ],
+  "log": "verification/restart4/checks/RequestProject.Vasiu.OriginalPrescribedLimitValuationLift.log"
+}

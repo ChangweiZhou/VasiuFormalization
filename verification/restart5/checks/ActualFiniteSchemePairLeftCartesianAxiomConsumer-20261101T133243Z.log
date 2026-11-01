@@ -1,0 +1,12 @@
+import took 8.2s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePatchPairLeftOriginalMap_cartesian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.04s
+cumulative profiling times:
+	elaboration 7.04s
+	import 8.2s
+	initialization 113ms
+	interpretation 383ms
+	linting 0.819ms
+	parsing 0.0803ms

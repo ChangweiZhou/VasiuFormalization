@@ -1,0 +1,36 @@
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:27:7: warning: unused variable `finalLocalizedKBase`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:29:7: warning: unused variable `finalLocalizedKC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:31:7: warning: unused variable `finalLocalizedKFullTower`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:34:7: warning: unused variable `finalLocalizedKCTower`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:37:7: warning: unused variable `finalLocalizedKAway`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:41:7: warning: unused variable `finalLocalizedLaterBase`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:43:7: warning: unused variable `finalLocalizedLaterC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:45:7: warning: unused variable `finalLocalizedLaterBTower`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:48:7: warning: unused variable `finalLocalizedLaterCTower`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:68:5: warning: unused variable `hId`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualLocalizedFiniteDiagramFinal.lean:69:5: warning: unused variable `hComp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalized_finiteDiagram_descends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

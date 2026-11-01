@@ -1,0 +1,85 @@
+import took 7.97s
+elaboration took 113ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 500ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 493ms
+elaboration took 805ms
+/tmp/vasiu-over-comparison/ActualFiniteSchemeTripleScalarTrianglesV2Draft.lean:47:47: warning: This simp argument is unused:
+  ActualTripleSource.fullSecond
+
+Hint: Omit it from the simp argument list.
+  simp only [ActualTripleSource.fullFirst, A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵S̵e̵c̵o̵n̵d̵,̵ActualTripleSource.fullThird, Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/vasiu-over-comparison/ActualFiniteSchemeTripleScalarTrianglesV2Draft.lean:48:8: warning: This simp argument is unused:
+  ActualTripleSource.fullThird
+
+Hint: Omit it from the simp argument list.
+  simp only [ActualTripleSource.fullFirst, ActualTripleSource.fullSecond, A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵T̵h̵i̵r̵d̵,̵ ̵Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 528ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 537ms
+elaboration took 803ms
+/tmp/vasiu-over-comparison/ActualFiniteSchemeTripleScalarTrianglesV2Draft.lean:70:17: warning: This simp argument is unused:
+  ActualTripleSource.fullFirst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵F̵i̵r̵s̵t̵,̵ ̵A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵S̵e̵c̵o̵n̵d̵,̵[̲A̲c̲t̲u̲a̲l̲T̲r̲i̲p̲l̲e̲S̲o̲u̲r̲c̲e̲.̲f̲u̲l̲l̲S̲e̲c̲o̲n̲d̲,̲ ActualTripleSource.fullThird, Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/vasiu-over-comparison/ActualFiniteSchemeTripleScalarTrianglesV2Draft.lean:71:8: warning: This simp argument is unused:
+  ActualTripleSource.fullThird
+
+Hint: Omit it from the simp argument list.
+  simp only [ActualTripleSource.fullFirst, ActualTripleSource.fullSecond, A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵T̵h̵i̵r̵d̵,̵ ̵Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 507ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 509ms
+elaboration took 797ms
+/tmp/vasiu-over-comparison/ActualFiniteSchemeTripleScalarTrianglesV2Draft.lean:93:17: warning: This simp argument is unused:
+  ActualTripleSource.fullFirst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵F̵i̵r̵s̵t̵,̵ ̵A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵S̵e̵c̵o̵n̵d̵,̵[̲A̲c̲t̲u̲a̲l̲T̲r̲i̲p̲l̲e̲S̲o̲u̲r̲c̲e̲.̲f̲u̲l̲l̲S̲e̲c̲o̲n̲d̲,̲ ActualTripleSource.fullThird, Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/vasiu-over-comparison/ActualFiniteSchemeTripleScalarTrianglesV2Draft.lean:93:47: warning: This simp argument is unused:
+  ActualTripleSource.fullSecond
+
+Hint: Omit it from the simp argument list.
+  simp only [ActualTripleSource.fullFirst, A̵c̵t̵u̵a̵l̵T̵r̵i̵p̵l̵e̵S̵o̵u̵r̵c̵e̵.̵f̵u̵l̵l̵S̵e̵c̵o̵n̵d̵,̵ActualTripleSource.fullThird, Category.assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirst_full_patch_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.14s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleSecond_full_patch_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.82s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleThird_full_patch_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.79s
+cumulative profiling times:
+	attribute application 0.0911ms
+	blocked (unaccounted) 6.33s
+	congr simp thm 26.4ms
+	dsimp 19.3ms
+	elaboration 22.6s
+	fix level params 0.988ms
+	import 7.97s
+	initialization 179ms
+	instantiate metavars 0.0779ms
+	interpretation 512ms
+	let-to-have transformation 0.745ms
+	linting 15.6ms
+	parsing 7.19ms
+	process pre-definitions 6.92ms
+	share common exprs 4.97ms
+	simp 101ms
+	tactic execution 3.2s
+	type checking 174ms
+	typeclass inference 701ms

@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-31T15:23:58.061359+00:00",
+  "finished_at_utc": "2026-10-31T15:24:04.124312+00:00",
+  "scope": "named necessary dependency importer; runtime4 pinned official restoration",
+  "module": "RequestProject.Reuse.NYLLCompletion.FreeModuleFlat",
+  "source_sha256": "56baaf2bd5d002d3c300a9432e1487616a1256a68ffff23fba61978e7aac2c9a",
+  "exit_code": 0,
+  "accepted": true,
+  "elapsed_seconds": 6.062960526999632,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/.lake/build/lib/lean/RequestProject/Reuse/NYLLCompletion/FreeModuleFlat.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/RequestProject/Reuse/NYLLCompletion/FreeModuleFlat.lean"
+  ],
+  "log": "verification/restart4/checks/RequestProject.Reuse.NYLLCompletion.FreeModuleFlat.log"
+}

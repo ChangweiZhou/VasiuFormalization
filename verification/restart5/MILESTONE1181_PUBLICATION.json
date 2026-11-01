@@ -1,0 +1,154 @@
+{
+  "created_at_utc": "2026-11-01T03:37:19.001260+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1180,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageFinitePresentationModel"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageFinitePresentationModel"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/NormalStageClearedFraction.lean",
+      "original_sha256": "fe2f54e99d6ffc41c80cbbdc6d17a15503e261ea6c1fc0d81e5a0b2a21308b41"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageFinitePresentationModel.lean",
+      "original_sha256": "cb6ab53982839ab3593f875e9aaf0ffe076e2f5d969675288dd474120afb6540"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalLevelThreeCoefficientJacobianUnit.lean",
+      "original_sha256": "5070e13ee31967b912b92aa5c65326526ac4ebad78d2e46a9c95ec114cc9f0ca"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalLevelThreeCoefficientSmooth.lean",
+      "original_sha256": "bdcd4a493378dc38e0bb9e46b89e0ed419a5432e1fd6996a7c063fb2cfd83251"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedFullLocalDomain.lean",
+      "original_sha256": "2ad2043921c6ba11fa6d0fe0257e02b710d322d83dae812bbf888b1b42e011a0"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedFullLocalNormal.lean",
+      "original_sha256": "88379ecd86c0a3d915615d1f3500aa905a9594d3fccf43ec77c65c21348b3a79"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedLocalEventuallyZero.lean",
+      "original_sha256": "ae3844a6add833913ddb14d3849cada8b2a24dd2e831f4d182e4beb5890b3d58"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedLocalPolynomialRepresentatives.lean",
+      "original_sha256": "d228c45f4d49abc109dcfaf186343e3de238f4df9e9f5ff083ec0895b1b8e20e"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedLocalRepresentatives.lean",
+      "original_sha256": "51c1579db1e38389240d93b7416c593e510e8ecc7b688e26db5babbd7820e7db"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedLocalStageMaps.lean",
+      "original_sha256": "43a3c7c32d94e1730e3a6a79b2442dbc16fe56ed79b14a31f0f68c6961dcae08"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1181.md",
+      "original_sha256": "fa79f6c7fd1844b025119be1793f35ada0f816537828cc8f651a5429524484ee"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFinitePresentationModelV3-20261101T033609Z.json",
+      "original_sha256": "fc770078ca0f1de6a52ab1d122569e131bbd5cfa52a9b3b9532970c877886193"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFinitePresentationModelV3-20261101T033609Z.log",
+      "original_sha256": "ca4a9347f594dd622ebc6904e0b75bbf14d41270e8c7b904c3feb8ea27daeb61"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.NormalStageClearedFraction.json",
+      "original_sha256": "5d62abc34af5f6245290ef4a4496cf8133ac304669343a12525dbcc75b380e73"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.NormalStageClearedFraction.log",
+      "original_sha256": "6a0b704dfd2b3b14ac1b5805828ba0904e018eccf40f22b5a714be301a4c9f69"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalLevelThreeCoefficientJacobianUnit.json",
+      "original_sha256": "292bc080d2b50a3a488e3166eb873b9897af802a693d006216a4c80d11e26209"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalLevelThreeCoefficientJacobianUnit.log",
+      "original_sha256": "519aa403d9fe48db5a00d4ccb381ca74b06239c895b7d553a562a4acdaa23336"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalLevelThreeCoefficientSmooth.json",
+      "original_sha256": "a22998047b638f2b34ab5afa80c68d249078a2cca093789d3d55bbcf735984a9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalLevelThreeCoefficientSmooth.log",
+      "original_sha256": "4f66847b0cf783d181967b03112d9ba8b342324265dea4b251025ea9dc31fbb7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedFullLocalDomain.json",
+      "original_sha256": "6a10d1e6653f4c9aeb1d7118023dd1e31cca5983abdd1fa0c16bc147340ce5c0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedFullLocalDomain.log",
+      "original_sha256": "679dd11a2f56c6a5857308d47f4b8c610ac90f75abd61a4faac1770dcd3e2292"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedFullLocalNormal.json",
+      "original_sha256": "4adea61119468835ebf2a1a64ef07f5d03bdd5033ea90e4a7eacbaf84f0ace41"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedFullLocalNormal.log",
+      "original_sha256": "24eb20953a54676c7df5e57c71ff62d536373939f9d2214dbffd2f49e2235524"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalEventuallyZero.json",
+      "original_sha256": "07fe09f7d90570bc0a8aca728e2e17e15cf391c04d829dd47b3d07c8e2a1e4aa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalEventuallyZero.log",
+      "original_sha256": "ab3cf37705f05d0427e96a848ea17f9ea65bf707da1955db5d4eaa394ced6bb3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalPolynomialRepresentatives.json",
+      "original_sha256": "6d279d157a0bd003e1255868571b64fd4b4122e8036bb8a9f41e7aebdc588b27"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalPolynomialRepresentatives.log",
+      "original_sha256": "281931f89f344c23dfa2b6063b7b154a6ec73449ecdaaa5924ec1c59a459a69c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalRepresentatives.json",
+      "original_sha256": "e0e518799ba8acca964d9875e4ca757f8162a30936766c5f2f015112b5ccaa7e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalRepresentatives.log",
+      "original_sha256": "3ad2f093dcec98bebb4edb99cc030ac98857d1163bb7f2cd2b09217fa4bc4ad9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalStageMaps.json",
+      "original_sha256": "69390771e676d34a354948e8a5504c22cbe501ab6247d73bdf825a82234758bc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalPrescribedLocalStageMaps.log",
+      "original_sha256": "240ab2322c1c8e958337a32036ff28a270e24c39ffe4f6532cd62498971fbc8b"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageFinitePresentationModelV3Probe.lean",
+      "original_sha256": "cb6ab53982839ab3593f875e9aaf0ffe076e2f5d969675288dd474120afb6540"
+    },
+    {
+      "path": "verification/restart5/provenance/BOUNDED_PLAN.json",
+      "original_sha256": "8e47d219aec6bbef4562320bd3929a402ae39055e1bbafa96def39dccd1b32bb"
+    },
+    {
+      "path": "verification/restart5/provenance/CURRENT_GATE.json",
+      "original_sha256": "3409125e979bab02ff83318c92bb4d4b94e212fd4976dbaa94c3aeb4cb3fa7c4"
+    },
+    {
+      "path": "verification/restart5/provenance/EXACT_RECOVERY_AND_IMPORT_REPAIR.json",
+      "original_sha256": "acd6092475eb22b88d7c4f5275188edacb17831dade9403af0be5f2ed06ab36e"
+    }
+  ]
+}

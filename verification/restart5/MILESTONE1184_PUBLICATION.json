@@ -1,0 +1,58 @@
+{
+  "created_at_utc": "2026-11-01T03:49:38.934282+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1183,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageFiniteFamilyModel"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageFiniteFamilyModel"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageBaseChangeColimit.lean",
+      "original_sha256": "33fe6e3482dd1a40cb94cd9b54e9b051bf79987a4652843b0e8e83ab87d0023b"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageFiniteFamilyModel.lean",
+      "original_sha256": "0cb7bd5a9b94ecdd6d44af969ad2ba794dfaf56f8b74736a1f49533820739187"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageFinitePresentationModel.lean",
+      "original_sha256": "cb6ab53982839ab3593f875e9aaf0ffe076e2f5d969675288dd474120afb6540"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1184.md",
+      "original_sha256": "e80fd055cb2619f08e9635db8c777ff21d3dfb2ba2c6c1fc713ac3c46318bb33"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFiniteFamilyModelV1-20261101T034900Z.json",
+      "original_sha256": "0cb3a21e9f306ed0e5249fe9309909640f94af698cd27f9497784e9030b33a3f"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFiniteFamilyModelV1-20261101T034900Z.log",
+      "original_sha256": "55b38ed4391ad0da2f663605bc7e1b16ab67da811f73364a1c31854ca58bc8d8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageBaseChangeColimit.json",
+      "original_sha256": "9e884312d27e4544c817c02da81ef8c0bd92101ed801746ea44013c5cd94a02f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageBaseChangeColimit.log",
+      "original_sha256": "72270d02e1510547628df2b4c45cc7825d20c0f79c7b38c2c382c2ae883d70c8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageFinitePresentationModel.json",
+      "original_sha256": "b321d7faee0366ca29949b10d855603681ee9524d41bed8cebc1d63fad92fe97"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageFinitePresentationModel.log",
+      "original_sha256": "ca4a9347f594dd622ebc6904e0b75bbf14d41270e8c7b904c3feb8ea27daeb61"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageFiniteFamilyModelV1Probe.lean",
+      "original_sha256": "0cb7bd5a9b94ecdd6d44af969ad2ba794dfaf56f8b74736a1f49533820739187"
+    }
+  ]
+}

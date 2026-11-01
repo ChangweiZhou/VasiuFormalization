@@ -1,0 +1,62 @@
+{
+  "module": "RequestProject.Reuse.ActualStageAtlasSeparated",
+  "start_utc": "2026-11-01T04:44:14.440942+00:00",
+  "source_sha256": "c601602ec6b2033af0c4b3a4c53946051ee5e4c9d0a6fd8287d1d09d00df5664",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasSeparated.olean",
+    "RequestProject/Reuse/ActualStageAtlasSeparated.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.ActualStageAtlasGlue": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasGlue.olean",
+        "bytes": 523968,
+        "sha256": "2407974ab39f9b10fdb542046091b34d77e367d97947727367f0549bac168b96"
+      }
+    ],
+    "RequestProject.Reuse.ActualStageAtlasPairSurjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasPairSurjective.olean",
+        "bytes": 419880,
+        "sha256": "978b896ba2628d66b176a2f96ecfba83cf3a635b3a264799617493afa1d2a4f2"
+      }
+    ],
+    "RequestProject.Vasiu.GlueDataSeparatedOfPairMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/GlueDataSeparatedOfPairMaps.olean",
+        "bytes": 129992,
+        "sha256": "e05c19f3053c78736e398ce50d09049f15b67fba9788b45545c4b25e6aba9d5f"
+      }
+    ],
+    "RequestProject.Vasiu.TensorPairRelativeProduct": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/TensorPairRelativeProduct.olean",
+        "bytes": 157856,
+        "sha256": "3a41c81acf55e10e9f02646873ecd1466e634f0bcdd518d567d6067da517e13d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T04:44:29.837446+00:00",
+  "log_sha256": "a4d9c9310d9d827e330ad3b82a718c15aba9a98d694d91c78f1c2391b2eb6c1e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/ActualStageAtlasSeparated.olean",
+      "bytes": 396872,
+      "sha256": "fe476c99c27f4a74590f091c9b279b83c8dae6da48e1a11769353c799fdf9bfc"
+    }
+  ]
+}

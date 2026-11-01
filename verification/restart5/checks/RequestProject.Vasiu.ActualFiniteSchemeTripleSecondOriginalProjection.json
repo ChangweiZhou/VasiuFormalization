@@ -1,0 +1,42 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSchemeTripleSecondOriginalProjection",
+  "start_utc": "2026-11-01T14:36:28.568290+00:00",
+  "source_sha256": "c2f689c2518bd575bf1568c79ca6f87915d4c5607446cd029a57f6ff11aa9490",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTripleSecondOriginalProjection.olean",
+    "RequestProject/Vasiu/ActualFiniteSchemeTripleSecondOriginalProjection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteSchemeTripleSecondFoundation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTripleSecondFoundation.olean",
+        "bytes": 145744,
+        "sha256": "2ea246de7c78e0564ec1c7694bc11ea9e1c0e3dd4627426fe0008751a50115e5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T14:37:24.242198+00:00",
+  "log_sha256": "81172837ec7ab10fa164b50576b9fa5ec8d194cbe0b4e911cd1522aa9a142ce2",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTripleSecondOriginalProjection.olean",
+      "bytes": 103872,
+      "sha256": "55770e1ab3e2448ff7d35d1f81d3776db3c385510726fca4aa23c13915bd5fef"
+    }
+  ]
+}

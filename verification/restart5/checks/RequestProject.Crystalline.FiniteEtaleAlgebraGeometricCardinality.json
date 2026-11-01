@@ -1,0 +1,205 @@
+{
+  "module": "RequestProject.Crystalline.FiniteEtaleAlgebraGeometricCardinality",
+  "start_utc": "2026-11-01T03:53:59.095290+00:00",
+  "source_sha256": "572ec1a4c82c68aaa670647425659f2d5e5c1ddc9c3107adb5b76dbdb8574715",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Crystalline/FiniteEtaleAlgebraGeometricCardinality.olean",
+    "RequestProject/Crystalline/FiniteEtaleAlgebraGeometricCardinality.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Etale.Field": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.ilean",
+        "bytes": 27089,
+        "sha256": "ef58e8e4702e675e8744f0c56a34d2bf07fe851e5e46bce3b1419ab95885dccd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.ilean.hash",
+        "bytes": 16,
+        "sha256": "1634a9bea6980fa403aa445a3fabe7412c6281198489b91e34a685ab82a8650c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.ir",
+        "bytes": 1208,
+        "sha256": "5d584e772f8d83da55975a6098b262ac5ec67b7dfe8e31428321f685c89f49b0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.ir.hash",
+        "bytes": 16,
+        "sha256": "943ee03b182ab289163acb4ba5df6b5bae681aa06c715550000d4058363a8c68"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.olean",
+        "bytes": 63360,
+        "sha256": "0e415eace26b3e79105c08af88413acc0f868dea41f1c4b955aa5622ed6bccd5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.olean.hash",
+        "bytes": 16,
+        "sha256": "de66f540fbb54a4bee5b7d46e93dc2ac054391b4aa6630edbdf272b1d8224f1b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.olean.private",
+        "bytes": 1008000,
+        "sha256": "6ed1997736e932bc507b1c81f9a8ea60011fd7c26f5a8ed1ebd9b424ff9718bd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0a8fdd58865eaab4964bc27f2d1ce7a40a6012e924362ad54b0b0d3a02a33917"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.olean.server",
+        "bytes": 5848,
+        "sha256": "ebc74ff27df3586927bb5e76a56666ccbe351fac49b60071b15bdbb6e3ad243e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d119533b6205bc7ec0211b7554a0d47f3019b65470f2a32e8c46ed225b0203bb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/Field.trace",
+        "bytes": 247,
+        "sha256": "cf8696c9d08b14651a49cc1b980e9b958490fd733b2ea8c6dc47c7c26ccf7a2e"
+      }
+    ],
+    "Mathlib.FieldTheory.IsAlgClosed.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ilean",
+        "bytes": 85898,
+        "sha256": "fcee7ae795f385a61a1c2aa24040458e284369ffcb568d682a11c9b3cccc6a80"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "3c93ab686ac18f36a3b20493077e47c0f71e8a3bec047fe154b055e6fba416f5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ir",
+        "bytes": 8376,
+        "sha256": "85c33c123be3eea74a786d887bebfa4874596659892ef4512c42d44a91e62cc6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "f48d469ab2a744a8a99b97ffb1f60ef9509c4b1f67447f6558eb9aeb0f8a0113"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean",
+        "bytes": 487312,
+        "sha256": "b9e886f3ede08e41d6071b73cb9a7091703074789f9082aa9c6089a450c9aa80"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "ccfe8e4de2fdae477bdfe166c7228786cf78860562588ddf774b5a1e679648b6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.private",
+        "bytes": 747360,
+        "sha256": "6de0b47316c79ab40156732325c63b16e48dccbb5ef3796d60578c3bd62c287c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "83b890cb74b6c2ba0521911b4851fe35773414e4acae5bbf1e1da2b5e22a5546"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.server",
+        "bytes": 23328,
+        "sha256": "9862619ff5e470055885f4fc5fc4db994399bc423d23b77b32e10634ad8fba90"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "e24143ad39bf71ef97ac7535f11b2327575d989242e0f4ee0f196c94bbeea7b0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.trace",
+        "bytes": 247,
+        "sha256": "f6ac24fc9fbefff25f14f646f91aa3b39839b7d8233d3107910738a84a50c3eb"
+      }
+    ],
+    "Mathlib.LinearAlgebra.FreeModule.Finite.Matrix": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.ilean",
+        "bytes": 12491,
+        "sha256": "b7eed35844d0d2aad84f254519acbb70d3e0a0eff9e8ead923f241d0fc20ab9c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.ilean.hash",
+        "bytes": 16,
+        "sha256": "41bbceb4db1d768d8a1ab2ae4abc0c8a419c19d52a814ad1a849a2f0013b8bed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.ir",
+        "bytes": 1232,
+        "sha256": "c62fc1b945542ea356270fdb687b26f094df9b4b77738e94b6028173e97f26ac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.ir.hash",
+        "bytes": 16,
+        "sha256": "64c3c6b6dbb7987e3f296dcf07de700b32b1f03d9fd8855447b0cf1db114a12b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.olean",
+        "bytes": 92872,
+        "sha256": "6198a93d2f7f8517571e59524caeebe6650ede1f79d3f9a79b773a7d66c8c9a2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.olean.hash",
+        "bytes": 16,
+        "sha256": "76bd2bfec9aa2151037da5f5db5d2c6b6f4afbdbb901017dd7b6455494a0deca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.olean.private",
+        "bytes": 124912,
+        "sha256": "d6ec8a17478f4a85ba23e8e9d9c1af9c8e7b851fec8c0553a467f4f7de4a0684"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.olean.private.hash",
+        "bytes": 16,
+        "sha256": "301c64c41e2713f11bb7f47bd5a5dc478aeee66b0734f941a201904da653b8b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.olean.server",
+        "bytes": 5984,
+        "sha256": "683368ca88c1b8ef6a9c7174ff5ef6118d777aa878015664726e8c910058a28d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.olean.server.hash",
+        "bytes": 16,
+        "sha256": "3b6dc4789f712a5a4620108973a386189ca8c70776df9ee90e3d4b3283b23dcd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.trace",
+        "bytes": 247,
+        "sha256": "4f9aca38f943a01b2171455c97bc1a2c28d177f6652f486efc91120f9ce117b7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:54:02.922036+00:00",
+  "log_sha256": "339c9a52240f6b76189b481bbd9e43538c5830fd950b125eaca329d88ebfd53b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Crystalline/FiniteEtaleAlgebraGeometricCardinality.olean",
+      "bytes": 138128,
+      "sha256": "c3ee13f63fa7efd1e047f4627028999ffddd2fdfa6fcccd5eb7fba4d8e6aa1eb"
+    }
+  ]
+}

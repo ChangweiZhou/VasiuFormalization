@@ -1,0 +1,177 @@
+{
+  "created_at_utc": "2026-10-31T16:07:36.881484+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1176,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Reuse.NormalDomainDVRLocalRingHomExtension",
+    "RequestProject.Reuse.AffineAwayLocalFractionComparison",
+    "RequestProject.Reuse.FlatGroundAwayLocalInputs",
+    "RequestProject.Reuse.AffineAwayNormalStalkDVRDescent",
+    "RequestProject.Reuse.FlatGroundNormalStalkDVRDescent",
+    "RequestProject.Vasiu.ProperGenericSectionValuationExtension",
+    "RequestProject.Vasiu.OriginalPrescribedStageValuationLift",
+    "RequestProject.Vasiu.OriginalPrescribedLimitValuationLift"
+  ],
+  "probe_only": [
+    "RequestProject.Reuse.FlatGroundNormalStalkDVRDescent"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AffineAwayLocalFractionComparison.lean",
+      "original_sha256": "cec588c8beb90d00f31cdad7b528f22c3d64aff1c8c87d31c7ace7339e512677"
+    },
+    {
+      "path": "RequestProject/Reuse/AffineAwayNormalStalkDVRDescent.lean",
+      "original_sha256": "be4ce9332958374e728a3e6a2ea27e44594cc6bfe5903111cbec242749bef627"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatGroundAwayLocalInputs.lean",
+      "original_sha256": "77035a515d132d278b4b9355ce91206079532e82a37ec5ca190767288cc89ce2"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatGroundNormalStalkDVRDescent.lean",
+      "original_sha256": "58a55cfd38709f34b1221588a1479170ced13b6a90404a6931b64efd64a05d4c"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalDomainDVRLocalRingHomExtension.lean",
+      "original_sha256": "59a4b07b28b0092c0bacb527a716e22db8b571e54f990b303ca3b93817b44285"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedLimitValuationLift.lean",
+      "original_sha256": "a92a2ed6c8485f50d3c9b93284efe944b963258cb6d8e787139cb7d4da02b9d9"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalPrescribedStageValuationLift.lean",
+      "original_sha256": "b0aa814f8f4ed27e64c2bc62ee9e4ea65d17d35e8e72906836b2a81c7bf1f4e4"
+    },
+    {
+      "path": "RequestProject/Vasiu/ProperGenericSectionValuationExtension.lean",
+      "original_sha256": "3787ec2724b207be7ac878b1f3f1914bfc52e5a96ac6875e53fdb6278c63cb5e"
+    },
+    {
+      "path": "verification/restart4/MILESTONE1177.md",
+      "original_sha256": "70d8517ba68169d208a9b9f726833c6b894fa80047a13ba22dd2e74e42b190e6"
+    },
+    {
+      "path": "verification/restart4/VALUATION_RESTORATION.json",
+      "original_sha256": "429bd9a625e2471a30d0e1e5cbbdd50498f9f1359f3f63d0d39944b1a75597a4"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineAwayLocalFractionComparison.json",
+      "original_sha256": "05a52e0961ea67c7541aee752d448da6f28ecd060a16dea813f1d7fb1dbda9e4"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineAwayLocalFractionComparison.log",
+      "original_sha256": "ccb5fe589d867e245f6fe4202695239917af85ee51d4568f726c2ed8bed9854b"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineAwayNormalStalkDVRDescent.json",
+      "original_sha256": "759fcca02a4fd51f4e8f583e6f980593e1c765b102557ec02391d2206a3964a1"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineAwayNormalStalkDVRDescent.log",
+      "original_sha256": "da84a420076171731cf374bed50fe6fe922a3652c3d39f4daa2e3b7fdffc8627"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.FlatGroundAwayLocalInputs.json",
+      "original_sha256": "08b1438a5a1e0ac201e9617b1989b2c0d529264630796fce1442ad6bc4b146d0"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.FlatGroundAwayLocalInputs.log",
+      "original_sha256": "fa02b65602e238548d858a137f3dfd08d563d0e333a6786cddcd7471012df888"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalDomainDVRLocalRingHomExtension.json",
+      "original_sha256": "e88dd9cbdc84a5f8eb4d7ea47e7081a49ef912056692e245b9667067cede8690"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalDomainDVRLocalRingHomExtension.log",
+      "original_sha256": "d59dea4c7572de180177a89f01c5dff21b983db5f6d7a5c73bfd51c0f8a2fb1b"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Vasiu.OriginalPrescribedLimitValuationLift.json",
+      "original_sha256": "7b1e0d78863ea35266e6359125d925eec5a083306dfdee81a22ef8b0dec021a5"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Vasiu.OriginalPrescribedLimitValuationLift.log",
+      "original_sha256": "908b612d9803094746686d450b1daac439217d2ec3d6446f2a4c665448bf939a"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Vasiu.OriginalPrescribedStageValuationLift.json",
+      "original_sha256": "66fffbfc6ec09df93eee6cf87280bb532d210a1a8e2e556d32690598f6355c29"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Vasiu.OriginalPrescribedStageValuationLift.log",
+      "original_sha256": "f0ab16ff9204333e5e4bfa71fd5b82eea1797a1c4ce96a391ab34c844543d66c"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Vasiu.ProperGenericSectionValuationExtension.json",
+      "original_sha256": "28a1ad17391587687223acda5ab6750acce8144ee3a38133e99aabd9ece24dee"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Vasiu.ProperGenericSectionValuationExtension.log",
+      "original_sha256": "8d85a33026d9d9cb4b373390930a1a8c95424d3f63b9ae14657e4d1ba500dad0"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAwayLocalFractionComparisonV3.json",
+      "original_sha256": "1ffd8df88bc38a26e6314dd9a3291b70e8f08b199b14512ea98c0d36232b852d"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAwayLocalFractionComparisonV3.lean",
+      "original_sha256": "cec588c8beb90d00f31cdad7b528f22c3d64aff1c8c87d31c7ace7339e512677"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAwayLocalFractionComparisonV3.log",
+      "original_sha256": "ccb5fe589d867e245f6fe4202695239917af85ee51d4568f726c2ed8bed9854b"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAwayNormalStalkDVRDescentV1.json",
+      "original_sha256": "e2917ca47eeecbec7021473108d3b15f78e4acfb7d76f995c2e9e1cd154bb2e5"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAwayNormalStalkDVRDescentV1.lean",
+      "original_sha256": "be4ce9332958374e728a3e6a2ea27e44594cc6bfe5903111cbec242749bef627"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAwayNormalStalkDVRDescentV1.log",
+      "original_sha256": "da84a420076171731cf374bed50fe6fe922a3652c3d39f4daa2e3b7fdffc8627"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGroundAwayLocalInputsV3.json",
+      "original_sha256": "f8642548d986387db819f41ee46610f6c294562a225f902e62dd68f6b255391d"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGroundAwayLocalInputsV3.lean",
+      "original_sha256": "77035a515d132d278b4b9355ce91206079532e82a37ec5ca190767288cc89ce2"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGroundAwayLocalInputsV3.log",
+      "original_sha256": "fa02b65602e238548d858a137f3dfd08d563d0e333a6786cddcd7471012df888"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGroundNormalStalkDVRDescentV1.json",
+      "original_sha256": "6cb6a27b3f67fe08c4a3a6a8ce26d2b06e6f221fcb626cef873e82b30941be2c"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGroundNormalStalkDVRDescentV1.lean",
+      "original_sha256": "58a55cfd38709f34b1221588a1479170ced13b6a90404a6931b64efd64a05d4c"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGroundNormalStalkDVRDescentV1.log",
+      "original_sha256": "0af2f81eaa446fa69d4599bc075f25776daa82b8832f56b322f190dc7f1550a8"
+    },
+    {
+      "path": "verification/restart4/probes/NormalDomainDVRLocalRingHomExtensionV1.json",
+      "original_sha256": "379f05686bed628ae4b3010ef95534884d6b17bc9400e5af75ebad1755f4354b"
+    },
+    {
+      "path": "verification/restart4/probes/NormalDomainDVRLocalRingHomExtensionV1.lean",
+      "original_sha256": "59a4b07b28b0092c0bacb527a716e22db8b571e54f990b303ca3b93817b44285"
+    },
+    {
+      "path": "verification/restart4/probes/NormalDomainDVRLocalRingHomExtensionV1.log",
+      "original_sha256": "393cefabca90fc38143fc58f41b63ab22b6c4091235bef65c9ebf40df0825d29"
+    }
+  ]
+}

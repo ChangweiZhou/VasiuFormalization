@@ -1,0 +1,9 @@
+import took 5.37s
+cumulative profiling times:
+	.olean serialization 4.91ms
+	elaboration 0.261ms
+	import 5.37s
+	initialization 83.9ms
+	interpretation 359ms
+	linting 0.401ms
+	parsing 0.017ms

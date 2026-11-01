@@ -1,0 +1,57 @@
+{
+  "pinned_commit": "8c1b16d10afaca09e0dc72753c6575e230d31a55",
+  "modified_sources": {
+    "ChangeBase": {
+      "upstream_adapted_predecessor_sha256": "79d21e4b2b1021b736c4cb3a05c2d9fac646cc67f3017893242b5ec04119d337",
+      "checked_source_sha256": "f9de3df4779a9155ce75764919927246b0736e12f8c27599e191d1452883e629",
+      "modified": true
+    },
+    "NoetherianOfQuotient": {
+      "upstream_adapted_predecessor_sha256": "db058e01fb2bd566dc9c947d39dc1ccad08e48ad42e2261b7193bfcf334479f0",
+      "checked_source_sha256": "88a7b43cdf9f72b05eb9a9c2520c959102c9e998109a543d9351622b2636423b",
+      "modified": true
+    },
+    "FreeModuleFlat": {
+      "upstream_adapted_predecessor_sha256": "4173449521e3312689af6edb77c63d20faff8473646db1655fdeef65ddc2bf5f",
+      "checked_source_sha256": "56baaf2bd5d002d3c300a9432e1487616a1256a68ffff23fba61978e7aac2c9a",
+      "modified": true
+    },
+    "LocalAdicBasis": {
+      "upstream_adapted_predecessor_sha256": "ae3907667487657d7ea577898a0f38c6555c90d51ba5fed855259f21b7c0bf2d",
+      "checked_source_sha256": "cd38c66990bad26da934e8f758138462e30e369f381857951bbd9a2f745efd86",
+      "modified": true
+    },
+    "CommonBasis": {
+      "upstream_adapted_predecessor_sha256": "1c3fae0e37a94cb2a1f5ee4872129f83ea3286a7faf458064d1242d32eca23ab",
+      "checked_source_sha256": "bfffe2c279ea07f2da48f50b0486d80623d2c23b5024754f2cafa34fe677cc1b",
+      "modified": true
+    },
+    "StrictExactness": {
+      "upstream_adapted_predecessor_sha256": "608d2ea5e574a89d1a08e3845468800522bae08c1bd5efcb8fc1516113acf0c9",
+      "checked_source_sha256": "781b2dcf1564fcf9ddaba14a5b81e6e7380eeb2fc23c50a36c55db3551b95f50",
+      "modified": true
+    },
+    "DirectSumExactness": {
+      "upstream_adapted_predecessor_sha256": "5687a35cda309da65afcd24d33f7475c08411db5fc4ad58ee485dd66dc3c77b7",
+      "checked_source_sha256": "0ac6d3014e315bc1ce10de3165e2799a54ad9f63aa55326fbf7db03fb99dfa0d",
+      "modified": true
+    },
+    "NilpotentFlatBasis": {
+      "upstream_adapted_predecessor_sha256": "f8b21aae23ad5d75ac371e13a6db8a9d6d2863e20535c65f664662a2d34179aa",
+      "checked_source_sha256": "fa50cd4c1bdde3bcfa61822b0377e75100ed3aea893a80d270006417b9fa263d",
+      "modified": true
+    },
+    "FinitePiCoefficients": {
+      "upstream_adapted_predecessor_sha256": "d56361521380b7ebea6b61c60b7d55cd6799b56e8ef9a9f204ce5524cfa10a5d",
+      "checked_source_sha256": "b6e5f18c8ae0aef71631f86fa1ea8c7c1e10c625f8cd3eb01e56877a2193f0e3",
+      "modified": true
+    },
+    "ReesApproximation": {
+      "upstream_adapted_predecessor_sha256": "47f47078806df0169cc41901df9882d896ef01f1a7fd6b725b51e8eeb7c03bfa",
+      "checked_source_sha256": "fdfd13405a13a4cc39ea30ffbab55587c218058d3cac9207d17b866bed8b8048",
+      "modified": true
+    }
+  },
+  "status": "all ten exact probes/importers passed",
+  "no_donor_scripts": true
+}

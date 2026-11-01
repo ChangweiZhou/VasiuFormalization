@@ -1,0 +1,13 @@
+RequestProject/Reuse/GroupReadbackChain.lean:70:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Reuse/GroupReadbackChain.lean:70:55: warning: 'simp' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RequestProject/Reuse/GroupReadbackChain.lean:70:55: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'VasiuICM.TwoPatchGroupReflection.Readback.id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.TwoPatchGroupReflection.Readback.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.TwoPatchGroupReflection.Readback.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.TwoPatchGroupReflection.Readback.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]

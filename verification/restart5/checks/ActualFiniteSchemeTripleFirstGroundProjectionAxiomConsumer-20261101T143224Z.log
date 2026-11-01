@@ -1,0 +1,13 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 158ms
+import took 9.91s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirstOriginalMap_ground' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.98s
+cumulative profiling times:
+	elaboration 7.98s
+	import 9.91s
+	initialization 122ms
+	interpretation 802ms
+	linting 1.18ms
+	parsing 0.0882ms

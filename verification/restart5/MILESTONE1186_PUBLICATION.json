@@ -1,0 +1,59 @@
+{
+  "created_at_utc": "2026-11-01T04:05:56.427527+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1185,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageTensorComparison",
+    "RequestProject.Vasiu.OriginalActualStageScalarMap"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageScalarMap"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageScalarMap.lean",
+      "original_sha256": "5832b755d42c80565a53aa6a13b28f29319e8b5c3f1c1c21c5e0975d157014be"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageTensorComparison.lean",
+      "original_sha256": "df6b3f103634ed832015f31d3c4973d6123cd20153a399987ad1244da7c1a06d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1186.md",
+      "original_sha256": "bebae144542abb029dd9c5d728eca414b3c598e3a2bb3f05b40c5f1456b57977"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageScalarMapV4-20261101T040514Z.json",
+      "original_sha256": "ad8f6be05f41a1536e4f56e1bcb2da049f3be40fca02ce254f22717b1156f3bb"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageScalarMapV4-20261101T040514Z.log",
+      "original_sha256": "60925920dd13bfb36a231635f835d120ab79775aab2bdc32062781321e1e93ff"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageTensorComparisonV7-20261101T040315Z.json",
+      "original_sha256": "af17e36ec36ce8df6853aa94bce661d216868b5ef931cf2936e276116660b9ae"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageTensorComparisonV7-20261101T040315Z.log",
+      "original_sha256": "01a1380236c938081e246a9151abff00d54ffd989a1225023f505fb2933c4431"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageTensorComparison.json",
+      "original_sha256": "9f415461e8fcb08de21e1e3d99473af48e36d2af0a7ae7bde7e03f4ab5d1e8f0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageTensorComparison.log",
+      "original_sha256": "01a1380236c938081e246a9151abff00d54ffd989a1225023f505fb2933c4431"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageScalarMapV4Probe.lean",
+      "original_sha256": "5832b755d42c80565a53aa6a13b28f29319e8b5c3f1c1c21c5e0975d157014be"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageTensorComparisonV7Probe.lean",
+      "original_sha256": "df6b3f103634ed832015f31d3c4973d6123cd20153a399987ad1244da7c1a06d"
+    }
+  ]
+}

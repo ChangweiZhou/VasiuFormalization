@@ -1,0 +1,155 @@
+{
+  "module": "RequestProject.Crystalline.FiniteEtaleGeometricSectionCover",
+  "start_utc": "2026-11-01T03:54:12.337338+00:00",
+  "source_sha256": "3db364f96b4abbbbfb68469ccc64d14ce8e1e73dc61651f620f44bd96803239e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Crystalline/FiniteEtaleGeometricSectionCover.olean",
+    "RequestProject/Crystalline/FiniteEtaleGeometricSectionCover.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Crystalline.FiniteEtaleSchemeGeometricCardinality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/FiniteEtaleSchemeGeometricCardinality.olean",
+        "bytes": 243248,
+        "sha256": "5b7cb6f0f95ca3d1298e3ecf94c86a7435d891fb3e685f0a51718825ddd94443"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.AlgClosed.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.ilean",
+        "bytes": 12600,
+        "sha256": "01a44cdddb935771855236fb58d578eace54f3474e8a6b3f19c23bdd602085df"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "dc81e7196aaa8982be17ff3dfa2d381ef4c3bc897c105c238f9ed68f44e2b501"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.ir",
+        "bytes": 1304,
+        "sha256": "02105e569ecf03b90c3aa09e9f66222768158dbc44a1dc36eb1544eeb790f31a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "1d936499b13f187c72c20a783251597a8af91a7eb9afb3fde35164cdfeae9ea9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.olean",
+        "bytes": 110352,
+        "sha256": "9b2841e98329ab469fef30d6ff01b654f7da84d0d2fac236f9b0772ea64e14cc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "ff983f7727c0533386dace5d926b6e6627a65e6fc5927c59f68519f749f93e7d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.olean.private",
+        "bytes": 111488,
+        "sha256": "f6ed006930bed546e155986fb362c70991b82f74bffea2923673392c5fcee648"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "806023c2cfa1bf8e8a975590e4780b8f769f93ef879fed5f1bdbdbc6013410aa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.olean.server",
+        "bytes": 5264,
+        "sha256": "31ee9dc519d37e506448f1393e6072e6e371cb589ac15866f72c1518f0d9deca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "51036776ad400a5faa2759db92777c6613dc9f3a934a65da41a74b6692d0f204"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AlgClosed/Basic.trace",
+        "bytes": 247,
+        "sha256": "7fb8e73e3d5b7b0a00d4f10d8a23d09fd7cc1a4ce666f2c66f09aa6f39d76a1a"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.ilean",
+        "bytes": 90495,
+        "sha256": "2834d0b53dde32739570d56c98e3aed741fb70fc1666754a9a2a833ef7b57584"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.ilean.hash",
+        "bytes": 16,
+        "sha256": "92d8ab8e33946e3f1bd49922c63c9a92fdb8c056c511fe22789e7f915e69a346"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.ir",
+        "bytes": 1760,
+        "sha256": "2c55a7c9f72dae9d8844b674d8c31d2bfea3ca7ee7ea6a5d19095b7da98a81d6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.ir.hash",
+        "bytes": 16,
+        "sha256": "63fa858812214762ba6cb37e34aed5c25ee196271ff6741cf8b1b65f79d79c23"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.olean",
+        "bytes": 147968,
+        "sha256": "3584594d361a6715ed2febd1ab2d53fdded5bb433e357b738930d69bb23860cf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.olean.hash",
+        "bytes": 16,
+        "sha256": "eeb2efbec003c6268fc6737b12de12853ab873537ab8697906f7e2596f1dc59d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.olean.private",
+        "bytes": 795456,
+        "sha256": "a797f5937bb79ce91b59e35fb9b4b96a829cf947ee193b864869784fc1de799a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1bc7b2d2e91609d5c4de5f10b0149e06c7c0b5e52d2a5bb75f32fe88bd58a4c3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.olean.server",
+        "bytes": 15312,
+        "sha256": "8529ff0ebd46f726af8e4245b26aed41e1c1e8a23a49de070552711cad5119c6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.olean.server.hash",
+        "bytes": 16,
+        "sha256": "ddfd551dc4100e9a8d5fe8832e1f6c8adaf70cf766012976dc962eee4b2bf639"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/QuasiFinite.trace",
+        "bytes": 247,
+        "sha256": "6315fe4ab3879935597559dbb5580257c01c0a934ba2b61ff7742bf2c3a08d19"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:54:16.488557+00:00",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Crystalline/FiniteEtaleGeometricSectionCover.olean",
+      "bytes": 216200,
+      "sha256": "fc3d703fd443d35f0c77a2c8fc9547fcdc097eb7ba7a6b84196907066dfec1e7"
+    }
+  ]
+}

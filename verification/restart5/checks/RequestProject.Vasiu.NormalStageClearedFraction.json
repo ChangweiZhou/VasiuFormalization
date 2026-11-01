@@ -1,0 +1,148 @@
+{
+  "module": "RequestProject.Vasiu.NormalStageClearedFraction",
+  "start_utc": "2026-11-01T03:30:29.152580+00:00",
+  "source_sha256": "fe2f54e99d6ffc41c80cbbdc6d17a15503e261ea6c1fc0d81e5a0b2a21308b41",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/NormalStageClearedFraction.olean",
+    "RequestProject/Vasiu/NormalStageClearedFraction.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.IntegralClosure.IntegrallyClosed": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.ilean",
+        "bytes": 45970,
+        "sha256": "058c78ca4cea419b4922fa18ea12d951ceb05b61a4c412d989205fb73ddd9525"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.ilean.hash",
+        "bytes": 16,
+        "sha256": "0f7a61c806c1fc8c0fa66bfe00acb339657a16757735d6c73b578befa576c6ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.ir",
+        "bytes": 1488,
+        "sha256": "b398001126fd5399535cbe9b1e7e72acfa5e8000310c5de9978a7ade51f119c5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.ir.hash",
+        "bytes": 16,
+        "sha256": "a70372dcba1aba9cc2acd3472b130cc5077bc41ed1e0243f580b16d848ccdd89"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.olean",
+        "bytes": 192568,
+        "sha256": "2c0a9d30eca7c9ff224e74a5b8633bfe8a26cace666eabb5862399af73a90817"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.olean.hash",
+        "bytes": 16,
+        "sha256": "fc040c8b921b1971846ba0664b46e73d1ecad96102dedd84a6b68ef0ad02c4a6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.olean.private",
+        "bytes": 473944,
+        "sha256": "361d0d6e3dcb1410aa5912b9533039f6609aa9c75a36391db84a9e2f5d354f3b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1724899343c57be285f642d214be66daa5a891535df8475bf45baf7f21d180a8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.olean.server",
+        "bytes": 16016,
+        "sha256": "7091fde8fa5026612ba791f2da94f9091333aa363773fe4ebde1ae6b1340895d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.olean.server.hash",
+        "bytes": 16,
+        "sha256": "73cf15b06916e577c19a99abf9918a16dc0a34a3cd4555985e5b3ec11f754790"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IntegralClosure/IntegrallyClosed.trace",
+        "bytes": 247,
+        "sha256": "ae70d30575611bfd456e941818032cbf39d46250979e68781a940f91527c8aac"
+      }
+    ],
+    "Mathlib.RingTheory.Polynomial.ScaleRoots": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.ilean",
+        "bytes": 53256,
+        "sha256": "17a9513de8892d244abde62593476db7ccf393531bbc2c9ab628c40622c8a340"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.ilean.hash",
+        "bytes": 16,
+        "sha256": "8567104b77e5ac82d7e74df9f3958de2c7a370eb4920ed47a5bb66ab17e009d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.ir",
+        "bytes": 1024,
+        "sha256": "3c2b7c78ffd9d50f717798cb487947ef7b320dd685ad59278e07e173fe97b068"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.ir.hash",
+        "bytes": 16,
+        "sha256": "ca38f174e8d221291972a15879e574be8baea2f544b889563341a6d19900031e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.olean",
+        "bytes": 155408,
+        "sha256": "8bc3c84a2bbf8c249dbd575b0436ea2679153bbbf9659b4e02cca3357e825e73"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.olean.hash",
+        "bytes": 16,
+        "sha256": "aaab19e262b468ffb94d717528ff98259cb66ab8177fc097c8aa3683ab69f03b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.olean.private",
+        "bytes": 660248,
+        "sha256": "9ca39bb046545f970ba90f147f502cd13218bf4a9b0ebf737fd5018682b9076e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.olean.private.hash",
+        "bytes": 16,
+        "sha256": "222080ad7a4c2badee52e0927ca7bced6dc0627600e5508b986b8e103d38d244"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.olean.server",
+        "bytes": 13568,
+        "sha256": "ab4de5f75a9607808fb5463c189855a4b1b2aa703770efffd14aecc2e419f9e8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.olean.server.hash",
+        "bytes": 16,
+        "sha256": "5d3ddc6874e9b6475db58d66cb19a0e5d8c65cd8e8c6312dee2afd1d21602433"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/ScaleRoots.trace",
+        "bytes": 247,
+        "sha256": "6f105543aa7f340a7e4ec4bf4f36619d60e15cf569c7e385b2075684e848467c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:30:33.706660+00:00",
+  "log_sha256": "6a0b704dfd2b3b14ac1b5805828ba0904e018eccf40f22b5a714be301a4c9f69",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/NormalStageClearedFraction.olean",
+      "bytes": 147752,
+      "sha256": "b4fad58a41d19c69681615b3e73210aa791115e1d0a21fad3ee1a99884ad62ae"
+    }
+  ]
+}

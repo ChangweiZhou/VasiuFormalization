@@ -1,0 +1,159 @@
+{
+  "created_at_utc": "2026-11-01T04:41:57.430582+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1192,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualTailSpec",
+    "RequestProject.Vasiu.OriginalActualTailBaseChangeDiagram",
+    "RequestProject.Vasiu.OriginalActualTailBaseChangeLimit",
+    "RequestProject.Vasiu.OriginalActualTailBaseChangeQcqs",
+    "RequestProject.Vasiu.OriginalActualTailMorphismDescent",
+    "RequestProject.Vasiu.OriginalActualTailFiniteMorphismDescent"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualTailFiniteMorphismDescent"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/OriginalActualTailBaseChangeDiagram.lean",
+      "original_sha256": "1266f98c5574b1c2f5298c5d57bf84f3a6a3e571117a660c29078700736891c7"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualTailBaseChangeLimit.lean",
+      "original_sha256": "b7bc92c9ca6096a579065abd7255b4d0a327d5bcbed9808b008ba72ee94b96e1"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualTailBaseChangeQcqs.lean",
+      "original_sha256": "ade63c9f78ef59894b3430004e580b9b2426d07a42b52199f32cf514e49d3fe0"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualTailFiniteMorphismDescent.lean",
+      "original_sha256": "2d1a365f5bad7e5dbdbc01e970806d12ec815982608e9efad0adca126f2f496e"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualTailMorphismDescent.lean",
+      "original_sha256": "bf99e6a7f38e267f41bc0395f94c1562f54cf1f5c285a0c8ca63310ed69e343e"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualTailSpec.lean",
+      "original_sha256": "f40df317202cc48f9e403bd41fd523fb73b300cb0f8bd07bb6e3056fb68426fd"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1193.md",
+      "original_sha256": "73d1ad289b30ad9bbeeccdd7c19bd17931b14ac444c128bc859e395b43b1a459"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailBaseChangeDiagramV1-20261101T043909Z.json",
+      "original_sha256": "8d64bfaa76be852d2c2eaf97bdb3077f76740f5b33970d5f928c2b89cad45f44"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailBaseChangeDiagramV1-20261101T043909Z.log",
+      "original_sha256": "0c68981079dd5374f294f15914bb7d7d8bd339a31323715ddf374c9ccce5c561"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailBaseChangeLimitV1-20261101T043947Z.json",
+      "original_sha256": "c894d4df829b5ce09d4f0c82c1ddb528e59f836653a95c4f08d2a6580587befd"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailBaseChangeLimitV1-20261101T043947Z.log",
+      "original_sha256": "fda8112387a7ece20b1c35c98702a7e6807737ca9d4c9db5be33a19f64d7ad6d"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailBaseChangeQcqsV1-20261101T044028Z.json",
+      "original_sha256": "65ed9517353c8d25079da6272bcea40a404116e0991d3625b5dc655df2b800d7"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailBaseChangeQcqsV1-20261101T044028Z.log",
+      "original_sha256": "88b2d09fdde7896d259b6d16feac1ec8e41eab894e0f660df88e6eb4b1ce17eb"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailFiniteMorphismDescentV1-20261101T044138Z.json",
+      "original_sha256": "2ee80d403ead3e55a8be947fc6211080db3fb95f2ee8dd550f61af08d4fc9ace"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailFiniteMorphismDescentV1-20261101T044138Z.log",
+      "original_sha256": "d6b60e2aaf45c67cd4bd86472d217cb09c1802dc85a8d6449c10cebe3751338a"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailMorphismDescentV1-20261101T044105Z.json",
+      "original_sha256": "91191460012a951e8948a7e8847fd73d62e2679ca3f7edc8ea4b514d5dcbe029"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailMorphismDescentV1-20261101T044105Z.log",
+      "original_sha256": "db784a0761b410e86f4ce02cc8b9b728283149c1907e75b034d303b18aa15e9a"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailSpecV3-20261101T043831Z.json",
+      "original_sha256": "717d9c7134b81829876f2a3f7ca8b91861762befc4e9940e2e5776f93381f005"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualTailSpecV3-20261101T043831Z.log",
+      "original_sha256": "ce3570e3b51c5e02b47cca80a43d0d4553794c19d3a72d4a0baafe9d765463fa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailBaseChangeDiagram.json",
+      "original_sha256": "cf026b0934b68af7d976cd58ba8d362a2d27383ea1462aab269a12aaf8ea51ff"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailBaseChangeDiagram.log",
+      "original_sha256": "a9a1f79c85a31c2ca1efe4d681042c42e1d33f98d13ff7cd78d6f1f2976872df"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailBaseChangeLimit.json",
+      "original_sha256": "8351195280c8cf257284c8942c83a8ff0f7682f97f763d129ca2f37ebbacf048"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailBaseChangeLimit.log",
+      "original_sha256": "fda8112387a7ece20b1c35c98702a7e6807737ca9d4c9db5be33a19f64d7ad6d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailBaseChangeQcqs.json",
+      "original_sha256": "63124fda2b6a0a7fae6b74761c75b25b87cbdf434e7ab0fec6fd3df00df804b9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailBaseChangeQcqs.log",
+      "original_sha256": "88b2d09fdde7896d259b6d16feac1ec8e41eab894e0f660df88e6eb4b1ce17eb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailMorphismDescent.json",
+      "original_sha256": "bc46e444cc4aa980a2d30d4b382dd3d9d29699c43d09d2d69ed3a7689fb49f3a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailMorphismDescent.log",
+      "original_sha256": "db784a0761b410e86f4ce02cc8b9b728283149c1907e75b034d303b18aa15e9a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailSpec.json",
+      "original_sha256": "3c294c5b47a38f2193e8acf866c2962541e11caa86e9838bc4fa062191bcfb05"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualTailSpec.log",
+      "original_sha256": "43f1e680445ba202ed8fc8f664b843905d467cdc051cfbe78a0f10da13543b75"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualTailBaseChangeDiagramV1Probe.lean",
+      "original_sha256": "1266f98c5574b1c2f5298c5d57bf84f3a6a3e571117a660c29078700736891c7"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualTailBaseChangeLimitV1Probe.lean",
+      "original_sha256": "b7bc92c9ca6096a579065abd7255b4d0a327d5bcbed9808b008ba72ee94b96e1"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualTailBaseChangeQcqsV1Probe.lean",
+      "original_sha256": "ade63c9f78ef59894b3430004e580b9b2426d07a42b52199f32cf514e49d3fe0"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualTailFiniteMorphismDescentV1Probe.lean",
+      "original_sha256": "2d1a365f5bad7e5dbdbc01e970806d12ec815982608e9efad0adca126f2f496e"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualTailMorphismDescentV1Probe.lean",
+      "original_sha256": "bf99e6a7f38e267f41bc0395f94c1562f54cf1f5c285a0c8ca63310ed69e343e"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualTailSpecV3Probe.lean",
+      "original_sha256": "f40df317202cc48f9e403bd41fd523fb73b300cb0f8bd07bb6e3056fb68426fd"
+    }
+  ]
+}

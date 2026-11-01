@@ -1,0 +1,148 @@
+{
+  "module": "RequestProject.Reuse.AffineChartFlatGroundMap",
+  "start_utc": "2026-11-01T03:09:32.663316+00:00",
+  "source_sha256": "938e4f9d51ae797d2e605e3b904d08946e22bfdc2c26f4505a8c9e56e12badeb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AffineChartFlatGroundMap.olean",
+    "RequestProject/Reuse/AffineChartFlatGroundMap.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.AlgebraicGeometry.Morphisms.Flat": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ilean",
+        "bytes": 100967,
+        "sha256": "97f5a1195e50f6799e26807f5a7168bec99ef19676625d3fd5ccef8dd2c66c9b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ilean.hash",
+        "bytes": 16,
+        "sha256": "1db44c458cce07933218190fb4d7250eaf4ce95bd54d04f6323724be761840c0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ir",
+        "bytes": 8584,
+        "sha256": "82a618a311aa44fbadd227a9fa4b3a071d08c89b60232c50ab2c79ce51f2b0d0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ir.hash",
+        "bytes": 16,
+        "sha256": "6965e006538b077650fa931483a1f2e36fd1ffe45110f0c2c6cda3672da51f0f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean",
+        "bytes": 271672,
+        "sha256": "0cfdb47eb7b17ac3a5a9ffd34f9d22c0917b00c5feaa503df8e28fbc7e364c19"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.hash",
+        "bytes": 16,
+        "sha256": "67bf5bbd2b60bd5a58ea9a3214055c9a12e10c454a82fe55e8dc89cbc001e8b0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.private",
+        "bytes": 3811512,
+        "sha256": "02778653882834464cd6fef0dad9ba91998107b067867ed1e100ed6e4e141d63"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a84c8de720483daf46b19a3e9b04b1007f147beef71cdfd33c828baad595b3a4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.server",
+        "bytes": 13488,
+        "sha256": "ddb0c3a88adaf07a6c02c45e87d8c0321c20c19eec098a10e2ef483107512880"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.server.hash",
+        "bytes": 16,
+        "sha256": "e85ace573c54172b59f544cea3edba7f31668f35ace544c3536f96b236c3b316"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.trace",
+        "bytes": 247,
+        "sha256": "bc38441bf7ae769f638a7654b0591009be705e25b5a271576ab44a998b0516bf"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.AffineScheme": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.ilean",
+        "bytes": 250942,
+        "sha256": "49277632ca4c773b57de25ab27284d821ccb052eeb99998a4db6ea2e64a887c7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.ilean.hash",
+        "bytes": 16,
+        "sha256": "eb64f58867c959683ee7516b4775dc8143f0b77dd97cb9f7a0f10a635b6a2775"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.ir",
+        "bytes": 31168,
+        "sha256": "eea58c8160c0a2b3ccaa7c517ead8c91b82eb5f9cef280737561da6d9f95c2d3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.ir.hash",
+        "bytes": 16,
+        "sha256": "c8dba321d641289f8332c5028b97d56edac56e6ca706bf9e4455f6d35ef950de"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.olean",
+        "bytes": 728760,
+        "sha256": "357d74cdca8fd13e3b22bb3237b8e9eb789936db55fabbd467e2a50c74a5687b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.olean.hash",
+        "bytes": 16,
+        "sha256": "064c222779d9e29672d670018f956a64d7b8ba0857a79bd72fea864c87af6bb8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.olean.private",
+        "bytes": 1936656,
+        "sha256": "42519baa11ebad7a1abb980f772b358ea152373a6dc35fbdbe975470cbb07e47"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.olean.private.hash",
+        "bytes": 16,
+        "sha256": "961925cd5000de8984d31752574738fedfefea71e0d34fd5b8a4432f9f507425"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.olean.server",
+        "bytes": 58904,
+        "sha256": "7b75ee3335d72eb1be7b2d6e1d01854256b89a25e97808507506ce061bc92e6f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6e31ea5b073a9f193258d0b1fecac7a09712fcb647967f07855643722e4cc008"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/AffineScheme.trace",
+        "bytes": 247,
+        "sha256": "8bd54bc3d88e4b646f06d469f40222147901809eae37387d0e4bba2f58ff8907"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:09:38.330862+00:00",
+  "log_sha256": "e28fef8dcc7ff35c961387fbff9a8d40f27b2cea489c34364c258517517df1bc",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AffineChartFlatGroundMap.olean",
+      "bytes": 63344,
+      "sha256": "992c60c375c6c94d25e4b272f385412b8846b243c49aed996b39fd95cf18ebe4"
+    }
+  ]
+}

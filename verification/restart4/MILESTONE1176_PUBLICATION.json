@@ -1,0 +1,159 @@
+{
+  "created_at_utc": "2026-10-31T15:59:24.169783+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1175,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Reuse.AffineRingHomDescentFromMaximalLifts",
+    "RequestProject.Reuse.AffineAlgHomDescentFromMaximalLifts",
+    "RequestProject.Reuse.NormalLocalDenominatorDVR",
+    "RequestProject.Reuse.NormalFractionAssociatedDenominator",
+    "RequestProject.Reuse.NormalFractionDVRDenominatorSeparator",
+    "RequestProject.Reuse.NormalFractionDVRSeparator"
+  ],
+  "probe_only": [
+    "RequestProject.Reuse.AffineAlgHomDescentFromMaximalLifts"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AffineAlgHomDescentFromMaximalLifts.lean",
+      "original_sha256": "dce7d53c070462bbd9af658a6a278af9502967f61156d3ca9c81053f3861b0fe"
+    },
+    {
+      "path": "RequestProject/Reuse/AffineRingHomDescentFromMaximalLifts.lean",
+      "original_sha256": "77fb036919fc04089e3a47d6939ba677ea8e4f8056f67073dcd284420896b77c"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalFractionAssociatedDenominator.lean",
+      "original_sha256": "2ca9f8872180ca84b25dc8d8895f8e545cbbb570162711d24b6731710d225718"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalFractionDVRDenominatorSeparator.lean",
+      "original_sha256": "0d33d9d906164b99bf593903f9189938ecb31d7399cebc7476384dd6045b5052"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalFractionDVRSeparator.lean",
+      "original_sha256": "ac4abe9e09f27c5aa50bf382c2034cb80e20648cf6ae1f37c5fc851c7b76ee6f"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalLocalDenominatorDVR.lean",
+      "original_sha256": "ea61b8975501c71a66c4c1c3a3c2617ca01344b8ba991a2689f411277e5f7c93"
+    },
+    {
+      "path": "verification/restart4/MILESTONE1176.md",
+      "original_sha256": "2dcf6ca1f1d597d68d8504aed7a7726fdb59ce8970388d75ec58ec92f0b9e8cb"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineRingHomDescentFromMaximalLifts.json",
+      "original_sha256": "7961698ed0a4b3eb29abe42674ed7dc7bfa0dc827768ac50e37291669989af92"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineRingHomDescentFromMaximalLifts.log",
+      "original_sha256": "be2465e603867be1a9013ee5e73f2336adaf10f6dafb9be7be42552043c04f1e"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalFractionAssociatedDenominator.json",
+      "original_sha256": "7d196d491901d37354290f9abba3133a292b66298e3fcdac2ae2683080ef0a2a"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalFractionAssociatedDenominator.log",
+      "original_sha256": "a1bc9ba4624a13a0a5a5460098cfa161a3aeabce64d922c8505ba2f73ae1cf0d"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalFractionDVRDenominatorSeparator.json",
+      "original_sha256": "90c947d899fd55f9245352d14661458c11a123aef1905a7846f3abd6270e5f96"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalFractionDVRDenominatorSeparator.log",
+      "original_sha256": "fe2b0bb64ba2de2e936f0198bfdd3895ff7af09e8a27c378456e5be1992809c0"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalFractionDVRSeparator.json",
+      "original_sha256": "1433b5a16ce36ee4779ec9b33c11851f62fbbb69b9bc0f0ffd3408d5f0de1031"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalFractionDVRSeparator.log",
+      "original_sha256": "07d0da7e19b52988906a64c4e7940c8a0ca0afaa31dd5c1378df9fad6c00c57a"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalLocalDenominatorDVR.json",
+      "original_sha256": "8b1280bc5813299042f2733a2e9a53ca4d4d878d829fb807032f101a21f57ad4"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.NormalLocalDenominatorDVR.log",
+      "original_sha256": "4a1961bb1274809e1507736ef8de8db1e95f1433618249408bb753d71e80f753"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAlgHomDescentFromMaximalLiftsV2.json",
+      "original_sha256": "ddde3a39c79c9503f11c71a88089ee4cd3e1d197d5c2ff02c3a268dbae7fa2d3"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAlgHomDescentFromMaximalLiftsV2.lean",
+      "original_sha256": "dce7d53c070462bbd9af658a6a278af9502967f61156d3ca9c81053f3861b0fe"
+    },
+    {
+      "path": "verification/restart4/probes/AffineAlgHomDescentFromMaximalLiftsV2.log",
+      "original_sha256": "b3cb490cc7944f0ebadefa1c5adfd9c95be4bb8e77803169ec629654cc809e8d"
+    },
+    {
+      "path": "verification/restart4/probes/AffineRingHomDescentFromMaximalLiftsV2.json",
+      "original_sha256": "933fcae0b3d8eea571d3617d8b113a00339241bf12672fcc1f227dacb8bc7462"
+    },
+    {
+      "path": "verification/restart4/probes/AffineRingHomDescentFromMaximalLiftsV2.lean",
+      "original_sha256": "77fb036919fc04089e3a47d6939ba677ea8e4f8056f67073dcd284420896b77c"
+    },
+    {
+      "path": "verification/restart4/probes/AffineRingHomDescentFromMaximalLiftsV2.log",
+      "original_sha256": "be2465e603867be1a9013ee5e73f2336adaf10f6dafb9be7be42552043c04f1e"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionAssociatedDenominatorV2.json",
+      "original_sha256": "e7793bd691d024560c8bf62bd1d117d96d8bad2e3dc2d24a9c96bb23951d41cf"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionAssociatedDenominatorV2.lean",
+      "original_sha256": "2ca9f8872180ca84b25dc8d8895f8e545cbbb570162711d24b6731710d225718"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionAssociatedDenominatorV2.log",
+      "original_sha256": "a1bc9ba4624a13a0a5a5460098cfa161a3aeabce64d922c8505ba2f73ae1cf0d"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionDVRDenominatorSeparatorV3.json",
+      "original_sha256": "284eb51a14c6a96421e6971727e4ad1567f3a6dfd44634ef909d259622ec02e0"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionDVRDenominatorSeparatorV3.lean",
+      "original_sha256": "0d33d9d906164b99bf593903f9189938ecb31d7399cebc7476384dd6045b5052"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionDVRDenominatorSeparatorV3.log",
+      "original_sha256": "9eb788189a6f61bd8c5b91de9a428f623f7d5b0d86e9f286e9a6f7ecdf4adabd"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionDVRSeparatorV1.json",
+      "original_sha256": "7ca6b69c58709520e9d96be784607d363db321a6d4c902123e3c098e7e9ed3d0"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionDVRSeparatorV1.lean",
+      "original_sha256": "ac4abe9e09f27c5aa50bf382c2034cb80e20648cf6ae1f37c5fc851c7b76ee6f"
+    },
+    {
+      "path": "verification/restart4/probes/NormalFractionDVRSeparatorV1.log",
+      "original_sha256": "20b3adca7b709af3b0128e58172a9f19566a860a4564902cd86710d736b5b484"
+    },
+    {
+      "path": "verification/restart4/probes/NormalLocalDenominatorDVRV1.json",
+      "original_sha256": "143b2a10acb64bc5f3c9a332057f80f31948be3df5e48ad35ea30ab28b6e47d2"
+    },
+    {
+      "path": "verification/restart4/probes/NormalLocalDenominatorDVRV1.lean",
+      "original_sha256": "ea61b8975501c71a66c4c1c3a3c2617ca01344b8ba991a2689f411277e5f7c93"
+    },
+    {
+      "path": "verification/restart4/probes/NormalLocalDenominatorDVRV1.log",
+      "original_sha256": "4a1961bb1274809e1507736ef8de8db1e95f1433618249408bb753d71e80f753"
+    }
+  ]
+}

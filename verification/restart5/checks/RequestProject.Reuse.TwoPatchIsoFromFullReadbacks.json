@@ -1,0 +1,148 @@
+{
+  "module": "RequestProject.Reuse.TwoPatchIsoFromFullReadbacks",
+  "start_utc": "2026-11-01T07:02:59.300532+00:00",
+  "source_sha256": "d145c2315b0a8adebdf2101da98493f9155b268181d4c44078a8c7be242574f7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwoPatchIsoFromFullReadbacks.olean",
+    "RequestProject/Reuse/TwoPatchIsoFromFullReadbacks.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.CategoryTheory.EpiMono": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.ilean",
+        "bytes": 32060,
+        "sha256": "90a010ea61c9fce8a29f5f4a255d62dd1ffedca086799f529e00801ee3e93245"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.ilean.hash",
+        "bytes": 16,
+        "sha256": "0bee5cf947ac1598a3a595a44ce2eaca9690afdff54b3de39cd85d7e4bb23ff8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.ir",
+        "bytes": 16104,
+        "sha256": "998068c477fe8b53ac864787836fc3800a395c44f8e6bca4fbfa0de8e9a17595"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.ir.hash",
+        "bytes": 16,
+        "sha256": "e66e1f059768a49ed8b3a9d4bf49efb5a9620d2119a75b3d1234777ede1543f6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.olean",
+        "bytes": 329960,
+        "sha256": "01f04c98be3303759dbcadaa83d13304650314f341fb48205a856df6ad1ca2e5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.olean.hash",
+        "bytes": 16,
+        "sha256": "0ecba7195435250fa59f4a376aca7985012c16317ffeace949678d36bc56252f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.olean.private",
+        "bytes": 190536,
+        "sha256": "7ab4bfa88794fb84e14cdeb95cbb2777848e51f3a67c67c414d62ded8169798f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.olean.private.hash",
+        "bytes": 16,
+        "sha256": "929dcb3b2a77e70c4f562021c4adda4991ef77fa2963f96193a64941c6d4f816"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.olean.server",
+        "bytes": 23784,
+        "sha256": "10951380766d8fb9996c8ffa21324e5c542bafc9cbe1cdebf231c58c34fd5094"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.olean.server.hash",
+        "bytes": 16,
+        "sha256": "fd0dd31f35a062dde3739650505c52f2668f56736a73838d35116ac8f437aeeb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/EpiMono.trace",
+        "bytes": 247,
+        "sha256": "f5eabad9e37e63466f0f5f01efde49219491e65c514ec281ebf0563b3a37eb7a"
+      }
+    ],
+    "Mathlib.CategoryTheory.Iso": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.ilean",
+        "bytes": 46824,
+        "sha256": "15b2c7207c7bcf6b10acd406df60561495c78290915317b5df9b61d58cd30ff1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.ilean.hash",
+        "bytes": 16,
+        "sha256": "6d75242a2404ae032a4be8701710fe9604934071b4b0617d053ff9cf233d2e34"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.ir",
+        "bytes": 43104,
+        "sha256": "bb1f7861a78b6a13d1cd5b05b5f42ea40d887e2157d365e24bdaa185044f87d5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.ir.hash",
+        "bytes": 16,
+        "sha256": "000a97310cefcc4637b8be5b104f4d029eb849f195feb7a02fa4f5e67accb70a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.olean",
+        "bytes": 473352,
+        "sha256": "e4709b078924436b66ada9e69e293f82d021238047c65eabbc757b146fd7cf86"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.olean.hash",
+        "bytes": 16,
+        "sha256": "e3726e15be8965aa5fcaf507b8171f3e5138f7450cf8f9ca09bf64989c164cea"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.olean.private",
+        "bytes": 481336,
+        "sha256": "c2f226448c94a64cb0cadb380ebf59cac604ea855e15637b01672cbcc8979ce7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.olean.private.hash",
+        "bytes": 16,
+        "sha256": "908dab9882ee7f0fb532509c7eb3691299d856b8c45a18f983a159057650c28c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.olean.server",
+        "bytes": 35296,
+        "sha256": "76883fa68366b9aa8f9b5774c1757af9a47256a383fd58621392f3945ac9a0bb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2e7e9e528f55b201e2e7f220e070d72e27b60decdaf59f2ab7df16693e63b59d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Iso.trace",
+        "bytes": 247,
+        "sha256": "38175a523dceeddaef3100bda533d7d829e3bb647b2936fb469ed8784a882981"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:03:01.099252+00:00",
+  "log_sha256": "df4daad5bfbc52dc9614b0963207bed2ba9d9c3c98d1030e2ec06d3d20486981",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/TwoPatchIsoFromFullReadbacks.olean",
+      "bytes": 75640,
+      "sha256": "1db5c0c773a44f4ec2f5c6a057ef9c9a13858a1a07a67cdfdacd586d608d2ef5"
+    }
+  ]
+}

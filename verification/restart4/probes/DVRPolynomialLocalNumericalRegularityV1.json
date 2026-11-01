@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-10-31T15:33:33.693201+00:00",
+  "finished_at_utc": "2026-10-31T15:33:36.726172+00:00",
+  "scope": "single immutable focused candidate after runtime4 official restoration",
+  "name": "DVRPolynomialLocalNumericalRegularityV1",
+  "source_sha256": "664b95545ed3369b31f8d077f8f5389d80bfbac084c94d0f069e2a2c7e10c051",
+  "exit_code": 0,
+  "elapsed_seconds": 3.0330503309996857,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/verification/restart4/probes/DVRPolynomialLocalNumericalRegularityV1.lean"
+  ],
+  "log": "verification/restart4/probes/DVRPolynomialLocalNumericalRegularityV1.log"
+}

@@ -1,0 +1,55 @@
+{
+  "module": "RequestProject.Reuse.LocalizedPullbackMapEpi",
+  "start_utc": "2026-11-01T07:14:11.167863+00:00",
+  "source_sha256": "6fcd5961dfd6b811d311d2b3495d7eea84ac6769232538611b9de3e8284efc9d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalizedPullbackMapEpi.olean",
+    "RequestProject/Reuse/LocalizedPullbackMapEpi.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.LocalizedTailMapTransport": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/LocalizedTailMapTransport.olean",
+        "bytes": 133264,
+        "sha256": "123592490e2a364261da1fad22df8fdb236c230125e4a3f081c15fb5e32f6e7d"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedRefinedGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedGeometry.olean",
+        "bytes": 193880,
+        "sha256": "3c489f5f385c4e161d574d96d66f4da978425f0fb763ef45868797b3a31c84a2"
+      }
+    ],
+    "RequestProject.Reuse.GenericBaseChangeWordEpi": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericBaseChangeWordEpi.olean",
+        "bytes": 138176,
+        "sha256": "0062318d3730aec329d1282dc027c97324248d8ac80b59826d0aec91b98f8c17"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T07:14:16.785903+00:00",
+  "log_sha256": "60e992a256698fd0482dad695391ecd8af4b4c126b7e20594cc5da16e9befd0d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedPullbackMapEpi.olean",
+      "bytes": 66248,
+      "sha256": "ec187ffba5fc55bac8cb6f322f9c0ce5a4bcb207bdb947c41683c62f06188e90"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-11-01T03:49:00.830988+00:00",
+  "source": "/tmp/vasiu-ep-focused-20261101/OriginalActualStageFiniteFamilyModelV1Probe.lean",
+  "source_sha256": "0cb7bd5a9b94ecdd6d44af969ad2ba794dfaf56f8b74736a1f49533820739187",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-ep-focused-20261101/OriginalActualStageFiniteFamilyModelV1Probe.lean"
+  ],
+  "mode": "probe-only",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:49:15.391365+00:00",
+  "log_sha256": "55b38ed4391ad0da2f663605bc7e1b16ab67da811f73364a1c31854ca58bc8d8"
+}

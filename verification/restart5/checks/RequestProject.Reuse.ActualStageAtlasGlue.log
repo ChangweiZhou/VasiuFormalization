@@ -1,0 +1,35 @@
+RequestProject/Reuse/ActualStageAtlasGlue.lean:24:8: warning: automatically included section variable(s) unused in theorem `_private.RequestProject.Reuse.ActualStageAtlasGlue.0.VasiuICM.ActualStageAtlas.RingDiagram.stageAtlas_pair_left`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/ActualStageAtlasGlue.lean:27:8: warning: automatically included section variable(s) unused in theorem `_private.RequestProject.Reuse.ActualStageAtlasGlue.0.VasiuICM.ActualStageAtlas.RingDiagram.stageAtlas_triple_left`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/ActualStageAtlasGlue.lean:30:8: warning: automatically included section variable(s) unused in theorem `_private.RequestProject.Reuse.ActualStageAtlasGlue.0.VasiuICM.ActualStageAtlas.RingDiagram.stageAtlas_triple_right`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/ActualStageAtlasGlue.lean:33:8: warning: automatically included section variable(s) unused in theorem `_private.RequestProject.Reuse.ActualStageAtlasGlue.0.VasiuICM.ActualStageAtlas.RingDiagram.stageAtlas_pair_symm`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/ActualStageAtlasGlue.lean:36:8: warning: automatically included section variable(s) unused in theorem `_private.RequestProject.Reuse.ActualStageAtlasGlue.0.VasiuICM.ActualStageAtlas.RingDiagram.stageAtlas_triple_cyclic`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.ActualStageAtlas.RingDiagram.stageAtlasGlueData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ActualStageAtlas.RingDiagram.stageAtlasStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.ActualStageAtlas.RingDiagram.stageAtlas_ι_structure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

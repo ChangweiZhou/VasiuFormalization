@@ -1,0 +1,79 @@
+{
+  "repo": "n-yamaguchi-0729/NYLL",
+  "commit": "8c1b16d10afaca09e0dc72753c6575e230d31a55",
+  "scope": "approved10-file completion-only closure, sources not executed yet",
+  "files": [
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/ChangeBase.lean",
+      "sha256": "d1a00aac446ab2624ef57cb127b75317294d81ac3c45beac454f1ba87b032d73",
+      "bytes": 4218,
+      "git_blob": "16e4158156bf2db9847539d3a0488e7f252de4c8"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/FreeModuleFlat.lean",
+      "sha256": "9c568da5345a8d6a3381310179364865af0ac826ee6bd211f6b4c7e78f1e3d1b",
+      "bytes": 5151,
+      "git_blob": "a2b63c0312e39ec6de01ff1d43a0b9d13ec29274"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/NoetherianOfQuotient.lean",
+      "sha256": "06ef33ddf0ff64b5f4f2e5a0cead59d214e4d53fc0c5443f6edff2d7210547a3",
+      "bytes": 7029,
+      "git_blob": "605c6f9f3e60f83c298bb2c4160494fb5abba03e"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/DirectSumExactness.lean",
+      "sha256": "9b394fb442259e16a120582ebb02c8e624104229a6f95fb6de5a1474957aed81",
+      "bytes": 6826,
+      "git_blob": "eb2f4385727d47799b5aaf54096796f3890fc3c6"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/FinitePiCoefficients.lean",
+      "sha256": "68947f70efd9d440f762c58e414998372f0f5f4f19776b7599665cda776a8bbe",
+      "bytes": 4419,
+      "git_blob": "21bf4fbb28be22378f4c8a0468d7371fa991db9b"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/CommonBasis.lean",
+      "sha256": "8db9c5a032d6b41ac4b9120eddf61725a32728ae91f89ef6032c2ab741618d9c",
+      "bytes": 6933,
+      "git_blob": "d7b8fe3d000a22d1f84245d8a40c5458acd21f2c"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/ReesApproximation.lean",
+      "sha256": "451dd2e453fcf18b5f61abc84e9cca960b6643c727b3a837e02e9d7c5b3c88b9",
+      "bytes": 7365,
+      "git_blob": "5d5b3c704437081b594dc0d43a503d36d1f906ec"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/StrictExactness.lean",
+      "sha256": "e3ed0be16931fe9de284b2b20560fe8e9bc1af900e565fc0a70361b7879f17ee",
+      "bytes": 5176,
+      "git_blob": "13f4eda089ab1ccf2d1b5c6a9ee632e136d3a694"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/Flat/LocalAdicBasis.lean",
+      "sha256": "c62857c59b275ea956cc724fb42b793c348c37354842abc000e438926591f63d",
+      "bytes": 4726,
+      "git_blob": "693255ae7a603c921ead641428411f31f7888005"
+    },
+    {
+      "path": "Nyll/SchemeTheory/RingTheory/Flat/NilpotentFlatBasis.lean",
+      "sha256": "af793eaafa881ba44c4279a6df5fffb29b4ebe132acbf103e377eb3791610097",
+      "bytes": 5539,
+      "git_blob": "564df534f79c29e87a92c53e033b419e9bcd0e17"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "bytes": 11357,
+      "git_blob": "8dada3edaf50dbc082c9a125058f25def75e625a"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "05fa26e5335fa16519af1b179bc1ebce5da0d6b208cff68241b5540c1878b59c",
+      "bytes": 238662,
+      "git_blob": "461d271bba9cde338518354730504b94b7993bf7"
+    }
+  ]
+}

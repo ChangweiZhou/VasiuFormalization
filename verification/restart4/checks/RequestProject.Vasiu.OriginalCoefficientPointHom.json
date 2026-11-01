@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-31T15:35:03.731440+00:00",
+  "finished_at_utc": "2026-10-31T15:35:07.528273+00:00",
+  "scope": "named necessary dependency importer; runtime4 pinned official restoration",
+  "module": "RequestProject.Vasiu.OriginalCoefficientPointHom",
+  "source_sha256": "dd8ffca2e8a45b1b4238ed505fcc22b7abd64ac36767a860fc60de78591186dc",
+  "exit_code": 0,
+  "accepted": true,
+  "elapsed_seconds": 3.796855582999342,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientPointHom.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/RequestProject/Vasiu/OriginalCoefficientPointHom.lean"
+  ],
+  "log": "verification/restart4/checks/RequestProject.Vasiu.OriginalCoefficientPointHom.log"
+}

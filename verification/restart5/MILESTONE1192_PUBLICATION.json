@@ -1,0 +1,118 @@
+{
+  "created_at_utc": "2026-11-01T04:30:52.609465+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1191,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageSchemeModel"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageSchemeModel"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasBaseChange.lean",
+      "original_sha256": "472abff6795c9cfd2b77424b646190c1ddbaea2a475544fad3ad93164da87ac2"
+    },
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasChartGeometry.lean",
+      "original_sha256": "2d107c29f18d4740743ca0740cc7cc9480787648b5a410b9d55dcb9826d60df4"
+    },
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasFinitePresentation.lean",
+      "original_sha256": "d35477f1448fabc65cc7d5d3a41e51a64e9778090678c78900377516666d6491"
+    },
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasGlue.lean",
+      "original_sha256": "013c688903560e1e7d1e1310d74e9c62b4291c84f0dcd83a3b603fecbf284ee3"
+    },
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasIntersectionPushout.lean",
+      "original_sha256": "1d4fc835f9f0e123c113d4d76fd3327db5fef4282bc82a989e3adc504adf5043"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualAtlasFiniteLabels.lean",
+      "original_sha256": "d23323fd8e6046094606a9d45886f3ce352a88a37b92fdd99ef4639b31e7489b"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageAtlasRingDiagram.lean",
+      "original_sha256": "274c74f83298394eb565a8c470b2db5729d5dc8e6e41b676ed52906fb1930d6e"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageSchemeModel.lean",
+      "original_sha256": "17b341e59628b0d5375a6703cb6609ed13ff13f47e5c093d836ff857910ab0bc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1192.md",
+      "original_sha256": "92971f0e172891f4e926d81ea95f5ebf881547b3be21fa57c8a90684424545c6"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageSchemeModelV2-20261101T042945Z.json",
+      "original_sha256": "10d15bf4cacc6e86bc610abdb5fad41493bce7c44d437489b9dd9aa26fdd5e4b"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageSchemeModelV2-20261101T042945Z.log",
+      "original_sha256": "121d23db8fdb604112b6ecad4834b3577113a2c9b0f65287750970a6a10f2561"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasBaseChange.json",
+      "original_sha256": "40399d70619c197f57b1554f94f23062260d6a6edf410603747a15722dec016c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasBaseChange.log",
+      "original_sha256": "8c8680ba324f333672d8dc58f5341b5811b4854333ccec0e7136d943c2f7bf02"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasChartGeometry.json",
+      "original_sha256": "8557546e1ffdffc65260b74694864f17e146c9b6ec71d49c9611455cda253d53"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasChartGeometry.log",
+      "original_sha256": "030b73d21c991b0f34e6df47c1dcbe5f35599565a63d90e05dd56a48ea518779"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasFinitePresentation.json",
+      "original_sha256": "b46b7088cc06c9b7a24f3191ede0241ab731428644ee33a175e9a0c61ecb091c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasFinitePresentation.log",
+      "original_sha256": "75d64c4ffdc24837f250fc536525bd84206eb2882635b766e6a4b39bc3de7376"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasGlue.json",
+      "original_sha256": "0f16dd7eaec870d5b3dcaac0a7a7fb544551949a3a41a5aed6696a9ef4fdc637"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasGlue.log",
+      "original_sha256": "684e54a9dab8ce561a36537165dcc3fbaeea430c4da0decf6c7685ce672436c8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasIntersectionPushout.json",
+      "original_sha256": "b64dc2af15d0cf45f44a03d286cfc9b7282e2e5324b39400ff234ee12c6db42a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasIntersectionPushout.log",
+      "original_sha256": "8f7161490da7e6c2191b463e066426f375101d9df3813f8cd7f07adb578d4cc9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualAtlasFiniteLabels.json",
+      "original_sha256": "ea844a95f0263ef2de8947683127152a074185f257e4218618357b94ec05fdbe"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualAtlasFiniteLabels.log",
+      "original_sha256": "62ffcc7105b1b9d883036c39148fa0e13b4a4344013cf2cf1d708436f9e775a0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageAtlasRingDiagram.json",
+      "original_sha256": "d5e931badeadb5e7dde798d74857cbc56bd6ed8096a8aac2d89066c0a171f6f8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageAtlasRingDiagram.log",
+      "original_sha256": "8a277abf06cc08b9da8cf01f4f7297db9be5e5b65922d36a3c2ff8f65488bdb7"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageSchemeModelV2Probe.lean",
+      "original_sha256": "17b341e59628b0d5375a6703cb6609ed13ff13f47e5c093d836ff857910ab0bc"
+    }
+  ]
+}

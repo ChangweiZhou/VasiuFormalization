@@ -1,0 +1,16 @@
+import took 5.4s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTransportedLeftOriginalMap_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.7s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTransportedRightOriginalMap_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.67s
+cumulative profiling times:
+	elaboration 15.4s
+	import 5.4s
+	initialization 80ms
+	interpretation 356ms
+	linting 1.13ms
+	parsing 0.264ms

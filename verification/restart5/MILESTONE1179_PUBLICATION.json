@@ -1,0 +1,234 @@
+{
+  "created_at_utc": "2026-11-01T03:16:38.326789+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1178,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Reuse.LiteralGenericPullbackMap",
+    "RequestProject.Reuse.DVRGenericAffineAwayIso",
+    "RequestProject.Reuse.FlatGenericExtensionGroundPreservation",
+    "RequestProject.Reuse.FlatDomainStalkGenericExtensionGluing",
+    "RequestProject.Reuse.OriginalPrescribedLimitDVRRingHomExtension",
+    "RequestProject.Reuse.OriginalPrescribedLimitNormalMaxStalkAffineExtension",
+    "RequestProject.Reuse.AffineChartFlatGroundMap",
+    "RequestProject.Reuse.OriginalPrescribedLimitAffineGenericExtension",
+    "RequestProject.Reuse.OriginalPrescribedLimitNormalStalkSchemeExtension"
+  ],
+  "probe_only": [
+    "RequestProject.Reuse.OriginalPrescribedLimitNormalStalkSchemeExtension"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AffineChartFlatGroundMap.lean",
+      "original_sha256": "938e4f9d51ae797d2e605e3b904d08946e22bfdc2c26f4505a8c9e56e12badeb"
+    },
+    {
+      "path": "RequestProject/Reuse/DVRGenericAffineAwayIso.lean",
+      "original_sha256": "c7587b228e0c98ffa64b52c38137e07b9f11c87b49e397c4d3070e8237a50fb7"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatDomainStalkGenericExtensionGluing.lean",
+      "original_sha256": "a85569c026aa77d24290e08b9eae9690c02a5f5627f874f9000ae8cffb700662"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatGenericExtensionGroundPreservation.lean",
+      "original_sha256": "bc451088c9f91364c94f796f80cbbd43645856f6e5fac5f0e51ef01d10957ce1"
+    },
+    {
+      "path": "RequestProject/Reuse/LiteralGenericPullbackMap.lean",
+      "original_sha256": "c772389da65494fe224f45f520d00130d6d47ff76e8f4b36fc94e0bcea7be733"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalPrescribedLimitAffineGenericExtension.lean",
+      "original_sha256": "6a6143f38b9da258dafffb3b95de38a1821dc705d02f12a2d62f689ccae161f6"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalPrescribedLimitDVRRingHomExtension.lean",
+      "original_sha256": "3a9e2fdd63fa8646f74a5eb3ea684dbbc3911152f102bd3af3070fcf4d1d8ce5"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalPrescribedLimitNormalMaxStalkAffineExtension.lean",
+      "original_sha256": "391a5c1a9dc8bcfa56e7dbffc95008d12487c1d10f4c8dabfe1b1b8fed9ab2c9"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalPrescribedLimitNormalStalkSchemeExtension.lean",
+      "original_sha256": "734bcc2bac081c7a18caf2ea5ca3b80beec1d08a2899099fcd867286549f8739"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1179.md",
+      "original_sha256": "5340294ef974384b5e4d9a0af0604610d3cc869174a851a832fc6e3b608175dd"
+    },
+    {
+      "path": "verification/restart5/checks/AffineChartFlatGroundMapV2-20261101T030915Z.json",
+      "original_sha256": "e5d417a436f59e79474d34a0ea388115b85e990c5239e4ed51b1424ffbb8e65a"
+    },
+    {
+      "path": "verification/restart5/checks/AffineChartFlatGroundMapV2-20261101T030915Z.log",
+      "original_sha256": "e28fef8dcc7ff35c961387fbff9a8d40f27b2cea489c34364c258517517df1bc"
+    },
+    {
+      "path": "verification/restart5/checks/DVRGenericAffineAwayIsoV1-20261101T030434Z.json",
+      "original_sha256": "cab16dc36c1d1f92d496fb97ebeae101cc4f3e6eeef5b5059c0b507a6ddff5fd"
+    },
+    {
+      "path": "verification/restart5/checks/DVRGenericAffineAwayIsoV1-20261101T030434Z.log",
+      "original_sha256": "5117a16b508d630b18fdae4d496678267e43ac12674c1de771163513408adbfe"
+    },
+    {
+      "path": "verification/restart5/checks/FlatDomainStalkGenericExtensionGluingV2-20261101T030551Z.json",
+      "original_sha256": "aa939da3cfdd8e2809de832a62d6166b9d125e384cbc320374644174ca81c4d6"
+    },
+    {
+      "path": "verification/restart5/checks/FlatDomainStalkGenericExtensionGluingV2-20261101T030551Z.log",
+      "original_sha256": "56dd4d268f89d118554d4c984ab76a4bc7c8f3fcd63fd13979d03a27a6b6f895"
+    },
+    {
+      "path": "verification/restart5/checks/FlatGenericExtensionGroundPreservationV1-20261101T030505Z.json",
+      "original_sha256": "b5acaaea1bf5c10f17479df499139621301a3c986503e4c987a21e1b264c1e9d"
+    },
+    {
+      "path": "verification/restart5/checks/FlatGenericExtensionGroundPreservationV1-20261101T030505Z.log",
+      "original_sha256": "5fd73914e81bafd3995dc13a0a164fcb4e2c1578b6b780aac84acf1c1b0c8738"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralGenericPullbackMapV2-20261101T030410Z.json",
+      "original_sha256": "70a5d217c86e27a767537fe91e95366daa8f93572003dbe508ac10b7a07d3a67"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralGenericPullbackMapV2-20261101T030410Z.log",
+      "original_sha256": "558c527a2f78674542afcb8e514c1290f0eb99f6338b4c787d858a7fb383da4f"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitAffineGenericExtensionV1-20261101T030938Z.json",
+      "original_sha256": "91b8be76af4e57e55ffc724812e62aa6441e1581e4129dea365de27be0d9c8e3"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitAffineGenericExtensionV1-20261101T030938Z.log",
+      "original_sha256": "d002fa0889bc6176b578bc312b7c33b0283f3924649015c9420d8c62681b3b66"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitDVRRingHomExtensionV1-20261101T030610Z.json",
+      "original_sha256": "3df6da43629e8dc462d9b6c0e7ebe71114df193d1390ba3c1b7e20d1319888f5"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitDVRRingHomExtensionV1-20261101T030610Z.log",
+      "original_sha256": "03fee7a55312d30f662f8946530ca974687e004153dff7cc13b09de6c89b254d"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitNormalMaxStalkAffineExtensionV3-20261101T030804Z.json",
+      "original_sha256": "8c18052db1eb082dd0332bae61c38bcbfd77facae6849eef1f4a9a9f05f1c6f3"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitNormalMaxStalkAffineExtensionV3-20261101T030804Z.log",
+      "original_sha256": "fe7d1aff75169651c21d43fd7b58bf33d3aa0aeccf006e349a9006d25ace6892"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitNormalStalkSchemeExtensionV3-20261101T031213Z.json",
+      "original_sha256": "d9e89cd89db8784230ad96979ed654626ee98c7d2183ca37a77665fee5e6879a"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitNormalStalkSchemeExtensionV3-20261101T031213Z.log",
+      "original_sha256": "e7433c76c88382073fedf6777119f7dcd908d6d30bc451a0b69c671c69689b8a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AffineChartFlatGroundMap.json",
+      "original_sha256": "926a11d6905fcef2dc74b2fe4d21265bb20488933c9132d670d6169675a8045d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AffineChartFlatGroundMap.log",
+      "original_sha256": "e28fef8dcc7ff35c961387fbff9a8d40f27b2cea489c34364c258517517df1bc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.DVRGenericAffineAwayIso.json",
+      "original_sha256": "d7aa70f34eab27f17646e9fdd40f27cc17520d4a3fe97774cc689653a3023ef1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.DVRGenericAffineAwayIso.log",
+      "original_sha256": "5117a16b508d630b18fdae4d496678267e43ac12674c1de771163513408adbfe"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatDomainStalkGenericExtensionGluing.json",
+      "original_sha256": "1200530f566eec1dc9fd5bfecff7544d5645755a8feff7be42190b5f370dd017"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatDomainStalkGenericExtensionGluing.log",
+      "original_sha256": "56dd4d268f89d118554d4c984ab76a4bc7c8f3fcd63fd13979d03a27a6b6f895"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatGenericExtensionGroundPreservation.json",
+      "original_sha256": "1220e0c206ba8e02c79f62da9235c209884c408738eac8bcdf938d330db7b840"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatGenericExtensionGroundPreservation.log",
+      "original_sha256": "5fd73914e81bafd3995dc13a0a164fcb4e2c1578b6b780aac84acf1c1b0c8738"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralGenericPullbackMap.json",
+      "original_sha256": "acc47ae4d8b6520463e8ac934a8813837bacaa0c8ae5d5ed0c1189bf008dd4a1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralGenericPullbackMap.log",
+      "original_sha256": "558c527a2f78674542afcb8e514c1290f0eb99f6338b4c787d858a7fb383da4f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitAffineGenericExtension.json",
+      "original_sha256": "cc7006524cddb3c5122a9917ab5b9b3dfb7199e8d1f147a33002f5cefa63b3d0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitAffineGenericExtension.log",
+      "original_sha256": "d002fa0889bc6176b578bc312b7c33b0283f3924649015c9420d8c62681b3b66"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitDVRRingHomExtension.json",
+      "original_sha256": "1c4fcd0799dff05afe2d0eea22db1227e1078e825280505fc626bf3960458ec2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitDVRRingHomExtension.log",
+      "original_sha256": "03fee7a55312d30f662f8946530ca974687e004153dff7cc13b09de6c89b254d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitNormalMaxStalkAffineExtension.json",
+      "original_sha256": "86bb7fbab7b52ade15ac2607ad56f07b4824aee67f436fad92778363a0b3c6f5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitNormalMaxStalkAffineExtension.log",
+      "original_sha256": "fe7d1aff75169651c21d43fd7b58bf33d3aa0aeccf006e349a9006d25ace6892"
+    },
+    {
+      "path": "verification/restart5/probes/AffineChartFlatGroundMapV2Probe.lean",
+      "original_sha256": "938e4f9d51ae797d2e605e3b904d08946e22bfdc2c26f4505a8c9e56e12badeb"
+    },
+    {
+      "path": "verification/restart5/probes/DVRGenericAffineAwayIsoV1Probe.lean",
+      "original_sha256": "c7587b228e0c98ffa64b52c38137e07b9f11c87b49e397c4d3070e8237a50fb7"
+    },
+    {
+      "path": "verification/restart5/probes/FlatDomainStalkGenericExtensionGluingV2Probe.lean",
+      "original_sha256": "a85569c026aa77d24290e08b9eae9690c02a5f5627f874f9000ae8cffb700662"
+    },
+    {
+      "path": "verification/restart5/probes/FlatGenericExtensionGroundPreservationV1Probe.lean",
+      "original_sha256": "bc451088c9f91364c94f796f80cbbd43645856f6e5fac5f0e51ef01d10957ce1"
+    },
+    {
+      "path": "verification/restart5/probes/LiteralGenericPullbackMapV2Probe.lean",
+      "original_sha256": "c772389da65494fe224f45f520d00130d6d47ff76e8f4b36fc94e0bcea7be733"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalPrescribedLimitAffineGenericExtensionV1Probe.lean",
+      "original_sha256": "6a6143f38b9da258dafffb3b95de38a1821dc705d02f12a2d62f689ccae161f6"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalPrescribedLimitDVRRingHomExtensionV1Probe.lean",
+      "original_sha256": "3a9e2fdd63fa8646f74a5eb3ea684dbbc3911152f102bd3af3070fcf4d1d8ce5"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalPrescribedLimitNormalMaxStalkAffineExtensionV3Probe.lean",
+      "original_sha256": "391a5c1a9dc8bcfa56e7dbffc95008d12487c1d10f4c8dabfe1b1b8fed9ab2c9"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalPrescribedLimitNormalStalkSchemeExtensionV3Probe.lean",
+      "original_sha256": "734bcc2bac081c7a18caf2ea5ca3b80beec1d08a2899099fcd867286549f8739"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-10-31T15:33:14.061881+00:00",
+  "finished_at_utc": "2026-10-31T15:33:19.208400+00:00",
+  "scope": "single immutable focused candidate after runtime4 official restoration",
+  "name": "PolynomialGenericFibreLocalNumericalV3",
+  "source_sha256": "7a3a8243166c496a1e36e230dac16e733ff4711c97cc0ccbd5df90e97b485280",
+  "exit_code": 0,
+  "elapsed_seconds": 5.14686083900051,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/verification/restart4/probes/PolynomialGenericFibreLocalNumericalV3.lean"
+  ],
+  "log": "verification/restart4/probes/PolynomialGenericFibreLocalNumericalV3.log"
+}

@@ -1,0 +1,24 @@
+{
+  "started_at_utc": "2026-10-31T16:17:01.519266+00:00",
+  "finished_at_utc": "2026-10-31T16:17:04.705495+00:00",
+  "scope": "named necessary dependency importer; runtime4 pinned official restoration",
+  "module": "RequestProject.Reuse.LiteralFlatGenericFibreDensity",
+  "source_sha256": "f6fb3fd4b8cd7a37f9dda8210aa7199d8d827b385bcae96055241c1da8899145",
+  "exit_code": 0,
+  "accepted": true,
+  "elapsed_seconds": 3.1862387960009073,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/.lake/build/lib/lean/RequestProject/Reuse/LiteralFlatGenericFibreDensity.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/RequestProject/Reuse/LiteralFlatGenericFibreDensity.lean"
+  ],
+  "log": "verification/restart4/checks/RequestProject.Reuse.LiteralFlatGenericFibreDensity.log"
+}

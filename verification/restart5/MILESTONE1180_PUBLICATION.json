@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-01T03:24:25.578371+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1179,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Reuse.OriginalPrescribedLimitProductionEP"
+  ],
+  "probe_only": [
+    "RequestProject.Reuse.OriginalPrescribedLimitProductionEP"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Concrete/AffineNormalization.lean",
+      "original_sha256": "4eb27dc30790af899cf3fbe9e19a4df3401ff53217238a61d6eb75403f1ba558"
+    },
+    {
+      "path": "RequestProject/Conditional/IntegralCanonicalModelGeometry.lean",
+      "original_sha256": "5dac42c93e73b6e6c1a745c4c624f20362d4d9bd169197f01fecf6a3db1b7d98"
+    },
+    {
+      "path": "RequestProject/Conditional/SchemeNormalization.lean",
+      "original_sha256": "29b32e0d4f88aedb2abdd9219454c98ae6383c5b59dc34be2db7f73e514dd03b"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalPrescribedLimitNormalStalkSchemeExtension.lean",
+      "original_sha256": "734bcc2bac081c7a18caf2ea5ca3b80beec1d08a2899099fcd867286549f8739"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalPrescribedLimitProductionEP.lean",
+      "original_sha256": "9b62752db6c2e678a6e597b8f33a8a97078cdf69fcd0f908fca24472b19099e0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1180.md",
+      "original_sha256": "0ba6acf9f3570b58f0ed550ab2814e2e0222b6abd3aa2f063539cbe11688d219"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitProductionEPV3-20261101T032337Z.json",
+      "original_sha256": "d0da10d4fda4660eb6874d1235213ee3fbdb2e7a53e155a416876bcefb4f7cb9"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalPrescribedLimitProductionEPV3-20261101T032337Z.log",
+      "original_sha256": "ffcbe12207076fcc818c427257c312da23dadbb16f7e49cc75a054346ed09b88"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Concrete.AffineNormalization.json",
+      "original_sha256": "2b59c17a7c4931ea48517cf3a6707c22b8526c9da2a753d6657618d92ac48df4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Concrete.AffineNormalization.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Conditional.IntegralCanonicalModelGeometry.json",
+      "original_sha256": "a94b2d24d8156901da5a1fb1dcf03aa4780ec3ea8e94c8a24d2cb604317204e5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Conditional.IntegralCanonicalModelGeometry.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Conditional.SchemeNormalization.json",
+      "original_sha256": "3948c8a4b5a08051823bbb8c4e0adbc511b50513908a61b69d2908b276614504"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Conditional.SchemeNormalization.log",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitNormalStalkSchemeExtension.json",
+      "original_sha256": "9d35e63e17984e2eeeab5fee069c05ebf400448fb64ff158f7804d52b06b45c2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalPrescribedLimitNormalStalkSchemeExtension.log",
+      "original_sha256": "e7433c76c88382073fedf6777119f7dcd908d6d30bc451a0b69c671c69689b8a"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalPrescribedLimitProductionEPV3Probe.lean",
+      "original_sha256": "9b62752db6c2e678a6e597b8f33a8a97078cdf69fcd0f908fca24472b19099e0"
+    },
+    {
+      "path": "verification/restart5/provenance/CLOSURE_RECEIPT.json",
+      "original_sha256": "0c10ae1739a5c3c8e1173481583e8f151b612271539f983f7deae7c9dfe3830b"
+    },
+    {
+      "path": "verification/restart5/provenance/RESTORATION_RECEIPT.json",
+      "original_sha256": "99da716c7099916025d3753751d430cdc3efa3960676898fccc1ace1e68d6f3b"
+    },
+    {
+      "path": "verification/restart5/provenance/SOURCE_RECEIPT.json",
+      "original_sha256": "01d097004bb7e9d21ecc2711a953451e59d684a1241deb9d9a1002f55187d373"
+    }
+  ]
+}

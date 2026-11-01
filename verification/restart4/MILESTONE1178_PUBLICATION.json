@@ -1,0 +1,113 @@
+{
+  "created_at_utc": "2026-10-31T16:17:29.113874+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1177,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Reuse.AffineChartNormalStalkTransfer",
+    "RequestProject.Reuse.FlatGenericDensitySchemeCore",
+    "RequestProject.Reuse.LiteralFlatGenericFibreDensity",
+    "RequestProject.Reuse.FlatDomainStalkGenericMorphismUniqueness"
+  ],
+  "probe_only": [
+    "RequestProject.Reuse.FlatDomainStalkGenericMorphismUniqueness"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AffineChartNormalStalkTransfer.lean",
+      "original_sha256": "40e067054f96da670e90fdbcc00b7ca0d6d28620bb41d44fed1844cd46b1d862"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatDomainStalkGenericMorphismUniqueness.lean",
+      "original_sha256": "d6966812985282eeffbf26a3e6e989651e7b8a6e0271f173210161f0bbbb5382"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatGenericDensitySchemeCore.lean",
+      "original_sha256": "d2c264460d83c4ae3e9c00ad50584401c3c9a0bce48b6423dff0fd726382207a"
+    },
+    {
+      "path": "RequestProject/Reuse/LiteralFlatGenericFibreDensity.lean",
+      "original_sha256": "f6fb3fd4b8cd7a37f9dda8210aa7199d8d827b385bcae96055241c1da8899145"
+    },
+    {
+      "path": "verification/restart4/DENSITY_SOURCE_RECEIPT.json",
+      "original_sha256": "67f202ed75bc4c0dd1cd9be3d8e61be060a2c7ef2c9459de14b44312d5087859"
+    },
+    {
+      "path": "verification/restart4/MILESTONE1178.md",
+      "original_sha256": "9292ee315b7ed51fecf26610a1f3f9c3cce23638a4c2512cef856ff2d44debc0"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineChartNormalStalkTransfer.json",
+      "original_sha256": "a2eeabb4b969dd94533b12320592729f219220ef03fb4d19afe83eafd9cc0409"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.AffineChartNormalStalkTransfer.log",
+      "original_sha256": "96d99cfd3a8d243289c98d73b28cf7f721b65d9859ddd4d3107dc9205acd32e7"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.FlatGenericDensitySchemeCore.json",
+      "original_sha256": "99d6f890ef2a4c4742bde1bf74a07d1e48b39566b7c53db7d17d4b9a2aca4f39"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.FlatGenericDensitySchemeCore.log",
+      "original_sha256": "398174175775e83524241667691548a9fe2e9e44caf48cd3c3221ef3b63a4fd1"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.LiteralFlatGenericFibreDensity.json",
+      "original_sha256": "928499590c3731d6c31ae78b736b74230cc65761dae4be13f9ed4726a872b171"
+    },
+    {
+      "path": "verification/restart4/checks/RequestProject.Reuse.LiteralFlatGenericFibreDensity.log",
+      "original_sha256": "d1aa9c8cd7b955a584dcf0460dc96eb47edbc5aa97f514a0d114679cd432d107"
+    },
+    {
+      "path": "verification/restart4/probes/AffineChartNormalStalkTransferV2.json",
+      "original_sha256": "b1498ddea2824af0b1aab275c7a91d203aea8ab9d46d0dfc330ed59952899ee9"
+    },
+    {
+      "path": "verification/restart4/probes/AffineChartNormalStalkTransferV2.lean",
+      "original_sha256": "40e067054f96da670e90fdbcc00b7ca0d6d28620bb41d44fed1844cd46b1d862"
+    },
+    {
+      "path": "verification/restart4/probes/AffineChartNormalStalkTransferV2.log",
+      "original_sha256": "96d99cfd3a8d243289c98d73b28cf7f721b65d9859ddd4d3107dc9205acd32e7"
+    },
+    {
+      "path": "verification/restart4/probes/FlatDomainStalkGenericMorphismUniquenessV1.json",
+      "original_sha256": "bc7ed91970e10fef33a1efd3179d23a88e652bd4a25ec2e2b66e6d5622ea71d2"
+    },
+    {
+      "path": "verification/restart4/probes/FlatDomainStalkGenericMorphismUniquenessV1.lean",
+      "original_sha256": "d6966812985282eeffbf26a3e6e989651e7b8a6e0271f173210161f0bbbb5382"
+    },
+    {
+      "path": "verification/restart4/probes/FlatDomainStalkGenericMorphismUniquenessV1.log",
+      "original_sha256": "25a734889b66510571adc747614b5ccfe40641dbdf47f301192607379199e57a"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGenericDensitySchemeCoreV2.json",
+      "original_sha256": "59da42a6a2c11bb8fae4bd58014cc4fb3492b99b26aff0e83fe30c8f57dcee82"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGenericDensitySchemeCoreV2.lean",
+      "original_sha256": "d2c264460d83c4ae3e9c00ad50584401c3c9a0bce48b6423dff0fd726382207a"
+    },
+    {
+      "path": "verification/restart4/probes/FlatGenericDensitySchemeCoreV2.log",
+      "original_sha256": "398174175775e83524241667691548a9fe2e9e44caf48cd3c3221ef3b63a4fd1"
+    },
+    {
+      "path": "verification/restart4/probes/LiteralFlatGenericFibreDensityV2.json",
+      "original_sha256": "f2b3f59ea4ee004ff94f543a4cc76fdcd274ffa7d3c362832c0bdd80ce65569e"
+    },
+    {
+      "path": "verification/restart4/probes/LiteralFlatGenericFibreDensityV2.lean",
+      "original_sha256": "f6fb3fd4b8cd7a37f9dda8210aa7199d8d827b385bcae96055241c1da8899145"
+    },
+    {
+      "path": "verification/restart4/probes/LiteralFlatGenericFibreDensityV2.log",
+      "original_sha256": "d1aa9c8cd7b955a584dcf0460dc96eb47edbc5aa97f514a0d114679cd432d107"
+    }
+  ]
+}

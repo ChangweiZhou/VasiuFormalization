@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-10-31T15:23:52.639317+00:00",
+  "finished_at_utc": "2026-10-31T15:23:58.004559+00:00",
+  "scope": "single immutable focused candidate after runtime4 official restoration",
+  "name": "NYLLFreeModuleFlatHeaderFinal",
+  "source_sha256": "56baaf2bd5d002d3c300a9432e1487616a1256a68ffff23fba61978e7aac2c9a",
+  "exit_code": 0,
+  "elapsed_seconds": 5.365352373999485,
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/runtime-recovery/verified-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/vasiu-restored4-20261031/verification/restart4/probes/NYLLFreeModuleFlatHeaderFinal.lean"
+  ],
+  "log": "verification/restart4/probes/NYLLFreeModuleFlatHeaderFinal.log"
+}

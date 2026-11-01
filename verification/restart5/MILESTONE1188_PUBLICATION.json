@@ -1,0 +1,104 @@
+{
+  "created_at_utc": "2026-11-01T04:13:56.568526+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1187,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageFiniteScalarMaps",
+    "RequestProject.Vasiu.OriginalActualStageFiniteDiagram"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageFiniteDiagram"
+  ],
+  "repaired_sources": [
+    "RequestProject/Vasiu/OriginalActualStageScalarMap.lean",
+    "RequestProject/Vasiu/OriginalActualStageScalarMapTransport.lean",
+    "RequestProject/Vasiu/OriginalActualStageTensorInjective.lean"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageFiniteDiagram.lean",
+      "original_sha256": "fb51d07310054a41e9f6b8abfa4049b68107f914b0606da1e945512c4f8c4453"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageFiniteScalarMaps.lean",
+      "original_sha256": "61f09d7c1221a540f0713274e9cd9080a736916e1aab00811317546875a65eb6"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageScalarMap.lean",
+      "original_sha256": "b4c33b03bd724f257a7170b5f0086a3c2d8edf14cd8ea32d4d1dba42eaa5466f"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageScalarMapTransport.lean",
+      "original_sha256": "d4ebdf79d1c5106cdd3595bda33f950310792a52972e3cb523ed6502053d488f"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageTensorInjective.lean",
+      "original_sha256": "ac495c92df5aa073ec2d811a8e12a1e7ec2a8d6158a8603842e32843c93316d8"
+    },
+    {
+      "path": "verification/restart5/INSTANCE_NAME_REPAIR.json",
+      "original_sha256": "06e8109bb6a2b23567d510f811c91392ab98921e3035d073e412a1cace85fbfe"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1188.md",
+      "original_sha256": "16378dc4b86e37049737b5c0e5469d1bb3c352e98321944b55fb78c1c35a1c2a"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFiniteDiagramV2-20261101T041307Z.json",
+      "original_sha256": "18be3f055a7ec2c32caf9d74940844d49cabe6bbd60a84b6963e235f7beeafea"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFiniteDiagramV2-20261101T041307Z.log",
+      "original_sha256": "4a08330c89b05948c86d39ceaad59305c432f36691258512c697e2a677debe72"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFiniteScalarMapsV2-20261101T041142Z.json",
+      "original_sha256": "47223a8c4362fbc6508ef8d47746f4de879ca0e2eea1a7d6da4cae705ba98a48"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageFiniteScalarMapsV2-20261101T041142Z.log",
+      "original_sha256": "e9c2556400afff8e939c96ff7d4a3786ecaccc4c70528298461542d158d68271"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageFiniteScalarMaps.json",
+      "original_sha256": "1c063b7c24484a61ba5bd7f0720f57b91d3413327c72caec7e7c043dd60b949a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageFiniteScalarMaps.log",
+      "original_sha256": "e9c2556400afff8e939c96ff7d4a3786ecaccc4c70528298461542d158d68271"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageScalarMap.json",
+      "original_sha256": "5344f2547ef27356373b6c176e49547b4739b23bb9f19c8be69aa1762e363ba6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageScalarMap.log",
+      "original_sha256": "60925920dd13bfb36a231635f835d120ab79775aab2bdc32062781321e1e93ff"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageScalarMapTransport.json",
+      "original_sha256": "321b4e263c0611bf2316ca95a365250099dea8613850b3a5efac4fb38a0f39d5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageScalarMapTransport.log",
+      "original_sha256": "fe4b4de569699aaa348d7924328bd4cf47b9321b412c58c0509ca6c14966174d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageTensorInjective.json",
+      "original_sha256": "cad87c2804eed16c2edba9f913087aea16794bbf9b94bf173403171f6a94441b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalActualStageTensorInjective.log",
+      "original_sha256": "3b6a8eb933be98e2ccc16c9442ae378b0d6b42508af8e86935ea7d46182ac7d8"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageFiniteDiagramV2Probe.lean",
+      "original_sha256": "fb51d07310054a41e9f6b8abfa4049b68107f914b0606da1e945512c4f8c4453"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageFiniteScalarMapsV2Probe.lean",
+      "original_sha256": "61f09d7c1221a540f0713274e9cd9080a736916e1aab00811317546875a65eb6"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "module": "RequestProject.Conditional.SchemeNormalization",
+  "start_utc": "2026-11-01T03:22:08.589100+00:00",
+  "source_sha256": "29b32e0d4f88aedb2abdd9219454c98ae6383c5b59dc34be2db7f73e514dd03b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Conditional/SchemeNormalization.olean",
+    "RequestProject/Conditional/SchemeNormalization.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Concrete.AffineNormalization": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Concrete/AffineNormalization.olean",
+        "bytes": 427976,
+        "sha256": "a8d5dc1c2251dfee0d48d0466b3bb5b5b05a92a7565fee6ebae09d7b76de9aa7"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Normalization": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.ilean",
+        "bytes": 154649,
+        "sha256": "8ba4c69e925b88c113e88b815cf6de58fb8f31fd26cf81f3ae07df15314bcc96"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.ilean.hash",
+        "bytes": 16,
+        "sha256": "ba6c27af4136c5afbc651e3169189f74559a633bc3026d7fd22683aff35d11b4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.ir",
+        "bytes": 25576,
+        "sha256": "9e034deb1ebc77e69c468ed72e86106af02b54820b41492e98fd77406eca6266"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.ir.hash",
+        "bytes": 16,
+        "sha256": "7bcd7b2583dbd9b19e056cf65f77e759adea701f780a97b3262e4ce2a0770a3e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.olean",
+        "bytes": 545872,
+        "sha256": "fbcf2b84cb2bca7431a48875170d966f50ddf06b0b5fc692b35a9b5f076e19fb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.olean.hash",
+        "bytes": 16,
+        "sha256": "5f978144ed9a8f23bcb96c10b145e27553ceab97595ee2a49d6fc1e32bc2067f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.olean.private",
+        "bytes": 2384352,
+        "sha256": "2752e6e573fcd25cc5b453a157335eb36f8d0c2e296031a822e5046cc4e01470"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0a30eaab38a6db2edf102b8950e351d576140858ddc1f7787dd8964a1e8792e7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.olean.server",
+        "bytes": 18432,
+        "sha256": "79730d53644d9a0a71d309d15a4576f79f1d769489a1e6435420c0f7123bb7eb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.olean.server.hash",
+        "bytes": 16,
+        "sha256": "cdcce2cc796cd69c1a67ab8e062543434ca6d17e54dbe360908748c6eb107968"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Normalization.trace",
+        "bytes": 247,
+        "sha256": "5149273df03c811495a4d56451c266c430128d4493b29a9c3b186566f8814746"
+      }
+    ],
+    "Mathlib.RingTheory.DedekindDomain.IntegralClosure": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.ilean",
+        "bytes": 31153,
+        "sha256": "26cd54077423ad53b2d4e08b05a15bfc16e4cc3ec23f2068617cc57677775eef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.ilean.hash",
+        "bytes": 16,
+        "sha256": "bfd8a9aac0e6b88f6acf2366867dd323e025878d07c6cea0755e711ccd591cc0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.ir",
+        "bytes": 1624,
+        "sha256": "92722ccfec6ddff68f4a979c3dc2897a7e6da3ba6b704e6cfbc0985d42048948"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.ir.hash",
+        "bytes": 16,
+        "sha256": "d5b80de5c1dd660c656548cfa58721e08d8aa6990fde86df30f67592c8a3376a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.olean",
+        "bytes": 142504,
+        "sha256": "a49afa93d6b33f713cfe70a55e7883967a205b2720cfc433be7534e531525e49"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.olean.hash",
+        "bytes": 16,
+        "sha256": "e93987a44ea53d64eb3e726fe3cfe97b7a525de0ecc2c5a69e7771b4d9636406"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.olean.private",
+        "bytes": 413176,
+        "sha256": "ad159090f8fb58ca8eb09a165abb50af4db89e0d0c4c8431def47d828b135c24"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.olean.private.hash",
+        "bytes": 16,
+        "sha256": "d7e3ce923eb5f58ab2efc2daaef1f5571a4d9e47e02cfcc6cb136163982e48f8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.olean.server",
+        "bytes": 10368,
+        "sha256": "2c4d099f6a84e6e869599d8914992a547d1e646291ea590aca0d0d71130d8fcb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.olean.server.hash",
+        "bytes": 16,
+        "sha256": "7859b09d41b51137b085aa3294b3fa6b09fdc6d178c3eb5f6d653b4bd6d78c53"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DedekindDomain/IntegralClosure.trace",
+        "bytes": 247,
+        "sha256": "2f4f68c15d002137ff8dd274331d7ae863e6a8095732c5b3a3cda03b10316ae0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T03:22:34.202936+00:00",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Conditional/SchemeNormalization.olean",
+      "bytes": 823920,
+      "sha256": "dbcd6fee244942417ac7e220faf6d8fa916eef4a33922fecd9f4d41eff98f9d1"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "created_at_utc": "2026-11-01T04:18:33.146503+00:00",
+  "status": "checked-local only; publication blocked",
+  "parent_milestone": 1188,
+  "parent_commit": "94a33e0f296b7bee9c0168548ca04c52e18725f9",
+  "modules": [
+    "RequestProject.Vasiu.OriginalActualStageScalarMapGeometry",
+    "RequestProject.Reuse.FaithfulCoherentSquarePushout",
+    "RequestProject.Reuse.ActualStageAtlasRingDiagram",
+    "RequestProject.Reuse.ActualStageAtlasIntersectionPushout"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalActualStageScalarMapGeometry",
+    "RequestProject.Reuse.ActualStageAtlasIntersectionPushout"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasIntersectionPushout.lean",
+      "original_sha256": "1d4fc835f9f0e123c113d4d76fd3327db5fef4282bc82a989e3adc504adf5043"
+    },
+    {
+      "path": "RequestProject/Reuse/ActualStageAtlasRingDiagram.lean",
+      "original_sha256": "21bdc0aa24610183da94f6892d74ce2aefafc63344112359d9e96674fe9e7969"
+    },
+    {
+      "path": "RequestProject/Reuse/FaithfulCoherentSquarePushout.lean",
+      "original_sha256": "d1b1a9aab94cf2e60c1bf954da561e5b829cc730d073a776c3da56ec8882ff94"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalActualStageScalarMapGeometry.lean",
+      "original_sha256": "f2c193113512b330671e3c8164657cb5f891bb442888b41cbe704f03b146f553"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1189.md",
+      "original_sha256": "b34e9d6e2b6946af02eb76bb1bbe2f3af7a4dc3e2bb8e0959abe03a405db3e16"
+    },
+    {
+      "path": "verification/restart5/checks/ActualStageAtlasIntersectionPushoutV1-20261101T041754Z.json",
+      "original_sha256": "0fde850a38d04675c3257b79fa31a7f48e5ed7f9645dac0e226d16ade44a4924"
+    },
+    {
+      "path": "verification/restart5/checks/ActualStageAtlasIntersectionPushoutV1-20261101T041754Z.log",
+      "original_sha256": "5df32a1a52576ce9073ce821249bb86419d5f12b61166c89cafa4d8945c5c3c0"
+    },
+    {
+      "path": "verification/restart5/checks/ActualStageAtlasRingDiagramV1-20261101T041710Z.json",
+      "original_sha256": "4a926e27cf20ec12ebde5dcc2539d26c20ee419c825a073f1453d0249e97c34a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualStageAtlasRingDiagramV1-20261101T041710Z.log",
+      "original_sha256": "189104cdb669febb8a828c8dd94c2df570eae7327a4bc000ef366cd04f6eeff9"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulCoherentSquarePushoutV1-20261101T041651Z.json",
+      "original_sha256": "8aee0f5414eebe91624c210ddec1ce8efdd93430047fb0671aae4c14ba2851d9"
+    },
+    {
+      "path": "verification/restart5/checks/FaithfulCoherentSquarePushoutV1-20261101T041651Z.log",
+      "original_sha256": "0f627af1c160b2a0a99b293223cd3a4a4a33c9bce9301ea575e4f293b52919c4"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageScalarMapGeometryV2-20261101T041547Z.json",
+      "original_sha256": "1c4ce95c6b6f79276ee1f12ce32b4bb5a7af5a48c05e2962c894c200233b4990"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalActualStageScalarMapGeometryV2-20261101T041547Z.log",
+      "original_sha256": "e796354e6963826712d3f1b1c56451318650a7b53375a0d7029d917b604dfad0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasRingDiagram.json",
+      "original_sha256": "a8c24ce3def82259a0b1b08ff3a4dabc62957385b755a4e2b3a715599de37974"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ActualStageAtlasRingDiagram.log",
+      "original_sha256": "a7b8dc44e85db111f9da2e2c77ef93ebdaa86289ce48db35a3f6d678a65d5e65"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulCoherentSquarePushout.json",
+      "original_sha256": "278d239dc119d43027b349f5a54bc93052f54448df222a4edb1b3818e09c0fd5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfulCoherentSquarePushout.log",
+      "original_sha256": "0f627af1c160b2a0a99b293223cd3a4a4a33c9bce9301ea575e4f293b52919c4"
+    },
+    {
+      "path": "verification/restart5/probes/ActualStageAtlasIntersectionPushoutV1Probe.lean",
+      "original_sha256": "1d4fc835f9f0e123c113d4d76fd3327db5fef4282bc82a989e3adc504adf5043"
+    },
+    {
+      "path": "verification/restart5/probes/ActualStageAtlasRingDiagramV1Probe.lean",
+      "original_sha256": "21bdc0aa24610183da94f6892d74ce2aefafc63344112359d9e96674fe9e7969"
+    },
+    {
+      "path": "verification/restart5/probes/FaithfulCoherentSquarePushoutV1Probe.lean",
+      "original_sha256": "d1b1a9aab94cf2e60c1bf954da561e5b829cc730d073a776c3da56ec8882ff94"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalActualStageScalarMapGeometryV2Probe.lean",
+      "original_sha256": "f2c193113512b330671e3c8164657cb5f891bb442888b41cbe704f03b146f553"
+    }
+  ]
+}

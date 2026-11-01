@@ -1,0 +1,98 @@
+{
+  "module": "RequestProject.Vasiu.ActualBaseChangeFiniteCoefficients",
+  "start_utc": "2026-11-01T05:38:28.068252+00:00",
+  "source_sha256": "3d674375e0726d41f123334af45953779bf582fb173871572541de71b52c5fc1",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualBaseChangeFiniteCoefficients.olean",
+    "RequestProject/Vasiu/ActualBaseChangeFiniteCoefficients.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalActualStageBaseChangeColimit": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageBaseChangeColimit.olean",
+        "bytes": 243016,
+        "sha256": "bc1b79eecddedb158a864203665f8bc068d42cd6a14bdccf1fa22f08b74c1f85"
+      }
+    ],
+    "Mathlib.Algebra.Category.Ring.FilteredColimits": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.ilean",
+        "bytes": 60310,
+        "sha256": "9f3be18ccb1bc552cd2077a82b97fdf8126adefeca54f11dce730b1d314bb92d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.ilean.hash",
+        "bytes": 16,
+        "sha256": "6abc0dcce6182b38787923f71e0655fb8d5c192ccfb44ecef1c9c14c8be30195"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.ir",
+        "bytes": 3024,
+        "sha256": "dcb3fef75bf2f29a6a63ef5cbfaf70d1dfdcce3c1aa56ec62c66c834ce665eec"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.ir.hash",
+        "bytes": 16,
+        "sha256": "bb1328805de2965ccc6835ca7fa1efd54b29e744a1bb48ee9d502f3e02a07b3c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.olean",
+        "bytes": 314784,
+        "sha256": "0db0b4f91ee5179d2af6dba330a6b35221305983c74859031beca9f02f0b6480"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.olean.hash",
+        "bytes": 16,
+        "sha256": "feb5c362dffe6c6e6a8f1a89222e9119b1902707656deb8f4d5eb87180522916"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.olean.private",
+        "bytes": 312032,
+        "sha256": "c0f1afc248845842b9f0f903deddf7138c995ba8b48011739e2905b094401f67"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.olean.private.hash",
+        "bytes": 16,
+        "sha256": "fadb244592ec9953230550a65da50f2bd279cfbbae5547ed4a2cd8e03214e358"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.olean.server",
+        "bytes": 14288,
+        "sha256": "0b6c098dfa80ec475a62a635b0fd5c35fc79e4de86e3578e50a006a27fd806bd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d477e8614adfd1fb1fc149da50ce654b0d08b59947872c29807b79e52f4eb5a6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Ring/FilteredColimits.trace",
+        "bytes": 247,
+        "sha256": "69c3cf555269e0ed8d981b44fc2e9cbb389a31250332036411fece0b27f05e1e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T05:38:38.998759+00:00",
+  "log_sha256": "dd36b71850b77b4ba26cb2359e4f63f9f7fae1498889cc8031425ca822f54600",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualBaseChangeFiniteCoefficients.olean",
+      "bytes": 148200,
+      "sha256": "22db225a9398461b92a8aca9d979fc55120937db82c798aba1b422220c9d9a23"
+    }
+  ]
+}

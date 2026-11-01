@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualFiniteSchemePairRightIdentification
+
+#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalRightOriginalMap_eq_patch

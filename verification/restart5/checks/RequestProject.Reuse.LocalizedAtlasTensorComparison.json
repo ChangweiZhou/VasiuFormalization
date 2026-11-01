@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Reuse.LocalizedAtlasTensorComparison",
+  "start_utc": "2026-11-01T06:02:44.328829+00:00",
+  "source_sha256": "c8768f4f09d384fc3f767705985d2b1d18e256115d0cc70422f38aefb2158dd7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalizedAtlasTensorComparison.olean",
+    "RequestProject/Reuse/LocalizedAtlasTensorComparison.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalizedTensorComparisonLinear": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedTensorComparisonLinear.olean",
+        "bytes": 154032,
+        "sha256": "f873a8846f2434f4490fccc1b791ec5fa67744e4d83b4ab2c52006f4ec7518c5"
+      }
+    ],
+    "RequestProject.Reuse.LocalizedTensorScalarAction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedTensorScalarAction.olean",
+        "bytes": 92248,
+        "sha256": "d465d0a736b733f56059631a31cdd15932ba82c618ab31cda07cdf6b3dec5844"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T06:03:03.668976+00:00",
+  "log_sha256": "a305ae95c05d1effa464b80a68a92a7fa958061f9f9fb6c8d81b19d797179a90",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedAtlasTensorComparison.olean",
+      "bytes": 483240,
+      "sha256": "8394a3dc83d671b711a43e932c3f85737df7a4c73a7cf2bb94af0bac886a7489"
+    }
+  ]
+}
