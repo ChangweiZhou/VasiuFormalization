@@ -1,0 +1,270 @@
+{
+  "module": "RequestProject.Vasiu.ActualStageNoetherianPrincipalCover",
+  "start_utc": "2026-11-01T17:53:32.928096+00:00",
+  "source_sha256": "5f040d4106170296270386e69ebed2ad4ff27671cc111f2f3c10afee30c04e51",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualStageNoetherianPrincipalCover.olean",
+    "RequestProject/Vasiu/ActualStageNoetherianPrincipalCover.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalActualStageTensorComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalActualStageTensorComparison.olean",
+        "bytes": 241920,
+        "sha256": "0394c1ec54dad38c271abcad15cb989af45c7548caf1171bf02b84d252c4e0fa"
+      }
+    ],
+    "Mathlib.RingTheory.Polynomial.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ilean",
+        "bytes": 137032,
+        "sha256": "8ff11a53a1dbad2ee5db620d0750918bb685c20fd32232462743aaaf0bd54636"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "a83af764baa3c823a6977ba62f6bc52e20eb72665241fd6d82229154043597c5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ir",
+        "bytes": 7624,
+        "sha256": "b4d7a2f2174c7123939186980b85b4d201418a166feb8c0ee70bf6cfc3ae02e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "d68f9be21cd204f1b5e27c542e9a41fd62b0b20bfb33c7014c12c1f0a845f01e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean",
+        "bytes": 352680,
+        "sha256": "4093924437fbc37da53d1d8a0c86bb3dbf01636f01109371eb215709a43ac3b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "51794d38f3eb8a0662aef3f6c8b6f910139b2e328fd23eaf145bf729208d8f96"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.private",
+        "bytes": 1699216,
+        "sha256": "31a05d03ed7f58dda694ab93ac506a0d629a484e9edd971e70a046912e356809"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0ef560194d64a73f5c517d936c458739bc14f20a2c9fe5f76b8a576ebfbf3d14"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.server",
+        "bytes": 25304,
+        "sha256": "7947b172dbbfc9bb768b58d27c1947e8bb0644f1bd7e7c0694d3004260638743"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "cf681773fa8185c0d7b375b368c14c31aa14e2154bddd35693462ebf6b9f2696"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.trace",
+        "bytes": 247,
+        "sha256": "1eb214b556176e53ede271b30b2a3757172dd187292c109ba3bd25a16eaf7bb6"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.Quotient.Noetherian": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.ilean",
+        "bytes": 1549,
+        "sha256": "0c6399e54fcab56fd3ef76052c83bf96876ed3f6b05f4255538bbbca4b2b7f40"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.ilean.hash",
+        "bytes": 16,
+        "sha256": "d27b5362a6b58dbb46f694abe801bbdd75dbd4ef5042cacb342e1823a937cf07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.ir",
+        "bytes": 1296,
+        "sha256": "dfe5029e41bdf42ed561bd0072a9582df1e4656ed762961cec9e705f822721a7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.ir.hash",
+        "bytes": 16,
+        "sha256": "2de5ed226ba55c2399c3b4d4e2bb91be95c9da8ef8fdc43d3f38299b884f6245"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.olean",
+        "bytes": 41544,
+        "sha256": "dc265432bf1b10cc48d294659673897bc282e2f52d2cdb59006419b2d654db8f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.olean.hash",
+        "bytes": 16,
+        "sha256": "0d3213fa9e8c1fca6d39935d33ecc2a84e64c14d5bb4bff7ecf8fc597053cc76"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.olean.private",
+        "bytes": 11296,
+        "sha256": "bb4b300d6939398634b1a6e1e5e59eec32cf54d8f3a2fd27a57f2299ef3716d1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.olean.private.hash",
+        "bytes": 16,
+        "sha256": "9c061e7b78906b6fc8c81da82474dddac34238240cb4214afbc43cf63b1509fe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.olean.server",
+        "bytes": 2736,
+        "sha256": "432baf15331f6e23326b9c55dcdb3ac727d65f604bb200cdb7eae90868ebe140"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.olean.server.hash",
+        "bytes": 16,
+        "sha256": "23bdd5e9a14599e0a231f548d2597c343545accfbf4f34193659edff562ac70c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Noetherian.trace",
+        "bytes": 247,
+        "sha256": "6080ea8d125eb94e5b7ce84a9e1aabf39ea4532114586b02a1e9f707297be931"
+      }
+    ],
+    "Mathlib.RingTheory.Localization.Submodule": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.ilean",
+        "bytes": 25377,
+        "sha256": "4165e3b8980553d8c7624909bb92d2403a2eae22c4cf2676be5b1a9de7b8e7cd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.ilean.hash",
+        "bytes": 16,
+        "sha256": "1b6ea13debe6183afa25e54e35f36132774bb629c46a7906662ab736ba11af5f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.ir",
+        "bytes": 3000,
+        "sha256": "440dd8cc2172803863fac7fbbcc47fa028799cd820ddc23ed9a9ff24fbbc369b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.ir.hash",
+        "bytes": 16,
+        "sha256": "b76dc3b1443da89d1ca0ab83d3e18f3f9ffffe9e27919f01c1daf6b699f26fdb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.olean",
+        "bytes": 135624,
+        "sha256": "dd05e9e2ff330118203e2918e16ebd5b2a59910b458ce703a96ad8b261168141"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.olean.hash",
+        "bytes": 16,
+        "sha256": "3e70d2fb03dde1a9bd41d76dc66b67642370e7280e7993d94f8b5c5ae2293f8f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.olean.private",
+        "bytes": 368776,
+        "sha256": "66cb3f5d8566808c4722ca084752575c41acd2970a6f162f0355d56fca465b3c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0363dfc3608cff2fbd579c212604c5db674c1b8faf20101f303070f4b768c083"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.olean.server",
+        "bytes": 8224,
+        "sha256": "30eea66cc80b5f1f4a03848af7c24fc803ca180c3b130367af771d3ab92760e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6f7fda8ed0cd1bcd155d195bfcd488c540ece56a7c31f313825362625d368202"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Submodule.trace",
+        "bytes": 247,
+        "sha256": "acbbb128fa0723ff6aa14f9b66dcf558dabe85456e9de62aae71976b9660e28a"
+      }
+    ],
+    "Mathlib.RingTheory.Spectrum.Prime.Noetherian": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.ilean",
+        "bytes": 10917,
+        "sha256": "2fa50c46c9d5cbaf3f86e93fea5f31ae1cc0e035ac095a54df9557fd572fa592"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.ilean.hash",
+        "bytes": 16,
+        "sha256": "b4a13705f8063362fb382207c4c7dec94f1012cc2a75b3a7df4808cd29fe6e06"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.ir",
+        "bytes": 1704,
+        "sha256": "8131031f2caa2c353a61b20fbda9c8dde5f3a7d8b04bd0c48063d245c862f485"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.ir.hash",
+        "bytes": 16,
+        "sha256": "2cac79ebd35a8922ec6a13b913c69fb369b2143ac239a2c54c8836e78f34ebeb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.olean",
+        "bytes": 61416,
+        "sha256": "8f8d9c1e3e180c8c18caf6ee065e004269828ade46d799f96f4ac1eb1155dc7e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.olean.hash",
+        "bytes": 16,
+        "sha256": "24a547e8a5e801a6e59a9da352cd70338eacd8803aec402666170740eeccc1bc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.olean.private",
+        "bytes": 113192,
+        "sha256": "6bf65257fabc2eab9de1371805e83e4b174dd66678e17e3aca9c1af72c0e2774"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.olean.private.hash",
+        "bytes": 16,
+        "sha256": "86ba3b3528f31953dd83c3a881fa07d9ff12c98a302df603c5b48b6bc30f9e9d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.olean.server",
+        "bytes": 3680,
+        "sha256": "aad6b43ce204785acb5ff6aeca354a51396cf104dc29a74fca132dd770d3fb52"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.olean.server.hash",
+        "bytes": 16,
+        "sha256": "bbd8f01f8cdc7963862fe87e8e26252f7bc692bf3ba0744748d70a28b2c3c596"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Spectrum/Prime/Noetherian.trace",
+        "bytes": 247,
+        "sha256": "4e62a0711532fa1ce08afb987b6640fc618cb0ce7a67defb0f0eb2a9252d7e19"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T17:53:56.948976+00:00",
+  "log_sha256": "8831c1d905ac5573d720fef2c472306787cc2c11a97541c8fb26c6f907a00544",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualStageNoetherianPrincipalCover.olean",
+      "bytes": 102944,
+      "sha256": "5a80c65a2033eb0bd97c315447c83f313dc6e34504d293f88ad8ec6f8b1b2f2e"
+    }
+  ]
+}

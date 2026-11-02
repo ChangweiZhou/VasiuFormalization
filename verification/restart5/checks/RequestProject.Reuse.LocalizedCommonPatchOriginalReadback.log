@@ -1,0 +1,24 @@
+import took 4.61s
+.olean serialization took 260ms
+'VasiuICM.localizedCommonPatch_original_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.2s
+cumulative profiling times:
+	.olean serialization 260ms
+	attribute application 0.0165ms
+	blocked (unaccounted) 47.5ms
+	congr simp thm 1.24ms
+	elaboration 1.22s
+	fix level params 0.126ms
+	import 4.61s
+	initialization 80.5ms
+	instantiate metavars 0.101ms
+	interpretation 309ms
+	let-to-have transformation 0.182ms
+	linting 4.22ms
+	parsing 1.05ms
+	process pre-definitions 0.707ms
+	share common exprs 0.646ms
+	simp 14.3ms
+	tactic execution 12ms
+	type checking 4.44ms
+	typeclass inference 12.1ms

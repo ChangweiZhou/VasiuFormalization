@@ -1,0 +1,35 @@
+import took 3.56s
+elaboration took 1.07s
+elaboration took 312ms
+typeclass inference of CategoryTheory.Limits.HasPullback took 520ms
+congr simp thm took 2.58s
+simp took 2.58s
+tactic execution of Lean.Parser.Tactic.simp took 645ms
+elaboration took 1.07s
+elaboration took 326ms
+typeclass inference of CategoryTheory.Limits.HasPullback took 507ms
+simp took 414ms
+elaboration took 1.1s
+cumulative profiling times:
+	.olean serialization 19.2ms
+	attribute application 0.106ms
+	blocked (unaccounted) 74.1ms
+	compilation (IR) 16.7ms
+	compilation (LCNF base) 30.4ms
+	compilation (LCNF mono) 15.6ms
+	congr simp thm 2.59s
+	elaboration 3.99s
+	fix level params 1.01ms
+	import 3.56s
+	initialization 85.4ms
+	instantiate metavars 0.215ms
+	interpretation 395ms
+	let-to-have transformation 0.838ms
+	linting 8.24ms
+	parsing 4.68ms
+	process pre-definitions 70.6ms
+	share common exprs 7.02ms
+	simp 3s
+	tactic execution 650ms
+	type checking 442ms
+	typeclass inference 1.8s

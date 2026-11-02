@@ -1,0 +1,42 @@
+import took 2.82s
+.olean serialization took 146ms
+RequestProject/Vasiu/ActualStageNoetherianPrincipalCover.lean:60:4: warning: This simp argument is unused:
+  Finset.mem_coe
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.mem_compl_iff, PrimeSpectrum.mem_zeroLocus, Set.not_subset,
+      F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵c̵o̵e̵,̵ ̵PrimeSpectrum.mem_basicOpen, SetLike.mem_coe]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualStageRing_noetherian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.39s
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualStageOpen_finite_principal_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.14s
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualStageOpen_finite_principal_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.35s
+cumulative profiling times:
+	.olean serialization 146ms
+	attribute application 0.0487ms
+	blocked (unaccounted) 535ms
+	congr simp thm 3.64ms
+	elaboration 19.9s
+	fix level params 0.204ms
+	import 2.82s
+	initialization 73.1ms
+	instantiate metavars 1.06ms
+	interpretation 343ms
+	let-to-have transformation 0.0828ms
+	linting 6.23ms
+	parsing 3.54ms
+	process pre-definitions 1.46ms
+	share common exprs 0.891ms
+	simp 22.6ms
+	tactic execution 72.4ms
+	type checking 25.9ms
+	typeclass inference 430ms

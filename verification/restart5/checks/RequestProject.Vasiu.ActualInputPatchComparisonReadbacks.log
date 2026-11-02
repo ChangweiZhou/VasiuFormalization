@@ -1,0 +1,26 @@
+interpretation of Batteries.Tactic.tacticMap_tacs[_;] took 115ms
+import took 4.45s
+elaboration took 996ms
+elaboration took 218ms
+elaboration took 339ms
+elaboration took 307ms
+elaboration took 385ms
+cumulative profiling times:
+	.olean serialization 12.4ms
+	attribute application 10.2ms
+	compilation (IR) 13.6ms
+	compilation (LCNF base) 24ms
+	compilation (LCNF mono) 7.64ms
+	elaboration 2.37s
+	fix level params 0.287ms
+	import 4.45s
+	initialization 84.1ms
+	instantiate metavars 0.0972ms
+	interpretation 589ms
+	let-to-have transformation 5.05ms
+	linting 5.35ms
+	parsing 3.24ms
+	process pre-definitions 17.9ms
+	share common exprs 1.86ms
+	type checking 78.6ms
+	typeclass inference 120ms

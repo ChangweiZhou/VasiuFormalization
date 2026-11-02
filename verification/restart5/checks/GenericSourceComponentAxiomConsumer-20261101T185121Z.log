@@ -1,0 +1,18 @@
+import took 3.1s
+'VasiuICM.localizedRefinedModelFullIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.1s
+'VasiuICM.localizedRefinedModelFullIso_hom_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+'VasiuICM.localizedRefinedModelFullIso_hom_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 981ms
+'VasiuICM.localizedRefinedModelFullIso_inv_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 982ms
+'VasiuICM.localizedRefinedModelFullIso_inv_fst_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 986ms
+cumulative profiling times:
+	elaboration 5.06s
+	import 3.1s
+	initialization 54.2ms
+	interpretation 299ms
+	linting 2.32ms
+	parsing 0.635ms

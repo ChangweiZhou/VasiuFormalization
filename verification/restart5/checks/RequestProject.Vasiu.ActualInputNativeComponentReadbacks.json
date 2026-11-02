@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputNativeComponentReadbacks",
+  "start_utc": "2026-11-01T22:45:49.397589+00:00",
+  "source_sha256": "e95d29dffe33a402624b3537cb875311c0e7d3bc99654b43115947d7decb9822",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputNativeComponentReadbacks.olean",
+    "RequestProject/Vasiu/ActualInputNativeComponentReadbacks.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputComponentIsos": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputComponentIsos.olean",
+        "bytes": 88824,
+        "sha256": "308e4095b0232b39e93377a140ec5dc9af86dfa1ce3e5958bc9f5504ce68b09c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T22:45:54.374518+00:00",
+  "log_sha256": "a74f5cba598035aa39218f10f038dec0f57ebc3afca93e0748c30b5862a00fd2",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputNativeComponentReadbacks.olean",
+      "bytes": 73192,
+      "sha256": "ccf604d31bc11260485b7678a952a6d5fb12099380085baa571fe0063baaa848"
+    }
+  ]
+}

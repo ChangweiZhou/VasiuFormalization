@@ -1,0 +1,2 @@
+import RequestProject.Reuse.LiteralDiagonalComparisonIdentity
+#print axioms VasiuICM.literalDiagonalComparison_identity

@@ -1,0 +1,31 @@
+import took 3.92s
+VasiuICM.TypedActualInputGlue.inputFullModel (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A) :
+  AlgebraicGeometry.Scheme
+'VasiuICM.TypedActualInputGlue.inputFullModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.06s
+VasiuICM.TypedActualInputGlue.inputNativeComponent (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  AlgebraicGeometry.Scheme
+'VasiuICM.TypedActualInputGlue.inputNativeComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.74s
+VasiuICM.TypedActualInputGlue.inputOriginalComponent (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  AlgebraicGeometry.Scheme
+'VasiuICM.TypedActualInputGlue.inputOriginalComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 6.14s
+cumulative profiling times:
+	elaboration 21.9s
+	import 3.92s
+	initialization 74.6ms
+	interpretation 334ms
+	linting 1.77ms
+	parsing 0.901ms

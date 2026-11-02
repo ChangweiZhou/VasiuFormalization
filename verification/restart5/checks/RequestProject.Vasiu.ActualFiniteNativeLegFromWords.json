@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteNativeLegFromWords",
+  "start_utc": "2026-11-01T21:01:59.752940+00:00",
+  "source_sha256": "f99ce70231b9ae44290061e998b6d0db60323ca987e3c9f57f622e5f10f6f1f3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeLegFromWords.olean",
+    "RequestProject/Vasiu/ActualFiniteNativeLegFromWords.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteNativeLegLeftWordReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeLegLeftWordReadback.olean",
+        "bytes": 114744,
+        "sha256": "35adafe2b91046a71c8480b7d024fe31f415053654dc947aa537249b41c00238"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativeLegRightWordReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeLegRightWordReadback.olean",
+        "bytes": 112680,
+        "sha256": "2ca214ee4fd7f61d4a1e15a852c59df634e7c038fdc1ca7593f1c75de7c5bd28"
+      }
+    ],
+    "RequestProject.Vasiu.ActualTripleCyclicNativeSourceSquare": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualTripleCyclicNativeSourceSquare.olean",
+        "bytes": 98632,
+        "sha256": "dd06938febab3955e88644694d424952727de7855c4f95c84c15c91938faad43"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteSchemeTripleFirstEpi": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeTripleFirstEpi.olean",
+        "bytes": 119864,
+        "sha256": "19ad0e1f1abd9d2953abbe922fd0230a65e9abeee7bd794d0c5a6ab45d8b4271"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T21:02:29.160118+00:00",
+  "log_sha256": "9c9530bc39402a30c21fa427eb3e61882627085a861307d6b8c774fe4c86c5eb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeLegFromWords.olean",
+      "bytes": 139264,
+      "sha256": "33b64e7e9acb8da8ad6a99d867309c7617d1be6a3718f5a62900f9ed1e748c29"
+    }
+  ]
+}

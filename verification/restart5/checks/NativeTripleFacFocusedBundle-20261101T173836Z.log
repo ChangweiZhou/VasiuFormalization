@@ -1,0 +1,27 @@
+import took 5.89s
+elaboration took 1.84s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleCycle_native_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.66s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeTripleMap_fac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.89s
+cumulative profiling times:
+	attribute application 0.0351ms
+	blocked (unaccounted) 2.28s
+	elaboration 19.9s
+	fix level params 0.496ms
+	import 5.89s
+	initialization 106ms
+	instantiate metavars 1.26ms
+	interpretation 475ms
+	let-to-have transformation 0.877ms
+	linting 12.5ms
+	parsing 5.41ms
+	process pre-definitions 4.52ms
+	share common exprs 7.09ms
+	tactic execution 89.1ms
+	type checking 163ms
+	typeclass inference 702ms

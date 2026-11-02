@@ -1,0 +1,20 @@
+import took 4.26s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchGround_controlled_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.88s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeControlledNativePatchMap_fac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.38s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeControlledNativePatchMap_compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.72s
+cumulative profiling times:
+	elaboration 21s
+	import 4.26s
+	initialization 81.1ms
+	interpretation 347ms
+	linting 2.84ms
+	parsing 0.292ms

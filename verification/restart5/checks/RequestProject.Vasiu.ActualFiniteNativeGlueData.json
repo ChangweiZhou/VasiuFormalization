@@ -1,0 +1,128 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteNativeGlueData",
+  "start_utc": "2026-11-01T21:10:06.326959+00:00",
+  "source_sha256": "1eccac49f72ec1dd3b46337945de0766ab46c143c1d181e8867840cc7f990d12",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeGlueData.olean",
+    "RequestProject/Vasiu/ActualFiniteNativeGlueData.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.AlgebraicGeometry.Gluing": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.ilean",
+        "bytes": 161643,
+        "sha256": "5894cde88c01a35e4203a8b017360afe494d2d0b0b852b66b50f8dc83095ebe2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.ilean.hash",
+        "bytes": 16,
+        "sha256": "6f23370417b39f4ca6547cdc6dfc5254795fa5cb1353b8f5a2a89aac9396e974"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.ir",
+        "bytes": 78904,
+        "sha256": "53f6df32d3dbf0327f5e432bf6f91cbecc618a6b8dd8e853d667f1b259663933"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.ir.hash",
+        "bytes": 16,
+        "sha256": "e15d6c5a41fede4bb7a55492614507a8419ca0f6587b5c63e02591b2593833ca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.olean",
+        "bytes": 695168,
+        "sha256": "b44ad8398b78fcdba4e71114edcb37a9a3c64501cbbe132e5ffd90b9cbe692cb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.olean.hash",
+        "bytes": 16,
+        "sha256": "8ab0b3c71e4002215010ad926c70690f3a9819b3d56c2bafea270ffc52fb256f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.olean.private",
+        "bytes": 2767192,
+        "sha256": "6d9486823513beb271859196d6b1d0daa4990d002f06ca2eac68d215e83c46e7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.olean.private.hash",
+        "bytes": 16,
+        "sha256": "f9c8bea5f4ded45d30a7de9d624debb3506f26335129b86f0125d0acc219fea4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.olean.server",
+        "bytes": 30664,
+        "sha256": "9cc96b17d56a85363b654767005e248f3a61f7c9be27e8725e632cfea572e542"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.olean.server.hash",
+        "bytes": 16,
+        "sha256": "181ea95f19519eff4f029795c98efc077de0e811f0844f3e8d09ec378201df8a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Gluing.trace",
+        "bytes": 247,
+        "sha256": "21918c94909f5e47e07dda153a0ef5f3585324c356722e2cc58b19c6b2de729f"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativeTripleFac": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeTripleFac.olean",
+        "bytes": 139936,
+        "sha256": "501427736a5096db47c791919a3bd3d0ac11e675a7880eea16d06142ca1f4674"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativeTripleCocycle": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeTripleCocycle.olean",
+        "bytes": 77208,
+        "sha256": "db2e9383a472eb005ce9b1e383afa269d796f0af4b8aff7bf91c2a9697ab2fb0"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapOpen": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeOverlapOpen.olean",
+        "bytes": 100104,
+        "sha256": "8f1e1d5dc69c887a780df0a47e0679bc8015f18d19ad0bd7db6cf0500e76753a"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapDiagonal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeOverlapDiagonal.olean",
+        "bytes": 96624,
+        "sha256": "0734bdc34e3e36cbdf5761bfac23623ac8b87073437f0621a7717975728458c1"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativePairDiagonal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativePairDiagonal.olean",
+        "bytes": 98968,
+        "sha256": "5c078cfcf4a9998c2776a967eb76adcd95dece6cbd2d42803bb38ec2c6951eb5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T21:10:17.394106+00:00",
+  "log_sha256": "2d04455961ed5bbf48e7880c27656c4f7d40a9bcef5182a1d3e1b1da89624619",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeGlueData.olean",
+      "bytes": 166232,
+      "sha256": "4e88b771256fe63a7ce44a430f29db439ec3c00cbb66e6b381bc9294f75407c7"
+    }
+  ]
+}

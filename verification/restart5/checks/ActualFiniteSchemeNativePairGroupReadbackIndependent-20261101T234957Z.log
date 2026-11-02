@@ -1,0 +1,56 @@
+import took 4.58s
+VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairGroupReadback {R : Type} [CommRing R]
+  {i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R} {P : Type} [Fintype P]
+  {s : P → ↑(VasiuICM.StandardModularUniversalProjectiveCurve.actualStageRing R i)} {U : AlgebraicGeometry.Scheme}
+  {A : VasiuICM.AbelianSchemeCore U}
+  {uP :
+    (a : P) →
+      AlgebraicGeometry.Spec
+          { carrier := VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullRing R i (s a),
+            commRing := OreLocalization.instCommRing } ⟶
+        U}
+  {uPair :
+    (a b : P) →
+      AlgebraicGeometry.Spec
+          { carrier := VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullRing R i (s a * s b),
+            commRing := OreLocalization.instCommRing } ⟶
+        U}
+  {hleft :
+    ∀ (a b : P),
+      CategoryTheory.CategoryStruct.comp
+          (AlgebraicGeometry.Spec.map
+            (CommRingCat.ofHom
+              (VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullProductLeft R i (s a) (s b))))
+          (uP a) =
+        uPair a b}
+  {hright :
+    ∀ (a b : P),
+      CategoryTheory.CategoryStruct.comp
+          (AlgebraicGeometry.Spec.map
+            (CommRingCat.ofHom
+              (VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullProductRight R i (s a) (s b))))
+          (uP b) =
+        uPair a b}
+  {M : (a : P) → VasiuICM.ActualStageAtlas.ActualLocalizedAbelianModel R i (s a) (A.baseChange (uP a))}
+  (W : VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses R i P s A uP uPair hleft hright M) (D : W.CommonStage)
+  (a b : P) :
+  VasiuICM.TwoPatchGroupReflection.Readback
+    (((M a).model.baseChange (W.schemePatchBaseMap D a)).baseChange (W.schemePairLeftBase D a b))
+    (((M b).model.baseChange (W.schemePatchBaseMap D b)).baseChange (W.schemePairLeftBase D b a))
+    (VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageSwapSpecIso R i (s b) (s a) D.stage).hom
+    (W.schemeNativePairIso D a b).hom
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairBaseGroupReadback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.08s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairGroupReadback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.22s
+cumulative profiling times:
+	elaboration 15.3s
+	import 4.58s
+	initialization 59.7ms
+	interpretation 379ms
+	linting 2.54ms
+	parsing 0.244ms

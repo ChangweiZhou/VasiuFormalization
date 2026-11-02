@@ -1,0 +1,27 @@
+import took 4.51s
+.olean serialization took 977ms
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlledPatch_isPullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.98s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlledPatch_full_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 13.2s
+cumulative profiling times:
+	.olean serialization 977ms
+	attribute application 0.0288ms
+	blocked (unaccounted) 168ms
+	elaboration 22.4s
+	fix level params 0.0873ms
+	import 4.51s
+	initialization 86.5ms
+	instantiate metavars 0.0416ms
+	interpretation 462ms
+	let-to-have transformation 0.769ms
+	linting 9.08ms
+	parsing 2.14ms
+	process pre-definitions 1.04ms
+	share common exprs 2.44ms
+	type checking 28.9ms
+	typeclass inference 191ms

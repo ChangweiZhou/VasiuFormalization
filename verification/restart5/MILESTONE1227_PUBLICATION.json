@@ -1,0 +1,180 @@
+{
+  "created_at_utc": "2026-11-01T18:31:30.566458+00:00",
+  "status": "checked-local; five named helpers, actual model and single-patch endpoints probe-only",
+  "parent_milestone": 1226,
+  "parent_commit": "034f1003dc834ed5840ec72ed5dc7df32c6a8de3",
+  "modules": [
+    "RequestProject.Reuse.LocalizedCommonPatchOriginalReadback",
+    "RequestProject.Reuse.GenericPullbackGroundComposition",
+    "RequestProject.Vasiu.ActualFiniteSinglePatchFullSquare",
+    "RequestProject.Vasiu.ActualFiniteSinglePatchFullIso",
+    "RequestProject.Vasiu.ActualFiniteSinglePatchFullReadbacks"
+  ],
+  "probe_only": [],
+  "probe_only_endpoints": [
+    "OriginalControlledModel actual relative model verification bundle",
+    "OriginalControlledModel single-patch comparison verification bundle"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/GenericPullbackGroundComposition.lean",
+      "original_sha256": "ffd82ef0c24d035b0689514736777e7e0e31c15bbf90b2f4ac5b234dd2e15db1"
+    },
+    {
+      "path": "RequestProject/Reuse/LocalizedCommonPatchOriginalReadback.lean",
+      "original_sha256": "9a2cc23bfe6f574f37dea7136a44db50f8e4634267e949307ec850495626cc08"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteSinglePatchFullIso.lean",
+      "original_sha256": "b3ce98478a165d7e620f6c567e189c9240452dc0fe25cd32087c21a7d196565c"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteSinglePatchFullReadbacks.lean",
+      "original_sha256": "c8d3422a6c1b5d70534f372c008c0f85afe4520531b6638c61c0e734d34dd3a2"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteSinglePatchFullSquare.lean",
+      "original_sha256": "b9ecf04606d5b33dcd62227a89b58d4d4cfed55278d93c5b193d92b0938aef63"
+    },
+    {
+      "path": "verification/restart5/ACTUAL_ORIGINAL_MODEL_PLAN.json",
+      "original_sha256": "3b02ccb109cc4706f425dd29ba3cfac37770b6012af8efed6655f38317c25eed"
+    },
+    {
+      "path": "verification/restart5/ACTUAL_SINGLE_PATCH_PLAN.json",
+      "original_sha256": "4baa60a0990eecc95b991d919bd15ed57d25e4b6a7f3c2cb6a336a64355ad5b5"
+    },
+    {
+      "path": "verification/restart5/GROUND_REPAIR_PROVENANCE.json",
+      "original_sha256": "2eb4c253692a549635918c78d082feab7606a2a9891a5cf45df2872bf4e35101"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1227.md",
+      "original_sha256": "ff3e9609b34780fb48379e1272f3ccc9adb04231ee8976a0f01971c7ffdc7953"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSinglePatchFullIsoAxiomConsumer-20261101T182542Z.json",
+      "original_sha256": "a2d17874a334e3f3c8132472ecd24f4766e68908284f0811277e59c05193005f"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSinglePatchFullIsoAxiomConsumer-20261101T182542Z.log",
+      "original_sha256": "98d5ddc0e1c924c52fd36855bb1d6dc6d3661cde2b620bf7d019bf13f697dbcd"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSinglePatchFullReadbacksAxiomConsumer-20261101T182918Z.json",
+      "original_sha256": "28fca9a267ebb1785ee18d490e786509cfac57ce8d31264abebecdb4fbdb7c13"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSinglePatchFullReadbacksAxiomConsumer-20261101T182918Z.log",
+      "original_sha256": "5e0cce9ae235fbb00cb1d15ad070dc03eff870b57e31882a99e34e42da018d99"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSinglePatchFullSquareAxiomConsumer-20261101T182509Z.json",
+      "original_sha256": "5b8392176f084acd566e16c4c0735cc0e44583cbecb0349c60732adef57bbdc1"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteSinglePatchFullSquareAxiomConsumer-20261101T182509Z.log",
+      "original_sha256": "937539c29ba5ea0d38aebc555f9cd2f325734abc2a91e281674542aae92b81e4"
+    },
+    {
+      "path": "verification/restart5/checks/ActualOriginalControlledModelFocusedV1-20261101T182254Z.json",
+      "original_sha256": "5f13a98a7b4209e843e22191635e4355107a64ad964c5379aa2beffeefe8d79c"
+    },
+    {
+      "path": "verification/restart5/checks/ActualOriginalControlledModelFocusedV1-20261101T182254Z.log",
+      "original_sha256": "8fad9918cb944ebabc9590a5f4126d9a773e6698ec571235dd049e4f2d7a3f53"
+    },
+    {
+      "path": "verification/restart5/checks/ActualOriginalSinglePatchFocused-20261101T183002Z.json",
+      "original_sha256": "765d537c8fdb7b33ce4c18032eb9040c7ba133c8e2eeb42c519f4d97b1200686"
+    },
+    {
+      "path": "verification/restart5/checks/ActualOriginalSinglePatchFocused-20261101T183002Z.log",
+      "original_sha256": "3bfb8c9a5f740130a970b7cfc622e01e6a3c0f64f556fc5854af1eb1c3f1b152"
+    },
+    {
+      "path": "verification/restart5/checks/GenericPullbackGroundCompositionAxiomConsumer-20261101T182738Z.json",
+      "original_sha256": "57ba21158cb8c61af003fbd082cd581a342b4911f0d29f4a66c98795024f6723"
+    },
+    {
+      "path": "verification/restart5/checks/GenericPullbackGroundCompositionAxiomConsumer-20261101T182738Z.log",
+      "original_sha256": "519ef59ff708da51552ae59b9d351187b363cfad48680b8f004d2b912081fcfa"
+    },
+    {
+      "path": "verification/restart5/checks/LocalizedCommonPatchOriginalReadbackAxiomConsumer-20261101T182448Z.json",
+      "original_sha256": "adb7c07054931dd3756159ef96acd8cf4d2c364c4cd8ce8ad01efe3fa7fe538a"
+    },
+    {
+      "path": "verification/restart5/checks/LocalizedCommonPatchOriginalReadbackAxiomConsumer-20261101T182448Z.log",
+      "original_sha256": "5a08c0a9b9b8e372869283b7873e3994ffae17b285a030ae11a96162ce6470ac"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GenericPullbackGroundComposition.json",
+      "original_sha256": "9547bf8c8cfa0b8fd778eaa3e8eb920b6ab076cc5a62f699e56895bb696d5436"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GenericPullbackGroundComposition.log",
+      "original_sha256": "4ee96253baa4004b15580c6446e7af5f4f1f32db05469f2148eb445c17a1eca8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalizedCommonPatchOriginalReadback.json",
+      "original_sha256": "096267e228ff7b44f659c8c7649e2cb16292c77c6bcfc72d00ade219edce0fb6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalizedCommonPatchOriginalReadback.log",
+      "original_sha256": "313d212633ef7299cfd7ebff4cc44c0762448410716e3bed595f1c4ed674addd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSinglePatchFullIso.json",
+      "original_sha256": "72d3962ed80fb9de88f890343d18ae2baac56bf97ab5e78d4b6165754f56932d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSinglePatchFullIso.log",
+      "original_sha256": "3f74c00d34d76539e4aae3b4cb8496612d856f33b62d0b93b3eb9430827bbb91"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSinglePatchFullReadbacks.json",
+      "original_sha256": "cbdec14990f2acf0be4f38243b6a645125bd89a8b27e7ae681a56c43d5bf79e8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSinglePatchFullReadbacks.log",
+      "original_sha256": "6729f2d4206511264dad36cffe628d8512e3e1a8abb65527c57564416d070e19"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSinglePatchFullSquare.json",
+      "original_sha256": "7908ff071e14514abd72a87840f5f8dd7655ceea757dbcb8c0d0c2d640533c4f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteSinglePatchFullSquare.log",
+      "original_sha256": "0ae721596f3d8e8d683e688c5402d762467f01ac37bc4cc60d21f30329e93d8a"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteSinglePatchFullIsoAxioms.lean",
+      "original_sha256": "180fbaf4629168207cad6af4fe348af9a1b9219e98008d84d6847d648b17c464"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteSinglePatchFullReadbacksAxioms.lean",
+      "original_sha256": "975a0669b7f4b9ee554ffc94c3870fbbebb5d8e6a067fd2967253242f396d6b6"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteSinglePatchFullSquareAxioms.lean",
+      "original_sha256": "b52f0cfa2bb7d9cdd55c5050f56dbaa4a34e4957bed19009dc4a8d2b379e5e93"
+    },
+    {
+      "path": "verification/restart5/probes/ActualOriginalControlledModelFocusedV1.lean",
+      "original_sha256": "7abb63b3f8e76faec88d60954620fcc77f6b8273112f4093f50721bed09babde"
+    },
+    {
+      "path": "verification/restart5/probes/ActualOriginalSinglePatchFocusedDraft.lean",
+      "original_sha256": "2d8a141244d32a51573d80d9b44dcdcfabeb9a2c3d278763cef63f475cf3c017"
+    },
+    {
+      "path": "verification/restart5/probes/GenericPullbackGroundCompositionAxioms.lean",
+      "original_sha256": "48cff28f9521dca5897318aa60e762037da03412f629a5899cd631618faf3a56"
+    },
+    {
+      "path": "verification/restart5/probes/LocalizedCommonPatchOriginalReadbackAxioms.lean",
+      "original_sha256": "b617dc66c4821311e35e66fc036b2f50aedd52d7045d341852237c29cac2ef81"
+    }
+  ]
+}

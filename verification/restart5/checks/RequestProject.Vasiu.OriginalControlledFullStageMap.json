@@ -1,0 +1,56 @@
+{
+  "module": "RequestProject.Vasiu.OriginalControlledFullStageMap",
+  "start_utc": "2026-11-01T18:40:04.679142+00:00",
+  "source_sha256": "48628041a62c68f46d97f81251640bc8499a0182459c5418a05effde325c3777",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledFullStageMap.olean",
+    "RequestProject/Vasiu/OriginalControlledFullStageMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalControlledFullOpen": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledFullOpen.olean",
+        "bytes": 60152,
+        "sha256": "8444ec32d8f310938c2d44522385961396640b326f2331f31d5749feadc33eb5"
+      }
+    ],
+    "RequestProject.Vasiu.ActualControlledStageOpen": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledStageOpen.olean",
+        "bytes": 99424,
+        "sha256": "8bb23d4faf5d268d42025529764782a30dc9f5514c7ff2d7c621e7e34328148c"
+      }
+    ],
+    "RequestProject.Reuse.ControlledOpenRestriction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ControlledOpenRestriction.olean",
+        "bytes": 88872,
+        "sha256": "46831a8dc14d050c35409b84204f43370b1258c200e35e53a82b87b564592d75"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:40:23.993845+00:00",
+  "log_sha256": "b3fa87ec44085c15552b93c4cc0e71a3b712827c838d24f4d9883bd9396a7250",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledFullStageMap.olean",
+      "bytes": 89832,
+      "sha256": "b4c182dccee0d8ebb950cc00530d44cfe2a1840277ee7ba2cfa343b4c5e782fb"
+    }
+  ]
+}

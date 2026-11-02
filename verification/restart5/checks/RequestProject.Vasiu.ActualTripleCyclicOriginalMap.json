@@ -1,0 +1,49 @@
+{
+  "module": "RequestProject.Vasiu.ActualTripleCyclicOriginalMap",
+  "start_utc": "2026-11-01T16:37:45.918875+00:00",
+  "source_sha256": "65b50f88896c6eca1f745c5ffd41d25f920ce16944e8761be1efcffa641ff46c",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualTripleCyclicOriginalMap.olean",
+    "RequestProject/Vasiu/ActualTripleCyclicOriginalMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualTripleCyclicSource": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualTripleCyclicSource.olean",
+        "bytes": 87504,
+        "sha256": "4e10218c6db980a40352c76011e3dcf9c7ecf7d0622dbff9618de5c1d6617bf8"
+      }
+    ],
+    "RequestProject.Reuse.LiteralSchemeOverlapReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralSchemeOverlapReadback.olean",
+        "bytes": 109888,
+        "sha256": "a5ac48faeeac0e6a55d121e0fe9ff278831cfe93a5603197e043b9d16696b45f"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T16:37:52.466069+00:00",
+  "log_sha256": "c26fda44b615db2821f59790103bf5dd45334bc4081f1d7dfa99d776f8076c2a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualTripleCyclicOriginalMap.olean",
+      "bytes": 84904,
+      "sha256": "edf7b888363eb2bfc187f3f65647c2da6b6b6ef8039fa29e67f335fae342dcd0"
+    }
+  ]
+}

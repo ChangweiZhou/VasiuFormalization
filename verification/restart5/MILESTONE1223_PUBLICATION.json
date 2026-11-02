@@ -1,0 +1,158 @@
+{
+  "created_at_utc": "2026-11-01T17:47:35.592718+00:00",
+  "status": "checked-local; four named helpers, three probe-only field endpoints",
+  "parent_milestone": 1222,
+  "parent_commit": "034f1003dc834ed5840ec72ed5dc7df32c6a8de3",
+  "modules": [
+    "RequestProject.Vasiu.ActualLocalizedDiagonalSwap",
+    "RequestProject.Vasiu.ActualLocalizedNativeOverlapGeometry",
+    "RequestProject.Reuse.LiteralDiagonalBaseRestriction",
+    "RequestProject.Reuse.LiteralDiagonalComparisonIdentity",
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapOpen",
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapDiagonal",
+    "RequestProject.Vasiu.ActualFiniteNativePairDiagonal"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapOpen",
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapDiagonal",
+    "RequestProject.Vasiu.ActualFiniteNativePairDiagonal"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/LiteralDiagonalBaseRestriction.lean",
+      "original_sha256": "d4ac70c87c01cdf48457812bdccd5d85b3aae1cd987ad98c59891a488d384582"
+    },
+    {
+      "path": "RequestProject/Reuse/LiteralDiagonalComparisonIdentity.lean",
+      "original_sha256": "a2d8df262994ff55d1ec1ed9518ece7b43510b20be117656e4229f435e732f9b"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteNativeOverlapDiagonal.lean",
+      "original_sha256": "d5daccc9174776ac4fdb66586d4d2ccf8bec44b1d30528e22879f2a18b6fd523"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteNativeOverlapOpen.lean",
+      "original_sha256": "67c82577063bdccce2b8443a40ff89e9bb1a25d60327dda6e43bd5d0e4ed88bb"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteNativePairDiagonal.lean",
+      "original_sha256": "028156156499a044e1d435382ab18ff9a81a7dfbf7d91e0fa5be59b8aaac13f0"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedDiagonalSwap.lean",
+      "original_sha256": "096702dcb46b825e522fc8e98846484e87a0a68d245580354bdb6aeb123a0995"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedNativeOverlapGeometry.lean",
+      "original_sha256": "03ca3ef1f016c682b88b5070238a81d9b770ca3ad46af165bdabcdbd5310cd0f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1223.md",
+      "original_sha256": "32741189c2f15f3fa54c727f5c3c42cd3c42af16bb3bedc8e65a08d1cbbdc965"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeOverlapDiagonal-20261101T174458Z.json",
+      "original_sha256": "9234fd053447eb98f97ff4c0c0eb8e66476b2359cc78a70a667410973623185f"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeOverlapDiagonal-20261101T174458Z.log",
+      "original_sha256": "e112304b9cba9bada0d7a3a77d9db6c664558948cb957f8fe33140cc6654c1a7"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeOverlapOpen-20261101T174439Z.json",
+      "original_sha256": "e226c41819780158aad16a103137a92a478932ff987feadc20b343a9a93ae26b"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeOverlapOpen-20261101T174439Z.log",
+      "original_sha256": "4037ac763de3c56aa056d74ee83016c19a850f9421ccf547db7bd818e9e17e66"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativePairDiagonalV2-20261101T174640Z.json",
+      "original_sha256": "5de3d625d8c2e3e8fa4580d7f2440498d5d71fafa2dd5b73fe91ac8f1dfe56a6"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativePairDiagonalV2-20261101T174640Z.log",
+      "original_sha256": "41813e54ac61e3d7bfa120206eb03b98c4a619d247fefa5d7738755471c6c781"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedDiagonalSwapAxiomConsumer-20261101T174228Z.json",
+      "original_sha256": "405abd61e42e44287a7c3691e69f4093b28ecb33a0e0cd9f86afe3dd10139f42"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedDiagonalSwapAxiomConsumer-20261101T174228Z.log",
+      "original_sha256": "0fa6a1bc83dcdd0f130c41a20c49b1aab1e5386a6178297016e8c0f6bdd4804d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedNativeOverlapGeometryIndependent-20261101T174416Z.json",
+      "original_sha256": "8a1b185e487602fa9accb1b21a20af61724a679ca943fe2bc86f230582d5229b"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedNativeOverlapGeometryIndependent-20261101T174416Z.log",
+      "original_sha256": "6dbcd3f11dea40b2298a4c010452ae40d0b6c221120dc8e154061fe61cb4c840"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralDiagonalBaseRestrictionIndependent-20261101T174435Z.json",
+      "original_sha256": "761b77503a887ff5e994036400c65fd6e2b30acc89d34c305ddf931c9c9735a8"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralDiagonalBaseRestrictionIndependent-20261101T174435Z.log",
+      "original_sha256": "a41c6e213d9863447d1047b2c0aed791e5149c5b990fabde58444c6d41053cf8"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralDiagonalComparisonIdentityAxiomConsumer-20261101T174636Z.json",
+      "original_sha256": "89a1bb33e777998bbe00bca9f5233ad7bbdcaa9027b2b2e3079620f3ebb2a54f"
+    },
+    {
+      "path": "verification/restart5/checks/LiteralDiagonalComparisonIdentityAxiomConsumer-20261101T174636Z.log",
+      "original_sha256": "13d386487655d7c2a874b356b5dd6479febc437291d40e22a2b70a4184266611"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralDiagonalBaseRestriction.json",
+      "original_sha256": "5262309b6e5be3c44b6b864557e26b2b1e41fb56bf21e65e80c34b4c493863cd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralDiagonalBaseRestriction.log",
+      "original_sha256": "aebf39e891063bedd4a8074790b406d4baeaff0bfb215b2a9d7297271940f73c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralDiagonalComparisonIdentity.json",
+      "original_sha256": "4420a586aefe697857c636887137a5d521df34407ed47e7d310677a52d4104b2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LiteralDiagonalComparisonIdentity.log",
+      "original_sha256": "d4b37bb04923762f4904070bc97c21eb16d1ed58740b5ad46d243ec466191b0f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedDiagonalSwap.json",
+      "original_sha256": "93a18ad9bbe21ce431be578784d815c1d7fa980ff2301a89f5e479b0f9ac7964"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedDiagonalSwap.log",
+      "original_sha256": "1e299dfba9aa13201a6a5415bb5d9f943e8e809f83e6a44d11c50877790d8625"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedNativeOverlapGeometry.json",
+      "original_sha256": "fbcaaba62dcb7aa87756baaa2447212142b7ab497b41acc4695a281f223fee55"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedNativeOverlapGeometry.log",
+      "original_sha256": "7b1e3a381f136436f189c744f1a3ad3b89182747ce95058719221d23ec4c8d31"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedDiagonalSwapAxioms.lean",
+      "original_sha256": "4942c037e6d66757b1c2c7fe3f84adeded6b3fad83a97b94cd19c473e7ba46fa"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedNativeOverlapGeometryAxioms.lean",
+      "original_sha256": "d0bc41f3fb7bfe303fbbbca21065156f8c1c8faefa3354f9ce9b4242dfd8c008"
+    },
+    {
+      "path": "verification/restart5/probes/LiteralDiagonalBaseRestrictionAxioms.lean",
+      "original_sha256": "c1b6691ea618e4be8c219650ea7def2192d2c0f2948148c0da12bf790ad864e7"
+    },
+    {
+      "path": "verification/restart5/probes/LiteralDiagonalComparisonIdentityAxioms.lean",
+      "original_sha256": "1eb4f85b8cfc8bbd9dc741279b3d449467b3320676e0ab792cabe306b7b72f0a"
+    }
+  ]
+}

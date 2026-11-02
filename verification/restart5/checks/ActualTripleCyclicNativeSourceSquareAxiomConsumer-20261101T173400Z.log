@@ -1,0 +1,14 @@
+import took 3.64s
+'VasiuICM.ActualTripleSource.nativePairSwap_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.81s
+'VasiuICM.ActualTripleSource.cycleOriginalMap_nativePair_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.69s
+cumulative profiling times:
+	elaboration 16.5s
+	import 3.64s
+	initialization 67.7ms
+	interpretation 396ms
+	linting 3.43ms
+	parsing 0.15ms

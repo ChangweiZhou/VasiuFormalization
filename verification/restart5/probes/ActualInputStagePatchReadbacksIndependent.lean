@@ -1,0 +1,6 @@
+import RequestProject.Vasiu.ActualInputStagePatchReadbacks
+#check VasiuICM.TypedActualInputGlue.inputStagePatchIso
+#print axioms VasiuICM.TypedActualInputGlue.inputStagePatchIso_hom_fst
+#print axioms VasiuICM.TypedActualInputGlue.inputStagePatchIso_hom_snd
+#print axioms VasiuICM.TypedActualInputGlue.inputStagePatchIso_inv_inclusion
+#print axioms VasiuICM.TypedActualInputGlue.inputStagePatchIso_inv_structure

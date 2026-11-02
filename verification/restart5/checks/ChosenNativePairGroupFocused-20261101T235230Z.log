@@ -1,0 +1,19 @@
+import took 5.33s
+elaboration took 1.33s
+'VasiuICM.TypedActualInputGlue.chosenNativePairGroupReadback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.47s
+cumulative profiling times:
+	attribute application 0.0167ms
+	elaboration 10.8s
+	fix level params 0.0902ms
+	import 5.33s
+	initialization 91.7ms
+	instantiate metavars 0.0627ms
+	interpretation 417ms
+	let-to-have transformation 0.33ms
+	linting 4.88ms
+	parsing 3.09ms
+	process pre-definitions 0.917ms
+	share common exprs 0.978ms
+	type checking 28.6ms
+	typeclass inference 21.5ms

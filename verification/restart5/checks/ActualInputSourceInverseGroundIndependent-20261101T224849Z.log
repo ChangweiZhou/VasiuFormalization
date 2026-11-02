@@ -1,0 +1,33 @@
+import took 4.98s
+VasiuICM.TypedActualInputGlue.inputOriginalComponentIso_inv_base (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputOriginalComponentIso R i O A a).inv
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst
+          (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i
+                O).controlledFullPatchMap
+            a))
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom) =
+    CategoryTheory.CategoryStruct.comp
+      (A.baseChange
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i
+                O).originalPatchMap
+            a)).hom
+      ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i
+            O).controlledFullPatchMap
+        a)
+'VasiuICM.TypedActualInputGlue.inputOriginalComponentIso_inv_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.3s
+cumulative profiling times:
+	elaboration 6.3s
+	import 4.98s
+	initialization 62ms
+	interpretation 586ms
+	linting 1.08ms
+	parsing 0.447ms

@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputPsiLeftRestriction
+#check VasiuICM.TypedActualInputGlue.inputPsi_left_restriction
+#print axioms VasiuICM.TypedActualInputGlue.inputPsi_left_restriction

@@ -1,0 +1,46 @@
+import took 3.44s
+VasiuICM.TypedActualInputGlue.inputPatchGroup (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.CommGroupSchemeOver
+    (AlgebraicGeometry.Spec
+      {
+        carrier :=
+          VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageRing R i
+            ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).element a)
+            (VasiuICM.TypedActualInputGlue.inputStage R i O A I),
+        commRing := OreLocalization.instCommRing })
+'VasiuICM.TypedActualInputGlue.inputPatchGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.2s
+VasiuICM.TypedActualInputGlue.inputLocalUnit (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  AlgebraicGeometry.Spec
+      {
+        carrier :=
+          VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageRing R i
+            ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).element a)
+            (VasiuICM.TypedActualInputGlue.inputStage R i O A I),
+        commRing := OreLocalization.instCommRing } ⟶
+    VasiuICM.TypedActualInputGlue.inputCarrier R i O A I
+'VasiuICM.TypedActualInputGlue.inputLocalUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 10.3s
+VasiuICM.TypedActualInputGlue.inputLocalGroupInverse (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  I.witnesses.schemeNativePatch I.commonStage a ⟶ VasiuICM.TypedActualInputGlue.inputCarrier R i O A I
+'VasiuICM.TypedActualInputGlue.inputLocalGroupInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.3s
+cumulative profiling times:
+	elaboration 27.8s
+	import 3.44s
+	initialization 63.9ms
+	interpretation 348ms
+	linting 3.11ms
+	parsing 0.37ms

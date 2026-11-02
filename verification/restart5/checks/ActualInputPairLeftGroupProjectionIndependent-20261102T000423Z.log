@@ -1,0 +1,20 @@
+import took 4.82s
+VasiuICM.TypedActualInputGlue.inputPairLeftGroupProjection (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TwoPatchGroupReflection.Readback
+    ((VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).baseChange
+      (I.witnesses.schemePairLeftBase I.commonStage a b))
+    (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a) (I.witnesses.schemePairLeftBase I.commonStage a b)
+    (VasiuICM.TypedActualInputGlue.inputPairLeft R i O A I a b)
+'VasiuICM.TypedActualInputGlue.inputPairLeftGroupProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.74s
+cumulative profiling times:
+	elaboration 7.74s
+	import 4.82s
+	initialization 72.9ms
+	interpretation 405ms
+	linting 0.926ms
+	parsing 0.118ms

@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.OriginalSaturatedFullPatchRange
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.fullPatchMap
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.fullPatch_range_subset

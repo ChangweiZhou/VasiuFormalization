@@ -1,0 +1,12 @@
+import took 4.31s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchGround_compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.09s
+cumulative profiling times:
+	elaboration 8.09s
+	import 4.31s
+	initialization 63.5ms
+	interpretation 351ms
+	linting 0.41ms
+	parsing 0.0779ms

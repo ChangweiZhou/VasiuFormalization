@@ -1,0 +1,20 @@
+import took 3.9s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.scalarPatch_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.75s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.scalarPatch_range_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.29s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlled_mem_iff_patch_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.29s
+cumulative profiling times:
+	elaboration 19.3s
+	import 3.9s
+	initialization 61.4ms
+	interpretation 319ms
+	linting 0.899ms
+	parsing 0.247ms

@@ -1,0 +1,48 @@
+{
+  "module": "RequestProject.Vasiu.ActualControlledNativePatchLift",
+  "start_utc": "2026-11-01T18:07:04.150346+00:00",
+  "source_sha256": "13c8f33a1c14441aa001751a15bd80067f49fa123b5c4ae38f7e4b6505813bd4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualControlledNativePatchLift.olean",
+    "RequestProject/Vasiu/ActualControlledNativePatchLift.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteNativePatchOpenLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativePatchOpenLift.olean",
+        "bytes": 177064,
+        "sha256": "bd8dcc00a99470a98efc14fb59883f4d8978d38fb0b5c9e4f9eaa371796d474a"
+      }
+    ],
+    "RequestProject.Vasiu.ActualControlledScalarPatchRange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledScalarPatchRange.olean",
+        "bytes": 114624,
+        "sha256": "ed07c90942cdeb3b7996453292dfb8de1b1f3ff4d504ad947bd244f7557d6fc4"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:08:51.639903+00:00",
+  "log_sha256": "62840f22766e207da446162acfd6a3e8666e06825490bce11cfba18e3899aa46",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledNativePatchLift.olean",
+      "bytes": 179768,
+      "sha256": "9e987497125dad981e52ca31d7e92d66f2c563079ef3d23fcf65054366f68b98"
+    }
+  ]
+}

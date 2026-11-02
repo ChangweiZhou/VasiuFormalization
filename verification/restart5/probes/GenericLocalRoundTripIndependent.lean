@@ -1,0 +1,5 @@
+import RequestProject.Reuse.GenericLocalRoundTrip
+#check VasiuICM.localRoundTrip_word
+#check VasiuICM.localRoundTrip_reverse_word
+#print axioms VasiuICM.localRoundTrip_word
+#print axioms VasiuICM.localRoundTrip_reverse_word

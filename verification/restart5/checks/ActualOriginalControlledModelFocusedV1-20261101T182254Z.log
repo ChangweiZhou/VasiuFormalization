@@ -1,0 +1,79 @@
+import took 8.55s
+elaboration took 138ms
+elaboration took 2.02s
+elaboration took 100ms
+type checking took 101ms
+elaboration took 103ms
+elaboration took 102ms
+elaboration took 112ms
+/tmp/vasiu-actual-controlled-model/actual-output/ActualOriginalControlledModelFocusedV1.lean:175:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeOverlapInclusion_open`:
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elaboration took 743ms
+elaboration took 142ms
+elaboration took 148ms
+/tmp/vasiu-actual-controlled-model/actual-output/ActualOriginalControlledModelFocusedV1.lean:215:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeOverlapInclusion_self_isIso`:
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elaboration took 784ms
+elaboration took 113ms
+elaboration took 1.25s
+elaboration took 436ms
+elaboration took 106ms
+elaboration took 380ms
+elaboration took 118ms
+elaboration took 292ms
+elaboration took 112ms
+elaboration took 120ms
+elaboration took 117ms
+elaboration took 129ms
+elaboration took 113ms
+elaboration took 129ms
+'VasiuICM.ActualStageAtlas.OriginalControlledModel.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.48s
+'VasiuICM.ActualStageAtlas.OriginalControlledModel.scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.26s
+'VasiuICM.ActualStageAtlas.OriginalControlledModel.structureMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.18s
+'VasiuICM.ActualStageAtlas.OriginalControlledModel.patchInclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.43s
+'VasiuICM.ActualStageAtlas.OriginalControlledModel.structureMap_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.84s
+'VasiuICM.ActualStageAtlas.OriginalControlledModel.structureMap_patch_ground' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10s
+cumulative profiling times:
+	attribute application 0.822ms
+	blocked (unaccounted) 8.05s
+	compilation (IR) 20.6ms
+	compilation (LCNF base) 136ms
+	compilation (LCNF mono) 17.8ms
+	congr simp thm 0.778ms
+	elaboration 65.8s
+	fix level params 3.5ms
+	import 8.55s
+	initialization 134ms
+	instantiate metavars 2.74ms
+	interpretation 1.04s
+	let-to-have transformation 6.95ms
+	linting 83ms
+	parsing 40.1ms
+	process pre-definitions 65.6ms
+	share common exprs 18.5ms
+	simp 2.55ms
+	tactic execution 297ms
+	type checking 1.24s
+	typeclass inference 4.87s

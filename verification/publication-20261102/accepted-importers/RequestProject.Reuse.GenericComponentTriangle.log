@@ -1,0 +1,24 @@
+import took 1.56s
+type checking took 135ms
+'VasiuICM.component_triangle_of_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 203ms
+cumulative profiling times:
+	.olean serialization 96.8ms
+	attribute application 0.0191ms
+	blocked (unaccounted) 318ms
+	congr simp thm 1.8ms
+	elaboration 254ms
+	fix level params 0.311ms
+	import 1.56s
+	initialization 68.3ms
+	instantiate metavars 0.356ms
+	interpretation 428ms
+	let-to-have transformation 0.0725ms
+	linting 13.3ms
+	parsing 2.79ms
+	process pre-definitions 2.71ms
+	share common exprs 1.08ms
+	simp 33.4ms
+	tactic execution 35.8ms
+	type checking 135ms
+	typeclass inference 81.4ms

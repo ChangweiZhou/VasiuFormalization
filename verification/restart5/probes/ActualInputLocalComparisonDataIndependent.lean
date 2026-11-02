@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.ActualInputLocalComparisonData
+#check VasiuICM.TypedActualInputGlue.inputLocalComparison
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalComparison
+#check VasiuICM.TypedActualInputGlue.inputLocalForward
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalForward
+#check VasiuICM.TypedActualInputGlue.inputLocalInverse
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalInverse

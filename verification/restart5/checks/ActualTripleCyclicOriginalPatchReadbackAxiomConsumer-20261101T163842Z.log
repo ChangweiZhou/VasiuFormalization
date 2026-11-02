@@ -1,0 +1,11 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 116ms
+import took 5.26s
+'VasiuICM.ActualTripleSource.cycleOriginalMap_patchFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.82s
+cumulative profiling times:
+	elaboration 8.82s
+	import 5.26s
+	initialization 131ms
+	interpretation 481ms
+	linting 1.04ms
+	parsing 0.0758ms

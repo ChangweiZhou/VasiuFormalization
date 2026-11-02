@@ -1,0 +1,190 @@
+{
+  "created_at_utc": "2026-11-01T16:31:34.439513+00:00",
+  "status": "checked-local; private backup; publisher owns remote updates",
+  "parent_milestone": 1218,
+  "parent_commit": "a03770d20da5e4d58fdb3b39f8cfc9bda91e143d",
+  "modules": [
+    "RequestProject.Vasiu.ActualLocalizedCycleEquiv",
+    "RequestProject.Vasiu.ActualLocalizedCycleRingLegs",
+    "RequestProject.Vasiu.ActualLocalizedCycleSpec",
+    "RequestProject.Vasiu.ActualLocalizedCycleSpecPairLegs",
+    "RequestProject.Vasiu.ActualLocalizedCycleSpecPatchLegs",
+    "RequestProject.Vasiu.ActualLocalizedCycleSpecNaturality",
+    "RequestProject.Vasiu.ActualLocalizedCycleSpecThree"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleEquiv.lean",
+      "original_sha256": "d8e202115b934e5568f94797cd28ba96d251d613cb1f823c097e1a87e5d96a70"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleRingLegs.lean",
+      "original_sha256": "b3fc1ed9a5811e8886153e533f3222291ebeec49d9273d419fb1fae08643f269"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleSpec.lean",
+      "original_sha256": "4fc7a510c62545924e4eae68075ed6115ea7473942728d48ad2a19f1f284c7d7"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleSpecNaturality.lean",
+      "original_sha256": "c39dab3a340af782ae6e7acd12c123ff384cdd090b84d3435573db2f9b73f224"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleSpecPairLegs.lean",
+      "original_sha256": "64b30972b7b9205331ece16c580bc3538dfa7241e0a9eb239fac7a19ad2d749c"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleSpecPatchLegs.lean",
+      "original_sha256": "45942688e2dd4c22e3f507281ed4711ca74bbc143fc695e78ff6e9c401d0e40f"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualLocalizedCycleSpecThree.lean",
+      "original_sha256": "a0308f17910ee1fe47152716acf2eae559e554f0ecd52949260d4c77176f306e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1219.md",
+      "original_sha256": "b5389149b28d79fbc0a4c8348d5df69effd2904a2ed96469c57c859f4b97510f"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleEquivAxiomConsumer-20261101T162557Z.json",
+      "original_sha256": "9024c17544687fdee2c56aab35c60752299bce027ed85faed1f0f9ddbeebbd9b"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleEquivAxiomConsumer-20261101T162557Z.log",
+      "original_sha256": "b37979154fe57acbf102b3f7416c0c70e58c5e31a2102d57d642fc4dae192e0a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleRingLegsAxiomConsumer-20261101T162648Z.json",
+      "original_sha256": "1b596916dc3c66dcce1b6ebbdefe62506dca135c5b5a39cbc2cbde93b9f32c24"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleRingLegsAxiomConsumer-20261101T162648Z.log",
+      "original_sha256": "7f97406a94cc191b56de847c01ffa9180c8dc07b05ad28c17be58d1afe34bc15"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecAxiomConsumer-20261101T162736Z.json",
+      "original_sha256": "1e51c885f715bea7a87a8ad696893cab3fcc45ba283132b0a1afb3f054f11d71"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecAxiomConsumer-20261101T162736Z.log",
+      "original_sha256": "a3143fb653b6858a67666698361406af7fbb9dbaa0c57c3c76fafee322ed7606"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecNaturalityAxiomConsumer-20261101T163024Z.json",
+      "original_sha256": "b8fc96bab99630e9e126ed9a08d4494542106a97447222ddd786563d76bcc14d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecNaturalityAxiomConsumer-20261101T163024Z.log",
+      "original_sha256": "f3fd0634cbb8cedbd902925cd1c2d8ac1808a3ff46e3b71b6e6e2c204f713800"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecPairLegsAxiomConsumer-20261101T162809Z.json",
+      "original_sha256": "4c27fc22263635c7346ba37058a4a57157b52740eb5e290b1d263a2667596d95"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecPairLegsAxiomConsumer-20261101T162809Z.log",
+      "original_sha256": "7748fb2dbf711f31437083dbd40649d7f9fcd08ef0e917c72d5900f29b71b8da"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecPatchLegsAxiomConsumer-20261101T162932Z.json",
+      "original_sha256": "a11eacffb84f1c549103190f12a1d7c9908c0ee99bbadf7b1a0b2b9b2648586d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecPatchLegsAxiomConsumer-20261101T162932Z.log",
+      "original_sha256": "65d0e60994781f8266fd0ed97a20304049119a0fa08bc7119ce17774785ef9df"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecThreeAxiomConsumer-20261101T163049Z.json",
+      "original_sha256": "55df188e3217100fe13f320ba23fe62970cb7d4e7081de6d9c452638022bc5e3"
+    },
+    {
+      "path": "verification/restart5/checks/ActualLocalizedCycleSpecThreeAxiomConsumer-20261101T163049Z.log",
+      "original_sha256": "68206bc300e80dafcc0a4adf823d7db1e7ec930ab8d61c1f3e544c96396b4a0d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleEquiv.json",
+      "original_sha256": "ab4b55651052eb93d0868c87163ec169f0b77a8bbe87bcc837caf5958ab066dc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleEquiv.log",
+      "original_sha256": "02b177ebc99ed47a6bdc22bdcca39495c82dd653185e526b52fbf212716cc4f7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleRingLegs.json",
+      "original_sha256": "5961b16baedca3a1cb8d1875aff0e07b0aa9f4ad234dc608a91a4de74ba3aa9c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleRingLegs.log",
+      "original_sha256": "07ce06132ad3a299b6a229837fced999b46a078fcbf8b52baa3b16a599a0e1e3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpec.json",
+      "original_sha256": "898257137bda7d0131dcfabb75e7ac7ebc827b97d2a58c1ebbb15a0d747f3d6c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpec.log",
+      "original_sha256": "f549fdcadaaeb06fdc49101dfaf56e9fb99a83f9b834f55e0db36f23bb5121d7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecNaturality.json",
+      "original_sha256": "b378365ae05023fcccd44ada47a2ad69ed2d4f877a24874882af695aaae49187"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecNaturality.log",
+      "original_sha256": "f3700ecd97029c69634bd4073bc7f257bb0023d179e81334738cf9224589ba07"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecPairLegs.json",
+      "original_sha256": "8ad364676f85b28a236eb8c9015351ad6df441ff8458efc4e03d32918d714575"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecPairLegs.log",
+      "original_sha256": "2e7e385a50e5abd4efb2e8b544abc5a30c32e62c3cf3a0a532aff33bdf861a66"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecPatchLegs.json",
+      "original_sha256": "92c82a713d3ec55ef89418c11a9dc429d85964fdcd8dc08bf461a6f73fddfe03"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecPatchLegs.log",
+      "original_sha256": "30d5477ff6bf620f65b99298909ae798337ac96dd205f8b365ad0b0dcc013e07"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecThree.json",
+      "original_sha256": "83bc11bdcafbb7a1fe06a083ccbc1132410986d05f21cdc495dd1c07416520b9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualLocalizedCycleSpecThree.log",
+      "original_sha256": "b45c625f9886fb92ba5160266809ac6934542398e301c320f2e8e5e43eb2f5f1"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleEquivAxioms.lean",
+      "original_sha256": "7ca2208e69bde96ec50cf6910282dced220029159c1621715ca42d9e9f59bf2d"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleRingLegsAxioms.lean",
+      "original_sha256": "3eb3924bf34b51e44deb2c939442b734863b9c2ba5f28b0cd1508323dd436893"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleSpecAxioms.lean",
+      "original_sha256": "51652648d3a5e65c933b7f3aa33b65968cc9d661883feef3bc13a1a3fee76547"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleSpecNaturalityAxioms.lean",
+      "original_sha256": "0c6c760ce141fac9d6ada3a1f436d192f41629f02c3c1e295b1ff6e333aa02c5"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleSpecPairLegsAxioms.lean",
+      "original_sha256": "82c69d6bc898b5eb987c874edde1fd0cd08e2c45019d90ffac45681a0be8bf97"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleSpecPatchLegsAxioms.lean",
+      "original_sha256": "5260d7cb8fb6663fcc49814b331906eaf5de2b7f6d73e76e6bd41af0fe7caf65"
+    },
+    {
+      "path": "verification/restart5/probes/ActualLocalizedCycleSpecThreeAxioms.lean",
+      "original_sha256": "92fd714b422f90489468c579141e59648f57a2498fae2f43983f486c81a2acaa"
+    }
+  ]
+}

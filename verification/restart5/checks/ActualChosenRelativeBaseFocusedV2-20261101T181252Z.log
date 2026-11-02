@@ -1,0 +1,67 @@
+import took 5.81s
+elaboration took 110ms
+elaboration took 104ms
+elaboration took 3.69s
+type checking took 100ms
+elaboration took 102ms
+/tmp/vasiu-relative-base/ActualChosenRelativeBaseFocusedV2.lean:172:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeOverlapInclusion_open`:
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elaboration took 968ms
+/tmp/vasiu-relative-base/ActualChosenRelativeBaseFocusedV2.lean:212:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeOverlapInclusion_self_isIso`:
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elaboration took 953ms
+elaboration took 1.3s
+elaboration took 418ms
+elaboration took 102ms
+elaboration took 341ms
+elaboration took 115ms
+elaboration took 302ms
+elaboration took 118ms
+elaboration took 113ms
+elaboration took 116ms
+elaboration took 129ms
+elaboration took 110ms
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeControlledNativeStructure_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.1s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeChosenControlledNativeStructure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.89s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeChosenControlledNativeStructure_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.4s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeChosenControlledNativeStructure_patch_ground' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10s
+cumulative profiling times:
+	attribute application 0.286ms
+	blocked (unaccounted) 9.8s
+	compilation (IR) 6.84ms
+	compilation (LCNF base) 55.1ms
+	compilation (LCNF mono) 5.43ms
+	elaboration 51.5s
+	fix level params 3.75ms
+	import 5.81s
+	initialization 80ms
+	instantiate metavars 2.4ms
+	interpretation 901ms
+	let-to-have transformation 7.11ms
+	linting 74.1ms
+	parsing 31ms
+	process pre-definitions 56.4ms
+	share common exprs 20.5ms
+	tactic execution 268ms
+	type checking 1.07s
+	typeclass inference 4.32s

@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-01T17:48:44.055980+00:00",
+  "status": "uncompiled focused endpoint; no production duplicate module",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-native-triple/NativeTripleFacFocusedBundle.lean",
+      "sha256": "109736fbcdf263813da78814fde6a43f25543c4c475b923ad18ae23364d6dc41"
+    },
+    {
+      "path": "/tmp/vasiu-native-triple/ActualFiniteNativeTripleCocycleDraft.lean",
+      "sha256": "acaada791627deb0b3431661f350a620f8f2062b68d890a65e3e5350bc938297"
+    },
+    {
+      "path": "/tmp/vasiu-native-fields/ActualFiniteNativeOverlapOpenDraft.lean",
+      "sha256": "67c82577063bdccce2b8443a40ff89e9bb1a25d60327dda6e43bd5d0e4ed88bb"
+    },
+    {
+      "path": "/tmp/vasiu-native-fields/ActualFiniteNativeOverlapDiagonalDraft.lean",
+      "sha256": "d5daccc9174776ac4fdb66586d4d2ccf8bec44b1d30528e22879f2a18b6fd523"
+    },
+    {
+      "path": "/tmp/vasiu-native-fields/ActualFiniteNativePairDiagonalV2Draft.lean",
+      "sha256": "028156156499a044e1d435382ab18ff9a81a7dfbf7d91e0fa5be59b8aaac13f0"
+    }
+  ],
+  "assembly": "combine imports, preserve exact declaration bodies, remove intermediate print axioms, add actual Scheme.GlueData record and final axiom print",
+  "scope": "no relative base/glued original identification/group properties",
+  "sha256": "acdb7045d22a52449dd3dc3d0f68c0db7a508edb3d23003a013511b9fa5451c4"
+}

@@ -1,0 +1,22 @@
+{
+  "start_utc": "2026-11-01T16:49:05.775855+00:00",
+  "source": "/tmp/vasiu-cyclic-model/CyclicProjectionReadbackAxioms.lean",
+  "source_sha256": "d4a29cf4b9a519e95b9e9ff73f77701bc5e9c90253ada9fb6639015a6ca320e0",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-cyclic-model/CyclicProjectionReadbackAxioms.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T16:49:08.457804+00:00",
+  "log_sha256": "243ca437724827878dd343fd84f955a50d6a6d0025b3b7331f42753d2f90c5ec"
+}

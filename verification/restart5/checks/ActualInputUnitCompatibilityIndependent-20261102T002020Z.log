@@ -1,0 +1,12 @@
+import took 6.36s
+'VasiuICM.TypedActualInputGlue.inputLocalUnit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.97s
+'VasiuICM.TypedActualInputGlue.inputLocalUnit_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.03s
+cumulative profiling times:
+	elaboration 19s
+	import 6.36s
+	initialization 86.6ms
+	interpretation 443ms
+	linting 1.25ms
+	parsing 0.189ms

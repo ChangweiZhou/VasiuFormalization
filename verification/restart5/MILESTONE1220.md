@@ -1,0 +1,7 @@
+# M1220 — actual cyclic model transport, original-A readback and three-cycle
+
+The literal iso T_a(abc) ≅ T_b(bca) is the checked fixed-triple pair12 comparison followed by genuine base-isomorphism restriction along the actual rho. The SAME original-A restriction map is constructed, with original/ground/patch projections and a proved three-cycle. Actual qFirst maps satisfy the exact cyclic model readback. Their produced epimorphism then forces the cyclic model threefold composite to be the identity.
+
+All eleven modules have successful fixed-cap named checks and independent standard-axiom consumers. Concrete projection rewrites initially failed and exhausted the ordinary heartbeat cap; those candidates were rejected. The accepted proof uses two small opaque categorical composition certificates, with no budget increase, changed carrier, substituted original A or added coherence assumption. Initial unavailable API names were repaired using existing projection lemmas/definitional equality; rejected provenance remains outside this accepted packet.
+
+This is NOT a full native gluing datum. The native leg equation still needs the exact overlap transition and literal triple-to-pair readbacks; those remain pending. Native GlueData assembly, global group gluing, all-U extension and universal purity are not asserted. M1213 remains terminal probe-only. Logical predecessor M1219; verified remote consolidation through M1212 is a03770d20da5e4d58fdb3b39f8cfc9bda91e143d; later packets await publisher selection.

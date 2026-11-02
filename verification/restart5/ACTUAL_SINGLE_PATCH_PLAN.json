@@ -1,0 +1,11 @@
+{
+  "status": "uncompiled focused integration; no global iso",
+  "base": "/tmp/vasiu-actual-controlled-model/actual-output/ActualOriginalControlledModelFocusedV1.lean",
+  "base_sha256": "7abb63b3f8e76faec88d60954620fcc77f6b8273112f4093f50721bed09babde",
+  "endpoint": "/tmp/vasiu-actual-controlled-model/ActualOriginalSinglePatchEndpointDraft.lean",
+  "endpoint_sha256": "296ad281f882c2127cbce0e4c8d3efdb274c2548cd9a0730624add0ee432abff",
+  "combined": "/tmp/vasiu-actual-controlled-model/ActualOriginalSinglePatchFocusedDraft.lean",
+  "combined_sha256": "2d8a141244d32a51573d80d9b44dcdcfabeb9a2c3d278763cef63f475cf3c017",
+  "dependencies": "four single-patch helper candidates in SINGLE_PATCH_PLAN.json; use accepted named versions before combined check",
+  "note": "Snapshot preserves active V1; update base only in fresh candidate if parent actual-output version changes."
+}

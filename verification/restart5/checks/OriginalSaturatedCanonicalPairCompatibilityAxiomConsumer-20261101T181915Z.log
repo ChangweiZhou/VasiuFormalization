@@ -1,0 +1,17 @@
+interpretation of Lean.Parser.Tactic.case' took 163ms
+import took 7.14s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.fullPair_routes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.47s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.originalPair_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.31s
+cumulative profiling times:
+	elaboration 13.8s
+	import 7.14s
+	initialization 72.5ms
+	interpretation 504ms
+	linting 0.643ms
+	parsing 0.243ms

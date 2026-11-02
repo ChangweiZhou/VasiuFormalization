@@ -1,0 +1,39 @@
+import took 4.27s
+'VasiuICM.TypedActualInputGlue.chosenControlledGlobalComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.25s
+'VasiuICM.TypedActualInputGlue.chosenControlledGlobalComparison_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.28s
+'VasiuICM.TypedActualInputGlue.chosenControlledGlobalComparison_inv_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.46s
+'VasiuICM.TypedActualInputGlue.chosenControlledGlobalComparison_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.94s
+'VasiuICM.TypedActualInputGlue.chosenControlledGlobalComparison_inv_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.25s
+cumulative profiling times:
+	attribute application 0.0479ms
+	compilation (IR) 4.17ms
+	compilation (LCNF base) 6.19ms
+	compilation (LCNF mono) 0.236ms
+	elaboration 43.3s
+	fix level params 0.243ms
+	import 4.27s
+	initialization 77.1ms
+	instantiate metavars 0.0763ms
+	interpretation 407ms
+	let-to-have transformation 0.186ms
+	linting 6.7ms
+	parsing 5.12ms
+	process pre-definitions 3.86ms
+	share common exprs 0.594ms
+	type checking 8.84ms
+	typeclass inference 45.9ms

@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.ActualInputLocalGroupData
+#check VasiuICM.TypedActualInputGlue.inputPatchGroup
+#print axioms VasiuICM.TypedActualInputGlue.inputPatchGroup
+#check VasiuICM.TypedActualInputGlue.inputLocalUnit
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalUnit
+#check VasiuICM.TypedActualInputGlue.inputLocalGroupInverse
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalGroupInverse

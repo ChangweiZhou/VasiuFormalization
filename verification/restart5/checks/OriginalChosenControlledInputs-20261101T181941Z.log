@@ -1,0 +1,29 @@
+import took 4.1s
+'VasiuICM.ActualStageAtlas.nonempty_originalChosenControlledInputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.96s
+'VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.56s
+cumulative profiling times:
+	attribute application 0.0252ms
+	blocked (unaccounted) 218ms
+	compilation (IR) 5.67ms
+	compilation (LCNF base) 9.49ms
+	compilation (LCNF mono) 1.02ms
+	congr simp thm 0.419ms
+	elaboration 19.6s
+	fix level params 0.21ms
+	import 4.1s
+	initialization 134ms
+	instantiate metavars 0.0631ms
+	interpretation 430ms
+	let-to-have transformation 0.0703ms
+	linting 8.57ms
+	parsing 5.47ms
+	process pre-definitions 1.67ms
+	share common exprs 0.246ms
+	simp 3.46ms
+	tactic execution 35.7ms
+	type checking 97.4ms
+	typeclass inference 81.3ms

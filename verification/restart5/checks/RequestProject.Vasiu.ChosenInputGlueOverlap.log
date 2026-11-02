@@ -1,0 +1,23 @@
+import took 4.15s
+elaboration took 388ms
+CHOSEN_TYPED_OVERLAP_CHECKED
+elaboration took 342ms
+cumulative profiling times:
+	.olean serialization 8.59ms
+	attribute application 0.0384ms
+	compilation (IR) 10.4ms
+	compilation (LCNF base) 18.1ms
+	compilation (LCNF mono) 5.55ms
+	elaboration 773ms
+	fix level params 0.109ms
+	import 4.15s
+	initialization 100ms
+	instantiate metavars 0.0206ms
+	interpretation 349ms
+	let-to-have transformation 0.155ms
+	linting 5.57ms
+	parsing 2.34ms
+	process pre-definitions 12.8ms
+	share common exprs 0.514ms
+	type checking 25.5ms
+	typeclass inference 26.7ms

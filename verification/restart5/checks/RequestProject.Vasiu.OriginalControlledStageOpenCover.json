@@ -1,0 +1,99 @@
+{
+  "module": "RequestProject.Vasiu.OriginalControlledStageOpenCover",
+  "start_utc": "2026-11-01T18:42:26.036280+00:00",
+  "source_sha256": "e59964dbf11f55922cbddd3bc97aea38a441b3e36e02809f39f386a0881f60f3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledStageOpenCover.olean",
+    "RequestProject/Vasiu/OriginalControlledStageOpenCover.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalControlledStagePatchLifts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledStagePatchLifts.olean",
+        "bytes": 71776,
+        "sha256": "e2465f646ea0b16ee06333c3f6e4122a6b2aa8e5d7b306130cd4b3ddc0ae0d4f"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Cover.Open": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.ilean",
+        "bytes": 67034,
+        "sha256": "ac737f85965daf0e3ffe745e590a0f5cb6a8a00c6e2b67308c439c39ddf5e8c9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.ilean.hash",
+        "bytes": 16,
+        "sha256": "0c1c4462cfd3a87f2e92c15fe87d3ed10b00ef499f89327cda030ed763a25336"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.ir",
+        "bytes": 1048,
+        "sha256": "607f87fe917031162e5826f3cb7fd706a9e4476af28eed086fdbf7f773acd140"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.ir.hash",
+        "bytes": 16,
+        "sha256": "c2f4cfc355874cd2f55af1ca96ec669aae364f6937e1da0ccfd9af4f5113f4c3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.olean",
+        "bytes": 399104,
+        "sha256": "fff61e937d787ad2b67d931817b46e4178a2a3ca2aaafee67ff6931e340034aa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.olean.hash",
+        "bytes": 16,
+        "sha256": "351482a959539beec730aac002c7272e79ac5a3fa06e8ec1828cf0070e420440"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.olean.private",
+        "bytes": 523920,
+        "sha256": "d8cac7ba859c5cd3f58eeebf29859af134c4cc17091c55f712a9f4d43f18661a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.olean.private.hash",
+        "bytes": 16,
+        "sha256": "974ce45b68e3ba8dbdaa613117099607d0ca65501b5ca99057b9fd7eceba4adf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.olean.server",
+        "bytes": 14208,
+        "sha256": "f75cce4a97b983b13b18cb895d96766da1c895520c089bf9688068fa71ae03d4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.olean.server.hash",
+        "bytes": 16,
+        "sha256": "8ad800c6469b6ba666bc91f5eaedeaf9175c5193f1afaf78ea5636b5942e124b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Cover/Open.trace",
+        "bytes": 247,
+        "sha256": "a7672a0976e36af2d5b673f8b6b589697046499d70e0773a9c18c5350d695793"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:42:31.034320+00:00",
+  "log_sha256": "5590607387633bde64d94ec0f31594f642be84200ec248e114bcb8302ead69cb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledStageOpenCover.olean",
+      "bytes": 129960,
+      "sha256": "1d3c44ae80aaf488eb22486ba0cb4bafd368d2ab7367254991bb8c9cd7ecb506"
+    }
+  ]
+}

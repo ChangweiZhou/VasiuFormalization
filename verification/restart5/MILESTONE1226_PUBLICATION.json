@@ -1,0 +1,105 @@
+{
+  "created_at_utc": "2026-11-01T18:20:18.580924+00:00",
+  "status": "checked-local; three named helpers, actual input producer probe-only",
+  "parent_milestone": 1225,
+  "parent_commit": "034f1003dc834ed5840ec72ed5dc7df32c6a8de3",
+  "modules": [
+    "RequestProject.Vasiu.OriginalSaturatedFullPatchRange",
+    "RequestProject.Vasiu.OriginalSaturatedCanonicalPatchMaps",
+    "RequestProject.Vasiu.OriginalSaturatedCanonicalPairCompatibility",
+    "RequestProject.Vasiu.OriginalChosenControlledInputs"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.OriginalChosenControlledInputs"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/OriginalChosenControlledInputs.lean",
+      "original_sha256": "f863e56ff606d5d3a5c9a785c21e0cb22a9e8694a7b3c4df0d5ef64cb645684a"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSaturatedCanonicalPairCompatibility.lean",
+      "original_sha256": "7f875b28f64178b32687fcdd0b3de66fe5fcf9ffb4b270cbca6359813efd6d81"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSaturatedCanonicalPatchMaps.lean",
+      "original_sha256": "51b9bd34553755da96ce832493acc17b0ab8d6c537996fb4056f922f367dd634"
+    },
+    {
+      "path": "RequestProject/Vasiu/OriginalSaturatedFullPatchRange.lean",
+      "original_sha256": "f27254fcfd1fb1ea375807e281f08418d4b642d03badcb176c0ed6646a93b4a9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1226.md",
+      "original_sha256": "79390a74de4274c7509a1a6cf14263d1a9d17772dcc253cb9557a5fe8f0799c7"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalChosenControlledInputs-20261101T181941Z.json",
+      "original_sha256": "0b3de9f19af5cdea1095a542366f858254e0eff281f2562798ac8c2816dc6f34"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalChosenControlledInputs-20261101T181941Z.log",
+      "original_sha256": "f0fe692ff92c10bdcd003c161c6b24fc43f3a31fa895e21b60f59b45af18622b"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalSaturatedCanonicalPairCompatibilityAxiomConsumer-20261101T181915Z.json",
+      "original_sha256": "544f9d9ed03dd04cf40d5e71018a25c329d339fa0b9ff9a9692b8c598f8c80c8"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalSaturatedCanonicalPairCompatibilityAxiomConsumer-20261101T181915Z.log",
+      "original_sha256": "f415d445434f7943925768bde5c1209bfd8509a3a86f372e2c918ce878037a4b"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalSaturatedCanonicalPatchMapsAxiomConsumer-20261101T181834Z.json",
+      "original_sha256": "a3424335fbde6863c3e12c5454b7ab11ce164fbd5e3a3e6308a1830d4db2bee5"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalSaturatedCanonicalPatchMapsAxiomConsumer-20261101T181834Z.log",
+      "original_sha256": "d156f068ad07a3c11012364e8b4a86f6534c73d40ced99d234eef05f35c9731f"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalSaturatedFullPatchRangeAxiomConsumer-20261101T181811Z.json",
+      "original_sha256": "14858967ba601086e437a8c7d2a7304229fc977f713bbc5b62269743542bd236"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalSaturatedFullPatchRangeAxiomConsumer-20261101T181811Z.log",
+      "original_sha256": "82652ecfb7faf352479d8b7b55047bd165e70413e14c1843a58c1cdb5352fa44"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalSaturatedCanonicalPairCompatibility.json",
+      "original_sha256": "f5882d48d73b84384d022fe91d1494e25dab821eafb96f1b14d843481707ff5c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalSaturatedCanonicalPairCompatibility.log",
+      "original_sha256": "2bdea3ba9e575c910b13195ae7e5d39e5b84b0cf99097f358ce2b3f382b34934"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalSaturatedCanonicalPatchMaps.json",
+      "original_sha256": "a43a43faac82a8679cb7a440ec5e0ff369550c0f7f78e3ab30141a449615b405"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalSaturatedCanonicalPatchMaps.log",
+      "original_sha256": "908e4ea3ddbc60a7520146151a1b8376b76a300e78f675e265950bdcbb20b614"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalSaturatedFullPatchRange.json",
+      "original_sha256": "ade52bc0e2e92da6b21a14d3926d42ce82952d25d48281609412015036ae6911"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.OriginalSaturatedFullPatchRange.log",
+      "original_sha256": "4188728cfe3288b1b96aef87518239f46a54ae01a29b344e6cb39b0aea8aca4b"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalSaturatedCanonicalPairCompatibilityAxioms.lean",
+      "original_sha256": "c13104516d21c8ff7021c79e573f6674e598eba9e76f29629e96ef5c3d40f80c"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalSaturatedCanonicalPatchMapsAxioms.lean",
+      "original_sha256": "55bbf6d8fbe7ecea3a5c8d5e23a5fff668d14d2d685800c9534e2daa7ac16dcb"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalSaturatedFullPatchRangeAxioms.lean",
+      "original_sha256": "5d20a094b834ace71bfd2cd8c7c5feb3257999658b3624d96b406bdc5705f799"
+    }
+  ]
+}

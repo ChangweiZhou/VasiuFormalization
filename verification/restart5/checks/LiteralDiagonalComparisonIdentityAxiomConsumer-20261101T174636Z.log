@@ -1,0 +1,10 @@
+import took 2.67s
+'VasiuICM.literalDiagonalComparison_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.13s
+cumulative profiling times:
+	elaboration 1.13s
+	import 2.67s
+	initialization 66.7ms
+	interpretation 283ms
+	linting 0.36ms
+	parsing 0.0783ms

@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputStagePatchCartesian
+#check VasiuICM.TypedActualInputGlue.inputStagePatch_isPullback
+#print axioms VasiuICM.TypedActualInputGlue.inputStagePatch_isPullback

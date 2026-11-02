@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.OriginalControlledStagePatchLifts
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlledStagePatchMap_fac

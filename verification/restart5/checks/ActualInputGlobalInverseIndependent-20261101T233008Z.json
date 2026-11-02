@@ -1,0 +1,23 @@
+{
+  "start_utc": "2026-11-01T23:30:08.228834+00:00",
+  "source": "/tmp/vasiu-model-overlap/ActualInputGlobalInverseIndependent.lean",
+  "source_sha256": "7c2b41424e12b66279a769d3b7d6769d5f7942ade6e67ae8ca0883ba4ace4e3b",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-model-overlap/ActualInputGlobalInverseIndependent.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T23:30:27.462967+00:00",
+  "log_sha256": "cba22f777f4f3028feca3b46c431d404348755853cbb2e10962bec491ad6756b"
+}

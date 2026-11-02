@@ -1,0 +1,25 @@
+import took 3.65s
+tactic execution of Lean.Parser.Tactic.exact took 147ms
+elaboration took 2.32s
+type checking took 115ms
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleCycle_native_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.86s
+cumulative profiling times:
+	attribute application 0.0232ms
+	blocked (unaccounted) 2.73s
+	elaboration 10.4s
+	fix level params 0.321ms
+	import 3.65s
+	initialization 80.4ms
+	instantiate metavars 2.06ms
+	interpretation 412ms
+	let-to-have transformation 0.504ms
+	linting 8.08ms
+	parsing 4.48ms
+	process pre-definitions 4.19ms
+	share common exprs 6.43ms
+	tactic execution 216ms
+	type checking 115ms
+	typeclass inference 349ms

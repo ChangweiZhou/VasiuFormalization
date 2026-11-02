@@ -1,0 +1,22 @@
+import took 2.44s
+.olean serialization took 127ms
+'VasiuICM.originalRestriction_eq_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 973ms
+cumulative profiling times:
+	.olean serialization 127ms
+	attribute application 0.0151ms
+	blocked (unaccounted) 43.7ms
+	elaboration 994ms
+	fix level params 0.141ms
+	import 2.44s
+	initialization 56.1ms
+	instantiate metavars 0.0311ms
+	interpretation 269ms
+	let-to-have transformation 0.121ms
+	linting 3.56ms
+	parsing 1.91ms
+	process pre-definitions 0.892ms
+	share common exprs 0.196ms
+	tactic execution 21.9ms
+	type checking 4.26ms
+	typeclass inference 4.5ms

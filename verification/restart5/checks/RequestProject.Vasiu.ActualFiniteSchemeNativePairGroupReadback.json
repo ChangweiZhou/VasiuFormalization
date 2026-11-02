@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSchemeNativePairGroupReadback",
+  "start_utc": "2026-11-01T23:49:45.849817+00:00",
+  "source_sha256": "4465794077cb05c4aa6b1499aafef83026ee8384f8c70c5a9851a592ee0acde3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeNativePairGroupReadback.olean",
+    "RequestProject/Vasiu/ActualFiniteSchemeNativePairGroupReadback.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteSchemeCanonicalPairReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeCanonicalPairReadback.olean",
+        "bytes": 116088,
+        "sha256": "2538e3cb941f5ecf0bcf2ec9ab6e273fdb4c102119b85fc9dd45ae093e0ad033"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteSchemeNativePairData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeNativePairData.olean",
+        "bytes": 163712,
+        "sha256": "fc6059d74e2b519915f94016e7e8bff1ff081d503b89dd4f54f0ca00d999d84e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T23:49:57.384958+00:00",
+  "log_sha256": "4af5cd940201963b36570687973439c8707f6bd666c18125a2ff94dc79f5aa9e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSchemeNativePairGroupReadback.olean",
+      "bytes": 113016,
+      "sha256": "d5699ed5a1f354d5316c0756ecdd97614c4e9c257ee15664861f54101c29d81f"
+    }
+  ]
+}

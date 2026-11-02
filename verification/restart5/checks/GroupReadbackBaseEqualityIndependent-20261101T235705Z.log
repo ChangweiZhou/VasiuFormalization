@@ -1,0 +1,10 @@
+import took 2.64s
+'VasiuICM.TwoPatchGroupReflection.Readback.rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.14s
+cumulative profiling times:
+	elaboration 1.14s
+	import 2.64s
+	initialization 67ms
+	interpretation 252ms
+	linting 0.486ms
+	parsing 0.075ms

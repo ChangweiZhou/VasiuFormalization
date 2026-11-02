@@ -1,0 +1,33 @@
+import took 6.52s
+BEGIN_inputPairRightGroupProjection
+elaboration took 318ms
+elaboration took 367ms
+tactic execution of Lean.Parser.Tactic.refine took 6.73s
+congr simp thm took 2.45s
+simp took 2.34s
+tactic execution of Lean.Parser.Tactic.simpa took 719ms
+elaboration took 684ms
+CHECKED_inputPairRightGroupProjection
+elaboration took 462ms
+cumulative profiling times:
+	.olean serialization 11.5ms
+	attribute application 0.0972ms
+	compilation (IR) 12.3ms
+	compilation (LCNF base) 20.4ms
+	compilation (LCNF mono) 9.7ms
+	congr simp thm 2.45s
+	elaboration 1.84s
+	fix level params 0.205ms
+	import 6.52s
+	initialization 93.6ms
+	instantiate metavars 0.131ms
+	interpretation 506ms
+	let-to-have transformation 0.103ms
+	linting 5.15ms
+	parsing 3.33ms
+	process pre-definitions 27.3ms
+	share common exprs 0.941ms
+	simp 2.36s
+	tactic execution 7.47s
+	type checking 103ms
+	typeclass inference 35.2ms

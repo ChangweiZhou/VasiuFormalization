@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputProductPatchLeft
+#check VasiuICM.TypedActualInputGlue.inputProductPatchIso_fst_inclusion
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPatchIso_fst_inclusion

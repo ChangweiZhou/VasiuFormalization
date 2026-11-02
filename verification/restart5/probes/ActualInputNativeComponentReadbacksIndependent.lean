@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputNativeComponentReadbacks
+#check VasiuICM.TypedActualInputGlue.inputNativeComponentIso_patch
+#print axioms VasiuICM.TypedActualInputGlue.inputNativeComponentIso_patch
+#check VasiuICM.TypedActualInputGlue.inputNativeComponentIso_full
+#print axioms VasiuICM.TypedActualInputGlue.inputNativeComponentIso_full

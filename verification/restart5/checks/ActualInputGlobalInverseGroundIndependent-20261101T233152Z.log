@@ -1,0 +1,18 @@
+import took 3.94s
+VasiuICM.TypedActualInputGlue.inputGlobalInverse_over (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputGlobalInverse R i O A I)
+      (CategoryTheory.Limits.pullback.snd (VasiuICM.TypedActualInputGlue.inputStructure R i O A I)
+        (VasiuICM.TypedActualInputGlue.inputBeta R i O A I)) =
+    (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+'VasiuICM.TypedActualInputGlue.inputGlobalInverse_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.33s
+cumulative profiling times:
+	elaboration 9.33s
+	import 3.94s
+	initialization 67.1ms
+	interpretation 324ms
+	linting 1.59ms
+	parsing 0.447ms

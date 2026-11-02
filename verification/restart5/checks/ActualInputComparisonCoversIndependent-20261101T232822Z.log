@@ -1,0 +1,26 @@
+import took 5.01s
+VasiuICM.TypedActualInputGlue.inputNativeCover (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A) :
+  (VasiuICM.TypedActualInputGlue.inputFullModel R i O A I).OpenCover
+VasiuICM.TypedActualInputGlue.inputOriginalCover (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) :
+  (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).carrier.OpenCover
+'VasiuICM.TypedActualInputGlue.inputNativeCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 10.6s
+'VasiuICM.TypedActualInputGlue.inputOriginalCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 6.81s
+'VasiuICM.TypedActualInputGlue.inputNativeCover_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 10.3s
+'VasiuICM.TypedActualInputGlue.inputOriginalCover_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.18s
+cumulative profiling times:
+	elaboration 34.9s
+	import 5.01s
+	initialization 78.9ms
+	interpretation 429ms
+	linting 4.19ms
+	parsing 0.611ms

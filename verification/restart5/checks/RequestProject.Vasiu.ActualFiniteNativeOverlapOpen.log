@@ -1,0 +1,30 @@
+import took 4.19s
+elaboration took 343ms
+RequestProject/Vasiu/ActualFiniteNativeOverlapOpen.lean:30:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeOverlapInclusion_open`:
+  [Fintype P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elaboration took 818ms
+elaboration took 339ms
+cumulative profiling times:
+	.olean serialization 5.65ms
+	attribute application 0.0565ms
+	compilation (IR) 6.02ms
+	compilation (LCNF base) 13.3ms
+	compilation (LCNF mono) 3.14ms
+	elaboration 1.75s
+	fix level params 0.203ms
+	import 4.19s
+	initialization 82ms
+	instantiate metavars 0.138ms
+	interpretation 404ms
+	let-to-have transformation 0.0873ms
+	linting 6.7ms
+	parsing 2.89ms
+	process pre-definitions 6.32ms
+	share common exprs 1.22ms
+	tactic execution 30.8ms
+	type checking 57.4ms
+	typeclass inference 525ms

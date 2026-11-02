@@ -1,0 +1,22 @@
+import took 4.36s
+NATIVE_INTERSECTION_DATA_CHECKED
+elaboration took 456ms
+cumulative profiling times:
+	.olean serialization 6.24ms
+	attribute application 0.0354ms
+	compilation (IR) 7.52ms
+	compilation (LCNF base) 35ms
+	compilation (LCNF mono) 5.55ms
+	elaboration 483ms
+	fix level params 0.121ms
+	import 4.36s
+	initialization 66.1ms
+	instantiate metavars 0.0205ms
+	interpretation 446ms
+	let-to-have transformation 0.0662ms
+	linting 4.09ms
+	parsing 2.56ms
+	process pre-definitions 38.6ms
+	share common exprs 0.328ms
+	type checking 36.5ms
+	typeclass inference 64ms

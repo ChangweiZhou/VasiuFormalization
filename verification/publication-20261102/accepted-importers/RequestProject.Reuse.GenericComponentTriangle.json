@@ -1,0 +1,92 @@
+{
+  "module": "RequestProject.Reuse.GenericComponentTriangle",
+  "start_utc": "2026-11-01T19:11:21.796172+00:00",
+  "source_sha256": "b640ffa2b758c6adfc09cb3460e73c56a982858dbcc8697666dcd94b5ae53609",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GenericComponentTriangle.olean",
+    "RequestProject/Reuse/GenericComponentTriangle.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ilean",
+        "bytes": 85241,
+        "sha256": "468fc38e3787000d5196718c71a463a57ad4d9c0cf1dd548d98ae839a51f4256"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "5bfa99d39fa26235b48305d10fb8c54be5355c5677b43d65f83ca3180c56c805"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ir",
+        "bytes": 1656,
+        "sha256": "e5b1ab032c3d90b86e11057ca5b0eca0fab8592b10dbb90b8c4b23aea69da01c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "31925013147ce03efe4627028ef4a7b1fd4a81f5411727be14c066cfc255079e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean",
+        "bytes": 249336,
+        "sha256": "b31adbf06cc08b2cad4456a66ae46066653e0bf533784ae73cbe93d3dce76022"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "b8fadb9269f6ad446f92715b1d1a98693054818f5ccfc7d24b3da12c757b46fa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.private",
+        "bytes": 462352,
+        "sha256": "de63eaefebb4dd7e58d3ee58c83df542accd39073a21fe46e77522b0a140457b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a5578366ae37e7011a61ed0d9d0835c96cce7e771156d310139431c62b02185a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.server",
+        "bytes": 26784,
+        "sha256": "ffa4bd95a8ef4d57c2e53d8bd3c11dce3c9ddca737499b08469f7b75febedda9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "4d551f6930654a864aeacd5755f27b9af19481aa1e95d40f737c0c852eae03f3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.trace",
+        "bytes": 247,
+        "sha256": "3d9efdb5649235d599d45534cd7d1f15b40c0843b050d9ed2cea2ee3310b2edd"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T19:11:24.476716+00:00",
+  "log_sha256": "568f5fde65ee8b8a0d29754d09898582afd95cdff9b93d5d43b8b4d5ce87d546",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericComponentTriangle.olean",
+      "bytes": 95032,
+      "sha256": "6d3cd8784cf85700ece962c99c7e8861ec22e2a4d3dfba110054e6a0df5840bd"
+    }
+  ]
+}

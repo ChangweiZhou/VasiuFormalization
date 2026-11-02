@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputControlledStructure",
+  "start_utc": "2026-11-01T21:37:31.236119+00:00",
+  "source_sha256": "52f4257cf721bf93886d468de9366021e3a7fd9fb109fa8146fdc1d0e3124545",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputControlledStructure.olean",
+    "RequestProject/Vasiu/ActualInputControlledStructure.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputGlueDataView": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlueDataView.olean",
+        "bytes": 74944,
+        "sha256": "9d61d68a9339852badc8432d7c4a12381c289aaab0913e4f7a204c973da1bf82"
+      }
+    ],
+    "RequestProject.Vasiu.ActualControlledNativeStructure": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledNativeStructure.olean",
+        "bytes": 154288,
+        "sha256": "f045f27229e4b98ca1d7f7caa5e048fe71e907734fc9b41dc6cbf4316295f14b"
+      }
+    ],
+    "RequestProject.Vasiu.ActualControlledPatchFactor": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledPatchFactor.olean",
+        "bytes": 120480,
+        "sha256": "b1b80bf9c401c5a7415dbf8d77760ab240d7fb9f2400c3c148ad797eb97906ab"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalControlledFullStageMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledFullStageMap.olean",
+        "bytes": 89832,
+        "sha256": "b4c182dccee0d8ebb950cc00530d44cfe2a1840277ee7ba2cfa343b4c5e782fb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T21:37:37.522254+00:00",
+  "log_sha256": "be5017b0fdf6196420617f8cf84144cf5b6ba63a124a9471283e939e30b30507",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputControlledStructure.olean",
+      "bytes": 118776,
+      "sha256": "b88099301fae59924bc8c8ff00950d27eba025ed502d99700a2b4c5d4b7e82ea"
+    }
+  ]
+}

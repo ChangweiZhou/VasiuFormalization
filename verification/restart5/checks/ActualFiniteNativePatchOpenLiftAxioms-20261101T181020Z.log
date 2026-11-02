@@ -1,0 +1,16 @@
+import took 6.64s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchOpenLift_fac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.75s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchOpenLift_compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.32s
+cumulative profiling times:
+	elaboration 16.1s
+	import 6.64s
+	initialization 107ms
+	interpretation 421ms
+	linting 0.669ms
+	parsing 0.412ms

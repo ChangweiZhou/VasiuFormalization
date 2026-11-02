@@ -1,0 +1,22 @@
+{
+  "start_utc": "2026-11-01T17:21:27.465272+00:00",
+  "source": "/tmp/vasiu-cyclic-model/ActualFiniteSchemeTripleCycleNativeLegV2Draft.lean",
+  "source_sha256": "480559ac50304534e7b8e5a7225d75bad93c374fdfffa77709575a95b0c9e8ba",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-cyclic-model/ActualFiniteSchemeTripleCycleNativeLegV2Draft.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T17:21:42.953543+00:00",
+  "log_sha256": "02c7b3fbeb3c093c3c1fba4208cdd2bf1dbb8cc128c5ca1950d4f9313ab51536"
+}

@@ -1,0 +1,22 @@
+interpretation of Mathlib.Linter.Style.header.initFn._@.Mathlib.Tactic.Linter.Header.1276962649._hygCtx._hyg.2._boxed took 380ms
+import took 5.33s
+elaboration took 509ms
+cumulative profiling times:
+	.olean serialization 7.56ms
+	attribute application 0.0415ms
+	compilation (IR) 2.6ms
+	compilation (LCNF base) 6.79ms
+	compilation (LCNF mono) 1.72ms
+	elaboration 600ms
+	fix level params 0.0808ms
+	import 5.33s
+	initialization 83.3ms
+	instantiate metavars 0.2ms
+	interpretation 728ms
+	let-to-have transformation 1.92ms
+	linting 3.25ms
+	parsing 3.67ms
+	process pre-definitions 5.31ms
+	share common exprs 0.466ms
+	type checking 14.9ms
+	typeclass inference 65.5ms

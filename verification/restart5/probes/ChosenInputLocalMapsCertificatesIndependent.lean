@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.ChosenInputLocalMapsCertificates
+#check VasiuICM.TypedActualInputGlue.chosenInputLocalForward_over
+#print axioms VasiuICM.TypedActualInputGlue.chosenInputLocalForward_over
+#check VasiuICM.TypedActualInputGlue.chosenInputLocalInverse_over
+#print axioms VasiuICM.TypedActualInputGlue.chosenInputLocalInverse_over
+#check VasiuICM.TypedActualInputGlue.chosenInputPatchOriginalMap_original
+#print axioms VasiuICM.TypedActualInputGlue.chosenInputPatchOriginalMap_original

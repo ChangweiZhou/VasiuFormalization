@@ -1,0 +1,35 @@
+import took 3.74s
+VasiuICM.TypedActualInputGlue.inputLocalComparison (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputNativeComponent R i O A I a ≅
+    VasiuICM.TypedActualInputGlue.inputOriginalComponent R i O A a
+'VasiuICM.TypedActualInputGlue.inputLocalComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.16s
+VasiuICM.TypedActualInputGlue.inputLocalForward (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputNativeComponent R i O A I a ⟶
+    (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).carrier
+'VasiuICM.TypedActualInputGlue.inputLocalForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.92s
+VasiuICM.TypedActualInputGlue.inputLocalInverse (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputOriginalComponent R i O A a ⟶
+    VasiuICM.TypedActualInputGlue.inputFullModel R i O A I
+'VasiuICM.TypedActualInputGlue.inputLocalInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.58s
+cumulative profiling times:
+	elaboration 24.7s
+	import 3.74s
+	initialization 71.6ms
+	interpretation 340ms
+	linting 1.74ms
+	parsing 0.995ms

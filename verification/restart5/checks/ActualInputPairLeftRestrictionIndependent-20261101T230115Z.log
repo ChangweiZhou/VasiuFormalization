@@ -1,0 +1,26 @@
+interpretation of Mathlib.Linter.linter.upstreamableDecl.private took 168ms
+interpretation of Mathlib.Linter.linter.upstreamableDecl took 176ms
+interpretation of Mathlib.ProxyType.initFn._@.Mathlib.Tactic.ProxyType.56113752._hygCtx._hyg.2._boxed took 128ms
+interpretation of Mathlib.Tactic.ComputeDegree.initFn._@.Mathlib.Tactic.ComputeDegree.1830119225._hygCtx._hyg.2._boxed took 321ms
+interpretation of initFn._@.Mathlib.Combinatorics.Matroid.Init.3819442404._hygCtx._hyg.3._boxed took 138ms
+import took 13.8s
+VasiuICM.TypedActualInputGlue.inputPairLeft_restriction (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputPairOriginal R i O A I a b)
+      (VasiuICM.TypedActualInputGlue.inputPairLeft R i O A I a b) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputPairRestrictionLeft R i O A a b)
+      (VasiuICM.TypedActualInputGlue.inputPatchOriginalMap R i O A I a)
+'VasiuICM.TypedActualInputGlue.inputPairLeft_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.39s
+'VasiuICM.TypedActualInputGlue.inputPairRestrictionLeft_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.42s
+cumulative profiling times:
+	elaboration 16.8s
+	import 13.8s
+	initialization 1.09s
+	interpretation 1.65s
+	linting 1.16ms
+	parsing 0.993ms

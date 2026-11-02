@@ -1,0 +1,49 @@
+{
+  "module": "RequestProject.Reuse.GenericSourceIntersection",
+  "start_utc": "2026-11-01T18:59:53.997285+00:00",
+  "source_sha256": "667cac2a1f88cf629f10632cb693f1132d0f693d7e563306bb596228e832f4c4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GenericSourceIntersection.olean",
+    "RequestProject/Reuse/GenericSourceIntersection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LiteralModelIntersectionPullback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LiteralModelIntersectionPullback.olean",
+        "bytes": 178904,
+        "sha256": "6404c16fce81ca99cbc09c2c60c5c11f2d7f95b979983d0b29e245701dbe4af9"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedRefinedGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedRefinedGeometry.olean",
+        "bytes": 193880,
+        "sha256": "3c489f5f385c4e161d574d96d66f4da978425f0fb763ef45868797b3a31c84a2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:59:58.112900+00:00",
+  "log_sha256": "7edfa29a5165b773744db4044f556fff3d83a48141c3bb9248150f758792828c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericSourceIntersection.olean",
+      "bytes": 89424,
+      "sha256": "4cc30b434293e513de4b89940e7ec0a5405cd2f6dec571a35f156228f269e9f8"
+    }
+  ]
+}

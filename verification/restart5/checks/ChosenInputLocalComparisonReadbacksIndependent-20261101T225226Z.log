@@ -1,0 +1,85 @@
+import took 3.71s
+VasiuICM.TypedActualInputGlue.chosenInputNativeComponent_eq (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputNativeComponent R i O A
+      (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a =
+    CategoryTheory.Limits.pullback
+      (CategoryTheory.Limits.pullback.fst
+        (VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeControlledNativeStructure
+          (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O)
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).witnesses
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).commonStage)
+        (VasiuICM.StandardModularUniversalProjectiveCurve.originalControlledFullStageMap R i O
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).commonStage.stage))
+      (((VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).witnesses.schemeNativeGlueData
+            (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).commonStage).ι
+        a)
+'VasiuICM.TypedActualInputGlue.chosenInputNativeComponent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.38s
+VasiuICM.TypedActualInputGlue.chosenInputLocalComparison_eq (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputLocalComparison R i O A
+      (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a =
+    VasiuICM.TypedActualInputGlue.inputNativeComponentIso R i O A
+        (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a ≪≫
+      (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).witnesses.schemePatchFullIso
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).commonStage a ≪≫
+        (VasiuICM.TypedActualInputGlue.inputOriginalComponentIso R i O A a).symm
+'VasiuICM.TypedActualInputGlue.chosenInputLocalComparison_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.17s
+VasiuICM.TypedActualInputGlue.chosenInputLocalForward_eq (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputLocalForward R i O A
+      (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a =
+    CategoryTheory.CategoryStruct.comp
+      (VasiuICM.TypedActualInputGlue.inputNativeComponentIso R i O A
+            (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a ≪≫
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).witnesses.schemePatchFullIso
+              (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).commonStage a ≪≫
+            (VasiuICM.TypedActualInputGlue.inputOriginalComponentIso R i O A a).symm).hom
+      (CategoryTheory.Limits.pullback.fst
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+        ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i
+              O).controlledFullPatchMap
+          a))
+'VasiuICM.TypedActualInputGlue.chosenInputLocalForward_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 20.7s
+VasiuICM.TypedActualInputGlue.chosenInputLocalInverse_eq (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputLocalInverse R i O A
+      (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a =
+    CategoryTheory.CategoryStruct.comp
+      (VasiuICM.TypedActualInputGlue.inputNativeComponentIso R i O A
+            (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a ≪≫
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).witnesses.schemePatchFullIso
+              (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A).commonStage a ≪≫
+            (VasiuICM.TypedActualInputGlue.inputOriginalComponentIso R i O A a).symm).inv
+      (CategoryTheory.Limits.pullback.fst
+        (CategoryTheory.Limits.pullback.fst
+          (VasiuICM.TypedActualInputGlue.inputStructure R i O A
+            (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A))
+          (VasiuICM.TypedActualInputGlue.inputBeta R i O A
+            (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A)))
+        (VasiuICM.TypedActualInputGlue.inputInclusion R i O A
+          (VasiuICM.ActualStageAtlas.chosenOriginalControlledInputs R i O A) a))
+'VasiuICM.TypedActualInputGlue.chosenInputLocalInverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.39s
+cumulative profiling times:
+	elaboration 44.6s
+	import 3.71s
+	initialization 77.6ms
+	interpretation 328ms
+	linting 2.98ms
+	parsing 0.542ms

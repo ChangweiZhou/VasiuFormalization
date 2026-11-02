@@ -1,0 +1,78 @@
+import took 4.85s
+elaboration took 1.49s
+elaboration took 1.26s
+typeclass inference of CategoryTheory.Limits.HasPullback took 118ms
+elaboration took 1.49s
+elaboration took 1.34s
+'VasiuICM.TypedActualInputGlue.chosenTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.86s
+'VasiuICM.TypedActualInputGlue.chosenTheta_left_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.44s
+'VasiuICM.TypedActualInputGlue.chosenTheta_left_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.81s
+'VasiuICM.TypedActualInputGlue.chosenTheta_right_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.69s
+'VasiuICM.TypedActualInputGlue.chosenTheta_right_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.53s
+VasiuICM.ActualStageAtlas.OriginalControlledSource.psi (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (a b : (VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).Index) :
+  VasiuICM.ActualStageAtlas.OriginalControlledSource.pairSource R i O A a b ≅
+    VasiuICM.ActualStageAtlas.OriginalControlledSource.sourceIntersection R i O A a b
+'VasiuICM.ActualStageAtlas.OriginalControlledSource.psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.87s
+VasiuICM.ActualStageAtlas.OriginalControlledSource.psi_fst (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (a b : (VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).Index) :
+  (VasiuICM.ActualStageAtlas.OriginalControlledSource.psi R i O A a b).hom ≫
+      pullback.fst
+        (pullback.fst (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+          ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap a))
+        (pullback.fst (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+          ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap b)) =
+    (VasiuICM.ActualStageAtlas.OriginalControlledSource.pairNormalizationIso R i O A a b).inv ≫
+      VasiuICM.literalModelIntersectionLeft
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.fullPairLeft R i O a b)
+        ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap a)
+'VasiuICM.ActualStageAtlas.OriginalControlledSource.psi_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.88s
+VasiuICM.ActualStageAtlas.OriginalControlledSource.psi_snd (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (a b : (VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).Index) :
+  (VasiuICM.ActualStageAtlas.OriginalControlledSource.psi R i O A a b).hom ≫
+      pullback.snd
+        (pullback.fst (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+          ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap a))
+        (pullback.fst (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+          ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap b)) =
+    (VasiuICM.ActualStageAtlas.OriginalControlledSource.pairNormalizationIso R i O A a b).inv ≫
+      VasiuICM.literalModelIntersectionRight
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.originalRestriction R i O A).hom
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.fullPairLeft R i O a b)
+        (VasiuICM.ActualStageAtlas.OriginalControlledSource.fullPairRight R i O a b)
+        ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap a)
+        ((VasiuICM.ActualStageAtlas.OriginalControlledSource.cover R i O).controlledFullPatchMap b) ⋯
+'VasiuICM.ActualStageAtlas.OriginalControlledSource.psi_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.69s
+cumulative profiling times:
+	attribute application 0.0675ms
+	compilation (IR) 5.41ms
+	compilation (LCNF base) 6.35ms
+	compilation (LCNF mono) 0.665ms
+	elaboration 77.4s
+	fix level params 1.16ms
+	import 4.85s
+	initialization 75.1ms
+	instantiate metavars 0.873ms
+	interpretation 466ms
+	let-to-have transformation 0.725ms
+	linting 16.4ms
+	parsing 8.69ms
+	process pre-definitions 8.95ms
+	share common exprs 1.97ms
+	type checking 82.3ms
+	typeclass inference 249ms

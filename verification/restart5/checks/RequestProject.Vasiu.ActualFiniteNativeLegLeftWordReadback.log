@@ -1,0 +1,29 @@
+import took 5.55s
+SYNC_NORMAL_START
+elaboration took 401ms
+elaboration took 326ms
+elaboration took 921ms
+SYNC_NORMAL_CHECKED_THM_DONE
+SYNC_NORMAL_AXIOMS_BEGIN
+SYNC_NORMAL_AXIOMS_DONE names=[propext, Classical.choice, Quot.sound] elapsed_ms=9311
+interpretation of _private.RequestProject.Vasiu.ActualFiniteNativeLegLeftWordReadback.0._eval._boxed took 9.31s
+elaboration took 455ms
+cumulative profiling times:
+	.olean serialization 6.87ms
+	attribute application 0.0881ms
+	compilation (IR) 15.8ms
+	compilation (LCNF base) 74.4ms
+	compilation (LCNF mono) 14.4ms
+	elaboration 2.23s
+	fix level params 0.375ms
+	import 5.55s
+	initialization 117ms
+	instantiate metavars 0.101ms
+	interpretation 9.77s
+	let-to-have transformation 1.36ms
+	linting 8.31ms
+	parsing 4.64ms
+	process pre-definitions 33.3ms
+	share common exprs 2.99ms
+	type checking 73.6ms
+	typeclass inference 382ms

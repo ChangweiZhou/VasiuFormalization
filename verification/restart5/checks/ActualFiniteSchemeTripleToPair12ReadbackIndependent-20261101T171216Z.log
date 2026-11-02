@@ -1,0 +1,13 @@
+interpretation of Batteries.Tactic.Lint.batteriesLinterExt took 138ms
+import took 22s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirstToPair12_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.1s
+cumulative profiling times:
+	elaboration 10.1s
+	import 22s
+	initialization 391ms
+	interpretation 606ms
+	linting 15.3ms
+	parsing 1.55ms

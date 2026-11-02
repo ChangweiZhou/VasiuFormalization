@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputUnitCompatibility
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalUnit_pair
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalUnit_overlap

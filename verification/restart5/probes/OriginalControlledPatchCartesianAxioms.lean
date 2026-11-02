@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.OriginalControlledPatchCartesian
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlledPatch_isPullback
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlledPatch_full_square

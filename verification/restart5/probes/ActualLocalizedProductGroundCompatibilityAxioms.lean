@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.ActualLocalizedProductGroundCompatibility
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageProductRight_ground

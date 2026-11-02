@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputProductCover
+#check VasiuICM.TypedActualInputGlue.inputProductCover_component
+#print axioms VasiuICM.TypedActualInputGlue.inputProductCover_component
+#check VasiuICM.TypedActualInputGlue.inputProductCover_map
+#print axioms VasiuICM.TypedActualInputGlue.inputProductCover_map

@@ -1,0 +1,22 @@
+{
+  "start_utc": "2026-11-01T18:22:54.773865+00:00",
+  "source": "/tmp/vasiu-actual-controlled-model/actual-output/ActualOriginalControlledModelFocusedV1.lean",
+  "source_sha256": "7abb63b3f8e76faec88d60954620fcc77f6b8273112f4093f50721bed09babde",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-actual-controlled-model/actual-output/ActualOriginalControlledModelFocusedV1.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:24:17.682570+00:00",
+  "log_sha256": "8fad9918cb944ebabc9590a5f4126d9a773e6698ec571235dd049e4f2d7a3f53"
+}

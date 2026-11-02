@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.OriginalSaturatedExtensibleOpen
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalSaturatedStageOpen_extensible_obligations

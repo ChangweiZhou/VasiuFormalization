@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputPairOverlapCertificate",
+  "start_utc": "2026-11-01T22:27:51.598181+00:00",
+  "source_sha256": "48e7ef5572cdd22a4e52003748bdba09e9d66331dc2e29da1b902536204d5bb8",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairOverlapCertificate.olean",
+    "RequestProject/Vasiu/ActualInputPairOverlapCertificate.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputPairCartesian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairCartesian.olean",
+        "bytes": 205440,
+        "sha256": "7df5df8d8d6201044f98f1819713e72dab4954847d1772ec41c1036246a08b09"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputGlueOverlap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlueOverlap.olean",
+        "bytes": 95408,
+        "sha256": "9d89c0f2bc37be974c286b1be370dc58a4cbde578998f9fa808987c033c714e5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T22:27:56.118059+00:00",
+  "log_sha256": "cade33e9969122fd38d5e57cdbb91a6cb66bf4979b0bdd5678f9f2e412b8c26c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairOverlapCertificate.olean",
+      "bytes": 98752,
+      "sha256": "1d77a1009045ccd238a4770ad97de5d6fac92f7ece4663a1461af3f95a042025"
+    }
+  ]
+}

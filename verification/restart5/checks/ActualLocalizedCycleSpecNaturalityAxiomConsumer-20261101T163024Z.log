@@ -1,0 +1,16 @@
+import took 3.06s
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedCycle_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.16s
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedCycleSpec_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.85s
+cumulative profiling times:
+	elaboration 12s
+	import 3.06s
+	initialization 97.1ms
+	interpretation 311ms
+	linting 0.892ms
+	parsing 0.723ms

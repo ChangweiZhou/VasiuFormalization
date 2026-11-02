@@ -1,0 +1,71 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputLocalComparisonGround",
+  "start_utc": "2026-11-01T22:49:15.697173+00:00",
+  "source_sha256": "ee37ca0f2f3c7682f74dfd551b7fe01927e92dd4153b9b0959a64b44525e0014",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputLocalComparisonGround.olean",
+    "RequestProject/Vasiu/ActualInputLocalComparisonGround.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputLocalComparisonData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputLocalComparisonData.olean",
+        "bytes": 87824,
+        "sha256": "6206baabc4d86b7d6b0a4ffd67c01ff1c764bb8a2cec20bf4365151cd60b4fe6"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputNativeComponentReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputNativeComponentReadbacks.olean",
+        "bytes": 73192,
+        "sha256": "ccf604d31bc11260485b7678a952a6d5fb12099380085baa571fe0063baaa848"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputPatchComparisonReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchComparisonReadbacks.olean",
+        "bytes": 92392,
+        "sha256": "3c3d95281016bda4e5e43f4da7eb9feaeaf68baf76efefb2853b1bfd7f3759d6"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputSourceInverseGround": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputSourceInverseGround.olean",
+        "bytes": 59864,
+        "sha256": "845a77ed2b09831bfe1fb38fc09b2b651d1372588034ebf27210c35e33fc4af4"
+      }
+    ],
+    "RequestProject.Reuse.GenericLocalComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericLocalComparison.olean",
+        "bytes": 67992,
+        "sha256": "5f98d243d41a132206d9cf2e95a6223573b862af62d90abac06a3e720bafd07c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T22:49:20.375807+00:00",
+  "log_sha256": "b948076a514c050aa5c71f6a25364e7ab0cf6cfcd79f0e97ac506d42a17015d0",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputLocalComparisonGround.olean",
+      "bytes": 73808,
+      "sha256": "8853a76f0837f6de5cc8f16e5102b5cb4cef9d1656993e133147ed2804156564"
+    }
+  ]
+}

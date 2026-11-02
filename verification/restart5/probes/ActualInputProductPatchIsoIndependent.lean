@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputProductPatchIso
+#check VasiuICM.TypedActualInputGlue.inputProductPatchIso
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPatchIso

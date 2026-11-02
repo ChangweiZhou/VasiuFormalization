@@ -1,0 +1,22 @@
+{
+  "start_utc": "2026-11-01T18:43:18.252127+00:00",
+  "source": "/tmp/vasiu-controlled-scalar-cover/stage-square/OriginalChosenControlledPatchCartesianDraft.lean",
+  "source_sha256": "0d88445af8ed3ac9909d5552a1e78c9081ebe5284c359dd52321ba1b268c368d",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-controlled-scalar-cover/stage-square/OriginalChosenControlledPatchCartesianDraft.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:43:38.549974+00:00",
+  "log_sha256": "0f602ce895b8c1edcbf87e06af6864ebe9d9d9f0d7f9ba714928fe005355475e"
+}

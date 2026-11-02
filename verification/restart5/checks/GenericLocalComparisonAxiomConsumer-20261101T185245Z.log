@@ -1,0 +1,10 @@
+import took 1.57s
+'CategoryTheory.localComparison_hom_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CategoryTheory.localComparison_inv_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 9.75ms
+	import 1.57s
+	initialization 60.7ms
+	interpretation 200ms
+	linting 0.462ms
+	parsing 0.181ms

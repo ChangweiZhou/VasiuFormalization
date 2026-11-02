@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputGlueOverlap",
+  "start_utc": "2026-11-01T21:28:35.058688+00:00",
+  "source_sha256": "02e727999c4eaf072ef7c4120268b634f435b7b9cb9579f2e26821086b2108cf",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlueOverlap.olean",
+    "RequestProject/Vasiu/ActualInputGlueOverlap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputGlueDataView": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlueDataView.olean",
+        "bytes": 74944,
+        "sha256": "9d61d68a9339852badc8432d7c4a12381c289aaab0913e4f7a204c973da1bf82"
+      }
+    ],
+    "RequestProject.Vasiu.ActualFiniteNativeOverlapCertificate": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeOverlapCertificate.olean",
+        "bytes": 105528,
+        "sha256": "f038d712856bb4cf2f0e42295237c9e9c8b2023b84d10ec99df2741809f544bf"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T21:28:43.490565+00:00",
+  "log_sha256": "8cd5e0ce6466c41cac1a3fd9fd7e7cd49bb8ab7e98a4369e22536725501a0fc5",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlueOverlap.olean",
+      "bytes": 95408,
+      "sha256": "9d89c0f2bc37be974c286b1be370dc58a4cbde578998f9fa808987c033c714e5"
+    }
+  ]
+}

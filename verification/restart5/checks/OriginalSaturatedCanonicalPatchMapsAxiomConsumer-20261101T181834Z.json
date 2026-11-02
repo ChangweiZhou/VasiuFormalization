@@ -1,0 +1,22 @@
+{
+  "start_utc": "2026-11-01T18:18:34.052057+00:00",
+  "source": "/tmp/vasiu-original-inputs/OriginalSaturatedCanonicalPatchMapsAxioms.lean",
+  "source_sha256": "55bbf6d8fbe7ecea3a5c8d5e23a5fff668d14d2d685800c9534e2daa7ac16dcb",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-original-inputs/OriginalSaturatedCanonicalPatchMapsAxioms.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:19:09.481164+00:00",
+  "log_sha256": "d156f068ad07a3c11012364e8b4a86f6534c73d40ced99d234eef05f35c9731f"
+}

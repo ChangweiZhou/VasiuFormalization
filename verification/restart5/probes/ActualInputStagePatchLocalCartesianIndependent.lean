@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputStagePatchLocalCartesian
+#check VasiuICM.TypedActualInputGlue.inputStagePatch_localCartesian
+#print axioms VasiuICM.TypedActualInputGlue.inputStagePatch_localCartesian

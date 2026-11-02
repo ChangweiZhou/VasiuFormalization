@@ -1,0 +1,12 @@
+import took 5.42s
+'VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleCycleIso_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.19s
+cumulative profiling times:
+	elaboration 9.19s
+	import 5.42s
+	initialization 92.4ms
+	interpretation 388ms
+	linting 0.916ms
+	parsing 0.0894ms

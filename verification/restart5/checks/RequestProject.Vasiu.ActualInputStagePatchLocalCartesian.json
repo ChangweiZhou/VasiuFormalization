@@ -1,0 +1,71 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputStagePatchLocalCartesian",
+  "start_utc": "2026-11-01T23:42:17.768936+00:00",
+  "source_sha256": "e83c2b4ff567e96bd6ce63cf0d78f50347646e9abce6ff69fdb8c88822aaa1dc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputStagePatchLocalCartesian.olean",
+    "RequestProject/Vasiu/ActualInputStagePatchLocalCartesian.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputPatchComparisonData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchComparisonData.olean",
+        "bytes": 104232,
+        "sha256": "f37e246381628be8843f415dddfaab0d75e1d5ca78017667d74a9407bbf1f38e"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputPairOverlapCertificate": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairOverlapCertificate.olean",
+        "bytes": 98752,
+        "sha256": "1d77a1009045ccd238a4770ad97de5d6fac92f7ece4663a1461af3f95a042025"
+      }
+    ],
+    "RequestProject.Vasiu.ControlledStagePairIntersection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ControlledStagePairIntersection.olean",
+        "bytes": 78992,
+        "sha256": "32213ddacc1024586fe51831e4768533cc183adb6a5bdeb2c0c2bb12117d47ef"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalControlledStageOpenCover": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledStageOpenCover.olean",
+        "bytes": 129960,
+        "sha256": "1d3c44ae80aaf488eb22486ba0cb4bafd368d2ab7367254991bb8c9cd7ecb506"
+      }
+    ],
+    "RequestProject.Reuse.NativePatchLocalCartesian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativePatchLocalCartesian.olean",
+        "bytes": 62944,
+        "sha256": "2d22a3fc0d89b6db644575298a3cf3343de2fd7d483b3039adcae65debd7de0d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T23:42:24.458919+00:00",
+  "log_sha256": "c8a1793dd1ff72a00da3210c5148aa7564ac1398a0625e603bc27ea8fddcc93a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputStagePatchLocalCartesian.olean",
+      "bytes": 105984,
+      "sha256": "675d9bb765cc0e2fc19635293a7613a80fba8051f4d9f551efe066650ad461f1"
+    }
+  ]
+}

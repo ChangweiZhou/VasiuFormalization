@@ -1,0 +1,3 @@
+import RequestProject.Reuse.GenericLocalComparison
+#print axioms CategoryTheory.localComparison_hom_base
+#print axioms CategoryTheory.localComparison_inv_base

@@ -1,0 +1,24 @@
+import took 4.81s
+elaboration took 368ms
+elaboration took 405ms
+ARBITRARY_INPUT_DATA_CHECKED
+elaboration took 415ms
+cumulative profiling times:
+	.olean serialization 5.33ms
+	attribute application 3.01ms
+	compilation (IR) 23.4ms
+	compilation (LCNF base) 66.9ms
+	compilation (LCNF mono) 10.3ms
+	elaboration 1.29s
+	fix level params 0.12ms
+	import 4.81s
+	initialization 65.1ms
+	instantiate metavars 0.0618ms
+	interpretation 442ms
+	let-to-have transformation 0.146ms
+	linting 5.12ms
+	parsing 3.32ms
+	process pre-definitions 42.8ms
+	share common exprs 0.552ms
+	type checking 30ms
+	typeclass inference 57.4ms

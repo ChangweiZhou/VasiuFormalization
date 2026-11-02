@@ -1,0 +1,99 @@
+{
+  "module": "RequestProject.Vasiu.ControlledFullPairIntersection",
+  "start_utc": "2026-11-01T18:57:39.697568+00:00",
+  "source_sha256": "8cc47216024df0a481d16d6fc2603be56d3424b36ca918c5f1ee160be2d1b797",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ControlledFullPairIntersection.olean",
+    "RequestProject/Vasiu/ControlledFullPairIntersection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalControlledFullPatchLifts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledFullPatchLifts.olean",
+        "bytes": 84400,
+        "sha256": "c461af09d5a8c94cc28c734beffe54d9ece4efd9ece9a3b9b690c95672866322"
+      }
+    ],
+    "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ilean",
+        "bytes": 55246,
+        "sha256": "d434a49ce266c33efaf7e6c0166df0b4c22b9ae2ee18acd0ff14224f2c1ad394"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ilean.hash",
+        "bytes": 16,
+        "sha256": "6e95b0b75df42f9cc8582117aaacc663e5cd413c91a2d0f7326af8ebd370b94c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ir",
+        "bytes": 13568,
+        "sha256": "e8bd8c15a45bd2dd808397e8bf09af0ecbeaf7c624beddbf9f4e7abe9bc9ef85"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ir.hash",
+        "bytes": 16,
+        "sha256": "45cd1dc96b2785425fe060d093c68c7ee2331f5c4d9358d2a77b0ba2c2f49f6b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean",
+        "bytes": 424952,
+        "sha256": "844b53027331b37350f52c0b31ec08bea7d21aa7fc0d022567c0a85fac4808b7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.hash",
+        "bytes": 16,
+        "sha256": "0ffc3413bab07094af5317ae6d92bd33176bd6e14811ae623446617aa36f8760"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.private",
+        "bytes": 665464,
+        "sha256": "59c21dd276b4b7feaa02cfbdde62a6ac377f6d4acef21a2c8f1ce16680d929bd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.private.hash",
+        "bytes": 16,
+        "sha256": "b152a758cb0638a5b24207c32ed132bf911049e8ae9f50f5efce16885999af3c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.server",
+        "bytes": 16816,
+        "sha256": "39f13b4f0a6fe63664f065b99987b0fdde7b47e6b5bd2a53fdc745ce26e37943"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.server.hash",
+        "bytes": 16,
+        "sha256": "5d31336430acdecb485916c0755a44a074aba248a00b7b71bdeb03ad638e0e36"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.trace",
+        "bytes": 247,
+        "sha256": "0d58bcb7f91e7bed73baa1644570e5db43ddbd7d50fe4aa18139e86c4e412347"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:57:45.377339+00:00",
+  "log_sha256": "5bf1a2959d81ec6daf01a0b8bafc3ade2c6dde93662af00b930ab2b8c717d2f3",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ControlledFullPairIntersection.olean",
+      "bytes": 75048,
+      "sha256": "f737459f7f5b3743b639e0d0853a96427c9b04d8bd9b11f7ed3a73b108236ac4"
+    }
+  ]
+}

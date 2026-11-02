@@ -1,0 +1,212 @@
+{
+  "module": "RequestProject.Vasiu.ActualLocalizedNativeOverlapGeometry",
+  "start_utc": "2026-11-01T17:43:41.937167+00:00",
+  "source_sha256": "03ca3ef1f016c682b88b5070238a81d9b770ca3ad46af165bdabcdbd5310cd0f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedNativeOverlapGeometry.olean",
+    "RequestProject/Vasiu/ActualLocalizedNativeOverlapGeometry.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualLocalizedProductLegs": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProductLegs.olean",
+        "bytes": 170544,
+        "sha256": "be6cccaffc904321f4b046404361eedde4e87dbc7fc267c38af4c2d7f16e420b"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.OpenImmersion": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.ilean",
+        "bytes": 164829,
+        "sha256": "a4ae3920bb894dde54ae51c4e6f8235f93fa2cd28e7472b6ab0aaa8df65849ac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.ilean.hash",
+        "bytes": 16,
+        "sha256": "56f44b1242a657c5c6bddbf76d4207fd3f4c79885c6807ceba1ae7f4e5725114"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.ir",
+        "bytes": 84376,
+        "sha256": "45ebfa939e057d0a0a02d79b003cc1f9ce0ed5a0cb0f777b561003b0640d8804"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.ir.hash",
+        "bytes": 16,
+        "sha256": "5eca734fb2cfe3a8d4899e8c1fd33624cde50b06030180b94b63d15a8cc7ee39"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.olean",
+        "bytes": 619352,
+        "sha256": "7746dca61dfd1451716df371138bed26453ce43b0820723924878cd7c4b9efe0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.olean.hash",
+        "bytes": 16,
+        "sha256": "0406fc2dfb2d29198ec68fa1f640016bbeb881001a417493160f2b6a3c66b874"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.olean.private",
+        "bytes": 1152536,
+        "sha256": "72067809ea47481e9bac9b47e1b76610f821631fa04f3c5dff632daa71f264f4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.olean.private.hash",
+        "bytes": 16,
+        "sha256": "18a76dd52c0482e6707301ccd05f94d88ab367e0c67f96652c79e0306f742e8b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.olean.server",
+        "bytes": 44136,
+        "sha256": "fda27db884b56d984c9c873a5ef252c4138824da3013bbcb6febb23d5ef1afdb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.olean.server.hash",
+        "bytes": 16,
+        "sha256": "36f8d54b3549fbf373d26bffec26911c82cf1f2c0845151085ac973aed0f183b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/OpenImmersion.trace",
+        "bytes": 247,
+        "sha256": "1daebe24f188ef5b7676510b1fb6a1f934b069c4e90f0e77e265cc4f1ce5babd"
+      }
+    ],
+    "Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ilean",
+        "bytes": 85241,
+        "sha256": "468fc38e3787000d5196718c71a463a57ad4d9c0cf1dd548d98ae839a51f4256"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "5bfa99d39fa26235b48305d10fb8c54be5355c5677b43d65f83ca3180c56c805"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ir",
+        "bytes": 1656,
+        "sha256": "e5b1ab032c3d90b86e11057ca5b0eca0fab8592b10dbb90b8c4b23aea69da01c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "31925013147ce03efe4627028ef4a7b1fd4a81f5411727be14c066cfc255079e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean",
+        "bytes": 249336,
+        "sha256": "b31adbf06cc08b2cad4456a66ae46066653e0bf533784ae73cbe93d3dce76022"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "b8fadb9269f6ad446f92715b1d1a98693054818f5ccfc7d24b3da12c757b46fa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.private",
+        "bytes": 462352,
+        "sha256": "de63eaefebb4dd7e58d3ee58c83df542accd39073a21fe46e77522b0a140457b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a5578366ae37e7011a61ed0d9d0835c96cce7e771156d310139431c62b02185a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.server",
+        "bytes": 26784,
+        "sha256": "ffa4bd95a8ef4d57c2e53d8bd3c11dce3c9ddca737499b08469f7b75febedda9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "4d551f6930654a864aeacd5755f27b9af19481aa1e95d40f737c0c852eae03f3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.trace",
+        "bytes": 247,
+        "sha256": "3d9efdb5649235d599d45534cd7d1f15b40c0843b050d9ed2cea2ee3310b2edd"
+      }
+    ],
+    "Mathlib.CategoryTheory.Limits.Shapes.Pullback.Mono": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ilean",
+        "bytes": 55246,
+        "sha256": "d434a49ce266c33efaf7e6c0166df0b4c22b9ae2ee18acd0ff14224f2c1ad394"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ilean.hash",
+        "bytes": 16,
+        "sha256": "6e95b0b75df42f9cc8582117aaacc663e5cd413c91a2d0f7326af8ebd370b94c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ir",
+        "bytes": 13568,
+        "sha256": "e8bd8c15a45bd2dd808397e8bf09af0ecbeaf7c624beddbf9f4e7abe9bc9ef85"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.ir.hash",
+        "bytes": 16,
+        "sha256": "45cd1dc96b2785425fe060d093c68c7ee2331f5c4d9358d2a77b0ba2c2f49f6b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean",
+        "bytes": 424952,
+        "sha256": "844b53027331b37350f52c0b31ec08bea7d21aa7fc0d022567c0a85fac4808b7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.hash",
+        "bytes": 16,
+        "sha256": "0ffc3413bab07094af5317ae6d92bd33176bd6e14811ae623446617aa36f8760"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.private",
+        "bytes": 665464,
+        "sha256": "59c21dd276b4b7feaa02cfbdde62a6ac377f6d4acef21a2c8f1ce16680d929bd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.private.hash",
+        "bytes": 16,
+        "sha256": "b152a758cb0638a5b24207c32ed132bf911049e8ae9f50f5efce16885999af3c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.server",
+        "bytes": 16816,
+        "sha256": "39f13b4f0a6fe63664f065b99987b0fdde7b47e6b5bd2a53fdc745ce26e37943"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.olean.server.hash",
+        "bytes": 16,
+        "sha256": "5d31336430acdecb485916c0755a44a074aba248a00b7b71bdeb03ad638e0e36"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Pullback/Mono.trace",
+        "bytes": 247,
+        "sha256": "0d58bcb7f91e7bed73baa1644570e5db43ddbd7d50fe4aa18139e86c4e412347"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T17:43:58.451864+00:00",
+  "log_sha256": "7b1e3a381f136436f189c744f1a3ad3b89182747ce95058719221d23ec4c8d31",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedNativeOverlapGeometry.olean",
+      "bytes": 94624,
+      "sha256": "088555eeb0e123fcdc3784377be34f3fdddf18e5622905ec6fd385401dcca50e"
+    }
+  ]
+}

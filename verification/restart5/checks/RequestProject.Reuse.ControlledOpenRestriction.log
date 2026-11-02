@@ -1,0 +1,29 @@
+import took 2.88s
+.olean serialization took 143ms
+'VasiuICM.restrictionMapOfOpenEq_fac' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 993ms
+'VasiuICM.restrictionMapOfOpenEq_isPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 814ms
+'VasiuICM.restrictedScalarSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 666ms
+cumulative profiling times:
+	.olean serialization 143ms
+	attribute application 0.047ms
+	blocked (unaccounted) 167ms
+	compilation (LCNF base) 3.66ms
+	congr simp thm 4.09ms
+	elaboration 2.54s
+	fix level params 0.363ms
+	import 2.88s
+	initialization 82.1ms
+	instantiate metavars 0.796ms
+	interpretation 343ms
+	let-to-have transformation 0.0927ms
+	linting 12ms
+	parsing 2.74ms
+	process pre-definitions 2.5ms
+	share common exprs 1.48ms
+	simp 13.7ms
+	tactic execution 61.3ms
+	type checking 10.2ms
+	typeclass inference 42.1ms

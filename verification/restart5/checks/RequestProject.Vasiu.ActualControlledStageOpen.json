@@ -1,0 +1,49 @@
+{
+  "module": "RequestProject.Vasiu.ActualControlledStageOpen",
+  "start_utc": "2026-11-01T18:00:13.299053+00:00",
+  "source_sha256": "28bd1a0e7d90dd5c2a64ae9f104a25505db9ede72424e76d45173177fa1bf876",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualControlledStageOpen.olean",
+    "RequestProject/Vasiu/ActualControlledStageOpen.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalSaturatedPrincipalCover": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalSaturatedPrincipalCover.olean",
+        "bytes": 143008,
+        "sha256": "099f8320eeae484fd3569c7729cb331baeaee4fba04b2115efbd5aff7f8bb11e"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedTailComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedTailComparison.olean",
+        "bytes": 335088,
+        "sha256": "315451b9aec91bbdcbee8135381631e838b859df154e58e01ae9608de9c8166f"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:00:17.708323+00:00",
+  "log_sha256": "0e2baed8a0ef10809275b72fac4645e2a62ca8fc74b92b620a253469bc9bbf6f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledStageOpen.olean",
+      "bytes": 99424,
+      "sha256": "8bb23d4faf5d268d42025529764782a30dc9f5514c7ff2d7c621e7e34328148c"
+    }
+  ]
+}

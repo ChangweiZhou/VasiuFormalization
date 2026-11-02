@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputNativeIntersectionIso",
+  "start_utc": "2026-11-01T22:30:46.523366+00:00",
+  "source_sha256": "5ba606129ceacf1108f6f4147a343b479543c2c1ab360399c4c077346909225b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputNativeIntersectionIso.olean",
+    "RequestProject/Vasiu/ActualInputNativeIntersectionIso.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputNativeIntersectionData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputNativeIntersectionData.olean",
+        "bytes": 84824,
+        "sha256": "c3ea567322a5f206875d789f561db9ae4f9f4f9beb161fac773ce31cdf5e7e89"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputPairOverlapCertificate": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairOverlapCertificate.olean",
+        "bytes": 98752,
+        "sha256": "1d77a1009045ccd238a4770ad97de5d6fac92f7ece4663a1461af3f95a042025"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T22:30:53.853346+00:00",
+  "log_sha256": "ec6b1d6e5ba579784ea891048582b9716a5cef7315eb754be4afc95200ef4b51",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputNativeIntersectionIso.olean",
+      "bytes": 77504,
+      "sha256": "c41517a77302beebcda9c983ca042194fed9d23866e1c0173ae0ffe798ec3c35"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+import took 2.36s
+VasiuICM.nativePatchCoverCartesian.{u_1, u_2} {Z Ba S : AlgebraicGeometry.Scheme} (U : Z.OpenCover) (a : U.I₀)
+  (pa : U.X a ⟶ Ba) (p : Z ⟶ S) (ka : Ba ⟶ S) (N : U.I₀ → AlgebraicGeometry.Scheme) (f : (b : U.I₀) → N b ⟶ U.X a)
+  (g : (b : U.I₀) → N b ⟶ U.X b) (hn : ∀ (b : U.I₀), CategoryTheory.IsPullback (f b) (g b) (U.f a) (U.f b))
+  (hl :
+    ∀ (b : U.I₀),
+      CategoryTheory.IsPullback (g b) (CategoryTheory.CategoryStruct.comp (f b) pa)
+        (CategoryTheory.CategoryStruct.comp (U.f b) p) ka) :
+  CategoryTheory.IsPullback (U.f a) pa p ka
+'VasiuICM.nativePatchCoverCartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+cumulative profiling times:
+	elaboration 1.01s
+	import 2.36s
+	initialization 77.5ms
+	interpretation 267ms
+	linting 0.716ms
+	parsing 0.847ms

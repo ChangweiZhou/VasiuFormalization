@@ -1,0 +1,38 @@
+import took 6.43s
+.olean serialization took 513ms
+RequestProject/Vasiu/ActualLocalizedCycleRingLegs.lean:27:46: warning: This simp argument is unused:
+  actualLocalizedStageSwapEquiv_numerator
+
+Hint: Omit it from the simp argument list.
+  simp only [actualLocalizedStagePair12ToTriple_numerator,
+      actualLocalizedStagePair23ToTriple_numerator, a̵c̵t̵u̵a̵l̵L̵o̵c̵a̵l̵i̵z̵e̵d̵S̵t̵a̵g̵e̵C̵y̵c̵l̵e̵E̵q̵u̵i̵v̵_̵n̵u̵m̵e̵r̵a̵t̵o̵r̵,̵ ̵a̵c̵t̵u̵a̵l̵L̵o̵c̵a̵l̵i̵z̵e̵d̵S̵t̵a̵g̵e̵S̵w̵a̵p̵E̵q̵u̵i̵v̵_̵n̵u̵m̵e̵r̵a̵t̵o̵r̵]̵a̲c̲t̲u̲a̲l̲L̲o̲c̲a̲l̲i̲z̲e̲d̲S̲t̲a̲g̲e̲C̲y̲c̲l̲e̲E̲q̲u̲i̲v̲_̲n̲u̲m̲e̲r̲a̲t̲o̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Vasiu/ActualLocalizedCycleRingLegs.lean:71:45: warning: This simp argument is unused:
+  actualLocalizedFullSwapEquiv_numerator
+
+Hint: Omit it from the simp argument list.
+  simp only [actualLocalizedFullPair12ToTriple_numerator,
+      actualLocalizedFullPair23ToTriple_numerator, a̵c̵t̵u̵a̵l̵L̵o̵c̵a̵l̵i̵z̵e̵d̵F̵u̵l̵l̵C̵y̵c̵l̵e̵E̵q̵u̵i̵v̵_̵n̵u̵m̵e̵r̵a̵t̵o̵r̵,̵ ̵a̵c̵t̵u̵a̵l̵L̵o̵c̵a̵l̵i̵z̵e̵d̵F̵u̵l̵l̵S̵w̵a̵p̵E̵q̵u̵i̵v̵_̵n̵u̵m̵e̵r̵a̵t̵o̵r̵]̵a̲c̲t̲u̲a̲l̲L̲o̲c̲a̲l̲i̲z̲e̲d̲F̲u̲l̲l̲C̲y̲c̲l̲e̲E̲q̲u̲i̲v̲_̲n̲u̲m̲e̲r̲a̲t̲o̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cumulative profiling times:
+	.olean serialization 513ms
+	attribute application 3.71ms
+	compilation (LCNF base) 5.75ms
+	congr simp thm 9.09ms
+	elaboration 168ms
+	fix level params 0.817ms
+	import 6.43s
+	initialization 127ms
+	instantiate metavars 2.6ms
+	interpretation 481ms
+	let-to-have transformation 0.582ms
+	linting 14ms
+	parsing 10ms
+	process pre-definitions 10.9ms
+	share common exprs 5.82ms
+	simp 113ms
+	tactic execution 799ms
+	type checking 178ms
+	typeclass inference 2.1s

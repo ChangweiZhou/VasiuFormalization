@@ -1,0 +1,11 @@
+import took 1.3s
+'VasiuICM.nativeCoverComponentIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.nativeCoverComponentIso_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.nativeCoverComponentIso_snd_ka' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 58.3ms
+	import 1.3s
+	initialization 74.7ms
+	interpretation 150ms
+	linting 0.84ms
+	parsing 0.204ms

@@ -1,0 +1,19 @@
+import took 6.39s
+elaboration took 625ms
+'VasiuICM.TypedActualInputGlue.chosenProductPatchReadbacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 10.4s
+cumulative profiling times:
+	attribute application 0.0201ms
+	elaboration 11s
+	fix level params 0.186ms
+	import 6.39s
+	initialization 192ms
+	instantiate metavars 0.0991ms
+	interpretation 782ms
+	let-to-have transformation 0.104ms
+	linting 11.9ms
+	parsing 3.81ms
+	process pre-definitions 0.88ms
+	share common exprs 1.12ms
+	type checking 45.3ms
+	typeclass inference 82.9ms

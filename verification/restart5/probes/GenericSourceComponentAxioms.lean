@@ -1,0 +1,6 @@
+import RequestProject.Reuse.GenericSourceComponent
+#print axioms VasiuICM.localizedRefinedModelFullIso
+#print axioms VasiuICM.localizedRefinedModelFullIso_hom_fst
+#print axioms VasiuICM.localizedRefinedModelFullIso_hom_snd
+#print axioms VasiuICM.localizedRefinedModelFullIso_inv_snd
+#print axioms VasiuICM.localizedRefinedModelFullIso_inv_fst_fst

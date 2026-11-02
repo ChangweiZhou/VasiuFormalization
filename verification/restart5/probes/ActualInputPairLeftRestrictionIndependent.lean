@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.ActualInputPairLeftRestriction
+#check VasiuICM.TypedActualInputGlue.inputPairLeft_restriction
+#print axioms VasiuICM.TypedActualInputGlue.inputPairLeft_restriction
+#print axioms VasiuICM.TypedActualInputGlue.inputPairRestrictionLeft_over

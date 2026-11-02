@@ -1,0 +1,18 @@
+import took 3.48s
+elaboration took 1.45s
+'VasiuICM.TypedActualInputGlue.inputTheta_right_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.29s
+cumulative profiling times:
+	attribute application 0.0399ms
+	elaboration 8.75s
+	fix level params 0.0414ms
+	import 3.48s
+	initialization 58ms
+	instantiate metavars 0.0387ms
+	interpretation 325ms
+	linting 4.26ms
+	parsing 1.49ms
+	process pre-definitions 0.372ms
+	share common exprs 0.62ms
+	type checking 11.1ms
+	typeclass inference 44.4ms

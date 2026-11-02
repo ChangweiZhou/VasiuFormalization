@@ -1,0 +1,42 @@
+{
+  "module": "RequestProject.Reuse.GenericNativeIntersectionSource",
+  "start_utc": "2026-11-01T19:11:24.584832+00:00",
+  "source_sha256": "6bf3a6000b13e8765394ba023eb2d6090d912392ff9beccaa394cf6e850af7cb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GenericNativeIntersectionSource.olean",
+    "RequestProject/Reuse/GenericNativeIntersectionSource.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.GenericNativeIntersection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericNativeIntersection.olean",
+        "bytes": 254456,
+        "sha256": "91533b46b0e38c5979ed23a15e3167381a6d0e8cae98652b70f3c07dc7430cd8"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T19:11:29.361264+00:00",
+  "log_sha256": "cc29c3a1431f7f7ded9de119719944dbe5e5ab9c32fa8dd1720e67c1c3b9eeb8",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/GenericNativeIntersectionSource.olean",
+      "bytes": 172512,
+      "sha256": "b31cb68ed17c59ee3d2136db13d084d1453163700e481eaf6de6ae203a51f1f3"
+    }
+  ]
+}

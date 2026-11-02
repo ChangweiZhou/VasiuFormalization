@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-01T18:07:24.636731+00:00",
+  "status": "uncompiled verification endpoint; not duplicate production module",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-native-glue/ActualNativeGlueDataFocused.lean",
+      "sha256": "acdb7045d22a52449dd3dc3d0f68c0db7a508edb3d23003a013511b9fa5451c4"
+    },
+    {
+      "path": "/tmp/vasiu-relative-base/ActualControlledNativeStructureFocusedDraft.lean",
+      "sha256": "13051bc098c475eda4157bc337536c692509f98cbcc998c07ecf897581162ab0"
+    },
+    {
+      "path": "/tmp/vasiu-relative-base/ActualChosenControlledNativeStructureFocusedDraft.lean",
+      "sha256": "1db64e95c41cde9b7bfa916f47dde9ddf2d031414a09f5e2bfdb19a52f5842ca"
+    }
+  ],
+  "assembly": "imports combined and intermediate axiom prints removed, exact declaration bodies retained",
+  "terminal_scope": "actual chosen finite cover of original saturated open; exact actual stagepullback target; no hcover/range premise; Noetherian R explicit; W/models and original A input retained",
+  "sha256": "a5d2cec31be260f48fc76c58751f848e95f31fa6a9db39df5cb6376b3236e86c"
+}

@@ -1,0 +1,100 @@
+{
+  "created_at_utc": "2026-11-01T17:39:48.206376+00:00",
+  "status": "checked-local; named data/source-square and probe-only native fac/cocycle",
+  "parent_milestone": 1221,
+  "parent_commit": "034f1003dc834ed5840ec72ed5dc7df32c6a8de3",
+  "modules": [
+    "RequestProject.Vasiu.ActualFiniteNativeTripleData",
+    "RequestProject.Vasiu.ActualTripleCyclicNativeSourceSquare",
+    "RequestProject.Vasiu.ActualFiniteNativeTripleCocycle"
+  ],
+  "probe_only": [
+    "RequestProject.Vasiu.ActualFiniteNativeTripleCocycle"
+  ],
+  "probe_only_endpoints": [
+    "schemeNativeTripleMap_fac (verification bundle)",
+    "schemeNativeTripleMap_cocycle"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteNativeTripleCocycle.lean",
+      "original_sha256": "acaada791627deb0b3431661f350a620f8f2062b68d890a65e3e5350bc938297"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteNativeTripleData.lean",
+      "original_sha256": "c8f21b7ca4aa227fa90bbb3a9f15bd1ba3b58cc36a9426638ff6f5a963439825"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualTripleCyclicNativeSourceSquare.lean",
+      "original_sha256": "0e6f812f0791d007031dd4dd9884a1f5d95176b7ec790ec80efda8b0150a2db2"
+    },
+    {
+      "path": "verification/restart5/FAC_BUNDLE_PROVENANCE.json",
+      "original_sha256": "4321b29362688c1c5d860ead42209c90ee7a4c9e1975315d24c67cbd03df97e2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1222.md",
+      "original_sha256": "1b64f74ce69f1db57104485df35d43441a61ce8036dce613f7215121bc507ca5"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeTripleCocycle-20261101T172833Z.json",
+      "original_sha256": "9952c3ac95eda8b77d99645504fd4d7c7ace957b93d1d4624bc8090d6f8ad355"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeTripleCocycle-20261101T172833Z.log",
+      "original_sha256": "2f32332809831392a3a1a6e5831c58b8c80da01c5d8376803a6ac6a1e53b9266"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeTripleDataIndependent-20261101T172821Z.json",
+      "original_sha256": "58946769f9dfae36aad3fc3248475eedd54be67341c12491942a5f0db81dd5a2"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFiniteNativeTripleDataIndependent-20261101T172821Z.log",
+      "original_sha256": "0f4520e5c72bbe56a21f8ab3c71fd23ddaa13a97a5249bab50883e3ef2dc02ec"
+    },
+    {
+      "path": "verification/restart5/checks/ActualTripleCyclicNativeSourceSquareAxiomConsumer-20261101T173400Z.json",
+      "original_sha256": "7403abe305be48949844e6ab56caa897e3b0a30fcc88e577d55f3ac60ae53823"
+    },
+    {
+      "path": "verification/restart5/checks/ActualTripleCyclicNativeSourceSquareAxiomConsumer-20261101T173400Z.log",
+      "original_sha256": "e881d5f876cd0e4c90e5d63652f1af37a7507f1d6484c79e76c2a1ed5dc18c2e"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTripleFacFocusedBundle-20261101T173836Z.json",
+      "original_sha256": "0cc37aafbd8940806e6aeb06a3c3687e0b2e929d6d3d33a966247ede8ffb476c"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTripleFacFocusedBundle-20261101T173836Z.log",
+      "original_sha256": "ab1c4b91800e95f4b6149dec1c28bfcdb00e09df99a5718da0c087b865cc14db"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteNativeTripleData.json",
+      "original_sha256": "0a65bccac6e4603a5b4761491ce7e4512c19b4cfc12221c252c892ad565c22df"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteNativeTripleData.log",
+      "original_sha256": "11042e09bd5d069248eb61e9cb1772653423b45c508cda545f19c04af25d4b8b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualTripleCyclicNativeSourceSquare.json",
+      "original_sha256": "7f20a1a04d0f2a03c1cfe647a6bbe8b4f401ff6c25827eb3015f7ad76c8acadb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualTripleCyclicNativeSourceSquare.log",
+      "original_sha256": "270da3175783d84885a4f698dee43b59cffada0405a627095d7dd20e6e34fff1"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteNativeTripleDataAxioms.lean",
+      "original_sha256": "65077c5545d9515486ca31ecf1af977f89aafe0b94e1eb4a8ac8d0ffde6946d0"
+    },
+    {
+      "path": "verification/restart5/probes/ActualTripleCyclicNativeSourceSquareAxioms.lean",
+      "original_sha256": "c158f76ad2eb6e32d9a32a8edbed36e57f04a03098beeeee1f2ae2e27a59a429"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTripleFacFocusedBundle.lean",
+      "original_sha256": "109736fbcdf263813da78814fde6a43f25543c4c475b923ad18ae23364d6dc41"
+    }
+  ]
+}

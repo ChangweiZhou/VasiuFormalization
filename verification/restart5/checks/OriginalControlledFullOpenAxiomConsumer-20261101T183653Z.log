@@ -1,0 +1,24 @@
+import took 3.01s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalControlledFullOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.15s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalControlledFullOpen_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.67s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalControlledFullInclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.48s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalControlledFullInclusion_fac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.81s
+cumulative profiling times:
+	elaboration 28.1s
+	import 3.01s
+	initialization 67.8ms
+	interpretation 275ms
+	linting 1.11ms
+	parsing 0.432ms

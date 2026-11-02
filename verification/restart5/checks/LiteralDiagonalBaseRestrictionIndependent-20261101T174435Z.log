@@ -1,0 +1,10 @@
+import took 2.56s
+'VasiuICM.literalDiagonalBaseRestriction_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 976ms
+cumulative profiling times:
+	elaboration 976ms
+	import 2.56s
+	initialization 73.7ms
+	interpretation 232ms
+	linting 0.628ms
+	parsing 0.0759ms

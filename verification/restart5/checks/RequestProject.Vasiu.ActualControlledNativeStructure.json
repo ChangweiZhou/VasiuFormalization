@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualControlledNativeStructure",
+  "start_utc": "2026-11-01T21:35:29.189088+00:00",
+  "source_sha256": "1ca60062cb6d9018da5fb48865ed0cf713dca59be4fa46f42e1baacafb6048ce",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualControlledNativeStructure.olean",
+    "RequestProject/Vasiu/ActualControlledNativeStructure.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteNativeGlueData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteNativeGlueData.olean",
+        "bytes": 166232,
+        "sha256": "4e88b771256fe63a7ce44a430f29db439ec3c00cbb66e6b381bc9294f75407c7"
+      }
+    ],
+    "RequestProject.Vasiu.ActualControlledNativePatchLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledNativePatchLift.olean",
+        "bytes": 179768,
+        "sha256": "9e987497125dad981e52ca31d7e92d66f2c563079ef3d23fcf65054366f68b98"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T21:35:39.784979+00:00",
+  "log_sha256": "9180563f0b6d3c26074395e3420a003ece6f69b1d43e5fb712e93b1971d12ebe",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledNativeStructure.olean",
+      "bytes": 154288,
+      "sha256": "f045f27229e4b98ca1d7f7caa5e048fe71e907734fc9b41dc6cbf4316295f14b"
+    }
+  ]
+}

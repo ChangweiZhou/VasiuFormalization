@@ -1,0 +1,16 @@
+import took 3.08s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.fullPatchMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.73s
+'VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.fullPatch_range_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.71s
+cumulative profiling times:
+	elaboration 11.4s
+	import 3.08s
+	initialization 105ms
+	interpretation 302ms
+	linting 1.16ms
+	parsing 0.142ms

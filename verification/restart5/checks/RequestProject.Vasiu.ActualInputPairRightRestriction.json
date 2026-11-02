@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputPairRightRestriction",
+  "start_utc": "2026-11-01T23:16:44.982598+00:00",
+  "source_sha256": "8d424c65aa7e1cad5e8f7498f0c11e3103729fc70206a297b66369c9d41bd739",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairRightRestriction.olean",
+    "RequestProject/Vasiu/ActualInputPairRightRestriction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputPairCartesian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairCartesian.olean",
+        "bytes": 205440,
+        "sha256": "7df5df8d8d6201044f98f1819713e72dab4954847d1772ec41c1036246a08b09"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputPatchComparisonReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchComparisonReadbacks.olean",
+        "bytes": 92392,
+        "sha256": "3c3d95281016bda4e5e43f4da7eb9feaeaf68baf76efefb2853b1bfd7f3759d6"
+      }
+    ],
+    "RequestProject.Vasiu.ActualNativePairToPatchReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualNativePairToPatchReadback.olean",
+        "bytes": 152560,
+        "sha256": "fee657a8f4f27a6a8cd7f87bb817c89c23ef474ff6958ed9cef909533f3f9848"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T23:16:57.084844+00:00",
+  "log_sha256": "1039f13c1544d642ce46290b42d8499dd7ab664bac51d438440aa10e04a1fce0",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPairRightRestriction.olean",
+      "bytes": 132128,
+      "sha256": "ed7298e96fc011424a65c49679b352c243447dd3ff85f18a4fc65acd6daaa89e"
+    }
+  ]
+}

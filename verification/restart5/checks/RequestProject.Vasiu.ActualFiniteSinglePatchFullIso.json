@@ -1,0 +1,49 @@
+{
+  "module": "RequestProject.Vasiu.ActualFiniteSinglePatchFullIso",
+  "start_utc": "2026-11-01T18:25:23.185973+00:00",
+  "source_sha256": "b3ce98478a165d7e620f6c567e189c9240452dc0fe25cd32087c21a7d196565c",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSinglePatchFullIso.olean",
+    "RequestProject/Vasiu/ActualFiniteSinglePatchFullIso.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualFiniteSinglePatchFullSquare": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSinglePatchFullSquare.olean",
+        "bytes": 125864,
+        "sha256": "151bdeeb89502060a4f6e2471a679f918160356fee01ed29098d33d73d521d29"
+      }
+    ],
+    "RequestProject.Reuse.LocalizedRefinedModelReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizedRefinedModelReadbacks.olean",
+        "bytes": 69464,
+        "sha256": "711c21c238f327bef7d920cef1750992221625bbc3254e15fb08ecae17806346"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:25:42.262866+00:00",
+  "log_sha256": "3f74c00d34d76539e4aae3b4cb8496612d856f33b62d0b93b3eb9430827bbb91",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualFiniteSinglePatchFullIso.olean",
+      "bytes": 139816,
+      "sha256": "a71ccd48d2e990f0a3741d1e8336c98c670c25627c89feb4034d3709a68da987"
+    }
+  ]
+}

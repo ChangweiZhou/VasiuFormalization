@@ -1,0 +1,12 @@
+import took 3.44s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalSaturatedStageOpen_extensible_obligations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.12s
+cumulative profiling times:
+	elaboration 6.12s
+	import 3.44s
+	initialization 70.2ms
+	interpretation 321ms
+	linting 0.729ms
+	parsing 0.0716ms

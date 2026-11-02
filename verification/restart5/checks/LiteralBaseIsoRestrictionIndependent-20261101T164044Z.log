@@ -1,0 +1,12 @@
+import took 2.99s
+'VasiuICM.literalBaseIsoRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.42s
+'VasiuICM.literalBaseIsoRestriction_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.42s
+cumulative profiling times:
+	elaboration 2.84s
+	import 2.99s
+	initialization 97.1ms
+	interpretation 316ms
+	linting 2.63ms
+	parsing 0.171ms

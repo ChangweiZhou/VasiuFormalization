@@ -1,0 +1,53 @@
+{
+  "ActualFiniteNativeTripleFac": {
+    "original_sha256": "1d30bc8931149e33f4c7719b40f0f279c4ee007df554ce269a8ab13b0908fc31",
+    "source_sha256": "c67009068ca2443972d11629a73a347f6992a109730e286e1a84938eb80937e6",
+    "exact_name_components": [
+      "schemeNativeTripleMap_fac"
+    ],
+    "mathematical_byte_identity": true,
+    "inspection_changes": "final axiom prints moved to independent importer",
+    "import_change": "fac imports accepted NativeLegFromWords instead of unexported predecessor"
+  },
+  "ActualFiniteNativeTripleCocycle": {
+    "original_sha256": "acaada791627deb0b3431661f350a620f8f2062b68d890a65e3e5350bc938297",
+    "source_sha256": "f4f9fa0f0ba375395927b2547fbc575d3cdac1ab65c40001d8399e549e925947",
+    "exact_name_components": [
+      "schemeNativeTripleMap_cocycle"
+    ],
+    "mathematical_byte_identity": true,
+    "inspection_changes": "final axiom prints moved to independent importer",
+    "import_change": null
+  },
+  "ActualFiniteNativeOverlapOpen": {
+    "original_sha256": "67c82577063bdccce2b8443a40ff89e9bb1a25d60327dda6e43bd5d0e4ed88bb",
+    "source_sha256": "4007bc72373fabd8afad46e28dea8d6d0d725a54404792d16e86bee8704f6e87",
+    "exact_name_components": [
+      "schemeNativeOverlapInclusion_open",
+      "schemeNativeOverlapInclusion_mono"
+    ],
+    "mathematical_byte_identity": true,
+    "inspection_changes": "final axiom prints moved to independent importer",
+    "import_change": null
+  },
+  "ActualFiniteNativeOverlapDiagonal": {
+    "original_sha256": "d5daccc9174776ac4fdb66586d4d2ccf8bec44b1d30528e22879f2a18b6fd523",
+    "source_sha256": "01fc399abe825e94b7613396a79bde271e69a44551fd694fac27383b3344fac7",
+    "exact_name_components": [
+      "schemeNativeOverlapInclusion_self_isIso"
+    ],
+    "mathematical_byte_identity": true,
+    "inspection_changes": "final axiom prints moved to independent importer",
+    "import_change": null
+  },
+  "ActualFiniteNativePairDiagonal": {
+    "original_sha256": "028156156499a044e1d435382ab18ff9a81a7dfbf7d91e0fa5be59b8aaac13f0",
+    "source_sha256": "516ed38be5025d53714c7cfc72933689433f440bc1be9643200e73daa02f5453",
+    "exact_name_components": [
+      "schemeNativePairIso_self_hom"
+    ],
+    "mathematical_byte_identity": true,
+    "inspection_changes": "final axiom prints moved to independent importer",
+    "import_change": null
+  }
+}

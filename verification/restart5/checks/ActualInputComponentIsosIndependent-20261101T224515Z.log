@@ -1,0 +1,32 @@
+interpretation of initFn._@.Mathlib.Data.Sym.Sym2.Init.444600000._hygCtx._hyg.3._boxed took 160ms
+interpretation of proof_wanted took 146ms
+interpretation of Mathlib.Tactic.Conv.convRun_conv_ took 235ms
+import took 14.4s
+VasiuICM.TypedActualInputGlue.inputNativeComponentIso (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputNativeComponent R i O A I a ≅
+    CategoryTheory.Limits.pullback (VasiuICM.TypedActualInputGlue.inputPatchStructure R i O A I a)
+      (VasiuICM.TypedActualInputGlue.inputPatchFullMap R i O A I a)
+'VasiuICM.TypedActualInputGlue.inputNativeComponentIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.01s
+VasiuICM.TypedActualInputGlue.inputOriginalComponentIso (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.TypedActualInputGlue.inputOriginalComponent R i O A a ≅
+    (A.baseChange
+        ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).originalPatchMap
+          a)).carrier
+'VasiuICM.TypedActualInputGlue.inputOriginalComponentIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 5.48s
+cumulative profiling times:
+	elaboration 13.5s
+	import 14.4s
+	initialization 78.7ms
+	interpretation 1.06s
+	linting 1.22ms
+	parsing 0.459ms

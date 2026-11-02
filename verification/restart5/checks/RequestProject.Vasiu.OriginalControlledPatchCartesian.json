@@ -1,0 +1,56 @@
+{
+  "module": "RequestProject.Vasiu.OriginalControlledPatchCartesian",
+  "start_utc": "2026-11-01T18:41:23.659060+00:00",
+  "source_sha256": "c37e95888483429ded518e900091f7d1a4b4974fbcb8759d97c67c8ea303d0b6",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledPatchCartesian.olean",
+    "RequestProject/Vasiu/OriginalControlledPatchCartesian.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalControlledStagePatchLifts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledStagePatchLifts.olean",
+        "bytes": 71776,
+        "sha256": "e2465f646ea0b16ee06333c3f6e4122a6b2aa8e5d7b306130cd4b3ddc0ae0d4f"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalControlledFullPatchLifts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledFullPatchLifts.olean",
+        "bytes": 84400,
+        "sha256": "c461af09d5a8c94cc28c734beffe54d9ece4efd9ece9a3b9b690c95672866322"
+      }
+    ],
+    "RequestProject.Vasiu.ActualLocalizedProductRestrictionSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualLocalizedProductRestrictionSquares.olean",
+        "bytes": 169264,
+        "sha256": "daa7e4a6e14f114ca9411431140c59afe668e120cbbd28b77bd9142eb5d5d496"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-01T18:41:52.571252+00:00",
+  "log_sha256": "cd1f135f53e1dbd84254ae450d11d74767e551be285d8198d1ca8100859ab3e1",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalControlledPatchCartesian.olean",
+      "bytes": 70080,
+      "sha256": "1b6deed41eeee71b72a88b018a827f12276448ffbb72c79df01849f5d924d63f"
+    }
+  ]
+}
