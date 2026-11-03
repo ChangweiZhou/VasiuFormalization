@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualModularStageCompletionNoetherian
+#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_noetherian
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_noetherian

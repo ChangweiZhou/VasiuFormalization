@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-02T12:50:45.363699+00:00",
+  "status": "all six modules normal named+independent accepted; compiler stopped; cache/source backup pending",
+  "modules": [
+    "RequestProject.Reuse.NativeTensorProductRestriction",
+    "RequestProject.Reuse.NativeProductSectionReadback",
+    "RequestProject.Reuse.AtPrimeNativeTensorProductComparison",
+    "RequestProject.Reuse.AtPrimeNativeProductSections",
+    "RequestProject.Vasiu.ActualModularStageNativeProductComparison",
+    "RequestProject.Vasiu.ActualModularStageNativeProductSectionRecovery"
+  ],
+  "scope": "literal tensor-ring open identified with ORIGINAL DtimesU D; canonical tensor-to-native-product-section map with both original projection readbacks and bijectivity",
+  "method": [
+    "Reuse checked OriginalProductBaseChangeComparison rather than reprove product pasting",
+    "Basechange pinned pullbackSpecIso along U inclusion; preserve includeLeft/includeRight and structure maps",
+    "Use M1275 genuine restriction iso to original D and pinned pullbackRestrictIsoRestrict; preimage pair-open identity is literal",
+    "Generic GammaSpec naturality certificate translates scheme projections to both canonical tensor inclusion equations",
+    "Define tensor-to-Gamma(original product) by GammaSpecIso.inv, tensor-open inclusion appTop, and produced comparison inverse appTop",
+    "Prove factorization through M1277 SAME canonical scalar map; bijectivity uses produced native H freeness and tensor flatness, not an assumed Gamma-product iso",
+    "Actual endpoint produces SAME f/p/y via M1259, retains maximal ideal/punctured/base scalar readbacks, and specializes to every original finite-flat-LFP g"
+  ],
+  "review": "source_iso_design read-only verified orientations, literal actions, both original projections, scalar factorization, produced H freeness and actual no-extra-pair premise.",
+  "repairs": [
+    "Redundant preliminary categorical-pasting probe had two rewrite errors; abandoned on discovery of existing checked donor, not promoted",
+    "Missing TensorProduct notation and reassociated donor lemma use in generic adapter",
+    "Canonical native algebra instance depends on g: fixed scope by identical explicit letI in each target/proof; original missing-instance downstream heartbeat failure retained",
+    "LetI layout correction, exact typed M1275 fst equality before rewriting, literal preimage rfl closure",
+    "GammaSpec naturality reassociation and native top-composition rfl closure",
+    "Actual theorem type holes unsupported: exact checked generic declaration types textually specialized, not new mathematical statements"
+  ],
+  "no_claims": [
+    "new group operations or group laws",
+    "triple product comparison",
+    "Hopf group reconstruction",
+    "finite-flat exactness/Breuil/pdivisible/Abelian/full-O purity"
+  ],
+  "next_uncompiled": [
+    "Use bijective canonical product section RingHom to form its RingEquiv value, with same-map readback; convert via Spec and pullbackSpecIso, rather than assume a product Hopf algebra",
+    "Combine M1276 native morphism extension with produced product comparison for original multiplication; unit uses M1277 base recovery and inverse uses direct native extension",
+    "Check exact restriction diagrams and laws; associativity still needs corresponding triple-source comparison",
+    "Finite-flat exactness/Breuil and p-divisible-to-Abelian remain independent, unimplemented gaps"
+  ]
+}

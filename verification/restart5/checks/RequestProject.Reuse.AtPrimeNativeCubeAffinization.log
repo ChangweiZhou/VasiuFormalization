@@ -1,0 +1,71 @@
+import took 11s
+.olean serialization took 1.94s
+tactic execution of Lean.Parser.Tactic.change took 392ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 507ms
+tactic execution of Lean.Parser.Tactic.change took 562ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 545ms
+tactic execution of Lean.Parser.Tactic.change took 500ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 506ms
+type checking took 334ms
+elaboration took 191ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 6.52s
+type checking took 148ms
+elaboration took 162ms
+simp took 1.15s
+type checking took 321ms
+elaboration took 270ms
+typeclass inference of SMul took 109ms
+typeclass inference of SMul took 227ms
+elaboration took 109ms
+typeclass inference of SMul took 332ms
+typeclass inference of Mul took 199ms
+typeclass inference of Module took 194ms
+typeclass inference of NonUnitalNonAssocSemiring took 415ms
+typeclass inference of NonUnitalNonAssocSemiring took 195ms
+typeclass inference of NonUnitalRingHomClass took 134ms
+type checking took 105ms
+elaboration took 264ms
+tactic execution of Lean.Parser.Tactic.exact took 161ms
+type checking took 111ms
+interpretation of Batteries.Linter.UnreachableTactic.unreachableTacticLinter._lam_0._boxed took 115ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 229ms
+tactic execution of Lean.Parser.Tactic.exact took 357ms
+type checking took 423ms
+interpretation of Mathlib.Tactic.Reassoc.initFn._lam_5._@.Mathlib.Tactic.CategoryTheory.Reassoc.3296431149._hygCtx._hyg.2._boxed took 127ms
+'VasiuICM.atPrimeNativeCubeToGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.85s
+'VasiuICM.atPrimeNativeTensorCubeComparison_toGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.19s
+'VasiuICM.atPrimeNativeCubeToGlobal_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.76s
+'VasiuICM.atPrimeNativeCubeSectionMap_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.8s
+'VasiuICM.atPrimeNativeCubeSectionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.24s
+'VasiuICM.atPrimeNativeCubeAffinization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.24s
+'VasiuICM.atPrimeNativeCubeAffinization_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 4.41s
+cumulative profiling times:
+	.olean serialization 1.94s
+	attribute application 0.505ms
+	blocked (unaccounted) 163ms
+	compilation (IR) 12.7ms
+	compilation (LCNF base) 40.9ms
+	compilation (LCNF mono) 13.3ms
+	congr simp thm 30.1ms
+	elaboration 25.8s
+	fix level params 1.44ms
+	import 11s
+	initialization 256ms
+	instantiate metavars 7.81ms
+	interpretation 1.41s
+	let-to-have transformation 0.518ms
+	linting 32.2ms
+	parsing 21ms
+	process pre-definitions 91.3ms
+	share common exprs 16.2ms
+	simp 1.51s
+	tactic execution 10.6s
+	type checking 1.78s
+	typeclass inference 12s

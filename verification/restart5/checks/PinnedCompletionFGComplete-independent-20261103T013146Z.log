@@ -1,0 +1,37 @@
+import took 1.51s
+VasiuICM.PinnedCompletion.smodEq_iff_eval_eq.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) (n : ℕ)
+  (x y : AdicCompletion I R) : x ≡ y [SMOD I ^ n • ⊤] ↔ (AdicCompletion.eval I R n) x = (AdicCompletion.eval I R n) y
+'VasiuICM.PinnedCompletion.smodEq_iff_eval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 262ms
+VasiuICM.PinnedCompletion.precomplete_of_fg.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) :
+  IsPrecomplete I (AdicCompletion I R)
+'VasiuICM.PinnedCompletion.precomplete_of_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 262ms
+VasiuICM.PinnedCompletion.complete_of_fg.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) :
+  IsAdicComplete I (AdicCompletion I R)
+'VasiuICM.PinnedCompletion.complete_of_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 271ms
+VasiuICM.PinnedCompletion.mapped_power_smodEq_iff.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (n : ℕ)
+  (x y : AdicCompletion I R) :
+  x ≡ y [SMOD Ideal.map (algebraMap R (AdicCompletion I R)) I ^ n • ⊤] ↔ x ≡ y [SMOD I ^ n • ⊤]
+'VasiuICM.PinnedCompletion.mapped_power_smodEq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 164ms
+VasiuICM.PinnedCompletion.selfComplete_of_fg.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) :
+  IsAdicComplete (Ideal.map (algebraMap R (AdicCompletion I R)) I) (AdicCompletion I R)
+'VasiuICM.PinnedCompletion.selfComplete_of_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 270ms
+VasiuICM.PinnedCompletion.evalOne_zero_iff.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (x : AdicCompletion I R) :
+  (AdicCompletion.evalOneₐ I) x = 0 ↔ (AdicCompletion.eval I R 1) x = 0
+'VasiuICM.PinnedCompletion.evalOne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 159ms
+VasiuICM.PinnedCompletion.ker_evalOne_eq_map.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) :
+  RingHom.ker (AdicCompletion.evalOneₐ I).toRingHom = Ideal.map (algebraMap R (AdicCompletion I R)) I
+'VasiuICM.PinnedCompletion.ker_evalOne_eq_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 264ms
+cumulative profiling times:
+	elaboration 1.65s
+	import 1.51s
+	initialization 34.9ms
+	interpretation 184ms
+	linting 2.48ms
+	parsing 0.687ms

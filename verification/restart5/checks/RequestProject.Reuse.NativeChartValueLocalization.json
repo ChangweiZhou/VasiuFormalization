@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.NativeChartValueLocalization",
+  "start_utc": "2026-11-02T10:30:29.297219+00:00",
+  "source_sha256": "d45d89ec52bc929f882ac7cbaf2dffabbfe5ecc6bd047c7a62f2f99d46c1d625",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NativeChartValueLocalization.olean",
+    "RequestProject/Reuse/NativeChartValueLocalization.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NativeChartIntersection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeChartIntersection.olean",
+        "bytes": 149768,
+        "sha256": "0fe3b3301674ef4d10934c7f09896ed0a0e59e46ec5d0dff694c51060b0857b7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T10:30:36.208055+00:00",
+  "log_sha256": "ccb4eebafba68ebea00da8ed9c4d3bd5ab78d588e0006d596cb71e3540057e51",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeChartValueLocalization.olean",
+      "bytes": 118136,
+      "sha256": "5a599b7e68caa51dfaa37c9993fbeff81da4f3b3a1ac782c6d6f0586c7e3d2bb"
+    }
+  ]
+}

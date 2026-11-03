@@ -1,0 +1,16 @@
+import took 4.19s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSectionsPatchEquiv_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.46s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSectionsPatchEquiv_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.3s
+cumulative profiling times:
+	elaboration 16.8s
+	import 4.19s
+	initialization 64.1ms
+	interpretation 321ms
+	linting 0.946ms
+	parsing 0.829ms

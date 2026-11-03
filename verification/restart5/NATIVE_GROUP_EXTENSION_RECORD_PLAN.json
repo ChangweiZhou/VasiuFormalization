@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-02T23:55:13.983736+00:00",
+  "scope": "Canonical finite-flat group/commgroup record on SAME native Spec Gamma",
+  "donors": [
+    "AtPrimeNativeGroupAssociativity",
+    "AtPrimeNativeGroupUnitInverseLaws",
+    "AtPrimeNativeGroupCommutativity",
+    "atPrimeNativeGlobalSections_finite_free",
+    "nativeGlobalSpecMap_finite_flat_lfp",
+    "atPrimeNativeGlobalSpec_isPullback"
+  ],
+  "actual_endpoint": "M1259-produced f/p/y; every original finite-flat-LFP group over genuine punctured pairOpen. Literal carrier equality, Cartesian restriction and all operation compatibility. Separate original commutative endpoint.",
+  "limitations": [
+    "No bundled group-isomorphism object asserted beyond proved Cartesian/operation certificate",
+    "No finite-flat exactness or Breuil proof",
+    "No p-divisible-to-Abelian/full-O purity"
+  ],
+  "review": "Independent source_iso_design verified record fields and genuine produced endpoint; corrected pullback.map orientation before compilation."
+}

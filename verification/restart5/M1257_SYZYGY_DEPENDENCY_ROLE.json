@@ -1,0 +1,14 @@
+{
+  "status": "dependency-role plan; no Cech/Hartogs or actual regular-pair proof run",
+  "finite_lemma": "regularPair_syzygy_unique: kernel relation for two commuting scalar actions with regularity on M and M/xM; supplies unique middle Koszul preimage",
+  "source_role": "The punctured-surface route needs module sections/reconstruction and finite-freeness. This elementary exactness is a first algebraic input to later two-open Cech/Hartogs arguments. It does not itself prove punctured sections equal R, vector bundles extend, reflexive modules are free, finite-flat exactness, or abelian purity.",
+  "next_actual_gate": {
+    "objects": "O=basePrime p hp.localRing, actual stage D_i, arbitrary prime Q, L=Localization.AtPrime Q; contract through coefficient map to polynomial prime r.",
+    "hypotheses": "p prime,5<=p, p belongs to Q, local dimension at least2. Existing M1256 then gives dimension exactly2.",
+    "desired_produced_statement": "Produce f in O[X], its exact image y in L, maximalIdeal L=span{(p:L),y}, IsSMulRegular L (p:L), and IsSMulRegular (QuotSMulTop (p:L) L) y, with literal polynomial/local scalar readbacks. No caller regular-pair premise.",
+    "reuse": "M1253 prescribed q=(C p,f); actual base maximalIdeal=(p); M1255/M1256 local height equality; polynomial residue map kernel=(C p); existing coefficient and stage flat local maps with maximal-ideal extension.",
+    "remaining_checks": "Establish the chosen f is nonzero in residue-polynomial quotient at height2; localization and the actual flat maps preserve the regular pair; transport the fixed generator equality without changing carriers. Recover only necessary regular-sequence APIs if missing, no completion closure.",
+    "stop": "Plan only. Do not execute until assessment; no powers/Cech/Hartogs after the single generic lemma."
+  },
+  "historical_limits": "Remote torsion/pdivisible tower remains source-only and conditional on arbitrary-A IsogenyTheorem; tower formulation does not silently supply source fppf exactness/rank. Elliptic M114x donors remain restricted."
+}

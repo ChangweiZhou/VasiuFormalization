@@ -1,0 +1,23 @@
+import took 2.83s
+.olean serialization took 266ms
+'VasiuICM.nativeSourceAffinization_hom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 745ms
+cumulative profiling times:
+	.olean serialization 266ms
+	attribute application 0.0133ms
+	congr simp thm 0.312ms
+	elaboration 757ms
+	fix level params 0.117ms
+	import 2.83s
+	initialization 233ms
+	instantiate metavars 0.0608ms
+	interpretation 260ms
+	let-to-have transformation 0.0177ms
+	linting 2.6ms
+	parsing 0.799ms
+	process pre-definitions 0.35ms
+	share common exprs 0.325ms
+	simp 4.62ms
+	tactic execution 7.1ms
+	type checking 2.03ms
+	typeclass inference 31.8ms

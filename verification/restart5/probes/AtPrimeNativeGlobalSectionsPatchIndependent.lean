@@ -1,0 +1,4 @@
+import RequestProject.Reuse.AtPrimeNativeGlobalSectionsPatch
+#print axioms VasiuICM.atPrimeNativeGlobalSectionsPatchEquiv
+#print axioms VasiuICM.atPrimeNativeGlobalSectionsPatchEquiv_fst
+#print axioms VasiuICM.atPrimeNativeGlobalSectionsPatchEquiv_snd

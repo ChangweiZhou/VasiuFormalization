@@ -1,0 +1,34 @@
+import took 3.36s
+.olean serialization took 328ms
+elaboration took 194ms
+'VasiuICM.tensorProductOriginalComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.23s
+'VasiuICM.tensorProductOriginalComparison_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.19s
+'VasiuICM.tensorProductOriginalComparison_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.21s
+'VasiuICM.tensorProductOriginalComparison_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.14s
+cumulative profiling times:
+	.olean serialization 328ms
+	attribute application 0.336ms
+	blocked (unaccounted) 54.1ms
+	compilation (IR) 1.77ms
+	compilation (LCNF base) 15ms
+	compilation (LCNF mono) 1.28ms
+	congr simp thm 12.3ms
+	elaboration 5.2s
+	fix level params 1.45ms
+	import 3.36s
+	initialization 86.9ms
+	instantiate metavars 0.591ms
+	interpretation 565ms
+	let-to-have transformation 0.209ms
+	linting 12.8ms
+	parsing 8.45ms
+	process pre-definitions 28.7ms
+	share common exprs 3.29ms
+	simp 207ms
+	tactic execution 59.5ms
+	type checking 398ms
+	typeclass inference 401ms

@@ -1,0 +1,20 @@
+import took 3.06s
+'VasiuICM.pairGlobalSectionMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 883ms
+'VasiuICM.pairGlobalSectionMap_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 951ms
+'VasiuICM.pairGlobalSectionMap_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 911ms
+'VasiuICM.pairGlobalSectionMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 982ms
+'VasiuICM.pairGlobalSectionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.1s
+'VasiuICM.pairGlobalSectionEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 994ms
+cumulative profiling times:
+	elaboration 5.82s
+	import 3.06s
+	initialization 69ms
+	interpretation 298ms
+	linting 1.7ms
+	parsing 0.731ms

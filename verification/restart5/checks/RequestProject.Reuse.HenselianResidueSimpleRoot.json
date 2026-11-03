@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.HenselianResidueSimpleRoot",
+  "start_utc": "2026-11-03T02:07:41.838846+00:00",
+  "source_sha256": "2730814286438df69a8352692f55443fa50a0f369364367d5cc2705dfd99aedd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/HenselianResidueSimpleRoot.olean",
+    "RequestProject/Reuse/HenselianResidueSimpleRoot.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Henselian": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.ilean",
+        "bytes": 24221,
+        "sha256": "297fab6443ad3b066f10f0eb93063cd0cf3df153327e202710963a71950b614b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.ilean.hash",
+        "bytes": 16,
+        "sha256": "0c790c52acdee36cf7d8b5abb90f0362ae5ecde3486bec36903a576b91bb84e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.ir",
+        "bytes": 1512,
+        "sha256": "077c8ebec6f2950e58e9b81954b072f9f45153172a7cf4bd02191fd9e5b482c0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.ir.hash",
+        "bytes": 16,
+        "sha256": "f4e0e98fb9a70ab98b387f702e35a84683939ee1259880169bf8c8b1d234c0e0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.olean",
+        "bytes": 135624,
+        "sha256": "0a4c4cef6dfb4d86457c940f750a6ab9d35d905b1c84329f76cded3d706dceb7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.olean.hash",
+        "bytes": 16,
+        "sha256": "d7fa05560db656bc19af142b93c99a0f453f5cce6cd9a9535708e57f71609b3c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.olean.private",
+        "bytes": 533664,
+        "sha256": "3874659b625792f680fc59a186a6ac34daa66b98a029bd34fa148a52700626b8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.olean.private.hash",
+        "bytes": 16,
+        "sha256": "f34c65cc388ca1ef84c7b7d41da2acdebbc3cbe5cd118bd9f40cf59343d2893c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.olean.server",
+        "bytes": 8048,
+        "sha256": "f9765698b5352790c0337844a0382784ed7438886a3c52dfa5d084693f795357"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.olean.server.hash",
+        "bytes": 16,
+        "sha256": "3c4dfef30c93ee50df8f225c3b65ed42a63d1ae75b696c1a42aa659c9f525d40"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Henselian.trace",
+        "bytes": 247,
+        "sha256": "457b80cec3aaa6f6dbad5963972d9f28d3b86ccb7e97f188f280586540dea480"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:07:43.674503+00:00",
+  "log_sha256": "88a2e70b914a9be9bb2c3f2b140c8e3da630b7351dd2e036b7b40b87a0c64b77",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/HenselianResidueSimpleRoot.olean",
+      "bytes": 102688,
+      "sha256": "659ef2ea776d798d089bf0b3788cb0ef1b2c8688e2e89f30f7051f02f3009e11"
+    }
+  ]
+}

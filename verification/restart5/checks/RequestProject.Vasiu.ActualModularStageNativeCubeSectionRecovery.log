@@ -1,0 +1,28 @@
+import took 1.87s
+elaboration took 205ms
+type checking took 122ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeCubeSectionRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.06s
+cumulative profiling times:
+	.olean serialization 7.94ms
+	attribute application 0.0207ms
+	compilation (IR) 1.75ms
+	compilation (LCNF base) 2.93ms
+	compilation (LCNF mono) 1.12ms
+	dsimp 10.9ms
+	elaboration 5.35s
+	fix level params 0.484ms
+	import 1.87s
+	initialization 30.9ms
+	instantiate metavars 3.58ms
+	interpretation 221ms
+	let-to-have transformation 43.5ms
+	linting 5.27ms
+	parsing 3.04ms
+	process pre-definitions 4.05ms
+	share common exprs 3.06ms
+	tactic execution 151ms
+	type checking 122ms
+	typeclass inference 353ms

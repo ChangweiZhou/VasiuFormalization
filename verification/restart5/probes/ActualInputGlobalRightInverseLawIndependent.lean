@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputGlobalRightInverseLaw
+#check VasiuICM.TypedActualInputGlue.inputGlobalRightInverseLaw
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalRightInverseLaw

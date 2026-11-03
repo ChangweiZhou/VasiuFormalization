@@ -1,0 +1,40 @@
+import took 4.03s
+.olean serialization took 311ms
+elaboration took 196ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.apply took 111ms
+let-to-have transformation took 193ms
+type checking took 188ms
+elaboration took 321ms
+tactic execution of Lean.Parser.Tactic.apply took 101ms
+let-to-have transformation took 153ms
+type checking took 178ms
+elaboration took 306ms
+'VasiuICM.atPrimeLeftChartValue_overlap_basicOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.5s
+'VasiuICM.atPrimeRightChartValue_overlap_basicOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.81s
+'VasiuICM.atPrimeLeftChartValue_overlap_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+'VasiuICM.atPrimeRightChartValue_overlap_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 889ms
+cumulative profiling times:
+	.olean serialization 311ms
+	attribute application 0.543ms
+	congr simp thm 5.26ms
+	dsimp 15.1ms
+	elaboration 7.12s
+	fix level params 0.578ms
+	import 4.03s
+	initialization 635ms
+	instantiate metavars 0.455ms
+	interpretation 395ms
+	let-to-have transformation 351ms
+	linting 9.27ms
+	parsing 4.91ms
+	process pre-definitions 9.37ms
+	share common exprs 2.93ms
+	simp 20.2ms
+	tactic execution 898ms
+	type checking 469ms
+	typeclass inference 1.43s

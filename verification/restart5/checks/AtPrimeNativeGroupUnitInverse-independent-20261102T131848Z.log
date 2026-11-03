@@ -1,0 +1,104 @@
+import took 6.33s
+VasiuICM.atPrimeNativeGroupCounit (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  ↑(G.carrier.presheaf.obj (Opposite.op ⊤)) →+* Localization.AtPrime q
+'VasiuICM.atPrimeNativeGroupCounit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.63s
+VasiuICM.atPrimeNativeGroupOne (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  AlgebraicGeometry.Spec { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } ⟶
+    AlgebraicGeometry.Spec (G.carrier.presheaf.obj (Opposite.op ⊤))
+'VasiuICM.atPrimeNativeGroupOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.84s
+VasiuICM.atPrimeNativeGroupOne_counit (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  VasiuICM.atPrimeNativeGroupOne R q x y G hx hy =
+    AlgebraicGeometry.Spec.map (CommRingCat.ofHom (VasiuICM.atPrimeNativeGroupCounit R q x y G hx hy))
+'VasiuICM.atPrimeNativeGroupOne_counit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.44s
+VasiuICM.atPrimeNativeGroupOne_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  CategoryTheory.CategoryStruct.comp
+      (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι
+      (VasiuICM.atPrimeNativeGroupOne R q x y G hx hy) =
+    CategoryTheory.CategoryStruct.comp G.one G.carrier.toSpecΓ
+'VasiuICM.atPrimeNativeGroupOne_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.82s
+VasiuICM.atPrimeNativeGroupOne_over (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupOne R q x y G hx hy)
+      (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp G.hom
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) =
+    CategoryTheory.CategoryStruct.id
+      (AlgebraicGeometry.Spec { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing })
+'VasiuICM.atPrimeNativeGroupOne_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.26s
+VasiuICM.atPrimeNativeGroupAntipode (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  ↑(G.carrier.presheaf.obj (Opposite.op ⊤)) →+* ↑(G.carrier.presheaf.obj (Opposite.op ⊤))
+'VasiuICM.atPrimeNativeGroupAntipode' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 999ms
+VasiuICM.atPrimeNativeGroupInv (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  AlgebraicGeometry.Spec (G.carrier.presheaf.obj (Opposite.op ⊤)) ⟶
+    AlgebraicGeometry.Spec (G.carrier.presheaf.obj (Opposite.op ⊤))
+'VasiuICM.atPrimeNativeGroupInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 946ms
+VasiuICM.atPrimeNativeGroupInv_antipode (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  VasiuICM.atPrimeNativeGroupInv R q x y G =
+    AlgebraicGeometry.Spec.map (CommRingCat.ofHom (VasiuICM.atPrimeNativeGroupAntipode R q x y G))
+'VasiuICM.atPrimeNativeGroupInv_antipode' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 931ms
+VasiuICM.atPrimeNativeGroupInv_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  CategoryTheory.CategoryStruct.comp G.carrier.toSpecΓ (VasiuICM.atPrimeNativeGroupInv R q x y G) =
+    CategoryTheory.CategoryStruct.comp G.inv G.carrier.toSpecΓ
+'VasiuICM.atPrimeNativeGroupInv_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 931ms
+VasiuICM.atPrimeNativeGroupInv_over (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupInv R q x y G)
+      (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp G.hom
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) =
+    VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+      (CategoryTheory.CategoryStruct.comp G.hom
+        (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)
+'VasiuICM.atPrimeNativeGroupInv_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 945ms
+cumulative profiling times:
+	elaboration 13.7s
+	import 6.33s
+	initialization 88.4ms
+	interpretation 644ms
+	linting 5.13ms
+	parsing 1.56ms

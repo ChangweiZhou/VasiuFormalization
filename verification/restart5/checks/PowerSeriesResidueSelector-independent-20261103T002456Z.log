@@ -1,0 +1,15 @@
+import took 1.33s
+VasiuICM.powerSeriesResidue_selector.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] (r s : Fin d → Fin p)
+  (n : Fin d →₀ ℕ) (f : MvPowerSeries (Fin d) k) :
+  (MvPowerSeries.coeff (p • n + VasiuICM.residueExponent d p s))
+      ((MvPowerSeries.monomial (VasiuICM.residueExponent d p r)) 1 * (MvPowerSeries.expand p ⋯) f) =
+    if r = s then (MvPowerSeries.coeff n) f else 0
+'VasiuICM.powerSeriesResidue_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 275ms
+cumulative profiling times:
+	elaboration 275ms
+	import 1.33s
+	initialization 31.6ms
+	interpretation 152ms
+	linting 0.441ms
+	parsing 0.0997ms

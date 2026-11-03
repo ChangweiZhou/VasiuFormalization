@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputCanonicalMultiplicationReadback
+#check VasiuICM.TypedActualInputGlue.inputCanonicalPairMap_mul
+#print axioms VasiuICM.TypedActualInputGlue.inputCanonicalPairMap_mul

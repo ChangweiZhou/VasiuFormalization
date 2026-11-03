@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularReflexPrimeBase",
+  "start_utc": "2026-11-02T03:09:15.159523+00:00",
+  "source_sha256": "c932cb32f182edba7fa13a553122af2436121180f988ef98e994de7cb7dbb3cc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/StandardModularReflexPrimeBase.olean",
+    "RequestProject/Vasiu/StandardModularReflexPrimeBase.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Concrete.ReflexPrimeArithmeticBase": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Concrete/ReflexPrimeArithmeticBase.olean",
+        "bytes": 83576,
+        "sha256": "b250815160bd584ea88a73785784f7bc06825d1364296465b61afb3f0a98dc81"
+      }
+    ],
+    "RequestProject.Vasiu.ModularCurveAdjointReflexField": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ModularCurveAdjointReflexField.olean",
+        "bytes": 40792,
+        "sha256": "bca043bff165043b0c5902a3fa7a20e2cae36e7546cf07458beda957e78b40b1"
+      }
+    ],
+    "RequestProject.Concrete.LocalizedIntegers": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Concrete/LocalizedIntegers.olean",
+        "bytes": 160928,
+        "sha256": "03938cea9cfcacf98ec1e5baeae9a223c9910dd8ef6876d828b4c665e64f18a4"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:09:22.083009+00:00",
+  "log_sha256": "79df00a73609323833f435dfb90141318cb2e53521ecb17e6bd489ea3dedcc4a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularReflexPrimeBase.olean",
+      "bytes": 102032,
+      "sha256": "563eac27c6795017ab58600e71e961fd7d53fa64024a7906c4f887c08302a03a"
+    }
+  ]
+}

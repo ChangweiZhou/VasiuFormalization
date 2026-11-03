@@ -1,0 +1,41 @@
+import took 1.54s
+VasiuICM.monicIntegerEtaleLocalMap.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ) (hF : F.Monic)
+  (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu) →+* R
+'VasiuICM.monicIntegerEtaleLocalMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 204ms
+VasiuICM.monicIntegerEtaleLocalMap_algebraMap.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))))
+  (s : (VasiuICM.monicIntegerEtalePair F hF).Ring) :
+  (VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu)
+      ((algebraMap (VasiuICM.monicIntegerEtalePair F hF).Ring
+          (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+        s) =
+    (VasiuICM.monicIntegerEtaleRootMap R F hF a ha hu) s
+'VasiuICM.monicIntegerEtaleLocalMap_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 197ms
+VasiuICM.monicIntegerEtaleLocalMap_root.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  (VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu)
+      ((algebraMap (VasiuICM.monicIntegerEtalePair F hF).Ring
+          (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+        (VasiuICM.monicIntegerEtalePair F hF).X) =
+    a
+'VasiuICM.monicIntegerEtaleLocalMap_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 198ms
+VasiuICM.monicIntegerEtaleLocalMap_isLocalHom.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  IsLocalHom (VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu)
+'VasiuICM.monicIntegerEtaleLocalMap_isLocalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 214ms
+cumulative profiling times:
+	elaboration 813ms
+	import 1.54s
+	initialization 33.4ms
+	interpretation 160ms
+	linting 1.53ms
+	parsing 0.512ms

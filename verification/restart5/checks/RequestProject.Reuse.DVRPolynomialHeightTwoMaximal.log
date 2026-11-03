@@ -1,0 +1,20 @@
+import took 1.41s
+'VasiuICM.dvrPolynomial_height_two_isMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 720ms
+cumulative profiling times:
+	.olean serialization 63.5ms
+	attribute application 0.00751ms
+	elaboration 737ms
+	fix level params 0.123ms
+	import 1.41s
+	initialization 32.3ms
+	instantiate metavars 0.127ms
+	interpretation 159ms
+	let-to-have transformation 0.0112ms
+	linting 1.71ms
+	parsing 1.2ms
+	process pre-definitions 0.261ms
+	share common exprs 0.24ms
+	tactic execution 28.3ms
+	type checking 5.69ms
+	typeclass inference 70.8ms

@@ -1,0 +1,30 @@
+import took 2.47s
+.olean serialization took 1s
+typeclass inference of Ring took 176ms
+typeclass inference of SMul took 140ms
+tactic execution of Lean.Parser.Tactic.obtain took 851ms
+typeclass inference of Module.Flat took 565ms
+elaboration took 119ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomialLocal_exists_regular_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.19s
+cumulative profiling times:
+	.olean serialization 1s
+	attribute application 0.0188ms
+	congr simp thm 1.83ms
+	elaboration 2.31s
+	fix level params 0.258ms
+	import 2.47s
+	initialization 82.4ms
+	instantiate metavars 4.9ms
+	interpretation 280ms
+	let-to-have transformation 0.0828ms
+	linting 5.6ms
+	parsing 1.72ms
+	process pre-definitions 2.01ms
+	share common exprs 2ms
+	simp 46.8ms
+	tactic execution 1.17s
+	type checking 79.7ms
+	typeclass inference 2.05s

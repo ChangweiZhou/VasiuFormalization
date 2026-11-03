@@ -1,0 +1,16 @@
+import took 2.17s
+'VasiuICM.quotSMulTop_regular_of_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0162ms
+	elaboration 51.9ms
+	fix level params 0.215ms
+	import 2.17s
+	initialization 94.2ms
+	instantiate metavars 0.0096ms
+	interpretation 228ms
+	linting 1.16ms
+	parsing 0.536ms
+	process pre-definitions 0.44ms
+	share common exprs 0.0881ms
+	type checking 3.54ms
+	typeclass inference 18.4ms

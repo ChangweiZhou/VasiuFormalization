@@ -1,0 +1,30 @@
+import took 1.66s
+.olean serialization took 131ms
+'VasiuICM.atPrimeNativeMorphismRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.08s
+'VasiuICM.nativeGlobalSpecMorphism_atPrimeRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.23s
+'VasiuICM.atPrimeNativeMorphismRestriction_nativeGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+'VasiuICM.atPrimeNativeOverHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+cumulative profiling times:
+	.olean serialization 131ms
+	attribute application 0.926ms
+	compilation (IR) 10.5ms
+	compilation (LCNF base) 58.5ms
+	compilation (LCNF mono) 14.1ms
+	elaboration 5.02s
+	fix level params 0.586ms
+	import 1.66s
+	initialization 31.3ms
+	instantiate metavars 0.376ms
+	interpretation 310ms
+	let-to-have transformation 0.495ms
+	linting 11.9ms
+	parsing 5.11ms
+	process pre-definitions 50.3ms
+	share common exprs 3.3ms
+	tactic execution 28.9ms
+	type checking 65.1ms
+	typeclass inference 575ms

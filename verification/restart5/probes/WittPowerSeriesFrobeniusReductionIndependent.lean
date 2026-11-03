@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittPowerSeriesFrobeniusReduction
+#check VasiuICM.wittPowerSeriesFrobenius
+#print axioms VasiuICM.wittPowerSeriesFrobenius
+#check VasiuICM.wittPowerSeriesFrobenius_natCast
+#print axioms VasiuICM.wittPowerSeriesFrobenius_natCast
+#check VasiuICM.wittPowerSeriesReduction_frobenius
+#print axioms VasiuICM.wittPowerSeriesReduction_frobenius
+#check VasiuICM.wittPowerSeriesReduction_p
+#print axioms VasiuICM.wittPowerSeriesReduction_p
+#check VasiuICM.wittPowerSeriesReduction_E
+#print axioms VasiuICM.wittPowerSeriesReduction_E

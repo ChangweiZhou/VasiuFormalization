@@ -1,0 +1,70 @@
+import took 4.11s
+VasiuICM.atPrimeNativeGroup_oneLift_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  CategoryTheory.CategoryStruct.comp G.carrier.toSpecΓ
+      (VasiuICM.oneSectionLift
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp G.hom
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+        (VasiuICM.atPrimeNativeGroupOne R q x y G hx hy) ⋯) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.oneSectionLift G.hom G.one ⋯)
+      (VasiuICM.atPrimeNativeProductToGlobal R q x y G.hom)
+'VasiuICM.atPrimeNativeGroup_oneLift_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.25s
+VasiuICM.atPrimeNativeGroup_liftOne_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (hx : IsSMulRegular (Localization.AtPrime q) x) (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y) :
+  CategoryTheory.CategoryStruct.comp G.carrier.toSpecΓ
+      (VasiuICM.sectionOneLift
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp G.hom
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+        (VasiuICM.atPrimeNativeGroupOne R q x y G hx hy) ⋯) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.sectionOneLift G.hom G.one ⋯)
+      (VasiuICM.atPrimeNativeProductToGlobal R q x y G.hom)
+'VasiuICM.atPrimeNativeGroup_liftOne_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.29s
+VasiuICM.atPrimeNativeGroup_invLift_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  CategoryTheory.CategoryStruct.comp G.carrier.toSpecΓ
+      (VasiuICM.invLeftLift
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp G.hom
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+        (VasiuICM.atPrimeNativeGroupInv R q x y G) ⋯) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.invLeftLift G.hom G.inv ⋯)
+      (VasiuICM.atPrimeNativeProductToGlobal R q x y G.hom)
+'VasiuICM.atPrimeNativeGroup_invLift_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.73s
+VasiuICM.atPrimeNativeGroup_liftInv_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  CategoryTheory.CategoryStruct.comp G.carrier.toSpecΓ
+      (VasiuICM.invRightLift
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp G.hom
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+        (VasiuICM.atPrimeNativeGroupInv R q x y G) ⋯) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.invRightLift G.hom G.inv ⋯)
+      (VasiuICM.atPrimeNativeProductToGlobal R q x y G.hom)
+'VasiuICM.atPrimeNativeGroup_liftInv_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.81s
+cumulative profiling times:
+	elaboration 7.08s
+	import 4.11s
+	initialization 104ms
+	interpretation 354ms
+	linting 2.64ms
+	parsing 0.975ms

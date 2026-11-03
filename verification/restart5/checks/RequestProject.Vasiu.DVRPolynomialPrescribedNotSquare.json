@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Vasiu.DVRPolynomialPrescribedNotSquare",
+  "start_utc": "2026-11-02T04:03:37.197552+00:00",
+  "source_sha256": "aac44341acacf2dd1a0d99791474f40b832e73cc78c7e22685fb0eb13cff84d8",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/DVRPolynomialPrescribedNotSquare.olean",
+    "RequestProject/Vasiu/DVRPolynomialPrescribedNotSquare.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.LocalSingleGeneratorNotSquare": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/LocalSingleGeneratorNotSquare.olean",
+        "bytes": 80680,
+        "sha256": "f93ab74cd9c66b1d94fca9a24369d0ad284fe52b3c411c422f7a97e72e460ff0"
+      }
+    ],
+    "RequestProject.Vasiu.LocalTwoGeneratorsNotSquare": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/LocalTwoGeneratorsNotSquare.olean",
+        "bytes": 112824,
+        "sha256": "6d61fa08a84eeba8f55d9de2216825c1425799700ce8789a9ecec77a4c9c9166"
+      }
+    ],
+    "RequestProject.Vasiu.DVRPolynomialPrimeClassification": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/DVRPolynomialPrimeClassification.olean",
+        "bytes": 118288,
+        "sha256": "9486bc9e1c2b88d10b63418ac208a2f28e2b36194e180dbdb5415c31bd3a4943"
+      }
+    ],
+    "RequestProject.Vasiu.PolynomialPrescribedGenerator": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/PolynomialPrescribedGenerator.olean",
+        "bytes": 104936,
+        "sha256": "d70c7792f32795c194d090374fb2499457f66e1c8cf8e0d8d96eb1f709bba605"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T04:03:41.858928+00:00",
+  "log_sha256": "e418b7a645ca953e35333185238c46ecfe23b964adda25eeb46e009b14ef48ac",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/DVRPolynomialPrescribedNotSquare.olean",
+      "bytes": 156480,
+      "sha256": "3db56908caec8e67cfeccf146c10ae314a1463c29f28c3f750ce879b7abd5f43"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "created_at_utc": "2026-11-02T02:15:27.937497+00:00",
+  "status": "checked-local; exact global unit/inverse comparison; chosen endpoint focused-only",
+  "parent_milestone": 1244,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.GenericComparisonRestrictionTriangle",
+    "RequestProject.Reuse.GenericNativeRestrictionIdentification",
+    "RequestProject.Reuse.GroupReadbackComparisonWords",
+    "RequestProject.Vasiu.ActualInputComparisonGroups",
+    "RequestProject.Vasiu.ActualInputComparisonGroupReadbacks",
+    "RequestProject.Vasiu.ActualInputOriginalToFullProjections",
+    "RequestProject.Vasiu.ActualInputRestrictionComponentIdentification",
+    "RequestProject.Vasiu.ActualInputFullComponentIdentification",
+    "RequestProject.Vasiu.ActualInputGlobalComparisonOriginalTriangle",
+    "RequestProject.Vasiu.ActualInputGlobalComparisonUnit",
+    "RequestProject.Vasiu.ActualInputGlobalComparisonInverse",
+    "RequestProject.Vasiu.ActualInputGlobalComparisonGroupGround"
+  ],
+  "probe_only": [
+    "verification/restart5/probes/ChosenGlobalComparisonUnitInverseFocused.lean"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/GenericComparisonRestrictionTriangle.lean",
+      "original_sha256": "379c15e6d3ebae9609e828fbbb745060a55884bed00ef49f596a9c607ce3d723"
+    },
+    {
+      "path": "RequestProject/Reuse/GenericNativeRestrictionIdentification.lean",
+      "original_sha256": "16bc66b795353ed9b6fe8841de1632d74ffd2af8086ec0da8629870acbe10015"
+    },
+    {
+      "path": "RequestProject/Reuse/GroupReadbackComparisonWords.lean",
+      "original_sha256": "975dea0e5473951499bebc45732ed4f7098fdf8145a57cceaeb98832d0d5d065"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputComparisonGroupReadbacks.lean",
+      "original_sha256": "6d2e699999d9eaa45bd37f0763c813f684230e1384750f67a4f48d4e4bff7fa5"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputComparisonGroups.lean",
+      "original_sha256": "6a3fc5ee7da36e44dafeaaafbe2941f94ac6a205747909ef0915a61e2c8b1da7"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputFullComponentIdentification.lean",
+      "original_sha256": "35b86b287ad8791e77db760d8d0d3b4b4de39aa992a0dff8a7554014a092ac00"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputGlobalComparisonGroupGround.lean",
+      "original_sha256": "2de836bf0554d9e9e6406e3606276599a70ef34c73ad02391128c0ed6a3b61c2"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputGlobalComparisonInverse.lean",
+      "original_sha256": "a0ab1bdadbe1f10a1f8cd94ff82ff853e178299606eb9aa9bea78e26237c62f7"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputGlobalComparisonOriginalTriangle.lean",
+      "original_sha256": "3e1b6722a4f5d6c30a7309a249ddf3f438928f041529a00180bb87368a01963c"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputGlobalComparisonUnit.lean",
+      "original_sha256": "e0949fe9ae3b0069894f917c39cc45dbdb86a4613eb02acf869f46373f488b32"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputOriginalToFullProjections.lean",
+      "original_sha256": "d02c6bea99933d67978c0dfd6ec0218db5ed328f1681b539cf59682823d7a23a"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputRestrictionComponentIdentification.lean",
+      "original_sha256": "ac3d3e83a4538b0c4d95c567b7948733daebb11d3eef788485b6eb0a874a1c6d"
+    },
+    {
+      "path": "verification/restart5/M1245_PROVENANCE.json",
+      "original_sha256": "8cf7dde632bfbdb6d4175ed010b768a58211b30b761a9d70541acc4aa1a28060"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1245.md",
+      "original_sha256": "5cdf38a02a23c3940eab5546def6b685410a57863d14ae093ba4733071d82148"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputComparisonGroupReadbacksIndependent-20261102T020708Z.json",
+      "original_sha256": "fe1934080e2e1aa56da4d1a90c4c90f06020729d4c735d026dfc495071e27d3d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputComparisonGroupReadbacksIndependent-20261102T020708Z.log",
+      "original_sha256": "ab7743bb30acfc27bb47bea523bbed4b769d3e667e0c64bbce439c74ac0a3b00"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputComparisonGroupsIndependent-20261102T020609Z.json",
+      "original_sha256": "2cd26091ea00dd9b748450937d6976af280056a0948b1d3b88e40464190a938a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputComparisonGroupsIndependent-20261102T020609Z.log",
+      "original_sha256": "7e3740dc3c1ae725b272043e8f6d03b00b124330476f5560439cfb42c513ec25"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputFullComponentIdentificationIndependent-20261102T021026Z.json",
+      "original_sha256": "4218d0d1f64c8c83cec25c443beee93e19b93ba4ad4c427f3af4703a43c13075"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputFullComponentIdentificationIndependent-20261102T021026Z.log",
+      "original_sha256": "835990db5942832e9f89c5c52f8343b6237a23654f3802b3f2ce2f7f97598031"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonGroupGroundIndependent-20261102T021422Z.json",
+      "original_sha256": "3053ce17d200f96d3dfa59d1a7ca99788538b727a1c93ca8d2609b90ccce6f6e"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonGroupGroundIndependent-20261102T021422Z.log",
+      "original_sha256": "d74b93aedc4c14cae63295336d833d321987b840b7e96c3062abad2e11cd7988"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonInverseIndependent-20261102T021349Z.json",
+      "original_sha256": "4ec6a0f894d243fbfa374407099594c724f1f3733e9824dd472add8cddc236fa"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonInverseIndependent-20261102T021349Z.log",
+      "original_sha256": "a3fa5726e21924b99ceb080c0e8c4954790d22d77b991cdb905b9cd4330dbea6"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonOriginalTriangleIndependent-20261102T021238Z.json",
+      "original_sha256": "03863c00ff68d2a4afb0d03cd57ae0113f100d01dd5d05980fbeb7490301e470"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonOriginalTriangleIndependent-20261102T021238Z.log",
+      "original_sha256": "1413d573fe0c2491759465b657a48fa29382cd3a7f4139f300970fdb445ccf2c"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonUnitIndependent-20261102T021321Z.json",
+      "original_sha256": "39cd6c2b013da0e4a14653d0b6d030457c916d4819b8aa5d7355de19594d8b5f"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalComparisonUnitIndependent-20261102T021321Z.log",
+      "original_sha256": "7dbaaa3a368591c6fac2763d326a9f223c83f9093561411b099c51f81bebd64f"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputOriginalToFullProjectionsIndependent-20261102T020750Z.json",
+      "original_sha256": "a5ee7ed0ce622680d11e9c5a62326d095be4966e756d9167bbbae44f58234cfd"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputOriginalToFullProjectionsIndependent-20261102T020750Z.log",
+      "original_sha256": "ffea04a53eafcc6450ab6c2954aa597015ffe726ace51dc7118c13c0969cd8ff"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputRestrictionComponentIdentificationIndependent-20261102T020954Z.json",
+      "original_sha256": "df8f1ba51f6abc9d8e6100aafd8b5f0fbdbe71f74525744478d1a4dd85cc9947"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputRestrictionComponentIdentificationIndependent-20261102T020954Z.log",
+      "original_sha256": "cd105860a4f4fd76e06acf684af87e50ebbc5f7726f3d978f73bb4ba1e7256c9"
+    },
+    {
+      "path": "verification/restart5/checks/ChosenGlobalComparisonUnitInverseFocused-20261102T021500Z.json",
+      "original_sha256": "ad079fc5980820b4c73b43477afd80b94105277001486b27377dcd3dac90b2d6"
+    },
+    {
+      "path": "verification/restart5/checks/ChosenGlobalComparisonUnitInverseFocused-20261102T021500Z.log",
+      "original_sha256": "eccd13307782f9d23084e8dd11de8efee3e034d21c3067aa2e5d7dc96e030e85"
+    },
+    {
+      "path": "verification/restart5/checks/GenericComparisonRestrictionTriangleIndependent-20261102T021203Z.json",
+      "original_sha256": "63ab014e62aeb912a9b7d7b096aaf5e26acb76d4f9beb6f7e1d4bc6d89f1e6e4"
+    },
+    {
+      "path": "verification/restart5/checks/GenericComparisonRestrictionTriangleIndependent-20261102T021203Z.log",
+      "original_sha256": "60a52e510ade3b168ae01c99d340be7d389f2573bee7866f130278a62354f02e"
+    },
+    {
+      "path": "verification/restart5/checks/GenericNativeRestrictionIdentificationIndependent-20261102T020944Z.json",
+      "original_sha256": "4d22b0894be41395be42a6df5faa2eb577f3e9c08502b50d591dd5d046762819"
+    },
+    {
+      "path": "verification/restart5/checks/GenericNativeRestrictionIdentificationIndependent-20261102T020944Z.log",
+      "original_sha256": "d3faf7066f176bd8a5a52ff1d6e92600132a73ae116d06110c97dd63a6f978b9"
+    },
+    {
+      "path": "verification/restart5/checks/GroupReadbackComparisonWordsIndependent-20261102T021227Z.json",
+      "original_sha256": "227e51031107c8f0a6ced81456466470f61bdb691c4d5c7fc4a995699affeb78"
+    },
+    {
+      "path": "verification/restart5/checks/GroupReadbackComparisonWordsIndependent-20261102T021227Z.log",
+      "original_sha256": "e363529669df96bb33977733af6838b54fbe1fed5ab1d990ef11062dfd698f5f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GenericComparisonRestrictionTriangle.json",
+      "original_sha256": "a17e373c5ab42118284339d4a32a11968e94d1fae90adf568344bbe2ec46804f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GenericComparisonRestrictionTriangle.log",
+      "original_sha256": "4319b91a12de363996359cc2d19d67b63cf77149a86ce9657f71cde6811a0344"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GenericNativeRestrictionIdentification.json",
+      "original_sha256": "56589f616334a1629fd3e49835402addd228d64ba1afeda5b23818517f9cb41e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GenericNativeRestrictionIdentification.log",
+      "original_sha256": "5d6190359033c8c255583cc2ad963c139a7c8002bea8b440db133dfa9b0f10f3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GroupReadbackComparisonWords.json",
+      "original_sha256": "8299771f027e2377212bdf46a17bb00b016c5b07e708ddc6d3060c379d941994"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GroupReadbackComparisonWords.log",
+      "original_sha256": "a9a04f2faf221579828f659627194781482fb45a705ef80c215136194b8cbfca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputComparisonGroupReadbacks.json",
+      "original_sha256": "0e91a661d563e2558843d1bc63f5aafaa125bbce934f01cc6b7c644a5d679026"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputComparisonGroupReadbacks.log",
+      "original_sha256": "7965538b1a60af5d6468bc9034b2851f575813f72c27c5963bf99529e6050c4c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputComparisonGroups.json",
+      "original_sha256": "c6accf97dd484bdf81d5f9973666ba0872c05048dac3e85e3395579f0184d220"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputComparisonGroups.log",
+      "original_sha256": "098fa173cac1abe84d681716a9e6aaf51b809675ca33eccd9ec3192ed6a5387e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputFullComponentIdentification.json",
+      "original_sha256": "e47f26e7a0acd7c5174f9906c825f785f293cf09c812f43251133ac9d3ff8eca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputFullComponentIdentification.log",
+      "original_sha256": "0efaa00405da9ff48314cb09be8c235ca2d23557967259a542c2c57c64115045"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonGroupGround.json",
+      "original_sha256": "95e37796f4f88522d01e93091da2181ea05f0db42e173d1814f8e2e34d70646e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonGroupGround.log",
+      "original_sha256": "befcef4b7316daae5ad0d6d61986f5d4d4e02eea80a28ab819ab3870bbe90fcf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonInverse.json",
+      "original_sha256": "828e8feab8e5ff3800267861b9d305a2fdef95c3f877a0e474671c8f91427a8d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonInverse.log",
+      "original_sha256": "c927c6e5f5ab0f241315d01b5a84e8d133400c6631a68ca81e48dd5135e3de98"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonOriginalTriangle.json",
+      "original_sha256": "2bb7777d03d59f2cb95eed78b842c564291de579807ae05315f5709ada35888f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonOriginalTriangle.log",
+      "original_sha256": "f0c8dbc13790d647fb2c1caf8b4605ffe0687150f6cb20be3e4a74e008cf94dc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonUnit.json",
+      "original_sha256": "1baf9b6151a65ece395bc92af0d545a08c9bdac8c281c355393af02dbaac600d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalComparisonUnit.log",
+      "original_sha256": "06680188c6fb57573fedd046411aae43e532e7b3ec4498e1c92770257ac8559a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputOriginalToFullProjections.json",
+      "original_sha256": "01fe678886ec1664c86da216975a24c7082f14685ca772d65c0167be759a1224"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputOriginalToFullProjections.log",
+      "original_sha256": "dba4b75ebaf032a9a1dac20bf18a0dfc50eae3e664b53097352d91f55dc863c1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputRestrictionComponentIdentification.json",
+      "original_sha256": "241b01f569b0d51432e1586cd2e0a6fa526a459ed22a0fcc82a7fc7c0675451e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputRestrictionComponentIdentification.log",
+      "original_sha256": "29b7b3affd11dae179a0de5b8be1b0ca21fee6a8619d4f06e8aaac6ec68f49e2"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputComparisonGroupReadbacksIndependent.lean",
+      "original_sha256": "4c9e8ba2c131190ddd5944bd42e57c1743fd42bbf7d36e11372a00a4eaf87e32"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputComparisonGroupsIndependent.lean",
+      "original_sha256": "513b992e69480a5c1537e3903a63af2f3216e59a082681645323b3ebd38cd659"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputFullComponentIdentificationIndependent.lean",
+      "original_sha256": "128d55b8a3a6452f6d01a5f47efa67a2eece503887cff2ec8cfdb109d0ecba72"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputGlobalComparisonGroupGroundIndependent.lean",
+      "original_sha256": "b91540dd37dc3ce1e58c2ac8af6a2bcedab7e8e878a7e73e04bbed79e8569de4"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputGlobalComparisonInverseIndependent.lean",
+      "original_sha256": "d64b78f413104991bb9617f1f880c653885a3624ebe620c3e885fa5195d37492"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputGlobalComparisonOriginalTriangleIndependent.lean",
+      "original_sha256": "d17b67ad70981de0614c4500d2975426408e14b68d4f71f0afb0b0e63bccb22c"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputGlobalComparisonUnitIndependent.lean",
+      "original_sha256": "43a0beadf821910cf387e9a69baacd01dc36eb04a7c25c14364727e9b6682c33"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputOriginalToFullProjectionsIndependent.lean",
+      "original_sha256": "7f88cd3f23bb44d381c4d64c42888c25ad6d2309719f2062ecb300c743c552a0"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputRestrictionComponentIdentificationIndependent.lean",
+      "original_sha256": "7fc741e5e70e2ae787b1ce087d428adbc5f30a9ea411f6e113f0ec4d1356b70e"
+    },
+    {
+      "path": "verification/restart5/probes/ChosenGlobalComparisonUnitInverseFocused.lean",
+      "original_sha256": "da6d24b393fe975ab1081493f5fcc1461c4fe8848d260ff18162a90c4815490a"
+    },
+    {
+      "path": "verification/restart5/probes/GenericComparisonRestrictionTriangleIndependent.lean",
+      "original_sha256": "121717f5d159f7398ec96bcb692eb52f33832b71774f558bc0f253f18375f64d"
+    },
+    {
+      "path": "verification/restart5/probes/GenericNativeRestrictionIdentificationIndependent.lean",
+      "original_sha256": "f273fefac3186c1ea999def54e808d34a4be6da1d9100db97cc6046f78890ece"
+    },
+    {
+      "path": "verification/restart5/probes/GroupReadbackComparisonWordsIndependent.lean",
+      "original_sha256": "b15401afedb4c7cb0d6f8efef713b96a0355a9097bda56b86b0bf8c403cebf1c"
+    }
+  ]
+}

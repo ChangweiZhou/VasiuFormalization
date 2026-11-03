@@ -1,0 +1,26 @@
+import took 1.16s
+VasiuICM.exponent_exists_positive.{u_1} (σ : Type u_1) [Fintype σ] (e : σ →₀ ℕ) (he : e ≠ 0) : ∃ i, e i ≠ 0
+'VasiuICM.exponent_exists_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.powerSeriesCoordinatePart.{u_1, u_2} (σ : Type u_1) [Fintype σ] (R : Type u_2) [CommRing R] (i : σ)
+  (f : MvPowerSeries σ R) : MvPowerSeries σ R
+'VasiuICM.powerSeriesCoordinatePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.powerSeriesCoordinatePart_dvd.{u_1, u_2} (σ : Type u_1) [Fintype σ] (R : Type u_2) [CommRing R] (i : σ)
+  (f : MvPowerSeries σ R) : MvPowerSeries.X i ∣ VasiuICM.powerSeriesCoordinatePart σ R i f
+'VasiuICM.powerSeriesCoordinatePart_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 117ms
+VasiuICM.powerSeriesCoordinatePart_sum.{u_1, u_2} (σ : Type u_1) [Fintype σ] (R : Type u_2) [CommRing R]
+  (f : MvPowerSeries σ R) (hf : MvPowerSeries.constantCoeff f = 0) : ∑ i, VasiuICM.powerSeriesCoordinatePart σ R i f = f
+'VasiuICM.powerSeriesCoordinatePart_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 114ms
+VasiuICM.powerSeries_coordinate_division.{u_1, u_2} (σ : Type u_1) [Fintype σ] (R : Type u_2) [CommRing R]
+  (f : MvPowerSeries σ R) (hf : MvPowerSeries.constantCoeff f = 0) (n : ℕ) (hn : ↑(n + 1) ≤ f.order) :
+  ∃ g, f = ∑ i, MvPowerSeries.X i * g i ∧ ∀ (i : σ), ↑n ≤ (g i).order
+'VasiuICM.powerSeries_coordinate_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 149ms
+cumulative profiling times:
+	elaboration 410ms
+	import 1.16s
+	initialization 32.4ms
+	interpretation 135ms
+	linting 1.82ms
+	parsing 0.483ms

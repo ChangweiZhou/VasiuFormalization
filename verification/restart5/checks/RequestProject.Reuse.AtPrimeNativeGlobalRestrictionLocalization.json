@@ -1,0 +1,114 @@
+{
+  "module": "RequestProject.Reuse.AtPrimeNativeGlobalRestrictionLocalization",
+  "start_utc": "2026-11-02T11:28:02.816729+00:00",
+  "source_sha256": "994686a3a99ecf9f7351699bb54528f0856b7f18e001ea35959623cb867647e4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalRestrictionLocalization.olean",
+    "RequestProject/Reuse/AtPrimeNativeGlobalRestrictionLocalization.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeGlobalSectionsPatch": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalSectionsPatch.olean",
+        "bytes": 151568,
+        "sha256": "db5be0f0ee078b73a32767525bc873ae12c05568c543e31c22d6319a7a04bd43"
+      }
+    ],
+    "RequestProject.Reuse.TwoOpenPatchRecoverX": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwoOpenPatchRecoverX.olean",
+        "bytes": 418672,
+        "sha256": "86359718e69f90ff0cf86e79531b4f8ab76b877baf90d72a1b6f079a0f85cb17"
+      }
+    ],
+    "RequestProject.Reuse.TwoOpenPatchRecoverY": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwoOpenPatchRecoverY.olean",
+        "bytes": 376056,
+        "sha256": "1c6f3071f62d9fcbc88ea0004b4171655a9acdb1ecc7a7e184b42cefe5b74139"
+      }
+    ],
+    "Mathlib.Algebra.Module.LocalizedModule.IsLocalization": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.ilean",
+        "bytes": 10242,
+        "sha256": "0578c1ec97d1a8a165d1314ae5a02824ff8261da26c69478eb6390efc4fcbed6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.ilean.hash",
+        "bytes": 16,
+        "sha256": "32a3a71ff98074e21c0fc61e3ce404cb42ced8f270740886e30b783cd8c08ec4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.ir",
+        "bytes": 1240,
+        "sha256": "27dec2b65fc1a138e11466acdc2286e883ddc58821ec173bd1c00f2a896330e7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.ir.hash",
+        "bytes": 16,
+        "sha256": "639b77c10f761c84fda0ea8e99e807866586b42b2dd5e7387cc106854329135a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.olean",
+        "bytes": 75824,
+        "sha256": "58732a330057785ba67c39e1084c94a5fe6a9290c35702fd3ae90874cef458d3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.olean.hash",
+        "bytes": 16,
+        "sha256": "1cc7bf055dc118d060d903c0ba138eaf29de7173d271583ae800bc032869cacb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.olean.private",
+        "bytes": 187432,
+        "sha256": "5b984e1e0337cab9c15bc208cb39250ff0ed7d8f4eb8740f74069faa67e6438b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.olean.private.hash",
+        "bytes": 16,
+        "sha256": "3c9e66470f97fda997f8db3e5a89fac73371077b14debf6cd26fa49d1ad961af"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.olean.server",
+        "bytes": 4288,
+        "sha256": "9a72843e20139108bec876327f650252f21d2ddb200f5005ce9bf40601d5e3c4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d3c1c4a5aa204297a2b803ed43e03911d6152addd507d66c92c178b574d69501"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/IsLocalization.trace",
+        "bytes": 247,
+        "sha256": "ed75d0c2857f1acaf96ac12cecdab532215cacbe5a7cc3d5f7b92a972b363b29"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T11:28:25.945108+00:00",
+  "log_sha256": "89a1a5dd535c85b8052049646f9da3aa5f2deed2f2ddee167a5079d2de066137",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalRestrictionLocalization.olean",
+      "bytes": 320960,
+      "sha256": "8768d1b53c9d41a7f89cbbf9d3d22b5ac362eac3b7e6cacf34147be15d56e5bc"
+    }
+  ]
+}

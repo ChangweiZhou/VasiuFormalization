@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.FiniteFlatAffineSections",
+  "start_utc": "2026-11-02T08:28:57.557420+00:00",
+  "source_sha256": "542e604c6f9900086d9c24f0eb9af67958f0dbe8e14a5eb39689c3bb55bcbffb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FiniteFlatAffineSections.olean",
+    "RequestProject/Reuse/FiniteFlatAffineSections.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AnthropicFiniteFlatContent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AnthropicFiniteFlatContent.olean",
+        "bytes": 1418512,
+        "sha256": "bf379abc4f57f9e4ba367b7307d7291efa0a4afd21c7ad7f248d2212f1a7f328"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T08:29:06.269087+00:00",
+  "log_sha256": "51ae1ef3c05157c66935206c8d52edcecf24cac257771ab3fb0c54d982da2ce4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/FiniteFlatAffineSections.olean",
+      "bytes": 70816,
+      "sha256": "d37c08f303558c5f17e0ce7100ce9b2e8de7bec48d4729960238b63a32bc164a"
+    }
+  ]
+}

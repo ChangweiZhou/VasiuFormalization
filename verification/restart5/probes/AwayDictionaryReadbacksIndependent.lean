@@ -1,0 +1,17 @@
+import RequestProject.Reuse.AwayDictionaryReadbacks
+#check VasiuICM.localizationAway_direct_carrier
+#print axioms VasiuICM.localizationAway_direct_carrier
+#check VasiuICM.localizationAway_direct_mul
+#print axioms VasiuICM.localizationAway_direct_mul
+#check VasiuICM.localizationAway_direct_add
+#print axioms VasiuICM.localizationAway_direct_add
+#check VasiuICM.localizationAway_direct_image
+#print axioms VasiuICM.localizationAway_direct_image
+#check VasiuICM.localizationAway_bundled_carrier
+#print axioms VasiuICM.localizationAway_bundled_carrier
+#check VasiuICM.localizationAway_bundled_mul
+#print axioms VasiuICM.localizationAway_bundled_mul
+#check VasiuICM.localizationAway_bundled_add
+#print axioms VasiuICM.localizationAway_bundled_add
+#check VasiuICM.localizationAway_bundled_image
+#print axioms VasiuICM.localizationAway_bundled_image

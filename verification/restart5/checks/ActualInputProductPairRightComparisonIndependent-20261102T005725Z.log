@@ -1,0 +1,21 @@
+import took 5.28s
+VasiuICM.TypedActualInputGlue.inputProductPairRight_comparison (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairRight R i O A I a b)
+      (VasiuICM.TypedActualInputGlue.inputProductPatchIso R i O A I b).hom =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairIso R i O A I a b).hom
+      (VasiuICM.TypedActualInputGlue.inputProductPairSquareRight R i O A I a b)
+'VasiuICM.TypedActualInputGlue.inputProductPairRight_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.58s
+cumulative profiling times:
+	elaboration 9.58s
+	import 5.28s
+	initialization 160ms
+	interpretation 342ms
+	linting 0.902ms
+	parsing 0.493ms

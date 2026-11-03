@@ -1,0 +1,25 @@
+import took 1.82s
+VasiuICM.wittSeriesStrictOrder_vanishing.{u_1, u_2} (d p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (M : Type u_2) [AddCommGroup M] [Module (MvPowerSeries (Fin d) (WittVector p k)) M] (n : ℕ)
+  (f h : MvPowerSeries (Fin d) (WittVector p k)) (hpower : ∀ (m : M), ↑p ^ n • m = 0) (hf : f ∉ Ideal.span {↑p})
+  (hkill : ∀ (m : M), f • m = 0) (he : ((VasiuICM.wittPowerSeriesReduction d p k) h).order < ↑(p - 1))
+  (φ :
+    M →ₗ[MvPowerSeries (Fin d) (WittVector p k)]
+      VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin d) (WittVector p k)) (MvPowerSeries (Fin d) (WittVector p k))
+        (VasiuICM.wittPowerSeriesFrobenius d p k) M) :
+  (∀
+      (z :
+        VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin d) (WittVector p k)) (MvPowerSeries (Fin d) (WittVector p k))
+            (VasiuICM.wittPowerSeriesFrobenius d p k) M ⧸
+          φ.range),
+      (↑p - h) • z = 0) →
+    Subsingleton M
+'VasiuICM.wittSeriesStrictOrder_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 649ms
+cumulative profiling times:
+	elaboration 649ms
+	import 1.82s
+	initialization 37.7ms
+	interpretation 193ms
+	linting 0.488ms
+	parsing 0.0982ms

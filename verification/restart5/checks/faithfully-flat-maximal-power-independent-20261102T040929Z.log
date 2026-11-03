@@ -1,0 +1,14 @@
+import took 1.9s
+VasiuICM.faithfullyFlat_not_mem_maximalIdeal_pow.{u_1, u_2} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  [IsLocalRing A] [IsLocalRing B] [Algebra A B] [Module.FaithfullyFlat A B]
+  (hm : Ideal.map (algebraMap A B) (IsLocalRing.maximalIdeal A) = IsLocalRing.maximalIdeal B) (x : A) (n : ℕ)
+  (hx : x ∉ IsLocalRing.maximalIdeal A ^ n) : (algebraMap A B) x ∉ IsLocalRing.maximalIdeal B ^ n
+'VasiuICM.faithfullyFlat_not_mem_maximalIdeal_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 555ms
+cumulative profiling times:
+	elaboration 555ms
+	import 1.9s
+	initialization 58ms
+	interpretation 203ms
+	linting 0.942ms
+	parsing 0.116ms

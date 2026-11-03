@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.OriginalCoefficientPointHom
+#check VasiuICM.StandardModularIntegralLevelThree.coefficientPointHom
+#print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientPointHom
+#print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientPointHom_ground

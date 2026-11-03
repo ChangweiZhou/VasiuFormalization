@@ -1,0 +1,22 @@
+import took 3.54s
+typeclass inference of SMul took 101ms
+typeclass inference of SMul took 103ms
+elaboration took 121ms
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStage_regularPair_of_polynomialLocal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.61s
+cumulative profiling times:
+	attribute application 0.016ms
+	elaboration 6.74s
+	fix level params 0.119ms
+	import 3.54s
+	initialization 89.1ms
+	instantiate metavars 0.0314ms
+	interpretation 326ms
+	linting 4.34ms
+	parsing 2.78ms
+	process pre-definitions 1.12ms
+	share common exprs 0.772ms
+	type checking 89.3ms
+	typeclass inference 1.42s

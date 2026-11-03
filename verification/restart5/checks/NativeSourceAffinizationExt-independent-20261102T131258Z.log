@@ -1,0 +1,14 @@
+import took 5.95s
+VasiuICM.nativeSourceAffinization_hom_ext.{u} {D X Y : AlgebraicGeometry.Scheme} [AlgebraicGeometry.IsAffine Y]
+  (e : X ≅ AlgebraicGeometry.Spec (D.presheaf.obj (Opposite.op ⊤))) (r : D ⟶ X)
+  (hr : CategoryTheory.CategoryStruct.comp r e.hom = D.toSpecΓ) {f g : X ⟶ Y}
+  (h : CategoryTheory.CategoryStruct.comp r f = CategoryTheory.CategoryStruct.comp r g) : f = g
+'VasiuICM.nativeSourceAffinization_hom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.89s
+cumulative profiling times:
+	elaboration 1.89s
+	import 5.95s
+	initialization 95.4ms
+	interpretation 553ms
+	linting 0.761ms
+	parsing 0.131ms

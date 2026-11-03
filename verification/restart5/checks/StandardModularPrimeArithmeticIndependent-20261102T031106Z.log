@@ -1,0 +1,32 @@
+import took 3.31s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_charZero (p : ℕ) (hp : Nat.Prime p) :
+  CharZero (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_charZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.54s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_discreteValuationRing (p : ℕ) (hp : Nat.Prime p) :
+  IsDiscreteValuationRing (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_discreteValuationRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.53s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_residue_charP (p : ℕ) (hp : Nat.Prime p) :
+  CharP (IsLocalRing.ResidueField (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing) p
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_residue_charP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.29s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_maximalIdeal (p : ℕ) (hp : Nat.Prime p) :
+  IsLocalRing.maximalIdeal (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing = Ideal.span {↑p}
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_maximalIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.31s
+cumulative profiling times:
+	elaboration 5.66s
+	import 3.31s
+	initialization 69.9ms
+	interpretation 266ms
+	linting 3.32ms
+	parsing 1.24ms

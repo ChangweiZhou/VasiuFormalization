@@ -1,0 +1,5 @@
+import RequestProject.Reuse.CompletionIdealPowerReflection
+#check VasiuICM.completion_map_mem_extended_pow_iff
+#print axioms VasiuICM.completion_map_mem_extended_pow_iff
+#check VasiuICM.completion_natCast_not_mem_extended_pow
+#print axioms VasiuICM.completion_natCast_not_mem_extended_pow

@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-03T02:17:59.743763+00:00",
+  "status": "checked-local; finite free integer root algebra and canonical actual completion map",
+  "parent_milestone": 1295,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PrimitiveIntegerRootDerivative",
+    "RequestProject.Reuse.MonicIntegerRootMap",
+    "RequestProject.Reuse.HenselianFiniteFreeRootMap",
+    "RequestProject.Vasiu.ActualModularStageCompletionIntegerRootMap"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/HenselianFiniteFreeRootMap.lean",
+      "original_sha256": "2ad9b6d73bc4bee17faed86be65f2b7a2ec2824ce11be25fa827f4ba04245521"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerRootMap.lean",
+      "original_sha256": "1b73a688ad0451c051c63123e6a99f696dad96e6a602f7298c093abbe510daaa"
+    },
+    {
+      "path": "RequestProject/Reuse/PrimitiveIntegerRootDerivative.lean",
+      "original_sha256": "0e13586ae1577a57a645041cb3db3bb1112a197c9e01528a8f0f196065001934"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCompletionIntegerRootMap.lean",
+      "original_sha256": "c49f5c3f6d38932dea88aff92ffaafe59c91fa47a3425b589d3a3ad98b955fca"
+    },
+    {
+      "path": "verification/restart5/INTEGER_ROOT_MAP_METADATA_POLICY.json",
+      "original_sha256": "99c2394bdcab0b45961b1824a34bf82fc8e725fefc9ef2423e0a8a8ea9a2567c"
+    },
+    {
+      "path": "verification/restart5/M1296_INTEGER_ROOT_MAP_REVIEW.json",
+      "original_sha256": "bcb2f36ce9ebdc3e296f7802b3bd50a4af399349db30671eda561352a9c16625"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1296.md",
+      "original_sha256": "b6f904230c3a0aaf9315a75d6ebd081ab7c8f11652ea934a892f67a5ab7a1423"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionIntegerRootMap-independent-20261103T021651Z.json",
+      "original_sha256": "ac3aa5ace50ff758a9a9fff22b7dda72860fd732f302568f0451a0382555a940"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionIntegerRootMap-independent-20261103T021651Z.log",
+      "original_sha256": "8fd0781b4faa2df5a18a71d53d4f9b9a0d311deeefcca7340c9c95c8129f81ce"
+    },
+    {
+      "path": "verification/restart5/checks/HenselianFiniteFreeRootMap-independent-20261103T021608Z.json",
+      "original_sha256": "b05f726505f97590e1f34ea33dfcdbe1961e341f2ce671b1b2acb8dced8f7b1d"
+    },
+    {
+      "path": "verification/restart5/checks/HenselianFiniteFreeRootMap-independent-20261103T021608Z.log",
+      "original_sha256": "68b274c92ff6f3b0ea06611204f481e89413aa4ca7970c7b4b56b5b0066164ed"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerRootMap-independent-20261103T021538Z.json",
+      "original_sha256": "d2f445d58b930504a5fd6b6a0d211de494d4787eb2267a1444a267c90f683e48"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerRootMap-independent-20261103T021538Z.log",
+      "original_sha256": "38a604884479be859f0302f2864dbfded15d9ef9082d61ad9c014c50c2400367"
+    },
+    {
+      "path": "verification/restart5/checks/PrimitiveIntegerRootDerivative-independent-20261103T021514Z.json",
+      "original_sha256": "1260b89ab586ec19609b6d15129ade3c6eff93f4f4ed79d7665bbd09787c745f"
+    },
+    {
+      "path": "verification/restart5/checks/PrimitiveIntegerRootDerivative-independent-20261103T021514Z.log",
+      "original_sha256": "ebf7f73ad1139afcb230575bf89e53a27571c4ac592c3cfddc618c50c789d8df"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.HenselianFiniteFreeRootMap.json",
+      "original_sha256": "61554c07134da7ad7f49a203ecf0aa71902e6fdc6fc7097a49d33d1c030016b1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.HenselianFiniteFreeRootMap.log",
+      "original_sha256": "9a1c09c06608656d5b8ddc4f6b8fd536a9734c286e8792a4473e8420768e7fc1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerRootMap.json",
+      "original_sha256": "fa7ff6cdc46a4c3240eb55eca44d15917c10cd0936e735d91320be4d6559d497"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerRootMap.log",
+      "original_sha256": "79c4e9b154769a04cce938e1832b2135e21152092cf8e968801b73c2b2a390d4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrimitiveIntegerRootDerivative.json",
+      "original_sha256": "4caf49a7d7e20362c0176a7099daab63c4d7b2453d622ebd15d13613199834e7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrimitiveIntegerRootDerivative.log",
+      "original_sha256": "d9bc4a7ed3d0051d893ed62be8dd2dbb12e85187f96f3434718de735e2995017"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionIntegerRootMap.json",
+      "original_sha256": "694c7e370a962ee30f47a32045a90b85336c145f4ded9c06c299a4ee1d717610"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionIntegerRootMap.log",
+      "original_sha256": "cb157aeaeb9830bf267fc586c22b6b4211c508d60a1c482f34581bf20e0be99d"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCompletionIntegerRootMapIndependent.lean",
+      "original_sha256": "61b4fed14f4fedf0f1b65e504a71a5edfaae0a8bfe2503a92d810ff43c9ce1db"
+    },
+    {
+      "path": "verification/restart5/probes/HenselianFiniteFreeRootMapIndependent.lean",
+      "original_sha256": "46734d4457712c60a0dd95de99ad3da7b68d4ccc60b35cd60c48762505ba5114"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerRootMapIndependent.lean",
+      "original_sha256": "286e0a24537e02f839961178af105fe4ba8db71ff6fae2c3694bcd2e7b52701b"
+    },
+    {
+      "path": "verification/restart5/probes/PrimitiveIntegerRootDerivativeIndependent.lean",
+      "original_sha256": "a07b7443f87f75eaa457be4c8bcaf1f6978caaf6955b8fee5a09151cd4a70b12"
+    }
+  ]
+}

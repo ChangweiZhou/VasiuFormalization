@@ -1,0 +1,20 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 131ms
+import took 2.86s
+VasiuICM.intLocalizedAt_prime_irreducible (p : ℕ) (hp : Nat.Prime p) : Irreducible ↑p
+'VasiuICM.intLocalizedAt_prime_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 303ms
+VasiuICM.intLocalizedAt_prime_not_mem_maximal_sq (p : ℕ) (hp : Nat.Prime p) :
+  ↑p ∉ IsLocalRing.maximalIdeal (VasiuICM.IntLocalizedAt p hp) ^ 2
+'VasiuICM.intLocalizedAt_prime_not_mem_maximal_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 333ms
+VasiuICM.intLocalizedAt_prime_not_mem_maximal_pow (p : ℕ) (hp : Nat.Prime p) :
+  ↑p ∉ IsLocalRing.maximalIdeal (VasiuICM.IntLocalizedAt p hp) ^ p
+'VasiuICM.intLocalizedAt_prime_not_mem_maximal_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 373ms
+cumulative profiling times:
+	elaboration 1.01s
+	import 2.86s
+	initialization 72.5ms
+	interpretation 388ms
+	linting 3.6ms
+	parsing 0.448ms

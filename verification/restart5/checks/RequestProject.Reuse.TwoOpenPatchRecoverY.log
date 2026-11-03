@@ -1,0 +1,38 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 569ms
+import took 2.52s
+.olean serialization took 124ms
+typeclass inference of CommSemiring took 104ms
+tactic execution of Lean.Parser.Tactic.obtain took 178ms
+typeclass inference of HSMul took 151ms
+typeclass inference of Module took 154ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 250ms
+typeclass inference of SMul took 147ms
+typeclass inference of SMul took 131ms
+typeclass inference of LinearMap.CompatibleSMul took 308ms
+typeclass inference took 142ms
+typeclass inference of HSMul took 137ms
+type checking took 128ms
+'VasiuICM.twoOpenPatchSnd_isLocalizedModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 197ms
+cumulative profiling times:
+	.olean serialization 124ms
+	attribute application 2.55ms
+	compilation (IR) 1.31ms
+	compilation (LCNF base) 1.68ms
+	compilation (LCNF mono) 0.504ms
+	congr simp thm 8.51ms
+	elaboration 341ms
+	fix level params 3.68ms
+	import 2.52s
+	initialization 200ms
+	instantiate metavars 33.1ms
+	interpretation 877ms
+	let-to-have transformation 0.125ms
+	linting 6.62ms
+	parsing 6.02ms
+	process pre-definitions 8.93ms
+	share common exprs 6.9ms
+	simp 93ms
+	tactic execution 876ms
+	type checking 154ms
+	typeclass inference 4.94s

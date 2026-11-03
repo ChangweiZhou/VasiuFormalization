@@ -1,0 +1,25 @@
+import took 3.84s
+typeclass inference of CoeFun took 107ms
+elaboration took 178ms
+'VasiuICM.awayLeft_tensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 543ms
+'VasiuICM.awayLeft_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 398ms
+'VasiuICM.doubleAwayLeft_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.doubleAwayRight_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.awayLeft_isScalarTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.awayRight_isScalarTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0472ms
+	elaboration 1.46s
+	fix level params 0.387ms
+	import 3.84s
+	initialization 85.7ms
+	instantiate metavars 0.0496ms
+	interpretation 327ms
+	linting 6.51ms
+	parsing 1.34ms
+	process pre-definitions 1.64ms
+	share common exprs 0.642ms
+	type checking 26.5ms
+	typeclass inference 396ms

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.PowerSeriesOrderIdealPower
+#check VasiuICM.powerSeries_mem_variableIdeal_pow_of_order
+#print axioms VasiuICM.powerSeries_mem_variableIdeal_pow_of_order

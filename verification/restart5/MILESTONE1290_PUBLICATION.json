@@ -1,0 +1,174 @@
+{
+  "created_at_utc": "2026-11-03T01:29:03.921163+00:00",
+  "status": "checked-local; normalized ramification/order bridge and literal quotient vanishing consumer",
+  "parent_milestone": 1289,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PowerSeriesNormalizedReductionSplit",
+    "RequestProject.Reuse.PowerSeriesCoordinateDivision",
+    "RequestProject.Reuse.PowerSeriesOrderIdealPower",
+    "RequestProject.Reuse.NormalizedRamificationOrder",
+    "RequestProject.Reuse.WittNormalizedRamification",
+    "RequestProject.Reuse.WittNormalizedQuotientVanishing"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalizedRamificationOrder.lean",
+      "original_sha256": "96102b0f986d7e93ace688507bd8d4d5f81a5362cf5de8b3607c26be2a4afd86"
+    },
+    {
+      "path": "RequestProject/Reuse/PowerSeriesCoordinateDivision.lean",
+      "original_sha256": "64b2b01538fb81bb4628862854c05d3893115565be1ad52c41d39fd268f1581a"
+    },
+    {
+      "path": "RequestProject/Reuse/PowerSeriesNormalizedReductionSplit.lean",
+      "original_sha256": "af6c5d69233bb1e124a174cd90e3ce72622a53f3942b67f7f75b3e79bd9ffe0e"
+    },
+    {
+      "path": "RequestProject/Reuse/PowerSeriesOrderIdealPower.lean",
+      "original_sha256": "5ea097f89c0fa3842ae415a3ef76d65d709fb36fffaa0d61cd3e99905077cae8"
+    },
+    {
+      "path": "RequestProject/Reuse/WittNormalizedQuotientVanishing.lean",
+      "original_sha256": "6d8e0f7715d6916c934579ffcfdbbbe51aebe27f1e1df6a7cf5a6e4d37e2e9ff"
+    },
+    {
+      "path": "RequestProject/Reuse/WittNormalizedRamification.lean",
+      "original_sha256": "b715f91ecc662f41bf0c3acede5e021aff249d54a761392c6618ac37cac91459"
+    },
+    {
+      "path": "verification/restart5/M1290_NORMALIZED_RAMIFICATION_REVIEW.json",
+      "original_sha256": "8c038158f100d25fb187870880a1863b14adb4e44b39d26c94c3ef6b0d2d6631"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1290.md",
+      "original_sha256": "46d2023d2889ed21a85049e777ec94aa5643886a4a34c0d436249878418d0e18"
+    },
+    {
+      "path": "verification/restart5/NORMALIZED_RAMIFICATION_METADATA_POLICY.json",
+      "original_sha256": "99c2394bdcab0b45961b1824a34bf82fc8e725fefc9ef2423e0a8a8ea9a2567c"
+    },
+    {
+      "path": "verification/restart5/checks/NormalizedRamificationOrder-independent-20261103T012652Z.json",
+      "original_sha256": "e9e79a8117524c9dfd68f946b1e1b8a9e149ca23122bc45bdfe1c7b63b547387"
+    },
+    {
+      "path": "verification/restart5/checks/NormalizedRamificationOrder-independent-20261103T012652Z.log",
+      "original_sha256": "b43a72e777865ab35bf4bfed4e6c4e6874e22728bcfc0ed8963e1a47fc3ddf98"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesCoordinateDivision-independent-20261103T012459Z.json",
+      "original_sha256": "659001305fe96eb4f05d2aed5cf2c885a69f8e94269d323ce65ed8c5c5ab7922"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesCoordinateDivision-independent-20261103T012459Z.log",
+      "original_sha256": "24877e22f7486916f55ce637dd0f963a0aa2c3bfaf0e4875043fcc3bee79f932"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesNormalizedReductionSplit-independent-20261103T012357Z.json",
+      "original_sha256": "416b5d553e21fbae210a6d7ec145ff699ad98403b11a08d5e3dd1df101bc5b6c"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesNormalizedReductionSplit-independent-20261103T012357Z.log",
+      "original_sha256": "d731ed0b4170fa314390ef5c2ed04e7043d7bd504e94e906ca4b80d50a39b44c"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesOrderIdealPower-independent-20261103T012535Z.json",
+      "original_sha256": "55b83c169fcb1addcdd3ab1af77a28bf6863c87a6fe72a0feb580df6da292134"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesOrderIdealPower-independent-20261103T012535Z.log",
+      "original_sha256": "caa38a6b656868433b5cf4fb3354a1a740e345ecd720b90ed38f8accec20c4f9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalizedRamificationOrder.json",
+      "original_sha256": "581c9eefcff33b63e35db1897db2cff808072ed53d20463ebeb8f9b5b640ee33"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalizedRamificationOrder.log",
+      "original_sha256": "dbf8effcbbc1e5fe2e4a774651b7fe650e62a3b0fd7a54c0fd9960c842005ec3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesCoordinateDivision.json",
+      "original_sha256": "7734acfbef67ea50917f40f24015c9c7ada9739d51c9cfd17893f40a5639c50e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesCoordinateDivision.log",
+      "original_sha256": "4bbf3256be38d92561c7a2607ce41052426ea5d3d40bc381cad5e1d7696eb4c1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesNormalizedReductionSplit.json",
+      "original_sha256": "5c6b243d32348b1c76e32d6deeb541a79f5623aacd8c6ab8589a592a0efc5a28"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesNormalizedReductionSplit.log",
+      "original_sha256": "8a9b01f8643454bfe88a8cfe7a95cdf6699895f9157225feef30fc8ebed241e4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesOrderIdealPower.json",
+      "original_sha256": "1c5abd4e2dd2d3f91e2eaf5c270ff7b4a08ca10c4c2332e7dbafa69b114bb0cc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesOrderIdealPower.log",
+      "original_sha256": "de6c92803ce7a072955dc2d845f67d53096c37a707d3c28d613acb57d85ad4ad"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNormalizedQuotientVanishing.json",
+      "original_sha256": "c28df5f3eac7e6bd698fc115342f5a4bf8700ecd2a19806383b1c1387f2168a7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNormalizedQuotientVanishing.log",
+      "original_sha256": "8cccb07993846aef28d23c817f28e46f9ef49af444be9d4d90d781fbf310c5da"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNormalizedRamification.json",
+      "original_sha256": "87b2f8388ed8d28c04d6980768ae87158873205c09b4eea1713c825d8f8e283d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNormalizedRamification.log",
+      "original_sha256": "8873709a6ee004a6bb280cf3ff3ee357481a69901e6b6fd9197909c0d3b5a550"
+    },
+    {
+      "path": "verification/restart5/checks/WittNormalizedQuotientVanishing-independent-20261103T012759Z.json",
+      "original_sha256": "e425638e892f54fb139b663e6b8ee89a6198e90c580a8496ab7667300d7a192a"
+    },
+    {
+      "path": "verification/restart5/checks/WittNormalizedQuotientVanishing-independent-20261103T012759Z.log",
+      "original_sha256": "f64bafbddb59cc720e698a7caa63fd67519f457ef65aaf053fb27fed73a882a0"
+    },
+    {
+      "path": "verification/restart5/checks/WittNormalizedRamification-independent-20261103T012723Z.json",
+      "original_sha256": "ef58b6fbc3499bf11937e26995a1574298d08c3f036b2daebffa80a1ae07204c"
+    },
+    {
+      "path": "verification/restart5/checks/WittNormalizedRamification-independent-20261103T012723Z.log",
+      "original_sha256": "199d81be9d172d996e2a609b63b4ad470f51cbefea24e4d727ea01e4a03ae2e3"
+    },
+    {
+      "path": "verification/restart5/probes/NormalizedRamificationOrderIndependent.lean",
+      "original_sha256": "4e1425a411fbe2ae7a38d72498c1e3979e7782e45901f127372ff212bf6e90e5"
+    },
+    {
+      "path": "verification/restart5/probes/PowerSeriesCoordinateDivisionIndependent.lean",
+      "original_sha256": "6500551b052a4a9224a125ff86143407778b6460106c39d82f4ce00da567e5f7"
+    },
+    {
+      "path": "verification/restart5/probes/PowerSeriesNormalizedReductionSplitIndependent.lean",
+      "original_sha256": "21b09e8ea6820ebc08e3b8ee5136ca53c2c8b9c5aacf1d7e223efb30d05f8b81"
+    },
+    {
+      "path": "verification/restart5/probes/PowerSeriesOrderIdealPowerIndependent.lean",
+      "original_sha256": "e5f56aca8ec7a7d8c707a691dccb807e3a7b8dd49136a0c950351d907808ac3c"
+    },
+    {
+      "path": "verification/restart5/probes/WittNormalizedQuotientVanishingIndependent.lean",
+      "original_sha256": "8818f2ec09c2885a7eef21d315c9a6140fd55aeda4881a4209b2344294b06cf8"
+    },
+    {
+      "path": "verification/restart5/probes/WittNormalizedRamificationIndependent.lean",
+      "original_sha256": "6d4607cbbcdc79c734e5475fe23b66d1395b9b697b54023e8e0abf392f4f4bab"
+    }
+  ]
+}

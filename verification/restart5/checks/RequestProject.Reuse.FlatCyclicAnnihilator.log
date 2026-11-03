@@ -1,0 +1,23 @@
+import took 1.33s
+'VasiuICM.flat_cyclicAnnihilator_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 255ms
+cumulative profiling times:
+	.olean serialization 42.8ms
+	attribute application 0.0153ms
+	congr simp thm 1.1ms
+	dsimp 2.7ms
+	elaboration 270ms
+	fix level params 0.624ms
+	import 1.33s
+	initialization 29.3ms
+	instantiate metavars 2.57ms
+	interpretation 209ms
+	let-to-have transformation 0.0157ms
+	linting 2.34ms
+	parsing 2.17ms
+	process pre-definitions 1.09ms
+	share common exprs 1.35ms
+	simp 7.33ms
+	tactic execution 132ms
+	type checking 62.2ms
+	typeclass inference 521ms

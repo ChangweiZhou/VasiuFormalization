@@ -1,0 +1,29 @@
+{
+  "status": "all nine modules named plus independent checked, semantic review passed",
+  "reviewer": "source_iso_design",
+  "actual_hypotheses": [
+    "p prime",
+    "5<=p",
+    "actual finite stage i and prime Q",
+    "literal p in Q",
+    "2<=KrullDim(Localization.AtPrime Q)"
+  ],
+  "produced": [
+    "contracted parameter prime maximal",
+    "actual base residue RingEquiv ZMod p and finite",
+    "parameter local residue finite via Zariski lemma",
+    "stage residue finite via two actual unramified local maps",
+    "completion residue finite and PerfectRing p"
+  ],
+  "not_claimed": [
+    "perfection at arbitrary nonclosed primes",
+    "Cohen/Witt coefficient embedding",
+    "Breuil classification or finite-flat exactness"
+  ],
+  "failures_preserved": [
+    "incorrect pinned maximal-map theorem name",
+    "TC20k for residue Module.Finite on expanded tower, repaired by opaque existing theorem",
+    "PerfectRing statement missing explicit produced CharP context; split unchanged finite leaves and explicit perfect statement"
+  ],
+  "metadata_exclusions": []
+}

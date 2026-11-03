@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputGlobalLeftUnitLaw",
+  "start_utc": "2026-11-02T01:23:41.838946+00:00",
+  "source_sha256": "53fb76ffe253f80029e5b4904b4973867f2f1eeb0831bd15ad7966b7bad5c89e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalLeftUnitLaw.olean",
+    "RequestProject/Vasiu/ActualInputGlobalLeftUnitLaw.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputPatchAbelian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchAbelian.olean",
+        "bytes": 84568,
+        "sha256": "4216a6c6c81ce930ca5ac31bae7ed05fb6e76116e7b75fcaf03eeef0fdaeb33f"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputCanonicalMultiplicationReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputCanonicalMultiplicationReadback.olean",
+        "bytes": 67736,
+        "sha256": "addb79476b99454cd6779d49b640d14faa99543e543305dcec638d9dc2a4edfd"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputGlobalUnitGround": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalUnitGround.olean",
+        "bytes": 70376,
+        "sha256": "e2313a8a7d8c0df426ac54428b6475ee6cd40e4ed156aaff53e49638fede2853"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalOperationUnitInverseWords": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalOperationUnitInverseWords.olean",
+        "bytes": 153024,
+        "sha256": "4b1e1f1b1797acdb790a4d0b257ad87b51c789e65bf386cd25ed4f66c7ae6aad"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T01:23:59.656500+00:00",
+  "log_sha256": "39f8750bc10b763d6d3707220665db35bd081b71b2a946c4e4a5f9eb9aec88b1",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalLeftUnitLaw.olean",
+      "bytes": 65512,
+      "sha256": "a808ec8f9f48d225460c17ef2adec16067227f41e2d6182ac8d2d2dc9da8c886"
+    }
+  ]
+}

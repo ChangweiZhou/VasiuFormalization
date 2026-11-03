@@ -1,0 +1,25 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 128ms
+import took 19.8s
+.olean serialization took 599ms
+tactic execution of Lean.Parser.Tactic.refine took 192ms
+tactic execution of Lean.Parser.Tactic.refine took 151ms
+tactic execution of Lean.Parser.Tactic.refine took 130ms
+'VasiuICM.atPrimeNativeGlobalSpec_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.48s
+cumulative profiling times:
+	.olean serialization 599ms
+	attribute application 0.0193ms
+	elaboration 3.55s
+	fix level params 0.188ms
+	import 19.8s
+	initialization 118ms
+	instantiate metavars 5.56ms
+	interpretation 721ms
+	let-to-have transformation 7.75ms
+	linting 7.5ms
+	parsing 6.34ms
+	process pre-definitions 3.9ms
+	share common exprs 4.13ms
+	tactic execution 615ms
+	type checking 31.9ms
+	typeclass inference 214ms

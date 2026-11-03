@@ -1,0 +1,34 @@
+import took 1.52s
+'VasiuICM.monicIntegerEtalePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 130ms
+'VasiuICM.monicIntegerEtalePair_etale' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 484ms
+'VasiuICM.monicIntegerEtaleRootMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 160ms
+'VasiuICM.monicIntegerEtaleRootMap_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 158ms
+'VasiuICM.monicIntegerEtaleRootMap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 161ms
+cumulative profiling times:
+	.olean serialization 61.1ms
+	attribute application 0.0429ms
+	blocked (unaccounted) 2.72ms
+	compilation (IR) 1.13ms
+	compilation (LCNF base) 2.74ms
+	compilation (LCNF mono) 0.39ms
+	congr simp thm 4.04ms
+	elaboration 1.13s
+	fix level params 0.204ms
+	import 1.52s
+	initialization 32.6ms
+	instantiate metavars 0.127ms
+	interpretation 191ms
+	let-to-have transformation 0.189ms
+	linting 4.03ms
+	parsing 2.55ms
+	process pre-definitions 5.46ms
+	share common exprs 0.62ms
+	simp 22.5ms
+	tactic execution 11.1ms
+	type checking 23.9ms
+	typeclass inference 48.5ms

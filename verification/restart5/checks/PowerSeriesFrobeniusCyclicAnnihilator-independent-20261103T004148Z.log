@@ -1,0 +1,16 @@
+import took 1.63s
+VasiuICM.powerSeriesFrobenius_cyclicAnnihilator.{u_1, u_2} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k]
+  [ExpChar k p] [PerfectRing k p] (M : Type u_2) [AddCommGroup M] [Module (MvPowerSeries (Fin d) k) M] (c : M) :
+  Ideal.map (algebraMap (MvPowerSeries (Fin d) k) (MvPowerSeries (Fin d) k))
+      (LinearMap.toSpanSingleton (MvPowerSeries (Fin d) k) M c).ker =
+    (LinearMap.toSpanSingleton (MvPowerSeries (Fin d) k)
+        (TensorProduct (MvPowerSeries (Fin d) k) (MvPowerSeries (Fin d) k) M) (1 ⊗ₜ[MvPowerSeries (Fin d) k] c)).ker
+'VasiuICM.powerSeriesFrobenius_cyclicAnnihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 455ms
+cumulative profiling times:
+	elaboration 456ms
+	import 1.63s
+	initialization 38.3ms
+	interpretation 185ms
+	linting 0.472ms
+	parsing 0.0961ms

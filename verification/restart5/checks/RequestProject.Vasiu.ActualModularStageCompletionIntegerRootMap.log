@@ -1,0 +1,28 @@
+import took 2.41s
+.olean serialization took 869ms
+typeclass inference of Monoid took 103ms
+elaboration took 362ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_finiteFreeIntegerRootMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.79s
+cumulative profiling times:
+	.olean serialization 869ms
+	attribute application 1.35ms
+	compilation (IR) 9.03ms
+	compilation (LCNF base) 66.5ms
+	compilation (LCNF mono) 14.5ms
+	elaboration 6.41s
+	fix level params 0.285ms
+	import 2.41s
+	initialization 34.4ms
+	instantiate metavars 0.191ms
+	interpretation 371ms
+	let-to-have transformation 0.263ms
+	linting 9.65ms
+	parsing 3.38ms
+	process pre-definitions 42.6ms
+	share common exprs 2.98ms
+	tactic execution 48.2ms
+	type checking 78.1ms
+	typeclass inference 2.03s

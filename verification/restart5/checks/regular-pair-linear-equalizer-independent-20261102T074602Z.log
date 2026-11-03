@@ -1,0 +1,17 @@
+import took 2.06s
+'VasiuICM.regularPair_linear_equalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 116ms
+cumulative profiling times:
+	attribute application 0.0144ms
+	elaboration 175ms
+	fix level params 0.318ms
+	import 2.06s
+	initialization 70.7ms
+	instantiate metavars 0.0407ms
+	interpretation 294ms
+	linting 2.46ms
+	parsing 2.15ms
+	process pre-definitions 0.879ms
+	share common exprs 0.761ms
+	type checking 26.8ms
+	typeclass inference 333ms

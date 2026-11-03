@@ -1,0 +1,25 @@
+import took 3.8s
+.olean serialization took 163ms
+'VasiuICM.FlatPrimeHeight.comap_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 797ms
+'VasiuICM.FlatPrimeHeight.affineStalk_ringKrullDim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.03s
+cumulative profiling times:
+	.olean serialization 163ms
+	attribute application 0.0222ms
+	congr simp thm 1.54ms
+	elaboration 1.85s
+	fix level params 0.414ms
+	import 3.8s
+	initialization 79.2ms
+	instantiate metavars 1.41ms
+	interpretation 362ms
+	let-to-have transformation 0.0258ms
+	linting 7.66ms
+	parsing 2.79ms
+	process pre-definitions 0.984ms
+	share common exprs 0.614ms
+	simp 8.37ms
+	tactic execution 55.5ms
+	type checking 10.7ms
+	typeclass inference 61.9ms

@@ -1,0 +1,29 @@
+import took 1.67s
+.olean serialization took 140ms
+'VasiuICM.atPrimeNativeGroupMorphism_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 707ms
+'VasiuICM.atPrimeNativeGroupMorphism_pair_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 755ms
+cumulative profiling times:
+	.olean serialization 140ms
+	attribute application 0.907ms
+	compilation (IR) 14ms
+	compilation (LCNF base) 68.2ms
+	compilation (LCNF mono) 19.8ms
+	congr simp thm 1.28ms
+	dsimp 3.01ms
+	elaboration 1.76s
+	fix level params 0.341ms
+	import 1.67s
+	initialization 31.9ms
+	instantiate metavars 0.172ms
+	interpretation 283ms
+	let-to-have transformation 1.39ms
+	linting 9.48ms
+	parsing 2.53ms
+	process pre-definitions 39.4ms
+	share common exprs 2.44ms
+	simp 44.4ms
+	tactic execution 11.4ms
+	type checking 19.7ms
+	typeclass inference 237ms

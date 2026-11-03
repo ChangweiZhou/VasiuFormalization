@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.FiniteStageLocalDimension
+#check VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_dimension_eq_parameter
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_dimension_eq_parameter

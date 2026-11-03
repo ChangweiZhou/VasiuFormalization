@@ -1,0 +1,9 @@
+import RequestProject.Reuse.MonicIntegerEtaleLocalMap
+#check VasiuICM.monicIntegerEtaleLocalMap
+#print axioms VasiuICM.monicIntegerEtaleLocalMap
+#check VasiuICM.monicIntegerEtaleLocalMap_algebraMap
+#print axioms VasiuICM.monicIntegerEtaleLocalMap_algebraMap
+#check VasiuICM.monicIntegerEtaleLocalMap_root
+#print axioms VasiuICM.monicIntegerEtaleLocalMap_root
+#check VasiuICM.monicIntegerEtaleLocalMap_isLocalHom
+#print axioms VasiuICM.monicIntegerEtaleLocalMap_isLocalHom

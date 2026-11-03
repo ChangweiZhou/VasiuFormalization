@@ -1,0 +1,23 @@
+import took 3.61s
+.olean serialization took 234ms
+elaboration took 153ms
+'VasiuICM.StandardModularIntegralComponentBase.actual_atPrime_dictionary_algebraMap_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.04s
+cumulative profiling times:
+	.olean serialization 234ms
+	attribute application 0.0143ms
+	elaboration 6.21s
+	fix level params 0.053ms
+	import 3.61s
+	initialization 76.8ms
+	instantiate metavars 0.0233ms
+	interpretation 359ms
+	let-to-have transformation 1.42ms
+	linting 2.87ms
+	parsing 1.74ms
+	process pre-definitions 0.471ms
+	share common exprs 0.378ms
+	type checking 25.2ms
+	typeclass inference 385ms

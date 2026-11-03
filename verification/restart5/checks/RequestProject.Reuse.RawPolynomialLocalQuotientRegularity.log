@@ -1,0 +1,31 @@
+import took 2.15s
+.olean serialization took 280ms
+RequestProject/Reuse/RawPolynomialLocalQuotientRegularity.lean:81:21: warning: unused variable `z1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/RawPolynomialLocalQuotientRegularity.lean:128:22: warning: unused variable `z1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.exact took 116ms
+let-to-have transformation took 643ms
+type checking took 128ms
+elaboration took 1.09s
+'VasiuICM.raw_polynomialLocal_quotientRegularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 226ms
+cumulative profiling times:
+	.olean serialization 280ms
+	attribute application 0.0198ms
+	elaboration 1.32s
+	fix level params 0.146ms
+	import 2.15s
+	initialization 61.1ms
+	instantiate metavars 0.0255ms
+	interpretation 310ms
+	let-to-have transformation 643ms
+	linting 10.5ms
+	parsing 9.16ms
+	process pre-definitions 0.721ms
+	share common exprs 1.67ms
+	tactic execution 116ms
+	type checking 128ms
+	typeclass inference 127ms

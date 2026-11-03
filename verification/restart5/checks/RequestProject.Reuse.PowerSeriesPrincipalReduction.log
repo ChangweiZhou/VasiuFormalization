@@ -1,0 +1,29 @@
+import took 1.35s
+'VasiuICM.powerSeriesMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 127ms
+'VasiuICM.powerSeriesMap_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 138ms
+'VasiuICM.powerSeriesPrincipalReductionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 177ms
+'VasiuICM.powerSeriesPrincipalReductionEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 168ms
+cumulative profiling times:
+	.olean serialization 50.1ms
+	attribute application 3.23ms
+	compilation (LCNF base) 3.93ms
+	congr simp thm 2.55ms
+	elaboration 719ms
+	fix level params 1.09ms
+	import 1.35s
+	initialization 35.2ms
+	instantiate metavars 1.65ms
+	interpretation 192ms
+	let-to-have transformation 0.373ms
+	linting 5.41ms
+	parsing 3.68ms
+	process pre-definitions 10.8ms
+	share common exprs 1.61ms
+	simp 13ms
+	tactic execution 70.6ms
+	type checking 40.7ms
+	typeclass inference 334ms

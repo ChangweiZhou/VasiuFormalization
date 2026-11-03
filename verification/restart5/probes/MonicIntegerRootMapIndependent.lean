@@ -1,0 +1,9 @@
+import RequestProject.Reuse.MonicIntegerRootMap
+#check VasiuICM.monicIntegerRootMap
+#print axioms VasiuICM.monicIntegerRootMap
+#check VasiuICM.monicIntegerRootMap_root
+#print axioms VasiuICM.monicIntegerRootMap_root
+#check VasiuICM.monicIntegerRootMap_scalar
+#print axioms VasiuICM.monicIntegerRootMap_scalar
+#check VasiuICM.monicIntegerRootMap_finite_free
+#print axioms VasiuICM.monicIntegerRootMap_finite_free

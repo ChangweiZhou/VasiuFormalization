@@ -1,0 +1,271 @@
+{
+  "module": "RequestProject.Vasiu.OriginalCoefficientStandardEtalePair",
+  "start_utc": "2026-11-02T03:34:32.706685+00:00",
+  "source_sha256": "678bc1a8f71213d32f279128c540c22f370d3a844b992ddeca0270988463395c",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientStandardEtalePair.olean",
+    "RequestProject/Vasiu/OriginalCoefficientStandardEtalePair.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalLevelThreeCoefficientJacobianUnit": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalLevelThreeCoefficientJacobianUnit.olean",
+        "bytes": 196536,
+        "sha256": "646304ddca1b1f82ec01a62af959fcaeb3faf1c4dbce44fe017f79c52b9df233"
+      }
+    ],
+    "Mathlib.RingTheory.Etale.StandardEtale": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.ilean",
+        "bytes": 81244,
+        "sha256": "182aaa802d7176cb52bc49f2901eb0f7b87806273a02ea9e2395154e75ef1cde"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.ilean.hash",
+        "bytes": 16,
+        "sha256": "aa08166f3e139fc62e75a5c8c43f7c8e33c5cd377b0f39392b7e00b14f4a7e9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.ir",
+        "bytes": 6664,
+        "sha256": "e46678ff764dce1c17ab8fb6c6f1c867288892c694778080206fa9702e86669a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.ir.hash",
+        "bytes": 16,
+        "sha256": "9278dba09839485de9490db91d8b8b2b33184f4eddbfed9bb7d71fe3f6365000"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.olean",
+        "bytes": 643960,
+        "sha256": "02bd30bf2985a8c7737a5a2ceb4ea139366939e40988a087be2491594e74840b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.olean.hash",
+        "bytes": 16,
+        "sha256": "842054305fc5b1608fcd13f13b45cfdf4bfdf1bd3c6462ce05ae27a22244c074"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.olean.private",
+        "bytes": 1640064,
+        "sha256": "1c426660eb96936d624dc688244c6bcd01c9f3426ab6e64b5f16f113814c72ec"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.olean.private.hash",
+        "bytes": 16,
+        "sha256": "40cb295bee98b47ff6726864ae91357c344dfb836e799a4931f8ae1ddaf912f7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.olean.server",
+        "bytes": 19824,
+        "sha256": "3fda7dc1141353107aa8cbece253be6a73efbedac5c77997096734075c9c2cca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c10f2ca05db99b09c19761c1551f372768fdfa29a92afcc841293cca762d7a3b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Etale/StandardEtale.trace",
+        "bytes": 247,
+        "sha256": "fd5db91f8d0f672bc1985de803bbecc70b9c83b391d1d54c2661f7952e1bdc7d"
+      }
+    ],
+    "Mathlib.Algebra.Polynomial.Degree.SmallDegree": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.ilean",
+        "bytes": 26563,
+        "sha256": "8414f162daad57c29813d2bec9d8cbcb0ad158339856e2409d067603a82b9ecb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.ilean.hash",
+        "bytes": 16,
+        "sha256": "94798d2cac6e574d0a1edf6238206bae3bf00a78b7bf293e7c0f967ce1cac943"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.ir",
+        "bytes": 1352,
+        "sha256": "8e0382fef8178f96615f1fb2f2065be7afe47ed9f16ebcb920e120e0fce791b5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.ir.hash",
+        "bytes": 16,
+        "sha256": "7198f721ec743cad42938c8a77e049bb25b72e70e2d2334afd537480fbfcc246"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.olean",
+        "bytes": 101152,
+        "sha256": "23d7208f8a9b76df7b432a6e5f52a8fe486fb8d92a5a1b5c58e42324ba345ac5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.olean.hash",
+        "bytes": 16,
+        "sha256": "253028bbadd0ea6789399238c9f3e5d4e0a8a6c901c945a234d0f874681766e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.olean.private",
+        "bytes": 106152,
+        "sha256": "60be467ab5397e34be282b8236ac51828948e6f19e0406d999c1dc772cb6f836"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a5786c757b1d69077ce7c33448767ca37cd15de80fd1bb7b59431550173a2db8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.olean.server",
+        "bytes": 8992,
+        "sha256": "7ee25827dd11a3dd7712cc30daed3c14b109a9c6b72e5f32de3c49ca6f1e87ec"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.olean.server.hash",
+        "bytes": 16,
+        "sha256": "ce3727f4b34dfed86f4ca92af67ed0418bf1c01de82f4ea3cbce57a6df932822"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Degree/SmallDegree.trace",
+        "bytes": 247,
+        "sha256": "6bab82b38b42775af40e1db03956c85dfdd75e180470d0ea655345a6639d77dc"
+      }
+    ],
+    "Mathlib.Tactic.LinearCombination": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ilean",
+        "bytes": 24650,
+        "sha256": "ccf66cbebded7f8c134f5c2e26aba5532a4769a0c35f4b8ed57de979fd5b9da6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ilean.hash",
+        "bytes": 16,
+        "sha256": "8377b0aec5c605d9e1424f37cbaa160e3fe5f7f381be147fecb41ac0abfc0e43"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ir",
+        "bytes": 400432,
+        "sha256": "db555041335a8ba01211c7f4b7f678c501c152564308014c64ea8fa57068a695"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.ir.hash",
+        "bytes": 16,
+        "sha256": "f0a3a74b199ce1ce5e85aa157af16a1b1c3cb9ee261873c7b0d3488e01ba1ccd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean",
+        "bytes": 474112,
+        "sha256": "cabdf1fcd9be12a16cfa61fb315852f806740b3275ecf980aad742d3ad65f1e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.hash",
+        "bytes": 16,
+        "sha256": "acb7367c04e4c6b8f318e4a79c9aa6d8811f4861c565bf56cb7ad2b7701202e6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.private",
+        "bytes": 784864,
+        "sha256": "0d318a9e651ffa077b8e1857e2f502994ca92ee60176ecf062d7a00e4f5c6c3d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.private.hash",
+        "bytes": 16,
+        "sha256": "45bf81dd461be855220fa5f5f7a365f4eceff36573bad50f7ad852d1f9aaab3b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.server",
+        "bytes": 12208,
+        "sha256": "7347cabc6a1dffe722e6e1356673fcab47f2d95bc4ce0f8042680980ddfa60e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean.server.hash",
+        "bytes": 16,
+        "sha256": "f8a447146166b1e8d252debea3e0889169f48b5a8c76ec719c89aef4a70060e4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.trace",
+        "bytes": 247,
+        "sha256": "233bf42d1d7c0900eed1341287e85fa818e78ec328115e478abbc3b1158d0de5"
+      }
+    ],
+    "Mathlib.Tactic.Ring": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ilean",
+        "bytes": 233,
+        "sha256": "beac1b5e328b3bf47fcbe0f2e830240cfbdb748dacd0f53fbd2f303b8db9a295"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ilean.hash",
+        "bytes": 16,
+        "sha256": "204dd2e6f126952eb7100a68e2c553bc06d27364b45050b06cdda6e27d83a54c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ir",
+        "bytes": 1224,
+        "sha256": "bc2edfb6f01a6327968bc6204fb279d939e31e3c64c97c0a08b407bc8e65ce45"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.ir.hash",
+        "bytes": 16,
+        "sha256": "8ccf94587266a0baf6ea02a35e98bb69ef2a512cb6eef3bd6d25e92d0ea681e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean",
+        "bytes": 35856,
+        "sha256": "cd036a8987e01698b5d2e3ef07f2e59a61202e395395e5b73103819eaf537ece"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.hash",
+        "bytes": 16,
+        "sha256": "7f397c169ab81ce200f30f984e7d04393a3cc752a514d57e122955a7d7829f40"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.private",
+        "bytes": 96,
+        "sha256": "c91d2d7bcf8e4a8e3b9955cb374e2a44e5b423d09e960581033dcbaffa68fd71"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.private.hash",
+        "bytes": 16,
+        "sha256": "992a100b5c5778183b7288f5cdccfd6f6eb2a074f4e9bf6dcdfefd14bdbf63b3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.server",
+        "bytes": 96,
+        "sha256": "e43674ccc300f7efa33b718acada75411786f83e9860473caf28f5cac86b3b14"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6dddf4f5445ffe4d15d678497d0f5705ce1dc2f5d988d6a9fc4344c822b733d3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.trace",
+        "bytes": 247,
+        "sha256": "91bcd836a491974b3ed360f943b5d59b5d8029735a0081a3ee98b636313fa182"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:34:37.311987+00:00",
+  "log_sha256": "b9cdf019acaf9252fac7c8ca77814ddce10d7e5099e9e77d789d4aee9e0c7c01",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientStandardEtalePair.olean",
+      "bytes": 261664,
+      "sha256": "027ec433f9b1d15f030ffa85d198b76f127f4ff29078c9da1bc003b768a7250f"
+    }
+  ]
+}

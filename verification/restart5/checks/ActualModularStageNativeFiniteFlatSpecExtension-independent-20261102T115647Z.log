@@ -1,0 +1,12 @@
+import took 3.67s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeFiniteFlatSpecExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.74s
+cumulative profiling times:
+	elaboration 7.74s
+	import 3.67s
+	initialization 64.1ms
+	interpretation 360ms
+	linting 0.779ms
+	parsing 0.081ms

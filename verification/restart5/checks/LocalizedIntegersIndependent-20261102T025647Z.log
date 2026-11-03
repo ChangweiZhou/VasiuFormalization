@@ -1,0 +1,17 @@
+import took 3.14s
+VasiuICM.IntLocalizedAt (p : ℕ) (hp : Nat.Prime p) : Type
+VasiuICM.instIsLocalizationAtPrimeIntLocalizedAt (p : ℕ) (hp : Nat.Prime p) :
+  IsLocalization.AtPrime (VasiuICM.IntLocalizedAt p hp) (VasiuICM.intPrimeIdeal p hp)
+'VasiuICM.instIsLocalizationAtPrimeIntLocalizedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 283ms
+'VasiuICM.intLocalizedAt_structureMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 162ms
+'VasiuICM.instIsFractionRingIntLocalizedAtRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 726ms
+cumulative profiling times:
+	elaboration 1.17s
+	import 3.14s
+	initialization 60.8ms
+	interpretation 297ms
+	linting 2.52ms
+	parsing 0.376ms

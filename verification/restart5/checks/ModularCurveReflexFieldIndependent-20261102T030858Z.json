@@ -1,0 +1,23 @@
+{
+  "start_utc": "2026-11-02T03:08:58.660917+00:00",
+  "source": "/tmp/vasiu-arithmetic-base/ModularCurveReflexFieldIndependent.lean",
+  "source_sha256": "a75c6e0d7bcfc3a9abf46421509f7c48c6c2b5734c50ec720500f4a617fb3a56",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-arithmetic-base/ModularCurveReflexFieldIndependent.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:09:06.381075+00:00",
+  "log_sha256": "555d825fdc1f2c3b5d31b333b91e25abd8cef677db05b0d61b850832d9416a5a"
+}

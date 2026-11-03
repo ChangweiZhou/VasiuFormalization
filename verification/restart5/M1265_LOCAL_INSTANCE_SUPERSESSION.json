@@ -1,0 +1,10 @@
+{
+  "reason": "unnamed local instance import collision with TwoOpenPatchCoordinates",
+  "old_sha256": "d18e768a0362f0902e935e67d3c8c21f8d62bf476aa4153df1430420cc24b362",
+  "new_sha256": "520bb72e058f82803a39c8e63a207bfbc54b48c235b686b7d54dcf49a1b53171",
+  "theorem_block_byte_identity": true,
+  "change": "only four explicit unique LOCAL instance names; exact types/bodies retained",
+  "old_frozen_packet": "milestone1265",
+  "new_status": "named and independent accepted; same theorem block; fixes import collision",
+  "new_independent": "two-open-patch-regular-pair-renamed-independent-20261102T080921Z"
+}

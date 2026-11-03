@@ -1,0 +1,7 @@
+import RequestProject.Reuse.AtPrimeNativeGroupMorphismOperations
+#check VasiuICM.atPrimeNativeGroupMorphism_one
+#print axioms VasiuICM.atPrimeNativeGroupMorphism_one
+#check VasiuICM.atPrimeNativeGroupMorphism_inv
+#print axioms VasiuICM.atPrimeNativeGroupMorphism_inv
+#check VasiuICM.atPrimeNativeGroupMorphism_mul
+#print axioms VasiuICM.atPrimeNativeGroupMorphism_mul

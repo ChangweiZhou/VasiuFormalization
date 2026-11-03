@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualModularStageNativeGroupOperations
+#check VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGroupOperations
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGroupOperations

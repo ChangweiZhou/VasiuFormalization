@@ -1,0 +1,128 @@
+{
+  "created_at_utc": "2026-11-03T00:56:54.724925+00:00",
+  "status": "checked-local; literal Witt-series reduction and no-FG uniform torsion",
+  "parent_milestone": 1286,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PowerSeriesPrincipalReduction",
+    "RequestProject.Reuse.WittPowerSeriesReduction",
+    "RequestProject.Reuse.WittPowerSeriesFrobeniusReduction",
+    "RequestProject.Reuse.UniformPowerTorsionReduction"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/PowerSeriesPrincipalReduction.lean",
+      "original_sha256": "dec79f29b926c60084ac9cc1d763f98871b1c2b5568d33ea3312c1d178c41024"
+    },
+    {
+      "path": "RequestProject/Reuse/UniformPowerTorsionReduction.lean",
+      "original_sha256": "eaa6ff1f80374ae947806a62210fbb38017172aeac74281f9cf61bddec0a6a4e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittPowerSeriesFrobeniusReduction.lean",
+      "original_sha256": "d2a0afb9e19c45137422c91d52ebdd253a74416728a6b80d2ef403a2f79322b4"
+    },
+    {
+      "path": "RequestProject/Reuse/WittPowerSeriesReduction.lean",
+      "original_sha256": "61faeda6cb4d4bcb6acafcb828032339fa06adfaebe3df6aca8b7007d87b6010"
+    },
+    {
+      "path": "verification/restart5/M1287_WITT_REDUCTION_REVIEW.json",
+      "original_sha256": "ed0f60721a175cd1122d233e78090b004680cdee14ae7e83b5ff06e0bb35c696"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1287.md",
+      "original_sha256": "323febf0166f36cd4f5ec528a8c5d06d4aebdeb652000f937bac9e850e1fde20"
+    },
+    {
+      "path": "verification/restart5/WITT_REDUCTION_METADATA_POLICY.json",
+      "original_sha256": "99c2394bdcab0b45961b1824a34bf82fc8e725fefc9ef2423e0a8a8ea9a2567c"
+    },
+    {
+      "path": "verification/restart5/WITT_REDUCTION_OFFICIAL_RESTORATION.json",
+      "original_sha256": "63d58236c7c78fc813ef85a0e7ef36d8d92a43ca86ed0892edd2d7ae853244ee"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesPrincipalReduction-independent-20261103T005346Z.json",
+      "original_sha256": "c255a078f188948795a22da9b14dcd415bd4545b7ca080f199b6ac39075d75db"
+    },
+    {
+      "path": "verification/restart5/checks/PowerSeriesPrincipalReduction-independent-20261103T005346Z.log",
+      "original_sha256": "312ec67e9d8edb1e591a4756763e5a185b000de722684e0742b3c6605ad72696"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesPrincipalReduction.json",
+      "original_sha256": "cee3f1b9c0d98c7913c6ab87fcfc225e69e1d4013960cbddee4cd58a9219d282"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PowerSeriesPrincipalReduction.log",
+      "original_sha256": "19e5ecc634a01e7f8b6cf0da1286d18e522cebf4073f1a7ca5b549a30671c678"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.UniformPowerTorsionReduction.json",
+      "original_sha256": "8f77168ea5d3e4825c3b3316ba4b7de18bb18d5c574f2c5a589d8f2ae0925146"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.UniformPowerTorsionReduction.log",
+      "original_sha256": "c8c721d3b340b759c2228733ccb594c810d0cd801efdee7bec91ac43ea6c31b2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPowerSeriesFrobeniusReduction.json",
+      "original_sha256": "41f175f4bb298abcf142ccc9a1e8186e2ab7ddfa61350f383080830d5753ebf5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPowerSeriesFrobeniusReduction.log",
+      "original_sha256": "1f90702d08a8c16101e22dace557996a60df2a66c24706dd1e3dafba7640780c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPowerSeriesReduction.json",
+      "original_sha256": "55b0b62d1ae2733271fd5c0756eeb53bad3075d6634b30512bf91cff9b6ee44f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPowerSeriesReduction.log",
+      "original_sha256": "4feff04cc041685a0d2be62f8c936bbba499aa14fc9f724654d0a2233c544f92"
+    },
+    {
+      "path": "verification/restart5/checks/UniformPowerTorsionReduction-independent-20261103T005536Z.json",
+      "original_sha256": "34105d1b030b88a17a741f7b7ac73c22d80274240dde7c61a339a3b21b0fa1d6"
+    },
+    {
+      "path": "verification/restart5/checks/UniformPowerTorsionReduction-independent-20261103T005536Z.log",
+      "original_sha256": "be7f7265253b063182a031ac45ea2b1f9ccef1956ed6829466587df5998e3892"
+    },
+    {
+      "path": "verification/restart5/checks/WittPowerSeriesFrobeniusReduction-independent-20261103T005524Z.json",
+      "original_sha256": "c243a54b3236bd5e437dd4a545ae34c62e01b62fe2b72b539a6a40e52d626bba"
+    },
+    {
+      "path": "verification/restart5/checks/WittPowerSeriesFrobeniusReduction-independent-20261103T005524Z.log",
+      "original_sha256": "5417e5a1c031228fac78da803f6231910b2134a0ee573e355d07fff0191f82ae"
+    },
+    {
+      "path": "verification/restart5/checks/WittPowerSeriesReduction-independent-20261103T005417Z.json",
+      "original_sha256": "af83f04a1bcd3b68d36a8f7567f226bb00000333d1a60597b8f846155bb88d4e"
+    },
+    {
+      "path": "verification/restart5/checks/WittPowerSeriesReduction-independent-20261103T005417Z.log",
+      "original_sha256": "871f1dfe245004c2dec032cb5ee71e4ff3f98178d7e60f9541902ed8767a8337"
+    },
+    {
+      "path": "verification/restart5/probes/PowerSeriesPrincipalReductionIndependent.lean",
+      "original_sha256": "fc29d69f13e5a371ff2219645b0285f2589862364abad58188ccf81ba12d0495"
+    },
+    {
+      "path": "verification/restart5/probes/UniformPowerTorsionReductionIndependent.lean",
+      "original_sha256": "77b9c5d115d6186699e50afe69d1a10385456da123947a402f5fb96fb96ccb55"
+    },
+    {
+      "path": "verification/restart5/probes/WittPowerSeriesFrobeniusReductionIndependent.lean",
+      "original_sha256": "f54f7b015105f84f7ed0bf5fd7194053bd4c225f70af1ff4079760d9461ce500"
+    },
+    {
+      "path": "verification/restart5/probes/WittPowerSeriesReductionIndependent.lean",
+      "original_sha256": "e6f8616f5a1db709e5032802430eca8dc1ccb45bf07af87d74f3affdff9ddae3"
+    }
+  ]
+}

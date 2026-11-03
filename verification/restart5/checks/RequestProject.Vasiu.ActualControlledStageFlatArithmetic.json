@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualControlledStageFlatArithmetic",
+  "start_utc": "2026-11-02T02:40:24.556265+00:00",
+  "source_sha256": "c22f8684c902b77058d38f9eb81b188d637045bdc7790bc0205fc7b491a088f2",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualControlledStageFlatArithmetic.olean",
+    "RequestProject/Vasiu/ActualControlledStageFlatArithmetic.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualControlledStageOpen": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledStageOpen.olean",
+        "bytes": 99424,
+        "sha256": "8bb23d4faf5d268d42025529764782a30dc9f5514c7ff2d7c621e7e34328148c"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionFiniteEtale": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldTransitionFiniteEtale.olean",
+        "bytes": 72520,
+        "sha256": "1181fc60f7a9f1174e1ba7b7c98f641b777103ca1b7c188dba04678cc0652d6c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T02:40:52.335962+00:00",
+  "log_sha256": "d8090e248fe74f9c70462e3327f0dfef2052dbeb57ec0681c4b3572be3268511",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualControlledStageFlatArithmetic.olean",
+      "bytes": 78624,
+      "sha256": "2837a7edcc7b90537fded909f9242e051c511691f0a067c88971d5944a353df6"
+    }
+  ]
+}

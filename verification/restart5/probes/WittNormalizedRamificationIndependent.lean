@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittNormalizedRamification
+#check VasiuICM.wittNormalizedPresentation_reducedOrder_lt
+#print axioms VasiuICM.wittNormalizedPresentation_reducedOrder_lt
+#check VasiuICM.wittNormalizedQuotient_reducedOrder_lt
+#print axioms VasiuICM.wittNormalizedQuotient_reducedOrder_lt

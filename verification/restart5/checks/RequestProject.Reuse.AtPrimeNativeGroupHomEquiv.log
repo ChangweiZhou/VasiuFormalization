@@ -1,0 +1,32 @@
+import took 1.72s
+.olean serialization took 256ms
+elaboration took 144ms
+elaboration took 154ms
+'VasiuICM.atPrimeNativeGroupHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.5s
+'VasiuICM.atPrimeNativeGroupHomEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.62s
+'VasiuICM.atPrimeNativeGroupHomEquiv_symm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.67s
+cumulative profiling times:
+	.olean serialization 256ms
+	attribute application 7.65ms
+	compilation (IR) 11ms
+	compilation (LCNF base) 64ms
+	compilation (LCNF mono) 13.3ms
+	congr simp thm 0.432ms
+	elaboration 5.34s
+	fix level params 0.668ms
+	import 1.72s
+	initialization 35.2ms
+	instantiate metavars 0.239ms
+	interpretation 288ms
+	let-to-have transformation 0.494ms
+	linting 10.5ms
+	parsing 3.93ms
+	process pre-definitions 54.2ms
+	share common exprs 3.72ms
+	simp 17.9ms
+	tactic execution 2.16ms
+	type checking 183ms
+	typeclass inference 1.46s

@@ -1,0 +1,47 @@
+import took 2.49s
+VasiuICM.pairLeftChartEquiv.{u} (A : CommRingCat) (x y : ↑A) :
+  Localization.Away x ≃+* ↑Γ(↑(VasiuICM.pairOpen A x y), ↑(VasiuICM.pairLeftAffine A x y))
+'VasiuICM.pairLeftChartEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1s
+VasiuICM.pairRightChartEquiv.{u} (A : CommRingCat) (x y : ↑A) :
+  Localization.Away y ≃+* ↑Γ(↑(VasiuICM.pairOpen A x y), ↑(VasiuICM.pairRightAffine A x y))
+'VasiuICM.pairRightChartEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 853ms
+VasiuICM.pairOpen_eq_punctured.{u} (A : CommRingCat) (x y : ↑A) [IsLocalRing ↑A]
+  (hm : IsLocalRing.maximalIdeal ↑A = Ideal.span {x, y}) :
+  ↑(VasiuICM.pairOpen A x y) = {q | q ≠ IsLocalRing.closedPoint ↑A}
+'VasiuICM.pairOpen_eq_punctured' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 665ms
+VasiuICM.pairLeftChart_app_readback.{u} (A : CommRingCat) (x y : ↑A) {D : Scheme} (g : D ⟶ ↑(VasiuICM.pairOpen A x y))
+  (a : ↑A) :
+  (ConcreteCategory.hom (Scheme.Hom.app g ↑(VasiuICM.pairLeftAffine A x y)))
+      ((VasiuICM.pairLeftChartEquiv A x y) ((algebraMap (↑A) (Localization.Away x)) a)) =
+    (ConcreteCategory.hom (Scheme.Hom.app (g ≫ (VasiuICM.pairOpen A x y).ι) (PrimeSpectrum.basicOpen x)))
+      ((algebraMap ↑A ↑Γ(Spec A, PrimeSpectrum.basicOpen x)) a)
+'VasiuICM.pairLeftChart_app_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 874ms
+VasiuICM.pairRightChart_app_readback.{u} (A : CommRingCat) (x y : ↑A) {D : Scheme} (g : D ⟶ ↑(VasiuICM.pairOpen A x y))
+  (a : ↑A) :
+  (ConcreteCategory.hom (Scheme.Hom.app g ↑(VasiuICM.pairRightAffine A x y)))
+      ((VasiuICM.pairRightChartEquiv A x y) ((algebraMap (↑A) (Localization.Away y)) a)) =
+    (ConcreteCategory.hom (Scheme.Hom.app (g ≫ (VasiuICM.pairOpen A x y).ι) (PrimeSpectrum.basicOpen y)))
+      ((algebraMap ↑A ↑Γ(Spec A, PrimeSpectrum.basicOpen y)) a)
+'VasiuICM.pairRightChart_app_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.08s
+cumulative profiling times:
+	attribute application 0.0687ms
+	compilation (IR) 1.42ms
+	compilation (LCNF base) 3.93ms
+	compilation (LCNF mono) 0.852ms
+	elaboration 4.54s
+	fix level params 0.171ms
+	import 2.49s
+	initialization 62.5ms
+	instantiate metavars 0.0295ms
+	interpretation 305ms
+	linting 5.16ms
+	parsing 3.11ms
+	process pre-definitions 10.8ms
+	share common exprs 0.334ms
+	type checking 8.14ms
+	typeclass inference 116ms

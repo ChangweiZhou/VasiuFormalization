@@ -1,0 +1,25 @@
+import took 1.46s
+VasiuICM.completionExtendedResidueEquiv.{u_1} (A : Type u_1) [CommRing A] (I : Ideal A) (hI : I.FG) :
+  AdicCompletion I A ⧸ Ideal.map (algebraMap A (AdicCompletion I A)) I ≃+* A ⧸ I
+'VasiuICM.completionExtendedResidueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 249ms
+VasiuICM.completionExtendedResidueEquiv_mk.{u_1} (A : Type u_1) [CommRing A] (I : Ideal A) (hI : I.FG)
+  (x : AdicCompletion I A) :
+  (VasiuICM.completionExtendedResidueEquiv A I hI)
+      ((Ideal.Quotient.mk (Ideal.map (algebraMap A (AdicCompletion I A)) I)) x) =
+    (AdicCompletion.evalOneₐ I) x
+'VasiuICM.completionExtendedResidueEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 252ms
+VasiuICM.completionExtendedResidueEquiv_algebraMap.{u_1} (A : Type u_1) [CommRing A] (I : Ideal A) (hI : I.FG) (a : A) :
+  (VasiuICM.completionExtendedResidueEquiv A I hI)
+      ((Ideal.Quotient.mk (Ideal.map (algebraMap A (AdicCompletion I A)) I)) ((algebraMap A (AdicCompletion I A)) a)) =
+    (Ideal.Quotient.mk I) a
+'VasiuICM.completionExtendedResidueEquiv_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 250ms
+cumulative profiling times:
+	elaboration 751ms
+	import 1.46s
+	initialization 31.8ms
+	interpretation 160ms
+	linting 1.04ms
+	parsing 0.301ms

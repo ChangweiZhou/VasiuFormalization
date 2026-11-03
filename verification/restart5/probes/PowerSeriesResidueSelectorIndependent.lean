@@ -1,0 +1,3 @@
+import RequestProject.Reuse.PowerSeriesResidueSelector
+#check VasiuICM.powerSeriesResidue_selector
+#print axioms VasiuICM.powerSeriesResidue_selector

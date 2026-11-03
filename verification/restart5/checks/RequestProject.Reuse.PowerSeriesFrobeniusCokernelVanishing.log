@@ -1,0 +1,23 @@
+import took 1.6s
+'VasiuICM.powerSeriesFrobenius_cokernel_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 542ms
+cumulative profiling times:
+	.olean serialization 67.6ms
+	attribute application 0.741ms
+	compilation (IR) 6.52ms
+	compilation (LCNF base) 37.6ms
+	compilation (LCNF mono) 10.4ms
+	elaboration 653ms
+	fix level params 0.363ms
+	import 1.6s
+	initialization 39.4ms
+	instantiate metavars 0.145ms
+	interpretation 255ms
+	let-to-have transformation 0.101ms
+	linting 5.89ms
+	parsing 1.95ms
+	process pre-definitions 25ms
+	share common exprs 1.09ms
+	tactic execution 32.4ms
+	type checking 7.38ms
+	typeclass inference 291ms

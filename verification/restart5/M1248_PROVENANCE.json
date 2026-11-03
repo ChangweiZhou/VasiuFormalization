@@ -1,0 +1,13 @@
+{
+  "scope": "literal existing IntLocalizedAt arithmetic, no actual-base transport",
+  "source_restoration": "exact remote LocalizedIntegers bytes unchanged",
+  "same_original_ring": true,
+  "prime_hypothesis": "p.Prime only",
+  "project_named_modules": 3,
+  "official_dependency": "Mathlib.RingTheory.Ideal.Int exact pinned source, separately checked/counted",
+  "normal_named_and_independent": true,
+  "joint_endpoint": "focused-only, all primes plus p2/p3 numerical specializations",
+  "runtime": "unchanged caps; async=false; serial compiler",
+  "failed_baselines": "two routine tactic/cast/power rewrite corrections; preserved",
+  "new_axioms": false
+}

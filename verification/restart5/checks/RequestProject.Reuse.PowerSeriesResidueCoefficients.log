@@ -1,0 +1,26 @@
+import took 1.42s
+type checking took 179ms
+'VasiuICM.powerSeriesResidueLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 126ms
+'VasiuICM.powerSeriesResidueLinearEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+cumulative profiling times:
+	.olean serialization 61.2ms
+	attribute application 0.89ms
+	compilation (IR) 0.935ms
+	compilation (LCNF base) 5.39ms
+	compilation (LCNF mono) 0.993ms
+	elaboration 287ms
+	fix level params 0.275ms
+	import 1.42s
+	initialization 37.7ms
+	instantiate metavars 0.452ms
+	interpretation 192ms
+	let-to-have transformation 0.0873ms
+	linting 2.38ms
+	parsing 2.73ms
+	process pre-definitions 11.3ms
+	share common exprs 0.716ms
+	tactic execution 41.6ms
+	type checking 207ms
+	typeclass inference 81.6ms

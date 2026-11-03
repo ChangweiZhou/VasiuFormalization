@@ -1,0 +1,14 @@
+import took 2.27s
+VasiuICM.exists_levelThree_coefficient_fieldPoint.{u_1} (K : Type u_1) [Field K] [IsAlgClosed K] (h3 : 3 ≠ 0) :
+  ∃ b c,
+    b ^ 3 - (b + c) ^ 3 = 0 ∧
+      IsUnit (c * (-3 * c ^ 2 - b - 3 * b * c) * ((3 * c - 1) ^ 3 - 27 * (-3 * c ^ 2 - b - 3 * b * c)))
+'VasiuICM.exists_levelThree_coefficient_fieldPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 391ms
+cumulative profiling times:
+	elaboration 392ms
+	import 2.27s
+	initialization 121ms
+	interpretation 215ms
+	linting 0.613ms
+	parsing 0.23ms

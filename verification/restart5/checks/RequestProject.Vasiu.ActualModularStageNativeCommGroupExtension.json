@@ -1,0 +1,71 @@
+{
+  "module": "RequestProject.Vasiu.ActualModularStageNativeCommGroupExtension",
+  "start_utc": "2026-11-02T23:54:39.166089+00:00",
+  "source_sha256": "f6cc0aadf524143181be563757134158b57f06797f91a726ec56c05650ab9db9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageNativeCommGroupExtension.olean",
+    "RequestProject/Vasiu/ActualModularStageNativeCommGroupExtension.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeGroupExtensionGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupExtensionGeometry.olean",
+        "bytes": 474048,
+        "sha256": "455f14f4ea383d1cd6cba28cba802f7f6ac2edde624fb8325af7538777c18d90"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageRegularPair": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageRegularPair.olean",
+        "bytes": 188064,
+        "sha256": "87497695da4ef868f0e0c40b7ce9ea772080d3132d5438c4f94fb46dbcc7c634"
+      }
+    ],
+    "RequestProject.Reuse.AtPrimeNativeGlobalSectionsFree": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalSectionsFree.olean",
+        "bytes": 159608,
+        "sha256": "633ba04d25253efd096844ba10392008898eba6758ded4b0b6dbffaa6f63f66d"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularFiniteStageLocalArithmetic": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularFiniteStageLocalArithmetic.olean",
+        "bytes": 91488,
+        "sha256": "5a500f7fbbf3a74c725fceef0b809a3e2fd4409b75379f22c408f1ace381326f"
+      }
+    ],
+    "RequestProject.Reuse.NativePairPreimageCover": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativePairPreimageCover.olean",
+        "bytes": 68632,
+        "sha256": "b9a4b6ec88d1d642b2361e14406ee705d92e7e53b0af9dfe4ee0649fc89621de"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T23:54:48.576522+00:00",
+  "log_sha256": "f794c419d30eebc2f24d0364d4064d059ecb80aa038efdd32ad4c1ba950d4b09",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageNativeCommGroupExtension.olean",
+      "bytes": 304776,
+      "sha256": "8d376923aba0a67c0a669d6e65ac9344e155a3e986a855114bc3f91362ffe497"
+    }
+  ]
+}

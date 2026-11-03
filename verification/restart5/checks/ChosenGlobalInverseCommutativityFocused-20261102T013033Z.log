@@ -1,0 +1,20 @@
+import took 4.26s
+'VasiuICM.TypedActualInputGlue.chosenGlobalInverseCommutativityLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.92s
+cumulative profiling times:
+	attribute application 0.0134ms
+	elaboration 7.97s
+	fix level params 0.0307ms
+	import 4.26s
+	initialization 96ms
+	instantiate metavars 0.0447ms
+	interpretation 359ms
+	let-to-have transformation 0.0292ms
+	linting 3.06ms
+	parsing 2.39ms
+	process pre-definitions 0.342ms
+	share common exprs 0.386ms
+	type checking 3.97ms
+	typeclass inference 18.3ms

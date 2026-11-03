@@ -1,0 +1,10 @@
+{
+  "scope": "automatic premise suggestion only; no logical assumption or extension dropped",
+  "exact_name_components": [
+    "actualModularStageNativeGlobalSectionsPatchEquiv",
+    "actualModularStageNativeGlobalSectionsPatchEquiv_fst",
+    "actualModularStageNativeGlobalSectionsPatchEquiv_snd",
+    "actualModularStage_exists_nativeGlobalSections_finite_free"
+  ],
+  "reason": "same known heavy actual-stage declaration structure; normal export/independent kernel-axiom validation remains required"
+}

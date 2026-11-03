@@ -1,0 +1,17 @@
+import took 2.68s
+VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_prime_generators : ∀ (p : ℕ)
+  (hp : Nat.Prime p) (q : Ideal (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)),
+  Ideal.map Polynomial.C (IsLocalRing.maximalIdeal (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing) ≤
+      q →
+    ∃ f, q = Ideal.span {↑p, f}
+'VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_prime_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.45s
+cumulative profiling times:
+	elaboration 1.46s
+	import 2.68s
+	initialization 68.9ms
+	interpretation 286ms
+	linting 0.785ms
+	parsing 0.124ms

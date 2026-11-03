@@ -1,0 +1,19 @@
+import took 2.14s
+'VasiuICM.localization_commRing_toSemiring' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 77.2ms
+	attribute application 0.0151ms
+	elaboration 33.3ms
+	fix level params 0.036ms
+	import 2.14s
+	initialization 69.9ms
+	instantiate metavars 0.0108ms
+	interpretation 235ms
+	let-to-have transformation 0.0271ms
+	linting 1.22ms
+	parsing 0.967ms
+	process pre-definitions 0.223ms
+	share common exprs 0.0671ms
+	tactic execution 9.44ms
+	type checking 4.79ms
+	typeclass inference 6.31ms

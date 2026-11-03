@@ -1,0 +1,7 @@
+import RequestProject.Reuse.PowerSeriesFrobeniusOrderIdeal
+#check VasiuICM.powerSeriesOrderIdeal
+#print axioms VasiuICM.powerSeriesOrderIdeal
+#check VasiuICM.powerSeriesOrderIdeal_mem
+#print axioms VasiuICM.powerSeriesOrderIdeal_mem
+#check VasiuICM.powerSeries_frobenius_map_order
+#print axioms VasiuICM.powerSeries_frobenius_map_order

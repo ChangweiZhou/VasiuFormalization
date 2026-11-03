@@ -1,0 +1,27 @@
+import took 1.36s
+'VasiuICM.ringHomTensorCarrier' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ringHomTensorTargetModule' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ringHomTensorTarget_smul' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ringHomTensor_balance' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ringHomTensorMap' depends on axioms: [propext, Quot.sound]
+'VasiuICM.ringHomTensorMap_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 48.9ms
+	attribute application 9.9ms
+	compilation (IR) 3.04ms
+	compilation (LCNF base) 6.21ms
+	compilation (LCNF mono) 3.74ms
+	elaboration 303ms
+	fix level params 0.421ms
+	import 1.36s
+	initialization 38ms
+	instantiate metavars 0.0814ms
+	interpretation 225ms
+	let-to-have transformation 0.703ms
+	linting 5.57ms
+	parsing 3.18ms
+	process pre-definitions 6.91ms
+	share common exprs 0.925ms
+	tactic execution 3.44ms
+	type checking 20.9ms
+	typeclass inference 172ms

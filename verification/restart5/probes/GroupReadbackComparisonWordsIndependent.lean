@@ -1,0 +1,5 @@
+import RequestProject.Reuse.GroupReadbackComparisonWords
+#check VasiuICM.TwoPatchGroupReflection.readbackComparison_one
+#print axioms VasiuICM.TwoPatchGroupReflection.readbackComparison_one
+#check VasiuICM.TwoPatchGroupReflection.readbackComparison_inv
+#print axioms VasiuICM.TwoPatchGroupReflection.readbackComparison_inv

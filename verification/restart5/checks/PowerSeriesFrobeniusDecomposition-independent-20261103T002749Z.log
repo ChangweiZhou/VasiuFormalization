@@ -1,0 +1,31 @@
+import took 1.5s
+VasiuICM.powerSeries_frobeniusRoot_expand.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] (f : MvPowerSeries (Fin d) k) :
+  (MvPowerSeries.map (frobeniusEquiv k p).symm.toRingHom) f ^ p = (MvPowerSeries.expand p ⋯) f
+'VasiuICM.powerSeries_frobeniusRoot_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 335ms
+VasiuICM.powerSeriesFrobeniusRecombine.{u_1} (d p : ℕ) (k : Type u_1) [CommRing k]
+  (v : (Fin d → Fin p) → MvPowerSeries (Fin d) k) : MvPowerSeries (Fin d) k
+'VasiuICM.powerSeriesFrobeniusRecombine' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 118ms
+VasiuICM.powerSeriesFrobeniusRecombine_as_residue.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] (v : (Fin d → Fin p) → MvPowerSeries (Fin d) k) :
+  VasiuICM.powerSeriesFrobeniusRecombine d p k v =
+    VasiuICM.powerSeriesResidueRecombine d p hp k fun r => (MvPowerSeries.map (frobenius k p)) (v r)
+'VasiuICM.powerSeriesFrobeniusRecombine_as_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 333ms
+VasiuICM.powerSeriesFrobeniusRecombine_injective.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] : Function.Injective (VasiuICM.powerSeriesFrobeniusRecombine d p k)
+'VasiuICM.powerSeriesFrobeniusRecombine_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 329ms
+VasiuICM.powerSeriesFrobenius_existsUnique.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] (f : MvPowerSeries (Fin d) k) : ∃! v, VasiuICM.powerSeriesFrobeniusRecombine d p k v = f
+'VasiuICM.powerSeriesFrobenius_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 324ms
+cumulative profiling times:
+	elaboration 1.44s
+	import 1.5s
+	initialization 31.1ms
+	interpretation 178ms
+	linting 1.85ms
+	parsing 0.733ms

@@ -1,0 +1,63 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 131ms
+import took 8.67s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeProductSectionRecovery (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ f,
+    VasiuICM.StandardModularIntegralLevelThree.coefficientParameterPrime
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+          (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q) =
+        Ideal.span {↑p, f} ∧
+      have yc :=
+        (VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+            (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+          ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+              (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+            f);
+      have y :=
+        (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+          yc;
+      IsLocalRing.maximalIdeal (Localization.AtPrime Q) = Ideal.span {↑p, y} ∧
+        ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p) y) =
+            {q | q ≠ IsLocalRing.closedPoint (Localization.AtPrime Q)} ∧
+          Function.Bijective
+              ⇑(VasiuICM.pairGlobalSectionMap
+                  { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p) y) ∧
+            ∀ (D : AlgebraicGeometry.Scheme)
+              (g :
+                D ⟶
+                  ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing }
+                      (↑p) y))
+              (hfin : AlgebraicGeometry.IsFinite g),
+              AlgebraicGeometry.Flat g →
+                AlgebraicGeometry.LocallyOfFinitePresentation g →
+                  Function.Bijective
+                    ⇑(VasiuICM.atPrimeNativeProductSectionMap
+                        (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+                            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+                        Q (↑p) y g)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeProductSectionRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 13.3s
+cumulative profiling times:
+	elaboration 13.3s
+	import 8.67s
+	initialization 114ms
+	interpretation 752ms
+	linting 1ms
+	parsing 0.137ms

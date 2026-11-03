@@ -1,0 +1,33 @@
+import took 2.7s
+.olean serialization took 143ms
+elaboration took 142ms
+elaboration took 119ms
+'VasiuICM.pairLeftChartEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 877ms
+'VasiuICM.pairRightChartEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 907ms
+'VasiuICM.pairOpen_eq_punctured' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 642ms
+'VasiuICM.pairLeftChart_app_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 953ms
+'VasiuICM.pairRightChart_app_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 893ms
+cumulative profiling times:
+	.olean serialization 143ms
+	attribute application 0.104ms
+	compilation (IR) 5.68ms
+	compilation (LCNF base) 14.1ms
+	compilation (LCNF mono) 7.2ms
+	elaboration 4.7s
+	fix level params 0.571ms
+	import 2.7s
+	initialization 65.6ms
+	instantiate metavars 0.155ms
+	interpretation 349ms
+	let-to-have transformation 5.15ms
+	linting 10.3ms
+	parsing 4.29ms
+	process pre-definitions 27.6ms
+	share common exprs 2.3ms
+	type checking 88.9ms
+	typeclass inference 244ms

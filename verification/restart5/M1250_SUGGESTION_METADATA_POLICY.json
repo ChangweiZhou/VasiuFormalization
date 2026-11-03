@@ -1,0 +1,27 @@
+{
+  "scope": "only four exact heavy stage theorem names",
+  "names": [
+    "originalStageArithmeticMap_smooth",
+    "originalStageArithmeticMap_surjective",
+    "originalStageArithmeticMap_smooth_flat_surjective",
+    "actualModularStage_smooth_flat_surjective"
+  ],
+  "purpose": "omit expensive automatic premise suggestion generation, not logical premises",
+  "proof_types_bodies_unchanged": true,
+  "source_math_sha256": "3fc1dd9e5a34d72039334b5fef7ae35edbc5b6fe9607e425f782dcb93d48935f",
+  "normal_export": true,
+  "no_extension_dropped": true,
+  "actual_base_source_math_sha256": "87379a65127474cf01e4f0976633a96c16e194f0dfd3a4f01431338ba85e4155",
+  "identity_checks": [
+    {
+      "module": "OriginalStageArithmeticSmoothSurjective",
+      "proof_type_body_identity_without_metadata_and_blank_lines": true,
+      "normalized_sha256": "cefa6cecdffd06f3b8f423df8c15093ca1c66ef19c97825f7b651bd8c3086b39"
+    },
+    {
+      "module": "ActualModularStageArithmetic",
+      "proof_type_body_identity_without_metadata_and_blank_lines": true,
+      "normalized_sha256": "1038bb011f5844fb6e96a464915ffa82377d22bbe472bf2eb3f8ee11cd105beb"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+import took 2.79s
+VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_natCast_not_mem_pow (R : Type) [CommRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (Q : Ideal (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra R ↑i ⋯).carrier)
+  [Q.IsPrime] (n k : ℕ)
+  (hn :
+    ↑n ∉
+      IsLocalRing.maximalIdeal
+          (VasiuICM.StandardModularUniversalProjectiveCurve.FiniteStageCoefficientLocalRing R i Q) ^
+        k) :
+  ↑n ∉ IsLocalRing.maximalIdeal (Localization.AtPrime Q) ^ k
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_natCast_not_mem_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.77s
+cumulative profiling times:
+	elaboration 5.77s
+	import 2.79s
+	initialization 70.8ms
+	interpretation 268ms
+	linting 0.548ms
+	parsing 0.261ms

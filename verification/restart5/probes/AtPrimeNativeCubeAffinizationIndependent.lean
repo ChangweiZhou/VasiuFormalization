@@ -1,0 +1,15 @@
+import RequestProject.Reuse.AtPrimeNativeCubeAffinization
+#check VasiuICM.atPrimeNativeCubeToGlobal
+#print axioms VasiuICM.atPrimeNativeCubeToGlobal
+#check VasiuICM.atPrimeNativeTensorCubeComparison_toGlobal
+#print axioms VasiuICM.atPrimeNativeTensorCubeComparison_toGlobal
+#check VasiuICM.atPrimeNativeCubeToGlobal_scalar
+#print axioms VasiuICM.atPrimeNativeCubeToGlobal_scalar
+#check VasiuICM.atPrimeNativeCubeSectionMap_native
+#print axioms VasiuICM.atPrimeNativeCubeSectionMap_native
+#check VasiuICM.atPrimeNativeCubeSectionEquiv
+#print axioms VasiuICM.atPrimeNativeCubeSectionEquiv
+#check VasiuICM.atPrimeNativeCubeAffinization
+#print axioms VasiuICM.atPrimeNativeCubeAffinization
+#check VasiuICM.atPrimeNativeCubeAffinization_restriction
+#print axioms VasiuICM.atPrimeNativeCubeAffinization_restriction

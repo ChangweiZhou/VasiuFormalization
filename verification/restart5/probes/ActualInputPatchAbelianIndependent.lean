@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputPatchAbelian
+#check VasiuICM.TypedActualInputGlue.inputPatchAbelian
+#print axioms VasiuICM.TypedActualInputGlue.inputPatchAbelian
+#check VasiuICM.TypedActualInputGlue.inputPatchAbelian_group
+#print axioms VasiuICM.TypedActualInputGlue.inputPatchAbelian_group

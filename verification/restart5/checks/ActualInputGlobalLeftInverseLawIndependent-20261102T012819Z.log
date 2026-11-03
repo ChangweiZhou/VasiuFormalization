@@ -1,0 +1,20 @@
+import took 5.62s
+VasiuICM.TypedActualInputGlue.inputGlobalLeftInverseLaw (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A) :
+  CategoryTheory.CategoryStruct.comp
+      (VasiuICM.invLeftLift (VasiuICM.TypedActualInputGlue.inputStructure R i O A I)
+        (VasiuICM.TypedActualInputGlue.inputGlobalGroupInverse R i O A I) ⋯)
+      (VasiuICM.TypedActualInputGlue.inputGlobalMultiplication R i O A I) =
+    CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputStructure R i O A I)
+      (VasiuICM.TypedActualInputGlue.inputGlobalUnit R i O A I)
+'VasiuICM.TypedActualInputGlue.inputGlobalLeftInverseLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 12.5s
+cumulative profiling times:
+	elaboration 12.5s
+	import 5.62s
+	initialization 66.2ms
+	interpretation 576ms
+	linting 1.87ms
+	parsing 0.639ms

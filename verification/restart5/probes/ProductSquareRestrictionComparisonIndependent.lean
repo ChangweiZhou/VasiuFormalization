@@ -1,0 +1,3 @@
+import RequestProject.Reuse.ProductSquareRestrictionComparison
+#check VasiuICM.productSquareRestrictionComparison
+#print axioms VasiuICM.productSquareRestrictionComparison

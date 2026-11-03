@@ -1,0 +1,113 @@
+{
+  "created_at_utc": "2026-11-02T03:48:54.358937+00:00",
+  "status": "checked-local; arbitrary actual finite-stage prime localization adapter; actual-base endpoint focused-only",
+  "parent_milestone": 1251,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Vasiu.FiniteStagePrimeLocalData",
+    "RequestProject.Vasiu.FiniteStagePrimeLocalProperties",
+    "RequestProject.Vasiu.ActualFiniteStagePrimeLocalMap"
+  ],
+  "official_dependencies": [],
+  "probe_only": [
+    "verification/restart5/probes/ActualFiniteStagePrimeLocalFocused.lean"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ActualFiniteStagePrimeLocalMap.lean",
+      "original_sha256": "f58b6f5561be4b3583b89f1e4a4b407c437023b8be2b4b4de30dee2483f27c02"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStagePrimeLocalData.lean",
+      "original_sha256": "cb4df5a4c98bb3ac72ba0ec333feb57a5dcd9da2f149f0cf18ea825df4e9117d"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStagePrimeLocalProperties.lean",
+      "original_sha256": "9ae7678fcce841f09731c5e2d6183df74077681ea5cd793b7a24b3440f18b044"
+    },
+    {
+      "path": "verification/restart5/M1252_FINITE_STAGE_ADAPTER_PROVENANCE.json",
+      "original_sha256": "8def7a11479c0d0f1a88678cdedb88f7e36e819a699e0e2df965599aefa74a8b"
+    },
+    {
+      "path": "verification/restart5/M1252_SUGGESTION_METADATA_POLICY.json",
+      "original_sha256": "f17f8a8c63dcdd515b843fe0313c879bc80c99e4b2fd20a88f92417e53e359d5"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1252.md",
+      "original_sha256": "9b85b9b73bb70acd7c01615cd69c55f72c978db1f689dcdf573bbcd247e42723"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteStagePrimeLocalMap.json",
+      "original_sha256": "833330d0bbf899ab640fbdd9d3a73ff7d024de2612f0fd4505e77853252e3bd9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualFiniteStagePrimeLocalMap.log",
+      "original_sha256": "4b7ee99d9febd7343569b55088ff52560812c546c94e754aeb9187d979eb43d8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStagePrimeLocalData.json",
+      "original_sha256": "fc245320188c3e333ed199f8ffce85e11c48c2d96db5e783125da77ba37fa5c4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStagePrimeLocalData.log",
+      "original_sha256": "d7c353f94abc97870b1060c378e664c0626a4fd59f5d6a16494ef0ce300bb07e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStagePrimeLocalProperties.json",
+      "original_sha256": "65c41b0226f99cf43ce83660dbdd9bcaff244e21959f97ea98ab409cc80b9838"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStagePrimeLocalProperties.log",
+      "original_sha256": "afa712f3c28f5661067f946f97689d57d4e7c22eee59aefc617a159445cba12e"
+    },
+    {
+      "path": "verification/restart5/checks/actual-finite-stage-local-map-independent-20261102T034819Z.json",
+      "original_sha256": "80a756de7b3caffcc502da083a69e58d30fa4829960e518c4f8994c6bae741fb"
+    },
+    {
+      "path": "verification/restart5/checks/actual-finite-stage-local-map-independent-20261102T034819Z.log",
+      "original_sha256": "93a8417de272d816909f03e88245aa71d3886dbef853cbd614b73924783fc3d7"
+    },
+    {
+      "path": "verification/restart5/checks/actual-finite-stage-prime-local-context-20261102T034835Z.json",
+      "original_sha256": "e8435b62004f8787bb91f432bb776f88507aa9a9b0a53721c86a141c75685d7b"
+    },
+    {
+      "path": "verification/restart5/checks/actual-finite-stage-prime-local-context-20261102T034835Z.log",
+      "original_sha256": "f0d0496e84b3b9b2e44b2dcaf825eae00d20f7f444e3897179ead2f248f91a02"
+    },
+    {
+      "path": "verification/restart5/checks/finite-stage-prime-data-independent-20261102T034240Z.json",
+      "original_sha256": "d0c2b9f357fce5f5a7fd3b5060387eb6e4112a6613f1ce78e05a63915c4a927e"
+    },
+    {
+      "path": "verification/restart5/checks/finite-stage-prime-data-independent-20261102T034240Z.log",
+      "original_sha256": "f0175275b827519602a183c235ed68d24d189540c83a53bb0435b15566b96157"
+    },
+    {
+      "path": "verification/restart5/checks/finite-stage-prime-properties-independent-20261102T034454Z.json",
+      "original_sha256": "ef752c9ed725a8fe220d31a34b800cc72c6f1ab25fcd5b8b8238014b1a284db9"
+    },
+    {
+      "path": "verification/restart5/checks/finite-stage-prime-properties-independent-20261102T034454Z.log",
+      "original_sha256": "89aa1621b7805112a257483bd148e8305f166696d574894dec59fe516e3f6edf"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteStagePrimeLocalFocused.lean",
+      "original_sha256": "c45f97d504230904481db77c1bca45ebf8ba0f3fc36e87943c7b0ba17f53a2b2"
+    },
+    {
+      "path": "verification/restart5/probes/ActualFiniteStagePrimeLocalMapIndependent.lean",
+      "original_sha256": "44e06b9a0ef40a999b9170642c67a6412b35aed622f7b1b91a72b4535d77c113"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStagePrimeLocalDataIndependent.lean",
+      "original_sha256": "ce1f4ecd4c1a36d74ff1b89c6d1113c0c9481c4d176dd000ed95f4d4d9113c87"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStagePrimeLocalPropertiesIndependent.lean",
+      "original_sha256": "c40f35ef0af8056bbcf5f14399d512d3a9d1883569a2243f8945ccbf42c8eea9"
+    }
+  ]
+}

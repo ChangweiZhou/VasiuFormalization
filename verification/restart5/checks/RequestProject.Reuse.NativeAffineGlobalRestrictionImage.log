@@ -1,0 +1,21 @@
+import took 3.43s
+.olean serialization took 149ms
+'VasiuICM.nativeAffineGlobalRestriction_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.5s
+cumulative profiling times:
+	.olean serialization 149ms
+	attribute application 0.0238ms
+	elaboration 1.55s
+	fix level params 2.48ms
+	import 3.43s
+	initialization 61.8ms
+	instantiate metavars 4.04ms
+	interpretation 280ms
+	let-to-have transformation 0.214ms
+	linting 4.41ms
+	parsing 5.2ms
+	process pre-definitions 1.3ms
+	share common exprs 2.14ms
+	tactic execution 149ms
+	type checking 35.4ms
+	typeclass inference 244ms

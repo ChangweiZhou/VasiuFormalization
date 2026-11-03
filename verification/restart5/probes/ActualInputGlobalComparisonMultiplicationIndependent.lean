@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputGlobalComparisonMultiplication
+#check VasiuICM.TypedActualInputGlue.inputGlobalComparisonPairMap
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalComparisonPairMap
+#check VasiuICM.TypedActualInputGlue.inputGlobalComparison_mul
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalComparison_mul

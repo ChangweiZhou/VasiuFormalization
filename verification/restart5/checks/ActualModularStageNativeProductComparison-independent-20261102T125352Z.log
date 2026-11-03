@@ -1,0 +1,533 @@
+interpretation of Aesop.BaseRuleSet.add took 128ms
+import took 11.3s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison (p : ℕ) (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  ↑(VasiuICM.pairOpen
+        {
+          carrier :=
+            TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤)) ↑(D.presheaf.obj (Opposite.op ⊤)),
+          commRing := Algebra.TensorProduct.instCommRing }
+        ((algebraMap (Localization.AtPrime Q)
+            ↑{
+                carrier :=
+                  TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                    ↑(D.presheaf.obj (Opposite.op ⊤)),
+                commRing := Algebra.TensorProduct.instCommRing })
+          ↑p)
+        ((algebraMap (Localization.AtPrime Q)
+            ↑{
+                carrier :=
+                  TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                    ↑(D.presheaf.obj (Opposite.op ⊤)),
+                commRing := Algebra.TensorProduct.instCommRing })
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f))))) ≅
+    CategoryTheory.Limits.pullback g g
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.5s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap (p : ℕ) (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤)) ↑(D.presheaf.obj (Opposite.op ⊤)) →+*
+    ↑((CategoryTheory.Limits.pullback g g).presheaf.obj (Opposite.op ⊤))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.72s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison_fst (p : ℕ)
+  (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp
+      (VasiuICM.atPrimeNativeTensorProductComparison
+          (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+          Q (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))
+          g).hom
+      (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) D.toSpecΓ) =
+    CategoryTheory.CategoryStruct.comp
+      (VasiuICM.pairOpen
+          {
+            carrier :=
+              TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                ↑(D.presheaf.obj (Opposite.op ⊤)),
+            commRing := Algebra.TensorProduct.instCommRing }
+          ((algebraMap (Localization.AtPrime Q)
+              ↑{
+                  carrier :=
+                    TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                      ↑(D.presheaf.obj (Opposite.op ⊤)),
+                  commRing := Algebra.TensorProduct.instCommRing })
+            ↑p)
+          ((algebraMap (Localization.AtPrime Q)
+              ↑{
+                  carrier :=
+                    TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                      ↑(D.presheaf.obj (Opposite.op ⊤)),
+                  commRing := Algebra.TensorProduct.instCommRing })
+            ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+              ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                  (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+                ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                    (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                      (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                  f))))).ι
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeLeftRingHom))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.7s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison_snd (p : ℕ)
+  (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp
+      (VasiuICM.atPrimeNativeTensorProductComparison
+          (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+          Q (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))
+          g).hom
+      (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.snd g g) D.toSpecΓ) =
+    CategoryTheory.CategoryStruct.comp
+      (VasiuICM.pairOpen
+          {
+            carrier :=
+              TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                ↑(D.presheaf.obj (Opposite.op ⊤)),
+            commRing := Algebra.TensorProduct.instCommRing }
+          ((algebraMap (Localization.AtPrime Q)
+              ↑{
+                  carrier :=
+                    TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                      ↑(D.presheaf.obj (Opposite.op ⊤)),
+                  commRing := Algebra.TensorProduct.instCommRing })
+            ↑p)
+          ((algebraMap (Localization.AtPrime Q)
+              ↑{
+                  carrier :=
+                    TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                      ↑(D.presheaf.obj (Opposite.op ⊤)),
+                  commRing := Algebra.TensorProduct.instCommRing })
+            ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+              ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                  (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+                ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                    (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                      (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                  f))))).ι
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeRight.toRingHom))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.62s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison_base (p : ℕ)
+  (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp
+      (VasiuICM.atPrimeNativeTensorProductComparison
+          (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+          Q (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))
+          g).hom
+      (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) g) =
+    AlgebraicGeometry.Spec.map
+        (CommRingCat.ofHom
+          (algebraMap (Localization.AtPrime Q)
+            (TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+              ↑(D.presheaf.obj (Opposite.op ⊤))))) ∣_
+      VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+        ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+          ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+              (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+            ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                  (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+              f)))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeTensorProductComparison_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.66s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap_left (p : ℕ) (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp (CommRingCat.ofHom Algebra.TensorProduct.includeLeftRingHom)
+      (CommRingCat.ofHom
+        (VasiuICM.atPrimeNativeProductSectionMap
+          (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+          Q (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))
+          g)) =
+    AlgebraicGeometry.Scheme.Hom.appTop (CategoryTheory.Limits.pullback.fst g g)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.52s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap_right (p : ℕ) (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp (CommRingCat.ofHom Algebra.TensorProduct.includeRight.toRingHom)
+      (CommRingCat.ofHom
+        (VasiuICM.atPrimeNativeProductSectionMap
+          (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+          Q (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))
+          g)) =
+    AlgebraicGeometry.Scheme.Hom.appTop (CategoryTheory.Limits.pullback.snd g g)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.49s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap_scalar (p : ℕ)
+  (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (f : Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  {D : AlgebraicGeometry.Scheme}
+  (g :
+    D ⟶
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+  [AlgebraicGeometry.IsFinite g] :
+  VasiuICM.atPrimeNativeProductSectionMap
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+      Q (↑p)
+      ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+        ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+            (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+          ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+              (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+            f)))
+      g =
+    (CommRingCat.Hom.hom
+          (AlgebraicGeometry.Scheme.Hom.appTop
+            (VasiuICM.atPrimeNativeTensorProductComparison
+                (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+                Q (↑p)
+                ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+                  ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                      (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+                    ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                        (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                          (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                      f)))
+                g).inv)).comp
+      (VasiuICM.pairGlobalSectionMap
+        {
+          carrier :=
+            TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤)) ↑(D.presheaf.obj (Opposite.op ⊤)),
+          commRing := Algebra.TensorProduct.instCommRing }
+        ((algebraMap (Localization.AtPrime Q)
+            ↑{
+                carrier :=
+                  TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                    ↑(D.presheaf.obj (Opposite.op ⊤)),
+                commRing := Algebra.TensorProduct.instCommRing })
+          ↑p)
+        ((algebraMap (Localization.AtPrime Q)
+            ↑{
+                carrier :=
+                  TensorProduct (Localization.AtPrime Q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                    ↑(D.presheaf.obj (Opposite.op ⊤)),
+                commRing := Algebra.TensorProduct.instCommRing })
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+            ((VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+              ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+                  (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                    (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                    (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+                f)))))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeProductSectionMap_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.46s
+cumulative profiling times:
+	elaboration 45.7s
+	import 11.3s
+	initialization 245ms
+	interpretation 1.09s
+	linting 5.73ms
+	parsing 2.42ms

@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.NativeSourceAffinizationIso",
+  "start_utc": "2026-11-02T13:08:57.174948+00:00",
+  "source_sha256": "313a13ec4305f74a6777082b4565c29d4278488fe7f81a10a3dd82371a414229",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NativeSourceAffinizationIso.olean",
+    "RequestProject/Reuse/NativeSourceAffinizationIso.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NativeGlobalSpecMorphism": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeGlobalSpecMorphism.olean",
+        "bytes": 74728,
+        "sha256": "10d866f3c2a66bde3cb13ba845490f52e515215ec6f204c23c11475c16148081"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T13:09:03.181451+00:00",
+  "log_sha256": "91bca80aeb639c5abb2a0cf5ed54c9213b5d206c8748c156f74f67fb0abe7c46",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeSourceAffinizationIso.olean",
+      "bytes": 82176,
+      "sha256": "e3d2c3364895d508fdd1be0bf50f7f71c1dcd8442d29772c78c6d9154857b3a2"
+    }
+  ]
+}

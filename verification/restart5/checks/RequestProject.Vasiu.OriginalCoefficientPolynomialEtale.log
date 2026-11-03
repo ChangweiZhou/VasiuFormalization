@@ -1,0 +1,22 @@
+import took 2.85s
+.olean serialization took 105ms
+'VasiuICM.StandardModularIntegralLevelThree.originalCoordinateRing_polynomialEtale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 730ms
+cumulative profiling times:
+	.olean serialization 105ms
+	attribute application 0.0119ms
+	elaboration 744ms
+	fix level params 0.0253ms
+	import 2.85s
+	initialization 59.7ms
+	instantiate metavars 0.00957ms
+	interpretation 294ms
+	let-to-have transformation 0.795ms
+	linting 2.11ms
+	parsing 1.5ms
+	process pre-definitions 1.01ms
+	share common exprs 0.128ms
+	type checking 12.5ms
+	typeclass inference 52.8ms

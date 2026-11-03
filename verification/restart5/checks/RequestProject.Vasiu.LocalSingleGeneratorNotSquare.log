@@ -1,0 +1,22 @@
+import took 2.25s
+.olean serialization took 147ms
+'VasiuICM.local_single_generator_not_mem_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 221ms
+cumulative profiling times:
+	.olean serialization 147ms
+	attribute application 0.0411ms
+	elaboration 230ms
+	fix level params 0.136ms
+	import 2.25s
+	initialization 71.6ms
+	instantiate metavars 0.274ms
+	interpretation 233ms
+	let-to-have transformation 0.0151ms
+	linting 8.3ms
+	norm_num 2.07ms
+	parsing 1.22ms
+	process pre-definitions 0.442ms
+	share common exprs 0.567ms
+	tactic execution 48.4ms
+	type checking 19.9ms
+	typeclass inference 112ms

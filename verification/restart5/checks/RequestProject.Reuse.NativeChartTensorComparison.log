@@ -1,0 +1,39 @@
+interpretation of _aux_Mathlib_Algebra_Group_Hom_Defs___macroRules_term_→ₙ+__1 took 175ms
+import took 5.28s
+.olean serialization took 221ms
+elaboration took 813ms
+typeclass inference of CoeT took 471ms
+tactic execution of Lean.Parser.Tactic.refine took 206ms
+typeclass inference of CoeT took 540ms
+tactic execution of Lean.Parser.Tactic.refine took 120ms
+typeclass inference of CoeT took 122ms
+tactic execution of Lean.Parser.Tactic.refine took 258ms
+type checking took 175ms
+elaboration took 553ms
+elaboration took 228ms
+'VasiuICM.nativeChartSectionAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+'VasiuICM.nativeChartTensorComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.64s
+'VasiuICM.nativeChartTensorComparison_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+cumulative profiling times:
+	.olean serialization 221ms
+	attribute application 0.609ms
+	compilation (IR) 19.8ms
+	compilation (LCNF base) 32.8ms
+	compilation (LCNF mono) 26ms
+	elaboration 5.45s
+	fix level params 1.08ms
+	import 5.28s
+	initialization 73.8ms
+	instantiate metavars 7.05ms
+	interpretation 893ms
+	let-to-have transformation 1.03ms
+	linting 33.5ms
+	parsing 18.8ms
+	process pre-definitions 67.5ms
+	share common exprs 8.01ms
+	tactic execution 932ms
+	type checking 355ms
+	typeclass inference 3.39s

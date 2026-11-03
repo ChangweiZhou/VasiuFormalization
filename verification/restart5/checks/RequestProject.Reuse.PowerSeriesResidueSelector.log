@@ -1,0 +1,24 @@
+import took 1.31s
+simp took 125ms
+simp took 113ms
+'VasiuICM.powerSeriesResidue_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 286ms
+cumulative profiling times:
+	.olean serialization 49.5ms
+	attribute application 0.0107ms
+	congr simp thm 3.49ms
+	elaboration 295ms
+	fix level params 0.223ms
+	import 1.31s
+	initialization 34.9ms
+	instantiate metavars 1.37ms
+	interpretation 185ms
+	let-to-have transformation 0.0174ms
+	linting 2.48ms
+	parsing 1.47ms
+	process pre-definitions 0.757ms
+	share common exprs 0.966ms
+	simp 248ms
+	tactic execution 44.4ms
+	type checking 11.4ms
+	typeclass inference 182ms

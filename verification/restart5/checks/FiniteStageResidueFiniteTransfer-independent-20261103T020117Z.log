@@ -1,0 +1,19 @@
+import took 1.96s
+VasiuICM.finiteStage_residue_finite_of_parameter (R : Type) [CommRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (Q : Ideal (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra R ↑i ⋯).carrier)
+  [Q.IsPrime] (h3 : IsUnit 3)
+  [Finite
+      (IsLocalRing.ResidueField
+        (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing R
+          (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime R i Q)))] :
+  Finite (IsLocalRing.ResidueField (Localization.AtPrime Q))
+'VasiuICM.finiteStage_residue_finite_of_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 4.52s
+cumulative profiling times:
+	elaboration 4.52s
+	import 1.96s
+	initialization 31.9ms
+	interpretation 207ms
+	linting 0.554ms
+	parsing 0.094ms

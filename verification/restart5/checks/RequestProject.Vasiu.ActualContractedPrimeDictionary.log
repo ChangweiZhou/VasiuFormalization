@@ -1,0 +1,33 @@
+import took 5.72s
+.olean serialization took 350ms
+'VasiuICM.StandardModularIntegralComponentBase.actualBase_semiring_dictionary_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.42s
+'VasiuICM.StandardModularIntegralComponentBase.actualContractedPrimeDictionary_ideal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.16s
+'VasiuICM.StandardModularIntegralComponentBase.actualContractedPrimeDictionary_primeCompl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.83s
+cumulative profiling times:
+	.olean serialization 350ms
+	attribute application 0.641ms
+	compilation (IR) 3.02ms
+	compilation (LCNF base) 14.1ms
+	compilation (LCNF mono) 3.45ms
+	elaboration 13.7s
+	fix level params 0.625ms
+	import 5.72s
+	initialization 93.1ms
+	instantiate metavars 0.0894ms
+	interpretation 454ms
+	let-to-have transformation 5.09ms
+	linting 7.28ms
+	parsing 3.92ms
+	process pre-definitions 21.8ms
+	share common exprs 1.16ms
+	type checking 73.9ms
+	typeclass inference 338ms

@@ -1,0 +1,157 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 186ms
+import took 4.09s
+VasiuICM.raw_chartSourceValue : (R : Type) →
+  [cR : CommRing R] →
+    (q : Ideal R) →
+      [hq : q.IsPrime] →
+        (x a : Localization.AtPrime q) →
+          (B : Type) →
+            [mB : Mul B] →
+              [aB : Add B] →
+                let d0 := CommRing.toCommSemiring;
+                let d1 := Localization.AtPrime q;
+                let d2 := d0.toSemiring;
+                let d3 := q.primeCompl;
+                let d4 := d0.toCommMonoid;
+                let d5 := OreLocalization.oreSetComm d3;
+                let d6 := OreLocalization.instCommRing;
+                let d7 := { carrier := d1, commRing := d6 };
+                let d8 := ↑d7;
+                let d9 := d7.commRing;
+                let d10 := d9.toCommMonoid;
+                let d11 := Localization.Away x;
+                let d12 := d10.toMonoid;
+                let d13 := Submonoid.powers x;
+                let d14 := OreLocalization.oreSetComm d13;
+                have d15 := OreLocalization.instMul;
+                let d16 := CommRing.toNonUnitalCommRing;
+                let d17 := d16.toNonUnitalNonAssocCommRing;
+                let d18 := d17.toNonUnitalNonAssocRing;
+                let d19 := d18.toNonUnitalNonAssocSemiring;
+                let d20 := d19.toAddCommMonoid;
+                let d21 := d20.toAddMonoid;
+                let d22 := d9.toRing;
+                let d23 := d22.toSemiring;
+                let d24 := Semiring.toModule;
+                let d25 := d24.toDistribMulAction;
+                have d26 := OreLocalization.instAdd;
+                have d27 := d11 ≃+* B;
+                let d28 := cR.toCommMonoid;
+                let d29 := OreLocalization.instCommMonoid;
+                let d30 := Localization.Away x;
+                let d31 := d29.toMonoid;
+                let d32 := Submonoid.powers x;
+                let d33 := OreLocalization.oreSetComm d32;
+                have d34 := OreLocalization.instMul;
+                let d35 := CommRing.toNonUnitalCommRing;
+                let d36 := d35.toNonUnitalNonAssocCommRing;
+                let d37 := d36.toNonUnitalNonAssocRing;
+                let d38 := d37.toNonUnitalNonAssocSemiring;
+                let d39 := d38.toAddCommMonoid;
+                let d40 := d39.toAddMonoid;
+                let d41 := OreLocalization.instSemiring;
+                let d42 := Semiring.toModule;
+                ⋯
+VasiuICM.raw_chartSourceValue_heq : ∀ (R : Type) [cR : CommRing R] (q : Ideal R) [hq : q.IsPrime]
+  (x a : Localization.AtPrime q) (B : Type) [mB : Mul B] [aB : Add B],
+  let d0 := CommRing.toCommSemiring;
+  let d1 := Localization.AtPrime q;
+  let d2 := d0.toSemiring;
+  let d3 := q.primeCompl;
+  let d4 := d0.toCommMonoid;
+  let d5 := OreLocalization.oreSetComm d3;
+  let d6 := OreLocalization.instCommRing;
+  let d7 := { carrier := d1, commRing := d6 };
+  let d8 := ↑d7;
+  let d9 := d7.commRing;
+  let d10 := d9.toCommMonoid;
+  let d11 := Localization.Away x;
+  let d12 := d10.toMonoid;
+  let d13 := Submonoid.powers x;
+  let d14 := OreLocalization.oreSetComm d13;
+  let d15 := OreLocalization.instMul;
+  let d16 := CommRing.toNonUnitalCommRing;
+  let d17 := d16.toNonUnitalNonAssocCommRing;
+  let d18 := d17.toNonUnitalNonAssocRing;
+  let d19 := d18.toNonUnitalNonAssocSemiring;
+  let d20 := d19.toAddCommMonoid;
+  let d21 := d20.toAddMonoid;
+  let d22 := d9.toRing;
+  let d23 := d22.toSemiring;
+  let d24 := Semiring.toModule;
+  let d25 := d24.toDistribMulAction;
+  let d26 := OreLocalization.instAdd;
+  let d27 := d11 ≃+* B;
+  let d28 := cR.toCommMonoid;
+  let d29 := OreLocalization.instCommMonoid;
+  let d30 := Localization.Away x;
+  let d31 := d29.toMonoid;
+  let d32 := Submonoid.powers x;
+  let d33 := OreLocalization.oreSetComm d32;
+  have d34 := OreLocalization.instMul;
+  let d35 := CommRing.toNonUnitalCommRing;
+  let d36 := d35.toNonUnitalNonAssocCommRing;
+  let d37 := d36.toNonUnitalNonAssocRing;
+  let d38 := d37.toNonUnitalNonAssocSemiring;
+  let d39 := d38.toAddCommMonoid;
+  let d40 := d39.toAddMonoid;
+  let d41 := OreLocalization.instSemiring;
+  let d42 := Semiring.toModule;
+  ⋯
+VasiuICM.raw_chartSourceValue_image : ∀ (R : Type) [cR : CommRing R] (q : Ideal R) [hq : q.IsPrime]
+  (x a : Localization.AtPrime q) (B : Type) [mB : Mul B] [aB : Add B],
+  let d0 := CommRing.toCommSemiring;
+  let d1 := Localization.AtPrime q;
+  let d2 := d0.toSemiring;
+  let d3 := q.primeCompl;
+  let d4 := d0.toCommMonoid;
+  let d5 := OreLocalization.oreSetComm d3;
+  let d6 := OreLocalization.instCommRing;
+  let d7 := { carrier := d1, commRing := d6 };
+  let d8 := ↑d7;
+  let d9 := d7.commRing;
+  let d10 := d9.toCommMonoid;
+  let d11 := Localization.Away x;
+  let d12 := d10.toMonoid;
+  let d13 := Submonoid.powers x;
+  let d14 := OreLocalization.oreSetComm d13;
+  let d15 := OreLocalization.instMul;
+  let d16 := CommRing.toNonUnitalCommRing;
+  let d17 := d16.toNonUnitalNonAssocCommRing;
+  let d18 := d17.toNonUnitalNonAssocRing;
+  let d19 := d18.toNonUnitalNonAssocSemiring;
+  let d20 := d19.toAddCommMonoid;
+  let d21 := d20.toAddMonoid;
+  let d22 := d9.toRing;
+  let d23 := d22.toSemiring;
+  let d24 := Semiring.toModule;
+  let d25 := d24.toDistribMulAction;
+  let d26 := OreLocalization.instAdd;
+  let d27 := d11 ≃+* B;
+  let d28 := cR.toCommMonoid;
+  let d29 := OreLocalization.instCommMonoid;
+  let d30 := Localization.Away x;
+  let d31 := d29.toMonoid;
+  let d32 := Submonoid.powers x;
+  let d33 := OreLocalization.oreSetComm d32;
+  have d34 := OreLocalization.instMul;
+  let d35 := CommRing.toNonUnitalCommRing;
+  let d36 := d35.toNonUnitalNonAssocCommRing;
+  let d37 := d36.toNonUnitalNonAssocRing;
+  let d38 := d37.toNonUnitalNonAssocSemiring;
+  let d39 := d38.toAddCommMonoid;
+  let d40 := d39.toAddMonoid;
+  let d41 := OreLocalization.instSemiring;
+  let d42 := Semiring.toModule;
+  ⋯
+'VasiuICM.raw_chartSourceValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 100ms
+'VasiuICM.raw_chartSourceValue_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.raw_chartSourceValue_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 233ms
+	import 4.09s
+	initialization 66.8ms
+	interpretation 707ms
+	linting 5.88ms
+	parsing 0.836ms

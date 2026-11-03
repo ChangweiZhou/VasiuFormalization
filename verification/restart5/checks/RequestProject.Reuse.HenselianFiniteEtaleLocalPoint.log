@@ -1,0 +1,20 @@
+import took 1.4s
+'VasiuICM.henselianFiniteResidue_etaleLocalPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 887ms
+cumulative profiling times:
+	.olean serialization 79.6ms
+	attribute application 0.0118ms
+	elaboration 932ms
+	fix level params 1.79ms
+	import 1.4s
+	initialization 33.6ms
+	instantiate metavars 12ms
+	interpretation 167ms
+	let-to-have transformation 0.0387ms
+	linting 3.01ms
+	parsing 1.96ms
+	process pre-definitions 3.43ms
+	share common exprs 3.31ms
+	tactic execution 56.1ms
+	type checking 39.5ms
+	typeclass inference 73.4ms

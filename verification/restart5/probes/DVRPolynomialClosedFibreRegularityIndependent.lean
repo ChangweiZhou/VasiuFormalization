@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.DVRPolynomialClosedFibreRegularity
+#check VasiuICM.dvrPolynomial_exists_two_generators
+#print axioms VasiuICM.dvrPolynomial_exists_two_generators
+#check VasiuICM.dvrPolynomial_closedFibre_spanFinrank_le_two
+#print axioms VasiuICM.dvrPolynomial_closedFibre_spanFinrank_le_two
+#check VasiuICM.dvrPolynomial_closedFibre_generator_height_eq
+#print axioms VasiuICM.dvrPolynomial_closedFibre_generator_height_eq

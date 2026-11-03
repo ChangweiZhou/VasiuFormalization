@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.ActualModularStageNativeFiniteFlatSpecExtension
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeFiniteFlatSpecExtension

@@ -1,0 +1,41 @@
+import took 4.65s
+typeclass inference of SMul took 153ms
+typeclass inference of SMul took 142ms
+typeclass inference of SMul took 116ms
+typeclass inference of SMul took 118ms
+typeclass inference of Module took 128ms
+typeclass inference of Module took 104ms
+typeclass inference of AddCommMonoid took 138ms
+typeclass inference of Module took 139ms
+typeclass inference of Module took 145ms
+elaboration took 737ms
+typeclass inference of Module took 113ms
+typeclass inference of CoeFun took 314ms
+elaboration took 134ms
+'VasiuICM.twoOpenPatchModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 202ms
+'VasiuICM.twoOpenPatchModule_fst_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 829ms
+'VasiuICM.checked_twoOpenPatchModule_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 173ms
+'VasiuICM.checked_twoOpenPatchModule_fst_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.02s
+cumulative profiling times:
+	attribute application 6.27ms
+	compilation (IR) 2.59ms
+	compilation (LCNF base) 6.44ms
+	compilation (LCNF mono) 3.22ms
+	elaboration 3.29s
+	fix level params 0.557ms
+	import 4.65s
+	initialization 88.6ms
+	instantiate metavars 0.0928ms
+	interpretation 687ms
+	let-to-have transformation 0.221ms
+	linting 21.9ms
+	parsing 5.85ms
+	process pre-definitions 11.9ms
+	share common exprs 2.43ms
+	tactic execution 19.1ms
+	type checking 180ms
+	typeclass inference 4.93s

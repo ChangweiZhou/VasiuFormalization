@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualModularStageNativeGroupLaws
+#check VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGroupLaws
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGroupLaws

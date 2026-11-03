@@ -1,0 +1,26 @@
+import took 1.41s
+VasiuICM.monicIntegerRootMap.{u_1} (R : Type u_1) [CommRing R] (F : Polynomial ℤ) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a) : AdjoinRoot F →+* R
+'VasiuICM.monicIntegerRootMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+VasiuICM.monicIntegerRootMap_root.{u_1} (R : Type u_1) [CommRing R] (F : Polynomial ℤ) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a) :
+  (VasiuICM.monicIntegerRootMap R F a ha) (AdjoinRoot.root F) = a
+'VasiuICM.monicIntegerRootMap_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 155ms
+VasiuICM.monicIntegerRootMap_scalar.{u_1} (R : Type u_1) [CommRing R] (F : Polynomial ℤ) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a) :
+  (VasiuICM.monicIntegerRootMap R F a ha).comp (AdjoinRoot.of F) = Int.castRingHom R
+'VasiuICM.monicIntegerRootMap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 176ms
+VasiuICM.monicIntegerRootMap_finite_free (F : Polynomial ℤ) (hF : F.Monic) :
+  Module.Finite ℤ (AdjoinRoot F) ∧ Module.Free ℤ (AdjoinRoot F)
+'VasiuICM.monicIntegerRootMap_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 221ms
+cumulative profiling times:
+	elaboration 693ms
+	import 1.41s
+	initialization 37ms
+	interpretation 186ms
+	linting 1.53ms
+	parsing 0.428ms

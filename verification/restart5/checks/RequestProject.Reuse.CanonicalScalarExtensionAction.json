@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.CanonicalScalarExtensionAction",
+  "start_utc": "2026-11-03T00:45:22.709813+00:00",
+  "source_sha256": "e89cac4723a20a33f6cb61b4e7074228e278e1cbbdab57329bff6442251e4328",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CanonicalScalarExtensionAction.olean",
+    "RequestProject/Reuse/CanonicalScalarExtensionAction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FlatCyclicAnnihilator": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FlatCyclicAnnihilator.olean",
+        "bytes": 176680,
+        "sha256": "54a0453c932912f878ab8e5fdddcd5bd2d6900497c448def41e104552348c29b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T00:45:24.913383+00:00",
+  "log_sha256": "2365722a745da4dc4e88a22bede276f5a4e7b0af01e900d784eb3f0b9d98a7c0",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/CanonicalScalarExtensionAction.olean",
+      "bytes": 102544,
+      "sha256": "528d64a37e39213b61a436b3c1219ba9339062c7bf427ffb1df4e02bb4b7f670"
+    }
+  ]
+}

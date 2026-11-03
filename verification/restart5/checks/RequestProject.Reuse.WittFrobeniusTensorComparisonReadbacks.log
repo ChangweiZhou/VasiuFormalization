@@ -1,0 +1,32 @@
+import took 1.58s
+tactic execution of Lean.Parser.Tactic.exact took 147ms
+elaboration took 292ms
+tactic execution of Lean.Parser.Tactic.exact took 162ms
+elaboration took 333ms
+elaboration took 327ms
+'VasiuICM.wittFrobeniusTensorComparison_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 568ms
+'VasiuICM.wittFrobeniusTensorComparison_symm_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 534ms
+'VasiuICM.wittFrobeniusTensorComparison_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 532ms
+cumulative profiling times:
+	.olean serialization 91.5ms
+	attribute application 1.61ms
+	compilation (IR) 13.1ms
+	compilation (LCNF base) 94.6ms
+	compilation (LCNF mono) 21ms
+	elaboration 2.75s
+	fix level params 0.707ms
+	import 1.58s
+	initialization 29.7ms
+	instantiate metavars 0.47ms
+	interpretation 370ms
+	let-to-have transformation 0.306ms
+	linting 15.7ms
+	parsing 5.03ms
+	process pre-definitions 54.4ms
+	share common exprs 2.7ms
+	tactic execution 947ms
+	type checking 76.4ms
+	typeclass inference 818ms

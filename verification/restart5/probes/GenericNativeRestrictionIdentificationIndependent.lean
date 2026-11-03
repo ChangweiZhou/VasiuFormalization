@@ -1,0 +1,3 @@
+import RequestProject.Reuse.GenericNativeRestrictionIdentification
+#check VasiuICM.genericNativeRestrictionIdentification
+#print axioms VasiuICM.genericNativeRestrictionIdentification

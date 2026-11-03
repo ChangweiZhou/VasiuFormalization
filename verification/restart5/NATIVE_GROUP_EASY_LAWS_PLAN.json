@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-02T13:38:08.171153+00:00",
+  "status": "approved plan; compilation in progress, acceptance in separate outcome",
+  "input": "original finite-flat-LFP GroupSchemeOver on SAME punctured pair-open; commutativity only for original CommGroupSchemeOver or its exact original mul_comm predicate",
+  "carrier": "SAME native Spec Gamma with M1279 unit/inverse/multiplication; no new operation definitions",
+  "method": [
+    "Four graph-lift naturality bridges by literal pullback projections, M1279 base and original restriction readbacks",
+    "Four unit/inverse laws by nativeAffinization_hom_ext, bridges and original G laws; no Epi hypothesis",
+    "Swap bridge and product source affinization uniqueness for original commutative G only",
+    "Actual endpoint produces SAME f,p,y via M1259, then canonical operations and base proof witnesses with original restrictions/four laws; commutativity conditional on original mul_comm"
+  ],
+  "existing_donor_audit": "Old OriginalOperationUnitInverseWords/CommutativityWord have matching proof shape but require AbelianSchemeCore; not applicable to arbitrary GroupSchemeOver. GenericCompatibleOperations also requires epi. Tiny direct projection bridges avoid both improper strengthenings.",
+  "review": "source_iso_design independently checked proof shape and original group assumptions",
+  "stop": [
+    "associativity",
+    "triple-product comparison",
+    "extended group record",
+    "finite-flat exactness/Breuil/pdivisible/Abelian/full-O purity"
+  ],
+  "repairs": [
+    "Scoped quotPrecheck false solely for local notation containing a projection; expression/kernel unchanged",
+    "Removed redundant Category.assoc after generated reassociated lift readback",
+    "Inverse laws: explicitly associate RHS eta then s before nativeGlobalToSpec_over; avoid reverse unit rewrite generating proof metavariables",
+    "Commutativity: final extra restriction rewrite removed after goal already reflexive"
+  ]
+}

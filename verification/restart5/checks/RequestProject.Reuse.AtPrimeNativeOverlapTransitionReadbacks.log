@@ -1,0 +1,45 @@
+import took 2.91s
+.olean serialization took 661ms
+typeclass inference of CoeFun took 285ms
+typeclass inference of CoeFun took 402ms
+typeclass inference of Module took 146ms
+typeclass inference of CoeFun took 321ms
+typeclass inference of CoeFun took 180ms
+typeclass inference of CoeFun took 306ms
+typeclass inference of Module took 144ms
+let-to-have transformation took 694ms
+type checking took 219ms
+elaboration took 364ms
+typeclass inference of CoeFun took 352ms
+typeclass inference of CoeFun took 277ms
+typeclass inference of Module took 138ms
+typeclass inference of CoeFun took 319ms
+typeclass inference of CoeFun took 200ms
+typeclass inference of CoeFun took 299ms
+typeclass inference of Module took 142ms
+tactic execution of Lean.Parser.Tactic.change took 120ms
+let-to-have transformation took 557ms
+type checking took 193ms
+elaboration took 388ms
+'VasiuICM.atPrimeNativeOverlapTransition_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 979ms
+'VasiuICM.atPrimeNativeOverlapTransition_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.02s
+cumulative profiling times:
+	.olean serialization 661ms
+	attribute application 0.0365ms
+	dsimp 23.8ms
+	elaboration 2.77s
+	fix level params 0.752ms
+	import 2.91s
+	initialization 124ms
+	instantiate metavars 7.54ms
+	interpretation 331ms
+	let-to-have transformation 1.25s
+	linting 8.08ms
+	parsing 8.15ms
+	process pre-definitions 3.64ms
+	share common exprs 4.66ms
+	tactic execution 805ms
+	type checking 412ms
+	typeclass inference 5.87s

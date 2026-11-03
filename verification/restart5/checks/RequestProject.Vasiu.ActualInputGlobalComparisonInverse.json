@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputGlobalComparisonInverse",
+  "start_utc": "2026-11-02T02:13:41.267843+00:00",
+  "source_sha256": "a0ab1bdadbe1f10a1f8cd94ff82ff853e178299606eb9aa9bea78e26237c62f7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonInverse.olean",
+    "RequestProject/Vasiu/ActualInputGlobalComparisonInverse.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputGlobalComparisonOriginalTriangle": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonOriginalTriangle.olean",
+        "bytes": 72152,
+        "sha256": "289b83a974ef86fac5d8b10953fdb012123f56005726806970cfeab809c724c0"
+      }
+    ],
+    "RequestProject.Reuse.GroupReadbackComparisonWords": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupReadbackComparisonWords.olean",
+        "bytes": 63672,
+        "sha256": "b320759a47fd083687557f3b9bc906334f9ecd7e42d7af0b468d7a45b070144d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T02:13:49.046507+00:00",
+  "log_sha256": "c927c6e5f5ab0f241315d01b5a84e8d133400c6631a68ca81e48dd5135e3de98",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonInverse.olean",
+      "bytes": 94896,
+      "sha256": "4d9635be108166bc616afdb2ebf758b3da75f7c8a747a7061a938522254fc0e0"
+    }
+  ]
+}

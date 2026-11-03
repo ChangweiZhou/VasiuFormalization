@@ -1,0 +1,21 @@
+import took 1.99s
+'VasiuICM.dvrPolynomial_prescribed_not_mem_local_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 989ms
+cumulative profiling times:
+	.olean serialization 98.9ms
+	attribute application 0.0165ms
+	elaboration 1.01s
+	fix level params 0.475ms
+	import 1.99s
+	initialization 57.9ms
+	instantiate metavars 3.96ms
+	interpretation 241ms
+	let-to-have transformation 0.0224ms
+	linting 6.69ms
+	norm_num 4.07ms
+	parsing 3.97ms
+	process pre-definitions 1.02ms
+	share common exprs 1.54ms
+	tactic execution 511ms
+	type checking 43.2ms
+	typeclass inference 584ms

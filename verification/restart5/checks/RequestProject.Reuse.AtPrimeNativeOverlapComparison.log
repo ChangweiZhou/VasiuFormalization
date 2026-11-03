@@ -1,0 +1,40 @@
+import took 6.91s
+typeclass inference of Module took 214ms
+typeclass inference of Module took 212ms
+tactic execution of Lean.Parser.Tactic.exact took 817ms
+let-to-have transformation took 297ms
+let-to-have transformation took 362ms
+type checking took 221ms
+elaboration took 342ms
+typeclass inference of Module took 238ms
+typeclass inference of AddCommMonoid took 170ms
+typeclass inference of Module took 354ms
+tactic execution of Lean.Parser.Tactic.exact took 689ms
+let-to-have transformation took 513ms
+let-to-have transformation took 421ms
+type checking took 255ms
+elaboration took 327ms
+'VasiuICM.atPrimeLeftOverlapComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.2s
+'VasiuICM.atPrimeRightOverlapComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.16s
+cumulative profiling times:
+	.olean serialization 6.34ms
+	attribute application 0.104ms
+	compilation (IR) 10.2ms
+	compilation (LCNF base) 44.8ms
+	compilation (LCNF mono) 8.77ms
+	elaboration 3.05s
+	fix level params 0.147ms
+	import 6.91s
+	initialization 456ms
+	instantiate metavars 0.257ms
+	interpretation 514ms
+	let-to-have transformation 1.59s
+	linting 7.89ms
+	parsing 5.16ms
+	process pre-definitions 88.9ms
+	share common exprs 1.34ms
+	tactic execution 1.52s
+	type checking 515ms
+	typeclass inference 3.86s

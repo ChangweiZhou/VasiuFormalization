@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputGlobalCommutativity",
+  "start_utc": "2026-11-02T01:29:29.477933+00:00",
+  "source_sha256": "9fa54efff496bdabc5358e68df8d6bc0efa45648b425a7304d733c0f17470fb6",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalCommutativity.olean",
+    "RequestProject/Vasiu/ActualInputGlobalCommutativity.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputPatchAbelian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchAbelian.olean",
+        "bytes": 84568,
+        "sha256": "4216a6c6c81ce930ca5ac31bae7ed05fb6e76116e7b75fcaf03eeef0fdaeb33f"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputCanonicalMultiplicationReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputCanonicalMultiplicationReadback.olean",
+        "bytes": 67736,
+        "sha256": "addb79476b99454cd6779d49b640d14faa99543e543305dcec638d9dc2a4edfd"
+      }
+    ],
+    "RequestProject.Vasiu.OriginalOperationCommutativityWord": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalOperationCommutativityWord.olean",
+        "bytes": 173024,
+        "sha256": "c66bf4d905ee32072afab567986278ba439d6145fe343ad32f30e86358023720"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T01:29:54.588024+00:00",
+  "log_sha256": "ff48f398b92987eb8ced518d24ac71407e90acc54470385350fdc041365291b7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalCommutativity.olean",
+      "bytes": 114784,
+      "sha256": "baa5f784711ea2419a714d07d2a6b97f81b383216ded4ecb95a54ac73b5e2d63"
+    }
+  ]
+}

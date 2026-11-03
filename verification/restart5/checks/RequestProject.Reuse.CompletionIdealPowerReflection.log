@@ -1,0 +1,24 @@
+import took 1.28s
+'VasiuICM.completion_map_mem_extended_pow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 165ms
+'VasiuICM.completion_natCast_not_mem_extended_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 170ms
+cumulative profiling times:
+	.olean serialization 44.3ms
+	attribute application 0.0193ms
+	congr simp thm 1.25ms
+	elaboration 348ms
+	fix level params 0.457ms
+	import 1.28s
+	initialization 33.8ms
+	instantiate metavars 0.395ms
+	interpretation 160ms
+	let-to-have transformation 0.0269ms
+	linting 2.96ms
+	parsing 2.06ms
+	process pre-definitions 0.767ms
+	share common exprs 0.745ms
+	simp 7.73ms
+	tactic execution 52.1ms
+	type checking 16.3ms
+	typeclass inference 109ms

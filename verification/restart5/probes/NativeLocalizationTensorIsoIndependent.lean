@@ -1,0 +1,4 @@
+import RequestProject.Reuse.NativeLocalizationTensorIso
+#print axioms VasiuICM.nativeLocalizationTensorIso
+#print axioms VasiuICM.nativeLocalizationTensorIso_tmul
+#print axioms VasiuICM.nativeLocalizationTensorIso_one

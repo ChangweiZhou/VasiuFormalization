@@ -1,0 +1,9 @@
+import RequestProject.Reuse.AtPrimeNativeGroupUnitInverseLaws
+#check VasiuICM.atPrimeNativeGroup_one_mul
+#print axioms VasiuICM.atPrimeNativeGroup_one_mul
+#check VasiuICM.atPrimeNativeGroup_mul_one
+#print axioms VasiuICM.atPrimeNativeGroup_mul_one
+#check VasiuICM.atPrimeNativeGroup_inv_mul_cancel
+#print axioms VasiuICM.atPrimeNativeGroup_inv_mul_cancel
+#check VasiuICM.atPrimeNativeGroup_mul_inv_cancel
+#print axioms VasiuICM.atPrimeNativeGroup_mul_inv_cancel

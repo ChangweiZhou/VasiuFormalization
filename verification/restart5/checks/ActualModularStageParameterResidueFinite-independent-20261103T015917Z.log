@@ -1,0 +1,28 @@
+import took 2.1s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStage_parameterResidue_finite (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  Finite
+    (IsLocalRing.ResidueField
+      (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+        (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_parameterResidue_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.76s
+cumulative profiling times:
+	elaboration 4.76s
+	import 2.1s
+	initialization 33.4ms
+	interpretation 219ms
+	linting 0.449ms
+	parsing 0.1ms

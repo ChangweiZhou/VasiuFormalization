@@ -1,0 +1,16 @@
+import took 4.89s
+VasiuICM.TypedActualInputGlue.inputLocalMultiplication (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  (VasiuICM.TypedActualInputGlue.inputProductCover R i O A I).X a ⟶ VasiuICM.TypedActualInputGlue.inputCarrier R i O A I
+'VasiuICM.TypedActualInputGlue.inputLocalMultiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.82s
+cumulative profiling times:
+	elaboration 8.82s
+	import 4.89s
+	initialization 88.9ms
+	interpretation 363ms
+	linting 1.11ms
+	parsing 0.242ms

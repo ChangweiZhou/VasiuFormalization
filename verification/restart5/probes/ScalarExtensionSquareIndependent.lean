@@ -1,0 +1,9 @@
+import RequestProject.Reuse.ScalarExtensionSquare
+#check VasiuICM.scalarExtensionSquare
+#print axioms VasiuICM.scalarExtensionSquare
+#check VasiuICM.scalarExtensionSquare_tmul
+#print axioms VasiuICM.scalarExtensionSquare_tmul
+#check VasiuICM.scalarExtensionSquare_symm_tmul
+#print axioms VasiuICM.scalarExtensionSquare_symm_tmul
+#check VasiuICM.scalarExtensionSquare_one_tmul
+#print axioms VasiuICM.scalarExtensionSquare_one_tmul

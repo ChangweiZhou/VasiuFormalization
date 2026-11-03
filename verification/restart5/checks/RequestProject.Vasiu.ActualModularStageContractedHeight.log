@@ -1,0 +1,26 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 121ms
+import took 4.09s
+.olean serialization took 274ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_contracted_special_height_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.53s
+cumulative profiling times:
+	.olean serialization 274ms
+	attribute application 0.055ms
+	congr simp thm 1.78ms
+	elaboration 6.6s
+	fix level params 0.172ms
+	import 4.09s
+	initialization 73.1ms
+	instantiate metavars 0.634ms
+	interpretation 435ms
+	let-to-have transformation 0.0479ms
+	linting 6.9ms
+	parsing 3.82ms
+	process pre-definitions 0.847ms
+	share common exprs 1.59ms
+	simp 30.1ms
+	tactic execution 131ms
+	type checking 48ms
+	typeclass inference 522ms

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.UnramifiedLocalResidueFinite
+#check VasiuICM.unramifiedLocal_residue_moduleFinite
+#print axioms VasiuICM.unramifiedLocal_residue_moduleFinite
+#check VasiuICM.unramifiedLocal_residue_finite
+#print axioms VasiuICM.unramifiedLocal_residue_finite

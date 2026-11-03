@@ -1,0 +1,12 @@
+{
+  "scope": "automatic premise suggestions only, no logical assumption or extension dropped",
+  "exact_name_components": [
+    "actualModularStageNativeGlobalSpecMap",
+    "actualModularStageNativeGlobalSpecComparison",
+    "actualModularStageNativeGlobalSpecComparison_over",
+    "actualModularStageNativeGlobalSpecComparison_fst",
+    "actualModularStageNativeGlobalSpecComparison_snd",
+    "actualModularStage_exists_nativeFiniteFlatSpecExtension"
+  ],
+  "reason": "known heavy actual-stage certificates; all normal named exports and independent imported axioms still required"
+}

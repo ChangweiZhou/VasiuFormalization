@@ -1,0 +1,11 @@
+import RequestProject.Reuse.PowerSeriesFrobeniusDecomposition
+#check VasiuICM.powerSeries_frobeniusRoot_expand
+#print axioms VasiuICM.powerSeries_frobeniusRoot_expand
+#check VasiuICM.powerSeriesFrobeniusRecombine
+#print axioms VasiuICM.powerSeriesFrobeniusRecombine
+#check VasiuICM.powerSeriesFrobeniusRecombine_as_residue
+#print axioms VasiuICM.powerSeriesFrobeniusRecombine_as_residue
+#check VasiuICM.powerSeriesFrobeniusRecombine_injective
+#print axioms VasiuICM.powerSeriesFrobeniusRecombine_injective
+#check VasiuICM.powerSeriesFrobenius_existsUnique
+#print axioms VasiuICM.powerSeriesFrobenius_existsUnique

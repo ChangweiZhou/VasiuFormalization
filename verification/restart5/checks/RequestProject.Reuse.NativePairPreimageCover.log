@@ -1,0 +1,25 @@
+import took 3.26s
+.olean serialization took 223ms
+'VasiuICM.pairNativeChart_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 968ms
+'VasiuICM.pairPreimageCover_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 839ms
+'VasiuICM.pairPreimageOverlap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 936ms
+cumulative profiling times:
+	.olean serialization 223ms
+	attribute application 0.0353ms
+	elaboration 2.8s
+	fix level params 0.655ms
+	import 3.26s
+	initialization 87.6ms
+	instantiate metavars 0.576ms
+	interpretation 309ms
+	let-to-have transformation 0.0813ms
+	linting 4.97ms
+	parsing 2.54ms
+	process pre-definitions 1.51ms
+	share common exprs 0.656ms
+	tactic execution 52.9ms
+	type checking 18.2ms
+	typeclass inference 58.8ms

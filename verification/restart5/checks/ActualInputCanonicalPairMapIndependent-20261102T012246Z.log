@@ -1,0 +1,30 @@
+import took 4.83s
+VasiuICM.TypedActualInputGlue.inputCanonicalPairMap (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.Limits.pullback (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+      (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom ⟶
+    VasiuICM.TypedActualInputGlue.inputRelativeSquare R i O A I
+'VasiuICM.TypedActualInputGlue.inputCanonicalPairMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 10.1s
+VasiuICM.TypedActualInputGlue.inputCanonicalPairMap_comparison (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPatchIso R i O A I a).hom
+      (VasiuICM.TypedActualInputGlue.inputCanonicalPairMap R i O A I a) =
+    (VasiuICM.TypedActualInputGlue.inputProductCover R i O A I).f a
+'VasiuICM.TypedActualInputGlue.inputCanonicalPairMap_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.7s
+cumulative profiling times:
+	elaboration 20.8s
+	import 4.83s
+	initialization 80.5ms
+	interpretation 457ms
+	linting 3.5ms
+	parsing 0.338ms

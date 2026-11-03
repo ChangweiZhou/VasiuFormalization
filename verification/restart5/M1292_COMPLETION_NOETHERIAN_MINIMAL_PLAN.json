@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-03T01:37:59.953588+00:00",
+  "status": "UNCOMPILED current-runtime minimal recovery plan",
+  "source_pin": "n-yamaguchi-0729/NYLL 8c1b16d10afaca09e0dc72753c6575e230d31a55",
+  "scope": "Two exact sources only; no larger donor closure; derive completion Noetherianity from FG ideal and Noetherian residue quotient; no regularity/Cohen claim",
+  "files": {
+    "ReesApproximation": {
+      "sha256": "fdfd13405a13a4cc39ea30ffbab55587c218058d3cac9207d17b866bed8b8048",
+      "matches_historical_snapshot": true
+    },
+    "NoetherianOfQuotient": {
+      "sha256": "88a7b43cdf9f72b05eb9a9c2520c959102c9e998109a543d9351622b2636423b",
+      "matches_historical_snapshot": true
+    },
+    "LICENSE": {
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    "NOTICE": {
+      "sha256": "05fa26e5335fa16519af1b179bc1ebce5da0d6b208cff68241b5540c1878b59c"
+    }
+  }
+}

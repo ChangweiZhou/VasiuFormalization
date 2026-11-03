@@ -1,0 +1,4 @@
+import RequestProject.Reuse.NativeSpecCechPair
+#print axioms VasiuICM.nativeSpecGlobalPairEquiv
+#print axioms VasiuICM.nativeSpecGlobalPairEquiv_fst
+#print axioms VasiuICM.nativeSpecGlobalPairEquiv_snd

@@ -1,0 +1,133 @@
+{
+  "created_at_utc": "2026-11-02T02:44:53.279032+00:00",
+  "status": "checked-local; flat codimension pullback and actual controlled extensible fields; chosen endpoint focused-only",
+  "parent_milestone": 1246,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FlatPrimeHeight",
+    "RequestProject.Reuse.FlatExtensiblePreimage",
+    "RequestProject.Vasiu.ActualControlledStageFlatArithmetic",
+    "RequestProject.Vasiu.ActualControlledExtensibleObligations"
+  ],
+  "probe_only": [
+    "verification/restart5/probes/ChosenControlledExtensibleFocused.lean"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FlatExtensiblePreimage.lean",
+      "original_sha256": "8d93d804c677be7f32315f5da9a825cbecdc50d5018aab020f28a07183cd16e9"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatPrimeHeight.lean",
+      "original_sha256": "8df3d2d18c01d46c832bcc3376fd90872a3f5f8f5f7b4a62fa7ec1164e22dca0"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualControlledExtensibleObligations.lean",
+      "original_sha256": "9699c21bb2b541e5e7f87c8a15e426129923c3b8ebdce8e2b46ed26e79ac862a"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualControlledStageFlatArithmetic.lean",
+      "original_sha256": "c22f8684c902b77058d38f9eb81b188d637045bdc7790bc0205fc7b491a088f2"
+    },
+    {
+      "path": "verification/restart5/M1247_PROVENANCE.json",
+      "original_sha256": "a98c32649bb6a81944ad9702445421c3ca51d50594d5ee788cc5cc699306bf4f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1247.md",
+      "original_sha256": "66a965e356b2114891c6b8368ba9ca16692b31f155c756056abd8256bc52fa26"
+    },
+    {
+      "path": "verification/restart5/checks/ActualControlledExtensibleObligationsIndependent-20261102T024324Z.json",
+      "original_sha256": "43dcee77deb3f329cf8a4c0b6711633f30fa27b2b73451307c0d74b560d7baa2"
+    },
+    {
+      "path": "verification/restart5/checks/ActualControlledExtensibleObligationsIndependent-20261102T024324Z.log",
+      "original_sha256": "6ee44dd349cd9d7b9d0847c2ee459729dd2c5f67aeaa4a79f7431781eae49188"
+    },
+    {
+      "path": "verification/restart5/checks/ActualControlledStageFlatArithmeticIndependent-20261102T024117Z.json",
+      "original_sha256": "7fd60fbfcebf884691f834f528a978821844a48df940a6ce4e81d7a620e4b295"
+    },
+    {
+      "path": "verification/restart5/checks/ActualControlledStageFlatArithmeticIndependent-20261102T024117Z.log",
+      "original_sha256": "ecbfe297d29bd162df71849f929b0ff2bbc72e77a8cade2692f4ec1a16af000e"
+    },
+    {
+      "path": "verification/restart5/checks/ChosenControlledExtensibleFocused-20261102T024348Z.json",
+      "original_sha256": "9aced917e4789fe4129411e8495ae46049c76512af6ee27edc0947a41c079ad3"
+    },
+    {
+      "path": "verification/restart5/checks/ChosenControlledExtensibleFocused-20261102T024348Z.log",
+      "original_sha256": "9821ff08e5bed59bd36fdb8dee2ab488f1a82ab96957ca401714aed54ac1bf5a"
+    },
+    {
+      "path": "verification/restart5/checks/FlatExtensiblePreimageIndependent-20261102T024103Z.json",
+      "original_sha256": "17870c2060faade34456de6bf27b47066eecf8f6a65f9c5c62bb08e4d70f1adb"
+    },
+    {
+      "path": "verification/restart5/checks/FlatExtensiblePreimageIndependent-20261102T024103Z.log",
+      "original_sha256": "6cfd8abdf37f7a163ec6ab4d93213946784b8e70867d1c74bf421e44e6621c9f"
+    },
+    {
+      "path": "verification/restart5/checks/FlatPrimeHeightIndependent-20261102T023943Z.json",
+      "original_sha256": "fc90693cde369e3faf79f874997c80aa60de7cafb6cd453067cef2e85202948b"
+    },
+    {
+      "path": "verification/restart5/checks/FlatPrimeHeightIndependent-20261102T023943Z.log",
+      "original_sha256": "67b2cfadcbad87d2fba11553fefb96a5a05beb756405ff1487cf331657a7a5b1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatExtensiblePreimage.json",
+      "original_sha256": "4f692ce134e8aa7bf8643272dd6e8bf688d159776c080dc9c022994f12005d98"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatExtensiblePreimage.log",
+      "original_sha256": "88ee321dfc45b3efbd1372657eaa84639cc9be49fec7c72779fee4139942fc93"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatPrimeHeight.json",
+      "original_sha256": "4d58a4b40966a1875152dc2611a55eda5feefb9ee424bc30096188b165f49f50"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatPrimeHeight.log",
+      "original_sha256": "e23711bac7631476633b65fa43690bb640021a1ad8b19072a5c4674c5314e516"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualControlledExtensibleObligations.json",
+      "original_sha256": "d762b7c71fd108dfd08b75f9fe5b01a5521adcb0e19030d96b1eb9a007a4a002"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualControlledExtensibleObligations.log",
+      "original_sha256": "5134113e48aad2da497aa68534d44f4a7976b407b8157ee3d0aabccad60c0c1c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualControlledStageFlatArithmetic.json",
+      "original_sha256": "a169cb19ace8d548ce097ad383bf33e503a00f15bb5acbc2952115055611fe01"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualControlledStageFlatArithmetic.log",
+      "original_sha256": "d8090e248fe74f9c70462e3327f0dfef2052dbeb57ec0681c4b3572be3268511"
+    },
+    {
+      "path": "verification/restart5/probes/ActualControlledExtensibleObligationsIndependent.lean",
+      "original_sha256": "1926e648e62c0a09f3c8c1b8af9301f7bd483c8ee99fadae3b5705a03b4b9e25"
+    },
+    {
+      "path": "verification/restart5/probes/ActualControlledStageFlatArithmeticIndependent.lean",
+      "original_sha256": "ddfdb5a0957b9de2254c06f5e00b540e17e7a431c0bf9082479cc5049cd5bdd4"
+    },
+    {
+      "path": "verification/restart5/probes/ChosenControlledExtensibleFocused.lean",
+      "original_sha256": "b37455a48a186f62ae8e7a8072f56bb61d91a78f09b649cb37cc335085962ca1"
+    },
+    {
+      "path": "verification/restart5/probes/FlatExtensiblePreimageIndependent.lean",
+      "original_sha256": "4f9135054741dc1dfd3c0323a019db4250e5c943e4175cebaf2b3a3e67606e4e"
+    },
+    {
+      "path": "verification/restart5/probes/FlatPrimeHeightIndependent.lean",
+      "original_sha256": "830f1201029c5fe087eeb1ae65be362c0b1c4833f0794b1bb3317fda3d407554"
+    }
+  ]
+}

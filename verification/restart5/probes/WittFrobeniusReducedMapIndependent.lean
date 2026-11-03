@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFrobeniusReducedMap
+#check VasiuICM.wittFrobeniusReducedMap
+#print axioms VasiuICM.wittFrobeniusReducedMap
+#check VasiuICM.wittFrobeniusReducedMap_tmul
+#print axioms VasiuICM.wittFrobeniusReducedMap_tmul

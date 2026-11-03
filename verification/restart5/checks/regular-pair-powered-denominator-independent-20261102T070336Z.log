@@ -1,0 +1,20 @@
+import took 1.73s
+'VasiuICM.regularPair_powered_denominator_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_powered_denominator_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_powered_denominator_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_powered_denominator_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0343ms
+	elaboration 242ms
+	fix level params 0.241ms
+	import 1.73s
+	initialization 56.9ms
+	instantiate metavars 0.0709ms
+	interpretation 201ms
+	let-to-have transformation 0.103ms
+	linting 3.48ms
+	parsing 2ms
+	process pre-definitions 0.716ms
+	share common exprs 0.42ms
+	type checking 11.8ms
+	typeclass inference 64.2ms

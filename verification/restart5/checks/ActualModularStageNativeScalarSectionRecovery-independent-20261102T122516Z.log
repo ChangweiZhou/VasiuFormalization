@@ -1,0 +1,12 @@
+import took 7.22s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeScalarSectionRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.07s
+cumulative profiling times:
+	elaboration 9.07s
+	import 7.22s
+	initialization 107ms
+	interpretation 431ms
+	linting 1.01ms
+	parsing 0.57ms

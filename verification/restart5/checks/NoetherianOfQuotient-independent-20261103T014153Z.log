@@ -1,0 +1,18 @@
+import took 1.39s
+AdicCompletion.NoetherianCriterion.isNoetherianRing_of_isAdicComplete.{u} {R : Type u} [CommRing R] (I : Ideal R)
+  (hI : I.FG) [IsNoetherianRing (R ⧸ I)] [IsAdicComplete I R] : IsNoetherianRing R
+'AdicCompletion.NoetherianCriterion.isNoetherianRing_of_isAdicComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 256ms
+AdicCompletion.isNoetherianRing_of_noetherian_quotient.{u} {R : Type u} [CommRing R] (I : Ideal R) (hI : I.FG)
+  [IsNoetherianRing (R ⧸ I)] : IsNoetherianRing (AdicCompletion I R)
+'AdicCompletion.isNoetherianRing_of_noetherian_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 331ms
+cumulative profiling times:
+	elaboration 587ms
+	import 1.39s
+	initialization 31.3ms
+	interpretation 160ms
+	linting 0.767ms
+	parsing 0.185ms

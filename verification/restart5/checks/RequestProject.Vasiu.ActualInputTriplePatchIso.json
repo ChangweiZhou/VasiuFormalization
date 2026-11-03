@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputTriplePatchIso",
+  "start_utc": "2026-11-02T01:35:15.775838+00:00",
+  "source_sha256": "8122d1672f68adf5b954619f64f2c2c69693bf39bd0db0059707e14030801064",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputTriplePatchIso.olean",
+    "RequestProject/Vasiu/ActualInputTriplePatchIso.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputTripleCover": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputTripleCover.olean",
+        "bytes": 75888,
+        "sha256": "c61e52cb3904f3122d333f5c0ac5c1dd0e33e99b72e9d9c79c7c9923afc9b9a6"
+      }
+    ],
+    "RequestProject.Reuse.OriginalTripleComparisonMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalTripleComparisonMap.olean",
+        "bytes": 58160,
+        "sha256": "ba6bb668feeded05385aec7e4445587297c8ea8658de38b4463a33ba409b6c57"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T01:35:27.178186+00:00",
+  "log_sha256": "ff96051cc21873c9e5a06c43a545384e01bfaf3d3cfec1160d8d41746edac3eb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputTriplePatchIso.olean",
+      "bytes": 84584,
+      "sha256": "6b628f4c25ef107a0266fb6d8ae436c94ee349bf8e65465756b4cb22b4ce2e2b"
+    }
+  ]
+}

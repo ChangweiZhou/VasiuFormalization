@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.MonicIntegerRootMap",
+  "start_utc": "2026-11-03T02:15:36.137170+00:00",
+  "source_sha256": "1b73a688ad0451c051c63123e6a99f696dad96e6a602f7298c093abbe510daaa",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MonicIntegerRootMap.olean",
+    "RequestProject/Reuse/MonicIntegerRootMap.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.AdjoinRoot": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ilean",
+        "bytes": 148447,
+        "sha256": "d04110b876ee0ae9cb7229678c183a3fa8bc1fa73ae6e860d5b30bc860e3cc14"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ilean.hash",
+        "bytes": 16,
+        "sha256": "618241592d76268fce9a00c24b45d519974b7ef0ddbf8d1dc305af88e2630380"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ir",
+        "bytes": 9400,
+        "sha256": "592cfbd82e36a21edfe5ce38b715ef470e158b1c6e72eb371ff825d3c2df6347"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ir.hash",
+        "bytes": 16,
+        "sha256": "f997473bdd931935c552105a585e1e14357c217f02ac4c9a74ebf789e7621457"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean",
+        "bytes": 1098808,
+        "sha256": "65df5678811c9d0d2e6b031671c5a8d3b91aad3828745bb7a5d9b7925218218f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.hash",
+        "bytes": 16,
+        "sha256": "4dd982f4dfb23c2a42a4cf10fafc36eea16fa17445dfb923cfaac209b49f0eb6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.private",
+        "bytes": 1383328,
+        "sha256": "d90b7bdccf0d776bb4f2b8cf03f9d8f7e5b3907877f9940e5b6c05fe9e89349c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.private.hash",
+        "bytes": 16,
+        "sha256": "9e3ff5385d32254f8f4236de71db8a9a81bdf7b611c20e2467f30613e100ede3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.server",
+        "bytes": 48192,
+        "sha256": "1c7f5b6e76a5539f9fafd44f29baabb71527e0fa4a5f78443c671a460975d14c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.server.hash",
+        "bytes": 16,
+        "sha256": "f9884a96c39a18a157e35cdeb9a40d9de9ff067294f058f62988e49e9f9acea7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.trace",
+        "bytes": 247,
+        "sha256": "7cc52f08da874f72b3d479c7ae95bc7c88eaeacf6a9d7285b2e7c3f9b18e7ae0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:15:38.683650+00:00",
+  "log_sha256": "79c4e9b154769a04cce938e1832b2135e21152092cf8e968801b73c2b2a390d4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/MonicIntegerRootMap.olean",
+      "bytes": 68184,
+      "sha256": "967951fade270a2e499342eedae7670de2f7e464e88342f64ef2690b8869c27a"
+    }
+  ]
+}

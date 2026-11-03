@@ -1,0 +1,172 @@
+{
+  "module": "RequestProject.Vasiu.DVRPolynomialVerticalGenericPointRegularity",
+  "start_utc": "2026-11-02T03:54:11.881860+00:00",
+  "source_sha256": "066e8d54ceeee028bbf4f663cb2f777e0cef06d93c4ff1b6868e9fa7ccbf5b98",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/DVRPolynomialVerticalGenericPointRegularity.olean",
+    "RequestProject/Vasiu/DVRPolynomialVerticalGenericPointRegularity.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.DiscreteValuationRing.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.ilean",
+        "bytes": 78261,
+        "sha256": "f6f587aad5340563db14365dfcb90976175f06f81a891e0e3ae34c6217d75cc6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "94ee1750d27826496c93af141afbd11fcb86a1c7a84a590a9147256c6099acf3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.ir",
+        "bytes": 1864,
+        "sha256": "e197b17e67b96eda108ab41c0e1873103cb70d338ce5ba4e84e0d9c441ed6683"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "cba4cc9326bae0d67f7cce8a998e7a3ee4c38d563605a92185989acedf1c4c04"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.olean",
+        "bytes": 224688,
+        "sha256": "721a4d1544c16a3ddff3de0ae8c6fc75a7e914c19f4825d77cc7b96750029931"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "bd5b7cb2326acbf88ffa945abea77bcbf14b1f9bd1cec884761addef1932518b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.olean.private",
+        "bytes": 682192,
+        "sha256": "e9447a39759906a0f66efb1d6faac2357b1e6ef74c3ef499bdb860c854eee18f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "5368b31600e8a0dd5c234225d26780f65a031d84d8b73fec0813bd3d96f5e569"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.olean.server",
+        "bytes": 19664,
+        "sha256": "754b00497a3d142da04fdd0854a0a5538e6d8d672bd2bf532a62832ec7c36962"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "845574e305ee326d9e4bdaa817ea337219d5e4f8bb8be3d383090cc0c5deeec5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/Basic.trace",
+        "bytes": 247,
+        "sha256": "52b078b8cb06e72e2dc0d0e055570d9a351fcf51d4e83f6030e0368a57b60793"
+      }
+    ],
+    "Mathlib.RingTheory.KrullDimension.Polynomial": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.ir",
+        "bytes": 1864,
+        "sha256": "597aaebb861d4a59e0bfbacdbaa5fff081583685653c80278e831fb7e1f25fcb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.olean",
+        "bytes": 63776,
+        "sha256": "974399131b9b17774844d20658aa9bd5252abb46ddf3651af141632947c2b11c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.olean.private",
+        "bytes": 239800,
+        "sha256": "d7ba0dab30c7dfb244407b0d7074da80ad40a37b2834b176569a0c86aa203179"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.olean.server",
+        "bytes": 5728,
+        "sha256": "eaeaa08dec3901dfe7c05a176fc5f14c30b4fff0214bedb44f8a69b62715e30f"
+      }
+    ],
+    "Mathlib.RingTheory.Localization.AtPrime.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.ilean",
+        "bytes": 89635,
+        "sha256": "db8d0531ff5a83c3bb692c8ea63405e47c68ef69f552bf02e9132f6edd4dae0f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "39e80cc37804cc2d4bc27004fd7e507368402c8626def804ffea93f9ce219cf3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.ir",
+        "bytes": 78752,
+        "sha256": "63add129c662c4a9cb548e797b36763e79342be3bcb856c61cbb7fc04b8701d1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "0f1eb4a3f0cc59bf59c787cf2f985941b6778f6d6e80add0e97430e09e83513f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.olean",
+        "bytes": 576432,
+        "sha256": "a496514eb0b35a11705212e841b771df1d7b10fce4582b82783345513e458596"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "3f4130d1594218263d2ecae9e88bb29a11d20d69f8a0d2fcbbe5e4aabe2fa877"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.olean.private",
+        "bytes": 1522440,
+        "sha256": "0a7c8c347d70e9ba5adeec396e2d36c781fde0e664281398c2d36608cb22ea89"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "25c834fe1964a0a4c366e34f74ec6108715aad569d149bfa5cdb11aa6b66e7ad"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.olean.server",
+        "bytes": 19912,
+        "sha256": "bb754d95be5003a3ec2e0338043eaa9135340cf21439b99a85ccf95f6333abc0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "7932edef733d3049be0e8821347dbc3e8a93a29c5efba1f7e80697f8cb64a689"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/AtPrime/Basic.trace",
+        "bytes": 247,
+        "sha256": "955359da227e0b13c4ada19fc9e0905029d174c5824caf3dd36deb9468a1860b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:54:18.673919+00:00",
+  "log_sha256": "18abd279bfff7c232ec5e26505b3673c9f3d92f230b1cab603a2f76b014f092c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/DVRPolynomialVerticalGenericPointRegularity.olean",
+      "bytes": 117504,
+      "sha256": "f28f74c5dc13f648803f243734eeb6ebc040c84b84d7833ebe2cdcfa8acf3dc9"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+import took 2.11s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_specialDimTwo_residue_perfect (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  PerfectRing
+    (IsLocalRing.ResidueField
+      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+    p
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_specialDimTwo_residue_perfect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.97s
+cumulative profiling times:
+	elaboration 4.97s
+	import 2.11s
+	initialization 35.5ms
+	interpretation 207ms
+	linting 0.557ms
+	parsing 0.111ms

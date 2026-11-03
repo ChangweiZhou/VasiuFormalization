@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputTriplePatchFirst
+#check VasiuICM.TypedActualInputGlue.inputTriplePatchIso_first_inclusion
+#print axioms VasiuICM.TypedActualInputGlue.inputTriplePatchIso_first_inclusion

@@ -1,0 +1,45 @@
+import took 2.98s
+.olean serialization took 273ms
+typeclass inference of CommSemiring took 107ms
+typeclass inference of CommSemiring took 115ms
+typeclass inference of CommSemiring took 104ms
+typeclass inference of CommSemiring took 167ms
+elaboration took 115ms
+typeclass inference of CommSemiring took 108ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_noetherian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.37s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_generator_height_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.12s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.19s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_not_mem_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.09s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_not_mem_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.1s
+cumulative profiling times:
+	.olean serialization 273ms
+	attribute application 0.0695ms
+	elaboration 10.2s
+	fix level params 0.279ms
+	import 2.98s
+	initialization 78.4ms
+	instantiate metavars 0.113ms
+	interpretation 324ms
+	let-to-have transformation 4.18ms
+	linting 7.04ms
+	parsing 2.98ms
+	process pre-definitions 2.15ms
+	share common exprs 1.62ms
+	tactic execution 47.4ms
+	type checking 179ms
+	typeclass inference 3.33s

@@ -1,0 +1,23 @@
+import took 1.64s
+.olean serialization took 152ms
+'VasiuICM.powerSeries_uniformOrder_image_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 203ms
+cumulative profiling times:
+	.olean serialization 152ms
+	attribute application 0.0111ms
+	congr simp thm 1.13ms
+	elaboration 217ms
+	fix level params 0.324ms
+	import 1.64s
+	initialization 32.6ms
+	instantiate metavars 1.16ms
+	interpretation 198ms
+	let-to-have transformation 0.0214ms
+	linting 5.19ms
+	parsing 2.5ms
+	process pre-definitions 0.679ms
+	share common exprs 0.834ms
+	simp 6.63ms
+	tactic execution 55.3ms
+	type checking 42.4ms
+	typeclass inference 194ms

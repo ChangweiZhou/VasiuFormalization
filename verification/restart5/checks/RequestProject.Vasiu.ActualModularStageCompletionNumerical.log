@@ -1,0 +1,34 @@
+import took 1.98s
+.olean serialization took 206ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_isLocalHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.81s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_generator_height_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.98s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalIdeal_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.95s
+cumulative profiling times:
+	.olean serialization 206ms
+	attribute application 1.16ms
+	compilation (IR) 7.99ms
+	compilation (LCNF base) 55.4ms
+	compilation (LCNF mono) 12ms
+	elaboration 15.1s
+	fix level params 0.327ms
+	import 1.98s
+	initialization 30.8ms
+	instantiate metavars 0.461ms
+	interpretation 290ms
+	let-to-have transformation 0.2ms
+	linting 8.68ms
+	parsing 3.46ms
+	process pre-definitions 33.9ms
+	share common exprs 2.59ms
+	tactic execution 212ms
+	type checking 193ms
+	typeclass inference 2.05s

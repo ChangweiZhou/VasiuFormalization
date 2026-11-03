@@ -1,0 +1,50 @@
+import took 6.51s
+elaboration took 414ms
+elaboration took 356ms
+elaboration took 357ms
+elaboration took 335ms
+elaboration took 360ms
+typeclass inference of Module.Flat took 207ms
+typeclass inference of CommSemiring took 164ms
+typeclass inference of IsLocalRing took 444ms
+typeclass inference of CommRing took 172ms
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocal_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.2s
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocal_essFiniteType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.98s
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocal_formallyUnramified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.03s
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocal_map_maximalIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.62s
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocal_faithfullyFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.4s
+cumulative profiling times:
+	.olean serialization 7.93ms
+	attribute application 0.214ms
+	compilation (IR) 13.4ms
+	compilation (LCNF base) 27.2ms
+	compilation (LCNF mono) 10ms
+	elaboration 38.2s
+	fix level params 0.506ms
+	import 6.51s
+	initialization 88.4ms
+	instantiate metavars 0.889ms
+	interpretation 541ms
+	let-to-have transformation 0.353ms
+	linting 11.7ms
+	parsing 6.71ms
+	process pre-definitions 19ms
+	share common exprs 2.32ms
+	tactic execution 403ms
+	type checking 217ms
+	typeclass inference 4.18s

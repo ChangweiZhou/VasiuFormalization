@@ -1,0 +1,14 @@
+import took 2.28s
+VasiuICM.StandardModularIntegralLevelThree.originalCoefficientStandardEtalePair (R : Type) [CommRing R]
+  (h3 : IsUnit 3) : StandardEtalePair (Polynomial R)
+'VasiuICM.StandardModularIntegralLevelThree.originalCoefficientStandardEtalePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 175ms
+cumulative profiling times:
+	elaboration 176ms
+	import 2.28s
+	initialization 67.9ms
+	interpretation 225ms
+	linting 0.645ms
+	parsing 0.116ms

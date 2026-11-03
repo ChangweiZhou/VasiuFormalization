@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputGlobalComparisonOriginalTriangle
+#check VasiuICM.TypedActualInputGlue.inputGlobalComparison_original_triangle
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalComparison_original_triangle

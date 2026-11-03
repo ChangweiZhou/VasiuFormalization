@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.UnramifiedLocalResidueFinite",
+  "start_utc": "2026-11-03T02:00:38.824421+00:00",
+  "source_sha256": "1669d1390ce607ef9c0490a9bfd83ed4e3bcec2ff55545c2846b0e6be5a3d1cc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/UnramifiedLocalResidueFinite.olean",
+    "RequestProject/Reuse/UnramifiedLocalResidueFinite.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Unramified.LocalRing": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.ilean",
+        "bytes": 57876,
+        "sha256": "47ea79f71af3740b692805b33fb002183b4125fd27a577b5e1153b2ab13debf7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.ilean.hash",
+        "bytes": 16,
+        "sha256": "bbf15df8fe4420e9282d6acf49c9eeee5e96601a256d7afe033af41b124a80e8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.ir",
+        "bytes": 1504,
+        "sha256": "20eeee9cf5dd1afca8c4c79f6b311753b00061cfb859ac41936747f9cbeead46"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.ir.hash",
+        "bytes": 16,
+        "sha256": "fd1a8a6bc302602b591b60933dffc36b68160284edb724b1415f5d3d97a0b12a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.olean",
+        "bytes": 152792,
+        "sha256": "7a1242484315c6f8c0d5092d2b364f80fe0c5bd5fc6607447f40eede59569c73"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.olean.hash",
+        "bytes": 16,
+        "sha256": "b115dd5a45cf4cd754e3059e1a3f7e8693ca505207116c1ee1d437c26f1bc981"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.olean.private",
+        "bytes": 1188808,
+        "sha256": "656e22929dc9b8137f4f8e51c0e9604b34dd2acd981d9e961b61e342c92a2e7d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.olean.private.hash",
+        "bytes": 16,
+        "sha256": "602f7b07d1f19850129877822f04a870236cf1861e1d09394e5301475d6e8b9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.olean.server",
+        "bytes": 8232,
+        "sha256": "be62ce18e52eab420fe7e8fba049db4692f1c30b4b23b0efbb7408f01c0e6f77"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.olean.server.hash",
+        "bytes": 16,
+        "sha256": "df074b0716f35a121ca7ebce8ace33e9558b99c56d8ddf7ab5a006767dcef28b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Unramified/LocalRing.trace",
+        "bytes": 247,
+        "sha256": "68358b38344421205f35c356f2b171b414b9744fb01a78d7f8cd4c8d5c5b0a30"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:00:41.836986+00:00",
+  "log_sha256": "5a23d5d85916d57d985107474a954fe1c061ea2e735b155dfaa1fa77e5a529a6",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/UnramifiedLocalResidueFinite.olean",
+      "bytes": 57576,
+      "sha256": "ac1335b84e4095a044ce4606d9fee69cf96b57727091937d145a1d171fda4ee1"
+    }
+  ]
+}

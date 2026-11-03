@@ -1,0 +1,24 @@
+import took 1.44s
+VasiuICM.PinnedCompletion.map_power_subtype_smul.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (n k : ℕ) :
+  Submodule.map (Submodule.subtype (I ^ n)) (I ^ k • ⊤) = I ^ (n + k)
+'VasiuICM.PinnedCompletion.map_power_subtype_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.PinnedCompletion.exists_power_completion_preimage.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (n : ℕ)
+  (x : AdicCompletion I R) (hx : (AdicCompletion.eval I R n) x = 0) :
+  ∃ y, (AdicCompletion.map I (Submodule.subtype (I ^ n))) y = x
+'VasiuICM.PinnedCompletion.exists_power_completion_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 179ms
+VasiuICM.PinnedCompletion.power_completion_image_mem.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) (n : ℕ)
+  (y : AdicCompletion I ↥(I ^ n)) : (AdicCompletion.map I (Submodule.subtype (I ^ n))) y ∈ I ^ n • ⊤
+'VasiuICM.PinnedCompletion.power_completion_image_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 291ms
+VasiuICM.PinnedCompletion.ker_eval_eq_power_smul.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (hI : I.FG) (n : ℕ) :
+  (AdicCompletion.eval I R n).ker = I ^ n • ⊤
+'VasiuICM.PinnedCompletion.ker_eval_eq_power_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 269ms
+cumulative profiling times:
+	elaboration 785ms
+	import 1.44s
+	initialization 33.2ms
+	interpretation 168ms
+	linting 1.32ms
+	parsing 0.388ms

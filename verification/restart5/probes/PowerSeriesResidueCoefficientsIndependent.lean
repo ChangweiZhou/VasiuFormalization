@@ -1,0 +1,7 @@
+import RequestProject.Reuse.PowerSeriesResidueCoefficients
+#check VasiuICM.powerSeriesResidueComponent
+#print axioms VasiuICM.powerSeriesResidueComponent
+#check VasiuICM.powerSeriesResidueLinearEquiv
+#print axioms VasiuICM.powerSeriesResidueLinearEquiv
+#check VasiuICM.powerSeriesResidueLinearEquiv_apply
+#print axioms VasiuICM.powerSeriesResidueLinearEquiv_apply

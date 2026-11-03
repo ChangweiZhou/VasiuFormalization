@@ -1,0 +1,3 @@
+import RequestProject.Reuse.FaithfullyFlatMaximalPower
+#check VasiuICM.faithfullyFlat_not_mem_maximalIdeal_pow
+#print axioms VasiuICM.faithfullyFlat_not_mem_maximalIdeal_pow

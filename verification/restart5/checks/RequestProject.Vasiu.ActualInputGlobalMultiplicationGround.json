@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputGlobalMultiplicationGround",
+  "start_utc": "2026-11-02T01:06:36.363771+00:00",
+  "source_sha256": "2e943910da55164531bb7e024c66fce894009844247a3d545b050484e5f553d9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalMultiplicationGround.olean",
+    "RequestProject/Vasiu/ActualInputGlobalMultiplicationGround.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputGlobalMultiplication": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalMultiplication.olean",
+        "bytes": 53448,
+        "sha256": "feeec896108de4b866f2bb1301e33ad68246a57097da0a3fb6730db20586f262"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputLocalMultiplicationGround": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputLocalMultiplicationGround.olean",
+        "bytes": 66224,
+        "sha256": "4dd0bead7703b3892d1d495d59cdc93e2598ddb2251bd30e501b9e422b3b65e2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T01:06:42.056730+00:00",
+  "log_sha256": "55d368d4000d2cd727f4d0c32baa77ce55b64ddc2a7dd807792efc1358964e91",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalMultiplicationGround.olean",
+      "bytes": 62416,
+      "sha256": "be86f1daae5c4a4a5d8405586ecbb0e799c3134271817e3acd39c8af0283b4e3"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+import took 3.5s
+VasiuICM.tensorCubeRestrictionIso.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) :
+  CategoryTheory.Limits.pullback
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j ≅
+    CategoryTheory.Limits.pullback
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst
+          (CategoryTheory.CategoryStruct.comp
+            (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+              (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+            (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+          (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+        (CategoryTheory.CategoryStruct.comp
+          (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+            (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+          (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))))
+      j
+'VasiuICM.tensorCubeRestrictionIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.66s
+VasiuICM.tensorCubeRestrictionIso_fst.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.tensorCubeRestrictionIso A B j).hom
+      (CategoryTheory.Limits.pullback.fst
+        (CategoryTheory.CategoryStruct.comp
+          (CategoryTheory.Limits.pullback.fst
+            (CategoryTheory.CategoryStruct.comp
+              (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+                (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+              (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+            (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+          (CategoryTheory.CategoryStruct.comp
+            (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+              (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+            (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))))
+        j) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j)
+      (VasiuICM.tensorCubeSpecIso A B).inv
+'VasiuICM.tensorCubeRestrictionIso_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.27s
+VasiuICM.tensorCubeRestrictionIso_snd.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.tensorCubeRestrictionIso A B j).hom
+      (CategoryTheory.Limits.pullback.snd
+        (CategoryTheory.CategoryStruct.comp
+          (CategoryTheory.Limits.pullback.fst
+            (CategoryTheory.CategoryStruct.comp
+              (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+                (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+              (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+            (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+          (CategoryTheory.CategoryStruct.comp
+            (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+              (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))))
+            (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))))
+        j) =
+    CategoryTheory.Limits.pullback.snd
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j
+'VasiuICM.tensorCubeRestrictionIso_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.53s
+VasiuICM.tensorCubeOriginalComparison.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U D : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) (g : D ⟶ U)
+  (e : CategoryTheory.Limits.pullback (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j ≅ D)
+  (he :
+    CategoryTheory.CategoryStruct.comp e.inv
+        (CategoryTheory.Limits.pullback.snd (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j) =
+      g) :
+  CategoryTheory.Limits.pullback
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j ≅
+    VasiuICM.cubeOver g
+'VasiuICM.tensorCubeOriginalComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.91s
+VasiuICM.tensorCubeOriginalComparison_first.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U D : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) (g : D ⟶ U)
+  (e : CategoryTheory.Limits.pullback (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j ≅ D)
+  (he :
+    CategoryTheory.CategoryStruct.comp e.inv
+        (CategoryTheory.Limits.pullback.snd (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j) =
+      g) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.tensorCubeOriginalComparison A B j g e he).hom
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst
+          (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) g) g)
+        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g)
+          (CategoryTheory.CategoryStruct.comp e.inv
+            (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+              j)))) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j)
+      (CategoryTheory.CategoryStruct.comp
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeLeftRingHom))
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeLeftRingHom)))
+'VasiuICM.tensorCubeOriginalComparison_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.98s
+VasiuICM.tensorCubeOriginalComparison_second.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U D : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) (g : D ⟶ U)
+  (e : CategoryTheory.Limits.pullback (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j ≅ D)
+  (he :
+    CategoryTheory.CategoryStruct.comp e.inv
+        (CategoryTheory.Limits.pullback.snd (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j) =
+      g) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.tensorCubeOriginalComparison A B j g e he).hom
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst
+          (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) g) g)
+        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.snd g g)
+          (CategoryTheory.CategoryStruct.comp e.inv
+            (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B)))
+              j)))) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j)
+      (CategoryTheory.CategoryStruct.comp
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeLeftRingHom))
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeRight.toRingHom)))
+'VasiuICM.tensorCubeOriginalComparison_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.54s
+VasiuICM.tensorCubeOriginalComparison_third.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U D : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) (g : D ⟶ U)
+  (e : CategoryTheory.Limits.pullback (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j ≅ D)
+  (he :
+    CategoryTheory.CategoryStruct.comp e.inv
+        (CategoryTheory.Limits.pullback.snd (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j) =
+      g) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.tensorCubeOriginalComparison A B j g e he).hom
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.snd
+          (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) g) g)
+        (CategoryTheory.CategoryStruct.comp e.inv
+          (CategoryTheory.Limits.pullback.fst (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j))) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst
+        (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j)
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom Algebra.TensorProduct.includeRight.toRingHom))
+'VasiuICM.tensorCubeOriginalComparison_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.8s
+VasiuICM.tensorCubeOriginalComparison_base.{u} (A B : Type u) [CommRing A] [CommRing B] [Algebra A B]
+  {U D : AlgebraicGeometry.Scheme} (j : U ⟶ AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }) (g : D ⟶ U)
+  (e : CategoryTheory.Limits.pullback (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j ≅ D)
+  (he :
+    CategoryTheory.CategoryStruct.comp e.inv
+        (CategoryTheory.Limits.pullback.snd (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A B))) j) =
+      g) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.tensorCubeOriginalComparison A B j g e he).hom
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst
+          (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) g) g)
+        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst g g) g)) =
+    CategoryTheory.Limits.pullback.snd
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (algebraMap A (TensorProduct A (TensorProduct A B B) B)))) j
+'VasiuICM.tensorCubeOriginalComparison_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.45s
+cumulative profiling times:
+	elaboration 18.1s
+	import 3.5s
+	initialization 65.5ms
+	interpretation 398ms
+	linting 10.4ms
+	parsing 4.63ms

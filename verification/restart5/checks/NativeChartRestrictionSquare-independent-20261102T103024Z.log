@@ -1,0 +1,12 @@
+import took 2.49s
+'VasiuICM.nativeChartNumerator_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 787ms
+'VasiuICM.nativeChartValue_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 888ms
+cumulative profiling times:
+	elaboration 1.68s
+	import 2.49s
+	initialization 55.6ms
+	interpretation 256ms
+	linting 0.569ms
+	parsing 0.167ms

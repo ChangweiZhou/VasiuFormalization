@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.FiniteStageLocalNatCastPower
+#check VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_natCast_not_mem_pow
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_natCast_not_mem_pow

@@ -1,0 +1,291 @@
+{
+  "created_at_utc": "2026-11-02T04:24:34.906793+00:00",
+  "status": "checked-local; actual coefficient and all finite-stage prime arithmetic certificates",
+  "parent_milestone": 1254,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FlatLocalNumericalRegularityTransfer",
+    "RequestProject.Reuse.FaithfullyFlatMaximalPower",
+    "RequestProject.Vasiu.CoefficientLocalNoetherian",
+    "RequestProject.Vasiu.CoefficientLocalFaithfullyFlat",
+    "RequestProject.Vasiu.CoefficientLocalNumerical",
+    "RequestProject.Vasiu.CoefficientLocalNatCastPower",
+    "RequestProject.Vasiu.ActualModularCoefficientLocalArithmetic",
+    "RequestProject.Vasiu.FiniteStageLocalNoetherian",
+    "RequestProject.Vasiu.FiniteStageLocalNatCastPower",
+    "RequestProject.Vasiu.FiniteStageLocalNumerical",
+    "RequestProject.Vasiu.ActualModularFiniteStageLocalArithmetic"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FaithfullyFlatMaximalPower.lean",
+      "original_sha256": "69dc9d69066eebbbe83cc6386d7c6e1db165425ca97af6edb8c71901d638901b"
+    },
+    {
+      "path": "RequestProject/Reuse/FlatLocalNumericalRegularityTransfer.lean",
+      "original_sha256": "ee224b4f8cd4d4946c33d708acccaf8222f5e2980ce5fe8f8b5cf06733ec572b"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularCoefficientLocalArithmetic.lean",
+      "original_sha256": "d499e9b9a47f8b73c6f76d436746b3a6cd7059211a4ee7c657c4620a73faa381"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularFiniteStageLocalArithmetic.lean",
+      "original_sha256": "eecbf7a48bd6392e2f1a57e1ab78b82281c661af974a3cbcb61b32f98c92ca24"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientLocalFaithfullyFlat.lean",
+      "original_sha256": "d9c1fe8a3c427c574a8209d8959d80511b9ab2ca6be96a5d578269ad17dc2af6"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientLocalNatCastPower.lean",
+      "original_sha256": "067d7663d245995032aaaee26016acdf28fd62e69209ddcaec00bea3a6223353"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientLocalNoetherian.lean",
+      "original_sha256": "fe62eae5ad42cdf498561f865b9ea0328c9c314ba15edec8a7388bb59229f192"
+    },
+    {
+      "path": "RequestProject/Vasiu/CoefficientLocalNumerical.lean",
+      "original_sha256": "fe79fa2c7f1d5186e1541280a32048b52e72e8e7cb4da02c422d902ea77f4adf"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStageLocalNatCastPower.lean",
+      "original_sha256": "3c539827b50e1cb12ffe7196cc4a879fb33bce110a8103613b8eac984dfed34d"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStageLocalNoetherian.lean",
+      "original_sha256": "07ad7b66c1116571f195cf5918ea92eedc3a70bfc127bbd9db38d149f10f8818"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStageLocalNumerical.lean",
+      "original_sha256": "0e2a0f21e755ffe80c22fdad95baa1c165cca7a61ac58125eb9b8fcd28a5743b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1255.md",
+      "original_sha256": "059cdccd10cbad287d1382a3ad9221825d4f885fcf43cefa6172ae9f3a4e5eb0"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularCoefficientLocalArithmeticIndependent-20261102T041951Z.json",
+      "original_sha256": "f257ad67c8e3630d77be2c3a730f2037be2fd592e5435a1d4ba6575da0cd2c14"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularCoefficientLocalArithmeticIndependent-20261102T041951Z.log",
+      "original_sha256": "e6a040be4d5c0200d87d1e1e6a8aba2125adeebdd20c3ec590f0459501e71309"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularFiniteStageLocalArithmeticIndependent-20261102T042350Z.json",
+      "original_sha256": "9d4d0f7d5ba8f9a139b0e468e81eff1107d6894fbc079bab783b6a40789487be"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularFiniteStageLocalArithmeticIndependent-20261102T042350Z.log",
+      "original_sha256": "b998a93c626c8dacad1528984847009199fbf0fb608fb2cf6769753833e475b8"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalNatCastPowerIndependent-20261102T042122Z.json",
+      "original_sha256": "803c385da820b244f609d5c3624a30eebea7c9a053998c2ba3c7070032b94eff"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalNatCastPowerIndependent-20261102T042122Z.log",
+      "original_sha256": "5214b467b32863d27a386e9bb26d3c69618ad002a70ea95b7ea229c4991dc31b"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalNoetherianIndependent-20261102T042101Z.json",
+      "original_sha256": "b3f673bf5a7bd9b91b8dcf9c328828f6f0833487b337533330f1b62daef61262"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalNoetherianIndependent-20261102T042101Z.log",
+      "original_sha256": "bdb059fb42e0029899a59541647a51f10bddc7b94b75aaab9ebebc7a93b0d359"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalNumericalIndependent-20261102T042200Z.json",
+      "original_sha256": "03b5ce4e54d04155ea146e85057d4ef962619ac797a1bb772c79faefd83c304c"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalNumericalIndependent-20261102T042200Z.log",
+      "original_sha256": "a8f83eecf7aac6eaf6ba5ad801db44f6c5fdd7ecc0965440854bd1ed1d6ce7f1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfullyFlatMaximalPower.json",
+      "original_sha256": "a9188bdde0dd2e4a40fd6d84dd0141ac8acab8b6d53d2cef56205b725e93395f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FaithfullyFlatMaximalPower.log",
+      "original_sha256": "027db5d635ea69633b8f8055c8796aaccf8d5bea0afd769ce1732e4facafb682"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatLocalNumericalRegularityTransfer.json",
+      "original_sha256": "212ddc35f9075b16fa0615d58c320f1aca06b7b76c690ffbd4a06588de134054"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FlatLocalNumericalRegularityTransfer.log",
+      "original_sha256": "4fecc06e61095489341294d0bd723f9b52ab2226cfa93b31be3592547ed3cb9e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularCoefficientLocalArithmetic.json",
+      "original_sha256": "feeac1e1013b533706fc044da0e7780c2da4c0377a69403265456cbec5a91945"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularCoefficientLocalArithmetic.log",
+      "original_sha256": "f05d354ac9816fb701500f38db849155f842545361a6ce61bf9625a251e897f8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularFiniteStageLocalArithmetic.json",
+      "original_sha256": "843a3025732d6dd876d7d2b0764a40e3ee5b131e4eac3dda3f3dde4d422ad9a7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularFiniteStageLocalArithmetic.log",
+      "original_sha256": "9d4f41a3289da7a168ff9a88dd537241e201bd6b866ecbd64fb9a25364cf8b5e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalFaithfullyFlat.json",
+      "original_sha256": "7ac46a40b58006c7a140b07763e433b865a9e2bd75c9254c274f8d5c163ae2d8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalFaithfullyFlat.log",
+      "original_sha256": "1c37a7ab4fc7f135f7efbcc3b995b010c75ae7a876785078de092199de48f8b1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalNatCastPower.json",
+      "original_sha256": "109450c5f84eb2fc5c4e1de926cb38eef93b4fe3de36ab0cf6457c92043151e3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalNatCastPower.log",
+      "original_sha256": "9d3585c5e416b08d176672b6df79a06e5cb10b143131794377f944e2d40b4937"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalNoetherian.json",
+      "original_sha256": "a5c0259c1dd699fec66f4ed6d917a200cc37f0220f11775201ba177317cc41b4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalNoetherian.log",
+      "original_sha256": "92a9acdc7a6d76a7fc03f995bb4d29135060e4377700d719eff0de32587cd9e4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalNumerical.json",
+      "original_sha256": "1dfb35330b6b9e81ec297cf88ab52061233e57ec140189601dc8bd8936ad8f03"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.CoefficientLocalNumerical.log",
+      "original_sha256": "4223fc4cfa0b8c71e2cd9f6b1f20fc2f8f6b681e08df34fba737818e7d714ae1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalNatCastPower.json",
+      "original_sha256": "af8e6055d04adfe2127ff4046538a04c5079940603c7aa20e7aa1acff544af78"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalNatCastPower.log",
+      "original_sha256": "2f4b511c48485066400e056c9a67d90086029e3712f6676413d9add1d814aac8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalNoetherian.json",
+      "original_sha256": "8b6d807422dcb62da14e89a7a4d4b49d91956a068b2c6a1a597cdcddfbe3db91"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalNoetherian.log",
+      "original_sha256": "312ec8ca93c8b6e455cac4d0d9ef34ea7b2266971d918b05d73ae5dd7586b799"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalNumerical.json",
+      "original_sha256": "360ae9743ec0d8afe352c616e663b037c548a36c615bf4071cbb0d27fbee0cab"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalNumerical.log",
+      "original_sha256": "368001e6d0aa3a6c3f67b2e540869d658098163f484d8c2207bf042faf9674c8"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-ff-independent-20261102T041526Z.json",
+      "original_sha256": "e5b00d4900bd1d55fa0fdad2aebe45f6f0984c1d1725ae45e47b7d18213d74a2"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-ff-independent-20261102T041526Z.log",
+      "original_sha256": "6f3aedf58bee782198f9bbc5ec3917233eebb37a7244bd8ad4a4c9b260319306"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-natcast-independent-20261102T041627Z.json",
+      "original_sha256": "6270f78b3798c37a477942fb817842baa3f99f43de6f4ab63e7d86ba25d39493"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-natcast-independent-20261102T041627Z.log",
+      "original_sha256": "593ec97382f08ad6a5b50e60e50ccb9e7587096cca30f3a7538e8a49bc9fc8b3"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-noetherian-independent-20261102T041431Z.json",
+      "original_sha256": "d8f93cc2d0136c2dc3055fc31d7c995bc0c630e68853e98468a059f14b225ba1"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-noetherian-independent-20261102T041431Z.log",
+      "original_sha256": "22b9b08081750a3ed9eb4d60a2ce4dba131d99c15375be088622e72b6f377907"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-numerical-independent-20261102T041613Z.json",
+      "original_sha256": "310db55cef5361e54862207c370b072a4e7f0408892684599d6eb016976a7c04"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-local-numerical-independent-20261102T041613Z.log",
+      "original_sha256": "d71f66861dfc073210beb780343c7cdfc013a3803f1d6162f7a4b35fa782b1a3"
+    },
+    {
+      "path": "verification/restart5/checks/faithfully-flat-maximal-power-independent-20261102T040929Z.json",
+      "original_sha256": "6e60b56cd1e79771c36e4f26d76f790b9cc98863bcb594dbd0640aeeba591b4a"
+    },
+    {
+      "path": "verification/restart5/checks/faithfully-flat-maximal-power-independent-20261102T040929Z.log",
+      "original_sha256": "eb2d77cd0b46aa9a0aa25d5e14937b90678750217d59446b5e61447b9d7b93a3"
+    },
+    {
+      "path": "verification/restart5/checks/flat-local-numerical-independent-20261102T040837Z.json",
+      "original_sha256": "7cee99c6a025e41002457f5700d6e725144ba584b8133a612fd90dd3fe97164a"
+    },
+    {
+      "path": "verification/restart5/checks/flat-local-numerical-independent-20261102T040837Z.log",
+      "original_sha256": "bab8026268b798b726b503fd2294cc3638b39698bcf7a03a6eb04959dafac2a6"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularCoefficientLocalArithmeticIndependent.lean",
+      "original_sha256": "de07afc82e135eeb6d4bc21e01e832b03ded625d94835046e0b55047e4ecbf28"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularFiniteStageLocalArithmeticIndependent.lean",
+      "original_sha256": "4a7de566c38e66893230c94b95704b9b1f2c8df4b2bf475bddca73c7e7c198e8"
+    },
+    {
+      "path": "verification/restart5/probes/CoefficientLocalFaithfullyFlatIndependent.lean",
+      "original_sha256": "e0dcaf2816d0efe2935b97ba6d29aac6ff20f59fc7e88ec81e8f1b647d6be19e"
+    },
+    {
+      "path": "verification/restart5/probes/CoefficientLocalNatCastPowerIndependent.lean",
+      "original_sha256": "f19484556cae0cc7b8592b8d684090166fd46b55be3ef963ba8f05937bc81501"
+    },
+    {
+      "path": "verification/restart5/probes/CoefficientLocalNoetherianIndependent.lean",
+      "original_sha256": "9420e3a56ec8d2379e2589a7fc571b298dffe54f7aed09808c6b9df99e741c1b"
+    },
+    {
+      "path": "verification/restart5/probes/CoefficientLocalNumericalIndependent.lean",
+      "original_sha256": "442e97196ca444c6f6fefbe7f50c087bf70bcf0192f53259dc9cb3665acf6354"
+    },
+    {
+      "path": "verification/restart5/probes/FaithfullyFlatMaximalPowerIndependent.lean",
+      "original_sha256": "b5aa5c083113238f292a57a0ed63a7396067005d96b87c6607211be2c282e8a3"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStageLocalNatCastPowerIndependent.lean",
+      "original_sha256": "895311c33ce42644cff840015bfd9bce12808be705741b0430ea792c462991c1"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStageLocalNoetherianIndependent.lean",
+      "original_sha256": "dff2f603301e6986fa7f4e547e715f80c7f29933b1da6154c4073a5632091f2e"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStageLocalNumericalIndependent.lean",
+      "original_sha256": "9ce0bf645456ae0517146f1305be97a3520236d95d8b143fe9471e958c6a4d03"
+    },
+    {
+      "path": "verification/restart5/probes/FlatLocalNumericalRegularityTransferIndependent.lean",
+      "original_sha256": "b7900d235d7a530ddf58b921be8238551f089ec1b9156f7faaf5c23464de60a2"
+    }
+  ]
+}

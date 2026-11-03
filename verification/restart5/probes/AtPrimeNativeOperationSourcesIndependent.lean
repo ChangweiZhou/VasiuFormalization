@@ -1,0 +1,15 @@
+import RequestProject.Reuse.AtPrimeNativeOperationSources
+#check VasiuICM.pairSourceAffinizationIso
+#print axioms VasiuICM.pairSourceAffinizationIso
+#check VasiuICM.pairSourceAffinizationIso_restriction
+#print axioms VasiuICM.pairSourceAffinizationIso_restriction
+#check VasiuICM.atPrimeNativeProductToGlobal
+#print axioms VasiuICM.atPrimeNativeProductToGlobal
+#check VasiuICM.atPrimeNativeProductToGlobal_scalar
+#print axioms VasiuICM.atPrimeNativeProductToGlobal_scalar
+#check VasiuICM.atPrimeNativeProductSectionEquiv
+#print axioms VasiuICM.atPrimeNativeProductSectionEquiv
+#check VasiuICM.atPrimeNativeProductAffinization
+#print axioms VasiuICM.atPrimeNativeProductAffinization
+#check VasiuICM.atPrimeNativeProductAffinization_restriction
+#print axioms VasiuICM.atPrimeNativeProductAffinization_restriction

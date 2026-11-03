@@ -1,0 +1,33 @@
+import took 3.45s
+elaboration took 390ms
+elaboration took 317ms
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStage_coefficientEtale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.31s
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap_algebraMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.75s
+cumulative profiling times:
+	.olean serialization 7.55ms
+	attribute application 6.8ms
+	blocked (unaccounted) 23.4ms
+	compilation (IR) 7.05ms
+	compilation (LCNF base) 21.3ms
+	compilation (LCNF mono) 6ms
+	dsimp 3.2ms
+	elaboration 13s
+	fix level params 0.401ms
+	import 3.45s
+	initialization 73.2ms
+	instantiate metavars 0.467ms
+	interpretation 358ms
+	let-to-have transformation 2.54ms
+	linting 8.27ms
+	parsing 5.05ms
+	process pre-definitions 30.6ms
+	share common exprs 2.64ms
+	tactic execution 173ms
+	type checking 156ms
+	typeclass inference 1.79s

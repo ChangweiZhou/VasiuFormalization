@@ -1,0 +1,28 @@
+import took 1.53s
+tactic execution of Lean.Parser.Tactic.obtain took 127ms
+typeclass inference of ZeroHomClass took 111ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 114ms
+type checking took 108ms
+'VasiuICM.PinnedCompletion.exists_power_completion_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 200ms
+'VasiuICM.PinnedCompletion.ker_eval_eq_power_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 287ms
+cumulative profiling times:
+	.olean serialization 73.1ms
+	attribute application 0.054ms
+	congr simp thm 8.55ms
+	elaboration 601ms
+	fix level params 2.24ms
+	import 1.53s
+	initialization 35.9ms
+	instantiate metavars 7.1ms
+	interpretation 219ms
+	let-to-have transformation 0.0831ms
+	linting 11.4ms
+	parsing 16.3ms
+	process pre-definitions 3.47ms
+	share common exprs 4.8ms
+	simp 144ms
+	tactic execution 721ms
+	type checking 226ms
+	typeclass inference 1.66s

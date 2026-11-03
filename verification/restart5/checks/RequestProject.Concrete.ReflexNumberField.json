@@ -1,0 +1,207 @@
+{
+  "module": "RequestProject.Concrete.ReflexNumberField",
+  "start_utc": "2026-11-02T03:06:25.999672+00:00",
+  "source_sha256": "5f8ba1135763fdf3ce59dcecb80a129aa7e478bbe517a75e353ea28e32e445a5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Concrete/ReflexNumberField.olean",
+    "RequestProject/Concrete/ReflexNumberField.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.ilean",
+        "bytes": 41620,
+        "sha256": "8cace740e6e1e4583319cdb5db5557559d0d5ed495f8f3a78f2d124c4ec96c31"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.ilean.hash",
+        "bytes": 16,
+        "sha256": "f5048a35f583cec5dc999bab41ab878e94cb71fca11650b25eeaef0eff6e6b79"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.ir",
+        "bytes": 2784,
+        "sha256": "40489739cab5de0a8e03ab599993b8dd4d635253bb24f262dc6516ec9b501370"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.ir.hash",
+        "bytes": 16,
+        "sha256": "9f4ae843ea034a978798ff78a2a2549b0797f5146a4d9b86fd0ca79cc73319d2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.olean",
+        "bytes": 253856,
+        "sha256": "3db4dcba41c7c39b7c6032260f0e81ee95423c44f24fb13ef5fcbc30bf74cc9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.olean.hash",
+        "bytes": 16,
+        "sha256": "b7e6c6d60c06e9e25d6f793048d1942103c3af02e6714f801f6d29826783c9ae"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.olean.private",
+        "bytes": 412608,
+        "sha256": "c59da7cf4e5dd717db1358842b816c4c3f4987c4aa11839d0550a98cfa98d157"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.olean.private.hash",
+        "bytes": 16,
+        "sha256": "b2b315fec6fde70ba401a1e02d83df014de51b7317eefd5c0b48734c3078c89b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.olean.server",
+        "bytes": 11304,
+        "sha256": "1015251841b38bc0c73505a94efb55db318a32af230fe58c4bf277b2b9c3262d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.olean.server.hash",
+        "bytes": 16,
+        "sha256": "b6f37e56334277d983e79b0cb786dc027c01f41be72ebb6f606ff9bd8e194c00"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.trace",
+        "bytes": 247,
+        "sha256": "c4f387a62ff5721e8d3b2fb05806c2fdf3933ed522c360e427e52e12df554a5c"
+      }
+    ],
+    "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.ilean",
+        "bytes": 126916,
+        "sha256": "aee602dfc403a09899dfabf458a3910355b74b9d02ac14463ce46fe075299e4b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "6303368bee42bd6eebc1bd285b4326c83a77ba1b2caa37593e378139f65130db"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.ir",
+        "bytes": 4792,
+        "sha256": "75d646fbaa7167c68bbd2cfe276bf44053e4720551de39672f4b5596979e44d5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "e19944555e83054c06a4b7a16d03bfb0556f0f1c69cba9741af30a120ce2bc2c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean",
+        "bytes": 504168,
+        "sha256": "b1be781deda8af9fa19aa35a1d248614f09f6fb6e76e8ad9d34aeebf3badcbdb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "680ff386fef95a9fd97664787e9338f4bcb67437a50006733f4107b22d73f551"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.private",
+        "bytes": 1328464,
+        "sha256": "85f691dca5b954a5b7d0e50ab8e9cb710541b4a8e73ca680d46cf908d1eca424"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "593fcae48d912002d8d5b243f5434a1110eff682f2592386de5ca9e623f2f48c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.server",
+        "bytes": 29680,
+        "sha256": "b075f75568642e2a6707725b74a1641a934c5d13b3b651b5414f109e7cd9cd9b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "5d16b7d96ecb3d01119c7146ffce99a8d595389283c3700e63c45f6a868d0447"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.trace",
+        "bytes": 247,
+        "sha256": "e8ad0f13578299cb2b00ef9b0e64a14b41e80a7d2607478af85a62751ffdc221"
+      }
+    ],
+    "Mathlib.Tactic.Ext": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ilean",
+        "bytes": 131,
+        "sha256": "a1e7664f95066ff01d243e2c4efabda6f5588a5e3149e150315a14eb622f4a89"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ilean.hash",
+        "bytes": 16,
+        "sha256": "28734049fe4b1ec5a0156b16854ae0fbefe3ba574a919ed88e6da47a6f9b3f68"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ir",
+        "bytes": 1520,
+        "sha256": "06af6dd36699ee57c747d0cf39a495055f621cbb8a88cfaf831256b88de0d17d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.ir.hash",
+        "bytes": 16,
+        "sha256": "abdb4acfe135f6bc9bf0a8125469275b498425d32b124156a51f4b4bf0b553d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean",
+        "bytes": 26312,
+        "sha256": "dcf2f5579d023ab407bf78fbfb3e71c70dffa01c01923a819accfc7cec50e6d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.hash",
+        "bytes": 16,
+        "sha256": "652cd91aacf1ab7a1c34814d7246ae2de1244d1fd440a50742aa9b4cf5564a0a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.private",
+        "bytes": 2896,
+        "sha256": "4b3c0609244ee71f2ebd9fe102c13f9c33302fca007667e8d0a65dad2e0bf134"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.private.hash",
+        "bytes": 16,
+        "sha256": "597ddd71e5309ac3df41cc5386359c23c02a2a245d7165fbf164726a2df92040"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.server",
+        "bytes": 2864,
+        "sha256": "f4555733a450da329c694f521b76b701227748f1ac6cd226bd1985da870edb70"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.olean.server.hash",
+        "bytes": 16,
+        "sha256": "4dcfc57e33f66fb7916eff54b85e1008dcf3bf08ca2b9a443f367789144f9e9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ext.trace",
+        "bytes": 247,
+        "sha256": "1b59daf3b5b8f23203305fdaf555c9f2358c2c57569c4ae7a1a4d5e95a626d49"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:06:34.829354+00:00",
+  "log_sha256": "fd32bd1c0c40b8da3baac00f56d47dbbf4fc40c22abbec15c5d0fc8f5f8ab389",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Concrete/ReflexNumberField.olean",
+      "bytes": 133456,
+      "sha256": "198154884c977a7cf8cd0b8ebb20b72fe4392310b4be155c7f58476e91509959"
+    }
+  ]
+}

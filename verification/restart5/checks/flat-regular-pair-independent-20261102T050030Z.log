@@ -1,0 +1,17 @@
+import took 1.82s
+'VasiuICM.flat_regularPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 374ms
+cumulative profiling times:
+	attribute application 0.0136ms
+	elaboration 383ms
+	fix level params 0.0894ms
+	import 1.82s
+	initialization 85ms
+	instantiate metavars 0.0179ms
+	interpretation 215ms
+	linting 1.51ms
+	parsing 0.84ms
+	process pre-definitions 0.401ms
+	share common exprs 0.185ms
+	type checking 8.43ms
+	typeclass inference 34.6ms

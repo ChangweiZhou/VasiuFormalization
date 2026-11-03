@@ -1,0 +1,20 @@
+import took 4.81s
+'VasiuICM.flatPairOpen_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 854ms
+'VasiuICM.flatAlgebraPairGlobalSectionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.5s
+'VasiuICM.flatAlgebraPairGlobalSectionEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.36s
+'VasiuICM.flatTensorPairGlobalSectionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.44s
+'VasiuICM.flatTensorPairGlobalSectionEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.49s
+'VasiuICM.flatTensorPairGlobalSectionMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.98s
+cumulative profiling times:
+	elaboration 8.62s
+	import 4.81s
+	initialization 102ms
+	interpretation 422ms
+	linting 2.74ms
+	parsing 0.871ms

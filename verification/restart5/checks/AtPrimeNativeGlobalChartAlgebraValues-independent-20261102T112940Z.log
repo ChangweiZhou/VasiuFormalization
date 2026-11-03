@@ -1,0 +1,16 @@
+import took 2.79s
+'VasiuICM.atPrimeNativeLeftGlobalChartAlgEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+'VasiuICM.atPrimeNativeLeftGlobalChartAlgEquiv_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+'VasiuICM.atPrimeNativeRightGlobalChartAlgEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 955ms
+'VasiuICM.atPrimeNativeRightGlobalChartAlgEquiv_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 996ms
+cumulative profiling times:
+	elaboration 4.08s
+	import 2.79s
+	initialization 68.2ms
+	interpretation 292ms
+	linting 1.91ms
+	parsing 0.948ms

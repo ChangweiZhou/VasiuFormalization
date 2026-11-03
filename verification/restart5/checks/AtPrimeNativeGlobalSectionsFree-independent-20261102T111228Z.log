@@ -1,0 +1,11 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 102ms
+import took 4.99s
+'VasiuICM.atPrimeNativeGlobalSections_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.3s
+cumulative profiling times:
+	elaboration 2.3s
+	import 4.99s
+	initialization 126ms
+	interpretation 604ms
+	linting 0.784ms
+	parsing 0.0794ms

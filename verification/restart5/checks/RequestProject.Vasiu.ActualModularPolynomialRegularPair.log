@@ -1,0 +1,28 @@
+import took 2.86s
+.olean serialization took 206ms
+tactic execution of Lean.Parser.Tactic.obtain took 139ms
+typeclass inference of HSMul took 151ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 109ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_regular_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.86s
+cumulative profiling times:
+	.olean serialization 206ms
+	attribute application 0.0548ms
+	congr simp thm 3.19ms
+	elaboration 1.94s
+	fix level params 0.367ms
+	import 2.86s
+	initialization 83.6ms
+	instantiate metavars 5.96ms
+	interpretation 280ms
+	let-to-have transformation 0.0293ms
+	linting 8.96ms
+	parsing 4.03ms
+	process pre-definitions 2.93ms
+	share common exprs 2.34ms
+	simp 58.7ms
+	tactic execution 828ms
+	type checking 67.6ms
+	typeclass inference 1.64s

@@ -1,0 +1,32 @@
+import took 3.17s
+VasiuICM.TypedActualInputGlue.inputPatchAbelian (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.AbelianSchemeCore
+    (AlgebraicGeometry.Spec
+      {
+        carrier :=
+          VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageRing R i
+            ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).element a)
+            (VasiuICM.TypedActualInputGlue.inputStage R i O A I),
+        commRing := OreLocalization.instCommRing })
+'VasiuICM.TypedActualInputGlue.inputPatchAbelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 6.8s
+VasiuICM.TypedActualInputGlue.inputPatchAbelian_group (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  (VasiuICM.TypedActualInputGlue.inputPatchAbelian R i O A I a).toCommGroupSchemeOver =
+    VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a
+'VasiuICM.TypedActualInputGlue.inputPatchAbelian_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 5.01s
+cumulative profiling times:
+	elaboration 11.8s
+	import 3.17s
+	initialization 57.7ms
+	interpretation 296ms
+	linting 1.33ms
+	parsing 0.687ms

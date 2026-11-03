@@ -1,0 +1,55 @@
+import took 3.28s
+elaboration took 336ms
+elaboration took 333ms
+elaboration took 328ms
+RequestProject/Vasiu/ActualModularStageNativeGlobalSpecComparison.lean:23:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSpecComparison_over`:
+  [IsFinite g]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFinite g] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+tactic execution of Lean.Parser.Tactic.exact took 197ms
+elaboration took 343ms
+tactic execution of Lean.Parser.Tactic.exact took 238ms
+elaboration took 356ms
+tactic execution of Lean.Parser.Tactic.exact took 220ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSpecMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.85s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSpecComparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.04s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSpecComparison_over' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.85s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSpecComparison_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.62s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSpecComparison_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.54s
+cumulative profiling times:
+	.olean serialization 17.7ms
+	attribute application 0.214ms
+	compilation (IR) 14ms
+	compilation (LCNF base) 44.9ms
+	compilation (LCNF mono) 8.34ms
+	elaboration 35s
+	fix level params 0.773ms
+	import 3.28s
+	initialization 119ms
+	instantiate metavars 0.571ms
+	interpretation 434ms
+	let-to-have transformation 3.42ms
+	linting 13.9ms
+	parsing 7.64ms
+	process pre-definitions 53.4ms
+	share common exprs 6.98ms
+	tactic execution 655ms
+	type checking 365ms
+	typeclass inference 2.08s

@@ -1,0 +1,7 @@
+import RequestProject.Reuse.ResiduePointLocalResidueEquiv
+#check VasiuICM.residuePointLocalResidueEquiv
+#print axioms VasiuICM.residuePointLocalResidueEquiv
+#check VasiuICM.residuePointLocalResidueEquiv_algebraMap
+#print axioms VasiuICM.residuePointLocalResidueEquiv_algebraMap
+#check VasiuICM.residuePointLocalResidueEquiv_residue
+#print axioms VasiuICM.residuePointLocalResidueEquiv_residue

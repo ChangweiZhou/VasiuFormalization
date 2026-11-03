@@ -1,0 +1,28 @@
+import took 5.61s
+.olean serialization took 187ms
+simp took 230ms
+type checking took 149ms
+elaboration took 230ms
+'VasiuICM.nativeChartNumerator_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.41s
+'VasiuICM.nativeChartValue_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.35s
+cumulative profiling times:
+	.olean serialization 187ms
+	attribute application 0.0376ms
+	congr simp thm 3.38ms
+	elaboration 3.07s
+	fix level params 1.85ms
+	import 5.61s
+	initialization 73.5ms
+	instantiate metavars 0.497ms
+	interpretation 461ms
+	let-to-have transformation 0.142ms
+	linting 8.22ms
+	parsing 7.54ms
+	process pre-definitions 3.87ms
+	share common exprs 3.05ms
+	simp 230ms
+	tactic execution 207ms
+	type checking 202ms
+	typeclass inference 460ms

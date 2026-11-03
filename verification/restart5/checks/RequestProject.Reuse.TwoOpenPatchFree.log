@@ -1,0 +1,25 @@
+import took 2.77s
+.olean serialization took 179ms
+tactic execution of Lean.Parser.Tactic.exact took 224ms
+'VasiuICM.twoOpenPatchModule_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.25s
+cumulative profiling times:
+	.olean serialization 179ms
+	attribute application 2.19ms
+	compilation (IR) 1.57ms
+	compilation (LCNF base) 2.69ms
+	compilation (LCNF mono) 0.766ms
+	elaboration 1.4s
+	fix level params 0.415ms
+	import 2.77s
+	initialization 78.1ms
+	instantiate metavars 0.526ms
+	interpretation 358ms
+	let-to-have transformation 0.371ms
+	linting 7.42ms
+	parsing 4.2ms
+	process pre-definitions 6.07ms
+	share common exprs 1.1ms
+	tactic execution 312ms
+	type checking 116ms
+	typeclass inference 2.83s

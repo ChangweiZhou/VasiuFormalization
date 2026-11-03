@@ -1,0 +1,20 @@
+import took 1.97s
+.olean serialization took 150ms
+'VasiuICM.localization_addCommGroup_coherence' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 150ms
+	attribute application 0.0133ms
+	elaboration 50.1ms
+	fix level params 0.0426ms
+	import 1.97s
+	initialization 87.2ms
+	instantiate metavars 0.0143ms
+	interpretation 272ms
+	let-to-have transformation 0.0137ms
+	linting 1.42ms
+	parsing 0.519ms
+	process pre-definitions 0.756ms
+	share common exprs 0.0815ms
+	tactic execution 7.05ms
+	type checking 17.9ms
+	typeclass inference 25.2ms

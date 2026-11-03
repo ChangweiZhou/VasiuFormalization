@@ -1,0 +1,27 @@
+import took 3.22s
+.olean serialization took 254ms
+'VasiuICM.StandardModularUniversalProjectiveCurve.actualControlledStageOpen_extensible_obligations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.34s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalControlledFullOpen_extensible_obligations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.94s
+cumulative profiling times:
+	.olean serialization 254ms
+	attribute application 0.0328ms
+	elaboration 18.4s
+	fix level params 0.319ms
+	import 3.22s
+	initialization 62.9ms
+	instantiate metavars 0.572ms
+	interpretation 377ms
+	let-to-have transformation 0.41ms
+	linting 6.17ms
+	parsing 5.65ms
+	process pre-definitions 2.03ms
+	share common exprs 1.72ms
+	tactic execution 120ms
+	type checking 24.2ms
+	typeclass inference 167ms

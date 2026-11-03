@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Vasiu.ActualModularStageCompletionResidueEquiv",
+  "start_utc": "2026-11-03T01:52:03.389187+00:00",
+  "source_sha256": "02128afebd3a20a852d31a20c048836ce2a5161f93473c300a0dce7a753b3c6b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionResidueEquiv.olean",
+    "RequestProject/Vasiu/ActualModularStageCompletionResidueEquiv.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualModularStageCompletionNoetherian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionNoetherian.olean",
+        "bytes": 325720,
+        "sha256": "1b6cafaa6296ceb96314896494a6d0bca09b39db983a47619202739f3e6dc3ed"
+      }
+    ],
+    "RequestProject.Reuse.CompletionExtendedResidueEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CompletionExtendedResidueEquiv.olean",
+        "bytes": 82424,
+        "sha256": "a7a0a334b41921123bbf029fbdca97278e48238096d2c9884d01b531f915d4d4"
+      }
+    ],
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ilean",
+        "bytes": 30820,
+        "sha256": "70de2b7585e414e000a88759329d698f20d92889fa4e45bbb30a9611a907a275"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "5203e85b47baa032c4fd205600a6c5ec225970b92e63d16bd2efd71efe1aa00f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ir",
+        "bytes": 6352,
+        "sha256": "5e0bd45f7b34c31ea528953801c1c7af815e22b821e380ad0c9d130b00acedc2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "c5921c87dd1661924bafdc30df1db7e5052032adfcb6114eac39ec27b47e60af"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean",
+        "bytes": 269184,
+        "sha256": "68bd5e5f53c4a7a3db45c884c56e9be6aab2bb1bc1d4b60406596e16c2d0a229"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "c28770c59d2d1f0fcf8b19dad318b0f91d8e506cd56775d48e64cce3d7d88748"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.private",
+        "bytes": 140608,
+        "sha256": "49fa6e4d6af4e444664de8d25264c4b3200b5c3cf54fa7e367f11652e5e43aba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "e856a0f34bee607c8184472faf58ef067ec6d160f74573fd77989f425a75c772"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.server",
+        "bytes": 12152,
+        "sha256": "7309e544a9ffd8c1df1d044535ea51467203b8a111801ab12ac6d05660b0bf93"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "63acdb7b198dc3a6f3466c2a486d962c8721b472bdc8b631a08011877ffd7974"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.trace",
+        "bytes": 247,
+        "sha256": "1f316627ca650004aaab6a073774a3eade54ff38670ed761601e3241976465da"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T01:52:25.972757+00:00",
+  "log_sha256": "b17c02ce679b00b721549af6da826b959b50c194b3c837e0fb8e13902778139a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionResidueEquiv.olean",
+      "bytes": 384528,
+      "sha256": "26b4a0ee7ee3408f6682a99352fe23161adac6a1de99e9fe89c462bf3d04605c"
+    }
+  ]
+}

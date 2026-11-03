@@ -1,0 +1,39 @@
+{
+  "status": "EXACT_NAME_COMPONENT_SUGGESTION_EXCLUSIONS_ONLY",
+  "modules": {
+    "RequestProject.Vasiu.ActualModularStageLeftPatchProjective": {
+      "source_sha256": "24d714dbad6c3a289c86da7ac70d4a3229535867a679c7b0431b7e18b4ee752f",
+      "excluded_name_components": [
+        "actualModularStageLeftPatch_finite_projective",
+        "actualModularStageLeftPatch_smul"
+      ]
+    },
+    "RequestProject.Vasiu.ActualModularStageLeftPatchAction": {
+      "source_sha256": "402617f22343d6b21335eba7842abc7083846d4d691934459ad1e34f4f1c5faa",
+      "excluded_name_components": [
+        "actualModularStageLeftPatch_baseAction"
+      ]
+    },
+    "RequestProject.Vasiu.ActualModularStageRightPatchProjective": {
+      "source_sha256": "7e4d259bea879a4240b63d619686ae7faf5717aae7ae505d286220b15b19d981",
+      "excluded_name_components": [
+        "actualModularStageRightPatch_finite_projective",
+        "actualModularStageRightPatch_smul"
+      ]
+    },
+    "RequestProject.Vasiu.ActualModularStageRightPatchAction": {
+      "source_sha256": "44cb516367594306d2bdde588c7f03a9cab915d28f3741be6960e71d85d261b9",
+      "excluded_name_components": [
+        "actualModularStageRightPatch_baseAction"
+      ]
+    }
+  },
+  "scope": "Automatic premise suggestion metadata only; no theorem/axiom/action change; no extension dropped",
+  "unchanged_caps": {
+    "seconds": 180,
+    "memory_MB": 6500,
+    "heartbeats": 200000,
+    "synth_heartbeats": 20000,
+    "async": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "status": "M1259_CHECKED_NAMED_ACTUAL_ENDPOINT",
+  "statement_unchanged": true,
+  "statement_sha256": "57cfc94c969fdf8fd9f15b1e2ca9606a089fb954cf7e3d0ae18bbe53ffdd224c",
+  "source_sha256": "04b6a6c6a509bf2204265c8e683e30107d90024a810757d91be5f86bf9cab985",
+  "named_receipt": {
+    "module": "RequestProject.Vasiu.ActualModularStageRegularPair",
+    "start_utc": "2026-11-02T06:47:42.979759+00:00",
+    "source_sha256": "04b6a6c6a509bf2204265c8e683e30107d90024a810757d91be5f86bf9cab985",
+    "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+    "command": [
+      "timeout",
+      "--kill-after=5s",
+      "180",
+      "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "--profile",
+      "-DElab.async=false",
+      "-j1",
+      "-M6500",
+      "-DmaxHeartbeats=200000",
+      "-DsynthInstance.maxHeartbeats=20000",
+      "-o",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageRegularPair.olean",
+      "RequestProject/Vasiu/ActualModularStageRegularPair.lean"
+    ],
+    "direct_dependencies": {
+      "RequestProject.Vasiu.ActualContractedPolynomialLocalRegularPair": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualContractedPolynomialLocalRegularPair.olean",
+          "bytes": 160000,
+          "sha256": "45a142a4fc3d13f8b18f311e6545fe2184bf8287e299a8ad23e2e7b19930bcbd"
+        }
+      ],
+      "RequestProject.Vasiu.FiniteStageRegularPairTransfer": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Vasiu/FiniteStageRegularPairTransfer.olean",
+          "bytes": 244296,
+          "sha256": "9f2e82b836a99d2ac72a69fae5414d748d1df9a4ccc68838d3d31ec7d05a13d0"
+        }
+      ]
+    },
+    "runtime": "isolated5",
+    "old_runtime4_outcome": "unknown",
+    "exit_code": 0,
+    "finish_utc": "2026-11-02T06:48:05.826908+00:00",
+    "log_sha256": "34ec46febb3fd0a798cb1db21e30eecbb1b4da7c89087367ab5f408d88434fa5",
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageRegularPair.olean",
+        "bytes": 188064,
+        "sha256": "87497695da4ef868f0e0c40b7ce9ea772080d3132d5438c4f94fb46dbcc7c634"
+      }
+    ]
+  },
+  "independent_receipt": {
+    "start_utc": "2026-11-02T06:48:39.320852+00:00",
+    "source": "/tmp/vasiu-arithmetic-base/ActualModularStageRegularPairIndependent.lean",
+    "source_sha256": "8f80e6f2042c6174b04a7e776c537cedf47244f7ca030df11816aa902d37fa50",
+    "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "command": [
+      "timeout",
+      "--kill-after=5s",
+      "180",
+      "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "--profile",
+      "-DElab.async=false",
+      "-j1",
+      "-M6500",
+      "-DmaxHeartbeats=200000",
+      "-DsynthInstance.maxHeartbeats=20000",
+      "/tmp/vasiu-arithmetic-base/ActualModularStageRegularPairIndependent.lean"
+    ],
+    "mode": "focused probe-only with supported phase profiling",
+    "exit_code": 0,
+    "finish_utc": "2026-11-02T06:48:57.745400+00:00",
+    "log_sha256": "c7db22b93847617268195f8b6f0ba362caefc6abd185d9169fd0380fe6c966be"
+  },
+  "chosen_focused_receipt": {
+    "start_utc": "2026-11-02T06:50:38.123505+00:00",
+    "source": "/tmp/vasiu-arithmetic-base/ActualModularStageRegularPairChosen.lean",
+    "source_sha256": "10613f0255cc1fc61f743e8c15b647e540a660cbfe2cf4e1b729ee3ee72fb2de",
+    "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "command": [
+      "timeout",
+      "--kill-after=5s",
+      "180",
+      "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "--profile",
+      "-DElab.async=false",
+      "-j1",
+      "-M6500",
+      "-DmaxHeartbeats=200000",
+      "-DsynthInstance.maxHeartbeats=20000",
+      "/tmp/vasiu-arithmetic-base/ActualModularStageRegularPairChosen.lean"
+    ],
+    "mode": "focused probe-only with supported phase profiling",
+    "exit_code": 0,
+    "finish_utc": "2026-11-02T06:51:00.455012+00:00",
+    "log_sha256": "b14879b23ca3a7ddb550e0cdf9fba202014ae9ba5b67dad36e80f438eecb624c"
+  },
+  "scope": "Same actual O,p prime>=5,i,Q prime,p in Q,2<=dim(localQ). Produces SAME polynomial f, exact qP=(p,f), coefficient/stage maximal-ideal generators, literal p regular and literal image f regular modulo p at both local rings. No caller pair premise.",
+  "tactic_repair": "Bind new producer proof to hdonor; one rcases fvar elimination and conjunction projections. Existing transfer and h3 argument unchanged. Inline generalize failure independently measured; no larger caps.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "limits": "No powers/Cech/Hartogs/purity/full-original-O extension; numericalp5/p7 probes focused-only."
+}

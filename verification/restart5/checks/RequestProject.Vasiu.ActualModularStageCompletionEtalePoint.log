@@ -1,0 +1,27 @@
+import took 2.12s
+.olean serialization took 2.28s
+elaboration took 254ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleResiduePoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.76s
+cumulative profiling times:
+	.olean serialization 2.28s
+	attribute application 1.77ms
+	compilation (IR) 10.1ms
+	compilation (LCNF base) 57.2ms
+	compilation (LCNF mono) 14.2ms
+	elaboration 5.22s
+	fix level params 0.305ms
+	import 2.12s
+	initialization 30.7ms
+	instantiate metavars 0.117ms
+	interpretation 289ms
+	let-to-have transformation 0.203ms
+	linting 8.19ms
+	parsing 2.72ms
+	process pre-definitions 36.2ms
+	share common exprs 2.37ms
+	tactic execution 45.6ms
+	type checking 63.7ms
+	typeclass inference 1.45s

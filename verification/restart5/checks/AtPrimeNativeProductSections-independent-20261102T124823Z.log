@@ -1,0 +1,72 @@
+import took 3.1s
+VasiuICM.atPrimeNativeProductSectionMap (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] :
+  TensorProduct (Localization.AtPrime q) ↑(D.presheaf.obj (Opposite.op ⊤)) ↑(D.presheaf.obj (Opposite.op ⊤)) →+*
+    ↑((CategoryTheory.Limits.pullback g g).presheaf.obj (Opposite.op ⊤))
+'VasiuICM.atPrimeNativeProductSectionMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.69s
+VasiuICM.atPrimeNativeProductSectionMap_left (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp (CommRingCat.ofHom Algebra.TensorProduct.includeLeftRingHom)
+      (CommRingCat.ofHom (VasiuICM.atPrimeNativeProductSectionMap R q x y g)) =
+    AlgebraicGeometry.Scheme.Hom.appTop (CategoryTheory.Limits.pullback.fst g g)
+'VasiuICM.atPrimeNativeProductSectionMap_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.06s
+VasiuICM.atPrimeNativeProductSectionMap_right (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp (CommRingCat.ofHom Algebra.TensorProduct.includeRight.toRingHom)
+      (CommRingCat.ofHom (VasiuICM.atPrimeNativeProductSectionMap R q x y g)) =
+    AlgebraicGeometry.Scheme.Hom.appTop (CategoryTheory.Limits.pullback.snd g g)
+'VasiuICM.atPrimeNativeProductSectionMap_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.77s
+VasiuICM.atPrimeNativeProductSectionMap_scalar (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] :
+  VasiuICM.atPrimeNativeProductSectionMap R q x y g =
+    (CommRingCat.Hom.hom
+          (AlgebraicGeometry.Scheme.Hom.appTop (VasiuICM.atPrimeNativeTensorProductComparison R q x y g).inv)).comp
+      (VasiuICM.pairGlobalSectionMap
+        {
+          carrier :=
+            TensorProduct (Localization.AtPrime q) ↑(D.presheaf.obj (Opposite.op ⊤)) ↑(D.presheaf.obj (Opposite.op ⊤)),
+          commRing := Algebra.TensorProduct.instCommRing }
+        ((algebraMap (Localization.AtPrime q)
+            ↑{
+                carrier :=
+                  TensorProduct (Localization.AtPrime q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                    ↑(D.presheaf.obj (Opposite.op ⊤)),
+                commRing := Algebra.TensorProduct.instCommRing })
+          x)
+        ((algebraMap (Localization.AtPrime q)
+            ↑{
+                carrier :=
+                  TensorProduct (Localization.AtPrime q) ↑(D.presheaf.obj (Opposite.op ⊤))
+                    ↑(D.presheaf.obj (Opposite.op ⊤)),
+                commRing := Algebra.TensorProduct.instCommRing })
+          y))
+'VasiuICM.atPrimeNativeProductSectionMap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.75s
+VasiuICM.atPrimeNativeProductSectionMap_bijective (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] [AlgebraicGeometry.Flat g] [AlgebraicGeometry.LocallyOfFinitePresentation g]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y}) :
+  Function.Bijective ⇑(VasiuICM.atPrimeNativeProductSectionMap R q x y g)
+'VasiuICM.atPrimeNativeProductSectionMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.29s
+cumulative profiling times:
+	elaboration 9.57s
+	import 3.1s
+	initialization 183ms
+	interpretation 313ms
+	linting 4.77ms
+	parsing 0.752ms

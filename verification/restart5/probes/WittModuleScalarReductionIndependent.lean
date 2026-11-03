@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittModuleScalarReduction
+#check VasiuICM.wittModuleScalarReductionEquiv
+#print axioms VasiuICM.wittModuleScalarReductionEquiv
+#check VasiuICM.wittModuleScalarReductionEquiv_mk
+#print axioms VasiuICM.wittModuleScalarReductionEquiv_mk
+#check VasiuICM.wittModuleScalarReduction_subsingleton
+#print axioms VasiuICM.wittModuleScalarReduction_subsingleton
+#check VasiuICM.wittModuleScalarReduction_annihilator
+#print axioms VasiuICM.wittModuleScalarReduction_annihilator

@@ -1,0 +1,12 @@
+import took 1.25s
+VasiuICM.powerSeries_mem_variableIdeal_pow_of_order.{u_1, u_2} (σ : Type u_1) [Fintype σ] (R : Type u_2) [CommRing R]
+  (n : ℕ) (f : MvPowerSeries σ R) (hf : ↑n ≤ f.order) : f ∈ Ideal.span (Set.range MvPowerSeries.X) ^ n
+'VasiuICM.powerSeries_mem_variableIdeal_pow_of_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 167ms
+cumulative profiling times:
+	elaboration 168ms
+	import 1.25s
+	initialization 31.2ms
+	interpretation 133ms
+	linting 0.456ms
+	parsing 0.102ms

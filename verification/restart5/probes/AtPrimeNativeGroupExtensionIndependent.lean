@@ -1,0 +1,17 @@
+import RequestProject.Reuse.AtPrimeNativeGroupExtension
+#check VasiuICM.atPrimeNativeGroupExtension
+#print axioms VasiuICM.atPrimeNativeGroupExtension
+#check VasiuICM.atPrimeNativeGroupExtension_carrier
+#print axioms VasiuICM.atPrimeNativeGroupExtension_carrier
+#check VasiuICM.atPrimeNativeGroupExtension_hom
+#print axioms VasiuICM.atPrimeNativeGroupExtension_hom
+#check VasiuICM.atPrimeNativeGroupExtension_one
+#print axioms VasiuICM.atPrimeNativeGroupExtension_one
+#check VasiuICM.atPrimeNativeGroupExtension_inv
+#print axioms VasiuICM.atPrimeNativeGroupExtension_inv
+#check VasiuICM.atPrimeNativeGroupExtension_mul
+#print axioms VasiuICM.atPrimeNativeGroupExtension_mul
+#check VasiuICM.atPrimeNativeCommGroupExtension
+#print axioms VasiuICM.atPrimeNativeCommGroupExtension
+#check VasiuICM.atPrimeNativeCommGroupExtension_toGroupSchemeOver
+#print axioms VasiuICM.atPrimeNativeCommGroupExtension_toGroupSchemeOver

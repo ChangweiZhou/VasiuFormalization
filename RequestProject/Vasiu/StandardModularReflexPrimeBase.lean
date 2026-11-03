@@ -1,5 +1,5 @@
-import RequestProject.Conditional.CorrectedPreabelianTransferBase
-import RequestProject.Vasiu.ModularCurveAdjointDatum
+import RequestProject.Concrete.ReflexPrimeArithmeticBase
+import RequestProject.Vasiu.ModularCurveAdjointReflexField
 import RequestProject.Concrete.LocalizedIntegers
 
 /-!

@@ -1,0 +1,25 @@
+import took 4.67s
+elaboration took 355ms
+tactic execution of Lean.Parser.Tactic.simpa took 6.91s
+cumulative profiling times:
+	.olean serialization 6.13ms
+	attribute application 0.169ms
+	compilation (IR) 3.36ms
+	compilation (LCNF base) 10.4ms
+	compilation (LCNF mono) 2.19ms
+	congr simp thm 2.41ms
+	elaboration 380ms
+	fix level params 0.0536ms
+	import 4.67s
+	initialization 68.4ms
+	instantiate metavars 0.0741ms
+	interpretation 385ms
+	let-to-have transformation 0.121ms
+	linting 5.98ms
+	parsing 2.68ms
+	process pre-definitions 5.81ms
+	share common exprs 0.356ms
+	simp 14.8ms
+	tactic execution 6.92s
+	type checking 41.9ms
+	typeclass inference 16.6ms

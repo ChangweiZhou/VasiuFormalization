@@ -1,0 +1,14 @@
+import took 2.26s
+VasiuICM.dvrPolynomialLocal_generator_height_eq.{u_1} (O : Type u_1) [CommRing O] [IsDomain O]
+  [IsDiscreteValuationRing O] (q : Ideal (Polynomial O)) [q.IsPrime] :
+  ↑(Submodule.spanFinrank (IsLocalRing.maximalIdeal (Localization.AtPrime q))) =
+    (IsLocalRing.maximalIdeal (Localization.AtPrime q)).height
+'VasiuICM.dvrPolynomialLocal_generator_height_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.29s
+cumulative profiling times:
+	elaboration 1.29s
+	import 2.26s
+	initialization 58.2ms
+	interpretation 231ms
+	linting 0.931ms
+	parsing 0.178ms

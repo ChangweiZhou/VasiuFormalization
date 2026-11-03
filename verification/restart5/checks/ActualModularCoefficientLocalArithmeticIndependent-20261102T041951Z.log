@@ -1,0 +1,68 @@
+import took 3.64s
+VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_noetherian (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (q :
+    Ideal
+      (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing))
+  [q.IsPrime] : IsNoetherianRing (Localization.AtPrime q)
+VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_generator_height_eq (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (q :
+    Ideal
+      (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing))
+  [q.IsPrime] :
+  ↑(Submodule.spanFinrank (IsLocalRing.maximalIdeal (Localization.AtPrime q))) =
+    (IsLocalRing.maximalIdeal (Localization.AtPrime q)).height
+VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_readback (p : ℕ) (hp : Nat.Prime p)
+  (q :
+    Ideal
+      (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing))
+  [q.IsPrime] :
+  (VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing q)
+      ↑p =
+    ↑p
+VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_not_mem_square (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (q :
+    Ideal
+      (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing))
+  [q.IsPrime] : ↑p ∉ IsLocalRing.maximalIdeal (Localization.AtPrime q) ^ 2
+VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_not_mem_pow (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (q :
+    Ideal
+      (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing))
+  [q.IsPrime] : ↑p ∉ IsLocalRing.maximalIdeal (Localization.AtPrime q) ^ p
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_noetherian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.73s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_generator_height_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.43s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.34s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_not_mem_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.48s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularCoefficientLocal_prime_not_mem_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.37s
+cumulative profiling times:
+	elaboration 10.3s
+	import 3.64s
+	initialization 67.1ms
+	interpretation 332ms
+	linting 3.03ms
+	parsing 0.914ms

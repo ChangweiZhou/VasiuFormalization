@@ -1,0 +1,33 @@
+import took 3.6s
+VasiuICM.localizationAway_direct_carrier.{u} (R : Type u) [CommRing R] (S : Submonoid R) (x : Localization S) :
+  Localization.Away x = VasiuICM.awayDictionaryCarrier OreLocalization.instCommSemiring x
+'VasiuICM.localizationAway_direct_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_direct_mul.{u} (R : Type u) [CommRing R] (S : Submonoid R) (x : Localization S) :
+  inferInstance ≍ VasiuICM.awayDictionaryMul OreLocalization.instCommSemiring x
+'VasiuICM.localizationAway_direct_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_direct_add.{u} (R : Type u) [CommRing R] (S : Submonoid R) (x : Localization S) :
+  inferInstance ≍ VasiuICM.awayDictionaryAdd OreLocalization.instCommSemiring x
+'VasiuICM.localizationAway_direct_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_direct_image.{u} (R : Type u) [CommRing R] (S : Submonoid R) (x a : Localization S) :
+  (algebraMap (Localization S) (Localization.Away x)) a ≍
+    VasiuICM.awayDictionaryImage OreLocalization.instCommSemiring x a
+'VasiuICM.localizationAway_direct_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_bundled_carrier.{u} (A : CommRingCat) (x : ↑A) :
+  Localization.Away x = VasiuICM.awayDictionaryCarrier inferInstance x
+'VasiuICM.localizationAway_bundled_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_bundled_mul.{u} (A : CommRingCat) (x : ↑A) :
+  inferInstance ≍ VasiuICM.awayDictionaryMul inferInstance x
+'VasiuICM.localizationAway_bundled_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_bundled_add.{u} (A : CommRingCat) (x : ↑A) :
+  inferInstance ≍ VasiuICM.awayDictionaryAdd inferInstance x
+'VasiuICM.localizationAway_bundled_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localizationAway_bundled_image.{u} (A : CommRingCat) (x a : ↑A) :
+  (algebraMap (↑A) (Localization.Away x)) a ≍ VasiuICM.awayDictionaryImage inferInstance x a
+'VasiuICM.localizationAway_bundled_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 250ms
+	import 3.59s
+	initialization 81.3ms
+	interpretation 392ms
+	linting 4.53ms
+	parsing 2.74ms

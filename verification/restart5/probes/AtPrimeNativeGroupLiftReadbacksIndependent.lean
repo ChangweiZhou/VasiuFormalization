@@ -1,0 +1,9 @@
+import RequestProject.Reuse.AtPrimeNativeGroupLiftReadbacks
+#check VasiuICM.atPrimeNativeGroup_oneLift_restriction
+#print axioms VasiuICM.atPrimeNativeGroup_oneLift_restriction
+#check VasiuICM.atPrimeNativeGroup_liftOne_restriction
+#print axioms VasiuICM.atPrimeNativeGroup_liftOne_restriction
+#check VasiuICM.atPrimeNativeGroup_invLift_restriction
+#print axioms VasiuICM.atPrimeNativeGroup_invLift_restriction
+#check VasiuICM.atPrimeNativeGroup_liftInv_restriction
+#print axioms VasiuICM.atPrimeNativeGroup_liftInv_restriction

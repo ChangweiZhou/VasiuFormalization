@@ -1,0 +1,18 @@
+import took 5.36s
+'VasiuICM.TypedActualInputGlue.chosenProductOverlapReadbacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.71s
+cumulative profiling times:
+	attribute application 0.0133ms
+	elaboration 9.76s
+	fix level params 0.0899ms
+	import 5.36s
+	initialization 84ms
+	instantiate metavars 0.0316ms
+	interpretation 443ms
+	let-to-have transformation 0.0541ms
+	linting 10.2ms
+	parsing 2.61ms
+	process pre-definitions 0.485ms
+	share common exprs 0.809ms
+	type checking 24.8ms
+	typeclass inference 18.1ms

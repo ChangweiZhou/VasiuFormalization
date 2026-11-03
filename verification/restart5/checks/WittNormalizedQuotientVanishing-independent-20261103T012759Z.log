@@ -1,0 +1,27 @@
+import took 1.58s
+VasiuICM.wittNormalizedQuotient_vanishing.{u_1, u_2} (d p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (M : Type u_2) [AddCommGroup M] [Module (MvPowerSeries (Fin d) (WittVector p k)) M] (n : ℕ)
+  (f h : MvPowerSeries (Fin d) (WittVector p k)) (hpower : ∀ (m : M), ↑p ^ n • m = 0) (hf : f ∉ Ideal.span {↑p})
+  (hkill : ∀ (m : M), f • m = 0) (hzero : MvPowerSeries.constantCoeff h = 0)
+  (m : Ideal (MvPowerSeries (Fin d) (WittVector p k) ⧸ Ideal.span {↑p - h}))
+  (hX : ∀ (i : Fin d), (Ideal.Quotient.mk (Ideal.span {↑p - h})) (MvPowerSeries.X i) ∈ m) (hp : ↑p ∉ m ^ (p - 1))
+  (φ :
+    M →ₗ[MvPowerSeries (Fin d) (WittVector p k)]
+      VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin d) (WittVector p k)) (MvPowerSeries (Fin d) (WittVector p k))
+        (VasiuICM.wittPowerSeriesFrobenius d p k) M) :
+  (∀
+      (z :
+        VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin d) (WittVector p k)) (MvPowerSeries (Fin d) (WittVector p k))
+            (VasiuICM.wittPowerSeriesFrobenius d p k) M ⧸
+          φ.range),
+      (↑p - h) • z = 0) →
+    Subsingleton M
+'VasiuICM.wittNormalizedQuotient_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 731ms
+cumulative profiling times:
+	elaboration 731ms
+	import 1.58s
+	initialization 36.7ms
+	interpretation 173ms
+	linting 0.439ms
+	parsing 0.102ms

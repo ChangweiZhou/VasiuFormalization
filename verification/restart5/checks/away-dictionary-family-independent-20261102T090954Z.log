@@ -1,0 +1,20 @@
+import took 1.94s
+VasiuICM.awayDictionary_carrier_eq.{u} {L : Type u} (c c' : CommSemiring L) (h : c = c') (x : L) :
+  VasiuICM.awayDictionaryCarrier c x = VasiuICM.awayDictionaryCarrier c' x
+'VasiuICM.awayDictionary_carrier_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.awayDictionary_mul_heq.{u} {L : Type u} (c c' : CommSemiring L) (h : c = c') (x : L) :
+  VasiuICM.awayDictionaryMul c x ≍ VasiuICM.awayDictionaryMul c' x
+'VasiuICM.awayDictionary_mul_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.awayDictionary_add_heq.{u} {L : Type u} (c c' : CommSemiring L) (h : c = c') (x : L) :
+  VasiuICM.awayDictionaryAdd c x ≍ VasiuICM.awayDictionaryAdd c' x
+'VasiuICM.awayDictionary_add_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.awayDictionary_image_heq.{u} {L : Type u} (c c' : CommSemiring L) (h : c = c') (x a : L) :
+  VasiuICM.awayDictionaryImage c x a ≍ VasiuICM.awayDictionaryImage c' x a
+'VasiuICM.awayDictionary_image_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 73.6ms
+	import 1.94s
+	initialization 64.3ms
+	interpretation 186ms
+	linting 1.36ms
+	parsing 0.363ms

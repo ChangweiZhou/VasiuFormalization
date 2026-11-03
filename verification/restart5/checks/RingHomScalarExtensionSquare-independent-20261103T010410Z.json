@@ -1,0 +1,23 @@
+{
+  "start_utc": "2026-11-03T01:04:10.808590+00:00",
+  "source": "/tmp/vasiu-arithmetic-base/RingHomScalarExtensionSquareIndependent.lean",
+  "source_sha256": "ea5087c2929a17adec46dacbfc11aa4e500ff9ff700114ea324a9933793c840c",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-arithmetic-base/RingHomScalarExtensionSquareIndependent.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T01:04:12.501025+00:00",
+  "log_sha256": "10e3429adc7d9cbc94a9a58c76cab7fe79bf2090e6b9428b08cd5037aa92d431"
+}

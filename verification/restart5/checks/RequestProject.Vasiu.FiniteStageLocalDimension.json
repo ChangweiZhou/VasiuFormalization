@@ -1,0 +1,94 @@
+{
+  "module": "RequestProject.Vasiu.FiniteStageLocalDimension",
+  "start_utc": "2026-11-02T04:35:33.809356+00:00",
+  "source_sha256": "abbf2bd1945307ed37e3754643ac4a48f5a25aaa107c8de1de7fbde97c25e2c1",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/FiniteStageLocalDimension.olean",
+    "RequestProject/Vasiu/FiniteStageLocalDimension.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.FiniteStageLocalNumerical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/FiniteStageLocalNumerical.olean",
+        "bytes": 66376,
+        "sha256": "a29a6810edd8bf3658ddf38f3f849360d2ed356cccb2fca2d771ed9948fe2479"
+      }
+    ],
+    "RequestProject.Vasiu.CoefficientLocalNumerical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/CoefficientLocalNumerical.olean",
+        "bytes": 63600,
+        "sha256": "da2b0102294fd5f238d778b13e608cbc822f686397665b61f7e485e264d81e90"
+      }
+    ],
+    "Mathlib.RingTheory.KrullDimension.Polynomial": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.ir",
+        "bytes": 1864,
+        "sha256": "597aaebb861d4a59e0bfbacdbaa5fff081583685653c80278e831fb7e1f25fcb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.olean",
+        "bytes": 63776,
+        "sha256": "974399131b9b17774844d20658aa9bd5252abb46ddf3651af141632947c2b11c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.olean.private",
+        "bytes": 239800,
+        "sha256": "d7ba0dab30c7dfb244407b0d7074da80ad40a37b2834b176569a0c86aa203179"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/Polynomial.olean.server",
+        "bytes": 5728,
+        "sha256": "eaeaa08dec3901dfe7c05a176fc5f14c30b4fff0214bedb44f8a69b62715e30f"
+      }
+    ],
+    "Mathlib.RingTheory.KrullDimension.PID": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/PID.ir",
+        "bytes": 1328,
+        "sha256": "53ff8f4301c31c5f266214b7e7c574f59d46502cf72aaf0f241a963706c9e9be"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/PID.olean",
+        "bytes": 49152,
+        "sha256": "0cb6228b35cc28d760fc39876d95a20e333187c3d11a161b0b7f233cc46f4584"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/PID.olean.private",
+        "bytes": 70800,
+        "sha256": "5830050a0efb48e02012119322b7d72d8803ca36b07b78b77d2ffaadcf84bf58"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/PID.olean.server",
+        "bytes": 3528,
+        "sha256": "b22a555f05f1c9ff193830bb33fbe5f7f67319d6f00231c34c83048e7d07cffd"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T04:35:46.153979+00:00",
+  "log_sha256": "a5945ec4eca3a123ed03aa7d6f89766e1f35b1621d3906096ce0af1354a0465c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/FiniteStageLocalDimension.olean",
+      "bytes": 88224,
+      "sha256": "65a386790abc6ca67eeeea6bbc6c250f7701236a97b1772f57cf16b4b55807cb"
+    }
+  ]
+}

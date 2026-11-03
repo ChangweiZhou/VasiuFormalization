@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.CoefficientLocalFaithfullyFlat
+#check VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocal_faithfullyFlat
+#print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocal_faithfullyFlat

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NativeGlobalSpecMorphismFunctorial
+#check VasiuICM.nativeGlobalSpecMorphism_id
+#print axioms VasiuICM.nativeGlobalSpecMorphism_id
+#check VasiuICM.nativeGlobalSpecMorphism_comp
+#print axioms VasiuICM.nativeGlobalSpecMorphism_comp

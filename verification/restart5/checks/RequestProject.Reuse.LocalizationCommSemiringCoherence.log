@@ -1,0 +1,22 @@
+import took 2.62s
+.olean serialization took 173ms
+elaboration took 126ms
+'VasiuICM.localization_commRing_toCommSemiring' depends on axioms: [propext, Quot.sound]
+'VasiuICM.localization_commRing_toCommMonoid' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 173ms
+	attribute application 0.655ms
+	elaboration 270ms
+	fix level params 0.132ms
+	import 2.62s
+	initialization 82.8ms
+	instantiate metavars 0.0391ms
+	interpretation 368ms
+	let-to-have transformation 0.0684ms
+	linting 8.4ms
+	parsing 3.62ms
+	process pre-definitions 1ms
+	share common exprs 0.156ms
+	tactic execution 23.4ms
+	type checking 39.5ms
+	typeclass inference 47.7ms

@@ -1,0 +1,23 @@
+import took 3.96s
+.olean serialization took 115ms
+'VasiuICM.regularPair_pow_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_powered_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 115ms
+	attribute application 0.124ms
+	congr simp thm 1.91ms
+	elaboration 154ms
+	fix level params 0.976ms
+	import 3.96s
+	initialization 144ms
+	instantiate metavars 4.39ms
+	interpretation 295ms
+	let-to-have transformation 0.529ms
+	linting 7.74ms
+	parsing 3.31ms
+	process pre-definitions 2.26ms
+	share common exprs 1.77ms
+	simp 24.2ms
+	tactic execution 93.3ms
+	type checking 19.4ms
+	typeclass inference 369ms

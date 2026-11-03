@@ -1,0 +1,23 @@
+import took 1.23s
+VasiuICM.ringHomScalarExtensionSquare.{u_1, u_2, u_3, u_4, u_5} (R : Type u_1) (S : Type u_2) (A : Type u_3)
+  (B : Type u_4) [CommRing R] [CommRing S] [CommRing A] [CommRing B] (f : R →+* S) (g : R →+* A) (h : S →+* B)
+  (j : A →+* B) (hsquare : h.comp f = j.comp g) (M : Type u_5) [AddCommGroup M] [Module R M] :
+  TensorProduct S B (TensorProduct R S M) ≃ₗ[B] TensorProduct A B (TensorProduct R A M)
+'VasiuICM.ringHomScalarExtensionSquare' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomScalarExtensionSquare_tmul.{u_1, u_2, u_3, u_4, u_5} (R : Type u_1) (S : Type u_2) (A : Type u_3)
+  (B : Type u_4) [CommRing R] [CommRing S] [CommRing A] [CommRing B] (f : R →+* S) (g : R →+* A) (h : S →+* B)
+  (j : A →+* B) (hsquare : h.comp f = j.comp g) (M : Type u_5) [AddCommGroup M] [Module R M] (b : B) (s : S) (m : M) :
+  (VasiuICM.scalarExtensionSquare R S A B M) (b ⊗ₜ[S] (s ⊗ₜ[R] m)) = ((algebraMap S B) s * b) ⊗ₜ[A] (1 ⊗ₜ[R] m)
+'VasiuICM.ringHomScalarExtensionSquare_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomScalarExtensionSquare_symm_tmul.{u_1, u_2, u_3, u_4, u_5} (R : Type u_1) (S : Type u_2) (A : Type u_3)
+  (B : Type u_4) [CommRing R] [CommRing S] [CommRing A] [CommRing B] (f : R →+* S) (g : R →+* A) (h : S →+* B)
+  (j : A →+* B) (hsquare : h.comp f = j.comp g) (M : Type u_5) [AddCommGroup M] [Module R M] (b : B) (a : A) (m : M) :
+  (VasiuICM.scalarExtensionSquare R S A B M).symm (b ⊗ₜ[A] (a ⊗ₜ[R] m)) = ((algebraMap A B) a * b) ⊗ₜ[S] (1 ⊗ₜ[R] m)
+'VasiuICM.ringHomScalarExtensionSquare_symm_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 201ms
+	import 1.23s
+	initialization 38.8ms
+	interpretation 159ms
+	linting 1.04ms
+	parsing 0.309ms

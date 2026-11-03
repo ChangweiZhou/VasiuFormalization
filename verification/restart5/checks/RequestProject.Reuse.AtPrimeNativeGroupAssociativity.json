@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.AtPrimeNativeGroupAssociativity",
+  "start_utc": "2026-11-02T14:24:49.369417+00:00",
+  "source_sha256": "355551532b4c0f15d67f7d618a7c91207959c62c07e8e93cee670c2acc1739c4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupAssociativity.olean",
+    "RequestProject/Reuse/AtPrimeNativeGroupAssociativity.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeCubeAffinization": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeCubeAffinization.olean",
+        "bytes": 308896,
+        "sha256": "f3efe9ac15b23c3673e4aa78bc929b114cb8ca9d62e69721ba6c32d53335945d"
+      }
+    ],
+    "RequestProject.Reuse.AtPrimeNativeGroupUnitInverseLaws": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupUnitInverseLaws.olean",
+        "bytes": 674448,
+        "sha256": "9145257f3c6063ff3ef76fa75c44cf2ecd3219b927191a943f007402808b3b8e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T14:25:15.110909+00:00",
+  "log_sha256": "a6c34488325d2f9437a816674033da3515b26f97f2ed323e394e8c1ef2dc2902",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupAssociativity.olean",
+      "bytes": 660776,
+      "sha256": "3d73d05ac1f5106f4809bb8c5265e11f3c419ff133b8b704ff1408a90d6ed1d3"
+    }
+  ]
+}

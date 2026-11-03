@@ -1,0 +1,24 @@
+import took 2.73s
+.olean serialization took 180ms
+elaboration took 109ms
+'VasiuICM.nativeChartValue_basicOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.38s
+'VasiuICM.nativeAffinePreimageValue_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.14s
+cumulative profiling times:
+	.olean serialization 180ms
+	attribute application 0.0339ms
+	elaboration 2.69s
+	fix level params 1.04ms
+	import 2.73s
+	initialization 182ms
+	instantiate metavars 0.331ms
+	interpretation 356ms
+	let-to-have transformation 0.141ms
+	linting 5.47ms
+	parsing 4.58ms
+	process pre-definitions 1.81ms
+	share common exprs 3.13ms
+	tactic execution 188ms
+	type checking 75ms
+	typeclass inference 338ms

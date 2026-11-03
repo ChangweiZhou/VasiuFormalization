@@ -1,0 +1,30 @@
+import took 2.72s
+.olean serialization took 104ms
+'VasiuICM.intLocalizedAt_charZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 163ms
+'VasiuICM.intLocalizedAt_discreteValuationRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.11s
+'VasiuICM.intLocalizedAt_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 290ms
+'VasiuICM.intLocalizedAt_residue_charP' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 299ms
+cumulative profiling times:
+	.olean serialization 104ms
+	attribute application 0.0608ms
+	blocked (unaccounted) 1.89ms
+	congr simp thm 2.14ms
+	elaboration 1.94s
+	fix level params 0.119ms
+	import 2.72s
+	initialization 57.4ms
+	instantiate metavars 0.152ms
+	interpretation 336ms
+	let-to-have transformation 1.75ms
+	linting 5.53ms
+	parsing 4.14ms
+	process pre-definitions 1.28ms
+	share common exprs 1.47ms
+	simp 32.9ms
+	tactic execution 96.8ms
+	type checking 66.5ms
+	typeclass inference 436ms

@@ -1,0 +1,31 @@
+import took 3.2s
+.olean serialization took 1.69s
+typeclass inference of CommRing took 111ms
+typeclass inference of CommRing took 109ms
+typeclass inference of CommRing took 130ms
+tactic execution of Lean.Parser.Tactic.refine took 288ms
+tactic execution of Lean.Parser.Tactic.refine took 669ms
+tactic execution of Lean.Parser.Tactic.exact took 18s
+type checking took 264ms
+elaboration took 402ms
+'VasiuICM.atPrimeNativeCubeSectionMap_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 3.93s
+cumulative profiling times:
+	.olean serialization 1.69s
+	attribute application 0.0361ms
+	congr simp thm 9.89ms
+	elaboration 4.35s
+	fix level params 0.204ms
+	import 3.2s
+	initialization 121ms
+	instantiate metavars 1.73ms
+	interpretation 419ms
+	let-to-have transformation 0.0717ms
+	linting 6.4ms
+	parsing 4.95ms
+	process pre-definitions 1.27ms
+	share common exprs 4.38ms
+	simp 62.5ms
+	tactic execution 19s
+	type checking 264ms
+	typeclass inference 6.22s

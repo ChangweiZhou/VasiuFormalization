@@ -1,0 +1,18 @@
+import took 3.56s
+elaboration took 115ms
+'VasiuICM.finiteFlat_affineSections_finite_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.44s
+cumulative profiling times:
+	attribute application 0.0167ms
+	elaboration 1.56s
+	fix level params 0.152ms
+	import 3.56s
+	initialization 81.7ms
+	instantiate metavars 0.0166ms
+	interpretation 332ms
+	linting 2.81ms
+	parsing 0.926ms
+	process pre-definitions 0.886ms
+	share common exprs 0.394ms
+	type checking 4.44ms
+	typeclass inference 138ms

@@ -1,0 +1,19 @@
+import took 2.71s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_regular_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.88s
+cumulative profiling times:
+	attribute application 0.0149ms
+	elaboration 1.96s
+	fix level params 0.0494ms
+	import 2.71s
+	initialization 66.4ms
+	instantiate metavars 0.0275ms
+	interpretation 248ms
+	linting 3.15ms
+	parsing 1.09ms
+	process pre-definitions 0.491ms
+	share common exprs 0.28ms
+	type checking 16ms
+	typeclass inference 241ms

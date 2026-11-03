@@ -1,0 +1,27 @@
+import took 1.27s
+'VasiuICM.residuePoint_denominator_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.residuePointLocalMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.residuePointLocalMap_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.residuePointLocalMap_isLocalHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 154ms
+cumulative profiling times:
+	.olean serialization 45.3ms
+	attribute application 0.0503ms
+	blocked (unaccounted) 4.57ms
+	compilation (LCNF base) 2.34ms
+	congr simp thm 3.55ms
+	elaboration 429ms
+	fix level params 0.472ms
+	import 1.27s
+	initialization 31.9ms
+	instantiate metavars 1.64ms
+	interpretation 181ms
+	let-to-have transformation 0.45ms
+	linting 4.28ms
+	parsing 2.3ms
+	process pre-definitions 4.21ms
+	share common exprs 1.14ms
+	simp 10.4ms
+	tactic execution 45.3ms
+	type checking 37.2ms
+	typeclass inference 146ms

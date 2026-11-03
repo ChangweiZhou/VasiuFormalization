@@ -1,0 +1,38 @@
+import took 4.88s
+VasiuICM.TypedActualInputGlue.inputTriplePatchIso (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  (VasiuICM.TypedActualInputGlue.inputTripleCover R i O A I).X a ≅
+    VasiuICM.cubeOver (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+'VasiuICM.TypedActualInputGlue.inputTriplePatchIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.94s
+VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  VasiuICM.cubeOver (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom ⟶
+    VasiuICM.TypedActualInputGlue.inputRelativeCube R i O A I
+'VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.05s
+VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap_comparison (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputTriplePatchIso R i O A I a).hom
+      (VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap R i O A I a) =
+    (VasiuICM.TypedActualInputGlue.inputTripleCover R i O A I).f a
+'VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.98s
+cumulative profiling times:
+	elaboration 25s
+	import 4.88s
+	initialization 101ms
+	interpretation 378ms
+	linting 2.22ms
+	parsing 0.854ms

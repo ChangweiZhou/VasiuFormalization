@@ -1,0 +1,7 @@
+# M1252 — arbitrary finite-stage prime local coefficient adapter
+
+For arbitrary commutative R, actual three-divisible unit level i and ANY prime Q of the same original prescribed finite-stage ring D_i, q is the literal coefficient-ring contraction. The actual Localization.localRingHom from CoordinateRing(R)_q to (D_i)_Q has its scalar triangle and local-hom certificate. Actual D_i coefficient finite-etaleness produces algebraic etaleness; localization yields flatness, essential finite type, formal unramifiedness and exact maximal-ideal extension. Local flatness yields faithful flatness, without a surjectivity/lifting premise.
+
+No prime of the full limit appears, and no selected full-limit point or replacement local ring is used. The existing local-tower/local-property proof pattern is adapted to arbitrary finite-stage Q rather than importing the full-limit-indexed modules. Three small normal named modules (including explicit canonical-base local-map specialization) and independent exact-type/standard-axiom consumers are checked with fixed caps. Exact heavy theorem-name exclusions affect automatic premise suggestions only; normal export and all other metadata remain intact. The canonical actual basePrime.localRing joint specialization is focused-only and does not assert existence of extra levels or broaden production p=2/3 scope.
+
+STOP before polynomial Nakayama, local p-not-in-square/power, numerical regularity and purity.

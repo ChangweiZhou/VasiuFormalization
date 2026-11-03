@@ -1,0 +1,26 @@
+import took 3.17s
+VasiuICM.TwoPatchGroupReflection.readbackComparison_one.{u} {S T : AlgebraicGeometry.Scheme}
+  {A : VasiuICM.CommGroupSchemeOver S} {H B : VasiuICM.CommGroupSchemeOver T} {b : S ⟶ T} {k : A.carrier ⟶ H.carrier}
+  {d : A.carrier ⟶ B.carrier} (rH : VasiuICM.TwoPatchGroupReflection.Readback A H b k)
+  (rB : VasiuICM.TwoPatchGroupReflection.Readback A B b d) (f : H.carrier ⟶ B.carrier)
+  (h : CategoryTheory.CategoryStruct.comp k f = d) :
+  CategoryTheory.CategoryStruct.comp b (CategoryTheory.CategoryStruct.comp H.one f) =
+    CategoryTheory.CategoryStruct.comp b B.one
+'VasiuICM.TwoPatchGroupReflection.readbackComparison_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.26s
+VasiuICM.TwoPatchGroupReflection.readbackComparison_inv.{u} {S T : AlgebraicGeometry.Scheme}
+  {A : VasiuICM.CommGroupSchemeOver S} {H B : VasiuICM.CommGroupSchemeOver T} {b : S ⟶ T} {k : A.carrier ⟶ H.carrier}
+  {d : A.carrier ⟶ B.carrier} (rH : VasiuICM.TwoPatchGroupReflection.Readback A H b k)
+  (rB : VasiuICM.TwoPatchGroupReflection.Readback A B b d) (f : H.carrier ⟶ B.carrier)
+  (h : CategoryTheory.CategoryStruct.comp k f = d) :
+  CategoryTheory.CategoryStruct.comp k (CategoryTheory.CategoryStruct.comp H.inv f) =
+    CategoryTheory.CategoryStruct.comp k (CategoryTheory.CategoryStruct.comp f B.inv)
+'VasiuICM.TwoPatchGroupReflection.readbackComparison_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.18s
+cumulative profiling times:
+	elaboration 2.43s
+	import 3.17s
+	initialization 55.4ms
+	interpretation 340ms
+	linting 1.7ms
+	parsing 0.289ms

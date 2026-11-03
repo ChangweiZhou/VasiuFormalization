@@ -1,0 +1,38 @@
+import took 3.77s
+VasiuICM.atPrimeLeftChartValue : (R : Type) →
+  [inst : CommRing R] →
+    (q : Ideal R) →
+      [inst_1 : q.IsPrime] →
+        (x y : Localization.AtPrime q) →
+          Localization.Away x ≃+*
+            ↑((↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                        y)).presheaf.obj
+                (Opposite.op
+                  ↑(VasiuICM.pairLeftAffine
+                      { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)))
+VasiuICM.atPrimeRightChartValue : (R : Type) →
+  [inst : CommRing R] →
+    (q : Ideal R) →
+      [inst_1 : q.IsPrime] →
+        (x y : Localization.AtPrime q) →
+          Localization.Away y ≃+*
+            ↑((↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                        y)).presheaf.obj
+                (Opposite.op
+                  ↑(VasiuICM.pairRightAffine
+                      { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)))
+'VasiuICM.atPrimeLeftChartValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 902ms
+'VasiuICM.atPrimeRightChartValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 858ms
+'VasiuICM.atPrimeLeftChartValue_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 853ms
+'VasiuICM.atPrimeRightChartValue_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 830ms
+cumulative profiling times:
+	elaboration 3.44s
+	import 3.77s
+	initialization 122ms
+	interpretation 312ms
+	linting 1.77ms
+	parsing 0.433ms

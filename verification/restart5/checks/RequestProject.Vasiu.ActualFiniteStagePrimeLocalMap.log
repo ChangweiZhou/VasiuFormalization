@@ -1,0 +1,31 @@
+import took 3.51s
+elaboration took 362ms
+elaboration took 282ms
+elaboration took 126ms
+'VasiuICM.StandardModularIntegralComponentBase.actualFiniteStageCoefficientLocalMap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.79s
+'VasiuICM.StandardModularIntegralComponentBase.actualFiniteStageCoefficientLocalMap_maximalIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.6s
+cumulative profiling times:
+	.olean serialization 8.88ms
+	attribute application 0.632ms
+	compilation (IR) 6.49ms
+	compilation (LCNF base) 19.6ms
+	compilation (LCNF mono) 4.93ms
+	elaboration 12.2s
+	fix level params 0.153ms
+	import 3.51s
+	initialization 115ms
+	instantiate metavars 0.0481ms
+	interpretation 292ms
+	let-to-have transformation 3.76ms
+	linting 4.72ms
+	parsing 2.16ms
+	process pre-definitions 17.2ms
+	share common exprs 0.817ms
+	type checking 60.8ms
+	typeclass inference 386ms

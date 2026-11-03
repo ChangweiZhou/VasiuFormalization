@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.MonicIntegerEtalePrimeContraction",
+  "start_utc": "2026-11-03T02:42:17.715047+00:00",
+  "source_sha256": "f01f83e8aa710cbd22adac07e96e5ed75515a9f547afe79a4e242144a16c91e2",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MonicIntegerEtalePrimeContraction.olean",
+    "RequestProject/Reuse/MonicIntegerEtalePrimeContraction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.MonicIntegerEtaleResiduePoint": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/MonicIntegerEtaleResiduePoint.olean",
+        "bytes": 100192,
+        "sha256": "3b0a1138e760ee869b0e01993d3471f20e177f1b16b01f1f19659440f961bd07"
+      }
+    ],
+    "Mathlib.Algebra.CharP.Quotient": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.ilean",
+        "bytes": 9763,
+        "sha256": "5d8b1662fbbf28c861cdb157481b1b391d55fc6c9806ecd01ef791ecb62a3e32"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.ilean.hash",
+        "bytes": 16,
+        "sha256": "dca2e6929b3336295cdefd7ec5970820b9aa032ebbeb3f921d035ab7bc6cd841"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.ir",
+        "bytes": 1512,
+        "sha256": "1244a166900d060231a28dcb497be53fe0a9a29e6752a77a2dd6bbbe725b08dd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.ir.hash",
+        "bytes": 16,
+        "sha256": "3925fad2010d8b4940eb49b402aa4312e617f81306eead265dc30f4e56e85c01"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.olean",
+        "bytes": 67728,
+        "sha256": "9c21083f8c61dc8e6772058473f96a7007e6cf4b687467f1b972aebf6e4ba477"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.olean.hash",
+        "bytes": 16,
+        "sha256": "909ea53cc0f7843f499d02303e407a9bac9bccbf2d1ce784981293483b0e5530"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.olean.private",
+        "bytes": 82480,
+        "sha256": "2f422bf0466fd4a8dc255c53d3af7184475be132b3ca9045e5314cceeaaa141f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.olean.private.hash",
+        "bytes": 16,
+        "sha256": "79609056fd5ace6fe3d7a3c69e6c9d5b9f02d18c00eefa9165d9c0b5924b9d9d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.olean.server",
+        "bytes": 4600,
+        "sha256": "fdcf31a04f15fca2c874ac819752d759ffbb69e7d5cd24e92a06c58c5e71e050"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.olean.server.hash",
+        "bytes": 16,
+        "sha256": "b99d561880f48ff683a2ef5ab120db51e6e5fac6c6a129abe2f5f0bea03cbc3b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Quotient.trace",
+        "bytes": 247,
+        "sha256": "7e074548b38a1c17c9d2879cf9661708c876ade72491e662ee78cf78ad3df64e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:42:19.838395+00:00",
+  "log_sha256": "e48adb9e9a4343b2dc87539024631a970b47d712e18f17bfadb692dd228d5b6c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/MonicIntegerEtalePrimeContraction.olean",
+      "bytes": 74712,
+      "sha256": "3044ae7bc60df0ff971e7c468575131bedcb02e14f92912a0df7c75278ab3ee7"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+import took 2.17s
+.olean serialization took 700ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 1.38s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_residueEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.81s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_residueEquiv_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.49s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_residueEquiv_algebraMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.07s
+cumulative profiling times:
+	.olean serialization 700ms
+	attribute application 1.07ms
+	compilation (IR) 8.26ms
+	compilation (LCNF base) 60.9ms
+	compilation (LCNF mono) 12.5ms
+	elaboration 15.7s
+	fix level params 0.415ms
+	import 2.17s
+	initialization 30.5ms
+	instantiate metavars 0.461ms
+	interpretation 277ms
+	let-to-have transformation 0.283ms
+	linting 8.63ms
+	parsing 2.89ms
+	process pre-definitions 46ms
+	share common exprs 3.04ms
+	tactic execution 1.51s
+	type checking 237ms
+	typeclass inference 1.7s

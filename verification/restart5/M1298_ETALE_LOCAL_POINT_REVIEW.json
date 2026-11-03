@@ -1,0 +1,13 @@
+{
+  "status": "all six modules named/independent accepted; semantic review PASS",
+  "reviewer": "source_iso_design",
+  "produced": "Literal localization at the produced standard-etale residue point, direct local map into SAME completion, numerator/root readbacks, residue RingEquiv compatible on every localized element",
+  "not_claimed": [
+    "injective map",
+    "finite localized algebra",
+    "Witt/Cohen coefficient ring",
+    "Breuil/exactness/purity"
+  ],
+  "failures": "Section binder pruning, dependent prime-complement rewrite, broad simp cancellation, explicit named prime inference, local instance dependency, layout and generated identifier/notation errors preserved separately; no cap increase or mathematical weakening",
+  "metadata_exclusions": []
+}

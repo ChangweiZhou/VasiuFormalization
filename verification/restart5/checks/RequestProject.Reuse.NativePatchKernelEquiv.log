@@ -1,0 +1,29 @@
+import took 2.57s
+.olean serialization took 175ms
+elaboration took 101ms
+type checking took 118ms
+elaboration took 197ms
+'VasiuICM.nativeRestriction_eq_iff_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 641ms
+'VasiuICM.nativePairKernelPatchEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 756ms
+cumulative profiling times:
+	.olean serialization 175ms
+	attribute application 1.15ms
+	compilation (IR) 3.11ms
+	compilation (LCNF base) 20.6ms
+	compilation (LCNF mono) 3.33ms
+	elaboration 1.8s
+	fix level params 1.96ms
+	import 2.57s
+	initialization 70.5ms
+	instantiate metavars 3.97ms
+	interpretation 387ms
+	let-to-have transformation 48.8ms
+	linting 16.6ms
+	parsing 8.04ms
+	process pre-definitions 97.7ms
+	share common exprs 4.22ms
+	tactic execution 156ms
+	type checking 837ms
+	typeclass inference 1.92s

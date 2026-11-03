@@ -1,0 +1,23 @@
+{
+  "start_utc": "2026-11-03T02:34:21.751875+00:00",
+  "source": "/tmp/vasiu-arithmetic-base/MonicIntegerEtaleLocalResidueIndependent.lean",
+  "source_sha256": "6a111c82d7bd5150bd2ec7789f35412648729306a4fede49aeaf1b5e8b34634f",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-arithmetic-base/MonicIntegerEtaleLocalResidueIndependent.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:34:24.011884+00:00",
+  "log_sha256": "cbbfb22cc362ac097d10cec7d47bfd97611d0d874118f5faeef060fbdc10c9f5"
+}

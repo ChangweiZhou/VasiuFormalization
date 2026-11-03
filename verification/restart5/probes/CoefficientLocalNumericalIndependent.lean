@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.CoefficientLocalNumerical
+#check VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_generator_height_eq_of_dvr
+#print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_generator_height_eq_of_dvr

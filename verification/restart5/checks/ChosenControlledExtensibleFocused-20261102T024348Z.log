@@ -1,0 +1,30 @@
+import took 6.56s
+/tmp/vasiu-model-overlap/ChosenControlledExtensibleFocused.lean:23:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.StandardModularUniversalProjectiveCurve.chosenControlledFull_codim_two`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.StandardModularUniversalProjectiveCurve.chosenControlledStage_codim_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 10.8s
+'VasiuICM.StandardModularUniversalProjectiveCurve.chosenControlledFull_codim_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.16s
+cumulative profiling times:
+	attribute application 0.0267ms
+	elaboration 20s
+	fix level params 0.215ms
+	import 6.56s
+	initialization 81.5ms
+	instantiate metavars 0.0327ms
+	interpretation 492ms
+	let-to-have transformation 0.221ms
+	linting 6.54ms
+	parsing 2.95ms
+	process pre-definitions 2.15ms
+	share common exprs 1ms
+	type checking 11.6ms
+	typeclass inference 183ms

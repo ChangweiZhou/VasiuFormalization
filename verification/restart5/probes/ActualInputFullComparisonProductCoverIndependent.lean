@@ -1,0 +1,11 @@
+import RequestProject.Vasiu.ActualInputFullComparisonProductCover
+#check VasiuICM.TypedActualInputGlue.inputFullProductCover
+#print axioms VasiuICM.TypedActualInputGlue.inputFullProductCover
+#check VasiuICM.TypedActualInputGlue.inputFullOriginalPatchIso
+#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalPatchIso
+#check VasiuICM.TypedActualInputGlue.inputFullOriginalPatchIso_inv_fst
+#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalPatchIso_inv_fst
+#check VasiuICM.TypedActualInputGlue.inputFullOriginalPatchIso_inv_snd
+#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalPatchIso_inv_snd
+#check VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso
+#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso

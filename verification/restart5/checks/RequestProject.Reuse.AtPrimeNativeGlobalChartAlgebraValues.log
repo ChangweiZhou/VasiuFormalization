@@ -1,0 +1,30 @@
+import took 3.2s
+.olean serialization took 227ms
+tactic execution of Lean.Parser.Tactic.exact took 137ms
+tactic execution of Lean.Parser.Tactic.exact took 171ms
+'VasiuICM.atPrimeNativeLeftGlobalChartAlgEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+'VasiuICM.atPrimeNativeLeftGlobalChartAlgEquiv_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.1s
+'VasiuICM.atPrimeNativeRightGlobalChartAlgEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+'VasiuICM.atPrimeNativeRightGlobalChartAlgEquiv_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 986ms
+cumulative profiling times:
+	.olean serialization 227ms
+	attribute application 0.0886ms
+	compilation (LCNF base) 17ms
+	elaboration 4.49s
+	fix level params 0.391ms
+	import 3.2s
+	initialization 99.6ms
+	instantiate metavars 0.74ms
+	interpretation 435ms
+	let-to-have transformation 263ms
+	linting 9.36ms
+	parsing 6.44ms
+	process pre-definitions 39.7ms
+	share common exprs 3.01ms
+	tactic execution 450ms
+	type checking 101ms
+	typeclass inference 1.5s

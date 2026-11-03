@@ -1,0 +1,104 @@
+import took 4.77s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGroupEasyLaws (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ f,
+    VasiuICM.StandardModularIntegralLevelThree.coefficientParameterPrime
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+          (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q) =
+        Ideal.span {↑p, f} ∧
+      have yc :=
+        (VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+            (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+          ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+              (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+                (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                  (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+            f);
+      have y :=
+        (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+          yc;
+      IsLocalRing.maximalIdeal (Localization.AtPrime Q) = Ideal.span {↑p, y} ∧
+        ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p) y) =
+            {q | q ≠ IsLocalRing.closedPoint (Localization.AtPrime Q)} ∧
+          Function.Bijective
+              ⇑(VasiuICM.pairGlobalSectionMap
+                  { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p) y) ∧
+            ∀
+              (G :
+                VasiuICM.GroupSchemeOver
+                  ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing }
+                      (↑p) y)),
+              AlgebraicGeometry.IsFinite G.hom →
+                AlgebraicGeometry.Flat G.hom →
+                  AlgebraicGeometry.LocallyOfFinitePresentation G.hom →
+                    let s :=
+                      VasiuICM.nativeGlobalSpecMap
+                        { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing }
+                        (CategoryTheory.CategoryStruct.comp G.hom
+                          (VasiuICM.pairOpen
+                              { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+                              y).ι);
+                    ∃ one inv mul,
+                      ∃ (hu :
+                        CategoryTheory.CategoryStruct.comp one s =
+                          CategoryTheory.CategoryStruct.id
+                            (AlgebraicGeometry.Spec
+                              { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing }))
+                        (hi : CategoryTheory.CategoryStruct.comp inv s = s),
+                        CategoryTheory.CategoryStruct.comp mul s =
+                            CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst s s) s ∧
+                          CategoryTheory.CategoryStruct.comp
+                                (VasiuICM.pairOpen
+                                    { carrier := Localization.AtPrime Q, commRing := OreLocalization.instCommRing } (↑p)
+                                    y).ι
+                                one =
+                              CategoryTheory.CategoryStruct.comp G.one G.carrier.toSpecΓ ∧
+                            CategoryTheory.CategoryStruct.comp G.carrier.toSpecΓ inv =
+                                CategoryTheory.CategoryStruct.comp G.inv G.carrier.toSpecΓ ∧
+                              CategoryTheory.CategoryStruct.comp
+                                    (VasiuICM.atPrimeNativeProductToGlobal
+                                      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+                                          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier
+                                      Q (↑p) y G.hom)
+                                    mul =
+                                  CategoryTheory.CategoryStruct.comp G.mul G.carrier.toSpecΓ ∧
+                                CategoryTheory.CategoryStruct.comp (VasiuICM.oneSectionLift s one hu) mul =
+                                    CategoryTheory.CategoryStruct.id
+                                      (AlgebraicGeometry.Spec (G.carrier.presheaf.obj (Opposite.op ⊤))) ∧
+                                  CategoryTheory.CategoryStruct.comp (VasiuICM.sectionOneLift s one hu) mul =
+                                      CategoryTheory.CategoryStruct.id
+                                        (AlgebraicGeometry.Spec (G.carrier.presheaf.obj (Opposite.op ⊤))) ∧
+                                    CategoryTheory.CategoryStruct.comp (VasiuICM.invLeftLift s inv hi) mul =
+                                        CategoryTheory.CategoryStruct.comp s one ∧
+                                      CategoryTheory.CategoryStruct.comp (VasiuICM.invRightLift s inv hi) mul =
+                                          CategoryTheory.CategoryStruct.comp s one ∧
+                                        (CategoryTheory.CategoryStruct.comp
+                                              (CategoryTheory.Limits.pullbackSymmetry G.hom G.hom).hom G.mul =
+                                            G.mul →
+                                          CategoryTheory.CategoryStruct.comp
+                                              (CategoryTheory.Limits.pullbackSymmetry s s).hom mul =
+                                            mul)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGroupEasyLaws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 11.2s
+cumulative profiling times:
+	elaboration 11.2s
+	import 4.77s
+	initialization 110ms
+	interpretation 623ms
+	linting 0.91ms
+	parsing 0.144ms

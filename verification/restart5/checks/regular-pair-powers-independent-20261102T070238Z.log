@@ -1,0 +1,20 @@
+import took 1.93s
+'VasiuICM.regularPair_pow_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_powered_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_pow_first_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_powered_saturation_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0237ms
+	elaboration 260ms
+	fix level params 0.385ms
+	import 1.93s
+	initialization 52.2ms
+	instantiate metavars 0.033ms
+	interpretation 233ms
+	let-to-have transformation 0.133ms
+	linting 4.13ms
+	parsing 1.33ms
+	process pre-definitions 0.545ms
+	share common exprs 0.454ms
+	type checking 5.82ms
+	typeclass inference 111ms

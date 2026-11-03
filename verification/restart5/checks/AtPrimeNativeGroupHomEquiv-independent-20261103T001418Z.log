@@ -1,0 +1,105 @@
+import took 1.84s
+VasiuICM.atPrimeNativeGroupHomEquiv (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  (G₁ G₂ :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite G₁.hom] [AlgebraicGeometry.Flat G₁.hom]
+  [AlgebraicGeometry.LocallyOfFinitePresentation G₁.hom] [AlgebraicGeometry.IsFinite G₂.hom]
+  [AlgebraicGeometry.Flat G₂.hom] [AlgebraicGeometry.LocallyOfFinitePresentation G₂.hom]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y}) :
+  { f //
+      CategoryTheory.CategoryStruct.comp G₁.one ↑f = G₂.one ∧
+        CategoryTheory.CategoryStruct.comp G₁.inv ↑f = CategoryTheory.CategoryStruct.comp (↑f) G₂.inv ∧
+          CategoryTheory.CategoryStruct.comp G₁.mul ↑f =
+            CategoryTheory.CategoryStruct.comp
+              (CategoryTheory.Limits.pullback.map G₁.hom G₁.hom G₂.hom G₂.hom (↑f) (↑f)
+                (CategoryTheory.CategoryStruct.id
+                  ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                      y))
+                ⋯ ⋯)
+              G₂.mul } ≃
+    { F //
+      CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).one ↑F =
+          (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).one ∧
+        CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).inv ↑F =
+            CategoryTheory.CategoryStruct.comp (↑F) (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).inv ∧
+          CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).mul ↑F =
+            CategoryTheory.CategoryStruct.comp
+              (CategoryTheory.Limits.pullback.map (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).hom
+                (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).hom
+                (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).hom
+                (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).hom (↑F) (↑F)
+                (CategoryTheory.CategoryStruct.id
+                  (AlgebraicGeometry.Spec
+                    { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }))
+                ⋯ ⋯)
+              (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).mul }
+'VasiuICM.atPrimeNativeGroupHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.6s
+VasiuICM.atPrimeNativeGroupHomEquiv_apply (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G₁ G₂ :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite G₁.hom] [AlgebraicGeometry.Flat G₁.hom]
+  [AlgebraicGeometry.LocallyOfFinitePresentation G₁.hom] [AlgebraicGeometry.IsFinite G₂.hom]
+  [AlgebraicGeometry.Flat G₂.hom] [AlgebraicGeometry.LocallyOfFinitePresentation G₂.hom]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y})
+  (f :
+    { f //
+      CategoryTheory.CategoryStruct.comp G₁.one ↑f = G₂.one ∧
+        CategoryTheory.CategoryStruct.comp G₁.inv ↑f = CategoryTheory.CategoryStruct.comp (↑f) G₂.inv ∧
+          CategoryTheory.CategoryStruct.comp G₁.mul ↑f =
+            CategoryTheory.CategoryStruct.comp
+              (CategoryTheory.Limits.pullback.map G₁.hom G₁.hom G₂.hom G₂.hom (↑f) (↑f)
+                (CategoryTheory.CategoryStruct.id
+                  ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                      y))
+                ⋯ ⋯)
+              G₂.mul }) :
+  ↑↑((VasiuICM.atPrimeNativeGroupHomEquiv R q x y G₁ G₂ hx hy hm) f) = VasiuICM.nativeGlobalSpecMorphism ↑↑f
+'VasiuICM.atPrimeNativeGroupHomEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.54s
+VasiuICM.atPrimeNativeGroupHomEquiv_symm_apply (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q)
+  (G₁ G₂ :
+    VasiuICM.GroupSchemeOver
+      ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite G₁.hom] [AlgebraicGeometry.Flat G₁.hom]
+  [AlgebraicGeometry.LocallyOfFinitePresentation G₁.hom] [AlgebraicGeometry.IsFinite G₂.hom]
+  [AlgebraicGeometry.Flat G₂.hom] [AlgebraicGeometry.LocallyOfFinitePresentation G₂.hom]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y})
+  (F :
+    { F //
+      CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).one ↑F =
+          (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).one ∧
+        CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).inv ↑F =
+            CategoryTheory.CategoryStruct.comp (↑F) (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).inv ∧
+          CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).mul ↑F =
+            CategoryTheory.CategoryStruct.comp
+              (CategoryTheory.Limits.pullback.map (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).hom
+                (VasiuICM.atPrimeNativeGroupExtension R q x y G₁ hx hy hm).hom
+                (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).hom
+                (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).hom (↑F) (↑F)
+                (CategoryTheory.CategoryStruct.id
+                  (AlgebraicGeometry.Spec
+                    { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }))
+                ⋯ ⋯)
+              (VasiuICM.atPrimeNativeGroupExtension R q x y G₂ hx hy hm).mul }) :
+  ↑↑((VasiuICM.atPrimeNativeGroupHomEquiv R q x y G₁ G₂ hx hy hm).symm F) =
+    VasiuICM.atPrimeNativeMorphismRestriction R q x y G₁.hom G₂.hom ↑↑F ⋯
+'VasiuICM.atPrimeNativeGroupHomEquiv_symm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.55s
+cumulative profiling times:
+	elaboration 4.68s
+	import 1.84s
+	initialization 32.2ms
+	interpretation 223ms
+	linting 1.05ms
+	parsing 0.458ms

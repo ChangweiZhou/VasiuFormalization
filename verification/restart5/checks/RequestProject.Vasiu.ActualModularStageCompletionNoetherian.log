@@ -1,0 +1,26 @@
+import took 2.09s
+.olean serialization took 107ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_noetherian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.5s
+cumulative profiling times:
+	.olean serialization 107ms
+	attribute application 1.01ms
+	compilation (IR) 8.24ms
+	compilation (LCNF base) 50.9ms
+	compilation (LCNF mono) 12.2ms
+	elaboration 4.71s
+	fix level params 0.197ms
+	import 2.09s
+	initialization 32.1ms
+	instantiate metavars 0.0611ms
+	interpretation 290ms
+	let-to-have transformation 0.193ms
+	linting 6.35ms
+	parsing 1.67ms
+	process pre-definitions 31.9ms
+	share common exprs 1.74ms
+	tactic execution 41ms
+	type checking 31ms
+	typeclass inference 428ms

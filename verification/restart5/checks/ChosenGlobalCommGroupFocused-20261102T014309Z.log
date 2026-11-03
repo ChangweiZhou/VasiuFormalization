@@ -1,0 +1,23 @@
+import took 8.59s
+'VasiuICM.TypedActualInputGlue.chosenGlobalCommGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 9.08s
+'VasiuICM.TypedActualInputGlue.chosenGlobalCommGroup_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.57s
+cumulative profiling times:
+	attribute application 0.0616ms
+	compilation (IR) 5.83ms
+	compilation (LCNF base) 7.69ms
+	compilation (LCNF mono) 1.98ms
+	elaboration 17.7s
+	fix level params 0.12ms
+	import 8.59s
+	initialization 104ms
+	instantiate metavars 0.0495ms
+	interpretation 525ms
+	let-to-have transformation 0.278ms
+	linting 5.61ms
+	parsing 2.62ms
+	process pre-definitions 8.36ms
+	share common exprs 0.593ms
+	type checking 3.36ms
+	typeclass inference 30.6ms

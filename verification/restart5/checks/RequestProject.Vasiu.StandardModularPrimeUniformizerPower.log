@@ -1,0 +1,30 @@
+import took 2.82s
+.olean serialization took 167ms
+type checking took 346ms
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_prime_not_mem_maximal_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.5s
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_prime_not_mem_maximal_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.43s
+cumulative profiling times:
+	.olean serialization 167ms
+	attribute application 0.361ms
+	congr simp thm 1.93ms
+	elaboration 2.95s
+	fix level params 0.136ms
+	import 2.82s
+	initialization 84.7ms
+	instantiate metavars 0.943ms
+	interpretation 276ms
+	let-to-have transformation 0.0498ms
+	linting 4.88ms
+	parsing 2.97ms
+	process pre-definitions 1.48ms
+	share common exprs 1.71ms
+	simp 20.1ms
+	tactic execution 145ms
+	type checking 364ms
+	typeclass inference 343ms

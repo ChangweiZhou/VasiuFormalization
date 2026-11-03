@@ -1,0 +1,38 @@
+import took 1.42s
+RequestProject/Reuse/CompletionExtendedMaximalIdeal.lean:18:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.completion_extendedIdeal_comap`:
+  [I.IsMaximal]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [I.IsMaximal] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/CompletionExtendedMaximalIdeal.lean:26:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.completion_extendedIdeal_residue_kernel`:
+  [I.IsMaximal]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [I.IsMaximal] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.completion_extendedIdeal_isMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 288ms
+'VasiuICM.completion_extendedIdeal_comap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 155ms
+'VasiuICM.completion_extendedIdeal_residue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 256ms
+cumulative profiling times:
+	.olean serialization 55.3ms
+	attribute application 0.0228ms
+	congr simp thm 1.07ms
+	elaboration 713ms
+	fix level params 0.152ms
+	import 1.42s
+	initialization 32.2ms
+	instantiate metavars 0.122ms
+	interpretation 176ms
+	let-to-have transformation 0.038ms
+	linting 2.4ms
+	parsing 1.89ms
+	process pre-definitions 0.628ms
+	share common exprs 0.403ms
+	simp 9.04ms
+	tactic execution 12.2ms
+	type checking 16.4ms
+	typeclass inference 46.7ms

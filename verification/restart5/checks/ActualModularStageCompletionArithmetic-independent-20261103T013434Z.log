@@ -1,0 +1,123 @@
+import took 2.02s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_extended_isMaximal (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  (Ideal.map
+      (algebraMap (Localization.AtPrime Q)
+        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+      (IsLocalRing.maximalIdeal (Localization.AtPrime Q))).IsMaximal
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_extended_isMaximal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.48s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_power_reflection (p : ℕ) (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (n : ℕ) (x : Localization.AtPrime Q) :
+  (algebraMap (Localization.AtPrime Q)
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+        x ∈
+      Ideal.map
+          (algebraMap (Localization.AtPrime Q)
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+          (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) ^
+        n ↔
+    x ∈ IsLocalRing.maximalIdeal (Localization.AtPrime Q) ^ n
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_power_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 3.87s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_prime_not_mem_square (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  ↑p ∉
+    Ideal.map
+        (algebraMap (Localization.AtPrime Q)
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+        (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) ^
+      2
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_prime_not_mem_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.44s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_prime_not_mem_pred_pow (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  ↑p ∉
+    Ideal.map
+        (algebraMap (Localization.AtPrime Q)
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+        (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) ^
+      (p - 1)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_prime_not_mem_pred_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.44s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_selfComplete (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  IsAdicComplete
+    (Ideal.map
+      (algebraMap (Localization.AtPrime Q)
+        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+      (IsLocalRing.maximalIdeal (Localization.AtPrime Q)))
+    (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_selfComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.44s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_flat (p : ℕ) (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  Module.Flat (Localization.AtPrime Q)
+    (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.56s
+cumulative profiling times:
+	elaboration 26.2s
+	import 2.02s
+	initialization 40.1ms
+	interpretation 218ms
+	linting 2.07ms
+	parsing 0.65ms

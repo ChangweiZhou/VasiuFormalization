@@ -1,0 +1,71 @@
+{
+  "module": "RequestProject.Vasiu.ActualModularStageNativeGlobalSectionsPatch",
+  "start_utc": "2026-11-02T11:13:48.786148+00:00",
+  "source_sha256": "332ffce64d6845a367a106ffa1251624c0b33234b8ad5456a2238f8d00435bae",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageNativeGlobalSectionsPatch.olean",
+    "RequestProject/Vasiu/ActualModularStageNativeGlobalSectionsPatch.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeGlobalSectionsPatch": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalSectionsPatch.olean",
+        "bytes": 151568,
+        "sha256": "db5be0f0ee078b73a32767525bc873ae12c05568c543e31c22d6319a7a04bd43"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageChartValues": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageChartValues.olean",
+        "bytes": 166000,
+        "sha256": "ea6d4a4a6cccf0fea504d810d0b4e2037e24433c9d606f9de39cdd1921fdf671"
+      }
+    ],
+    "RequestProject.Reuse.AtPrimeNativeOverlapTransitionReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeOverlapTransitionReadbacks.olean",
+        "bytes": 181688,
+        "sha256": "4841a452317f5e0c0709e45e94eda707f49f582579dbc6107b2ea181dcb939f3"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageLeftPatchAction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageLeftPatchAction.olean",
+        "bytes": 172392,
+        "sha256": "fec74c19d2821f19e4f4d8e9b6682e82ab011db008ca5f239a4890f8635c6976"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageRightPatchAction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageRightPatchAction.olean",
+        "bytes": 172392,
+        "sha256": "e9318a123ec22eeaefd29c4999f76fe5f302cb8cc667f4422774b0eac249cfd3"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T11:14:07.256584+00:00",
+  "log_sha256": "6f2b29f9f98b31b7c891c892ff710602c4e94c8c5a88d06002c36ff14be042e7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageNativeGlobalSectionsPatch.olean",
+      "bytes": 177936,
+      "sha256": "94697e3822a07bff31b51fc2f2017194cee5d7b7219417aa670c6956efb80c19"
+    }
+  ]
+}

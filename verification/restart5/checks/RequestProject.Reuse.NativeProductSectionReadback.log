@@ -1,0 +1,24 @@
+import took 3.1s
+.olean serialization took 570ms
+tactic execution of Lean.Parser.Tactic.change took 234ms
+'VasiuICM.nativeProductSectionReadback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.24s
+cumulative profiling times:
+	.olean serialization 570ms
+	attribute application 0.0193ms
+	congr simp thm 1.55ms
+	elaboration 1.31s
+	fix level params 0.848ms
+	import 3.1s
+	initialization 92.3ms
+	instantiate metavars 2.11ms
+	interpretation 412ms
+	let-to-have transformation 0.0399ms
+	linting 10.8ms
+	parsing 3.25ms
+	process pre-definitions 1.29ms
+	share common exprs 2.32ms
+	simp 52.3ms
+	tactic execution 320ms
+	type checking 63.7ms
+	typeclass inference 102ms

@@ -1,0 +1,11 @@
+import took 3.16s
+Int.ideal_span_isMaximal_of_prime (p : ℕ) [Fact (Nat.Prime p)] : (Ideal.span {↑p}).IsMaximal
+'Int.ideal_span_isMaximal_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 182ms
+cumulative profiling times:
+	elaboration 183ms
+	import 3.16s
+	initialization 218ms
+	interpretation 248ms
+	linting 0.714ms
+	parsing 0.255ms

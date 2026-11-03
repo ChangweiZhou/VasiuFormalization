@@ -1,0 +1,19 @@
+import took 2.86s
+'VasiuICM.nativeAffinePreimageRestriction_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+'VasiuICM.nativeAffinePreimageRestriction_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 939ms
+cumulative profiling times:
+	attribute application 0.0385ms
+	elaboration 2.06s
+	fix level params 0.394ms
+	import 2.86s
+	initialization 72.1ms
+	instantiate metavars 0.0676ms
+	interpretation 401ms
+	linting 5.25ms
+	parsing 2.08ms
+	process pre-definitions 1.21ms
+	share common exprs 0.612ms
+	type checking 8.45ms
+	typeclass inference 92.2ms

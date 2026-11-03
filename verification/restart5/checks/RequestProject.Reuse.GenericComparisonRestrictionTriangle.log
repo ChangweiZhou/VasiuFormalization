@@ -1,0 +1,27 @@
+import took 1.64s
+RequestProject/Reuse/GenericComparisonRestrictionTriangle.lean:15:13: warning: This simp argument is unused:
+  Category.assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵ ̵Iso.inv_hom_id_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cumulative profiling times:
+	.olean serialization 45.3ms
+	attribute application 0.0135ms
+	congr simp thm 0.631ms
+	elaboration 11.1ms
+	fix level params 0.106ms
+	import 1.64s
+	initialization 81.9ms
+	instantiate metavars 0.0402ms
+	interpretation 193ms
+	let-to-have transformation 0.0168ms
+	linting 3.34ms
+	parsing 1.07ms
+	process pre-definitions 0.279ms
+	share common exprs 0.38ms
+	simp 8.36ms
+	tactic execution 3.12ms
+	type checking 1.36ms
+	typeclass inference 8.27ms

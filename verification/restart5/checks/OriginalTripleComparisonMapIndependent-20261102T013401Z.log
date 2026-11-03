@@ -1,0 +1,23 @@
+import took 4.13s
+VasiuICM.originalTripleComparison_map.{u} {X Y S T : AlgebraicGeometry.Scheme} (p : X ⟶ T) (b : S ⟶ T) (a : Y ⟶ S)
+  (e : CategoryTheory.Limits.pullback p b ≅ Y)
+  (he : CategoryTheory.CategoryStruct.comp e.inv (CategoryTheory.Limits.pullback.snd p b) = a) (q : Y ⟶ X)
+  (hq : CategoryTheory.CategoryStruct.comp q p = CategoryTheory.CategoryStruct.comp a b)
+  (heq : CategoryTheory.CategoryStruct.comp e.inv (CategoryTheory.Limits.pullback.fst p b) = q) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.originalTripleBaseChangeComparison p b a e he).hom
+      (VasiuICM.operationTripleMap a p b q hq) =
+    CategoryTheory.Limits.pullback.fst
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst
+          (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst p p) p) p)
+        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback.fst p p) p))
+      b
+'VasiuICM.originalTripleComparison_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.04s
+cumulative profiling times:
+	elaboration 1.04s
+	import 4.13s
+	initialization 93.6ms
+	interpretation 257ms
+	linting 0.531ms
+	parsing 0.175ms

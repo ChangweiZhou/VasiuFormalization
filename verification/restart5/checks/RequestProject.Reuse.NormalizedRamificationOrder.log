@@ -1,0 +1,24 @@
+import took 1.36s
+'VasiuICM.normalizedPresentation_reducedOrder_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 209ms
+cumulative profiling times:
+	.olean serialization 42.6ms
+	attribute application 0.0111ms
+	congr simp thm 3.6ms
+	elaboration 224ms
+	fix level params 0.78ms
+	import 1.36s
+	initialization 32.3ms
+	instantiate metavars 4.56ms
+	interpretation 184ms
+	let-to-have transformation 0.0446ms
+	linting 4.55ms
+	norm_num 0.263ms
+	parsing 2.73ms
+	process pre-definitions 1.09ms
+	ring 3.46ms
+	share common exprs 1.7ms
+	simp 23.2ms
+	tactic execution 64.8ms
+	type checking 18.8ms
+	typeclass inference 404ms

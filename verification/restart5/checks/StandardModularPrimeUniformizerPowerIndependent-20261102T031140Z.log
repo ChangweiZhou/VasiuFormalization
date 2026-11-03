@@ -1,0 +1,20 @@
+import took 2.79s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_prime_not_mem_maximal_sq (p : ℕ) (hp : Nat.Prime p) :
+  ↑p ∉ IsLocalRing.maximalIdeal (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ^ 2
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_prime_not_mem_maximal_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.54s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_prime_not_mem_maximal_pow (p : ℕ) (hp : Nat.Prime p) :
+  ↑p ∉ IsLocalRing.maximalIdeal (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ^ p
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_prime_not_mem_maximal_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.4s
+cumulative profiling times:
+	elaboration 2.94s
+	import 2.79s
+	initialization 73.6ms
+	interpretation 265ms
+	linting 1.11ms
+	parsing 0.262ms

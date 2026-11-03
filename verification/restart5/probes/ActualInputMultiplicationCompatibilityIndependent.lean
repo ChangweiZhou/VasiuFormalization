@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputMultiplicationCompatibility
+#check VasiuICM.TypedActualInputGlue.inputLocalMultiplication_overlap
+#print axioms VasiuICM.TypedActualInputGlue.inputLocalMultiplication_overlap

@@ -1,0 +1,260 @@
+{
+  "created_at_utc": "2026-11-02T03:56:05.321460+00:00",
+  "status": "checked-local; exact polynomial numerical donor recovery and prescribed literal-p generator production",
+  "parent_milestone": 1252,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Vasiu.DVRPolynomialVerticalGenericPointRegularity",
+    "RequestProject.Vasiu.DVRPolynomialClosedFibreRegularity",
+    "RequestProject.Vasiu.DVRPolynomialPrimeClassification",
+    "RequestProject.Reuse.PolynomialGenericFibreLocalNumerical",
+    "RequestProject.Vasiu.DVRPolynomialLocalNumericalRegularity",
+    "RequestProject.Vasiu.PolynomialPrescribedGenerator",
+    "RequestProject.Vasiu.ActualModularPolynomialGenerators"
+  ],
+  "official_dependencies": [
+    "Mathlib.RingTheory.KrullDimension.PID",
+    "Mathlib.RingTheory.Ideal.KrullsHeightTheorem",
+    "Mathlib.RingTheory.KrullDimension.NonZeroDivisors",
+    "Mathlib.RingTheory.KrullDimension.Polynomial"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/PolynomialGenericFibreLocalNumerical.lean",
+      "original_sha256": "7a3a8243166c496a1e36e230dac16e733ff4711c97cc0ccbd5df90e97b485280"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularPolynomialGenerators.lean",
+      "original_sha256": "1169a733c5f7cce9813badbed210bd408ca2a71e654a9736407d020cad6f5585"
+    },
+    {
+      "path": "RequestProject/Vasiu/DVRPolynomialClosedFibreRegularity.lean",
+      "original_sha256": "da7b3a14ad68eb2c1ca181af22c3f23c8348848b93305b826ae16eee05480249"
+    },
+    {
+      "path": "RequestProject/Vasiu/DVRPolynomialLocalNumericalRegularity.lean",
+      "original_sha256": "664b95545ed3369b31f8d077f8f5389d80bfbac084c94d0f069e2a2c7e10c051"
+    },
+    {
+      "path": "RequestProject/Vasiu/DVRPolynomialPrimeClassification.lean",
+      "original_sha256": "a645912cefe6b080a05f3255b3533fd831fbcc582e0a31f9749188d61c245182"
+    },
+    {
+      "path": "RequestProject/Vasiu/DVRPolynomialVerticalGenericPointRegularity.lean",
+      "original_sha256": "066e8d54ceeee028bbf4f663cb2f777e0cef06d93c4ff1b6868e9fa7ccbf5b98"
+    },
+    {
+      "path": "RequestProject/Vasiu/PolynomialPrescribedGenerator.lean",
+      "original_sha256": "81cb499604ae54e277cac59c8da4fed47178674d9026b09a488949df3fbbd6f7"
+    },
+    {
+      "path": "verification/pinned-mathlib/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.lean",
+      "original_sha256": "7be36466721896ee8a4185c29f9a836ca398ef99350a5dd7974b418107862f59"
+    },
+    {
+      "path": "verification/pinned-mathlib/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.lean",
+      "original_sha256": "4543b6e72fd7eebf1f4c2b91215d3dc42d023ca7fecfdeccf001d7669f36dfcb"
+    },
+    {
+      "path": "verification/pinned-mathlib/Mathlib/RingTheory/KrullDimension/PID.lean",
+      "original_sha256": "26460dbc09334fe28585445743a77805390d485624cc837284bfba6705d0a974"
+    },
+    {
+      "path": "verification/pinned-mathlib/Mathlib/RingTheory/KrullDimension/Polynomial.lean",
+      "original_sha256": "89932f4dfcb5ce8924f89b6c9074f1ab41ac80a183851904f9ff09fe386fc9fe"
+    },
+    {
+      "path": "verification/restart5/M1253_POLYNOMIAL_SOURCE_PROVENANCE.json",
+      "original_sha256": "ad638af9381acef69743676909f301ef8d171dec996b6938f9c6021ed5bb54cd"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1253.md",
+      "original_sha256": "87f976d207296280781c2ff7bcec734afd74c21e8aca8412d7c23098a6b726d5"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialClosedFibreRegularity-independent-20261102T035456Z.json",
+      "original_sha256": "75d03ac16b156e59a3117d6012685efa3bade4c1d1a326560368c086d0d9971f"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialClosedFibreRegularity-independent-20261102T035456Z.log",
+      "original_sha256": "2fcae0a427b864ab05acfd3d60b0a655abfec42b5ab05da5abfad8867c6c2c50"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialLocalNumericalRegularity-independent-20261102T035510Z.json",
+      "original_sha256": "9ae06001ab9561d5d6c6cca1e3e24f6b4072e7d3cf36f14353e8747782f31b9c"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialLocalNumericalRegularity-independent-20261102T035510Z.log",
+      "original_sha256": "384e80ba98bea572eca6e20fd59c06e92ec7ca6588ba437a1f5c0ce4217643e1"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialPrimeClassification-independent-20261102T035501Z.json",
+      "original_sha256": "1db53f8adbe66e6d65b3f8316bab965f54c02a21833078ec1dd7c485635ede21"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialPrimeClassification-independent-20261102T035501Z.log",
+      "original_sha256": "2c81d21eef495d9c5a70a7e36dd63a1cc8932934cf27f91370fd19b306fe4048"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialVerticalGenericPointRegularity-independent-20261102T035450Z.json",
+      "original_sha256": "4060780288bd3e9c88d2fe1b528492101a8d7151c961f4bb2c69eb4ab3a36a5f"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialVerticalGenericPointRegularity-independent-20261102T035450Z.log",
+      "original_sha256": "7f85614be4d8647fc483975ee9ba580f329cac0b8e3e42bc2cacfff65d0ff91d"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.Ideal.KrullsHeightTheorem.json",
+      "original_sha256": "7837d190e8b3eb4147dd7a351a9d674f50b96410e4a8c5d406542393a700daea"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.Ideal.KrullsHeightTheorem.log",
+      "original_sha256": "5274cfbda113bfc87c65ac383633a676511981649b0824282d63684505a38977"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.KrullDimension.NonZeroDivisors.json",
+      "original_sha256": "d20450366e32475d38b81ca37cb7e3bf79639d3ac897b5de8104eaf467ecaaf5"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.KrullDimension.NonZeroDivisors.log",
+      "original_sha256": "fbc8972615f0aad92a03552f37c230f1a8c029441e1ae72bae4132a95f9ecd5e"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.KrullDimension.PID.json",
+      "original_sha256": "48989246e3b0d1e1e8cd6ab483bdf082a5f1401eaffa7ee177e2823326b741ee"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.KrullDimension.PID.log",
+      "original_sha256": "719ad648064a529ac4ac0e40a518b7e95f1e24f219cb8db81b55f778ebe03638"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.KrullDimension.Polynomial.json",
+      "original_sha256": "6a752dc0999309d98944af436b684e30a51d0c62a2aed570649e19362b46cd93"
+    },
+    {
+      "path": "verification/restart5/checks/Mathlib.RingTheory.KrullDimension.Polynomial.log",
+      "original_sha256": "b94ff1d5ed9e18a944bc7f8330d12a157b9e8d32d1e80d353e28b22f30ceb931"
+    },
+    {
+      "path": "verification/restart5/checks/PolynomialGenericFibreLocalNumerical-independent-20261102T035505Z.json",
+      "original_sha256": "726e97440594033974ef559e577f4246b22273a23e3a18e53e461c91ba21cb50"
+    },
+    {
+      "path": "verification/restart5/checks/PolynomialGenericFibreLocalNumerical-independent-20261102T035505Z.log",
+      "original_sha256": "be08572c07047bf659c10458b2604fc03c6f22f8d82fa3cc491489dc12134641"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PolynomialGenericFibreLocalNumerical.json",
+      "original_sha256": "d5adcfb82671c8db9c28e9c1ea3a7c47d75a32262b248b31e4f632e7043d4273"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PolynomialGenericFibreLocalNumerical.log",
+      "original_sha256": "eee6d3c3e4af3dd2f616f985cbdec29388eb71371bb247702042548d8c91c95f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularPolynomialGenerators.json",
+      "original_sha256": "c814725a751491933cc24ac717f7c28c46cae35fd9e0b61574ed3ffd2ee0eee2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularPolynomialGenerators.log",
+      "original_sha256": "9a09a3fa0e16f002bd98c3ab5e613ddbb5a2c5a35207896d72c714b3de7ea1cb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialClosedFibreRegularity.json",
+      "original_sha256": "62daec7201f3fb977da6bfc78da4092624752f0082af48101d7793835c0d47de"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialClosedFibreRegularity.log",
+      "original_sha256": "1c705313ac65f74f6d2e52f9367667cc4af154767793b52d2f0557a7e89aaf70"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialLocalNumericalRegularity.json",
+      "original_sha256": "90c7d8d8484dc7394c6635aa371d8b91cffe6c9bf24dd0c0d211c909fa601364"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialLocalNumericalRegularity.log",
+      "original_sha256": "a8d667c6595cc6db7929f4d4e742d43e4d61f8289dd456d4f2631570183782ef"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialPrimeClassification.json",
+      "original_sha256": "391f75ba2e5e07ae7579a436ecaa7eab6d983ed1a8b5da3ac888bee31d7f8a8f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialPrimeClassification.log",
+      "original_sha256": "e47f10a7d1269a532c2cb60c53014d3577bbfe912f7ea37819346ca2cc50080d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialVerticalGenericPointRegularity.json",
+      "original_sha256": "cec14bb7d4c773746f6fca9ef5bda4d6cc2ba848a314295afca54b85152dfe52"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.DVRPolynomialVerticalGenericPointRegularity.log",
+      "original_sha256": "18abd279bfff7c232ec5e26505b3673c9f3d92f230b1cab603a2f76b014f092c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.PolynomialPrescribedGenerator.json",
+      "original_sha256": "a59115db7050d6046927980e1043a946d42e9b64a45d06eccd3a31ff17d28f67"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.PolynomialPrescribedGenerator.log",
+      "original_sha256": "ae780ad9b70b28f5c546b5f6d4bf2576c581a5ef126bef827d9bbf8d983d2d3e"
+    },
+    {
+      "path": "verification/restart5/checks/actual-polynomial-generators-independent-20261102T035553Z.json",
+      "original_sha256": "ce8a2371652bbfc55b0b1de1b3d5a2ec8e7db87390bebdd996868590c4f09546"
+    },
+    {
+      "path": "verification/restart5/checks/actual-polynomial-generators-independent-20261102T035553Z.log",
+      "original_sha256": "bc4fd9a14e4efa69769ce2cdfdcbf1efa79ab288644271ec8532ca317a5efd59"
+    },
+    {
+      "path": "verification/restart5/checks/polynomial-official-independent-20261102T035400Z.json",
+      "original_sha256": "1745803ae5cbd8e65a0bd7544f8da16ac6ffbb4db01149a3791c5015b2b791a6"
+    },
+    {
+      "path": "verification/restart5/checks/polynomial-official-independent-20261102T035400Z.log",
+      "original_sha256": "25ab548be8e371133858fee4cc1c7615bc8cb16c3cf128e1b188713fa5f69a18"
+    },
+    {
+      "path": "verification/restart5/checks/prescribed-generator-independent-20261102T035535Z.json",
+      "original_sha256": "7620dc7ff78eb2f484f0d6112f0b80a884aeb27c0811d334ebc3a876be7f5229"
+    },
+    {
+      "path": "verification/restart5/checks/prescribed-generator-independent-20261102T035535Z.log",
+      "original_sha256": "18745d04cc9e8161c0db3656f4ff32e2b9c63ae978c11a91cf1cc55a18524e84"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularPolynomialGeneratorsIndependent.lean",
+      "original_sha256": "17ea51737b82ac353de065ecb155cc050bd2854299ccae28e58e3c6a9d8a1099"
+    },
+    {
+      "path": "verification/restart5/probes/DVRPolynomialClosedFibreRegularityIndependent.lean",
+      "original_sha256": "379eadbef7fe39109303453af38686c54285ec81366f945f850856ae44c06387"
+    },
+    {
+      "path": "verification/restart5/probes/DVRPolynomialLocalNumericalRegularityIndependent.lean",
+      "original_sha256": "23a43e7e299b3464ed2b2356e90ba5af6fba9b58bf442efe1206e9e363b5601c"
+    },
+    {
+      "path": "verification/restart5/probes/DVRPolynomialPrimeClassificationIndependent.lean",
+      "original_sha256": "836538c0e6bba1d00cd747bd0ad8305630ab062e1f0e55a5252a5b41086485be"
+    },
+    {
+      "path": "verification/restart5/probes/DVRPolynomialVerticalGenericPointRegularityIndependent.lean",
+      "original_sha256": "8f39d10a77226b35596234bb3d728ec7831a71a2f18ebdad463460112f52da02"
+    },
+    {
+      "path": "verification/restart5/probes/PolynomialGenericFibreLocalNumericalIndependent.lean",
+      "original_sha256": "8a89de505993df4b301977379c83ffb705407b6a748694f3dae513eae18dcdea"
+    },
+    {
+      "path": "verification/restart5/probes/PolynomialOfficialDependenciesIndependent.lean",
+      "original_sha256": "e8d10e9c3c7a6448cd826241ba586edaf61ee0c1f5a73cf265c57c5eaaf72f80"
+    },
+    {
+      "path": "verification/restart5/probes/PolynomialPrescribedGeneratorIndependent.lean",
+      "original_sha256": "21360b9acc9169fcd2a840526dbc121f7e9f5ea99d7244fcf4c67a923cf0049c"
+    }
+  ]
+}

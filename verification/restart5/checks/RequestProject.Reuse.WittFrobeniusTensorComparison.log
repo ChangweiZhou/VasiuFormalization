@@ -1,0 +1,26 @@
+import took 1.63s
+elaboration took 267ms
+'VasiuICM.wittPowerSeriesFrobenius_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 492ms
+'VasiuICM.wittFrobeniusTensorComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 573ms
+cumulative profiling times:
+	.olean serialization 77.5ms
+	attribute application 1.58ms
+	compilation (IR) 16ms
+	compilation (LCNF base) 94.5ms
+	compilation (LCNF mono) 22.4ms
+	elaboration 1.51s
+	fix level params 0.395ms
+	import 1.63s
+	initialization 35.2ms
+	instantiate metavars 0.151ms
+	interpretation 289ms
+	let-to-have transformation 0.264ms
+	linting 10.2ms
+	parsing 3.06ms
+	process pre-definitions 58.5ms
+	share common exprs 2.02ms
+	tactic execution 300ms
+	type checking 39.5ms
+	typeclass inference 381ms

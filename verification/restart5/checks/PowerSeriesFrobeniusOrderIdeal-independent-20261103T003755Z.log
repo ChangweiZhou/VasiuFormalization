@@ -1,0 +1,20 @@
+import took 1.61s
+VasiuICM.powerSeriesOrderIdeal.{u_1} (d : ℕ) (k : Type u_1) [CommRing k] (u : ℕ∞) : Ideal (MvPowerSeries (Fin d) k)
+'VasiuICM.powerSeriesOrderIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 153ms
+VasiuICM.powerSeriesOrderIdeal_mem.{u_1} (d : ℕ) (k : Type u_1) [CommRing k] (u : ℕ∞) (f : MvPowerSeries (Fin d) k) :
+  f ∈ VasiuICM.powerSeriesOrderIdeal d k u ↔ u ≤ f.order
+'VasiuICM.powerSeriesOrderIdeal_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 158ms
+VasiuICM.powerSeries_frobenius_map_order.{u_1} (d : ℕ) (k : Type u_1) [CommRing k] (p : ℕ) [ExpChar k p]
+  (I : Ideal (MvPowerSeries (Fin d) k)) (u : ℕ∞) :
+  (∀ f ∈ I, u ≤ f.order) → ∀ g ∈ Ideal.map (frobenius (MvPowerSeries (Fin d) k) p) I, p • u ≤ g.order
+'VasiuICM.powerSeries_frobenius_map_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 198ms
+cumulative profiling times:
+	elaboration 510ms
+	import 1.61s
+	initialization 36.8ms
+	interpretation 180ms
+	linting 1.12ms
+	parsing 0.294ms

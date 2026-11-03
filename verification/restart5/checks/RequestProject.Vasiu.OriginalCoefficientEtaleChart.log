@@ -1,0 +1,46 @@
+import took 2.35s
+.olean serialization took 127ms
+typeclass inference of Monoid took 125ms
+typeclass inference of MonoidWithZero took 119ms
+typeclass inference of Monoid took 108ms
+typeclass inference of MonoidWithZero took 132ms
+typeclass inference of Monoid took 113ms
+typeclass inference of MonoidWithZero took 120ms
+typeclass inference of Monoid took 124ms
+typeclass inference of MonoidWithZero took 124ms
+typeclass inference of Semiring took 119ms
+simp took 122ms
+typeclass inference of Monoid took 108ms
+typeclass inference of MonoidWithZero took 128ms
+typeclass inference of Semiring took 115ms
+simp took 110ms
+type checking took 111ms
+'VasiuICM.StandardModularIntegralLevelThree.originalCoefficientEtaleChartEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 318ms
+cumulative profiling times:
+	.olean serialization 127ms
+	attribute application 7.04ms
+	blocked (unaccounted) 28.9ms
+	compilation (IR) 9.82ms
+	compilation (LCNF base) 22.2ms
+	compilation (LCNF mono) 7.49ms
+	congr simp thm 12.5ms
+	elaboration 417ms
+	fix level params 1.55ms
+	import 2.35s
+	initialization 76.5ms
+	instantiate metavars 15.3ms
+	interpretation 410ms
+	let-to-have transformation 118ms
+	linting 13ms
+	norm_num 2.39ms
+	parsing 10ms
+	process pre-definitions 51.6ms
+	ring 81.9ms
+	share common exprs 16.5ms
+	simp 505ms
+	tactic execution 784ms
+	type checking 355ms
+	typeclass inference 5.66s

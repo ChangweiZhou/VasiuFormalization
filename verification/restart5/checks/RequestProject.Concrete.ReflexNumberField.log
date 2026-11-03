@@ -1,0 +1,27 @@
+import took 4.37s
+.olean serialization took 162ms
+type checking took 136ms
+simp took 119ms
+'VasiuICM.ReflexNumberField.composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.33s
+'VasiuICM.ReflexNumberField.finrank_composite_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.03s
+cumulative profiling times:
+	.olean serialization 162ms
+	attribute application 4.36ms
+	congr simp thm 3.87ms
+	elaboration 2.48s
+	fix level params 0.242ms
+	import 4.37s
+	initialization 172ms
+	instantiate metavars 0.295ms
+	interpretation 311ms
+	let-to-have transformation 1.35ms
+	linting 10.1ms
+	parsing 8.26ms
+	process pre-definitions 8.81ms
+	share common exprs 1.28ms
+	simp 251ms
+	tactic execution 9.75ms
+	type checking 536ms
+	typeclass inference 369ms

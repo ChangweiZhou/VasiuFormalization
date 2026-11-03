@@ -1,0 +1,6 @@
+import RequestProject.Reuse.NativeGlobalSpecMorphism
+#print axioms VasiuICM.nativeGlobalSpecMorphism
+#print axioms VasiuICM.nativeGlobalSpecMorphism_restriction
+#print axioms VasiuICM.nativeGlobalSpecMorphism_ring_readback
+#print axioms VasiuICM.nativeGlobalSpecMorphism_over
+#print axioms VasiuICM.nativeGlobalSpecMorphism_unique

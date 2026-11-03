@@ -1,0 +1,17 @@
+import took 2.18s
+'VasiuICM.localization_polynomial_commRing_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 194ms
+cumulative profiling times:
+	attribute application 0.0136ms
+	elaboration 224ms
+	fix level params 0.153ms
+	import 2.18s
+	initialization 67.2ms
+	instantiate metavars 0.0139ms
+	interpretation 225ms
+	linting 0.967ms
+	parsing 1.9ms
+	process pre-definitions 0.342ms
+	share common exprs 0.0773ms
+	type checking 3.08ms
+	typeclass inference 18.9ms

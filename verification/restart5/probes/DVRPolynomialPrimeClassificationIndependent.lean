@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.DVRPolynomialPrimeClassification
+#check VasiuICM.dvrPolynomial_prime_contraction
+#print axioms VasiuICM.dvrPolynomial_prime_contraction
+#check VasiuICM.dvrPolynomial_closedFibre_prime_cases
+#print axioms VasiuICM.dvrPolynomial_closedFibre_prime_cases
+#check VasiuICM.dvrPolynomial_allClosedFibre_generator_height_eq
+#print axioms VasiuICM.dvrPolynomial_allClosedFibre_generator_height_eq

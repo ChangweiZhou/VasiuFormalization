@@ -1,0 +1,54 @@
+import took 4.83s
+.olean serialization took 1.35s
+typeclass inference of SMul took 175ms
+typeclass inference of SMul took 101ms
+typeclass inference of SMul took 106ms
+elaboration took 343ms
+typeclass inference of SMul took 283ms
+typeclass inference of SMul took 104ms
+typeclass inference of SMul took 137ms
+elaboration took 220ms
+typeclass inference of SMul took 209ms
+elaboration took 373ms
+typeclass inference of SMul took 115ms
+typeclass inference of SMul took 121ms
+typeclass inference of SMul took 127ms
+typeclass inference of SMul took 350ms
+elaboration took 283ms
+typeclass inference of SMul took 148ms
+type checking took 103ms
+type checking took 111ms
+typeclass inference of SMul took 144ms
+elaboration took 104ms
+typeclass inference of SMul took 172ms
+'VasiuICM.atPrimeNativeGroup_oneLift_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.99s
+'VasiuICM.atPrimeNativeGroup_liftOne_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.18s
+'VasiuICM.atPrimeNativeGroup_invLift_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.92s
+'VasiuICM.atPrimeNativeGroup_liftInv_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.67s
+cumulative profiling times:
+	.olean serialization 1.35s
+	attribute application 2.46ms
+	blocked (unaccounted) 32.8ms
+	compilation (IR) 44.8ms
+	compilation (LCNF base) 309ms
+	compilation (LCNF mono) 63.4ms
+	congr simp thm 23.5ms
+	elaboration 10.4s
+	fix level params 1.1ms
+	import 4.83s
+	initialization 283ms
+	instantiate metavars 3.42ms
+	interpretation 831ms
+	let-to-have transformation 0.455ms
+	linting 21.6ms
+	parsing 11ms
+	process pre-definitions 184ms
+	share common exprs 13.8ms
+	simp 294ms
+	tactic execution 141ms
+	type checking 428ms
+	typeclass inference 5.97s

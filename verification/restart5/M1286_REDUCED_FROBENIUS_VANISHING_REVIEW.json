@@ -1,0 +1,40 @@
+{
+  "utc": "2026-11-03T00:50:28.120205+00:00",
+  "primary_source": "https://www.maths.tcd.ie/EMIS/journals/DMJDMV/vol-15/17.pdf",
+  "source_role": "Strict reduced characteristic-p argument of Lemma 11(a), pp579-580; not mixed-characteristic reduction or classification.",
+  "hypotheses": [
+    "S=MvPowerSeries (Fin d) k, k perfect field of positive exponential characteristic p",
+    "M arbitrary S-module; one nonzero series annihilates all M",
+    "h has order strictly less than p-1",
+    "literal S-linear map M to Frobenius scalar-extension tensor with canonical target action",
+    "h annihilates literal quotient by range of that map"
+  ],
+  "no_assumptions": [
+    "No finite generation of M or its cyclic annihilator ideals",
+    "No injectivity of phi",
+    "No supplied Frobenius flatness; produced from M1285",
+    "No group exactness or Breuil classification premise"
+  ],
+  "argument": [
+    "Common annihilator bounds all element-annihilator orders; Nat.find gives positive minimal uniform u and c attaining lower bound",
+    "Flat base change identifies ann(1 tensor c) with Frobenius image of ann(c)",
+    "Frobenius image order >= p*u",
+    "Cokernel condition yields phi(v)=h*(1 tensor c); a g of order <=u kills v",
+    "Order multiplicativity gives p*u <=u+order(h), impossible for u>=1 and order(h)<p-1"
+  ],
+  "action_audit": {
+    "source_balancing": "(a^p*b) tensor m = b tensor (a smul m)",
+    "target_scalar_action": "b smul (bprime tensor m) = (b*bprime) tensor m",
+    "implementation": "Explicit existing TensorProduct carrier, source Module.compHom frobenius and canonical generic target TensorProduct.leftModule; no global self-module override",
+    "rejected_candidate": "Bare tensor scalar notation plus globally local source self-module selected wrong scalar paths; rejected, not cached",
+    "review": "source_iso_design independently read exact accepted tensor/action and endpoint sources, no semantic issue found"
+  },
+  "remaining": [
+    "Mixed-characteristic Witt-series quotient mod p identification",
+    "Frobenius and tensor base-change reduction modulo p with exact action correspondence",
+    "E=p-h cokernel reduction/sign and common f notin pS nonzero reduction",
+    "Uniform p^N torsion plus C/pC=0 implies C=0, no finite-generation Nakayama needed",
+    "Breuil classification, Prop15 finite-flat surjectivity, p-divisible exactness, arbitrary-Abelian isogeny and extension still unproved",
+    "Borderline e=p-1 case not treated"
+  ]
+}

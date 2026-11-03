@@ -1,0 +1,27 @@
+interpretation of Batteries.Tactic.Lint.initFn._lam_1._@.Batteries.Tactic.Lint.Basic.880347739._hygCtx._hyg.2._boxed took 107ms
+import took 5.36s
+.olean serialization took 399ms
+type checking took 125ms
+elaboration took 207ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_native_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.97s
+cumulative profiling times:
+	.olean serialization 399ms
+	attribute application 0.125ms
+	dsimp 15ms
+	elaboration 7.18s
+	fix level params 0.391ms
+	import 5.36s
+	initialization 124ms
+	instantiate metavars 1.54ms
+	interpretation 531ms
+	let-to-have transformation 47.2ms
+	linting 7.35ms
+	parsing 3.36ms
+	process pre-definitions 3.46ms
+	share common exprs 2.46ms
+	tactic execution 145ms
+	type checking 125ms
+	typeclass inference 1.08s

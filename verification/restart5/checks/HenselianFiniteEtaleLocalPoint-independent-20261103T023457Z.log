@@ -1,0 +1,35 @@
+import took 1.39s
+VasiuICM.henselianFiniteResidue_etaleLocalPoint.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R]
+  [HenselianRing R (IsLocalRing.maximalIdeal R)] (p : ℕ) [Fact (Nat.Prime p)] [CharP (IsLocalRing.ResidueField R) p]
+  [Finite (IsLocalRing.ResidueField R)] :
+  ∃ α F a,
+    ∃ (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a) (hF : F.Monic) (hu :
+      IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (hs :
+      Function.Surjective ⇑(VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu)) (hm :
+      (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu).IsMaximal),
+      (ZMod p)⟮α⟯ = ⊤ ∧
+        Polynomial.map (Int.castRingHom (ZMod p)) F = minpoly (ZMod p) α ∧
+          (IsLocalRing.residue R) a = α ∧
+            Algebra.Etale ℤ (VasiuICM.monicIntegerEtalePair F hF).Ring ∧
+              ↑p ∈ VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu ∧
+                IsLocalHom (VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu) ∧
+                  (VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu)
+                        ((algebraMap (VasiuICM.monicIntegerEtalePair F hF).Ring
+                            (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+                          (VasiuICM.monicIntegerEtalePair F hF).X) =
+                      a ∧
+                    ∀ (z : Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)),
+                      (VasiuICM.monicIntegerEtaleLocalResidueEquiv R F hF a ha hu hs)
+                          ((IsLocalRing.residue
+                              (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+                            z) =
+                        (IsLocalRing.residue R) ((VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu) z)
+'VasiuICM.henselianFiniteResidue_etaleLocalPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 877ms
+cumulative profiling times:
+	elaboration 877ms
+	import 1.39s
+	initialization 34.8ms
+	interpretation 149ms
+	linting 0.548ms
+	parsing 0.0968ms

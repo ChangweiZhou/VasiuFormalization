@@ -1,0 +1,13 @@
+import RequestProject.Reuse.AtPrimeNativeMorphismRestriction
+#check VasiuICM.atPrimeNativeMorphismRestriction
+#print axioms VasiuICM.atPrimeNativeMorphismRestriction
+#check VasiuICM.atPrimeNativeMorphismRestriction_toSpec
+#print axioms VasiuICM.atPrimeNativeMorphismRestriction_toSpec
+#check VasiuICM.atPrimeNativeMorphismRestriction_over
+#print axioms VasiuICM.atPrimeNativeMorphismRestriction_over
+#check VasiuICM.nativeGlobalSpecMorphism_atPrimeRestriction
+#print axioms VasiuICM.nativeGlobalSpecMorphism_atPrimeRestriction
+#check VasiuICM.atPrimeNativeMorphismRestriction_nativeGlobal
+#print axioms VasiuICM.atPrimeNativeMorphismRestriction_nativeGlobal
+#check VasiuICM.atPrimeNativeOverHomEquiv
+#print axioms VasiuICM.atPrimeNativeOverHomEquiv

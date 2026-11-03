@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.PowerSeriesResidueCoefficients",
+  "start_utc": "2026-11-03T00:23:48.328046+00:00",
+  "source_sha256": "d36302c6d1e2c61a0af468cfd988c148f02356463d6d7fe0d8a5ed6b2a543aae",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/PowerSeriesResidueCoefficients.olean",
+    "RequestProject/Reuse/PowerSeriesResidueCoefficients.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.PowerSeriesResidueExponents": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PowerSeriesResidueExponents.olean",
+        "bytes": 92952,
+        "sha256": "027e6f4927e4fd951ed061f139e8755604e12044e63ad616eb7f6472b2d28d7e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T00:23:50.745281+00:00",
+  "log_sha256": "c34341c09866e2fd46e4274b8ee9d903c7578cdbfa6904f4543b9651657a6cb7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/PowerSeriesResidueCoefficients.olean",
+      "bytes": 105320,
+      "sha256": "95197956ee79ff25dd3dbb2092e14052ca833deadd48dc567d7fda1b72c8636e"
+    }
+  ]
+}

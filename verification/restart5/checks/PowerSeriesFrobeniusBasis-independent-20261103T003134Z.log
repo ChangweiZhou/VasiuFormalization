@@ -1,0 +1,43 @@
+import took 1.58s
+VasiuICM.powerSeriesFrobeniusModule.{u_1} (d p : ℕ) (k : Type u_1) [CommRing k] [ExpChar k p] :
+  Module (MvPowerSeries (Fin d) k) (MvPowerSeries (Fin d) k)
+'VasiuICM.powerSeriesFrobeniusModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 179ms
+VasiuICM.powerSeriesFrobenius_smul.{u_1} (d p : ℕ) (k : Type u_1) [CommRing k] [ExpChar k p] [PerfectRing k p]
+  (a b : MvPowerSeries (Fin d) k) : SMul.smul a b = a ^ p * b
+'VasiuICM.powerSeriesFrobenius_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 190ms
+VasiuICM.powerSeriesFrobenius_linearIndependent.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] :
+  LinearIndependent (MvPowerSeries (Fin d) k) fun r => (MvPowerSeries.monomial (VasiuICM.residueExponent d p r)) 1
+'VasiuICM.powerSeriesFrobenius_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 337ms
+VasiuICM.powerSeriesFrobenius_spanning.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] :
+  ⊤ ≤
+    Submodule.span (MvPowerSeries (Fin d) k)
+      (Set.range fun r => (MvPowerSeries.monomial (VasiuICM.residueExponent d p r)) 1)
+'VasiuICM.powerSeriesFrobenius_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 333ms
+VasiuICM.powerSeriesFrobeniusBasis.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] : Module.Basis (Fin d → Fin p) (MvPowerSeries (Fin d) k) (MvPowerSeries (Fin d) k)
+'VasiuICM.powerSeriesFrobeniusBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 335ms
+VasiuICM.powerSeriesFrobeniusBasis_apply.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] (r : Fin d → Fin p) :
+  (VasiuICM.powerSeriesFrobeniusBasis d p hp k) r = (MvPowerSeries.monomial (VasiuICM.residueExponent d p r)) 1
+'VasiuICM.powerSeriesFrobeniusBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 359ms
+VasiuICM.powerSeriesFrobenius_finiteFree.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] [ExpChar k p]
+  [PerfectRing k p] :
+  Module.Free (MvPowerSeries (Fin d) k) (MvPowerSeries (Fin d) k) ∧
+    Module.Finite (MvPowerSeries (Fin d) k) (MvPowerSeries (Fin d) k)
+'VasiuICM.powerSeriesFrobenius_finiteFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 369ms
+cumulative profiling times:
+	elaboration 2.1s
+	import 1.58s
+	initialization 41.5ms
+	interpretation 195ms
+	linting 2.47ms
+	parsing 0.74ms

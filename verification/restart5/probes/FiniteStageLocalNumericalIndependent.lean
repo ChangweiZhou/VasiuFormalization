@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.FiniteStageLocalNumerical
+#check VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_generator_height_eq_of_coefficient
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_generator_height_eq_of_coefficient

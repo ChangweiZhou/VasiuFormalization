@@ -1,0 +1,24 @@
+import took 2.49s
+.olean serialization took 113ms
+type checking took 119ms
+'VasiuICM.regularPair_ideal_rTensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 260ms
+cumulative profiling times:
+	.olean serialization 113ms
+	attribute application 0.0203ms
+	congr simp thm 9.73ms
+	elaboration 291ms
+	fix level params 1.49ms
+	import 2.49s
+	initialization 62.8ms
+	instantiate metavars 18.4ms
+	interpretation 296ms
+	let-to-have transformation 0.0326ms
+	linting 10.3ms
+	parsing 3.09ms
+	process pre-definitions 3.08ms
+	share common exprs 3.51ms
+	simp 215ms
+	tactic execution 422ms
+	type checking 119ms
+	typeclass inference 1.36s

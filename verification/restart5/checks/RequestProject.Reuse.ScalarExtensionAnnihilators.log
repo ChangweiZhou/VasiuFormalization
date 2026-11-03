@@ -1,0 +1,23 @@
+import took 1.15s
+'VasiuICM.scalarExtension_smul_tmul' depends on axioms: [propext, Quot.sound]
+'VasiuICM.scalarExtension_annihilator' depends on axioms: [propext, Quot.sound]
+'VasiuICM.scalarExtension_cokernel_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 37.8ms
+	attribute application 0.0413ms
+	congr simp thm 3.22ms
+	elaboration 118ms
+	fix level params 0.671ms
+	import 1.15s
+	initialization 38.6ms
+	instantiate metavars 1.01ms
+	interpretation 159ms
+	let-to-have transformation 0.0448ms
+	linting 4.51ms
+	parsing 2.36ms
+	process pre-definitions 1.63ms
+	share common exprs 1.47ms
+	simp 21.1ms
+	tactic execution 76.1ms
+	type checking 38.1ms
+	typeclass inference 338ms

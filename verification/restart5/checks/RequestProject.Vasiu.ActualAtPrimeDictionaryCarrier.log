@@ -1,0 +1,23 @@
+import took 5.73s
+.olean serialization took 256ms
+'VasiuICM.StandardModularIntegralComponentBase.actual_atPrime_dictionary_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.58s
+cumulative profiling times:
+	.olean serialization 256ms
+	attribute application 0.752ms
+	compilation (LCNF base) 24.7ms
+	elaboration 7.8s
+	fix level params 0.413ms
+	import 5.73s
+	initialization 84.4ms
+	instantiate metavars 0.124ms
+	interpretation 484ms
+	let-to-have transformation 2.56ms
+	linting 8.37ms
+	parsing 4.6ms
+	process pre-definitions 36.5ms
+	share common exprs 1.47ms
+	type checking 89.2ms
+	typeclass inference 412ms

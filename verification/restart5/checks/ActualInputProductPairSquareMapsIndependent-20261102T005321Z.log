@@ -1,0 +1,96 @@
+import took 7.34s
+VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.Limits.pullback (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+      (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom ⟶
+    CategoryTheory.Limits.pullback (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+      (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+'VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 7.73s
+VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_fst (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft R i O A I a b)
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+        (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+        (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom)
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+        (I.witnesses.schemePairLeftBase I.commonStage a b))
+'VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.56s
+VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_snd (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft R i O A I a b)
+      (CategoryTheory.Limits.pullback.snd (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+        (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.snd (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+        (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom)
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+        (I.witnesses.schemePairLeftBase I.commonStage a b))
+'VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.55s
+VasiuICM.TypedActualInputGlue.inputProductPairSquareRight (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.Limits.pullback (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+      (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom ⟶
+    CategoryTheory.Limits.pullback (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I b).hom
+      (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I b).hom
+'VasiuICM.TypedActualInputGlue.inputProductPairSquareRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 8.42s
+VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_fst (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairSquareRight R i O A I a b)
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I b).hom
+        (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I b).hom) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+        (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom)
+      (VasiuICM.TypedActualInputGlue.inputPairRight R i O A I a b)
+'VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.04s
+VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_snd (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairSquareRight R i O A I a b)
+      (CategoryTheory.Limits.pullback.snd (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I b).hom
+        (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I b).hom) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.snd (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+        (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom)
+      (VasiuICM.TypedActualInputGlue.inputPairRight R i O A I a b)
+'VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.93s
+cumulative profiling times:
+	elaboration 41.2s
+	import 7.34s
+	initialization 97.6ms
+	interpretation 469ms
+	linting 3.52ms
+	parsing 1.35ms

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.AtPrimeNativeTensorProductComparison
+#check VasiuICM.atPrimeNativeTensorProductComparison
+#print axioms VasiuICM.atPrimeNativeTensorProductComparison
+#check VasiuICM.atPrimeNativeTensorProductComparison_fst
+#print axioms VasiuICM.atPrimeNativeTensorProductComparison_fst
+#check VasiuICM.atPrimeNativeTensorProductComparison_snd
+#print axioms VasiuICM.atPrimeNativeTensorProductComparison_snd
+#check VasiuICM.atPrimeNativeTensorProductComparison_base
+#print axioms VasiuICM.atPrimeNativeTensorProductComparison_base

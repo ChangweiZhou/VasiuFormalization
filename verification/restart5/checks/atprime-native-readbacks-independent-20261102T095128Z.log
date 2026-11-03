@@ -1,0 +1,42 @@
+import took 2.82s
+VasiuICM.atPrimeLeftChartValue_algebraMap : ∀ (R : Type) [inst : CommRing R] (q : Ideal R) [inst_1 : q.IsPrime]
+  (x y a : Localization.AtPrime q),
+  (VasiuICM.atPrimeLeftChartValue R q x y) ((algebraMap (Localization.AtPrime q) (Localization.Away x)) a) =
+    (CategoryTheory.ConcreteCategory.hom
+        (AlgebraicGeometry.Scheme.Hom.app
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι
+          (PrimeSpectrum.basicOpen x)))
+      ((CommRingCat.Hom.hom
+          (CategoryTheory.CategoryStruct.comp
+            (AlgebraicGeometry.Scheme.ΓSpecIso
+                { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }).inv
+            ((AlgebraicGeometry.Spec
+                    { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }).presheaf.map
+              (CategoryTheory.homOfLE ⋯).op)))
+        a)
+VasiuICM.atPrimeRightChartValue_algebraMap : ∀ (R : Type) [inst : CommRing R] (q : Ideal R) [inst_1 : q.IsPrime]
+  (x y a : Localization.AtPrime q),
+  (VasiuICM.atPrimeRightChartValue R q x y) ((algebraMap (Localization.AtPrime q) (Localization.Away y)) a) =
+    (CategoryTheory.ConcreteCategory.hom
+        (AlgebraicGeometry.Scheme.Hom.app
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι
+          (PrimeSpectrum.basicOpen y)))
+      ((CommRingCat.Hom.hom
+          (CategoryTheory.CategoryStruct.comp
+            (AlgebraicGeometry.Scheme.ΓSpecIso
+                { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }).inv
+            ((AlgebraicGeometry.Spec
+                    { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }).presheaf.map
+              (CategoryTheory.homOfLE ⋯).op)))
+        a)
+'VasiuICM.atPrimeLeftChartValue_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 946ms
+'VasiuICM.atPrimeRightChartValue_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.04s
+cumulative profiling times:
+	elaboration 1.99s
+	import 2.82s
+	initialization 78.9ms
+	interpretation 302ms
+	linting 1.18ms
+	parsing 0.305ms

@@ -1,0 +1,19 @@
+import took 6.45s
+VasiuICM.TypedActualInputGlue.inputGlobalCommutativity (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A) :
+  CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullbackSymmetry (VasiuICM.TypedActualInputGlue.inputStructure R i O A I)
+          (VasiuICM.TypedActualInputGlue.inputStructure R i O A I)).hom
+      (VasiuICM.TypedActualInputGlue.inputGlobalMultiplication R i O A I) =
+    VasiuICM.TypedActualInputGlue.inputGlobalMultiplication R i O A I
+'VasiuICM.TypedActualInputGlue.inputGlobalCommutativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 12.9s
+cumulative profiling times:
+	elaboration 12.9s
+	import 6.45s
+	initialization 135ms
+	interpretation 481ms
+	linting 1.76ms
+	parsing 0.511ms

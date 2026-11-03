@@ -1,0 +1,24 @@
+import took 2.3s
+VasiuICM.StandardModularIntegralLevelThree.originalCoefficient_geometricPoint (R : Type) [CommRing R] (h3 : IsUnit 3)
+  (K : Type) [Field K] [IsAlgClosed K] [Algebra R K] :
+  ∃ f, f.comp (algebraMap R (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R)) = algebraMap R K
+'VasiuICM.StandardModularIntegralLevelThree.originalCoefficient_geometricPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 544ms
+VasiuICM.StandardModularIntegralLevelThree.originalCoefficient_arithmetic_surjective (R : Type) [CommRing R]
+  (h3 : IsUnit 3) :
+  AlgebraicGeometry.Surjective
+    (AlgebraicGeometry.Spec.map
+      (CommRingCat.ofHom (algebraMap R (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R))))
+'VasiuICM.StandardModularIntegralLevelThree.originalCoefficient_arithmetic_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.16s
+cumulative profiling times:
+	elaboration 1.71s
+	import 2.3s
+	initialization 68.2ms
+	interpretation 246ms
+	linting 1.17ms
+	parsing 0.562ms

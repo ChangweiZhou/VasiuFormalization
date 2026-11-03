@@ -1,0 +1,19 @@
+import took 1.73s
+'VasiuICM.regularPair_away_equalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.regularPair_away_equalizer_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 111ms
+cumulative profiling times:
+	attribute application 0.014ms
+	elaboration 247ms
+	fix level params 0.144ms
+	import 1.73s
+	initialization 73.5ms
+	instantiate metavars 0.0254ms
+	interpretation 201ms
+	let-to-have transformation 0.0571ms
+	linting 2.25ms
+	parsing 1ms
+	process pre-definitions 0.345ms
+	share common exprs 0.267ms
+	type checking 13.1ms
+	typeclass inference 149ms

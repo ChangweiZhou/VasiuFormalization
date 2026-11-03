@@ -1,0 +1,14 @@
+import took 1.44s
+VasiuICM.polynomialClosedResidue_finite.{u_1} (O : Type u_1) [CommRing O] [IsLocalRing O]
+  [Finite (IsLocalRing.ResidueField O)] (q : Ideal (Polynomial O)) [q.IsMaximal]
+  (hmq : Ideal.map Polynomial.C (IsLocalRing.maximalIdeal O) ≤ q) :
+  Finite (IsLocalRing.ResidueField (Localization.AtPrime q))
+'VasiuICM.polynomialClosedResidue_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 667ms
+cumulative profiling times:
+	elaboration 667ms
+	import 1.44s
+	initialization 36ms
+	interpretation 154ms
+	linting 0.496ms
+	parsing 0.096ms

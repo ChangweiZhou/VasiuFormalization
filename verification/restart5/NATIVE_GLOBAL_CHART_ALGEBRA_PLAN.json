@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-02T11:30:23.488985+00:00",
+  "status": "all3 modules accepted normal named plus independent standard axioms; compiler stopped",
+  "modules": [
+    "RequestProject.Reuse.AtPrimeNativeGlobalRestrictionLocalization",
+    "RequestProject.Reuse.AtPrimeNativeGlobalChartAlgebraValues",
+    "RequestProject.Vasiu.ActualModularStageNativeGlobalChartAlgebraValues"
+  ],
+  "scope": "literal global coordinate restriction localizations and canonical H-algebra chart values, not scheme comparison",
+  "method": [
+    "Precompose actual E projection IsLocalizedModule with actual H\u2243E; only linearity used",
+    "Literal native rho ringhom equips target with H-algebra; L/H/chart scalar tower proved via original numerator/action/naturality",
+    "isLocalizedModule_iff_isLocalization and algebraMapSubmonoid_powers give Away(map L H x/y) target localization",
+    "IsLocalization.algEquiv produces H-algebra values; commutes gives exact rho(h) image",
+    "Actual finite-stage Q,p,y/f aliases and numerator restriction readbacks, only finiteg assumption"
+  ],
+  "review": "Independent source_iso_design confirms no multiplicativity assumed for linear H\u2243E, exact canonical rho.toAlgebra and native denominators, same actual carrier/Q/f/y",
+  "routine_failure": "AtPrimeNativeGlobalChartAlgebraValuesFailedReadbackContext.lean: .commutes lacked local explicit rho.toAlgebra; restored identical canonical context, no mathematical change",
+  "no_claims": [
+    "SpecH finiteflat scheme comparison",
+    "restriction isomorphism of schemes",
+    "Hopf/group/exactness/purity"
+  ]
+}

@@ -1,0 +1,36 @@
+import took 3.6s
+/tmp/vasiu-arithmetic-base/ActualContractedPolynomialLocalRegularPairIndependent.lean:8:26: warning: unused variable `h5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/ActualContractedPolynomialLocalRegularPairIndependent.lean:11:2: warning: unused variable `hpQ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/ActualContractedPolynomialLocalRegularPairIndependent.lean:12:2: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of DistribMulAction took 129ms
+typeclass inference of SMul took 171ms
+elaboration took 199ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularContractedPolynomialLocal_exists_regular_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.67s
+'VasiuICM.StandardModularIntegralComponentBase.actualContractedPolynomialLocal_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.63s
+cumulative profiling times:
+	attribute application 0.0166ms
+	elaboration 15.5s
+	fix level params 0.0568ms
+	import 3.6s
+	initialization 66.6ms
+	instantiate metavars 0.108ms
+	interpretation 347ms
+	let-to-have transformation 0.0968ms
+	linting 5.75ms
+	parsing 3.1ms
+	process pre-definitions 0.712ms
+	share common exprs 0.715ms
+	type checking 29.5ms
+	typeclass inference 1.58s

@@ -1,0 +1,207 @@
+{
+  "module": "RequestProject.Reuse.FlatCyclicAnnihilator",
+  "start_utc": "2026-11-03T00:37:14.284650+00:00",
+  "source_sha256": "6e4e35005852cfe6d7e51c15e411a8d3ace46051f2ed2e4d1c0a92573f16a0ff",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FlatCyclicAnnihilator.olean",
+    "RequestProject/Reuse/FlatCyclicAnnihilator.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Flat.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ilean",
+        "bytes": 70828,
+        "sha256": "786017a01b6a7bf9d1d7b0543fbd49f46682e7c70ee880c8c1c7853784010be3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "1b53799601a1ba7e44fc075493438522ee5f243a8d13f3b2478576ce0ae76a76"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ir",
+        "bytes": 2312,
+        "sha256": "e094d82574f0e9b845b9af725ae4c6a0da22be6434133728fdda3d8ce7990fd2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "d3ecd4d06efd13f55d43c23c99a1d01ba3048ad960f5b872d4648c9f853e0af7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean",
+        "bytes": 419864,
+        "sha256": "57776592c2ed36a6a2626ea50f8a9f2533bddd0bcf74ccc3d16d3cb706764eca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "47831aa448c0ccb9b5dc4b3a53cb4287b929c2b9d488e970fd6c7b1e03975d35"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.private",
+        "bytes": 1644992,
+        "sha256": "19598a0b71f173264151b35cd56881a8ad744779761b15b831476a7ebd37d5d1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "d7791c3253fb8c1172f21b523798e1db4333a26c621be880d772f8b7c78cd4af"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.server",
+        "bytes": 26928,
+        "sha256": "6377e9b71cdd1e6633e34932724a3ad1db98acd48929586fdc582a4d47b31d13"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "63624679d14cffa0e7a548b51b9b88930c3f9aabfc8e7413436b3a42c58b926b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.trace",
+        "bytes": 247,
+        "sha256": "e30b1826088ce78e374ee8ef5cb4b15e62cb87d6313a4ce322b18318fdbdd7d3"
+      }
+    ],
+    "Mathlib.RingTheory.TensorProduct.Quotient": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.ilean",
+        "bytes": 6640,
+        "sha256": "f1cf4953000221c1ff3f6333231cdd27f22277e95e5cb15f5011d993b0870784"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.ilean.hash",
+        "bytes": 16,
+        "sha256": "65ae29ba9013fac00a93ae0d4cc79de6c5fe4c53429ae7f3a48aa96829a5973a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.ir",
+        "bytes": 1472,
+        "sha256": "cb90429d31880615b387cb383ffeb05de6b1236c61b36ad2606823c2d5f30b9b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.ir.hash",
+        "bytes": 16,
+        "sha256": "9fec67d183befc3d120270ac84d9c326ed0844c19f5740e932c49a7a3e155db7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.olean",
+        "bytes": 214792,
+        "sha256": "1edfa2f404aea3939d36013624944107477dfedc8cc1ce19a381b60de5407ea4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.olean.hash",
+        "bytes": 16,
+        "sha256": "682a1e67e5bd124712716241a64ff111441000b743f6ee956e863116632bcf50"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.olean.private",
+        "bytes": 59664,
+        "sha256": "4baadb677e5bacfc0729b008a7208e5874d252ddd773c8789e4854e5453470e3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0214c66e8d54c946eb4910a99809ed7bf7e48dd10a39002a5af7b0e8581816e7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.olean.server",
+        "bytes": 4208,
+        "sha256": "49dd4d51683d65473d08022b7e7acbeec993b16d21fdb8f5241630628c25f47b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.olean.server.hash",
+        "bytes": 16,
+        "sha256": "29a7e16b8195a8c1ef45f1bb5a0677f41e7e1f43e3c60e865c0f40ad55ff1c99"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Quotient.trace",
+        "bytes": 247,
+        "sha256": "093c85ef73a5858a3e8866b1cfbf45700d77d0a6bffbc0030c908bcacdc37ecb"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.Maps": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean",
+        "bytes": 154006,
+        "sha256": "f9ea0d1c6e15b94519866178d2b4d72b0a6b92c908b2812f87e5ad0c8184107b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean.hash",
+        "bytes": 16,
+        "sha256": "a39eaa801e225614233fee1042d0f3a0d68b9d3b18092be4ac4d52fc4dbf1b9c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir",
+        "bytes": 18040,
+        "sha256": "aff82fa8e0e03d4ede2362115b07cd93689ea900b324ce52a6b9b22dc59ac6a2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir.hash",
+        "bytes": 16,
+        "sha256": "db1a0e5b84803fb42527ccbe16898e304c4823f767b00a3424fc27df1eadc58e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean",
+        "bytes": 906872,
+        "sha256": "65cb4d3e3b9ca3f13db4ead7621912b58d013b1285ee6f366554d273c249cfa1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.hash",
+        "bytes": 16,
+        "sha256": "3a9433172e1bf1f72cd115c820c7000ca4d0c868adb22723e638a564b07cc0c8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+        "bytes": 1695240,
+        "sha256": "258e97836eea88c76a9812020713a4f5be7d672478f1cc7b9a5128b1558a2e05"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private.hash",
+        "bytes": 16,
+        "sha256": "8e216be63c31ecfae52e5afbf9e515080a00d4498607274ff7eaa640a1ecd582"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server",
+        "bytes": 54272,
+        "sha256": "fa052469c2e2b298eeb6d16ef68152ac7b68e3d0a96e39eee3d9551037d483b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server.hash",
+        "bytes": 16,
+        "sha256": "65a41f4f9a9e2d091fc4eadc25347fb45a77828793f2a6624d76f5d2fdc96773"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.trace",
+        "bytes": 247,
+        "sha256": "a7d2ade34954bafee07b35fdb23c307881ec0aa5f116155650db3121ad361904"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T00:37:16.952577+00:00",
+  "log_sha256": "3a7d0ba83242e712c07adb88cf576ef6067706bfc5e88a3d79277d6b12cae712",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/FlatCyclicAnnihilator.olean",
+      "bytes": 176680,
+      "sha256": "54a0453c932912f878ab8e5fdddcd5bd2d6900497c448def41e104552348c29b"
+    }
+  ]
+}

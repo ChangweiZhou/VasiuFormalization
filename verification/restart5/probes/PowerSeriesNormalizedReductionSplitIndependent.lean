@@ -1,0 +1,3 @@
+import RequestProject.Reuse.PowerSeriesNormalizedReductionSplit
+#check VasiuICM.powerSeries_normalized_reduction_split
+#print axioms VasiuICM.powerSeries_normalized_reduction_split

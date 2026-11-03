@@ -1,0 +1,52 @@
+import took 6.39s
+.olean serialization took 528ms
+typeclass inference of SMul took 223ms
+typeclass inference of SMul took 168ms
+typeclass inference of SMul took 132ms
+typeclass inference of SMul took 144ms
+typeclass inference of SMul took 115ms
+elaboration took 281ms
+typeclass inference of SMul took 143ms
+typeclass inference of SMul took 161ms
+typeclass inference of SMul took 129ms
+elaboration took 430ms
+typeclass inference of SMul took 163ms
+typeclass inference of SMul took 173ms
+typeclass inference of SMul took 109ms
+typeclass inference of SMul took 231ms
+elaboration took 563ms
+typeclass inference of SMul took 115ms
+typeclass inference of SMul took 116ms
+elaboration took 358ms
+typeclass inference of SMul took 121ms
+typeclass inference of SMul took 117ms
+typeclass inference of SMul took 125ms
+typeclass inference of SMul took 141ms
+elaboration took 374ms
+elaboration took 268ms
+tactic execution of Lean.Parser.Tactic.apply took 178ms
+tactic execution of Lean.Parser.Tactic.refine took 115ms
+interpretation of Lean.Elab.Tactic._aux_Mathlib_Tactic_Widget_Calc___elabRules_Lean_calcTactic_1._boxed took 105ms
+elaboration took 106ms
+'VasiuICM.atPrimeNativeGroup_mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 4.09s
+cumulative profiling times:
+	.olean serialization 528ms
+	attribute application 6.64ms
+	compilation (IR) 56.5ms
+	compilation (LCNF base) 386ms
+	compilation (LCNF mono) 107ms
+	elaboration 6.68s
+	fix level params 0.558ms
+	import 6.39s
+	initialization 354ms
+	instantiate metavars 0.63ms
+	interpretation 1.25s
+	let-to-have transformation 0.898ms
+	linting 34.3ms
+	parsing 8.25ms
+	process pre-definitions 223ms
+	share common exprs 10.5ms
+	tactic execution 507ms
+	type checking 96.6ms
+	typeclass inference 8.57s

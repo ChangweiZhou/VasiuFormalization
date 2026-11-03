@@ -1,0 +1,33 @@
+import took 3.39s
+VasiuICM.TypedActualInputGlue.inputProductPairIso_fst_inclusion (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A)
+  (a b : (VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i O).Index) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.TypedActualInputGlue.inputProductPairIso R i O A I a b).hom
+      (CategoryTheory.CategoryStruct.comp
+        (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom
+          (VasiuICM.TypedActualInputGlue.inputNativePairGroup R i O A I a b).hom)
+        (CategoryTheory.CategoryStruct.comp
+          (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputPatchGroup R i O A I a).hom
+            (I.witnesses.schemePairLeftBase I.commonStage a b))
+          (VasiuICM.TypedActualInputGlue.inputInclusion R i O A I a))) =
+    CategoryTheory.CategoryStruct.comp
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputRelativeSquareStructure R i O A I)
+        (CategoryTheory.CategoryStruct.comp (I.witnesses.schemePairLeftBase I.commonStage a b)
+          ((VasiuICM.StandardModularUniversalProjectiveCurve.chosenOriginalSaturatedPrincipalCover R i
+                O).controlledStagePatchMap
+            (VasiuICM.TypedActualInputGlue.inputStage R i O A I) a)))
+      (CategoryTheory.Limits.pullback.fst (VasiuICM.TypedActualInputGlue.inputStructure R i O A I)
+        (VasiuICM.TypedActualInputGlue.inputStructure R i O A I))
+'VasiuICM.TypedActualInputGlue.inputProductPairIso_fst_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.14s
+cumulative profiling times:
+	elaboration 7.14s
+	import 3.39s
+	initialization 60.4ms
+	interpretation 325ms
+	linting 0.642ms
+	parsing 0.118ms

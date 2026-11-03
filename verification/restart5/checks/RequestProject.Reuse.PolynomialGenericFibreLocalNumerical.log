@@ -1,0 +1,39 @@
+import took 2.28s
+.olean serialization took 119ms
+RequestProject/Reuse/PolynomialGenericFibreLocalNumerical.lean:64:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.PolynomialGenericFibre.constants_disjoint`:
+  [q.IsPrime]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [q.IsPrime] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.PolynomialGenericFibre.localPID_generator_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+'VasiuICM.PolynomialGenericFibre.genericFibreLocalEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 369ms
+'VasiuICM.PolynomialGenericFibre.genericFibreLocal_generator_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 879ms
+cumulative profiling times:
+	.olean serialization 119ms
+	attribute application 1.84ms
+	blocked (unaccounted) 8.11ms
+	compilation (IR) 2ms
+	compilation (LCNF base) 7.93ms
+	compilation (LCNF mono) 1.92ms
+	congr simp thm 5.02ms
+	elaboration 2.45s
+	fix level params 2.11ms
+	import 2.28s
+	initialization 88.2ms
+	instantiate metavars 1.05ms
+	interpretation 329ms
+	let-to-have transformation 2.12ms
+	linting 9.72ms
+	parsing 9.4ms
+	process pre-definitions 20.3ms
+	share common exprs 2.93ms
+	simp 25.1ms
+	tactic execution 235ms
+	type checking 142ms
+	typeclass inference 1.74s

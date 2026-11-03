@@ -1,0 +1,12 @@
+import took 2.6s
+'VasiuICM.ReflexNumberField.composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 995ms
+'VasiuICM.ReflexNumberField.finrank_composite_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.07s
+cumulative profiling times:
+	elaboration 2.06s
+	import 2.6s
+	initialization 127ms
+	interpretation 241ms
+	linting 0.563ms
+	parsing 0.148ms

@@ -1,0 +1,38 @@
+import took 1.96s
+.olean serialization took 211ms
+tactic execution of Lean.Parser.Tactic.rcases took 227ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 146ms
+type checking took 121ms
+type checking took 116ms
+typeclass inference of FiniteDimensional took 135ms
+type checking took 100ms
+typeclass inference of CoeT took 168ms
+typeclass inference of Module took 545ms
+typeclass inference of Algebra took 102ms
+typeclass inference of IsScalarTower took 104ms
+type checking took 137ms
+type checking took 227ms
+cumulative profiling times:
+	.olean serialization 211ms
+	attribute application 3.43ms
+	blocked (unaccounted) 7.89ms
+	compilation (IR) 4.93ms
+	compilation (LCNF base) 14.2ms
+	compilation (LCNF mono) 3.19ms
+	congr simp thm 10.1ms
+	dsimp 1.86ms
+	elaboration 255ms
+	fix level params 7.56ms
+	import 1.96s
+	initialization 76.3ms
+	instantiate metavars 59.5ms
+	interpretation 435ms
+	let-to-have transformation 0.729ms
+	linting 24.1ms
+	parsing 18.1ms
+	process pre-definitions 41.8ms
+	share common exprs 19.2ms
+	simp 194ms
+	tactic execution 1.96s
+	type checking 1.08s
+	typeclass inference 5.94s

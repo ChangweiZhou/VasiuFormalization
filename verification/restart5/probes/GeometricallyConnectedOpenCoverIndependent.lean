@@ -1,0 +1,5 @@
+import RequestProject.Reuse.GeometricallyConnectedOpenCover
+#check VasiuICM.connectedSpace_closedUnderSchemeIsomorphisms
+#print axioms VasiuICM.connectedSpace_closedUnderSchemeIsomorphisms
+#check VasiuICM.HasGeometricallyConnectedFibres.of_actualOpenCover
+#print axioms VasiuICM.HasGeometricallyConnectedFibres.of_actualOpenCover

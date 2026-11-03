@@ -1,0 +1,28 @@
+import took 5.24s
+IsPrincipalIdealRing.height_eq_one_of_isMaximal.{u_1} {R : Type u_1} [CommRing R] [IsDomain R] [IsPrincipalIdealRing R]
+  (m : Ideal R) [m.IsMaximal] (h : ¬IsField R) : m.height = 1
+'IsPrincipalIdealRing.height_eq_one_of_isMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 290ms
+Ideal.height_le_spanFinrank.{u_1} {R : Type u_1} [CommRing R] [IsNoetherianRing R] (I : Ideal R) (hI : I ≠ ⊤) :
+  I.height ≤ ↑(Submodule.spanFinrank I)
+'Ideal.height_le_spanFinrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.14s
+ringKrullDim_succ_le_ringKrullDim_polynomial.{u_1} {R : Type u_1} [CommRing R] :
+  ringKrullDim R + 1 ≤ ringKrullDim (Polynomial R)
+'ringKrullDim_succ_le_ringKrullDim_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 416ms
+Polynomial.height_map_C.{u_1} {R : Type u_1} [CommRing R] [IsNoetherianRing R] (p : Ideal R) [p.IsMaximal] :
+  (Ideal.map Polynomial.C p).height = p.height
+'Polynomial.height_map_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.32s
+Polynomial.height_eq_height_add_one.{u_1} {R : Type u_1} [CommRing R] [IsNoetherianRing R] (p : Ideal R)
+  (P : Ideal (Polynomial R)) [P.IsMaximal] [P.LiesOver p] : P.height = p.height + 1
+'Polynomial.height_eq_height_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.84s
+cumulative profiling times:
+	elaboration 5.01s
+	import 5.24s
+	initialization 80.3ms
+	interpretation 301ms
+	linting 8.18ms
+	parsing 1.06ms

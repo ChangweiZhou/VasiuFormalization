@@ -1,0 +1,27 @@
+import took 1.57s
+elaboration took 441ms
+'VasiuICM.wittFrobeniusReducedMap_cokernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 559ms
+cumulative profiling times:
+	.olean serialization 99.2ms
+	attribute application 2.01ms
+	blocked (unaccounted) 22.7ms
+	compilation (IR) 15.7ms
+	compilation (LCNF base) 124ms
+	compilation (LCNF mono) 30.6ms
+	congr simp thm 5.08ms
+	elaboration 1.24s
+	fix level params 1.63ms
+	import 1.57s
+	initialization 34ms
+	instantiate metavars 8.87ms
+	interpretation 354ms
+	let-to-have transformation 0.442ms
+	linting 16.2ms
+	parsing 5.97ms
+	process pre-definitions 78.4ms
+	share common exprs 4.8ms
+	simp 19.5ms
+	tactic execution 660ms
+	type checking 69.1ms
+	typeclass inference 1.04s

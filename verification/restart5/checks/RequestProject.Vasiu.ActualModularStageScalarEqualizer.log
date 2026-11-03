@@ -1,0 +1,29 @@
+import took 4.51s
+.olean serialization took 566ms
+tactic execution of Lean.Parser.Tactic.rcases took 175ms
+tactic execution of Lean.Parser.Tactic.exact took 154ms
+let-to-have transformation took 138ms
+type checking took 147ms
+elaboration took 229ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_scalar_equalizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.97s
+cumulative profiling times:
+	.olean serialization 566ms
+	attribute application 0.0225ms
+	dsimp 14.6ms
+	elaboration 9.2s
+	fix level params 0.865ms
+	import 4.51s
+	initialization 70.6ms
+	instantiate metavars 3.59ms
+	interpretation 350ms
+	let-to-have transformation 138ms
+	linting 8.65ms
+	parsing 3.47ms
+	process pre-definitions 3.74ms
+	share common exprs 3.56ms
+	tactic execution 376ms
+	type checking 147ms
+	typeclass inference 1.08s

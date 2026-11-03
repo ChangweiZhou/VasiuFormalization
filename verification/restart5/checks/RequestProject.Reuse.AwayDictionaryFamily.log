@@ -1,0 +1,26 @@
+import took 1.91s
+.olean serialization took 107ms
+'VasiuICM.awayDictionary_carrier_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.awayDictionary_mul_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.awayDictionary_add_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.awayDictionary_image_heq' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 107ms
+	attribute application 0.11ms
+	compilation (IR) 6.28ms
+	compilation (LCNF base) 18.2ms
+	compilation (LCNF mono) 7.07ms
+	elaboration 207ms
+	fix level params 0.369ms
+	import 1.91s
+	initialization 110ms
+	instantiate metavars 0.433ms
+	interpretation 313ms
+	let-to-have transformation 0.0867ms
+	linting 12ms
+	parsing 5.46ms
+	process pre-definitions 7.66ms
+	share common exprs 0.494ms
+	tactic execution 40.4ms
+	type checking 5.6ms
+	typeclass inference 30.4ms

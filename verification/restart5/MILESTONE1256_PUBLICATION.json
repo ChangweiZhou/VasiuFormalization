@@ -1,0 +1,91 @@
+{
+  "created_at_utc": "2026-11-02T04:39:01.589677+00:00",
+  "status": "checked-local; actual finite-stage local dimension and stronger literal p power bound",
+  "parent_milestone": 1255,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Vasiu.FiniteStageLocalDimension",
+    "RequestProject.Vasiu.FiniteStageLocalDimensionBound",
+    "RequestProject.Vasiu.ActualModularFiniteStageLocalDimension"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ActualModularFiniteStageLocalDimension.lean",
+      "original_sha256": "4ff593d984c164025112c699728507b480f953dddfdd141bbc363f58c0cae372"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStageLocalDimension.lean",
+      "original_sha256": "abbf2bd1945307ed37e3754643ac4a48f5a25aaa107c8de1de7fbde97c25e2c1"
+    },
+    {
+      "path": "RequestProject/Vasiu/FiniteStageLocalDimensionBound.lean",
+      "original_sha256": "5be61e931c69d0fd5a114971e60f205ca55743fff5cb564f3ce3f49e96a29361"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1256.md",
+      "original_sha256": "ac643d4c949bea9b107f4737d8e241fd5c9919e31bde986e1851ac9c66fac85a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularFiniteStageLocalDimensionIndependent-20261102T043827Z.json",
+      "original_sha256": "6e1864dc87f5bbb5fbf9dd2572b25df30e02ce64f6ddef112943429609b611f9"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularFiniteStageLocalDimensionIndependent-20261102T043827Z.log",
+      "original_sha256": "750a906b46899d3dde7d79bc5d6280e36a838b051a8b95615a13ec44e04177f0"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalDimensionBoundIndependent-20261102T043700Z.json",
+      "original_sha256": "d6e6727cf8b1444f8349fdda22c06a04038ec265af5718ea33c4a3a126e6173a"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalDimensionBoundIndependent-20261102T043700Z.log",
+      "original_sha256": "ade0d4cbd9816592dd47b98358ab2c4ea3a23c0fdea8eebb5676b8ee4da0489c"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalDimensionIndependent-20261102T043546Z.json",
+      "original_sha256": "121dae393e365735de0007ca166aab10ed34f5de33c902f8fb39da65fbb49ed2"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageLocalDimensionIndependent-20261102T043546Z.log",
+      "original_sha256": "366bb44c0a3e2389e404c09dfca1202f119e462ea74bdd7842686b33c444f7af"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularFiniteStageLocalDimension.json",
+      "original_sha256": "6ab79f107da79cc77a4222ed520f807d6aea4649b24a1d7997fdaa139f379b14"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularFiniteStageLocalDimension.log",
+      "original_sha256": "293dd7968e3e12732731c4ba922e83b0526219ad5ebbce0a5c7ce8f4a1f77256"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalDimension.json",
+      "original_sha256": "40f676b9154eba993df4b986eff0a084b1f2910f015cf8588167dfc706e462a4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalDimension.log",
+      "original_sha256": "a5945ec4eca3a123ed03aa7d6f89766e1f35b1621d3906096ce0af1354a0465c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalDimensionBound.json",
+      "original_sha256": "6abae1611096ecbcaa89a407d8b9ba7a8d73bee3f4396e2ddc23f474507e947b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.FiniteStageLocalDimensionBound.log",
+      "original_sha256": "6a94d543f4cf9373ab2f6549a63019d5f59db2579c15419df346cd69947e4018"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularFiniteStageLocalDimensionIndependent.lean",
+      "original_sha256": "8cfc20b34f8d4ddf125ab4756f501ed1393e18ddec12d9f796422bf691fb651b"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStageLocalDimensionBoundIndependent.lean",
+      "original_sha256": "3989ed3610d3a5c533800074ffa59d6576343393744ff1a4aaa456a77548d81c"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStageLocalDimensionIndependent.lean",
+      "original_sha256": "e3b8e8c2429ae83c9db074a73d2bb1727247d776164b2c3cb7ca36a861654b56"
+    }
+  ]
+}

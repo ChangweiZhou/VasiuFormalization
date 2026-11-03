@@ -1,0 +1,25 @@
+import took 1.7s
+'VasiuICM.polynomialPrimeDictionaryTransport_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 113ms
+'VasiuICM.polynomialPrimeDictionaryTransport_primeCompl' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 120ms
+cumulative profiling times:
+	.olean serialization 99.3ms
+	attribute application 0.0888ms
+	compilation (IR) 0.947ms
+	compilation (LCNF base) 2.62ms
+	compilation (LCNF mono) 0.726ms
+	elaboration 244ms
+	fix level params 0.173ms
+	import 1.7s
+	initialization 70.8ms
+	instantiate metavars 0.272ms
+	interpretation 201ms
+	let-to-have transformation 0.0322ms
+	linting 3.64ms
+	parsing 1.6ms
+	process pre-definitions 3.26ms
+	share common exprs 0.293ms
+	tactic execution 3.56ms
+	type checking 2.28ms
+	typeclass inference 0.853ms

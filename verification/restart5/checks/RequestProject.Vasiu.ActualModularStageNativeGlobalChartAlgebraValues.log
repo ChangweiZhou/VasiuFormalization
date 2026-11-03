@@ -1,0 +1,46 @@
+import took 6.37s
+elaboration took 412ms
+elaboration took 340ms
+tactic execution of Lean.Parser.Tactic.exact took 942ms
+elaboration took 354ms
+elaboration took 333ms
+elaboration took 341ms
+tactic execution of Lean.Parser.Tactic.exact took 856ms
+type checking took 104ms
+elaboration took 382ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeLeftGlobalChartAlgEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.51s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeLeftGlobalChartAlgEquiv_algebraMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.33s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeRightGlobalChartAlgEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.15s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeRightGlobalChartAlgEquiv_algebraMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.03s
+cumulative profiling times:
+	.olean serialization 14.7ms
+	attribute application 0.281ms
+	compilation (IR) 12.6ms
+	compilation (LCNF base) 53ms
+	compilation (LCNF mono) 11.9ms
+	elaboration 27.4s
+	fix level params 1.44ms
+	import 6.37s
+	initialization 105ms
+	instantiate metavars 0.204ms
+	interpretation 537ms
+	let-to-have transformation 102ms
+	linting 14.6ms
+	parsing 12.6ms
+	process pre-definitions 70.4ms
+	share common exprs 10.8ms
+	tactic execution 1.8s
+	type checking 380ms
+	typeclass inference 3.36s

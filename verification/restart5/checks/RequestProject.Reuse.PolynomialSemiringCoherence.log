@@ -1,0 +1,22 @@
+import took 2.19s
+'VasiuICM.polynomial_ring_toSemiring' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 155ms
+'VasiuICM.polynomial_commRing_toSemiring' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 181ms
+cumulative profiling times:
+	.olean serialization 78.4ms
+	attribute application 0.0185ms
+	elaboration 341ms
+	fix level params 0.103ms
+	import 2.19s
+	initialization 65.9ms
+	instantiate metavars 0.015ms
+	interpretation 256ms
+	let-to-have transformation 0.0164ms
+	linting 2.33ms
+	parsing 1.09ms
+	process pre-definitions 0.381ms
+	share common exprs 0.0732ms
+	tactic execution 1.62ms
+	type checking 0.551ms
+	typeclass inference 2.86ms

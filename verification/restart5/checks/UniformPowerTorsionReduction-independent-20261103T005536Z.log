@@ -1,0 +1,12 @@
+import took 1.37s
+VasiuICM.uniformPowerTorsion_subsingleton_of_quotSMulTop.{u_1, u_2} (R : Type u_1) (M : Type u_2) [CommRing R]
+  [AddCommGroup M] [Module R M] (r : R) (n : ℕ) (hkill : ∀ (m : M), r ^ n • m = 0)
+  (hquot : Subsingleton (QuotSMulTop r M)) : Subsingleton M
+'VasiuICM.uniformPowerTorsion_subsingleton_of_quotSMulTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 35.3ms
+	import 1.37s
+	initialization 33.8ms
+	interpretation 151ms
+	linting 0.532ms
+	parsing 0.106ms

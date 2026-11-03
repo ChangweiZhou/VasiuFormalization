@@ -1,0 +1,15 @@
+import RequestProject.Reuse.WittPowerSeriesReduction
+#check VasiuICM.wittPowerSeriesReduction
+#print axioms VasiuICM.wittPowerSeriesReduction
+#check VasiuICM.wittPowerSeriesReduction_coeff
+#print axioms VasiuICM.wittPowerSeriesReduction_coeff
+#check VasiuICM.wittPowerSeriesReduction_surjective
+#print axioms VasiuICM.wittPowerSeriesReduction_surjective
+#check VasiuICM.wittPowerSeriesReduction_ker
+#print axioms VasiuICM.wittPowerSeriesReduction_ker
+#check VasiuICM.wittPowerSeriesQuotientPEquiv
+#print axioms VasiuICM.wittPowerSeriesQuotientPEquiv
+#check VasiuICM.wittPowerSeriesQuotientPEquiv_mk
+#print axioms VasiuICM.wittPowerSeriesQuotientPEquiv_mk
+#check VasiuICM.wittPowerSeriesReduction_ne_zero_iff
+#print axioms VasiuICM.wittPowerSeriesReduction_ne_zero_iff

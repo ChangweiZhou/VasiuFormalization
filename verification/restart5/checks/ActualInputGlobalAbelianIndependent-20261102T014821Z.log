@@ -1,0 +1,17 @@
+import took 5.87s
+VasiuICM.TypedActualInputGlue.inputGlobalAbelian (R : Type) [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (O : (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R).Opens)
+  (A : VasiuICM.AbelianSchemeCore ↑O) (I : VasiuICM.ActualStageAtlas.OriginalChosenControlledInputs R i O A) :
+  VasiuICM.AbelianSchemeCore
+    ↑(VasiuICM.StandardModularUniversalProjectiveCurve.actualControlledStageOpen R i O
+        (VasiuICM.TypedActualInputGlue.inputStage R i O A I))
+'VasiuICM.TypedActualInputGlue.inputGlobalAbelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 10.9s
+cumulative profiling times:
+	elaboration 10.9s
+	import 5.87s
+	initialization 76.1ms
+	interpretation 608ms
+	linting 1.27ms
+	parsing 0.193ms

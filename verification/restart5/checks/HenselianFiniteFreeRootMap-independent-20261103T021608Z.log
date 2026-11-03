@@ -1,0 +1,24 @@
+import took 1.41s
+VasiuICM.henselianFiniteResidue_finiteFreeRootMap.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R]
+  [HenselianRing R (IsLocalRing.maximalIdeal R)] (p : ℕ) [Fact (Nat.Prime p)] [CharP (IsLocalRing.ResidueField R) p]
+  [Finite (IsLocalRing.ResidueField R)] :
+  ∃ α F a,
+    ∃ (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a),
+      (ZMod p)⟮α⟯ = ⊤ ∧
+        Polynomial.map (Int.castRingHom (ZMod p)) F = minpoly (ZMod p) α ∧
+          F.Monic ∧
+            (IsLocalRing.residue R) a = α ∧
+              IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))) ∧
+                Module.Finite ℤ (AdjoinRoot F) ∧
+                  Module.Free ℤ (AdjoinRoot F) ∧
+                    (VasiuICM.monicIntegerRootMap R F a ha) (AdjoinRoot.root F) = a ∧
+                      (VasiuICM.monicIntegerRootMap R F a ha).comp (AdjoinRoot.of F) = Int.castRingHom R
+'VasiuICM.henselianFiniteResidue_finiteFreeRootMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 659ms
+cumulative profiling times:
+	elaboration 660ms
+	import 1.41s
+	initialization 39.6ms
+	interpretation 155ms
+	linting 0.517ms
+	parsing 0.125ms

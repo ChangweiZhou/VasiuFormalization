@@ -1,0 +1,3 @@
+import RequestProject.Reuse.AtPrimeNativeGlobalRestrictionLocalization
+#print axioms VasiuICM.atPrimeNativeLeftGlobalRestriction_isLocalization
+#print axioms VasiuICM.atPrimeNativeRightGlobalRestriction_isLocalization

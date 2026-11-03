@@ -1,0 +1,27 @@
+interpretation of Mathlib.Linter.Style.header.initFn._@.Mathlib.Tactic.Linter.Header.1276962649._hygCtx._hyg.2._boxed took 109ms
+import took 4.82s
+elaboration took 447ms
+tactic execution of Lean.Parser.Tactic.refine took 6.85s
+tactic execution of Lean.Parser.Tactic.change took 3.69s
+cumulative profiling times:
+	.olean serialization 7.29ms
+	attribute application 0.0322ms
+	compilation (IR) 2.32ms
+	compilation (LCNF base) 12.5ms
+	compilation (LCNF mono) 1.76ms
+	congr simp thm 3.28ms
+	elaboration 478ms
+	fix level params 0.125ms
+	import 4.82s
+	initialization 112ms
+	instantiate metavars 0.974ms
+	interpretation 489ms
+	let-to-have transformation 0.35ms
+	linting 5.11ms
+	parsing 2.37ms
+	process pre-definitions 10.3ms
+	share common exprs 1.51ms
+	simp 27.3ms
+	tactic execution 10.6s
+	type checking 43.5ms
+	typeclass inference 28.8ms

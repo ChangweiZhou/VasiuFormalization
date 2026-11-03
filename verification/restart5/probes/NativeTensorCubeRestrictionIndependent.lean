@@ -1,0 +1,17 @@
+import RequestProject.Reuse.NativeTensorCubeRestriction
+#check VasiuICM.tensorCubeRestrictionIso
+#print axioms VasiuICM.tensorCubeRestrictionIso
+#check VasiuICM.tensorCubeRestrictionIso_fst
+#print axioms VasiuICM.tensorCubeRestrictionIso_fst
+#check VasiuICM.tensorCubeRestrictionIso_snd
+#print axioms VasiuICM.tensorCubeRestrictionIso_snd
+#check VasiuICM.tensorCubeOriginalComparison
+#print axioms VasiuICM.tensorCubeOriginalComparison
+#check VasiuICM.tensorCubeOriginalComparison_first
+#print axioms VasiuICM.tensorCubeOriginalComparison_first
+#check VasiuICM.tensorCubeOriginalComparison_second
+#print axioms VasiuICM.tensorCubeOriginalComparison_second
+#check VasiuICM.tensorCubeOriginalComparison_third
+#print axioms VasiuICM.tensorCubeOriginalComparison_third
+#check VasiuICM.tensorCubeOriginalComparison_base
+#print axioms VasiuICM.tensorCubeOriginalComparison_base

@@ -1,0 +1,22 @@
+import took 1.82s
+'VasiuICM.unramifiedLocal_residue_moduleFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 365ms
+'VasiuICM.unramifiedLocal_residue_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 370ms
+cumulative profiling times:
+	.olean serialization 63.4ms
+	attribute application 0.0353ms
+	elaboration 746ms
+	fix level params 0.118ms
+	import 1.82s
+	initialization 36.8ms
+	instantiate metavars 0.0486ms
+	interpretation 202ms
+	let-to-have transformation 0.0486ms
+	linting 2.18ms
+	parsing 1.31ms
+	process pre-definitions 0.419ms
+	share common exprs 0.473ms
+	tactic execution 1.74ms
+	type checking 26.1ms
+	typeclass inference 52.7ms

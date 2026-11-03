@@ -1,0 +1,21 @@
+import took 2.8s
+VasiuICM.flatLocal_maximalIdeal_height.{u} (A B : Type u) [CommRing A] [CommRing B] [IsLocalRing A] [IsLocalRing B]
+  [Algebra A B] [IsLocalHom (algebraMap A B)] [Module.Flat A B] [IsNoetherianRing A] [IsNoetherianRing B]
+  (hm : Ideal.map (algebraMap A B) (IsLocalRing.maximalIdeal A) = IsLocalRing.maximalIdeal B) :
+  (IsLocalRing.maximalIdeal B).height = (IsLocalRing.maximalIdeal A).height
+'VasiuICM.flatLocal_maximalIdeal_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.47s
+VasiuICM.flatLocal_generator_height_eq.{u} (A B : Type u) [CommRing A] [CommRing B] [IsLocalRing A] [IsLocalRing B]
+  [Algebra A B] [IsLocalHom (algebraMap A B)] [Module.Flat A B] [IsNoetherianRing A] [IsNoetherianRing B]
+  (hm : Ideal.map (algebraMap A B) (IsLocalRing.maximalIdeal A) = IsLocalRing.maximalIdeal B)
+  (hA : ↑(Submodule.spanFinrank (IsLocalRing.maximalIdeal A)) = (IsLocalRing.maximalIdeal A).height) :
+  ↑(Submodule.spanFinrank (IsLocalRing.maximalIdeal B)) = (IsLocalRing.maximalIdeal B).height
+'VasiuICM.flatLocal_generator_height_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.13s
+cumulative profiling times:
+	elaboration 2.6s
+	import 2.8s
+	initialization 68.2ms
+	interpretation 245ms
+	linting 1.41ms
+	parsing 0.256ms

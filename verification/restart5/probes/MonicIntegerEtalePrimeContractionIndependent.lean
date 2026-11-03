@@ -1,0 +1,3 @@
+import RequestProject.Reuse.MonicIntegerEtalePrimeContraction
+#check VasiuICM.monicIntegerEtaleResiduePrime_comap_int
+#print axioms VasiuICM.monicIntegerEtaleResiduePrime_comap_int

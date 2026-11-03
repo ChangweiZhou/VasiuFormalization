@@ -1,0 +1,58 @@
+import took 1.75s
+VasiuICM.intLocalizedEtalePointAlgebra.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  Algebra (VasiuICM.IntLocalizedAt p hp) (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+'VasiuICM.intLocalizedEtalePointAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 231ms
+VasiuICM.intLocalizedEtalePointTower.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ) (hF : F.Monic)
+  (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  IsScalarTower ℤ (VasiuICM.IntLocalizedAt p hp)
+    (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+'VasiuICM.intLocalizedEtalePointTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 233ms
+VasiuICM.intLocalizedEtalePoint_essFiniteType.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  Algebra.EssFiniteType (VasiuICM.IntLocalizedAt p hp)
+    (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+'VasiuICM.intLocalizedEtalePoint_essFiniteType' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 602ms
+VasiuICM.intLocalizedEtalePoint_formallyUnramified.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  Algebra.FormallyUnramified (VasiuICM.IntLocalizedAt p hp)
+    (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+'VasiuICM.intLocalizedEtalePoint_formallyUnramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 593ms
+VasiuICM.intLocalizedEtalePoint_map_maximalIdeal.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  Ideal.map
+      (algebraMap (VasiuICM.IntLocalizedAt p hp)
+        (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+      (IsLocalRing.maximalIdeal (VasiuICM.IntLocalizedAt p hp)) =
+    IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+'VasiuICM.intLocalizedEtalePoint_map_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 941ms
+VasiuICM.intLocalizedEtalePoint_maximalIdeal.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)) =
+    Ideal.span {↑p}
+'VasiuICM.intLocalizedEtalePoint_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 933ms
+cumulative profiling times:
+	elaboration 3.53s
+	import 1.75s
+	initialization 32.3ms
+	interpretation 203ms
+	linting 2.45ms
+	parsing 0.658ms

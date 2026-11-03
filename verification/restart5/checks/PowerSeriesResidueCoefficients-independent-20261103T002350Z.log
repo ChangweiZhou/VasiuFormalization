@@ -1,0 +1,21 @@
+import took 1.36s
+VasiuICM.powerSeriesResidueComponent.{u_1} (d p : ℕ) (k : Type u_1) [CommRing k] (r : Fin d → Fin p)
+  (f : MvPowerSeries (Fin d) k) : MvPowerSeries (Fin d) k
+'VasiuICM.powerSeriesResidueComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.powerSeriesResidueLinearEquiv.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k] :
+  MvPowerSeries (Fin d) k ≃ₗ[k] (Fin d → Fin p) → MvPowerSeries (Fin d) k
+'VasiuICM.powerSeriesResidueLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 120ms
+VasiuICM.powerSeriesResidueLinearEquiv_apply.{u_1} (d p : ℕ) (hp : 0 < p) (k : Type u_1) [CommRing k]
+  (f : MvPowerSeries (Fin d) k) (r : Fin d → Fin p) (n : Fin d →₀ ℕ) :
+  (MvPowerSeries.coeff n) ((VasiuICM.powerSeriesResidueLinearEquiv d p hp k) f r) =
+    (MvPowerSeries.coeff (p • n + VasiuICM.residueExponent d p r)) f
+'VasiuICM.powerSeriesResidueLinearEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 122ms
+cumulative profiling times:
+	elaboration 310ms
+	import 1.36s
+	initialization 34ms
+	interpretation 160ms
+	linting 0.974ms
+	parsing 0.271ms

@@ -1,0 +1,23 @@
+import took 3.86s
+'VasiuICM.StandardModularIntegralComponentBase.actual_atPrime_expected_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.67s
+'VasiuICM.StandardModularIntegralComponentBase.actual_atPrime_direct_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.97s
+cumulative profiling times:
+	attribute application 0.0276ms
+	elaboration 13.7s
+	fix level params 0.0881ms
+	import 3.86s
+	initialization 54.9ms
+	instantiate metavars 0.0172ms
+	interpretation 367ms
+	linting 5.43ms
+	parsing 2.87ms
+	process pre-definitions 1.52ms
+	share common exprs 0.365ms
+	type checking 16.3ms
+	typeclass inference 152ms

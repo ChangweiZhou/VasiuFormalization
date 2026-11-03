@@ -1,0 +1,29 @@
+import took 1.34s
+VasiuICM.residuePointLocalResidueEquiv.{u_1, u_2} {S : Type u_1} {R : Type u_2} [CommRing S] [CommRing R]
+  [IsLocalRing R] (f : S →+* R) (q : Ideal S) [q.IsMaximal] (hq : q = RingHom.ker ((IsLocalRing.residue R).comp f))
+  (hs : Function.Surjective ⇑((IsLocalRing.residue R).comp f)) :
+  IsLocalRing.ResidueField (Localization.AtPrime q) ≃+* IsLocalRing.ResidueField R
+'VasiuICM.residuePointLocalResidueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 162ms
+VasiuICM.residuePointLocalResidueEquiv_algebraMap.{u_1, u_2} {S : Type u_1} {R : Type u_2} [CommRing S] [CommRing R]
+  [IsLocalRing R] (f : S →+* R) (q : Ideal S) [q.IsMaximal] (hq : q = RingHom.ker ((IsLocalRing.residue R).comp f))
+  (hs : Function.Surjective ⇑((IsLocalRing.residue R).comp f)) (s : S) :
+  (VasiuICM.residuePointLocalResidueEquiv f q hq hs)
+      ((IsLocalRing.residue (Localization.AtPrime q)) ((algebraMap S (Localization.AtPrime q)) s)) =
+    (IsLocalRing.residue R) (f s)
+'VasiuICM.residuePointLocalResidueEquiv_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 160ms
+VasiuICM.residuePointLocalResidueEquiv_residue.{u_1, u_2} {S : Type u_1} {R : Type u_2} [CommRing S] [CommRing R]
+  [IsLocalRing R] (f : S →+* R) (q : Ideal S) [q.IsMaximal] (hq : q = RingHom.ker ((IsLocalRing.residue R).comp f))
+  (hs : Function.Surjective ⇑((IsLocalRing.residue R).comp f)) (z : Localization.AtPrime q) :
+  (VasiuICM.residuePointLocalResidueEquiv f q hq hs) ((IsLocalRing.residue (Localization.AtPrime q)) z) =
+    (IsLocalRing.residue R) ((VasiuICM.residuePointLocalMap f q hq) z)
+'VasiuICM.residuePointLocalResidueEquiv_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 164ms
+cumulative profiling times:
+	elaboration 486ms
+	import 1.34s
+	initialization 37.2ms
+	interpretation 163ms
+	linting 0.972ms
+	parsing 0.376ms

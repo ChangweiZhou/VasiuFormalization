@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.AtPrimeNativeGlobalSectionsPatch",
+  "start_utc": "2026-11-02T11:10:57.611511+00:00",
+  "source_sha256": "e80c4b1b52b52f7bea7e7572c46f3eacaa7b5569a64c05327ec7b1c8dae80187",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalSectionsPatch.olean",
+    "RequestProject/Reuse/AtPrimeNativeGlobalSectionsPatch.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeKernelCompatibility": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeKernelCompatibility.olean",
+        "bytes": 190008,
+        "sha256": "de9c38d3caee98faf76912a52283de122a221924fef1912c49d949c39801b392"
+      }
+    ],
+    "RequestProject.Reuse.AtPrimeNativeKernelActions": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeKernelActions.olean",
+        "bytes": 194312,
+        "sha256": "a2ea2baf8c8aae072eda83b4d1b511568d12114b69617404e40a70f71e23cfb1"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T11:11:18.296211+00:00",
+  "log_sha256": "713e27326c6070f3994c17c2fa2b7ec0c09597922ba17ef5e008bc4924a657f6",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGlobalSectionsPatch.olean",
+      "bytes": 151568,
+      "sha256": "db5be0f0ee078b73a32767525bc873ae12c05568c543e31c22d6319a7a04bd43"
+    }
+  ]
+}

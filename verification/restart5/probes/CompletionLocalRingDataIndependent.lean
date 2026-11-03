@@ -1,0 +1,7 @@
+import RequestProject.Reuse.CompletionLocalRingData
+#check VasiuICM.completionLocalRingData
+#print axioms VasiuICM.completionLocalRingData
+#check VasiuICM.completion_maximalIdeal_eq_extended
+#print axioms VasiuICM.completion_maximalIdeal_eq_extended
+#check VasiuICM.completion_natCast_not_mem_maximal_pow
+#print axioms VasiuICM.completion_natCast_not_mem_maximal_pow

@@ -1,0 +1,12 @@
+import took 2.81s
+'VasiuICM.atPrimeNativeLeftGlobalRestriction_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.04s
+'VasiuICM.atPrimeNativeRightGlobalRestriction_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+cumulative profiling times:
+	elaboration 2.09s
+	import 2.81s
+	initialization 69.7ms
+	interpretation 257ms
+	linting 0.607ms
+	parsing 0.179ms

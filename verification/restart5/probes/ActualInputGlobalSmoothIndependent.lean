@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputGlobalSmooth
+#check VasiuICM.TypedActualInputGlue.inputStructure_smooth
+#print axioms VasiuICM.TypedActualInputGlue.inputStructure_smooth

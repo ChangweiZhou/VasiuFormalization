@@ -1,0 +1,208 @@
+{
+  "created_at_utc": "2026-11-02T01:39:10.181433+00:00",
+  "status": "checked-local; genuine triple cover and associativity; chosen endpoint focused-only",
+  "parent_milestone": 1240,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.OriginalTripleComparisonMap",
+    "RequestProject.Vasiu.ActualInputTripleCover",
+    "RequestProject.Vasiu.ActualInputTriplePatchIso",
+    "RequestProject.Vasiu.ActualInputTriplePatchFirst",
+    "RequestProject.Vasiu.ActualInputTriplePatchSecond",
+    "RequestProject.Vasiu.ActualInputTriplePatchThird",
+    "RequestProject.Vasiu.ActualInputGlobalAssociativity"
+  ],
+  "probe_only": [
+    "verification/restart5/probes/ChosenGlobalAssociativityFocused.lean"
+  ],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/OriginalTripleComparisonMap.lean",
+      "original_sha256": "ae53f13e804513df659b9f0cdb2bb76cbb868a535bea102f05d252bcd40ed7d2"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputGlobalAssociativity.lean",
+      "original_sha256": "174093ff501d268a3ec4d4e2cb4351b870395011fae0b01e4ca9e42c6b75ab50"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputTripleCover.lean",
+      "original_sha256": "4b8bc1dac1912bb1190a5f59e833a7a58bffcea206ccd2903c303db77e47aabb"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputTriplePatchFirst.lean",
+      "original_sha256": "2259f593135c3cb0e08263e7fc4115c003b377e7182ff788b5575a58cef2307e"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputTriplePatchIso.lean",
+      "original_sha256": "8122d1672f68adf5b954619f64f2c2c69693bf39bd0db0059707e14030801064"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputTriplePatchSecond.lean",
+      "original_sha256": "69b4d3592669a4975982b2fb832511e7d97fe4020b29c61dffbf9414dfc3e5fa"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualInputTriplePatchThird.lean",
+      "original_sha256": "a2938cb065cbaeb10d0b2d934c7869100bdfca5fd0567d626ef30cf7f5cedc15"
+    },
+    {
+      "path": "verification/restart5/M1241_PROVENANCE.json",
+      "original_sha256": "16e8ec5baff143c68203ccc4b6f62adcf461f686fd6663af75e1377bd12a8769"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1241.md",
+      "original_sha256": "a3266366ec6c97992881287dc67f805befdf636ad7ebc1ed5efddd2a873aa9ab"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalAssociativityIndependent-20261102T013736Z.json",
+      "original_sha256": "9477a83f30bb3e9fd048566c4ab8c86ed7a5ad912740fd309922e410a56fb282"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputGlobalAssociativityIndependent-20261102T013736Z.log",
+      "original_sha256": "3715681482487fbe6aca9a7c0da5924ac8b7bd675ca979a9e437ceb4bf8dfbd1"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTripleCoverIndependent-20261102T013418Z.json",
+      "original_sha256": "479bda0e67ecfa46152556ce414e4f340e039e98ac7e151dda491e1b174ece3a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTripleCoverIndependent-20261102T013418Z.log",
+      "original_sha256": "2b2932862c2301ddd8e353832c8b5a8411b82e02cbea08181c5573747a0a93b0"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchFirstIndependent-20261102T013619Z.json",
+      "original_sha256": "4cae9ca0b111e4a0e4f43155badb98271037401a63a241ce74a8857c27361e2e"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchFirstIndependent-20261102T013619Z.log",
+      "original_sha256": "502f6bbf49584b85b02e44f23e41c4decfe40842cfe1f1f7335ca21eb11abd49"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchIsoIndependent-20261102T013527Z.json",
+      "original_sha256": "3c244a54f5643db066974f17296373f64e31619211f3e656be6cc335c4553438"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchIsoIndependent-20261102T013527Z.log",
+      "original_sha256": "8c2753920a6e8513295540a70444b52f7c53a142132fec5afa695f0e8fd7e017"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchSecondIndependent-20261102T013639Z.json",
+      "original_sha256": "63fa15b7ec9db31a9271eea999b995814520fe68f0c07b466c07191d8121c5d5"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchSecondIndependent-20261102T013639Z.log",
+      "original_sha256": "e1c04eb7e60d3e2d55aa3cbb12076ac9f2063ac512a4c7f3cd97f5106871a07b"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchThirdIndependent-20261102T013700Z.json",
+      "original_sha256": "e756cb54fc79e589031f5c772827f4f51295ae63b9e1bae7ca5c3acfc8ae2565"
+    },
+    {
+      "path": "verification/restart5/checks/ActualInputTriplePatchThirdIndependent-20261102T013700Z.log",
+      "original_sha256": "33959cedf6729580299c7cf582138398e95f65b1ef8db38f1c5b90b18a568662"
+    },
+    {
+      "path": "verification/restart5/checks/ChosenGlobalAssociativityFocused-20261102T013801Z.json",
+      "original_sha256": "5d4487d2521bf6af450f242e3b879d0be537dd3104258cb0894a196f1fa5fe7d"
+    },
+    {
+      "path": "verification/restart5/checks/ChosenGlobalAssociativityFocused-20261102T013801Z.log",
+      "original_sha256": "36df9d9930185f5759aa2d2a073928e348c823cb4ec2c9bffb6e06db6b2370c7"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalTripleComparisonMapIndependent-20261102T013401Z.json",
+      "original_sha256": "4a62e733b0a97cf92f9c2b21b965ef52ed69b43eb17d3107123b31553deb6205"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalTripleComparisonMapIndependent-20261102T013401Z.log",
+      "original_sha256": "c6fdbd3b032c285b95b631357b65da2b980aac94ba9694102c7b298ca2fc6fa6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalTripleComparisonMap.json",
+      "original_sha256": "4eb7d9aea837a652a8155c7d80df95ed2ef53be019b9770ce83442a8824c5957"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalTripleComparisonMap.log",
+      "original_sha256": "4a732e43f3de694c994bd1e253c5e9ceae48a6eefba2799c56c56e15cccf394f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalAssociativity.json",
+      "original_sha256": "567b0cf527173ab8a5cbd15468aa0ae6a21cf5c7aca3825ab3cde548ded36f99"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputGlobalAssociativity.log",
+      "original_sha256": "e41a67d4ca7552ffd317ddeb50bbec165a1ee51b8661eeffb41f842c1021babf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTripleCover.json",
+      "original_sha256": "5fa0a61dc6a1136efc0662f3ac2f8c439979a809fe5b0cec748192cd9cb746ca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTripleCover.log",
+      "original_sha256": "6d67d7d0bec59ab19753b6845d46f5c416fc46079e3a92caf4e983c283ee3e8f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchFirst.json",
+      "original_sha256": "427a1e027a042061c19ba21b9367ce2a80e565986742a39b9f8021c8fa6d46ff"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchFirst.log",
+      "original_sha256": "71cca1d1ffab280423d791fddeee4e0b87ff6ce5c069688eeda6bb7841de4c93"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchIso.json",
+      "original_sha256": "e499871b9fa5321541d81a4bf1b531c4b0e279d8d811500a432412b227680f74"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchIso.log",
+      "original_sha256": "ff96051cc21873c9e5a06c43a545384e01bfaf3d3cfec1160d8d41746edac3eb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchSecond.json",
+      "original_sha256": "3d2ec6b8c8dc51c9fed66e9a8e2011a36388a6a1de749bac66a06d54b9cb6ae0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchSecond.log",
+      "original_sha256": "30e812c7fb0b1d229941968d4886d34d26bd2bf9284d21c6c63f82904e882505"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchThird.json",
+      "original_sha256": "631414026939f203dab27946f818d223f529baffcaceffe860e9dfe2444d0a59"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualInputTriplePatchThird.log",
+      "original_sha256": "09b1d06eed0775a01968a10b220a80c24093e9ba6707383d0548bf6a00b4744c"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputGlobalAssociativityIndependent.lean",
+      "original_sha256": "2b12d46d2c97569fa768ad203251c04f1a2121309d464a300f9a7116ee4f39d9"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputTripleCoverIndependent.lean",
+      "original_sha256": "2285fcc015e09f115859e61597136ae617b5fb777b7dcc5b4cfd5c1a321e4d86"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputTriplePatchFirstIndependent.lean",
+      "original_sha256": "3ca6d6973aa7cc00b97c425a67b3d3dcea9fbbd8ab178aa756fa409309e9cb5d"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputTriplePatchIsoIndependent.lean",
+      "original_sha256": "7d73284f4832d03367fd6407132b1b282d11ee3ad665676a6ecb6db54fd9e2ee"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputTriplePatchSecondIndependent.lean",
+      "original_sha256": "5f077a7423ec79092cf73ba8a5ed5e51de4ff35426e6c73fcd3364f629a0e4f2"
+    },
+    {
+      "path": "verification/restart5/probes/ActualInputTriplePatchThirdIndependent.lean",
+      "original_sha256": "9914b6e1e6d5a2db9a0d0d5c3f2e571169ed5ebe619d33293d07edbdca8fb4dc"
+    },
+    {
+      "path": "verification/restart5/probes/ChosenGlobalAssociativityFocused.lean",
+      "original_sha256": "327861b14d639974e92098f27ba0a57aae5396de459812ef78fc1b5d8e40aa78"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalTripleComparisonMapIndependent.lean",
+      "original_sha256": "c646a9bc2cdceed226eb7cb00dee4d02bc1dc7cd550051d9957c8b2e866a068b"
+    }
+  ]
+}

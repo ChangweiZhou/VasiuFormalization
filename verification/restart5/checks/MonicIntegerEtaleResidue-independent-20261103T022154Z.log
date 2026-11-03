@@ -1,0 +1,42 @@
+import took 1.46s
+VasiuICM.monicIntegerEtaleResidueMap.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ) (hF : F.Monic)
+  (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  (VasiuICM.monicIntegerEtalePair F hF).Ring →+* IsLocalRing.ResidueField R
+'VasiuICM.monicIntegerEtaleResidueMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 178ms
+VasiuICM.monicIntegerEtaleResiduePrime.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  Ideal (VasiuICM.monicIntegerEtalePair F hF).Ring
+'VasiuICM.monicIntegerEtaleResiduePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 168ms
+VasiuICM.monicIntegerEtaleResidueMap_root.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  (VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu) (VasiuICM.monicIntegerEtalePair F hF).X =
+    (IsLocalRing.residue R) a
+'VasiuICM.monicIntegerEtaleResidueMap_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 190ms
+VasiuICM.monicIntegerEtaleResiduePrime_isPrime.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) :
+  (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu).IsPrime
+'VasiuICM.monicIntegerEtaleResiduePrime_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 188ms
+VasiuICM.monicIntegerEtaleResidueMap_surjective.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  [Fact (Nat.Prime p)] [CharP (IsLocalRing.ResidueField R) p] [Finite (IsLocalRing.ResidueField R)]
+  (α : IsLocalRing.ResidueField R) :
+  (ZMod p)⟮α⟯ = ⊤ →
+    (IsLocalRing.residue R) a = α → Function.Surjective ⇑(VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu)
+'VasiuICM.monicIntegerEtaleResidueMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 596ms
+cumulative profiling times:
+	elaboration 1.32s
+	import 1.46s
+	initialization 35.5ms
+	interpretation 177ms
+	linting 1.97ms
+	parsing 0.478ms

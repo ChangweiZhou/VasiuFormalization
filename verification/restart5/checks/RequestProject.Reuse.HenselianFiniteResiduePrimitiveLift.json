@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.HenselianFiniteResiduePrimitiveLift",
+  "start_utc": "2026-11-03T02:10:43.357312+00:00",
+  "source_sha256": "fb50d11b874244ed7e2587124c55418fb0663c9c694904dce4543d52e2f5cf6d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/HenselianFiniteResiduePrimitiveLift.olean",
+    "RequestProject/Reuse/HenselianFiniteResiduePrimitiveLift.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.HenselianResidueSimpleRoot": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/HenselianResidueSimpleRoot.olean",
+        "bytes": 102688,
+        "sha256": "659ef2ea776d798d089bf0b3788cb0ef1b2c8688e2e89f30f7051f02f3009e11"
+      }
+    ],
+    "RequestProject.Reuse.FiniteFieldPrimitiveIntegerLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FiniteFieldPrimitiveIntegerLift.olean",
+        "bytes": 135408,
+        "sha256": "2988c2f45436fec99ff83ba99148bad8aae2cf863a7f09bf5724c560d9357014"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:10:46.019703+00:00",
+  "log_sha256": "3eb170499ef8e47df840adab6466e18e1a8e074522cd815eb884a5a9283fb3fe",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/HenselianFiniteResiduePrimitiveLift.olean",
+      "bytes": 234072,
+      "sha256": "5bb6e84d7bd3bda09d812e0869cd802d2cb4f2e731d0d7e496b2814e7eeb467a"
+    }
+  ]
+}

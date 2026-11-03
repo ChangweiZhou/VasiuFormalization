@@ -1,0 +1,34 @@
+import took 3.98s
+.olean serialization took 109ms
+typeclass inference of MonoidWithZero took 148ms
+elaboration took 216ms
+'VasiuICM.instIsFractionRingIntLocalizedAtRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 257ms
+'VasiuICM.instIsDedekindDomainIntLocalizedAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 463ms
+'VasiuICM.intLocalizedAt_algebraMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 760ms
+cumulative profiling times:
+	.olean serialization 109ms
+	attribute application 11ms
+	blocked (unaccounted) 35.6ms
+	compilation (IR) 3.08ms
+	compilation (LCNF base) 9.07ms
+	compilation (LCNF mono) 1.03ms
+	congr simp thm 6.71ms
+	elaboration 1.88s
+	fix level params 3.63ms
+	import 3.98s
+	initialization 63.1ms
+	instantiate metavars 2.48ms
+	interpretation 454ms
+	let-to-have transformation 5.14ms
+	linting 15.5ms
+	norm_num 0.642ms
+	parsing 17.1ms
+	process pre-definitions 20.4ms
+	share common exprs 2.14ms
+	simp 149ms
+	tactic execution 280ms
+	type checking 148ms
+	typeclass inference 882ms

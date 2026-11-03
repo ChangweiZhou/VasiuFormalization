@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.DVRPolynomialPrescribedNotSquare
+#check VasiuICM.dvrPolynomial_prescribed_not_mem_local_square
+#print axioms VasiuICM.dvrPolynomial_prescribed_not_mem_local_square

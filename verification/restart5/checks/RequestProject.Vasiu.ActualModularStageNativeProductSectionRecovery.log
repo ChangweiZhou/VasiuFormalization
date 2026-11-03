@@ -1,0 +1,32 @@
+import took 8.52s
+elaboration took 543ms
+tactic execution of Lean.Parser.Tactic.rcases took 167ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.exact took 35s
+type checking took 155ms
+elaboration took 164ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeProductSectionRecovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.14s
+cumulative profiling times:
+	.olean serialization 16ms
+	attribute application 0.0944ms
+	compilation (IR) 4.06ms
+	compilation (LCNF base) 12.1ms
+	compilation (LCNF mono) 2.52ms
+	dsimp 29.2ms
+	elaboration 8.85s
+	fix level params 0.655ms
+	import 8.52s
+	initialization 229ms
+	instantiate metavars 4.05ms
+	interpretation 603ms
+	let-to-have transformation 37.8ms
+	linting 9.18ms
+	parsing 6.44ms
+	process pre-definitions 10.9ms
+	share common exprs 3.53ms
+	tactic execution 35.3s
+	type checking 156ms
+	typeclass inference 598ms

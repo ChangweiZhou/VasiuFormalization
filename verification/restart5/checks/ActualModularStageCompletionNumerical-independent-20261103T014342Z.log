@@ -1,0 +1,61 @@
+import took 2.02s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_isLocalHom (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  IsLocalHom
+    (algebraMap (Localization.AtPrime Q)
+      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_isLocalHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.56s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_generator_height_eq (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  ↑(Submodule.spanFinrank
+        (IsLocalRing.maximalIdeal
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))) =
+    (IsLocalRing.maximalIdeal
+        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))).height
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_generator_height_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.84s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalIdeal_height (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  (IsLocalRing.maximalIdeal
+        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))).height =
+    (IsLocalRing.maximalIdeal (Localization.AtPrime Q)).height
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalIdeal_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.66s
+cumulative profiling times:
+	elaboration 14.1s
+	import 2.02s
+	initialization 33.2ms
+	interpretation 218ms
+	linting 1.01ms
+	parsing 0.347ms

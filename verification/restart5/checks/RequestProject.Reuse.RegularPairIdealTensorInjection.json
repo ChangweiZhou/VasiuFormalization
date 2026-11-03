@@ -1,0 +1,157 @@
+{
+  "module": "RequestProject.Reuse.RegularPairIdealTensorInjection",
+  "start_utc": "2026-11-02T08:07:21.392556+00:00",
+  "source_sha256": "120dd9469856dbc6f99cc2033d707d2b966176f49e50885217cccd325811719a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RegularPairIdealTensorInjection.olean",
+    "RequestProject/Reuse/RegularPairIdealTensorInjection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RegularPairSyzygy": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RegularPairSyzygy.olean",
+        "bytes": 116952,
+        "sha256": "1a5d7752bca115da7721ab126559bea895ba38a37448ffcee812e00b26bb6a77"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.Span": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.ilean",
+        "bytes": 32618,
+        "sha256": "60ac6985634aaf40265b09d99878e53fc126161811313a235376e195906ef244"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.ilean.hash",
+        "bytes": 16,
+        "sha256": "4ac21185b3490fb7deb19775cd76b26b8492463fd7241266de881d43469b993f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.ir",
+        "bytes": 3296,
+        "sha256": "80378da29d72c81169b230e26b13546fbe369011b47c368d8804afac8b5690e0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.ir.hash",
+        "bytes": 16,
+        "sha256": "fa92ad4cff7b6f0669a276c3fa583149fd0ee0f1d9cbac5184379c68e3fd589d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.olean",
+        "bytes": 155448,
+        "sha256": "415fca47413c176e8ff0f52830aafa1e49b2e442776dfa88f443c616fcc09836"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.olean.hash",
+        "bytes": 16,
+        "sha256": "f6769a38c8643c89fa36a3a654c6cb556efe00013ba3149df96bfd425b5911c6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.olean.private",
+        "bytes": 296328,
+        "sha256": "7d37449fafdade8cb7ef17beb5473725d456abcbc38ccc89f0beac43df4c0b42"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.olean.private.hash",
+        "bytes": 16,
+        "sha256": "c0764ed9c392275569a960a79ab925805ce5defc7d786793aed717c478a2883b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.olean.server",
+        "bytes": 15680,
+        "sha256": "e871b10c589d97f405bf2fafe7b08a3836057813f04b9a67fd3afc4c56f080ff"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c4ca9c6c3d97680b3a06051a888392a67ff584e61d2a277d4bcf5bebd9dd14a5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Span.trace",
+        "bytes": 247,
+        "sha256": "5d5c31708c317a05834f6e6fb8ab3f15ab818c480a25818d1c8d2e5d6c1f1270"
+      }
+    ],
+    "Mathlib.LinearAlgebra.TensorProduct.Map": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean",
+        "bytes": 74048,
+        "sha256": "54e793451d295778321e4cbc7564ea44a81211d0e286e87a5145f8288a9f04b8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean.hash",
+        "bytes": 16,
+        "sha256": "f70ce7c4f8a35d0d9632764bc46c81fcfb078b0f05f01b280c06594e8ee3b65d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir",
+        "bytes": 48736,
+        "sha256": "e6d157bb4722f625e373cd2257902fdf205776b7c1085d07d590002b55aa6268"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir.hash",
+        "bytes": 16,
+        "sha256": "56575fd682f72abc1cbbf9bd4989b46605edadd6b3ee7d6335cdf48c7911f34e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean",
+        "bytes": 1237080,
+        "sha256": "1499d576fcfcef5140fcb4e7e02237d1055e33c88129396ae633307531abbb6c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.hash",
+        "bytes": 16,
+        "sha256": "4fb978c7252d5dbf791865c539ffb88f7fffb6b36b4084119a4d0c9f844e1291"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private",
+        "bytes": 841368,
+        "sha256": "e44b4043c2846e912a731e6ccc099e50c46bd2784e9e7a199eb52de4250d13ad"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private.hash",
+        "bytes": 16,
+        "sha256": "62890dbfa5b1a795fbc2277c179fd2f1fc742ee3e3544276719ac74bb49574c1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server",
+        "bytes": 38792,
+        "sha256": "552cd72b276877398a4c2655be3a34c00dc77e0666e01938e1669ebafbb14903"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2abdfc510cebf3e70c0e5e78b474c70469e9c3730966719b87de60c2d9e38e41"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.trace",
+        "bytes": 247,
+        "sha256": "89b3cddc05839ca374478b2b1a9ec438c3f65b1e000904fc55c3806caf7f4903"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T08:07:26.958581+00:00",
+  "log_sha256": "ab9dde2e50376cef1c6c03c73618917fa6322da3875e9abd5a8d0dbabe87b3b9",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RegularPairIdealTensorInjection.olean",
+      "bytes": 283104,
+      "sha256": "f933298b2e2dca66f97653dcf19784484d0ae5533eeb7d6080497eda547838b6"
+    }
+  ]
+}

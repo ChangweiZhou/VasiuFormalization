@@ -1,0 +1,21 @@
+import RequestProject.Reuse.AtPrimeNativeGroupUnitInverse
+#check VasiuICM.atPrimeNativeGroupCounit
+#print axioms VasiuICM.atPrimeNativeGroupCounit
+#check VasiuICM.atPrimeNativeGroupOne
+#print axioms VasiuICM.atPrimeNativeGroupOne
+#check VasiuICM.atPrimeNativeGroupOne_counit
+#print axioms VasiuICM.atPrimeNativeGroupOne_counit
+#check VasiuICM.atPrimeNativeGroupOne_restriction
+#print axioms VasiuICM.atPrimeNativeGroupOne_restriction
+#check VasiuICM.atPrimeNativeGroupOne_over
+#print axioms VasiuICM.atPrimeNativeGroupOne_over
+#check VasiuICM.atPrimeNativeGroupAntipode
+#print axioms VasiuICM.atPrimeNativeGroupAntipode
+#check VasiuICM.atPrimeNativeGroupInv
+#print axioms VasiuICM.atPrimeNativeGroupInv
+#check VasiuICM.atPrimeNativeGroupInv_antipode
+#print axioms VasiuICM.atPrimeNativeGroupInv_antipode
+#check VasiuICM.atPrimeNativeGroupInv_restriction
+#print axioms VasiuICM.atPrimeNativeGroupInv_restriction
+#check VasiuICM.atPrimeNativeGroupInv_over
+#print axioms VasiuICM.atPrimeNativeGroupInv_over

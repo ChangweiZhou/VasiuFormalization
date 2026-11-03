@@ -1,0 +1,33 @@
+import took 2.23s
+.olean serialization took 116ms
+typeclass inference of SMul took 318ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 187ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 252ms
+tactic execution of Lean.Parser.Tactic.obtain took 152ms
+type checking took 175ms
+'VasiuICM.twoOpenPatchModule_exists_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 900ms
+'VasiuICM.twoOpenPatchModule_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 608ms
+cumulative profiling times:
+	.olean serialization 116ms
+	attribute application 4.46ms
+	compilation (IR) 1.04ms
+	compilation (LCNF base) 2.27ms
+	compilation (LCNF mono) 0.506ms
+	congr simp thm 2.2ms
+	elaboration 1.74s
+	fix level params 5.18ms
+	import 2.23s
+	initialization 83.4ms
+	instantiate metavars 67.1ms
+	interpretation 317ms
+	let-to-have transformation 0.292ms
+	linting 18.5ms
+	parsing 8.61ms
+	process pre-definitions 10ms
+	share common exprs 9.47ms
+	simp 23.7ms
+	tactic execution 1.19s
+	type checking 225ms
+	typeclass inference 3.5s

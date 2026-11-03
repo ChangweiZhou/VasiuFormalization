@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputProductPairIso
+#check VasiuICM.TypedActualInputGlue.inputProductPairIso
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairIso
+#print axioms VasiuICM.TypedActualInputGlue.inputNativePairStageIso_hom_snd
+#print axioms VasiuICM.TypedActualInputGlue.inputNativePairStageIso_inv_inclusion

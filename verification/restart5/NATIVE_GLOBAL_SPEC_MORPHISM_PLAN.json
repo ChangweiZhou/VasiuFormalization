@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-02T12:08:00.213360+00:00",
+  "status": "both modules passed named and independent standard-axiom checks",
+  "modules": [
+    "RequestProject.Reuse.NativeAffinizationUniqueness",
+    "RequestProject.Reuse.NativeGlobalSpecMorphism"
+  ],
+  "scope": "canonical SpecGamma morphism extension and AFFINE-target uniqueness only",
+  "method": [
+    "Apply appTop to equality after D.toSpecGamma, cancel its \u0393SpecIso.hom and use ext_of_isAffine",
+    "Define F literally Spec.map f.appTop, no choices/new ring models",
+    "Naturality gives exact restriction equation; Spec.preimage_map gives exact ring-map readback",
+    "Use uniqueness plus original over-base equation and M1275 nativeGlobalToSpec_over for exact base readback",
+    "Every competing F with same restriction equals canonical F"
+  ],
+  "hypotheses": "No finite/flat/local/regularity hypotheses needed; uniqueness target affine; original f over same base requires actual f\u226bp2=p1 equation",
+  "routine_failure": "NativeAffinizationUniquenessFailedBetaRewrite.lean: rw did not reduce congrArg lambda. Replaced with explicit identical comp_appTop target before rewriting \u0393SpecIso. No mathematical change.",
+  "no_claims": [
+    "D.toSpecGamma epi against arbitrary scheme targets",
+    "canonical B\u2192Gamma(open) Hartogs recovery",
+    "Gamma product equals tensor",
+    "unit/multiplication/group laws",
+    "Hopf/Breuil/p-divisible/Abelian/full-O purity"
+  ],
+  "review": "source_iso_design independently checked exact hypotheses, affine-target-only uniqueness and canonical maps; no mathematical flaw, no compile by reviewer."
+}

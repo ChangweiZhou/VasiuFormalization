@@ -1,0 +1,24 @@
+import took 3.36s
+typeclass inference of CommSemiring took 250ms
+'VasiuICM.twoOpenPatchCoordinates_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 295ms
+'VasiuICM.twoOpenPatchCoordinates_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 118ms
+cumulative profiling times:
+	attribute application 1.84ms
+	compilation (IR) 1.58ms
+	compilation (LCNF base) 1.98ms
+	compilation (LCNF mono) 0.57ms
+	elaboration 596ms
+	fix level params 0.429ms
+	import 3.36s
+	initialization 77.3ms
+	instantiate metavars 0.123ms
+	interpretation 285ms
+	let-to-have transformation 0.082ms
+	linting 7.12ms
+	parsing 3.51ms
+	process pre-definitions 5.1ms
+	share common exprs 1.44ms
+	type checking 40.2ms
+	typeclass inference 2.17s

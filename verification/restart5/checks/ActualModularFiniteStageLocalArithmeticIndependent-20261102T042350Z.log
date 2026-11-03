@@ -1,0 +1,83 @@
+import took 4.98s
+VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_noetherian (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] : IsNoetherianRing (Localization.AtPrime Q)
+VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_generator_height_eq (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  ↑(Submodule.spanFinrank (IsLocalRing.maximalIdeal (Localization.AtPrime Q))) =
+    (IsLocalRing.maximalIdeal (Localization.AtPrime Q)).height
+VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_prime_readback (p : ℕ) (hp : Nat.Prime p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+        (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+      ↑p =
+    ↑p
+VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_prime_not_mem_square (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] : ↑p ∉ IsLocalRing.maximalIdeal (Localization.AtPrime Q) ^ 2
+VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_prime_not_mem_pow (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] : ↑p ∉ IsLocalRing.maximalIdeal (Localization.AtPrime Q) ^ p
+'VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_noetherian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.77s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_generator_height_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.68s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_prime_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.99s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_prime_not_mem_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.56s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStageLocal_prime_not_mem_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.49s
+cumulative profiling times:
+	elaboration 34.5s
+	import 4.98s
+	initialization 85.1ms
+	interpretation 444ms
+	linting 3.48ms
+	parsing 0.768ms

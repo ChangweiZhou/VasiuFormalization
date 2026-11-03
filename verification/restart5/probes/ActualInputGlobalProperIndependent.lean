@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputGlobalProper
+#check VasiuICM.TypedActualInputGlue.inputStructure_proper
+#print axioms VasiuICM.TypedActualInputGlue.inputStructure_proper

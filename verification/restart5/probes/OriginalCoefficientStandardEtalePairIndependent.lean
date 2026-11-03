@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.OriginalCoefficientStandardEtalePair
+#check VasiuICM.StandardModularIntegralLevelThree.originalCoefficientStandardEtalePair
+#print axioms VasiuICM.StandardModularIntegralLevelThree.originalCoefficientStandardEtalePair

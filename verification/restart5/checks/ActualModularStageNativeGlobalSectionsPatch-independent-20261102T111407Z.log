@@ -1,0 +1,13 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 536ms
+import took 12.5s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSectionsPatchEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 15.9s
+cumulative profiling times:
+	elaboration 15.9s
+	import 12.5s
+	initialization 129ms
+	interpretation 1.56s
+	linting 4.3ms
+	parsing 0.133ms

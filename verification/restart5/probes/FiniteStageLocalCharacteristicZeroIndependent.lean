@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.FiniteStageLocalCharacteristicZero
+#check VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_charZero
+#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_charZero

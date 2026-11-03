@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Vasiu.ActualModularStageCompletionEtaleLocalArithmetic",
+  "start_utc": "2026-11-03T02:45:55.405258+00:00",
+  "source_sha256": "3cdfbaac011b491824e0bde63426f45a53e60890227469ae4d7ec9c0ab6de00d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionEtaleLocalArithmetic.olean",
+    "RequestProject/Vasiu/ActualModularStageCompletionEtaleLocalArithmetic.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualModularStageCompletionHenselian": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionHenselian.olean",
+        "bytes": 342904,
+        "sha256": "583872a15dcca20a6eb86c38f3c9afdc68eb3956b0afcc5cab231d4d23b806f0"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageSpecialResidueFinite": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageSpecialResidueFinite.olean",
+        "bytes": 84280,
+        "sha256": "ed2bc654158787e47ced4681abcd619fa0feea21a823c598f3aee4170de06fc9"
+      }
+    ],
+    "RequestProject.Vasiu.StandardModularEtalePointBaseMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularEtalePointBaseMap.olean",
+        "bytes": 501112,
+        "sha256": "79d17aadb93392bec76970518ba78aa55c03d043332a35e8cbd8668b358030db"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageCompletionEtaleLocalPoint": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionEtaleLocalPoint.olean",
+        "bytes": 405904,
+        "sha256": "f782cf9ae37cea05918366a6129939c372c4ba0e1947226fcd0abb3c6c7c3689"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:46:14.544991+00:00",
+  "log_sha256": "bdda9b0d8de567980724d7fcec713ce67a00bbe3a9608a02f29fdbfe0e5d06db",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionEtaleLocalArithmetic.olean",
+      "bytes": 937952,
+      "sha256": "a5a9c54f9198652afc82a6bc83f0384ef6fc519101df052fc720b4ac850e52f0"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+import took 2.81s
+.olean serialization took 132ms
+typeclass inference of Submodule.IsPrincipal took 347ms
+typeclass inference of Submodule.IsPrincipal took 407ms
+'VasiuICM.dvrPolynomial_exists_two_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 312ms
+'VasiuICM.dvrPolynomial_closedFibre_spanFinrank_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 343ms
+'VasiuICM.dvrPolynomial_closedFibre_generator_height_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.12s
+cumulative profiling times:
+	.olean serialization 132ms
+	attribute application 0.0387ms
+	congr simp thm 3.33ms
+	elaboration 1.83s
+	fix level params 0.749ms
+	import 2.81s
+	initialization 68.7ms
+	instantiate metavars 3.34ms
+	interpretation 295ms
+	let-to-have transformation 0.0398ms
+	linting 6.61ms
+	norm_num 7.26ms
+	parsing 5.88ms
+	process pre-definitions 2.4ms
+	share common exprs 2.1ms
+	simp 32ms
+	tactic execution 387ms
+	type checking 67.3ms
+	typeclass inference 1.49s

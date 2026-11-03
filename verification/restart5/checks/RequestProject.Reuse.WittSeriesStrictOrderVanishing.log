@@ -1,0 +1,24 @@
+import took 1.78s
+elaboration took 321ms
+'VasiuICM.wittSeriesStrictOrder_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 776ms
+cumulative profiling times:
+	.olean serialization 92.5ms
+	attribute application 2.01ms
+	compilation (IR) 14.1ms
+	compilation (LCNF base) 104ms
+	compilation (LCNF mono) 24.2ms
+	elaboration 1.29s
+	fix level params 0.68ms
+	import 1.78s
+	initialization 39.6ms
+	instantiate metavars 0.871ms
+	interpretation 320ms
+	let-to-have transformation 0.33ms
+	linting 15.3ms
+	parsing 4.16ms
+	process pre-definitions 61.5ms
+	share common exprs 3.18ms
+	tactic execution 371ms
+	type checking 24.6ms
+	typeclass inference 684ms

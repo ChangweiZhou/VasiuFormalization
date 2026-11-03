@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.NativeSpecSectionScalars",
+  "start_utc": "2026-11-02T10:55:44.206351+00:00",
+  "source_sha256": "85a5537b620e75c058e6f63b68c7117be53fee59b34a12d278884b863152bcfc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NativeSpecSectionScalars.olean",
+    "RequestProject/Reuse/NativeSpecSectionScalars.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualCechH0Kernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualCechH0Kernel.olean",
+        "bytes": 335760,
+        "sha256": "a6c4ceda8915e8a2fc9953cb1a52f836af3a4970db03827a633a7d29b3482e39"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T10:55:55.656329+00:00",
+  "log_sha256": "45e1197fc521b174a1e2151295a04b81c78db4b0fa7126cdb3616bb8e0054df4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeSpecSectionScalars.olean",
+      "bytes": 194192,
+      "sha256": "fa4bc5856903ce7d91e7ea5dd2668be73261d7573ef273351cdadbff7b821283"
+    }
+  ]
+}

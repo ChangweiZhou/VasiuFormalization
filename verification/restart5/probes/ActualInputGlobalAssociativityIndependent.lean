@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputGlobalAssociativity
+#check VasiuICM.TypedActualInputGlue.inputGlobalAssociativity
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalAssociativity

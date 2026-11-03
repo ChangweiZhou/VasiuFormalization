@@ -1,0 +1,33 @@
+import took 4.4s
+.olean serialization took 246ms
+tactic execution of Lean.Parser.Tactic.exact took 192ms
+let-to-have transformation took 104ms
+type checking took 118ms
+elaboration took 269ms
+tactic execution of Lean.Parser.Tactic.refine took 113ms
+tactic execution of Lean.Parser.Tactic.exact took 189ms
+let-to-have transformation took 109ms
+type checking took 136ms
+elaboration took 211ms
+'VasiuICM.atPrimeNativeLeftKernel_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.36s
+'VasiuICM.atPrimeNativeRightKernel_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.32s
+cumulative profiling times:
+	.olean serialization 246ms
+	attribute application 0.052ms
+	dsimp 14.4ms
+	elaboration 3.19s
+	fix level params 1.33ms
+	import 4.4s
+	initialization 107ms
+	instantiate metavars 5.7ms
+	interpretation 421ms
+	let-to-have transformation 213ms
+	linting 12.2ms
+	parsing 7.18ms
+	process pre-definitions 3.79ms
+	share common exprs 5.93ms
+	tactic execution 918ms
+	type checking 255ms
+	typeclass inference 1.21s

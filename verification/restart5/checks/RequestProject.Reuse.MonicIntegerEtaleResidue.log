@@ -1,0 +1,31 @@
+import took 1.59s
+'VasiuICM.monicIntegerEtaleResidueMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 174ms
+'VasiuICM.monicIntegerEtaleResiduePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 195ms
+'VasiuICM.monicIntegerEtaleResidueMap_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 180ms
+'VasiuICM.monicIntegerEtaleResiduePrime_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 171ms
+'VasiuICM.monicIntegerEtaleResidueMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 544ms
+cumulative profiling times:
+	.olean serialization 64.9ms
+	attribute application 0.0501ms
+	compilation (IR) 0.846ms
+	compilation (LCNF base) 4.78ms
+	compilation (LCNF mono) 1.11ms
+	elaboration 1.32s
+	fix level params 0.304ms
+	import 1.59s
+	initialization 32.1ms
+	instantiate metavars 0.105ms
+	interpretation 218ms
+	let-to-have transformation 0.1ms
+	linting 4.36ms
+	parsing 2.61ms
+	process pre-definitions 7.19ms
+	share common exprs 0.738ms
+	tactic execution 12.4ms
+	type checking 24.9ms
+	typeclass inference 78.7ms

@@ -1,0 +1,30 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 139ms
+import took 7.05s
+.olean serialization took 293ms
+tactic execution of Lean.Parser.Tactic.exact took 192ms
+type checking took 122ms
+elaboration took 155ms
+'VasiuICM.atPrimeOverlapChartValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.02s
+'VasiuICM.atPrimeOverlapChartValue_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.36s
+cumulative profiling times:
+	.olean serialization 293ms
+	attribute application 0.0424ms
+	compilation (IR) 2.32ms
+	compilation (LCNF base) 4.96ms
+	compilation (LCNF mono) 0.833ms
+	elaboration 3.61s
+	fix level params 0.335ms
+	import 7.05s
+	initialization 116ms
+	instantiate metavars 1.27ms
+	interpretation 560ms
+	let-to-have transformation 0.384ms
+	linting 6.47ms
+	parsing 3.18ms
+	process pre-definitions 61.2ms
+	share common exprs 2.37ms
+	tactic execution 357ms
+	type checking 174ms
+	typeclass inference 615ms

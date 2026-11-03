@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputGlobalComparisonMultiplication",
+  "start_utc": "2026-11-02T02:22:50.394963+00:00",
+  "source_sha256": "4d7d257ffc421955f870550fa0eb599b3252c3dcc387b9c4b9784fe1b2798e4a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonMultiplication.olean",
+    "RequestProject/Vasiu/ActualInputGlobalComparisonMultiplication.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputFullComparisonProductMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputFullComparisonProductMap.olean",
+        "bytes": 73280,
+        "sha256": "2308e6eeb55cfb7d2e93ba689fdc9d45a619eadf000542f709b6a80e716b3b29"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputGlobalComparisonOriginalTriangle": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonOriginalTriangle.olean",
+        "bytes": 72152,
+        "sha256": "289b83a974ef86fac5d8b10953fdb012123f56005726806970cfeab809c724c0"
+      }
+    ],
+    "RequestProject.Vasiu.ActualInputGlobalComparisonGroupGround": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonGroupGround.olean",
+        "bytes": 57968,
+        "sha256": "36566da4c2cc58bed4ee860337460a7e1b3f520e31fc1b142ac2f9fcdf23241a"
+      }
+    ],
+    "RequestProject.Reuse.GroupReadbackComparisonMultiplication": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupReadbackComparisonMultiplication.olean",
+        "bytes": 69616,
+        "sha256": "b1b9e3b624eb36ad589a3a0fd6c25af6b9232fbbfd03a1cf4ca3c5fd3b3e2981"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T02:22:56.908271+00:00",
+  "log_sha256": "4e174e0092564ce179a95f37e8292585835d71b8b0698e2eb9f9f47591343bfc",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputGlobalComparisonMultiplication.olean",
+      "bytes": 106112,
+      "sha256": "36873e9fb65e28d3c22737f8a9d370d27e580a6f7e473cd0135d5f9b30c36317"
+    }
+  ]
+}

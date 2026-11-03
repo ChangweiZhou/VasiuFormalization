@@ -1,0 +1,33 @@
+import took 2.26s
+type checking took 279ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularArithmetic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.3s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularArithmetic_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.24s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularArithmetic_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.28s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularPrime_cast_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.54s
+cumulative profiling times:
+	attribute application 0.0451ms
+	elaboration 5.42s
+	fix level params 0.132ms
+	import 2.26s
+	initialization 81.6ms
+	instantiate metavars 0.0657ms
+	interpretation 249ms
+	let-to-have transformation 2.74ms
+	linting 3.8ms
+	parsing 1.9ms
+	process pre-definitions 1.09ms
+	share common exprs 0.685ms
+	type checking 319ms
+	typeclass inference 207ms

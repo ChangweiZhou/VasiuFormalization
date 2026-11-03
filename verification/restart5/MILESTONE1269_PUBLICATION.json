@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-02T08:40:38.919182+00:00",
+  "status": "checked-local; native affine-preimage restriction localization and naturality",
+  "parent_milestone": 1268,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NativeAffinePreimageRestriction"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NativeAffinePreimageRestriction.lean",
+      "original_sha256": "2cdee382f74f7591e36cae82bd8e0bb2c24cf8ccc45ca1c095e33cc23d7066e5"
+    },
+    {
+      "path": "verification/restart5/AFTER_M1268_NATIVE_CHART_PLAN.json",
+      "original_sha256": "de0424ed600477c8161fe23028217abdbf66b531a0d4237dcb31827b7eca8edc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1269.md",
+      "original_sha256": "1275d26d548d959210ef21a89d2a5d8129bc2cc70d8f6b3be086c3e37b08093e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeAffinePreimageRestriction.json",
+      "original_sha256": "39241285f3eba7aef3129b7f72454fc1f3b7fff893b37e0f6bb216d6e47a2024"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeAffinePreimageRestriction.log",
+      "original_sha256": "5d8d066d721414fbe09fcdc66eaacfa1957a415119bf884e3643b0ce9c166b4b"
+    },
+    {
+      "path": "verification/restart5/checks/native-affine-preimage-restriction-independent-20261102T084004Z.json",
+      "original_sha256": "6ee3f17c7383452fe30ca3e3282a2f49cba0cc7bd3e99573fec6ec4e03fc42bf"
+    },
+    {
+      "path": "verification/restart5/checks/native-affine-preimage-restriction-independent-20261102T084004Z.log",
+      "original_sha256": "7ab426c6cef484fdf9d93e0e00961d16accfff160d12f9ae11ac1d3d4a857690"
+    },
+    {
+      "path": "verification/restart5/probes/NativeAffinePreimageRestrictionIndependent.lean",
+      "original_sha256": "bd4e43ce042c4e5c98c089d6bd67c26e41e6c282336c075c86a100650378b515"
+    }
+  ]
+}

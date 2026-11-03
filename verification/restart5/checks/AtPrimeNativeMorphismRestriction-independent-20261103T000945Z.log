@@ -1,0 +1,110 @@
+import took 1.7s
+VasiuICM.atPrimeNativeMorphismRestriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D₁ D₂ : AlgebraicGeometry.Scheme}
+  (g₁ : D₁ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (g₂ : D₂ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g₂]
+  (F :
+    AlgebraicGeometry.Spec (D₁.presheaf.obj (Opposite.op ⊤)) ⟶ AlgebraicGeometry.Spec (D₂.presheaf.obj (Opposite.op ⊤)))
+  (hF :
+    CategoryTheory.CategoryStruct.comp F
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp g₂
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                y).ι)) =
+      VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g₁
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) :
+  D₁ ⟶ D₂
+'VasiuICM.atPrimeNativeMorphismRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.17s
+VasiuICM.atPrimeNativeMorphismRestriction_toSpec (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D₁ D₂ : AlgebraicGeometry.Scheme}
+  (g₁ : D₁ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (g₂ : D₂ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g₂]
+  (F :
+    AlgebraicGeometry.Spec (D₁.presheaf.obj (Opposite.op ⊤)) ⟶ AlgebraicGeometry.Spec (D₂.presheaf.obj (Opposite.op ⊤)))
+  (hF :
+    CategoryTheory.CategoryStruct.comp F
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp g₂
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                y).ι)) =
+      VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g₁
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeMorphismRestriction R q x y g₁ g₂ F hF) D₂.toSpecΓ =
+    CategoryTheory.CategoryStruct.comp D₁.toSpecΓ F
+'VasiuICM.atPrimeNativeMorphismRestriction_toSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+VasiuICM.atPrimeNativeMorphismRestriction_over (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D₁ D₂ : AlgebraicGeometry.Scheme}
+  (g₁ : D₁ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (g₂ : D₂ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g₂]
+  (F :
+    AlgebraicGeometry.Spec (D₁.presheaf.obj (Opposite.op ⊤)) ⟶ AlgebraicGeometry.Spec (D₂.presheaf.obj (Opposite.op ⊤)))
+  (hF :
+    CategoryTheory.CategoryStruct.comp F
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp g₂
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                y).ι)) =
+      VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g₁
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeMorphismRestriction R q x y g₁ g₂ F hF) g₂ = g₁
+'VasiuICM.atPrimeNativeMorphismRestriction_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.17s
+VasiuICM.nativeGlobalSpecMorphism_atPrimeRestriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D₁ D₂ : AlgebraicGeometry.Scheme}
+  (g₁ : D₁ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (g₂ : D₂ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g₂]
+  (F :
+    AlgebraicGeometry.Spec (D₁.presheaf.obj (Opposite.op ⊤)) ⟶ AlgebraicGeometry.Spec (D₂.presheaf.obj (Opposite.op ⊤)))
+  (hF :
+    CategoryTheory.CategoryStruct.comp F
+        (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp g₂
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                y).ι)) =
+      VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g₁
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) :
+  VasiuICM.nativeGlobalSpecMorphism (VasiuICM.atPrimeNativeMorphismRestriction R q x y g₁ g₂ F hF) = F
+'VasiuICM.nativeGlobalSpecMorphism_atPrimeRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.17s
+VasiuICM.atPrimeNativeMorphismRestriction_nativeGlobal (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D₁ D₂ : AlgebraicGeometry.Scheme}
+  (g₁ : D₁ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (g₂ : D₂ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g₂] (f : D₁ ⟶ D₂) (hf : CategoryTheory.CategoryStruct.comp f g₂ = g₁) :
+  VasiuICM.atPrimeNativeMorphismRestriction R q x y g₁ g₂ (VasiuICM.nativeGlobalSpecMorphism f) ⋯ = f
+'VasiuICM.atPrimeNativeMorphismRestriction_nativeGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.13s
+VasiuICM.atPrimeNativeOverHomEquiv (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  {D₁ D₂ : AlgebraicGeometry.Scheme}
+  (g₁ : D₁ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  (g₂ : D₂ ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g₂] :
+  { f // CategoryTheory.CategoryStruct.comp f g₂ = g₁ } ≃
+    { F //
+      CategoryTheory.CategoryStruct.comp F
+          (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+            (CategoryTheory.CategoryStruct.comp g₂
+              (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x
+                  y).ι)) =
+        VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+          (CategoryTheory.CategoryStruct.comp g₁
+            (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι) }
+'VasiuICM.atPrimeNativeOverHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+cumulative profiling times:
+	elaboration 6.87s
+	import 1.7s
+	initialization 41.8ms
+	interpretation 198ms
+	linting 1.93ms
+	parsing 0.714ms

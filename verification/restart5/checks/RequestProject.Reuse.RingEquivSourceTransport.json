@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.RingEquivSourceTransport",
+  "start_utc": "2026-11-02T09:06:26.296408+00:00",
+  "source_sha256": "97b6ceced80508c07c230dff0a0074146fb1fdd0bd1d5efff838ed76efedb571",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingEquivSourceTransport.olean",
+    "RequestProject/Reuse/RingEquivSourceTransport.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.Algebra.Ring.Equiv": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.ilean",
+        "bytes": 81900,
+        "sha256": "028f3219bed9b109529f1b7e89c85d9b9fbb8b27c55ad695a536e1164440164f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.ilean.hash",
+        "bytes": 16,
+        "sha256": "edc01f039335b1141bf82e3e99c8b670bdba84215d194b8021e89f7f34213f2b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.ir",
+        "bytes": 58208,
+        "sha256": "5829337079260a0de79d39c3e53c841992ae86bcd2a434b9c6ba434356e94244"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.ir.hash",
+        "bytes": 16,
+        "sha256": "230286138aa12dcca96bbc2c0913b554fa476cf2521728a7dca1688d2d02e546"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.olean",
+        "bytes": 1025184,
+        "sha256": "924b9c00c075bab744eb66b6011befbadc4d669d2fc937e996026eec25fa5977"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.olean.hash",
+        "bytes": 16,
+        "sha256": "04c94b18d733ec883c5d254138157fda8047d2f2c0174bb03d2975bb6a1b6402"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.olean.private",
+        "bytes": 365000,
+        "sha256": "afc799aa5ef6cfdda3b976ec12c810cab783bef7a63f59a2e4f9dec307b53349"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.olean.private.hash",
+        "bytes": 16,
+        "sha256": "4c2ac4323bb6c0109379202bf79d5233d8c47c883209d7ab043a43d984421fab"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.olean.server",
+        "bytes": 53912,
+        "sha256": "64b2fe9f7863f38ae60f5a23bfc5a863142bafb008ccaff1905a98cc6e07f919"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.olean.server.hash",
+        "bytes": 16,
+        "sha256": "e4bc264c2e9d53dc7cb023c995e14bbb2ca62d42908420a6fc019a8c203a4956"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Ring/Equiv.trace",
+        "bytes": 247,
+        "sha256": "e5f575f112b23f935ebe63dd242d8dc6e8efbdd37860bee331b396984000db06"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T09:06:30.605878+00:00",
+  "log_sha256": "de9e3db68153d748e7cd911cf8b136dbb8ba51ee05141897080ab39f133c4fef",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RingEquivSourceTransport.olean",
+      "bytes": 120056,
+      "sha256": "a1a8f52bc9bffe34a4a6fbd3d364e035f66e73fef2ea6c7bae5b20edd16ec408"
+    }
+  ]
+}

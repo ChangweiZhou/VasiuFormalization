@@ -1,0 +1,31 @@
+import took 3.92s
+typeclass inference of Module took 153ms
+typeclass inference of Module took 133ms
+typeclass inference of Module took 168ms
+typeclass inference of Module took 176ms
+typeclass inference of AddCommMonoid took 111ms
+let-to-have transformation took 436ms
+let-to-have transformation took 332ms
+elaboration took 320ms
+'VasiuICM.atPrimeNativeOverlapTransition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.13s
+cumulative profiling times:
+	.olean serialization 9.96ms
+	attribute application 0.102ms
+	compilation (IR) 2.67ms
+	compilation (LCNF base) 27.7ms
+	compilation (LCNF mono) 3ms
+	elaboration 1.47s
+	fix level params 0.0865ms
+	import 3.92s
+	initialization 95.3ms
+	instantiate metavars 1.14ms
+	interpretation 420ms
+	let-to-have transformation 769ms
+	linting 4.82ms
+	parsing 3.61ms
+	process pre-definitions 44.7ms
+	share common exprs 1.45ms
+	tactic execution 228ms
+	type checking 249ms
+	typeclass inference 2.21s

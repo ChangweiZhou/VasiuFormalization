@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.ActualInputGlobalComparisonGroupGround
+#check VasiuICM.TypedActualInputGlue.inputFullGroup_abelian_baseChange
+#print axioms VasiuICM.TypedActualInputGlue.inputFullGroup_abelian_baseChange
+#check VasiuICM.TypedActualInputGlue.inputGlobalComparison_group_over
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalComparison_group_over
+#check VasiuICM.TypedActualInputGlue.inputGlobalComparison_group_inv_over
+#print axioms VasiuICM.TypedActualInputGlue.inputGlobalComparison_group_inv_over

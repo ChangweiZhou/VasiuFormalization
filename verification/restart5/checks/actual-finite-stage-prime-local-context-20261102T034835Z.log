@@ -1,0 +1,21 @@
+import took 3.07s
+typeclass inference of CommSemiring took 121ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularFiniteStagePrime_local_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.76s
+cumulative profiling times:
+	attribute application 0.0186ms
+	elaboration 6.84s
+	fix level params 0.127ms
+	import 3.07s
+	initialization 65.8ms
+	instantiate metavars 0.0294ms
+	interpretation 313ms
+	let-to-have transformation 0.514ms
+	linting 2.03ms
+	parsing 1.72ms
+	process pre-definitions 0.929ms
+	share common exprs 0.539ms
+	type checking 41.1ms
+	typeclass inference 639ms

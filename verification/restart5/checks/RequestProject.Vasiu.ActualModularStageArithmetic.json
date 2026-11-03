@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualModularStageArithmetic",
+  "start_utc": "2026-11-02T03:26:25.108328+00:00",
+  "source_sha256": "d13aba16a4adc3fb0969a8314c02838c9f06b641ff82011756a12c4e7d3d53fd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageArithmetic.olean",
+    "RequestProject/Vasiu/ActualModularStageArithmetic.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalStageArithmeticSmoothSurjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalStageArithmeticSmoothSurjective.olean",
+        "bytes": 69792,
+        "sha256": "d0ca52327eff3d9cb07379011115742db5c4423d293b08c621b4e7e9f325f3ea"
+      }
+    ],
+    "RequestProject.Vasiu.StandardModularPrimeArithmetic": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularPrimeArithmetic.olean",
+        "bytes": 103776,
+        "sha256": "f915ee70ce520f5ed146389ac207a28fe017d7a47868f8625ed3272e656abc50"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:26:40.241598+00:00",
+  "log_sha256": "7759ac646eaa3426c55008b2d0abecef4a9ae958078a946f06ed68b35868d8f3",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageArithmetic.olean",
+      "bytes": 83432,
+      "sha256": "299fecee3b4109c400a83255046f7f44494e486931fc0861c7403a0a6f125493"
+    }
+  ]
+}

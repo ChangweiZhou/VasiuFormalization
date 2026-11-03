@@ -1,0 +1,42 @@
+import took 4.1s
+elaboration took 434ms
+typeclass inference of CoeFun took 556ms
+typeclass inference of CoeT took 117ms
+tactic execution of Lean.Parser.Tactic.exact took 420ms
+let-to-have transformation took 297ms
+type checking took 148ms
+elaboration took 905ms
+elaboration took 355ms
+typeclass inference of CoeFun took 556ms
+tactic execution of Lean.Parser.Tactic.exact took 254ms
+let-to-have transformation took 464ms
+type checking took 319ms
+elaboration took 997ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSectionsPatchEquiv_fst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.65s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSectionsPatchEquiv_snd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 9.12s
+cumulative profiling times:
+	.olean serialization 13.2ms
+	attribute application 0.0645ms
+	compilation (IR) 4.63ms
+	compilation (LCNF base) 10.3ms
+	compilation (LCNF mono) 2.92ms
+	elaboration 20.5s
+	fix level params 1.81ms
+	import 4.1s
+	initialization 76.8ms
+	instantiate metavars 0.0855ms
+	interpretation 503ms
+	let-to-have transformation 760ms
+	linting 10.6ms
+	parsing 4.53ms
+	process pre-definitions 8.8ms
+	share common exprs 5.63ms
+	tactic execution 674ms
+	type checking 468ms
+	typeclass inference 3.46s

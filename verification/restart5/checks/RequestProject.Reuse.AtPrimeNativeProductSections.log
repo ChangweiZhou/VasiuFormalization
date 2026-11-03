@@ -1,0 +1,50 @@
+import took 9.08s
+.olean serialization took 3.92s
+tactic execution of Lean.Parser.Tactic.exact took 414ms
+type checking took 125ms
+elaboration took 135ms
+tactic execution of Lean.Parser.Tactic.exact took 3.22s
+type checking took 165ms
+elaboration took 180ms
+tactic execution of Lean.Parser.Tactic.exact took 2.85s
+elaboration took 221ms
+typeclass inference of RingHomCompTriple took 133ms
+simp took 533ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 572ms
+type checking took 226ms
+elaboration took 350ms
+typeclass inference of Module.Flat took 177ms
+tactic execution of Lean.Parser.Tactic.exact took 1.06s
+type checking took 116ms
+'VasiuICM.atPrimeNativeProductSectionMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.89s
+'VasiuICM.atPrimeNativeProductSectionMap_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.79s
+'VasiuICM.atPrimeNativeProductSectionMap_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.73s
+'VasiuICM.atPrimeNativeProductSectionMap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.77s
+'VasiuICM.atPrimeNativeProductSectionMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.53s
+cumulative profiling times:
+	.olean serialization 3.92s
+	attribute application 0.132ms
+	compilation (IR) 12.8ms
+	compilation (LCNF base) 46.1ms
+	compilation (LCNF mono) 15.5ms
+	congr simp thm 3.23ms
+	elaboration 10.7s
+	fix level params 0.69ms
+	import 9.08s
+	initialization 103ms
+	instantiate metavars 5.23ms
+	interpretation 839ms
+	let-to-have transformation 3.97ms
+	linting 20.3ms
+	parsing 12.8ms
+	process pre-definitions 64.6ms
+	share common exprs 9.68ms
+	simp 533ms
+	tactic execution 8.26s
+	type checking 704ms
+	typeclass inference 2.71s

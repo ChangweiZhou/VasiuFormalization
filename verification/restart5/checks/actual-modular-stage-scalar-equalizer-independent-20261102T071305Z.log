@@ -1,0 +1,26 @@
+import took 4.83s
+let-to-have transformation took 155ms
+elaboration took 244ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_scalar_equalizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 8.38s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_scalar_equalizer_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.91s
+cumulative profiling times:
+	attribute application 0.228ms
+	elaboration 14.5s
+	fix level params 0.184ms
+	import 4.83s
+	initialization 63.9ms
+	instantiate metavars 0.106ms
+	interpretation 418ms
+	let-to-have transformation 155ms
+	linting 4.86ms
+	parsing 3.28ms
+	process pre-definitions 1.6ms
+	share common exprs 2.04ms
+	type checking 38.7ms
+	typeclass inference 1.04s

@@ -1,0 +1,174 @@
+{
+  "created_at_utc": "2026-11-03T02:24:58.004974+00:00",
+  "status": "checked-local; standard etale actual residue point and quotient comparison",
+  "parent_milestone": 1296,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.MonicIntegerEtaleRootMap",
+    "RequestProject.Reuse.PrimitiveFiniteFieldSurjective",
+    "RequestProject.Reuse.MonicIntegerEtaleResidue",
+    "RequestProject.Reuse.MonicIntegerEtaleResiduePoint",
+    "RequestProject.Reuse.HenselianFiniteEtaleResiduePoint",
+    "RequestProject.Vasiu.ActualModularStageCompletionEtalePoint"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/HenselianFiniteEtaleResiduePoint.lean",
+      "original_sha256": "72cb048e3b42e6041e9b30f02385c44e7a5b8b580ed2e0f1ce6063c633a329d5"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleResidue.lean",
+      "original_sha256": "a3c14d9bbf80541549834b36eeb871f31b45408687abe9235970d6e9782f13d0"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleResiduePoint.lean",
+      "original_sha256": "a481c1a959c6715b1fdf1f92468a42153d073f0e978df26ef789383a7f7526b1"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleRootMap.lean",
+      "original_sha256": "04e359012f031dd136ab1d8bb49e6e1ce4a32ad1c8a9e28b2978396de2a7950d"
+    },
+    {
+      "path": "RequestProject/Reuse/PrimitiveFiniteFieldSurjective.lean",
+      "original_sha256": "1520b5561a70a9a6085e0a69adab6e2339cd195438f981ea67f99d9165124e0f"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCompletionEtalePoint.lean",
+      "original_sha256": "3ff148ccdf5bfab6755e3d77625c8cb5b25ad60bee990c6bd26b34b5244bfdf5"
+    },
+    {
+      "path": "verification/restart5/ETALE_RESIDUE_POINT_METADATA_POLICY.json",
+      "original_sha256": "99c2394bdcab0b45961b1824a34bf82fc8e725fefc9ef2423e0a8a8ea9a2567c"
+    },
+    {
+      "path": "verification/restart5/M1297_ETALE_RESIDUE_POINT_REVIEW.json",
+      "original_sha256": "fa80d75d20795513aefa38b31cb6055dad69cfb81094c08a3351c81a882f3c0d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1297.md",
+      "original_sha256": "8becf3d6f502c577eea519c74f8b73c50707d656f8e5b5f9d6f0cbd727932473"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionEtalePoint-independent-20261103T022405Z.json",
+      "original_sha256": "8bb914e499c0bd4377dc923da4f1740b3c6fb1fee78ef20ee0898511f32fd8a9"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionEtalePoint-independent-20261103T022405Z.log",
+      "original_sha256": "4a05eb6ad9aa2d33d3cd30cdf48dfd1a24e844a518e200d5da06b2554e67ab59"
+    },
+    {
+      "path": "verification/restart5/checks/HenselianFiniteEtaleResiduePoint-independent-20261103T022334Z.json",
+      "original_sha256": "f9f7c227770de52bb0d4b91c21a03b376afaa70cbf2b6fca3f53fd7937d53334"
+    },
+    {
+      "path": "verification/restart5/checks/HenselianFiniteEtaleResiduePoint-independent-20261103T022334Z.log",
+      "original_sha256": "e1a0e021d748accd26d84209ee13ac001001f12fe190b73edfb203349d05c00d"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleResidue-independent-20261103T022154Z.json",
+      "original_sha256": "696ec68eb43a166588cf6922b95b530f25d27f90d9609314fceadc3badc9823b"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleResidue-independent-20261103T022154Z.log",
+      "original_sha256": "30e61e4cd15c8222442450c610792ce8aeba489af5d5bc19a38ddc137f4d9919"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleResiduePoint-independent-20261103T022308Z.json",
+      "original_sha256": "4f598fa5c23611179b44b699fd03c15588bb679540883df66192d875ad302c73"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleResiduePoint-independent-20261103T022308Z.log",
+      "original_sha256": "9836927aa0ab5a589e2836caed918b5ce9a821b48fafbcabc26c8cfb4c59b57d"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleRootMap-independent-20261103T022056Z.json",
+      "original_sha256": "9df3f31a35ab47d0c6bbb3eaa95bcc00cf456791deed5bfb02077ff4078f229c"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleRootMap-independent-20261103T022056Z.log",
+      "original_sha256": "5706b50d23567809bf6bc64678ff5b5699c3e603107efe9fdc119e1e46385de0"
+    },
+    {
+      "path": "verification/restart5/checks/PrimitiveFiniteFieldSurjective-independent-20261103T022123Z.json",
+      "original_sha256": "02e173d258eb0139905d149616edbaa4467dd533ab469fa8725c3d9580bf06c0"
+    },
+    {
+      "path": "verification/restart5/checks/PrimitiveFiniteFieldSurjective-independent-20261103T022123Z.log",
+      "original_sha256": "f61f6315a471c96d8c2b0da6dad4a6cd9da1d5163f3479fda494c03c952bec3d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.HenselianFiniteEtaleResiduePoint.json",
+      "original_sha256": "ef1d62f9e5a448c13d143539f404a81d588d4cbe0cdaf1ade97d4302c96f77c9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.HenselianFiniteEtaleResiduePoint.log",
+      "original_sha256": "38c3aada55f6021498cd982e93d4324df4d6d2c86b0287813984e639f2c3fb38"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleResidue.json",
+      "original_sha256": "6ad2eb56ddf4b97855175c7b86816dc8376e951e2fc406a89ce784196e8767e4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleResidue.log",
+      "original_sha256": "6b1f0e2c1d0117af9eed0c20d39cb4a81ba35140cde79615abbbc9c5bd04267d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleResiduePoint.json",
+      "original_sha256": "44954a29b29b515c0fd851f4d14a6d7457fa90fe08569fe4dabc43b25de5497e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleResiduePoint.log",
+      "original_sha256": "0abd8068a1f6da6ba3a57fb13e1a684e74711798e0e9220d482674d4bd640d64"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleRootMap.json",
+      "original_sha256": "91598ea7714f0f2c4a027c17b863b3a9205590217ddb68266caff30911e3d737"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleRootMap.log",
+      "original_sha256": "e70a38d33031c8bde9303eb6ad4cc257e3f458f95ce23646354c6163986bcf12"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrimitiveFiniteFieldSurjective.json",
+      "original_sha256": "440a4dec988a825e5beeab85718840d341d3dc6941320c91462c08979605557f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrimitiveFiniteFieldSurjective.log",
+      "original_sha256": "0032f2b1634f620174019cc86d54680ad664c16e590b965710138456571cb093"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionEtalePoint.json",
+      "original_sha256": "33c1908c3f6f3164bec91240989beefad9f378028859207a3da2346ea8e26bcc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionEtalePoint.log",
+      "original_sha256": "0cc098b440ff7db06ec03ee87e40a195a3572ae61c29196d11b77c28e8c8f3de"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCompletionEtalePointIndependent.lean",
+      "original_sha256": "947dd20011f24af79cd6e8e451fa300be1cee8c2a7a4dee1de25cc91b991e0c1"
+    },
+    {
+      "path": "verification/restart5/probes/HenselianFiniteEtaleResiduePointIndependent.lean",
+      "original_sha256": "687c50810dc138352119988759f7eab97cb900b899d1665f8525925ee7cafedc"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleResidueIndependent.lean",
+      "original_sha256": "a0252480ce26544fb0068256139922c9c46654f620854fc69f5e8ea9c2378c78"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleResiduePointIndependent.lean",
+      "original_sha256": "18624d29fe8ee4f98c74575179c3fb3a485f6e9489196b0194c29a1490fbfa59"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleRootMapIndependent.lean",
+      "original_sha256": "0baf4450ef983e4cae752192bc187af43029c8b6454a64b733c70e1d06aa1153"
+    },
+    {
+      "path": "verification/restart5/probes/PrimitiveFiniteFieldSurjectiveIndependent.lean",
+      "original_sha256": "ac5625de50c2cc563c9c24d9a4e01cb20ff54311b473c14770464d62031993bc"
+    }
+  ]
+}

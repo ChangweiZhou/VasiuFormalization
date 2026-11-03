@@ -1,0 +1,29 @@
+import took 5.27s
+VasiuICM.nativeSourceAffinizationIso.{u} (A : CommRingCat) {X : AlgebraicGeometry.Scheme}
+  (e : ↑A ≃+* ↑(X.presheaf.obj (Opposite.op ⊤))) :
+  AlgebraicGeometry.Spec A ≅ AlgebraicGeometry.Spec (X.presheaf.obj (Opposite.op ⊤))
+'VasiuICM.nativeSourceAffinizationIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 737ms
+VasiuICM.nativeSourceAffinizationIso_inv.{u} (A : CommRingCat) {X : AlgebraicGeometry.Scheme}
+  (e : ↑A ≃+* ↑(X.presheaf.obj (Opposite.op ⊤))) :
+  (VasiuICM.nativeSourceAffinizationIso A e).inv = AlgebraicGeometry.Spec.map (CommRingCat.ofHom e.toRingHom)
+'VasiuICM.nativeSourceAffinizationIso_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 779ms
+VasiuICM.nativeSourceAffinizationIso_hom.{u} (A : CommRingCat) {X : AlgebraicGeometry.Scheme}
+  (e : ↑A ≃+* ↑(X.presheaf.obj (Opposite.op ⊤))) :
+  (VasiuICM.nativeSourceAffinizationIso A e).hom = AlgebraicGeometry.Spec.map (CommRingCat.ofHom e.symm.toRingHom)
+'VasiuICM.nativeSourceAffinizationIso_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 663ms
+VasiuICM.nativeSourceAffinizationIso_restriction.{u} (A : CommRingCat) {X : AlgebraicGeometry.Scheme}
+  (e : ↑A ≃+* ↑(X.presheaf.obj (Opposite.op ⊤))) (f : X ⟶ AlgebraicGeometry.Spec A)
+  (he : e.toRingHom = VasiuICM.nativeSpecSectionMap A f ⊤) :
+  CategoryTheory.CategoryStruct.comp f (VasiuICM.nativeSourceAffinizationIso A e).hom = X.toSpecΓ
+'VasiuICM.nativeSourceAffinizationIso_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 899ms
+cumulative profiling times:
+	elaboration 3.08s
+	import 5.27s
+	initialization 195ms
+	interpretation 379ms
+	linting 3.58ms
+	parsing 0.535ms

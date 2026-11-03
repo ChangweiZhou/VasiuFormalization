@@ -1,0 +1,20 @@
+import took 1.59s
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_residueEquivZMod (p : ℕ) (hp : Nat.Prime p) :
+  IsLocalRing.ResidueField (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ≃+* ZMod p
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_residueEquivZMod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 942ms
+VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_residue_finite (p : ℕ) (hp : Nat.Prime p) :
+  Finite (IsLocalRing.ResidueField (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+'VasiuICM.StandardModularIntegralComponentBase.modularBasePrime_residue_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 953ms
+cumulative profiling times:
+	elaboration 1.9s
+	import 1.59s
+	initialization 31.9ms
+	interpretation 186ms
+	linting 0.949ms
+	parsing 0.204ms

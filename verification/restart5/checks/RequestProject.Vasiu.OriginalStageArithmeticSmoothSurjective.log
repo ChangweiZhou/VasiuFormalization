@@ -1,0 +1,36 @@
+import took 2.89s
+elaboration took 347ms
+elaboration took 267ms
+elaboration took 262ms
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalStageArithmeticMap_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.48s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalStageArithmeticMap_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.14s
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalStageArithmeticMap_smooth_flat_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.86s
+cumulative profiling times:
+	.olean serialization 5.19ms
+	attribute application 0.0704ms
+	compilation (IR) 8.46ms
+	compilation (LCNF base) 18.1ms
+	compilation (LCNF mono) 5.93ms
+	elaboration 18.4s
+	fix level params 0.166ms
+	import 2.89s
+	initialization 99.6ms
+	instantiate metavars 0.211ms
+	interpretation 280ms
+	let-to-have transformation 0.0651ms
+	linting 4.41ms
+	parsing 2.73ms
+	process pre-definitions 11.6ms
+	share common exprs 0.604ms
+	tactic execution 73.2ms
+	type checking 15.3ms
+	typeclass inference 265ms

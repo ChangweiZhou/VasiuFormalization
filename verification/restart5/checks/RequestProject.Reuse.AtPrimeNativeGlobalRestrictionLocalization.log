@@ -1,0 +1,62 @@
+import took 4.42s
+.olean serialization took 294ms
+tactic execution of Lean.Parser.Tactic.exact took 192ms
+typeclass inference of Module took 102ms
+tactic execution of Lean.Parser.Tactic.refine took 221ms
+typeclass inference of AddCommMonoid took 216ms
+typeclass inference of Module took 204ms
+tactic execution of Lean.Parser.Tactic.refine took 159ms
+typeclass inference of AddCommMonoid took 183ms
+typeclass inference of AddCommMonoid took 166ms
+typeclass inference of Module took 188ms
+typeclass inference of IsLocalizedModule took 283ms
+tactic execution of Lean.Parser.Tactic.refine took 172ms
+typeclass inference of AddCommMonoid took 175ms
+typeclass inference of Module took 207ms
+typeclass inference of AddCommMonoid took 184ms
+tactic execution of Lean.Parser.Tactic.refine took 346ms
+tactic execution of Lean.Elab.Tactic.Ext.ext took 146ms
+tactic execution of Lean.Parser.Tactic.refine took 1.6s
+tactic execution of Lean.Parser.Tactic.simpa took 149ms
+type checking took 278ms
+tactic execution of Lean.Parser.Tactic.exact took 178ms
+tactic execution of Lean.Parser.Tactic.refine took 257ms
+typeclass inference of AddCommMonoid took 278ms
+typeclass inference of Module took 220ms
+tactic execution of Lean.Parser.Tactic.refine took 158ms
+typeclass inference of AddCommMonoid took 195ms
+typeclass inference of AddCommMonoid took 191ms
+typeclass inference of Module took 228ms
+typeclass inference of IsLocalizedModule took 262ms
+tactic execution of Lean.Parser.Tactic.refine took 199ms
+typeclass inference of AddCommMonoid took 117ms
+typeclass inference of Module took 226ms
+typeclass inference of AddCommMonoid took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 235ms
+tactic execution of Lean.Elab.Tactic.Ext.ext took 100ms
+tactic execution of Lean.Parser.Tactic.refine took 556ms
+type checking took 240ms
+elaboration took 112ms
+'VasiuICM.atPrimeNativeLeftGlobalRestriction_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.03s
+'VasiuICM.atPrimeNativeRightGlobalRestriction_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.16s
+cumulative profiling times:
+	.olean serialization 294ms
+	attribute application 0.134ms
+	congr simp thm 6.15ms
+	elaboration 2.39s
+	fix level params 1.38ms
+	import 4.42s
+	initialization 132ms
+	instantiate metavars 69ms
+	interpretation 489ms
+	let-to-have transformation 36.5ms
+	linting 11.3ms
+	parsing 10.2ms
+	process pre-definitions 8.72ms
+	share common exprs 13ms
+	simp 104ms
+	tactic execution 5.88s
+	type checking 518ms
+	typeclass inference 8.55s

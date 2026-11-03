@@ -1,0 +1,32 @@
+import took 1.28s
+'VasiuICM.principalReductionAlgEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.principalReductionAlgEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.principalReductionScalarExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 135ms
+'VasiuICM.principalReductionScalarExtension_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 129ms
+'VasiuICM.principalReductionScalarExtension_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 151ms
+cumulative profiling times:
+	.olean serialization 53.5ms
+	attribute application 2.84ms
+	blocked (unaccounted) 38.5ms
+	compilation (IR) 2.46ms
+	compilation (LCNF base) 8.8ms
+	compilation (LCNF mono) 3.44ms
+	congr simp thm 6.28ms
+	elaboration 605ms
+	fix level params 0.688ms
+	import 1.28s
+	initialization 29.3ms
+	instantiate metavars 0.0895ms
+	interpretation 204ms
+	let-to-have transformation 4.56ms
+	linting 5.61ms
+	parsing 4.08ms
+	process pre-definitions 16ms
+	share common exprs 1.21ms
+	simp 73.8ms
+	tactic execution 13.1ms
+	type checking 107ms
+	typeclass inference 210ms

@@ -1,0 +1,39 @@
+import took 2.06s
+.olean serialization took 156ms
+typeclass inference of CoeFun took 321ms
+tactic execution of Lean.Parser.Tactic.obtain took 171ms
+typeclass inference of HSMul took 140ms
+typeclass inference of Module took 130ms
+typeclass inference of SMulCommClass took 123ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 111ms
+typeclass inference of SMul took 154ms
+typeclass inference of SMul took 145ms
+typeclass inference of LinearMap.CompatibleSMul took 341ms
+type checking took 155ms
+'VasiuICM.twoOpenPatchFst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.twoOpenPatchSnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 121ms
+'VasiuICM.twoOpenPatchFst_isLocalizedModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 202ms
+cumulative profiling times:
+	.olean serialization 156ms
+	attribute application 1.62ms
+	compilation (IR) 2.69ms
+	compilation (LCNF base) 16.6ms
+	compilation (LCNF mono) 3.05ms
+	congr simp thm 6.98ms
+	elaboration 633ms
+	fix level params 4.07ms
+	import 2.06s
+	initialization 94.6ms
+	instantiate metavars 40.3ms
+	interpretation 301ms
+	let-to-have transformation 1.24ms
+	linting 8.93ms
+	parsing 8.33ms
+	process pre-definitions 28.1ms
+	share common exprs 8.42ms
+	simp 133ms
+	tactic execution 890ms
+	type checking 254ms
+	typeclass inference 6.1s

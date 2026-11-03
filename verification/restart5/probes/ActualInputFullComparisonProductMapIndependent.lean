@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputFullComparisonProductMap
+#check VasiuICM.TypedActualInputGlue.inputOriginalToFullPairMap
+#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullPairMap
+#check VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso_pair
+#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso_pair

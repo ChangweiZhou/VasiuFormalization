@@ -1,0 +1,27 @@
+import took 2.17s
+.olean serialization took 290ms
+elaboration took 178ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_primitiveIntegerRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5s
+cumulative profiling times:
+	.olean serialization 290ms
+	attribute application 1.2ms
+	compilation (IR) 8.42ms
+	compilation (LCNF base) 59.1ms
+	compilation (LCNF mono) 13.8ms
+	elaboration 5.39s
+	fix level params 0.281ms
+	import 2.17s
+	initialization 31.3ms
+	instantiate metavars 0.116ms
+	interpretation 292ms
+	let-to-have transformation 0.186ms
+	linting 8.4ms
+	parsing 3.09ms
+	process pre-definitions 36.5ms
+	share common exprs 2.23ms
+	tactic execution 43.3ms
+	type checking 68.3ms
+	typeclass inference 1.28s

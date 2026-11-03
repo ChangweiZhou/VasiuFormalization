@@ -1,0 +1,5 @@
+import RequestProject.Vasiu.ActualInputProductPairSwappedReadbacks
+#check VasiuICM.TypedActualInputGlue.inputProductPairIso_fst_right_inclusion
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairIso_fst_right_inclusion
+#check VasiuICM.TypedActualInputGlue.inputProductPairIso_snd_right_inclusion
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairIso_snd_right_inclusion

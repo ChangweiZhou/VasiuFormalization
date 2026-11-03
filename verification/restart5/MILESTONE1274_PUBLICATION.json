@@ -1,0 +1,99 @@
+{
+  "created_at_utc": "2026-11-02T11:32:34.241321+00:00",
+  "status": "checked-local; native global restriction ring localization and canonical H-algebra chart values",
+  "parent_milestone": 1273,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.AtPrimeNativeGlobalRestrictionLocalization",
+    "RequestProject.Reuse.AtPrimeNativeGlobalChartAlgebraValues",
+    "RequestProject.Vasiu.ActualModularStageNativeGlobalChartAlgebraValues"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeGlobalChartAlgebraValues.lean",
+      "original_sha256": "f5959e04c53f254443507dc58a32083ac3a0af150d61131547c904313f8f866c"
+    },
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeGlobalRestrictionLocalization.lean",
+      "original_sha256": "994686a3a99ecf9f7351699bb54528f0856b7f18e001ea35959623cb867647e4"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageNativeGlobalChartAlgebraValues.lean",
+      "original_sha256": "7e53bb36a192c49a51ed5a0e424cfafe2e92819383578ca0baa44576a47655c0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1274.md",
+      "original_sha256": "2d997f8ada97793ecd86aa3a3ae54b2f991a4009d8ebf3a13cdfe6e135a05c5c"
+    },
+    {
+      "path": "verification/restart5/NATIVE_GLOBAL_CHART_ALGEBRA_METADATA_POLICY.json",
+      "original_sha256": "fea06ac3961fead2e4c70098ead761fe784856369bcbc5d0dcdcf176eca18c48"
+    },
+    {
+      "path": "verification/restart5/NATIVE_GLOBAL_CHART_ALGEBRA_PLAN.json",
+      "original_sha256": "17f55a61916b92efced583c43b3270333a65eff4174e3863974a78e155f5e24e"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageNativeGlobalChartAlgebraValues-independent-20261102T113146Z.json",
+      "original_sha256": "ebc5f9c35d115ae7246827952623f5ba853fd0ef598d11b2bad0751ea84e0b1c"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageNativeGlobalChartAlgebraValues-independent-20261102T113146Z.log",
+      "original_sha256": "d7db8ae566e7195a6ebf9e22d91233b44d792e3a97d7d648aa423f2f935f2eaa"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGlobalChartAlgebraValues-independent-20261102T112940Z.json",
+      "original_sha256": "a04a2c1373f889a05ec67bd6bb8d81e5ce0fa1c790cc49379f8aab685f8982ae"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGlobalChartAlgebraValues-independent-20261102T112940Z.log",
+      "original_sha256": "ed79202b7f3c031c7a1a803935d28e99f105cbe627c7989ce7bc59c9f0e1b260"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGlobalRestrictionLocalization-independent-20261102T112826Z.json",
+      "original_sha256": "37ab59e3c91e9fbc240903fe31fe8bde08c44ea48476c42a3bfe3b443960f2c9"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGlobalRestrictionLocalization-independent-20261102T112826Z.log",
+      "original_sha256": "ace840c1a8daac737f8b95b9c29e47cac4bbc2bb041a60c8d9a9082202bf67d0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGlobalChartAlgebraValues.json",
+      "original_sha256": "f82d27b618eb6714c057f5c89ab99f1a019c3f4b1bcd0ae1a237887526ed5b41"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGlobalChartAlgebraValues.log",
+      "original_sha256": "a283334481f3712fef871dbfd1317438a7b3e40e6019ca6a27c80f28439d03ec"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGlobalRestrictionLocalization.json",
+      "original_sha256": "ec238b34252a87d016ac64e42d3774eb67687b21474f81db77cd55e72891e85c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGlobalRestrictionLocalization.log",
+      "original_sha256": "89a1a5dd535c85b8052049646f9da3aa5f2deed2f2ddee167a5079d2de066137"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageNativeGlobalChartAlgebraValues.json",
+      "original_sha256": "b8b5eec84f9c00d126c565e057da59ff57a2dab2e4cedecf20e03b5bf273970d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageNativeGlobalChartAlgebraValues.log",
+      "original_sha256": "124d11d32c48ed458d254c5e8c8aae393f6dd0087c282868a1b6418b3c76760e"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageNativeGlobalChartAlgebraValuesIndependent.lean",
+      "original_sha256": "95ce4778e7d2df362f2edce7f42b9ab4d5b8549ec51f05b7e2ab5aa3a6dbffb6"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeGlobalChartAlgebraValuesIndependent.lean",
+      "original_sha256": "78ab63f620b4432506a4b0953475190c4e5e82b3d1b9e9846c7872f73db63772"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeGlobalRestrictionLocalizationIndependent.lean",
+      "original_sha256": "da2e1c19bdf5deae30de975ecbc9975b253f9c4672d04aa24b0f81a4879aeeea"
+    }
+  ]
+}

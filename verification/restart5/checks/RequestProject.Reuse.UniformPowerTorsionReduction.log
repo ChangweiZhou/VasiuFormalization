@@ -1,0 +1,19 @@
+import took 1.26s
+'VasiuICM.uniformPowerTorsion_subsingleton_of_quotSMulTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 43.9ms
+	attribute application 0.0107ms
+	elaboration 71.1ms
+	fix level params 0.285ms
+	import 1.26s
+	initialization 39.8ms
+	instantiate metavars 0.331ms
+	interpretation 178ms
+	let-to-have transformation 0.0117ms
+	linting 3.16ms
+	parsing 1.54ms
+	process pre-definitions 0.942ms
+	share common exprs 0.478ms
+	tactic execution 18ms
+	type checking 5.69ms
+	typeclass inference 86.2ms

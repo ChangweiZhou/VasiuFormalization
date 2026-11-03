@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittSeriesStrictOrderVanishingSource",
+  "start_utc": "2026-11-03T01:19:44.926604+00:00",
+  "source_sha256": "1c0d233b9415b400e63e5f5227f7e8efdcf1df8a7d20e70d6c22395719bac8f5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittSeriesStrictOrderVanishingSource.olean",
+    "RequestProject/Reuse/WittSeriesStrictOrderVanishingSource.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittSeriesStrictOrderVanishing": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSeriesStrictOrderVanishing.olean",
+        "bytes": 496880,
+        "sha256": "d54436fd6dab4e88b53688bf290f8215252f10b3fe2f90010e5a3e355ce7f6be"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T01:19:49.104386+00:00",
+  "log_sha256": "6ce3c3035dd7290de0ff9fd55f31a3703bcf2cd0b6e10913b037b742aec4e847",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSeriesStrictOrderVanishingSource.olean",
+      "bytes": 532472,
+      "sha256": "14c59cf46164852d7769d22ee84acc502b4a224723410862283e713356fa96a3"
+    }
+  ]
+}

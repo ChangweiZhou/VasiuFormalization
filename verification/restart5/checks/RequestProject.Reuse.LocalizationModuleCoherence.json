@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.LocalizationModuleCoherence",
+  "start_utc": "2026-11-02T05:36:01.935024+00:00",
+  "source_sha256": "8dc8a99f1cbd6ee4d996d6f44a05c8f66a68879759ae394000ed73d30fdc82db",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalizationModuleCoherence.olean",
+    "RequestProject/Reuse/LocalizationModuleCoherence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalizationAdditiveCoherence": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizationAdditiveCoherence.olean",
+        "bytes": 48584,
+        "sha256": "cb1c0b12ea22298e1f71f4a2a492aeb7cc5c10393c0c4b2d42b01007e53de682"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T05:36:04.917852+00:00",
+  "log_sha256": "73e2c673b73e27b51ae744a281823b8a253c0d66cc9a97286c24583d025e455d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizationModuleCoherence.olean",
+      "bytes": 54016,
+      "sha256": "3de3e843d09c63c0a31be18c07ebf21b80995318df3d50643cc1ce6cb84c3165"
+    }
+  ]
+}

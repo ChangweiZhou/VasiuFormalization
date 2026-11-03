@@ -1,0 +1,83 @@
+import took 6.23s
+.olean serialization took 380ms
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:13:65: warning: unused variable `h5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:16:2: warning: unused variable `hpQ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:17:2: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:116:21: warning: unused variable `z1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:163:22: warning: unused variable `z1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:233:8: warning: unused variable `d65`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:257:8: warning: unused variable `d89`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:264:8: warning: unused variable `d96`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:265:8: warning: unused variable `d97`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:265:21: warning: unused variable `z1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:266:8: warning: unused variable `d98`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:269:8: warning: unused variable `d101`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:285:8: warning: unused variable `d117`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:308:8: warning: unused variable `d140`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:311:8: warning: unused variable `d143`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:312:8: warning: unused variable `d144`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:312:22: warning: unused variable `z1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:313:8: warning: unused variable `d145`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualRawQuotientRegularity.lean:315:8: warning: unused variable `d147`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+let-to-have transformation took 870ms
+type checking took 942ms
+linting took 154ms
+elaboration took 18.7s
+'VasiuICM.StandardModularIntegralComponentBase.actualRaw_quotientRegularity_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 7.62s
+cumulative profiling times:
+	.olean serialization 380ms
+	attribute application 0.49ms
+	elaboration 26.4s
+	fix level params 0.521ms
+	import 6.23s
+	initialization 98.5ms
+	instantiate metavars 0.046ms
+	interpretation 610ms
+	let-to-have transformation 870ms
+	linting 158ms
+	parsing 28.5ms
+	process pre-definitions 4.6ms
+	share common exprs 3.62ms
+	type checking 942ms
+	typeclass inference 67.9ms

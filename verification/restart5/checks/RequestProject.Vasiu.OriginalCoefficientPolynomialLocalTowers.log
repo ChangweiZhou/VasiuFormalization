@@ -1,0 +1,51 @@
+import took 3.2s
+.olean serialization took 194ms
+typeclass inference of Monoid took 145ms
+typeclass inference of MonoidWithZero took 147ms
+typeclass inference of AddCommMonoid took 100ms
+typeclass inference of DistribMulAction took 104ms
+typeclass inference of DistribMulAction took 109ms
+typeclass inference of SMul took 545ms
+typeclass inference of SMul took 122ms
+typeclass inference of DistribMulAction took 121ms
+typeclass inference of Module took 104ms
+typeclass inference of SMul took 530ms
+typeclass inference of Monoid took 153ms
+typeclass inference of MonoidWithZero took 169ms
+typeclass inference of Module took 265ms
+typeclass inference of Monoid took 149ms
+typeclass inference of MonoidWithZero took 151ms
+typeclass inference of Monoid took 176ms
+typeclass inference of MonoidWithZero took 166ms
+typeclass inference of Module took 113ms
+typeclass inference of Module took 325ms
+'VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocal_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.7s
+'VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocal_map_maximalIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.81s
+cumulative profiling times:
+	.olean serialization 194ms
+	attribute application 7.59ms
+	blocked (unaccounted) 16.8ms
+	compilation (IR) 2.46ms
+	compilation (LCNF base) 14.5ms
+	compilation (LCNF mono) 2.86ms
+	dsimp 3.79ms
+	elaboration 3.78s
+	fix level params 0.598ms
+	import 3.2s
+	initialization 57.7ms
+	instantiate metavars 0.853ms
+	interpretation 457ms
+	let-to-have transformation 0.638ms
+	linting 11.5ms
+	parsing 7.13ms
+	process pre-definitions 29.4ms
+	share common exprs 2.97ms
+	tactic execution 388ms
+	type checking 295ms
+	typeclass inference 12.2s

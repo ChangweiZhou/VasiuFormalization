@@ -1,0 +1,3 @@
+import RequestProject.Reuse.AtPrimeNativeGroupAssociativity
+#check VasiuICM.atPrimeNativeGroup_mul_assoc
+#print axioms VasiuICM.atPrimeNativeGroup_mul_assoc

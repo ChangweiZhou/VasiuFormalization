@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-02T13:44:03.136922+00:00",
+  "status": "checked-local; canonical native unit/inverse laws and conditional commutativity",
+  "parent_milestone": 1279,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.AtPrimeNativeGroupLiftReadbacks",
+    "RequestProject.Reuse.AtPrimeNativeGroupUnitInverseLaws",
+    "RequestProject.Reuse.AtPrimeNativeGroupCommutativity",
+    "RequestProject.Vasiu.ActualModularStageNativeGroupEasyLaws"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeGroupCommutativity.lean",
+      "original_sha256": "cd2d7dc2adac7d1da9d7ac60d3d25cade262c2fd27828ea25c03138adb7e6f81"
+    },
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeGroupLiftReadbacks.lean",
+      "original_sha256": "58a4374cb42cff566207bfbba9c2ed4b41bbd51af18fab5bc16a783b2f3b3c2a"
+    },
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeGroupUnitInverseLaws.lean",
+      "original_sha256": "f9d4593501241387dbe6c4b2174e0c29f3542c307b0c9aceca0a1cdf843b6bc5"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageNativeGroupEasyLaws.lean",
+      "original_sha256": "db815d6977fb511b600e2c3fc198658908766c3fc52adf0f6691fd738925d66c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1280.md",
+      "original_sha256": "a84c0fa111c6a36a566db1a9edbcc7ab56b489f774623be3abcd0545d51d9679"
+    },
+    {
+      "path": "verification/restart5/NATIVE_GROUP_EASY_LAWS_METADATA_POLICY.json",
+      "original_sha256": "18ea484aa7e0c51fa4d7d159eeb9f3e15341e5491ab40b28f45e4733b8563ebe"
+    },
+    {
+      "path": "verification/restart5/NATIVE_GROUP_EASY_LAWS_PLAN.json",
+      "original_sha256": "50a4a267eae88ed7cf26e341b5b809f5f925d48692137a8e8ff06fdb79f19151"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageNativeGroupEasyLaws-independent-20261102T134337Z.json",
+      "original_sha256": "6d0874f172a6ea34898e9af118caea6b2fb8c8af5c7f345a762359f4bcf2d8dc"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageNativeGroupEasyLaws-independent-20261102T134337Z.log",
+      "original_sha256": "96d13e00cbbc62705edbdc98d05e54a9abc859a490bcfdfb3b64723536b055bd"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGroupCommutativity-independent-20261102T134217Z.json",
+      "original_sha256": "024d920c62b27edaa38f97eb6f5ba96e3e1973d62d92da92af90a755bad67241"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGroupCommutativity-independent-20261102T134217Z.log",
+      "original_sha256": "c05259821c439dd129a20b5c404bc0af113eab1669c261771dc002f4247038a0"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGroupLiftReadbacks-independent-20261102T133510Z.json",
+      "original_sha256": "e8b1bef4900d213b2c19c6607591860db148a504671c3949cc3ac2f0543edf6c"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGroupLiftReadbacks-independent-20261102T133510Z.log",
+      "original_sha256": "b8f7224a177b7775b58e4265e92905f35b023ee54625c651a521ccad625a6bf1"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGroupUnitInverseLaws-independent-20261102T133958Z.json",
+      "original_sha256": "f8eeb2763d9e6341f1497499c6d1fd5444afbe4e12fc39a48871239edf7545c2"
+    },
+    {
+      "path": "verification/restart5/checks/AtPrimeNativeGroupUnitInverseLaws-independent-20261102T133958Z.log",
+      "original_sha256": "e07a718db114eda9cc8c0de3365f660e73e6c215a98130e912188288025fd0cb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGroupCommutativity.json",
+      "original_sha256": "b3334d47000145409ea2d54dc12c29a18469dda564d8eba9ba0905ae8118e0dd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGroupCommutativity.log",
+      "original_sha256": "492d24619c790bc2f3ed5e5a51617585d40286a4d79471caed50d68cb322b3eb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGroupLiftReadbacks.json",
+      "original_sha256": "18bbf7389166ab314beedae439f42f5f8be087fee88754c549dc4e32885ca98c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGroupLiftReadbacks.log",
+      "original_sha256": "831918120734a3e579dc90a62b5874dded50b849126074d19b3201d2ef86ecc4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGroupUnitInverseLaws.json",
+      "original_sha256": "d50d5e02868a8740cf95a8e13d9d6e2738c2b53bb7b670e528c06081549abdca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeGroupUnitInverseLaws.log",
+      "original_sha256": "8ef1e0a185ea54e6ff9de4f8d845c21633a2476645b84bbeda1272f168aecb1a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageNativeGroupEasyLaws.json",
+      "original_sha256": "787a6294c3bb9ac586bb975880b4318958958f4384c9d8e5d052bb1d4a8d5981"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageNativeGroupEasyLaws.log",
+      "original_sha256": "c0ef87a0ed8f432a87685f7dc5c744d8e74160da4c37a235148ad0cce3016a12"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageNativeGroupEasyLawsIndependent.lean",
+      "original_sha256": "020794927e3d12a55d792bb9d2f1cbab2735416eff5d1c130c6af025b45a8394"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeGroupCommutativityIndependent.lean",
+      "original_sha256": "98363ae1869d79e7921ce6f63d8c29550fc90bbef5f61423348922a436dc9ad9"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeGroupLiftReadbacksIndependent.lean",
+      "original_sha256": "c2743ac36bfe7e22caa79b1bd27a4adcb204881d7a690c358ab053479da98224"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeGroupUnitInverseLawsIndependent.lean",
+      "original_sha256": "6319826f8f9a4f426cfb6b55abce7700dfc158318cab90cfdf58eebd5ee72fce"
+    }
+  ]
+}

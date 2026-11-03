@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualInputProductPairCartesian
+#check VasiuICM.TypedActualInputGlue.inputProductPair_isPullback
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPair_isPullback

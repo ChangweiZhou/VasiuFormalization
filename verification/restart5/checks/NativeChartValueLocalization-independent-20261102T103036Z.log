@@ -1,0 +1,12 @@
+import took 2.58s
+'VasiuICM.nativeChartValue_basicOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 761ms
+'VasiuICM.nativeAffinePreimageValue_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 807ms
+cumulative profiling times:
+	elaboration 1.57s
+	import 2.58s
+	initialization 78.1ms
+	interpretation 232ms
+	linting 0.7ms
+	parsing 0.231ms

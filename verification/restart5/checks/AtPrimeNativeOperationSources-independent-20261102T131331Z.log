@@ -1,0 +1,83 @@
+import took 2.55s
+VasiuICM.pairSourceAffinizationIso.{u_1} (A : CommRingCat) (x y : ↑A) (hx : IsSMulRegular (↑A) x)
+  (hy : IsSMulRegular (QuotSMulTop x ↑A) y) :
+  AlgebraicGeometry.Spec A ≅ AlgebraicGeometry.Spec ((↑(VasiuICM.pairOpen A x y)).presheaf.obj (Opposite.op ⊤))
+'VasiuICM.pairSourceAffinizationIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 863ms
+VasiuICM.pairSourceAffinizationIso_restriction.{u_1} (A : CommRingCat) (x y : ↑A) (hx : IsSMulRegular (↑A) x)
+  (hy : IsSMulRegular (QuotSMulTop x ↑A) y) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.pairOpen A x y).ι (VasiuICM.pairSourceAffinizationIso A x y hx hy).hom =
+    (↑(VasiuICM.pairOpen A x y)).toSpecΓ
+'VasiuICM.pairSourceAffinizationIso_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 915ms
+VasiuICM.atPrimeNativeProductToGlobal (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime] (x y : Localization.AtPrime q)
+  {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y)) :
+  CategoryTheory.Limits.pullback g g ⟶
+    CategoryTheory.Limits.pullback
+      (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+      (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+'VasiuICM.atPrimeNativeProductToGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.07s
+VasiuICM.atPrimeNativeProductToGlobal_scalar (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeProductToGlobal R q x y g)
+      (AlgebraicGeometry.pullbackSpecIso (Localization.AtPrime q) ↑(D.presheaf.obj (Opposite.op ⊤))
+          ↑(D.presheaf.obj (Opposite.op ⊤))).hom =
+    CategoryTheory.CategoryStruct.comp (CategoryTheory.Limits.pullback g g).toSpecΓ
+      (AlgebraicGeometry.Spec.map (CommRingCat.ofHom (VasiuICM.atPrimeNativeProductSectionMap R q x y g)))
+'VasiuICM.atPrimeNativeProductToGlobal_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.68s
+VasiuICM.atPrimeNativeProductSectionEquiv (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] [AlgebraicGeometry.Flat g] [AlgebraicGeometry.LocallyOfFinitePresentation g]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y}) :
+  TensorProduct (Localization.AtPrime q) ↑(D.presheaf.obj (Opposite.op ⊤)) ↑(D.presheaf.obj (Opposite.op ⊤)) ≃+*
+    ↑((CategoryTheory.Limits.pullback g g).presheaf.obj (Opposite.op ⊤))
+'VasiuICM.atPrimeNativeProductSectionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.27s
+VasiuICM.atPrimeNativeProductAffinization (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] [AlgebraicGeometry.Flat g] [AlgebraicGeometry.LocallyOfFinitePresentation g]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y}) :
+  CategoryTheory.Limits.pullback
+      (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι))
+      (VasiuICM.nativeGlobalSpecMap { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing }
+        (CategoryTheory.CategoryStruct.comp g
+          (VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y).ι)) ≅
+    AlgebraicGeometry.Spec ((CategoryTheory.Limits.pullback g g).presheaf.obj (Opposite.op ⊤))
+'VasiuICM.atPrimeNativeProductAffinization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.23s
+VasiuICM.atPrimeNativeProductAffinization_restriction (R : Type) [CommRing R] (q : Ideal R) [q.IsPrime]
+  (x y : Localization.AtPrime q) {D : AlgebraicGeometry.Scheme}
+  (g : D ⟶ ↑(VasiuICM.pairOpen { carrier := Localization.AtPrime q, commRing := OreLocalization.instCommRing } x y))
+  [AlgebraicGeometry.IsFinite g] [AlgebraicGeometry.Flat g] [AlgebraicGeometry.LocallyOfFinitePresentation g]
+  [IsNoetherianRing (Localization.AtPrime q)] (hx : IsSMulRegular (Localization.AtPrime q) x)
+  (hy : IsSMulRegular (QuotSMulTop x (Localization.AtPrime q)) y)
+  (hm : IsLocalRing.maximalIdeal (Localization.AtPrime q) = Ideal.span {x, y}) :
+  CategoryTheory.CategoryStruct.comp (VasiuICM.atPrimeNativeProductToGlobal R q x y g)
+      (VasiuICM.atPrimeNativeProductAffinization R q x y g hx hy hm).hom =
+    (CategoryTheory.Limits.pullback g g).toSpecΓ
+'VasiuICM.atPrimeNativeProductAffinization_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.16s
+cumulative profiling times:
+	elaboration 11.2s
+	import 2.55s
+	initialization 68ms
+	interpretation 312ms
+	linting 4.19ms
+	parsing 1.07ms

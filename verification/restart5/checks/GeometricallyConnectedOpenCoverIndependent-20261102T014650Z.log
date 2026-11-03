@@ -1,0 +1,20 @@
+import took 3.54s
+VasiuICM.connectedSpace_closedUnderSchemeIsomorphisms.{u} :
+  CategoryTheory.ObjectProperty.IsClosedUnderIsomorphisms fun Y => ConnectedSpace ↥Y
+'VasiuICM.connectedSpace_closedUnderSchemeIsomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 806ms
+VasiuICM.HasGeometricallyConnectedFibres.of_actualOpenCover.{u, u_1} {X S : AlgebraicGeometry.Scheme} (f : X ⟶ S)
+  (U : S.OpenCover)
+  (h :
+    ∀ (a : U.toPreZeroHypercover.1),
+      VasiuICM.HasGeometricallyConnectedFibres (AlgebraicGeometry.Scheme.Cover.pullbackHom U f a)) :
+  VasiuICM.HasGeometricallyConnectedFibres f
+'VasiuICM.HasGeometricallyConnectedFibres.of_actualOpenCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 2.23s
+cumulative profiling times:
+	elaboration 3.03s
+	import 3.54s
+	initialization 78.2ms
+	interpretation 377ms
+	linting 1.61ms
+	parsing 0.333ms

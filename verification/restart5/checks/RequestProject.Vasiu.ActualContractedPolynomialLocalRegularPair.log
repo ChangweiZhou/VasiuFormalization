@@ -1,0 +1,35 @@
+import took 4.09s
+.olean serialization took 188ms
+RequestProject/Vasiu/ActualContractedPolynomialLocalRegularPair.lean:11:26: warning: unused variable `h5`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualContractedPolynomialLocalRegularPair.lean:14:2: warning: unused variable `hpQ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Vasiu/ActualContractedPolynomialLocalRegularPair.lean:15:2: warning: unused variable `hd`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of SMul took 122ms
+tactic execution of Lean.Parser.Tactic.rcases took 113ms
+elaboration took 151ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularContractedPolynomialLocal_exists_regular_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.42s
+cumulative profiling times:
+	.olean serialization 188ms
+	attribute application 0.02ms
+	elaboration 6.58s
+	fix level params 0.211ms
+	import 4.09s
+	initialization 92.7ms
+	instantiate metavars 2.96ms
+	interpretation 409ms
+	let-to-have transformation 0.0689ms
+	linting 4.7ms
+	parsing 4.98ms
+	process pre-definitions 1ms
+	share common exprs 1.57ms
+	tactic execution 192ms
+	type checking 71.9ms
+	typeclass inference 1.18s

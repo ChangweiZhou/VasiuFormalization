@@ -1,0 +1,115 @@
+{
+  "module": "RequestProject.Vasiu.LocalTwoGeneratorsNotSquare",
+  "start_utc": "2026-11-02T04:02:15.753998+00:00",
+  "source_sha256": "47cbc69b9b43f317bd01c86bfb2cef18bde28ee8bc3f9f74a0c83941b3282528",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/LocalTwoGeneratorsNotSquare.olean",
+    "RequestProject/Vasiu/LocalTwoGeneratorsNotSquare.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Nakayama": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.ilean",
+        "bytes": 31627,
+        "sha256": "5019dd9559c30ed3ce6a3f2fb2f3e7e71000ba687aa0031abffd8c53df1963b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.ilean.hash",
+        "bytes": 16,
+        "sha256": "ac87873410c6378b162e9d72c7c05eef7cf1f5b7b10ee477ec7b004f5f7db257"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.ir",
+        "bytes": 1328,
+        "sha256": "7cf13028a2f86154c8d87c43ea29827539d1876d19d1d9fac7784c104bca2b53"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.ir.hash",
+        "bytes": 16,
+        "sha256": "bdb62814b40c901b70daf500e40f6a969ad02eeb792d89f2b13d80a34ab5bb5d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.olean",
+        "bytes": 122880,
+        "sha256": "b527577036a1e0518d7e98385a9ddd86d31b2a26d634a8cd0f3746124b52cfaf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.olean.hash",
+        "bytes": 16,
+        "sha256": "1b53f98e967497f23b03f9195d1086dcc1e4e45e30b74a5e0dd057e5c3595ea9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.olean.private",
+        "bytes": 295976,
+        "sha256": "6cc76c58a8eff5deb0bd3703d878e036093205bd322f1e84446f497cb86a739c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.olean.private.hash",
+        "bytes": 16,
+        "sha256": "67f932032e59dbc015c0133973b412c907b4accc8537a80ccea810a582609fa8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.olean.server",
+        "bytes": 9736,
+        "sha256": "d84b251639c9502ade94eb3a42321a99765f56be38e24406bfcfba7fbf003a5c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.olean.server.hash",
+        "bytes": 16,
+        "sha256": "ed43d60b09b5e4f3a50440a378c63f5e48e248deef244dcde495e1a4b2772b7d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Nakayama.trace",
+        "bytes": 247,
+        "sha256": "1058117ff4b90436b85d9b7337bc0c572cfb5810b25418b584f1a2c79a314680"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.KrullsHeightTheorem": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.ir",
+        "bytes": 1744,
+        "sha256": "3b955ce75bcb5746ef60695dba5d3006e6131ab5f4b3433b61fb3696a451811c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean",
+        "bytes": 123776,
+        "sha256": "c9e1095970fc4c62660c950a8fb603738537583a5aec9fab0aae40f81188c6ed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.private",
+        "bytes": 1143072,
+        "sha256": "ab95680748eb30d8454c0487d18e1cd00d39cdb31303c62a086ae38c3b229a9c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.server",
+        "bytes": 12688,
+        "sha256": "d9ccee901fa5758ee6647a221e88dce4d87c4d370be2bea907140cc75ac15cb8"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T04:02:19.410016+00:00",
+  "log_sha256": "2aed4692fa5d93e700bf10f4a0ce34a59034f8da73582d4c14dd9fc18df4ea31",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/LocalTwoGeneratorsNotSquare.olean",
+      "bytes": 112824,
+      "sha256": "6d61fa08a84eeba8f55d9de2216825c1425799700ce8789a9ecec77a4c9c9166"
+    }
+  ]
+}

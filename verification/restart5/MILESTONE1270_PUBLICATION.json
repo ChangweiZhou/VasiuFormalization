@@ -1,0 +1,346 @@
+{
+  "created_at_utc": "2026-11-02T10:01:03.096068+00:00",
+  "status": "checked-local; actual native chart values and produced-f punctured-set endpoint",
+  "parent_milestone": 1269,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NativeOpenBasicChart",
+    "RequestProject.Reuse.PuncturedNativeCharts",
+    "RequestProject.Reuse.NativeChartProjective",
+    "RequestProject.Reuse.LocalizationCommSemiringCoherence",
+    "RequestProject.Reuse.RingEquivSourceTransport",
+    "RequestProject.Reuse.AwayDictionaryFamily",
+    "RequestProject.Reuse.AwayDictionaryReadbacks",
+    "RequestProject.Reuse.RawAtPrimeCommRingCarrier",
+    "RequestProject.Reuse.RawChartSourceValue",
+    "RequestProject.Reuse.AtPrimeNativeChartValues",
+    "RequestProject.Reuse.AtPrimeNativeChartReadbacks",
+    "RequestProject.Vasiu.ActualModularStageChartValues",
+    "RequestProject.Vasiu.ActualModularStageNativeCharts"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "actual_projective_patch_action": "not yet checked",
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeChartReadbacks.lean",
+      "original_sha256": "a552a93fe54f40af99af3316e3773766e34ad3b73099f532223a44e6140fbb4e"
+    },
+    {
+      "path": "RequestProject/Reuse/AtPrimeNativeChartValues.lean",
+      "original_sha256": "f276dc3b3c3c265a8325cc69300690435f4e0b50ac3007c48674b12b998fae38"
+    },
+    {
+      "path": "RequestProject/Reuse/AwayDictionaryFamily.lean",
+      "original_sha256": "db077191206eb302f3a00c817f2a3bffe04281a2cadea4be66b5b33c2e1cf26b"
+    },
+    {
+      "path": "RequestProject/Reuse/AwayDictionaryReadbacks.lean",
+      "original_sha256": "15fe055c3a29296027441f735815c0d65ee7f4c3817591fa76981d477021ce3e"
+    },
+    {
+      "path": "RequestProject/Reuse/LocalizationCommSemiringCoherence.lean",
+      "original_sha256": "13b1cd7ce2909d5e30712d9cc2a57e37eacb24bda009d3d5c6dc533387d360e9"
+    },
+    {
+      "path": "RequestProject/Reuse/NativeChartProjective.lean",
+      "original_sha256": "4d7da6f4f997cedaed184a2114a3ff38c1fb95c867f4cd6c99c781f78b2e27a5"
+    },
+    {
+      "path": "RequestProject/Reuse/NativeOpenBasicChart.lean",
+      "original_sha256": "c8ceffc0d94be93e717ace7d8d42047d37fbd420da928bf8745b4bed6009f8e5"
+    },
+    {
+      "path": "RequestProject/Reuse/PuncturedNativeCharts.lean",
+      "original_sha256": "876946b256a0ca565dd470ded668c4fb6d607a644b2201e642a0845e33410e2e"
+    },
+    {
+      "path": "RequestProject/Reuse/RawAtPrimeCommRingCarrier.lean",
+      "original_sha256": "30ba9ca8e6a4555cd1c309c582e75d702961c6342ee11be26273f93b88b6ff25"
+    },
+    {
+      "path": "RequestProject/Reuse/RawChartSourceValue.lean",
+      "original_sha256": "f1fb6d3e2363cbfcb805a955e39dc5701a21c29f92df051fb5e749816932cf54"
+    },
+    {
+      "path": "RequestProject/Reuse/RingEquivSourceTransport.lean",
+      "original_sha256": "97b6ceced80508c07c230dff0a0074146fb1fdd0bd1d5efff838ed76efedb571"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageChartValues.lean",
+      "original_sha256": "f1e8aa4a4b6d53b493eb85d98ad6e948b7a422e7da12fd42bf36772684673518"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageNativeCharts.lean",
+      "original_sha256": "fce82a88c46c323157950e2ff4754e8ba1162ec13cfbdaa7499d528d64517bb6"
+    },
+    {
+      "path": "verification/restart5/ACTUAL_NATIVE_CHART_JOINT_PLAN.json",
+      "original_sha256": "8c6a8845dc36cb7e7b630af11a216ad1b04ca7381641aa0f3b8b77ddedea6db9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1270.md",
+      "original_sha256": "38a10963381c0091b33a0f52ce4e3bbe0773cb1a1a7a5cf2c6c38cb82be194b6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeChartReadbacks.json",
+      "original_sha256": "f30ba6661cee52745d0d45f649f7e3d509b403948f43c1daf42a30d0f19d754e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeChartReadbacks.log",
+      "original_sha256": "96a4ee2af86057dfd0120978494f1525d35e130c7063e6c44850ab38fc9328f8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeChartValues.json",
+      "original_sha256": "c25ca94e5488168e66ca8f9e3db594c06b4a460b55f6c5f66069d25f38c95879"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AtPrimeNativeChartValues.log",
+      "original_sha256": "2b6daf9e599688eee00e73aa909d555b3b5096b0f0532f1b1d4b6d6b712591a4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AwayDictionaryFamily.json",
+      "original_sha256": "f9f23a8bb5e34ee8314d0d647805d708b2d4d05fc5f180376b6ab952b738e383"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AwayDictionaryFamily.log",
+      "original_sha256": "cd7ff3da6dc4345e47bb35f5b3868ef43f93c19558694da96a09be7be067b4f3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AwayDictionaryReadbacks.json",
+      "original_sha256": "16a84f021a3183ec79abdbd3418f8d9951428c211fa0187ce1198aa40ecd89fc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AwayDictionaryReadbacks.log",
+      "original_sha256": "172b7a44d6cf78be2c2ca2ae9f09422250777685cfe20419e233bc0f899f77f6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalizationCommSemiringCoherence.json",
+      "original_sha256": "a93c0ccfea760f0dba0828911e7526ff3474269370b73cd39f068fd12ff356f7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalizationCommSemiringCoherence.log",
+      "original_sha256": "b2074c54aa201b3e8e42a89f7f0ebc57eaa3564c82299ac19dbdd975694f7e27"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeChartProjective.json",
+      "original_sha256": "3e41f25a473b0898f581adb1d9b1d63f963c3e301738417323890223aa6f31db"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeChartProjective.log",
+      "original_sha256": "dcbccd00c5f75e699b82aa1f33bf805a5e9f1101fc43653fabe4d6fe49ff57d8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeOpenBasicChart.json",
+      "original_sha256": "4202498711be81384f2c56e97354320c331603ad9a1a30bff0fa2437724df8bd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeOpenBasicChart.log",
+      "original_sha256": "b0f45d0754a571a6c5b2e03479441c0c237286bae276e783422d40204e1e7602"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PuncturedNativeCharts.json",
+      "original_sha256": "14c44355b463e1ae3a0c2c0b71c331fd38ccf1407fcc999d889ac63b47a59c80"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PuncturedNativeCharts.log",
+      "original_sha256": "e4a91659c2451b93d7602f181681fea63ce2fb6715acafda32a6b71713dffcec"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RawAtPrimeCommRingCarrier.json",
+      "original_sha256": "23c644e2757dc7b894a4290544f2bbb4b620bc9ac14d439f4f635f7fc9446d11"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RawAtPrimeCommRingCarrier.log",
+      "original_sha256": "e90552f5dda6524f13f9e5b2bb05e5976a22c26442253412335b4c0976f9f349"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RawChartSourceValue.json",
+      "original_sha256": "d07acdc27bb39403af7452c966fc7108efd2a88bd9acffd1bd66ba0882084e17"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RawChartSourceValue.log",
+      "original_sha256": "ce8c454d14e8d40d8e293e809cfad2bf3cacd08610bcec2516dbf4fcbd687908"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingEquivSourceTransport.json",
+      "original_sha256": "46f0c4b601454c6c99cfa62037cdc60384079c596b299e41f5b1ec4abde19429"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingEquivSourceTransport.log",
+      "original_sha256": "de9e3db68153d748e7cd911cf8b136dbb8ba51ee05141897080ab39f133c4fef"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageChartValues.json",
+      "original_sha256": "671352d2c795bf1b9229d88b859a2f3ed12c12613e88ed312dbf3041e5df5564"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageChartValues.log",
+      "original_sha256": "f982da64f1a9bb43eae927a0374165132df405c1f4dcf5543b2279f7c6285c64"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageNativeCharts.json",
+      "original_sha256": "32e282680b282c39a384ab4541137da27502d7cb8e3215b8b29549b4031593fc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageNativeCharts.log",
+      "original_sha256": "c19eef539b5c6b64b597189d56af1c32423ca5f467e6670a40e3cd5132cbf44b"
+    },
+    {
+      "path": "verification/restart5/checks/actual-stage-chart-values-independent-20261102T095337Z.json",
+      "original_sha256": "f346dd408650bfda2080cedff8e6839a7906eb127bf93227a439cde37960c143"
+    },
+    {
+      "path": "verification/restart5/checks/actual-stage-chart-values-independent-20261102T095337Z.log",
+      "original_sha256": "afb89724672a71e27402b16c239db0b42ac34ffee8d08affa6e9d22e2b002345"
+    },
+    {
+      "path": "verification/restart5/checks/actual-stage-native-charts-independent-20261102T095915Z.json",
+      "original_sha256": "e1f0e561e938aec127701348934bc20349308d65087d389b585966c91962a475"
+    },
+    {
+      "path": "verification/restart5/checks/actual-stage-native-charts-independent-20261102T095915Z.log",
+      "original_sha256": "b61bbbd1b8d97776320ce4f5c7033f335a878652ded0bd10f583d13162412651"
+    },
+    {
+      "path": "verification/restart5/checks/atprime-native-readbacks-independent-20261102T095128Z.json",
+      "original_sha256": "e277fe1173ec2d88f987786e6f5d16fb9f267b60fc217801d50d2f4500980e47"
+    },
+    {
+      "path": "verification/restart5/checks/atprime-native-readbacks-independent-20261102T095128Z.log",
+      "original_sha256": "fb4a6b1374b68c8e2f7bab2681604f5aac6a03ecb3cae382a31229c8e4add2ab"
+    },
+    {
+      "path": "verification/restart5/checks/atprime-native-values-independent-20261102T094502Z.json",
+      "original_sha256": "dd7e46e553df48c33cb1607eb23e72c273374fc906b2532981bfac0eb1acdb85"
+    },
+    {
+      "path": "verification/restart5/checks/atprime-native-values-independent-20261102T094502Z.log",
+      "original_sha256": "7a64c5512924e168e4d1e200596a986dd51b5eedab6f31d95bbee98a0f5cf54b"
+    },
+    {
+      "path": "verification/restart5/checks/away-dictionary-family-independent-20261102T090954Z.json",
+      "original_sha256": "e2ed5ed6ed115d1b8004b7deeb88c5575c82f8f4c32b1d1ba038adec07a0db78"
+    },
+    {
+      "path": "verification/restart5/checks/away-dictionary-family-independent-20261102T090954Z.log",
+      "original_sha256": "087256808612546ac02c0c064391aa4c4889661d19a2b7ccd7f7ee9c59977a88"
+    },
+    {
+      "path": "verification/restart5/checks/away-dictionary-readbacks-independent-20261102T091058Z.json",
+      "original_sha256": "074e059e9e94131b492073e9c9c31225e3f22c8e2372db665f0a7cb240043c22"
+    },
+    {
+      "path": "verification/restart5/checks/away-dictionary-readbacks-independent-20261102T091058Z.log",
+      "original_sha256": "b1439157c4d09fb94c2d5d39220469b024d414b5991dce8893d1c45d8da4e9c8"
+    },
+    {
+      "path": "verification/restart5/checks/localization-full-semiring-coherence-independent-20261102T090321Z.json",
+      "original_sha256": "77010d19e53e438a2f461c7571dc81ee64cf9b0c355c3eaf32a6d18148cb0c1a"
+    },
+    {
+      "path": "verification/restart5/checks/localization-full-semiring-coherence-independent-20261102T090321Z.log",
+      "original_sha256": "bbf0ed8c31acbc6bb6938cdedbd094b7e69e612a2574532045bc077350a07457"
+    },
+    {
+      "path": "verification/restart5/checks/native-chart-projective-independent-20261102T084839Z.json",
+      "original_sha256": "2b6dbf925ca0cae94217cd5e1d67e0a91d47f7b6fed05e04a0a5fde0da562084"
+    },
+    {
+      "path": "verification/restart5/checks/native-chart-projective-independent-20261102T084839Z.log",
+      "original_sha256": "e1a1e34ad1bba74abea84e59c04e8d4fb754b48d7a3c3150216627762b54d0f6"
+    },
+    {
+      "path": "verification/restart5/checks/native-open-basic-chart-independent-20261102T084617Z.json",
+      "original_sha256": "5498678907dc216a81b5f8f04890a8402130e6f7a565017ae8756140afa53082"
+    },
+    {
+      "path": "verification/restart5/checks/native-open-basic-chart-independent-20261102T084617Z.log",
+      "original_sha256": "a4db771ba587c40c805ebdf828efe3e5382fd13806d3fda5bca8c2ba243c09f9"
+    },
+    {
+      "path": "verification/restart5/checks/punctured-native-charts-independent-20261102T084831Z.json",
+      "original_sha256": "8dc526fbdec45aa6c4b32d0a0f1d1af49cc8a49efac0acde2aa4d9d226f05e8f"
+    },
+    {
+      "path": "verification/restart5/checks/punctured-native-charts-independent-20261102T084831Z.log",
+      "original_sha256": "901aa138053fe977827da775911d043bd0afd8fdc35225f210057014aa92b59d"
+    },
+    {
+      "path": "verification/restart5/checks/raw-atprime-carrier-independent-20261102T093634Z.json",
+      "original_sha256": "051fe4b8a22fcacf38efc4233d7a81a5f82e8b8e89b9759d9960e2ef438dcf46"
+    },
+    {
+      "path": "verification/restart5/checks/raw-atprime-carrier-independent-20261102T093634Z.log",
+      "original_sha256": "243d0b09fb6da4308ac48cac55bfaa3c27c3ea04339c8653dadc0bd236efffb0"
+    },
+    {
+      "path": "verification/restart5/checks/raw-chart-value-independent-20261102T094126Z.json",
+      "original_sha256": "64b24b673dc9766d7d782bf69c88c15f3189d7f45358731c1c0eeec906d5464e"
+    },
+    {
+      "path": "verification/restart5/checks/raw-chart-value-independent-20261102T094126Z.log",
+      "original_sha256": "d56115627761f0c6e24a04fcce40d4a8d0d11540ee7d8ccd58aa939ec5edd3c5"
+    },
+    {
+      "path": "verification/restart5/checks/ring-equiv-source-transport-independent-20261102T090952Z.json",
+      "original_sha256": "be31c85c03228a84203c4311783f04c0d2e09b16f693b11f03ed29433a642c92"
+    },
+    {
+      "path": "verification/restart5/checks/ring-equiv-source-transport-independent-20261102T090952Z.log",
+      "original_sha256": "7ba2de25015e980a25690c10f40a0fe8b737bfc03315732ffd28d7ed9178870b"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageChartValuesIndependent.lean",
+      "original_sha256": "a093c55f94a1bf606e4395c08639114a1b61d6a53b94a734dba1147f4cd87964"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageNativeChartsIndependent.lean",
+      "original_sha256": "9eba70989df3b2e4d933c08ee9084cd240a46b541ce8e5bfeec3767a73d05f6e"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeChartReadbacksIndependent.lean",
+      "original_sha256": "8eb5b6575f56ab2830fe6390cec65911e95ff4db1a41f4d141f6d1a7b3a5647a"
+    },
+    {
+      "path": "verification/restart5/probes/AtPrimeNativeChartValuesIndependent.lean",
+      "original_sha256": "5aed73cc8d6b8713fb6212f3de49ef1115c441e08618f6d3b41aa3ccf6153033"
+    },
+    {
+      "path": "verification/restart5/probes/AwayDictionaryFamilyIndependent.lean",
+      "original_sha256": "e13301a3bbee43caab814460768f01afe1f7e867afd5b46b97c9c48a3001df7b"
+    },
+    {
+      "path": "verification/restart5/probes/AwayDictionaryReadbacksIndependent.lean",
+      "original_sha256": "110f4e20e0b60aa5af4bb0d0fc0a81f47abfdee318950c55dc10f49e6902f367"
+    },
+    {
+      "path": "verification/restart5/probes/LocalizationCommSemiringCoherenceIndependent.lean",
+      "original_sha256": "9436ba4ebba5eeca13082bcdab84f1eca2741c554e0400780133d67801d54d13"
+    },
+    {
+      "path": "verification/restart5/probes/NativeChartProjectiveIndependent.lean",
+      "original_sha256": "548c83166c159e6f7c8e2b40003f34ae0bb1d0558af05fb18c4f3bec056b9596"
+    },
+    {
+      "path": "verification/restart5/probes/NativeOpenBasicChartIndependent.lean",
+      "original_sha256": "1123e5a815de2c76486e804bab2795b2c22476830a93af3ae05447b4487ba129"
+    },
+    {
+      "path": "verification/restart5/probes/PuncturedNativeChartsIndependent.lean",
+      "original_sha256": "afbb2d33dfd8f11b9e9e9ddddcaf9110f9248ac7c18c523cb48b80cc9e5fc214"
+    },
+    {
+      "path": "verification/restart5/probes/RawAtPrimeCommRingCarrierIndependent.lean",
+      "original_sha256": "0b86bc570690843bf5e23efe216c9f391a325cf3ef57088386bd320939426e4e"
+    },
+    {
+      "path": "verification/restart5/probes/RawChartSourceValueIndependent.lean",
+      "original_sha256": "1b5717867c820421eb5754031edb9753336bc3662ed13118f06dc9f9457d1987"
+    },
+    {
+      "path": "verification/restart5/probes/RingEquivSourceTransportIndependent.lean",
+      "original_sha256": "02969e18f47f125b4e90ff4b9e2086425382838eab7640dc3b5faab7c03feb68"
+    }
+  ]
+}

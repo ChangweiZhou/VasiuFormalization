@@ -1,0 +1,23 @@
+import took 2.14s
+.olean serialization took 107ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStage_contracted_special_isMaximal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.95s
+cumulative profiling times:
+	.olean serialization 107ms
+	attribute application 0.0139ms
+	elaboration 4.99s
+	fix level params 0.0966ms
+	import 2.14s
+	initialization 31.2ms
+	instantiate metavars 0.272ms
+	interpretation 243ms
+	let-to-have transformation 0.0243ms
+	linting 3.77ms
+	parsing 1.94ms
+	process pre-definitions 0.483ms
+	share common exprs 0.699ms
+	tactic execution 100ms
+	type checking 25.1ms
+	typeclass inference 145ms

@@ -1,0 +1,29 @@
+import took 1.48s
+type checking took 116ms
+'AdicCompletion.NoetherianCriterion.isNoetherianRing_of_isAdicComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 271ms
+'AdicCompletion.isNoetherianRing_of_noetherian_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 342ms
+cumulative profiling times:
+	.olean serialization 51.8ms
+	attribute application 0.0287ms
+	congr simp thm 2.14ms
+	elaboration 632ms
+	fix level params 0.912ms
+	import 1.48s
+	initialization 33.2ms
+	instantiate metavars 15.4ms
+	interpretation 227ms
+	let-to-have transformation 0.0182ms
+	linting 10.3ms
+	norm_num 0.382ms
+	parsing 7.71ms
+	process pre-definitions 1.74ms
+	ring 9.61ms
+	share common exprs 3.14ms
+	simp 18.8ms
+	tactic execution 229ms
+	type checking 137ms
+	typeclass inference 307ms

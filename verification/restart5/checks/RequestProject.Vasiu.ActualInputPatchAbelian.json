@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.ActualInputPatchAbelian",
+  "start_utc": "2026-11-02T01:20:50.692115+00:00",
+  "source_sha256": "6e05d35ebbcf6d2db6a3ce55d3977556729ca1a3d1cabef6595ca67adb03dee7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchAbelian.olean",
+    "RequestProject/Vasiu/ActualInputPatchAbelian.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.ActualInputLocalGroupData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputLocalGroupData.olean",
+        "bytes": 88864,
+        "sha256": "7674a371b257a58eff272da1cd14ae9b78b42ba8489e68caa366526eeef83a08"
+      }
+    ],
+    "RequestProject.Vasiu.AbelianSchemeBaseChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/AbelianSchemeBaseChange.olean",
+        "bytes": 77544,
+        "sha256": "90d75a546cf540734090269c39e79c90eb0179b3765fd5fb35e3950047dfe6b8"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T01:21:12.728793+00:00",
+  "log_sha256": "7db5974bd2d697bbab814a6570007975223a08e239df7a6d8b99bcf4e0eb9ec8",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualInputPatchAbelian.olean",
+      "bytes": 84568,
+      "sha256": "4216a6c6c81ce930ca5ac31bae7ed05fb6e76116e7b75fcaf03eeef0fdaeb33f"
+    }
+  ]
+}

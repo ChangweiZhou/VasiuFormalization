@@ -1,0 +1,24 @@
+import took 4.93s
+VasiuICM.flatSpecPreimage_codim_two {A B : Type} [CommRing A] [CommRing B] (g : A →+* B)
+  (hg : AlgebraicGeometry.Flat (AlgebraicGeometry.Spec.map (CommRingCat.ofHom g)))
+  (U : (AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }).Opens)
+  (hU : ∀ y ∉ U, 2 ≤ ringKrullDim ↑((AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }).presheaf.stalk y))
+  (x : ↥(AlgebraicGeometry.Spec { carrier := B, commRing := inst✝¹ })) :
+  x ∉ (TopologicalSpace.Opens.map (AlgebraicGeometry.Spec.map (CommRingCat.ofHom g)).base).obj U →
+    2 ≤ ringKrullDim ↑((AlgebraicGeometry.Spec { carrier := B, commRing := inst✝¹ }).presheaf.stalk x)
+'VasiuICM.flatSpecPreimage_codim_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.47s
+VasiuICM.genericFibre_subset_preimage {O : Type} [CommRing O] {X Y : AlgebraicGeometry.Scheme} (q : X ⟶ Y)
+  (f : Y ⟶ VasiuICM.ICMGeometry.baseScheme O) (U : Y.Opens)
+  (hU : Set.range ⇑(VasiuICM.ICMGeometry.genericFibreProj f) ⊆ ↑U) :
+  Set.range ⇑(VasiuICM.ICMGeometry.genericFibreProj (CategoryTheory.CategoryStruct.comp q f)) ⊆
+    ↑((TopologicalSpace.Opens.map q.base).obj U)
+'VasiuICM.genericFibre_subset_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.82s
+cumulative profiling times:
+	elaboration 3.29s
+	import 4.93s
+	initialization 149ms
+	interpretation 309ms
+	linting 0.998ms
+	parsing 0.227ms

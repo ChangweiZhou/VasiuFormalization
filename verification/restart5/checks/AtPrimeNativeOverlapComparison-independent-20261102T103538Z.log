@@ -1,0 +1,13 @@
+interpretation of Mathlib.Tactic.convert took 181ms
+import took 5.12s
+'VasiuICM.atPrimeLeftOverlapComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.57s
+'VasiuICM.atPrimeRightOverlapComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.21s
+cumulative profiling times:
+	elaboration 2.78s
+	import 5.12s
+	initialization 106ms
+	interpretation 649ms
+	linting 2.27ms
+	parsing 0.389ms

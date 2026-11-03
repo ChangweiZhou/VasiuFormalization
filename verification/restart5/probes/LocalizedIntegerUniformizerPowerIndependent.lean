@@ -1,0 +1,7 @@
+import RequestProject.Concrete.LocalizedIntegerUniformizerPower
+#check VasiuICM.intLocalizedAt_prime_irreducible
+#print axioms VasiuICM.intLocalizedAt_prime_irreducible
+#check VasiuICM.intLocalizedAt_prime_not_mem_maximal_sq
+#print axioms VasiuICM.intLocalizedAt_prime_not_mem_maximal_sq
+#check VasiuICM.intLocalizedAt_prime_not_mem_maximal_pow
+#print axioms VasiuICM.intLocalizedAt_prime_not_mem_maximal_pow

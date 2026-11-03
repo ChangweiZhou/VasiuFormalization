@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Vasiu.StandardModularEtalePointBaseMap",
+  "start_utc": "2026-11-03T02:45:43.219495+00:00",
+  "source_sha256": "1ed2329528272fa939eb80960413612f233afbfe75b2a4291baa8bdc9264748b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/StandardModularEtalePointBaseMap.olean",
+    "RequestProject/Vasiu/StandardModularEtalePointBaseMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IntLocalizedEtalePointUnramified": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IntLocalizedEtalePointUnramified.olean",
+        "bytes": 519840,
+        "sha256": "c121fc63107e9c742a8c73fc6fb5493b0e73a43dce49383a072b6afacf822dee"
+      }
+    ],
+    "RequestProject.Vasiu.StandardModularReflexPrimeBase": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularReflexPrimeBase.olean",
+        "bytes": 102032,
+        "sha256": "563eac27c6795017ab58600e71e961fd7d53fa64024a7906c4f887c08302a03a"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:45:50.394919+00:00",
+  "log_sha256": "7c45c6ea29657e74ace95b2f48569b1f0c69467ecb3c66e97f3b687377f5f23b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/StandardModularEtalePointBaseMap.olean",
+      "bytes": 501112,
+      "sha256": "79d17aadb93392bec76970518ba78aa55c03d043332a35e8cbd8668b358030db"
+    }
+  ]
+}

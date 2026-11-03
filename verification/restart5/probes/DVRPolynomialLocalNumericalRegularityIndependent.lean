@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.DVRPolynomialLocalNumericalRegularity
+#check VasiuICM.dvrPolynomialLocal_generator_height_eq
+#print axioms VasiuICM.dvrPolynomialLocal_generator_height_eq

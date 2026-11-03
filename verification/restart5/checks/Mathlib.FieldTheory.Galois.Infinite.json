@@ -1,0 +1,152 @@
+{
+  "module": "Mathlib.FieldTheory.Galois.Infinite",
+  "start_utc": "2026-11-02T03:08:11.911788+00:00",
+  "source_sha256": "945e915041fdcfe96a981b07a40c9c07c8d95158f5e64125806e4cf4abe8e7d4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/Infinite.olean",
+    ".lake/packages/mathlib/Mathlib/FieldTheory/Galois/Infinite.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.FieldTheory.KrullTopology": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/KrullTopology.ir",
+        "bytes": 3592,
+        "sha256": "bba0cdfdd0ff057f032e8f651f95fee0fddd2a82c871ddedae6a791dfcb594ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/KrullTopology.olean",
+        "bytes": 171712,
+        "sha256": "b4072b33644440c38fab9608e606bcc82bbcdeb1a001f75a040afb5ab7779046"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/KrullTopology.olean.private",
+        "bytes": 710152,
+        "sha256": "ae6ad234197250100708a24112320849b8ed4431f377c818a7b45de726b9b337"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/KrullTopology.olean.server",
+        "bytes": 12824,
+        "sha256": "792692e2869a77195dec1d6f75231f6f730ffc90f0b97d5b01ed7409ca6785db"
+      }
+    ],
+    "Mathlib.FieldTheory.Galois.GaloisClosure": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/GaloisClosure.ir",
+        "bytes": 10576,
+        "sha256": "71e5ffd2d148094b07b59d11c623b1adf5bbcc6104e5ba82eb51efbf916a88e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/GaloisClosure.olean",
+        "bytes": 299784,
+        "sha256": "3fee9673c3962f2389234b327bbaaa978ea61b52e048c581979772dc48716739"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/GaloisClosure.olean.private",
+        "bytes": 125120,
+        "sha256": "322858dc9e9f6f0a5e6b17155ba7a97cb6d964120e2918824aceefe16d73d929"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/GaloisClosure.olean.server",
+        "bytes": 9784,
+        "sha256": "778d9505bd142c7c140f2de43a9d298a5a72c847245c2e7a58409efe67d7dfd2"
+      }
+    ],
+    "Mathlib.Topology.Algebra.Group.ClosedSubgroup": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.ilean",
+        "bytes": 14190,
+        "sha256": "82ec423cfaf27d9a5f32d58762af6f673b4feeb1289df42f2cf57866123255c0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.ilean.hash",
+        "bytes": 16,
+        "sha256": "f5c53938e6087dea059c4e73d31aa4c88f841e29439f4dfd03aa6ed37736bb9f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.ir",
+        "bytes": 11864,
+        "sha256": "eced5475ef3d32b5ddb6740f6ebfcd05425c2d0e948ec92a135e1c8ce3306b60"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.ir.hash",
+        "bytes": 16,
+        "sha256": "6c3ea4c7b8a4c1d0f1e65d538e8a6b7a504975b9444eed81dff8e29a945e9d82"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.olean",
+        "bytes": 208112,
+        "sha256": "e08185d6f07bc6bf55dce034dcc500b9ed05d96e07ed3faf7dd67a83680d5bde"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.olean.hash",
+        "bytes": 16,
+        "sha256": "2355efc1b792e21c7273d01a7739f6be3b5452dcdf7d688403d3d76f89180c8d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.olean.private",
+        "bytes": 190864,
+        "sha256": "5f01417b1dd2f789e304fb0bbb042bfee9491dd978ba3c3342c34cb219cabdeb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.olean.private.hash",
+        "bytes": 16,
+        "sha256": "7ef7cdeb30e9812f0d92378f4e082e359ec0f3a2bd724f7f4bee70d0eb44a186"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.olean.server",
+        "bytes": 8640,
+        "sha256": "6014b68566559d0fc19debcc6d82263ec44843caee6d0094d2dccdedb6a014aa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.olean.server.hash",
+        "bytes": 16,
+        "sha256": "083a4f7e966deffde039845c29452ac68add121c03d753402909f88e48a8e953"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Group/ClosedSubgroup.trace",
+        "bytes": 247,
+        "sha256": "131099a47bdd583f406b7ee81aee1e951040269135f2e75ceac820c8821d9f48"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:08:24.352086+00:00",
+  "log_sha256": "9e572284a81bb967e2eaaef098325d6dff595b4a3dd47b568ffbe52e711edd70",
+  "artifacts": [
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/Infinite.ir",
+      "bytes": 6848,
+      "sha256": "fd2b1bfccf40908d6ecfafc128e7eb4e1bb55a88386a07e625c503b4ea766ad5"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/Infinite.olean",
+      "bytes": 190824,
+      "sha256": "6b2a64cab47e9a378c583a9b3a0003aa8e3c473aaa360c396c383cefec0094b9"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/Infinite.olean.private",
+      "bytes": 656792,
+      "sha256": "9062571d66298e8f569b91b3637233826355213abcee0c35e2e0b2c000691097"
+    },
+    {
+      "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Galois/Infinite.olean.server",
+      "bytes": 8536,
+      "sha256": "76baf571417537e54ae49fd2be919b030ed35abad6daa99255b709bb7836f0ac"
+    }
+  ]
+}

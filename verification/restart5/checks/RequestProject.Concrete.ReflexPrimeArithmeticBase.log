@@ -1,0 +1,19 @@
+import took 2.54s
+cumulative profiling times:
+	.olean serialization 93.4ms
+	attribute application 1.21ms
+	congr simp thm 1.56ms
+	elaboration 45.6ms
+	fix level params 0.0254ms
+	import 2.54s
+	initialization 68.9ms
+	instantiate metavars 0.0142ms
+	interpretation 258ms
+	let-to-have transformation 1.69ms
+	linting 1.74ms
+	parsing 1.53ms
+	process pre-definitions 1.71ms
+	share common exprs 0.0804ms
+	simp 0.637ms
+	type checking 52.4ms
+	typeclass inference 78.4ms

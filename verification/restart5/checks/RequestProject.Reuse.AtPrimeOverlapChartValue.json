@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.AtPrimeOverlapChartValue",
+  "start_utc": "2026-11-02T10:32:54.898129+00:00",
+  "source_sha256": "159354b6debd21d982720878fa5ecd32a82c6836b19c5357d253f8ee0ae97552",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AtPrimeOverlapChartValue.olean",
+    "RequestProject/Reuse/AtPrimeOverlapChartValue.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeChartReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeChartReadbacks.olean",
+        "bytes": 166896,
+        "sha256": "b4e3dce286dca050dff91a507fa1ea97f39827e0764aaddcd3657158c105974c"
+      }
+    ],
+    "RequestProject.Reuse.NativeChartIntersection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeChartIntersection.olean",
+        "bytes": 149768,
+        "sha256": "0fe3b3301674ef4d10934c7f09896ed0a0e59e46ec5d0dff694c51060b0857b7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T10:33:08.041390+00:00",
+  "log_sha256": "13af9140e3a3847b76c2f382fa58855e9855b88e0aed72d6925dc20d7db231dc",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeOverlapChartValue.olean",
+      "bytes": 152168,
+      "sha256": "24abe71953020270be17ca1ae027bb8d8de471f2615d4d0bd2c151b7ce033d76"
+    }
+  ]
+}

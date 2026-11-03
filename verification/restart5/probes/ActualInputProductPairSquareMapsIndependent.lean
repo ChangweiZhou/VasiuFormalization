@@ -1,0 +1,13 @@
+import RequestProject.Vasiu.ActualInputProductPairSquareMaps
+#check VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft
+#check VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_fst
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_fst
+#check VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_snd
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairSquareLeft_snd
+#check VasiuICM.TypedActualInputGlue.inputProductPairSquareRight
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairSquareRight
+#check VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_fst
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_fst
+#check VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_snd
+#print axioms VasiuICM.TypedActualInputGlue.inputProductPairSquareRight_snd

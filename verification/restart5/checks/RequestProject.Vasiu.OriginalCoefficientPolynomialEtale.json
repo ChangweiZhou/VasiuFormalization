@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Vasiu.OriginalCoefficientPolynomialEtale",
+  "start_utc": "2026-11-02T03:35:22.532150+00:00",
+  "source_sha256": "73f3ff866811eb844a66d038e13d651aec61e76951108b5cc2878f592696ed17",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientPolynomialEtale.olean",
+    "RequestProject/Vasiu/OriginalCoefficientPolynomialEtale.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.OriginalCoefficientEtaleChart": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientEtaleChart.olean",
+        "bytes": 534440,
+        "sha256": "5f4e6da1e680b8865f061f1719ab347b240a8f2a9488646262a18a877ab9c06b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T03:35:26.790977+00:00",
+  "log_sha256": "57a803cbccc6772ee983bd3a7b5c7d232fb6a762656f534d4c2d013708fd9dfd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/OriginalCoefficientPolynomialEtale.olean",
+      "bytes": 57416,
+      "sha256": "b179867d41f826798e0300c127d07d19914beb2dd17eb7ec76d53f97a18c3cd4"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "created_at_utc": "2026-11-03T02:03:41.035112+00:00",
+  "status": "checked-local; actual dimension-two special-point finite and perfect residue",
+  "parent_milestone": 1293,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.DVRPolynomialHeightTwoMaximal",
+    "RequestProject.Reuse.PolynomialClosedResidueFinite",
+    "RequestProject.Reuse.UnramifiedLocalResidueFinite",
+    "RequestProject.Reuse.FiniteStageResidueFiniteTransfer",
+    "RequestProject.Vasiu.StandardModularBaseResidueFinite",
+    "RequestProject.Vasiu.ActualModularStageContractedMaximal",
+    "RequestProject.Vasiu.ActualModularStageParameterResidueFinite",
+    "RequestProject.Vasiu.ActualModularStageSpecialResidueFinite",
+    "RequestProject.Vasiu.ActualModularStageSpecialResiduePerfect"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/DVRPolynomialHeightTwoMaximal.lean",
+      "original_sha256": "bff571302fc69ffa9ce02ef8375debf48f207f85ab419441f3a729711764db51"
+    },
+    {
+      "path": "RequestProject/Reuse/FiniteStageResidueFiniteTransfer.lean",
+      "original_sha256": "5401f990bf906cdd698092964392a30cb020ff28077dd43615f7753499fb7ad3"
+    },
+    {
+      "path": "RequestProject/Reuse/PolynomialClosedResidueFinite.lean",
+      "original_sha256": "0d7d5c01bcab5b2935cd69838166729e2858f0568aabd5ebfddf84d4f64b2967"
+    },
+    {
+      "path": "RequestProject/Reuse/UnramifiedLocalResidueFinite.lean",
+      "original_sha256": "1669d1390ce607ef9c0490a9bfd83ed4e3bcec2ff55545c2846b0e6be5a3d1cc"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageContractedMaximal.lean",
+      "original_sha256": "db607be3f629214f94593e5e6be00b4dc39986cde4154008a8a5d1ab587a6999"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageParameterResidueFinite.lean",
+      "original_sha256": "a67539a65c195feea4b86a5117bdba9e1c894808d4221dc0f56e5e6fbba97e25"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageSpecialResidueFinite.lean",
+      "original_sha256": "d507209fd5cef0034c9df9033126737412a68ab3ab850917dc98915e0069bf22"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageSpecialResiduePerfect.lean",
+      "original_sha256": "62ca0a80a77accc16d8d8e325d515f185621ecce920da1fd25b6cc0df68bb498"
+    },
+    {
+      "path": "RequestProject/Vasiu/StandardModularBaseResidueFinite.lean",
+      "original_sha256": "30cc8cee5d096545e39092ef71094eb12d792b40e31bb5ae3b71cde6b7870da0"
+    },
+    {
+      "path": "verification/restart5/M1294_SPECIAL_RESIDUE_REVIEW.json",
+      "original_sha256": "06756bb31c16a255df0ba1a7c588a7d149f4520978cf5fdda3898165f72098b4"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1294.md",
+      "original_sha256": "93a90635d7ac27a8609a7bf627afa606cfe2a5fe2ac4665dd6dbe7a8d45b5b6a"
+    },
+    {
+      "path": "verification/restart5/SPECIAL_RESIDUE_METADATA_POLICY.json",
+      "original_sha256": "99c2394bdcab0b45961b1824a34bf82fc8e725fefc9ef2423e0a8a8ea9a2567c"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageContractedMaximal-independent-20261103T015639Z.json",
+      "original_sha256": "647a6f71c6498091cc883610d89ddef60140e4afcedc29ca30035ed03b9c19b6"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageContractedMaximal-independent-20261103T015639Z.log",
+      "original_sha256": "4362638684be758acf6847f350d1bcd51029bc76b51a31764f25f4bd1cac92f9"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageParameterResidueFinite-independent-20261103T015917Z.json",
+      "original_sha256": "be4782e4cae4694485e9ccc84b6f5a695ee080afd46d1455313f1ee2fa9a2a82"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageParameterResidueFinite-independent-20261103T015917Z.log",
+      "original_sha256": "485533e79ba7069dac580a25460260e70d6cae246bec32dc326f41bd354571a6"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageSpecialResidueFinite-independent-20261103T020233Z.json",
+      "original_sha256": "95574d162a2636f90142f6906409d6768c470b6356073e308cdf0fb4f248d713"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageSpecialResidueFinite-independent-20261103T020233Z.log",
+      "original_sha256": "06882252a0cc8d4d029cd12e9c92d23e5ac67260d3de32d77ab564c75157dfd7"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageSpecialResiduePerfect-independent-20261103T020303Z.json",
+      "original_sha256": "8ec8c50c94bb0471fb34778d13963f67e61c7d3a9362d516a139f2196e259d15"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageSpecialResiduePerfect-independent-20261103T020303Z.log",
+      "original_sha256": "05b6a743fbc0266f07b5a4f83bafc89d4e7baaef6541dd01407c340b7fbb6e4f"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialHeightTwoMaximal-independent-20261103T015556Z.json",
+      "original_sha256": "1f00ce21c899214c5b82763a8ba6b0c9713e8d42d553449983acb5385ac28d0b"
+    },
+    {
+      "path": "verification/restart5/checks/DVRPolynomialHeightTwoMaximal-independent-20261103T015556Z.log",
+      "original_sha256": "ae8b2ea716d3763011236d787b60240ca18c71e1ba253eff810418ebcb057814"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageResidueFiniteTransfer-independent-20261103T020117Z.json",
+      "original_sha256": "947bd682386c9d42fec80501b5801b66cc715df22cc571e82e49085efd56b98e"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteStageResidueFiniteTransfer-independent-20261103T020117Z.log",
+      "original_sha256": "c1af8394733bd01012b5c6d5860cca3d2904d0c9a493fad16a60fc2513a35ba8"
+    },
+    {
+      "path": "verification/restart5/checks/PolynomialClosedResidueFinite-independent-20261103T015845Z.json",
+      "original_sha256": "861c299e1077447b5f52b49a9877f2368bc413ec400010c5fa57a13ecaa65d16"
+    },
+    {
+      "path": "verification/restart5/checks/PolynomialClosedResidueFinite-independent-20261103T015845Z.log",
+      "original_sha256": "b1735093fb46a835236098665ff51bfbb6ba8655b1c96fca0a38e78903671ed6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.DVRPolynomialHeightTwoMaximal.json",
+      "original_sha256": "76254603348bb7fcb4413cee801ce0c24a217273d893b72aabcf9d436e0b384b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.DVRPolynomialHeightTwoMaximal.log",
+      "original_sha256": "a25438c5b6f92923d031bea858c6ee99097e8f006809e6b90bfdc4836e444223"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteStageResidueFiniteTransfer.json",
+      "original_sha256": "85e7832106232cea8c9b12bdeb35bbd9c042f07fc9391805f494639fe2323bbf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteStageResidueFiniteTransfer.log",
+      "original_sha256": "e8af4ceb8c44352bf82c0a0ceb2a7b1be8277a058eb5f092303ae7d777356e1c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PolynomialClosedResidueFinite.json",
+      "original_sha256": "50946617528735a6342592e5760e2b7a952abe558f95a9c1f22cb27e03ec1277"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PolynomialClosedResidueFinite.log",
+      "original_sha256": "c01ca981e4bc8c12d2c9d873001071a7b006f64e20755f9d7e1e6f62fc092b8a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.UnramifiedLocalResidueFinite.json",
+      "original_sha256": "321f2ad633f17ec28c9186cf1ce2282cbfbcd671a3c6c681e59df91f5bd150f6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.UnramifiedLocalResidueFinite.log",
+      "original_sha256": "5a23d5d85916d57d985107474a954fe1c061ea2e735b155dfaa1fa77e5a529a6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageContractedMaximal.json",
+      "original_sha256": "c763813f28df78963482e60a5901e3a8676df4d11fdc996d4fbaa5a22ae6ab33"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageContractedMaximal.log",
+      "original_sha256": "848c68fd0c498af65f175b1bf3ee07dba1d183656d3badabef265c934f6b51af"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageParameterResidueFinite.json",
+      "original_sha256": "1523510d13c787deb63f4777789700049d0a33445aac81d67981fe0bd5f29943"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageParameterResidueFinite.log",
+      "original_sha256": "99eb3b5e2b8ba46fbb48427a386851d3da3ceda3964da822297674092b60367e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageSpecialResidueFinite.json",
+      "original_sha256": "17e99afacbb774888221c3d5fac6a98743d87b4fe27f975402735e5457f7727c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageSpecialResidueFinite.log",
+      "original_sha256": "4bc6c83bbda1c8ad65cfabbc982f1f1339577f1df666a5ca91c5db38a50a4c47"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageSpecialResiduePerfect.json",
+      "original_sha256": "88f4c8d4a03016c55b46c26673786f4aa0a46790e60f420c91efdb691efbada8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageSpecialResiduePerfect.log",
+      "original_sha256": "b73cb9c34356298946ba209ebe2bb44c871ce9e0d0603ecf5d85c575cce9c1ac"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.StandardModularBaseResidueFinite.json",
+      "original_sha256": "b94fc483c9ff35802c87c5f1c0ba3df2f83489f8bf6dff4d3a93991e67d27d86"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.StandardModularBaseResidueFinite.log",
+      "original_sha256": "cbf79a9615dae148ff30f1588f7900075f479cb141eefed61470c6b61c029482"
+    },
+    {
+      "path": "verification/restart5/checks/StandardModularBaseResidueFinite-independent-20261103T015711Z.json",
+      "original_sha256": "e739eb5a8670585eecc138ecb315be399d4aa53c17b583a7ed7d0fc76530d601"
+    },
+    {
+      "path": "verification/restart5/checks/StandardModularBaseResidueFinite-independent-20261103T015711Z.log",
+      "original_sha256": "8c4cbb8076beca058c533beae21cbee31c7183d3da8cd5e5608d2204929ecbb6"
+    },
+    {
+      "path": "verification/restart5/checks/UnramifiedLocalResidueFinite-independent-20261103T020041Z.json",
+      "original_sha256": "55d6cbd7cd532ea9b01aab7f9bf7fea1a8f8eafd6748b08f28649b8333f4f406"
+    },
+    {
+      "path": "verification/restart5/checks/UnramifiedLocalResidueFinite-independent-20261103T020041Z.log",
+      "original_sha256": "c48cf25535eddd3aa0199baea9cf7cf75caa77d3931945acb34be5c25adc65f0"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageContractedMaximalIndependent.lean",
+      "original_sha256": "0dd027fda05a6e0c024ccdb906b11e0542be65bc1d5f8d75c08d72089861ca13"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageParameterResidueFiniteIndependent.lean",
+      "original_sha256": "c31e5cdcbec132eab46d78f242fd9941e7fa568c8f6b1101f5b97883d66fcd51"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageSpecialResidueFiniteIndependent.lean",
+      "original_sha256": "2407d3defef9268b50fcdc74a30b45e18fe627526037c6939e3981ec388bdb40"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageSpecialResiduePerfectIndependent.lean",
+      "original_sha256": "985b4623cec7fb0d2ec1ca772b3c4c60987b623f728d9d191376e1e24ad4f1bd"
+    },
+    {
+      "path": "verification/restart5/probes/DVRPolynomialHeightTwoMaximalIndependent.lean",
+      "original_sha256": "de587a8b83bc1711553427a916f407c99a8e7add1ca9553174e91f851122ba07"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteStageResidueFiniteTransferIndependent.lean",
+      "original_sha256": "0e805b2c210ac79590727275574faa39f748051efb3865cb3981acf8e8aa9451"
+    },
+    {
+      "path": "verification/restart5/probes/PolynomialClosedResidueFiniteIndependent.lean",
+      "original_sha256": "08730a9c941256e65ff58c35de0cbc487049c34b588874ad4de4fbd9e44a44e0"
+    },
+    {
+      "path": "verification/restart5/probes/StandardModularBaseResidueFiniteIndependent.lean",
+      "original_sha256": "2b60920e015faba0c4c4238d15a82159278b3fa5346d60f176fea578fdeb7946"
+    },
+    {
+      "path": "verification/restart5/probes/UnramifiedLocalResidueFiniteIndependent.lean",
+      "original_sha256": "9ed3d5c86bed3fb2d0c03822e920571fe7a7a5f2e307d1897f26cb47a9d0005f"
+    }
+  ]
+}

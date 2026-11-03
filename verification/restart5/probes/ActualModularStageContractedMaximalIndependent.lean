@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualModularStageContractedMaximal
+#check VasiuICM.StandardModularIntegralComponentBase.actualModularStage_contracted_special_isMaximal
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_contracted_special_isMaximal

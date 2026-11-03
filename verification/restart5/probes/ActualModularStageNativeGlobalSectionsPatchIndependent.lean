@@ -1,0 +1,2 @@
+import RequestProject.Vasiu.ActualModularStageNativeGlobalSectionsPatch
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageNativeGlobalSectionsPatchEquiv

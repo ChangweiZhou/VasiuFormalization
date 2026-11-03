@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.NativeGlobalSpecMorphism",
+  "start_utc": "2026-11-02T12:08:10.825628+00:00",
+  "source_sha256": "c515370c19d117c6d9db980dc98fdc63281e5a9042f17ffe58d5fa3773afb7ea",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NativeGlobalSpecMorphism.olean",
+    "RequestProject/Reuse/NativeGlobalSpecMorphism.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NativeAffinizationUniqueness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeAffinizationUniqueness.olean",
+        "bytes": 74848,
+        "sha256": "c61a3e1c6f1c21f15e7b37ed872d89d385f4aadaa1046df85a897a987c9a4a99"
+      }
+    ],
+    "RequestProject.Reuse.NativeGlobalSpecModel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeGlobalSpecModel.olean",
+        "bytes": 100872,
+        "sha256": "3e0c0a35a57127dc240c8f0b62a6c587c7988d5b57afc6e0c843685da0bf2d1b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T12:08:20.782605+00:00",
+  "log_sha256": "030d686880a439bb5604ae763b8938392d50512c7903d7808ab843d9e608504c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeGlobalSpecMorphism.olean",
+      "bytes": 74728,
+      "sha256": "10d866f3c2a66bde3cb13ba845490f52e515215ec6f204c23c11475c16148081"
+    }
+  ]
+}

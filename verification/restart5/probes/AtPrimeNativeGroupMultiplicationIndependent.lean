@@ -1,0 +1,11 @@
+import RequestProject.Reuse.AtPrimeNativeGroupMultiplication
+#check VasiuICM.atPrimeNativeGroupComul
+#print axioms VasiuICM.atPrimeNativeGroupComul
+#check VasiuICM.atPrimeNativeGroupMul
+#print axioms VasiuICM.atPrimeNativeGroupMul
+#check VasiuICM.atPrimeNativeGroupMul_comul
+#print axioms VasiuICM.atPrimeNativeGroupMul_comul
+#check VasiuICM.atPrimeNativeGroupMul_restriction
+#print axioms VasiuICM.atPrimeNativeGroupMul_restriction
+#check VasiuICM.atPrimeNativeGroupMul_over
+#print axioms VasiuICM.atPrimeNativeGroupMul_over

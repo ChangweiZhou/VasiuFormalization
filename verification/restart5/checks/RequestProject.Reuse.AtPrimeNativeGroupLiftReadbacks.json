@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.AtPrimeNativeGroupLiftReadbacks",
+  "start_utc": "2026-11-02T13:34:44.385352+00:00",
+  "source_sha256": "58a4374cb42cff566207bfbba9c2ed4b41bbd51af18fab5bc16a783b2f3b3c2a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupLiftReadbacks.olean",
+    "RequestProject/Reuse/AtPrimeNativeGroupLiftReadbacks.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AtPrimeNativeGroupMultiplication": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupMultiplication.olean",
+        "bytes": 178616,
+        "sha256": "a7bc4526eaec96ae89d549f97eb76467fd13e32d66533f768e17ea187775b897"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-02T13:35:09.995091+00:00",
+  "log_sha256": "831918120734a3e579dc90a62b5874dded50b849126074d19b3201d2ef86ecc4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AtPrimeNativeGroupLiftReadbacks.olean",
+      "bytes": 663832,
+      "sha256": "53b0db57f1280948206360a0a9388f577e51d2442e99b2931a48d36efcaa4a8d"
+    }
+  ]
+}

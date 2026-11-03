@@ -1,0 +1,26 @@
+interpretation of Mathlib.Tactic.DepRewrite.initFn._@.Mathlib.Tactic.DepRewrite.762945641._hygCtx._hyg.2._boxed took 353ms
+import took 4.2s
+.olean serialization took 216ms
+cumulative profiling times:
+	.olean serialization 216ms
+	attribute application 0.248ms
+	compilation (IR) 2.32ms
+	compilation (LCNF base) 4.95ms
+	compilation (LCNF mono) 1.49ms
+	congr simp thm 2.82ms
+	dsimp 93.7ms
+	elaboration 299ms
+	fix level params 3.43ms
+	import 4.2s
+	initialization 135ms
+	instantiate metavars 2.05ms
+	interpretation 866ms
+	let-to-have transformation 4.16ms
+	linting 19.5ms
+	parsing 10.5ms
+	process pre-definitions 10.1ms
+	share common exprs 7.55ms
+	simp 66.9ms
+	tactic execution 140ms
+	type checking 150ms
+	typeclass inference 1.53s

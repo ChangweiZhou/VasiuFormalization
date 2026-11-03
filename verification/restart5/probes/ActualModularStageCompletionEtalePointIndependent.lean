@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualModularStageCompletionEtalePoint
+#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleResiduePoint
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleResiduePoint

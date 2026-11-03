@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NativeSpecSectionScalars
+#print axioms VasiuICM.nativeSpecSectionMap_restrict
+#print axioms VasiuICM.nativeSpecSectionRestriction
+#print axioms VasiuICM.nativeSpecUnitSection_smul
+#print axioms VasiuICM.nativeSpecSectionMap_preimage

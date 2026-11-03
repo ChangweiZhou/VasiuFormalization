@@ -1,0 +1,7 @@
+import RequestProject.Vasiu.ActualInputTriplePatchIso
+#check VasiuICM.TypedActualInputGlue.inputTriplePatchIso
+#print axioms VasiuICM.TypedActualInputGlue.inputTriplePatchIso
+#check VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap
+#print axioms VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap
+#check VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap_comparison
+#print axioms VasiuICM.TypedActualInputGlue.inputCanonicalTripleMap_comparison

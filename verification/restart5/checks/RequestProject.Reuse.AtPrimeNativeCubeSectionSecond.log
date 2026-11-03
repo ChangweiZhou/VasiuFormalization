@@ -1,0 +1,43 @@
+import took 5.64s
+.olean serialization took 373ms
+typeclass inference of CommRing took 174ms
+typeclass inference of Algebra took 118ms
+typeclass inference of Algebra took 259ms
+typeclass inference of NonAssocSemiring took 591ms
+typeclass inference of CoeT took 345ms
+typeclass inference of CategoryTheory.Category took 172ms
+typeclass inference of CoeT took 296ms
+typeclass inference of CommRing took 242ms
+typeclass inference of CommRing took 142ms
+typeclass inference of Algebra took 226ms
+typeclass inference of CoeT took 186ms
+typeclass inference of CommRing took 131ms
+tactic execution of Lean.Parser.Tactic.refine took 445ms
+typeclass inference of CommRing took 104ms
+typeclass inference of Semiring took 110ms
+typeclass inference of CommRing took 176ms
+tactic execution of Lean.Parser.Tactic.refine took 871ms
+tactic execution of Lean.Parser.Tactic.exact took 13s
+type checking took 465ms
+elaboration took 1.39s
+'VasiuICM.atPrimeNativeCubeSectionMap_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 4.99s
+cumulative profiling times:
+	.olean serialization 373ms
+	attribute application 0.0192ms
+	congr simp thm 14.2ms
+	elaboration 6.41s
+	fix level params 0.418ms
+	import 5.64s
+	initialization 56.8ms
+	instantiate metavars 6.29ms
+	interpretation 741ms
+	let-to-have transformation 0.0834ms
+	linting 12.1ms
+	parsing 7.95ms
+	process pre-definitions 2.96ms
+	share common exprs 6.43ms
+	simp 88.6ms
+	tactic execution 14.3s
+	type checking 465ms
+	typeclass inference 11.4s

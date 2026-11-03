@@ -1,0 +1,42 @@
+[
+  {
+    "original": "CorrectedPreabelianTransferBase.lean",
+    "original_sha256": "abd95101d7eea5e92a67070ede829dba97e6911015e7a0a2c3862bf781946bca",
+    "leaf": "RequestProject.Concrete.ReflexPrimeArithmeticBase",
+    "blocks_sha256": [
+      "0efa16e7ef01f8a6eb8345800e1d8dfd886e546bfad9e1fba3ad9e4d6a9b9906",
+      "842523ee68cb0a25ed54f516af2df498915c31f1d4afed16f5698641c4089a7b"
+    ],
+    "literal_blocks_unchanged": true,
+    "reexport_patch": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/canonical-arithmetic-extraction/CorrectedPreabelianTransferBase.lean.reexport.patch",
+    "patch_status": "UNCOMPILED compatibility plan, not applied to absent broad modules; avoid duplicate declarations on future restore"
+  },
+  {
+    "original": "ModularCurveCocharacter.lean",
+    "original_sha256": "238e4190c9170ad23e296530450056a1608fe65983508cae79972c9f0031ee45",
+    "leaf": "RequestProject.Vasiu.ModularCurveReflexField",
+    "blocks_sha256": [
+      "88be4dd8c9e09447bbfbdfb98628ada1835a161f56687da81884b8478988fc1b"
+    ],
+    "literal_blocks_unchanged": true,
+    "reexport_patch": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/canonical-arithmetic-extraction/ModularCurveCocharacter.lean.reexport.patch",
+    "patch_status": "UNCOMPILED compatibility plan, not applied to absent broad modules; avoid duplicate declarations on future restore"
+  },
+  {
+    "original": "ModularCurveAdjointDatum.lean",
+    "original_sha256": "8e1dd36b34f4788d7c045a8505f053bb390f96b0fb251ff93dc514a9399b6098",
+    "leaf": "RequestProject.Vasiu.ModularCurveAdjointReflexField",
+    "blocks_sha256": [
+      "ac6ecd4a4c8f6a55be0769efa065569a6ec08499c9b91d3e0f85f60d225cc051"
+    ],
+    "literal_blocks_unchanged": true,
+    "reexport_patch": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/canonical-arithmetic-extraction/ModularCurveAdjointDatum.lean.reexport.patch",
+    "patch_status": "UNCOMPILED compatibility plan, not applied to absent broad modules; avoid duplicate declarations on future restore"
+  },
+  {
+    "original": "StandardModularReflexPrimeBase.lean",
+    "mathematical_body_sha256": "8000540a180a4c873a6fe087af74ed670831a4c7f2bc6d0b039af6495f35d884",
+    "only_two_import_substitutions": true,
+    "all_definitions_theorems_unchanged": true
+  }
+]

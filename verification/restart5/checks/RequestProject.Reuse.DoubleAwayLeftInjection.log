@@ -1,0 +1,29 @@
+import took 3.48s
+.olean serialization took 153ms
+tactic execution of Lean.Parser.Tactic.apply took 217ms
+interpretation of _private.Mathlib.Tactic.Linter.UnusedTactic.0.Mathlib.Linter.UnusedTactic.unusedTacticLinter._lam_0._boxed took 302ms
+'VasiuICM.awayLeft_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 523ms
+'VasiuICM.awayLeft_tensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 744ms
+'VasiuICM.doubleAwayLeft_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.doubleAwayRight_isLocalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 153ms
+	attribute application 0.0996ms
+	congr simp thm 3.59ms
+	elaboration 1.53s
+	fix level params 1.45ms
+	import 3.48s
+	initialization 86.9ms
+	instantiate metavars 3.84ms
+	interpretation 677ms
+	let-to-have transformation 0.219ms
+	linting 16.4ms
+	parsing 6.22ms
+	process pre-definitions 4.34ms
+	share common exprs 4.55ms
+	simp 127ms
+	tactic execution 601ms
+	type checking 162ms
+	typeclass inference 1.56s

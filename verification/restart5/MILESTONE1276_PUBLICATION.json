@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-11-02T12:08:48.670218+00:00",
+  "status": "checked-local; canonical SpecGamma morphism extension and affine-target uniqueness",
+  "parent_milestone": 1275,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NativeAffinizationUniqueness",
+    "RequestProject.Reuse.NativeGlobalSpecMorphism"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NativeAffinizationUniqueness.lean",
+      "original_sha256": "e8041a5320af981cdbdc3ac0a24c3ae8aa79ea0508ffacbc38e85df602bb0777"
+    },
+    {
+      "path": "RequestProject/Reuse/NativeGlobalSpecMorphism.lean",
+      "original_sha256": "c515370c19d117c6d9db980dc98fdc63281e5a9042f17ffe58d5fa3773afb7ea"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1276.md",
+      "original_sha256": "4bb4670a9804b451d09065af2766c8e3089d9fd4e4fd8fc01929fff557c23281"
+    },
+    {
+      "path": "verification/restart5/NATIVE_GLOBAL_SPEC_MORPHISM_METADATA_POLICY.json",
+      "original_sha256": "95fd4b394a6d5314c99f5087a6b7ad69587aa30d689b91d5dea0c730c27a89e2"
+    },
+    {
+      "path": "verification/restart5/NATIVE_GLOBAL_SPEC_MORPHISM_PLAN.json",
+      "original_sha256": "61c7a571fe6583b0252d2c2e4223c2c9ef9f36a7b98578f0535e645cc3df3648"
+    },
+    {
+      "path": "verification/restart5/checks/NativeAffinizationUniqueness-independent-20261102T120712Z.json",
+      "original_sha256": "61d20a510d45b97577afcc45626c90749a0bb82f0c3bd5aa1246362ee40774f2"
+    },
+    {
+      "path": "verification/restart5/checks/NativeAffinizationUniqueness-independent-20261102T120712Z.log",
+      "original_sha256": "7dc84f3377773f38dfc98cc7b1e5c7275883d104a86539d3dc1abfb6374152bb"
+    },
+    {
+      "path": "verification/restart5/checks/NativeGlobalSpecMorphism-independent-20261102T120820Z.json",
+      "original_sha256": "863b9edcef24695be4274118981403e91f2458fa1d418d3533a247b36d485894"
+    },
+    {
+      "path": "verification/restart5/checks/NativeGlobalSpecMorphism-independent-20261102T120820Z.log",
+      "original_sha256": "095a6d41d9260221a81749d3bf6c275c1057bb36df153814112a8fd73b3baa25"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeAffinizationUniqueness.json",
+      "original_sha256": "82596d24a3aefc748363e4b0272cf278b288b276600a4257c008978851921e12"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeAffinizationUniqueness.log",
+      "original_sha256": "bbdcc36f11ea8414c7358ee2e7ad44af5017b63fabfd02e0a901d752475a60ad"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeGlobalSpecMorphism.json",
+      "original_sha256": "f663c52a5d98850b74833828470f0ca47de21775b413ac2d16aafecf80695d6d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeGlobalSpecMorphism.log",
+      "original_sha256": "030d686880a439bb5604ae763b8938392d50512c7903d7808ab843d9e608504c"
+    },
+    {
+      "path": "verification/restart5/probes/NativeAffinizationUniquenessIndependent.lean",
+      "original_sha256": "58ae304d3a6f613267dbdc12ab7f3926633542c35b5a8715d7d6e7513f2b47d6"
+    },
+    {
+      "path": "verification/restart5/probes/NativeGlobalSpecMorphismIndependent.lean",
+      "original_sha256": "deb0536e04e3ac9e5d857602134dc3f14f0d3d962e7eff8bbc32dd3436759c73"
+    }
+  ]
+}

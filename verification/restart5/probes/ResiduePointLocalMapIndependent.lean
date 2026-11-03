@@ -1,0 +1,9 @@
+import RequestProject.Reuse.ResiduePointLocalMap
+#check VasiuICM.residuePoint_denominator_isUnit
+#print axioms VasiuICM.residuePoint_denominator_isUnit
+#check VasiuICM.residuePointLocalMap
+#print axioms VasiuICM.residuePointLocalMap
+#check VasiuICM.residuePointLocalMap_algebraMap
+#print axioms VasiuICM.residuePointLocalMap_algebraMap
+#check VasiuICM.residuePointLocalMap_isLocalHom
+#print axioms VasiuICM.residuePointLocalMap_isLocalHom

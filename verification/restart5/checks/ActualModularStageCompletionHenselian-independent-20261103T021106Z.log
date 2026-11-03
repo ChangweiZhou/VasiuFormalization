@@ -1,0 +1,25 @@
+import took 2.03s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_henselian (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  HenselianRing (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+    (IsLocalRing.maximalIdeal
+      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_henselian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.58s
+cumulative profiling times:
+	elaboration 4.58s
+	import 2.03s
+	initialization 30.8ms
+	interpretation 207ms
+	linting 0.455ms
+	parsing 0.097ms

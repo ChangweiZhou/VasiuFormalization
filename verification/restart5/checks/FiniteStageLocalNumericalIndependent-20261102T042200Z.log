@@ -1,0 +1,25 @@
+import took 3.47s
+VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_generator_height_eq_of_coefficient (R : Type)
+  [CommRing R] [IsNoetherianRing R]
+  (i : VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R)
+  (Q : Ideal (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra R ↑i ⋯).carrier)
+  [Q.IsPrime] (h3 : IsUnit 3)
+  (hA :
+    ↑(Submodule.spanFinrank
+          (IsLocalRing.maximalIdeal
+            (VasiuICM.StandardModularUniversalProjectiveCurve.FiniteStageCoefficientLocalRing R i Q))) =
+      (IsLocalRing.maximalIdeal
+          (VasiuICM.StandardModularUniversalProjectiveCurve.FiniteStageCoefficientLocalRing R i Q)).height) :
+  ↑(Submodule.spanFinrank (IsLocalRing.maximalIdeal (Localization.AtPrime Q))) =
+    (IsLocalRing.maximalIdeal (Localization.AtPrime Q)).height
+'VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_generator_height_eq_of_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 6.29s
+cumulative profiling times:
+	elaboration 6.29s
+	import 3.47s
+	initialization 61.5ms
+	interpretation 324ms
+	linting 0.805ms
+	parsing 0.182ms
