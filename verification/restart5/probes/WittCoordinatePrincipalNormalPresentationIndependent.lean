@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinatePrincipalNormalPresentation
+#check VasiuICM.wittCoordinatePrincipalNormal_exists_coordinatePresentation
+#print axioms VasiuICM.wittCoordinatePrincipalNormal_exists_coordinatePresentation

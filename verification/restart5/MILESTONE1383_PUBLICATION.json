@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T09:16:54.969675+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1382,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittCoordinateAuxiliaryNormalMorphismLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCoordinateAuxiliaryNormalMorphismLift.lean",
+      "original_sha256": "6f8133318a8894ca7f462263997d20b91736244fef9c4796405cdfd16ebf9696"
+    },
+    {
+      "path": "verification/restart5/M1383_ACTUAL_NORMAL_MORPHISM_LIFT_REVIEW.json",
+      "original_sha256": "9170490f1456f42655c424a95cc8d81f76ea7a8dfbe03b93bb48810bc43fc422"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1383.md",
+      "original_sha256": "8f4270c6e9b71053803be17d01abeedf599b7a62141736cddc06d8e7e2cf952f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryNormalMorphismLift.json",
+      "original_sha256": "251aa6360ab336975910963ab5d86454355a958cb2202fb1df0424846e28a858"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryNormalMorphismLift.log",
+      "original_sha256": "d57a99356bd0c4cda658dcaf9e3d6cfb1852bd6cbfb80f99646f6317f4b96634"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryNormalMorphismLift-independent-20261103T091249Z.json",
+      "original_sha256": "4a400d9927804e4f0c7e1622a0290bd9acdbf0d3de73ed4fc99e5580625215fb"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryNormalMorphismLift-independent-20261103T091249Z.log",
+      "original_sha256": "2a3ac407698faaa57c3860baa02ecc8f58ae21fe9e287a5624e6d0173763e447"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateAuxiliaryNormalMorphismLiftIndependent.lean",
+      "original_sha256": "412f95f1807713c77467fa03d92e81d550de476a2871ebaf7ee47086c9911816"
+    }
+  ]
+}

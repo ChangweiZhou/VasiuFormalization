@@ -1,0 +1,32 @@
+import took 1.58s
+VasiuICM.wittFinTwoFrobenius_X.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p] [PerfectRing k p]
+  (i : Fin 2) : (VasiuICM.wittPowerSeriesFrobenius 2 p k) (MvPowerSeries.X i) = MvPowerSeries.X i ^ p
+'VasiuICM.wittFinTwoFrobenius_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 550ms
+VasiuICM.wittFinTwoFrobenius_iterate_E.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) :
+  (⇑(VasiuICM.wittPowerSeriesFrobenius 2 p k))^[n] (↑p - MvPowerSeries.X 0) = ↑p - MvPowerSeries.X 0 ^ p ^ n
+'VasiuICM.wittFinTwoFrobenius_iterate_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 485ms
+VasiuICM.wittFinTwoFullWittKappa_ghost.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : MvPowerSeries (Fin 2) (WittVector p k)) (n : ℕ) :
+  (WittVector.ghostComponent n) ((VasiuICM.wittFinTwoFullWittKappa p k) a) =
+    (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) ((⇑(VasiuICM.wittPowerSeriesFrobenius 2 p k))^[n] a)
+'VasiuICM.wittFinTwoFullWittKappa_ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 571ms
+VasiuICM.wittFinTwoQuotient_X_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 0) = ↑p
+'VasiuICM.wittFinTwoQuotient_X_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 333ms
+VasiuICM.wittFullComparisonMultiplier_prime_ghost.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) :
+  ↑p * (WittVector.ghostComponent n) (VasiuICM.wittFullComparisonMultiplier p k) = ↑p - ↑p ^ p ^ (n + 1)
+'VasiuICM.wittFullComparisonMultiplier_prime_ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 565ms
+cumulative profiling times:
+	elaboration 2.5s
+	import 1.58s
+	initialization 32.6ms
+	interpretation 177ms
+	linting 1.66ms
+	parsing 0.486ms

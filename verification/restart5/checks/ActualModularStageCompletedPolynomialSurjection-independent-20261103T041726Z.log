@@ -1,0 +1,71 @@
+import took 2.06s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_completedPolynomialSurjection (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ ι,
+    Function.Injective ⇑ι ∧
+      (IsLocalRing.residue
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))).comp
+            ι =
+          WittVector.constantCoeff ∧
+        ∃ y,
+          ∃ (hm :
+            IsLocalRing.maximalIdeal
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) =
+              Ideal.span {ι ↑p, y}),
+            ∃ e,
+              e =
+                  VasiuICM.completedPolynomialParameterMap
+                    (WittVector p
+                      (IsLocalRing.ResidueField
+                        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))))
+                    (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) (↑p) ι
+                    y hm ∧
+                Function.Surjective ⇑e ∧
+                  ∀
+                    (P :
+                      Polynomial
+                        (WittVector p
+                          (IsLocalRing.ResidueField
+                            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                              (Localization.AtPrime Q))))),
+                    e
+                        ((AdicCompletion.of
+                            (VasiuICM.polynomialParameterIdeal
+                              (WittVector p
+                                (IsLocalRing.ResidueField
+                                  (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                    (Localization.AtPrime Q))))
+                              ↑p)
+                            (Polynomial
+                              (WittVector p
+                                (IsLocalRing.ResidueField
+                                  (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                    (Localization.AtPrime Q))))))
+                          P) =
+                      (VasiuICM.polynomialParameterEval
+                          (WittVector p
+                            (IsLocalRing.ResidueField
+                              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                (Localization.AtPrime Q))))
+                          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+                          ι y)
+                        P
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_completedPolynomialSurjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.79s
+cumulative profiling times:
+	elaboration 4.79s
+	import 2.06s
+	initialization 37.5ms
+	interpretation 221ms
+	linting 0.688ms
+	parsing 0.102ms

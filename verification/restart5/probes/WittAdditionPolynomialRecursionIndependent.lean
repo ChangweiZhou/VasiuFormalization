@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittAdditionPolynomialRecursion
+#check VasiuICM.wittAdditionPolynomial_sum
+#print axioms VasiuICM.wittAdditionPolynomial_sum

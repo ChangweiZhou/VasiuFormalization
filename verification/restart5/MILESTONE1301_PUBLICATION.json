@@ -1,0 +1,99 @@
+{
+  "created_at_utc": "2026-11-03T03:07:28.682091+00:00",
+  "status": "checked-local; actual produced local coefficient DVR; post-publication cutoff",
+  "parent_milestone": 1300,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.MonicIntegerEtaleLocalDomain",
+    "RequestProject.Reuse.MonicIntegerEtaleLocalDVR",
+    "RequestProject.Vasiu.ActualModularStageCompletionEtaleDVR"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleLocalDVR.lean",
+      "original_sha256": "34dd747271f6b00ea5b83916561ad74ddbe7f15355176aad935c88f10be19a79"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleLocalDomain.lean",
+      "original_sha256": "1fabfc27ef502a1344db778c4d055c6e381a0eabde04a821c8ca601e9c33ddb6"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCompletionEtaleDVR.lean",
+      "original_sha256": "b9d9e79be93a36c026fc064c9ad0c4ca27d48c79e7a9df0135ee0a0dceb04c4e"
+    },
+    {
+      "path": "verification/restart5/ETALE_DVR_METADATA_POLICY.json",
+      "original_sha256": "4415025707a0a2783b8b080bcfd99ff78f19d09bd626b5416ef62645c6be8db7"
+    },
+    {
+      "path": "verification/restart5/M1301_ETALE_DVR_REVIEW.json",
+      "original_sha256": "b5e1c29e844067c57e00e9fd1bb7e80a4887144fc8c0150580fc4688062edc4a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1301.md",
+      "original_sha256": "f0cf51ff94d7b73fcc978f965211d406107cd2283bd668e1831f4fff6e78baee"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionEtaleDVR-independent-20261103T030609Z.json",
+      "original_sha256": "7e8ccc87643430f60348895eef93178a8cee9788137ba45340a6829872672402"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionEtaleDVR-independent-20261103T030609Z.log",
+      "original_sha256": "eecd9192152ed4a0553d37e68afbae9ba10fddb34229f0da484f3edde10f12cd"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleLocalDVR-independent-20261103T030552Z.json",
+      "original_sha256": "77132001c3b64db57a03e411fa71b8d3426882060fff66564f0a33a0af3909cc"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleLocalDVR-independent-20261103T030552Z.log",
+      "original_sha256": "741d61748d54331ca054d1f4543da6bfbed670df8aa66c9063150534d19e6e1f"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleLocalDomain-independent-20261103T030544Z.json",
+      "original_sha256": "5c3be77e618c99771af635aa45eddebd0de5df579a3d4959d209437f67f20604"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleLocalDomain-independent-20261103T030544Z.log",
+      "original_sha256": "33ce5e43125d0149d11a2c4e18289540ba16cf1c47d1f168c28a93eb64d9b6aa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleLocalDVR.json",
+      "original_sha256": "e5c42b0371ff671d91afce5caf5c714047b316ac1da30918d5637f9ec7f0de7c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleLocalDVR.log",
+      "original_sha256": "f1cccb1dcadd442d49a13803a49d28a6584de9112c442eede4c63346806157fd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleLocalDomain.json",
+      "original_sha256": "7af4a1e4a1a69aaabf28a9fb2ccd44b45f5dfc3c1ed5eb8e759d9ee34180ea19"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleLocalDomain.log",
+      "original_sha256": "adfd2e63daed35f1c348e4ddc97a00605b7704b7e954810b1bd0d90096857385"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionEtaleDVR.json",
+      "original_sha256": "dd27271852b120518b5b18ac454bad346565db16138472448f44b1401b440a78"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionEtaleDVR.log",
+      "original_sha256": "512e7cc8f32e3f955caaaf981d4a2847231440d955a10a534bea2f0b7c9cbd11"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCompletionEtaleDVRIndependent.lean",
+      "original_sha256": "cc811ec68b174cbeabc17da90d43590366c0190445f1f77e82bb3d30fcc13243"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleLocalDVRIndependent.lean",
+      "original_sha256": "9a88b46ec7ff86875df5594b5825a2a35ce089949ca129981c43f65f963e99b8"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleLocalDomainIndependent.lean",
+      "original_sha256": "c688495983828913e5093282f5993ab61a88365900d1a7a00d9ac22703ef38b0"
+    }
+  ]
+}

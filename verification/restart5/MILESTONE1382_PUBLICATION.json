@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T09:16:04.481927+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1381,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalMorphismLiftAssembly"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalMorphismLiftAssembly.lean",
+      "original_sha256": "89c0d6ed26d54bae31c354673e9d6028dd977ebef4cd3fc2d8326557a9c6f73f"
+    },
+    {
+      "path": "verification/restart5/M1382_MORPHISM_LIFT_ASSEMBLY_REVIEW.json",
+      "original_sha256": "7e7d8ff2c58b3bd3a153ced6983f9273b0c27f03941f9c82406978f7a426c742"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1382.md",
+      "original_sha256": "772ec81ef5f03c9bacc390e4bc5478011cfbb9776a27ba59aea1265619de26f5"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalMorphismLiftAssembly-independent-20261103T091040Z.json",
+      "original_sha256": "abb45ea2d7c68109e77ca8a66bd30c61480cfe39b50d0edf3ab006495a6dc7bb"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalMorphismLiftAssembly-independent-20261103T091040Z.log",
+      "original_sha256": "6ff975610eda69f25ae3a2ea86462e52ccfb6879d327b1fdddce6d8b2a49cbe9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalMorphismLiftAssembly.json",
+      "original_sha256": "bd305a9518d8653cc8805bdd6945da8540aeeb39e5a4833e3bf88b7252222bd6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalMorphismLiftAssembly.log",
+      "original_sha256": "cc2724c3cae83f32ad0b401c50ecabe9795a8387019d1024ba20f7b26a8b7061"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalMorphismLiftAssemblyIndependent.lean",
+      "original_sha256": "a393ad196a1c8408794710699313bea72e589b3c38206cdd8e5a20bac432dd81"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "module": "RequestProject.Reuse.WittLinearQuotientSectionUnique",
+  "start_utc": "2026-11-03T07:01:26.931604+00:00",
+  "source_sha256": "626a67202fc1694e03d7ebd86e6abdaf31503bc0e6f2fc3c35c0d3df53c9d124",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittLinearQuotientSectionUnique.olean",
+    "RequestProject/Reuse/WittLinearQuotientSectionUnique.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteResidueSectionUnique": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteResidueSectionUnique.olean",
+        "bytes": 90536,
+        "sha256": "5446bf2d9341aa078052a8c941d23131f98e9065ff88e3f292ea8f6462c91c80"
+      }
+    ],
+    "RequestProject.Reuse.WittLinearQuotientLocalIdeal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittLinearQuotientLocalIdeal.olean",
+        "bytes": 592952,
+        "sha256": "947b30c31e522b3ffe9356b121fa3bfb53d4793d94f0f7ced8cf905cfb2d9842"
+      }
+    ],
+    "RequestProject.Reuse.WittLinearQuotientPrimeRegular": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittLinearQuotientPrimeRegular.olean",
+        "bytes": 413448,
+        "sha256": "b1367d7ed3e9d52315135ac3a081f74b39095b7f295e0cdbe07665ff69603fc8"
+      }
+    ],
+    "Mathlib.RingTheory.PowerSeries.Ideal": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.ilean",
+        "bytes": 36251,
+        "sha256": "e1ffa88947a81bbc504bd2e890d14518257a0232fd180e7ce72d5cc9f795577f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.ilean.hash",
+        "bytes": 16,
+        "sha256": "ccf8b6d5e82f8383a855be3f7f61ce063c8469b10dd7309053d4ee6c30ad92bc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.ir",
+        "bytes": 1784,
+        "sha256": "bf54f4da903cdbcb9b569f2ded2834aa065b641562a665176daeb920bc764506"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.ir.hash",
+        "bytes": 16,
+        "sha256": "6bbc5d22dc3599e8cf897ad2cd65a90e1a32af16661f0d92395511b06cf242e9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.olean",
+        "bytes": 72904,
+        "sha256": "e7133afb59618968b017cafaaf556a80e123553b022e2a3913f1dce37e8593d0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.olean.hash",
+        "bytes": 16,
+        "sha256": "e466d9ece7c36012bc0b3c06ced5f7fbdf3f1cc1fa96d9f77f9801c45679ed2d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.olean.private",
+        "bytes": 455152,
+        "sha256": "5566f324434d6f475f0bf8ee7fb830a4e3525001a39f4b90c93b7ac1ef959548"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.olean.private.hash",
+        "bytes": 16,
+        "sha256": "dedde043c43e2e4fdd964013b5a8cbd117e9e2683f9d0710adacad287b3cdc23"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.olean.server",
+        "bytes": 7488,
+        "sha256": "cb97d26515bc0b9ded43d4a56a790b95e5b8e9917430267386cc3a15aedfb1ef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c0c052bda7fa29de8c1addc56ff19d55ffddea3ad97ebedc9365648cae0ff2ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/PowerSeries/Ideal.trace",
+        "bytes": 247,
+        "sha256": "2fc766bcfe2ca93b20c571f4ef9835baecaf8a5a2364ee718a9fd7e04d214c45"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:01:29.421439+00:00",
+  "log_sha256": "4bfe86daf26d10f118fba12183eff9051c059d064d93a5e978a4c3194c8bee2d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittLinearQuotientSectionUnique.olean",
+      "bytes": 365400,
+      "sha256": "5e6323092e7224c9f778d45c7a470a886bda7926775267f6af1c4b72959be76b"
+    }
+  ]
+}

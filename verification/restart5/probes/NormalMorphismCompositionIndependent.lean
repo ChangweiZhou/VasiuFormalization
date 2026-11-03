@@ -1,0 +1,7 @@
+import RequestProject.Reuse.NormalMorphismComposition
+#check VasiuICM.normalMorphism_comp_coe
+#print axioms VasiuICM.normalMorphism_comp_coe
+#check VasiuICM.normalMorphism_comp_divided
+#print axioms VasiuICM.normalMorphism_comp_divided
+#check VasiuICM.normalMorphism_comp_frobenius
+#print axioms VasiuICM.normalMorphism_comp_frobenius

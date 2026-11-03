@@ -1,0 +1,39 @@
+import took 1.4s
+VasiuICM.finTwoSeriesCurry.{u_1} {R : Type u_1} [CommRing R] (f : MvPowerSeries (Fin 2) R) : PowerSeries (PowerSeries R)
+'VasiuICM.finTwoSeriesCurry' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finTwoSeriesUncurry.{u_1} {R : Type u_1} [CommRing R] (g : PowerSeries (PowerSeries R)) :
+  MvPowerSeries (Fin 2) R
+'VasiuICM.finTwoSeriesUncurry' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 131ms
+VasiuICM.finTwoSeriesCurry_coeff.{u_1} {R : Type u_1} [CommRing R] (f : MvPowerSeries (Fin 2) R) (n m : ℕ) :
+  (PowerSeries.coeff m) ((PowerSeries.coeff n) (VasiuICM.finTwoSeriesCurry f)) =
+    (MvPowerSeries.coeff (VasiuICM.finTwoExponent n m)) f
+'VasiuICM.finTwoSeriesCurry_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 127ms
+VasiuICM.finTwoSeriesUncurry_coeff.{u_1} {R : Type u_1} [CommRing R] (g : PowerSeries (PowerSeries R))
+  (d : Fin 2 →₀ ℕ) :
+  (MvPowerSeries.coeff d) (VasiuICM.finTwoSeriesUncurry g) = (PowerSeries.coeff (d 1)) ((PowerSeries.coeff (d 0)) g)
+'VasiuICM.finTwoSeriesUncurry_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 142ms
+VasiuICM.finTwoSeriesCurry_uncurry.{u_1} {R : Type u_1} [CommRing R] (g : PowerSeries (PowerSeries R)) :
+  VasiuICM.finTwoSeriesCurry (VasiuICM.finTwoSeriesUncurry g) = g
+'VasiuICM.finTwoSeriesCurry_uncurry' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 137ms
+VasiuICM.finTwoSeriesUncurry_curry.{u_1} {R : Type u_1} [CommRing R] (f : MvPowerSeries (Fin 2) R) :
+  VasiuICM.finTwoSeriesUncurry (VasiuICM.finTwoSeriesCurry f) = f
+'VasiuICM.finTwoSeriesUncurry_curry' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 136ms
+VasiuICM.finTwoSeriesCurry_mul.{u_1} {R : Type u_1} [CommRing R] (f g : MvPowerSeries (Fin 2) R) :
+  VasiuICM.finTwoSeriesCurry (f * g) = VasiuICM.finTwoSeriesCurry f * VasiuICM.finTwoSeriesCurry g
+'VasiuICM.finTwoSeriesCurry_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 129ms
+VasiuICM.finTwoSeriesEquiv.{u_1} {R : Type u_1} [CommRing R] : MvPowerSeries (Fin 2) R ≃+* PowerSeries (PowerSeries R)
+'VasiuICM.finTwoSeriesEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 129ms
+cumulative profiling times:
+	elaboration 949ms
+	import 1.4s
+	initialization 41.1ms
+	interpretation 194ms
+	linting 3.09ms
+	parsing 0.924ms

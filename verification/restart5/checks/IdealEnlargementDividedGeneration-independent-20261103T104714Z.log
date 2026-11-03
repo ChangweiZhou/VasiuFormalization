@@ -1,0 +1,16 @@
+import took 1.39s
+VasiuICM.idealEnlargement_restrictedDivided_generation.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (σ : A →+* A) (I : Ideal A) (QH QI : Submodule A P) (hinc : QH ≤ QI)
+  (hI : VasiuICM.idealModuleProduct A P I ≤ QI) (δ : ↥I →ₛₗ[σ] A) (D : ↥QI →ₛₗ[σ] P) (F : P →ₛₗ[σ] P)
+  (hact : ∀ (a : ↥I) (v : P), D ⟨↑a • v, ⋯⟩ = δ a • F v) (e : ↥I) (he : δ e = 1) (hE : ∀ (v : P), ↑e • v ∈ QH)
+  (hsup : QH ⊔ VasiuICM.idealModuleProduct A P I = QI) (hD : Submodule.span A (Set.range ⇑D) = ⊤) :
+  Submodule.span A (Set.range ⇑(D ∘ₛₗ Submodule.inclusion hinc)) = ⊤
+'VasiuICM.idealEnlargement_restrictedDivided_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 30.1ms
+	import 1.39s
+	initialization 34ms
+	interpretation 160ms
+	linting 0.477ms
+	parsing 0.1ms
+	typeclass inference 0.832ms

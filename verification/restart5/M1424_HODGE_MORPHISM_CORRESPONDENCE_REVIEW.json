@@ -1,0 +1,35 @@
+{
+  "milestone": "M1424",
+  "verdict": "PASS_GENERIC_ONLY",
+  "review_type": "Read-only semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:39:11.097110+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeMorphismCorrespondence",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeMorphismCorrespondence.lean",
+      "sha256": "60930f8c8a4513cb0e6df238b6ad9ee25d2baf8de7af3a1280277e64c7b65333",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeMorphismCorrespondence.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:37:38.707830+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeMorphismCorrespondence-independent-20261103T123738Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:37:40.900500+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "For fixed ambient g and original F compatibility, the theorem gives an exact iff: existence of coe-compatible restricted divided morphism gH versus native Hodge preservation and existence of coe-compatible auxiliary divided morphism gI.",
+    "Forward direction derives native Hodge preservation by the checked preimage criterion and produces gI via the accepted unique ideal-enlargement morphism receiver. Reverse direction constructs the canonical Hodge restriction and uses the exact divided inclusion square.",
+    "Genuine source sup equality, IP inclusions and both I-actions remain explicit generic premises. No target sup equality, sigma surjectivity or generation premise is required. No dependent D cast occurs."
+  ],
+  "actual_rejection": {
+    "module": "WittOriginalHodgeMorphismCorrespondence",
+    "status": "NOT ACCEPTED",
+    "parent_report": "WHNF cap 200000 at line54 implicit forall-q expression end; quarantined ActualExistentialNativeDomainWhnfCap. No proof acceptance.",
+    "repair_assessment": "Explicitly type every q binder with its existing literal original subtype: q in V.comap piH for both gH laws, q in Q for both gI laws. This changes inference annotation only, not quantification, carrier, action or mathematical statement. Await stopped matched backup and fresh verification; no success predicted or promoted."
+  },
+  "scope_limits": [
+    "Generic chosen-Hodge morphism existence iff only; actual arithmetic endpoint excluded.",
+    "Not a bundled categorical equivalence or equivalence after forgetting lifted Hodge data.",
+    "No target-relative comparison, crystalline/inverse-limit theorem or group association."
+  ]
+}

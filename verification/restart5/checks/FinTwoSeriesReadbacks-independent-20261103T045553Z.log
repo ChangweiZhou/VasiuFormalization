@@ -1,0 +1,22 @@
+import took 1.27s
+VasiuICM.finTwoExponent_eq_iff (n m : ℕ) (d : Fin 2 →₀ ℕ) : VasiuICM.finTwoExponent n m = d ↔ n = d 0 ∧ m = d 1
+'VasiuICM.finTwoExponent_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finTwoSeriesEquiv_C.{u_1} {R : Type u_1} [CommRing R] (a : R) :
+  VasiuICM.finTwoSeriesEquiv (MvPowerSeries.C a) = PowerSeries.C (PowerSeries.C a)
+'VasiuICM.finTwoSeriesEquiv_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 126ms
+VasiuICM.finTwoSeriesEquiv_X_zero.{u_1} {R : Type u_1} [CommRing R] :
+  VasiuICM.finTwoSeriesEquiv (MvPowerSeries.X 0) = PowerSeries.X
+'VasiuICM.finTwoSeriesEquiv_X_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 134ms
+VasiuICM.finTwoSeriesEquiv_X_one.{u_1} {R : Type u_1} [CommRing R] :
+  VasiuICM.finTwoSeriesEquiv (MvPowerSeries.X 1) = PowerSeries.C PowerSeries.X
+'VasiuICM.finTwoSeriesEquiv_X_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 127ms
+cumulative profiling times:
+	elaboration 422ms
+	import 1.27s
+	initialization 35.8ms
+	interpretation 181ms
+	linting 1.45ms
+	parsing 0.372ms

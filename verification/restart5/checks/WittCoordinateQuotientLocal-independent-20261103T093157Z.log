@@ -1,0 +1,14 @@
+import took 1.61s
+VasiuICM.wittCoordinateQuotient_local.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  Nontrivial (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n) ∧
+    IsLocalRing (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+'VasiuICM.wittCoordinateQuotient_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 490ms
+cumulative profiling times:
+	elaboration 490ms
+	import 1.61s
+	initialization 37.5ms
+	interpretation 163ms
+	linting 0.45ms
+	parsing 0.0958ms

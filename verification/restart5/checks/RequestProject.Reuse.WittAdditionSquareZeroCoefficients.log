@@ -1,0 +1,28 @@
+import took 1.62s
+RequestProject/Reuse/WittAdditionSquareZeroCoefficients.lean:16:12: warning: This simp argument is unused:
+  wittAddition_constantCoeff_zero
+
+Hint: Omit it from the simp argument list.
+  simp [f,̵w̵i̵t̵t̵A̵d̵d̵i̵t̵i̵o̵n̵_̵c̵o̵n̵s̵t̵a̵n̵t̵C̵o̵e̵f̵f̵_̵z̵e̵r̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cumulative profiling times:
+	.olean serialization 50ms
+	attribute application 0.0153ms
+	congr simp thm 4.55ms
+	dsimp 2.84ms
+	elaboration 9.37ms
+	fix level params 0.497ms
+	import 1.62s
+	initialization 35ms
+	instantiate metavars 4.12ms
+	interpretation 188ms
+	let-to-have transformation 0.0157ms
+	linting 3.57ms
+	parsing 1.55ms
+	process pre-definitions 0.917ms
+	share common exprs 1.92ms
+	simp 86ms
+	tactic execution 37.3ms
+	type checking 20.8ms
+	typeclass inference 320ms

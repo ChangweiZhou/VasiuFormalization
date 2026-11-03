@@ -1,0 +1,30 @@
+import took 1.45s
+VasiuICM.wittFinTwoRestrictedSubring_frobenius_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p]
+  (w : WittVector p (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}))
+  (hw : w ∈ VasiuICM.wittFinTwoRestrictedSubring p k) :
+  WittVector.frobenius w ∈ VasiuICM.wittFinTwoRestrictedSubring p k
+'VasiuICM.wittFinTwoRestrictedSubring_frobenius_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 618ms
+VasiuICM.wittFinTwoRestrictedFrobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : ↥(VasiuICM.wittFinTwoRestrictedSubring p k) →+* ↥(VasiuICM.wittFinTwoRestrictedSubring p k)
+'VasiuICM.wittFinTwoRestrictedFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 606ms
+VasiuICM.wittFinTwoRestrictedFrobenius_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (w : ↥(VasiuICM.wittFinTwoRestrictedSubring p k)) :
+  ↑((VasiuICM.wittFinTwoRestrictedFrobenius p k) w) = WittVector.frobenius ↑w
+'VasiuICM.wittFinTwoRestrictedFrobenius_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 606ms
+VasiuICM.wittFinTwoRestrictedKappa_frobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (VasiuICM.wittFinTwoRestrictedFrobenius p k) ((VasiuICM.wittFinTwoRestrictedKappa p k) a) =
+    (VasiuICM.wittFinTwoRestrictedKappa p k) ((VasiuICM.wittPowerSeriesFrobenius 2 p k) a)
+'VasiuICM.wittFinTwoRestrictedKappa_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 715ms
+cumulative profiling times:
+	elaboration 2.55s
+	import 1.45s
+	initialization 36.4ms
+	interpretation 163ms
+	linting 1.22ms
+	parsing 0.363ms

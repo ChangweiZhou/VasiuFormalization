@@ -1,0 +1,15 @@
+import RequestProject.Reuse.PrincipalFrobeniusFrameData
+#check VasiuICM.wittFinTwoFrameData
+#print axioms VasiuICM.wittFinTwoFrameData
+#check VasiuICM.wittFinTwoFrameData_divided
+#print axioms VasiuICM.wittFinTwoFrameData_divided
+#check VasiuICM.wittFinTwoFrameData_generator
+#print axioms VasiuICM.wittFinTwoFrameData_generator
+#check VasiuICM.PrincipalFrobeniusFrameData
+#print VasiuICM.PrincipalFrobeniusFrameData
+#print axioms VasiuICM.PrincipalFrobeniusFrameData.mk
+#print axioms VasiuICM.PrincipalFrobeniusFrameData.divided
+#print axioms VasiuICM.PrincipalFrobeniusFrameData.image_span
+#print axioms VasiuICM.PrincipalFrobeniusFrameData.frobenius_mod
+#print axioms VasiuICM.PrincipalFrobeniusFrameData.jacobson
+#print axioms VasiuICM.PrincipalFrobeniusFrameData.relation

@@ -1,0 +1,34 @@
+import took 1.32s
+VasiuICM.idealNormalTargetRepresentation.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (I : Ideal A) (σ : A →+* A)
+  (l : Type u_2) (t : Type u_3) (N : Type u_4) [AddCommGroup N] [Module A N]
+  (D : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] N) (F : (l → A) × (t → A) →ₛₗ[σ] N) :
+  (l → A) × (t → A) →ₛₗ[σ] N
+'VasiuICM.idealNormalTargetRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalTargetRepresentation_left.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (σ : A →+* A) (l : Type u_2) (t : Type u_3) (N : Type u_4) [AddCommGroup N] [Module A N]
+  (D : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] N) (F : (l → A) × (t → A) →ₛₗ[σ] N) (v : l → A) :
+  (VasiuICM.idealNormalTargetRepresentation A I σ l t N D F) (v, 0) =
+    D ((VasiuICM.idealNormalCoordinateEquiv A I l t) (v, 0))
+'VasiuICM.idealNormalTargetRepresentation_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalTargetRepresentation_right.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (σ : A →+* A) (l : Type u_2) (t : Type u_3) (N : Type u_4) [AddCommGroup N] [Module A N]
+  (D : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] N) (F : (l → A) × (t → A) →ₛₗ[σ] N) (v : t → A) :
+  (VasiuICM.idealNormalTargetRepresentation A I σ l t N D F) (0, v) = F (0, v)
+'VasiuICM.idealNormalTargetRepresentation_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalTargetRepresentation_divided_expansion.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A]
+  (I : Ideal A) (σ : A →+* A) (l : Type u_2) (t : Type u_3) (N : Type u_4) [AddCommGroup N] [Module A N] [Fintype t]
+  [DecidableEq t] (F1 : ↥I →ₛₗ[σ] A) (D : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] N)
+  (F : (l → A) × (t → A) →ₛₗ[σ] N)
+  (hact : ∀ (a : ↥I) (v : (l → A) × (t → A)), D (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v) = F1 a • F v)
+  (v : (l → A) × (t → ↥I)) :
+  D ((VasiuICM.idealNormalCoordinateEquiv A I l t) v) =
+    (VasiuICM.idealNormalTargetRepresentation A I σ l t N D F) (v.1, 0) +
+      ∑ j, F1 (v.2 j) • (VasiuICM.idealNormalTargetRepresentation A I σ l t N D F) (0, Pi.single j 1)
+'VasiuICM.idealNormalTargetRepresentation_divided_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 132ms
+	import 1.32s
+	initialization 31.8ms
+	interpretation 157ms
+	linting 1.32ms
+	parsing 0.347ms

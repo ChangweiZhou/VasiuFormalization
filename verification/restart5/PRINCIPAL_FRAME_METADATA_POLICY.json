@@ -1,0 +1,8 @@
+{
+  "modules": [
+    "Reuse.PrincipalFrobeniusFrameData",
+    "Vasiu.ActualModularStagePrincipalFrameData"
+  ],
+  "excluded_declarations": [],
+  "policy": "Named and independent checks; generic independent probe explicitly prints structure, constructor and all field axioms. Concrete S/E/sigma and original actual quotient equivalence retained."
+}

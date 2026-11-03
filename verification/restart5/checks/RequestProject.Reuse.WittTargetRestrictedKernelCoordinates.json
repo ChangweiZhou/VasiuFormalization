@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittTargetRestrictedKernelCoordinates",
+  "start_utc": "2026-11-03T12:53:30.613922+00:00",
+  "source_sha256": "3861d357019c992d395ac876abf655cf5535827b8e33c41942bf725e1b5dd014",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittTargetRestrictedKernelCoordinates.olean",
+    "RequestProject/Reuse/WittTargetRestrictedKernelCoordinates.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittTargetMaximalQuotientStep": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittTargetMaximalQuotientStep.olean",
+        "bytes": 435064,
+        "sha256": "c771903f345c1fdaca77ac3659406c023cf7a6f61227fffed72a89c7145464e3"
+      }
+    ],
+    "RequestProject.Reuse.IdealPowerQuotientImageNilpotent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientImageNilpotent.olean",
+        "bytes": 67128,
+        "sha256": "8a7317ecf00ca501b25447b1edf45ab962da808c466a44859bf0c07cdca2b16e"
+      }
+    ],
+    "RequestProject.Reuse.WittRelativeMapKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRelativeMapKernel.olean",
+        "bytes": 87016,
+        "sha256": "0013af2935862197ab6251114bcd6c28f22e2b9094804efecfab03339bb0200f"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T12:53:37.257650+00:00",
+  "log_sha256": "969c6a22ac3382bc4437e73380e8b8032cd57c33dcbbb1a191561ac629fc23b7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittTargetRestrictedKernelCoordinates.olean",
+      "bytes": 394584,
+      "sha256": "6f5245a3befc818baf4d51846443c9cfac25122f84cba3f14294a5377ed7c6cd"
+    }
+  ]
+}

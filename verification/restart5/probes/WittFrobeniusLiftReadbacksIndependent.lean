@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittFrobeniusLiftReadbacks
+#check VasiuICM.wittFrobeniusLiftHom_coeff_zero
+#print axioms VasiuICM.wittFrobeniusLiftHom_coeff_zero
+#check VasiuICM.wittFrobeniusLiftHom_injective
+#print axioms VasiuICM.wittFrobeniusLiftHom_injective
+#check VasiuICM.wittFrobeniusLiftHom_frobenius
+#print axioms VasiuICM.wittFrobeniusLiftHom_frobenius

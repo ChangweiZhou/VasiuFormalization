@@ -1,0 +1,24 @@
+import took 1.65s
+tactic execution of Lean.Parser.Tactic.exact took 156ms
+'VasiuICM.wittEtaleCompletedMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.1s
+cumulative profiling times:
+	.olean serialization 97.3ms
+	attribute application 1.42ms
+	compilation (IR) 8.86ms
+	compilation (LCNF base) 50.5ms
+	compilation (LCNF mono) 12.3ms
+	elaboration 1.48s
+	fix level params 0.387ms
+	import 1.65s
+	initialization 37ms
+	instantiate metavars 0.0724ms
+	interpretation 270ms
+	let-to-have transformation 0.408ms
+	linting 9.63ms
+	parsing 2.68ms
+	process pre-definitions 33ms
+	share common exprs 1.64ms
+	tactic execution 157ms
+	type checking 75.1ms
+	typeclass inference 556ms

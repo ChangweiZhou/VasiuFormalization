@@ -1,0 +1,34 @@
+import took 1.54s
+VasiuICM.witt_powerSeries_p_mem_maximal.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : ↑p ∈ IsLocalRing.maximalIdeal (PowerSeries (WittVector p k))
+'VasiuICM.witt_powerSeries_p_mem_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 510ms
+VasiuICM.wittIteratedLinearQuotientEquiv.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  (PowerSeries (PowerSeries (WittVector p k)) ⧸
+      Ideal.span {↑(Polynomial.X - Polynomial.C ↑p)}) ≃ₐ[PowerSeries (WittVector p k)]
+    PowerSeries (WittVector p k)
+'VasiuICM.wittIteratedLinearQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 493ms
+VasiuICM.wittIteratedLinearQuotientEquiv_polynomial.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (P : Polynomial (PowerSeries (WittVector p k))) :
+  (VasiuICM.wittIteratedLinearQuotientEquiv p k)
+      ((Ideal.Quotient.mk (Ideal.span {↑(Polynomial.X - Polynomial.C ↑p)})) ↑P) =
+    Polynomial.eval (↑p) P
+'VasiuICM.wittIteratedLinearQuotientEquiv_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 531ms
+cumulative profiling times:
+	attribute application 0.0105ms
+	elaboration 1.54s
+	fix level params 0.0364ms
+	import 1.54s
+	initialization 32.5ms
+	instantiate metavars 0.0103ms
+	interpretation 209ms
+	linting 2.14ms
+	parsing 0.765ms
+	process pre-definitions 0.224ms
+	share common exprs 0.102ms
+	tactic execution 12.2ms
+	type checking 5.13ms
+	typeclass inference 17.9ms

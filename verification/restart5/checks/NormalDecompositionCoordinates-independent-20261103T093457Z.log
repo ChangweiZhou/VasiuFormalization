@@ -1,0 +1,22 @@
+import took 1.59s
+VasiuICM.normalDecompositionCoordinateEquiv.{u_1, u_2, u_3, u_4, u_5, u_6} (A : Type u_1) (P : Type u_2) (L : Type u_3)
+  (T : Type u_4) [CommRing A] [AddCommGroup P] [Module A P] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T]
+  (l : Type u_5) (t : Type u_6) [Fintype l] [Fintype t] (b : Module.Basis l A L) (c : Module.Basis t A T)
+  (d : (L × T) ≃ₗ[A] P) : ((l → A) × (t → A)) ≃ₗ[A] P
+'VasiuICM.normalDecompositionCoordinateEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalDecompositionCoordinateEquiv_Q.{u_1, u_2, u_3, u_4, u_5, u_6} (A : Type u_1) (P : Type u_2)
+  (L : Type u_3) (T : Type u_4) [CommRing A] [AddCommGroup P] [Module A P] [AddCommGroup L] [Module A L]
+  [AddCommGroup T] [Module A T] (l : Type u_5) (t : Type u_6) [Fintype l] [Fintype t] (b : Module.Basis l A L)
+  (c : Module.Basis t A T) (d : (L × T) ≃ₗ[A] P) (I : Ideal A) (Q : Submodule A P)
+  (hQ : Q = Submodule.map (↑d) (⊤.prod (I • ⊤))) :
+  Submodule.comap (↑(VasiuICM.normalDecompositionCoordinateEquiv A P L T l t b c d)) Q =
+    (VasiuICM.idealNormalInclusion A I l t).range
+'VasiuICM.normalDecompositionCoordinateEquiv_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 127ms
+cumulative profiling times:
+	elaboration 211ms
+	import 1.59s
+	initialization 33.1ms
+	interpretation 194ms
+	linting 0.691ms
+	parsing 0.191ms

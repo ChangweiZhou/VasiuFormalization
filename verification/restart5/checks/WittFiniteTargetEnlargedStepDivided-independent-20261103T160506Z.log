@@ -1,0 +1,19 @@
+import took 1.73s
+typeclass inference of LinearOrder took 197ms
+VasiuICM.wittFiniteTargetEnlargedStepMap_divided.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (x :
+    ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+        RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  (VasiuICM.wittFiniteTargetStepMap p k n hn) ((VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) x) =
+    (VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp) ((VasiuICM.wittFiniteTargetEnlargedStepMap p k n hn hp) x)
+'VasiuICM.wittFiniteTargetEnlargedStepMap_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 781ms
+cumulative profiling times:
+	elaboration 781ms
+	import 1.73s
+	initialization 41.6ms
+	interpretation 215ms
+	linting 0.519ms
+	parsing 0.103ms
+	typeclass inference 210ms

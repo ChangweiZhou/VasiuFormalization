@@ -1,0 +1,5 @@
+import RequestProject.Reuse.OriginalHodgeMorphismDivided
+#check VasiuICM.originalHodgeMorphism_inclusion
+#print axioms VasiuICM.originalHodgeMorphism_inclusion
+#check VasiuICM.originalHodgeMorphism_divided
+#print axioms VasiuICM.originalHodgeMorphism_divided

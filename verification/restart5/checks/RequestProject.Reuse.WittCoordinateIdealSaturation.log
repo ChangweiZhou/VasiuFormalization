@@ -1,0 +1,29 @@
+import took 1.59s
+RequestProject/Reuse/WittCoordinateIdealSaturation.lean:13:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFinTwoRelation_order_zero`:
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 72.5ms
+	attribute application 1.28ms
+	compilation (IR) 10.5ms
+	compilation (LCNF base) 66.4ms
+	compilation (LCNF mono) 15ms
+	congr simp thm 1.02ms
+	elaboration 130ms
+	fix level params 0.356ms
+	import 1.59s
+	initialization 36.9ms
+	instantiate metavars 0.234ms
+	interpretation 232ms
+	let-to-have transformation 0.173ms
+	linting 7.45ms
+	parsing 2.36ms
+	process pre-definitions 40.4ms
+	share common exprs 2.13ms
+	simp 10.9ms
+	tactic execution 18.6ms
+	type checking 17.7ms
+	typeclass inference 285ms

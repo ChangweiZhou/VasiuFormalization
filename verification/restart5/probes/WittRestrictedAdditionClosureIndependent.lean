@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittRestrictedAdditionClosure
+#check VasiuICM.wittCoefficients_mem_ideal_iff
+#print axioms VasiuICM.wittCoefficients_mem_ideal_iff
+#check VasiuICM.wittIdealRestricted_add
+#print axioms VasiuICM.wittIdealRestricted_add

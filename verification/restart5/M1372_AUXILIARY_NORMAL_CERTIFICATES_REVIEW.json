@@ -1,0 +1,25 @@
+{
+  "milestone": "M1372",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic/source audit; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryNormalCertificates.lean",
+      "sha256": "a4718acafb2deeae57e16511dffa41f285023936f6340aa742a7e004b1aa7cec"
+    }
+  ],
+  "findings": [
+    "The actual ambient module is the finite product-coordinate P over the literal S/J^(n+1), with finite/free supplied by its product basis.",
+    "The quotient is exactly P/range idealNormalInclusion for the actual enlarged ideal, with the existing canonical torsion-derived A/I module action; finite/free is over A/I.",
+    "Actual ideal-action uses the produced auxiliary theta relation; generation uses the produced auxiliary ideal generator with divided image one.",
+    "The canonical sigma-linearization is the original ringHomTensorCarrier with its canonical target action, using the existing general normal representation equivalence.",
+    "The pure tensor readback identifies it with the exact literal-submodule F1 on the left and F on the right.",
+    "U remains an explicitly supplied ordinary A-linear normal matrix automorphism, not a supplied window, group object or classification result."
+  ],
+  "scope_limits": [
+    "No converse recovery from arbitrary operators, morphism lifting or categorical equivalence.",
+    "No assertion F or F1 alone is invertible.",
+    "No crystalline comparison or group association."
+  ],
+  "compiler_status": "Parent confirms named and independent acceptance08:25:55 after notation, subtype and finite-basis API repairs; no checks rerun."
+}

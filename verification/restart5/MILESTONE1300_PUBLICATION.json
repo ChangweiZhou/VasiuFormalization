@@ -1,0 +1,153 @@
+{
+  "created_at_utc": "2026-11-03T02:58:02.949414+00:00",
+  "status": "checked-local; actual localized etale coefficient-candidate embedding; post-publication cutoff",
+  "parent_milestone": 1299,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.MonicIntegerRootInjective",
+    "RequestProject.Reuse.LocalizationInjectiveNumerators",
+    "RequestProject.Reuse.MonicIntegerEtaleAwayReadback",
+    "RequestProject.Reuse.MonicIntegerEtaleInjective",
+    "RequestProject.Vasiu.ActualModularStageCompletionEtaleEmbedding"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/LocalizationInjectiveNumerators.lean",
+      "original_sha256": "2476e8d2820b511773ad532991f30eba10aadd1f7fd42d70e73d57e6d7329140"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleAwayReadback.lean",
+      "original_sha256": "d3926083ebd911371410c49590460519d0a88934a54f0666f9502e40ac681337"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerEtaleInjective.lean",
+      "original_sha256": "5fd1408f8e1448e4860ae7cf17995a9eb29841e00a3a0d45d5bfaf1c883932f4"
+    },
+    {
+      "path": "RequestProject/Reuse/MonicIntegerRootInjective.lean",
+      "original_sha256": "35f1db7023e8d66476681c97c6a14dffb6298406c8067ab66db5c7697cfab4cf"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCompletionEtaleEmbedding.lean",
+      "original_sha256": "a4549da13fa69b2c2ba725bf47485bbce3aad53bb58fb8e7cba9dce356e5ddca"
+    },
+    {
+      "path": "verification/restart5/ETALE_EMBEDDING_METADATA_POLICY.json",
+      "original_sha256": "c9ad84b37c4090148d2a25738406265b52b90512e6591363a6b3b3f95ad7ac0e"
+    },
+    {
+      "path": "verification/restart5/M1300_ETALE_EMBEDDING_REVIEW.json",
+      "original_sha256": "add7c82593776ca57d51e166e9803bba95158664eebf87dcc2a3f9a1de77e2ee"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1300.md",
+      "original_sha256": "8ef207894425b90652a0d4e29c9ac0bb024c6804a78772f816e5d4704670b88c"
+    },
+    {
+      "path": "verification/restart5/MONIC_IRREDUCIBLE_OFFICIAL_RESTORATION.json",
+      "original_sha256": "e8731afa5f0cbad92768d25f23478be9bdec7b04a265772b179c4e2275f1c0c4"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionEtaleEmbedding-independent-20261103T025635Z.json",
+      "original_sha256": "5e2ba2c1f786585a79b84367c819587dca6fd64dd504c58cd2d7a22533338ad9"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionEtaleEmbedding-independent-20261103T025635Z.log",
+      "original_sha256": "07d292e6ea848df79ba50394e9e4168fcef782ddee7a10abc83dee95ef9484c8"
+    },
+    {
+      "path": "verification/restart5/checks/LocalizationInjectiveNumerators-independent-20261103T025255Z.json",
+      "original_sha256": "9df43794425f725a2c1aead54d878298a6cd7c595bce2aaf2c8564f6a68fc777"
+    },
+    {
+      "path": "verification/restart5/checks/LocalizationInjectiveNumerators-independent-20261103T025255Z.log",
+      "original_sha256": "e4aea8ea069ced71e524db8f8ae90938d0e9902a578f081067a80446657d60f1"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleAwayReadback-independent-20261103T025501Z.json",
+      "original_sha256": "3ff779720dcba8b6609aba302ae94df1076ee9de4b1d6e6adb17ffe8468e0a66"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleAwayReadback-independent-20261103T025501Z.log",
+      "original_sha256": "f1ed499c549cdf3051f1cef861d2ffa6e75b6a1d37e98813c50b98f6e94536d4"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleInjective-independent-20261103T025619Z.json",
+      "original_sha256": "806b1220c8e7e7757031c73fe08e54b02edd09510e5f3f06cef3efe92eb9b8de"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerEtaleInjective-independent-20261103T025619Z.log",
+      "original_sha256": "6f476108b1f5e7445a4202c4270b9c37dec3c48a00ca020582070151a8ae4788"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerRootInjective-independent-20261103T025152Z.json",
+      "original_sha256": "eb8b1fe2cd6b3b4247b60d50288549b467921cd3089e34dd510ed1605392f276"
+    },
+    {
+      "path": "verification/restart5/checks/MonicIntegerRootInjective-independent-20261103T025152Z.log",
+      "original_sha256": "16b61eb4b2927e8acc72126a278624a22a92a962920c429bd3417e7ac5aed1a7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalizationInjectiveNumerators.json",
+      "original_sha256": "ee74fe187679252882f341fcc49b405e6650469fd040083211140f719418e271"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalizationInjectiveNumerators.log",
+      "original_sha256": "ac7ff04da72e1e86992aa7b1c4e4a213064890e21ecd0826d6d26506927192dd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleAwayReadback.json",
+      "original_sha256": "0e9c05b8fe0be8e1a45a6a3919441cf2a72efe1a2c693ab45b80e81b30b86102"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleAwayReadback.log",
+      "original_sha256": "2341a9379ad5eded822b917fa66856d919b1836f24f35922bdac65eb7de4a30e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleInjective.json",
+      "original_sha256": "6e1debdb77b4b465b64f1de12736f47208e071a31c658196dc30b213825922c2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerEtaleInjective.log",
+      "original_sha256": "96aeed634ce55ab98778a6096646e70b5c2e3c7cb6b5ebd380619de18d830cd9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerRootInjective.json",
+      "original_sha256": "937443731e83dadf9dc879affd2775af929838f83efdf67eb6d66ccc79278d12"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MonicIntegerRootInjective.log",
+      "original_sha256": "34f1de91278fd5ca9bbadb4f4fdc1a7f17cff2f2a1d751ba9d6efc3593ab074e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionEtaleEmbedding.json",
+      "original_sha256": "903d74878c85e9dfe66320d2ffd9f43f0c3d50211d23bc1cb0298c5b38915341"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionEtaleEmbedding.log",
+      "original_sha256": "aeae61d1101f15eabe40924557e36b0101ad830ca8350b6dbeafdb94ae58d202"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCompletionEtaleEmbeddingIndependent.lean",
+      "original_sha256": "f27901768099f2063658a8a9c8383b37fa49b0ce6ed04a09a77b5ad28a07d8b7"
+    },
+    {
+      "path": "verification/restart5/probes/LocalizationInjectiveNumeratorsIndependent.lean",
+      "original_sha256": "d38ff9f065249d4b81423c9e09d011207cde2aa87c3d5066bb42f1899a592bc3"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleAwayReadbackIndependent.lean",
+      "original_sha256": "50d5b07e43a0f3ee0b206aa245796718a6d0b3052318a762dbf682a18c8e5a05"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerEtaleInjectiveIndependent.lean",
+      "original_sha256": "001ba40142828bd61d045f21c908697e43a003270bab426767bd6cc90c54b70c"
+    },
+    {
+      "path": "verification/restart5/probes/MonicIntegerRootInjectiveIndependent.lean",
+      "original_sha256": "33d405fe96c916720b12991b64ac62fcf4a6f18d9e722340f649e87dc8e1f059"
+    }
+  ]
+}

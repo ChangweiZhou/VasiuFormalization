@@ -1,0 +1,52 @@
+{
+  "milestone": "M1452",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetRelativeRelation",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetRelativeRelation.lean",
+      "sha256": "d346e337f1ed662aee34a2cda8634bb11174c93eff0dcc87ac3eadc3922408df",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetRelativeRelation.json",
+      "named_finish": "2026-11-03T15:55:25.454182+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetRelativeRelation-independent-20261103T155525Z.json",
+      "independent_finish": "2026-11-03T15:55:28.230215+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "SemilinearSupCompatibleRelation",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SemilinearSupCompatibleRelation.lean",
+      "sha256": "0c6be1f73a6b2cf8ba3cafcb62577abfa833919a1bf1c5f842b0a22d7131da7a",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SemilinearSupCompatibleRelation.json",
+      "named_finish": "2026-11-03T15:55:30.172300+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SemilinearSupCompatibleRelation-independent-20261103T155530Z.json",
+      "independent_finish": "2026-11-03T15:55:31.845371+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetEnlargedRelation",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedRelation.lean",
+      "sha256": "f3fbe7498cf368daf09522bfd70a48d93b727409a1912d85e36e8c2b9e4250da",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedRelation.json",
+      "named_finish": "2026-11-03T15:56:01.402613+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedRelation-independent-20261103T155601Z.json",
+      "independent_finish": "2026-11-03T15:56:05.139661+00:00",
+      "status": "PASS"
+    }
+  ],
+  "literal_model": "S=MvPowerSeries (Fin 2) (WittVector p k), Q=S/(p-X0), finite quotients Q/m^n; not arbitrary ramified p-h.",
+  "scope": [
+    "For actual relative kernel z, the base coefficient zero lies in the square-zero step kernel. Its p-th power vanishes since p>=2. Descended Teichmuller Frobenius and the Teich-plus-V decomposition imply F(z)=p*T(z).",
+    "No p-regularity on finite quotients and no p-annihilation premise are used in the relative relation. Full-Q regularity occurs only in the previously accepted Teichmuller descent donor.",
+    "Generic compatible extension preserves a common theta relation on both summands by addition. Actual application with theta=p yields F(x)=p*F1_enlarged(x) on Iup sup Kstep, preserving all existing maps/actions."
+  ],
+  "failure_history": [
+    "RelativeThetaWhnfCap preserved. Exact marker diagnostic reached TEICH_INFERRED and failed at rewriting hp0/teichmuller_zero, not before the body.",
+    "Replacing that rewrite by congrArg/trans progressed to RelativeThetaShiftRewriteDefeqCap at shift-identification rewrite.",
+    "Accepted proof uses inferred coefficient/shift equalities, Nat.add_comm under congrArg, and transitivity; final full equality inferred before subtype ext. Statements/actions/caps unchanged."
+  ],
+  "not_claimed": [
+    "Strict step F1 compatibility remains uncompiled at this review.",
+    "No crystalline comparison, inverse-limit construction or group association/classification."
+  ]
+}

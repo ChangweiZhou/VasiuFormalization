@@ -1,0 +1,22 @@
+import took 1.53s
+'VasiuICM.wittRoot_sameResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 486ms
+cumulative profiling times:
+	.olean serialization 56.5ms
+	attribute application 0.0146ms
+	congr simp thm 1.33ms
+	elaboration 511ms
+	fix level params 0.419ms
+	import 1.53s
+	initialization 33.8ms
+	instantiate metavars 1.94ms
+	interpretation 173ms
+	let-to-have transformation 0.0215ms
+	linting 3.49ms
+	parsing 2.41ms
+	process pre-definitions 0.82ms
+	share common exprs 1.27ms
+	simp 32.3ms
+	tactic execution 103ms
+	type checking 28ms
+	typeclass inference 102ms

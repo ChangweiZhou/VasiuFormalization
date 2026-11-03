@@ -1,0 +1,16 @@
+import took 1.64s
+VasiuICM.wittFrobenius_module_flat.{u_1} (d p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [CommRing k] [CharP k p]
+  [PerfectRing k p] : Module.Flat (MvPowerSeries (Fin d) (WittVector p k)) (MvPowerSeries (Fin d) (WittVector p k))
+'VasiuICM.wittFrobenius_module_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 565ms
+VasiuICM.wittFrobenius_ringHom_flat.{u_1} (d p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [CommRing k] [CharP k p]
+  [PerfectRing k p] : (VasiuICM.wittPowerSeriesFrobenius d p k).Flat
+'VasiuICM.wittFrobenius_ringHom_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 546ms
+cumulative profiling times:
+	elaboration 1.11s
+	import 1.64s
+	initialization 31ms
+	interpretation 173ms
+	linting 0.828ms
+	parsing 0.212ms

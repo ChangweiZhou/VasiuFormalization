@@ -1,0 +1,9 @@
+{
+  "modules": [
+    "Reuse.WittFullComparisonGhosts",
+    "Reuse.WittLinearQuotientPrimeRegular",
+    "Reuse.WittFullComparisonMultiplierUnit"
+  ],
+  "excluded_declarations": [],
+  "policy": "All declarations named/independent; exact literal quotient and original kappa/u. Prime regularity produced via checked quotient equivalence; no CharP quotient or assumed unit."
+}

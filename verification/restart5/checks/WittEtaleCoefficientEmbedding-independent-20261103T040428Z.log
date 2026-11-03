@@ -1,0 +1,103 @@
+import took 1.6s
+VasiuICM.wittEtaleCompletedMap_residue.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (p : ℕ) [Fact (Nat.Prime p)]
+  [CharP (IsLocalRing.ResidueField R) p] (F : Polynomial ℤ) (hF : F.Monic) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))))
+  (w : WittVector p (IsLocalRing.ResidueField R))
+  (hw : (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F).IsRoot w)
+  (hwu :
+    IsUnit
+      (Polynomial.eval w
+        (Polynomial.derivative (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F))))
+  (hc : WittVector.constantCoeff w = (IsLocalRing.residue R) a) [PerfectRing (IsLocalRing.ResidueField R) p]
+  (c :
+    AdicCompletion
+        (IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+        (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)) →+*
+      R)
+  (he :
+    c.comp
+        (algebraMap (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+          (AdicCompletion
+            (IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+            (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))) =
+      VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu) :
+  (IsLocalRing.residue R).comp c =
+    WittVector.constantCoeff.comp (VasiuICM.wittEtaleCompletedMap R p F hF a ha hu w hw hwu hc)
+'VasiuICM.wittEtaleCompletedMap_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.14s
+VasiuICM.wittEtaleCoefficientEmbedding.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (p : ℕ) [Fact (Nat.Prime p)]
+  [CharP (IsLocalRing.ResidueField R) p] (F : Polynomial ℤ) (hF : F.Monic) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))))
+  (w : WittVector p (IsLocalRing.ResidueField R))
+  (hw : (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F).IsRoot w)
+  (hwu :
+    IsUnit
+      (Polynomial.eval w
+        (Polynomial.derivative (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F))))
+  (hc : WittVector.constantCoeff w = (IsLocalRing.residue R) a) [PerfectRing (IsLocalRing.ResidueField R) p]
+  (c :
+    AdicCompletion
+        (IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+        (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)) →+*
+      R)
+  (hs : Function.Surjective ⇑(VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu)) :
+  WittVector p (IsLocalRing.ResidueField R) →+* R
+'VasiuICM.wittEtaleCoefficientEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+VasiuICM.wittEtaleCoefficientEmbedding_injective.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (p : ℕ)
+  [Fact (Nat.Prime p)] [CharP (IsLocalRing.ResidueField R) p] (F : Polynomial ℤ) (hF : F.Monic) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))))
+  (w : WittVector p (IsLocalRing.ResidueField R))
+  (hw : (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F).IsRoot w)
+  (hwu :
+    IsUnit
+      (Polynomial.eval w
+        (Polynomial.derivative (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F))))
+  (hc : WittVector.constantCoeff w = (IsLocalRing.residue R) a) [PerfectRing (IsLocalRing.ResidueField R) p]
+  (c :
+    AdicCompletion
+        (IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+        (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)) →+*
+      R)
+  (hs : Function.Surjective ⇑(VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu)) (hinj : Function.Injective ⇑c) :
+  Function.Injective ⇑(VasiuICM.wittEtaleCoefficientEmbedding R p F hF a ha hu w hw hwu hc c hs)
+'VasiuICM.wittEtaleCoefficientEmbedding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.12s
+VasiuICM.wittEtaleCoefficientEmbedding_residue.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (p : ℕ)
+  [Fact (Nat.Prime p)] [CharP (IsLocalRing.ResidueField R) p] (F : Polynomial ℤ) (hF : F.Monic) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))))
+  (w : WittVector p (IsLocalRing.ResidueField R))
+  (hw : (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F).IsRoot w)
+  (hwu :
+    IsUnit
+      (Polynomial.eval w
+        (Polynomial.derivative (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F))))
+  (hc : WittVector.constantCoeff w = (IsLocalRing.residue R) a) [PerfectRing (IsLocalRing.ResidueField R) p]
+  (c :
+    AdicCompletion
+        (IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+        (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)) →+*
+      R)
+  (he :
+    c.comp
+        (algebraMap (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+          (AdicCompletion
+            (IsLocalRing.maximalIdeal (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))
+            (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu)))) =
+      VasiuICM.monicIntegerEtaleLocalMap R F hF a ha hu)
+  (hs : Function.Surjective ⇑(VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu)) :
+  (IsLocalRing.residue R).comp (VasiuICM.wittEtaleCoefficientEmbedding R p F hF a ha hu w hw hwu hc c hs) =
+    WittVector.constantCoeff
+'VasiuICM.wittEtaleCoefficientEmbedding_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+cumulative profiling times:
+	elaboration 4.5s
+	import 1.6s
+	initialization 31.2ms
+	interpretation 182ms
+	linting 1.88ms
+	parsing 0.391ms

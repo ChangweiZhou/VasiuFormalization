@@ -1,0 +1,13 @@
+import took 1.35s
+VasiuICM.localSurjection_matrix_lift.{u_1, u_2, u_3} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  [IsLocalRing A] [Nontrivial B] (f : A →+* B) (hf : Function.Surjective ⇑f) (ι : Type u_3) [Fintype ι] [DecidableEq ι]
+  (M : Matrix ι ι B) (hM : IsUnit M) : ∃ L, L.map ⇑f = M ∧ IsUnit L
+'VasiuICM.localSurjection_matrix_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 175ms
+cumulative profiling times:
+	elaboration 175ms
+	import 1.35s
+	initialization 34.4ms
+	interpretation 145ms
+	linting 0.514ms
+	parsing 0.1ms

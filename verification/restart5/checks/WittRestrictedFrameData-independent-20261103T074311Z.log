@@ -1,0 +1,37 @@
+import took 1.59s
+VasiuICM.wittRestrictedFrameData.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) :
+  VasiuICM.FrobeniusFrameData p (↥(VasiuICM.wittFinTwoRestrictedSubring p k))
+    (RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k)) (VasiuICM.wittFinTwoRestrictedFrobenius p k)
+'VasiuICM.wittRestrictedFrameData' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 797ms
+VasiuICM.wittFinTwoSourceFrameData.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  VasiuICM.FrobeniusFrameData p (MvPowerSeries (Fin 2) (WittVector p k)) (Ideal.span {↑p - MvPowerSeries.X 0})
+    (VasiuICM.wittPowerSeriesFrobenius 2 p k)
+'VasiuICM.wittFinTwoSourceFrameData' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 678ms
+VasiuICM.wittRestrictedFrameData_divided.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) :
+  (VasiuICM.wittRestrictedFrameData p k hp).divided = VasiuICM.wittRestrictedDividedFrobenius p k hp
+'VasiuICM.wittRestrictedFrameData_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 685ms
+VasiuICM.wittRestrictedFrameData_theta.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) (z : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) :
+  (VasiuICM.wittFinTwoRestrictedFrobenius p k) ↑z = ↑p * (VasiuICM.wittRestrictedFrameData p k hp).divided z
+'VasiuICM.wittRestrictedFrameData_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 673ms
+VasiuICM.wittRestrictedFrameData_kappa_compatibility.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (z : ↥(Ideal.span {↑p - MvPowerSeries.X 0})) :
+  (VasiuICM.wittRestrictedFrameData p k hp).divided (VasiuICM.wittRestrictedKappaIdealElement p k z) =
+    VasiuICM.wittRestrictedComparisonMultiplier p k hp *
+      (VasiuICM.wittFinTwoRestrictedKappa p k) ((VasiuICM.wittFinTwoSourceFrameData p k).divided z)
+'VasiuICM.wittRestrictedFrameData_kappa_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 673ms
+cumulative profiling times:
+	elaboration 3.51s
+	import 1.59s
+	initialization 38.6ms
+	interpretation 183ms
+	linting 1.89ms
+	parsing 0.609ms

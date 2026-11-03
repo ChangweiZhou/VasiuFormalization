@@ -1,0 +1,3 @@
+# M1445 — Actual relative operator local nilpotence and overlap
+
+The canonical kernel inclusion is injective, preserves zero and intertwines actual and ambient relative operators, including all iterates via existing Semiconj. This transfers produced ambient nilpotence to the actual operator with an exponent depending on each element. Ordinary F1 agrees on the intersection. Two named/independent checks pass at unchanged caps; direct iteration/obtain failures and inferred-donor repair retained. No uniform exponent, enlarged relative frame, crystalline equivalence or group association claimed. Private after M1299.

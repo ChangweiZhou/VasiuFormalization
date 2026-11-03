@@ -1,0 +1,33 @@
+{
+  "milestone": "M1367",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source/semantic review; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryTheta.lean",
+      "sha256": "110e24a087303259e38cb86e96065854f542a999b5b7391f745dd687f6bba02d"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalCoordinates.lean",
+      "sha256": "6d32994eb3190eff518b161312aa66936429809a99acd6b37c967ea469490739"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalOperators.lean",
+      "sha256": "19082b239d6e883fe836de626fa2d628d61565a0ee21d313e1ddbb36760f2e40"
+    }
+  ],
+  "findings": [
+    "Auxiliary theta relation is produced by actual H+K decomposition, sigma killing K, the extended divided-map readback, and the principal theta relation on H. Theta is sigma(Ebar).",
+    "Q is literally (l to A) times (t to I), with injective coordinate inclusion into (l to A) times (t to A). No division by E or principality of I is used.",
+    "The scalar-element constructor has its actual underlying inclusion equal a times the ambient vector; the second-coordinate commutativity is explicitly proved.",
+    "Divided coordinates apply sigma on the first family and F1 on the ideal-valued family. Frobenius coordinates use theta*sigma on the first family and sigma on the second.",
+    "Both are composed with an ordinary A-linear automorphism U; no surjectivity or invertibility of sigma or of a semilinear underlying function is assumed.",
+    "The ideal-action law follows exactly from the explicit theta relation and F1 semilinearity. Existing canonical module actions are retained."
+  ],
+  "scope_limits": [
+    "Index types l,t are arbitrary in these files. No finite generation, image generation or finite-free window claim is made.",
+    "Generic theta relation is an input; the actual auxiliary relation is independently produced by the first file.",
+    "No window equivalence, crystalline comparison or group association."
+  ],
+  "compiler_status": "Parent confirms named and independent acceptance: Theta 08:13:17.075149, Coordinates 08:14:24.877944, Operators 08:14:46.618241, exit0 standard axioms. Current reviewed bytes unchanged; no checks rerun."
+}

@@ -1,0 +1,20 @@
+import took 1.68s
+VasiuICM.wittFiniteTargetRestrictedSubring_shift_mem_of_coeff_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (n : ℕ) (hn : 1 ≤ n)
+  (w :
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+  (hw : w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn) (h0 : w.coeff 0 = 0) :
+  w.shift 1 ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn
+'VasiuICM.wittFiniteTargetRestrictedSubring_shift_mem_of_coeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 652ms
+cumulative profiling times:
+	elaboration 652ms
+	import 1.68s
+	initialization 34.7ms
+	interpretation 163ms
+	linting 0.474ms
+	parsing 0.108ms

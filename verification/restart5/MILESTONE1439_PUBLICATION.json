@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T14:17:37.560680+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1438,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FrobeniusModPrimeSurjectiveTransport",
+    "RequestProject.Reuse.WittFiniteTargetFrobeniusModP",
+    "RequestProject.Reuse.WittFiniteTargetFrameData"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FrobeniusModPrimeSurjectiveTransport.lean",
+      "original_sha256": "2426235ee832f44f573d743a97a6bbca49271a25f2e45d8f1a28915d0ba5c5d0"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetFrameData.lean",
+      "original_sha256": "fa4d033b25ee7c1e6d69732aa2f5aa4509a73399a7ba02444cf0732a8c7c3c88"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetFrobeniusModP.lean",
+      "original_sha256": "3e517d221396e7f1046cd3d4e3be412303213ccec9d93e5d12b3d64752300725"
+    },
+    {
+      "path": "verification/restart5/M1439_FINITE_TARGET_FRAME_REVIEW.json",
+      "original_sha256": "36ac2a88fc1708aa260a1b64a7ae49c8aea1e74b2b1c4041f9b9aa91642518ec"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1439.md",
+      "original_sha256": "2dbb3c53e4b4b02fd5212d6041e5e67640e0a8ea7a57e682438516e8a77b3049"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusModPrimeSurjectiveTransport-independent-20261103T141553Z.json",
+      "original_sha256": "6af35d2017c65f71da61596f3303501dc74133f7b5d85e428714fddc8a8fb033"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusModPrimeSurjectiveTransport-independent-20261103T141553Z.log",
+      "original_sha256": "518ae98e35f20962aaa982007e569ec88718308e1366e2e31fd6fecda2ff963c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusModPrimeSurjectiveTransport.json",
+      "original_sha256": "31b829443cd2046c16fb85a0eb8bc6ca9203ee9ecbafbeb1f6eda0f31ecfac63"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusModPrimeSurjectiveTransport.log",
+      "original_sha256": "adb47d0af97c8305cca883a06d95fdab8a3dc64f27609a27865b9ca722b82af4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetFrameData.json",
+      "original_sha256": "c0f3b99b42adf2b141774c2930e2597d0e13d22003baa306abe10659ee4b2eda"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetFrameData.log",
+      "original_sha256": "3cbe44f2cb3aaa57ab42d2fe53906c3b5a9d10f50ddb63b37b820426a431369b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetFrobeniusModP.json",
+      "original_sha256": "56022d25abbc863f9d7dee85f7cde85f5a6a33166c37d19354ba119eafb330db"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetFrobeniusModP.log",
+      "original_sha256": "09cf1494e743dd031313e33eb9e5d70e404df85f129678a7f32b4d233dcc0de2"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetFrameData-independent-20261103T141626Z.json",
+      "original_sha256": "1c4c979b15f276ca3286b6ff1bb5bb4b652d17285015bddab28768847bc2bbc8"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetFrameData-independent-20261103T141626Z.log",
+      "original_sha256": "acad028ed359b81c8381da056bfabc9b483e9cf20125285909a4e09220e6e9b0"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetFrobeniusModP-independent-20261103T141559Z.json",
+      "original_sha256": "c2c19fd3884698e8e5abf19654c5cf837cca5271a3fe60999c0e4f341c40b843"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetFrobeniusModP-independent-20261103T141559Z.log",
+      "original_sha256": "0c70ad950c39c2e58137fa34f421c08dda00d6634ac7b2bda1630901c1ce5f4b"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusModPrimeSurjectiveTransportIndependent.lean",
+      "original_sha256": "4195eaea462b8ff603b3fd6adc4652739090609d52cfe8af4336db9aa24ddfa3"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetFrameDataIndependent.lean",
+      "original_sha256": "b576eb8f5ca45c1581abbc7d76ab349fd44f8dd0e06b5172c5f7ba38e007b13e"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetFrobeniusModPIndependent.lean",
+      "original_sha256": "2d2d4378a59c040f34a91a088d12fe579c5baa3c9663b9cfe183fe712f3c48a0"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+import took 1.79s
+VasiuICM.principalNormalFrobenius_coordinate.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (σ : A →+* A) (Ψ : L × T →ₛₗ[σ] L × T)
+  (z : L × T) : (VasiuICM.principalNormalFrobenius A L T E σ Ψ) ((VasiuICM.principalNormalMap A L T E) z) = σ E • Ψ z
+'VasiuICM.principalNormalFrobenius_coordinate' depends on axioms: [propext, Quot.sound]
+VasiuICM.principalNormalFrobenius_relation.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (hE : IsSMulRegular T E) (σ : A →+* A)
+  (Ψ : L × T →ₛₗ[σ] L × T) (q : ↥(VasiuICM.principalNormalMap A L T E).range) :
+  (VasiuICM.principalNormalFrobenius A L T E σ Ψ) ↑q = σ E • (VasiuICM.principalNormalDividedMap A L T E hE σ Ψ) q
+'VasiuICM.principalNormalFrobenius_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalIdealSMul.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E b : A) (z : L × T) :
+  ↥(VasiuICM.principalNormalMap A L T E).range
+'VasiuICM.principalNormalIdealSMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalDividedMap_ideal_smul.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (hE : IsSMulRegular T E) (σ : A →+* A)
+  (Ψ : L × T →ₛₗ[σ] L × T) (b : A) (z : L × T) :
+  (VasiuICM.principalNormalDividedMap A L T E hE σ Ψ) (VasiuICM.principalNormalIdealSMul A L T E b z) =
+    σ b • (VasiuICM.principalNormalFrobenius A L T E σ Ψ) z
+'VasiuICM.principalNormalDividedMap_ideal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 54ms
+	import 1.79s
+	initialization 39.3ms
+	interpretation 173ms
+	linting 0.963ms
+	parsing 0.321ms

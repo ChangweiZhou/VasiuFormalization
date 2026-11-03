@@ -1,0 +1,25 @@
+import took 1.31s
+VasiuICM.normalMorphism_comp_coe.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (M : Type u_2) (N : Type u_3)
+  (P : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] [AddCommGroup P] [Module A P]
+  (Q : Submodule A M) (Q' : Submodule A N) (Q'' : Submodule A P) (f : M →ₗ[A] N) (g : N →ₗ[A] P) (fq : ↥Q →ₗ[A] ↥Q')
+  (gq : ↥Q' →ₗ[A] ↥Q'') (hf : ∀ (q : ↥Q), ↑(fq q) = f ↑q) (hg : ∀ (q : ↥Q'), ↑(gq q) = g ↑q) (q : ↥Q) :
+  ↑((gq ∘ₗ fq) q) = (g ∘ₗ f) ↑q
+'VasiuICM.normalMorphism_comp_coe' depends on axioms: [propext, Quot.sound]
+VasiuICM.normalMorphism_comp_divided.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  (N : Type u_3) (P : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] [AddCommGroup P]
+  [Module A P] (Q : Submodule A M) (Q' : Submodule A N) (Q'' : Submodule A P) (D : ↥Q →ₛₗ[σ] M) (D' : ↥Q' →ₛₗ[σ] N)
+  (D'' : ↥Q'' →ₛₗ[σ] P) (f : M →ₗ[A] N) (g : N →ₗ[A] P) (fq : ↥Q →ₗ[A] ↥Q') (gq : ↥Q' →ₗ[A] ↥Q'')
+  (hf : f ∘ₛₗ D = D' ∘ₛₗ fq) (hg : g ∘ₛₗ D' = D'' ∘ₛₗ gq) : (g ∘ₗ f) ∘ₛₗ D = D'' ∘ₛₗ (gq ∘ₗ fq)
+'VasiuICM.normalMorphism_comp_divided' depends on axioms: [propext, Quot.sound]
+VasiuICM.normalMorphism_comp_frobenius.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  (N : Type u_3) (P : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] [AddCommGroup P]
+  [Module A P] (F : M →ₛₗ[σ] M) (F' : N →ₛₗ[σ] N) (F'' : P →ₛₗ[σ] P) (f : M →ₗ[A] N) (g : N →ₗ[A] P)
+  (hf : f ∘ₛₗ F = F' ∘ₛₗ f) (hg : g ∘ₛₗ F' = F'' ∘ₛₗ g) : (g ∘ₗ f) ∘ₛₗ F = F'' ∘ₛₗ (g ∘ₗ f)
+'VasiuICM.normalMorphism_comp_frobenius' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 32.5ms
+	import 1.31s
+	initialization 45.2ms
+	interpretation 146ms
+	linting 0.851ms
+	parsing 0.287ms

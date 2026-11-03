@@ -1,0 +1,41 @@
+{
+  "milestone": "M1459",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and receipt/hash review, no reviewer compilation.",
+  "module": "WittFiniteTargetNormalDividedKernelCompact",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalDividedKernelCompact.lean",
+  "sha256": "25f43fd7ec7d23db6b5f9343d9e90a2d1a3c492257f79c5a4ab80bd45dc91955",
+  "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalDividedKernelCompact.json",
+  "named_finish": "2026-11-03T16:48:32.453436+00:00",
+  "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalDividedKernelCompact-independent-20261103T164832Z.json",
+  "independent_finish": "2026-11-03T16:48:35.609262+00:00",
+  "original_statement_consumer": {
+    "source": "/tmp/vasiu-arithmetic-base/FiniteNormalDividedCompactReadbackProbe.lean",
+    "sha256": "4faaec953f03b4abfd9cac53d743625425e527da3ad3bd8aba85e29020c6749a",
+    "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/FiniteNormalDividedCompactReadbackProbe-20261103T164841Z.json",
+    "finish": "2026-11-03T16:48:46.735814+00:00",
+    "exit_code": 0,
+    "exact_binders_and_conclusion_match": true,
+    "mode": "No-export consumer importing the successfully exported Compact module"
+  },
+  "scope": [
+    "Type-level lets bind exactly H=I sup K, hKI=le_sup_right, the existing enlarged D and existing relative T, before U/x. The literal B and canonical instances/actions remain unchanged.",
+    "After let reduction, the original generic donor supplies the same D-coordinate identity. Actual sigma and divided branch hypotheses are discharged by existing accepted scalar donors.",
+    "Successful exact original-statement consumer confirms use at the old explicit statement. The old declaration itself has not been retroactively exported or promoted."
+  ],
+  "measured_profile": {
+    "named_olean_serialization": "164s",
+    "named_elaboration": "1.39s",
+    "named_dsimp": "10.3ms",
+    "interpretation": "Compact named export succeeds within unchanged180s cap; serialization still dominates. This does not identify an exact internal duplication culprit for earlier wall outcomes."
+  },
+  "failure_history": [
+    "Old combined and D-only explicit declarations hit180s wall with import-only output; preserved, not accepted.",
+    "First marked no-o diagnostic failed quotation hygiene on U/x; later DECL_DONE after errors was not treated as acceptance. Repaired identifier quotation no-o diagnostic passed all markers with exit0.",
+    "Compact body uses only dsimp of lets and the same exact generic application; no cap changes, new instances or mathematical premises."
+  ],
+  "not_claimed": [
+    "No identified actual window feedback operator or crystalline equivalence.",
+    "No inverse-limit realization, group association or arbitrary ramified p-h producer."
+  ]
+}

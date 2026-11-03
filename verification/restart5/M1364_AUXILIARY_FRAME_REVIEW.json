@@ -1,0 +1,24 @@
+{
+  "milestone": "M1364",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source/semantic audit; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryFrame.lean",
+      "sha256": "9ed8daf86ab2bda9e30bcb5db762d96549bfb99cf39e3c672959b833f02e0c49"
+    }
+  ],
+  "findings": [
+    "J lies in the source Jacobson radical by the actual local maximal ideal constant-coefficient comap and vanishing of each coordinate constant coefficient.",
+    "For n>=1, J^n<=J, and the surjective quotient map carries this bound to the actual image ideal K inside the quotient Jacobson radical. No newly assumed nilpotence or domain property is used.",
+    "The old principal relation ideal and p already lie in the quotient Jacobson radical; combining ideal supremum bounds yields the exact enlarged ideal plus p bound.",
+    "The embedded actual principal generator maps to one under auxiliary F1, by the proved left readback and regular-principal generator theorem; this produces image-span top.",
+    "The auxiliary frame record retains the same S/J^(n+1), descended sigma and constructed semilinear F1. Its mod-p axiom is the existing same-ring theorem."
+  ],
+  "scope_limits": [
+    "n>=1 retained.",
+    "No kernel square-zero theorem, strict transition map or identification of quotient base is claimed here.",
+    "No target auxiliary frame, crystalline comparison, window equivalence or group association."
+  ],
+  "compiler_status": "Parent confirms named and independent acceptance at 08:04:29, exit0; not rerun."
+}

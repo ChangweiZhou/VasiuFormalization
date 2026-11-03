@@ -1,0 +1,29 @@
+import took 1.43s
+'VasiuICM.wittEtalePoint_denominator_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 361ms
+'VasiuICM.wittEtalePointLocalMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 384ms
+'VasiuICM.wittEtalePointLocalMap_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 376ms
+'VasiuICM.wittEtalePointLocalMap_constantCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 381ms
+cumulative profiling times:
+	.olean serialization 80.1ms
+	attribute application 1.11ms
+	compilation (IR) 6.4ms
+	compilation (LCNF base) 36.6ms
+	compilation (LCNF mono) 8.09ms
+	elaboration 1.86s
+	fix level params 0.847ms
+	import 1.43s
+	initialization 41.1ms
+	instantiate metavars 0.384ms
+	interpretation 253ms
+	let-to-have transformation 0.898ms
+	linting 11.6ms
+	parsing 4.15ms
+	process pre-definitions 27.6ms
+	share common exprs 3ms
+	tactic execution 88.6ms
+	type checking 89.1ms
+	typeclass inference 511ms

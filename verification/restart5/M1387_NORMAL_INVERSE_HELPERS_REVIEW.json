@@ -1,0 +1,29 @@
+{
+  "milestone": "M1387",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source semantic review; no compilation",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryNormalCompositeIdentity.lean",
+      "sha256": "3419f050f7ac0633c3ff47ecd7b012763924b02ba0cf3a47b2e2c3f7cd887f00"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NormalMorphismSubmoduleInverse.lean",
+      "sha256": "66bf795ac85cf75f86fea9f9ea7bc7f4da17fa49e7a34967301ddd453398ffc6"
+    }
+  ],
+  "compiler_status": {
+    "status": "Both named and independent checks accepted, as reported by parent",
+    "failure_provenance": "Earlier actual iso assembly reached unchanged 200k cap at second composite D-law; quarantined separately as ActualCompositeWhnfCap. These helpers are accepted, not the pending repaired iso assembly."
+  },
+  "findings": [
+    "Actual composite identity follows existing unique reduction lifting: its literal Q restriction is the composed restrictions, D commutation follows the generic composition donor, and identity reduction is explicit. Source generation and target ideal action are produced actual certificates.",
+    "No F commutation is needed for this identity consequence because the accepted D-generation uniqueness theorem suffices.",
+    "Submodule composite identity follows solely from exact ambient composite identity and both literal coe readbacks, by subtype extensionality.",
+    "Both helpers preserve original maps/carriers and prove equations, not assumed invertibility or replacement equivalences."
+  ],
+  "scope_limits": [
+    "Helpers only; repaired actual isomorphism assembly remains unaccepted at review time.",
+    "No classification, arbitrary projective-window equivalence, crystalline comparison or inverse-limit claim."
+  ]
+}

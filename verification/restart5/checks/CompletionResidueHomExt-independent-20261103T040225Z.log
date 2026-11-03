@@ -1,0 +1,14 @@
+import took 1.56s
+VasiuICM.completionResidueHom_ext.{u_1, u_2} (A : Type u_1) (K : Type u_2) [CommRing A] [CommRing K] (I : Ideal A)
+  (hI : I.FG) (f g : AdicCompletion I A →+* K) (hf : Ideal.map (algebraMap A (AdicCompletion I A)) I ≤ RingHom.ker f)
+  (hg : Ideal.map (algebraMap A (AdicCompletion I A)) I ≤ RingHom.ker g)
+  (he : f.comp (algebraMap A (AdicCompletion I A)) = g.comp (algebraMap A (AdicCompletion I A))) : f = g
+'VasiuICM.completionResidueHom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 247ms
+cumulative profiling times:
+	elaboration 247ms
+	import 1.56s
+	initialization 38.1ms
+	interpretation 175ms
+	linting 0.442ms
+	parsing 0.0951ms

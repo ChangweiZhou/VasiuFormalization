@@ -1,0 +1,26 @@
+import took 2.19s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalComplete (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] :
+  IsAdicComplete
+    (IsLocalRing.maximalIdeal
+      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+    (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.64s
+cumulative profiling times:
+	elaboration 4.64s
+	import 2.19s
+	initialization 32.3ms
+	interpretation 221ms
+	linting 0.515ms
+	parsing 0.112ms

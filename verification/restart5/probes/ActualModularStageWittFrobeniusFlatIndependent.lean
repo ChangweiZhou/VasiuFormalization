@@ -1,0 +1,3 @@
+import RequestProject.Vasiu.ActualModularStageWittFrobeniusFlat
+#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_wittFrobenius_flat
+#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_wittFrobenius_flat

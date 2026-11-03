@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittRestrictedFrobeniusModP
+#check VasiuICM.wittRestricted_frobenius_mod_p
+#print axioms VasiuICM.wittRestricted_frobenius_mod_p

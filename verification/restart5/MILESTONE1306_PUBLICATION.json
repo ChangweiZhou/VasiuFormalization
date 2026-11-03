@@ -1,0 +1,99 @@
+{
+  "created_at_utc": "2026-11-03T03:52:38.045438+00:00",
+  "status": "checked-local; actual completed Witt map; post-publication cutoff",
+  "parent_milestone": 1305,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittEtalePointLocalMap",
+    "RequestProject.Reuse.WittEtaleCompletedMap",
+    "RequestProject.Vasiu.ActualModularStageCompletedWittMap"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittEtaleCompletedMap.lean",
+      "original_sha256": "843e80d33d7b3781fde3adf07711bd61793766d1e311bc2829b8247fe3cc2cef"
+    },
+    {
+      "path": "RequestProject/Reuse/WittEtalePointLocalMap.lean",
+      "original_sha256": "ddd6e6dc92ae6697596a276d07591ae4ff50cf387df79fbc12e21c57625208d4"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCompletedWittMap.lean",
+      "original_sha256": "ea4cd1b0eb86dcee188df420c7c01d8425fbe5e361e8889c0977d9b61ca887b0"
+    },
+    {
+      "path": "verification/restart5/COMPLETED_WITT_MAP_METADATA_POLICY.json",
+      "original_sha256": "52fdc939e2445987ca74ee39888a7a070ee375b502253560be37ad77f4bd9cdd"
+    },
+    {
+      "path": "verification/restart5/M1306_COMPLETED_WITT_MAP_REVIEW.json",
+      "original_sha256": "b5fe39f982fb04e23ebe9af143c2efd064a4150208c97051950ba7ec9eeee04e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1306.md",
+      "original_sha256": "4c61ff7a0d12e3da5d49236c52d1ee27dc949f53e1bfa105cda51df0c9129f20"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletedWittMap-independent-20261103T035206Z.json",
+      "original_sha256": "e682d10ec9eb116e0d1cb0ff079535b508bae04ce06199ebd7daf1757f21eee5"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletedWittMap-independent-20261103T035206Z.log",
+      "original_sha256": "4d0d29c9eb66091a1e1d98ea1f1c90b81b2f09ad90128809832dab03cb1d4426"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittEtaleCompletedMap.json",
+      "original_sha256": "f32c771ca2f5d1d6fb2ed78a535227fec81e0301ec9ac508fa44c154cb68282b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittEtaleCompletedMap.log",
+      "original_sha256": "341765e7cd3a15e459baf2425bd19e469c0652e511f731c79e3a2007a9441001"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittEtalePointLocalMap.json",
+      "original_sha256": "66558d4a6afdb4b83e86c8897ea7ab96e54744af8bed77c0e3629684d8ee2892"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittEtalePointLocalMap.log",
+      "original_sha256": "f46721245aa783671931a59fc14b9cebf7bb0e34407211a6c0436f603ebb3b3d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletedWittMap.json",
+      "original_sha256": "e56d80246915bdb7e546151c47b5edec3f9a6b7f5d9ec94f38400e96ae0acbfc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletedWittMap.log",
+      "original_sha256": "83e1b8dd593e7888b8c703ec728e12b9044f2c80638032b45cd9a91637264523"
+    },
+    {
+      "path": "verification/restart5/checks/WittEtaleCompletedMap-independent-20261103T035119Z.json",
+      "original_sha256": "fa48541780cd97f4280e7f182bb9320996702d49ec297143cc98673be40f3ce2"
+    },
+    {
+      "path": "verification/restart5/checks/WittEtaleCompletedMap-independent-20261103T035119Z.log",
+      "original_sha256": "6b77ebd35449868cc78ac7440190eec7533ce89f7f832753cee93abe23f457f4"
+    },
+    {
+      "path": "verification/restart5/checks/WittEtalePointLocalMap-independent-20261103T035036Z.json",
+      "original_sha256": "5d27ca490c0a4e5d621d4b5f0ca3f5fd45cd52e24736240ebb4986d742e27a3b"
+    },
+    {
+      "path": "verification/restart5/checks/WittEtalePointLocalMap-independent-20261103T035036Z.log",
+      "original_sha256": "4e5365c1af5cd666b44a24903641d63f0908659739068b47db4846d815dad9e1"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCompletedWittMapIndependent.lean",
+      "original_sha256": "4d8f652f8403692db6f6801f20c21b01b8f8b055f625be0037438251f664ab37"
+    },
+    {
+      "path": "verification/restart5/probes/WittEtaleCompletedMapIndependent.lean",
+      "original_sha256": "7a435a87d3652c940a4f7708db68657af260ef5a5a4bd93d85c75b5286e2b781"
+    },
+    {
+      "path": "verification/restart5/probes/WittEtalePointLocalMapIndependent.lean",
+      "original_sha256": "a49c9fb5b4fda8b1e37d51fd39bf4ad133ace5cea07538f86a04a7720f9e19e9"
+    }
+  ]
+}

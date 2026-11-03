@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T10:04:04.215472+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1400,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittCoordinateOriginalWindowFullness"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCoordinateOriginalWindowFullness.lean",
+      "original_sha256": "2849720970b462b7b162eba74459d9cb94c13b149964eb380573987d2de9831f"
+    },
+    {
+      "path": "verification/restart5/M1401_ORIGINAL_WINDOW_FULLNESS_REVIEW.json",
+      "original_sha256": "7bd263dbc8558dfe440729ec07f6c8a7c2e8d4e72d9e7c7ad43a7635e1b298f2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1401.md",
+      "original_sha256": "799c6bbfa0a0910d1f7c264d56c1e801595eff1a4fc2cde08b23d75b2025a432"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateOriginalWindowFullness.json",
+      "original_sha256": "eed74717846e4591df571b7c8110931d58cef545ec4a11dfc9c7944fe576b7fd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateOriginalWindowFullness.log",
+      "original_sha256": "e7c2a9d9778ab384be9b7122c99032cc568df5f4eb5653a116e4ca76f568b71a"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateOriginalWindowFullness-independent-20261103T100259Z.json",
+      "original_sha256": "d182baed97c097eaecbfb5b3c5a0a13470db45bf6257c719292c8ee68847b90f"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateOriginalWindowFullness-independent-20261103T100259Z.log",
+      "original_sha256": "e2e935c38f4150b3816f9c7b1fbf0b95e7880b6a79f3341b18ecf2befc76cc69"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateOriginalWindowFullnessIndependent.lean",
+      "original_sha256": "7d74a1206b6bf8cc1fadb82aa5e4736f62af290fdc325846da437794fae6cfba"
+    }
+  ]
+}

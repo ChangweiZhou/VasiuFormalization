@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFrobeniusGhostExists
+#check VasiuICM.wittFrobeniusGhost_exists
+#print axioms VasiuICM.wittFrobeniusGhost_exists
+#check VasiuICM.wittFrobeniusGhost_existsUnique
+#print axioms VasiuICM.wittFrobeniusGhost_existsUnique

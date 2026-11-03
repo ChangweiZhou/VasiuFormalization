@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittFullComparisonMultiplier
+#check VasiuICM.wittFullComparisonMultiplier
+#print axioms VasiuICM.wittFullComparisonMultiplier
+#check VasiuICM.wittFullComparisonMultiplier_coeff
+#print axioms VasiuICM.wittFullComparisonMultiplier_coeff
+#check VasiuICM.wittFullComparisonMultiplier_verschiebung
+#print axioms VasiuICM.wittFullComparisonMultiplier_verschiebung
+#check VasiuICM.wittFullComparisonMultiplier_prime_mul
+#print axioms VasiuICM.wittFullComparisonMultiplier_prime_mul

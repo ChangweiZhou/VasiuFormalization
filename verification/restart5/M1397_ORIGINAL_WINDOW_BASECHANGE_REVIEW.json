@@ -1,0 +1,54 @@
+{
+  "milestone": "M1397",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source and receipt review; no compilation",
+  "sources": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/ScalarExtensionBasisReadback.lean",
+      "sha256": "2483692a20895da68c5ae9bf6e530e279a3efb60c61159016066cedbd6d372a5"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalCoordinateOriginalBaseChange.lean",
+      "sha256": "36251c027dacfd73633c3831be230a082b6fe4f9c398cfa2028ef1159bbcefcc"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateOriginalWindowBaseChange.lean",
+      "sha256": "13b1121190154fdf2a1d7361ed6f329d2f0e24c48221a3838a2fbf928a52ff1a"
+    }
+  ],
+  "compiler_status": {
+    "status": "All named and independent exit-zero receipts inspected; production hashes match",
+    "receipts": [
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.ScalarExtensionBasisReadback.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/ScalarExtensionBasisReadback-independent-20261103T095141Z.json",
+        "finish": "2026-11-03T09:51:43.057323+00:00"
+      },
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalCoordinateOriginalBaseChange.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalCoordinateOriginalBaseChange-independent-20261103T095553Z.json",
+        "finish": "2026-11-03T09:55:55.783540+00:00"
+      },
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateOriginalWindowBaseChange.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateOriginalWindowBaseChange-independent-20261103T095642Z.json",
+        "finish": "2026-11-03T09:56:46.031330+00:00"
+      }
+    ],
+    "failure_provenance": [
+      "Generic definition-body instances repaired by explicit existing canonical tensor letI; no action replacement.",
+      "Actual existential E notation collision quarantined; final binder renamed tensorEquiv."
+    ]
+  },
+  "findings": [
+    "Basis comparison equals canonical scalar-extension linearization on basis, hence has full b tensor v readback.",
+    "Original ambient basechange equivalence is canonical product-basis tensor equivalence followed by produced original e.",
+    "Exact rho tensor carrier and canonical target scalar action are preserved.",
+    "Actual endpoint retains same produced ranks/e/hc/U, D/F squares, Q preimage and ambient/Q surjectivity from M1396 and adds true ambient tensor equivalence with pure-tensor readback."
+  ],
+  "scope_limits": [
+    "No tensor-Q isomorphism.",
+    "Original morphism transport and presentation independence remain separate.",
+    "No crystalline equivalence, inverse-limit descent, display classification or group association."
+  ]
+}

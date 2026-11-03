@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalTargetUnique
+#check VasiuICM.idealNormalTargetFrobenius_unique
+#print axioms VasiuICM.idealNormalTargetFrobenius_unique
+#check VasiuICM.idealNormalTargetDivided_unique
+#print axioms VasiuICM.idealNormalTargetDivided_unique

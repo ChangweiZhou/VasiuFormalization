@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealProductQuotientMap
+#check VasiuICM.idealProductQuotientMap
+#print axioms VasiuICM.idealProductQuotientMap
+#check VasiuICM.idealProductQuotientMap_projection
+#print axioms VasiuICM.idealProductQuotientMap_projection

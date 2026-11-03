@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittPrincipalNormalIdealAction
+#check VasiuICM.wittPrincipalNormalIdealAction
+#print axioms VasiuICM.wittPrincipalNormalIdealAction
+#check VasiuICM.wittPrincipalNormalIdealAction_val
+#print axioms VasiuICM.wittPrincipalNormalIdealAction_val
+#check VasiuICM.wittPrincipalNormalDividedMap_ideal_action
+#print axioms VasiuICM.wittPrincipalNormalDividedMap_ideal_action

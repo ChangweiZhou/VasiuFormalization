@@ -1,0 +1,81 @@
+import took 1.95s
+VasiuICM.wittFiniteTarget_residue_kernel_base.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  RingHom.ker (VasiuICM.wittLinearQuotientResidue p k) =
+    IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+'VasiuICM.wittFiniteTarget_residue_kernel_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 654ms
+VasiuICM.wittFiniteTargetResidue.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+      IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n →+*
+    k
+'VasiuICM.wittFiniteTargetResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 552ms
+VasiuICM.wittFiniteTargetResidue_mk.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (x : MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) :
+  (VasiuICM.wittFiniteTargetResidue p k n hn)
+      ((Ideal.Quotient.mk
+          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+        x) =
+    (VasiuICM.wittLinearQuotientResidue p k) x
+'VasiuICM.wittFiniteTargetResidue_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 516ms
+VasiuICM.wittFiniteTargetResidue_kernel.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  RingHom.ker (VasiuICM.wittFiniteTargetResidue p k n hn) =
+    Ideal.map
+      (Ideal.Quotient.mk
+        (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+      (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}))
+'VasiuICM.wittFiniteTargetResidue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 546ms
+VasiuICM.wittFiniteTargetSection.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) :
+  WittVector p k →+*
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n)
+'VasiuICM.wittFiniteTargetSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 638ms
+VasiuICM.wittFiniteTargetSection_splitting.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  (WittVector.map (VasiuICM.wittFiniteTargetResidue p k n hn)).comp (VasiuICM.wittFiniteTargetSection p k n) =
+    RingHom.id (WittVector p k)
+'VasiuICM.wittFiniteTargetSection_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 733ms
+VasiuICM.wittFiniteTargetRestrictedSubring.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  Subring
+    (WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+'VasiuICM.wittFiniteTargetRestrictedSubring' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 850ms
+VasiuICM.wittFiniteTargetRestrictedSubring_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (w :
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n)) :
+  w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn ↔
+    ∃ a,
+      w - (VasiuICM.wittFiniteTargetSection p k n) a ∈
+        VasiuICM.wittRestrictedIdeal p
+          ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+            IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n)
+          (Ideal.map
+            (Ideal.Quotient.mk
+              (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^
+                n))
+            (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})))
+'VasiuICM.wittFiniteTargetRestrictedSubring_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 718ms
+cumulative profiling times:
+	elaboration 5.21s
+	import 1.95s
+	initialization 62ms
+	interpretation 266ms
+	linting 4.18ms
+	parsing 0.869ms

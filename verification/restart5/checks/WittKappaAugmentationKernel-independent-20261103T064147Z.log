@@ -1,0 +1,16 @@
+import took 1.51s
+VasiuICM.wittKappa_augmentation_coeff_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : MvPowerSeries (Fin 2) (WittVector p k)) (n : ℕ) :
+  ((VasiuICM.wittFinTwoFullWittKappa p k) a -
+          (VasiuICM.wittFullCoefficientSection p k) (MvPowerSeries.constantCoeff a)).coeff
+      n ∈
+    RingHom.ker (VasiuICM.wittLinearQuotientResidue p k)
+'VasiuICM.wittKappa_augmentation_coeff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 654ms
+cumulative profiling times:
+	elaboration 654ms
+	import 1.51s
+	initialization 37.6ms
+	interpretation 158ms
+	linting 1.52ms
+	parsing 0.113ms

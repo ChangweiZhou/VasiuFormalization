@@ -1,0 +1,11 @@
+import RequestProject.Reuse.FiniteCoordinateIdealQuotient
+#check VasiuICM.finiteCoordinateIdealQuotientMap
+#print axioms VasiuICM.finiteCoordinateIdealQuotientMap
+#check VasiuICM.finiteCoordinateIdealQuotientMap_mk
+#print axioms VasiuICM.finiteCoordinateIdealQuotientMap_mk
+#check VasiuICM.finiteCoordinateIdealQuotientMap_bijective
+#print axioms VasiuICM.finiteCoordinateIdealQuotientMap_bijective
+#check VasiuICM.finiteCoordinateIdealQuotientEquiv
+#print axioms VasiuICM.finiteCoordinateIdealQuotientEquiv
+#check VasiuICM.finiteCoordinateIdealQuotientEquiv_mk
+#print axioms VasiuICM.finiteCoordinateIdealQuotientEquiv_mk

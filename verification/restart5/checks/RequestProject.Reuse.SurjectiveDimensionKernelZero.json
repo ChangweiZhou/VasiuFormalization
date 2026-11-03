@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.SurjectiveDimensionKernelZero",
+  "start_utc": "2026-11-03T04:38:40.125726+00:00",
+  "source_sha256": "68eb8ff23795bf26bcef023ed2e5208652746078ef563647a4b1c91a07e28a77",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SurjectiveDimensionKernelZero.olean",
+    "RequestProject/Reuse/SurjectiveDimensionKernelZero.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.KrullDimension.NonZeroDivisors": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.ilean",
+        "bytes": 22323,
+        "sha256": "f2d5474ba38e514bc83234ce4d2d032063629c51b85908677653170afd2d681d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.ilean.hash",
+        "bytes": 16,
+        "sha256": "584325112748247777197785264f769e22c60467d437d06c912aecdb4e454641"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.ir",
+        "bytes": 2152,
+        "sha256": "5e2f261af877ac982f586132d45ca81b1e259855b6bfa1d22761f73e4b4ef2ed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.ir.hash",
+        "bytes": 16,
+        "sha256": "2719bb6b742a92fdac592db78a06e59c8e9b2ab1b0a56403032980e406d93f11"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.olean",
+        "bytes": 73536,
+        "sha256": "040c1f733fac3e4744a76122fa5524383f8c146abca76725730dedfdd806518d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.olean.hash",
+        "bytes": 16,
+        "sha256": "2b08320d9f965821ece3379285387ee4cd14530bfc79a37603a4fb35876ce8d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.olean.private",
+        "bytes": 191216,
+        "sha256": "cd0964ad9946b7cfcb2ae28371bd9bdc781dee105b6969dd7d84228e627d9d7d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1bb6960b570a85203afb01ebd0a803e5b70a617978e69ec85645112e9e9142f7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.olean.server",
+        "bytes": 4888,
+        "sha256": "d416911a30aa8f8207150a4da54df65ce053137b02865a30c695001fd2c18272"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.olean.server.hash",
+        "bytes": 16,
+        "sha256": "49ef50fb4152b7138c2fbd1de805c6b35295eb5a92e5fa22a3e86cc7a1f4ab9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/KrullDimension/NonZeroDivisors.trace",
+        "bytes": 247,
+        "sha256": "84cd4a043dff6759e53d843dc4cf3fc92856b36fd9f1b9a9dff335416b4a7a3e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T04:38:42.032989+00:00",
+  "log_sha256": "783696a4bb8903da905a778c3af60406aa39924669b142e0add631ac4998c506",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/SurjectiveDimensionKernelZero.olean",
+      "bytes": 79064,
+      "sha256": "39c3594670104b565d06c54f1f7d6477811ae9dab57830f44f840239e1ce05ca"
+    }
+  ]
+}

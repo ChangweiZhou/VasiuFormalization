@@ -1,0 +1,13 @@
+import took 1.57s
+VasiuICM.wittMultiplication_remainder_leftWeighted (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) :
+  MvPolynomial.IsWeightedHomogeneous (fun v => if v.1 = 0 then p ^ v.2 else 0) (WittVector.polyOfInterest p n)
+    (p ^ (n + 1))
+'VasiuICM.wittMultiplication_remainder_leftWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 290ms
+cumulative profiling times:
+	elaboration 291ms
+	import 1.57s
+	initialization 38.5ms
+	interpretation 168ms
+	linting 0.495ms
+	parsing 0.101ms

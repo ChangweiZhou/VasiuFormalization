@@ -1,0 +1,43 @@
+import took 1.68s
+RequestProject/Reuse/WittFrobeniusBasis.lean:18:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFrobenius_smul`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.wittFrobenius_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 520ms
+'VasiuICM.wittFrobenius_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 548ms
+'VasiuICM.wittFrobenius_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 533ms
+'VasiuICM.wittFrobeniusBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 539ms
+'VasiuICM.wittFrobeniusBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 550ms
+'VasiuICM.wittFrobenius_finiteFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 571ms
+cumulative profiling times:
+	.olean serialization 68ms
+	attribute application 0.699ms
+	blocked (unaccounted) 2.89ms
+	compilation (IR) 7.66ms
+	compilation (LCNF base) 51.2ms
+	compilation (LCNF mono) 10.3ms
+	congr simp thm 2.5ms
+	elaboration 3.37s
+	fix level params 0.986ms
+	import 1.68s
+	initialization 30.7ms
+	instantiate metavars 2.13ms
+	interpretation 268ms
+	let-to-have transformation 0.209ms
+	linting 9.87ms
+	parsing 5.03ms
+	process pre-definitions 31.2ms
+	share common exprs 2.49ms
+	simp 86.1ms
+	tactic execution 73.4ms
+	type checking 32.2ms
+	typeclass inference 230ms

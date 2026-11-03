@@ -1,0 +1,37 @@
+import took 1.57s
+VasiuICM.FinTwoStrictFrobeniusVanishing.{u, v} (p : ℕ) [Fact (Nat.Prime p)] (k : Type v) [Field k] : Prop
+'VasiuICM.FinTwoStrictFrobeniusVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 529ms
+VasiuICM.finTwoStrictFrobeniusVanishing_of_ramification.{u, v} (p : ℕ) [Fact (Nat.Prime p)] (k : Type v) [Field k]
+  [CharP k p] [PerfectRing k p]
+  (m : Ideal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}))
+  (hX : ∀ (j : Fin 2), (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X j) ∈ m)
+  (hp : ↑p ∉ m ^ (p - 1)) : VasiuICM.FinTwoStrictFrobeniusVanishing p k
+'VasiuICM.finTwoStrictFrobeniusVanishing_of_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 746ms
+def VasiuICM.FinTwoStrictFrobeniusVanishing.{u, v} : (p : ℕ) → [Fact (Nat.Prime p)] → (k : Type v) → [Field k] → Prop :=
+fun p [Fact (Nat.Prime p)] k [Field k] =>
+  ∀ (M : Type u) [inst_2 : AddCommGroup M] [inst_3 : Module (MvPowerSeries (Fin 2) (WittVector p k)) M] (n : ℕ)
+    (f : MvPowerSeries (Fin 2) (WittVector p k)),
+    (∀ (m : M), ↑p ^ n • m = 0) →
+      f ∉ Ideal.span {↑p} →
+        (∀ (m : M), f • m = 0) →
+          ∀
+            (φ :
+              M →ₗ[MvPowerSeries (Fin 2) (WittVector p k)]
+                VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin 2) (WittVector p k))
+                  (MvPowerSeries (Fin 2) (WittVector p k)) (VasiuICM.wittPowerSeriesFrobenius 2 p k) M),
+            (∀
+                (z :
+                  VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin 2) (WittVector p k))
+                      (MvPowerSeries (Fin 2) (WittVector p k)) (VasiuICM.wittPowerSeriesFrobenius 2 p k) M ⧸
+                    φ.range),
+                (↑p - MvPowerSeries.X 0) • z = 0) →
+              Subsingleton M
+cumulative profiling times:
+	elaboration 1.28s
+	import 1.57s
+	initialization 33.1ms
+	interpretation 176ms
+	linting 0.808ms
+	parsing 0.256ms

@@ -1,0 +1,38 @@
+{
+  "milestone": "M1378",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source semantic review; reviewer did not compile",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BasisReductionLinearMap.lean",
+      "sha256": "8e90d6240e557adafe75de25f85b66f8178c90c784f80c909a7480f74a4aa23d"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BasisReductionLinearEquiv.lean",
+      "sha256": "f5bd99f74a0d8730a2bcaeec354fe73c7de9772d4db3bae2e89355f8f9f520d7"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/FiniteCoordinateAutomorphismReduction.lean",
+      "sha256": "3aaad0f698ccf07a2eedcf61f6149898b38acebb381058421caa16f46193e2bf"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryOperatorDescent.lean",
+      "sha256": "838bd1e1dc0e76057e23fd627bf29186d7f55ae0569f193f1c6b1cd365991274"
+    }
+  ],
+  "compiler_status": {
+    "status": "All four named and independent checks accepted, as reported by parent",
+    "last_terminal": "2026-11-03T08:58:03Z"
+  },
+  "findings": [
+    "Basis reduction sends each target basis vector to the reduction of the corresponding source basis image. The generic index need not be finite.",
+    "Compatibility is proved by source basis extensionality; inverse maps come from U and its original inverse, with inverse laws checked on the target basis. No surjectivity of the coefficient hom or semilinear reduction is assumed.",
+    "Finite coordinate specialization produces the exact basis-image certificate and reduction readback, preserving the canonical coordinate actions.",
+    "Actual operator descent first recovers an ordinary U from genuine ideal-action and D-generation hypotheses, then produces its reduced equivalence V.",
+    "Both original D/F reduction squares follow from exact recovery equalities and the previously produced frame projection squares. No hU or D/F-square caller premise remains."
+  ],
+  "scope_limits": [
+    "Finite-coordinate operator descent only, not morphism correction or commuting lift existence.",
+    "No general projective window equivalence, crystalline comparison, inverse-limit descent or group association."
+  ]
+}

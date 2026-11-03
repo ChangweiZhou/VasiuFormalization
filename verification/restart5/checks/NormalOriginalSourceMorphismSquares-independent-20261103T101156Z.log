@@ -1,0 +1,68 @@
+import took 1.57s
+VasiuICM.normalOriginalSourceQMorphismReduction_readback.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (hr : Function.Surjective ⇑r)
+  (hIJ : Ideal.comap r J = I) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6) [Fintype l] [Fintype t]
+  (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (Q : Submodule A P)
+  (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (g : P →ₗ[A] P')
+  (hg : ∀ (q : ↥Q), g ↑q ∈ Q') (gq : ↥Q →ₗ[A] ↥Q') (hcoe : ∀ (q : ↥Q), ↑(gq q) = g ↑q) (q : ↥Q) :
+  (VasiuICM.normalOriginalSourceQMorphismReduction A B r I J hr hIJ l t l' t' P P' Q Q' e e' hQ hQ' g hg)
+      ((VasiuICM.normalOriginalSourceQReduction A B r I J l t P Q e hQ hIJ) q) =
+    (VasiuICM.normalOriginalSourceQReduction A B r I J l' t' P' Q' e' hQ' hIJ) (gq q)
+'VasiuICM.normalOriginalSourceQMorphismReduction_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 158ms
+VasiuICM.normalOriginalSourceMorphismReduction_divided_square.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (hr : Function.Surjective ⇑r)
+  (hIJ : Ideal.comap r J = I) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6) [Fintype l] [Fintype t]
+  (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (Q : Submodule A P)
+  (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (g : P →ₗ[A] P')
+  (hg : ∀ (q : ↥Q), g ↑q ∈ Q') (σ : A →+* A) (τ : B →+* B) (D : ↥Q →ₛₗ[σ] P) (D' : ↥Q' →ₛₗ[σ] P')
+  (DB : ↥(VasiuICM.idealNormalInclusion B J l t).range →ₛₗ[τ] (l → B) × (t → B))
+  (DB' : ↥(VasiuICM.idealNormalInclusion B J l' t').range →ₛₗ[τ] (l' → B) × (t' → B))
+  (hD :
+    ∀ (q : ↥Q),
+      (VasiuICM.normalOriginalSourceReduction A B r l t P e) (D q) =
+        DB ((VasiuICM.normalOriginalSourceQReduction A B r I J l t P Q e hQ hIJ) q))
+  (hD' :
+    ∀ (q : ↥Q'),
+      (VasiuICM.normalOriginalSourceReduction A B r l' t' P' e') (D' q) =
+        DB' ((VasiuICM.normalOriginalSourceQReduction A B r I J l' t' P' Q' e' hQ' hIJ) q))
+  (gq : ↥Q →ₗ[A] ↥Q') (hcoe : ∀ (q : ↥Q), ↑(gq q) = g ↑q) (hgD : ∀ (q : ↥Q), g (D q) = D' (gq q))
+  (q : ↥(VasiuICM.idealNormalInclusion B J l t).range) :
+  (VasiuICM.normalOriginalSourceMorphismReduction A B r l t l' t' P P' e e' g) (DB q) =
+    DB' ((VasiuICM.normalOriginalSourceQMorphismReduction A B r I J hr hIJ l t l' t' P P' Q Q' e e' hQ hQ' g hg) q)
+'VasiuICM.normalOriginalSourceMorphismReduction_divided_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 166ms
+VasiuICM.normalOriginalSourceMorphismReduction_frobenius_square.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (hr : Function.Surjective ⇑r) (l : Type u_3) (t : Type u_4)
+  (l' : Type u_5) (t' : Type u_6) [Fintype l] [Fintype t] (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P]
+  [AddCommGroup P'] [Module A P'] (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (g : P →ₗ[A] P') (σ : A →+* A) (τ : B →+* B) (F : P →ₛₗ[σ] P) (F' : P' →ₛₗ[σ] P')
+  (FB : (l → B) × (t → B) →ₛₗ[τ] (l → B) × (t → B)) (FB' : (l' → B) × (t' → B) →ₛₗ[τ] (l' → B) × (t' → B))
+  (hF :
+    ∀ (v : P),
+      (VasiuICM.normalOriginalSourceReduction A B r l t P e) (F v) =
+        FB ((VasiuICM.normalOriginalSourceReduction A B r l t P e) v))
+  (hF' :
+    ∀ (v : P'),
+      (VasiuICM.normalOriginalSourceReduction A B r l' t' P' e') (F' v) =
+        FB' ((VasiuICM.normalOriginalSourceReduction A B r l' t' P' e') v))
+  (hgF : ∀ (v : P), g (F v) = F' (g v)) (v : (l → B) × (t → B)) :
+  (VasiuICM.normalOriginalSourceMorphismReduction A B r l t l' t' P P' e e' g) (FB v) =
+    FB' ((VasiuICM.normalOriginalSourceMorphismReduction A B r l t l' t' P P' e e' g) v)
+'VasiuICM.normalOriginalSourceMorphismReduction_frobenius_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 143ms
+cumulative profiling times:
+	elaboration 467ms
+	import 1.57s
+	initialization 35.4ms
+	interpretation 186ms
+	linting 1.13ms
+	parsing 0.41ms

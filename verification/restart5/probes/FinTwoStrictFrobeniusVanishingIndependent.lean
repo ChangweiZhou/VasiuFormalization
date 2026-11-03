@@ -1,0 +1,7 @@
+import RequestProject.Reuse.FinTwoStrictFrobeniusVanishing
+#check VasiuICM.FinTwoStrictFrobeniusVanishing
+#print axioms VasiuICM.FinTwoStrictFrobeniusVanishing
+#check VasiuICM.finTwoStrictFrobeniusVanishing_of_ramification
+#print axioms VasiuICM.finTwoStrictFrobeniusVanishing_of_ramification
+
+#print VasiuICM.FinTwoStrictFrobeniusVanishing

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFiniteTargetEnlargedQuotient
+#check VasiuICM.wittFiniteTargetEnlargedQuotientEquiv
+#print axioms VasiuICM.wittFiniteTargetEnlargedQuotientEquiv
+#check VasiuICM.wittFiniteTargetEnlargedQuotientEquiv_mk
+#print axioms VasiuICM.wittFiniteTargetEnlargedQuotientEquiv_mk

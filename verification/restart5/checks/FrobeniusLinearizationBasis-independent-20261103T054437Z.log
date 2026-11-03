@@ -1,0 +1,33 @@
+import took 1.58s
+VasiuICM.ringHomTensorBasisEquiv.{u_1, u_2, u_3} (S : Type u_1) [CommRing S] (σ : S →+* S) (P : Type u_2)
+  [AddCommGroup P] [Module S P] {ι : Type u_3} (b : Module.Basis ι S P) : VasiuICM.ringHomTensorCarrier S S σ P ≃ₗ[S] P
+'VasiuICM.ringHomTensorBasisEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 208ms
+VasiuICM.ringHomTensorBasisEquiv_basis.{u_1, u_2, u_3} (S : Type u_1) [CommRing S] (σ : S →+* S) (P : Type u_2)
+  [AddCommGroup P] [Module S P] {ι : Type u_3} (b : Module.Basis ι S P) (i : ι) :
+  (VasiuICM.ringHomTensorBasisEquiv S σ P b) (VasiuICM.ringHomTensorTmul S S σ P 1 (b i)) = b i
+'VasiuICM.ringHomTensorBasisEquiv_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 169ms
+VasiuICM.ringHomTensorLinearization_bijective_of_span.{u_1, u_2, u_3} (S : Type u_1) [CommRing S] (σ : S →+* S)
+  (P : Type u_2) [AddCommGroup P] [Module S P] {ι : Type u_3} (b : Module.Basis ι S P) [Finite ι] (Ψ : P →ₛₗ[σ] P)
+  (hΨ : Submodule.span S (Set.range ⇑Ψ) = ⊤) : Function.Bijective ⇑(VasiuICM.ringHomTensorLinearization S S σ P P Ψ)
+'VasiuICM.ringHomTensorLinearization_bijective_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 334ms
+VasiuICM.ringHomTensorLinearizationEquiv.{u_1, u_2, u_3} (S : Type u_1) [CommRing S] (σ : S →+* S) (P : Type u_2)
+  [AddCommGroup P] [Module S P] {ι : Type u_3} (b : Module.Basis ι S P) [Finite ι] (Ψ : P →ₛₗ[σ] P)
+  (hΨ : Submodule.span S (Set.range ⇑Ψ) = ⊤) : VasiuICM.ringHomTensorCarrier S S σ P ≃ₗ[S] P
+'VasiuICM.ringHomTensorLinearizationEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 310ms
+VasiuICM.ringHomTensorLinearizationEquiv_tmul.{u_1, u_2, u_3} (S : Type u_1) [CommRing S] (σ : S →+* S) (P : Type u_2)
+  [AddCommGroup P] [Module S P] {ι : Type u_3} (b : Module.Basis ι S P) [Finite ι] (Ψ : P →ₛₗ[σ] P)
+  (hΨ : Submodule.span S (Set.range ⇑Ψ) = ⊤) (s : S) (z : P) :
+  (VasiuICM.ringHomTensorLinearizationEquiv S σ P b Ψ hΨ) (VasiuICM.ringHomTensorTmul S S σ P s z) = s • Ψ z
+'VasiuICM.ringHomTensorLinearizationEquiv_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 330ms
+cumulative profiling times:
+	elaboration 1.35s
+	import 1.58s
+	initialization 52.6ms
+	interpretation 177ms
+	linting 2.02ms
+	parsing 0.556ms

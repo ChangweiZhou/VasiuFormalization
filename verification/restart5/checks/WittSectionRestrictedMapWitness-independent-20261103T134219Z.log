@@ -1,0 +1,15 @@
+import took 1.8s
+VasiuICM.wittSectionRestricted_map_witness.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (B : Type u_2)
+  (k : Type u_3) [CommRing A] [CommRing B] [CommRing k] (f : A →+* B) (J : Ideal A) (ρ : A →+* k)
+  (hρ : RingHom.ker ρ = J) (s : WittVector p k →+* WittVector p A) (w : WittVector p A)
+  (hw : w ∈ VasiuICM.wittSectionRestrictedSubring p A k ρ s) :
+  ∃ a, (WittVector.map f) w - (WittVector.map f) (s a) ∈ VasiuICM.wittRestrictedIdeal p B (Ideal.map f J)
+'VasiuICM.wittSectionRestricted_map_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 416ms
+cumulative profiling times:
+	elaboration 416ms
+	import 1.8s
+	initialization 42.9ms
+	interpretation 214ms
+	linting 0.443ms
+	parsing 0.107ms

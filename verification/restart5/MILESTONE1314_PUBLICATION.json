@@ -1,0 +1,128 @@
+{
+  "created_at_utc": "2026-11-03T04:39:58.311478+00:00",
+  "status": "checked-local; actual completion Witt power-series equivalence; post-publication cutoff",
+  "parent_milestone": 1313,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.LocalTwoGeneratorDimension",
+    "RequestProject.Reuse.SurjectiveDimensionKernelZero",
+    "RequestProject.Reuse.WittPowerSeriesDimension",
+    "RequestProject.Vasiu.ActualModularStageWittPowerSeriesEquiv"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/LocalTwoGeneratorDimension.lean",
+      "original_sha256": "73147fb99ce9e24f49f941bd96ffdbd3d8d7fc3cd70e64c22d128d77f585d472"
+    },
+    {
+      "path": "RequestProject/Reuse/SurjectiveDimensionKernelZero.lean",
+      "original_sha256": "68eb8ff23795bf26bcef023ed2e5208652746078ef563647a4b1c91a07e28a77"
+    },
+    {
+      "path": "RequestProject/Reuse/WittPowerSeriesDimension.lean",
+      "original_sha256": "b611f62f97b1e271e7af1283196f864c5d218565f91b214d7d77a7e4d3522c08"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageWittPowerSeriesEquiv.lean",
+      "original_sha256": "fe387813bcffa9b8a59e1f121f8937d49b2bf82a022870ffb69d868fe808034f"
+    },
+    {
+      "path": "verification/restart5/FPS_KERNEL_OFFICIAL_RESTORATION.json",
+      "original_sha256": "41e97cffc275e95b18b35beb5a6b974084cfaf265655a70503516beb7a4db3e7"
+    },
+    {
+      "path": "verification/restart5/M1314_WITT_POWER_SERIES_EQUIV_REVIEW.json",
+      "original_sha256": "3b00c8a8cda8d36d417a4eb4018dd1596919d9f82a140b2eabba92f8a031714f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1314.md",
+      "original_sha256": "4f6cfb9c5bf366be501691e2910dc616fc500c7d8fa56af8f1c31a5c15658def"
+    },
+    {
+      "path": "verification/restart5/WITT_POWER_SERIES_EQUIV_METADATA_POLICY.json",
+      "original_sha256": "b248fd0ef251060a2504153a85f93d96eb4240e6ce8f523ac928694bb29bb5e2"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageWittPowerSeriesEquiv-independent-20261103T043917Z.json",
+      "original_sha256": "fba1fb860f33f475717053efd48c49ce2432ecf92d451366c269fae0c9888daa"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageWittPowerSeriesEquiv-independent-20261103T043917Z.log",
+      "original_sha256": "6a6d0e45732b959e047c801ef712c52b39dc40924a4bc1fad31a4e1f2c64ee30"
+    },
+    {
+      "path": "verification/restart5/checks/LocalTwoGeneratorDimension-independent-20261103T043813Z.json",
+      "original_sha256": "cf654e0f68913ab6d596f4c7ea64856ddfc70d78f82b27985238d71aac4b7433"
+    },
+    {
+      "path": "verification/restart5/checks/LocalTwoGeneratorDimension-independent-20261103T043813Z.log",
+      "original_sha256": "941dc40bbe4259d763ab2a7ba6863fbdfe3567a15c03b1191f1ea46ed1c94194"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalTwoGeneratorDimension.json",
+      "original_sha256": "ef655851c9cde586643c3b9f6fa828dd260fc17632168672368117cec7e869bf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalTwoGeneratorDimension.log",
+      "original_sha256": "f43326bea8a0efde97129297cd6c3ea20458cef94f78e93a63dfbebef575ae21"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SurjectiveDimensionKernelZero.json",
+      "original_sha256": "73a88450e288ce51cf3742a3eeb474d0b0c2ac8ea30b7e1d9452f27fcad469e3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SurjectiveDimensionKernelZero.log",
+      "original_sha256": "783696a4bb8903da905a778c3af60406aa39924669b142e0add631ac4998c506"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPowerSeriesDimension.json",
+      "original_sha256": "925d5570f2ea8fa832f587ff4670cd0031f1d2602904ab23861e5d7c899f37d3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPowerSeriesDimension.log",
+      "original_sha256": "72f58059fd42ad862b1f1dfae30fd2287e7dccd436e83f4ef08a49541d6d39ad"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageWittPowerSeriesEquiv.json",
+      "original_sha256": "ce41c6667208408f78269b9b3835de6ef01a9ce1d3d771545cd9614c64575be2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageWittPowerSeriesEquiv.log",
+      "original_sha256": "c4c492d7e16a85d810685aa74b619de879be1ca0d18b8c81cbfe8ade69d886e0"
+    },
+    {
+      "path": "verification/restart5/checks/SurjectiveDimensionKernelZero-independent-20261103T043842Z.json",
+      "original_sha256": "bc01db265bec4d2865badf7db8d7bf63efdc4e0a6bdb6b6089c01039daba2c68"
+    },
+    {
+      "path": "verification/restart5/checks/SurjectiveDimensionKernelZero-independent-20261103T043842Z.log",
+      "original_sha256": "caf8d103803fba480de4a63d797802aae1fe7c866a5a3a6489db29373dc07083"
+    },
+    {
+      "path": "verification/restart5/checks/WittPowerSeriesDimension-independent-20261103T043850Z.json",
+      "original_sha256": "fb15c16ced303d4695e54e95a95bd25351095ba2f1691f26efc4711e41ee809a"
+    },
+    {
+      "path": "verification/restart5/checks/WittPowerSeriesDimension-independent-20261103T043850Z.log",
+      "original_sha256": "ec5559dbd0ecde41936c6496f9f83eff67a4d310a89a018762248af3b8ce3ca0"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageWittPowerSeriesEquivIndependent.lean",
+      "original_sha256": "7bef603c42a463d9da24eaf4394f446d379ead0919704ef41ab1b55ab4f22ab8"
+    },
+    {
+      "path": "verification/restart5/probes/LocalTwoGeneratorDimensionIndependent.lean",
+      "original_sha256": "ae72dc4ee1bb90d81ccad3ddf6c3055fb0e4b953d0db6587c60841e9a01a8657"
+    },
+    {
+      "path": "verification/restart5/probes/SurjectiveDimensionKernelZeroIndependent.lean",
+      "original_sha256": "f4cdffe4f93ab180271f516d8756931ab5efd0552373982fd5182db19aea3e88"
+    },
+    {
+      "path": "verification/restart5/probes/WittPowerSeriesDimensionIndependent.lean",
+      "original_sha256": "7fdc3441c1c4ffa3622e529480e738b2db06e63c885464a3f86879d738506245"
+    }
+  ]
+}

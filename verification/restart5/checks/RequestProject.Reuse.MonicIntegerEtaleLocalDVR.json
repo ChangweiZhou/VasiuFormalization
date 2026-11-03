@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.MonicIntegerEtaleLocalDVR",
+  "start_utc": "2026-11-03T03:05:48.539088+00:00",
+  "source_sha256": "34dd747271f6b00ea5b83916561ad74ddbe7f15355176aad935c88f10be19a79",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MonicIntegerEtaleLocalDVR.olean",
+    "RequestProject/Reuse/MonicIntegerEtaleLocalDVR.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.MonicIntegerEtaleLocalDomain": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/MonicIntegerEtaleLocalDomain.olean",
+        "bytes": 134392,
+        "sha256": "ce0ad93cf7c180054ca888bb7ddb4503e19e9c1db98cb9af4ea92fd956f0b203"
+      }
+    ],
+    "Mathlib.RingTheory.DiscreteValuationRing.TFAE": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.ilean",
+        "bytes": 33743,
+        "sha256": "6ae39732b16256b4e404fa30d591f83070e1916fe3b649e28be8b2c5915c3c23"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.ilean.hash",
+        "bytes": 16,
+        "sha256": "3811e37bf7bf19f34ba35599f79a344b2079f8711d06376b4f6cdb0578563c2b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.ir",
+        "bytes": 1512,
+        "sha256": "6ad7b84a616899983b466c5ccfa2408b2d78ca39d3feabec55121881b32639cf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.ir.hash",
+        "bytes": 16,
+        "sha256": "17e7b57a8d757815c179f73ebbfe2eee70fb31c17eb323b15046502492668f63"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.olean",
+        "bytes": 70440,
+        "sha256": "bf8d7edbc88d70954e64f38813f2d7244f62102ecc82b28479d328416229f492"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.olean.hash",
+        "bytes": 16,
+        "sha256": "19ee02afec616017ead068978848c60d39d2cb1802035db7aac8b17eab9f4acd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.olean.private",
+        "bytes": 502312,
+        "sha256": "e35ef5772549789d756b24914d3f873601c0141b511e2f0622dc83afc205f0fc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.olean.private.hash",
+        "bytes": 16,
+        "sha256": "3cd706afcc7ada61ada1b32ad4942aac2b20ca6729880264629183e064472cb4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.olean.server",
+        "bytes": 5624,
+        "sha256": "8066a8aab6c714d31db0137109ed89cd642e613efd702f4bb518a7d68a057801"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.olean.server.hash",
+        "bytes": 16,
+        "sha256": "b8f890fbf3e863edb03fe4f5bf97500144232ee7636cf4721c7a4c6756b278d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/DiscreteValuationRing/TFAE.trace",
+        "bytes": 247,
+        "sha256": "1ae4f729c4e515ccc524d26138cccb1314fb7868e9222725c6ec577fc5ed40b1"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T03:05:52.409787+00:00",
+  "log_sha256": "f1cccb1dcadd442d49a13803a49d28a6584de9112c442eede4c63346806157fd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/MonicIntegerEtaleLocalDVR.olean",
+      "bytes": 359952,
+      "sha256": "cb764231b32d4117081cf2b90fa05d10abe3ed19216537231d416d51f63ec0d8"
+    }
+  ]
+}

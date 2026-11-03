@@ -1,0 +1,39 @@
+import took 1.42s
+VasiuICM.originalHodgeMorphism_preserves.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (H : Ideal A) (V : Submodule (A ⧸ H) (P ⧸ H • ⊤))
+  (V' : Submodule (A ⧸ H) (P' ⧸ H • ⊤)) (g : P →ₗ[A] P')
+  (hg : Submodule.map (VasiuICM.idealProductQuotientMap A P P' H g) V ≤ V') (v : P)
+  (hv : v ∈ Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V) :
+  g v ∈ Submodule.comap (VasiuICM.idealProductQuotientProjection A P' H) V'
+'VasiuICM.originalHodgeMorphism_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.originalHodgeMorphismRestriction.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (H : Ideal A) (V : Submodule (A ⧸ H) (P ⧸ H • ⊤))
+  (V' : Submodule (A ⧸ H) (P' ⧸ H • ⊤)) (g : P →ₗ[A] P')
+  (hg : Submodule.map (VasiuICM.idealProductQuotientMap A P P' H g) V ≤ V') :
+  ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V) →ₗ[A]
+    ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P' H) V')
+'VasiuICM.originalHodgeMorphismRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.originalHodgeMorphismRestriction_coe.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (H : Ideal A) (V : Submodule (A ⧸ H) (P ⧸ H • ⊤))
+  (V' : Submodule (A ⧸ H) (P' ⧸ H • ⊤)) (g : P →ₗ[A] P')
+  (hg : Submodule.map (VasiuICM.idealProductQuotientMap A P P' H g) V ≤ V')
+  (q : ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V)) :
+  ↑((VasiuICM.originalHodgeMorphismRestriction A P P' H V V' g hg) q) = g ↑q
+'VasiuICM.originalHodgeMorphismRestriction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.originalHodgeMorphismRestriction_unique.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3)
+  [CommRing A] [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (H : Ideal A)
+  (V : Submodule (A ⧸ H) (P ⧸ H • ⊤)) (V' : Submodule (A ⧸ H) (P' ⧸ H • ⊤)) (g : P →ₗ[A] P')
+  (hg : Submodule.map (VasiuICM.idealProductQuotientMap A P P' H g) V ≤ V')
+  (h :
+    ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V) →ₗ[A]
+      ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P' H) V'))
+  (hh : ∀ (q : ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V)), ↑(h q) = g ↑q) :
+  h = VasiuICM.originalHodgeMorphismRestriction A P P' H V V' g hg
+'VasiuICM.originalHodgeMorphismRestriction_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 237ms
+	import 1.42s
+	initialization 35ms
+	interpretation 177ms
+	linting 1.3ms
+	parsing 0.4ms

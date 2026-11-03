@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.LocalQuotientHodgeNormalPreimage",
+  "start_utc": "2026-11-03T10:43:02.294398+00:00",
+  "source_sha256": "3ea49789d0616560a555e9b33092abd4c67ccca0a23042cff2c277748c16bbd7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalQuotientHodgeNormalPreimage.olean",
+    "RequestProject/Reuse/LocalQuotientHodgeNormalPreimage.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalHodgeNormalPreimage": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalHodgeNormalPreimage.olean",
+        "bytes": 601256,
+        "sha256": "1ca283e192693c301e42d382871c4c740dafbaf0cbb601e6a7c7d749eefe1803"
+      }
+    ],
+    "Mathlib.RingTheory.Jacobson.Radical": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.ilean",
+        "bytes": 28279,
+        "sha256": "d38b662de542cc11d805093a4c2fcc739e8977ddc55a456fa080e75d0882f1de"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.ilean.hash",
+        "bytes": 16,
+        "sha256": "a898fc2dae53acc6ea01bdb2acf9563f77cff8a497ccf21f015b13d18a186ffe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.ir",
+        "bytes": 3648,
+        "sha256": "cff7357b33f773f036a8959e76be2b876698b4f07ea5d99fe712899bd5e4a86d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.ir.hash",
+        "bytes": 16,
+        "sha256": "97cee0cfe310770c30e5ac6ff4e28d0f3ef363baa03a92cae321d15878a4f793"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.olean",
+        "bytes": 141344,
+        "sha256": "29f8dd4f7b5c4f3570ebad1c0a5170ab1f03619c77e966dc9e5bdcd8a345cbc1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.olean.hash",
+        "bytes": 16,
+        "sha256": "63975adea92c58ebe9658ee0800e1352b1fee687cb58628a2817b8b4d3415c00"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.olean.private",
+        "bytes": 229896,
+        "sha256": "b273b0fa615c24c2a70ad539f5516d513ab6a908227c4ecccad48fcb4a2a4b53"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.olean.private.hash",
+        "bytes": 16,
+        "sha256": "02c69382a2cea468978abb099ab2a763819772556881360b2308c174712e7dc7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.olean.server",
+        "bytes": 10664,
+        "sha256": "8b07eb791fd6100f1e3c2da6ed60ca45849cde51ced1ecfa43286422a70ece66"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.olean.server.hash",
+        "bytes": 16,
+        "sha256": "3b9fa356b2a2ef7634ae6fb9e9d0b190ffb3ee27ec3e3318603a1473fb859b91"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Radical.trace",
+        "bytes": 247,
+        "sha256": "5d1aae3f9532a627bf07602457b99122ef296636b47d4b9465778e8b1e8e8770"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T10:43:05.194708+00:00",
+  "log_sha256": "8695aa11b1af6f011b58eac6fdaefbf03bf897415214f1f404f2cf0c5b21e35c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalQuotientHodgeNormalPreimage.olean",
+      "bytes": 120824,
+      "sha256": "cbef66f4ab138287140b3ca2ddc6725adedb3b31f8c8ba5182bd808ca55c762d"
+    }
+  ]
+}

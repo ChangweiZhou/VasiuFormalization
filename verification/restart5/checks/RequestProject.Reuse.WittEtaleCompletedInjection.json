@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittEtaleCompletedInjection",
+  "start_utc": "2026-11-03T03:55:50.872680+00:00",
+  "source_sha256": "84be709f8c7dc825b6d6d54859a5102483d58b8a08aeb4d300ae44ab0271bc2c",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittEtaleCompletedInjection.olean",
+    "RequestProject/Reuse/WittEtaleCompletedInjection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittEtaleCompletedMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittEtaleCompletedMap.olean",
+        "bytes": 497712,
+        "sha256": "8228356ba44f8f06202e94354f617d8600283d47630b480feb3e8c6157a5d90e"
+      }
+    ],
+    "RequestProject.Reuse.CompletionPrincipalNatPowersInjection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CompletionPrincipalNatPowersInjection.olean",
+        "bytes": 64496,
+        "sha256": "b845310b825d0efa883cceb31332106f1a4e3a166d0fae10e9b31178eee3425f"
+      }
+    ],
+    "RequestProject.Reuse.IntLocalizedEtalePointUnramified": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IntLocalizedEtalePointUnramified.olean",
+        "bytes": 519840,
+        "sha256": "c121fc63107e9c742a8c73fc6fb5493b0e73a43dce49383a072b6afacf822dee"
+      }
+    ],
+    "RequestProject.Reuse.AdicCompletionRingMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicCompletionRingMap.olean",
+        "bytes": 185880,
+        "sha256": "54d383220ddebb8689df9f51058d7642a119b72b982ad459fe415622417ae9d5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T03:55:55.406110+00:00",
+  "log_sha256": "6317e1b540b81d2285cc60ee376a69f7374be81b19666c2f0835038774fe473b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittEtaleCompletedInjection.olean",
+      "bytes": 426832,
+      "sha256": "fc69e2a71d34904d97aa7dfc262fc9695327818c2b7a157f872844ad733612e4"
+    }
+  ]
+}

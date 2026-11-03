@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-03T05:23:37.816111+00:00",
+  "status": "PASS four named and independent modules",
+  "donors": [
+    "PowerSeriesResidueReconstruction over any CommRing",
+    "WittVector.frobeniusEquiv over perfect characteristic-p k",
+    "PowerSeriesFrobeniusBasis/Flat proof pattern, not their characteristic-p scalar action"
+  ],
+  "construction": "Recombine monomials times literal Witt sigma(v_r), using inverse coefficient automorphism. Basis for Module.compHom S sigma then finite/free/flat. No CharP or ExpChar p instance on Witt vectors; action is sigma(a)*b, not a^p*b.",
+  "limits": "Source flatness only, not windows, association or exactness of group schemes. Actual residue specialization has produced perfectness but joint endpoint remains separate.",
+  "review": "source_iso_design PASS all generic sources; actual specialization uses produced residue perfectness only",
+  "repairs": [
+    "Explicit map_expand full arguments",
+    "MvPowerSeries.ext explicitly, preventing unintended recursive Witt coefficient ext"
+  ],
+  "scope": "Generic arbitrary finite variable d, actual d=2 residue specialization. No classification or group exactness."
+}

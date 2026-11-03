@@ -1,0 +1,3 @@
+import RequestProject.Reuse.SquareZeroBasisAutomorphismLift
+#check VasiuICM.squareZeroBasisAutomorphism_exists_lift
+#print axioms VasiuICM.squareZeroBasisAutomorphism_exists_lift

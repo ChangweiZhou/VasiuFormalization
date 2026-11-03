@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.IdealNormalMorphismDefectReduction",
+  "start_utc": "2026-11-03T09:05:09.426791+00:00",
+  "source_sha256": "aa2cfb7712a0fa191f1cdec6dfb39e7b08fa52ba6f4ee6078cf9e8f5f490fae3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealNormalMorphismDefectReduction.olean",
+    "RequestProject/Reuse/IdealNormalMorphismDefectReduction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealNormalReductionNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalReductionNaturality.olean",
+        "bytes": 651736,
+        "sha256": "49f926902cd46186955d78f9cc53b6b8420a75dfb87ab60f7e5a7fc961e86443"
+      }
+    ],
+    "RequestProject.Reuse.IdealNormalMorphismCriterion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalMorphismCriterion.olean",
+        "bytes": 479448,
+        "sha256": "5aa5d6071b1778991b459886eac62f8d3c9f82f7b65bfe034b1e42cfadccb843"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:05:13.528683+00:00",
+  "log_sha256": "9c5f1faa52d35d3d9a339fc4c77a7de0ba7860fb2f929c44a32490e1d502401c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalMorphismDefectReduction.olean",
+      "bytes": 894464,
+      "sha256": "f4a6defb0b22ead9790fb389fb0de3652b28f444f1c2544112f4c74b9a66e474"
+    }
+  ]
+}

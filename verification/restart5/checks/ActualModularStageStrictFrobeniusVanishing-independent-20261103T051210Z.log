@@ -1,0 +1,25 @@
+import took 2.1s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_strictFrobeniusVanishing.{u} (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  VasiuICM.FinTwoStrictFrobeniusVanishing p
+    (IsLocalRing.ResidueField
+      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_strictFrobeniusVanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.12s
+cumulative profiling times:
+	elaboration 5.12s
+	import 2.1s
+	initialization 38.6ms
+	interpretation 199ms
+	linting 0.436ms
+	parsing 0.0998ms

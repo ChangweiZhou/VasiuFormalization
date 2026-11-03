@@ -1,0 +1,13 @@
+import took 1.51s
+VasiuICM.wittSquareZero_ghost_sum.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (hJ : J ^ 2 = ⊥) (x : WittVector p A) (hx : ∀ (i : ℕ), x.coeff i ∈ J) (n : ℕ) :
+  ∑ i ∈ Finset.range (n + 1), ↑p ^ i * x.coeff i ^ p ^ (n - i) = ↑p ^ n * x.coeff n
+'VasiuICM.wittSquareZero_ghost_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 107ms
+cumulative profiling times:
+	elaboration 107ms
+	import 1.51s
+	initialization 35.1ms
+	interpretation 172ms
+	linting 0.52ms
+	parsing 0.0976ms

@@ -1,0 +1,13 @@
+import RequestProject.Reuse.NormalCoordinateOperatorTransport
+#check VasiuICM.normalCoordinateDivided
+#print axioms VasiuICM.normalCoordinateDivided
+#check VasiuICM.normalCoordinateFrobenius
+#print axioms VasiuICM.normalCoordinateFrobenius
+#check VasiuICM.normalCoordinateDivided_readback
+#print axioms VasiuICM.normalCoordinateDivided_readback
+#check VasiuICM.normalCoordinateFrobenius_readback
+#print axioms VasiuICM.normalCoordinateFrobenius_readback
+#check VasiuICM.normalCoordinateOperators_ideal_action
+#print axioms VasiuICM.normalCoordinateOperators_ideal_action
+#check VasiuICM.normalCoordinateDivided_span
+#print axioms VasiuICM.normalCoordinateDivided_span

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittRestrictedSubringVerschiebung
+#check VasiuICM.wittFinTwoRestrictedSubring_verschiebung_mem
+#print axioms VasiuICM.wittFinTwoRestrictedSubring_verschiebung_mem
+#check VasiuICM.wittFinTwoRestrictedVerschiebung
+#print axioms VasiuICM.wittFinTwoRestrictedVerschiebung
+#check VasiuICM.wittFinTwoRestrictedVerschiebung_coe
+#print axioms VasiuICM.wittFinTwoRestrictedVerschiebung_coe
+#check VasiuICM.wittFinTwoRestricted_frobenius_verschiebung
+#print axioms VasiuICM.wittFinTwoRestricted_frobenius_verschiebung

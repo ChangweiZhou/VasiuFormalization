@@ -1,0 +1,11 @@
+import took 1.34s
+VasiuICM.quotient_regular_of_saturated.{u_1} (A : Type u_1) [CommRing A] (I : Ideal A) (E : A)
+  (hE : ∀ (f : A), E * f ∈ I → f ∈ I) : IsRegular ((Ideal.Quotient.mk I) E)
+'VasiuICM.quotient_regular_of_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 35.5ms
+	import 1.34s
+	initialization 34.8ms
+	interpretation 150ms
+	linting 0.655ms
+	parsing 0.096ms

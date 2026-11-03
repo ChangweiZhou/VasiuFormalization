@@ -1,0 +1,32 @@
+import took 2.04s
+.olean serialization took 25.8s
+typeclass inference of Module took 150ms
+typeclass inference of Module took 117ms
+typeclass inference of Module took 123ms
+typeclass inference of Module took 138ms
+typeclass inference of Semiring took 147ms
+typeclass inference of Monoid took 189ms
+typeclass inference of MonoidWithZero took 201ms
+typeclass inference of AddCommMonoid took 197ms
+typeclass inference of MulAction took 177ms
+typeclass inference of AddHomClass took 112ms
+cumulative profiling times:
+	.olean serialization 25.8s
+	attribute application 6.58ms
+	compilation (IR) 28ms
+	compilation (LCNF base) 197ms
+	compilation (LCNF mono) 45.6ms
+	elaboration 469ms
+	fix level params 2.42ms
+	import 2.04s
+	initialization 43.6ms
+	instantiate metavars 1.47ms
+	interpretation 390ms
+	let-to-have transformation 0.826ms
+	linting 17.4ms
+	parsing 5.86ms
+	process pre-definitions 170ms
+	share common exprs 9.07ms
+	tactic execution 92.4ms
+	type checking 493ms
+	typeclass inference 4.1s

@@ -1,0 +1,61 @@
+{
+  "milestone": "M1453",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "SemilinearSupCompatibleNaturality",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SemilinearSupCompatibleNaturality.lean",
+      "sha256": "72fcefba98ed3173afc064253e076b5f1ae182134489aca031931b71158935da",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SemilinearSupCompatibleNaturality.json",
+      "named_finish": "2026-11-03T16:00:09.902360+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SemilinearSupCompatibleNaturality-independent-20261103T160009Z.json",
+      "independent_finish": "2026-11-03T16:00:11.773414+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetEnlargedStepMap",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedStepMap.lean",
+      "sha256": "30e45e5685cda7e85d0f1eec31ca761a30b15c1469ce7098d9a895c16f80338e",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedStepMap.json",
+      "named_finish": "2026-11-03T16:00:51.371163+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedStepMap-independent-20261103T160051Z.json",
+      "independent_finish": "2026-11-03T16:00:55.130527+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetEnlargedStepReadbacks",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedStepReadbacks.lean",
+      "sha256": "1f38a3b8ce6cbd261992e86ae33ef4ff31e4c21629c74a64250f4631336ebba7",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedStepReadbacks.json",
+      "named_finish": "2026-11-03T16:03:52.927630+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedStepReadbacks-independent-20261103T160352Z.json",
+      "independent_finish": "2026-11-03T16:03:56.522483+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetEnlargedStepDivided",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.lean",
+      "sha256": "c092ed9cccf77f22120ea4445911069afa33c07e2e267cae2a58934f5040b383",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided.json",
+      "named_finish": "2026-11-03T16:05:06.223652+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedStepDivided-independent-20261103T160506Z.json",
+      "independent_finish": "2026-11-03T16:05:09.114337+00:00",
+      "status": "PASS"
+    }
+  ],
+  "literal_model": "Existing linear model Q=MvPowerSeries (Fin 2) (WittVector p k)/(p-X0) and intrinsic finite targets over Q/m^n. M1317 already produces the corresponding modular-stage completion presentation; no arbitrary ramified p-h extension is inferred.",
+  "scope": [
+    "Generic additive naturality of the compatible extension follows from the two branch squares and additivity, without frame/category assumptions.",
+    "Actual map from Iup sup Kstep to Idown is semilinear over literal stepB, with exactly that underlying value; membership follows from the produced enlarged-kernel equality.",
+    "On ordinary Iup the map agrees with the existing ordinary kernel map; on Kstep it is zero.",
+    "The strict divided-Frobenius square is proved by the generic receiver: ordinary branch uses the accepted step F1 square, relative branch uses that actual T returns the literal step kernel. No desired compatibility premise is assumed."
+  ],
+  "failure_history": [
+    "Parent reports all four passed first attempt; exact current production/TA hashes and named/independent receipt success verified. Module-only split before checking preserved definitions/proofs/actions."
+  ],
+  "not_claimed": [
+    "Existing Frobenius commutation and quotient identification remain separately proved donors, not a new comparison-equivalence claim here.",
+    "No crystalline equivalence, inverse-limit construction or group association/classification."
+  ]
+}

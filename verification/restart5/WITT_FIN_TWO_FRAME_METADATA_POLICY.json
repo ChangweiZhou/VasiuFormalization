@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "Reuse.PrincipalIdealDivision",
+    "Reuse.PrincipalDividedFrobenius",
+    "Reuse.WittFinTwoDividedFrobenius",
+    "Reuse.WittFinTwoFrameReadbacks"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact named+independent standard axioms; local domain instance is explicitly proved from existing NoZeroDivisors, no action replacement."
+}

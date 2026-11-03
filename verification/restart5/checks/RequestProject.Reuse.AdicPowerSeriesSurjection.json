@@ -1,0 +1,164 @@
+{
+  "module": "RequestProject.Reuse.AdicPowerSeriesSurjection",
+  "start_utc": "2026-11-03T04:34:53.095433+00:00",
+  "source_sha256": "fa1fca4a503fa8b46573fc50605b155ffc1c9c2f427fbcc1b305fac977e5307b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AdicPowerSeriesSurjection.olean",
+    "RequestProject/Reuse/AdicPowerSeriesSurjection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.PowerSeriesPrincipalMaximalIdeal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PowerSeriesPrincipalMaximalIdeal.olean",
+        "bytes": 111032,
+        "sha256": "800b9f8cebbd4bf85435cff4cd6bea6b27d5aece21a0271ee8f2d13a6d181e25"
+      }
+    ],
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ilean",
+        "bytes": 30820,
+        "sha256": "70de2b7585e414e000a88759329d698f20d92889fa4e45bbb30a9611a907a275"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "5203e85b47baa032c4fd205600a6c5ec225970b92e63d16bd2efd71efe1aa00f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ir",
+        "bytes": 6352,
+        "sha256": "5e0bd45f7b34c31ea528953801c1c7af815e22b821e380ad0c9d130b00acedc2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "c5921c87dd1661924bafdc30df1db7e5052032adfcb6114eac39ec27b47e60af"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean",
+        "bytes": 269184,
+        "sha256": "68bd5e5f53c4a7a3db45c884c56e9be6aab2bb1bc1d4b60406596e16c2d0a229"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "c28770c59d2d1f0fcf8b19dad318b0f91d8e506cd56775d48e64cce3d7d88748"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.private",
+        "bytes": 140608,
+        "sha256": "49fa6e4d6af4e444664de8d25264c4b3200b5c3cf54fa7e367f11652e5e43aba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "e856a0f34bee607c8184472faf58ef067ec6d160f74573fd77989f425a75c772"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.server",
+        "bytes": 12152,
+        "sha256": "7309e544a9ffd8c1df1d044535ea51467203b8a111801ab12ac6d05660b0bf93"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "63acdb7b198dc3a6f3466c2a486d962c8721b472bdc8b631a08011877ffd7974"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.trace",
+        "bytes": 247,
+        "sha256": "1f316627ca650004aaab6a073774a3eade54ff38670ed761601e3241976465da"
+      }
+    ],
+    "RequestProject.Reuse.AdicPowerSeriesEvaluation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicPowerSeriesEvaluation.olean",
+        "bytes": 134736,
+        "sha256": "113b32e47390f17854103dd65b758561801f99c06c252eb5d9821c50d53d6577"
+      }
+    ],
+    "Mathlib.RingTheory.AdicCompletion.Functoriality": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.ilean",
+        "bytes": 51150,
+        "sha256": "fc40c3d0d894a55dc48a1dd99cb5f484c4856b09046da49a0b1e4d4ab8d92d9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.ilean.hash",
+        "bytes": 16,
+        "sha256": "5747d27d204dd607d6bd878fab98597a0924e115321b7bf6165b76a68324359f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.ir",
+        "bytes": 1576,
+        "sha256": "dad63d96c7118ec107379de8ecefea6993678b0465516eae7355d0b2f25a12e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.ir.hash",
+        "bytes": 16,
+        "sha256": "30387a8057bc77875419f67a8ab6646dd954e82998c5323e2f124a6ffafc657b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.olean",
+        "bytes": 709464,
+        "sha256": "a4f8787dd7c7d0af06e124372f8055373355019e7673682bee513618c58698ae"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.olean.hash",
+        "bytes": 16,
+        "sha256": "c22f124afd330e75d625d6fb9c04afb3d1ec3e2f4983272818cb417c5070ab2c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.olean.private",
+        "bytes": 833696,
+        "sha256": "37ce7e993e424096d56b103ada887bc80b306c350019ec92622c51a28b51b4d6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.olean.private.hash",
+        "bytes": 16,
+        "sha256": "168568298b8f71011bad4f50b902d6804c67f2c50d338d50a97d117424a661fc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.olean.server",
+        "bytes": 17488,
+        "sha256": "7030e2cdbe862a037d6f5ad2d9c10472d9ca0237ac13810d8abd3751c39e06ae"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.olean.server.hash",
+        "bytes": 16,
+        "sha256": "64cf0ae20d268252d87081328a867739b874c3efad41453015f23b5821dcffb8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Functoriality.trace",
+        "bytes": 247,
+        "sha256": "f91a18b4ae8a62c55e4b1073e47d3019cd1e741982ae33307cbbc529881f27cc"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T04:34:55.113331+00:00",
+  "log_sha256": "87993a580139750eb5e448dbc8f9b412a0c44a1b3e5c3c9a5c7cc92f74e48cb6",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicPowerSeriesSurjection.olean",
+      "bytes": 129512,
+      "sha256": "1fba6837500ea11e1576a70645aa83d7ed7da2c33f832e1cd69265e374bf6512"
+    }
+  ]
+}

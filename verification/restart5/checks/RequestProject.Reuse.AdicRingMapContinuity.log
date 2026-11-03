@@ -1,0 +1,28 @@
+import took 1.32s
+RequestProject/Reuse/AdicRingMapContinuity.lean:21:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.adic_mem_topologicallyNilpotent`:
+  [IsTopologicalRing B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalRing B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 42.1ms
+	attribute application 0.0195ms
+	compilation (IR) 0.275ms
+	compilation (LCNF base) 0.349ms
+	compilation (LCNF mono) 0.153ms
+	dsimp 2.05ms
+	elaboration 8.81ms
+	fix level params 0.217ms
+	import 1.32s
+	initialization 30.6ms
+	instantiate metavars 0.135ms
+	interpretation 181ms
+	let-to-have transformation 0.0208ms
+	linting 2.57ms
+	parsing 1.07ms
+	process pre-definitions 0.551ms
+	share common exprs 0.53ms
+	tactic execution 53.2ms
+	type checking 12.2ms
+	typeclass inference 70ms

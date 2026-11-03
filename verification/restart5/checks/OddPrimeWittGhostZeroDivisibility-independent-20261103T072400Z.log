@@ -1,0 +1,12 @@
+import took 1.42s
+VasiuICM.oddPrime_witt_ghostZero_coeff_dvd (p : ℕ) [Fact (Nat.Prime p)] (hp : 3 ≤ p) (x : WittVector p ℤ)
+  (h0 : ↑p ∣ x.coeff 0) (hg : ∀ (n : ℕ), 0 < n → (WittVector.ghostComponent n) x = 0) (n : ℕ) : ↑p ^ (n + 1) ∣ x.coeff n
+'VasiuICM.oddPrime_witt_ghostZero_coeff_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 307ms
+cumulative profiling times:
+	elaboration 307ms
+	import 1.42s
+	initialization 30.7ms
+	interpretation 145ms
+	linting 0.518ms
+	parsing 0.107ms

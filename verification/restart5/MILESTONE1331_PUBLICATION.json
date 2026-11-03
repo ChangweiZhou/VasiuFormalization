@@ -1,0 +1,174 @@
+{
+  "created_at_utc": "2026-11-03T06:12:28.093504+00:00",
+  "status": "checked-local; integral Witt ghost-coordinate producer; post-publication cutoff",
+  "parent_milestone": 1330,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FrobeniusGhostStepDivisibility",
+    "RequestProject.Reuse.FrobeniusGhostNextDivisibility",
+    "RequestProject.Reuse.WittGhostRegularInjectivity",
+    "RequestProject.Reuse.FrobeniusGhostFinitePrefix",
+    "RequestProject.Reuse.WittGhostPrefixUnique",
+    "RequestProject.Reuse.WittFrobeniusGhostExists"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FrobeniusGhostFinitePrefix.lean",
+      "original_sha256": "e6a61a3a784f9dc4a47a0af72c40da638bd9bce4a218209f5552c4f9d3bdf4f5"
+    },
+    {
+      "path": "RequestProject/Reuse/FrobeniusGhostNextDivisibility.lean",
+      "original_sha256": "0e4aee89d3e33c0588b0708e39d8f905ccd57eb1597c38da8df2e655b5916b52"
+    },
+    {
+      "path": "RequestProject/Reuse/FrobeniusGhostStepDivisibility.lean",
+      "original_sha256": "e5d2fa47b65695bc1f03a6cef1b4d0cd7de19cd6b8046d69a15931a48ccec7da"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFrobeniusGhostExists.lean",
+      "original_sha256": "35ccc3046f5fd68bf1d32019b5187448e6c088d9cef90831f3193f7fe2010b07"
+    },
+    {
+      "path": "RequestProject/Reuse/WittGhostPrefixUnique.lean",
+      "original_sha256": "2e162d965ed48bb4124951d870130661f810d6ba03e9228ec4bf0b98d0911711"
+    },
+    {
+      "path": "RequestProject/Reuse/WittGhostRegularInjectivity.lean",
+      "original_sha256": "c1a4f23c0cf1ef00b4016a9d33b7299a2be0be93d2f3dbaedf68a6a0e911e4d7"
+    },
+    {
+      "path": "verification/restart5/M1331_GHOST_EXISTS_REVIEW.json",
+      "original_sha256": "6d7e5ea645971e58c1d25396af2a4e8ed3982370639f41a04b7790224af83545"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1331.md",
+      "original_sha256": "2cd6260e61f99c1bc39309ab42b7b13ade0dd201ee53fb2265f7aeedbee8fcc4"
+    },
+    {
+      "path": "verification/restart5/WITT_GHOST_EXISTS_METADATA_POLICY.json",
+      "original_sha256": "01a1e5a662f303ffcd8961de4197f2b103ced696796d53e8a155ad579bcc16f4"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusGhostFinitePrefix-independent-20261103T061108Z.json",
+      "original_sha256": "484878e7c560ed1f8a6c0193919f583f4cb9af72799695a2a43c67276bc12f29"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusGhostFinitePrefix-independent-20261103T061108Z.log",
+      "original_sha256": "1d35a8058c60fe8228db5b0a699225ff07892e964d50b52749e2d602e2c818d1"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusGhostNextDivisibility-independent-20261103T060840Z.json",
+      "original_sha256": "5bc524352e4da03f78a08cf455234308dafac2716b5de590148b63f9824be948"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusGhostNextDivisibility-independent-20261103T060840Z.log",
+      "original_sha256": "be84ac4020ea2893ed681488db747a794ba2397b768cb8ff4fcc739c64ef0885"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusGhostStepDivisibility-independent-20261103T060818Z.json",
+      "original_sha256": "9550010701b4a266f9ff7d67abe559ccbfc6723fd8f31e5847f71aece133bdb3"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusGhostStepDivisibility-independent-20261103T060818Z.log",
+      "original_sha256": "d6cd7c7f9a99817245fe789aed8c847e1e64a85507095c02c4f976efe947b209"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusGhostFinitePrefix.json",
+      "original_sha256": "3d809aa554c20621d71f6e927cc6482d8f0610bf311da54beb7d5cf9b8d9530d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusGhostFinitePrefix.log",
+      "original_sha256": "c8865fccbcd52006c99faaee964dd5b065a419702a5cc4f1c31826b9acf21370"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusGhostNextDivisibility.json",
+      "original_sha256": "bfebda2d149b4d1bf23d45c201be58269827bfa3efc56a3f383a0e45d08bde9a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusGhostNextDivisibility.log",
+      "original_sha256": "6286e4ea7c351d4094277c579e7b182bbfa25df8d4941f8f526ec62305cbb068"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusGhostStepDivisibility.json",
+      "original_sha256": "e13ce4c4ace7376d4ec7d4eaa236ee7783a2a5f621698ef356f3aff657d0b3ed"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusGhostStepDivisibility.log",
+      "original_sha256": "b2a90a0590bf2917ea254267c8b50fb2fca6383485f585e92f58816903dff74e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusGhostExists.json",
+      "original_sha256": "f9b33340e11c84822c66739b8e03727881729f220103aa0901402bc9d41dd938"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusGhostExists.log",
+      "original_sha256": "ced4c407ff8a257df170a5549718dbb3a8fc23b1cd403e79f90acca6d071f18d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittGhostPrefixUnique.json",
+      "original_sha256": "18cd9a6df35a4e57ae4931f329ca3d1a0ca108846ead8a4ec344e78649a96375"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittGhostPrefixUnique.log",
+      "original_sha256": "2edfdf9590d433ed9910d703b9ceac46a0f8f2621fb8310870e2f7d0d6845bad"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittGhostRegularInjectivity.json",
+      "original_sha256": "40d838b4c1ee85e90c16bcf55124136ef66aade18d7ed115cac2ab67d857eaa7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittGhostRegularInjectivity.log",
+      "original_sha256": "f7d5fc3047e4c688b45ec0bab2057aee697ab3a5b978346569a482a4fc67363e"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusGhostExists-independent-20261103T061141Z.json",
+      "original_sha256": "bc11a9e7c0cfebf6d0c4c0d7d3b5bcb14c8f38efaa7c6d166d0187c2d21b0161"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusGhostExists-independent-20261103T061141Z.log",
+      "original_sha256": "c39b1797ec1410f0305a1100856a97f3713510139576832b6297532dc7dd8822"
+    },
+    {
+      "path": "verification/restart5/checks/WittGhostPrefixUnique-independent-20261103T061122Z.json",
+      "original_sha256": "14dc5c60f9851a8398e07acafa2c8c6d7c02da2748b9b7ca9db36aba68fc2900"
+    },
+    {
+      "path": "verification/restart5/checks/WittGhostPrefixUnique-independent-20261103T061122Z.log",
+      "original_sha256": "cf4c10105591071434896a7e0e804f61214f3fe6e83be95699107fdcad1fb317"
+    },
+    {
+      "path": "verification/restart5/checks/WittGhostRegularInjectivity-independent-20261103T060941Z.json",
+      "original_sha256": "605d7c53e2d1c8ae2c6c7e323d4f9bc9820cb406d08728a956d44d3752ed767c"
+    },
+    {
+      "path": "verification/restart5/checks/WittGhostRegularInjectivity-independent-20261103T060941Z.log",
+      "original_sha256": "c15f15d0b944825f11f3c74b30581b39317dfdac45b9fada65b9b061b3e79428"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusGhostFinitePrefixIndependent.lean",
+      "original_sha256": "414777b307442f45ad3a1de2235f47dab55fbf3a38688cc53ff017718439d61c"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusGhostNextDivisibilityIndependent.lean",
+      "original_sha256": "ad4afed2ba9c655249ea9e62c2c97976d193f22d01a4ec206738ee04d2f04486"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusGhostStepDivisibilityIndependent.lean",
+      "original_sha256": "739ca54bbc98c3b768c510ba2c8b92eb4217d452f22e427d45403a23cf0e558d"
+    },
+    {
+      "path": "verification/restart5/probes/WittFrobeniusGhostExistsIndependent.lean",
+      "original_sha256": "e5c73b3b47a982dd4a249660a702a2f93af1f80f55c2c510ec67b4374eeb9bdd"
+    },
+    {
+      "path": "verification/restart5/probes/WittGhostPrefixUniqueIndependent.lean",
+      "original_sha256": "83ed733bb5fb7ce924246e7ed8e5907f38229d272c002b2db32d8dc0ad8c0a8d"
+    },
+    {
+      "path": "verification/restart5/probes/WittGhostRegularInjectivityIndependent.lean",
+      "original_sha256": "6bfb1cd8252399d2116a353a1bc08b90f19ff9f1db0f437e884def16dea38ef9"
+    }
+  ]
+}

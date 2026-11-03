@@ -1,0 +1,16 @@
+import took 1.41s
+VasiuICM.wittUnit_of_ghost_units.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (hp : IsRegular ↑p)
+  (w : WittVector p A) (hu : ∀ (n : ℕ), IsUnit ((WittVector.ghostComponent n) w)) : IsUnit w
+'VasiuICM.wittUnit_of_ghost_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 302ms
+VasiuICM.wittUnit_iff_ghost_units.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (hp : IsRegular ↑p)
+  (w : WittVector p A) : IsUnit w ↔ ∀ (n : ℕ), IsUnit ((WittVector.ghostComponent n) w)
+'VasiuICM.wittUnit_iff_ghost_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 301ms
+cumulative profiling times:
+	elaboration 604ms
+	import 1.41s
+	initialization 36ms
+	interpretation 150ms
+	linting 0.753ms
+	parsing 0.212ms

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealPowerQuotientKernelSquareZero
+#check VasiuICM.idealPowerQuotientStep_kernel_squareZero
+#print axioms VasiuICM.idealPowerQuotientStep_kernel_squareZero

@@ -1,0 +1,44 @@
+import took 1.65s
+typeclass inference of LinearOrder took 415ms
+VasiuICM.wittCoordinateAuxiliaryGenerator.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] (n : ℕ) :
+  ↥(Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+      Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+        (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+'VasiuICM.wittCoordinateAuxiliaryGenerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 405ms
+VasiuICM.wittCoordinateAuxiliaryGenerator_divided.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  (VasiuICM.wittCoordinateAuxiliaryFrameData p k n hn).divided (VasiuICM.wittCoordinateAuxiliaryGenerator p k n) = 1
+'VasiuICM.wittCoordinateAuxiliaryGenerator_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 698ms
+VasiuICM.wittCoordinateAuxiliaryNormal_span.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (U :
+    ((l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^
+              (n + 1))) ≃ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) :
+  Submodule.span (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+      (Set.range
+        ⇑(VasiuICM.idealNormalDivided
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1))
+            (VasiuICM.wittCoordinateAuxiliaryFrameData p k n hn).divided l t U)) =
+    ⊤
+'VasiuICM.wittCoordinateAuxiliaryNormal_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 691ms
+cumulative profiling times:
+	elaboration 1.79s
+	import 1.65s
+	initialization 32.7ms
+	interpretation 215ms
+	linting 2.71ms
+	parsing 0.798ms
+	typeclass inference 489ms

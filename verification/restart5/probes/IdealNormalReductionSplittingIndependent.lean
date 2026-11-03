@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalReductionSplitting
+#check VasiuICM.idealNormalSubmoduleReduction_left
+#print axioms VasiuICM.idealNormalSubmoduleReduction_left
+#check VasiuICM.finiteCoordinateReduction_right
+#print axioms VasiuICM.finiteCoordinateReduction_right

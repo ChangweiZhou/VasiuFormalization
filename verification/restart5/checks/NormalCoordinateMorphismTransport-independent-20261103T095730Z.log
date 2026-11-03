@@ -1,0 +1,37 @@
+import took 1.39s
+VasiuICM.normalCoordinateMorphism.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} (A : Type u_1) [CommRing A] (P : Type u_2)
+  (P' : Type u_3) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (l : Type u_4) (t : Type u_5)
+  (l' : Type u_6) (t' : Type u_7) (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (g : P →ₗ[A] P') : (l → A) × (t → A) →ₗ[A] (l' → A) × (t' → A)
+'VasiuICM.normalCoordinateMorphism' depends on axioms: [propext, Quot.sound]
+VasiuICM.normalCoordinateQMorphism.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} (A : Type u_1) [CommRing A] (P : Type u_2)
+  (P' : Type u_3) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (I : Ideal A) (l : Type u_4)
+  (t : Type u_5) (l' : Type u_6) (t' : Type u_7) (Q : Submodule A P) (Q' : Submodule A P')
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (gq : ↥Q →ₗ[A] ↥Q') :
+  ↥(VasiuICM.idealNormalInclusion A I l t).range →ₗ[A] ↥(VasiuICM.idealNormalInclusion A I l' t').range
+'VasiuICM.normalCoordinateQMorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateMorphism_readback.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} (A : Type u_1) [CommRing A]
+  (P : Type u_2) (P' : Type u_3) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (l : Type u_4)
+  (t : Type u_5) (l' : Type u_6) (t' : Type u_7) (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (g : P →ₗ[A] P') (v : (l → A) × (t → A)) :
+  e' ((VasiuICM.normalCoordinateMorphism A P P' l t l' t' e e' g) v) = g (e v)
+'VasiuICM.normalCoordinateMorphism_readback' depends on axioms: [propext, Quot.sound]
+VasiuICM.normalCoordinateQMorphism_coe.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} (A : Type u_1) [CommRing A] (P : Type u_2)
+  (P' : Type u_3) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (I : Ideal A) (l : Type u_4)
+  (t : Type u_5) (l' : Type u_6) (t' : Type u_7) (Q : Submodule A P) (Q' : Submodule A P')
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (g : P →ₗ[A] P')
+  (gq : ↥Q →ₗ[A] ↥Q') (hg : ∀ (q : ↥Q), ↑(gq q) = g ↑q) (q : ↥(VasiuICM.idealNormalInclusion A I l t).range) :
+  ↑((VasiuICM.normalCoordinateQMorphism A P P' I l t l' t' Q Q' e e' hQ hQ' gq) q) =
+    (VasiuICM.normalCoordinateMorphism A P P' l t l' t' e e' g) ↑q
+'VasiuICM.normalCoordinateQMorphism_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 62.9ms
+	import 1.39s
+	initialization 43.1ms
+	interpretation 163ms
+	linting 1.15ms
+	parsing 0.361ms

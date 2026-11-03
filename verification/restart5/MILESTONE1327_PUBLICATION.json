@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-03T05:54:00.240252+00:00",
+  "status": "checked-local; concrete normal-representation equivalence; post-publication cutoff",
+  "parent_milestone": 1326,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PrincipalNormalOperators",
+    "RequestProject.Reuse.PrincipalNormalRepresentationInverse",
+    "RequestProject.Reuse.NormalRepresentationEquivalence",
+    "RequestProject.Reuse.WittNormalRepresentationEquivalence"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalRepresentationEquivalence.lean",
+      "original_sha256": "4142cbfeee888d7cec7e2ec115f5c64ba6b6e4ed2d2f55883c28f8c3fc22e6c4"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalOperators.lean",
+      "original_sha256": "d8bfd4d50acf8fff8b3788d0c51bca3df2c262066fcb7c5cdf3e8639b77f7fd6"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalRepresentationInverse.lean",
+      "original_sha256": "55501d503fe9ad9f7407401c951bb0ad0b4b38ea306bb2795f532e31dfe6fe9b"
+    },
+    {
+      "path": "RequestProject/Reuse/WittNormalRepresentationEquivalence.lean",
+      "original_sha256": "5f7836aa16ffa6aabd735f6238c745fe3778f9550019c809359640975730e3a5"
+    },
+    {
+      "path": "verification/restart5/M1327_NORMAL_EQUIVALENCE_REVIEW.json",
+      "original_sha256": "fcc3544c31ead81c01259ba8426a0ccc8f2401e867e838e5d14e0f0ed0a2f709"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1327.md",
+      "original_sha256": "4cc973c55b0ca637b34649cfb393a3054cec4e86a9fe0fab751ecb42470ca8af"
+    },
+    {
+      "path": "verification/restart5/NORMAL_REPRESENTATION_METADATA_POLICY.json",
+      "original_sha256": "a3080b9ad85911484cb43b43af45bbbe94037787994383f6e139e07370f9f422"
+    },
+    {
+      "path": "verification/restart5/checks/NormalRepresentationEquivalence-independent-20261103T055221Z.json",
+      "original_sha256": "be170201bca13242ca706faef456fa74e488c2919e11a8188e6306b3d2d698d0"
+    },
+    {
+      "path": "verification/restart5/checks/NormalRepresentationEquivalence-independent-20261103T055221Z.log",
+      "original_sha256": "1ce18bde23801f761568154a0691302e9f697a7df729c6ac3c9ae4088571ea66"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalOperators-structure-independent-20261103T055238Z.json",
+      "original_sha256": "4a9d8d0acc6978d9bb425ded199d212d00e62aa957a366782d19291ca1c5b4d9"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalOperators-structure-independent-20261103T055238Z.log",
+      "original_sha256": "24a58c9c4c92238c6c27573415bc979434c265fead04ba80d9bfc670f91e90ff"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalRepresentationInverse-independent-20261103T055152Z.json",
+      "original_sha256": "617f24bbd313b9f42ff991d4eaa6e800a09b24e48e81d675bfbd79f62a3ea6e3"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalRepresentationInverse-independent-20261103T055152Z.log",
+      "original_sha256": "652dbdd8aa5f1126fff688c043c49d4a95e5deeb28643da62a2c70f268c30d51"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalRepresentationEquivalence.json",
+      "original_sha256": "5d955757c1444a56929a29ebcca5c0bf79ad1446fd226695778446bca1f340e0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalRepresentationEquivalence.log",
+      "original_sha256": "7853567836f9ad4206bc37fa519644cf9f754abcaefb7c1de25c3be747ba2d7b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalOperators.json",
+      "original_sha256": "394e2b6ae83e3746a9190e71f1e399f2bb98243056e6dea1cab849a414df9b81"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalOperators.log",
+      "original_sha256": "1b134c6590c4e2274b4acda1c30c1e2ddf8999cd28fce986375e0980a1e6f262"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalRepresentationInverse.json",
+      "original_sha256": "96b850f0b0f34af39de8ab5d1f7e5a7b0c4831fe462951b858821976b6fe21bb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalRepresentationInverse.log",
+      "original_sha256": "819efd8644cf26ce756b740cd8ddc25f9f9ff4d825e1ce4e2db16d75de4d80ad"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNormalRepresentationEquivalence.json",
+      "original_sha256": "b2b115f211c89096a7a0cccc8a85938560007ad8638f31fc93eb61ee63915d42"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNormalRepresentationEquivalence.log",
+      "original_sha256": "3e5b7fa4b05d1e7211dd3bec41be6dde8f81d26d0eb48653e148cd773a2f939c"
+    },
+    {
+      "path": "verification/restart5/checks/WittNormalRepresentationEquivalence-independent-20261103T055315Z.json",
+      "original_sha256": "1315ead7cf0cd66d80650328871659478a2bfb8a2fd6a624973df56fb1c95265"
+    },
+    {
+      "path": "verification/restart5/checks/WittNormalRepresentationEquivalence-independent-20261103T055315Z.log",
+      "original_sha256": "a46effe5d276ef27dd8d3adc0fdd4ef31930760c0bebdd0e552c0f272d6abb93"
+    },
+    {
+      "path": "verification/restart5/probes/NormalRepresentationEquivalenceIndependent.lean",
+      "original_sha256": "1ed7cc812116a2f4899d1e635f9f7924fc2402a9f83e00b9e1cee77ffa191c7a"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalOperatorsIndependent.lean",
+      "original_sha256": "668e8fa597ba11c4a56b526c072591e06e57dd1013cf5a19ace3589417cc7f12"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalRepresentationInverseIndependent.lean",
+      "original_sha256": "8f665295ba0b6fd7b6ffdf167f770eac1c40a384f0f64a73b0f2a849aa471729"
+    },
+    {
+      "path": "verification/restart5/probes/WittNormalRepresentationEquivalenceIndependent.lean",
+      "original_sha256": "cc4c0cee59e835f414c6465b74ca5aad5be7489594e0c16e67e16a0b84ebb3d7"
+    }
+  ]
+}

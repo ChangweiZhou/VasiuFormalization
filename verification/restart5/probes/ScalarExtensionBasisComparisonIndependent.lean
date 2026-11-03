@@ -1,0 +1,5 @@
+import RequestProject.Reuse.ScalarExtensionBasisComparison
+#check VasiuICM.ringHomTensorBasesEquiv
+#print axioms VasiuICM.ringHomTensorBasesEquiv
+#check VasiuICM.ringHomTensorBasesEquiv_basis
+#print axioms VasiuICM.ringHomTensorBasesEquiv_basis

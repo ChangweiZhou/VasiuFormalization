@@ -1,0 +1,20 @@
+import took 2.01s
+VasiuICM.basisReductionLinearEquiv.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module B N] {ι : Type u_5}
+  (b : Module.Basis ι A M) (c : Module.Basis ι B N) (r : M →ₛₗ[f] N) (hr : ∀ (i : ι), r (b i) = c i) (U : M ≃ₗ[A] M) :
+  N ≃ₗ[B] N
+'VasiuICM.basisReductionLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 148ms
+VasiuICM.basisReductionLinearEquiv_reduction.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module B N]
+  {ι : Type u_5} (b : Module.Basis ι A M) (c : Module.Basis ι B N) (r : M →ₛₗ[f] N) (hr : ∀ (i : ι), r (b i) = c i)
+  (U : M ≃ₗ[A] M) (v : M) : (VasiuICM.basisReductionLinearEquiv A B f M N b c r hr U) (r v) = r (U v)
+'VasiuICM.basisReductionLinearEquiv_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 137ms
+cumulative profiling times:
+	elaboration 286ms
+	import 2.01s
+	initialization 36.5ms
+	interpretation 261ms
+	linting 1.32ms
+	parsing 0.239ms

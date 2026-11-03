@@ -1,0 +1,64 @@
+{
+  "milestone": "M1421",
+  "verdict": "PASS",
+  "review_type": "Read-only exact-source semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:07:19.489263+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.OriginalSubmoduleQuotientImage",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalSubmoduleQuotientImage.lean",
+      "sha256": "d71c1e1e8cef8f67ee1890b68309ca74213f190e1fb9ba6c70aea4911c56edc4",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalSubmoduleQuotientImage.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:06:11.356265+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalSubmoduleQuotientImage-independent-20261103T120611Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:06:13.638071+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeSubmoduleEnlargement",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeSubmoduleEnlargement.lean",
+      "sha256": "7e3f1d3f9a3cbdeefabe35b5efea56663c93712eaf344c894543c02553a4b934",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeSubmoduleEnlargement.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:06:20.966620+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeSubmoduleEnlargement-independent-20261103T120620Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:06:22.907619+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeSubmoduleGeneration",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeSubmoduleGeneration.lean",
+      "sha256": "95a064f4dfe2014bbaa2a3c146d96e130fcee49e1d39468fc06d1d1f05f110f1",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeSubmoduleGeneration.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:06:25.501716+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeSubmoduleGeneration-independent-20261103T120625Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:06:27.351338+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeSubmoduleRestriction",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeSubmoduleRestriction.lean",
+      "sha256": "b2ce73345408d80d17b5004b78f429f13ba3da39009159281282ab2d153a7e89",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeSubmoduleRestriction.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:06:52.653972+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeSubmoduleRestriction-independent-20261103T120652Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:06:55.218157+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "OriginalSubmoduleQuotientImage proves (Q.map piI).comap piI=Q from hIP using the canonical quotient projection kernel. It also produces hIP from an exact normal-coordinate presentation by scalar/additive induction.",
+    "OriginalHodgeSubmoduleEnlargement derives QH+IP=Q from the genuine Hodge factor-image equality and the native quotient image/preimage readback; this equality is not a supplied conclusion.",
+    "OriginalHodgeSubmoduleGeneration applies the accepted generation donor directly to D on the literal ORIGINAL Q. Its inclusion is explicit; generator-one, scalar agreement, original action and generation provide the legitimate hypotheses. No D cast or conjugation is used.",
+    "OriginalHodgeSubmoduleRestriction derives inclusion from the proved sup equality and combines the existing original-P normal-preimage producer, opaque generation theorem, and abstract ideal restriction action. It produces exact normal coordinates, generation of D.comp inclusion, and H-action with SAME F."
+  ],
+  "failure_history": "Only final notation projection spelling was repaired to (QH).comap; parent preserved unknownIdentifier baseline. No mathematical, action, carrier or cap change.",
+  "scope_limits": [
+    "e and hIP remain explicit honest generic premises; hIP producer is included. The forthcoming actual auxiliary-window specialization must produce them internally.",
+    "Complementary V/W and image-compatible Hodge lift, localness/Jacobson, scalar-divided agreement and generator-one remain legitimate generic inputs.",
+    "No actual arithmetic endpoint, relative target comparison, crystalline/inverse-limit result, or group association is claimed."
+  ]
+}

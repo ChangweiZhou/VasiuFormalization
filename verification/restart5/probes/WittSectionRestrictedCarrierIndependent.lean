@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittSectionRestrictedCarrier
+#check VasiuICM.wittIdealRestricted
+#print axioms VasiuICM.wittIdealRestricted
+#check VasiuICM.wittSectionRestrictedCarrier
+#print axioms VasiuICM.wittSectionRestrictedCarrier
+#check VasiuICM.wittSectionRestricted_witness
+#print axioms VasiuICM.wittSectionRestricted_witness
+#check VasiuICM.wittSectionRestricted_witness_unique
+#print axioms VasiuICM.wittSectionRestricted_witness_unique

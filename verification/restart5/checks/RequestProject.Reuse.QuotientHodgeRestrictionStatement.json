@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.QuotientHodgeRestrictionStatement",
+  "start_utc": "2026-11-03T10:54:31.233925+00:00",
+  "source_sha256": "cfe1005286ad4cb0d69968385a024c826e88c75315f2a34e3c276c00acb5f1e4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/QuotientHodgeRestrictionStatement.olean",
+    "RequestProject/Reuse/QuotientHodgeRestrictionStatement.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.QuotientHodgeRestrictedGeneration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/QuotientHodgeRestrictedGeneration.olean",
+        "bytes": 696016,
+        "sha256": "79f3f368e062b0dd8be0d5af33cef66c4208fa942b551aa89c6e6c9507a60506"
+      }
+    ],
+    "RequestProject.Reuse.LocalQuotientHodgeNormalPreimage": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalQuotientHodgeNormalPreimage.olean",
+        "bytes": 120824,
+        "sha256": "cbef66f4ab138287140b3ca2ddc6725adedb3b31f8c8ba5182bd808ca55c762d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T10:54:35.604675+00:00",
+  "log_sha256": "e08c58684b98d1c23d1239da6ff398199c770e081ee193dfb6ef899ca32f8379",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/QuotientHodgeRestrictionStatement.olean",
+      "bytes": 762400,
+      "sha256": "e5e4d804a755efedcd298316dfa09307ad26d93f8cb513dcece8225e1fdc93c0"
+    }
+  ]
+}

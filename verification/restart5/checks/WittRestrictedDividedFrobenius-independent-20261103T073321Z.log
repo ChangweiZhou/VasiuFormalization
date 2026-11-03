@@ -1,0 +1,45 @@
+import took 1.6s
+VasiuICM.wittRestrictedConstantCoeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  ↥(VasiuICM.wittFinTwoRestrictedSubring p k) →+*
+    MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}
+'VasiuICM.wittRestrictedConstantCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 591ms
+VasiuICM.wittRestrictedKernelToFull.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (z : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) :
+  ↥(RingHom.ker WittVector.constantCoeff)
+'VasiuICM.wittRestrictedKernelToFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 580ms
+VasiuICM.wittRestrictedKernelTail_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) (z : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) :
+  VasiuICM.wittKernelTail p (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+      (VasiuICM.wittRestrictedKernelToFull p k z) ∈
+    VasiuICM.wittFinTwoRestrictedSubring p k
+'VasiuICM.wittRestrictedKernelTail_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 664ms
+VasiuICM.wittRestrictedDividedFrobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) :
+  ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k)) →ₛₗ[VasiuICM.wittFinTwoRestrictedFrobenius p k]
+    ↥(VasiuICM.wittFinTwoRestrictedSubring p k)
+'VasiuICM.wittRestrictedDividedFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 646ms
+VasiuICM.wittRestrictedDividedFrobenius_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) (z : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) :
+  ↑((VasiuICM.wittRestrictedDividedFrobenius p k hp) z) =
+    (VasiuICM.wittKernelDividedFrobenius p
+        (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}))
+      (VasiuICM.wittRestrictedKernelToFull p k z)
+'VasiuICM.wittRestrictedDividedFrobenius_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 682ms
+VasiuICM.wittRestrictedDividedFrobenius_verschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (z : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) :
+  (VasiuICM.wittFinTwoRestrictedVerschiebung p k hp) ((VasiuICM.wittRestrictedDividedFrobenius p k hp) z) = ↑z
+'VasiuICM.wittRestrictedDividedFrobenius_verschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 784ms
+cumulative profiling times:
+	elaboration 3.95s
+	import 1.6s
+	initialization 35.1ms
+	interpretation 181ms
+	linting 2.08ms
+	parsing 0.681ms

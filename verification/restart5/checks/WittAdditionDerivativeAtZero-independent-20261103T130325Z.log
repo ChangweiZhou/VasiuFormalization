@@ -1,0 +1,17 @@
+import took 1.54s
+VasiuICM.wittAddition_constantCoeff_zero (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) :
+  MvPolynomial.constantCoeff (WittVector.wittAdd p n) = 0
+'VasiuICM.wittAddition_constantCoeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 310ms
+VasiuICM.wittAddition_derivative_at_zero (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) (v : Fin 2 × ℕ) :
+  MvPolynomial.constantCoeff ((MvPolynomial.pderiv v) (WittVector.wittAdd p n)) =
+    MvPolynomial.constantCoeff ((MvPolynomial.pderiv v) (MvPolynomial.X (0, n) + MvPolynomial.X (1, n)))
+'VasiuICM.wittAddition_derivative_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 326ms
+cumulative profiling times:
+	elaboration 636ms
+	import 1.54s
+	initialization 35.9ms
+	interpretation 160ms
+	linting 0.92ms
+	parsing 0.196ms

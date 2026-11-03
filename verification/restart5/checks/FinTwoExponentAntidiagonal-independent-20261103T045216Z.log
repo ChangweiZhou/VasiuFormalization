@@ -1,0 +1,22 @@
+import took 1.24s
+VasiuICM.finTwoExponent (n m : ℕ) : Fin 2 →₀ ℕ
+'VasiuICM.finTwoExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finTwoExponent_zero (n m : ℕ) : (VasiuICM.finTwoExponent n m) 0 = n
+'VasiuICM.finTwoExponent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finTwoExponent_one (n m : ℕ) : (VasiuICM.finTwoExponent n m) 1 = m
+'VasiuICM.finTwoExponent_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finTwoExponent_reconstruct (d : Fin 2 →₀ ℕ) : VasiuICM.finTwoExponent (d 0) (d 1) = d
+'VasiuICM.finTwoExponent_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finTwoExponent_antidiagonal_sum.{u_1} {M : Type u_1} [AddCommMonoid M] (n m : ℕ)
+  (F : (Fin 2 →₀ ℕ) × (Fin 2 →₀ ℕ) → M) :
+  ∑ d ∈ Finset.antidiagonal (VasiuICM.finTwoExponent n m), F d =
+    ∑ a ∈ Finset.antidiagonal n,
+      ∑ b ∈ Finset.antidiagonal m, F (VasiuICM.finTwoExponent a.1 b.1, VasiuICM.finTwoExponent a.2 b.2)
+'VasiuICM.finTwoExponent_antidiagonal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 165ms
+	import 1.24s
+	initialization 30.6ms
+	interpretation 141ms
+	linting 1.3ms
+	parsing 0.371ms

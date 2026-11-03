@@ -1,0 +1,11 @@
+import RequestProject.Reuse.PrincipalNormalFrobenius
+#check VasiuICM.principalNormalDividedMap
+#print axioms VasiuICM.principalNormalDividedMap
+#check VasiuICM.principalNormalDividedMap_coordinate
+#print axioms VasiuICM.principalNormalDividedMap_coordinate
+#check VasiuICM.principalNormalFrobenius
+#print axioms VasiuICM.principalNormalFrobenius
+#check VasiuICM.principalNormalDividedMap_range
+#print axioms VasiuICM.principalNormalDividedMap_range
+#check VasiuICM.principalNormalDividedMap_span
+#print axioms VasiuICM.principalNormalDividedMap_span

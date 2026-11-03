@@ -1,0 +1,7 @@
+import RequestProject.Reuse.NormalOriginalSourceQMorphismReduction
+#check VasiuICM.normalOriginalSourceMorphismReduction_preserves
+#print axioms VasiuICM.normalOriginalSourceMorphismReduction_preserves
+#check VasiuICM.normalOriginalSourceQMorphismReduction
+#print axioms VasiuICM.normalOriginalSourceQMorphismReduction
+#check VasiuICM.normalOriginalSourceQMorphismReduction_coe
+#print axioms VasiuICM.normalOriginalSourceQMorphismReduction_coe

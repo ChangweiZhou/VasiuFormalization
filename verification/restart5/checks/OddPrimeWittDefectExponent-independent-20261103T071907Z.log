@@ -1,0 +1,13 @@
+import took 1.02s
+VasiuICM.oddPrime_power_lower_bound (p : ℕ) (hp : 3 ≤ p) (d : ℕ) : 2 * d + 1 ≤ p ^ d
+'VasiuICM.oddPrime_power_lower_bound' depends on axioms: [propext, Quot.sound]
+VasiuICM.oddPrime_witt_defect_exponent (p : ℕ) (hp : 3 ≤ p) (n i : ℕ) (hi : i ≤ n) :
+  2 * n + 1 ≤ i + (i + 1) * p ^ (n - i)
+'VasiuICM.oddPrime_witt_defect_exponent' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 41.5ms
+	import 1.02s
+	initialization 30.5ms
+	interpretation 113ms
+	linting 0.996ms
+	parsing 0.178ms

@@ -1,0 +1,99 @@
+{
+  "created_at_utc": "2026-11-03T05:59:42.486266+00:00",
+  "status": "checked-local; normal-representation morphism criterion; post-publication cutoff",
+  "parent_milestone": 1327,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PrincipalNormalBlockMaps",
+    "RequestProject.Reuse.PrincipalNormalMorphismCriterion",
+    "RequestProject.Reuse.PrincipalNormalPreservingBlocks"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalBlockMaps.lean",
+      "original_sha256": "45e0b00a7161f6dad8300d6100df064bb203b92f08889356bd13541615784abc"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalMorphismCriterion.lean",
+      "original_sha256": "2c4f36ad7954d534786d51f2e21b3b63600022525ba44faea40c3f1408bb7d5c"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalPreservingBlocks.lean",
+      "original_sha256": "fa35fdc101e90c0879434c53118554237ddc05a36c1c9f83a1e9a6dfb8cbe170"
+    },
+    {
+      "path": "verification/restart5/M1328_NORMAL_MORPHISM_REVIEW.json",
+      "original_sha256": "9b03daffb8b9f5b0877dacd78c52e681ee49162677cafe2cd726e55c04a9d06c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1328.md",
+      "original_sha256": "1fcbc713b6b3a3db6c020673b588f24e5f2713ad5572c1cdc44511fdd8751c41"
+    },
+    {
+      "path": "verification/restart5/NORMAL_MORPHISM_METADATA_POLICY.json",
+      "original_sha256": "0ace1fdfe0125fa3934bdab12af4d1769619d6f17c8d1c8f48f888045f9573cb"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalBlockMaps-independent-20261103T055729Z.json",
+      "original_sha256": "e7e408c57d809da4fce678bc1a8652bff6cdf1e36033908b5ad7367702894e45"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalBlockMaps-independent-20261103T055729Z.log",
+      "original_sha256": "a759ff1cc8e0d89301a83fc5a55ca1a63c87bfb10a6ac36fb125e1db795c9f8f"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalMorphismCriterion-independent-20261103T055800Z.json",
+      "original_sha256": "653b4d7ed0f1b1ff456fdba68bd450802104d569fc0b8bd9ac131b796874db00"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalMorphismCriterion-independent-20261103T055800Z.log",
+      "original_sha256": "5c65b6542eee99fb0c84666b9c7b4c61b8335144bd2bbccf92c9114d275eb748"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalPreservingBlocks-independent-20261103T055911Z.json",
+      "original_sha256": "5825af5c7fabd2b1142d348823ade9398efd5c290dd60119fac98d014055d509"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalPreservingBlocks-independent-20261103T055911Z.log",
+      "original_sha256": "5c8ec93f9cc366db51a4ade81c42d184cd53ced9be3ee0c123d444bafe5963bc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBlockMaps.json",
+      "original_sha256": "4a51b7a707427fe7c4e17fa9468b791beb164b3108f504c4ed53182589af6f43"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBlockMaps.log",
+      "original_sha256": "839496eb6678a4da906ce7a5020cfa1fe8288c0e59ce8397a510c4e5fac65175"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalMorphismCriterion.json",
+      "original_sha256": "b408166d2f648825975ce4a057032178db8171cd1541716b8306c482bdc625bb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalMorphismCriterion.log",
+      "original_sha256": "7d5bd56d090c0c551b9d158710cf7776110bcb96575ff95accdfa84d5b620669"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalPreservingBlocks.json",
+      "original_sha256": "0950eef25d68ca3b4237158f24fb163ed7ee026e5b454b0ec38cb37a5e35d9b3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalPreservingBlocks.log",
+      "original_sha256": "10982e1a0e754614153230110b3ece232c80a76f87de082e168bb597dd596b12"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalBlockMapsIndependent.lean",
+      "original_sha256": "2b72b171489e28824034b658e39fbeffef875df3c94bd2c368c28a0edf9912b9"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalMorphismCriterionIndependent.lean",
+      "original_sha256": "dd91daed68451751ed57a6d70cff478b7637c27493b664f236ad569291ae03fd"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalPreservingBlocksIndependent.lean",
+      "original_sha256": "9f252bbce49749b22b2956060dd0c7a2ab3047c8e44e622ca9f4ce5079c0ebc6"
+    }
+  ]
+}

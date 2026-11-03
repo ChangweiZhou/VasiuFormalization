@@ -1,0 +1,9 @@
+import RequestProject.Reuse.AdicPowerSeriesEvaluation
+#check VasiuICM.adicPowerSeriesEval
+#print axioms VasiuICM.adicPowerSeriesEval
+#check VasiuICM.adicPowerSeriesEval_C
+#print axioms VasiuICM.adicPowerSeriesEval_C
+#check VasiuICM.adicPowerSeriesEval_X
+#print axioms VasiuICM.adicPowerSeriesEval_X
+#check VasiuICM.adicPowerSeriesEval_polynomial
+#print axioms VasiuICM.adicPowerSeriesEval_polynomial

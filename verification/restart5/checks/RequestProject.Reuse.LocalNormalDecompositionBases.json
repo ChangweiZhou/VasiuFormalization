@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.LocalNormalDecompositionBases",
+  "start_utc": "2026-11-03T09:33:05.375321+00:00",
+  "source_sha256": "4b21d0cde88669ddb4af01423ab2b97e2646e2e185ebbe9d7fd2b287ce787967",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalNormalDecompositionBases.olean",
+    "RequestProject/Reuse/LocalNormalDecompositionBases.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalProjectiveSummandBasis": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalProjectiveSummandBasis.olean",
+        "bytes": 64744,
+        "sha256": "387c7f2f954a59562d1c89bf78ac2937696b2ca36c468d851dd74f4d12e8cb3f"
+      }
+    ],
+    "Mathlib.LinearAlgebra.Prod": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean",
+        "bytes": 94457,
+        "sha256": "4e83a688ecfd0fb151404a31f1ade82891b13a5b84e1a4dd69dbe4aca62aab6f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean.hash",
+        "bytes": 16,
+        "sha256": "82d6cb5f4bb1f4ba9d7471103eb326f76ca494a5b55a182dc955e75f08ec875c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir",
+        "bytes": 50400,
+        "sha256": "f5e0e75ac0b63c1bdb26a2051e0ba99066eebaedaa4a63212aa05cc356bd9d4e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir.hash",
+        "bytes": 16,
+        "sha256": "b6ba560726aebcf351fac4541a5ee3ed0bb97ce9298e2744c777660b8a28ac0f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean",
+        "bytes": 1428352,
+        "sha256": "275a677a7ff79e7a3f2bb643a9963831506a5ca72e9c2b53fe93574c7d768fd9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.hash",
+        "bytes": 16,
+        "sha256": "146ad43554875cdaf9076ef508ad3016ac6eecb63771779ab3e4143dc41870da"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private",
+        "bytes": 1436304,
+        "sha256": "caa81a29e33cf6bfbd065bc9182249f6767017097e29ac97c6e4e3330baec8f8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private.hash",
+        "bytes": 16,
+        "sha256": "cc287bb466817d964756fdc84ebe44af9343abe74bb56f905070028440927a97"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server",
+        "bytes": 44168,
+        "sha256": "58c95da6e40f7ec9da1b28c192dd019bd4b898fac60ff24386139aef01f14a9d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c820c57e6347707341f8ed0f7bf3ad6d81ac029f8660906d4aaecdf6da4f9367"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.trace",
+        "bytes": 247,
+        "sha256": "a61f5398040530cb18ff35dd138396269a3db7f67cf50d136a346854e9579c76"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:33:07.783013+00:00",
+  "log_sha256": "c391e9ad0f5e85c00a2d0de2e207d1a5bd7924007678db1209283138331f98ac",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalNormalDecompositionBases.olean",
+      "bytes": 109560,
+      "sha256": "25d137e8d2168bdaa385096085cc9c15ddb7577f4e7d8971055119fefafaf5ed"
+    }
+  ]
+}

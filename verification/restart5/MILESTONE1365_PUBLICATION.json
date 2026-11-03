@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T08:09:50.083264+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1364,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittCoordinateAuxiliaryKernel",
+    "RequestProject.Reuse.WittCoordinateQuotientStep",
+    "RequestProject.Reuse.WittCoordinateAuxiliaryProjection"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCoordinateAuxiliaryKernel.lean",
+      "original_sha256": "f9f394d9df60163495fba1346a77a3309282ce5d115fa521ada980e4937bf587"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCoordinateAuxiliaryProjection.lean",
+      "original_sha256": "d08cea8bdec5c446e98868dbe170c8629ce3dcf86540b3b2f5151c7afdcb01b7"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCoordinateQuotientStep.lean",
+      "original_sha256": "dfafea228e1bf6354a6d44a0a1c4f2608d682b60fd325ed172dd6afbefeeec8d"
+    },
+    {
+      "path": "verification/restart5/M1365_AUXILIARY_PROJECTION_REVIEW.json",
+      "original_sha256": "17e3276c260cf1227154a8bce3d4a8e45bdaf5b287b9f171fa84014ddd73f8d9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1365.md",
+      "original_sha256": "e64356d49aee4f218f1b8a2ae5755e1aea69409f1b217f97c22ae21c3081bf76"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryKernel.json",
+      "original_sha256": "0cca353509c94345be604bb289b283bb7641dcfaf16bb0ba238ef18d92beff65"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryKernel.log",
+      "original_sha256": "7872b12e4d3a47d0778ace5a261fea73c4bb58bd7fde83132a65a023c9ef1cd8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryProjection.json",
+      "original_sha256": "2414a8fdf3d0940faf36df9df3dd9e922ff670f8ba8a1180af0a2dc293236151"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryProjection.log",
+      "original_sha256": "0a0ad77029d979fb2612d5bc2a9d2fccd11709b968a534bea1d12196ff166451"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateQuotientStep.json",
+      "original_sha256": "dce149369811aab899deb9c931ce9ac6e75bea482e8e75819f731797505b19d3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateQuotientStep.log",
+      "original_sha256": "02e740c415db1aee210bef42e6687c4a67d78d347207b5bc91370fc3f6ac0e28"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryKernel-independent-20261103T080518Z.json",
+      "original_sha256": "a696d9b6b51a5650fed926a6e5f01db224f5f8b40f88e291b0201ee65e4656bf"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryKernel-independent-20261103T080518Z.log",
+      "original_sha256": "0c501bdee2c7b7e64534580935f424c29aa9f796039e1c0e6bde031a72253b4d"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryProjection-independent-20261103T080833Z.json",
+      "original_sha256": "c0009930d70128e7663f9376cc4594f56e732a12975421a76011d5809423b119"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryProjection-independent-20261103T080833Z.log",
+      "original_sha256": "d5d540955da77518e697ca33c21aba5ab87e82905b9d2c2c4cc68f36ffcb41bb"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateQuotientStep-independent-20261103T080608Z.json",
+      "original_sha256": "0deb40234e946844c57e7cda9207d11eb78f8d5aad8594ac2ddc1244fb780f99"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateQuotientStep-independent-20261103T080608Z.log",
+      "original_sha256": "f801a041c199c3ad12229c6ef255bf40d016a5e5024f925792c6804759fd1301"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateAuxiliaryKernelIndependent.lean",
+      "original_sha256": "52492d15829d10c85ffc0f2a59be8d8367d09a3f52380f869f62bfa8433a6816"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateAuxiliaryProjectionIndependent.lean",
+      "original_sha256": "44e182ddb72f8fa0db706222e49cf7d323190c803dc467fa1a10ce37b41562ef"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateQuotientStepIndependent.lean",
+      "original_sha256": "7600660d11c5e093341833523967ad7c8ea840702d1609b521f2e70ca4e487c2"
+    }
+  ]
+}

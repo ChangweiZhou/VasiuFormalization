@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittAdditionDerivativeAtZero
+#check VasiuICM.wittAddition_constantCoeff_zero
+#print axioms VasiuICM.wittAddition_constantCoeff_zero
+#check VasiuICM.wittAddition_derivative_at_zero
+#print axioms VasiuICM.wittAddition_derivative_at_zero

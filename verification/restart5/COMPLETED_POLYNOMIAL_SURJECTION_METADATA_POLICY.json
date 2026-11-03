@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "Reuse.CompletedPolynomialParameterMap",
+    "Reuse.CompletedPolynomialParameterSurjection",
+    "Vasiu.ActualModularStageCompletionMaximalComplete",
+    "Vasiu.ActualModularStageCompletedPolynomialSurjection"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact names, no prefix exclusions; named+independent."
+}

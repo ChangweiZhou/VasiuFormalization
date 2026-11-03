@@ -1,0 +1,11 @@
+import RequestProject.Reuse.RegularPrincipalDividedFrobenius
+#check VasiuICM.regularPrincipalDividedFrobenius
+#print axioms VasiuICM.regularPrincipalDividedFrobenius
+#check VasiuICM.regularPrincipalDividedFrobenius_coordinate
+#print axioms VasiuICM.regularPrincipalDividedFrobenius_coordinate
+#check VasiuICM.regularPrincipalDividedFrobenius_generator
+#print axioms VasiuICM.regularPrincipalDividedFrobenius_generator
+#check VasiuICM.regularPrincipalDividedFrobenius_relation
+#print axioms VasiuICM.regularPrincipalDividedFrobenius_relation
+#check VasiuICM.regularPrincipalDividedFrobenius_span_range
+#print axioms VasiuICM.regularPrincipalDividedFrobenius_span_range

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittNormalRepresentationEquivalence
+#check VasiuICM.wittNormalOperatorsEquivLinearizations
+#print axioms VasiuICM.wittNormalOperatorsEquivLinearizations
+#check VasiuICM.wittNormalRepresentation_source_finite_free
+#print axioms VasiuICM.wittNormalRepresentation_source_finite_free
+#check VasiuICM.wittNormalRepresentation_quotient_finite_free
+#print axioms VasiuICM.wittNormalRepresentation_quotient_finite_free
+#check VasiuICM.wittNormalOperators_ideal_action
+#print axioms VasiuICM.wittNormalOperators_ideal_action

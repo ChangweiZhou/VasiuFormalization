@@ -1,0 +1,8 @@
+{
+  "modules": [
+    "Reuse.WittKernelDividedFrobenius",
+    "Reuse.WittFullKappaDividedCompatibility"
+  ],
+  "excluded_declarations": [],
+  "policy": "All declarations named/independent; canonical kernel and original maps/unit, no Zink target substitution."
+}

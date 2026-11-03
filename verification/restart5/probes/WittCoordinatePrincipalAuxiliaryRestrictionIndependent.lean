@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinatePrincipalAuxiliaryRestriction
+#check VasiuICM.wittCoordinatePrincipalAuxiliary_normal_restriction
+#print axioms VasiuICM.wittCoordinatePrincipalAuxiliary_normal_restriction

@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittKappaSectionRelativeLanding
+#check VasiuICM.wittKappa_augmentation_restricted
+#print axioms VasiuICM.wittKappa_augmentation_restricted
+#check VasiuICM.wittKappa_sectionRelative_mem
+#print axioms VasiuICM.wittKappa_sectionRelative_mem
+#check VasiuICM.wittKappa_sectionRelative_unique
+#print axioms VasiuICM.wittKappa_sectionRelative_unique

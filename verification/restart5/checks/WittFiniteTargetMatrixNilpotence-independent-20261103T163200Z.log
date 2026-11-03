@@ -1,0 +1,21 @@
+import took 1.64s
+VasiuICM.wittFiniteTargetMatrix_locally_nilpotent.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) {ι : Type u_2} [Fintype ι]
+  (a : ι → ι → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+  (x : ι → ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  ∃ r,
+    (VasiuICM.finiteSemilinearMatrixValue (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+            (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯)
+            (↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)))
+            (VasiuICM.wittFiniteTargetRelativeDivided p k n hn) a)^[r]
+        x =
+      0
+'VasiuICM.wittFiniteTargetMatrix_locally_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 683ms
+cumulative profiling times:
+	elaboration 683ms
+	import 1.64s
+	initialization 34.4ms
+	interpretation 176ms
+	linting 0.48ms
+	parsing 0.11ms

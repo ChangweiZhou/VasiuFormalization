@@ -1,0 +1,22 @@
+import took 1.47s
+VasiuICM.idealNormalScalarElement_single.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype t] [DecidableEq t] (a : ↥I) (j : t) :
+  VasiuICM.idealNormalScalarElement A I l t a (0, Pi.single j 1) = (0, Pi.single j a)
+'VasiuICM.idealNormalScalarElement_single' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealNormalFiniteDecomposition.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype t] [DecidableEq t] (v : (l → A) × (t → ↥I)) :
+  v = (v.1, 0) + ∑ j, VasiuICM.idealNormalScalarElement A I l t (v.2 j) (0, Pi.single j 1)
+'VasiuICM.idealNormalFiniteDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalSubmoduleFiniteDecomposition.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (l : Type u_2) (t : Type u_3) [Fintype t] [DecidableEq t] (v : (l → A) × (t → ↥I)) :
+  (VasiuICM.idealNormalCoordinateEquiv A I l t) v =
+    (VasiuICM.idealNormalCoordinateEquiv A I l t) (v.1, 0) +
+      ∑ j, VasiuICM.idealNormalSubmoduleScalarElement A I l t (v.2 j) (0, Pi.single j 1)
+'VasiuICM.idealNormalSubmoduleFiniteDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 163ms
+	import 1.47s
+	initialization 34.7ms
+	interpretation 169ms
+	linting 1.19ms
+	parsing 0.323ms

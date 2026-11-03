@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetKappaQuotient",
+  "start_utc": "2026-11-03T16:15:16.447095+00:00",
+  "source_sha256": "20f423ff79e50b05e9c8232a3e38a907caea34c4de88d175280160559ae85259",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetKappaQuotient.olean",
+    "RequestProject/Reuse/WittFiniteTargetKappaQuotient.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetKappaKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetKappaKernel.olean",
+        "bytes": 726520,
+        "sha256": "707560e967177a58b14aea85562fd7650f9e2b89cc62066d5674b0bab4de5782"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T16:15:20.339900+00:00",
+  "log_sha256": "4de9a2b869e450c1ff639b488039462e49c24e0cead47e1dccecfc3e57d200c9",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetKappaQuotient.olean",
+      "bytes": 686832,
+      "sha256": "ca9b3f45d1a45420c2013393b4c98b4d2a1b407def4525afd81c89a7ee0d065f"
+    }
+  ]
+}

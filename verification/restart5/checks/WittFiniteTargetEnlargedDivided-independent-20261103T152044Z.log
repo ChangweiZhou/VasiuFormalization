@@ -1,0 +1,31 @@
+import took 1.74s
+typeclass inference of LinearOrder took 172ms
+VasiuICM.wittFiniteTargetEnlargedDivided.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) :
+  ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+        RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)) →ₛₗ[VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯]
+    ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)
+'VasiuICM.wittFiniteTargetEnlargedDivided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 790ms
+VasiuICM.wittFiniteTargetEnlargedDivided_add.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (h : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯)))
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp)
+      ((VasiuICM.submoduleSupAddition (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+          (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+          (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯))
+          (RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)))
+        (h, z)) =
+    (VasiuICM.wittFiniteTargetDividedFrobenius p k (n + 1) ⋯ hp) h +
+      (VasiuICM.wittFiniteTargetRelativeToRing p k n hn) z
+'VasiuICM.wittFiniteTargetEnlargedDivided_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 840ms
+cumulative profiling times:
+	elaboration 1.63s
+	import 1.74s
+	initialization 35.9ms
+	interpretation 201ms
+	linting 1.2ms
+	parsing 0.2ms
+	typeclass inference 183ms

@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittSquareZeroKernelTailFinite
+#check VasiuICM.wittSquareZeroKernelTail_iterate_coeff
+#print axioms VasiuICM.wittSquareZeroKernelTail_iterate_coeff
+#check VasiuICM.wittSquareZeroKernelTail_finite_support
+#print axioms VasiuICM.wittSquareZeroKernelTail_finite_support
+#check VasiuICM.wittSquareZeroKernelTail_locally_nilpotent
+#print axioms VasiuICM.wittSquareZeroKernelTail_locally_nilpotent

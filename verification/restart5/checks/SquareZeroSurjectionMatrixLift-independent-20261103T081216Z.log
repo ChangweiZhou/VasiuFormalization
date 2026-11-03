@@ -1,0 +1,17 @@
+import took 1.35s
+VasiuICM.squareZeroSurjection_unit_reflect.{u_1, u_2} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (hf : Function.Surjective ⇑f) (hk : ∀ (x y : A), f x = 0 → f y = 0 → x * y = 0) (a : A)
+  (ha : IsUnit (f a)) : IsUnit a
+'VasiuICM.squareZeroSurjection_unit_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.squareZeroSurjection_matrix_lift.{u_1, u_2, u_3} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (hf : Function.Surjective ⇑f) (hk : ∀ (x y : A), f x = 0 → f y = 0 → x * y = 0) (ι : Type u_3)
+  [Fintype ι] [DecidableEq ι] (M : Matrix ι ι B) (hM : IsUnit M) : ∃ L, L.map ⇑f = M ∧ IsUnit L
+'VasiuICM.squareZeroSurjection_matrix_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 182ms
+cumulative profiling times:
+	elaboration 258ms
+	import 1.35s
+	initialization 34.2ms
+	interpretation 155ms
+	linting 1.17ms
+	parsing 0.321ms

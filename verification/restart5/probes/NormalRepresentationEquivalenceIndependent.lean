@@ -1,0 +1,7 @@
+import RequestProject.Reuse.NormalRepresentationEquivalence
+#check VasiuICM.principalNormalOperatorsEquivRepresentations
+#print axioms VasiuICM.principalNormalOperatorsEquivRepresentations
+#check VasiuICM.principalNormalRepresentationsEquivLinearizations
+#print axioms VasiuICM.principalNormalRepresentationsEquivLinearizations
+#check VasiuICM.principalNormalOperatorsEquivLinearizations
+#print axioms VasiuICM.principalNormalOperatorsEquivLinearizations

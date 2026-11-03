@@ -1,0 +1,41 @@
+{
+  "milestone": "M1374",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source/semantic audit; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalGivenLinearization.lean",
+      "sha256": "dc1273857f472f81dcf7366b0e9dc5b9a0cd63898fa228e123db34e7cc4492ea"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalGivenAutomorphismReadback.lean",
+      "sha256": "51ce25f3c2c6f6b93033ace31b389d4e3913b891a9a2ad5f1703a72da50a445f"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalGivenOperatorsUnique.lean",
+      "sha256": "b86c80b65b921b3884cde254b82497d286158ad03f55f1d470e02cd2f69e0a45"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalGivenOperatorsRecovery.lean",
+      "sha256": "812a06ddc5af06d4552fc6a160065c1b34335e86a49ec5be9a3e5999b459230e"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryNormalRecovery.lean",
+      "sha256": "36263f5242a3938c45969edb214928b479f18c184cdb552b218b530e046a11e7"
+    }
+  ],
+  "findings": [
+    "Given D and F have the exact literal range/ambient domains and canonical sigma-semilinear actions. Their ideal-action and actual D-image generation are explicit genuine operator hypotheses.",
+    "The finite-basis donor constructs the canonical sigma-linearization from the produced span of Psi. Ordinary U is inverse basis comparison followed by that isomorphism, with exact U(b_i)=Psi(b_i).",
+    "Basis extensionality proves constructed representation equals original Psi without sigma-surjectivity.",
+    "D uniqueness follows from finite ideal-coordinate expansion. F uniqueness additionally requires e in I with F1(e)=1, and uses theta=sigma(e), not a new assumed inverse.",
+    "Recovery supplies the constructed ideal-action law from the stated theta relation and applies both uniqueness results. It recovers literal operators, not merely isomorphic replacements.",
+    "Actual auxiliary specialization produces its theta relation and generator-one witness. Only genuine D/F ideal-action and generation remain inputs; no supplied recovery matrix or classification premise."
+  ],
+  "scope_limits": [
+    "Finite l and t retained for the produced U.",
+    "Not an assertion that F or D separately is invertible or that sigma is surjective.",
+    "No morphism lifting, crystalline equivalence or group association."
+  ],
+  "compiler_status": "Parent reports all five named+independent accepted: linearization08:35:58, representation readback08:36:37, uniqueness08:37:33, recovery08:38:02, actual08:38:34. No checks rerun."
+}

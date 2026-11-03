@@ -1,0 +1,27 @@
+import took 1.53s
+RequestProject/Reuse/WittGhostResidueFormula.lean:14:10: warning: This simp argument is unused:
+  CharP.cast_eq_zero k p
+
+Hint: Omit it from the simp argument list.
+  simp [̵C̵h̵a̵r̵P̵.̵c̵a̵s̵t̵_̵e̵q̵_̵z̵e̵r̵o̵ ̵k̵ ̵p̵,̵ ̵z̵e̵r̵o̵_̵p̵o̵w̵[̲z̲e̲r̲o̲_̲p̲o̲w̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cumulative profiling times:
+	.olean serialization 49.8ms
+	attribute application 0.00927ms
+	congr simp thm 4.53ms
+	elaboration 5.68ms
+	fix level params 0.208ms
+	import 1.53s
+	initialization 39.7ms
+	instantiate metavars 0.0988ms
+	interpretation 204ms
+	let-to-have transformation 0.0129ms
+	linting 1.6ms
+	parsing 0.889ms
+	process pre-definitions 0.431ms
+	share common exprs 0.615ms
+	simp 61.4ms
+	tactic execution 5.72ms
+	type checking 9.37ms
+	typeclass inference 168ms

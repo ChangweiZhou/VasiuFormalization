@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittTargetRelativeRestrictedShift
+#check VasiuICM.wittTargetRelativeKernelDividedFrobenius_restricted
+#print axioms VasiuICM.wittTargetRelativeKernelDividedFrobenius_restricted
+#check VasiuICM.wittTargetRelativeKernelDividedFrobenius_locally_nilpotent
+#print axioms VasiuICM.wittTargetRelativeKernelDividedFrobenius_locally_nilpotent

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.PrincipalLocalCharZeroDomain
+#check VasiuICM.principalLocal_charZero_domain
+#print axioms VasiuICM.principalLocal_charZero_domain

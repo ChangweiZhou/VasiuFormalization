@@ -1,0 +1,16 @@
+import took 1.49s
+VasiuICM.wittFrobeniusLiftHom_naturality.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (B : Type u_2)
+  [CommRing A] [CommRing B] (σA : A →+* A) (σB : B →+* B) (hpA : IsRegular ↑p) (hpB : IsRegular ↑p)
+  (hA : ∀ (a : A), ↑p ∣ σA a - a ^ p) (hB : ∀ (b : B), ↑p ∣ σB b - b ^ p) (f : A →+* B)
+  (hf : ∀ (a : A), f (σA a) = σB (f a)) (a : A) :
+  (WittVector.map f) ((VasiuICM.wittFrobeniusLiftHom p A σA hpA hA) a) =
+    (VasiuICM.wittFrobeniusLiftHom p B σB hpB hB) (f a)
+'VasiuICM.wittFrobeniusLiftHom_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 309ms
+cumulative profiling times:
+	elaboration 309ms
+	import 1.49s
+	initialization 33.5ms
+	interpretation 152ms
+	linting 0.555ms
+	parsing 0.115ms

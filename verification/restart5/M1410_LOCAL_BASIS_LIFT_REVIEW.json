@@ -1,0 +1,48 @@
+{
+  "milestone": "M1410",
+  "verdict": "PASS",
+  "method": "Read-only source and receipt inspection; no compiler runs.",
+  "sources": [
+    {
+      "module": "LocalSurjectionMatrixLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalSurjectionMatrixLift.lean",
+      "sha256": "20dd20253e8e5fe8a7351298e75ec9bb7a92809b35a185e1ac9d1eac89fe0344",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalSurjectionMatrixLift.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalSurjectionMatrixLift-independent-20261103T103835Z.json",
+      "named_finish": "2026-11-03T10:38:35.164956+00:00",
+      "independent_finish": "2026-11-03T10:38:36.953604+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "LocalBasisAutomorphismLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalBasisAutomorphismLift.lean",
+      "sha256": "d4a2033d9ad45e34668765df91f55c108d07a2e38bf4620f416524aa4012f819",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalBasisAutomorphismLift.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalBasisAutomorphismLift-independent-20261103T103849Z.json",
+      "named_finish": "2026-11-03T10:38:49.798692+00:00",
+      "independent_finish": "2026-11-03T10:38:51.758997+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "LocalSurjectionBasisLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalSurjectionBasisLift.lean",
+      "sha256": "77ae6da921f852cad6fb1d6432e5abd5f3b059c98c71578f9e2a56fd81dd71af",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalSurjectionBasisLift.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalSurjectionBasisLift-independent-20261103T103916Z.json",
+      "named_finish": "2026-11-03T10:39:16.422037+00:00",
+      "independent_finish": "2026-11-03T10:39:18.389198+00:00",
+      "status": "accepted"
+    }
+  ],
+  "findings": [
+    "Matrix entries are lifted by actual surjectivity. Local homomorphism unit reflection on the determinant proves invertibility; no kernel nilpotence or supplied lift.",
+    "The basis automorphism lift uses the exact given semilinear reduction and genuine basis readbacks, preserving native source/target modules.",
+    "The arbitrary target-basis leaf produces index equivalence c.indexEquiv d using invariant basis number of nontrivial commutative B, then lifts the change-of-basis automorphism and reindexes the lifted source basis. No rank equality or finite instance on the new index is assumed.",
+    "Reindex orientation is correct: b prime=(b.map U).reindex e, so r(b prime i)=d(e(e inverse i))=d i."
+  ],
+  "scope_limits": [
+    "Initial compatible bases b,c and r(bi)=ci are explicit prerequisites, not produced for an arbitrary module quotient by this packet.",
+    "No arbitrary Hodge preimage normal decomposition, divided-operator reconstruction or classification."
+  ],
+  "next_adapter": "For the bounded coordinate case take M=(j -> A), N=(j -> A/H), standard Pi.basisFun bases and coefficientwise Ideal.Quotient.mk. The readback is literal. A general original finite-free module can first be transported through its chosen basis; avoid new quotient scalar instances or PID quotient decomposition APIs."
+}

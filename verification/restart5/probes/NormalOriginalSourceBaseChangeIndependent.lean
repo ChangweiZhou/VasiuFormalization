@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalOriginalSourceBaseChange
+#check VasiuICM.normalOriginalSourceBaseChange
+#print axioms VasiuICM.normalOriginalSourceBaseChange
+#check VasiuICM.normalOriginalSourceBaseChange_tmul
+#print axioms VasiuICM.normalOriginalSourceBaseChange_tmul

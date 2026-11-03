@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittFiniteTargetOperators
+#check VasiuICM.wittFiniteTargetFrobenius
+#print axioms VasiuICM.wittFiniteTargetFrobenius
+#check VasiuICM.wittFiniteTargetFrobenius_coe
+#print axioms VasiuICM.wittFiniteTargetFrobenius_coe
+#check VasiuICM.wittFiniteTargetVerschiebung
+#print axioms VasiuICM.wittFiniteTargetVerschiebung
+#check VasiuICM.wittFiniteTargetVerschiebung_coe
+#print axioms VasiuICM.wittFiniteTargetVerschiebung_coe
+#check VasiuICM.wittFiniteTarget_frobenius_verschiebung
+#print axioms VasiuICM.wittFiniteTarget_frobenius_verschiebung

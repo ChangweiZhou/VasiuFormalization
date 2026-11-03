@@ -1,0 +1,9 @@
+{
+  "modules": [
+    "Reuse.WittFrobeniusLiftTeichmuller",
+    "Reuse.WittFullKappaTeichmullerGenerators",
+    "Reuse.WittKappaMonomialCoordinateDecay"
+  ],
+  "excluded_declarations": [],
+  "policy": "All declarations named/independent; explicit J=span(p,piX1), no maximality or infinite-series landing claim."
+}

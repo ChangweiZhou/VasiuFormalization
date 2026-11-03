@@ -1,0 +1,15 @@
+import took 1.81s
+VasiuICM.wittFiniteTargetKappaMap_coordinate_power_le_kernel.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  Ideal.span (Set.range MvPowerSeries.X) ^ n ≤ RingHom.ker (VasiuICM.wittFiniteTargetKappaMap p k n hn)
+'VasiuICM.wittFiniteTargetKappaMap_coordinate_power_le_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 747ms
+cumulative profiling times:
+	elaboration 747ms
+	import 1.81s
+	initialization 33.1ms
+	interpretation 185ms
+	linting 0.704ms
+	parsing 0.129ms

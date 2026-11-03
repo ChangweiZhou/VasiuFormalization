@@ -1,0 +1,21 @@
+import took 1.61s
+VasiuICM.wittFrameTauTheta_unit_constant.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : IsUnit (1 - ↑p ^ (p - 1))
+'VasiuICM.wittFrameTauTheta_unit_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 355ms
+VasiuICM.wittFrameTauTheta_exists_unit.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  ∃ t,
+    ↑p * t =
+        (VasiuICM.wittPowerSeriesFrobenius 2 p k) ((VasiuICM.wittPowerSeriesFrobenius 2 p k) (↑p - MvPowerSeries.X 0)) -
+          (VasiuICM.wittPowerSeriesFrobenius 2 p k) (↑p - MvPowerSeries.X 0) ^ p ∧
+      MvPowerSeries.constantCoeff t = 1 - ↑p ^ (p - 1) ∧ IsUnit t
+'VasiuICM.wittFrameTauTheta_exists_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 565ms
+cumulative profiling times:
+	elaboration 921ms
+	import 1.61s
+	initialization 39.2ms
+	interpretation 185ms
+	linting 0.706ms
+	parsing 0.204ms

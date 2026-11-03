@@ -1,0 +1,13 @@
+import took 1.27s
+VasiuICM.basis_mem_ideal_smul_top_iff.{u_1, u_2, u_3} (A : Type u_1) (M : Type u_2) [CommRing A] [AddCommGroup M]
+  [Module A M] (ι : Type u_3) [Fintype ι] (b : Module.Basis ι A M) (I : Ideal A) (v : M) :
+  v ∈ I • ⊤ ↔ ∀ (i : ι), (b.repr v) i ∈ I
+'VasiuICM.basis_mem_ideal_smul_top_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 135ms
+cumulative profiling times:
+	elaboration 135ms
+	import 1.27s
+	initialization 35.2ms
+	interpretation 133ms
+	linting 0.48ms
+	parsing 0.112ms

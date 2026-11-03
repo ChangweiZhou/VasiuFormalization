@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittRestrictedShiftFrobenius
+#check VasiuICM.wittIdealRestricted_teichmuller
+#print axioms VasiuICM.wittIdealRestricted_teichmuller
+#check VasiuICM.wittIdealRestricted_shift
+#print axioms VasiuICM.wittIdealRestricted_shift
+#check VasiuICM.wittIdealRestricted_verschiebung
+#print axioms VasiuICM.wittIdealRestricted_verschiebung
+#check VasiuICM.wittIdealRestricted_frobenius
+#print axioms VasiuICM.wittIdealRestricted_frobenius

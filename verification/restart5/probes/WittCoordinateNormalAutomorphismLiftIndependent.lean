@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinateNormalAutomorphismLift
+#check VasiuICM.wittCoordinateNormalAutomorphism_exists_lift
+#print axioms VasiuICM.wittCoordinateNormalAutomorphism_exists_lift

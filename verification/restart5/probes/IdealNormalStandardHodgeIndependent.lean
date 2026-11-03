@@ -1,0 +1,11 @@
+import RequestProject.Reuse.IdealNormalStandardHodge
+#check VasiuICM.idealNormalHodgeLeft
+#print axioms VasiuICM.idealNormalHodgeLeft
+#check VasiuICM.idealNormalHodgeLeft_complement
+#print axioms VasiuICM.idealNormalHodgeLeft_complement
+#check VasiuICM.idealNormalHodgeLeft_preimage
+#print axioms VasiuICM.idealNormalHodgeLeft_preimage
+#check VasiuICM.idealNormalHodgeLeft_image
+#print axioms VasiuICM.idealNormalHodgeLeft_image
+#check VasiuICM.idealNormalHodgeReduction_kernel
+#print axioms VasiuICM.idealNormalHodgeReduction_kernel

@@ -1,0 +1,32 @@
+{
+  "milestone": "M1355",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source/semantic audit; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedKappaVDecomposition.lean",
+      "sha256": "f4658e5b19fcbd5ef1ce27deae1ee356e09786238a96b46e7ffe7d4d6fade1ec"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/FrobeniusModPrimeSquareDecomposition.lean",
+      "sha256": "a6d2c09a03bba1c11d65de5f5e89c61e8bd728480b01159bf05edd7e350e06fb"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedFrobeniusModP.lean",
+      "sha256": "9e35a7572beec373e8cf8a2b0a5afb26ee3a5c899abd557b6f5739bc7e9efaab"
+    }
+  ],
+  "findings": [
+    "Every w in the same B is actually decomposed as kappa(a)+V(x), by lifting cc(w) to S and applying the produced restricted F1 to the zero-cc difference. No supplied decomposition or surjectivity of kappa is assumed.",
+    "The restricted product identity V(x)V(y)=p V(xy) is inherited from universal V-mul-F and FV=p; natural scalar multiplication is handled by additive map_nsmul.",
+    "The generic finite algebra lemma correctly separates the unit-p case (ideal top) before installing characteristic p on B/(p). In the remaining case b squared zero modulo p implies b to the p zero, using prime p>=2.",
+    "The actual application produces all witnesses inside B: kappa of a source divisibility witness for the first term, x for F(Vx), and V(x*x) for (Vx)^2. Thus the conclusion is genuinely divisibility by p in restricted B, not only the full Witt ring.",
+    "Original sigma, kappa, V, carrier and canonical ring actions are retained."
+  ],
+  "scope_limits": [
+    "Actual endpoint requires p>=3 from its established V/decomposition infrastructure.",
+    "No p-saturation of B in full Witt vectors is assumed.",
+    "No Jacobson containment, crystalline equivalence or classification is concluded."
+  ],
+  "compiler_status": "Parent reports all three named and independent checks accepted. Original concrete proof resource failure was preserved; new generic receiver does not alter the actual conclusion or caps."
+}

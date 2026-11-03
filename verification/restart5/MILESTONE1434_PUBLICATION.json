@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T13:44:05.330688+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1433,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittRestrictedIdealMap",
+    "RequestProject.Reuse.WittSectionRestrictedMapWitness",
+    "RequestProject.Reuse.WittRestrictedFiniteTailLift",
+    "RequestProject.Reuse.WittFullToFiniteRestrictedMap"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFullToFiniteRestrictedMap.lean",
+      "original_sha256": "24f209d70e3a89bec3512a17a0125e262a4f927b19ff403435f7bdef3f0c302e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedFiniteTailLift.lean",
+      "original_sha256": "1daa1121359386187c1bef37591c528be38ad9392129666aba837ceb8290df20"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedIdealMap.lean",
+      "original_sha256": "4a69edafcf2d37e979e3b8cbd28de737dba8d9cc50913517ad3f3f67273b3eec"
+    },
+    {
+      "path": "RequestProject/Reuse/WittSectionRestrictedMapWitness.lean",
+      "original_sha256": "bb62e4e00de899fde1fe95beec575665129cbd3e8604d780e8c1141671a50bcd"
+    },
+    {
+      "path": "verification/restart5/M1434_FULL_TO_FINITE_RESTRICTED_MAP_REVIEW.json",
+      "original_sha256": "926d940626745944c07aa0f11a4aafdd6707181fcb65b991848402dbcb36d0e0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1434.md",
+      "original_sha256": "126f49adf8a7faf1024aa8d39c6db26f1b48dcd525ee0937399c57003abfd2dd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullToFiniteRestrictedMap.json",
+      "original_sha256": "7a8d27c1a2263ad4fc8a9b5d355640ecf3ce6813a1012978e317eb5d3daca297"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullToFiniteRestrictedMap.log",
+      "original_sha256": "812446598cffc68dca8b79e1989091ec034eed126b552b88b9ddd0df148ec110"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedFiniteTailLift.json",
+      "original_sha256": "705bb6360ad12761881f76c22006d58893d2a9a8e8ed0041eabf1f7f59a4cd9c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedFiniteTailLift.log",
+      "original_sha256": "1316b0e5432123886442bd35f53ed4732232f8537f1609a08ca7641a4ce56b9f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedIdealMap.json",
+      "original_sha256": "619fbddad315fecb5c77255a956c037ccca64ea46d240ca1dff7bb8361a859aa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedIdealMap.log",
+      "original_sha256": "51a66ccd129adeb2ca20b927559e1dc2204f3a8b8e487b00cce671fe3e1bdfd7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittSectionRestrictedMapWitness.json",
+      "original_sha256": "0af1a3341dfc69e68f9508e2cfa753fa8f23ce1775742c963748fb3a6d70a927"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittSectionRestrictedMapWitness.log",
+      "original_sha256": "508a624cf102287380b7fab087b9f46d8be467419bd387e22245d5ed96f1d870"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullToFiniteRestrictedMap-independent-20261103T134239Z.json",
+      "original_sha256": "704416c17570a4f1942b18966feffdb42973e1467837dfc0964a054453113b7b"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullToFiniteRestrictedMap-independent-20261103T134239Z.log",
+      "original_sha256": "bb91a0e2307a7b61f28029b683b8fa5e219278031de8100e7175077a0c795ceb"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedFiniteTailLift-independent-20261103T134210Z.json",
+      "original_sha256": "9f8cd0a0f6a1ad0df22b1a02d553337658814ba482be69084702d4f5817a4101"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedFiniteTailLift-independent-20261103T134210Z.log",
+      "original_sha256": "98ea10e16de587d62cc28c87734a9729b2a8ab286823d3103e23326a1d172cc4"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedIdealMap-independent-20261103T133943Z.json",
+      "original_sha256": "a9a308bf941eaabccc490943a7f113497f843b2ff55f674222bd8cfb2af4ed2a"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedIdealMap-independent-20261103T133943Z.log",
+      "original_sha256": "5e5993cce118a70be91e9f7c85adea03314302977bf83c89352e0c9b74b2a5d7"
+    },
+    {
+      "path": "verification/restart5/checks/WittSectionRestrictedMapWitness-independent-20261103T134219Z.json",
+      "original_sha256": "48f28822a8286918da2c74942ce730ad2ee48abe17d99f394866182ff3c8d356"
+    },
+    {
+      "path": "verification/restart5/checks/WittSectionRestrictedMapWitness-independent-20261103T134219Z.log",
+      "original_sha256": "2f1227d23e652e71a66aa2edbb359e9c547ccff811c474706f7f9989bc0e7d49"
+    },
+    {
+      "path": "verification/restart5/probes/WittFullToFiniteRestrictedMapIndependent.lean",
+      "original_sha256": "95d12b2161459ba67e4ce4031d4e4a9ab82fa5bed865c7414245272cf2371ace"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedFiniteTailLiftIndependent.lean",
+      "original_sha256": "535a0b3a8ce6dbab26df490408e805fa63b418bca9f647272e66bcdd5863d9b4"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedIdealMapIndependent.lean",
+      "original_sha256": "60e274831f19e25de1168b73d493b869f26d21c6b2a1dffc09cbc18db4fb9944"
+    },
+    {
+      "path": "verification/restart5/probes/WittSectionRestrictedMapWitnessIndependent.lean",
+      "original_sha256": "05c39eae45c8e2df762e06aab4887f124d6e05764f336e9dc13d84a6ea54f584"
+    }
+  ]
+}

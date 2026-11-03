@@ -1,0 +1,11 @@
+import RequestProject.Reuse.FrobeniusLinearizationBasis
+#check VasiuICM.ringHomTensorBasisEquiv
+#print axioms VasiuICM.ringHomTensorBasisEquiv
+#check VasiuICM.ringHomTensorBasisEquiv_basis
+#print axioms VasiuICM.ringHomTensorBasisEquiv_basis
+#check VasiuICM.ringHomTensorLinearization_bijective_of_span
+#print axioms VasiuICM.ringHomTensorLinearization_bijective_of_span
+#check VasiuICM.ringHomTensorLinearizationEquiv
+#print axioms VasiuICM.ringHomTensorLinearizationEquiv
+#check VasiuICM.ringHomTensorLinearizationEquiv_tmul
+#print axioms VasiuICM.ringHomTensorLinearizationEquiv_tmul

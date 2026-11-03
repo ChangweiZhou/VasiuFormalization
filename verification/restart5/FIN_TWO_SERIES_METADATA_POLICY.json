@@ -1,0 +1,9 @@
+{
+  "modules": [
+    "Reuse.FinTwoExponentAntidiagonal",
+    "Reuse.FinTwoSeriesCurrying",
+    "Reuse.FinTwoSeriesReadbacks"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact named declarations and independent standard-axiom checks; no assumed equivalence."
+}

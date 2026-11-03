@@ -1,0 +1,11 @@
+import RequestProject.Reuse.IdealNormalKernelCoordinates
+#check VasiuICM.idealNormalKernelVector
+#print axioms VasiuICM.idealNormalKernelVector
+#check VasiuICM.idealNormalKernelSubmoduleVector
+#print axioms VasiuICM.idealNormalKernelSubmoduleVector
+#check VasiuICM.idealNormalKernelSubmoduleVector_coe
+#print axioms VasiuICM.idealNormalKernelSubmoduleVector_coe
+#check VasiuICM.idealNormalSubmoduleDivided_kernel_coordinates
+#print axioms VasiuICM.idealNormalSubmoduleDivided_kernel_coordinates
+#check VasiuICM.idealNormalFrobenius_kernel_coordinates
+#print axioms VasiuICM.idealNormalFrobenius_kernel_coordinates

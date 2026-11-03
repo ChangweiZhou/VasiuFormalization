@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealEnlargementDividedUnique
+#check VasiuICM.idealEnlargement_divided_unique
+#print axioms VasiuICM.idealEnlargement_divided_unique

@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.PrincipalFrobeniusFrameData",
+  "start_utc": "2026-11-03T05:29:29.237187+00:00",
+  "source_sha256": "c648088e7af61deb0d6e43d8c7bdc2070c8176f3e3aa83b6d02202ec1a4ad6cf",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/PrincipalFrobeniusFrameData.olean",
+    "RequestProject/Reuse/PrincipalFrobeniusFrameData.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFinTwoFrameReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoFrameReadbacks.olean",
+        "bytes": 377688,
+        "sha256": "4e40a84f88db274b46405a38ae655eb1acc4dbd8e0caae71ec813e5e2cc07f73"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T05:29:32.133034+00:00",
+  "log_sha256": "7cd2babc42533124aa7a95492937125fbd2ce7e23864fc840f6a8c0ecc856fde",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalFrobeniusFrameData.olean",
+      "bytes": 521784,
+      "sha256": "50321aff114f5e6c63250fc382a7db8fbf2cbe1732b7dde024bf09d94c68f1b7"
+    }
+  ]
+}

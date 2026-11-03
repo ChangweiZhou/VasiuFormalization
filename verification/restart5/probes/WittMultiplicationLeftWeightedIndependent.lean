@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittMultiplicationLeftWeighted
+#check VasiuICM.wittMultiplicationPolynomial_sum
+#print axioms VasiuICM.wittMultiplicationPolynomial_sum
+#check VasiuICM.wittMultiplication_leftWeightedHomogeneous
+#print axioms VasiuICM.wittMultiplication_leftWeightedHomogeneous

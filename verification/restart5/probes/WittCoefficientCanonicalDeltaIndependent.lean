@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittCoefficientCanonicalDelta
+#check VasiuICM.wittCoefficient_prime_regular
+#print axioms VasiuICM.wittCoefficient_prime_regular
+#check VasiuICM.wittCoefficient_frobenius_dvd
+#print axioms VasiuICM.wittCoefficient_frobenius_dvd
+#check VasiuICM.wittCoefficientCanonicalDelta
+#print axioms VasiuICM.wittCoefficientCanonicalDelta
+#check VasiuICM.wittCoefficientCanonicalDelta_teichmuller
+#print axioms VasiuICM.wittCoefficientCanonicalDelta_teichmuller
+#check VasiuICM.wittCoefficientCanonicalDelta_splitting
+#print axioms VasiuICM.wittCoefficientCanonicalDelta_splitting

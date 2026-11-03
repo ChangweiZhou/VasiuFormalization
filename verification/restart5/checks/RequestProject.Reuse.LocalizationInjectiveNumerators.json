@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.LocalizationInjectiveNumerators",
+  "start_utc": "2026-11-03T02:52:54.035608+00:00",
+  "source_sha256": "2476e8d2820b511773ad532991f30eba10aadd1f7fd42d70e73d57e6d7329140",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalizationInjectiveNumerators.olean",
+    "RequestProject/Reuse/LocalizationInjectiveNumerators.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Localization.Defs": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.ilean",
+        "bytes": 109556,
+        "sha256": "8cef96baef9435804557d999e0642a292ef7842bc1649df314a70be37ab3fe78"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.ilean.hash",
+        "bytes": 16,
+        "sha256": "a2f967e380222ae5fb5660975dfe2fc01884a3c9b83d9b3ac53185e3914465a5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.ir",
+        "bytes": 9352,
+        "sha256": "86ec7e11033bf294ca2ea5a0aae9b1a18ea180b9b36e3c5dd75dbcbe622c005b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.ir.hash",
+        "bytes": 16,
+        "sha256": "18b90b36cf681257b88d1ed21f35343b5439c92a07e505b8a0da4b59ea3a8329"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.olean",
+        "bytes": 690944,
+        "sha256": "61ce0c006faf5cb7c744a05cd44f177235fe1c34c7de85b7a4440e1e08323008"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.olean.hash",
+        "bytes": 16,
+        "sha256": "7b04215e49e9819ae8d9571daded9c5b219cc51e08f5d27250177167663e3523"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.olean.private",
+        "bytes": 882560,
+        "sha256": "b0053a1badf12852b646b1b9dbbc81396efb550a631db1a5aa3fd7c78518d6f6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.olean.private.hash",
+        "bytes": 16,
+        "sha256": "825dcf06205e539a182673c6fc17561628c70375ca3c9b704bbddc907873f240"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.olean.server",
+        "bytes": 45512,
+        "sha256": "78889924b19e7904d2aef8a06417afb45757083a653cb96e62a5b1e1840227d4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.olean.server.hash",
+        "bytes": 16,
+        "sha256": "150cf8be03a787b701fdd182318bf3b3208ebf0b189d907b99c9cd001629f6c8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Defs.trace",
+        "bytes": 247,
+        "sha256": "c5a79c95336c44ebd20626df4346ca197f92bdbed57a278de192cd795a189065"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T02:52:55.305851+00:00",
+  "log_sha256": "ac7ff04da72e1e86992aa7b1c4e4a213064890e21ecd0826d6d26506927192dd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalizationInjectiveNumerators.olean",
+      "bytes": 54656,
+      "sha256": "09b1b820b8efffeebce6c98538b565887cfea58782b1f059fc4b504f28117f35"
+    }
+  ]
+}

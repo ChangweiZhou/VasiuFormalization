@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittSquareZeroKernelTailVerschiebung
+#check VasiuICM.wittSquareZeroKernelTail_eq_inverseV
+#print axioms VasiuICM.wittSquareZeroKernelTail_eq_inverseV
+#check VasiuICM.wittSquareZeroKernelTail_verschiebung
+#print axioms VasiuICM.wittSquareZeroKernelTail_verschiebung

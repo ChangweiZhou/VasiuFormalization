@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealNormalMorphismLiftAssembly
+#check VasiuICM.idealNormalMorphism_exists_reduction_lift
+#print axioms VasiuICM.idealNormalMorphism_exists_reduction_lift

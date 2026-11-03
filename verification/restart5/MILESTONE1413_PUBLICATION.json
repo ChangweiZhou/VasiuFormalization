@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T10:55:34.272106+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1412,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.QuotientHodgePreimageEnlargement",
+    "RequestProject.Reuse.QuotientHodgePreimageScalars",
+    "RequestProject.Reuse.QuotientHodgeRestrictedGeneration",
+    "RequestProject.Reuse.QuotientHodgeRestrictionStatement"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/QuotientHodgePreimageEnlargement.lean",
+      "original_sha256": "4829ece7a4d318cd716615646353a3b62770b62c1505ecc569c97f87e547498b"
+    },
+    {
+      "path": "RequestProject/Reuse/QuotientHodgePreimageScalars.lean",
+      "original_sha256": "1c26414dd73cb1293d4a7b46f42faca5e9e31b8ecb73d0863a8ddf7636305b86"
+    },
+    {
+      "path": "RequestProject/Reuse/QuotientHodgeRestrictedGeneration.lean",
+      "original_sha256": "2bfce49da3fa9b1392bae8948601a0c9f74f19506f9841f6fa013492d862c518"
+    },
+    {
+      "path": "RequestProject/Reuse/QuotientHodgeRestrictionStatement.lean",
+      "original_sha256": "cfe1005286ad4cb0d69968385a024c826e88c75315f2a34e3c276c00acb5f1e4"
+    },
+    {
+      "path": "verification/restart5/M1413_HODGE_RESTRICTION_GENERIC_REVIEW.json",
+      "original_sha256": "a8e80b3b90f9dec83fcbc67686f4a1c736dc05b626ebe50555f655db86c2613f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1413.md",
+      "original_sha256": "e1292c1a6979d51f4a01ebd674e5b6897b83327df1933eb09469c94e62262e9b"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgePreimageEnlargement-independent-20261103T105343Z.json",
+      "original_sha256": "b6eca2d2261a1f05acd84a28633a3caf826e8ff90259e67ba2c75f430303253d"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgePreimageEnlargement-independent-20261103T105343Z.log",
+      "original_sha256": "d5a3e8807943724c9b6080ecf0448f880998adbef9c12216964ea75a3ec8082b"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgePreimageScalars-independent-20261103T105403Z.json",
+      "original_sha256": "4168974c3136767404f9f7e7ef86dd5b89ee316336ece3880875a36e8984a254"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgePreimageScalars-independent-20261103T105403Z.log",
+      "original_sha256": "690c9c7783b9382a3b38099a312bf8f253869d045779031ed97458100469828f"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgeRestrictedGeneration-independent-20261103T105420Z.json",
+      "original_sha256": "9e1813b907b3ed463de7477cb0c9f2024367e77723f2baaf43c76c2ffde21b8c"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgeRestrictedGeneration-independent-20261103T105420Z.log",
+      "original_sha256": "72610aef41de5830068c490d40d538778271be0f44e087666560274e4b147efd"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgeRestrictionStatement-independent-20261103T105435Z.json",
+      "original_sha256": "db2d7809e911f12e0bec754412ba199141df98facf0150b6ec97278666d7d4a4"
+    },
+    {
+      "path": "verification/restart5/checks/QuotientHodgeRestrictionStatement-independent-20261103T105435Z.log",
+      "original_sha256": "6b72495c6361736b49d246ff1e3506eff8755a4b99e5db83f3d6531a35b3dabb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgePreimageEnlargement.json",
+      "original_sha256": "be909589b8e06de489ba1c90d4a84e16afb905aef04805d4ee618bc44cb9ffec"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgePreimageEnlargement.log",
+      "original_sha256": "1999fb27f9d2cc605fe8af923e0a0bda9ae9927446c30d66e805bbdd1eb237b8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgePreimageScalars.json",
+      "original_sha256": "c8e034d039b86734e1bf959a4686dfe615e8270c3d3ccbd37950ddb2a821e298"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgePreimageScalars.log",
+      "original_sha256": "d8f12eb72193c6aa9d81e725300f0f7aa528be27f2ea41bbf6e9a7583fdcdce3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgeRestrictedGeneration.json",
+      "original_sha256": "ca2f21588996dce284e5f92b66b831d192ab7f23bbe9303ff18b83b09ddcdaf4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgeRestrictedGeneration.log",
+      "original_sha256": "1b5af9487cddefc280f86c392b67b17f8b9597aec136d6c6da2bdff67bf43d5c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgeRestrictionStatement.json",
+      "original_sha256": "38e408532a3cc1d06aeb85bc656e360424feb64eae1d5ba13b151fc48a53c4dc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.QuotientHodgeRestrictionStatement.log",
+      "original_sha256": "e08c58684b98d1c23d1239da6ff398199c770e081ee193dfb6ef899ca32f8379"
+    },
+    {
+      "path": "verification/restart5/probes/QuotientHodgePreimageEnlargementIndependent.lean",
+      "original_sha256": "32625ff739fbc86494ce2500bb2e173d35dc84233137f1c08ee5a8a966ade2d1"
+    },
+    {
+      "path": "verification/restart5/probes/QuotientHodgePreimageScalarsIndependent.lean",
+      "original_sha256": "7730e2686239313eac3aec92e65894a6103bcb15d1d1f082fca261fa377be204"
+    },
+    {
+      "path": "verification/restart5/probes/QuotientHodgeRestrictedGenerationIndependent.lean",
+      "original_sha256": "c153b286c62fbf4c23aa068ea7a00f1f3b4b2602177ae85c6508a07bbd401199"
+    },
+    {
+      "path": "verification/restart5/probes/QuotientHodgeRestrictionStatementIndependent.lean",
+      "original_sha256": "e47cdafc34ddd3b1555968dd087404270bcf55db27bf32abda9b710034b16f05"
+    }
+  ]
+}

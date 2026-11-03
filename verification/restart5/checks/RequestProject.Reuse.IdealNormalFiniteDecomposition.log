@@ -1,0 +1,40 @@
+import took 1.44s
+RequestProject/Reuse/IdealNormalFiniteDecomposition.lean:8:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.idealNormalScalarElement_single`:
+  [Fintype t]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype t] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/IdealNormalFiniteDecomposition.lean:15:39: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  simp [idealNormalScalarElement,h̵,̵N̵e̵.̵s̵y̵m̵m̵ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+typeclass inference of AddHomClass took 214ms
+typeclass inference of NonUnitalNonAssocSemiring took 150ms
+typeclass inference of NonUnitalSemiring took 145ms
+cumulative profiling times:
+	.olean serialization 72.6ms
+	attribute application 0.17ms
+	blocked (unaccounted) 3.02ms
+	compilation (IR) 3.28ms
+	compilation (LCNF base) 8.82ms
+	compilation (LCNF mono) 2.73ms
+	congr simp thm 5.46ms
+	elaboration 40.2ms
+	fix level params 1.59ms
+	import 1.44s
+	initialization 31.7ms
+	instantiate metavars 0.961ms
+	interpretation 189ms
+	let-to-have transformation 0.0981ms
+	linting 3.75ms
+	parsing 2.72ms
+	process pre-definitions 6.74ms
+	share common exprs 2.75ms
+	simp 126ms
+	tactic execution 72.6ms
+	type checking 47.5ms
+	typeclass inference 996ms

@@ -1,0 +1,31 @@
+import took 1.89s
+VasiuICM.wittFiniteTargetStepKernelToFull_injective.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  Function.Injective (VasiuICM.wittFiniteTargetStepKernelToFull p k n hn)
+'VasiuICM.wittFiniteTargetStepKernelToFull_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 710ms
+VasiuICM.wittFiniteTargetStepKernelToFull_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) : VasiuICM.wittFiniteTargetStepKernelToFull p k n hn 0 = 0
+'VasiuICM.wittFiniteTargetStepKernelToFull_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 683ms
+VasiuICM.wittFiniteTargetRelativeDivided_semiconj.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  Function.Semiconj (VasiuICM.wittFiniteTargetStepKernelToFull p k n hn)
+    ⇑(VasiuICM.wittFiniteTargetRelativeDivided p k n hn) ⇑(VasiuICM.wittTargetRelativeKernelDividedFrobenius p k n hn)
+'VasiuICM.wittFiniteTargetRelativeDivided_semiconj' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 806ms
+VasiuICM.wittFiniteTargetRelativeDivided_iterate_square.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)))
+  (r : ℕ) :
+  VasiuICM.wittFiniteTargetStepKernelToFull p k n hn ((⇑(VasiuICM.wittFiniteTargetRelativeDivided p k n hn))^[r] z) =
+    (⇑(VasiuICM.wittTargetRelativeKernelDividedFrobenius p k n hn))^[r]
+      (VasiuICM.wittFiniteTargetStepKernelToFull p k n hn z)
+'VasiuICM.wittFiniteTargetRelativeDivided_iterate_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 870ms
+cumulative profiling times:
+	elaboration 3.07s
+	import 1.89s
+	initialization 38.2ms
+	interpretation 198ms
+	linting 1.44ms
+	parsing 0.4ms

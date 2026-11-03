@@ -1,0 +1,19 @@
+import took 1.48s
+VasiuICM.wittLinearQuotient_isNoetherianRing.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : IsNoetherianRing (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+'VasiuICM.wittLinearQuotient_isNoetherianRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 575ms
+VasiuICM.wittLinearQuotientSection_unique.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] [Fintype k]
+  (s : WittVector p k →+* WittVector p (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}))
+  (hs : (WittVector.map (VasiuICM.wittLinearQuotientResidue p k)).comp s = RingHom.id (WittVector p k)) :
+  s = VasiuICM.wittFullCoefficientSection p k
+'VasiuICM.wittLinearQuotientSection_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 851ms
+cumulative profiling times:
+	elaboration 1.43s
+	import 1.48s
+	initialization 30.6ms
+	interpretation 171ms
+	linting 0.766ms
+	parsing 0.215ms

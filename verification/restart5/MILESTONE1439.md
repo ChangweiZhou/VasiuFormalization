@@ -1,0 +1,3 @@
+# M1439 — Ordinary finite target Frobenius frame
+
+Mod-p congruence is transported through the produced canonical surjection and exact Frobenius square. The literal intrinsic finite restricted ring and ordinary constant-coefficient kernel now carry FrobeniusFrameData using the checked F1, image-span, mod-p and Jacobson certificates, with exact divided-map and theta=p readbacks. Three named/independent checks pass at unchanged caps with standard axioms. Earlier concrete mod-p failures remain distinct. No enlarged relative frame, kappa comparison, crystalline equivalence or group association is claimed. Private after M1299.

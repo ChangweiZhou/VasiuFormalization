@@ -1,0 +1,145 @@
+{
+  "created_at_utc": "2026-11-03T07:12:29.429164+00:00",
+  "status": "checked-local; restricted Witt ideal; post-publication cutoff",
+  "parent_milestone": 1345,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittNegationWeightedHomogeneous",
+    "RequestProject.Reuse.WittRestrictedNegation",
+    "RequestProject.Reuse.WittMultiplicationLeftWeighted",
+    "RequestProject.Reuse.WittRestrictedMultiplication",
+    "RequestProject.Reuse.WittRestrictedIdeal"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittMultiplicationLeftWeighted.lean",
+      "original_sha256": "2cba44b23b240634b4a4c7e1a44233f08a4d0ac12646276b15ef93308535bd69"
+    },
+    {
+      "path": "RequestProject/Reuse/WittNegationWeightedHomogeneous.lean",
+      "original_sha256": "af36bfa4c8f7a3b5bb9246999eff1ff91ffac1dfff875f0247703c13b940a760"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedIdeal.lean",
+      "original_sha256": "40cdd95b1adbf7c9b0de0795dffdbda23dbb0f25ba0790c715da906c7488687e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedMultiplication.lean",
+      "original_sha256": "9ecd762f1a638e685bf46cf375c70ccf63469af1501ce3ab9e518514b1344c8d"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedNegation.lean",
+      "original_sha256": "a37b5f4ced663e1977008c4dad1769af10efd0555e53844f75d9b680c17f2f4c"
+    },
+    {
+      "path": "verification/restart5/M1346_RESTRICTED_IDEAL_REVIEW.json",
+      "original_sha256": "ff7d09ae1e3533d82bd3f0c6bf6e12134c7772738093657a203a7e398b3aa2aa"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1346.md",
+      "original_sha256": "b47f506f08d9cce29239d6a069b84e70a1e742f938048b9ddd60668a01a4962f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittMultiplicationLeftWeighted.json",
+      "original_sha256": "285feabef10bf9a0c13094e3c6cdd9131c25ca9158c9e691931eda49432639c7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittMultiplicationLeftWeighted.log",
+      "original_sha256": "b510184acbe69901814f51cbd92e2d84be3817b3b259b5a3b130401d5d0e8b0f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNegationWeightedHomogeneous.json",
+      "original_sha256": "fc09cae1c5dee3e8475c175059924e03a53c1ac18fc33d652c0118a3d792b865"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittNegationWeightedHomogeneous.log",
+      "original_sha256": "50cc8f321e9e83eb2fd72fce943ce3fd52ce6d839654e98741b2a21449e9940a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedIdeal.json",
+      "original_sha256": "f2e9862467ac0d8ffe8570cdb1fd72f2eb41768aa846466782c9daaae3bacb43"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedIdeal.log",
+      "original_sha256": "36d37cba6190db8b44dd63534c42d5febfa6093d27c02de04934640a5ebff590"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedMultiplication.json",
+      "original_sha256": "24ebba05997aa5e61d877126c8200f99035d3e173977c700dc70fbb71bd0e433"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedMultiplication.log",
+      "original_sha256": "ec75c2574c73f30128fc48e4edda3eab9cef7ab985aafeae73ad2e1f5c544cf8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedNegation.json",
+      "original_sha256": "d138fed58c9e9f7d7d0488314a23c297278312b49a11aa2b8aace19973ddbdfc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedNegation.log",
+      "original_sha256": "ea1edf05fb08846cc2a1083f883de82ddd0f0aace257d845c2bec9c3dfcfd0bb"
+    },
+    {
+      "path": "verification/restart5/checks/WittMultiplicationLeftWeighted-independent-20261103T071016Z.json",
+      "original_sha256": "a2675392b667b6dff967539d8ddd4956b34825f9ac6dee14291b7458624601a4"
+    },
+    {
+      "path": "verification/restart5/checks/WittMultiplicationLeftWeighted-independent-20261103T071016Z.log",
+      "original_sha256": "003aa6e39a67929853c6f74b03a5c440dac105924d7bc59c4189afc55e61f0c5"
+    },
+    {
+      "path": "verification/restart5/checks/WittNegationWeightedHomogeneous-independent-20261103T070842Z.json",
+      "original_sha256": "144654529bfee49c895988b8586584aa9cef9036bc197bf60317ac09c408029b"
+    },
+    {
+      "path": "verification/restart5/checks/WittNegationWeightedHomogeneous-independent-20261103T070842Z.log",
+      "original_sha256": "2619bbc4a54cad864fd6fc966e0da2e9a074116bb001be46872330024dba42ce"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedIdeal-independent-20261103T071126Z.json",
+      "original_sha256": "fc8cf95ed5e3d223b655707d806d987586de72010f6c41324ceb8d0b8219f785"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedIdeal-independent-20261103T071126Z.log",
+      "original_sha256": "e4c22eb9236db147ec6d518a60ce2aa8ae32db1821add3ff9b3b15dc12271596"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedMultiplication-independent-20261103T071046Z.json",
+      "original_sha256": "f1480e81bf043c833e16c2d6c9e3dd24eb4001d9725180579c201aa9ad846348"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedMultiplication-independent-20261103T071046Z.log",
+      "original_sha256": "afef96b6b54b78e4ecdbbc18f3a1e4148b7353bce0291bed739787e9a9881c16"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedNegation-independent-20261103T070926Z.json",
+      "original_sha256": "c6a69d82a60941d7259a06c88750717b5b786c8e71f568ad2e3d777d834b1f6e"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedNegation-independent-20261103T070926Z.log",
+      "original_sha256": "c2367f14e7c28c4c8f7ab2ba4f5c76b66937c60e62cf9493aab8858d35a0908c"
+    },
+    {
+      "path": "verification/restart5/probes/WittMultiplicationLeftWeightedIndependent.lean",
+      "original_sha256": "21b85e8352ff3f53b18c2675ccd7885b3d96e82c0db5e5a2b4797a6fc7fc860c"
+    },
+    {
+      "path": "verification/restart5/probes/WittNegationWeightedHomogeneousIndependent.lean",
+      "original_sha256": "80dd6b43eabf21358847b5d2ac3cc57ce708c7455e39170fb945ce41fd811c49"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedIdealIndependent.lean",
+      "original_sha256": "b797976eb8d65050b221ed87e1cc70e23d197abbef1934893c8fd2c120efef71"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedMultiplicationIndependent.lean",
+      "original_sha256": "eb0bb64d95371b73740da7d93bf899d5f111d0afcba210167607f53aab9d1b7e"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedNegationIndependent.lean",
+      "original_sha256": "ae8fe4dad02da7bda4ea898d3a1f978937890511efe62466f395685e5715aeab"
+    }
+  ]
+}

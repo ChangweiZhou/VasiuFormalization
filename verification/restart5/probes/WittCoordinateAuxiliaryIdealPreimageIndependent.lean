@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCoordinateAuxiliaryIdealPreimage
+#check VasiuICM.wittCoordinateQuotientStep_principal_map
+#print axioms VasiuICM.wittCoordinateQuotientStep_principal_map
+#check VasiuICM.wittCoordinateAuxiliaryIdeal_preimage
+#print axioms VasiuICM.wittCoordinateAuxiliaryIdeal_preimage

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.FrobeniusGhostStepDivisibility
+#check VasiuICM.frobeniusGhost_term_dvd
+#print axioms VasiuICM.frobeniusGhost_term_dvd

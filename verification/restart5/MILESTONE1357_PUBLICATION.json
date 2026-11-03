@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T07:44:59.437179+00:00",
+  "status": "checked-local; produced source and restricted target frames; post-publication cutoff",
+  "parent_milestone": 1356,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FrobeniusFrameData",
+    "RequestProject.Reuse.WittRestrictedFrameRelation",
+    "RequestProject.Reuse.WittRestrictedFrameData"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FrobeniusFrameData.lean",
+      "original_sha256": "103f8f569d4397fa18df2ae6cbdd875d21f2cff392d80e4c18f4e9030c7e91e0"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedFrameData.lean",
+      "original_sha256": "5c91f555c2f8a8b39622a1b6edc24695a8350df44b74ad34aa05e71d9fddc81a"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedFrameRelation.lean",
+      "original_sha256": "fb100cfd5d0964e8c55c528c835b5b7e9e361329a7eb8c629562de46a2de9b6b"
+    },
+    {
+      "path": "verification/restart5/M1357_RESTRICTED_FRAME_REVIEW.json",
+      "original_sha256": "56622560907169a60aefffcbfebfcc1bd64ffb9327a618abca70ad8999d8d878"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1357.md",
+      "original_sha256": "204cb5daea686250eddad570ca5b69c2e1bacb6520c7f75862be06918b5238ff"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusFrameData-fields-independent-20261103T074347Z.json",
+      "original_sha256": "2e1c218258e6d06891dc52034d7d4dc74666985c0b1c854cc4e967f834ebd473"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusFrameData-fields-independent-20261103T074347Z.log",
+      "original_sha256": "2fefffdf72747c05feff0a5c351a315e4271847cea5ded02f1193a331751f177"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusFrameData.json",
+      "original_sha256": "7c078fc393f74f60aff4ebc8948042401d96f5d51fbce246c7a0d73edf9e2474"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusFrameData.log",
+      "original_sha256": "882e2fbe43dd8ec84861f7cf016fb184199afa49919761afe522bea0af9b630d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedFrameData.json",
+      "original_sha256": "ff05d21bc6c6d650b434d2f1b25c0e1f4d671d4a6192d481f9cb4ae20d908ae9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedFrameData.log",
+      "original_sha256": "00992e4a0acae8878995953c5484d53b6835a4376bf4c87fc34436e3540a2984"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedFrameRelation.json",
+      "original_sha256": "93566e455a0556d2e812e64bce31b55eca1c2afcd943b02f1699e6e8ca5eb531"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedFrameRelation.log",
+      "original_sha256": "6f83a58613f0168044f253c5bb6277ed3476b77400eaa88dd816e98092f1f2e3"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedFrameData-independent-20261103T074311Z.json",
+      "original_sha256": "c4023c82a6109e01200fe2714c05827288a4ecbe44ac2a76505bba4e6a8fbf14"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedFrameData-independent-20261103T074311Z.log",
+      "original_sha256": "349b8476de139f2509205cd44de26e30ed243730d9d467b701641624a44048a6"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedFrameRelation-independent-20261103T074213Z.json",
+      "original_sha256": "134d8c41e8ef27f3b920fcd555aa4a615541cd2f4fb4d5107ba1210394570412"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedFrameRelation-independent-20261103T074213Z.log",
+      "original_sha256": "6cbeae136fef88125cd59563fa179e7c2b1edc5ffa3f0304d41fa00e7e0c9d21"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusFrameDataIndependent.lean",
+      "original_sha256": "ba87803fb4bfb7da292ace2a7f0a1f250e62a4731a105b4e085f0dc68844ce35"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedFrameDataIndependent.lean",
+      "original_sha256": "340357d49d2ec5bc83e07e980789938220e3119dd99d5e9a4fa712aa1558f38b"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedFrameRelationIndependent.lean",
+      "original_sha256": "13277ee5403d7d36712de149e7ed4cf7ea86b68c23bcf04d1daf4175ec77235c"
+    }
+  ]
+}

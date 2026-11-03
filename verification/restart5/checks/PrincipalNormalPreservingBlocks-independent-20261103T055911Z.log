@@ -1,0 +1,33 @@
+import took 1.6s
+VasiuICM.principalNormalPreservingLeftLift.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  (L' : Type u_4) (T' : Type u_5) [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T]
+  [AddCommGroup L'] [Module A L'] [AddCommGroup T'] [Module A T'] (E : A) (g : L × T →ₗ[A] L' × T')
+  (hg : ∀ z ∈ (VasiuICM.principalNormalMap A L T E).range, g z ∈ (VasiuICM.principalNormalMap A L' T' E).range) :
+  L →ₗ[A] ↥(VasiuICM.principalNormalMap A L' T' E).range
+'VasiuICM.principalNormalPreservingLeftLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalPreservingLowerBlock.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  (L' : Type u_4) (T' : Type u_5) [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T]
+  [AddCommGroup L'] [Module A L'] [AddCommGroup T'] [Module A T'] (E : A) (g : L × T →ₗ[A] L' × T')
+  (hg : ∀ z ∈ (VasiuICM.principalNormalMap A L T E).range, g z ∈ (VasiuICM.principalNormalMap A L' T' E).range)
+  (hE' : IsSMulRegular T' E) : L →ₗ[A] T'
+'VasiuICM.principalNormalPreservingLowerBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalPreservingLowerBlock_readback.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (L : Type u_2)
+  (T : Type u_3) (L' : Type u_4) (T' : Type u_5) [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T]
+  [Module A T] [AddCommGroup L'] [Module A L'] [AddCommGroup T'] [Module A T'] (E : A) (g : L × T →ₗ[A] L' × T')
+  (hg : ∀ z ∈ (VasiuICM.principalNormalMap A L T E).range, g z ∈ (VasiuICM.principalNormalMap A L' T' E).range)
+  (hE' : IsSMulRegular T' E) (l : L) :
+  E • (VasiuICM.principalNormalPreservingLowerBlock A L T L' T' E g hg hE') l = (g (l, 0)).2
+'VasiuICM.principalNormalPreservingLowerBlock_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalPreserving_exists_blocks.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  (L' : Type u_4) (T' : Type u_5) [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T]
+  [AddCommGroup L'] [Module A L'] [AddCommGroup T'] [Module A T'] (E : A) (g : L × T →ₗ[A] L' × T')
+  (hg : ∀ z ∈ (VasiuICM.principalNormalMap A L T E).range, g z ∈ (VasiuICM.principalNormalMap A L' T' E).range)
+  (hE' : IsSMulRegular T' E) : ∃ a b c d, g = VasiuICM.principalNormalBlockMap A L T L' T' E a b c d
+'VasiuICM.principalNormalPreserving_exists_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 65.1ms
+	import 1.6s
+	initialization 30.6ms
+	interpretation 183ms
+	linting 1.52ms
+	parsing 0.326ms

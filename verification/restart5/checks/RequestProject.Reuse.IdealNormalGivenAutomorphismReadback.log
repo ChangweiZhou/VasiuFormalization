@@ -1,0 +1,38 @@
+import took 1.58s
+RequestProject/Reuse/IdealNormalGivenAutomorphismReadback.lean:29:70: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  simp [idealNormalFrobeniusCoordinates, ̲b, ̲Pi.basisFun_apply,h̵,̵N̵e̵.̵s̵y̵m̵m̵ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/IdealNormalGivenAutomorphismReadback.lean:36:70: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  simp [idealNormalFrobeniusCoordinates, ̲b, ̲Pi.basisFun_apply,h̵,̵N̵e̵.̵s̵y̵m̵m̵ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+tactic execution of Lean.Parser.Tactic.change took 2.01s
+cumulative profiling times:
+	.olean serialization 66.4ms
+	attribute application 0.493ms
+	compilation (IR) 6.28ms
+	compilation (LCNF base) 30.7ms
+	compilation (LCNF mono) 7.62ms
+	congr simp thm 9.63ms
+	elaboration 91ms
+	fix level params 1.14ms
+	import 1.58s
+	initialization 36.7ms
+	instantiate metavars 5.27ms
+	interpretation 215ms
+	let-to-have transformation 0.116ms
+	linting 5.52ms
+	parsing 2.94ms
+	process pre-definitions 18ms
+	share common exprs 3.33ms
+	simp 216ms
+	tactic execution 2.06s
+	type checking 70ms
+	typeclass inference 253ms

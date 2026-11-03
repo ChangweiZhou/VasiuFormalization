@@ -1,0 +1,9 @@
+{
+  "modules": [
+    "Reuse.LinearDistinguishedPolynomial",
+    "Reuse.PowerSeriesLinearQuotient",
+    "Reuse.WittIteratedLinearQuotient"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact names; named+independent standard axioms, plus explicit outer coefficient algebraMap=C independent example."
+}

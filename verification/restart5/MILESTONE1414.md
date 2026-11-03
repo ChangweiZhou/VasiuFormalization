@@ -1,0 +1,3 @@
+# M1414 — Actual finite-coordinate Hodge restriction
+
+For literal Witt A_(n+1), H=(qE), I=H+K and n>=1, actual localness/Jacobson/scalar-compatibility/generator-one certificates discharge all frame premises of the full Hodge restriction statement. Given a legitimate complementary Hodge lift and original auxiliary divided/Frobenius operators with ideal action/generation, the exact restricted D has produced normal coordinates, generation and H-action with the SAME F. Exact transparent statement/rfl expansion from M1413; no target weakening. Initial projection-notation precheck rejection retained. No arbitrary-original-P adapter, target-frame equivalence or group classification. Private after M1299.

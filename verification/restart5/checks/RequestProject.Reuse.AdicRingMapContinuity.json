@@ -1,0 +1,157 @@
+{
+  "module": "RequestProject.Reuse.AdicRingMapContinuity",
+  "start_utc": "2026-11-03T04:27:13.335805+00:00",
+  "source_sha256": "6ea182f6d1628e89269930b769054ce5284825703774cf33ee56b6db22c633d6",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AdicRingMapContinuity.olean",
+    "RequestProject/Reuse/AdicRingMapContinuity.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AdicCompletionQuotientMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicCompletionQuotientMaps.olean",
+        "bytes": 182248,
+        "sha256": "97325fe1bfb335ac831aff046376c928e3a0079ef3edc3158503f239814b270d"
+      }
+    ],
+    "Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.ilean",
+        "bytes": 21822,
+        "sha256": "d237b40afdbc9951a24cacca92326587502865a0a4ca82ae7714e861acc91a53"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.ilean.hash",
+        "bytes": 16,
+        "sha256": "fb12c72a8cec7b2923d9600b6a6d11262c13ab955c8ea01826f8bb4593c22af4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.ir",
+        "bytes": 7968,
+        "sha256": "f75afb375b0b7d1e5396a16cfdd71ac885e4965a08cee5b4171ed6aed7afe0a4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.ir.hash",
+        "bytes": 16,
+        "sha256": "17a01698629f79b301d862f25589b4bfb2fbd3f714940dd62494f40cc73d8b22"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.olean",
+        "bytes": 153248,
+        "sha256": "801fad32a4dd1a6f283390ae4e2e32052bee4ef9ac67cd805a962588ee3732d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.olean.hash",
+        "bytes": 16,
+        "sha256": "c465d69e54e2c6bd2690f01b72c78d59c886e645e288a40de00c2c66723d4ce6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.olean.private",
+        "bytes": 234584,
+        "sha256": "b05b5674a4e9ee60e7f98f56fa9ccf272b2ea2010b6dde0826246610efededbf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.olean.private.hash",
+        "bytes": 16,
+        "sha256": "d79377bc2c1fa49fc34a218bac1b7a5fa3e8a2ffcf18404345062ade2fc0a83a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.olean.server",
+        "bytes": 10592,
+        "sha256": "44b8fc6ec828cac5107200479c24c09dd511da3b396a1c400c3be84a0b640383"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.olean.server.hash",
+        "bytes": 16,
+        "sha256": "59a04c8d6cfcbe402180669a7e0ef3ad4efb44a3b07ef5be13203fee35d7fa30"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.trace",
+        "bytes": 247,
+        "sha256": "4f5738ca320f70ab3c65de8b066503ff1160a5964857134160204816057dbd18"
+      }
+    ],
+    "Mathlib.Topology.Algebra.TopologicallyNilpotent": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.ilean",
+        "bytes": 12495,
+        "sha256": "1dff72be9d9e1ccbd3b8d6d8769df699fcec64326dced712fa51cc104da5d807"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.ilean.hash",
+        "bytes": 16,
+        "sha256": "42584239c63ba106a82e39fdeda97825aeed1c40d358801c3b1275b5fb04dd3e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.ir",
+        "bytes": 2480,
+        "sha256": "e834e41d8cfe25e448445e7e86f79da8224612d98a532092a919a3b41a9200b1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.ir.hash",
+        "bytes": 16,
+        "sha256": "0a75299739315c4f94e42685503dfbe7b7a42d7554110e570d8ee885779527a4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.olean",
+        "bytes": 89152,
+        "sha256": "7bbedcb8baac154ea3fc2a06b075d3c1765db2702082be460b42b7c87c893a8c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.olean.hash",
+        "bytes": 16,
+        "sha256": "27d593a15c5db960629fa3fd590160244a4d47ce78e9c1a0e6edc35d2ae28239"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.olean.private",
+        "bytes": 87320,
+        "sha256": "d28fb350cb2fa3d9e36e5605cb048a02fd806e484ebd3ec247a64d01f9c7ba4d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.olean.private.hash",
+        "bytes": 16,
+        "sha256": "2fa5acf1227e2fb65c353783975d79bda9700d139976df5d1e9e0f0ee5c8d5e5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.olean.server",
+        "bytes": 8136,
+        "sha256": "19a037e41b6edee8a2019b6eacd7450b3d272d0a84d3f8c7eea7c1197756ceb6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.olean.server.hash",
+        "bytes": 16,
+        "sha256": "382e5a146f57905f3a3e10f36ac2b227e8cbbcfd496996427a6ab91e6cc1810e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/TopologicallyNilpotent.trace",
+        "bytes": 247,
+        "sha256": "12265759486ceba05e34464d9821c200653e40fbdf29eb3da1a9a8e701a32133"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T04:27:15.120910+00:00",
+  "log_sha256": "0e45e459ff9a1df0d5b0636383ccfcf6415eb298e7bfcf8f0338c89b1fc33624",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicRingMapContinuity.olean",
+      "bytes": 104720,
+      "sha256": "60f4000b6024786d169ab1e8a73e7e78fb54e8f2ab4d7fb74010d858416f1cc9"
+    }
+  ]
+}

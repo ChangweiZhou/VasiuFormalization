@@ -1,0 +1,25 @@
+import took 1.38s
+VasiuICM.normalOriginalSourceQSquare.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (hIJ : Ideal.comap r J = I) (l : Type u_3) (t : Type u_4)
+  (l' : Type u_5) (t' : Type u_6) (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P']
+  [Module A P'] (Q : Submodule A P) (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P') (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (f : P →ₗ[A] P')
+  (fq : ↥Q →ₗ[A] ↥Q') (g : (l → B) × (t → B) →ₗ[B] (l' → B) × (t' → B))
+  (gq : ↥(VasiuICM.idealNormalInclusion B J l t).range →ₗ[B] ↥(VasiuICM.idealNormalInclusion B J l' t').range)
+  (hf : ∀ (q : ↥Q), ↑(fq q) = f ↑q) (hg : ∀ (q : ↥(VasiuICM.idealNormalInclusion B J l t).range), ↑(gq q) = g ↑q)
+  (hr :
+    ∀ (v : P),
+      (VasiuICM.normalOriginalSourceReduction A B r l' t' P' e') (f v) =
+        g ((VasiuICM.normalOriginalSourceReduction A B r l t P e) v))
+  (q : ↥Q) :
+  (VasiuICM.normalOriginalSourceQReduction A B r I J l' t' P' Q' e' hQ' hIJ) (fq q) =
+    gq ((VasiuICM.normalOriginalSourceQReduction A B r I J l t P Q e hQ hIJ) q)
+'VasiuICM.normalOriginalSourceQSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 19.6ms
+	import 1.38s
+	initialization 31.5ms
+	interpretation 152ms
+	linting 0.406ms
+	parsing 0.0975ms

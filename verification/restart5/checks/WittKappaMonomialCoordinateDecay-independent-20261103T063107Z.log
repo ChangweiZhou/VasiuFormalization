@@ -1,0 +1,22 @@
+import took 1.67s
+VasiuICM.wittKappa_positive_monomial_coeff_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a b : ℕ) (hab : 0 < a + b) (n : ℕ) :
+  ((VasiuICM.wittFinTwoFullWittKappa p k) (MvPowerSeries.X 0 ^ a * MvPowerSeries.X 1 ^ b)).coeff n ∈
+    Ideal.span {↑p, (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 1)}
+'VasiuICM.wittKappa_positive_monomial_coeff_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 656ms
+VasiuICM.wittKappa_monomial_coordinate_decay.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a b N : ℕ) :
+  ∃ M,
+    ∀ n ≥ M,
+      ((VasiuICM.wittFinTwoFullWittKappa p k) (MvPowerSeries.X 0 ^ a * MvPowerSeries.X 1 ^ b)).coeff n ∈
+        Ideal.span {↑p, (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 1)} ^ N
+'VasiuICM.wittKappa_monomial_coordinate_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 576ms
+cumulative profiling times:
+	elaboration 1.23s
+	import 1.67s
+	initialization 32ms
+	interpretation 180ms
+	linting 0.817ms
+	parsing 0.275ms

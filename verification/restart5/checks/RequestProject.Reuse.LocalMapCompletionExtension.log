@@ -1,0 +1,28 @@
+import took 1.38s
+'VasiuICM.localMap_maximal_le_comap' depends on axioms: [propext, Quot.sound]
+'VasiuICM.localMapCompletionExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 170ms
+'VasiuICM.localMapCompletionExtension_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 170ms
+'VasiuICM.localMapCompletionExtension_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 170ms
+cumulative profiling times:
+	.olean serialization 42ms
+	attribute application 1.47ms
+	compilation (IR) 0.466ms
+	compilation (LCNF base) 1.37ms
+	compilation (LCNF mono) 0.339ms
+	elaboration 553ms
+	fix level params 0.272ms
+	import 1.38s
+	initialization 32.1ms
+	instantiate metavars 0.0832ms
+	interpretation 184ms
+	let-to-have transformation 0.106ms
+	linting 3.5ms
+	parsing 1.89ms
+	process pre-definitions 3.13ms
+	share common exprs 0.528ms
+	tactic execution 36.1ms
+	type checking 24.1ms
+	typeclass inference 84ms

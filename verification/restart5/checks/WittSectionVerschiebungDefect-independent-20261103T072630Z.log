@@ -1,0 +1,22 @@
+import took 1.69s
+VasiuICM.wittSection_verschiebung_defect.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (k : Type u_2)
+  [CommRing A] [CommRing k] [CharP k p] [PerfectRing k p] (s : WittVector p k →+* WittVector p A)
+  (hs : ∀ (a : WittVector p k), WittVector.frobenius (s a) = s (WittVector.frobenius a)) (a : WittVector p k) :
+  ∃ b, WittVector.verschiebung (s a) - s (WittVector.verschiebung a) = (WittVector.verschiebung 1 - ↑p) * s b
+'VasiuICM.wittSection_verschiebung_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 479ms
+VasiuICM.wittSectionRestrictedSubring_verschiebung_mem.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1)
+  (k : Type u_2) [CommRing A] [CommRing k] [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (ρ : A →+* k)
+  (s : WittVector p k →+* WittVector p A)
+  (hs : ∀ (a : WittVector p k), WittVector.frobenius (s a) = s (WittVector.frobenius a)) (w : WittVector p A)
+  (hw : w ∈ VasiuICM.wittSectionRestrictedSubring p A k ρ s) :
+  WittVector.verschiebung w ∈ VasiuICM.wittSectionRestrictedSubring p A k ρ s
+'VasiuICM.wittSectionRestrictedSubring_verschiebung_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 619ms
+cumulative profiling times:
+	elaboration 1.1s
+	import 1.69s
+	initialization 36.4ms
+	interpretation 186ms
+	linting 1ms
+	parsing 0.264ms

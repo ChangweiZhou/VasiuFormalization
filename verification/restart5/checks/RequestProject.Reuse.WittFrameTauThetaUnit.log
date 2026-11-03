@@ -1,0 +1,29 @@
+import took 1.6s
+RequestProject/Reuse/WittFrameTauThetaUnit.lean:10:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFrameTauTheta_unit_constant`:
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 72.2ms
+	attribute application 0.673ms
+	compilation (IR) 8.15ms
+	compilation (LCNF base) 47.5ms
+	compilation (LCNF mono) 11.5ms
+	congr simp thm 5.68ms
+	elaboration 89ms
+	fix level params 0.81ms
+	import 1.6s
+	initialization 29.9ms
+	instantiate metavars 0.435ms
+	interpretation 224ms
+	let-to-have transformation 0.136ms
+	linting 4.98ms
+	parsing 2.16ms
+	process pre-definitions 25.5ms
+	share common exprs 2ms
+	simp 36.7ms
+	tactic execution 48.8ms
+	type checking 16.5ms
+	typeclass inference 260ms

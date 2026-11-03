@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittInverseFinitePrefixes
+#check VasiuICM.wittInverse_finite_prefix
+#print axioms VasiuICM.wittInverse_finite_prefix
+#check VasiuICM.wittInverse_prefix_unique
+#print axioms VasiuICM.wittInverse_prefix_unique

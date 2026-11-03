@@ -1,0 +1,7 @@
+import RequestProject.Reuse.OriginalCoordinateQuotientEquiv
+#check VasiuICM.originalCoordinateQuotientEquiv
+#print axioms VasiuICM.originalCoordinateQuotientEquiv
+#check VasiuICM.originalCoordinateQuotientEquiv_mk
+#print axioms VasiuICM.originalCoordinateQuotientEquiv_mk
+#check VasiuICM.originalCoordinateQuotientEquiv_factor
+#print axioms VasiuICM.originalCoordinateQuotientEquiv_factor

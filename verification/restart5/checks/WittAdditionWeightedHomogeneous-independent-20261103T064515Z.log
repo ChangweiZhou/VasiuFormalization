@@ -1,0 +1,12 @@
+import took 1.5s
+VasiuICM.wittAddition_weightedHomogeneous (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) :
+  MvPolynomial.IsWeightedHomogeneous (fun j => p ^ j.2) (WittVector.wittAdd p n) (p ^ n)
+'VasiuICM.wittAddition_weightedHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 306ms
+cumulative profiling times:
+	elaboration 306ms
+	import 1.5s
+	initialization 34.8ms
+	interpretation 156ms
+	linting 0.426ms
+	parsing 0.0978ms

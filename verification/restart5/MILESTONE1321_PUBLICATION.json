@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-03T05:26:10.114708+00:00",
+  "status": "checked-local; exact Witt Frobenius flatness; post-publication cutoff",
+  "parent_milestone": 1320,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFrobeniusDecomposition",
+    "RequestProject.Reuse.WittFrobeniusBasis",
+    "RequestProject.Reuse.WittFrobeniusFlat",
+    "RequestProject.Vasiu.ActualModularStageWittFrobeniusFlat"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFrobeniusBasis.lean",
+      "original_sha256": "2fcf8443ea4d83e065a4f00c42f15c83273fff09b32be9a08f4d51ede14c383f"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFrobeniusDecomposition.lean",
+      "original_sha256": "0fdb64bab337d77c7ccd4886547b4059bc8ea46a11d9de4d7cb1edcb9bd23a0f"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFrobeniusFlat.lean",
+      "original_sha256": "89c59645ce6287b5e219ac6ef05345af92085df907bd9a3c130257025dabeae5"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageWittFrobeniusFlat.lean",
+      "original_sha256": "eccc0c888c5b008f52f279bd1b8094eae1fc1f0b8c97e0a34eb0358cff5200b8"
+    },
+    {
+      "path": "verification/restart5/M1321_WITT_FROBENIUS_FLAT_REVIEW.json",
+      "original_sha256": "6a8232e6e6a70e8427aec067170e2e190b9b6e61aba33a21cfc5a5a919635b65"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1321.md",
+      "original_sha256": "879f784d76d55b1d0d1408f06d1fc2289e67a6a621dc3a786edaeaf8726cd9f0"
+    },
+    {
+      "path": "verification/restart5/WITT_FROBENIUS_FLAT_METADATA_POLICY.json",
+      "original_sha256": "627ef82cf653ce48ef8db396f60814373c91bb7a2749a81cc1b81abfece65a67"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageWittFrobeniusFlat-independent-20261103T052539Z.json",
+      "original_sha256": "e4b149238830c85f0fa3ebbfb6ef163bf5ad617cd61b61eca87e22cc6861587b"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageWittFrobeniusFlat-independent-20261103T052539Z.log",
+      "original_sha256": "fff396e23e8ef04b5f557b9973ed7f811786d5ec64961815fd6506bc10b7359a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusBasis.json",
+      "original_sha256": "649e1ff4a5083760520e3817d8f5c1ff2068b2eccba5e66e535b92be9f3e879f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusBasis.log",
+      "original_sha256": "497a5e6ce82455c92f28f35b1686271a9701d2d888e55a1c62dc09aca7dd9535"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusDecomposition.json",
+      "original_sha256": "e3b1ea386648f96fbe467b3a1519ece7a9d80408405b1dfa0e8c2ba252609e4d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusDecomposition.log",
+      "original_sha256": "4447ca37344c5f352867bdad63fe7983c1d64d8e44afe3da7235efbc3d1d0e49"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusFlat.json",
+      "original_sha256": "3dba81a794794534617ea3e6252460080ed26e556df4dbfafaa2c45c3c32aa76"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFrobeniusFlat.log",
+      "original_sha256": "f872d0eae4c0d5e703f5da7cee047c3aa88e692236b2b0b358635aa2e6dab393"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageWittFrobeniusFlat.json",
+      "original_sha256": "64c717a78ebeb70ffcfc6d83af75ad54b71bbd9d711074fe9bd426b7bb764b88"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageWittFrobeniusFlat.log",
+      "original_sha256": "a6fdd1595619e1deca251bdcba10742e8198e5b1fff553e52a2ec897dc25afbf"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusBasis-independent-20261103T052459Z.json",
+      "original_sha256": "ce2ef793a11a4f01456adf462bd20b1c3795dd7a6bc0c37f8d234ba671a5029a"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusBasis-independent-20261103T052459Z.log",
+      "original_sha256": "2c587efbdebc32deeffdc125060c397cf5c4f97ef6f6ea8e9639ecfd88e51917"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusDecomposition-independent-20261103T052439Z.json",
+      "original_sha256": "3180f118966d976a6d556e9660f2dd44be0e02c12b2c76bea0e38c995e4629ae"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusDecomposition-independent-20261103T052439Z.log",
+      "original_sha256": "a989ab2ecb584333899472dc9f2bb7946be180352db224d72d011c02c5869693"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusFlat-independent-20261103T052516Z.json",
+      "original_sha256": "f963195275806accea9b05af13a86975f819e56477dac60e87dd2c9e08098da6"
+    },
+    {
+      "path": "verification/restart5/checks/WittFrobeniusFlat-independent-20261103T052516Z.log",
+      "original_sha256": "7cb36a7df0654b58c457c7b0c408061b7304ea5d461f16a6aafaf86a3ca10c7d"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageWittFrobeniusFlatIndependent.lean",
+      "original_sha256": "f826bb815707b4371f83d9864f4ae78ff769c0195713102afc432c449a9363fa"
+    },
+    {
+      "path": "verification/restart5/probes/WittFrobeniusBasisIndependent.lean",
+      "original_sha256": "a4468ce428ec9e5fbc3bed7cca2414e80022d88eb6d42a62baf8dbd34492f460"
+    },
+    {
+      "path": "verification/restart5/probes/WittFrobeniusDecompositionIndependent.lean",
+      "original_sha256": "70e4ab09b41781fc417b7438eb1db418dd4766a6503c453aba1fe3785aadb689"
+    },
+    {
+      "path": "verification/restart5/probes/WittFrobeniusFlatIndependent.lean",
+      "original_sha256": "06a4917f66d9eccd088c508040f280ed08572810689c87e0f15426e17d897650"
+    }
+  ]
+}

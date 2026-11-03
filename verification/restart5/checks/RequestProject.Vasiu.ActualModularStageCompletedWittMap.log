@@ -1,0 +1,30 @@
+import took 2.22s
+.olean serialization took 12.3s
+tactic execution of Lean.Parser.Tactic.obtain took 300ms
+tactic execution of Lean.Parser.Tactic.exact took 447ms
+type checking took 301ms
+elaboration took 538ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_completedWittMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.06s
+cumulative profiling times:
+	.olean serialization 12.3s
+	attribute application 0.906ms
+	compilation (IR) 5.61ms
+	compilation (LCNF base) 40.1ms
+	compilation (LCNF mono) 10ms
+	elaboration 5.74s
+	fix level params 2.29ms
+	import 2.22s
+	initialization 29.6ms
+	instantiate metavars 42.4ms
+	interpretation 288ms
+	let-to-have transformation 0.292ms
+	linting 7.69ms
+	parsing 4.3ms
+	process pre-definitions 35.6ms
+	share common exprs 13.2ms
+	tactic execution 780ms
+	type checking 304ms
+	typeclass inference 2.14s

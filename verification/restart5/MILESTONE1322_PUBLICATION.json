@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-11-03T05:33:48.524510+00:00",
+  "status": "checked-local; concrete principal frame data; post-publication cutoff",
+  "parent_milestone": 1321,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PrincipalFrobeniusFrameData",
+    "RequestProject.Vasiu.ActualModularStagePrincipalFrameData"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/PrincipalFrobeniusFrameData.lean",
+      "original_sha256": "c648088e7af61deb0d6e43d8c7bdc2070c8176f3e3aa83b6d02202ec1a4ad6cf"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStagePrincipalFrameData.lean",
+      "original_sha256": "f78054549955e96206eb8f4b19d07871d69c2a1d5b3a72b46e4e3604e4e45dbd"
+    },
+    {
+      "path": "verification/restart5/M1322_PRINCIPAL_FRAME_REVIEW.json",
+      "original_sha256": "02d8b1f47cec83358423589d4c2adc3aab5052f9208d204af60ca9c540feb7cb"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1322.md",
+      "original_sha256": "2f06f38329b26f83df50e78ad38a3c060888703fadae594d3381d7f56cc04256"
+    },
+    {
+      "path": "verification/restart5/PRINCIPAL_FRAME_METADATA_POLICY.json",
+      "original_sha256": "a8dda699db429cf6efa7f8996ada783917badbe9e08c62131a459c5f9b8ea844"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStagePrincipalFrameData-independent-20261103T053013Z.json",
+      "original_sha256": "2235e20454fc636094552be2173314247c0f3c43e1e679905976de562ff1fa5b"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStagePrincipalFrameData-independent-20261103T053013Z.log",
+      "original_sha256": "c119c6927a44cb1193c67e35bad0115fbc829f299711e950cf695d7d2c814baa"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalFrobeniusFrameData-structure-independent-20261103T052943Z.json",
+      "original_sha256": "e5e9b62eb2223d0a7dc432de869fc05b11ad03242dce531e2f94336ad70f8c0f"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalFrobeniusFrameData-structure-independent-20261103T052943Z.log",
+      "original_sha256": "0a736deb9b1c90a21638bbcb06041a23e3b356a0e7dc6c1529b280c389724b58"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalFrobeniusFrameData.json",
+      "original_sha256": "3e6e11aac9b98e0e4bcbc84ef93e8ad35f9935997b0a5284df849f6f87a41c52"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalFrobeniusFrameData.log",
+      "original_sha256": "7cd2babc42533124aa7a95492937125fbd2ce7e23864fc840f6a8c0ecc856fde"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStagePrincipalFrameData.json",
+      "original_sha256": "2b213d07a775b725c1fe0b7c015057ffb268a883faab0e6f5b2012b1a3ce143f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStagePrincipalFrameData.log",
+      "original_sha256": "2f9601483472d7fcb5745d6f8cdc1c676795408b7869d7e3d6440b3207b60a41"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStagePrincipalFrameDataIndependent.lean",
+      "original_sha256": "15ed5220b78894909f41210ab5dd253cad56631c1867d4c4c191d0b981f3ca42"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalFrobeniusFrameDataIndependent.lean",
+      "original_sha256": "6604b56a34c5617fefb7628bf11ac09eb2325f1d807e5bffb50b4439171f8643"
+    }
+  ]
+}

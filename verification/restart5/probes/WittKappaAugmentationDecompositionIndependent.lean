@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittKappaAugmentationDecomposition
+#check VasiuICM.wittKappa_augmentation_decomposition
+#print axioms VasiuICM.wittKappa_augmentation_decomposition

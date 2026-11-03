@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.WittGhostLeftWeighted",
+  "start_utc": "2026-11-03T13:14:58.123997+00:00",
+  "source_sha256": "fb52f937b78f3304f70cb648e99838840469453275169d4c605704ef5e207b26",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittGhostLeftWeighted.olean",
+    "RequestProject/Reuse/WittGhostLeftWeighted.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittMultiplicationLeftWeighted": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittMultiplicationLeftWeighted.olean",
+        "bytes": 328488,
+        "sha256": "fecd75eb9255003cf452fbdaa2a5ffea87509216bbd7e8d4b1060c5320bc65ed"
+      }
+    ],
+    "Mathlib.RingTheory.WittVector.MulCoeff": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.ilean",
+        "bytes": 36855,
+        "sha256": "e4ae157925ef36f85cbbbddbed4eff221d19aa6bc8af5bfe4ee02771c77d49e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.ilean.hash",
+        "bytes": 16,
+        "sha256": "6aa93bf87533fec272e1b9120972cb642a871e62b3356d9f19f4d4132b9d1953"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.ir",
+        "bytes": 48408,
+        "sha256": "84573a5fef23cd93de192477824d70510ee08e93dde0a1bf17041ec6446bada1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.ir.hash",
+        "bytes": 16,
+        "sha256": "7afa2f1918cb5a0a0308c895052a23a4e1ed29fff2c339f1f216e261e7f06467"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.olean",
+        "bytes": 163736,
+        "sha256": "8bfe959d679e348623bec0b03c24bea7c059c782e9625d019283d25f0f97135f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.olean.hash",
+        "bytes": 16,
+        "sha256": "e87ae72e356c1b93e417a72786ad3b8a926e39cef6ad94e9d036c1fbd9560ab4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.olean.private",
+        "bytes": 880152,
+        "sha256": "69037271b9062b4104310620364e432d5c3feffed86c61980fad83468e3003d5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.olean.private.hash",
+        "bytes": 16,
+        "sha256": "c118f531bdb2b598423956b5d22a2a01971aae4445bc8094862e7e2e244ee03b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.olean.server",
+        "bytes": 9616,
+        "sha256": "27301f588e62a121d98d437172d5a16d31c3fdfcee9730c0c238b308fc3f8950"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2c9037b56dbec03bb7790bc902ec51c0be3f89c5a90db0e482429a72f6fb0574"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/MulCoeff.trace",
+        "bytes": 247,
+        "sha256": "f12427e8f47974796003f7a3a1100350eb208b4f57768a660ff6b64c127ac0d2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:15:01.020378+00:00",
+  "log_sha256": "b7853edcf055418a94e34ccb4ffe45e48f639308c74e8728b2fa75569546c678",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittGhostLeftWeighted.olean",
+      "bytes": 250008,
+      "sha256": "442568b05ff08fb9b1687971e722eb79a1f439cdec652e9118cd963cd0369b99"
+    }
+  ]
+}

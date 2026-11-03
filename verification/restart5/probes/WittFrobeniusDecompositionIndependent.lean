@@ -1,0 +1,13 @@
+import RequestProject.Reuse.WittFrobeniusDecomposition
+#check VasiuICM.wittPowerSeriesFrobenius_as_expand
+#print axioms VasiuICM.wittPowerSeriesFrobenius_as_expand
+#check VasiuICM.wittPowerSeriesFrobenius_inverse_coeff
+#print axioms VasiuICM.wittPowerSeriesFrobenius_inverse_coeff
+#check VasiuICM.wittFrobeniusRecombine
+#print axioms VasiuICM.wittFrobeniusRecombine
+#check VasiuICM.wittFrobeniusRecombine_as_residue
+#print axioms VasiuICM.wittFrobeniusRecombine_as_residue
+#check VasiuICM.wittFrobeniusRecombine_injective
+#print axioms VasiuICM.wittFrobeniusRecombine_injective
+#check VasiuICM.wittFrobenius_existsUnique
+#print axioms VasiuICM.wittFrobenius_existsUnique

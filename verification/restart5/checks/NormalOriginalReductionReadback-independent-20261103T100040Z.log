@@ -1,0 +1,39 @@
+import took 1.39s
+VasiuICM.normalOriginalReduction_divided_readback.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P]
+  [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap r J = I)
+  (σ : A →+* A) (τ : B →+* B) (hf : Function.Surjective ⇑r)
+  (DA : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A))
+  (DB : ↥(VasiuICM.idealNormalInclusion B J l t).range →ₛₗ[τ] (l → B) × (t → B)) (D : ↥Q →ₛₗ[τ] P)
+  (hr :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+      (VasiuICM.finiteCoordinateReduction A B r l t) (DA q) =
+        DB ((VasiuICM.idealNormalSubmoduleReduction A B r I J l t hIJ) q))
+  (ho :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+      (VasiuICM.normalCoordinateOriginalReduction A B r l t P e) (DA q) =
+        D ((VasiuICM.normalCoordinateOriginalQReduction A B r I J l t P Q e hQ hIJ) q))
+  (q : ↥(VasiuICM.idealNormalInclusion B J l t).range) :
+  e (DB q) = D ((VasiuICM.normalCoordinateSubmoduleEquiv B P J l t Q e hQ) q)
+'VasiuICM.normalOriginalReduction_divided_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalOriginalReduction_frobenius_readback.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P] [Module B P]
+  (e : ((l → B) × (t → B)) ≃ₗ[B] P) (σ : A →+* A) (τ : B →+* B) (hf : Function.Surjective ⇑r)
+  (FA : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A)) (FB : (l → B) × (t → B) →ₛₗ[τ] (l → B) × (t → B)) (F : P →ₛₗ[τ] P)
+  (hr :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.finiteCoordinateReduction A B r l t) (FA v) = FB ((VasiuICM.finiteCoordinateReduction A B r l t) v))
+  (ho :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.normalCoordinateOriginalReduction A B r l t P e) (FA v) =
+        F ((VasiuICM.normalCoordinateOriginalReduction A B r l t P e) v))
+  (v : (l → B) × (t → B)) : e (FB v) = F (e v)
+'VasiuICM.normalOriginalReduction_frobenius_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 34.8ms
+	import 1.39s
+	initialization 35.5ms
+	interpretation 155ms
+	linting 0.651ms
+	parsing 0.179ms

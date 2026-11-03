@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetInverseVerschiebung
+#check VasiuICM.wittFiniteTargetRestrictedSubring_shift_mem_of_coeff_zero
+#print axioms VasiuICM.wittFiniteTargetRestrictedSubring_shift_mem_of_coeff_zero

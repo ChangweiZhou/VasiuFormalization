@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T08:24:10.240784+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1369,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalSubmoduleOperators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalSubmoduleOperators.lean",
+      "original_sha256": "b8a6de0a9b9bd3bdc70529a27f9c42792ddab6756465f5a7dca1e7a46d784be0"
+    },
+    {
+      "path": "verification/restart5/M1370_SUBMODULE_OPERATORS_REVIEW.json",
+      "original_sha256": "9a050b988cbfe3a6a95480a1056a6ea0cf9afe2efa85ac04fdc41347fc1a5448"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1370.md",
+      "original_sha256": "c00509e213a43b21ece6e8e8485de8ade8ca20f140d3452bc0e5b29074591278"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalSubmoduleOperators-independent-20261103T082144Z.json",
+      "original_sha256": "5cc1436977ddcfcf6fa8cd937cbff9a5a132973c432d0f5528e0c45374c96cd4"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalSubmoduleOperators-independent-20261103T082144Z.log",
+      "original_sha256": "c51803042b1cfd889ce09d79e3be2a9779f5303b8b32bbbd21798df770a2d12a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalSubmoduleOperators.json",
+      "original_sha256": "dcad1b479beaf8a8be3c23c25360af90d12e8fdb28c4a92c58686f766d470a7d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalSubmoduleOperators.log",
+      "original_sha256": "a593e5cdc827ade4728cfc9a8fcb4fdbdda5e6abd025c2ae8fe090b063ab0140"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalSubmoduleOperatorsIndependent.lean",
+      "original_sha256": "087422019dfe6b108c4fe0425d00718217a989fa9281534757021b0ab5f8277a"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+import took 1.7s
+VasiuICM.wittFinTwoRelation_order_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : (↑p - MvPowerSeries.X 0).order = 0
+'VasiuICM.wittFinTwoRelation_order_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 490ms
+VasiuICM.wittCoordinateIdeal_relation_saturated.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (f : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (↑p - MvPowerSeries.X 0) * f ∈ Ideal.span (Set.range MvPowerSeries.X) ^ n ↔
+    f ∈ Ideal.span (Set.range MvPowerSeries.X) ^ n
+'VasiuICM.wittCoordinateIdeal_relation_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 507ms
+cumulative profiling times:
+	elaboration 997ms
+	import 1.7s
+	initialization 34.4ms
+	interpretation 194ms
+	linting 0.986ms
+	parsing 0.207ms

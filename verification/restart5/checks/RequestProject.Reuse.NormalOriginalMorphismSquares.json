@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.NormalOriginalMorphismSquares",
+  "start_utc": "2026-11-03T10:14:42.652690+00:00",
+  "source_sha256": "aba86982f7ed33dec63ec7861af5af7880808425c786c45007a3da13ff8c210f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalMorphismSquares.olean",
+    "RequestProject/Reuse/NormalOriginalMorphismSquares.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalOriginalMorphismTransport": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalMorphismTransport.olean",
+        "bytes": 645928,
+        "sha256": "f9f65e14ac0502919a2ec08ce47917d5c930c5f7b7e002e9cb74aa73f86b2acd"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalSourceReduction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceReduction.olean",
+        "bytes": 516248,
+        "sha256": "3fbcb0e063e69ce3d5d2d4d764ca85a821117955becb198e9e71f432effdf284"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T10:14:47.035869+00:00",
+  "log_sha256": "d042a25f852eae8d8cb2a9b1ae6247658506f663dd2d17b4a9b1f94764d1d1bc",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalMorphismSquares.olean",
+      "bytes": 697392,
+      "sha256": "b292403e6fca39a684140429b2551c938d7e142c1714235a595e9bf54d510bb4"
+    }
+  ]
+}

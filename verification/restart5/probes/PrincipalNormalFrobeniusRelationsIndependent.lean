@@ -1,0 +1,9 @@
+import RequestProject.Reuse.PrincipalNormalFrobeniusRelations
+#check VasiuICM.principalNormalFrobenius_coordinate
+#print axioms VasiuICM.principalNormalFrobenius_coordinate
+#check VasiuICM.principalNormalFrobenius_relation
+#print axioms VasiuICM.principalNormalFrobenius_relation
+#check VasiuICM.principalNormalIdealSMul
+#print axioms VasiuICM.principalNormalIdealSMul
+#check VasiuICM.principalNormalDividedMap_ideal_smul
+#print axioms VasiuICM.principalNormalDividedMap_ideal_smul

@@ -1,0 +1,43 @@
+import took 1.41s
+VasiuICM.normalOriginalSourceMorphismReduction_preserves.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (hr : Function.Surjective ⇑r)
+  (hIJ : Ideal.comap r J = I) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6) [Fintype l] [Fintype t]
+  (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (Q : Submodule A P)
+  (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (g : P →ₗ[A] P')
+  (hg : ∀ (q : ↥Q), g ↑q ∈ Q') (q : ↥(VasiuICM.idealNormalInclusion B J l t).range) :
+  (VasiuICM.normalOriginalSourceMorphismReduction A B r l t l' t' P P' e e' g) ↑q ∈
+    (VasiuICM.idealNormalInclusion B J l' t').range
+'VasiuICM.normalOriginalSourceMorphismReduction_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 131ms
+VasiuICM.normalOriginalSourceQMorphismReduction.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1) (B : Type u_2)
+  [CommRing A] [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (hr : Function.Surjective ⇑r)
+  (hIJ : Ideal.comap r J = I) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6) [Fintype l] [Fintype t]
+  (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (Q : Submodule A P)
+  (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (g : P →ₗ[A] P')
+  (hg : ∀ (q : ↥Q), g ↑q ∈ Q') :
+  ↥(VasiuICM.idealNormalInclusion B J l t).range →ₗ[B] ↥(VasiuICM.idealNormalInclusion B J l' t').range
+'VasiuICM.normalOriginalSourceQMorphismReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 134ms
+VasiuICM.normalOriginalSourceQMorphismReduction_coe.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (hr : Function.Surjective ⇑r)
+  (hIJ : Ideal.comap r J = I) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6) [Fintype l] [Fintype t]
+  (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (Q : Submodule A P)
+  (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (g : P →ₗ[A] P')
+  (hg : ∀ (q : ↥Q), g ↑q ∈ Q') (q : ↥(VasiuICM.idealNormalInclusion B J l t).range) :
+  ↑((VasiuICM.normalOriginalSourceQMorphismReduction A B r I J hr hIJ l t l' t' P P' Q Q' e e' hQ hQ' g hg) q) =
+    (VasiuICM.normalOriginalSourceMorphismReduction A B r l t l' t' P P' e e' g) ↑q
+'VasiuICM.normalOriginalSourceQMorphismReduction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+cumulative profiling times:
+	elaboration 406ms
+	import 1.41s
+	initialization 30.3ms
+	interpretation 163ms
+	linting 0.974ms
+	parsing 0.286ms

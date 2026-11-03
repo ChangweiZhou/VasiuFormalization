@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittRestrictedLocalRing
+#check VasiuICM.wittRestrictedResidue
+#print axioms VasiuICM.wittRestrictedResidue
+#check VasiuICM.wittRestricted_isUnit_of_residue_ne_zero
+#print axioms VasiuICM.wittRestricted_isUnit_of_residue_ne_zero
+#check VasiuICM.wittRestricted_isLocalRing
+#print axioms VasiuICM.wittRestricted_isLocalRing

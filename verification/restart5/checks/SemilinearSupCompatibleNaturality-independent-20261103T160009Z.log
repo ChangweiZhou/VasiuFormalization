@@ -1,0 +1,16 @@
+import took 1.52s
+VasiuICM.semilinearSupCompatibleExtension_naturality.{u_1, u_2, u_3} (A : Type u_1) (B : Type u_2) (N : Type u_3)
+  [CommRing A] [CommRing B] [AddCommGroup N] (σ : A →+* A) (H K : Submodule A A) (F : ↥H →ₛₗ[σ] A) (G : ↥K →ₛₗ[σ] A)
+  (hFG : ∀ (h : ↥H) (k : ↥K), ↑h = ↑k → F h = G k) (f : A →+* B) (j : ↥(H ⊔ K) →+ N) (D : N →+ B)
+  (hF : ∀ (h : ↥H), f (F h) = D (j ((VasiuICM.submoduleSupAddition A A H K) (h, 0))))
+  (hG : ∀ (k : ↥K), f (G k) = D (j ((VasiuICM.submoduleSupAddition A A H K) (0, k)))) (x : ↥(H ⊔ K)) :
+  f ((VasiuICM.semilinearSupCompatibleExtension A A A σ H K F G hFG) x) = D (j x)
+'VasiuICM.semilinearSupCompatibleExtension_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 62.3ms
+	import 1.52s
+	initialization 34.6ms
+	interpretation 155ms
+	linting 0.779ms
+	parsing 0.111ms
+	typeclass inference 0.966ms

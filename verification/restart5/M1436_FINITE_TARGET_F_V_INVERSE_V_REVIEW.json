@@ -1,0 +1,50 @@
+{
+  "milestone": "M1436",
+  "verdict": "PASS",
+  "review_mode": "Read-only source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetFrobeniusVerschiebung",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetFrobeniusVerschiebung.lean",
+      "sha256": "bcb20eb28a71122cec661a26571a84e98ef901208848c34b1283bf09abf4dc3d",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetFrobeniusVerschiebung.json",
+      "named_finish": "2026-11-03T13:56:35.012715+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetFrobeniusVerschiebung-independent-20261103T135635Z.json",
+      "independent_finish": "2026-11-03T13:56:38.173997+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetZeroConstantLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetZeroConstantLift.lean",
+      "sha256": "24b2d9b00a0ed2d3e3c13b0078db685a8883d671c4d73dcb0f01899e5b19cb63",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetZeroConstantLift.json",
+      "named_finish": "2026-11-03T13:56:49.626843+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetZeroConstantLift-independent-20261103T135649Z.json",
+      "independent_finish": "2026-11-03T13:56:52.452395+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetInverseVerschiebung",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetInverseVerschiebung.lean",
+      "sha256": "4e2df8448b0be39b03493c06771fe499f968b59bc175271518377c98a86e0035",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetInverseVerschiebung.json",
+      "named_finish": "2026-11-03T13:57:37.842037+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetInverseVerschiebung-independent-20261103T135737Z.json",
+      "independent_finish": "2026-11-03T13:57:40.486578+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Frobenius stability of intrinsic finite target follows from produced full lift and IsPoly naturality.",
+    "Verschiebung stability descends similarly and explicitly requires p>=3.",
+    "A zero-constant finite vector has a produced zero-constant full restricted lift: subtract Teich(full coefficient0), whose coefficient lies m^n<=m and maps to zero. No oddness needed for this lifting lemma.",
+    "For p>=3, inverse-V shift of a zero-constant finite vector is restricted, by the produced corrected full lift and full-Q shift closure."
+  ],
+  "not_claimed": [
+    "No p-regularity is imposed on finite quotient rings; only full-Q donors use their independently proved hypotheses.",
+    "No finite frame packaging, relative enlarged ideal F1, finite-step crystalline equivalence, or classification yet."
+  ],
+  "repair_history": [
+    "Index readback adjusted from i+1 to 1+i before first inverse-V compile to match shift_coeff. Parent reports no failed attempts in this batch."
+  ]
+}

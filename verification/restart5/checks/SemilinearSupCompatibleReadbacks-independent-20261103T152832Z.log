@@ -1,0 +1,18 @@
+import took 1.51s
+VasiuICM.semilinearSupCompatibleExtension_left.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (G : ↥K →ₛₗ[σ] N) (hFG : ∀ (h : ↥H) (k : ↥K), ↑h = ↑k → F h = G k) (h : ↥H) :
+  (VasiuICM.semilinearSupCompatibleExtension R M N σ H K F G hFG) ((VasiuICM.submoduleSupAddition R M H K) (h, 0)) = F h
+'VasiuICM.semilinearSupCompatibleExtension_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearSupCompatibleExtension_right.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3)
+  [CommRing R] [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M)
+  (F : ↥H →ₛₗ[σ] N) (G : ↥K →ₛₗ[σ] N) (hFG : ∀ (h : ↥H) (k : ↥K), ↑h = ↑k → F h = G k) (k : ↥K) :
+  (VasiuICM.semilinearSupCompatibleExtension R M N σ H K F G hFG) ((VasiuICM.submoduleSupAddition R M H K) (0, k)) = G k
+'VasiuICM.semilinearSupCompatibleExtension_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 115ms
+	import 1.51s
+	initialization 36.5ms
+	interpretation 149ms
+	linting 1.08ms
+	parsing 0.203ms

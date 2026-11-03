@@ -1,0 +1,16 @@
+import took 1.48s
+VasiuICM.wittLinearQuotient_prime_regular.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : IsRegular ↑p
+'VasiuICM.wittLinearQuotient_prime_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 495ms
+VasiuICM.wittLinearQuotient_one_sub_prime_pow_unit.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : n ≠ 0) : IsUnit (1 - ↑p ^ n)
+'VasiuICM.wittLinearQuotient_one_sub_prime_pow_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 351ms
+cumulative profiling times:
+	elaboration 846ms
+	import 1.48s
+	initialization 32ms
+	interpretation 163ms
+	linting 0.774ms
+	parsing 0.234ms

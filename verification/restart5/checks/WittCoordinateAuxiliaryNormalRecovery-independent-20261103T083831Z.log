@@ -1,0 +1,70 @@
+import took 1.97s
+typeclass inference of LinearOrder took 491ms
+VasiuICM.wittCoordinateAuxiliaryNormal_exists_recovery.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (D :
+    ↥(VasiuICM.idealNormalInclusion
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            l t).range →ₛₗ[VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)]
+      (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+  (F :
+    (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) →ₛₗ[VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)]
+      (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+  (hact :
+    ∀
+      (a :
+        ↥(Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+            Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+              (Ideal.span (Set.range MvPowerSeries.X) ^ n)))
+      (v :
+        (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+          (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))),
+      D
+          (VasiuICM.idealNormalSubmoduleScalarElement
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            l t a v) =
+        (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) a • F v)
+  (hD :
+    Submodule.span (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+        (Set.range ⇑D) =
+      ⊤) :
+  ∃ U,
+    VasiuICM.idealNormalSubmoduleDivided
+          (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+          (Ideal.span
+              {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+            Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+              (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+          (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)) (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) l t
+          U =
+        D ∧
+      VasiuICM.idealNormalFrobenius
+          (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+          (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1))
+          ((VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1))
+            ((Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)))
+          l t U =
+        F
+'VasiuICM.wittCoordinateAuxiliaryNormal_exists_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 956ms
+cumulative profiling times:
+	elaboration 956ms
+	import 1.97s
+	initialization 59.8ms
+	interpretation 283ms
+	linting 0.591ms
+	parsing 0.211ms
+	typeclass inference 585ms

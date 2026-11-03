@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T13:58:31.812512+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1435,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetFrobeniusVerschiebung",
+    "RequestProject.Reuse.WittFiniteTargetZeroConstantLift",
+    "RequestProject.Reuse.WittFiniteTargetInverseVerschiebung"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetFrobeniusVerschiebung.lean",
+      "original_sha256": "bcb20eb28a71122cec661a26571a84e98ef901208848c34b1283bf09abf4dc3d"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetInverseVerschiebung.lean",
+      "original_sha256": "4e2df8448b0be39b03493c06771fe499f968b59bc175271518377c98a86e0035"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetZeroConstantLift.lean",
+      "original_sha256": "24b2d9b00a0ed2d3e3c13b0078db685a8883d671c4d73dcb0f01899e5b19cb63"
+    },
+    {
+      "path": "verification/restart5/M1436_FINITE_TARGET_F_V_INVERSE_V_REVIEW.json",
+      "original_sha256": "fe03452c759f22de9d18e4485d25af8f82399ad607d4c5a8400917b98f839dcd"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1436.md",
+      "original_sha256": "bd77c389d17c4dac70e06a0066eb07659be41285326b96905c7ba709b377eebf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetFrobeniusVerschiebung.json",
+      "original_sha256": "b850476702eb9ae320374e3bdb40bfbd3fb310ad121c46e962b97a834dba934f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetFrobeniusVerschiebung.log",
+      "original_sha256": "e920217327f4c0eedbcb2cb5233be71a252d176d9e3a51f5c7405d4b14e4dd34"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetInverseVerschiebung.json",
+      "original_sha256": "c6517993dd78d4b12ce73dbe0417f9894a2c9c3328d82c5431ff0c5e5a26d98b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetInverseVerschiebung.log",
+      "original_sha256": "38e5e46d8b60f8c4455918f9dc2520f182597d511231bb019cc62a9e87d3dd96"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetZeroConstantLift.json",
+      "original_sha256": "136286845fcc090a7c50572f46da394849157f12f6a4529e94dfb3b867ff4f87"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetZeroConstantLift.log",
+      "original_sha256": "61c9f152de7c03f90cb20c86f08e01cdd6f17de04ad03093ade5d891466c928f"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetFrobeniusVerschiebung-independent-20261103T135635Z.json",
+      "original_sha256": "d6ee3a90d870038530dca14ba7743d7c943200623d7ae6873cf34a36b1daa589"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetFrobeniusVerschiebung-independent-20261103T135635Z.log",
+      "original_sha256": "682fed2b9843b2214a7716fcbf621c2f1462c3102fab9341c1cc83704ca214fc"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetInverseVerschiebung-independent-20261103T135737Z.json",
+      "original_sha256": "aec639a77658a3155d9449ecb1bbfd13ceef77d24137cba5fa47bfaa47223207"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetInverseVerschiebung-independent-20261103T135737Z.log",
+      "original_sha256": "941af882021669f4c22d8610e75bf21aa235df44cc5b931935fc983084d425fe"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetZeroConstantLift-independent-20261103T135649Z.json",
+      "original_sha256": "2a3e70bfbd0ae51f1eb4289b5599adb0786d3677bb3337730e32892eec9021d6"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetZeroConstantLift-independent-20261103T135649Z.log",
+      "original_sha256": "265eed6fb7d670a8676d0d6f0791c731db45cc093f534f618046243ff85dcec6"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetFrobeniusVerschiebungIndependent.lean",
+      "original_sha256": "daf531d986fbdaf733f4e22dc8bba8adfa7694409a32d8e2f7c27e09e82f3ab0"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetInverseVerschiebungIndependent.lean",
+      "original_sha256": "c37f968f2184b2a74235c0f487701efc2e1e23e2abd8a46b53100118679f1545"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetZeroConstantLiftIndependent.lean",
+      "original_sha256": "8320622a3b94e5fe648644b07bad9a0d957b462948e0a5d0cc3454766bb3e3b1"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+import took 1.44s
+VasiuICM.finTwoQuotient_ramification.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (B : Type u_2) [CommRing B] [IsLocalRing B]
+  (e : MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0} ≃+* B) (y : B)
+  (h0 : e ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 0)) = ↑p)
+  (h1 : e ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 1)) = y)
+  (hp : ↑p ∈ IsLocalRing.maximalIdeal B) (hy : y ∈ IsLocalRing.maximalIdeal B)
+  (hn : ↑p ∉ IsLocalRing.maximalIdeal B ^ (p - 1)) :
+  have m := Ideal.comap e.toRingHom (IsLocalRing.maximalIdeal B);
+  (∀ (i : Fin 2), (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X i) ∈ m) ∧ ↑p ∉ m ^ (p - 1)
+'VasiuICM.finTwoQuotient_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 324ms
+cumulative profiling times:
+	elaboration 324ms
+	import 1.44s
+	initialization 36.4ms
+	interpretation 148ms
+	linting 0.465ms
+	parsing 0.101ms

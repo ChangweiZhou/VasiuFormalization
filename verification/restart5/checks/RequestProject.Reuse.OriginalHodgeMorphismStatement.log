@@ -1,0 +1,51 @@
+import took 1.63s
+.olean serialization took 104ms
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:13:5: warning: unused variable `hV`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:15:5: warning: unused variable `hV'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:19:5: warning: unused variable `hact`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:21:5: warning: unused variable `hact'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:23:5: warning: unused variable `hF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 112ms
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:39:5: warning: unused variable `hV`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:41:5: warning: unused variable `hV'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:45:5: warning: unused variable `hact`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:47:5: warning: unused variable `hact'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/OriginalHodgeMorphismStatement.lean:49:5: warning: unused variable `hF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 142ms
+cumulative profiling times:
+	.olean serialization 104ms
+	attribute application 0.0459ms
+	elaboration 283ms
+	fix level params 3.78ms
+	import 1.63s
+	initialization 36.3ms
+	instantiate metavars 5.15ms
+	interpretation 228ms
+	let-to-have transformation 2.5ms
+	linting 12ms
+	parsing 6.55ms
+	process pre-definitions 14.5ms
+	share common exprs 6.58ms
+	tactic execution 81.7ms
+	type checking 85.1ms
+	typeclass inference 1.14s

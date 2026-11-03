@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFrobeniusTailRelation
+#check VasiuICM.wittFrobenius_eq_prime_mul_shift
+#print axioms VasiuICM.wittFrobenius_eq_prime_mul_shift

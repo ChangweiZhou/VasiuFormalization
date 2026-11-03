@@ -1,0 +1,8 @@
+{
+  "modules": [
+    "Reuse.WittFrobeniusQuotientMap",
+    "Reuse.WittFullComparisonMultiplier"
+  ],
+  "excluded_declarations": [],
+  "policy": "All declarations named/independent. Full Witt quotient target only. Candidate multiplier not claimed unit; no Zink landing."
+}

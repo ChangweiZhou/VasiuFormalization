@@ -1,0 +1,27 @@
+import took 1.45s
+VasiuICM.principalMaximal_finitelyGenerated.{u_1} (A : Type u_1) [CommRing A] [IsLocalRing A] (r : A)
+  (hm : IsLocalRing.maximalIdeal A = Ideal.span {r}) : (IsLocalRing.maximalIdeal A).FG
+'VasiuICM.principalMaximal_finitelyGenerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.completionPrincipalLocalRing.{u_1} (A : Type u_1) [CommRing A] [IsLocalRing A] (r : A)
+  (hm : IsLocalRing.maximalIdeal A = Ideal.span {r}) : IsLocalRing (AdicCompletion (IsLocalRing.maximalIdeal A) A)
+'VasiuICM.completionPrincipalLocalRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 284ms
+VasiuICM.completionPrincipal_maximalIdeal.{u_1} (A : Type u_1) [CommRing A] [IsLocalRing A] (r : A)
+  (hm : IsLocalRing.maximalIdeal A = Ideal.span {r}) :
+  IsLocalRing.maximalIdeal (AdicCompletion (IsLocalRing.maximalIdeal A) A) =
+    Ideal.span {(algebraMap A (AdicCompletion (IsLocalRing.maximalIdeal A) A)) r}
+'VasiuICM.completionPrincipal_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 280ms
+VasiuICM.completionPrincipal_hausdorff.{u_1} (A : Type u_1) [CommRing A] [IsLocalRing A] (r : A)
+  (hm : IsLocalRing.maximalIdeal A = Ideal.span {r}) :
+  IsHausdorff (IsLocalRing.maximalIdeal (AdicCompletion (IsLocalRing.maximalIdeal A) A))
+    (AdicCompletion (IsLocalRing.maximalIdeal A) A)
+'VasiuICM.completionPrincipal_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 269ms
+cumulative profiling times:
+	elaboration 903ms
+	import 1.45s
+	initialization 34.1ms
+	interpretation 170ms
+	linting 1.46ms
+	parsing 0.39ms

@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.PolynomialSquareZeroEvaluation",
+  "start_utc": "2026-11-03T13:09:06.179674+00:00",
+  "source_sha256": "fe2c8b733dd645f3b1d8570bf84f14b528307735e130fce206fd448aad9dbcf9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/PolynomialSquareZeroEvaluation.olean",
+    "RequestProject/Reuse/PolynomialSquareZeroEvaluation.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.PolynomialDerivativeAtZeroCoefficient": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.olean",
+        "bytes": 131760,
+        "sha256": "eeb5d714887bce9b7d8d1a8b636d534af7eac91b6359573e080697c2678f8d57"
+      }
+    ],
+    "RequestProject.Reuse.PolynomialSupportedIdealEvaluation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialSupportedIdealEvaluation.olean",
+        "bytes": 125488,
+        "sha256": "2ba1e91e29f393db7e1b9a68959e517e189ceb5073e3f9dd9c78b7bb5fc8a272"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:09:07.907606+00:00",
+  "log_sha256": "812f6efdfdded5e5e63456df78ac172152a677b4a60324a9679988048e99d0f0",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialSquareZeroEvaluation.olean",
+      "bytes": 153152,
+      "sha256": "532165ea917921404294e761d1b6ff418de71e58d167ad0c23e2211db1c2c1a7"
+    }
+  ]
+}

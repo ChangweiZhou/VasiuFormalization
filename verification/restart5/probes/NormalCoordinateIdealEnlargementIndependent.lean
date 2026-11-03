@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NormalCoordinateIdealEnlargement
+#check VasiuICM.normalCoordinateIdealEnlargement_preimage
+#print axioms VasiuICM.normalCoordinateIdealEnlargement_preimage

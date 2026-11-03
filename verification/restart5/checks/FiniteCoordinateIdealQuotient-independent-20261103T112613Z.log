@@ -1,0 +1,33 @@
+import took 1.54s
+VasiuICM.finiteCoordinateIdealQuotientMap.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] : ((l → A) × (t → A)) ⧸ I • ⊤ →ₗ[A ⧸ I] (l → A ⧸ I) × (t → A ⧸ I)
+'VasiuICM.finiteCoordinateIdealQuotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 167ms
+VasiuICM.finiteCoordinateIdealQuotientMap_mk.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] (v : (l → A) × (t → A)) :
+  (VasiuICM.finiteCoordinateIdealQuotientMap A I l t) (Submodule.Quotient.mk v) =
+    (VasiuICM.finiteCoordinateReduction A (A ⧸ I) (Ideal.Quotient.mk I) l t) v
+'VasiuICM.finiteCoordinateIdealQuotientMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 157ms
+VasiuICM.finiteCoordinateIdealQuotientMap_bijective.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] :
+  Function.Bijective ⇑(VasiuICM.finiteCoordinateIdealQuotientMap A I l t)
+'VasiuICM.finiteCoordinateIdealQuotientMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 163ms
+VasiuICM.finiteCoordinateIdealQuotientEquiv.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] : (((l → A) × (t → A)) ⧸ I • ⊤) ≃ₗ[A ⧸ I] (l → A ⧸ I) × (t → A ⧸ I)
+'VasiuICM.finiteCoordinateIdealQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 163ms
+VasiuICM.finiteCoordinateIdealQuotientEquiv_mk.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] (v : (l → A) × (t → A)) :
+  (VasiuICM.finiteCoordinateIdealQuotientEquiv A I l t) (Submodule.Quotient.mk v) =
+    (VasiuICM.finiteCoordinateReduction A (A ⧸ I) (Ideal.Quotient.mk I) l t) v
+'VasiuICM.finiteCoordinateIdealQuotientEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 158ms
+cumulative profiling times:
+	elaboration 810ms
+	import 1.54s
+	initialization 34.7ms
+	interpretation 172ms
+	linting 1.72ms
+	parsing 0.483ms

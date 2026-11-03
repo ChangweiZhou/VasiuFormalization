@@ -1,0 +1,207 @@
+{
+  "module": "RequestProject.Reuse.NYLLPowerSeriesComplete",
+  "start_utc": "2026-11-03T04:23:53.401514+00:00",
+  "source_sha256": "a3afac6f24ee323833a90c285032439f81556078c8bca71fe314816095c99aa0",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NYLLPowerSeriesComplete.olean",
+    "RequestProject/Reuse/NYLLPowerSeriesComplete.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.MvPowerSeries.Inverse": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.ilean",
+        "bytes": 27518,
+        "sha256": "ccea6f0f5f0a46afc1b95238180a44ef9631f9cf1a6abe162847db4a694da948"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.ilean.hash",
+        "bytes": 16,
+        "sha256": "69947ea55af3ab07163450ddcfb230f88004655a97498ec7ef73dcdcf57b12c0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.ir",
+        "bytes": 1568,
+        "sha256": "eeb9a92c61d4734f30e59d4273be5b03fc4cc8a198242b784af43586efc028c0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.ir.hash",
+        "bytes": 16,
+        "sha256": "f6abee304964915561f9cece468c693871afb6b778d1e71c5394a7879c4d6b0f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.olean",
+        "bytes": 153928,
+        "sha256": "8a3170396ddeb871780f4f0fd6237ef0b563abbd7f7fcad790d43c5f42f3065c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.olean.hash",
+        "bytes": 16,
+        "sha256": "241f95a39539c8696814eca55549121d4cfad83c74fca58cfef8e78baa4dc7ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.olean.private",
+        "bytes": 397608,
+        "sha256": "6b06800a890760a4a6489851d2ace2319c7e63a8615b8f13b424c944d1b9c1e4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.olean.private.hash",
+        "bytes": 16,
+        "sha256": "55a790f86380005c1d9a77fff3b2bcea155c7a166e4edfe2dda71f00dd8e1856"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.olean.server",
+        "bytes": 10984,
+        "sha256": "be60ea71fa512dc51f532a12fa6b4ad6adbaa7b1a94cbe6dba1633795b308dce"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.olean.server.hash",
+        "bytes": 16,
+        "sha256": "47595e5f0f4f3a7ff21ae5a3448e7c9cb5b73553a206e49a50b342f9be9cedbe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Inverse.trace",
+        "bytes": 247,
+        "sha256": "936622c6faa8f6656421032c90cafce50d610b0b9ba39ef89af3373bcfa3569b"
+      }
+    ],
+    "Mathlib.RingTheory.AdicCompletion.Noetherian": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.ilean",
+        "bytes": 4538,
+        "sha256": "c54a5067c70526c379fc8f88b75bb8ed6e672360e61d660121340fefcb78fdac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.ilean.hash",
+        "bytes": 16,
+        "sha256": "6cdb51e54dfd724009458fe552d2ece93ab7d5762d01697ae9eabfed2f55c43b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.ir",
+        "bytes": 1144,
+        "sha256": "413189a17cc87e6e4bce804197692abd80922550b5b76f13a6ec74e9776e14cc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.ir.hash",
+        "bytes": 16,
+        "sha256": "fae0787f08a4868f20d5a5e26fc73db161e792fc8ac6f18ffb0e374085ba93b9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.olean",
+        "bytes": 56704,
+        "sha256": "eacadbf4c623d02f84f050b0505b9bf4e85306b0d636ef9638fb66a665820484"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.olean.hash",
+        "bytes": 16,
+        "sha256": "1d4888a3bb22459bfcbc3c5471d155ca22896267caa560dec29f344fdd26416b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.olean.private",
+        "bytes": 44936,
+        "sha256": "966b9f1b033f8de27551ceb06ca7968b4472b1467928db5ff73c35190073ef4a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.olean.private.hash",
+        "bytes": 16,
+        "sha256": "dd2d17af8f526f7e630098fc5b86e540dd4f45c4b7089876871803934ac1ee6b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.olean.server",
+        "bytes": 3624,
+        "sha256": "fb7ef32192a461524f2d524706ed4de147752d5646ad4c3040b36c8bfdad7f95"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6287324149a678b83db214d86bd4c8118c55c3a88820be26f391df7e8547160e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdicCompletion/Noetherian.trace",
+        "bytes": 247,
+        "sha256": "a2ccc56b910734d75db76bf2b9d674f4bd4e296f215f8175a41156f315c1b2e5"
+      }
+    ],
+    "Mathlib.RingTheory.MvPowerSeries.Trunc": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.ilean",
+        "bytes": 26823,
+        "sha256": "0c7d7da86de0efee569c8797892697a4722fdc813173909fcbad313b8258a993"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.ilean.hash",
+        "bytes": 16,
+        "sha256": "00072bd5125c5db11fb4865591d4be5b0f60f1af1da12f85c08eab5dc7e9ec36"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.ir",
+        "bytes": 1936,
+        "sha256": "c19099c2566d45dc94c92fce179b2204d0a6003ce54e5181819e182ba9bbf78b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.ir.hash",
+        "bytes": 16,
+        "sha256": "0d42910276c982dafae190c35c0e3cb3483c70b3ddd5f4aa6853aed9cf1e0077"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.olean",
+        "bytes": 131312,
+        "sha256": "37b04eb6d1221f29d00d65b558b32f0272691470e8c727bfc86170e697e2c693"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.olean.hash",
+        "bytes": 16,
+        "sha256": "54c6c52529bace9d1fb367e815451802a3570b2d4c977506d68338cb9002e1e6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.olean.private",
+        "bytes": 346736,
+        "sha256": "d422e47206e9b3ad9e0cfb53caf8c096fd36637fffa51aaee33558386d6f0a98"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.olean.private.hash",
+        "bytes": 16,
+        "sha256": "5eb00145da643f95c4432414a6a5f97fb6511c59cf55c0c98ad8bb98450e1bb3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.olean.server",
+        "bytes": 10496,
+        "sha256": "fd27480e12eabb5d7f898cf95bd7978afa683418256dcffcfe8106b328ae2188"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d0d86843ec10021da2a9496c0dc1c22fd08bb06406dd6c69ada3e152a9490525"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/Trunc.trace",
+        "bytes": 247,
+        "sha256": "39669045cce2c1205a269755bbaf124fdab5ccb997df9d8a5ce33b50387691c6"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T04:23:58.311882+00:00",
+  "log_sha256": "f88a9bcf9130d25c9d96965a40afabbf9a0f8cccdfb79c97a1d734afa9d91e3d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NYLLPowerSeriesComplete.olean",
+      "bytes": 1040016,
+      "sha256": "f7f63b5415a52dff8725ce14c9165b7987636fc352ce92211a6e5c166382d373"
+    }
+  ]
+}

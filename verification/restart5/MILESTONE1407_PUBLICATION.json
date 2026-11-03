@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T10:20:52.417333+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1406,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceMorphismFunctorial"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceMorphismFunctorial.lean",
+      "original_sha256": "572aa838b16a08347c748dd72c74f03978a402905f46e6656eb86727efcdef74"
+    },
+    {
+      "path": "verification/restart5/M1407_MORPHISM_FUNCTORIAL_REVIEW.json",
+      "original_sha256": "fb74778df716c6aadb5b0273750d8c5f5fa0c1aa9bdb95f9f8e22aead4085b7b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1407.md",
+      "original_sha256": "4361a10fc91d95143bebf0d9ec1e962b39f38669ba9acb12bbe29b72e57ea9f8"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceMorphismFunctorial-independent-20261103T101918Z.json",
+      "original_sha256": "f2333686e090fe0f3b1c4d49a26fa9b174cfccf6ca035834781f5ef945154930"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceMorphismFunctorial-independent-20261103T101918Z.log",
+      "original_sha256": "2931fd723005971732e266c84416c220fb0f6cc854895a7ca55946be332f991b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceMorphismFunctorial.json",
+      "original_sha256": "c317e6546c05b177a5c2a800fb4b62953c4608e732ed3f41555e1238ab683487"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceMorphismFunctorial.log",
+      "original_sha256": "825272ee4c376d73018e6ebd21c48c77d63d57d4ec92b894ae2fa8508b2ec22b"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceMorphismFunctorialIndependent.lean",
+      "original_sha256": "d9ff839b765cc3b336107d34c5ab71d40ea2ee005635f5f474b47ce3237d7210"
+    }
+  ]
+}

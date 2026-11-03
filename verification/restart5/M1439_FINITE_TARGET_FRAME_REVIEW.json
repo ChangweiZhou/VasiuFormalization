@@ -1,0 +1,50 @@
+{
+  "milestone": "M1439",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "FrobeniusModPrimeSurjectiveTransport",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/FrobeniusModPrimeSurjectiveTransport.lean",
+      "sha256": "2426235ee832f44f573d743a97a6bbca49271a25f2e45d8f1a28915d0ba5c5d0",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.FrobeniusModPrimeSurjectiveTransport.json",
+      "named_finish": "2026-11-03T14:15:53.098391+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/FrobeniusModPrimeSurjectiveTransport-independent-20261103T141553Z.json",
+      "independent_finish": "2026-11-03T14:15:55.009444+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetFrobeniusModP",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetFrobeniusModP.lean",
+      "sha256": "3e517d221396e7f1046cd3d4e3be412303213ccec9d93e5d12b3d64752300725",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetFrobeniusModP.json",
+      "named_finish": "2026-11-03T14:15:59.586528+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetFrobeniusModP-independent-20261103T141559Z.json",
+      "independent_finish": "2026-11-03T14:16:03.002993+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetFrameData",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetFrameData.lean",
+      "sha256": "fa4d033b25ee7c1e6d69732aa2f5aa4509a73399a7ba02444cf0732a8c7c3c88",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetFrameData.json",
+      "named_finish": "2026-11-03T14:16:26.798352+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetFrameData-independent-20261103T141626Z.json",
+      "independent_finish": "2026-11-03T14:16:32.214422+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Generic mod-p congruence transports through a surjective ring homomorphism commuting with the supplied endomorphisms. No primality or target regularity required for generic receiver.",
+    "Actual finite Frobenius congruence uses produced full-to-finite surjectivity, Frobenius commuting square and checked source congruence.",
+    "Ordinary finite target FrobeniusFrameData is constructed from the literal constantCoeff-kernel divided map, image-span generation, mod-p congruence and Jacobson containment. Divided readback is rfl; theta=p relation is inherited."
+  ],
+  "not_claimed": [
+    "No relative enlarged-ideal frame or strict finite target step yet.",
+    "No crystalline comparison, inverse-limit equivalence or group classification.",
+    "No p-regularity or ghost injectivity of finite quotients."
+  ],
+  "failure_history": [
+    "Earlier concrete actual mod-p divisor-witness and mapped-ideal WHNF failures remain separately quarantined as recorded in M1438. Accepted application uses abstract transport theorem at unchanged caps; no exact internal cost cause asserted."
+  ]
+}

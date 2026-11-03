@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinateAuxiliaryOriginalWindowReduction
+#check VasiuICM.wittCoordinateAuxiliaryOriginalWindow_exists_reduction
+#print axioms VasiuICM.wittCoordinateAuxiliaryOriginalWindow_exists_reduction

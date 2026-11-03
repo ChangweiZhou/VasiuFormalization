@@ -1,0 +1,150 @@
+{
+  "module": "RequestProject.Reuse.SemilinearSupZeroExtension",
+  "start_utc": "2026-11-03T08:02:47.825670+00:00",
+  "source_sha256": "f0634bbbbf48cba969f8a2969f9f8bf4439f02fb62f84db94969d07c30404d15",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SemilinearSupZeroExtension.olean",
+    "RequestProject/Reuse/SemilinearSupZeroExtension.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.LinearAlgebra.Isomorphisms": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ilean",
+        "bytes": 25663,
+        "sha256": "5c994e530adcb2615e3b769e92dba5ef8ab04433ba3540b2d9a047835544ddff"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ilean.hash",
+        "bytes": 16,
+        "sha256": "e821636db79c773375f1abebb49cbff0fffd5a80f15f6f01ae7616fb9d3a3a21"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ir",
+        "bytes": 11640,
+        "sha256": "fd30220a4b08ec307ce3d19e1c13082bb26bb83c65fc5b89088f82abd3e852b6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ir.hash",
+        "bytes": 16,
+        "sha256": "9f42e871c8d89bfa3965b90c79f869f18312cb04110b9da62a6939a851139fff"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean",
+        "bytes": 290536,
+        "sha256": "3f158df1d6fb48e49e14abcca7f60362e3c1ca7defcf4c194408fba0715be2fe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.hash",
+        "bytes": 16,
+        "sha256": "b1f04149343d3be5e3ef6b44b1a1635f46908a6e58901143f314d3748bc053e7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.private",
+        "bytes": 257400,
+        "sha256": "422b87db881c5ed2b335cdc6a15e3257ae0635bc538c0766e82e45bed0836b42"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.private.hash",
+        "bytes": 16,
+        "sha256": "62319b6aee98602227d7db011c69a4b5a8c842b0bb2c6ba01659e0f29fe81d18"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.server",
+        "bytes": 10488,
+        "sha256": "370e77d69de17d9ef346b087ddea9adc7bf46eba6756052f0c4e0692e9c6be60"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c2b8018de67fbe68d706ed51d8b089aa101a0d0a353cf6d8d159b6758cfe0d39"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.trace",
+        "bytes": 247,
+        "sha256": "3438dfad76f326c93d1949d1b9e037199ba8dec9caae7f3a322325c4f1fb8725"
+      }
+    ],
+    "Mathlib.LinearAlgebra.Prod": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean",
+        "bytes": 94457,
+        "sha256": "4e83a688ecfd0fb151404a31f1ade82891b13a5b84e1a4dd69dbe4aca62aab6f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean.hash",
+        "bytes": 16,
+        "sha256": "82d6cb5f4bb1f4ba9d7471103eb326f76ca494a5b55a182dc955e75f08ec875c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir",
+        "bytes": 50400,
+        "sha256": "f5e0e75ac0b63c1bdb26a2051e0ba99066eebaedaa4a63212aa05cc356bd9d4e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir.hash",
+        "bytes": 16,
+        "sha256": "b6ba560726aebcf351fac4541a5ee3ed0bb97ce9298e2744c777660b8a28ac0f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean",
+        "bytes": 1428352,
+        "sha256": "275a677a7ff79e7a3f2bb643a9963831506a5ca72e9c2b53fe93574c7d768fd9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.hash",
+        "bytes": 16,
+        "sha256": "146ad43554875cdaf9076ef508ad3016ac6eecb63771779ab3e4143dc41870da"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private",
+        "bytes": 1436304,
+        "sha256": "caa81a29e33cf6bfbd065bc9182249f6767017097e29ac97c6e4e3330baec8f8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private.hash",
+        "bytes": 16,
+        "sha256": "cc287bb466817d964756fdc84ebe44af9343abe74bb56f905070028440927a97"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server",
+        "bytes": 44168,
+        "sha256": "58c95da6e40f7ec9da1b28c192dd019bd4b898fac60ff24386139aef01f14a9d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c820c57e6347707341f8ed0f7bf3ad6d81ac029f8660906d4aaecdf6da4f9367"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.trace",
+        "bytes": 247,
+        "sha256": "a61f5398040530cb18ff35dd138396269a3db7f67cf50d136a346854e9579c76"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T08:02:50.425243+00:00",
+  "log_sha256": "4f2879506a470988803303b1ae377e6d9e33340bb1d7d4780f67d7038608a5a1",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/SemilinearSupZeroExtension.olean",
+      "bytes": 260240,
+      "sha256": "c7c07fccde241ab1c38229a20dbe291746b6c13861c42b413fa1d4ba191c5236"
+    }
+  ]
+}

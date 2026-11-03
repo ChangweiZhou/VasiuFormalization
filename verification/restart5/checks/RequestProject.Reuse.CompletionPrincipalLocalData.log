@@ -1,0 +1,26 @@
+import took 1.45s
+type checking took 124ms
+'VasiuICM.principalMaximal_finitelyGenerated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.completionPrincipalLocalRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 269ms
+'VasiuICM.completionPrincipal_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 274ms
+'VasiuICM.completionPrincipal_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 278ms
+cumulative profiling times:
+	.olean serialization 60ms
+	attribute application 0.0313ms
+	elaboration 911ms
+	fix level params 0.187ms
+	import 1.45s
+	initialization 33.2ms
+	instantiate metavars 0.124ms
+	interpretation 187ms
+	let-to-have transformation 0.135ms
+	linting 2.88ms
+	parsing 1.92ms
+	process pre-definitions 1ms
+	share common exprs 0.583ms
+	tactic execution 60.3ms
+	type checking 128ms
+	typeclass inference 56.2ms

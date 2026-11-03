@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-03T04:16:56.157863+00:00",
+  "repo": "n-yamaguchi-0729/NYLL",
+  "commit": "8c1b16d10afaca09e0dc72753c6575e230d31a55",
+  "path": "Nyll/SchemeTheory/RingTheory/AdicCompletion/MvPowerSeriesIsAdicCompleteMaximalIdeal.lean",
+  "git_blob": "52e9a8cc2f1aeb33b5ed673d8c9e5302a2bbe19f",
+  "sha256": "6b092734f4b5d753283ddef0c80d39835ba09800ab6691a1489c1543b00b88bc",
+  "bytes": 11864,
+  "staging": "/tmp/vasiu-nyll-fps-donor/MvPowerSeriesIsAdicCompleteMaximalIdeal.lean",
+  "status": "Pinned-API adapted donor named and independent accepted; not exact unchanged source",
+  "direct_imports": [
+    "Mathlib.RingTheory.MvPowerSeries.Inverse",
+    "Mathlib.RingTheory.AdicCompletion.Noetherian",
+    "Mathlib.RingTheory.MvPowerSeries.Trunc"
+  ],
+  "project_donor_closure_files": 1,
+  "normalization": "Removed one staging-added terminal LF; Git blob then matches pinned directory metadata exactly.",
+  "mathlib_source_import_closure_count": 1269,
+  "missing_mathlib_olean_modules": [
+    "Mathlib.RingTheory.AdicCompletion.Noetherian"
+  ],
+  "closure_scope": "Comment-stripped Mathlib imports only; Lean/Std and other package modules excluded from this count.",
+  "checked_utc": "2026-11-03T04:24:48.710688+00:00",
+  "module": "RequestProject.Reuse.NYLLPowerSeriesComplete",
+  "accepted_source_sha256": "a3afac6f24ee323833a90c285032439f81556078c8bca71fe314816095c99aa0",
+  "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NYLLPowerSeriesComplete-independent-20261103T042416Z.json",
+  "names": [
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.smodEq_pow_smul_top_iff",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.maximalIdeal_eq_comap",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.dropVar",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.coeff_dropVar",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.mem_pow_span_X_of_coeff_eq_zero",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.finite_of_degree_lt",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.truncTotal",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.coeff_truncTotal",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.sub_truncTotal_mem_pow_span_X",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.coeff_mem_pow_of_mem_pow",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.C_mem_pow",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.span_X_le",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.monomial_one_mem_pow",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.monomial_mem_pow",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.mem_pow_of_coeff_mem_pow",
+    "AlgebraicCurves.Foundations.CommutativeAlgebra.Proofs.MvPowerSeries_isAdicComplete_maximalIdeal.M4cP4PS.isAdicComplete_maximalIdeal",
+    "MvPowerSeries.isAdicComplete_maximalIdeal"
+  ],
+  "repairs": [
+    "ite_eq_left/right replaced by if_pos/if_neg",
+    "finite_of_degree_lt proved by subset of pinned finite_of_degree_le",
+    "missing truncTotal defined as same finite low-total-degree monomial sum; coefficient formula proved",
+    "cast/sum readback unfolds local truncation directly"
+  ],
+  "mathematical_scope": "MvPowerSeries over finitely many variables complete at maximal ideal when local coefficient ring is complete; no extra Noetherian assumption"
+}

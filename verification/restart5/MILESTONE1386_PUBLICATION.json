@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T09:26:14.046813+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1385,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FiniteCoordinateAutomorphismReductionUnique",
+    "RequestProject.Reuse.WittCoordinateNormalAutomorphismReductionSurjective",
+    "RequestProject.Reuse.NormalMorphismComposition",
+    "RequestProject.Reuse.NormalMorphismInverseCompatibility"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FiniteCoordinateAutomorphismReductionUnique.lean",
+      "original_sha256": "660f2bf7bed152cdf205584d5cc3f4c0ec7a9a77461847467a166930de507f08"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalMorphismComposition.lean",
+      "original_sha256": "095ea31225b4962dbe8ac3da1085ec6d26ba944074b6b95f396fd443d659e220"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalMorphismInverseCompatibility.lean",
+      "original_sha256": "d6e8d19eb1082f477c6b9aac9853ee6650f308d75bcdbfd314dd3eb319ca0b15"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCoordinateNormalAutomorphismReductionSurjective.lean",
+      "original_sha256": "e5425472e517f686b3d699423b721f9cec6a80fa0e9e1e3b40a19651ae33eb4b"
+    },
+    {
+      "path": "verification/restart5/M1386_NORMAL_ISO_PREREQUISITES_REVIEW.json",
+      "original_sha256": "90299847409eb29c16900a0ea9965b559ce2301532ae61e335c3b323dcf361fd"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1386.md",
+      "original_sha256": "ce5bf2b7d9f07cdb1d9a11ab2bc35546923db4031711fd91c8a2d35e82c15368"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateAutomorphismReductionUnique-independent-20261103T092111Z.json",
+      "original_sha256": "825a80fcc3766d1a353fa796ab3d2f2a5c517fb0caeb822c22aa1b20a7543967"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateAutomorphismReductionUnique-independent-20261103T092111Z.log",
+      "original_sha256": "18a7b9706202cc6d8c0bcb903f825463bc443191c206517374b432b6cadd7b51"
+    },
+    {
+      "path": "verification/restart5/checks/NormalMorphismComposition-independent-20261103T092303Z.json",
+      "original_sha256": "050bc0be334e3d6d396c00b80376802b012de64ef3e35d571bc88fb174fb3fac"
+    },
+    {
+      "path": "verification/restart5/checks/NormalMorphismComposition-independent-20261103T092303Z.log",
+      "original_sha256": "99afad535552efb6d78025da1d885d50c497a8cfb5f5bc9f333e828054f78f27"
+    },
+    {
+      "path": "verification/restart5/checks/NormalMorphismInverseCompatibility-independent-20261103T092352Z.json",
+      "original_sha256": "7fcff341ffb182c35352290cbecc466b8b0e9860beb45f20242c0b25cbd63f5b"
+    },
+    {
+      "path": "verification/restart5/checks/NormalMorphismInverseCompatibility-independent-20261103T092352Z.log",
+      "original_sha256": "21412b62199d337ad85d0d01a27ef23e3502f8f69aaa8586cce8426692d08a7e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteCoordinateAutomorphismReductionUnique.json",
+      "original_sha256": "4089d4ba75b9fc50e7bd1ee5e2c5e95babee3f4ac2d73b9fa5ed79f63c2ad128"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteCoordinateAutomorphismReductionUnique.log",
+      "original_sha256": "4c5e3cedbf5b509640c59d391450bef076aca23ff5d5c51f96b5babb41efc8ed"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalMorphismComposition.json",
+      "original_sha256": "a68b50b6eff1f1302e1da4774e008d5794d95796439bf39536c91caba760d492"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalMorphismComposition.log",
+      "original_sha256": "115d1f50f573341cc57f84fc41bb65c7b180dbd39e06ec7a43190d1cf29dd8e7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalMorphismInverseCompatibility.json",
+      "original_sha256": "44b663f2bfd2799bbe1edc481b4132cc635fb76468e39374a74e7c2b2e9caf52"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalMorphismInverseCompatibility.log",
+      "original_sha256": "a28c87bffa21ac8cc8a9310ff256f233ebca22f04502feb41254168dc6a904f1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateNormalAutomorphismReductionSurjective.json",
+      "original_sha256": "6da0f178cbe9da83e307fe67963ee182761a34e178561d13f52d16df45c98a1f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateNormalAutomorphismReductionSurjective.log",
+      "original_sha256": "16f8e88caaa44eaa4383e25625c89262ee070649088d2a97967dd0dc71f6b6d5"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateNormalAutomorphismReductionSurjective-independent-20261103T092158Z.json",
+      "original_sha256": "d7ad074f3890e9e4a26da6660fdcfe77382c9df4feda85e9f02d9ebff08e0000"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateNormalAutomorphismReductionSurjective-independent-20261103T092158Z.log",
+      "original_sha256": "020680051152e34e90f9df759f90eadffe1d6309a4a4001e49aa937835317b8d"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteCoordinateAutomorphismReductionUniqueIndependent.lean",
+      "original_sha256": "89ea399d48f9a6fbe1aaa315c363149e78e8f1d42156ab1c6b6c057ab3b5e0c6"
+    },
+    {
+      "path": "verification/restart5/probes/NormalMorphismCompositionIndependent.lean",
+      "original_sha256": "9c101bd8c64862c0c9dad4cb2f8c20b65bf5b09a1851367068a7c87cee60a2c2"
+    },
+    {
+      "path": "verification/restart5/probes/NormalMorphismInverseCompatibilityIndependent.lean",
+      "original_sha256": "77d78134a2bb961984da70645e67bfad4f44080ab474999bc92911a06b2b6a6f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateNormalAutomorphismReductionSurjectiveIndependent.lean",
+      "original_sha256": "000fbf0fab4236eda23cc950148ce8e07ec4688d6d7b819d04711370bb9f7477"
+    }
+  ]
+}

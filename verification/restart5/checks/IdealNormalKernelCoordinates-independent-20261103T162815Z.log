@@ -1,0 +1,31 @@
+import took 1.54s
+VasiuICM.idealNormalKernelVector.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (K : Ideal A) (l : Type u_2) (t : Type u_3)
+  (x : (l → ↥K) × (t → ↥K)) : (l → A) × (t → A)
+'VasiuICM.idealNormalKernelVector' does not depend on any axioms
+VasiuICM.idealNormalKernelSubmoduleVector.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I K : Ideal A) (hKI : K ≤ I)
+  (l : Type u_2) (t : Type u_3) (x : (l → ↥K) × (t → ↥K)) : ↥(VasiuICM.idealNormalInclusion A I l t).range
+'VasiuICM.idealNormalKernelSubmoduleVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalKernelSubmoduleVector_coe.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I K : Ideal A) (hKI : K ≤ I)
+  (l : Type u_2) (t : Type u_3) (x : (l → ↥K) × (t → ↥K)) :
+  ↑(VasiuICM.idealNormalKernelSubmoduleVector A I K hKI l t x) = VasiuICM.idealNormalKernelVector A K l t x
+'VasiuICM.idealNormalKernelSubmoduleVector_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalSubmoduleDivided_kernel_coordinates.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (p : ℕ)
+  (I K : Ideal A) (hKI : K ≤ I) (σ : A →+* A) (D : ↥I →ₛₗ[σ] A) (T : ↥K →ₛₗ[σ] ↥K) (l : Type u_2) (t : Type u_3)
+  (hσ : ∀ (z : ↥K), σ ↑z = ↑p * ↑(T z)) (hD : ∀ (z : ↥K), D ⟨↑z, ⋯⟩ = ↑(T z))
+  (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) (x : (l → ↥K) × (t → ↥K)) :
+  (VasiuICM.idealNormalSubmoduleDivided A I σ D l t U) (VasiuICM.idealNormalKernelSubmoduleVector A I K hKI l t x) =
+    U (fun i => ↑p * ↑(T (x.1 i)), fun j => ↑(T (x.2 j)))
+'VasiuICM.idealNormalSubmoduleDivided_kernel_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalFrobenius_kernel_coordinates.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (p : ℕ) (K : Ideal A)
+  (σ : A →+* A) (T : ↥K →ₛₗ[σ] ↥K) (l : Type u_2) (t : Type u_3) (hσ : ∀ (z : ↥K), σ ↑z = ↑p * ↑(T z))
+  (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) (x : (l → ↥K) × (t → ↥K)) :
+  (VasiuICM.idealNormalFrobenius A σ (↑p) l t U) (VasiuICM.idealNormalKernelVector A K l t x) =
+    U (fun i => ↑p ^ 2 * ↑(T (x.1 i)), fun j => ↑p * ↑(T (x.2 j)))
+'VasiuICM.idealNormalFrobenius_kernel_coordinates' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 89.6ms
+	import 1.54s
+	initialization 41.3ms
+	interpretation 181ms
+	linting 1.57ms
+	parsing 0.645ms

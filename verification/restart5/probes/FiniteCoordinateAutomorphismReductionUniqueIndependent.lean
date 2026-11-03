@@ -1,0 +1,3 @@
+import RequestProject.Reuse.FiniteCoordinateAutomorphismReductionUnique
+#check VasiuICM.finiteCoordinateAutomorphismReduction_eq_of_readback
+#print axioms VasiuICM.finiteCoordinateAutomorphismReduction_eq_of_readback

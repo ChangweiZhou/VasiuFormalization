@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittTeichmullerSpanPowerKernel
+#check VasiuICM.wittTeichmuller_setPower_formula
+#print axioms VasiuICM.wittTeichmuller_setPower_formula
+#check VasiuICM.wittTeichmuller_spanPower_le_kernel
+#print axioms VasiuICM.wittTeichmuller_spanPower_le_kernel

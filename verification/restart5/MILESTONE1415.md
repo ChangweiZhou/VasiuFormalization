@@ -1,0 +1,3 @@
+# M1415 — Exact ideal-enlargement morphism lift
+
+The SAME ambient ordinary linear map produces a unique map on QI from source QH + IP = QI, target IP containment and its QH restriction. The produced map has exact coe and inclusion readbacks. Common divided-scalar actions, compatibility with F and the restricted D imply full DI compatibility by ideal-product and additive induction. The joint theorem produces the unique map with all three readbacks; no caller-supplied enlarged map, sigma surjectivity, generation, localness or finiteness. Canonical actions unchanged. Proof-only include and ordinary induction/indentation failures retained. This is the chosen-Hodge identity-ring morphism leg, not a target comparison or group classification. Private after M1299.

@@ -1,0 +1,27 @@
+import took 1.53s
+VasiuICM.adicPowerSeriesEval.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B] (I : Ideal A)
+  (J : Ideal B) [IsAdicComplete J B] (f : A →+* B) (hf : I ≤ Ideal.comap f J) (y : B) (hy : y ∈ J) : PowerSeries A →+* B
+'VasiuICM.adicPowerSeriesEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 267ms
+VasiuICM.adicPowerSeriesEval_C.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B] (I : Ideal A)
+  (J : Ideal B) [IsAdicComplete J B] (f : A →+* B) (hf : I ≤ Ideal.comap f J) (y : B) (hy : y ∈ J) (a : A) :
+  (VasiuICM.adicPowerSeriesEval I J f hf y hy) (PowerSeries.C a) = f a
+'VasiuICM.adicPowerSeriesEval_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 270ms
+VasiuICM.adicPowerSeriesEval_X.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B] (I : Ideal A)
+  (J : Ideal B) [IsAdicComplete J B] (f : A →+* B) (hf : I ≤ Ideal.comap f J) (y : B) (hy : y ∈ J) :
+  (VasiuICM.adicPowerSeriesEval I J f hf y hy) PowerSeries.X = y
+'VasiuICM.adicPowerSeriesEval_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 272ms
+VasiuICM.adicPowerSeriesEval_polynomial.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B] (I : Ideal A)
+  (J : Ideal B) [IsAdicComplete J B] (f : A →+* B) (hf : I ≤ Ideal.comap f J) (y : B) (hy : y ∈ J) (P : Polynomial A) :
+  (VasiuICM.adicPowerSeriesEval I J f hf y hy) ↑P = Polynomial.eval₂ f y P
+'VasiuICM.adicPowerSeriesEval_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 277ms
+cumulative profiling times:
+	elaboration 1.09s
+	import 1.53s
+	initialization 31.8ms
+	interpretation 204ms
+	linting 1.42ms
+	parsing 0.433ms

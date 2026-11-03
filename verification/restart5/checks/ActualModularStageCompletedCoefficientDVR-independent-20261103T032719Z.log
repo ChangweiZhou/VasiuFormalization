@@ -1,0 +1,123 @@
+import took 2.08s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_completedCoefficientDVR (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ F a,
+    ∃ (ha :
+      (Polynomial.map
+            (Int.castRingHom
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+            F).IsRoot
+        a)
+      (hF : F.Monic) (hu :
+      IsUnit
+        (Polynomial.eval a
+          (Polynomial.derivative
+            (Polynomial.map
+              (Int.castRingHom
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+              F))))
+      (hm :
+      (VasiuICM.monicIntegerEtaleResiduePrime
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+          hu).IsMaximal)
+      (hdom :
+      IsDomain
+        (Localization.AtPrime
+          (VasiuICM.monicIntegerEtaleResiduePrime
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+            hu))),
+      IsDiscreteValuationRing
+          (Localization.AtPrime
+            (VasiuICM.monicIntegerEtaleResiduePrime
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+              hu)) ∧
+        ∃ e,
+          ∃ (hcompletedDomain :
+            IsDomain
+              (AdicCompletion
+                (IsLocalRing.maximalIdeal
+                  (Localization.AtPrime
+                    (VasiuICM.monicIntegerEtaleResiduePrime
+                      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF
+                      a ha hu)))
+                (Localization.AtPrime
+                  (VasiuICM.monicIntegerEtaleResiduePrime
+                    (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a
+                    ha hu)))),
+            IsDiscreteValuationRing
+                (AdicCompletion
+                  (IsLocalRing.maximalIdeal
+                    (Localization.AtPrime
+                      (VasiuICM.monicIntegerEtaleResiduePrime
+                        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F
+                        hF a ha hu)))
+                  (Localization.AtPrime
+                    (VasiuICM.monicIntegerEtaleResiduePrime
+                      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF
+                      a ha hu))) ∧
+              Function.Injective ⇑e ∧
+                e =
+                    VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap p hp h5 i Q
+                      F hF a ha hu ∧
+                  e.comp
+                        (algebraMap
+                          (Localization.AtPrime
+                            (VasiuICM.monicIntegerEtaleResiduePrime
+                              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                (Localization.AtPrime Q))
+                              F hF a ha hu))
+                          (AdicCompletion
+                            (IsLocalRing.maximalIdeal
+                              (Localization.AtPrime
+                                (VasiuICM.monicIntegerEtaleResiduePrime
+                                  (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                    (Localization.AtPrime Q))
+                                  F hF a ha hu)))
+                            (Localization.AtPrime
+                              (VasiuICM.monicIntegerEtaleResiduePrime
+                                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                  (Localization.AtPrime Q))
+                                F hF a ha hu)))) =
+                      VasiuICM.monicIntegerEtaleLocalMap
+                        (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F
+                        hF a ha hu ∧
+                    Function.Injective
+                        ⇑(VasiuICM.monicIntegerEtaleLocalMap
+                            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                              (Localization.AtPrime Q))
+                            F hF a ha hu) ∧
+                      IsLocalRing.maximalIdeal
+                            (Localization.AtPrime
+                              (VasiuICM.monicIntegerEtaleResiduePrime
+                                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                  (Localization.AtPrime Q))
+                                F hF a ha hu)) =
+                          Ideal.span {↑p} ∧
+                        (VasiuICM.monicIntegerEtaleLocalMap
+                                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                  (Localization.AtPrime Q))
+                                F hF a ha hu).comp
+                            (VasiuICM.StandardModularIntegralComponentBase.modularEtalePointBaseMap p hp
+                              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q))
+                                (Localization.AtPrime Q))
+                              F hF a ha hu) =
+                          VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletionBaseMap p hp i Q
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_completedCoefficientDVR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.56s
+cumulative profiling times:
+	elaboration 4.56s
+	import 2.08s
+	initialization 41ms
+	interpretation 218ms
+	linting 0.451ms
+	parsing 0.101ms

@@ -1,0 +1,13 @@
+import took 1.67s
+VasiuICM.wittRestricted_add_tail.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (x y : WittVector p A) (hx : VasiuICM.wittIdealRestricted p A J x) (hy : VasiuICM.wittIdealRestricted p A J y)
+  (N : ℕ) : ∃ M, ∀ n ≥ M, (x + y).coeff n ∈ J ^ N
+'VasiuICM.wittRestricted_add_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 305ms
+cumulative profiling times:
+	elaboration 306ms
+	import 1.67s
+	initialization 34ms
+	interpretation 179ms
+	linting 0.439ms
+	parsing 0.0968ms

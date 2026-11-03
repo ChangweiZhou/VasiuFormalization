@@ -1,0 +1,26 @@
+import took 1.59s
+VasiuICM.principalQuotientTensorResidueEquiv.{u_1, u_2} (A : Type u_1) (T : Type u_2) [CommRing A] [AddCommGroup T]
+  [Module A T] (E : A) : QuotSMulTop E T ≃ₗ[A ⧸ Ideal.span {E}] TensorProduct A (A ⧸ Ideal.span {E}) T
+'VasiuICM.principalQuotientTensorResidueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 131ms
+VasiuICM.principalQuotientTensorResidueEquiv_mk.{u_1, u_2} (A : Type u_1) (T : Type u_2) [CommRing A] [AddCommGroup T]
+  [Module A T] (E : A) (t : T) :
+  (VasiuICM.principalQuotientTensorResidueEquiv A T E) (Submodule.Quotient.mk t) = 1 ⊗ₜ[A] t
+'VasiuICM.principalQuotientTensorResidueEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 112ms
+VasiuICM.principalQuotientBasis.{u_1, u_2, u_3} (A : Type u_1) (T : Type u_2) [CommRing A] [AddCommGroup T] [Module A T]
+  (E : A) {ι : Type u_3} (b : Module.Basis ι A T) : Module.Basis ι (A ⧸ Ideal.span {E}) (QuotSMulTop E T)
+'VasiuICM.principalQuotientBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 208ms
+VasiuICM.principalQuotientBasis_apply.{u_1, u_2, u_3} (A : Type u_1) (T : Type u_2) [CommRing A] [AddCommGroup T]
+  [Module A T] (E : A) {ι : Type u_3} (b : Module.Basis ι A T) (i : ι) :
+  (VasiuICM.principalQuotientBasis A T E b) i = Submodule.Quotient.mk (b i)
+'VasiuICM.principalQuotientBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 220ms
+cumulative profiling times:
+	elaboration 672ms
+	import 1.59s
+	initialization 34.7ms
+	interpretation 184ms
+	linting 1.37ms
+	parsing 0.414ms

@@ -1,0 +1,36 @@
+import took 1.68s
+RequestProject/Reuse/FinTwoQuotientRamification.lean:12:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.finTwoQuotient_ramification`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of Semiring took 122ms
+typeclass inference of Monoid took 126ms
+typeclass inference of MonoidWithZero took 122ms
+typeclass inference of AddCommMonoid took 136ms
+typeclass inference of MulAction took 102ms
+cumulative profiling times:
+	.olean serialization 61.7ms
+	attribute application 0.444ms
+	compilation (IR) 6.41ms
+	compilation (LCNF base) 29.4ms
+	compilation (LCNF mono) 8.29ms
+	congr simp thm 1.7ms
+	dsimp 2.36ms
+	elaboration 124ms
+	fix level params 1.1ms
+	import 1.68s
+	initialization 31.8ms
+	instantiate metavars 6.85ms
+	interpretation 229ms
+	let-to-have transformation 13.9ms
+	linting 6.57ms
+	parsing 2.32ms
+	process pre-definitions 19.6ms
+	share common exprs 2.63ms
+	simp 15.8ms
+	tactic execution 47.6ms
+	type checking 45.2ms
+	typeclass inference 1.09s

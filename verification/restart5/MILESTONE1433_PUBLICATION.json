@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T13:37:24.993248+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1432,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealPowerResidueMap",
+    "RequestProject.Reuse.WittIdealPowerSectionSplit",
+    "RequestProject.Reuse.WittFiniteTargetRestrictedSubring"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealPowerResidueMap.lean",
+      "original_sha256": "a2a008fe98db01b6f7fd6ab6ac380c642da466673eefae549f515d6be5866dd3"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetRestrictedSubring.lean",
+      "original_sha256": "f39ceffa6a38df3a1e681ad7bdbc8a89c32b6ffb87eda7fb192692960a4f243b"
+    },
+    {
+      "path": "RequestProject/Reuse/WittIdealPowerSectionSplit.lean",
+      "original_sha256": "31524a8cc52f5cdda9b3cefe15c22334aad1e90a6134f0eafbb507ef3c581b25"
+    },
+    {
+      "path": "verification/restart5/M1433_FINITE_TARGET_RESTRICTED_SUBRING_REVIEW.json",
+      "original_sha256": "46c13b95b8d3de12e988120bd40f0c7f29990a495415f6f02e0d46fe61b08268"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1433.md",
+      "original_sha256": "d181d2dd1c05c40e0d8423d71399930539a78e6d64ae6bf05c7aac0387c4f0b3"
+    },
+    {
+      "path": "verification/restart5/checks/IdealPowerResidueMap-independent-20261103T133141Z.json",
+      "original_sha256": "9292d3faad46b8ddc7d87284cbc3e007f8dc6205fcf1f0d501e2791365c98d1e"
+    },
+    {
+      "path": "verification/restart5/checks/IdealPowerResidueMap-independent-20261103T133141Z.log",
+      "original_sha256": "e24037167e6918bf36b2e8a889a99b0ffcef0336f3f2b2b293a28abdc5e00b35"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealPowerResidueMap.json",
+      "original_sha256": "5fc5e21ac9fda293a72e3cc9ea36369a11fabafd6fdf5bfd3e8da977e617cc20"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealPowerResidueMap.log",
+      "original_sha256": "9fa6f692a1a8d1f4332ba582544809829a92cf9df085e898db7e0f6dd6b640ba"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetRestrictedSubring.json",
+      "original_sha256": "4c359cf643a7d0c820e4babccdf718f4252bf7aafd5c34fac8f221503b3c54ec"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetRestrictedSubring.log",
+      "original_sha256": "91ad0db52f6a28006593684ca25cd309d5a6e919ca784003f1b41c73b61a4b94"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittIdealPowerSectionSplit.json",
+      "original_sha256": "eadaa5791a0b315d709a4d816b062d9ea502869a3e2ed0fac118bea47d828b15"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittIdealPowerSectionSplit.log",
+      "original_sha256": "ae11bc58a5882d0b789c2a1dc3512e205196fd2a5c75956c33084f3aa956be6a"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetRestrictedSubring-independent-20261103T133251Z.json",
+      "original_sha256": "d65203aaaa8b43cb67589f01cc43c675e17c77a73389151250d3828cb0075d26"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetRestrictedSubring-independent-20261103T133251Z.log",
+      "original_sha256": "c763653caeccafd987cfb2be06eb086a2ddd9da9254f2183b6998aaabe986fae"
+    },
+    {
+      "path": "verification/restart5/checks/WittIdealPowerSectionSplit-independent-20261103T133145Z.json",
+      "original_sha256": "f42139715de6f32da4056f7f1f069bd61d0b72c8a3dcf845d533aa1b4921821e"
+    },
+    {
+      "path": "verification/restart5/checks/WittIdealPowerSectionSplit-independent-20261103T133145Z.log",
+      "original_sha256": "ab77823c965ae0dc37ec3fc991c9af33e64d43d85393de6a553da8b09f0b548f"
+    },
+    {
+      "path": "verification/restart5/probes/IdealPowerResidueMapIndependent.lean",
+      "original_sha256": "235e885ff03748419c3584a3bb2651a339662a13227be736395ec4663733f261"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetRestrictedSubringIndependent.lean",
+      "original_sha256": "7826bedaa87323ae65725ef575aecc5bcb018063ab7db06d92480a177c030edf"
+    },
+    {
+      "path": "verification/restart5/probes/WittIdealPowerSectionSplitIndependent.lean",
+      "original_sha256": "425372373fc8792b96f5fe0db10220a1c000a8f1163d49834c0d37158a400769"
+    }
+  ]
+}

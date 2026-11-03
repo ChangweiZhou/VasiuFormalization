@@ -1,0 +1,29 @@
+import took 1.45s
+VasiuICM.idealPowerQuotientStep.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) : A ⧸ m ^ (n + 1) →+* A ⧸ m ^ n
+'VasiuICM.idealPowerQuotientStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerQuotientStep_mk.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) (x : A) :
+  (VasiuICM.idealPowerQuotientStep A m n) ((Ideal.Quotient.mk (m ^ (n + 1))) x) = (Ideal.Quotient.mk (m ^ n)) x
+'VasiuICM.idealPowerQuotientStep_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerQuotientStep_surjective.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) :
+  Function.Surjective ⇑(VasiuICM.idealPowerQuotientStep A m n)
+'VasiuICM.idealPowerQuotientStep_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerQuotientStep_mem_image.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) (x : A) :
+  (Ideal.Quotient.mk (m ^ (n + 1))) x ∈ Ideal.map (Ideal.Quotient.mk (m ^ (n + 1))) (m ^ n) ↔ x ∈ m ^ n
+'VasiuICM.idealPowerQuotientStep_mem_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerQuotientStep_kernel.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) :
+  RingHom.ker (VasiuICM.idealPowerQuotientStep A m n) = Ideal.map (Ideal.Quotient.mk (m ^ (n + 1))) (m ^ n)
+'VasiuICM.idealPowerQuotientStep_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerQuotientStep_kernel_mul_zero.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) (hn : 1 ≤ n)
+  (x y : ↥(RingHom.ker (VasiuICM.idealPowerQuotientStep A m n))) : ↑x * ↑y = 0
+'VasiuICM.idealPowerQuotientStep_kernel_mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerQuotientStep_kernel_annihilator.{u_1} (A : Type u_1) [CommRing A] (m : Ideal A) (n : ℕ) (c : A)
+  (hc : c ∈ m) (x : ↥(RingHom.ker (VasiuICM.idealPowerQuotientStep A m n))) :
+  (Ideal.Quotient.mk (m ^ (n + 1))) c * ↑x = 0
+'VasiuICM.idealPowerQuotientStep_kernel_annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 481ms
+	import 1.45s
+	initialization 34.9ms
+	interpretation 186ms
+	linting 2.6ms
+	parsing 0.711ms

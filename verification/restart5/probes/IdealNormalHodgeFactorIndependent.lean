@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealNormalHodgeFactor
+#check VasiuICM.idealNormalHodgeLeft_factor_image
+#print axioms VasiuICM.idealNormalHodgeLeft_factor_image

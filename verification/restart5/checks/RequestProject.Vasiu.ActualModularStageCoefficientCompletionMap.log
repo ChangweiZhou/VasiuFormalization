@@ -1,0 +1,40 @@
+import took 2.01s
+.olean serialization took 5.46s
+typeclass inference of IsAdicComplete took 119ms
+tactic execution of Lean.Parser.Tactic.exact took 188ms
+type checking took 104ms
+type checking took 101ms
+type checking took 859ms
+elaboration took 188ms
+typeclass inference of IsAdicComplete took 146ms
+tactic execution of Lean.Parser.Tactic.exact took 349ms
+type checking took 435ms
+elaboration took 327ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.17s
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.4s
+cumulative profiling times:
+	.olean serialization 5.46s
+	attribute application 1.14ms
+	compilation (IR) 8.13ms
+	compilation (LCNF base) 59.7ms
+	compilation (LCNF mono) 11.9ms
+	elaboration 11.4s
+	fix level params 0.387ms
+	import 2.01s
+	initialization 49.7ms
+	instantiate metavars 0.498ms
+	interpretation 307ms
+	let-to-have transformation 0.334ms
+	linting 9.23ms
+	parsing 3.63ms
+	process pre-definitions 56.5ms
+	share common exprs 2.97ms
+	tactic execution 629ms
+	type checking 1.61s
+	typeclass inference 4.32s

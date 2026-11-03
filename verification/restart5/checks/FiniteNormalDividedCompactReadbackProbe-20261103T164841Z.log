@@ -1,0 +1,26 @@
+import took 1.88s
+tactic execution of Lean.Parser.Tactic.exact took 376ms
+elaboration took 129ms
+'VasiuICM.wittFiniteTargetNormalDivided_kernel_coordinates_compact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 701ms
+cumulative profiling times:
+	attribute application 1.9ms
+	compilation (IR) 20.4ms
+	compilation (LCNF base) 132ms
+	compilation (LCNF mono) 29.6ms
+	elaboration 1.06s
+	fix level params 0.973ms
+	import 1.88s
+	initialization 37.2ms
+	instantiate metavars 0.143ms
+	interpretation 334ms
+	let-to-have transformation 0.298ms
+	linting 13.3ms
+	parsing 2.68ms
+	process pre-definitions 74.5ms
+	share common exprs 4.99ms
+	tactic execution 376ms
+	type checking 71.8ms
+	typeclass inference 1.04s

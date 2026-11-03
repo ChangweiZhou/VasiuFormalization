@@ -1,0 +1,23 @@
+import took 1.69s
+VasiuICM.wittEtaleCompletedMap_surjective.{u_1} (R : Type u_1) [CommRing R] [IsLocalRing R] (p : ℕ) [Fact (Nat.Prime p)]
+  [CharP (IsLocalRing.ResidueField R) p] (F : Polynomial ℤ) (hF : F.Monic) (a : R)
+  (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F))))
+  (w : WittVector p (IsLocalRing.ResidueField R))
+  (hw : (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F).IsRoot w)
+  (hwu :
+    IsUnit
+      (Polynomial.eval w
+        (Polynomial.derivative (Polynomial.map (Int.castRingHom (WittVector p (IsLocalRing.ResidueField R))) F))))
+  (hc : WittVector.constantCoeff w = (IsLocalRing.residue R) a) [PerfectRing (IsLocalRing.ResidueField R) p]
+  (hs : Function.Surjective ⇑(VasiuICM.monicIntegerEtaleResidueMap R F hF a ha hu)) :
+  Function.Surjective ⇑(VasiuICM.wittEtaleCompletedMap R p F hF a ha hu w hw hwu hc)
+'VasiuICM.wittEtaleCompletedMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.04s
+cumulative profiling times:
+	elaboration 1.04s
+	import 1.69s
+	initialization 32.6ms
+	interpretation 165ms
+	linting 0.449ms
+	parsing 0.104ms

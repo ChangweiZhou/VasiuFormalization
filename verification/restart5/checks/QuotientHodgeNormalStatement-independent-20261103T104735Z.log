@@ -1,0 +1,26 @@
+import took 1.81s
+VasiuICM.QuotientHodgeNormalStatement.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (H : Ideal A) (l : Type u_2)
+  (t : Type u_3) : Prop
+'VasiuICM.QuotientHodgeNormalStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.quotientHodgeNormalStatement_readback.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (H : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] :
+  VasiuICM.QuotientHodgeNormalStatement A H l t ↔
+    ∀ (V W : Submodule (A ⧸ H) ((l → A ⧸ H) × (t → A ⧸ H))),
+      IsCompl V W →
+        ∃ r s e,
+          Submodule.comap (↑e)
+              (Submodule.comap (VasiuICM.finiteCoordinateReduction A (A ⧸ H) (Ideal.Quotient.mk H) l t) V) =
+            (VasiuICM.idealNormalInclusion A H (Fin r) (Fin s)).range
+'VasiuICM.quotientHodgeNormalStatement_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.localQuotientHodgeNormalStatement.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (H : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] [IsLocalRing A] (hH : H ≤ Ring.jacobson A) :
+  VasiuICM.QuotientHodgeNormalStatement A H l t
+'VasiuICM.localQuotientHodgeNormalStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 665ms
+cumulative profiling times:
+	elaboration 768ms
+	import 1.81s
+	initialization 38.7ms
+	interpretation 198ms
+	linting 1.09ms
+	parsing 0.329ms

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittKappaAugmentationTail
+#check VasiuICM.wittKappa_augmentation_tail
+#print axioms VasiuICM.wittKappa_augmentation_tail
+#check VasiuICM.wittKappa_augmentation_coordinate_decay
+#print axioms VasiuICM.wittKappa_augmentation_coordinate_decay

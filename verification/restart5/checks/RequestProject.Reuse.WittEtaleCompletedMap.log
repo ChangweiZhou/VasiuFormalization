@@ -1,0 +1,36 @@
+import took 1.78s
+.olean serialization took 114ms
+RequestProject/Reuse/WittEtaleCompletedMap.lean:26:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittEtalePointLocalMap_maximal_le`:
+  [PerfectRing (ResidueField R) p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PerfectRing (ResidueField R) p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.wittEtalePointLocalMap_maximal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.04s
+'VasiuICM.wittEtaleCompletedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.48s
+'VasiuICM.wittEtaleCompletedMap_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.18s
+'VasiuICM.wittEtaleCompletedMap_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.12s
+cumulative profiling times:
+	.olean serialization 114ms
+	attribute application 4.06ms
+	compilation (IR) 9.84ms
+	compilation (LCNF base) 51.4ms
+	compilation (LCNF mono) 12.2ms
+	elaboration 5.39s
+	fix level params 0.885ms
+	import 1.78s
+	initialization 37.9ms
+	instantiate metavars 0.466ms
+	interpretation 321ms
+	let-to-have transformation 4.99ms
+	linting 14.1ms
+	parsing 4.93ms
+	process pre-definitions 39.2ms
+	share common exprs 3.28ms
+	tactic execution 62.5ms
+	type checking 179ms
+	typeclass inference 936ms

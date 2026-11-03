@@ -1,0 +1,44 @@
+{
+  "milestone": "M1376",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic source review; no compilation by reviewer",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryIdealPreimage.lean",
+      "sha256": "8fdccb0347ec0605ae1b7a12802a4f4c7ca62e1b9f8e0162008571303c21c0bf"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalCoordinatePreimage.lean",
+      "sha256": "34d39e644eb620fcb054e0992c412deea94dc695295344831c7d4b3a038fc895"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BasisSemilinearReductionLift.lean",
+      "sha256": "91ae7a137e0d363a2abf8166d7f216c871a9065d14d81049223a0c0601d603be"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalReductionLift.lean",
+      "sha256": "b71aa3bc475603311378166e5f087d4e498eb76ab0cee0a83621a3832b6e3beb"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryNormalReductionLift.lean",
+      "sha256": "202fc1d7ec6996e0459966eb2a109abc4c1df3181fc00993dbedede18cca80d9"
+    }
+  ],
+  "compiler_status": {
+    "status": "All five named and independent checks accepted, as reported by parent",
+    "last_terminal": "2026-11-03T08:49:59Z"
+  },
+  "findings": [
+    "Actual auxiliary ideal equals the comap of the downstairs principal ideal under the actual quotient step, using principal generator map and exact kernel.",
+    "The literal normal submodule range is precisely membership of each second coordinate in the ideal, hence its exact preimage under coordinate reduction.",
+    "BasisSemilinearReductionLift produces an ordinary A-linear lift by choosing lifts of basis images and extending linearly; its generic basis index need not be finite.",
+    "Coordinate reduction is surjective from ring-map surjectivity, including arbitrary target coordinate types.",
+    "The finite source product basis supplies the lift; Q preservation follows from the produced reduction equality and actual preimage equality, not an extra lifting hypothesis.",
+    "The actual endpoint supplies surjectivity and ideal-preimage equality itself, and accepts only a downstairs linear map with genuine Q preservation. All n>=0 are valid for this algebraic lift gate."
+  ],
+  "scope_limits": [
+    "No D/F commutation is claimed for the produced ordinary lift.",
+    "Operator reduction squares and correction construction remain separate obligations.",
+    "No crystalline equivalence, arbitrary projective lifting, inverse-limit descent, or group association."
+  ]
+}

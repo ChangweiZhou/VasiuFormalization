@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinateAuxiliaryOriginalMorphismReduction
+#check VasiuICM.wittCoordinateAuxiliaryOriginalWindows_exists_morphismReduction
+#print axioms VasiuICM.wittCoordinateAuxiliaryOriginalWindows_exists_morphismReduction

@@ -1,0 +1,51 @@
+{
+  "milestone": "M1438",
+  "verdict": "PASS_FOR_THREE_ACCEPTED_MODULES_ONLY",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compiler.",
+  "modules": [
+    {
+      "module": "SurjectiveRingHomJacobson",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SurjectiveRingHomJacobson.lean",
+      "sha256": "856d8073860e97a8a788efd490b2979416a1b6c8de86e4653ce3b63dc72fa370",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SurjectiveRingHomJacobson.json",
+      "named_finish": "2026-11-03T14:08:56.457585+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SurjectiveRingHomJacobson-independent-20261103T140856Z.json",
+      "independent_finish": "2026-11-03T14:08:58.455556+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetReductionReadbacks",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetReductionReadbacks.lean",
+      "sha256": "79e3b1a44ffe28298765b15692de366057b187a9d0467874b0a550cd59ed78ca",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetReductionReadbacks.json",
+      "named_finish": "2026-11-03T14:09:30.249558+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetReductionReadbacks-independent-20261103T140930Z.json",
+      "independent_finish": "2026-11-03T14:09:36.169356+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetJacobson",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetJacobson.lean",
+      "sha256": "53cdfef65ecb2c0a439ac6852f1a980b88b3dba24e8afb4db17da0190d2ccb42",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetJacobson.json",
+      "named_finish": "2026-11-03T14:11:46.932844+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetJacobson-independent-20261103T141146Z.json",
+      "independent_finish": "2026-11-03T14:11:49.545041+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Surjective ring homomorphisms carry source Ring.jacobson into target Ring.jacobson, proved by comap_jacobson_of_surjective and ringJacobson_le_jacobson without false bottom-kernel assumption.",
+    "Canonical full-to-finite map commutes with constantCoeff and Frobenius. Finite constantCoeff surjectivity is produced from full constantCoeff and quotient surjectivity, yielding literal quotientKerEquiv and representative readback.",
+    "Finite ordinary constantCoeff kernel plus span(p) lies in target Jacobson ideal. Kernel elements lift by the produced zero-constant full lift; source Jacobson membership then maps through the actual surjection."
+  ],
+  "not_claimed": [
+    "Finite Frobenius mod-p theorem remains unaccepted at this boundary.",
+    "Finite frame aggregate is uncompiled/unaccepted at this boundary.",
+    "No target p-regularity or localness premise, relative enlarged frame, crystalline comparison or classification."
+  ],
+  "failure_history": {
+    "accepted_jacobson": "Routine SupMembershipInference failure repaired using explicit Ideal.mem_sup witnesses; no mathematical/action/cap change.",
+    "excluded_modp": "Two separate concrete WHNF200000 failures (divisor-witness obtain and mapped-ideal rewrite) quarantined. Neither is promoted by this review; proposed generic transport repair is outside accepted packet."
+  }
+}

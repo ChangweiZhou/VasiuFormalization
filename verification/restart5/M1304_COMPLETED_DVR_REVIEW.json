@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-03T03:28:49.185452+00:00",
+  "reviewer": "source_iso_design",
+  "verdict": "PASS",
+  "scope": "Domain from p-powers times units with natural cast nonvanishing; completed source CharZero pulled back along existing e, no target-domain premise. Noetherian completion from principal FG ideal and field quotient. DVR criterion only after produced domain/Noeth/local. Actual same F/a/T/e and all prior readbacks.",
+  "failure_diagnosis": "First domain iff failure was missing explicit carrier argument; explicit RingBasic import alone did not resolve. Bounded API probe confirmed signature; (isDomain_iff_noZeroDivisors_and_nontrivial A).mpr repaired. All rejected sources retained.",
+  "next": "Same polynomial Witt Hensel root, same residue kernel/localization and completed map; Witt iso by checked surjectivity donor, not assumed."
+}

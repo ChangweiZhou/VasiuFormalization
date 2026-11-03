@@ -1,0 +1,32 @@
+import took 1.61s
+VasiuICM.wittCoordinateQuotientIdealElement.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (z : ↥(Ideal.span {↑p - MvPowerSeries.X 0})) :
+  ↥(Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)})
+'VasiuICM.wittCoordinateQuotientIdealElement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 489ms
+VasiuICM.wittCoordinateQuotientIdealElement_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (z : ↥(Ideal.span {↑p - MvPowerSeries.X 0})) :
+  ↑(VasiuICM.wittCoordinateQuotientIdealElement p k n z) =
+    (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) ↑z
+'VasiuICM.wittCoordinateQuotientIdealElement_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 483ms
+VasiuICM.wittCoordinateQuotientFrame_projection_divided.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (z : ↥(Ideal.span {↑p - MvPowerSeries.X 0})) :
+  (VasiuICM.wittCoordinateQuotientFrameData p k n).divided (VasiuICM.wittCoordinateQuotientIdealElement p k n z) =
+    (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) ((VasiuICM.wittFinTwoDividedFrobenius p k) z)
+'VasiuICM.wittCoordinateQuotientFrame_projection_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 632ms
+VasiuICM.wittCoordinateQuotientFrame_projection_frobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) :
+  (VasiuICM.wittCoordinateQuotientFrobenius p k n).comp
+      (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) =
+    (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)).comp (VasiuICM.wittPowerSeriesFrobenius 2 p k)
+'VasiuICM.wittCoordinateQuotientFrame_projection_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 558ms
+cumulative profiling times:
+	elaboration 2.16s
+	import 1.61s
+	initialization 33.7ms
+	interpretation 188ms
+	linting 1.42ms
+	parsing 0.409ms

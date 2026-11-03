@@ -1,0 +1,25 @@
+import took 1.78s
+VasiuICM.wittFiniteTarget_zeroConstant_lift.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (w :
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+  (hw : w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn) (h0 : w.coeff 0 = 0) :
+  ∃ u ∈ VasiuICM.wittFinTwoRestrictedSubring p k,
+    u.coeff 0 = 0 ∧
+      (WittVector.map
+            (Ideal.Quotient.mk
+              (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^
+                n)))
+          u =
+        w
+'VasiuICM.wittFiniteTarget_zeroConstant_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 692ms
+cumulative profiling times:
+	elaboration 693ms
+	import 1.78s
+	initialization 35.2ms
+	interpretation 194ms
+	linting 0.528ms
+	parsing 0.106ms

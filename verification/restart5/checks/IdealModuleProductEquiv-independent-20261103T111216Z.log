@@ -1,0 +1,16 @@
+import took 1.44s
+VasiuICM.idealModuleProduct_map_le.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (I : Ideal A) (g : P →ₗ[A] P') :
+  Submodule.map g (VasiuICM.idealModuleProduct A P I) ≤ VasiuICM.idealModuleProduct A P' I
+'VasiuICM.idealModuleProduct_map_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealModuleProduct_equiv_map.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (I : Ideal A) (e : P ≃ₗ[A] P') :
+  Submodule.map (↑e) (VasiuICM.idealModuleProduct A P I) = VasiuICM.idealModuleProduct A P' I
+'VasiuICM.idealModuleProduct_equiv_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 48.5ms
+	import 1.44s
+	initialization 36.2ms
+	interpretation 147ms
+	linting 0.676ms
+	parsing 0.184ms

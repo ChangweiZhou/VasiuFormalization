@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-03T04:29:50.814672+00:00",
+  "reviewer": "source_iso_design",
+  "verdict": "PASS named + independent all three modules; separate read-only semantic review",
+  "scope": "Literal rings and produced M1310 coefficient/parameter retained. Adic topology selected locally with WithIdeal; continuity/nilpotence derived, no caller assumptions. Complete/T2/linear topology from J-adic completeness and ideal neighborhood basis.",
+  "repairs": [
+    "WithIdeal ideal parameters supplied as letI locally",
+    "IsLinearTopology constructed from exact ideal basis",
+    "eval2Hom application readback uses coe_eval2Hom",
+    "actual span generator explicitly cast to Witt ring",
+    "actual singleton-membership rcases cap replaced by existing span_singleton_le_iff_mem"
+  ],
+  "not_claimed": "Power-series surjectivity, kernel, presentation, classification or purity"
+}

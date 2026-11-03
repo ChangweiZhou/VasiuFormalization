@@ -1,0 +1,5 @@
+import RequestProject.Reuse.AdicPowerSeriesSurjection
+#check VasiuICM.adicPowerSeriesEval_map_maximalIdeal
+#print axioms VasiuICM.adicPowerSeriesEval_map_maximalIdeal
+#check VasiuICM.adicPowerSeriesEval_surjective
+#print axioms VasiuICM.adicPowerSeriesEval_surjective

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittPowerSeriesDimension
+#check VasiuICM.witt_powerSeries_dimension_le_two
+#print axioms VasiuICM.witt_powerSeries_dimension_le_two

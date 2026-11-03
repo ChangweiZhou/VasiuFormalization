@@ -1,0 +1,43 @@
+{
+  "milestone": "M1356",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic/source audit; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittUnitFromLocalResidue.lean",
+      "sha256": "935828790ad22b5723b643859faa7415308ba94fd6b990f77335090bb0ac0825"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedLocalRing.lean",
+      "sha256": "ebce0553e1f03d4330ccbdc205772066446fb95a62206a4b179d60019be89e3b"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedJacobson.lean",
+      "sha256": "43e461e56ad970e855ed37dbb8ca07e2a17a81612f6146ec64f7f44c1480594f"
+    }
+  ],
+  "findings": [
+    "Generic unit criterion uses local A, exact residue kernel=maximal ideal, characteristic-p residue and regular p in A. Nonzero zeroth residue makes every ghost residue nonzero, hence every ghost a unit; the proved regular-p criterion gives a full Witt unit.",
+    "Actual Q localness, kernel identity and p regularity are proved donors. Inverse closure upgrades the full Witt unit to a unit in the literal restricted subring B.",
+    "B nontriviality is produced by its ring map to k. Localness follows from a+b=1 and the residue dichotomy on the same carrier.",
+    "Residue kernel equals maximalIdeal B by both nonunit implications.",
+    "I=ker(cc) and span(p) map to zero under the same residue map. Their supremum lies in maximalIdeal B=Ring.jacobson B; no nilradical substitution."
+  ],
+  "scope_limits": [
+    "These localness/Jacobson statements are prime-only; oddness is required separately for restricted V/F1.",
+    "No crystalline comparison or classification conclusion."
+  ],
+  "compiler_status": "Parent reports all three named and independent checks accepted; not rerun.",
+  "primary_definition_check": {
+    "source": "https://ems.press/content/serial-article-files/26086",
+    "location": "Definition 2.1, printed pp547-548; Lemma 2.2",
+    "requirements": [
+      "commutative unital S, ideal I, quotient R=S/I",
+      "ring endomorphism sigma and sigma-semilinear map sigma1:I to S",
+      "I+pS contained in Jacobson radical",
+      "sigma(a)-a^p in pS for every a",
+      "S-span of set image sigma1 equals top"
+    ],
+    "assessment": "All target defining axioms now have produced donors. Define record quotient B/I and retain separate canonical equivalence to original Q. Theta relation is derived data, not an omitted defining premise."
+  }
+}

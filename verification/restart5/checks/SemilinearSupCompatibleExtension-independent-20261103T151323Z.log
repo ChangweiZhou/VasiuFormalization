@@ -1,0 +1,28 @@
+import took 1.26s
+VasiuICM.semilinearSupCompatiblePair.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (G : ↥K →ₛₗ[σ] N) : ↥H × ↥K →ₛₗ[σ] N
+'VasiuICM.semilinearSupCompatiblePair' depends on axioms: [propext, Quot.sound]
+VasiuICM.semilinearSupCompatiblePair_kernel.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (G : ↥K →ₛₗ[σ] N) (hFG : ∀ (h : ↥H) (k : ↥K), ↑h = ↑k → F h = G k) :
+  (VasiuICM.submoduleSupAddition R M H K).ker ≤ (VasiuICM.semilinearSupCompatiblePair R M N σ H K F G).ker
+'VasiuICM.semilinearSupCompatiblePair_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearSupCompatibleExtension.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (G : ↥K →ₛₗ[σ] N) (hFG : ∀ (h : ↥H) (k : ↥K), ↑h = ↑k → F h = G k) : ↥(H ⊔ K) →ₛₗ[σ] N
+'VasiuICM.semilinearSupCompatibleExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearSupCompatibleExtension_add.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (G : ↥K →ₛₗ[σ] N) (hFG : ∀ (h : ↥H) (k : ↥K), ↑h = ↑k → F h = G k) (h : ↥H) (k : ↥K) :
+  (VasiuICM.semilinearSupCompatibleExtension R M N σ H K F G hFG) ((VasiuICM.submoduleSupAddition R M H K) (h, k)) =
+    F h + G k
+'VasiuICM.semilinearSupCompatibleExtension_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 147ms
+	import 1.26s
+	initialization 31.7ms
+	interpretation 147ms
+	linting 1.46ms
+	parsing 0.385ms
+	typeclass inference 0.816ms

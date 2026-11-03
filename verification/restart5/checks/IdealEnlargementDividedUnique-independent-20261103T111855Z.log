@@ -1,0 +1,16 @@
+import took 1.36s
+VasiuICM.idealEnlargement_divided_unique.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (σ : A →+* A) (δ : ↥I →ₛₗ[σ] A) (QH QI : Submodule A P) (hinc : QH ≤ QI)
+  (hI : VasiuICM.idealModuleProduct A P I ≤ QI) (hsup : QH ⊔ VasiuICM.idealModuleProduct A P I = QI)
+  (D D' : ↥QI →ₛₗ[σ] P) (F : P →ₛₗ[σ] P) (hact : ∀ (a : ↥I) (v : P), D ⟨↑a • v, ⋯⟩ = δ a • F v)
+  (hact' : ∀ (a : ↥I) (v : P), D' ⟨↑a • v, ⋯⟩ = δ a • F v)
+  (hres : ∀ (q : ↥QH), D ((Submodule.inclusion hinc) q) = D' ((Submodule.inclusion hinc) q)) : D = D'
+'VasiuICM.idealEnlargement_divided_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 32.3ms
+	import 1.36s
+	initialization 38.7ms
+	interpretation 150ms
+	linting 0.432ms
+	parsing 0.0983ms
+	typeclass inference 0.698ms

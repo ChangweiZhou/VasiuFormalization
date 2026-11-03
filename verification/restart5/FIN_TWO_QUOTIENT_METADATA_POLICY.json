@@ -1,0 +1,11 @@
+{
+  "modules": [
+    "Reuse.FinTwoLinearIdeal",
+    "Reuse.FinTwoLinearQuotient",
+    "Reuse.FinTwoLinearQuotientReadbacks",
+    "Reuse.FinTwoLinearQuotientComposition",
+    "Vasiu.ActualModularStageFinTwoLinearQuotient"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact names, named and independent standard-axiom checks. Local algebra instances select outer constants, no global instance changes."
+}

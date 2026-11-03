@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittKappaMonomialCoordinateDecay
+#check VasiuICM.wittKappa_positive_monomial_coeff_mem
+#print axioms VasiuICM.wittKappa_positive_monomial_coeff_mem
+#check VasiuICM.wittKappa_monomial_coordinate_decay
+#print axioms VasiuICM.wittKappa_monomial_coordinate_decay

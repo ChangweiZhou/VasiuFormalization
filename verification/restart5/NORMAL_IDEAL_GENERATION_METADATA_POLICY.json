@@ -1,0 +1,9 @@
+{
+  "modules": [
+    "Reuse.WittPrincipalNormalIdealAction",
+    "Reuse.ScalarExtensionGeneration",
+    "Reuse.ScalarExtensionSemilinear"
+  ],
+  "excluded_declarations": [],
+  "policy": "Named and independent all declarations. Existing exact tensor target module action. Supplied linearization isomorphism explicit; no group association, no Psi-surjectivity assumed."
+}

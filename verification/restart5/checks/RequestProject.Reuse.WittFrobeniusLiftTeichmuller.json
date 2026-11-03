@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.WittFrobeniusLiftTeichmuller",
+  "start_utc": "2026-11-03T06:29:32.823793+00:00",
+  "source_sha256": "e612b277bcf7567bc02a636ea6c8ff5cb8b9584310112a32af95360f865f56ab",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusLiftTeichmuller.olean",
+    "RequestProject/Reuse/WittFrobeniusLiftTeichmuller.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFrobeniusLiftReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusLiftReadbacks.olean",
+        "bytes": 110600,
+        "sha256": "2064aab3e360fa4ed14c4a76fab83f710adaaad24d9b46798fc97e7c0c9bcb6f"
+      }
+    ],
+    "Mathlib.RingTheory.WittVector.Teichmuller": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ilean",
+        "bytes": 14778,
+        "sha256": "8cac5750bb313a1d23551da8e5eaf89b0c791a2f5f6ab5bb8294e5f6cebd5bd7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ilean.hash",
+        "bytes": 16,
+        "sha256": "ffc489913eedc8014d64c9940a97ff7f3bc39d59a96da8a4441f41dc18f4c49e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ir",
+        "bytes": 29096,
+        "sha256": "ed20ca1533025e5b8d0c79aedbfb3a38a939175952a727e8bd61f29b8a3017f4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ir.hash",
+        "bytes": 16,
+        "sha256": "f7a36f5c2ce7f16247ce3e2ebeabc229b5a9319ff9fd4b08b5c17a97178cbeac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean",
+        "bytes": 115912,
+        "sha256": "9d5fd8747a48e4f76285496b20639ad9921c7b56394f40040364664424bc2a12"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.hash",
+        "bytes": 16,
+        "sha256": "10150353fa5a3eb48af50c51a296c568d80606de1b3468cad50772a3314f9aea"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.private",
+        "bytes": 211480,
+        "sha256": "367c8462cd8796bd647df9012e2ecf926f2f6c5b3a1dda81100ddb28a49ac75d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.private.hash",
+        "bytes": 16,
+        "sha256": "65389a4a0d7d21870559443977fdb7765b830c571e124bd9e30fbba3cb4d777a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.server",
+        "bytes": 8048,
+        "sha256": "f2159921500bbc7b63b2bb671b40d829f7ebffab05aefab4da1dd46a2374d916"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.server.hash",
+        "bytes": 16,
+        "sha256": "a04e1bae7c2945cd62a95bce91bb148c1a5b9d88e80ee6cca2d5d271c9ee3e73"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.trace",
+        "bytes": 247,
+        "sha256": "70461f6086ac26ea1221804db65726b607cfd9d890ea01f606413e9b6b6800f3"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T06:29:34.797501+00:00",
+  "log_sha256": "76bd46b79ef8db6f06f8aece14d0b0817224df4ed0b46233fbe0f463b12dd732",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusLiftTeichmuller.olean",
+      "bytes": 88312,
+      "sha256": "fa86d0766502a80af581ffd6ef04c8a65d4ad5eecfee177feb95d37bc2753849"
+    }
+  ]
+}

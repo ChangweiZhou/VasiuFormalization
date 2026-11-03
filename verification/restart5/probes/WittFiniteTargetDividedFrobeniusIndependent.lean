@@ -1,0 +1,13 @@
+import RequestProject.Reuse.WittFiniteTargetDividedFrobenius
+#check VasiuICM.wittFiniteTargetConstantCoeff
+#print axioms VasiuICM.wittFiniteTargetConstantCoeff
+#check VasiuICM.wittFiniteTargetKernelToFull
+#print axioms VasiuICM.wittFiniteTargetKernelToFull
+#check VasiuICM.wittFiniteTargetKernelTail_mem
+#print axioms VasiuICM.wittFiniteTargetKernelTail_mem
+#check VasiuICM.wittFiniteTargetDividedFrobenius
+#print axioms VasiuICM.wittFiniteTargetDividedFrobenius
+#check VasiuICM.wittFiniteTargetDividedFrobenius_coe
+#print axioms VasiuICM.wittFiniteTargetDividedFrobenius_coe
+#check VasiuICM.wittFiniteTargetDividedFrobenius_verschiebung
+#print axioms VasiuICM.wittFiniteTargetDividedFrobenius_verschiebung

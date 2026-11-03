@@ -1,0 +1,14 @@
+import took 1.3s
+VasiuICM.polynomial_squareZero_evaluation.{u_1, u_2} (A : Type u_1) [CommRing A] (ι : Type u_2) (J : Ideal A)
+  (hJ : J ^ 2 = ⊥) (x : ι → A) (hx : ∀ (i : ι), x i ∈ J) (f : MvPolynomial ι ℤ) (h0 : MvPolynomial.constantCoeff f = 0)
+  (h1 : ∀ (i : ι), MvPolynomial.constantCoeff ((MvPolynomial.pderiv i) f) = 0) :
+  MvPolynomial.eval₂ (Int.castRingHom A) x f = 0
+'VasiuICM.polynomial_squareZero_evaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 187ms
+cumulative profiling times:
+	elaboration 187ms
+	import 1.3s
+	initialization 35.1ms
+	interpretation 140ms
+	linting 0.479ms
+	parsing 0.0982ms

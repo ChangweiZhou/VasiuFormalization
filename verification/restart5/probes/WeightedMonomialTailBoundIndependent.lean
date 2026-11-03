@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WeightedMonomialTailBound
+#check VasiuICM.weightedMonomial_tail_bound
+#print axioms VasiuICM.weightedMonomial_tail_bound

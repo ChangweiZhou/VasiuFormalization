@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T08:05:28.989178+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1363,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittCoordinateAuxiliaryFrame"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCoordinateAuxiliaryFrame.lean",
+      "original_sha256": "9ed8daf86ab2bda9e30bcb5db762d96549bfb99cf39e3c672959b833f02e0c49"
+    },
+    {
+      "path": "verification/restart5/M1364_AUXILIARY_FRAME_REVIEW.json",
+      "original_sha256": "3c61681d124ce505f643c67158afc66b5fc1c802ec01f0cf9e86ee5b82efc12f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1364.md",
+      "original_sha256": "5ecb3d9511d302eacb7f55ca09d7c16bce09a69f284d3f37c86b6507afbb88c0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryFrame.json",
+      "original_sha256": "476a9bad27d66f198fabd22d3311d3735d16569a9bdd9c7a478ca7f176950fd0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryFrame.log",
+      "original_sha256": "46f13270136db1f5fe351fbfd74a24799c27abf7489aab87e74e890c56252681"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryFrame-independent-20261103T080424Z.json",
+      "original_sha256": "17b937383769c342e14e379cfaef3828686ef3fe50b79dd4d62886de25b24052"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryFrame-independent-20261103T080424Z.log",
+      "original_sha256": "765d437ba780ba9b38c9ab3350b99d3dcaad33099cf02f23d31289ac39a51702"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateAuxiliaryFrameIndependent.lean",
+      "original_sha256": "063f46c8cda07f4a44c9a877136a5e4ef25cc12defc6bc26e2dd8deb384916a7"
+    }
+  ]
+}

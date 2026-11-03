@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-03T04:39:58.172366+00:00",
+  "verdict": "PASS named + independent all four modules; read-only review source_iso_design",
+  "proof": "Noetherian local source two-generator maximal ideal bounds source dimension\u22642. Source is domain. A killed nonzero element is a nonzerodivisor, so existing surjective dimension inequality would force dimC+1\u2264dimSource, contradicting hd and completion dimension preservation. RingEquiv.ofBijective retains same evaluation.",
+  "scope": "Actual p\u22655 height/dimension-two special point, same C, original Witt embedding and produced parameter, all polynomial readbacks. No target-domain or presentation assumption.",
+  "repairs": [
+    "Explicit WithBot.coe_le_coe for height cast",
+    "Explicit add_le_add to avoid operand-order ambiguity"
+  ],
+  "next": "Strict two-variable S/(p-X0) normalized Breuil presentation requires separate produced variable-elimination/translation proof; Breuil classification and finite-flat exactness still unproved."
+}

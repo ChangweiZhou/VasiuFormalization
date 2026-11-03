@@ -1,0 +1,22 @@
+import took 976ms
+VasiuICM.additiveCorrection.{u_1} (M : Type u_1) [AddCommGroup M] (U : M →+ M) : M →+ M
+'VasiuICM.additiveCorrection' depends on axioms: [propext]
+VasiuICM.additiveCorrection_apply.{u_1} (M : Type u_1) [AddCommGroup M] (U : M →+ M) (x : M) :
+  (VasiuICM.additiveCorrection M U) x = x - U x
+'VasiuICM.additiveCorrection_apply' depends on axioms: [propext]
+VasiuICM.additiveCorrection_partial_sum.{u_1} (M : Type u_1) [AddCommGroup M] (U : M →+ M) (n : ℕ) (x : M) :
+  (VasiuICM.additiveCorrection M U) (∑ i ∈ Finset.range n, (⇑U)^[i] x) = x - (⇑U)^[n] x
+'VasiuICM.additiveCorrection_partial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveCorrection_bijective.{u_1} (M : Type u_1) [AddCommGroup M] (U : M →+ M)
+  (hU : ∀ (x : M), ∃ n, (⇑U)^[n] x = 0) : Function.Bijective ⇑(VasiuICM.additiveCorrection M U)
+'VasiuICM.additiveCorrection_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveCorrection_existsUnique.{u_1} (M : Type u_1) [AddCommGroup M] (U : M →+ M)
+  (hU : ∀ (x : M), ∃ n, (⇑U)^[n] x = 0) (w : M) : ∃! x, x - U x = w
+'VasiuICM.additiveCorrection_existsUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 190ms
+	import 976ms
+	initialization 37.8ms
+	interpretation 120ms
+	linting 1.89ms
+	parsing 0.403ms

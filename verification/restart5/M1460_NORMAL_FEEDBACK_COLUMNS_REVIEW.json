@@ -1,0 +1,89 @@
+{
+  "milestone": "M1460",
+  "verdict": "PASS",
+  "review_mode": "Exact-source semantic, complete declaration inventory and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "SemilinearCorrectionBasisFormula",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SemilinearCorrectionBasisFormula.lean",
+      "sha256": "7b8823baaa4a44dc8bffab1a6399cf0e0ec5513b08b97ef724da2536ab974ed6",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SemilinearCorrectionBasisFormula.json",
+      "named_finish": "2026-11-03T16:51:50.419707+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SemilinearCorrectionBasisFormula-independent-20261103T165150Z.json",
+      "independent_finish": "2026-11-03T16:51:52.654439+00:00",
+      "independent_consumer_sha256": "46505d3d4300ce2aefb0281faf04b4816d2cbb885874264b627822a558aa1917",
+      "declarations": [
+        "semilinearLinearizationCorrection_basis_formula"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "IdealNormalRepresentationBasis",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalRepresentationBasis.lean",
+      "sha256": "81a4425a9385f7182e562c8c2680ddcdc2b2dfa8c75d9dc54804bc2866f9b610",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalRepresentationBasis.json",
+      "named_finish": "2026-11-03T16:51:55.220498+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalRepresentationBasis-independent-20261103T165155Z.json",
+      "independent_finish": "2026-11-03T16:51:57.148179+00:00",
+      "independent_consumer_sha256": "8ff9247b0a8c1288f515c11169c91d7ba2f1f3906a93fbc5051f89a6827c9b6d",
+      "declarations": [
+        "idealNormalRepresentation_basis"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "IdealNormalKernelColumnMap",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalKernelColumnMap.lean",
+      "sha256": "ca28ebc73285f8ca7319cc4e377ebd02b22bd69d5e26dafeb922c6b338d61a5c",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalKernelColumnMap.json",
+      "named_finish": "2026-11-03T16:52:00.630378+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalKernelColumnMap-independent-20261103T165200Z.json",
+      "independent_finish": "2026-11-03T16:52:03.507531+00:00",
+      "independent_consumer_sha256": "e37dbbda031d04e71d478e70440e45b1baf17d0536ff72990f59303bf336a351",
+      "declarations": [
+        "idealNormalKernelVectorLinear",
+        "idealNormalKernelVectorToNormal",
+        "idealNormalKernelColumns",
+        "idealNormalKernelColumnMap",
+        "idealNormalKernelColumnMap_apply",
+        "idealNormalKernelColumns_basis",
+        "idealNormalKernelColumnMap_basis",
+        "idealNormalKernelColumnRestriction",
+        "idealNormalKernelColumnRestriction_coe"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "IdealNormalKernelColumnRepresentation",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalKernelColumnRepresentation.lean",
+      "sha256": "16dfc4da2a0cf2f103c433004b56e2a783a6c214be4ea5aaa2e3fe30f00a74e7",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalKernelColumnRepresentation.json",
+      "named_finish": "2026-11-03T16:52:38.096740+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalKernelColumnRepresentation-independent-complete-20261103T165259Z.json",
+      "independent_finish": "2026-11-03T16:53:02.126735+00:00",
+      "independent_consumer_sha256": "321e75e8efd67b541b639987aa1b9dc9e91b29d5f578c4a91f0f353de644e301",
+      "declarations": [
+        "idealNormalKernelColumnRepresentation",
+        "idealNormalKernelColumnRepresentation_left",
+        "idealNormalKernelColumnRepresentation_right"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "L(eta) on a basis is derived by applying U to basis.sum_repr(U^-1(bj)), followed by correction_apply. The legitimate basis readback hU is explicitly retained as a premise in this generic leaf.",
+    "The exact literal normal representation supplies the basis readback Psi(bc)=U(bc) for the standard product basis; it is not a new assumption at that specialization.",
+    "Kernel columns define a linear map by basis.constr and canonical kernel-vector inclusion. A literal Q restriction is produced from K<=I; its ambient coe is rfl. No Q-preservation premise is assumed.",
+    "The literal Phi(delta) representation has proved left and right basis-column formulas, with the original target D/F operators. Generic scalar hypotheses sigma|K=pT and D|K=T remain explicit and are legitimate donor inputs, not nilpotence or feedback conclusions."
+  ],
+  "failure_history": [
+    "The hU include initially placed between doccomment and theorem caused parser rejection; moving include before the doccomment restored the intended explicit premise.",
+    "Column representation first failed because the concrete product-basis expression did not reduce to pair(v,0)/(0,v) at the requested change. Narrow simp with existing Basis.prod_apply, comp_apply, Sum.elim and LinearMap.inl/inr_apply repaired only that readback.",
+    "Leading whitespace before the right theorem caused the automatic independent probe generator to omit it. The latest successful consumer explicitly checks and prints axioms for that declaration; complete source inventory is verified against the latest consumer. No named source was changed for this audit repair."
+  ],
+  "not_claimed": [
+    "No completed feedback coefficient formula, correction-group self-map or actual window feedback nilpotence yet.",
+    "No extra scalar action, tensor unfolding, crystalline equivalence, inverse-limit or group association."
+  ],
+  "verification": "Production/TA equality, named source hashes and latest independent consumer/log hashes verified. All declarations including the whitespace-prefixed right theorem appear in the final successful independent consumer; no sorryAx."
+}

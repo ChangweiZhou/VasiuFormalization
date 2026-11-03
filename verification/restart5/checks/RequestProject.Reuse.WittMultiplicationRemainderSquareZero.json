@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittMultiplicationRemainderSquareZero",
+  "start_utc": "2026-11-03T13:15:18.673877+00:00",
+  "source_sha256": "560dc0386505a67f730706dfae7231cef4421d5c8c9ccc234a055c7bbca20de9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittMultiplicationRemainderSquareZero.olean",
+    "RequestProject/Reuse/WittMultiplicationRemainderSquareZero.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittMultiplicationRemainderSupport": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittMultiplicationRemainderSupport.olean",
+        "bytes": 95808,
+        "sha256": "b07492034802ca42bfed9c1c75a735a18c3649bea127fc2390950a8cb10b8383"
+      }
+    ],
+    "RequestProject.Reuse.PolynomialSupportedIdealEvaluation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialSupportedIdealEvaluation.olean",
+        "bytes": 125488,
+        "sha256": "2ba1e91e29f393db7e1b9a68959e517e189ceb5073e3f9dd9c78b7bb5fc8a272"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:15:20.703558+00:00",
+  "log_sha256": "ea78dc742abaf531306c36443a0c267fd395c8758f85540df85eeecdf2b04e1a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittMultiplicationRemainderSquareZero.olean",
+      "bytes": 156128,
+      "sha256": "4d33175de89a77f212adb2a5e9b4725830cdbbbb0c760030e985dfe7fe2d41e1"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "milestone": "M1385",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source and receipt review; no compilation",
+  "sources": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SquareZeroBasisAutomorphismLift.lean",
+      "sha256": "f69641eb80061ec2caaea5798a0ee62409a12d9579a69845eac3d68f1a02cf3d"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateNormalAutomorphismLift.lean",
+      "sha256": "f5c34cfc0b2c15b3164a2853e6d8f2c2fbbdb7483b49ac71e4a845bc5e098364"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateAuxiliaryNormalObjectLift.lean",
+      "sha256": "cce8936ced71c37a083ae4616c7c0f4bccd673a5388028f737bb0f9ed586bcd0"
+    }
+  ],
+  "compiler_status": {
+    "status": "All named and independent exit-zero receipts inspected; production hashes match",
+    "receipts": [
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SquareZeroBasisAutomorphismLift.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SquareZeroBasisAutomorphismLift-independent-20261103T091906Z.json",
+        "finish": "2026-11-03T09:19:09.151356+00:00"
+      },
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateNormalAutomorphismLift.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateNormalAutomorphismLift-independent-20261103T092006Z.json",
+        "finish": "2026-11-03T09:20:09.412863+00:00"
+      },
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateAuxiliaryNormalObjectLift.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateAuxiliaryNormalObjectLift-independent-20261103T092028Z.json",
+        "finish": "2026-11-03T09:20:31.135140+00:00"
+      }
+    ],
+    "failure_provenance": "Parent preserved rejected actual proof-only hn scoping omission; final include hn retains required n>=1 premise."
+  },
+  "findings": [
+    "Generic finite-basis lift maps a downstairs automorphism to its invertible matrix, uses actual square-zero matrix lifting, and reconstructs the upstairs equivalence with exact semilinear reduction readback.",
+    "Upstairs invertibility is produced, not assumed. Basis comparison and reduction retain the supplied ring/module actions.",
+    "Actual quotient-step surjectivity, square-zero kernel for n>=1, and product basis compatibility discharge all generic lifting premises.",
+    "Actual object endpoint produces U and both exact D/F reduction squares for the supplied downstairs V, using existing frame projection certificates."
+  ],
+  "scope_limits": [
+    "Existence of fixed finite-coordinate normal object lifts only; no uniqueness of U choices.",
+    "No arbitrary normal-presentation independence, general projective-window equivalence, crystalline comparison, inverse-limit descent or group association."
+  ]
+}

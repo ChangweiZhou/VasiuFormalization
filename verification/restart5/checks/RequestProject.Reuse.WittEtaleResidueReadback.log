@@ -1,0 +1,28 @@
+import took 1.48s
+RequestProject/Reuse/WittEtaleResidueReadback.lean:18:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittEtale_constantCoeff_map`:
+  [CharP (ResidueField R) p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP (ResidueField R) p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.wittEtale_constantCoeff_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 368ms
+'VasiuICM.wittEtale_residue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 346ms
+cumulative profiling times:
+	.olean serialization 74.3ms
+	attribute application 0.0289ms
+	elaboration 829ms
+	fix level params 0.327ms
+	import 1.48s
+	initialization 39.5ms
+	instantiate metavars 0.0986ms
+	interpretation 200ms
+	let-to-have transformation 0.041ms
+	linting 7.72ms
+	parsing 2.67ms
+	process pre-definitions 0.704ms
+	share common exprs 0.831ms
+	tactic execution 73.4ms
+	type checking 56.4ms
+	typeclass inference 177ms

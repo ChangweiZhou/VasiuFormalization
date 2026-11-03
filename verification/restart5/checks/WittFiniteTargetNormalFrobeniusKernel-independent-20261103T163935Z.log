@@ -1,0 +1,29 @@
+import took 2.08s
+VasiuICM.wittFiniteTargetNormalFrobenius_kernel_coordinates.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3)
+  (U :
+    ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t →
+          ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+              ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+  (x :
+    (l → ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) ×
+      (t → ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)))) :
+  (VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+        (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) (↑p) l t U)
+      (VasiuICM.idealNormalKernelVector (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+        (RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)) l t x) =
+    U
+      (fun i => ↑p ^ 2 * ↑((VasiuICM.wittFiniteTargetRelativeDivided p k n hn) (x.1 i)), fun j =>
+        ↑p * ↑((VasiuICM.wittFiniteTargetRelativeDivided p k n hn) (x.2 j)))
+'VasiuICM.wittFiniteTargetNormalFrobenius_kernel_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 921ms
+cumulative profiling times:
+	elaboration 921ms
+	import 2.08s
+	initialization 44.4ms
+	interpretation 222ms
+	linting 0.652ms
+	parsing 0.113ms

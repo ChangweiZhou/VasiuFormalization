@@ -1,0 +1,11 @@
+import RequestProject.Reuse.IdealNormalOperators
+#check VasiuICM.idealNormalDividedCoordinates
+#print axioms VasiuICM.idealNormalDividedCoordinates
+#check VasiuICM.idealNormalFrobeniusCoordinates
+#print axioms VasiuICM.idealNormalFrobeniusCoordinates
+#check VasiuICM.idealNormalDivided
+#print axioms VasiuICM.idealNormalDivided
+#check VasiuICM.idealNormalFrobenius
+#print axioms VasiuICM.idealNormalFrobenius
+#check VasiuICM.idealNormalOperators_ideal_action
+#print axioms VasiuICM.idealNormalOperators_ideal_action

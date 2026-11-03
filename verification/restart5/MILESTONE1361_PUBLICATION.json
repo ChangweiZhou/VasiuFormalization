@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-11-03T08:00:46.413239+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1360,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittCoordinateQuotientFrameProjection",
+    "RequestProject.Reuse.WittCoordinateIntersectionDivided"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCoordinateIntersectionDivided.lean",
+      "original_sha256": "b2d0db58fbf8c9176603230ccfba19d1e75fd010d4fed98d1ded8fba23d78e1d"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCoordinateQuotientFrameProjection.lean",
+      "original_sha256": "721cd575eaf00464d1e4961ee9d87abc75b4269a6bd9118d1883d99d91517c0a"
+    },
+    {
+      "path": "verification/restart5/M1361_COORDINATE_INTERSECTION_REVIEW.json",
+      "original_sha256": "31a5992bdd54a8625833d21d11b794fb5fcb9b9c9ee3399da43c3b43789adb96"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1361.md",
+      "original_sha256": "b5a1c612ec0fb27964b52c81a5cd1a0cf7e7fe1c28d9a8d442d2412d483ae6f8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateIntersectionDivided.json",
+      "original_sha256": "c976f552986de75c1a2cfa4f3e3ee8ae84422a0ebaf42817afbd077046043a94"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateIntersectionDivided.log",
+      "original_sha256": "bbcafe6acdf0b2777ab913278f9f4dc36303e8d65b074e58305f56e5a02afd2d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateQuotientFrameProjection.json",
+      "original_sha256": "901e4b0886c683daea262e47229ed7ea338ee6898ef9cad103116d5b27d0d7af"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateQuotientFrameProjection.log",
+      "original_sha256": "1d75c330744bf4f9261435f8be9490372a7d21471994e82ac15d2aab5c096f8e"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateIntersectionDivided-independent-20261103T075915Z.json",
+      "original_sha256": "b7b73dc882e04aaa11dc04874c88d6255f51f5ce0ba59991a37cfeaa8f3faa2d"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateIntersectionDivided-independent-20261103T075915Z.log",
+      "original_sha256": "150f4bb7e4d7a1a7824ea05a2d5b09edde445493feb7a917bd03dac315545158"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateQuotientFrameProjection-independent-20261103T075425Z.json",
+      "original_sha256": "2451902b8378ee446b592e9a0969449d8771ef053edb0825d82c100d74f39f4e"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateQuotientFrameProjection-independent-20261103T075425Z.log",
+      "original_sha256": "9f5e7e0bdae4862a48aaa48be4156d2ba74762dc91ee61acb7c02e2aa2417dcc"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateIntersectionDividedIndependent.lean",
+      "original_sha256": "9749b2421ca1b1232246261d74d012d0af37f160021831783d103a239924ac6e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateQuotientFrameProjectionIndependent.lean",
+      "original_sha256": "98cba365d66ab6d593965c37c5f6471cb7f5ae113f3ba6d6448e98e7745ca03b"
+    }
+  ]
+}

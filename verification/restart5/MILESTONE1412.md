@@ -1,0 +1,3 @@
+# M1412 — Actual arbitrary Hodge preimage normal coordinates
+
+On literal Witt A_(n+1) with H=(qE), every complemented Hodge submodule of the quotient coordinate module has produced normal coordinates for its preimage. Exact fully quantified transparent statement has a checked rfl expansion certificate; actual proof discharges localness and Jacobson bound. Raw binder WHNF-cap rejection retained; no cap/action changes. Separately a generic restricted-divided generation theorem derives generation from generator-one, ideal action and the honest QH+IP=QI condition. Its actual Hodge application is not yet proved. No target-relative-frame equivalence/group classification. Private after M1299.

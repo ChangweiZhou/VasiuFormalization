@@ -1,0 +1,14 @@
+import took 1.49s
+VasiuICM.wittTeichmullerLocalHom_ext.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) (A : Type u_2) [CommRing k]
+  [CharP k p] [PerfectRing k p] [CommRing A] [IsLocalRing A] [IsNoetherianRing A] (hp : ↑p ∈ IsLocalRing.maximalIdeal A)
+  (f g : WittVector p k →+* A) (h : ∀ (a : k), f ((WittVector.teichmuller p) a) = g ((WittVector.teichmuller p) a)) :
+  f = g
+'VasiuICM.wittTeichmullerLocalHom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 517ms
+cumulative profiling times:
+	elaboration 517ms
+	import 1.49s
+	initialization 36.3ms
+	interpretation 144ms
+	linting 0.417ms
+	parsing 0.101ms

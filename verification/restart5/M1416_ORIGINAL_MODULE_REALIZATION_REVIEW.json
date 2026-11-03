@@ -1,0 +1,63 @@
+{
+  "milestone": "M1416",
+  "verdict": "PASS",
+  "review_type": "Read-only source-semantic and receipt review; reviewer did not compile",
+  "reviewed_utc": "2026-11-03T11:13:24.183667+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.IdealModuleProductEquiv",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealModuleProductEquiv.lean",
+      "sha256": "88c89e017976ca2625397d94cfadfeeb4140f8a8b6f69df725adc3d440ce342a",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealModuleProductEquiv.json",
+      "named_finish_utc": "2026-11-03T11:12:16.290611+00:00",
+      "named_exit_code": 0,
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealModuleProductEquiv-independent-20261103T111216Z.json",
+      "independent_finish_utc": "2026-11-03T11:12:18.067257+00:00",
+      "independent_exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.NormalCoordinateIdealEnlargement",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalCoordinateIdealEnlargement.lean",
+      "sha256": "ba7ae4e3f0b64bc3b8ea3a1fb90b087dbaacb8d97d63c28e0220c102788c8d73",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalCoordinateIdealEnlargement.json",
+      "named_finish_utc": "2026-11-03T11:12:34.052260+00:00",
+      "named_exit_code": 0,
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalCoordinateIdealEnlargement-independent-20261103T111234Z.json",
+      "independent_finish_utc": "2026-11-03T11:12:35.934084+00:00",
+      "independent_exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.NormalCoordinateOperatorRealization",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalCoordinateOperatorRealization.lean",
+      "sha256": "9c8dd4ed268449a22db2b9393ab6b8081d64e95d48c83ba56482e7a55dcd1f9f",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalCoordinateOperatorRealization.json",
+      "named_finish_utc": "2026-11-03T11:12:43.311079+00:00",
+      "named_exit_code": 0,
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalCoordinateOperatorRealization-independent-20261103T111243Z.json",
+      "independent_finish_utc": "2026-11-03T11:12:45.089077+00:00",
+      "independent_exit_code": 0
+    },
+    {
+      "module": "RequestProject.Reuse.NormalCoordinateRealizationRestriction",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalCoordinateRealizationRestriction.lean",
+      "sha256": "5de6ca826f0d5d091fe49f204a908a719ae89b4774900b1e416d9d5559efef27",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalCoordinateRealizationRestriction.json",
+      "named_finish_utc": "2026-11-03T11:12:53.388331+00:00",
+      "named_exit_code": 0,
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalCoordinateRealizationRestriction-independent-20261103T111253Z.json",
+      "independent_finish_utc": "2026-11-03T11:12:55.127509+00:00",
+      "independent_exit_code": 0
+    }
+  ],
+  "semantic_findings": [
+    "IdealModuleProductEquiv proves canonical ideal-times-top preservation under an ordinary linear map and equality under a linear equivalence, using scalar/additive induction and the inverse equivalence. No action is replaced.",
+    "NormalCoordinateIdealEnlargement takes an existing exact coordinate presentation of Q for H and proves the corresponding presentation of literal Q+IP for I. It maps the checked coordinate sup equality through the SAME e, uses the canonical ideal-product equality, then pulls back by injectivity. It does not assume the enlarged presentation.",
+    "NormalCoordinateOperatorRealization defines D=e composed with D0 composed with eQ inverse on literal Q. It proves exact readback and transports generation. Its ideal-action theorem uses an explicit legitimate hF identifying e(F0 v) with F(e v), retaining the supplied original F and actual scalar-element coe equality.",
+    "NormalCoordinateRealizationRestriction proves the inclusion square for the SAME e by subtype ext/rfl. Surjectivity of eQH plus the coordinate divided restriction and original DH readback yields restriction of the realized DI to original DH. No new compatibility action is synthesized."
+  ],
+  "scope_limits": [
+    "These are generic original-module transport and realization leaves, not an actual arithmetic producer. WittPrincipalAuxiliaryOriginalEnlargement remains uncompiled at this review.",
+    "Coordinate presentation, coordinate operator generation/action, original F compatibility, and coordinate restriction/readback are explicit legitimate inputs where used. The subsequent actual assembly must discharge them.",
+    "No presentation independence, relative target-frame comparison, crystalline classification, inverse-limit result, or group association is asserted."
+  ]
+}

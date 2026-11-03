@@ -1,0 +1,15 @@
+import took 1.91s
+VasiuICM.monicIntegerEtaleLocal_dvr.{u_1} (R : Type u_1) [CommRing R] [CharZero R] [IsLocalRing R] (F : Polynomial ℤ)
+  (hF : F.Monic) (hirr : Irreducible F) (a : R) (ha : (Polynomial.map (Int.castRingHom R) F).IsRoot a)
+  (hu : IsUnit (Polynomial.eval a (Polynomial.derivative (Polynomial.map (Int.castRingHom R) F)))) (p : ℕ)
+  (hp : Nat.Prime p) [CharP (IsLocalRing.ResidueField R) p] :
+  IsDiscreteValuationRing (Localization.AtPrime (VasiuICM.monicIntegerEtaleResiduePrime R F hF a ha hu))
+'VasiuICM.monicIntegerEtaleLocal_dvr' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.04s
+cumulative profiling times:
+	elaboration 1.04s
+	import 1.91s
+	initialization 33.7ms
+	interpretation 180ms
+	linting 0.431ms
+	parsing 0.0951ms

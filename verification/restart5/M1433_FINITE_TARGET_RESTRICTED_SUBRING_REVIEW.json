@@ -1,0 +1,50 @@
+{
+  "milestone": "M1433",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and successful receipt/hash review; no reviewer compiler execution.",
+  "modules": [
+    {
+      "module": "IdealPowerResidueMap",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealPowerResidueMap.lean",
+      "sha256": "a2a008fe98db01b6f7fd6ab6ac380c642da466673eefae549f515d6be5866dd3",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerResidueMap.json",
+      "named_finish": "2026-11-03T13:31:41.145934+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealPowerResidueMap-independent-20261103T133141Z.json",
+      "independent_finish": "2026-11-03T13:31:43.285824+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittIdealPowerSectionSplit",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittIdealPowerSectionSplit.lean",
+      "sha256": "31524a8cc52f5cdda9b3cefe15c22334aad1e90a6134f0eafbb507ef3c581b25",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittIdealPowerSectionSplit.json",
+      "named_finish": "2026-11-03T13:31:45.808660+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittIdealPowerSectionSplit-independent-20261103T133145Z.json",
+      "independent_finish": "2026-11-03T13:31:49.565481+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetRestrictedSubring",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetRestrictedSubring.lean",
+      "sha256": "f39ceffa6a38df3a1e681ad7bdbc8a89c32b6ffb87eda7fb192692960a4f243b",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetRestrictedSubring.json",
+      "named_finish": "2026-11-03T13:32:51.904165+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetRestrictedSubring-independent-20261103T133251Z.json",
+      "independent_finish": "2026-11-03T13:32:59.617499+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "For n>=1, descend residue rho through A/m^n using ker rho=m; kernel is exactly image(m).",
+    "Coefficient section is the existing section followed by Witt.map of the literal quotient; splitting is proved coefficientwise.",
+    "Actual finite target intrinsic subring uses the existing section-plus-genuine-restricted-ideal construction. Its carrier is explicitly section plus restricted image(maximalIdeal Q) in Witt(Q/m^n)."
+  ],
+  "not_claimed": [
+    "No finite-ring p-regularity or ghost injectivity.",
+    "No full-to-finite surjectivity, frame stability, relative frame or crystalline comparison yet.",
+    "n=0 is not admitted for residue/subring construction."
+  ],
+  "repair_history": [
+    "Explicit identical quotient RingHom annotation in Ideal.map carrier resolves FunLike inference; rejected baseline preserved per parent. No action/model change."
+  ]
+}

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCoefficientDeltaNaturality
+#check VasiuICM.wittFinTwoFrobenius_C
+#print axioms VasiuICM.wittFinTwoFrobenius_C
+#check VasiuICM.wittCoefficientDelta_naturality
+#print axioms VasiuICM.wittCoefficientDelta_naturality

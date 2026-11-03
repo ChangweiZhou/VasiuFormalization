@@ -1,0 +1,29 @@
+{
+  "milestone": "M1358",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source review; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PowerSeriesVariableIdealOrder.lean",
+      "sha256": "3f5cf45fb6573d522067ef34e9ef9ff3c203b432d52ce7213dc41d45cd6f3bb3"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateIdealSaturation.lean",
+      "sha256": "4b5c92f362af47777c0a0a51bd334ab233136c4530e83e0d899dec6595724a8c"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateIdealFrobenius.lean",
+      "sha256": "a686e81a1f13aad16aa14d5208cdbc480bd0c8ddeb53147c22a08f4c6f981a7a"
+    }
+  ],
+  "findings": [
+    "Order-at-least-n is a genuine ideal, using min-order addition and multiplication inequality. Power membership implies order bound over arbitrary commutative coefficient ring; the converse uses the earlier finite-coordinate division donor.",
+    "Actual E=p-X0 has constant coefficient p nonzero in W(k). The exact multiplicativity of order over its domain gives E*f in J^n iff f in J^n, including n=0 and zero series.",
+    "Frobenius maps each literal coordinate generator to its pth power, giving map(sigma,J)<=J^p. Ideal.map_pow and pow_mul give map(sigma,J^n)<=J^(p*n), with correct orientation."
+  ],
+  "scope_limits": [
+    "No assertion that S/J^n is a domain; saturation gives regularity of E modulo J^n instead.",
+    "No finite quotient frame, divided-map descent or crystalline theorem is supplied yet."
+  ],
+  "compiler_status": "Parent confirms all three named and independent checks accepted. Third acceptance 07:48:37, exact unchanged reviewed bytes. Receipt: W/verification/restart5/RequestProject.Reuse.WittCoordinateIdealFrobenius.json exit0; independent TA/WittCoordinateIdealFrobeniusIndependent.lean terminal 07:48:37. No compiler rerun by reviewer."
+}

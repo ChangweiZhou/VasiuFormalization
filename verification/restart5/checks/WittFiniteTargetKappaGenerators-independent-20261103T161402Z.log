@@ -1,0 +1,23 @@
+import took 2s
+VasiuICM.wittFiniteTargetKappaMap_X.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (i : Fin 2) :
+  ↑((VasiuICM.wittFiniteTargetKappaMap p k n hn) (MvPowerSeries.X i)) =
+    (WittVector.teichmuller p)
+      ((Ideal.Quotient.mk
+          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+        ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X i)))
+'VasiuICM.wittFiniteTargetKappaMap_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 708ms
+VasiuICM.wittFiniteTargetKappa_variable_mem_maximal.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (i : Fin 2) :
+  (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X i) ∈
+    IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+'VasiuICM.wittFiniteTargetKappa_variable_mem_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 493ms
+cumulative profiling times:
+	elaboration 1.2s
+	import 2s
+	initialization 32.5ms
+	interpretation 216ms
+	linting 0.92ms
+	parsing 0.195ms

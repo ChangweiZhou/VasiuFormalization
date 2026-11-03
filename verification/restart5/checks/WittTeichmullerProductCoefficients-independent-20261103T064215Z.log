@@ -1,0 +1,12 @@
+import took 1.45s
+VasiuICM.wittTeichmuller_mul_coeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (hp : IsRegular ↑p)
+  (a : A) (w : WittVector p A) (n : ℕ) : ((WittVector.teichmuller p) a * w).coeff n = a ^ p ^ n * w.coeff n
+'VasiuICM.wittTeichmuller_mul_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 333ms
+cumulative profiling times:
+	elaboration 333ms
+	import 1.45s
+	initialization 34.2ms
+	interpretation 150ms
+	linting 0.547ms
+	parsing 0.12ms

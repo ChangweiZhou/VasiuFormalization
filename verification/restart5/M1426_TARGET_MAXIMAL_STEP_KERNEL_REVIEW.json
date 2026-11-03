@@ -1,0 +1,41 @@
+{
+  "milestone": "M1426",
+  "verdict": "PASS",
+  "review_type": "Read-only exact-source semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:49:40.793648+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.IdealPowerQuotientStepKernel",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealPowerQuotientStepKernel.lean",
+      "sha256": "adb3125d0cd446b9adcd5276775976ed834279cc212a2a864580c7f0630619e9",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerQuotientStepKernel.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:48:51.089174+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealPowerQuotientStepKernel-independent-20261103T124851Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:48:53.354900+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.WittTargetMaximalQuotientStep",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittTargetMaximalQuotientStep.lean",
+      "sha256": "355514bf3ce90a9835d7305d45f05af6a581f2245c2aa8ff971888b05686bd98",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittTargetMaximalQuotientStep.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:49:01.811812+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittTargetMaximalQuotientStep-independent-20261103T124901Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:49:06.887485+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "The generic receiver defines the canonical factor A/m^(n+1) -> A/m^n, with representative readback, surjectivity, preimage-of-image membership and exact kernel=image(m^n). It assumes only CommRing A and ideal m.",
+    "For n>=1, products of two kernel representatives lie in m^(2n)<=m^(n+1), proving square-zero. For every n, c in m annihilates the kernel since c*m^n is contained in m^(n+1); n=0 is allowed for this annihilator statement.",
+    "The actual specialization uses literal Q=S/(p-X0) and m=IsLocalRing.maximalIdeal Q with its already produced local-ring instance. It keeps native Q/m^n rather than an iterated alternate presentation.",
+    "Actual p membership in m follows from wittLinearQuotient_maximalIdeal=span{p,piX1}; map_natCast transfers the generic annihilator equation to the literal p cast in Q/m^(n+1). No domain or p-regular premise is made about these finite quotients."
+  ],
+  "failure_history": "Generic rewriting the kernel equality at subtype membership created a dependent-motive error; the parent quarantined it and used the same equality via .le x.property. This changes only proof application, not the ideal, action, statement or caps.",
+  "scope_limits": [
+    "No Noetherian, domain, p-regularity or Frobenius/logarithmic assumption is needed.",
+    "This is a finite target-ring kernel certificate only. Restricted Witt kernel identification, finite support, logarithmic divided map, target frame comparison and classification remain later obligations."
+  ]
+}

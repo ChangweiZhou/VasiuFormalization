@@ -1,0 +1,3 @@
+import RequestProject.Reuse.LocalizationInjectiveNumerators
+#check VasiuICM.localizationMap_injective_of_numerators
+#print axioms VasiuICM.localizationMap_injective_of_numerators

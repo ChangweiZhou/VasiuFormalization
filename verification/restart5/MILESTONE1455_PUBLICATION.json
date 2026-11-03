@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T16:21:20.546042+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1454,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetKappaFrobenius",
+    "RequestProject.Reuse.WittFiniteTargetKappaIdeal",
+    "RequestProject.Reuse.WittFiniteTargetComparisonMultiplier"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetComparisonMultiplier.lean",
+      "original_sha256": "47aa0e78fc7ba71867df508b5b584008475568a0fdba9f7bee56680b196dee64"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetKappaFrobenius.lean",
+      "original_sha256": "333cd64a00eec4ec42386f8a01db313644ace9ce25f0d95c91ad01361585602e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetKappaIdeal.lean",
+      "original_sha256": "a1253995565e549920c21426b41c77447f682bbd9586cc3a00517ad6d045fb76"
+    },
+    {
+      "path": "verification/restart5/M1455_FINITE_KAPPA_READBACKS_REVIEW.json",
+      "original_sha256": "05658a4b8273e723e77e66732902f9f073c52cb7172764b5527e4d6487cb8815"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1455.md",
+      "original_sha256": "d4374c1e07393be2eaef8560ff4dcd562cc3bf06d6c41fde5d1dd81c35af896b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetComparisonMultiplier.json",
+      "original_sha256": "0a41ccc7593cb95ef8371ad629e4abaa5cb53d45a8d784235d2c9b59466dd365"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetComparisonMultiplier.log",
+      "original_sha256": "d0840b884bbb4196820f923a94287927b81ba8ee6a89da01b66ea2b67a94ba49"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaFrobenius.json",
+      "original_sha256": "7bcbd46b2a896f303699da280c4834d7c013477a5ed27219f8639aff8ed3ae32"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaFrobenius.log",
+      "original_sha256": "445568ecb69033ad537fec52407fe158f48a8e62d09d8b2cb5674faf6e3db4f0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaIdeal.json",
+      "original_sha256": "b9b234887a694a3cd3f9c4d4ccdee498730fd1eb410807935b2357d1f3f707e4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaIdeal.log",
+      "original_sha256": "6444b3fff892271594c90252449a92072102ac83e8ded4882512faf484c2314c"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetComparisonMultiplier-independent-20261103T161943Z.json",
+      "original_sha256": "4da7efd8b2ccdb737961f1184d0aad6027c5918da44b62816169b31652197f88"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetComparisonMultiplier-independent-20261103T161943Z.log",
+      "original_sha256": "9990cf9a534aedc555634aca690cbb383f30ac42c6bc850db5fa7b6ba6bbef26"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaFrobenius-independent-20261103T161850Z.json",
+      "original_sha256": "80683447f64629089f638fb767ec43721f4ab6da59fe2bf4d1755ae5651ccfa5"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaFrobenius-independent-20261103T161850Z.log",
+      "original_sha256": "832968a3b64863e737c5ecc49059ef3bf95c846583e756ced3ef1476059e7c4b"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaIdeal-independent-20261103T161916Z.json",
+      "original_sha256": "2f43c10a9f1bc9394c428844c7b8e21a9136037758b4c31bc8166dece7cf0da0"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaIdeal-independent-20261103T161916Z.log",
+      "original_sha256": "1b57a60e96934a235f2fab9aef7b63f29495a8e10e626baf22658df89d7c3d95"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetComparisonMultiplierIndependent.lean",
+      "original_sha256": "bcca2607b4bfbc6b45f0e8692144db39539e30da0e3b5040ba1636b0b73878fa"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetKappaFrobeniusIndependent.lean",
+      "original_sha256": "4dc58b81d8ff32eea9616a28e46ec863b74dd576dfd05f09a5b34d27ded7e9ab"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetKappaIdealIndependent.lean",
+      "original_sha256": "f817b637b505ec3644749bef4edcd9f40f41f75ee1d1018f4c459251d9ed9b61"
+    }
+  ]
+}

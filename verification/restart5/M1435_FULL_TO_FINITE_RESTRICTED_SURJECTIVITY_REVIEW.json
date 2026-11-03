@@ -1,0 +1,41 @@
+{
+  "milestone": "M1435",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and existing receipt/hash validation; reviewer did not compile.",
+  "modules": [
+    {
+      "module": "WittSectionRestrictedLiftWitness",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittSectionRestrictedLiftWitness.lean",
+      "sha256": "47a24df1576a813eac36b4627be0f6be75598338c76114cfdf71c8a6a7d150db",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittSectionRestrictedLiftWitness.json",
+      "named_finish": "2026-11-03T13:46:38.491221+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittSectionRestrictedLiftWitness-independent-20261103T134638Z.json",
+      "independent_finish": "2026-11-03T13:46:40.930918+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFullToFiniteRestrictedSurjective",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFullToFiniteRestrictedSurjective.lean",
+      "sha256": "c38b11259eeb3f21fe24ddff33d272d0408b2157fc61cbe5a6999ba3ebc5cbf9",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFullToFiniteRestrictedSurjective.json",
+      "named_finish": "2026-11-03T13:53:25.954537+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFullToFiniteRestrictedSurjective-independent-20261103T135325Z.json",
+      "independent_finish": "2026-11-03T13:53:29.091574+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Abstract intrinsic section-lifting witness derives finite tail from nilpotence of image ideal, lifts residual coefficients via surjective ring map, and adds the same section value.",
+    "Actual canonical full-to-finite restricted ring map is surjective onto the intrinsic finite target subring for n>=1. Quotient surjectivity and nilpotence of image(m) are supplied by checked donors, not caller assumptions."
+  ],
+  "not_claimed": [
+    "No finite-target Frobenius/Verschiebung/inverse-V stability or frame axioms in this packet.",
+    "No target p-regularity, ghost injectivity, replacement image-ring model, crystalline theorem or classification."
+  ],
+  "repair_history": [
+    "Original inline finite-tail obtain failed WHNF cap and was quarantined separately.",
+    "Abstract witness application initially failed at hw expected-type conversion; reduced-section wrapper unfolding alone did not establish acceptance.",
+    "Parent diagnostic reported quotient-carrier dictionary first differences; inference of B from the exact quotient map avoided respelling its carrier.",
+    "Accepted proof uses inferred B and exact section-wrapper simplification; same mathematical theorem and caps. Raw-path diagnostics are not themselves proof acceptance or a complete causal explanation."
+  ]
+}

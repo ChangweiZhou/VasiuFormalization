@@ -1,0 +1,20 @@
+import took 1.58s
+VasiuICM.quotientHodgePreimage_ideal_product_le.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (H : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] (V : Submodule (A ⧸ H) ((l → A ⧸ H) × (t → A ⧸ H))) :
+  VasiuICM.idealModuleProduct A ((l → A) × (t → A)) H ≤
+    Submodule.comap (VasiuICM.finiteCoordinateReduction A (A ⧸ H) (Ideal.Quotient.mk H) l t) V
+'VasiuICM.quotientHodgePreimage_ideal_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+VasiuICM.quotientHodgePreimage_scalar_mem.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (H : Ideal A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] (V : Submodule (A ⧸ H) ((l → A ⧸ H) × (t → A ⧸ H))) (a : ↥H)
+  (v : (l → A) × (t → A)) :
+  ↑a • v ∈ Submodule.comap (VasiuICM.finiteCoordinateReduction A (A ⧸ H) (Ideal.Quotient.mk H) l t) V
+'VasiuICM.quotientHodgePreimage_scalar_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 142ms
+cumulative profiling times:
+	elaboration 283ms
+	import 1.58s
+	initialization 39.7ms
+	interpretation 181ms
+	linting 0.802ms
+	parsing 0.193ms

@@ -1,0 +1,44 @@
+import took 1.66s
+.olean serialization took 2.63s
+RequestProject/Reuse/WittCoordinatePrincipalAuxiliaryHodge.lean:18:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittCoordinatePrincipalAuxiliary_standardHodge`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of Module took 546ms
+typeclass inference of Module took 521ms
+typeclass inference of Module took 575ms
+typeclass inference of Module took 694ms
+typeclass inference of Module took 338ms
+typeclass inference of Module took 741ms
+typeclass inference of Module took 114ms
+typeclass inference of Module took 156ms
+typeclass inference of Module took 696ms
+typeclass inference of Module took 117ms
+typeclass inference of Module took 983ms
+typeclass inference of CoeFun took 155ms
+typeclass inference of Module took 608ms
+typeclass inference of Module took 114ms
+type checking took 213ms
+elaboration took 2.97s
+cumulative profiling times:
+	.olean serialization 2.63s
+	attribute application 1.98ms
+	compilation (IR) 20.7ms
+	compilation (LCNF base) 127ms
+	compilation (LCNF mono) 32.2ms
+	elaboration 3.22s
+	fix level params 1.01ms
+	import 1.66s
+	initialization 35.6ms
+	instantiate metavars 4.64ms
+	interpretation 471ms
+	let-to-have transformation 12.4ms
+	linting 20.2ms
+	parsing 4.5ms
+	process pre-definitions 71.9ms
+	share common exprs 17.8ms
+	type checking 218ms
+	typeclass inference 12.4s

@@ -1,0 +1,37 @@
+import took 1.94s
+VasiuICM.wittFiniteTargetStepMap_full.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (w : ↥(VasiuICM.wittFinTwoRestrictedSubring p k)) :
+  (VasiuICM.wittFiniteTargetStepMap p k n hn) ((VasiuICM.wittFullToFiniteRestrictedMap p k (n + 1) ⋯) w) =
+    (VasiuICM.wittFullToFiniteRestrictedMap p k n hn) w
+'VasiuICM.wittFiniteTargetStepMap_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 725ms
+VasiuICM.wittFiniteTargetStepMap_surjective.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) : Function.Surjective ⇑(VasiuICM.wittFiniteTargetStepMap p k n hn)
+'VasiuICM.wittFiniteTargetStepMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 689ms
+VasiuICM.wittFiniteTargetStepMap_frobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (w : ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) :
+  (VasiuICM.wittFiniteTargetStepMap p k n hn) ((VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) w) =
+    (VasiuICM.wittFiniteTargetFrobenius p k n hn) ((VasiuICM.wittFiniteTargetStepMap p k n hn) w)
+'VasiuICM.wittFiniteTargetStepMap_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 789ms
+VasiuICM.wittFiniteTargetStepMap_verschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (w : ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) :
+  (VasiuICM.wittFiniteTargetStepMap p k n hn) ((VasiuICM.wittFiniteTargetVerschiebung p k (n + 1) ⋯ hp) w) =
+    (VasiuICM.wittFiniteTargetVerschiebung p k n hn hp) ((VasiuICM.wittFiniteTargetStepMap p k n hn) w)
+'VasiuICM.wittFiniteTargetStepMap_verschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 720ms
+VasiuICM.wittFiniteTargetStepMap_constantCoeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (w : ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) :
+  (VasiuICM.wittFiniteTargetConstantCoeff p k n hn) ((VasiuICM.wittFiniteTargetStepMap p k n hn) w) =
+    (VasiuICM.wittTargetMaximalQuotientStep p k n) ((VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) w)
+'VasiuICM.wittFiniteTargetStepMap_constantCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 823ms
+cumulative profiling times:
+	elaboration 3.75s
+	import 1.94s
+	initialization 41.6ms
+	interpretation 200ms
+	linting 2.63ms
+	parsing 0.582ms

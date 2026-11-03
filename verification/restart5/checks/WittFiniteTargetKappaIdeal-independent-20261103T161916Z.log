@@ -1,0 +1,44 @@
+import took 1.63s
+VasiuICM.wittFiniteTargetKappaMap_constantCoeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (a : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (VasiuICM.wittFiniteTargetConstantCoeff p k n hn) ((VasiuICM.wittFiniteTargetKappaMap p k n hn) a) =
+    (Ideal.Quotient.mk
+        (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+      ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) a)
+'VasiuICM.wittFiniteTargetKappaMap_constantCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 657ms
+VasiuICM.wittFiniteTargetKappaQuotient_relation_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  (VasiuICM.wittFiniteTargetKappaQuotient p k n hn)
+      ((Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)) ∈
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn)
+'VasiuICM.wittFiniteTargetKappaQuotient_relation_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 658ms
+VasiuICM.wittFiniteTargetKappaQuotient_ideal_le.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)} ≤
+    Ideal.comap (VasiuICM.wittFiniteTargetKappaQuotient p k n hn)
+      (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))
+'VasiuICM.wittFiniteTargetKappaQuotient_ideal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 697ms
+VasiuICM.wittFiniteTargetKappaIdealMap.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  ↥(Ideal.span
+        {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            (↑p - MvPowerSeries.X 0)}) →ₛₗ[VasiuICM.wittFiniteTargetKappaQuotient p k n hn]
+    ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))
+'VasiuICM.wittFiniteTargetKappaIdealMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 682ms
+VasiuICM.wittFiniteTargetKappaIdealMap_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (z : ↥(Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)})) :
+  ↑((VasiuICM.wittFiniteTargetKappaIdealMap p k n hn) z) = (VasiuICM.wittFiniteTargetKappaQuotient p k n hn) ↑z
+'VasiuICM.wittFiniteTargetKappaIdealMap_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 664ms
+cumulative profiling times:
+	elaboration 3.36s
+	import 1.63s
+	initialization 34.8ms
+	interpretation 200ms
+	linting 1.77ms
+	parsing 0.477ms

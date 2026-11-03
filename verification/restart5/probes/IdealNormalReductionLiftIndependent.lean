@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalReductionLift
+#check VasiuICM.finiteCoordinateReduction_surjective
+#print axioms VasiuICM.finiteCoordinateReduction_surjective
+#check VasiuICM.idealNormalReduction_exists_lift
+#print axioms VasiuICM.idealNormalReduction_exists_lift

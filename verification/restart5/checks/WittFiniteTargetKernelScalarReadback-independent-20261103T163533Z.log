@@ -1,0 +1,15 @@
+import took 2.27s
+VasiuICM.wittFiniteTargetEnlargedDivided_kernel_inclusion.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) ⟨↑z, ⋯⟩ =
+    ↑((VasiuICM.wittFiniteTargetRelativeDivided p k n hn) z)
+'VasiuICM.wittFiniteTargetEnlargedDivided_kernel_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 878ms
+cumulative profiling times:
+	elaboration 878ms
+	import 2.27s
+	initialization 38.2ms
+	interpretation 227ms
+	linting 0.459ms
+	parsing 0.134ms

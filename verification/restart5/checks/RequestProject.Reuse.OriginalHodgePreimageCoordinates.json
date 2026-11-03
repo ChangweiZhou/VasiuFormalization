@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.OriginalHodgePreimageCoordinates",
+  "start_utc": "2026-11-03T11:31:48.090510+00:00",
+  "source_sha256": "99a726e46beb47593a1841ed89b4870474ae8c540c7441110a79defff6d847ea",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OriginalHodgePreimageCoordinates.olean",
+    "RequestProject/Reuse/OriginalHodgePreimageCoordinates.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealProductQuotientProjection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealProductQuotientProjection.olean",
+        "bytes": 139168,
+        "sha256": "dde164e3525abfb4560a09f69dbb93757dcbd2dc0095f0400645c1250ae16da0"
+      }
+    ],
+    "RequestProject.Reuse.OriginalCoordinateQuotientEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalCoordinateQuotientEquiv.olean",
+        "bytes": 170080,
+        "sha256": "e34689cae9238b1355114732f6ad86130310d881312f970bf924ef575e39da90"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T11:31:50.145626+00:00",
+  "log_sha256": "100454fccc4ef7decbbb198dc1c7b13a99c1397a11d4f912943668816acbc731",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalHodgePreimageCoordinates.olean",
+      "bytes": 194240,
+      "sha256": "3c0ed4d2e8fed76152e36734def95d5e8d4480177cb12fd4828679daaf2b32c1"
+    }
+  ]
+}

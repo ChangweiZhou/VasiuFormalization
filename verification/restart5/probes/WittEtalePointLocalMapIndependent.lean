@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittEtalePointLocalMap
+#check VasiuICM.wittEtalePoint_denominator_isUnit
+#print axioms VasiuICM.wittEtalePoint_denominator_isUnit
+#check VasiuICM.wittEtalePointLocalMap
+#print axioms VasiuICM.wittEtalePointLocalMap
+#check VasiuICM.wittEtalePointLocalMap_algebraMap
+#print axioms VasiuICM.wittEtalePointLocalMap_algebraMap
+#check VasiuICM.wittEtalePointLocalMap_constantCoeff
+#print axioms VasiuICM.wittEtalePointLocalMap_constantCoeff

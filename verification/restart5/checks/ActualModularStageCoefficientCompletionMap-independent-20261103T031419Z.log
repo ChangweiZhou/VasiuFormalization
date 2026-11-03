@@ -1,0 +1,95 @@
+import took 2.31s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (F : Polynomial ℤ) (hF : F.Monic)
+  (a : AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+  (ha :
+    (Polynomial.map
+          (Int.castRingHom
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+          F).IsRoot
+      a)
+  (hu :
+    IsUnit
+      (Polynomial.eval a
+        (Polynomial.derivative
+          (Polynomial.map
+            (Int.castRingHom
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+            F)))) :
+  AdicCompletion
+      (IsLocalRing.maximalIdeal
+        (Localization.AtPrime
+          (VasiuICM.monicIntegerEtaleResiduePrime
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+            hu)))
+      (Localization.AtPrime
+        (VasiuICM.monicIntegerEtaleResiduePrime
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+          hu)) →+*
+    AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.53s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap_comp (p : ℕ) (hp : Nat.Prime p)
+  (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (F : Polynomial ℤ) (hF : F.Monic)
+  (a : AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+  (ha :
+    (Polynomial.map
+          (Int.castRingHom
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+          F).IsRoot
+      a)
+  (hu :
+    IsUnit
+      (Polynomial.eval a
+        (Polynomial.derivative
+          (Polynomial.map
+            (Int.castRingHom
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+            F)))) :
+  (VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap p hp h5 i Q F hF a ha
+          hu).comp
+      (algebraMap
+        (Localization.AtPrime
+          (VasiuICM.monicIntegerEtaleResiduePrime
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha hu))
+        (AdicCompletion
+          (IsLocalRing.maximalIdeal
+            (Localization.AtPrime
+              (VasiuICM.monicIntegerEtaleResiduePrime
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+                hu)))
+          (Localization.AtPrime
+            (VasiuICM.monicIntegerEtaleResiduePrime
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+              hu)))) =
+    VasiuICM.monicIntegerEtaleLocalMap
+      (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha hu
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCoefficientCompletionMap_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.34s
+cumulative profiling times:
+	elaboration 9.87s
+	import 2.31s
+	initialization 32.1ms
+	interpretation 218ms
+	linting 0.848ms
+	parsing 0.203ms

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCoordinateIdealSaturation
+#check VasiuICM.wittFinTwoRelation_order_zero
+#print axioms VasiuICM.wittFinTwoRelation_order_zero
+#check VasiuICM.wittCoordinateIdeal_relation_saturated
+#print axioms VasiuICM.wittCoordinateIdeal_relation_saturated

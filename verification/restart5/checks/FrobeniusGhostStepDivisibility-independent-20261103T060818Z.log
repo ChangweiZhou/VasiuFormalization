@@ -1,0 +1,12 @@
+import took 1.11s
+VasiuICM.frobeniusGhost_term_dvd.{u_1} (A : Type u_1) [CommRing A] (p : ℕ) (σ : A →+* A)
+  (hσ : ∀ (a : A), ↑p ∣ σ a - a ^ p) (n i : ℕ) (hi : i ≤ n) (a : A) :
+  ↑p ^ (n + 1) ∣ ↑p ^ i * (σ a ^ p ^ (n - i) - a ^ p ^ (n + 1 - i))
+'VasiuICM.frobeniusGhost_term_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 87.4ms
+	import 1.11s
+	initialization 35.3ms
+	interpretation 118ms
+	linting 0.451ms
+	parsing 0.0925ms

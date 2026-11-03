@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFiniteTargetEnlargedDividedReadbacks
+#check VasiuICM.wittFiniteTargetEnlargedDivided_left
+#print axioms VasiuICM.wittFiniteTargetEnlargedDivided_left
+#check VasiuICM.wittFiniteTargetEnlargedDivided_right
+#print axioms VasiuICM.wittFiniteTargetEnlargedDivided_right

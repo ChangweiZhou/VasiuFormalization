@@ -1,0 +1,18 @@
+import took 1.61s
+VasiuICM.wittKappa_residue_readback.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (WittVector.map (VasiuICM.wittLinearQuotientResidue p k)) ((VasiuICM.wittFinTwoFullWittKappa p k) a) =
+    MvPowerSeries.constantCoeff a
+'VasiuICM.wittKappa_residue_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 596ms
+VasiuICM.wittFullCoefficientSection_injective.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : Function.Injective ⇑(VasiuICM.wittFullCoefficientSection p k)
+'VasiuICM.wittFullCoefficientSection_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 548ms
+cumulative profiling times:
+	elaboration 1.14s
+	import 1.61s
+	initialization 39.4ms
+	interpretation 187ms
+	linting 0.713ms
+	parsing 0.201ms

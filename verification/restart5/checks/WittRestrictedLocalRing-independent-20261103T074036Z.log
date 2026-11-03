@@ -1,0 +1,21 @@
+import took 1.57s
+VasiuICM.wittRestrictedResidue.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : ↥(VasiuICM.wittFinTwoRestrictedSubring p k) →+* k
+'VasiuICM.wittRestrictedResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 566ms
+VasiuICM.wittRestricted_isUnit_of_residue_ne_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (w : ↥(VasiuICM.wittFinTwoRestrictedSubring p k))
+  (hw : (VasiuICM.wittRestrictedResidue p k) w ≠ 0) : IsUnit w
+'VasiuICM.wittRestricted_isUnit_of_residue_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 645ms
+VasiuICM.wittRestricted_isLocalRing.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : IsLocalRing ↥(VasiuICM.wittFinTwoRestrictedSubring p k)
+'VasiuICM.wittRestricted_isLocalRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 641ms
+cumulative profiling times:
+	elaboration 1.85s
+	import 1.57s
+	initialization 33.7ms
+	interpretation 163ms
+	linting 0.941ms
+	parsing 0.28ms

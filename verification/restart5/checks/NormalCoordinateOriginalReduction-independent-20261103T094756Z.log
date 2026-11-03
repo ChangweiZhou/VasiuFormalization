@@ -1,0 +1,45 @@
+import took 1.49s
+VasiuICM.normalCoordinateOriginalReduction.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P] [Module B P]
+  (e : ((l → B) × (t → B)) ≃ₗ[B] P) : (l → A) × (t → A) →ₛₗ[f] P
+'VasiuICM.normalCoordinateOriginalReduction' depends on axioms: [propext, Quot.sound]
+VasiuICM.normalCoordinateOriginalQReduction.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P]
+  [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I) :
+  ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[f] ↥Q
+'VasiuICM.normalCoordinateOriginalQReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateOriginalQReduction_coe.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P]
+  [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (q : ↥(VasiuICM.idealNormalInclusion A I l t).range) :
+  ↑((VasiuICM.normalCoordinateOriginalQReduction A B f I J l t P Q e hQ hIJ) q) =
+    (VasiuICM.normalCoordinateOriginalReduction A B f l t P e) ↑q
+'VasiuICM.normalCoordinateOriginalQReduction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateOriginalReduction_preimage.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P]
+  [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I) :
+  Submodule.comap (VasiuICM.normalCoordinateOriginalReduction A B f l t P e) Q =
+    (VasiuICM.idealNormalInclusion A I l t).range
+'VasiuICM.normalCoordinateOriginalReduction_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateOriginalReduction_surjective.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2)
+  [CommRing A] [CommRing B] (f : A →+* B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P] [Module B P]
+  (e : ((l → B) × (t → B)) ≃ₗ[B] P) (hf : Function.Surjective ⇑f) :
+  Function.Surjective ⇑(VasiuICM.normalCoordinateOriginalReduction A B f l t P e)
+'VasiuICM.normalCoordinateOriginalReduction_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateOriginalQReduction_surjective.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2)
+  [CommRing A] [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5)
+  [AddCommGroup P] [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) :
+  Function.Surjective ⇑(VasiuICM.normalCoordinateOriginalQReduction A B f I J l t P Q e hQ hIJ)
+'VasiuICM.normalCoordinateOriginalQReduction_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 103ms
+	import 1.49s
+	initialization 32ms
+	interpretation 181ms
+	linting 1.82ms
+	parsing 0.544ms

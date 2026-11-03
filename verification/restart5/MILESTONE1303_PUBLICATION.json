@@ -1,0 +1,149 @@
+{
+  "created_at_utc": "2026-11-03T03:21:45.448334+00:00",
+  "status": "checked-local; actual canonical completed coefficient embedding; post-publication cutoff",
+  "parent_milestone": 1302,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PrincipalLocalFiniteMultiplicity",
+    "RequestProject.Reuse.PrincipalLocalCharZeroInjection",
+    "RequestProject.Reuse.CompletionPrincipalLocalData",
+    "RequestProject.Reuse.CompletionPrincipalInjection",
+    "RequestProject.Vasiu.ActualModularStageCoefficientCompletionEmbedding"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/CompletionPrincipalInjection.lean",
+      "original_sha256": "1b39ca28bda4c46166c0be683f35edeb29dafa75122396c3f59616f328f3d98e"
+    },
+    {
+      "path": "RequestProject/Reuse/CompletionPrincipalLocalData.lean",
+      "original_sha256": "43cf089b68570c068c8a18061378bb2fabc28e5bce37919dd2cd8d8045e15122"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalLocalCharZeroInjection.lean",
+      "original_sha256": "ae84d1bf772b084cbca044a549827ac4b4e43163cf894826f460a9abf4530e26"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalLocalFiniteMultiplicity.lean",
+      "original_sha256": "cbf9b1b13437961f87792d376bb5c0e28067174463e298bc299bf8c2b8697c28"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCoefficientCompletionEmbedding.lean",
+      "original_sha256": "cf5c28ec87fe29e3763ab34de75747966bbeee9aa68673e0c0d83442ad16de48"
+    },
+    {
+      "path": "verification/restart5/COMPLETED_EMBEDDING_METADATA_POLICY.json",
+      "original_sha256": "4415025707a0a2783b8b080bcfd99ff78f19d09bd626b5416ef62645c6be8db7"
+    },
+    {
+      "path": "verification/restart5/M1303_COMPLETED_EMBEDDING_REVIEW.json",
+      "original_sha256": "0bbf48755ba78414a83f2883710cf885253c8177698fb73237785276550df77b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1303.md",
+      "original_sha256": "b974fb47ce093a48a42898df71777a828b0d4e8a83a21b1d178d05f57cccc9e9"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCoefficientCompletionEmbedding-independent-20261103T032105Z.json",
+      "original_sha256": "ac83e969b56bdcca9f8ec193be5cc7d3cf07f541203368e2c84b6edb5a7a5eb9"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCoefficientCompletionEmbedding-independent-20261103T032105Z.log",
+      "original_sha256": "d595655e7f37bceae9f00141c8b1673653a9aac4ada24c5e6211f44fc066e29b"
+    },
+    {
+      "path": "verification/restart5/checks/CompletionPrincipalInjection-independent-20261103T032043Z.json",
+      "original_sha256": "a5644db0176dfeb8c72ff1a9534e0aeb0ebcaa3e7acf52d874b2add5d725dcbe"
+    },
+    {
+      "path": "verification/restart5/checks/CompletionPrincipalInjection-independent-20261103T032043Z.log",
+      "original_sha256": "861309a60155608a49ab5a01293d5c3791e6db491af354d62f04e81163ee8bce"
+    },
+    {
+      "path": "verification/restart5/checks/CompletionPrincipalLocalData-independent-20261103T032038Z.json",
+      "original_sha256": "a77c5e7c83317405e17b82f3c555c1b4e4b155a7fb7f7b45425bae6e4dc276a0"
+    },
+    {
+      "path": "verification/restart5/checks/CompletionPrincipalLocalData-independent-20261103T032038Z.log",
+      "original_sha256": "16e12d376ee8557d72bd02ac51c337de2f9080ae2bc1e60602aa03474fdfb046"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalLocalCharZeroInjection-independent-20261103T032033Z.json",
+      "original_sha256": "e53538055e1675a35fab769484c006d3048bb25616568639c9af5abef6a3d6f4"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalLocalCharZeroInjection-independent-20261103T032033Z.log",
+      "original_sha256": "0004e7d6c0eebbe62f49cd7f6f88893a6f4d045bd7bbe7217d129e854ac56c0b"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalLocalFiniteMultiplicity-independent-20261103T031935Z.json",
+      "original_sha256": "3d150df110a4ebff4a8ba040387b72f613f32facd3d4b330ce10726829bb71c3"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalLocalFiniteMultiplicity-independent-20261103T031935Z.log",
+      "original_sha256": "a74e3131e5183f6d19d450cda41a20bbe8430a2a8d14356f0258d2f36ccb703e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CompletionPrincipalInjection.json",
+      "original_sha256": "5e30545d58edc9ec93e19402f46473fe3565dbde8549f9b1708c7160c68975e4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CompletionPrincipalInjection.log",
+      "original_sha256": "1313b942fd5307ec8a4dc39fc7f1062067eb2418de5bb6613ee08a9e30abd94d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CompletionPrincipalLocalData.json",
+      "original_sha256": "d506c971e5e6b2cd63145f1b907bcd4c7fb39114b33204bcd000020efb02659d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CompletionPrincipalLocalData.log",
+      "original_sha256": "38d661af67a39d1d106e5b72356f560780ee55a4baa8278615a841e17cb7cb15"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalLocalCharZeroInjection.json",
+      "original_sha256": "61ee63c84e1ac4bffafe12d36ac8c855094898f4435d00e6e8f57b67358e6130"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalLocalCharZeroInjection.log",
+      "original_sha256": "79215847429063fffaa17839f805fb4d83bfb0541b1ff26ac8d2cce42a40de1d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalLocalFiniteMultiplicity.json",
+      "original_sha256": "637d30aa11673cbf6c0c28da8e2ddef07236461918a001663ff01e84942bb3fa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalLocalFiniteMultiplicity.log",
+      "original_sha256": "12d73a9e8b96a0f92be374136496349264a73ac02a45b995aa0fb95cb1cd4037"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCoefficientCompletionEmbedding.json",
+      "original_sha256": "9c3209d50ddb7b77d8ac2649ad9bf692c3bf188c10cf3e0f6cc4944289b7bf4b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCoefficientCompletionEmbedding.log",
+      "original_sha256": "1d152d7ee1b81aba06389bed29a4b6e138d2651f035fbe029305c0e8d1974ea0"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCoefficientCompletionEmbeddingIndependent.lean",
+      "original_sha256": "eb8a372d0eaa4d3926a6ec298d409dce8e972c482feb0b17bddf39e91031490e"
+    },
+    {
+      "path": "verification/restart5/probes/CompletionPrincipalInjectionIndependent.lean",
+      "original_sha256": "698aaf05d0e6ec3fbb0e254af34d7d03746873d2441f5e47ec8002a2bff43ded"
+    },
+    {
+      "path": "verification/restart5/probes/CompletionPrincipalLocalDataIndependent.lean",
+      "original_sha256": "9e831b089f79f91e53ddf4ce7f3782838e32c8fb14568a8638a1f2c6bffa8453"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalLocalCharZeroInjectionIndependent.lean",
+      "original_sha256": "495ffe649f0d8c078577e4a95a8e3bf417f92ebdc16af589313ddd8ed6725330"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalLocalFiniteMultiplicityIndependent.lean",
+      "original_sha256": "ddb30740a53d6f9e368a9da4b6459acdf20d07ecbbe36c3f9ad67e78ded651d3"
+    }
+  ]
+}

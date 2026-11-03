@@ -1,0 +1,152 @@
+import took 1.46s
+VasiuICM.wittCoordinateAuxiliaryNormal_composite_eq_id.{u_1, u_2, u_3, u_4, u_5} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type u_1) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l]
+  [Fintype t] (l2 : Type u_4) (t2 : Type u_5) [Fintype l2] [Fintype t2]
+  (U :
+    ((l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^
+              (n + 1))) ≃ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+  (U2 :
+    ((l2 → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t2 →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^
+              (n + 1))) ≃ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      (l2 → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t2 → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+  (f :
+    (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^
+              (n + 1)) →ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      (l2 → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t2 → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+  (h :
+    (l2 → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t2 →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^
+              (n + 1)) →ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+        (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+  (fq :
+    ↥(VasiuICM.idealNormalInclusion
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            l t).range →ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      ↥(VasiuICM.idealNormalInclusion
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            l2 t2).range)
+  (hq :
+    ↥(VasiuICM.idealNormalInclusion
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            l2 t2).range →ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)]
+      ↥(VasiuICM.idealNormalInclusion
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (Ideal.span
+                {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+              Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+            l t).range)
+  (hf :
+    ∀
+      (q :
+        ↥(VasiuICM.idealNormalInclusion
+              (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+              (Ideal.span
+                  {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+                Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                  (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+              l t).range),
+      ↑(fq q) = f ↑q)
+  (hh :
+    ∀
+      (q :
+        ↥(VasiuICM.idealNormalInclusion
+              (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+              (Ideal.span
+                  {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+                Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+                  (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+              l2 t2).range),
+      ↑(hq q) = h ↑q)
+  (hfD :
+    f ∘ₛₗ
+        VasiuICM.idealNormalSubmoduleDivided
+          (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+          (Ideal.span
+              {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+            Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+              (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+          (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)) (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) l t
+          U =
+      VasiuICM.idealNormalSubmoduleDivided
+          (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+          (Ideal.span
+              {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+            Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+              (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+          (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)) (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) l2
+          t2 U2 ∘ₛₗ
+        fq)
+  (hhD :
+    h ∘ₛₗ
+        VasiuICM.idealNormalSubmoduleDivided
+          (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+          (Ideal.span
+              {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+            Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+              (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+          (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)) (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) l2
+          t2 U2 =
+      VasiuICM.idealNormalSubmoduleDivided
+          (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+          (Ideal.span
+              {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+            Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+              (Ideal.span (Set.range MvPowerSeries.X) ^ n))
+          (VasiuICM.wittCoordinateQuotientFrobenius p k (n + 1)) (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) l t
+          U ∘ₛₗ
+        hq)
+  (hred :
+    ∀
+      (v :
+        (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+          (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))),
+      (VasiuICM.finiteCoordinateReduction
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+            (VasiuICM.wittCoordinateQuotientStep p k n) l t)
+          (h (f v)) =
+        (VasiuICM.finiteCoordinateReduction
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+            (VasiuICM.wittCoordinateQuotientStep p k n) l t)
+          v) :
+  h ∘ₗ f = LinearMap.id
+'VasiuICM.wittCoordinateAuxiliaryNormal_composite_eq_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 638ms
+cumulative profiling times:
+	elaboration 638ms
+	import 1.46s
+	initialization 31.4ms
+	interpretation 255ms
+	linting 0.49ms
+	parsing 0.0954ms
+	typeclass inference 82.2ms

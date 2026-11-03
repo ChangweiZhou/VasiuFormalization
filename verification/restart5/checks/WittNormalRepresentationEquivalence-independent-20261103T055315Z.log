@@ -1,0 +1,56 @@
+import took 1.61s
+VasiuICM.wittNormalOperatorsEquivLinearizations.{u_1, u_2, u_3, u_4, u_5} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (L : Type u_2) (T : Type u_3) [AddCommGroup L]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) L] [AddCommGroup T]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) T] {ι : Type u_4} {κ : Type u_5}
+  (bL : Module.Basis ι (MvPowerSeries (Fin 2) (WittVector p k)) L)
+  (bT : Module.Basis κ (MvPowerSeries (Fin 2) (WittVector p k)) T) [Finite ι] [Finite κ] :
+  VasiuICM.PrincipalNormalOperators (MvPowerSeries (Fin 2) (WittVector p k)) L T (↑p - MvPowerSeries.X 0)
+      (VasiuICM.wittPowerSeriesFrobenius 2 p k) ≃
+    VasiuICM.ringHomTensorCarrier (MvPowerSeries (Fin 2) (WittVector p k)) (MvPowerSeries (Fin 2) (WittVector p k))
+        (VasiuICM.wittPowerSeriesFrobenius 2 p k) (L × T) ≃ₗ[MvPowerSeries (Fin 2) (WittVector p k)]
+      L × T
+'VasiuICM.wittNormalOperatorsEquivLinearizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 618ms
+VasiuICM.wittNormalRepresentation_source_finite_free.{u_1, u_2, u_3, u_4, u_5} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type u_1) [Field k] [CharP k p] [PerfectRing k p] (L : Type u_2) (T : Type u_3) [AddCommGroup L]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) L] [AddCommGroup T]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) T] {ι : Type u_4} {κ : Type u_5}
+  (bL : Module.Basis ι (MvPowerSeries (Fin 2) (WittVector p k)) L)
+  (bT : Module.Basis κ (MvPowerSeries (Fin 2) (WittVector p k)) T) [Finite ι] [Finite κ] :
+  Module.Finite (MvPowerSeries (Fin 2) (WittVector p k)) (L × T) ∧
+    Module.Free (MvPowerSeries (Fin 2) (WittVector p k)) (L × T)
+'VasiuICM.wittNormalRepresentation_source_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 309ms
+VasiuICM.wittNormalRepresentation_quotient_finite_free.{u_1, u_2, u_3, u_5} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (L : Type u_2) (T : Type u_3) [AddCommGroup L]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) L] [AddCommGroup T]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) T] {κ : Type u_5}
+  (bT : Module.Basis κ (MvPowerSeries (Fin 2) (WittVector p k)) T) [Finite κ] :
+  Module.Finite (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+      ((L × T) ⧸
+        (VasiuICM.principalNormalMap (MvPowerSeries (Fin 2) (WittVector p k)) L T (↑p - MvPowerSeries.X 0)).range) ∧
+    Module.Free (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+      ((L × T) ⧸
+        (VasiuICM.principalNormalMap (MvPowerSeries (Fin 2) (WittVector p k)) L T (↑p - MvPowerSeries.X 0)).range)
+'VasiuICM.wittNormalRepresentation_quotient_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 383ms
+VasiuICM.wittNormalOperators_ideal_action.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (L : Type u_2) (T : Type u_3) [AddCommGroup L]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) L] [AddCommGroup T]
+  [Module (MvPowerSeries (Fin 2) (WittVector p k)) T]
+  (O :
+    VasiuICM.PrincipalNormalOperators (MvPowerSeries (Fin 2) (WittVector p k)) L T (↑p - MvPowerSeries.X 0)
+      (VasiuICM.wittPowerSeriesFrobenius 2 p k))
+  (a : ↥(Ideal.span {↑p - MvPowerSeries.X 0})) (z : L × T) :
+  O.divided (VasiuICM.wittPrincipalNormalIdealAction p k L T a z) =
+    (VasiuICM.wittFinTwoDividedFrobenius p k) a • O.frobenius z
+'VasiuICM.wittNormalOperators_ideal_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 513ms
+cumulative profiling times:
+	elaboration 1.82s
+	import 1.61s
+	initialization 33.4ms
+	interpretation 187ms
+	linting 1.22ms
+	parsing 0.364ms

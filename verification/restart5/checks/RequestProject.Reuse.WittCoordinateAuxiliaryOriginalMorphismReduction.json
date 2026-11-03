@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCoordinateAuxiliaryOriginalMorphismReduction",
+  "start_utc": "2026-11-03T10:12:25.329216+00:00",
+  "source_sha256": "b23093f2c4c46b1adcefc99a05251d0be1f801cad116e2a67e428a928bcd1001",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryOriginalMorphismReduction.olean",
+    "RequestProject/Reuse/WittCoordinateAuxiliaryOriginalMorphismReduction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCoordinateAuxiliaryOriginalWindowReduction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryOriginalWindowReduction.olean",
+        "bytes": 1619864,
+        "sha256": "2d25b9af59e122cf997cc9330e55733f44c51a9b1e6ffd8a52859ee2ff80a66f"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalSourceMorphismSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceMorphismSquares.olean",
+        "bytes": 645248,
+        "sha256": "ac1bd455af261a7de419c3af65b72e0e34d559fea91b03ff5a022ba1088ffbe1"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T10:12:58.421932+00:00",
+  "log_sha256": "39956a81ea8d1c01a0822da78f9f70be9bc9dce6586db1305b954e8f5f4da700",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryOriginalMorphismReduction.olean",
+      "bytes": 4697256,
+      "sha256": "ba1f0f25b7fcd2101c3db5c7ae807106dff1e6af3ea1c750d142007f8a490776"
+    }
+  ]
+}

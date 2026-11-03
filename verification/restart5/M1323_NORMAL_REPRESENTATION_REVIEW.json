@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-03T05:37:45.111705+00:00",
+  "status": "Four modules named and independently accepted",
+  "review": "source_iso_design PASS coordinate and semilinear/relations sources; Witt specialization uses exactly recommended domain/nonzero/flat cancellation route",
+  "construction": "Q is literal range of D_E(l,t)=(l,E*t), with coordinate equivalence and divisibility/inverse readbacks. F1=Psi after inverse coordinates, F(l,t)=sigma(E)*Psi(l,0)+Psi(0,t). Proved F on Q equals sigma(E)*F1, ideal scalar relation for E*b and image-span transfer. Witt specialization uses actual sigma1 normalization.",
+  "hypotheses": "Only E-regularity on T for generic coordinates. Flat T and proved E regular supply it in Witt specialization. No finiteness, projectivity or flatness of L; no surjectivity of Psi. Generation theorem explicitly assumes span(range Psi)=top, not a produced group window.",
+  "repairs": [
+    "Infer coordinate projections before expected-type conversion",
+    "Pair-zero simplification instead of rfl",
+    "Explicit full carrier in module variable binders avoids local notation hygiene"
+  ],
+  "limits": "Not a window classification, group association, or exactness theorem. Linearization-isomorphism-to-generation and general ideal-element readback remain next bounded steps."
+}

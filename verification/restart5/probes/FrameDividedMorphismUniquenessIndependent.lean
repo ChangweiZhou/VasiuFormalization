@@ -1,0 +1,3 @@
+import RequestProject.Reuse.FrameDividedMorphismUniqueness
+#check VasiuICM.frameDividedMorphism_unique
+#print axioms VasiuICM.frameDividedMorphism_unique

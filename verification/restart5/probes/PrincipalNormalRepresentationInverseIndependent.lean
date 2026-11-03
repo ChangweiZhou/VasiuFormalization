@@ -1,0 +1,13 @@
+import RequestProject.Reuse.PrincipalNormalRepresentationInverse
+#check VasiuICM.principalNormalRepresentation_recover_divided
+#print axioms VasiuICM.principalNormalRepresentation_recover_divided
+#check VasiuICM.principalNormalRepresentation_recover_frobenius
+#print axioms VasiuICM.principalNormalRepresentation_recover_frobenius
+#check VasiuICM.principalNormalOperators_ext
+#print axioms VasiuICM.principalNormalOperators_ext
+#check VasiuICM.principalNormalOperators_reconstruct
+#print axioms VasiuICM.principalNormalOperators_reconstruct
+#check VasiuICM.principalNormalRepresentationLinearEquiv
+#print axioms VasiuICM.principalNormalRepresentationLinearEquiv
+#check VasiuICM.principalNormalRepresentationLinearEquiv_tmul
+#print axioms VasiuICM.principalNormalRepresentationLinearEquiv_tmul

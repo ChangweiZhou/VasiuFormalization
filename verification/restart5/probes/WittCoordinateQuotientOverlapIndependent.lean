@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCoordinateQuotientOverlap
+#check VasiuICM.wittCoordinateQuotient_mem_image_iff
+#print axioms VasiuICM.wittCoordinateQuotient_mem_image_iff
+#check VasiuICM.wittCoordinateQuotient_overlap_divided_zero
+#print axioms VasiuICM.wittCoordinateQuotient_overlap_divided_zero

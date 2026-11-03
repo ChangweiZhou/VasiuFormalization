@@ -1,0 +1,16 @@
+import took 1.6s
+typeclass inference of LinearOrder took 170ms
+VasiuICM.wittFiniteTarget_kernel_prime_le_jacobson.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn) ⊔ Ideal.span {↑p} ≤
+    Ring.jacobson ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)
+'VasiuICM.wittFiniteTarget_kernel_prime_le_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 706ms
+cumulative profiling times:
+	elaboration 706ms
+	import 1.6s
+	initialization 32.6ms
+	interpretation 167ms
+	linting 0.463ms
+	parsing 0.0992ms
+	typeclass inference 182ms

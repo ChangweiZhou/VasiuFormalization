@@ -1,0 +1,16 @@
+import took 1.47s
+VasiuICM.normalCoordinateIdealEnlargement_preimage.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (H I : Ideal A) (hHI : H ≤ I) (l : Type u_3) (t : Type u_4) [Fintype t]
+  (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A H l t).range) :
+  Submodule.comap (↑e) (Q ⊔ VasiuICM.idealModuleProduct A P I) = (VasiuICM.idealNormalInclusion A I l t).range
+'VasiuICM.normalCoordinateIdealEnlargement_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 106ms
+cumulative profiling times:
+	elaboration 106ms
+	import 1.47s
+	initialization 44.5ms
+	interpretation 159ms
+	linting 0.58ms
+	parsing 0.111ms
+	typeclass inference 0.91ms

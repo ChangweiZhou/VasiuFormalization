@@ -1,0 +1,28 @@
+import took 1.57s
+VasiuICM.wittFiniteTargetRestrictedSubring_frobenius_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (w :
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+  (hw : w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn) :
+  WittVector.frobenius w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn
+'VasiuICM.wittFiniteTargetRestrictedSubring_frobenius_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 636ms
+VasiuICM.wittFiniteTargetRestrictedSubring_verschiebung_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (n : ℕ) (hn : 1 ≤ n)
+  (w :
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+  (hw : w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn) :
+  WittVector.verschiebung w ∈ VasiuICM.wittFiniteTargetRestrictedSubring p k n hn
+'VasiuICM.wittFiniteTargetRestrictedSubring_verschiebung_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 589ms
+cumulative profiling times:
+	elaboration 1.22s
+	import 1.57s
+	initialization 43.9ms
+	interpretation 165ms
+	linting 0.839ms
+	parsing 0.221ms

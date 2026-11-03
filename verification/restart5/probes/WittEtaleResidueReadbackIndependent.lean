@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittEtaleResidueReadback
+#check VasiuICM.wittEtale_constantCoeff_map
+#print axioms VasiuICM.wittEtale_constantCoeff_map
+#check VasiuICM.wittEtale_residue_kernel
+#print axioms VasiuICM.wittEtale_residue_kernel

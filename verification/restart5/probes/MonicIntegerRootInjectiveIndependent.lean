@@ -1,0 +1,5 @@
+import RequestProject.Reuse.MonicIntegerRootInjective
+#check VasiuICM.monicInteger_irreducible_of_residue_minpoly
+#print axioms VasiuICM.monicInteger_irreducible_of_residue_minpoly
+#check VasiuICM.monicIntegerRootMap_injective
+#print axioms VasiuICM.monicIntegerRootMap_injective

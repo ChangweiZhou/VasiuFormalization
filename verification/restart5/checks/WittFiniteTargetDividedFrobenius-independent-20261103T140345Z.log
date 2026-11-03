@@ -1,0 +1,52 @@
+import took 1.78s
+VasiuICM.wittFiniteTargetConstantCoeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn) →+*
+    (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+      IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n
+'VasiuICM.wittFiniteTargetConstantCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 727ms
+VasiuICM.wittFiniteTargetKernelToFull.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))) :
+  ↥(RingHom.ker WittVector.constantCoeff)
+'VasiuICM.wittFiniteTargetKernelToFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 688ms
+VasiuICM.wittFiniteTargetKernelTail_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))) :
+  VasiuICM.wittKernelTail p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n)
+      (VasiuICM.wittFiniteTargetKernelToFull p k n hn z) ∈
+    VasiuICM.wittFiniteTargetRestrictedSubring p k n hn
+'VasiuICM.wittFiniteTargetKernelTail_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 830ms
+VasiuICM.wittFiniteTargetDividedFrobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) :
+  ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn)) →ₛₗ[VasiuICM.wittFiniteTargetFrobenius p k n hn]
+    ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)
+'VasiuICM.wittFiniteTargetDividedFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 949ms
+VasiuICM.wittFiniteTargetDividedFrobenius_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))) :
+  ↑((VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp) z) =
+    (VasiuICM.wittKernelDividedFrobenius p
+        ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+          IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^ n))
+      (VasiuICM.wittFiniteTargetKernelToFull p k n hn z)
+'VasiuICM.wittFiniteTargetDividedFrobenius_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 973ms
+VasiuICM.wittFiniteTargetDividedFrobenius_verschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))) :
+  (VasiuICM.wittFiniteTargetVerschiebung p k n hn hp) ((VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp) z) = ↑z
+'VasiuICM.wittFiniteTargetDividedFrobenius_verschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 872ms
+cumulative profiling times:
+	elaboration 5.04s
+	import 1.78s
+	initialization 33.1ms
+	interpretation 228ms
+	linting 2.61ms
+	parsing 0.569ms

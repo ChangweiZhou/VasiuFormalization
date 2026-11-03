@@ -1,0 +1,15 @@
+import took 1.53s
+VasiuICM.semilinearLinearizationCorrection_basis_formula.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4} [Fintype ι]
+  (b : Module.Basis ι A M) (Ψ : M →ₛₗ[σ] M) (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (U : M ≃ₗ[A] M)
+  (hU : ∀ (i : ι), Ψ (b i) = U (b i)) (η : M →ₛₗ[σ] N) (j : ι) :
+  (VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η) (b j) = ∑ c, (b.repr (U.symm (b j))) c • η (b c)
+'VasiuICM.semilinearLinearizationCorrection_basis_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 322ms
+cumulative profiling times:
+	elaboration 323ms
+	import 1.53s
+	initialization 48.4ms
+	interpretation 235ms
+	linting 0.608ms
+	parsing 0.118ms

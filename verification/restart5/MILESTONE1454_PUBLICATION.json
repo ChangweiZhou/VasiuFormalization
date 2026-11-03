@@ -1,0 +1,145 @@
+{
+  "created_at_utc": "2026-11-03T16:16:16.795346+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1453,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittTeichmullerSpanPowerKernel",
+    "RequestProject.Reuse.WittFiniteTargetKappaMap",
+    "RequestProject.Reuse.WittFiniteTargetKappaGenerators",
+    "RequestProject.Reuse.WittFiniteTargetKappaKernel",
+    "RequestProject.Reuse.WittFiniteTargetKappaQuotient"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetKappaGenerators.lean",
+      "original_sha256": "bdd4a44bc887f04524a76089a9a57d2d24e116cfcc69152b9f9ffed3a12cb71e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetKappaKernel.lean",
+      "original_sha256": "723d1abe55713e6ae5ea8f286ec0019248916093a6fad993782015df91b18a17"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetKappaMap.lean",
+      "original_sha256": "412b22929dc55c2784281abec8a6c1122a5da72822b28e600813fc0875da84d8"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetKappaQuotient.lean",
+      "original_sha256": "20f423ff79e50b05e9c8232a3e38a907caea34c4de88d175280160559ae85259"
+    },
+    {
+      "path": "RequestProject/Reuse/WittTeichmullerSpanPowerKernel.lean",
+      "original_sha256": "a71ecf9de5f6795ab92c3126e888e6cbb9a5b6149f91d632c7d3ca141831c52c"
+    },
+    {
+      "path": "verification/restart5/M1454_FINITE_KAPPA_FACTORIZATION_REVIEW.json",
+      "original_sha256": "937440a5072a91981e87e6c3dc3393442bdd51a6b1d6018d3d90aa7fa2643e72"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1454.md",
+      "original_sha256": "00db83d42c0222eb79dffbef1841650ac6fda538670b634eb2b5e9983d112ddd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaGenerators.json",
+      "original_sha256": "88fae63f8d1ef7e2276a00f003edeb24469faf3e60b9d39afd4ff83df5d7030d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaGenerators.log",
+      "original_sha256": "815c22655183ae637e93786dfd390ca9db32b9fe09ec85ca4b7fd699166e929e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaKernel.json",
+      "original_sha256": "9df5df67aba9c1ab77d23e32fea7c10a2ca5f4acf2866508813772b8a487d86b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaKernel.log",
+      "original_sha256": "e871c036d2c187670b192fb87dcb2cbdc2e4f72884d1ab2c95f6fb670da93fac"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaMap.json",
+      "original_sha256": "c980a32c64ffea1b019730a198ef0caaf13e2bb9e961db004bd6b1861c3617d3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaMap.log",
+      "original_sha256": "a832dc2f667307e717baa25948d02e6aa0695672e6597339ce357ca707773da7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaQuotient.json",
+      "original_sha256": "4a488a1f112b6cddf7e0a8d704c8161988b9b109ed062f703914fd53280926a8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetKappaQuotient.log",
+      "original_sha256": "4de9a2b869e450c1ff639b488039462e49c24e0cead47e1dccecfc3e57d200c9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTeichmullerSpanPowerKernel.json",
+      "original_sha256": "13f98ff59c6e6ba3eb98d40d4c892c1a899959bd0f60c268ccd7c74e95866591"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTeichmullerSpanPowerKernel.log",
+      "original_sha256": "768d781e2297e772bf93d002fee04ef56b7a256f25c3b8960f3e359f681cb61b"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaGenerators-independent-20261103T161402Z.json",
+      "original_sha256": "39d1c21d244b798e07f90269106f57834ee31c5e39cb7fe7143e8a79fef050cf"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaGenerators-independent-20261103T161402Z.log",
+      "original_sha256": "b5c58b689142667cb2184894eeb427b96e2d3b7d8728dfb054a66080f01a5a9b"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaKernel-independent-20261103T161513Z.json",
+      "original_sha256": "bbe24c80cc6c11df9c246d47ae23857384b40f8f800b695899a1cd30f62bfeb3"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaKernel-independent-20261103T161513Z.log",
+      "original_sha256": "cfe5aeb8183e4516ef906c3a363e61f42c48bc7ff82286fd07b096d14126bc47"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaMap-independent-20261103T161243Z.json",
+      "original_sha256": "82151cdabd70d37bc75ef46c65379ad8a6ec661878a79ab5abe5572408796e4f"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaMap-independent-20261103T161243Z.log",
+      "original_sha256": "b56c8a512fc345f5b081988ebd962b3870754e37129e4e282ad442ac52f58e7d"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaQuotient-independent-20261103T161520Z.json",
+      "original_sha256": "24f3532f5471992a6889c3f3c4f5c74229631baa4bb18ca15abb9226a80e5652"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetKappaQuotient-independent-20261103T161520Z.log",
+      "original_sha256": "77883c737f13fb97706b6dfa61ffec3a6e85fb1fb5033d5edf6e1edef52595d4"
+    },
+    {
+      "path": "verification/restart5/checks/WittTeichmullerSpanPowerKernel-independent-20261103T161229Z.json",
+      "original_sha256": "204c48b8f5ab168b50e3567d764fb280b9452efadc3bc6549e94ca879dddbeca"
+    },
+    {
+      "path": "verification/restart5/checks/WittTeichmullerSpanPowerKernel-independent-20261103T161229Z.log",
+      "original_sha256": "d6f41b952683a8817a930da391915a7ed856ec2dfad56515e0c3147b047fc547"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetKappaGeneratorsIndependent.lean",
+      "original_sha256": "1eb4602830a826e315fc6ce9d3eacf169bb0a8b408b946ea3ab776dbeb6d563b"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetKappaKernelIndependent.lean",
+      "original_sha256": "12050bf27ee3c5fb5eebdacfac9fc1e909d52f3bdaf46124d67f55e7a4571613"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetKappaMapIndependent.lean",
+      "original_sha256": "4a773208da221607ab2e606b41fe96d30b3724f7a9ae1976bf98f54edd27a916"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetKappaQuotientIndependent.lean",
+      "original_sha256": "f3fd55e44a2c9f81bcdd3504f72f7a6c06a979bbc3556e274ef08b4f06def663"
+    },
+    {
+      "path": "verification/restart5/probes/WittTeichmullerSpanPowerKernelIndependent.lean",
+      "original_sha256": "cc71176f92c18a023351fa2ee4b932fba5c5fbf2724e190b1119f56930ca58be"
+    }
+  ]
+}

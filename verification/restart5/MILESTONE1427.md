@@ -1,0 +1,3 @@
+# M1427 — Actual target restricted-kernel coordinates
+
+For literal finite target Q/m^(n+1), n>=1, the full Witt step-map kernel intersected with the genuine restricted image(m) Witt ideal equals exactly sequences with kernel-valued coefficients and eventually-zero tails. Image(m) nilpotence and kernel containment are proved. Generic nilpotent-ideal restrictedness and full Witt kernel coordinate readbacks use no p cancellation or ghost injectivity. All four named and independent checks pass at unchanged caps with standard axioms only. Rejected actual quotient-map domain inference is preserved; identical map type annotation fixes it. This is not yet a restricted target ring/frame or logarithmic F1 theorem. Private after M1299.

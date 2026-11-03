@@ -1,0 +1,20 @@
+import took 1.61s
+'VasiuICM.completionResidueHom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 255ms
+cumulative profiling times:
+	.olean serialization 48.7ms
+	attribute application 0.0107ms
+	elaboration 267ms
+	fix level params 0.409ms
+	import 1.61s
+	initialization 31.5ms
+	instantiate metavars 1.27ms
+	interpretation 177ms
+	let-to-have transformation 0.0203ms
+	linting 3.46ms
+	parsing 1.34ms
+	process pre-definitions 0.637ms
+	share common exprs 0.828ms
+	tactic execution 65.1ms
+	type checking 11.2ms
+	typeclass inference 130ms

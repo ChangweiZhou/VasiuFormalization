@@ -1,0 +1,13 @@
+import took 1.46s
+VasiuICM.wittRestrictedDividedFrobenius_relation.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) (z : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) :
+  (VasiuICM.wittFinTwoRestrictedFrobenius p k) ↑z = ↑p * (VasiuICM.wittRestrictedDividedFrobenius p k hp) z
+'VasiuICM.wittRestrictedDividedFrobenius_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 765ms
+cumulative profiling times:
+	elaboration 765ms
+	import 1.46s
+	initialization 34.6ms
+	interpretation 158ms
+	linting 0.449ms
+	parsing 0.0988ms

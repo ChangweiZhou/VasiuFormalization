@@ -1,0 +1,27 @@
+{
+  "milestone": "M1382",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic source review; no compilation by reviewer",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalMorphismLiftAssembly.lean",
+      "sha256": "89c0d6ed26d54bae31c354673e9d6028dd977ebef4cd3fc2d8326557a9c6f73f"
+    }
+  ],
+  "compiler_status": {
+    "status": "Named and independent checks accepted, as reported by parent",
+    "last_terminal": "2026-11-03T09:10:42Z"
+  },
+  "findings": [
+    "Downstairs gq coercion readback produces Q preservation of g. The initial ordinary Q-preserving lift f0 is then produced from ring-map surjectivity and exact ideal comap equality.",
+    "fq0 is the literal codRestriction of f0 composed with Q subtype, with rfl coe readback.",
+    "Defect membership is derived from the proved zero-reduction diagram and exact finite-coordinate kernel equality, not supplied as hEta.",
+    "Conditional correction produces both operator commutation laws, and kernel membership of f-f0 proves preservation of the original reduction square.",
+    "All four coordinate ranks are finite in this assembly; source and target ranks may differ."
+  ],
+  "scope_limits": [
+    "Abstract operator reduction squares, ideal actions, source generation, divided generator-one, and target kernel annihilation remain explicit premises.",
+    "Actual auxiliary-step specialization must discharge those premises; this file alone does not claim it.",
+    "No general projective window equivalence, crystalline comparison, inverse-limit descent or group association."
+  ]
+}

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.NormalCoordinateOperatorRealization
+#check VasiuICM.normalCoordinateDividedRealization
+#print axioms VasiuICM.normalCoordinateDividedRealization
+#check VasiuICM.normalCoordinateDividedRealization_readback
+#print axioms VasiuICM.normalCoordinateDividedRealization_readback
+#check VasiuICM.normalCoordinateDividedRealization_span
+#print axioms VasiuICM.normalCoordinateDividedRealization_span
+#check VasiuICM.normalCoordinateDividedRealization_action
+#print axioms VasiuICM.normalCoordinateDividedRealization_action

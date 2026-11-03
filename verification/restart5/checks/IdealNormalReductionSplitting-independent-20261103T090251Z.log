@@ -1,0 +1,19 @@
+import took 1.44s
+VasiuICM.idealNormalSubmoduleReduction_left.{u_1, u_2, u_3, u_4} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (hIJ : Ideal.comap f J = I)
+  (v : (l → A) × (t → A)) :
+  (VasiuICM.idealNormalSubmoduleReduction A B f I J l t hIJ) ((VasiuICM.idealNormalLeftLift A I l t) v) =
+    (VasiuICM.idealNormalLeftLift B J l t) ((VasiuICM.finiteCoordinateReduction A B f l t) v)
+'VasiuICM.idealNormalSubmoduleReduction_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.finiteCoordinateReduction_right.{u_1, u_2, u_3, u_4} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (l : Type u_3) (t : Type u_4) (v : (l → A) × (t → A)) :
+  (VasiuICM.finiteCoordinateReduction A B f l t) ((VasiuICM.idealNormalRightProjection A l t) v) =
+    (VasiuICM.idealNormalRightProjection B l t) ((VasiuICM.finiteCoordinateReduction A B f l t) v)
+'VasiuICM.finiteCoordinateReduction_right' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 27.4ms
+	import 1.44s
+	initialization 34.7ms
+	interpretation 144ms
+	linting 0.607ms
+	parsing 0.183ms

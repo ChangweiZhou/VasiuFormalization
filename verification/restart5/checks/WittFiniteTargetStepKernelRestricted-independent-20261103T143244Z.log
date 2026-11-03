@@ -1,0 +1,27 @@
+import took 1.89s
+VasiuICM.wittFiniteTargetStepKernelToFull.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  ↥(RingHom.ker (WittVector.map (VasiuICM.wittTargetMaximalQuotientStep p k n)))
+'VasiuICM.wittFiniteTargetStepKernelToFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 720ms
+VasiuICM.wittFiniteTargetStepKernel_restricted.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  ↑(VasiuICM.wittFiniteTargetStepKernelToFull p k n hn z) ∈
+    VasiuICM.wittRestrictedIdeal p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^
+          (n + 1))
+      (Ideal.map
+        (Ideal.Quotient.mk
+          (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^
+            (n + 1)))
+        (IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})))
+'VasiuICM.wittFiniteTargetStepKernel_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 789ms
+cumulative profiling times:
+	elaboration 1.51s
+	import 1.89s
+	initialization 47.2ms
+	interpretation 204ms
+	linting 0.794ms
+	parsing 1.4ms

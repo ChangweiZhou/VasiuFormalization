@@ -1,0 +1,7 @@
+import RequestProject.Reuse.FiniteCoordinateAutomorphismReduction
+#check VasiuICM.finiteCoordinateReduction_basis
+#print axioms VasiuICM.finiteCoordinateReduction_basis
+#check VasiuICM.finiteCoordinateAutomorphismReduction
+#print axioms VasiuICM.finiteCoordinateAutomorphismReduction
+#check VasiuICM.finiteCoordinateAutomorphismReduction_readback
+#print axioms VasiuICM.finiteCoordinateAutomorphismReduction_readback

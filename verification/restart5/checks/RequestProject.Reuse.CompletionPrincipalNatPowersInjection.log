@@ -1,0 +1,23 @@
+import took 1.44s
+type checking took 116ms
+'VasiuICM.completionPrincipal_natPowersMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 289ms
+cumulative profiling times:
+	.olean serialization 59.5ms
+	attribute application 0.0122ms
+	congr simp thm 1.28ms
+	elaboration 298ms
+	fix level params 0.0979ms
+	import 1.44s
+	initialization 34.7ms
+	instantiate metavars 0.0971ms
+	interpretation 171ms
+	let-to-have transformation 0.0131ms
+	linting 1.82ms
+	parsing 1.08ms
+	process pre-definitions 0.277ms
+	share common exprs 0.18ms
+	simp 5.22ms
+	tactic execution 23.5ms
+	type checking 116ms
+	typeclass inference 74.3ms

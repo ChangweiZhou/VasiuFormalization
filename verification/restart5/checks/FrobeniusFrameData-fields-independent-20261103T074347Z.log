@@ -1,0 +1,23 @@
+import took 1.72s
+VasiuICM.principalFrobeniusFrameData_toFrame.{u_1} (p : ℕ) (S : Type u_1) [CommRing S] (E : S) (σ : S →+* S)
+  (F : VasiuICM.PrincipalFrobeniusFrameData p S E σ) : VasiuICM.FrobeniusFrameData p S (Ideal.span {E}) σ
+'VasiuICM.principalFrobeniusFrameData_toFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.FrobeniusFrameData.{u_1} (p : ℕ) (S : Type u_1) [CommRing S] (I : Ideal S) (σ : S →+* S) : Type u_1
+VasiuICM.FrobeniusFrameData.divided.{u_1} {p : ℕ} {S : Type u_1} [CommRing S] {I : Ideal S} {σ : S →+* S}
+  (self : VasiuICM.FrobeniusFrameData p S I σ) : ↥I →ₛₗ[σ] S
+VasiuICM.FrobeniusFrameData.image_span.{u_1} {p : ℕ} {S : Type u_1} [CommRing S] {I : Ideal S} {σ : S →+* S}
+  (self : VasiuICM.FrobeniusFrameData p S I σ) : Submodule.span S (Set.range ⇑self.divided) = ⊤
+VasiuICM.FrobeniusFrameData.frobenius_mod.{u_1} {p : ℕ} {S : Type u_1} [CommRing S] {I : Ideal S} {σ : S →+* S}
+  (self : VasiuICM.FrobeniusFrameData p S I σ) (a : S) : σ a - a ^ p ∈ Ideal.span {↑p}
+VasiuICM.FrobeniusFrameData.jacobson.{u_1} {p : ℕ} {S : Type u_1} [CommRing S] {I : Ideal S} {σ : S →+* S}
+  (self : VasiuICM.FrobeniusFrameData p S I σ) : I ⊔ Ideal.span {↑p} ≤ Ring.jacobson S
+'VasiuICM.FrobeniusFrameData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.FrobeniusFrameData.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 156ms
+	import 1.72s
+	initialization 32.5ms
+	interpretation 225ms
+	linting 1.54ms
+	parsing 0.344ms
+	typeclass inference 5.2ms

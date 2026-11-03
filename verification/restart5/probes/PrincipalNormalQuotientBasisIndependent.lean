@@ -1,0 +1,7 @@
+import RequestProject.Reuse.PrincipalNormalQuotientBasis
+#check VasiuICM.principalNormalQuotientBasis
+#print axioms VasiuICM.principalNormalQuotientBasis
+#check VasiuICM.principalNormalQuotientBasis_apply
+#print axioms VasiuICM.principalNormalQuotientBasis_apply
+#check VasiuICM.principalNormalQuotient_finite_free
+#print axioms VasiuICM.principalNormalQuotient_finite_free

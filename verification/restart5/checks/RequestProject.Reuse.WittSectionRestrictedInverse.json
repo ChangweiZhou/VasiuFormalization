@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittSectionRestrictedInverse",
+  "start_utc": "2026-11-03T07:30:00.143239+00:00",
+  "source_sha256": "b1b83fa700c6ac743b5d796c0dc10cd5b03d971faf4a4c9ef77644b946b124d6",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedInverse.olean",
+    "RequestProject/Reuse/WittSectionRestrictedInverse.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittSectionRestrictedSubring": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedSubring.olean",
+        "bytes": 180168,
+        "sha256": "8fe5c187c9ea2bd70c04e492a1ac784c8bc965addf9e7a27dc3fb070770b1477"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:30:02.533203+00:00",
+  "log_sha256": "57b2da0e37d3aad1fdfd4863f1a9ebc501f5f7c515834e73ddb601e89fa0d09f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedInverse.olean",
+      "bytes": 154224,
+      "sha256": "890496d58ccb0597005cac52cdced672da1c2029d4751db0f095096c39540459"
+    }
+  ]
+}

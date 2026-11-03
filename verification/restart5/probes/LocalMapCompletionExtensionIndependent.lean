@@ -1,0 +1,9 @@
+import RequestProject.Reuse.LocalMapCompletionExtension
+#check VasiuICM.localMap_maximal_le_comap
+#print axioms VasiuICM.localMap_maximal_le_comap
+#check VasiuICM.localMapCompletionExtension
+#print axioms VasiuICM.localMapCompletionExtension
+#check VasiuICM.localMapCompletionExtension_of
+#print axioms VasiuICM.localMapCompletionExtension_of
+#check VasiuICM.localMapCompletionExtension_comp
+#print axioms VasiuICM.localMapCompletionExtension_comp

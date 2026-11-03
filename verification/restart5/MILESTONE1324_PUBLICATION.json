@@ -1,0 +1,99 @@
+{
+  "created_at_utc": "2026-11-03T05:41:33.099578+00:00",
+  "status": "checked-local; exact ideal action and tensor generation; post-publication cutoff",
+  "parent_milestone": 1323,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittPrincipalNormalIdealAction",
+    "RequestProject.Reuse.ScalarExtensionGeneration",
+    "RequestProject.Reuse.ScalarExtensionSemilinear"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/ScalarExtensionGeneration.lean",
+      "original_sha256": "6a77e69a93d1e8ac82c96fc7e137d6e201d722c79606f7f467cd0f0ddff9883a"
+    },
+    {
+      "path": "RequestProject/Reuse/ScalarExtensionSemilinear.lean",
+      "original_sha256": "0eb8013aa45da84437659c2316643693ff4d8dd32c4598a2bdd28e806ccc3577"
+    },
+    {
+      "path": "RequestProject/Reuse/WittPrincipalNormalIdealAction.lean",
+      "original_sha256": "39cd53d724c513962fe995c04d1e447b67261edca720ac837fa4237e6d1be0dd"
+    },
+    {
+      "path": "verification/restart5/M1324_NORMAL_IDEAL_GENERATION_REVIEW.json",
+      "original_sha256": "556f38f1cb72e3320abe4cc8068fa51cc610e570cf8ab164bee2e602fe574dd3"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1324.md",
+      "original_sha256": "f2b4d04c941b826a94f3011b69e257fa054092316ceb05d2b701ffdd8a57ddd3"
+    },
+    {
+      "path": "verification/restart5/NORMAL_IDEAL_GENERATION_METADATA_POLICY.json",
+      "original_sha256": "66a8a0107cf1cf35273f41d3d725a516bbe0b8cb00d5226fc1133d1490011914"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionGeneration.json",
+      "original_sha256": "d09acdb284fedde16efcd151894cdb41a80377223006cb52d25722015bde09c5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionGeneration.log",
+      "original_sha256": "8dab2a4bd2cf39165168beeadc62edd543ae0ac8ef5d7feef78d28af58cd4b2a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionSemilinear.json",
+      "original_sha256": "98cb9cc3f5899209553319958f4d96c14a1ceca8b451c54b4513b4914d5c4250"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionSemilinear.log",
+      "original_sha256": "4fc9c88ab346d5cb6f9aab3b99c6bdcb586a5020fe0cb38f5de2f74cc381f908"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPrincipalNormalIdealAction.json",
+      "original_sha256": "8e5924f0111ac0402033fb7bf3eb4677061b22b324a278b38f8aeee957908c08"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittPrincipalNormalIdealAction.log",
+      "original_sha256": "0253b9172d4cfed20b3e3a95f1e7e82aea9ca5f34fe80622dd63bb6fe1e49386"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionGeneration-independent-20261103T053900Z.json",
+      "original_sha256": "f32b48708fbba5db7ba679305715536174c5c220a6e945616a5de085dcaf2e92"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionGeneration-independent-20261103T053900Z.log",
+      "original_sha256": "b78b1e1d080cacd88442263f5c0a21a05231135d8a742359f3a166b4349ed9a8"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionSemilinear-independent-20261103T054011Z.json",
+      "original_sha256": "040aaf21426eb6c009b2c3d2805ab545e29007161274542fc2f03c8e7e3f3652"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionSemilinear-independent-20261103T054011Z.log",
+      "original_sha256": "29065420fc064b26fbe4771b2a884d6786f03a6b2fe0a2568668d4859affd923"
+    },
+    {
+      "path": "verification/restart5/checks/WittPrincipalNormalIdealAction-independent-20261103T053810Z.json",
+      "original_sha256": "dfe48f266e9fcf31f9e2a44454bc79e4892a267735ad8dc8e8905352ec529241"
+    },
+    {
+      "path": "verification/restart5/checks/WittPrincipalNormalIdealAction-independent-20261103T053810Z.log",
+      "original_sha256": "d8cccc025e209c2d83c92b897210d2d74220ef6b5ac2c229ad6331a6c6627419"
+    },
+    {
+      "path": "verification/restart5/probes/ScalarExtensionGenerationIndependent.lean",
+      "original_sha256": "c9e7055789722e19d43fe4716ab67e5e4c8b879c44d511bc2f71497f1e598c4b"
+    },
+    {
+      "path": "verification/restart5/probes/ScalarExtensionSemilinearIndependent.lean",
+      "original_sha256": "5047eb2b89fb66490f0dad6cfe4f1a0ebbfae2aaba639ac638845c5e1892e561"
+    },
+    {
+      "path": "verification/restart5/probes/WittPrincipalNormalIdealActionIndependent.lean",
+      "original_sha256": "b9fa244699fdb5f6287e8696768ca05cd27aef837a5834400eaefc95328f2a6f"
+    }
+  ]
+}

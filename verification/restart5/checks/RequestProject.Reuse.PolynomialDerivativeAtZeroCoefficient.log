@@ -1,0 +1,37 @@
+import took 1.46s
+RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.lean:16:6: warning: Try `simp at hh` instead of `simpa using hh`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.lean:22:12: warning: This simp argument is unused:
+  pderiv_mul
+
+Hint: Omit it from the simp argument list.
+  simp [p̵d̵e̵r̵i̵v̵_̵m̵u̵l̵,̵coeff_mul_X']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.lean:24:12: warning: This simp argument is unused:
+  pderiv_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵d̵e̵r̵i̵v̵_̵m̵u̵l̵,̵c̵o̵e̵f̵f̵_̵m̵u̵l̵_̵X̵'̵,̵h̵]̵[̲c̲o̲e̲f̲f̲_̲m̲u̲l̲_̲X̲'̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+cumulative profiling times:
+	.olean serialization 33.3ms
+	attribute application 0.0149ms
+	congr simp thm 5ms
+	elaboration 5.45ms
+	fix level params 0.379ms
+	import 1.46s
+	initialization 38ms
+	instantiate metavars 0.779ms
+	interpretation 168ms
+	let-to-have transformation 0.0134ms
+	linting 1.86ms
+	parsing 1.13ms
+	process pre-definitions 0.793ms
+	share common exprs 1.41ms
+	simp 83.6ms
+	tactic execution 13.7ms
+	type checking 14.6ms
+	typeclass inference 173ms

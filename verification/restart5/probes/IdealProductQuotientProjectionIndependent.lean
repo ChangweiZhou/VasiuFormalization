@@ -1,0 +1,11 @@
+import RequestProject.Reuse.IdealProductQuotientProjection
+#check VasiuICM.idealProductQuotientProjection
+#print axioms VasiuICM.idealProductQuotientProjection
+#check VasiuICM.idealProductQuotientProjection_apply
+#print axioms VasiuICM.idealProductQuotientProjection_apply
+#check VasiuICM.idealProductQuotientProjection_kernel
+#print axioms VasiuICM.idealProductQuotientProjection_kernel
+#check VasiuICM.idealProductQuotientProjection_surjective
+#print axioms VasiuICM.idealProductQuotientProjection_surjective
+#check VasiuICM.idealProductQuotientPreimage_scalar_mem
+#print axioms VasiuICM.idealProductQuotientPreimage_scalar_mem

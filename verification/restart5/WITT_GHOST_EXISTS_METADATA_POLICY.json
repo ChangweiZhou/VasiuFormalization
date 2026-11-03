@@ -1,0 +1,12 @@
+{
+  "modules": [
+    "Reuse.FrobeniusGhostStepDivisibility",
+    "Reuse.FrobeniusGhostNextDivisibility",
+    "Reuse.WittGhostRegularInjectivity",
+    "Reuse.FrobeniusGhostFinitePrefix",
+    "Reuse.WittGhostPrefixUnique",
+    "Reuse.WittFrobeniusGhostExists"
+  ],
+  "excluded_declarations": [],
+  "policy": "Every declaration named and independently checked. Finite prefix divisibility/existence no regularity or primality. Witt uniqueness uses regular p and prime p. No prescribed Witt lift assumption."
+}

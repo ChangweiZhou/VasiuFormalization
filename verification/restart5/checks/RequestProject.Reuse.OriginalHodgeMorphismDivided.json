@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.OriginalHodgeMorphismDivided",
+  "start_utc": "2026-11-03T12:21:33.563667+00:00",
+  "source_sha256": "1c92e0a7a6ba234df5e766df96dd0e3ba29d7e0a5cb153280c9d1e5991aa04c7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OriginalHodgeMorphismDivided.olean",
+    "RequestProject/Reuse/OriginalHodgeMorphismDivided.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.OriginalHodgeMorphismRestriction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalHodgeMorphismRestriction.olean",
+        "bytes": 411672,
+        "sha256": "b2978205c2b8b340f84f27e4880fa754565aac52d5e63c93813c51eb8964c4b6"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T12:21:37.337498+00:00",
+  "log_sha256": "3ee0bb5037556094bf40fbd2c8bde699bf8d83278ad2f49f5e69782e4fbe7e34",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalHodgeMorphismDivided.olean",
+      "bytes": 375200,
+      "sha256": "e55b2b5816a4ad6e06a81617f896e6851ce55a7e1f139bbcf018f99167088379"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+import took 1.99s
+VasiuICM.wittIdealPowerSection.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (k : Type u_2) [CommRing A]
+  [CommRing k] (m : Ideal A) (s : WittVector p k →+* WittVector p A) (n : ℕ) :
+  WittVector p k →+* WittVector p (A ⧸ m ^ n)
+'VasiuICM.wittIdealPowerSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 384ms
+VasiuICM.wittIdealPowerSection_coeff.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (k : Type u_2) [CommRing A]
+  [CommRing k] (m : Ideal A) (s : WittVector p k →+* WittVector p A) (n : ℕ) (a : WittVector p k) (i : ℕ) :
+  ((VasiuICM.wittIdealPowerSection p A k m s n) a).coeff i = (Ideal.Quotient.mk (m ^ n)) ((s a).coeff i)
+'VasiuICM.wittIdealPowerSection_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 433ms
+VasiuICM.wittIdealPowerSection_splitting.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (k : Type u_2)
+  [CommRing A] [CommRing k] (m : Ideal A) (ρ : A →+* k) (hm : RingHom.ker ρ = m) (s : WittVector p k →+* WittVector p A)
+  (hs : (WittVector.map ρ).comp s = RingHom.id (WittVector p k)) (n : ℕ) (hn : 1 ≤ n) :
+  (WittVector.map (VasiuICM.idealPowerResidueMap A k m ρ hm n hn)).comp (VasiuICM.wittIdealPowerSection p A k m s n) =
+    RingHom.id (WittVector p k)
+'VasiuICM.wittIdealPowerSection_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 459ms
+cumulative profiling times:
+	elaboration 1.28s
+	import 1.99s
+	initialization 73ms
+	interpretation 236ms
+	linting 1.36ms
+	parsing 0.451ms

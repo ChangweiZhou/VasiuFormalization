@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittFiniteTargetRelativeToRing
+#check VasiuICM.wittFiniteTargetRelativeToRing
+#print axioms VasiuICM.wittFiniteTargetRelativeToRing
+#check VasiuICM.wittFiniteTargetRelativeToRing_apply
+#print axioms VasiuICM.wittFiniteTargetRelativeToRing_apply
+#check VasiuICM.wittFiniteTargetDivided_overlap
+#print axioms VasiuICM.wittFiniteTargetDivided_overlap

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittFiniteTargetRelativeCompatibility
+#check VasiuICM.wittFiniteTargetStepKernelToFull_injective
+#print axioms VasiuICM.wittFiniteTargetStepKernelToFull_injective
+#check VasiuICM.wittFiniteTargetStepKernelToFull_zero
+#print axioms VasiuICM.wittFiniteTargetStepKernelToFull_zero
+#check VasiuICM.wittFiniteTargetRelativeDivided_semiconj
+#print axioms VasiuICM.wittFiniteTargetRelativeDivided_semiconj
+#check VasiuICM.wittFiniteTargetRelativeDivided_iterate_square
+#print axioms VasiuICM.wittFiniteTargetRelativeDivided_iterate_square

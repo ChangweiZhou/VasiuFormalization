@@ -1,0 +1,3 @@
+# M1450 — Produced enlarged finite-target quotient
+
+For the explicit linear model Q=W(k)[[X0,X1]]/(p-X0), the ordinary kernel map along the finite step is surjective via an upper Verschiebung lift. Its ideal image equality gives Iup+ker(step)=ker(cc_down composed with step), and the first-isomorphism theorem produces the ring equivalence to Q/m^n with exact representative readback. Three named and independent modules pass at unchanged caps. The first stuck-prime inference attempt is retained. This is not the general ramified p-h model or an association to the actual Vasiu-stage group. Theta=p, strict step, crystalline comparison and group association remain separate. Private after M1299.

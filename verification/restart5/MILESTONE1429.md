@@ -1,0 +1,3 @@
+# M1429 — Witt addition on square-zero coefficients
+
+For arbitrary commutative A and J²=0, Witt addition is coefficientwise on sequences valued in J. The proof identifies derivative-at-zero with the linear coefficient, excludes degree0/1 support of the addition remainder, and reuses supported ideal evaluation. All three named/independent checks pass at unchanged caps with standard axioms only. Rejected simp/explicit argument/vector evaluation attempts are preserved. No target p cancellation, CharP or p regularity is assumed. Multiplication, logarithmic shift, restricted target frame and group association remain open. Private after M1299.

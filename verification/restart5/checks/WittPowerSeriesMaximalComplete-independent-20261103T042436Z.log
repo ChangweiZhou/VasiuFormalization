@@ -1,0 +1,17 @@
+import took 1.47s
+VasiuICM.witt_maximalIdeal_complete.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : IsAdicComplete (IsLocalRing.maximalIdeal (WittVector p k)) (WittVector p k)
+'VasiuICM.witt_maximalIdeal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 440ms
+VasiuICM.witt_powerSeries_maximalIdeal_complete.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  IsAdicComplete (IsLocalRing.maximalIdeal (PowerSeries (WittVector p k))) (PowerSeries (WittVector p k))
+'VasiuICM.witt_powerSeries_maximalIdeal_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 474ms
+cumulative profiling times:
+	elaboration 914ms
+	import 1.47s
+	initialization 30.9ms
+	interpretation 156ms
+	linting 0.766ms
+	parsing 0.187ms

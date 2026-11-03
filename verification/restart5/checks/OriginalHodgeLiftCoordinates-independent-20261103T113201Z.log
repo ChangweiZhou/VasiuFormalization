@@ -1,0 +1,24 @@
+import took 1.52s
+VasiuICM.originalHodgeLift_coordinates_complement.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (l : Type u_3) (t : Type u_4) [Fintype l] [Fintype t] (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (H : Ideal A) (V W : Submodule (A ⧸ H) (P ⧸ H • ⊤)) (hVW : IsCompl V W) :
+  IsCompl (Submodule.map (↑(VasiuICM.originalCoordinateQuotientEquiv A P l t e H)) V)
+    (Submodule.map (↑(VasiuICM.originalCoordinateQuotientEquiv A P l t e H)) W)
+'VasiuICM.originalHodgeLift_coordinates_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 176ms
+VasiuICM.originalHodgeLift_coordinates_image.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (l : Type u_3) (t : Type u_4) [Fintype l] [Fintype t] (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (H I : Ideal A) (hHI : H ≤ I) (V : Submodule (A ⧸ H) (P ⧸ H • ⊤)) (VI : Submodule (A ⧸ I) (P ⧸ I • ⊤))
+  (hV : ⇑(VasiuICM.idealProductQuotientFactor A P H I hHI) '' ↑V = ↑VI) :
+  ⇑(VasiuICM.finiteCoordinateReduction (A ⧸ H) (A ⧸ I) (Ideal.Quotient.factor hHI) l t) ''
+      ↑(Submodule.map (↑(VasiuICM.originalCoordinateQuotientEquiv A P l t e H)) V) =
+    ↑(Submodule.map (↑(VasiuICM.originalCoordinateQuotientEquiv A P l t e I)) VI)
+'VasiuICM.originalHodgeLift_coordinates_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 209ms
+cumulative profiling times:
+	elaboration 386ms
+	import 1.52s
+	initialization 35.2ms
+	interpretation 167ms
+	linting 0.836ms
+	parsing 0.226ms

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittSquareZeroGhostCoefficients
+#check VasiuICM.wittSquareZero_ghost_sum
+#print axioms VasiuICM.wittSquareZero_ghost_sum

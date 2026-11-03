@@ -1,0 +1,31 @@
+{
+  "milestone": "M1422",
+  "verdict": "PASS",
+  "review_type": "Read-only exact-source semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:18:34.748425+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.WittAuxiliaryOriginalHodgeRestriction",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittAuxiliaryOriginalHodgeRestriction.lean",
+      "sha256": "54ed8affd59c7e273f7b763ee42f247a8b0ddf1f58ff9b38703404750f0be2f1",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittAuxiliaryOriginalHodgeRestriction.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:17:50.917910+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittAuxiliaryOriginalHodgeRestriction-independent-20261103T121750Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:17:54.334289+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "The actual theorem starts from genuine original finite-projective P, normal decomposition d with Q=d(L x IT), original auxiliary D/F satisfying ideal action and D generation, and a genuine complemented Hodge lift V/W in native P/HP whose factor image equals Q.map piI.",
+    "Finite normal coordinates e/hc are produced internally by wittCoordinateAuxiliaryNormal_exists_coordinatePresentation. The theorem then produces hIP from normalCoordinate_idealModuleProduct_le; neither e nor hIP is a caller premise.",
+    "Actual localness at S/J^(n+1), H<=Jacobson, principal/auxiliary divided agreement, and the regular principal generator with divided value one discharge all generic frame/arithmetic prerequisites.",
+    "The result supplies QH<=original Q, produced finite normal coordinates for literal QH=V.comap piH, generation of D.comp inclusion, and principal H-action with SAME original F. D remains on literal original Q without casts or conjugation."
+  ],
+  "scope_limits": [
+    "The complementary Hodge lift and its factor-image condition are legitimate input data; existence of an arbitrary lifted Hodge summand is not asserted.",
+    "This establishes actual original-P Hodge restriction, not equivalence after forgetting the lifted Hodge data.",
+    "No relative target-frame comparison, crystalline/inverse-limit theorem, or group association/classification is claimed."
+  ],
+  "failure_history": "Parent confirms the unchanged first draft passed named and independent checks. No actual binder/resource failure occurred; previous anticipated elaboration risk did not materialize."
+}

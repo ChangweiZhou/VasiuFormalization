@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittLinearQuotientPrimeRegular
+#check VasiuICM.wittLinearQuotient_prime_regular
+#print axioms VasiuICM.wittLinearQuotient_prime_regular
+#check VasiuICM.wittLinearQuotient_one_sub_prime_pow_unit
+#print axioms VasiuICM.wittLinearQuotient_one_sub_prime_pow_unit

@@ -1,0 +1,20 @@
+import took 1.36s
+'VasiuICM.principalLocal_finiteMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.principalLocal_pow_mul_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 41ms
+	attribute application 0.0174ms
+	elaboration 160ms
+	fix level params 0.2ms
+	import 1.36s
+	initialization 40.7ms
+	instantiate metavars 0.375ms
+	interpretation 161ms
+	let-to-have transformation 0.0179ms
+	linting 3ms
+	parsing 1.57ms
+	process pre-definitions 0.677ms
+	share common exprs 0.47ms
+	tactic execution 33.6ms
+	type checking 7.16ms
+	typeclass inference 45.4ms

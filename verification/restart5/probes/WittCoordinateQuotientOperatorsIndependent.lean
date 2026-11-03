@@ -1,0 +1,13 @@
+import RequestProject.Reuse.WittCoordinateQuotientOperators
+#check VasiuICM.wittCoordinateQuotient_relation_regular
+#print axioms VasiuICM.wittCoordinateQuotient_relation_regular
+#check VasiuICM.wittCoordinateIdeal_frobenius_preserves
+#print axioms VasiuICM.wittCoordinateIdeal_frobenius_preserves
+#check VasiuICM.wittCoordinateQuotientFrobenius
+#print axioms VasiuICM.wittCoordinateQuotientFrobenius
+#check VasiuICM.wittCoordinateQuotientFrobenius_mk
+#print axioms VasiuICM.wittCoordinateQuotientFrobenius_mk
+#check VasiuICM.wittCoordinateQuotientRelationCoordinate
+#print axioms VasiuICM.wittCoordinateQuotientRelationCoordinate
+#check VasiuICM.wittCoordinateQuotientRelationCoordinate_apply
+#print axioms VasiuICM.wittCoordinateQuotientRelationCoordinate_apply

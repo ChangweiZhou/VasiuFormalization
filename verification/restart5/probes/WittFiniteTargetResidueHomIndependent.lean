@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittFiniteTargetResidueHom
+#check VasiuICM.wittFiniteTargetResidueHom
+#print axioms VasiuICM.wittFiniteTargetResidueHom
+#check VasiuICM.wittFiniteTargetResidueHom_full
+#print axioms VasiuICM.wittFiniteTargetResidueHom_full
+#check VasiuICM.wittFiniteTargetResidueHom_step
+#print axioms VasiuICM.wittFiniteTargetResidueHom_step

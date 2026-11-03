@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittKappaAugmentationDecay
+#check VasiuICM.wittKappa_augmentation_coeff_mem_pow
+#print axioms VasiuICM.wittKappa_augmentation_coeff_mem_pow

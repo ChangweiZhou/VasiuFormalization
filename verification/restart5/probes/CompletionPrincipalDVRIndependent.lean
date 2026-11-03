@@ -1,0 +1,7 @@
+import RequestProject.Reuse.CompletionPrincipalDVR
+#check VasiuICM.completionPrincipalDomain
+#print axioms VasiuICM.completionPrincipalDomain
+#check VasiuICM.completionPrincipal_noetherian
+#print axioms VasiuICM.completionPrincipal_noetherian
+#check VasiuICM.completionPrincipal_dvr
+#print axioms VasiuICM.completionPrincipal_dvr

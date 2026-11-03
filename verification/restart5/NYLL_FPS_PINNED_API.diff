@@ -1,0 +1,59 @@
+--- pinned-original
++++ checked-adaptation
+@@ -85,7 +85,7 @@
+       have hdiv : (X i : MvPowerSeries σ R) ∣ ψ - dropVar i ψ := by
+         rw [X_dvd_iff]
+         intro m hm
+-        rw [map_sub, coeff_dropVar, ite_eq_left hm, sub_self]
++        rw [map_sub, coeff_dropVar, if_pos hm, sub_self]
+       obtain ⟨q, hq⟩ := hdiv
+       have hqk : ∀ m : σ →₀ ℕ, m.degree < k → coeff m q = 0 := by
+         intro m hm
+@@ -95,7 +95,7 @@
+           have hi : (Finsupp.single i 1 + m : σ →₀ ℕ) i ≠ 0 := by
+             rw [Finsupp.add_apply, Finsupp.single_eq_same]
+             omega
+-          rw [map_sub, coeff_dropVar, ite_eq_right hi, sub_zero]
++          rw [map_sub, coeff_dropVar, if_neg hi, sub_zero]
+           exact h0 _ (by rw [map_add, Finsupp.degree_single]; omega)
+         rw [← h1, ← hq, h2]
+       have hrest : dropVar i ψ ∈ J ^ (k + 1) := by
+@@ -117,6 +117,20 @@
+       rw [this, pow_succ']
+       exact Ideal.add_mem _ (pow_succ' J k ▸ hrest)
+         (Ideal.mul_mem_mul (Ideal.subset_span ⟨i, rfl⟩) (ihk q hqk))
++
++theorem finite_of_degree_lt [Finite σ] (k : ℕ) :
++    Set.Finite {m : σ →₀ ℕ | m.degree < k} :=
++  (Finsupp.finite_of_degree_le (σ := σ) k).subset (fun _ hm => Nat.le_of_lt hm)
++
++/-- Pinned-API total-degree truncation, a finite sum of the same low-degree terms. -/
++noncomputable def truncTotal [Finite σ] (k : ℕ) (φ : MvPowerSeries σ R) : MvPolynomial σ R :=
++  ∑ m ∈ (finite_of_degree_lt (σ := σ) k).toFinset, MvPolynomial.monomial m (coeff m φ)
++
++theorem coeff_truncTotal [Finite σ] (φ : MvPowerSeries σ R) {k : ℕ}
++    {m : σ →₀ ℕ} (hm : m.degree < k) :
++    MvPolynomial.coeff m (truncTotal k φ) = coeff m φ := by
++  classical
++  simp [truncTotal, MvPolynomial.coeff_sum, MvPolynomial.coeff_monomial, hm]
+ 
+ theorem sub_truncTotal_mem_pow_span_X [Finite σ] (k : ℕ) (φ : MvPowerSeries σ R) :
+     φ - (truncTotal k φ : MvPolynomial σ R) ∈ Ideal.span (Set.range (X : σ → MvPowerSeries σ R)) ^
+@@ -190,7 +204,7 @@
+   classical
+   refine Ideal.pow_right_mono span_X_le m.degree (mem_pow_span_X_of_coeff_eq_zero _ _ fun m' hm' =>
+     ?_)
+-  rw [coeff_monomial, ite_eq_right]
++  rw [coeff_monomial, if_neg]
+   rintro rfl
+   exact lt_irrefl _ hm'
+ 
+@@ -213,7 +227,7 @@
+   refine Ideal.add_mem _ ?_ (Ideal.pow_right_mono span_X_le n (sub_truncTotal_mem_pow_span_X n x))
+   have hcoe : ((truncTotal n x : MvPolynomial σ R) : MvPowerSeries σ R) =
+       ∑ m ∈ (finite_of_degree_lt (σ := σ) n).toFinset, monomial m (coeff m x) := by
+-    rw [truncTotal, truncFinset_apply, ← MvPolynomial.coeToMvPowerSeries.ringHom_apply, map_sum]
++    rw [truncTotal, ← MvPolynomial.coeToMvPowerSeries.ringHom_apply, map_sum]
+     simp only [MvPolynomial.coeToMvPowerSeries.ringHom_apply, MvPolynomial.coe_monomial]
+   rw [hcoe]
+   refine Ideal.sum_mem _ fun m hm => monomial_mem_pow n m _ (hx m ?_)

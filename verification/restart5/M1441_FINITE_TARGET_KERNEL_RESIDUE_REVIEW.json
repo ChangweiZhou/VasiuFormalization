@@ -1,0 +1,41 @@
+{
+  "milestone": "M1441",
+  "verdict": "PASS_FOR_TWO_ACCEPTED_PREREQUISITES_ONLY",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittSectionRestrictedZeroResidue",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittSectionRestrictedZeroResidue.lean",
+      "sha256": "e879dc95968e725734bb9a28b8ee11d5030db45f9ef1746f6f1621d0c539c35f",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittSectionRestrictedZeroResidue.json",
+      "named_finish": "2026-11-03T14:27:55.688243+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittSectionRestrictedZeroResidue-independent-20261103T142755Z.json",
+      "independent_finish": "2026-11-03T14:27:58.374897+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetStepResidue",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetStepResidue.lean",
+      "sha256": "9300ec55f081369bc0626f3b35784a4765c7cb8b2f2337df034ef828ab184615",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetStepResidue.json",
+      "named_finish": "2026-11-03T14:28:01.879661+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetStepResidue-independent-20261103T142801Z.json",
+      "independent_finish": "2026-11-03T14:28:05.704036+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "In intrinsic section-restricted subring with split residue, zero Witt residue forces section witness zero and gives genuine restricted residue-ideal membership. Restricted elements also belong to subring using witness zero.",
+    "Actual finite-step residue maps commute on quotient representatives; corresponding Witt.map residue square follows coefficientwise."
+  ],
+  "excluded": {
+    "WittFiniteTargetStepKernelRestricted": "Rejected HelperPropertyRewriteWhnfCap: helper-property rewrite did not match literal double coercion, then WHNF cap. New literal hz repair is source-semantic-only, uncompiled at review.",
+    "WittFiniteTargetStepKernelShift": "Not promoted by prerequisite review.",
+    "WittFiniteTargetRelativeDivided": "Uncompiled draft, not promoted."
+  },
+  "repair_assessment": "Explicit hz obtained by congrArg on original step-kernel membership states Wmap(step)(literal double-coerced z)=0. Rewriting that equation preserves exact vector/maps/actions and avoids helper-property matching. Performance and acceptance unverified.",
+  "not_claimed": [
+    "No accepted actual step-kernel restricted certificate or relative self-map in this packet.",
+    "No relative gluing/crystalline/classification."
+  ]
+}

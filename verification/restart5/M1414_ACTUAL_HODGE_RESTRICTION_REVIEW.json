@@ -1,0 +1,31 @@
+{
+  "milestone": "M1414",
+  "verdict": "PASS",
+  "review_type": "Independent read-only source-semantic and receipt review; no compiler run by reviewer",
+  "reviewed_utc": "2026-11-03T11:00:59.642158+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.WittCoordinateHodgeRestriction",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateHodgeRestriction.lean",
+      "sha256": "0eecca80075b515e931df406d44948f4616043e7d6dff26474931b264a0deab6",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateHodgeRestriction.json",
+      "named_finish_utc": "2026-11-03T10:59:14.744629+00:00",
+      "named_exit_code": 0,
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateHodgeRestriction-independent-20261103T105914Z.json",
+      "independent_finish_utc": "2026-11-03T10:59:17.897833+00:00",
+      "independent_exit_code": 0
+    }
+  ],
+  "semantic_findings": [
+    "The theorem proves the transparent universal QuotientHodgeRestrictionStatement for the literal A=S/J^(n+1), H=(image E), and I=H+image J^n with n>=1. It does not assume the desired restriction conclusion.",
+    "Localness and nontriviality come from wittCoordinateQuotient_local. H<=Jacobson follows from the produced principal frame Jacobson axiom. The exact principal-to-auxiliary divided restriction supplies scalar agreement. The principal ideal generator and regularPrincipalDividedFrobenius_generator supply the divided value one; actual quotient E regularity is proved by the existing donor.",
+    "For complemented V,W over A/H and an image-compatible VI over A/I, and original auxiliary D,F satisfying ideal action and generation, the conclusion produces QH<=QI, finite normal coordinates for QH, generation of the literal D.comp inclusion, and its H-ideal action with the SAME F. All arithmetic/frame receiver premises are discharged; genuine Hodge and operator inputs remain quantified.",
+    "All carriers, quotient maps and semilinear actions remain the original canonical ones. The final literal frame.divided projection spelling is a notation-precheck repair, not a change of data or options."
+  ],
+  "scope_limits": [
+    "Coordinate ambient P=(l->A)x(t->A) only; no arbitrary original-P adaptation is asserted.",
+    "The output is the exact normal-coordinate preimage certificate, not an additional printed literal decomposition equality.",
+    "No relative target-frame comparison, crystalline equivalence, inverse-limit theorem, or group association/classification is proved."
+  ],
+  "failure_history": "Parent reports the rejected deltaH notation-projection precheck artifact preserved; final source uses the literal projection with unchanged mathematics/options."
+}

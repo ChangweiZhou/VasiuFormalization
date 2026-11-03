@@ -1,0 +1,13 @@
+import took 1.43s
+VasiuICM.powerSeries_maximalIdeal_span_pair.{u_1} (A : Type u_1) [CommRing A] [IsLocalRing A] (r : A)
+  (hr : IsLocalRing.maximalIdeal A = Ideal.span {r}) :
+  IsLocalRing.maximalIdeal (PowerSeries A) = Ideal.span {PowerSeries.C r, PowerSeries.X}
+'VasiuICM.powerSeries_maximalIdeal_span_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 185ms
+cumulative profiling times:
+	elaboration 185ms
+	import 1.43s
+	initialization 31ms
+	interpretation 153ms
+	linting 0.644ms
+	parsing 0.102ms

@@ -1,0 +1,47 @@
+{
+  "milestone": "M1458",
+  "verdict": "PASS for scalar inclusion and F-coordinate leaves only",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetKernelScalarReadback",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKernelScalarReadback.lean",
+      "sha256": "d49c305fe44582550932d0027dcb27c927053ddfd4dd83772293a904a9a48baf",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKernelScalarReadback.json",
+      "named_finish": "2026-11-03T16:35:33.411422+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKernelScalarReadback-independent-20261103T163533Z.json",
+      "independent_finish": "2026-11-03T16:35:36.984031+00:00",
+      "independent_consumer_sha256": "4b3a4e4181ae2a187e09e7997f8b0e3f1616a5c3bdbb60a7d3659e074066a8b7",
+      "exact_original_declaration_match": true,
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetNormalFrobeniusKernel",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalFrobeniusKernel.lean",
+      "sha256": "ced700c7669ea4c8d46a966bb8cbdd2a141b7ba455435aa3521707add3faf4f8",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalFrobeniusKernel.json",
+      "named_finish": "2026-11-03T16:39:35.269309+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalFrobeniusKernel-independent-20261103T163935Z.json",
+      "independent_finish": "2026-11-03T16:39:38.697094+00:00",
+      "independent_consumer_sha256": "e8d9a91e08448bfe66b6e94170c0a5a05c4f2e6620a6ac9ce5e7b7e03f262257",
+      "exact_original_declaration_match": true,
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Actual enlarged divided map on the literal included step-kernel element equals the actual relative T value. The subtype inclusion is identified with the existing right sum inclusion via zero_add, then accepted right/readback donors are composed.",
+    "The original normal Frobenius operator with theta=p on kernel-valued coordinates equals U(p^2*T(left),p*T(right)). Actual sigma|K=pT is supplied by the accepted relative relation; no caller scalar compatibility premise remains.",
+    "Each complete accepted theorem statement and body mechanically matches its occurrence in the old combined draft. Only import/module separation and unused D notation removal from the F-only leaf differ."
+  ],
+  "excluded": [
+    "WittFiniteTargetNormalDividedKernel remains unaccepted after its isolated180s wall timeout with import-only output.",
+    "The old combined WittFiniteTargetNormalKernelCoordinates also remains rejected at180s. Neither timeout identifies a mathematical error, declaration-level culprit or proven serialization cause."
+  ],
+  "diagnostic": "TA-only FiniteNormalDividedPhaseDiagnostic.lean has exact D statement/donor expression with before-statement, body, after-exact and after-declaration markers. It is uncompiled by reviewer and planned without -o at unchanged caps.",
+  "not_claimed": [
+    "No accepted actual D-coordinate equation in this packet.",
+    "No actual feedback identification, crystalline equivalence, inverse-limit or group association.",
+    "No changed scalar actions, finite-target regularity or extra vanishing."
+  ],
+  "verification": "Current production/TA byte equality; named source hashes, independent consumer/log hashes and successful exits verified. Axiom output contains no sorryAx."
+}

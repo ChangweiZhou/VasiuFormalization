@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T15:21:32.472597+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1446,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.SemilinearSupCompatibleExtension",
+    "RequestProject.Reuse.WittFiniteTargetRelativeToRing",
+    "RequestProject.Reuse.WittFiniteTargetEnlargedDivided"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/SemilinearSupCompatibleExtension.lean",
+      "original_sha256": "84f5eec6adecefa9dd26d2197516426f59a06a04eb91b7726019278a1d74c237"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedDivided.lean",
+      "original_sha256": "b9f5f9966f8f4a4008ac894f1e90287eed89955f7c989446ac08275da3fce5a5"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetRelativeToRing.lean",
+      "original_sha256": "67238a2be57f702bfffe6098cb40405ec83f39db59dce509b7e0e1ed81132d3c"
+    },
+    {
+      "path": "verification/restart5/M1447_FINITE_TARGET_ENLARGED_VALUE_REVIEW.json",
+      "original_sha256": "33f4f8b2f006b0c9a992688af92750e90c39deb10dc5d8ac1e1743de7014e683"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1447.md",
+      "original_sha256": "c6246de9701e6abcea83a22dd0d93b8862d64f67e8cbd72d6cb80af8817d3c68"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearSupCompatibleExtension.json",
+      "original_sha256": "097be6e14abf649490ccebec70bd4db4e8c380459981b3ecbd72ee96988c6dde"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearSupCompatibleExtension.log",
+      "original_sha256": "d2a6315af7c09cfdeea8241bb6bb6a7de331d8b70627a9dd79f0e9b6505820e2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedDivided.json",
+      "original_sha256": "5d6d0c7511be130bca84338e17e751c405e299f209f730d237a61b9a8d5690c7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedDivided.log",
+      "original_sha256": "1a3d46ebc482562b19665936d86c429a7ccd893e209f1cfde83e00624453330d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetRelativeToRing.json",
+      "original_sha256": "ef0ea842e8e59720577c56c69b9be3d2308b98d377aae9b1aabb5e09506d6945"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetRelativeToRing.log",
+      "original_sha256": "f9ee8c85a9afbf8656329f74ef0767691dc3d7ff9d67fbb2a390eb49145c7219"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearSupCompatibleExtension-independent-20261103T151323Z.json",
+      "original_sha256": "1f319b74e0ff08c5d2940f9f4882f6d9d2be87ae54a35fa365f8faa8f2e5866f"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearSupCompatibleExtension-independent-20261103T151323Z.log",
+      "original_sha256": "ed113403ab9da736bd9fe71dbccc9c0227d792feb1c5049fff1ae649646d7b83"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedDivided-independent-20261103T152044Z.json",
+      "original_sha256": "2909a5ee4448a337efbe0834a167575be2556c884e89ee2e4559b05304470a4c"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedDivided-independent-20261103T152044Z.log",
+      "original_sha256": "4a7c0168279a421677064d8b61af272d386b76543660ec7b6570e857f5ee868b"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetRelativeToRing-independent-20261103T151432Z.json",
+      "original_sha256": "cb259e2d45fb158fe850f6212a790e90c62d043599a4922fcf21fce6fcfde106"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetRelativeToRing-independent-20261103T151432Z.log",
+      "original_sha256": "c19b0f61f69f4c9a0c49d701eae4aac599470462327a98484a7c7d222e6d6d8c"
+    },
+    {
+      "path": "verification/restart5/probes/SemilinearSupCompatibleExtensionIndependent.lean",
+      "original_sha256": "07cceb9c1dd8ede35af6b57c68f10f53111386abbd66fa006e14a59788f9f4c9"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedDividedIndependent.lean",
+      "original_sha256": "fbb2dd143f9fdf2102af1cfe8deffb5aa11d76d25194220b87c063a990541cf6"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetRelativeToRingIndependent.lean",
+      "original_sha256": "69999884acb691111cb20b5442c4280598fffb00cbbc63034d6b877c74402a7d"
+    }
+  ]
+}

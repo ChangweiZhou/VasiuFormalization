@@ -1,0 +1,13 @@
+import took 1.31s
+VasiuICM.principalLocal_charZeroMap_injective.{u_1, u_2} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  [IsLocalRing A] [CharZero B] (p : ℕ) (hp : p ≠ 0) (hm : IsLocalRing.maximalIdeal A = Ideal.span {↑p})
+  [IsHausdorff (IsLocalRing.maximalIdeal A) A] (f : A →+* B) : Function.Injective ⇑f
+'VasiuICM.principalLocal_charZeroMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 103ms
+cumulative profiling times:
+	elaboration 103ms
+	import 1.31s
+	initialization 39.6ms
+	interpretation 133ms
+	linting 0.497ms
+	parsing 0.113ms

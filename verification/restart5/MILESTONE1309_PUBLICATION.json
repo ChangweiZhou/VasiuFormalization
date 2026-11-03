@@ -1,0 +1,49 @@
+{
+  "created_at_utc": "2026-11-03T04:10:55.995776+00:00",
+  "status": "checked-local; actual completion parameter generators; post-publication cutoff",
+  "parent_milestone": 1308,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Vasiu.ActualModularStageCompletionParameterGenerators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCompletionParameterGenerators.lean",
+      "original_sha256": "16136dad762c22ced33dfe4721ece3bbc8a0d78d4762742aca4bb4f510790454"
+    },
+    {
+      "path": "verification/restart5/COMPLETION_PARAMETERS_METADATA_POLICY.json",
+      "original_sha256": "63ba2e374e9ac03a07fff74439c9510b0491c2bcbab57347fe3c5191b6e5c051"
+    },
+    {
+      "path": "verification/restart5/M1309_COMPLETION_PARAMETERS_REVIEW.json",
+      "original_sha256": "96943f2292f61d6e4862eb5b33274d4622c4cd6078210839278cf932e868d82d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1309.md",
+      "original_sha256": "7bca5443ad2926a20eaa0273d840ec4564ae2b7b5214ffd9a9b5cc2128ec870d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionParameterGenerators-independent-20261103T041027Z.json",
+      "original_sha256": "b825a4cb13efb8c1d19198bad1dcfb5d5b665737622eb6e6584a5401aa8264b2"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCompletionParameterGenerators-independent-20261103T041027Z.log",
+      "original_sha256": "38104a96ee630c9547e4768a4f34c178b13c26bc84c4f3aacc2d5aa7c4d60837"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionParameterGenerators.json",
+      "original_sha256": "86f1ca035be74b9da0a26e603387be3c5b3e7d240d09a69267c1bda8b786d6c0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCompletionParameterGenerators.log",
+      "original_sha256": "fecdac83e0668492a5da2641e4604a147f72a6d8b088c38292254652a800bc6c"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCompletionParameterGeneratorsIndependent.lean",
+      "original_sha256": "5c8cfa437271f34a1637a63dc6d3c5f8cfcfc4835f97f9d14c8062bf418ce75d"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittFullToFiniteRestrictedMap
+#check VasiuICM.wittFullToFiniteRestricted_mem
+#print axioms VasiuICM.wittFullToFiniteRestricted_mem
+#check VasiuICM.wittFullToFiniteRestrictedMap
+#print axioms VasiuICM.wittFullToFiniteRestrictedMap
+#check VasiuICM.wittFullToFiniteRestrictedMap_coe
+#print axioms VasiuICM.wittFullToFiniteRestrictedMap_coe

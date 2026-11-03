@@ -1,0 +1,78 @@
+{
+  "module": "RequestProject.Reuse.WittCoordinateOriginalWindowLift",
+  "start_utc": "2026-11-03T09:49:56.876930+00:00",
+  "source_sha256": "b78637b9ceaa942acaea4081d9ae7c87e73961bbf5c54e21329062bbb6c8ba6c",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCoordinateOriginalWindowLift.olean",
+    "RequestProject/Reuse/WittCoordinateOriginalWindowLift.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCoordinatePrincipalWindowNormalOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinatePrincipalWindowNormalOperators.olean",
+        "bytes": 1080664,
+        "sha256": "0cd7abf72bf71a32b6432c34d459c59453edd7dfa86d13c2621bfcf7b50e0999"
+      }
+    ],
+    "RequestProject.Reuse.WittCoordinateAuxiliaryNormalObjectLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryNormalObjectLift.olean",
+        "bytes": 1097488,
+        "sha256": "6a87be3dcbb2c3ccaa3c2cbba85083fc03d671f8eeb08268d20abe4a157b0a09"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalReductionSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalReductionSquares.olean",
+        "bytes": 202040,
+        "sha256": "58343a49642049ffc061f5daf876711404302c7025c5a799e0b0ff215304fe7e"
+      }
+    ],
+    "RequestProject.Reuse.NormalCoordinateOperatorTransport": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOperatorTransport.olean",
+        "bytes": 679208,
+        "sha256": "541648895125d390f1e9dd838d8826a24087fa63af63b1480c315cf17600377d"
+      }
+    ],
+    "RequestProject.Reuse.WittCoordinatePrincipalNormalRecovery": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinatePrincipalNormalRecovery.olean",
+        "bytes": 716184,
+        "sha256": "a83f7436b5d533fb539e0585d27d288e8d5716226c8ec7217abca4f9b390f8f2"
+      }
+    ],
+    "RequestProject.Reuse.WittCoordinateQuotientLocal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateQuotientLocal.olean",
+        "bytes": 336120,
+        "sha256": "025c76f9ee69c938e32e91e7ff5a5d40dbcd3c3ed094a487b659e5c9c4140cf5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:50:13.590395+00:00",
+  "log_sha256": "730d131db4c02c311771692d6c268163c079e2cd8a7a4102646adc62d6d8a324",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateOriginalWindowLift.olean",
+      "bytes": 1774192,
+      "sha256": "b4e8f3a2e49d1021abfa3600c61e22b347a27b16541652858d6aad6f6f902561"
+    }
+  ]
+}

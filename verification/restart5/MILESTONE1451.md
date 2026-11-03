@@ -1,0 +1,3 @@
+# M1451 — Finite-target Teichmuller Frobenius prerequisites
+
+Teichmuller Frobenius descends along a produced surjective ring map from a p-regular source; no regularity of its quotient is assumed. A generic tail identity follows from vanishing of the Teichmuller Frobenius term. Specialization supplies the finite quotients of the explicit linear model S/(p-X0). Three named/independent checks pass at unchanged caps. The subsequent actual relative theta proof was rejected at whnf200000 and is excluded; exact phase diagnostic remains unexecuted. M1317 already produces the linear modular-stage completion presentation; arbitrary ramified p-h and group association remain separate. Private after M1299.

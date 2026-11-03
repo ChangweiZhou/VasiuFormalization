@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFiniteTargetStepKernelJacobson
+#check VasiuICM.wittFiniteTargetResidueHom_kernel_le_jacobson
+#print axioms VasiuICM.wittFiniteTargetResidueHom_kernel_le_jacobson
+#check VasiuICM.wittFiniteTargetStepKernel_le_jacobson
+#print axioms VasiuICM.wittFiniteTargetStepKernel_le_jacobson

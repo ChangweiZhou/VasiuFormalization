@@ -1,0 +1,37 @@
+import took 1.93s
+.olean serialization took 215ms
+tactic execution of Lean.Parser.Tactic.obtain took 132ms
+typeclass inference of Semiring took 161ms
+typeclass inference of Monoid took 173ms
+typeclass inference of MonoidWithZero took 224ms
+typeclass inference of AddCommMonoid took 217ms
+typeclass inference of MulAction took 142ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 142ms
+tactic execution of Lean.Parser.Tactic.obtain took 123ms
+typeclass inference of Semiring took 162ms
+typeclass inference of Monoid took 235ms
+typeclass inference of MonoidWithZero took 215ms
+typeclass inference of AddCommMonoid took 255ms
+typeclass inference of MulAction took 191ms
+typeclass inference of HPow took 101ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 210ms
+cumulative profiling times:
+	.olean serialization 215ms
+	attribute application 2.28ms
+	compilation (IR) 10.1ms
+	compilation (LCNF base) 55.5ms
+	compilation (LCNF mono) 13.7ms
+	elaboration 164ms
+	fix level params 2.52ms
+	import 1.93s
+	initialization 36.2ms
+	instantiate metavars 7.72ms
+	interpretation 309ms
+	let-to-have transformation 0.225ms
+	linting 13.8ms
+	parsing 3.81ms
+	process pre-definitions 33.4ms
+	share common exprs 6.88ms
+	tactic execution 786ms
+	type checking 89.6ms
+	typeclass inference 3.2s

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.IdealNormalOperatorReduction
+#check VasiuICM.idealNormalCoordinateReduction
+#print axioms VasiuICM.idealNormalCoordinateReduction
+#check VasiuICM.idealNormalCoordinateReduction_inclusion
+#print axioms VasiuICM.idealNormalCoordinateReduction_inclusion
+#check VasiuICM.idealNormalDivided_reduction
+#print axioms VasiuICM.idealNormalDivided_reduction
+#check VasiuICM.idealNormalFrobenius_reduction
+#print axioms VasiuICM.idealNormalFrobenius_reduction

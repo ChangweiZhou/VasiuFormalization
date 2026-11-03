@@ -1,0 +1,32 @@
+import took 1.27s
+VasiuICM.submoduleSupAddition.{u_1, u_2} (R : Type u_1) (M : Type u_2) [CommRing R] [AddCommGroup M] [Module R M]
+  (H K : Submodule R M) : ↥H × ↥K →ₗ[R] ↥(H ⊔ K)
+'VasiuICM.submoduleSupAddition' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.submoduleSupAddition_surjective.{u_1, u_2} (R : Type u_1) (M : Type u_2) [CommRing R] [AddCommGroup M]
+  [Module R M] (H K : Submodule R M) : Function.Surjective ⇑(VasiuICM.submoduleSupAddition R M H K)
+'VasiuICM.submoduleSupAddition_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearSupPair.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R] [AddCommGroup M]
+  [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N) : ↥H × ↥K →ₛₗ[σ] N
+'VasiuICM.semilinearSupPair' depends on axioms: [propext, Quot.sound]
+VasiuICM.semilinearSupPair_kernel.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (hF : ∀ (h : ↥H), ↑h ∈ K → F h = 0) :
+  (VasiuICM.submoduleSupAddition R M H K).ker ≤ (VasiuICM.semilinearSupPair R M N σ H K F).ker
+'VasiuICM.semilinearSupPair_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearSupZeroExtension.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (hF : ∀ (h : ↥H), ↑h ∈ K → F h = 0) : ↥(H ⊔ K) →ₛₗ[σ] N
+'VasiuICM.semilinearSupZeroExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearSupZeroExtension_add.{u_1, u_2, u_3} (R : Type u_1) (M : Type u_2) (N : Type u_3) [CommRing R]
+  [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N] (σ : R →+* R) (H K : Submodule R M) (F : ↥H →ₛₗ[σ] N)
+  (hF : ∀ (h : ↥H), ↑h ∈ K → F h = 0) (h : ↥H) (k : ↥K) :
+  (VasiuICM.semilinearSupZeroExtension R M N σ H K F hF) ((VasiuICM.submoduleSupAddition R M H K) (h, k)) = F h
+'VasiuICM.semilinearSupZeroExtension_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 180ms
+	import 1.27s
+	initialization 33.7ms
+	interpretation 154ms
+	linting 2.18ms
+	parsing 0.597ms
+	typeclass inference 1.68ms

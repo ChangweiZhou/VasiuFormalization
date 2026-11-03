@@ -1,0 +1,15 @@
+import took 1.15s
+VasiuICM.normalMorphism_inverse_compatibility.{u_1, u_2, u_3} {A : Type u_1} [CommRing A] (σ : A →+* A) {M : Type u_2}
+  {N : Type u_3} [AddCommGroup M] [AddCommGroup N] [Module A M] [Module A N] (Q : Submodule A M) (Q' : Submodule A N)
+  (D : ↥Q →ₛₗ[σ] M) (D' : ↥Q' →ₛₗ[σ] N) (F : M →ₛₗ[σ] M) (F' : N →ₛₗ[σ] N) (g : M ≃ₗ[A] N) (gq : ↥Q ≃ₗ[A] ↥Q')
+  (hg : ∀ (q : ↥Q), ↑(gq q) = g ↑q) (hgD : ∀ (q : ↥Q), g (D q) = D' (gq q)) (hgF : ∀ (v : M), g (F v) = F' (g v)) :
+  (∀ (q : ↥Q'), ↑(gq.symm q) = g.symm ↑q) ∧
+    (∀ (q : ↥Q'), g.symm (D' q) = D (gq.symm q)) ∧ ∀ (v : N), g.symm (F' v) = F (g.symm v)
+'VasiuICM.normalMorphism_inverse_compatibility' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 13ms
+	import 1.15s
+	initialization 33.5ms
+	interpretation 121ms
+	linting 0.446ms
+	parsing 0.0972ms

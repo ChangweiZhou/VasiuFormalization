@@ -1,0 +1,28 @@
+import took 2.07s
+.olean serialization took 1.67s
+typeclass inference of IsAdicComplete took 125ms
+tactic execution of Lean.Parser.Tactic.obtain took 186ms
+typeclass inference of IsAdicComplete took 147ms
+tactic execution of Lean.Parser.Tactic.refine took 113ms
+type checking took 673ms
+elaboration took 359ms
+cumulative profiling times:
+	.olean serialization 1.67s
+	attribute application 0.76ms
+	compilation (IR) 5.15ms
+	compilation (LCNF base) 36.1ms
+	compilation (LCNF mono) 7.8ms
+	elaboration 483ms
+	fix level params 1.1ms
+	import 2.07s
+	initialization 30.9ms
+	instantiate metavars 33.9ms
+	interpretation 283ms
+	let-to-have transformation 0.21ms
+	linting 10.7ms
+	parsing 3.12ms
+	process pre-definitions 29.1ms
+	share common exprs 10.9ms
+	tactic execution 551ms
+	type checking 675ms
+	typeclass inference 3.29s

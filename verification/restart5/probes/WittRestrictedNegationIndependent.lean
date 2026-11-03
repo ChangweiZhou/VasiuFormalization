@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittRestrictedNegation
+#check VasiuICM.wittRestricted_neg_tail
+#print axioms VasiuICM.wittRestricted_neg_tail

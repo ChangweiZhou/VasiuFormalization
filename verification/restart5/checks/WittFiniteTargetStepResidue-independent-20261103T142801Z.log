@@ -1,0 +1,30 @@
+import took 1.88s
+VasiuICM.wittFiniteTargetStep_residue.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (x :
+    (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+      IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^
+        (n + 1)) :
+  (VasiuICM.wittFiniteTargetResidue p k n hn) ((VasiuICM.wittTargetMaximalQuotientStep p k n) x) =
+    (VasiuICM.wittFiniteTargetResidue p k (n + 1) ⋯) x
+'VasiuICM.wittFiniteTargetStep_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 885ms
+VasiuICM.wittFiniteTargetStep_witt_residue.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (w :
+    WittVector p
+      ((MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ⧸
+        IsLocalRing.maximalIdeal (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}) ^
+          (n + 1))) :
+  (WittVector.map (VasiuICM.wittFiniteTargetResidue p k n hn))
+      ((WittVector.map (VasiuICM.wittTargetMaximalQuotientStep p k n)) w) =
+    (WittVector.map (VasiuICM.wittFiniteTargetResidue p k (n + 1) ⋯)) w
+'VasiuICM.wittFiniteTargetStep_witt_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 682ms
+cumulative profiling times:
+	elaboration 1.57s
+	import 1.88s
+	initialization 39.7ms
+	interpretation 215ms
+	linting 1.93ms
+	parsing 0.265ms

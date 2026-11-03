@@ -1,0 +1,15 @@
+import took 1.66s
+VasiuICM.wittCoordinateHodge_exists_normalPreimage.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] :
+  VasiuICM.QuotientHodgeNormalStatement
+    (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+    (Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)}) l t
+'VasiuICM.wittCoordinateHodge_exists_normalPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 862ms
+cumulative profiling times:
+	elaboration 862ms
+	import 1.66s
+	initialization 40.8ms
+	interpretation 168ms
+	linting 0.475ms
+	parsing 0.101ms

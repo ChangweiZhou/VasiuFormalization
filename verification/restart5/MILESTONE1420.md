@@ -1,0 +1,3 @@
+# M1420 — Original Hodge restricted generation
+
+The native original-module quotient-preimage restriction generates and satisfies the exact principal ideal action. The repaired existential theorem has byte-identical context and statement to the rejected kernel-timeout candidate. Splitting a generation value and abstract restriction-action certificate into opaque checked leaves resolves checking cost at unchanged caps; no precise internal cause is claimed. All three named and independent checks pass with standard axioms only. No hypothesis, action or conclusion changed. Actual original auxiliary-window assembly, relative target comparison and group classification remain separate. Private after M1299.

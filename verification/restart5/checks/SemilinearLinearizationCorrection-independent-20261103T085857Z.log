@@ -1,0 +1,32 @@
+import took 1.35s
+VasiuICM.semilinearLinearizationCorrection.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4} [Finite ι]
+  (b : Module.Basis ι A M) (Ψ : M →ₛₗ[σ] M) (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N) : M →ₗ[A] N
+'VasiuICM.semilinearLinearizationCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 297ms
+VasiuICM.semilinearLinearizationCorrection_apply.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4} [Finite ι]
+  (b : Module.Basis ι A M) (Ψ : M →ₛₗ[σ] M) (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N) (v : M) :
+  (VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η) (Ψ v) = η v
+'VasiuICM.semilinearLinearizationCorrection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 301ms
+VasiuICM.semilinearLinearizationCorrection_range.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4} [Finite ι]
+  (b : Module.Basis ι A M) (Ψ : M →ₛₗ[σ] M) (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N)
+  (K : Submodule A N) (hη : ∀ (v : M), η v ∈ K) :
+  (VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η).range ≤ K
+'VasiuICM.semilinearLinearizationCorrection_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 284ms
+VasiuICM.semilinearLinearizationCorrection_unique.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4} [Finite ι]
+  (b : Module.Basis ι A M) (Ψ : M →ₛₗ[σ] M) (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N) (d : M →ₗ[A] N)
+  (hd : ∀ (v : M), d (Ψ v) = η v) : d = VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η
+'VasiuICM.semilinearLinearizationCorrection_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 291ms
+cumulative profiling times:
+	elaboration 1.17s
+	import 1.35s
+	initialization 31.2ms
+	interpretation 144ms
+	linting 1.4ms
+	parsing 0.367ms

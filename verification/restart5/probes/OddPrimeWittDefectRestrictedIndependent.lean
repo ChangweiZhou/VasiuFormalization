@@ -1,0 +1,5 @@
+import RequestProject.Reuse.OddPrimeWittDefectRestricted
+#check VasiuICM.oddPrime_witt_defect_coeff_mem
+#print axioms VasiuICM.oddPrime_witt_defect_coeff_mem
+#check VasiuICM.oddPrime_witt_defect_restricted
+#print axioms VasiuICM.oddPrime_witt_defect_restricted

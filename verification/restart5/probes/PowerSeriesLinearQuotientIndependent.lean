@@ -1,0 +1,7 @@
+import RequestProject.Reuse.PowerSeriesLinearQuotient
+#check VasiuICM.powerSeriesLinearQuotientEquiv
+#print axioms VasiuICM.powerSeriesLinearQuotientEquiv
+#check VasiuICM.powerSeriesLinearQuotientEquiv_polynomial
+#print axioms VasiuICM.powerSeriesLinearQuotientEquiv_polynomial
+#check VasiuICM.powerSeriesLinearQuotient_relation
+#print axioms VasiuICM.powerSeriesLinearQuotient_relation

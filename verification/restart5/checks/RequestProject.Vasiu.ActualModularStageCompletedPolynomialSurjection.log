@@ -1,0 +1,35 @@
+import took 2.17s
+.olean serialization took 9.22s
+typeclass inference of IsAdicComplete took 128ms
+tactic execution of Lean.Parser.Tactic.obtain took 135ms
+tactic execution of Lean.Parser.Tactic.obtain took 120ms
+typeclass inference of IsAdicComplete took 139ms
+tactic execution of Lean.Parser.Tactic.exact took 504ms
+type checking took 642ms
+elaboration took 373ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_completedPolynomialSurjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.26s
+cumulative profiling times:
+	.olean serialization 9.22s
+	attribute application 1.06ms
+	compilation (IR) 6.01ms
+	compilation (LCNF base) 46.6ms
+	compilation (LCNF mono) 8.46ms
+	congr simp thm 0.875ms
+	elaboration 5.78s
+	fix level params 0.616ms
+	import 2.17s
+	initialization 41.8ms
+	instantiate metavars 9.91ms
+	interpretation 290ms
+	let-to-have transformation 0.178ms
+	linting 11.3ms
+	parsing 4.76ms
+	process pre-definitions 31ms
+	share common exprs 4.92ms
+	simp 13.9ms
+	tactic execution 968ms
+	type checking 644ms
+	typeclass inference 3.26s

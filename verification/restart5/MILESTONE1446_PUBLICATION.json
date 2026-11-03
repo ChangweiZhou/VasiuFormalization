@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T15:06:33.505657+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1445,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.SurjectiveResidueKernelJacobson",
+    "RequestProject.Reuse.WittFiniteTargetResidueHom",
+    "RequestProject.Reuse.WittFiniteTargetStepKernelJacobson"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/SurjectiveResidueKernelJacobson.lean",
+      "original_sha256": "1549b3f4e197ebe02627976fd1cd58fed8d031ff73b09f1ef3096a40b04eb4df"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetResidueHom.lean",
+      "original_sha256": "122e8074ead7f4155945e63fe4f1d0884289708201a759f5a32790e9b91c14bd"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetStepKernelJacobson.lean",
+      "original_sha256": "09d288ffe867eca518932f176e08306a48af229c8599c957611bffc9f42a761b"
+    },
+    {
+      "path": "verification/restart5/M1446_FINITE_TARGET_STEP_JACOBSON_REVIEW.json",
+      "original_sha256": "14983e7ff9db3e838d13a62eb36694b6a5b2c4996bbdf75dfa6a207eae650dc5"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1446.md",
+      "original_sha256": "7b1956a88825f12db69dd125b76d0d053290e5c7ae58a0eb19c388db66385a28"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SurjectiveResidueKernelJacobson.json",
+      "original_sha256": "2799a7a603996299b878a509640d2158e9c238da363e04c30b7d50446c333eca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SurjectiveResidueKernelJacobson.log",
+      "original_sha256": "58c9c8e8864ec5e30895eb3956613e06e8fa389ae4aa4635a10d351b48acc21a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetResidueHom.json",
+      "original_sha256": "b41ea95c61aa500f2fadbfaaf34029eebf6bf24443be2f337d5d13ab1b64f723"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetResidueHom.log",
+      "original_sha256": "7c15ad27c355b4e020d5cddee046c857e50e91fcf78d23952da434357f3164d1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetStepKernelJacobson.json",
+      "original_sha256": "54c01d4bbafc4ad0e42e7285eee17124f54bcb377f5e6aa913904eeb3119c399"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetStepKernelJacobson.log",
+      "original_sha256": "d318876e5e5b9c0070fec999c7437490a0e154959371bad9e167acdd760a8520"
+    },
+    {
+      "path": "verification/restart5/checks/SurjectiveResidueKernelJacobson-independent-20261103T150423Z.json",
+      "original_sha256": "8737961771f45707ddd565fa292eba4bf5c6cbf913235cb6c0fa7ecfb75dd2df"
+    },
+    {
+      "path": "verification/restart5/checks/SurjectiveResidueKernelJacobson-independent-20261103T150423Z.log",
+      "original_sha256": "caa38724a5a63a639715919cc8ee0cd06f46eb2afa9dcb8ff80a036c345f14b5"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetResidueHom-independent-20261103T150430Z.json",
+      "original_sha256": "38dc3638f5e2f8237c2f7f33f3cfe4e19b8cbb652bdb78480991575761e0d806"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetResidueHom-independent-20261103T150430Z.log",
+      "original_sha256": "1c661147cd4675e43b844a1f5f76819ff27fb21b3d761eaf591c7e31fb8a02cf"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetStepKernelJacobson-independent-20261103T150440Z.json",
+      "original_sha256": "c7087427f5387ef8c679803bc5ecbf202b3718e9cec9db0639dd841990ca1220"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetStepKernelJacobson-independent-20261103T150440Z.log",
+      "original_sha256": "aa2c2d588389314db7c3187810248ccc7446ee6f24209f173cb8ee89227c5233"
+    },
+    {
+      "path": "verification/restart5/probes/SurjectiveResidueKernelJacobsonIndependent.lean",
+      "original_sha256": "c1b34391ccec43339b6f700465f35d2b238ab673dd8a2151b5e2166b7a683fc0"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetResidueHomIndependent.lean",
+      "original_sha256": "489fbbf1e3ffcc52184074e0ed83aaf31e601bfe1e8c703378c61c6cb9f5fa67"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetStepKernelJacobsonIndependent.lean",
+      "original_sha256": "3def5a36f59dc834dad5bde07ffc07d6c21c25377d320b738117c205ef75a16b"
+    }
+  ]
+}

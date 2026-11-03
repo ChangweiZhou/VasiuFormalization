@@ -1,0 +1,35 @@
+import took 1.53s
+RequestProject/Reuse/WittFinTwoDividedFrobenius.lean:15:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFinTwo_isDomain`:
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/WittFinTwoDividedFrobenius.lean:18:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFinTwoRelation_ne_zero`:
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 87.5ms
+	attribute application 1.02ms
+	compilation (IR) 8.76ms
+	compilation (LCNF base) 48.4ms
+	compilation (LCNF mono) 12.8ms
+	congr simp thm 1.75ms
+	elaboration 280ms
+	fix level params 1.13ms
+	import 1.53s
+	initialization 38.6ms
+	instantiate metavars 0.87ms
+	interpretation 269ms
+	let-to-have transformation 4.65ms
+	linting 8.27ms
+	parsing 5.07ms
+	process pre-definitions 30.3ms
+	share common exprs 3.49ms
+	simp 21ms
+	tactic execution 86.5ms
+	type checking 102ms
+	typeclass inference 780ms

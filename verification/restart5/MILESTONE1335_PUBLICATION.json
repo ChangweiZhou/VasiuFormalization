@@ -1,0 +1,99 @@
+{
+  "created_at_utc": "2026-11-03T06:26:18.048813+00:00",
+  "status": "checked-local; literal comparison multiplier unit; post-publication cutoff",
+  "parent_milestone": 1334,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFullComparisonGhosts",
+    "RequestProject.Reuse.WittLinearQuotientPrimeRegular",
+    "RequestProject.Reuse.WittFullComparisonMultiplierUnit"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFullComparisonGhosts.lean",
+      "original_sha256": "45cf4f20221eee5de574025f2ed76864234f4eff427a8bcd21b75450fda3e2ed"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFullComparisonMultiplierUnit.lean",
+      "original_sha256": "a060f063b987ffab3ca65464ef6de5c58362c2d0dcb2c3bb0e69b951d36f19db"
+    },
+    {
+      "path": "RequestProject/Reuse/WittLinearQuotientPrimeRegular.lean",
+      "original_sha256": "5eb9d9510294497911598c5e35fda36d729670c087aeda64c940b35268771b6d"
+    },
+    {
+      "path": "verification/restart5/M1335_MULTIPLIER_UNIT_REVIEW.json",
+      "original_sha256": "afb9b5d3f5e2f8732d9a8afa67408e7f0077078341b50d06bf1cf8f55530d716"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1335.md",
+      "original_sha256": "3a60a2210ee272c76f1110fb0f20ce5964af1563151ccbf7680cdd7853f28023"
+    },
+    {
+      "path": "verification/restart5/WITT_MULTIPLIER_UNIT_METADATA_POLICY.json",
+      "original_sha256": "32e0b42c06482980a5e2a6a6782c28fa902b4ff1dd3d8e74f69d9b1db64287d4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullComparisonGhosts.json",
+      "original_sha256": "d5874ecac005780bcac753ce7987121a8aa7061216d738eb84a04fea417e4dca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullComparisonGhosts.log",
+      "original_sha256": "9ac839a072573be60538dff6b4e387131c3ffbfce4b8e41e408010dbfdb036f4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullComparisonMultiplierUnit.json",
+      "original_sha256": "98be8df6113ba11f10d05d9807fbc7795c379506ce9ecec8b7386dbbae6553b6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullComparisonMultiplierUnit.log",
+      "original_sha256": "159ca823db3604430e42781a9c8e1eab3bcce95beebe3e146e778839bc4cc61b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittLinearQuotientPrimeRegular.json",
+      "original_sha256": "db4dc1016bb7e2afd50adf9c5c52bac519e48ea2c3e6dafbf5129728c5c0d847"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittLinearQuotientPrimeRegular.log",
+      "original_sha256": "1017651df23ca5e83f4c85d62fb6d63b1c3b3ddfb5b87951ad8d94954e7cc98a"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullComparisonGhosts-independent-20261103T062412Z.json",
+      "original_sha256": "dcd5dc937b3950c417e3522fed20f494c6a77539bee2f1f113272f4266546e14"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullComparisonGhosts-independent-20261103T062412Z.log",
+      "original_sha256": "fc49ddd0fb43cafc30679748f438a68cd8bc72cbdd5a5997b2c754a431160c65"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullComparisonMultiplierUnit-independent-20261103T062514Z.json",
+      "original_sha256": "67305338567dfb8563a9dfa57c3b911b7056b677778f4991b6f51625491b14bb"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullComparisonMultiplierUnit-independent-20261103T062514Z.log",
+      "original_sha256": "06d671424dbf7a794cc4e5850fc8ee1353618442f231d596618ba09c48aa7dd6"
+    },
+    {
+      "path": "verification/restart5/checks/WittLinearQuotientPrimeRegular-independent-20261103T062428Z.json",
+      "original_sha256": "2e26d28b8242202daa08e260bd08aa2133e420ab294cfc445d17e71d26473658"
+    },
+    {
+      "path": "verification/restart5/checks/WittLinearQuotientPrimeRegular-independent-20261103T062428Z.log",
+      "original_sha256": "5fbee889c4a8c6f7e5dfc3bf632be47a6c67bf58feca0acb3ea9cced85bf2d3c"
+    },
+    {
+      "path": "verification/restart5/probes/WittFullComparisonGhostsIndependent.lean",
+      "original_sha256": "56efa0bdc148f24d2be6fc4ef110a5b66bfe3f7efc9ab6d3b014cb1b71fa2d9d"
+    },
+    {
+      "path": "verification/restart5/probes/WittFullComparisonMultiplierUnitIndependent.lean",
+      "original_sha256": "eaa7c992637f23f3dc80f248ce26a5ff4b2c95705c0aa09c5be9948bffb510ea"
+    },
+    {
+      "path": "verification/restart5/probes/WittLinearQuotientPrimeRegularIndependent.lean",
+      "original_sha256": "b41288a96f597b3b382396a421b2a2ea427e7dc48fab08483855ca8523148e3d"
+    }
+  ]
+}

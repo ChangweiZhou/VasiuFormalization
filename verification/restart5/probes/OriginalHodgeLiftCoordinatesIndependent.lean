@@ -1,0 +1,5 @@
+import RequestProject.Reuse.OriginalHodgeLiftCoordinates
+#check VasiuICM.originalHodgeLift_coordinates_complement
+#print axioms VasiuICM.originalHodgeLift_coordinates_complement
+#check VasiuICM.originalHodgeLift_coordinates_image
+#print axioms VasiuICM.originalHodgeLift_coordinates_image

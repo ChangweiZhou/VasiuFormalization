@@ -1,0 +1,24 @@
+import took 1.27s
+VasiuICM.idealNormalQuotientProjection.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) : (l → A) × (t → A) →ₗ[A] t → A ⧸ I
+'VasiuICM.idealNormalQuotientProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalQuotientProjection_surjective.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (l : Type u_2) (t : Type u_3) : Function.Surjective ⇑(VasiuICM.idealNormalQuotientProjection A I l t)
+'VasiuICM.idealNormalQuotientProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalQuotientProjection_kernel.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) : (VasiuICM.idealNormalQuotientProjection A I l t).ker = (VasiuICM.idealNormalInclusion A I l t).range
+'VasiuICM.idealNormalQuotientProjection_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalQuotientEquiv.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) : (((l → A) × (t → A)) ⧸ (VasiuICM.idealNormalInclusion A I l t).range) ≃ₗ[A] t → A ⧸ I
+'VasiuICM.idealNormalQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalQuotientEquiv_mk.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (l : Type u_2)
+  (t : Type u_3) (v : (l → A) × (t → A)) :
+  (VasiuICM.idealNormalQuotientEquiv A I l t) (Submodule.Quotient.mk v) = fun j => (Ideal.Quotient.mk I) (v.2 j)
+'VasiuICM.idealNormalQuotientEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 252ms
+	import 1.27s
+	initialization 32.8ms
+	interpretation 151ms
+	linting 2.06ms
+	parsing 0.722ms

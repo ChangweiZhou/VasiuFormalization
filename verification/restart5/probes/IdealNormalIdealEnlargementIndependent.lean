@@ -1,0 +1,11 @@
+import RequestProject.Reuse.IdealNormalIdealEnlargement
+#check VasiuICM.idealNormalInclusion_mono
+#print axioms VasiuICM.idealNormalInclusion_mono
+#check VasiuICM.idealNormalIdealInclusion
+#print axioms VasiuICM.idealNormalIdealInclusion
+#check VasiuICM.idealNormalIdealInclusion_coe
+#print axioms VasiuICM.idealNormalIdealInclusion_coe
+#check VasiuICM.idealNormal_ideal_smul_top_le
+#print axioms VasiuICM.idealNormal_ideal_smul_top_le
+#check VasiuICM.idealNormalIdealEnlargement_sup
+#print axioms VasiuICM.idealNormalIdealEnlargement_sup

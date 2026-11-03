@@ -1,0 +1,16 @@
+import took 1.72s
+VasiuICM.localQuotientHodge_exists_normalPreimage.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] [IsLocalRing A]
+  (H : Ideal A) (hH : H ≤ Ring.jacobson A) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (V W : Submodule (A ⧸ H) ((l → A ⧸ H) × (t → A ⧸ H))) (hVW : IsCompl V W) :
+  ∃ r s e,
+    Submodule.comap (↑e) (Submodule.comap (VasiuICM.finiteCoordinateReduction A (A ⧸ H) (Ideal.Quotient.mk H) l t) V) =
+      (VasiuICM.idealNormalInclusion A H (Fin r) (Fin s)).range
+'VasiuICM.localQuotientHodge_exists_normalPreimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 630ms
+cumulative profiling times:
+	elaboration 630ms
+	import 1.72s
+	initialization 58.5ms
+	interpretation 196ms
+	linting 1.21ms
+	parsing 0.186ms

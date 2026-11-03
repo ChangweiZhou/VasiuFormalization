@@ -1,0 +1,3 @@
+# M1409 — Actual chosen standard Hodge enlargement
+
+On literal Witt coordinate quotient A_(n+1), H=(qE), I=H+K, prove scalar divided restriction, same-U normal QH+IP=QI, principal divided generation, and chosen left Hodge complement/preimage/image/factor/kernel readbacks. Canonical ideal-module product reuses the existing checked idealModuleProduct definition, avoiding actual HSMul search without action replacement. Named and independent checks at unchanged caps; rejected annotation attempts preserved. No separately printed ambient F identity, arbitrary Hodge reconstruction, target-frame equivalence or group classification. Private after M1299.

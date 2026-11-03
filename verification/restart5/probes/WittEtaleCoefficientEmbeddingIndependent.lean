@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittEtaleCoefficientEmbedding
+#check VasiuICM.wittEtaleCompletedMap_residue
+#print axioms VasiuICM.wittEtaleCompletedMap_residue
+#check VasiuICM.wittEtaleCoefficientEmbedding
+#print axioms VasiuICM.wittEtaleCoefficientEmbedding
+#check VasiuICM.wittEtaleCoefficientEmbedding_injective
+#print axioms VasiuICM.wittEtaleCoefficientEmbedding_injective
+#check VasiuICM.wittEtaleCoefficientEmbedding_residue
+#print axioms VasiuICM.wittEtaleCoefficientEmbedding_residue

@@ -1,0 +1,30 @@
+import took 1.71s
+VasiuICM.wittFullComparisonMultiplier.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : WittVector p (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0})
+'VasiuICM.wittFullComparisonMultiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 633ms
+VasiuICM.wittFullComparisonMultiplier_coeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) :
+  (VasiuICM.wittFullComparisonMultiplier p k).coeff n =
+    ((VasiuICM.wittFinTwoFullWittKappa p k) (↑p - MvPowerSeries.X 0)).coeff (n + 1)
+'VasiuICM.wittFullComparisonMultiplier_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 537ms
+VasiuICM.wittFullComparisonMultiplier_verschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] :
+  WittVector.verschiebung (VasiuICM.wittFullComparisonMultiplier p k) =
+    (VasiuICM.wittFinTwoFullWittKappa p k) (↑p - MvPowerSeries.X 0)
+'VasiuICM.wittFullComparisonMultiplier_verschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 543ms
+VasiuICM.wittFullComparisonMultiplier_prime_mul.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  ↑p * VasiuICM.wittFullComparisonMultiplier p k =
+    (VasiuICM.wittFinTwoFullWittKappa p k) ((VasiuICM.wittPowerSeriesFrobenius 2 p k) (↑p - MvPowerSeries.X 0))
+'VasiuICM.wittFullComparisonMultiplier_prime_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 541ms
+cumulative profiling times:
+	elaboration 2.25s
+	import 1.71s
+	initialization 32.8ms
+	interpretation 205ms
+	linting 1.51ms
+	parsing 0.383ms

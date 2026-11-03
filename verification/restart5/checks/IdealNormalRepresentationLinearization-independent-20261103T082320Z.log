@@ -1,0 +1,29 @@
+import took 2.05s
+VasiuICM.idealNormalRepresentation.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A) (l : Type u_2)
+  (t : Type u_3) (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A)
+'VasiuICM.idealNormalRepresentation' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealNormalRepresentation_span.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) :
+  Submodule.span A (Set.range ⇑(VasiuICM.idealNormalRepresentation A σ l t U)) = ⊤
+'VasiuICM.idealNormalRepresentation_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 161ms
+VasiuICM.idealNormalRepresentationLinearization.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A) (l : Type u_2)
+  (t : Type u_3) [Fintype l] [Fintype t] (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) :
+  VasiuICM.ringHomTensorCarrier A A σ ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)
+'VasiuICM.idealNormalRepresentationLinearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 491ms
+VasiuICM.idealNormalRepresentationLinearization_tmul.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) (a : A)
+  (v : (l → A) × (t → A)) :
+  (VasiuICM.idealNormalRepresentationLinearization A σ l t U)
+      (VasiuICM.ringHomTensorTmul A A σ ((l → A) × (t → A)) a v) =
+    a • (VasiuICM.idealNormalRepresentation A σ l t U) v
+'VasiuICM.idealNormalRepresentationLinearization_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 422ms
+cumulative profiling times:
+	elaboration 1.08s
+	import 2.05s
+	initialization 36.6ms
+	interpretation 231ms
+	linting 1.58ms
+	parsing 0.386ms

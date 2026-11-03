@@ -1,0 +1,16 @@
+import took 1.49s
+VasiuICM.hodgeCoordinate_preimage.{u_1, u_2, u_3, u_4, u_5, u_6} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (P : Type u_3) (N : Type u_4) [AddCommGroup P] [Module A P] [AddCommGroup N] [Module B N] (l : Type u_5)
+  (t : Type u_6) (r : P →ₛₗ[f] N) (e : ((l → A) × (t → A)) ≃ₗ[A] P) (ebar : ((l → B) × (t → B)) ≃ₗ[B] N)
+  (V : Submodule B N)
+  (hred : ∀ (v : (l → A) × (t → A)), r (e v) = ebar ((VasiuICM.finiteCoordinateReduction A B f l t) v))
+  (hV : ∀ (w : (l → B) × (t → B)), ebar w ∈ V ↔ w.2 = 0) :
+  Submodule.comap (↑e) (Submodule.comap r V) = (VasiuICM.idealNormalInclusion A (RingHom.ker f) l t).range
+'VasiuICM.hodgeCoordinate_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 18.2ms
+	import 1.49s
+	initialization 32.4ms
+	interpretation 178ms
+	linting 0.555ms
+	parsing 0.166ms

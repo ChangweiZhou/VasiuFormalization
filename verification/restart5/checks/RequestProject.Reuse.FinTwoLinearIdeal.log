@@ -1,0 +1,33 @@
+import took 1.46s
+RequestProject/Reuse/FinTwoLinearIdeal.lean:14:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.finTwoLinearRelation_map`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of AddMonoidHomClass took 106ms
+cumulative profiling times:
+	.olean serialization 58.2ms
+	attribute application 1.25ms
+	compilation (IR) 8.95ms
+	compilation (LCNF base) 51.2ms
+	compilation (LCNF mono) 11.7ms
+	congr simp thm 0.95ms
+	elaboration 117ms
+	fix level params 0.491ms
+	import 1.46s
+	initialization 31.9ms
+	instantiate metavars 0.273ms
+	interpretation 209ms
+	let-to-have transformation 0.179ms
+	linting 5.17ms
+	norm_num 0.454ms
+	parsing 2.2ms
+	process pre-definitions 33.6ms
+	ring 4.08ms
+	share common exprs 2.48ms
+	simp 4.77ms
+	tactic execution 69.2ms
+	type checking 34.5ms
+	typeclass inference 416ms

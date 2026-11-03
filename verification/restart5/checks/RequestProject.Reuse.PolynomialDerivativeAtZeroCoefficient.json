@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.PolynomialDerivativeAtZeroCoefficient",
+  "start_utc": "2026-11-03T13:08:09.696621+00:00",
+  "source_sha256": "164e70accd02fc2c2403798e5f1563aa3e911907d887a42dafb2c1c7e60b9c71",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.olean",
+    "RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.PolynomialDerivativeAtZeroPower": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialDerivativeAtZeroPower.olean",
+        "bytes": 76768,
+        "sha256": "37cb658dc7ea95b4e35b9a55767bdb6b6494e31d263825fe0664028f8f34ce1e"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:08:11.765896+00:00",
+  "log_sha256": "8f650100f5bcd7fdf377e137e2fab24a54795c1f5d19cb037ff0ed89eeedb378",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialDerivativeAtZeroCoefficient.olean",
+      "bytes": 131760,
+      "sha256": "eeb5d714887bce9b7d8d1a8b636d534af7eac91b6359573e080697c2678f8d57"
+    }
+  ]
+}

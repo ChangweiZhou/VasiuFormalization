@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinateOriginalWindowFullness
+#check VasiuICM.wittCoordinatePrincipalWindows_exists_fullLift
+#print axioms VasiuICM.wittCoordinatePrincipalWindows_exists_fullLift

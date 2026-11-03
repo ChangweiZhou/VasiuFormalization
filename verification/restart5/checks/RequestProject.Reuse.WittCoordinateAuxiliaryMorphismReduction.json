@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCoordinateAuxiliaryMorphismReduction",
+  "start_utc": "2026-11-03T08:45:28.715521+00:00",
+  "source_sha256": "dd64c2b5ddf2ffe4acf4b13d75546e66866ab49b73cf41ee37ea4b5734d1a5bc",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryMorphismReduction.olean",
+    "RequestProject/Reuse/WittCoordinateAuxiliaryMorphismReduction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCoordinateAuxiliaryNormalKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryNormalKernel.olean",
+        "bytes": 863904,
+        "sha256": "925e6d6da8cce76f41224aebe3b69032de52dd1f0f5c7c86ffed95f8e0169476"
+      }
+    ],
+    "RequestProject.Reuse.FiniteCoordinateReductionKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FiniteCoordinateReductionKernel.olean",
+        "bytes": 227896,
+        "sha256": "55003edcf605acfb0f82b22ebc1229cda6c98d2b4ed7d803965a92eb7b81d3a1"
+      }
+    ],
+    "RequestProject.Reuse.WittCoordinateQuotientStep": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateQuotientStep.olean",
+        "bytes": 403800,
+        "sha256": "9ac065df70b1196dee603de2be17a11848f71869da5fbb1c29d880994d7c5443"
+      }
+    ],
+    "RequestProject.Reuse.WittCoordinateAuxiliaryMorphismUniqueness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryMorphismUniqueness.olean",
+        "bytes": 1142784,
+        "sha256": "347a005a539e08b7f01f2075b9493f0451140643ca82d3de1c03f8665f7a7e45"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T08:45:40.267341+00:00",
+  "log_sha256": "877e91f5f91c1be421acb62a1b5df2fba664d38fdc66f64f5e099da05992e0d4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryMorphismReduction.olean",
+      "bytes": 1191280,
+      "sha256": "9ef7c12c2e7df76a0606051eeaf94cd75c9773c1d1c28dca15ba789ea39496f3"
+    }
+  ]
+}

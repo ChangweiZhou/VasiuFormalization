@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittRelativeKernelRestrictedShift",
+  "start_utc": "2026-11-03T13:26:19.438399+00:00",
+  "source_sha256": "793bf8447a382e18b5579ce10d2df0940b0a9aa70074195136988321fba9442a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRelativeKernelRestrictedShift.olean",
+    "RequestProject/Reuse/WittRelativeKernelRestrictedShift.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittRelativeKernelDividedFinite": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRelativeKernelDividedFinite.olean",
+        "bytes": 383216,
+        "sha256": "84045406622ce43c27fd1d80eaf1bf4c5752fcb01b047ee68e4db31f4b2ca550"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:26:22.081654+00:00",
+  "log_sha256": "4fca7e3fdfd5cc7a0661deec2662ae4c1317106a175ffde53194d16f6a9333c8",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRelativeKernelRestrictedShift.olean",
+      "bytes": 343168,
+      "sha256": "9045dab7c88be3b3dc3f9a19a155951bb1a525eb2f222d2f4d0a6057386577a7"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+import took 1.96s
+VasiuICM.wittFiniteTargetStepKernelMap.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) :
+  ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯)) →ₛₗ[VasiuICM.wittFiniteTargetStepMap p k n hn]
+    ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))
+'VasiuICM.wittFiniteTargetStepKernelMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 712ms
+VasiuICM.wittFiniteTargetStepKernelMap_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯))) :
+  ↑((VasiuICM.wittFiniteTargetStepKernelMap p k n hn) z) = (VasiuICM.wittFiniteTargetStepMap p k n hn) ↑z
+'VasiuICM.wittFiniteTargetStepKernelMap_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 698ms
+VasiuICM.wittFiniteTargetStepMap_divided.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯))) :
+  (VasiuICM.wittFiniteTargetStepMap p k n hn) ((VasiuICM.wittFiniteTargetDividedFrobenius p k (n + 1) ⋯ hp) z) =
+    (VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp) ((VasiuICM.wittFiniteTargetStepKernelMap p k n hn) z)
+'VasiuICM.wittFiniteTargetStepMap_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 793ms
+cumulative profiling times:
+	elaboration 2.2s
+	import 1.96s
+	initialization 47.8ms
+	interpretation 230ms
+	linting 1.31ms
+	parsing 0.834ms

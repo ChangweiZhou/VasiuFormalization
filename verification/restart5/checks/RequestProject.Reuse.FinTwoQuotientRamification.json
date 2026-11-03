@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.FinTwoQuotientRamification",
+  "start_utc": "2026-11-03T05:06:03.667630+00:00",
+  "source_sha256": "292d186a5d553f3af8af0570648196442bf83f114e34101b8c9f28cc4105f7a3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FinTwoQuotientRamification.olean",
+    "RequestProject/Reuse/FinTwoQuotientRamification.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FinTwoLinearQuotientReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FinTwoLinearQuotientReadbacks.olean",
+        "bytes": 351688,
+        "sha256": "c4e8fb926afca5488fe3d8ba1fae734843cf367a70d18def724f29375890cadc"
+      }
+    ],
+    "RequestProject.Reuse.AdicCompletionQuotientMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicCompletionQuotientMaps.olean",
+        "bytes": 182248,
+        "sha256": "97325fe1bfb335ac831aff046376c928e3a0079ef3edc3158503f239814b270d"
+      }
+    ],
+    "RequestProject.Reuse.WittNormalizedRamification": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittNormalizedRamification.olean",
+        "bytes": 305936,
+        "sha256": "4b198cfdc0b134fe8f52660fbd5aafa79137556b92df2bf1be99dc67a56c62b8"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T05:06:07.152768+00:00",
+  "log_sha256": "cdfff50233a6098c973138dc3dc684212afd191562e5f1a84a0e8da41387764f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/FinTwoQuotientRamification.olean",
+      "bytes": 494448,
+      "sha256": "c2282b29f082a7014cfcaed55b630cb783c7095d0c9975d3581c2d258eef8428"
+    }
+  ]
+}

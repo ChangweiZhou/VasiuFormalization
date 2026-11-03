@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinateAuxiliaryDividedKernelZero
+#check VasiuICM.wittCoordinateAuxiliaryDivided_kernel_zero
+#print axioms VasiuICM.wittCoordinateAuxiliaryDivided_kernel_zero

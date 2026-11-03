@@ -1,0 +1,27 @@
+{
+  "milestone": "M1363",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source review; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/SemilinearSupZeroExtension.lean",
+      "sha256": "f0634bbbbf48cba969f8a2969f9f8bf4439f02fb62f84db94969d07c30404d15"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateAuxiliaryDivided.lean",
+      "sha256": "3bde3b659c451c42c78dae7f9acf0dfbaa799fc003f6db4d461957fdbea58209"
+    }
+  ],
+  "findings": [
+    "The addition map H times K to H sup K is an actual linear surjection proved using mem_sup.",
+    "The semilinear pair map retains sigma and the original target module action. Kernel inclusion follows from h=-k and the stated overlap vanishing.",
+    "Extension is constructed through liftQ and the inverse of quotKerEquivOfSurjective. Exact sum readback follows from the quotient application identity, not an arbitrary choice of extension.",
+    "Actual auxiliary F1 uses precisely H=span(Ebar), K=image J^n in S/J^(n+1), and original descended sigma. Its only generic overlap premise is discharged by M1362.",
+    "Both actual left and zero-right equations are retained; n>=1 is explicit."
+  ],
+  "scope_limits": [
+    "No enlarged-ideal Jacobson proof or frame record in these two leaves yet.",
+    "No target auxiliary frames, crystalline equivalence or group association."
+  ],
+  "compiler_status": "Both named and independent checks accepted, parent confirmed. Generic terminal 08:02:52; actual terminal 08:03:23.873056, exit0 standard axioms. Exact reviewed hashes unchanged; no compiler rerun."
+}

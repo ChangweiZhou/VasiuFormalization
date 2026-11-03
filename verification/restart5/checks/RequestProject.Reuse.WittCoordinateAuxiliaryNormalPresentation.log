@@ -1,0 +1,24 @@
+import took 1.65s
+.olean serialization took 198ms
+typeclass inference of Module took 114ms
+elaboration took 140ms
+cumulative profiling times:
+	.olean serialization 198ms
+	attribute application 1.02ms
+	compilation (IR) 13.4ms
+	compilation (LCNF base) 65.4ms
+	compilation (LCNF mono) 17.4ms
+	elaboration 290ms
+	fix level params 0.666ms
+	import 1.65s
+	initialization 43.5ms
+	instantiate metavars 0.437ms
+	interpretation 288ms
+	let-to-have transformation 0.289ms
+	linting 10.5ms
+	parsing 3.66ms
+	process pre-definitions 38.7ms
+	share common exprs 3.28ms
+	tactic execution 62.3ms
+	type checking 37.8ms
+	typeclass inference 1.67s

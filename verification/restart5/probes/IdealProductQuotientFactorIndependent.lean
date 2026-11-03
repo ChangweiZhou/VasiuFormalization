@@ -1,0 +1,9 @@
+import RequestProject.Reuse.IdealProductQuotientFactor
+#check VasiuICM.idealModuleProduct_mono
+#print axioms VasiuICM.idealModuleProduct_mono
+#check VasiuICM.idealProductQuotientFactor
+#print axioms VasiuICM.idealProductQuotientFactor
+#check VasiuICM.idealProductQuotientFactor_mk
+#print axioms VasiuICM.idealProductQuotientFactor_mk
+#check VasiuICM.idealProductQuotientEquiv_factor
+#print axioms VasiuICM.idealProductQuotientEquiv_factor

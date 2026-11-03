@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetKappaIdeal",
+  "start_utc": "2026-11-03T16:18:54.443101+00:00",
+  "source_sha256": "a1253995565e549920c21426b41c77447f682bbd9586cc3a00517ad6d045fb76",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetKappaIdeal.olean",
+    "RequestProject/Reuse/WittFiniteTargetKappaIdeal.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetKappaQuotient": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetKappaQuotient.olean",
+        "bytes": 686832,
+        "sha256": "ca9b3f45d1a45420c2013393b4c98b4d2a1b407def4525afd81c89a7ee0d065f"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetDividedFrobenius.olean",
+        "bytes": 770104,
+        "sha256": "22a43552f94d8f1319cecb95ac39edd2a45d675d5a534a206f0455c1fcb31314"
+      }
+    ],
+    "RequestProject.Reuse.WittFrobeniusQuotientMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusQuotientMap.olean",
+        "bytes": 410944,
+        "sha256": "3f5bb6b263d4008568a953e5c3677de5bbd056119fc5facedc8eb86cf290170c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T16:19:16.486300+00:00",
+  "log_sha256": "6444b3fff892271594c90252449a92072102ac83e8ded4882512faf484c2314c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetKappaIdeal.olean",
+      "bytes": 957272,
+      "sha256": "d531b1d5e4693da37b6a49421617cf78437b1b5963280a5705dca1f4cea4c5d8"
+    }
+  ]
+}

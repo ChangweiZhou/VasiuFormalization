@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittRestrictedInverseVerschiebung
+#check VasiuICM.wittFinTwoRestrictedSubring_verschiebung_reflect
+#print axioms VasiuICM.wittFinTwoRestrictedSubring_verschiebung_reflect
+#check VasiuICM.wittFinTwoRestrictedSubring_shift_mem_of_coeff_zero
+#print axioms VasiuICM.wittFinTwoRestrictedSubring_shift_mem_of_coeff_zero
+#check VasiuICM.wittFullComparisonMultiplier_restricted
+#print axioms VasiuICM.wittFullComparisonMultiplier_restricted

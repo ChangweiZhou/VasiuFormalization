@@ -1,0 +1,26 @@
+import took 1.36s
+VasiuICM.idealNormalConstructed_givenRepresentation.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (σ : A →+* A) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] (F1 : ↥I →ₛₗ[σ] A) (θ : A)
+  (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) :
+  VasiuICM.idealNormalGivenRepresentation A I σ l t (VasiuICM.idealNormalSubmoduleDivided A I σ F1 l t U)
+      (VasiuICM.idealNormalFrobenius A σ θ l t U) =
+    VasiuICM.idealNormalRepresentation A σ l t U
+'VasiuICM.idealNormalConstructed_givenRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalGivenOperators_recover.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (σ : A →+* A)
+  (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] (F1 : ↥I →ₛₗ[σ] A)
+  (D : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A))
+  (F : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A))
+  (hact : ∀ (a : ↥I) (v : (l → A) × (t → A)), D (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v) = F1 a • F v)
+  (hD : Submodule.span A (Set.range ⇑D) = ⊤) (θ : A) (hθ : ∀ (a : ↥I), σ ↑a = θ * F1 a) (e : ↥I) (he : F1 e = 1) :
+  VasiuICM.idealNormalSubmoduleDivided A I σ F1 l t (VasiuICM.idealNormalGivenAutomorphism A I σ l t F1 D F hact hD) =
+      D ∧
+    VasiuICM.idealNormalFrobenius A σ θ l t (VasiuICM.idealNormalGivenAutomorphism A I σ l t F1 D F hact hD) = F
+'VasiuICM.idealNormalGivenOperators_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 301ms
+cumulative profiling times:
+	elaboration 324ms
+	import 1.36s
+	initialization 47.2ms
+	interpretation 152ms
+	linting 0.831ms
+	parsing 0.189ms

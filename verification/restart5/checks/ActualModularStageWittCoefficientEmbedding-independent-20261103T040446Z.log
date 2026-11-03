@@ -1,0 +1,28 @@
+import took 2.02s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_wittCoefficientEmbedding (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ ι,
+    Function.Injective ⇑ι ∧
+      (IsLocalRing.residue
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))).comp
+          ι =
+        WittVector.constantCoeff
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_wittCoefficientEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.84s
+cumulative profiling times:
+	elaboration 4.84s
+	import 2.02s
+	initialization 31.9ms
+	interpretation 201ms
+	linting 0.788ms
+	parsing 0.117ms

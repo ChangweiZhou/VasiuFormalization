@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittFullKappaTeichmullerGenerators",
+  "start_utc": "2026-11-03T06:30:01.256305+00:00",
+  "source_sha256": "07b274f1dc035119889bd39e81d42e2e9ad4e61b14d78170abb9cddd79b83b75",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFullKappaTeichmullerGenerators.olean",
+    "RequestProject/Reuse/WittFullKappaTeichmullerGenerators.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFrobeniusLiftTeichmuller": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusLiftTeichmuller.olean",
+        "bytes": 88312,
+        "sha256": "fa86d0766502a80af581ffd6ef04c8a65d4ad5eecfee177feb95d37bc2753849"
+      }
+    ],
+    "RequestProject.Reuse.WittFullComparisonGhosts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFullComparisonGhosts.olean",
+        "bytes": 502160,
+        "sha256": "ba0b6f81cf7310cf498afb279b18e41b1986b605857463cfe5e9968fed798c65"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T06:30:04.790237+00:00",
+  "log_sha256": "0aaab83350f06700ae4a74f516e75344e2da0e066f4ed17d313f80e4a65fcb7f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFullKappaTeichmullerGenerators.olean",
+      "bytes": 486440,
+      "sha256": "09fd9140cf379a3a8b3789599b468847b0a1291ec798fd777b521c55b3c962f2"
+    }
+  ]
+}

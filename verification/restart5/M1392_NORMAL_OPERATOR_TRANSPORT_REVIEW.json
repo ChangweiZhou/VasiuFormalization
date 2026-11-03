@@ -1,0 +1,30 @@
+{
+  "milestone": "M1392",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic source review; no compilation",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NormalCoordinateSubmoduleEquiv.lean",
+      "sha256": "7a68413765d7ba6363fa8e997eb4cf37211cde80144e42b220167c42cbb23db3"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NormalCoordinateOperatorTransport.lean",
+      "sha256": "4a21f50ee29d9ddc06f3d50d6cd1afa348ee30d7314be643f684df8a9fc64d35"
+    }
+  ],
+  "compiler_status": {
+    "status": "Both named and independent checks accepted, as reported by parent",
+    "failure_provenance": "Section notation, omitted proof-only binders and notation-projection failures were quarantined; final source preserves the original actions."
+  },
+  "findings": [
+    "Induced Q equivalence is ofEq from exact comap equality followed by the original ambient equivalence restricted to Q; underlying map equals e literally.",
+    "Scalar-element readback uses ordinary A-linearity of e. Ideal times arbitrary P lies in Q as a consequence of coordinate scalar membership and e surjectivity.",
+    "Conjugated D and F are exactly e inverse composed with original operators and the induced Q/ambient equivalences. Readbacks recover original D/F values.",
+    "Original ideal-action hypothesis is proof-independent, quantified over any q with the required underlying scalar value; transport preserves that action without changing modules.",
+    "Generation is transported using the surjective Q equivalence and ambient linear equivalence, not assumed for the new operators."
+  ],
+  "scope_limits": [
+    "Generic transport relative to supplied exact coordinate equivalence only; actual producer assembly separate.",
+    "No window/crystalline equivalence, inverse-limit descent or group association."
+  ]
+}

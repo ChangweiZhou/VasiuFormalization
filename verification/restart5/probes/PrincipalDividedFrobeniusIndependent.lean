@@ -1,0 +1,9 @@
+import RequestProject.Reuse.PrincipalDividedFrobenius
+#check VasiuICM.principalDividedFrobenius
+#print axioms VasiuICM.principalDividedFrobenius
+#check VasiuICM.principalDividedFrobenius_coordinate
+#print axioms VasiuICM.principalDividedFrobenius_coordinate
+#check VasiuICM.principalDividedFrobenius_generator
+#print axioms VasiuICM.principalDividedFrobenius_generator
+#check VasiuICM.principalDividedFrobenius_relation
+#print axioms VasiuICM.principalDividedFrobenius_relation

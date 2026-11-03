@@ -1,0 +1,34 @@
+import took 1.54s
+.olean serialization took 125ms
+RequestProject/Reuse/WittCoordinateQuotientOverlap.lean:11:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittCoordinateQuotient_mem_image_iff`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of AddMonoidHomClass took 102ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 148ms
+cumulative profiling times:
+	.olean serialization 125ms
+	attribute application 1.14ms
+	compilation (IR) 10.3ms
+	compilation (LCNF base) 51.9ms
+	compilation (LCNF mono) 13.5ms
+	congr simp thm 1.55ms
+	dsimp 2.64ms
+	elaboration 180ms
+	fix level params 1.56ms
+	import 1.54s
+	initialization 30.4ms
+	instantiate metavars 4.98ms
+	interpretation 250ms
+	let-to-have transformation 0.2ms
+	linting 11.3ms
+	parsing 3.44ms
+	process pre-definitions 32.5ms
+	share common exprs 4.86ms
+	simp 4.98ms
+	tactic execution 596ms
+	type checking 88.5ms
+	typeclass inference 1.17s

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalGivenOperatorsRecovery
+#check VasiuICM.idealNormalConstructed_givenRepresentation
+#print axioms VasiuICM.idealNormalConstructed_givenRepresentation
+#check VasiuICM.idealNormalGivenOperators_recover
+#print axioms VasiuICM.idealNormalGivenOperators_recover

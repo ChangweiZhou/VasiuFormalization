@@ -1,0 +1,24 @@
+import took 1.6s
+.olean serialization took 634ms
+RequestProject/Reuse/WittFiniteTargetKappaQuotient.lean:20:9: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	.olean serialization 634ms
+	attribute application 5.67ms
+	compilation (IR) 22.2ms
+	compilation (LCNF base) 134ms
+	compilation (LCNF mono) 34.3ms
+	elaboration 300ms
+	fix level params 0.76ms
+	import 1.6s
+	initialization 33.2ms
+	instantiate metavars 0.156ms
+	interpretation 304ms
+	let-to-have transformation 0.554ms
+	linting 15ms
+	parsing 3.34ms
+	process pre-definitions 86.4ms
+	share common exprs 3.64ms
+	type checking 88.5ms
+	typeclass inference 526ms

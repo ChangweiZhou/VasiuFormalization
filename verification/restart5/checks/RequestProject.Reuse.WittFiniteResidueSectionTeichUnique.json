@@ -1,0 +1,171 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteResidueSectionTeichUnique",
+  "start_utc": "2026-11-03T06:59:25.654607+00:00",
+  "source_sha256": "dcc255459b44d02c8881610551fd83b1cd88f711ffa578057d1da178f46cfc6e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteResidueSectionTeichUnique.olean",
+    "RequestProject/Reuse/WittFiniteResidueSectionTeichUnique.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalPrimeToResidueRootUnique": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalPrimeToResidueRootUnique.olean",
+        "bytes": 104768,
+        "sha256": "351b9ac78aac464573a4aa3ddbd7bcd5b4f9c8b1fa2630f4bdb14138ec21bcc7"
+      }
+    ],
+    "RequestProject.Reuse.WittGhostResidueFormula": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittGhostResidueFormula.olean",
+        "bytes": 111056,
+        "sha256": "5c7d0cc4033f250523947c13338c55283a9f0598e3c5eba731802f5a3cb18aed"
+      }
+    ],
+    "RequestProject.Reuse.WittGhostRegularInjectivity": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittGhostRegularInjectivity.olean",
+        "bytes": 91728,
+        "sha256": "fd03a5d75e19d4abcb1ab465a5144ead0d4986c955d1328b03abaea174ddd6cd"
+      }
+    ],
+    "Mathlib.RingTheory.WittVector.Teichmuller": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ilean",
+        "bytes": 14778,
+        "sha256": "8cac5750bb313a1d23551da8e5eaf89b0c791a2f5f6ab5bb8294e5f6cebd5bd7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ilean.hash",
+        "bytes": 16,
+        "sha256": "ffc489913eedc8014d64c9940a97ff7f3bc39d59a96da8a4441f41dc18f4c49e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ir",
+        "bytes": 29096,
+        "sha256": "ed20ca1533025e5b8d0c79aedbfb3a38a939175952a727e8bd61f29b8a3017f4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.ir.hash",
+        "bytes": 16,
+        "sha256": "f7a36f5c2ce7f16247ce3e2ebeabc229b5a9319ff9fd4b08b5c17a97178cbeac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean",
+        "bytes": 115912,
+        "sha256": "9d5fd8747a48e4f76285496b20639ad9921c7b56394f40040364664424bc2a12"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.hash",
+        "bytes": 16,
+        "sha256": "10150353fa5a3eb48af50c51a296c568d80606de1b3468cad50772a3314f9aea"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.private",
+        "bytes": 211480,
+        "sha256": "367c8462cd8796bd647df9012e2ecf926f2f6c5b3a1dda81100ddb28a49ac75d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.private.hash",
+        "bytes": 16,
+        "sha256": "65389a4a0d7d21870559443977fdb7765b830c571e124bd9e30fbba3cb4d777a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.server",
+        "bytes": 8048,
+        "sha256": "f2159921500bbc7b63b2bb671b40d829f7ebffab05aefab4da1dd46a2374d916"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.olean.server.hash",
+        "bytes": 16,
+        "sha256": "a04e1bae7c2945cd62a95bce91bb148c1a5b9d88e80ee6cca2d5d271c9ee3e73"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Teichmuller.trace",
+        "bytes": 247,
+        "sha256": "70461f6086ac26ea1221804db65726b607cfd9d890ea01f606413e9b6b6800f3"
+      }
+    ],
+    "Mathlib.FieldTheory.Finite.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.ilean",
+        "bytes": 116320,
+        "sha256": "fd8616d5266224044775dfc41e07d24143c06c568981883fbfea7752e6569dce"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "58150d96dcad3a3b960c9b88002851563c57ca1f7bd832a10f0152aac1ef476c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.ir",
+        "bytes": 32128,
+        "sha256": "978225e5ec07d91a9e9afec1f4367b445d9b30bbe6aa4086b36e38065d7ea2ad"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "4f3a4614c233990a565e1b7c02ff2cd11687735a2804d7ffa6929487b20efd5c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean",
+        "bytes": 351376,
+        "sha256": "4f90ea2ef3fbdfe36cf0ed8ff77a03c85fc9bc78fa71f974475d7ba07a2cee2e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "b5ffcd29f933438cc8a4d7366d260d25fae1bcee3ddac981c41110955a02fc66"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.private",
+        "bytes": 1479928,
+        "sha256": "93d85cf05deb04a68b8204b4e1ccf3c85e15e55306b10448439e93fc3e1985a8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1f421fc0cb3971b545c0960e314132ed10526a43586a01e9faab612dd4cb2e4e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.server",
+        "bytes": 27176,
+        "sha256": "76502f2093e975ff6698b033c8ce8669106e86ebf4b8814691836bca2a1f485d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "00cde10ad893236360b12b2e265f0b0a92d6b86a8eda15d29c5e6d5c1e5334f4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Finite/Basic.trace",
+        "bytes": 247,
+        "sha256": "59ebdc8566a2c407b33a0d5816bc09c7466ffbf24bca5536670a4cf5d4602897"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T06:59:27.773923+00:00",
+  "log_sha256": "cbbea7acbd6a94bae74590dda808e812c8d061731a1b8626002fd609783742aa",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteResidueSectionTeichUnique.olean",
+      "bytes": 158200,
+      "sha256": "010d132d2f628c91b13de1613f658b2ada67455114fc8d72dd7d15f81769dbb0"
+    }
+  ]
+}

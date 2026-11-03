@@ -1,0 +1,22 @@
+import took 1.64s
+VasiuICM.basisReductionLinearMap.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module B N] {ι : Type u_5}
+  (b : Module.Basis ι A M) (c : Module.Basis ι B N) (r : M →ₛₗ[f] N) (U : M →ₗ[A] M) : N →ₗ[B] N
+'VasiuICM.basisReductionLinearMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.basisReductionLinearMap_basis.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module B N] {ι : Type u_5}
+  (b : Module.Basis ι A M) (c : Module.Basis ι B N) (r : M →ₛₗ[f] N) (U : M →ₗ[A] M) (i : ι) :
+  (VasiuICM.basisReductionLinearMap A B f M N b c r U) (c i) = r (U (b i))
+'VasiuICM.basisReductionLinearMap_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.basisReductionLinearMap_reduction.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module B N]
+  {ι : Type u_5} (b : Module.Basis ι A M) (c : Module.Basis ι B N) (r : M →ₛₗ[f] N) (hr : ∀ (i : ι), r (b i) = c i)
+  (U : M →ₗ[A] M) (v : M) : (VasiuICM.basisReductionLinearMap A B f M N b c r U) (r v) = r (U v)
+'VasiuICM.basisReductionLinearMap_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 296ms
+	import 1.64s
+	initialization 34.3ms
+	interpretation 190ms
+	linting 1.1ms
+	parsing 0.555ms

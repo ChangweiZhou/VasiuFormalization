@@ -1,0 +1,20 @@
+import took 1.87s
+VasiuICM.wittFiniteTargetStepKernelMap_surjective.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) :
+  Function.Surjective ⇑(VasiuICM.wittFiniteTargetStepKernelMap p k n hn)
+'VasiuICM.wittFiniteTargetStepKernelMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 757ms
+VasiuICM.wittFiniteTargetStepMap_ordinary_ideal.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) :
+  Ideal.map (VasiuICM.wittFiniteTargetStepMap p k n hn)
+      (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯)) =
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn)
+'VasiuICM.wittFiniteTargetStepMap_ordinary_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 825ms
+cumulative profiling times:
+	elaboration 1.58s
+	import 1.87s
+	initialization 39ms
+	interpretation 175ms
+	linting 1.03ms
+	parsing 0.202ms

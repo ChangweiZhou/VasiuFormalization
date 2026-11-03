@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFrobeniusFlat
+#check VasiuICM.wittFrobenius_module_flat
+#print axioms VasiuICM.wittFrobenius_module_flat
+#check VasiuICM.wittFrobenius_ringHom_flat
+#print axioms VasiuICM.wittFrobenius_ringHom_flat

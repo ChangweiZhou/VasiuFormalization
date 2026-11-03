@@ -1,0 +1,51 @@
+import took 1.95s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_parameter_generators (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ f,
+    have yc :=
+      (VasiuICM.StandardModularIntegralLevelThree.coefficientParameterLocalMap
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+          (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+            (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q))
+        ((algebraMap (Polynomial (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+            (VasiuICM.StandardModularIntegralLevelThree.CoefficientParameterLocalRing
+              (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing
+              (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientPrime
+                (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)))
+          f);
+    have yl :=
+      (VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageCoefficientLocalMap
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing i Q)
+        yc;
+    IsLocalRing.maximalIdeal (Localization.AtPrime Q) = Ideal.span {↑p, yl} ∧
+      IsLocalRing.maximalIdeal
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) =
+          Ideal.span
+            {↑p,
+              (algebraMap (Localization.AtPrime Q)
+                  (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+                yl} ∧
+        (algebraMap (Localization.AtPrime Q)
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+            yl ∈
+          IsLocalRing.maximalIdeal
+            (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q))
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_parameter_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.59s
+cumulative profiling times:
+	elaboration 4.59s
+	import 1.95s
+	initialization 32.4ms
+	interpretation 206ms
+	linting 0.531ms
+	parsing 0.105ms

@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittCoordinateQuotientFrame
+#check VasiuICM.wittCoordinateQuotientFrobenius_mod_p
+#print axioms VasiuICM.wittCoordinateQuotientFrobenius_mod_p
+#check VasiuICM.wittCoordinateQuotient_relation_prime_le_jacobson
+#print axioms VasiuICM.wittCoordinateQuotient_relation_prime_le_jacobson
+#check VasiuICM.wittCoordinateQuotientFrameData
+#print axioms VasiuICM.wittCoordinateQuotientFrameData

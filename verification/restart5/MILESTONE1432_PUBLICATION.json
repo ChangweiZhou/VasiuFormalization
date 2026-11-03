@@ -1,0 +1,195 @@
+{
+  "created_at_utc": "2026-11-03T13:28:36.439268+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1431,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittRelativeKernelQuotientEquiv",
+    "RequestProject.Reuse.WittRelativeKernelDividedFrobenius",
+    "RequestProject.Reuse.IdealPowerQuotientKernelSquareZero",
+    "RequestProject.Reuse.WittTargetRelativeKernelDividedFrobenius",
+    "RequestProject.Reuse.WittRelativeKernelDividedFinite",
+    "RequestProject.Reuse.WittRelativeKernelRestrictedShift",
+    "RequestProject.Reuse.WittTargetRelativeRestrictedShift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealPowerQuotientKernelSquareZero.lean",
+      "original_sha256": "a4c516c17744e4a6e9813213038487ace0b2b6c79a4b5fc4e819842cf9b41941"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRelativeKernelDividedFinite.lean",
+      "original_sha256": "b9bb6ec59b71dc2e653419e50937094690eab42358059ba8fb15b62995f1aded"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRelativeKernelDividedFrobenius.lean",
+      "original_sha256": "af61108f19777d89b5dbc698d2ece2a4d94a81da7bec1f12c7a0bb3723cbe85a"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRelativeKernelQuotientEquiv.lean",
+      "original_sha256": "564ff451293f230167dbed617d175b39d8d3b10e26e7dac1f578930099f5ea05"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRelativeKernelRestrictedShift.lean",
+      "original_sha256": "793bf8447a382e18b5579ce10d2df0940b0a9aa70074195136988321fba9442a"
+    },
+    {
+      "path": "RequestProject/Reuse/WittTargetRelativeKernelDividedFrobenius.lean",
+      "original_sha256": "c599f642c1686d7d03362f7660cff5013c73ed304d1ac24d105c89b644d57b9e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittTargetRelativeRestrictedShift.lean",
+      "original_sha256": "320f1517846b6cf95c076c81f8591e269e9476f87e63efc5f80cf05239cae5bd"
+    },
+    {
+      "path": "verification/restart5/M1432_ACTUAL_RELATIVE_KERNEL_SHIFT_REVIEW.json",
+      "original_sha256": "5e3c68f9161e9056e1d99c0ce45eb721f5cb27b71620e71fce59e91a10311445"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1432.md",
+      "original_sha256": "a426c63586222505280235d5a8a9b6d552359951f3ae4249b00149a5ca0940e7"
+    },
+    {
+      "path": "verification/restart5/checks/IdealPowerQuotientKernelSquareZero-independent-20261103T132547Z.json",
+      "original_sha256": "ea1f05c4405bc82819dc8ee815c09b1206706fa07513e4609c98baed127fa60d"
+    },
+    {
+      "path": "verification/restart5/checks/IdealPowerQuotientKernelSquareZero-independent-20261103T132547Z.log",
+      "original_sha256": "64a35f799d36b9a407c369aef3c57a631319a7a6ecb4635053d4a672dd6bc9e5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealPowerQuotientKernelSquareZero.json",
+      "original_sha256": "508812a17c7c813a8fa6425d82d89a1e8bf83d75b07601df720c0ee559e9bd48"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealPowerQuotientKernelSquareZero.log",
+      "original_sha256": "2ef251991ba4a972cf3f584bcf167592e163dc27c5885c3a77370d22de0b2255"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelDividedFinite.json",
+      "original_sha256": "d59f4388c16d5127b84a5568a865d1a3db45bb5dc32af0d2416bd124e31c09bd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelDividedFinite.log",
+      "original_sha256": "8814e1d3d730b762a70bbc998d22ce1a5fec304a845121f0c5a34c295536fba8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelDividedFrobenius.json",
+      "original_sha256": "e7d4d348130b6ce8c7469937af0938995b308c2a2916cf8e0b0b513712cbd4ca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelDividedFrobenius.log",
+      "original_sha256": "6a26731eaebba61d2096db72b515148735dc7aca836f0c1c3c586afa8fe2f70f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelQuotientEquiv.json",
+      "original_sha256": "1c2fc59eb73ad32c4dfd7439a556e05f13b5c5755108571db611171b060a90cd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelQuotientEquiv.log",
+      "original_sha256": "ec807423659a69385336f46fc88025717e6861c40446761ca77119fac6ef4f93"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelRestrictedShift.json",
+      "original_sha256": "c707598cd4de7293b7240752c2c296249e7b649ee9900117817dc6468c670af8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRelativeKernelRestrictedShift.log",
+      "original_sha256": "4fca7e3fdfd5cc7a0661deec2662ae4c1317106a175ffde53194d16f6a9333c8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTargetRelativeKernelDividedFrobenius.json",
+      "original_sha256": "aab29e58b6c0168452c414fef1044921b08f256533a181a76198af69dbba90af"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTargetRelativeKernelDividedFrobenius.log",
+      "original_sha256": "45f1807ddf31f1c00bb32b6de2c0f8cf94a944e87e9dc0cfd7a4c6a43086aae0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTargetRelativeRestrictedShift.json",
+      "original_sha256": "61e381c1e4b489e59f87a2e18c66c993b4524ddae31d0a779332378f343e3104"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTargetRelativeRestrictedShift.log",
+      "original_sha256": "3a3a6dc7bfe374fbfa0cb868bea03b9773336a519b380d8a982ef07dfe6e34f3"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelDividedFinite-independent-20261103T132615Z.json",
+      "original_sha256": "ec9b747803a7c1934dc43912dbe749f233e8a5636bca9357e36af1a1f77ccd87"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelDividedFinite-independent-20261103T132615Z.log",
+      "original_sha256": "91964d743fae6eefb56ee35812bfd0a843cfe5e0970f417dcaa47603e13f5b34"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelDividedFrobenius-independent-20261103T132542Z.json",
+      "original_sha256": "906499f13b4b6ea892e7a0249ef5e3a0aff51010c4037832c0a11fbad7cec30e"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelDividedFrobenius-independent-20261103T132542Z.log",
+      "original_sha256": "83a209451754329911b786315371dc5881a6a7dba350549c160256349af548e6"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelQuotientEquiv-independent-20261103T132536Z.json",
+      "original_sha256": "fd2870aa564bb36791ce6985f147b7c805b361a29da9a4eec0a89968bc7773d5"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelQuotientEquiv-independent-20261103T132536Z.log",
+      "original_sha256": "ca302fe6daf6f5b923fce48fb64a4458ee555897420dd99525ee84dc2c892702"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelRestrictedShift-independent-20261103T132622Z.json",
+      "original_sha256": "cb81e52a0ae60fd097b271504f918cac72d086b878686455e34713db0f3deffb"
+    },
+    {
+      "path": "verification/restart5/checks/WittRelativeKernelRestrictedShift-independent-20261103T132622Z.log",
+      "original_sha256": "095f2538d0e102cf85ce67a1fcf8be6bc9bf62046192703139bc34bc3f2f8f83"
+    },
+    {
+      "path": "verification/restart5/checks/WittTargetRelativeKernelDividedFrobenius-independent-20261103T132601Z.json",
+      "original_sha256": "dd195fcbd25a0b8cb13200342e0ee37bf902f90702a991c0927e38453afed27b"
+    },
+    {
+      "path": "verification/restart5/checks/WittTargetRelativeKernelDividedFrobenius-independent-20261103T132601Z.log",
+      "original_sha256": "c982f65739e831bfaa70a75c9a2bbb61fb2a2e10c8ef90a6db2242b62f724538"
+    },
+    {
+      "path": "verification/restart5/checks/WittTargetRelativeRestrictedShift-independent-20261103T132642Z.json",
+      "original_sha256": "3c2b3fdc57e6136a039bd78b6dbf3892352e7a39f4f874f510ba3f4554efcd97"
+    },
+    {
+      "path": "verification/restart5/checks/WittTargetRelativeRestrictedShift-independent-20261103T132642Z.log",
+      "original_sha256": "0eaf90c840c0d58824a126a3618c551045fe5bd14f3e405a3581011112d970a5"
+    },
+    {
+      "path": "verification/restart5/probes/IdealPowerQuotientKernelSquareZeroIndependent.lean",
+      "original_sha256": "8408fd4a5bf6bb1e93d6962513d1f1d86aa81c1f9f04fe3859661f3c7cd712ba"
+    },
+    {
+      "path": "verification/restart5/probes/WittRelativeKernelDividedFiniteIndependent.lean",
+      "original_sha256": "a6d2a6aa630f0a51d1db8d8d684cbedf251b70a927ce221293f3713345fb4716"
+    },
+    {
+      "path": "verification/restart5/probes/WittRelativeKernelDividedFrobeniusIndependent.lean",
+      "original_sha256": "38f9b9d54e2019800b13b6e977cedc8c939a7268453088c33d160cb0bdd83e08"
+    },
+    {
+      "path": "verification/restart5/probes/WittRelativeKernelQuotientEquivIndependent.lean",
+      "original_sha256": "2be86ec1c079497c782211da763a2a12cb73f18e2bb43df70e87fa28e639416e"
+    },
+    {
+      "path": "verification/restart5/probes/WittRelativeKernelRestrictedShiftIndependent.lean",
+      "original_sha256": "53ec5bde4b570ec1249220f1a607911547072d57a15a7486f014bc87c0ee43e9"
+    },
+    {
+      "path": "verification/restart5/probes/WittTargetRelativeKernelDividedFrobeniusIndependent.lean",
+      "original_sha256": "8d169444000ce66c36ebe598593bc1b89ae34520fecd01666409ed5d183f8f52"
+    },
+    {
+      "path": "verification/restart5/probes/WittTargetRelativeRestrictedShiftIndependent.lean",
+      "original_sha256": "396c8361dfc16f5c3ddad76e25291622369359bda53c4ab562ffa0a8fe28937f"
+    }
+  ]
+}

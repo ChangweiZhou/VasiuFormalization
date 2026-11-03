@@ -1,0 +1,24 @@
+import took 1.74s
+VasiuICM.normalOriginalSourceMorphismReduction.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1) (B : Type u_2)
+  [CommRing A] [CommRing B] (r : A →+* B) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6) [Fintype l]
+  [Fintype t] (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P']
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P') (g : P →ₗ[A] P') :
+  (l → B) × (t → B) →ₗ[B] (l' → B) × (t' → B)
+'VasiuICM.normalOriginalSourceMorphismReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 197ms
+VasiuICM.normalOriginalSourceMorphismReduction_readback.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (l : Type u_3) (t : Type u_4) (l' : Type u_5) (t' : Type u_6)
+  [Fintype l] [Fintype t] (P : Type u_7) (P' : Type u_8) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P']
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P') (g : P →ₗ[A] P') (v : P) :
+  (VasiuICM.normalOriginalSourceMorphismReduction A B r l t l' t' P P' e e' g)
+      ((VasiuICM.normalOriginalSourceReduction A B r l t P e) v) =
+    (VasiuICM.normalOriginalSourceReduction A B r l' t' P' e') (g v)
+'VasiuICM.normalOriginalSourceMorphismReduction_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 190ms
+cumulative profiling times:
+	elaboration 388ms
+	import 1.74s
+	initialization 39.6ms
+	interpretation 225ms
+	linting 1.76ms
+	parsing 0.412ms

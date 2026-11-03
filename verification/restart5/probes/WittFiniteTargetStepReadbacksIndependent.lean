@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittFiniteTargetStepReadbacks
+#check VasiuICM.wittFiniteTargetStepMap_full
+#print axioms VasiuICM.wittFiniteTargetStepMap_full
+#check VasiuICM.wittFiniteTargetStepMap_surjective
+#print axioms VasiuICM.wittFiniteTargetStepMap_surjective
+#check VasiuICM.wittFiniteTargetStepMap_frobenius
+#print axioms VasiuICM.wittFiniteTargetStepMap_frobenius
+#check VasiuICM.wittFiniteTargetStepMap_verschiebung
+#print axioms VasiuICM.wittFiniteTargetStepMap_verschiebung
+#check VasiuICM.wittFiniteTargetStepMap_constantCoeff
+#print axioms VasiuICM.wittFiniteTargetStepMap_constantCoeff

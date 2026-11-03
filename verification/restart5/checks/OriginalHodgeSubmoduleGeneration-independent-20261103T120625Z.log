@@ -1,0 +1,21 @@
+import took 1.38s
+VasiuICM.originalHodgeSubmodule_restricted_generation.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (H I : Ideal A) (hHI : H ≤ I) (l : Type u_3) (t : Type u_4) [Fintype l] [Fintype t]
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (Q : Submodule A P) (hIP : VasiuICM.idealModuleProduct A P I ≤ Q)
+  (V : Submodule (A ⧸ H) (P ⧸ H • ⊤))
+  (hV :
+    ⇑(VasiuICM.idealProductQuotientFactor A P H I hHI) '' ↑V =
+      ↑(Submodule.map (VasiuICM.idealProductQuotientProjection A P I) Q))
+  (σ : A →+* A) (δH : ↥H →ₛₗ[σ] A) (δI : ↥I →ₛₗ[σ] A) (hδ : ∀ (a : ↥H), δI ⟨↑a, ⋯⟩ = δH a) (z : ↥H) (hz : δH z = 1)
+  (hinc : Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V ≤ Q) (D : ↥Q →ₛₗ[σ] P) (F : P →ₛₗ[σ] P)
+  (hact : ∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δI a • F v) (hD : Submodule.span A (Set.range ⇑D) = ⊤) :
+  Submodule.span A (Set.range ⇑(D ∘ₛₗ Submodule.inclusion hinc)) = ⊤
+'VasiuICM.originalHodgeSubmodule_restricted_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 178ms
+cumulative profiling times:
+	elaboration 178ms
+	import 1.38s
+	initialization 33ms
+	interpretation 154ms
+	linting 0.719ms
+	parsing 0.0965ms

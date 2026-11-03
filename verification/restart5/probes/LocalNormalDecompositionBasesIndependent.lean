@@ -1,0 +1,3 @@
+import RequestProject.Reuse.LocalNormalDecompositionBases
+#check VasiuICM.localNormalDecomposition_exists_finBases
+#print axioms VasiuICM.localNormalDecomposition_exists_finBases

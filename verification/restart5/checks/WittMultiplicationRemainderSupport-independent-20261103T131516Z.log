@@ -1,0 +1,12 @@
+import took 1.45s
+VasiuICM.wittMultiplication_remainder_support (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) (d : Fin 2 × ℕ →₀ ℕ)
+  (hd : d ∈ (WittVector.polyOfInterest p n).support) : 2 ≤ (Finsupp.weight fun j => if j.1 = 0 then 1 else 0) d
+'VasiuICM.wittMultiplication_remainder_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 339ms
+cumulative profiling times:
+	elaboration 340ms
+	import 1.45s
+	initialization 38ms
+	interpretation 159ms
+	linting 0.454ms
+	parsing 0.0982ms

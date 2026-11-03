@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.IdealPowerQuotientKernelSquareZero",
+  "start_utc": "2026-11-03T13:25:45.672342+00:00",
+  "source_sha256": "a4c516c17744e4a6e9813213038487ace0b2b6c79a4b5fc4e819842cf9b41941",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientKernelSquareZero.olean",
+    "RequestProject/Reuse/IdealPowerQuotientKernelSquareZero.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealPowerQuotientStepKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientStepKernel.olean",
+        "bytes": 231704,
+        "sha256": "0683b7aaeee7dd0f84fb2f17dedfccf55d9457bd53d2ee703ae497edeefd3472"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:25:47.464870+00:00",
+  "log_sha256": "2ef251991ba4a972cf3f584bcf167592e163dc27c5885c3a77370d22de0b2255",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientKernelSquareZero.olean",
+      "bytes": 75760,
+      "sha256": "b61002d92ae14a5aeda0e1a37a90e70e0ed89f80fb60dea9159c0c40c26bf549"
+    }
+  ]
+}

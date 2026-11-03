@@ -1,0 +1,74 @@
+{
+  "milestone": "M1454",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittTeichmullerSpanPowerKernel",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittTeichmullerSpanPowerKernel.lean",
+      "sha256": "a71ecf9de5f6795ab92c3126e888e6cbb9a5b6149f91d632c7d3ca141831c52c",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittTeichmullerSpanPowerKernel.json",
+      "named_finish": "2026-11-03T16:12:29.699830+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittTeichmullerSpanPowerKernel-independent-20261103T161229Z.json",
+      "independent_finish": "2026-11-03T16:12:32.581845+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetKappaMap",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKappaMap.lean",
+      "sha256": "412b22929dc55c2784281abec8a6c1122a5da72822b28e600813fc0875da84d8",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKappaMap.json",
+      "named_finish": "2026-11-03T16:12:43.895956+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKappaMap-independent-20261103T161243Z.json",
+      "independent_finish": "2026-11-03T16:12:47.373449+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetKappaGenerators",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKappaGenerators.lean",
+      "sha256": "bdd4a44bc887f04524a76089a9a57d2d24e116cfcc69152b9f9ffed3a12cb71e",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKappaGenerators.json",
+      "named_finish": "2026-11-03T16:14:02.903676+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKappaGenerators-independent-20261103T161402Z.json",
+      "independent_finish": "2026-11-03T16:14:06.483197+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetKappaKernel",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKappaKernel.lean",
+      "sha256": "723d1abe55713e6ae5ea8f286ec0019248916093a6fad993782015df91b18a17",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKappaKernel.json",
+      "named_finish": "2026-11-03T16:15:13.444194+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKappaKernel-independent-20261103T161513Z.json",
+      "independent_finish": "2026-11-03T16:15:16.333229+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetKappaQuotient",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKappaQuotient.lean",
+      "sha256": "20f423ff79e50b05e9c8232a3e38a907caea34c4de88d175280160559ae85259",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKappaQuotient.json",
+      "named_finish": "2026-11-03T16:15:20.339900+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKappaQuotient-independent-20261103T161520Z.json",
+      "independent_finish": "2026-11-03T16:15:24.008206+00:00",
+      "status": "PASS"
+    }
+  ],
+  "literal_model": "S=MvPowerSeries (Fin 2) (WittVector p k), E=p-X0, Q=S/(E), J=span(range X), Rn=Q/m^n, intrinsic restricted Bn; n>=1.",
+  "scope": [
+    "Generic multiplicative set-power induction proves simultaneously f(x)=Teich(g(x)) and g(x) in the corresponding target ideal power. Submodule.span_pow and target nilpotence then prove source span-power kernel containment.",
+    "Actual finite kappa is exactly fullToFiniteRestrictedMap composed with existing restricted kappa; its underlying full-Witt and Xi Teichmuller readbacks are proved.",
+    "Images of both variables belong to the produced maximal ideal of Q. Nilpotence of image(m) in Rn therefore produces J^n<=ker finite kappa.",
+    "Ideal.Quotient.lift constructs the literal ring hom S/J^n to Bn with exact mk readback. Factorization is proved, not supplied as a premise."
+  ],
+  "failure_history": [
+    "Generator rewrite after fin_cases failed, including after explicit p/k donor application due to the concrete index expression; both baselines retained. Inferred donor equality and membership transport accepted.",
+    "Kernel let-composition attempt rejected; subsequent output exposed q.comp notation parser error, separately retained. Final source parenthesizes (q).comp and uses narrow f/g/comp/subtype simplification. No conversion-cause claim is made for parser-induced fallout.",
+    "No cap increase, new actions or stronger hypotheses."
+  ],
+  "not_claimed": [
+    "No continuity or finite-target p-regularity assumption; no odd-p premise added for this factorization.",
+    "No finite kappa Frobenius/ideal/u-compatibility or crystalline equivalence in this packet.",
+    "No general ramified p-h extension or group classification."
+  ]
+}

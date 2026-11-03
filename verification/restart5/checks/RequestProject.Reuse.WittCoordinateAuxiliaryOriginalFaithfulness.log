@@ -1,0 +1,34 @@
+import took 1.69s
+.olean serialization took 367ms
+RequestProject/Reuse/WittCoordinateAuxiliaryOriginalFaithfulness.lean:35:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittCoordinateAuxiliaryOriginal_morphism_unique_of_reduction`:
+  [Fintype l]
+  [Fintype t]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype l] [Fintype t] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of Module took 103ms
+tactic execution of Lean.Parser.Tactic.refine took 682ms
+typeclass inference of Module took 114ms
+type checking took 214ms
+elaboration took 482ms
+cumulative profiling times:
+	.olean serialization 367ms
+	attribute application 4.93ms
+	compilation (IR) 47.7ms
+	compilation (LCNF base) 309ms
+	compilation (LCNF mono) 76.6ms
+	elaboration 1.08s
+	fix level params 3.97ms
+	import 1.69s
+	initialization 36ms
+	instantiate metavars 11ms
+	interpretation 640ms
+	let-to-have transformation 0.988ms
+	linting 50.6ms
+	parsing 8.79ms
+	process pre-definitions 181ms
+	share common exprs 22.7ms
+	tactic execution 926ms
+	type checking 226ms
+	typeclass inference 3.81s

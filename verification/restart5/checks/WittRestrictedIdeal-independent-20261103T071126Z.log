@@ -1,0 +1,28 @@
+import took 1.53s
+VasiuICM.wittIdealRestricted_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A) :
+  VasiuICM.wittIdealRestricted p A J 0
+'VasiuICM.wittIdealRestricted_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 304ms
+VasiuICM.wittIdealRestricted_neg.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (x : WittVector p A) (hx : VasiuICM.wittIdealRestricted p A J x) : VasiuICM.wittIdealRestricted p A J (-x)
+'VasiuICM.wittIdealRestricted_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 341ms
+VasiuICM.wittIdealRestricted_mul.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (x y : WittVector p A) (hx : VasiuICM.wittIdealRestricted p A J x) : VasiuICM.wittIdealRestricted p A J (x * y)
+'VasiuICM.wittIdealRestricted_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 379ms
+VasiuICM.wittRestrictedIdeal.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A) :
+  Ideal (WittVector p A)
+'VasiuICM.wittRestrictedIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 357ms
+VasiuICM.mem_wittRestrictedIdeal.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (w : WittVector p A) : w ∈ VasiuICM.wittRestrictedIdeal p A J ↔ VasiuICM.wittIdealRestricted p A J w
+'VasiuICM.mem_wittRestrictedIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 381ms
+cumulative profiling times:
+	elaboration 1.76s
+	import 1.53s
+	initialization 34.1ms
+	interpretation 170ms
+	linting 2.28ms
+	parsing 0.596ms

@@ -1,0 +1,28 @@
+import took 1.59s
+VasiuICM.principalNormalQuotient_torsion.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) :
+  Module.IsTorsionBy A ((L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range) E
+'VasiuICM.principalNormalQuotient_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalQuotientModule.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) :
+  Module (A ⧸ Ideal.span {E}) ((L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range)
+'VasiuICM.principalNormalQuotientModule' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalQuotientModule_mk_smul.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E a : A)
+  (z : (L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range) : (Ideal.Quotient.mk (Ideal.span {E})) a • z = a • z
+'VasiuICM.principalNormalQuotientModule_mk_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalQuotientResidueEquiv.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) :
+  ((L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range) ≃ₗ[A ⧸ Ideal.span {E}] QuotSMulTop E T
+'VasiuICM.principalNormalQuotientResidueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalQuotientResidueEquiv_mk.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (z : L × T) :
+  (VasiuICM.principalNormalQuotientResidueEquiv A L T E) (Submodule.Quotient.mk z) = Submodule.Quotient.mk z.2
+'VasiuICM.principalNormalQuotientResidueEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 273ms
+	import 1.59s
+	initialization 33.3ms
+	interpretation 200ms
+	linting 1.74ms
+	parsing 0.471ms

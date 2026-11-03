@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittLinearQuotientPrimeRegular",
+  "start_utc": "2026-11-03T06:24:24.990050+00:00",
+  "source_sha256": "5eb9d9510294497911598c5e35fda36d729670c087aeda64c940b35268771b6d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittLinearQuotientPrimeRegular.olean",
+    "RequestProject/Reuse/WittLinearQuotientPrimeRegular.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FinTwoLinearQuotient": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FinTwoLinearQuotient.olean",
+        "bytes": 323616,
+        "sha256": "42e4d7da1533fe3efb37a7fd3469ffdc76cb2613259bce0000b6d2988d392623"
+      }
+    ],
+    "RequestProject.Reuse.WittFinTwoCanonicalDelta": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoCanonicalDelta.olean",
+        "bytes": 320496,
+        "sha256": "23f8b2c88d64bc12210255d37dec6fb0e4563cf6a943674e316e513811dfb800"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T06:24:28.175215+00:00",
+  "log_sha256": "1017651df23ca5e83f4c85d62fb6d63b1c3b3ddfb5b87951ad8d94954e7cc98a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittLinearQuotientPrimeRegular.olean",
+      "bytes": 413448,
+      "sha256": "b1367d7ed3e9d52315135ac3a081f74b39095b7f295e0cdbe07665ff69603fc8"
+    }
+  ]
+}

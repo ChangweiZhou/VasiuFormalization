@@ -1,0 +1,7 @@
+import RequestProject.Reuse.IdealPowerResidueMap
+#check VasiuICM.idealPowerResidueMap
+#print axioms VasiuICM.idealPowerResidueMap
+#check VasiuICM.idealPowerResidueMap_mk
+#print axioms VasiuICM.idealPowerResidueMap_mk
+#check VasiuICM.idealPowerResidueMap_kernel
+#print axioms VasiuICM.idealPowerResidueMap_kernel

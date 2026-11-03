@@ -1,0 +1,20 @@
+import took 1.8s
+VasiuICM.wittCoordinateNormalAutomorphismReduction_surjective.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type u_1) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l]
+  [Fintype t] :
+  Function.Surjective
+    (VasiuICM.finiteCoordinateAutomorphismReduction
+      (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+      (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+      (VasiuICM.wittCoordinateQuotientStep p k n) l t)
+'VasiuICM.wittCoordinateNormalAutomorphismReduction_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 498ms
+cumulative profiling times:
+	elaboration 498ms
+	import 1.8s
+	initialization 36.1ms
+	interpretation 197ms
+	linting 0.484ms
+	parsing 0.162ms

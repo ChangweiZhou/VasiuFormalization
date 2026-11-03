@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.CompletionPrincipalNatPowersInjection",
+  "start_utc": "2026-11-03T03:55:17.749426+00:00",
+  "source_sha256": "d68beeac1d46b24c044624bc2b7fb969a6010c51ba16cf761fb54a6fab3544a3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CompletionPrincipalNatPowersInjection.olean",
+    "RequestProject/Reuse/CompletionPrincipalNatPowersInjection.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.CompletionPrincipalLocalData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CompletionPrincipalLocalData.olean",
+        "bytes": 73128,
+        "sha256": "ab29268af6b92d913d12172875d5e556b05eca94dbee34aed7fe0e0e4c6b5680"
+      }
+    ],
+    "RequestProject.Reuse.PrincipalLocalNatPowersInjection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalLocalNatPowersInjection.olean",
+        "bytes": 99576,
+        "sha256": "936c9936a902807a41cb01535065a9b3bbe382364bba9b04945a256d3cf22b86"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T03:55:20.046578+00:00",
+  "log_sha256": "c77769cbb7d461c12c9e691b89f40cff0b55d17c4b9ac2cafb9fc5029b332221",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/CompletionPrincipalNatPowersInjection.olean",
+      "bytes": 64496,
+      "sha256": "b845310b825d0efa883cceb31332106f1a4e3a166d0fae10e9b31178eee3425f"
+    }
+  ]
+}

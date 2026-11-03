@@ -1,0 +1,25 @@
+import took 1.4s
+typeclass inference of NonUnitalNonAssocSemiring took 160ms
+typeclass inference of NonUnitalSemiring took 119ms
+cumulative profiling times:
+	.olean serialization 85.9ms
+	attribute application 0.5ms
+	compilation (IR) 9.88ms
+	compilation (LCNF base) 40.7ms
+	compilation (LCNF mono) 12.6ms
+	congr simp thm 5.4ms
+	elaboration 121ms
+	fix level params 1.96ms
+	import 1.4s
+	initialization 35.2ms
+	instantiate metavars 0.659ms
+	interpretation 213ms
+	let-to-have transformation 0.326ms
+	linting 7.54ms
+	parsing 4ms
+	process pre-definitions 34.8ms
+	share common exprs 6.61ms
+	simp 35.4ms
+	tactic execution 187ms
+	type checking 87.4ms
+	typeclass inference 937ms

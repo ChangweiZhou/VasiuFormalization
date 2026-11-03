@@ -1,0 +1,64 @@
+{
+  "milestone": "M1427",
+  "verdict": "PASS",
+  "review_type": "Read-only exact-source semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:54:14.808637+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.WittRestrictedNilpotentIdeal",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittRestrictedNilpotentIdeal.lean",
+      "sha256": "84fdb228ecc8e890aac1716c75459c104855c4589a5f2058969e86f7a9d4e414",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittRestrictedNilpotentIdeal.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:52:53.601866+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittRestrictedNilpotentIdeal-independent-20261103T125253Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:52:57.081484+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.WittRelativeMapKernel",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittRelativeMapKernel.lean",
+      "sha256": "a6f27926a2294d3995f9e25222e913116f540b5a2de4e000fe63e8666eb04a0c",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittRelativeMapKernel.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:52:59.622961+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittRelativeMapKernel-independent-20261103T125259Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:53:02.643359+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.IdealPowerQuotientImageNilpotent",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealPowerQuotientImageNilpotent.lean",
+      "sha256": "f840b629be199a9a4262d098a980691fa9bb7a6782a1ab03df30c68ff16a69be",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerQuotientImageNilpotent.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:53:11.323096+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealPowerQuotientImageNilpotent-independent-20261103T125311Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:53:13.411150+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.WittTargetRestrictedKernelCoordinates",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittTargetRestrictedKernelCoordinates.lean",
+      "sha256": "3861d357019c992d395ac876abf655cf5535827b8e33c41942bf725e1b5dd014",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittTargetRestrictedKernelCoordinates.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:53:37.257650+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittTargetRestrictedKernelCoordinates-independent-20261103T125337Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:53:40.346453+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "For a nilpotent ideal J, genuine restricted Witt membership is equivalent to coefficients in J plus an eventually-zero tail. Forward direction tests the defining decay at a nilpotence exponent; reverse direction transports zero membership in every ideal power along tail equalities.",
+    "The full Witt-map kernel is characterized exactly by coefficients in ker f using pinned WittVector.map_eq_zero_iff. Intersecting with the restricted ideal yields kernel-valued coefficients plus finite tail when ker f<=J and J is nilpotent. No surjectivity of f is assumed.",
+    "The generic ideal-power adapter proves image(m)^n=0 in A/m^n by map_pow and map_quotient_self, and ker(step)<=image(m) for n>=1.",
+    "The actual theorem applies these facts to the literal Q/m^(n+1) -> Q/m^n target step, with J=image(m) and exponent n+1. It preserves the genuine restricted ideal and actual quotient map."
+  ],
+  "failure_history": "Actual FunLike domain inference at Ideal.map mk failed; parent quarantined the baseline and supplied the identical explicit Q ->+* Q/m^(n+1) annotation. No new map, carrier, action or mathematical premise was introduced.",
+  "scope_limits": [
+    "No p cancellation, p-regularity, Noetherian or logarithmic identity is assumed.",
+    "The result identifies an intersection inside full Witt vectors; it does not yet construct the finite restricted target ring, its relative frame, logarithm or divided-Frobenius extension.",
+    "No crystalline/inverse-limit theorem or group association is asserted."
+  ]
+}

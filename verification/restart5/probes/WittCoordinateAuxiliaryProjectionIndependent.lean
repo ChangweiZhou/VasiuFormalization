@@ -1,0 +1,13 @@
+import RequestProject.Reuse.WittCoordinateAuxiliaryProjection
+#check VasiuICM.wittCoordinateStepPrincipal
+#print axioms VasiuICM.wittCoordinateStepPrincipal
+#check VasiuICM.wittCoordinateStepPrincipal_coe
+#print axioms VasiuICM.wittCoordinateStepPrincipal_coe
+#check VasiuICM.wittCoordinateStepPrincipal_divided
+#print axioms VasiuICM.wittCoordinateStepPrincipal_divided
+#check VasiuICM.wittCoordinateAuxiliaryProjectionIdeal
+#print axioms VasiuICM.wittCoordinateAuxiliaryProjectionIdeal
+#check VasiuICM.wittCoordinateAuxiliaryProjectionIdeal_add
+#print axioms VasiuICM.wittCoordinateAuxiliaryProjectionIdeal_add
+#check VasiuICM.wittCoordinateAuxiliaryProjection_divided
+#print axioms VasiuICM.wittCoordinateAuxiliaryProjection_divided

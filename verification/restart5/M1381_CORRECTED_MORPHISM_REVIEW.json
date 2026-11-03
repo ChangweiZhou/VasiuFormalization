@@ -1,0 +1,36 @@
+{
+  "milestone": "M1381",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic source review; no compilation by reviewer",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/SubmoduleKernelCorrection.lean",
+      "sha256": "f0aab6a1cc22d43f6a10c3b071dd3d22dc5355df2d9128abfe937a380c0ef38d"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalRepresentationCorrection.lean",
+      "sha256": "4ec8726ec9297d6e607e52182fbffe6ec93836c906d0d03eab3c8492df986386"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/IdealNormalMorphismCorrection.lean",
+      "sha256": "25bb0c98afdbd7ff71ada82df9c046345822821eb77725c7499aa9d999c4ac61"
+    }
+  ],
+  "compiler_status": {
+    "status": "All three named and independent checks accepted, as reported by parent",
+    "last_terminal": "2026-11-03T09:08:31Z"
+  },
+  "findings": [
+    "Correction has the correct sign f=f0+delta, where delta Psi=Phi(f0)-f0 Psi.",
+    "The Q restriction is literally fq0 plus the codRestricted delta composed with the source subtype; its coercion equals the corrected ambient map.",
+    "K subset Qprime is derived from K subset image(ker Dprime) under the literal subtype, rather than separately assumed.",
+    "Target Dprime and Fprime annihilation kills the correction contributions to Phi.",
+    "The final receiver produces spanning Psi from source ideal action and D generation, then obtains both operator laws by the mixed-target representation criterion.",
+    "The target is an arbitrary module; no target finite-free or Frobenius-surjectivity assumption is introduced."
+  ],
+  "scope_limits": [
+    "Conditional correction only: initial f0/fq0 and their literal coercion readback remain supplied.",
+    "Defect membership hEta and target Dprime/Fprime kernel annihilation remain explicit supplied premises.",
+    "No actual reduction-lift endpoint until these premises are discharged; no crystalline or general-window equivalence, inverse-limit descent or group association."
+  ]
+}

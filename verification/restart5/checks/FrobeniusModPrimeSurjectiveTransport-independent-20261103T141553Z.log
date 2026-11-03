@@ -1,0 +1,13 @@
+import took 1.58s
+VasiuICM.frobeniusModPrime_surjective_transport.{u_1, u_2} (p : ℕ) (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (σ : A →+* A) (τ : B →+* B) (f : A →+* B) (hf : Function.Surjective ⇑f)
+  (hcomm : ∀ (a : A), f (σ a) = τ (f a)) (hmod : ∀ (a : A), σ a - a ^ p ∈ Ideal.span {↑p}) (b : B) :
+  τ b - b ^ p ∈ Ideal.span {↑p}
+'VasiuICM.frobeniusModPrime_surjective_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 12.5ms
+	import 1.58s
+	initialization 38.4ms
+	interpretation 149ms
+	linting 0.558ms
+	parsing 0.172ms

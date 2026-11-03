@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCoordinateQuotientFrame",
+  "start_utc": "2026-11-03T07:53:02.026361+00:00",
+  "source_sha256": "34b1949eb72f228f03d5d5afb617568b1c805aa9e2b14034298cdb918223e9fa",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCoordinateQuotientFrame.olean",
+    "RequestProject/Reuse/WittCoordinateQuotientFrame.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCoordinateQuotientOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateQuotientOperators.olean",
+        "bytes": 553864,
+        "sha256": "a4b9d1bf25907e8caefdd5a528e5367046d0483b80c8de11bd8f6f4184e4fc26"
+      }
+    ],
+    "RequestProject.Reuse.RegularPrincipalDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RegularPrincipalDividedFrobenius.olean",
+        "bytes": 127576,
+        "sha256": "dcd631491a54e51c2543a4f768dffca810bf4a6223a3104da74e18be94891298"
+      }
+    ],
+    "RequestProject.Reuse.FrobeniusFrameData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FrobeniusFrameData.olean",
+        "bytes": 204600,
+        "sha256": "5994b5b28b2356d6f125e9c38a3ac010c765d21aa1757555643573c767401ae1"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:53:07.322285+00:00",
+  "log_sha256": "54fc1093945e4ba3aa62142ea9a9fd3c86921e02f7106d994163d62a65dacfe5",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateQuotientFrame.olean",
+      "bytes": 555640,
+      "sha256": "31684fd579a736d3fe640f76de72ea402394c6dfd36757d0c40df67060ea2eca"
+    }
+  ]
+}

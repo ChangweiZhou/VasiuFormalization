@@ -1,0 +1,27 @@
+import took 1.9s
+VasiuICM.wittIdealKernel_coeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (z : ↥(RingHom.ker (WittVector.map (Ideal.Quotient.mk J)))) (n : ℕ) : (↑z).coeff n ∈ J
+'VasiuICM.wittIdealKernel_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 403ms
+VasiuICM.wittSquareZeroKernelTail.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (z : ↥(RingHom.ker (WittVector.map (Ideal.Quotient.mk J)))) : ↥(RingHom.ker (WittVector.map (Ideal.Quotient.mk J)))
+'VasiuICM.wittSquareZeroKernelTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 408ms
+VasiuICM.wittSquareZeroKernelTail_coeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (z : ↥(RingHom.ker (WittVector.map (Ideal.Quotient.mk J)))) (n : ℕ) :
+  (↑(VasiuICM.wittSquareZeroKernelTail p A J z)).coeff n = (↑z).coeff (n + 1)
+'VasiuICM.wittSquareZeroKernelTail_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 350ms
+VasiuICM.wittSquareZeroKernelTail_add.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (hJ : J ^ 2 = ⊥) (z w : ↥(RingHom.ker (WittVector.map (Ideal.Quotient.mk J)))) :
+  VasiuICM.wittSquareZeroKernelTail p A J (z + w) =
+    VasiuICM.wittSquareZeroKernelTail p A J z + VasiuICM.wittSquareZeroKernelTail p A J w
+'VasiuICM.wittSquareZeroKernelTail_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 370ms
+cumulative profiling times:
+	elaboration 1.53s
+	import 1.9s
+	initialization 36.7ms
+	interpretation 202ms
+	linting 2.07ms
+	parsing 0.65ms

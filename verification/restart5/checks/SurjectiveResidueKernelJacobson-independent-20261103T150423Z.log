@@ -1,0 +1,12 @@
+import took 1.51s
+VasiuICM.surjectiveResidueKernel_le_jacobson.{u_1, u_2, u_3} (A : Type u_1) (B : Type u_2) (k : Type u_3) [CommRing A]
+  [CommRing B] [CommRing k] (f : A →+* B) (hf : Function.Surjective ⇑f) (ρ : A →+* k) (τ : B →+* k)
+  (hcomm : ∀ (a : A), τ (f a) = ρ a) (hρ : RingHom.ker ρ ≤ Ring.jacobson A) : RingHom.ker τ ≤ Ring.jacobson B
+'VasiuICM.surjectiveResidueKernel_le_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 31.2ms
+	import 1.51s
+	initialization 33.7ms
+	interpretation 170ms
+	linting 0.513ms
+	parsing 0.106ms

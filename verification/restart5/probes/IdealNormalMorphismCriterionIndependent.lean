@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealNormalMorphismCriterion
+#check VasiuICM.idealNormalMorphism_representation_criterion
+#print axioms VasiuICM.idealNormalMorphism_representation_criterion

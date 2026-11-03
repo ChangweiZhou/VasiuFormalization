@@ -1,0 +1,59 @@
+{
+  "milestone": "M1411",
+  "verdict": "PASS",
+  "method": "Read-only source and existing receipt inspection; no compiler runs.",
+  "sources": [
+    {
+      "module": "LocalHodgeSummandBasisLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalHodgeSummandBasisLift.lean",
+      "sha256": "37037e580b44f850ddd7802f2daf9a7bfa44ef30abbb921282f0749a9ca82760",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalHodgeSummandBasisLift.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalHodgeSummandBasisLift-independent-20261103T104157Z.json",
+      "named_finish": "2026-11-03T10:41:57.385606+00:00",
+      "independent_finish": "2026-11-03T10:42:00.074204+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "HodgeCoordinatePreimage",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/HodgeCoordinatePreimage.lean",
+      "sha256": "3e0e4b1a645d783fa7d1dcb66ec4a49173241b9df421d711ce30203e93a383cb",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.HodgeCoordinatePreimage.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/HodgeCoordinatePreimage-independent-20261103T104220Z.json",
+      "named_finish": "2026-11-03T10:42:20.153985+00:00",
+      "independent_finish": "2026-11-03T10:42:21.971000+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "LocalHodgeNormalPreimage",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalHodgeNormalPreimage.lean",
+      "sha256": "4257c2c90b1e9b95c8681ac620102758118dddd147dc7bfffd6b78f93e4e1401",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalHodgeNormalPreimage.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalHodgeNormalPreimage-independent-20261103T104249Z.json",
+      "named_finish": "2026-11-03T10:42:48.971094+00:00",
+      "independent_finish": "2026-11-03T10:42:52.101805+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "LocalQuotientHodgeNormalPreimage",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalQuotientHodgeNormalPreimage.lean",
+      "sha256": "3ea49789d0616560a555e9b33092abd4c67ccca0a23042cff2c277748c16bbd7",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalQuotientHodgeNormalPreimage.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalQuotientHodgeNormalPreimage-independent-20261103T104305Z.json",
+      "named_finish": "2026-11-03T10:43:05.194708+00:00",
+      "independent_finish": "2026-11-03T10:43:07.907761+00:00",
+      "status": "accepted"
+    }
+  ],
+  "findings": [
+    "Finite bases of both complemented target summands are produced from their split inclusion in the finite free ambient over the local target; their concatenation lifts through the accepted local basis theorem.",
+    "The generic preimage receiver uses only the exact reduction square and left-summand membership readback, and proves equality with the literal normal submodule over ker f.",
+    "The local assembly constructs both coordinate equivalences from the produced bases, proving its reduction square by source-basis ext and its left-summand membership by prodEquivOfIsCompl.",
+    "The quotient specialization derives H proper and A/H nontrivial from H <= Ring.jacobson A and actual local-ring nontriviality; quotient surjectivity and Ideal.mk_ker supply the remaining inputs. No target nontriviality premise is added."
+  ],
+  "scope_limits": [
+    "V and its legitimate complement W are inputs; no desired preimage normal coordinates, basis or rank equality assumed.",
+    "Ambient source is a literal finite coordinate module. Arbitrary original P transport remains separate.",
+    "Produced normal coordinates for Hodge preimage only: no reconstructed D/F maps, ideal action or generation conclusion.",
+    "No equivalence without Hodge data, target crystalline comparison or group association."
+  ]
+}

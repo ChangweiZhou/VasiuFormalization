@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittCoordinateAuxiliaryOriginalFaithfulness
+#check VasiuICM.wittCoordinateAuxiliaryOriginal_morphism_unique_of_reduction
+#print axioms VasiuICM.wittCoordinateAuxiliaryOriginal_morphism_unique_of_reduction

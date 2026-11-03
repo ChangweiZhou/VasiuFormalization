@@ -1,0 +1,3 @@
+import RequestProject.Reuse.OriginalHodgeMorphismCriterion
+#check VasiuICM.originalHodgeMorphism_preserves_iff
+#print axioms VasiuICM.originalHodgeMorphism_preserves_iff

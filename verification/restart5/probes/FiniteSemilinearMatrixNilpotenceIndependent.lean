@@ -1,0 +1,11 @@
+import RequestProject.Reuse.FiniteSemilinearMatrixNilpotence
+#check VasiuICM.semilinearIterateKernel
+#print axioms VasiuICM.semilinearIterateKernel
+#check VasiuICM.finiteSemilinearMatrixValue
+#print axioms VasiuICM.finiteSemilinearMatrixValue
+#check VasiuICM.finiteSemilinearMatrixValue_lowers
+#print axioms VasiuICM.finiteSemilinearMatrixValue_lowers
+#check VasiuICM.finiteSemilinearMatrixValue_iterate_zero
+#print axioms VasiuICM.finiteSemilinearMatrixValue_iterate_zero
+#check VasiuICM.finiteSemilinearMatrixValue_locally_nilpotent
+#print axioms VasiuICM.finiteSemilinearMatrixValue_locally_nilpotent

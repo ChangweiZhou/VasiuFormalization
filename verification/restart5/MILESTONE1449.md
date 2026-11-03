@@ -1,0 +1,3 @@
+# M1449 — Actual enlarged finite target frame
+
+The same actual upper restricted Witt ring now has the enlarged frame on its ordinary constant-coefficient kernel plus the literal finite-step kernel. Left/right F1 readbacks are proved by the checked compatible-extension corollaries; the image spans one and enlarged ideal plus p lies in the Jacobson radical. Existing Frobenius mod-p certificate completes FrobeniusFrameData. Two named and independent modules pass at unchanged caps; actual readback serialization measured167seconds. Rejected direct/inferred variants and exact no-export diagnostic remain separate. Quotient identification, theta=p and strict step compatibility remain next gates; no crystalline or group association claim. Private after M1299.

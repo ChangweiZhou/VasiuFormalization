@@ -1,0 +1,12 @@
+import took 1.53s
+VasiuICM.wittRestricted_mul_tail.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (x y : WittVector p A) (hx : VasiuICM.wittIdealRestricted p A J x) (N : ℕ) : ∃ M, ∀ n ≥ M, (x * y).coeff n ∈ J ^ N
+'VasiuICM.wittRestricted_mul_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 339ms
+cumulative profiling times:
+	elaboration 339ms
+	import 1.53s
+	initialization 36.5ms
+	interpretation 159ms
+	linting 0.436ms
+	parsing 0.106ms

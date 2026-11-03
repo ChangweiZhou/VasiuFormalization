@@ -1,0 +1,26 @@
+import took 1.62s
+VasiuICM.principalNormalQuotientBasis.{u_1, u_2, u_3, u_4} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) {ι : Type u_4} (b : Module.Basis ι A T) :
+  Module.Basis ι (A ⧸ Ideal.span {E}) ((L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range)
+'VasiuICM.principalNormalQuotientBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 204ms
+VasiuICM.principalNormalQuotientBasis_apply.{u_1, u_2, u_3, u_4} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) {ι : Type u_4}
+  (b : Module.Basis ι A T) (i : ι) :
+  (VasiuICM.principalNormalQuotientBasis A L T E b) i = Submodule.Quotient.mk (0, b i)
+'VasiuICM.principalNormalQuotientBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 216ms
+VasiuICM.principalNormalQuotient_finite_free.{u_1, u_2, u_3, u_4} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) {ι : Type u_4}
+  (b : Module.Basis ι A T) [Finite ι] :
+  Module.Finite (A ⧸ Ideal.span {E}) ((L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range) ∧
+    Module.Free (A ⧸ Ideal.span {E}) ((L × T) ⧸ (VasiuICM.principalNormalMap A L T E).range)
+'VasiuICM.principalNormalQuotient_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 222ms
+cumulative profiling times:
+	elaboration 641ms
+	import 1.62s
+	initialization 34.8ms
+	interpretation 179ms
+	linting 1.13ms
+	parsing 0.394ms

@@ -1,0 +1,59 @@
+{
+  "milestone": "M1408",
+  "verdict": "PASS_GENERIC_ONLY",
+  "method": "Read-only sources and receipts; no compilation.",
+  "sources": [
+    {
+      "module": "IdealNormalIdealEnlargement",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalIdealEnlargement.lean",
+      "sha256": "297a2dca1b307787e401bc049f9823652babea0cc582c507bc3b151bfe468a2f",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalIdealEnlargement.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalIdealEnlargement-independent-20261103T102444Z.json",
+      "named_finish": "2026-11-03T10:24:44.308890+00:00",
+      "independent_finish": "2026-11-03T10:24:46.227916+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "IdealNormalIdealEnlargementOperators",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalIdealEnlargementOperators.lean",
+      "sha256": "6d44a1c9ef4c2143c4936fe7b22b64b5d5b8bc14716240d1b2f43c8de70f656a",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalIdealEnlargementOperators.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalIdealEnlargementOperators-independent-20261103T102506Z.json",
+      "named_finish": "2026-11-03T10:25:06.870604+00:00",
+      "independent_finish": "2026-11-03T10:25:08.448151+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "IdealNormalStandardHodge",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalStandardHodge.lean",
+      "sha256": "5f580140c79b19dc4206099b12f809ab9f17d303c1cd915c9ad7d92dabb9d2d0",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalStandardHodge.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalStandardHodge-independent-20261103T102526Z.json",
+      "named_finish": "2026-11-03T10:25:26.431797+00:00",
+      "independent_finish": "2026-11-03T10:25:28.492920+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "IdealNormalHodgeFactor",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalHodgeFactor.lean",
+      "sha256": "460e12dc2a8a47c821260df746f2f941c1364c03553e2532094b1637afe81249",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalHodgeFactor.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalHodgeFactor-independent-20261103T102621Z.json",
+      "named_finish": "2026-11-03T10:26:21.491507+00:00",
+      "independent_finish": "2026-11-03T10:26:23.362861+00:00",
+      "status": "accepted"
+    }
+  ],
+  "findings": [
+    "Literal inclusion Q_H <= Q_I and its coe rfl preserve ambient and submodule carriers.",
+    "Q_H sup I P = Q_I is proved by finite decomposition of right coordinates; only t requires finiteness for this equality.",
+    "Divided-map restriction uses explicit scalar-map agreement on H, same sigma and ordinary U; no surjectivity or frame classification assumed.",
+    "Hodge left is the actual left coordinate submodule over A/H, with explicit complement, image/preimage and kernel H P. The factor map sends it onto the corresponding left submodule over A/I.",
+    "No statement incorrectly identifies the image of Q_I in P/H P with auxiliary Hodge."
+  ],
+  "scope_limits": [
+    "Actual WittCoordinatePrincipalAuxiliaryRestriction failed and is not accepted by this review. Its inferred inclusion and ideal-product types reached existing caps; later errors may be cascading.",
+    "Fixed standard Hodge lift, not arbitrary lifted Hodge reconstruction, ideal-enlargement equivalence, target relative-frame comparison or classification."
+  ],
+  "repair_assessment": "Isolate scalar restriction first. Explicitly type H <= I before applying it to z.property, and explicitly type the resulting subtype. In the later combined statement annotate the ideal-product result as Submodule A P. These preserve the original map/action, but success is not established by this review."
+}

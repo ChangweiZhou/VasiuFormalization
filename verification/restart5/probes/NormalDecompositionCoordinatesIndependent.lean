@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalDecompositionCoordinates
+#check VasiuICM.normalDecompositionCoordinateEquiv
+#print axioms VasiuICM.normalDecompositionCoordinateEquiv
+#check VasiuICM.normalDecompositionCoordinateEquiv_Q
+#print axioms VasiuICM.normalDecompositionCoordinateEquiv_Q

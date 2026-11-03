@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-11-03T15:36:38.423205+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1448,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetEnlargedDividedReadbacks",
+    "RequestProject.Reuse.WittFiniteTargetEnlargedFrame"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedDividedReadbacks.lean",
+      "original_sha256": "83ed3aa41c39bda523bb6514565f312b045739b79af95641acd25d6b8c8f8e34"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedFrame.lean",
+      "original_sha256": "e1ef2630414b58223027431901565190af4c1b41e193126158e3de427342f76a"
+    },
+    {
+      "path": "verification/restart5/M1449_FINITE_TARGET_ENLARGED_FRAME_REVIEW.json",
+      "original_sha256": "8ed8c062571e63b5f305e33e3cb43bfaf8f97a766e227386e42d73e84ba87b59"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1449.md",
+      "original_sha256": "b38e68f87af4ec7b74835be3516eb8283a8fd26f8cf1d4330668d63eaacf421e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedDividedReadbacks.json",
+      "original_sha256": "504c7c7a99c562ef5ca2189608675c0d5ba597dfc3ab1ed823196a7d9fc75cd0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedDividedReadbacks.log",
+      "original_sha256": "fd9b2dc4005a060a491f9db6dbc278daf9f5f7b47a2a624895ecb0bb500c106a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedFrame.json",
+      "original_sha256": "e87df6b44e3646974a5a2b545b88085b2804eea742b6c680fbfc3fb8ffe143b8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedFrame.log",
+      "original_sha256": "99d20358bcf690170eb03f4345b00e576333e805faa0dd89245ac6bd9101b34e"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedDividedReadbacks-independent-20261103T153500Z.json",
+      "original_sha256": "cb129466dbe0817219bd9221463011c2fb3f6a7ca88e26ca1c72c76c3efabdfd"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedDividedReadbacks-independent-20261103T153500Z.log",
+      "original_sha256": "01c6071d6411dcf310388d3dbb754fde7c2e7fc8f219e01b33f6256b1d192bc5"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedFrame-independent-20261103T153555Z.json",
+      "original_sha256": "44e77f12dd9921d3765d806bd33da1320af7b3b256fe92a3d52e0bb942d5f46f"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedFrame-independent-20261103T153555Z.log",
+      "original_sha256": "819740849ce31d8a8026ace2b8149989aeb6196e2dea56ee6f143900045c3645"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedDividedReadbacksIndependent.lean",
+      "original_sha256": "ad052d8172df8782d7ba0bf3b4f75d207ba4edd837aba44be4521f95ebd2ac51"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedFrameIndependent.lean",
+      "original_sha256": "d988585610aab189e993d5e5c062aa3e0a1ac9b5ef2f09565e6ee96d184a0eeb"
+    }
+  ]
+}

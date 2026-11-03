@@ -1,0 +1,30 @@
+{
+  "milestone": "M1395",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic source review; no compilation",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NormalCoordinateOriginalReduction.lean",
+      "sha256": "b999da00a3250e1408083979d9e466fc924c2b4ea0f79dfac2662a864ce534bb"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NormalOriginalReductionSquares.lean",
+      "sha256": "f69cca13373d148a0eff7a758d0e2935c21d1b0d6bbe9867faea62981ea351fb"
+    }
+  ],
+  "compiler_status": {
+    "status": "Both named and independent checks accepted, as reported by parent",
+    "failure_provenance": "Proof-only hQ/hIJ binder omission preserved and repaired with include; no action change."
+  },
+  "findings": [
+    "Original ambient reduction is e composed with canonical coordinate reduction; Q reduction is induced eQ composed with canonical Q reduction. Underlying coercion readback is rfl.",
+    "Exact Q preimage follows the original coordinate equality and ideal comap equality. Both reductions are surjective from coefficient-map surjectivity, with Q preimages obtained through the exact preimage theorem.",
+    "D and F diagrams to the original operators are composed using congrArg e and the original operator readbacks, with no concrete record rewriting or replacement map.",
+    "Arbitrary coordinate index types suffice for these diagrams and surjectivity statements."
+  ],
+  "scope_limits": [
+    "Generic diagram receiver retains coordinate reduction and original readback hypotheses; actual producer must discharge them.",
+    "No ambient tensor/basechange comparison or tensor-Q isomorphism in this packet.",
+    "No crystalline/window category equivalence, inverse-limit descent or group association."
+  ]
+}

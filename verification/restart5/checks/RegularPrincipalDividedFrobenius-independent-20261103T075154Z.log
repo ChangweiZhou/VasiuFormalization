@@ -1,0 +1,24 @@
+import took 1.4s
+VasiuICM.regularPrincipalDividedFrobenius.{u_1} (A : Type u_1) [CommRing A] (E : A) (hE : IsRegular E) (σ : A →+* A) :
+  ↥(Ideal.span {E}) →ₛₗ[σ] A
+'VasiuICM.regularPrincipalDividedFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.regularPrincipalDividedFrobenius_coordinate.{u_1} (A : Type u_1) [CommRing A] (E : A) (hE : IsRegular E)
+  (σ : A →+* A) (a : A) :
+  (VasiuICM.regularPrincipalDividedFrobenius A E hE σ) ((VasiuICM.regularPrincipalIdealCoordinateEquiv A E hE) a) = σ a
+'VasiuICM.regularPrincipalDividedFrobenius_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.regularPrincipalDividedFrobenius_generator.{u_1} (A : Type u_1) [CommRing A] (E : A) (hE : IsRegular E)
+  (σ : A →+* A) : (VasiuICM.regularPrincipalDividedFrobenius A E hE σ) (VasiuICM.principalIdealGenerator A E) = 1
+'VasiuICM.regularPrincipalDividedFrobenius_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.regularPrincipalDividedFrobenius_relation.{u_1} (A : Type u_1) [CommRing A] (E : A) (hE : IsRegular E)
+  (σ : A →+* A) (z : ↥(Ideal.span {E})) : σ ↑z = σ E * (VasiuICM.regularPrincipalDividedFrobenius A E hE σ) z
+'VasiuICM.regularPrincipalDividedFrobenius_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.regularPrincipalDividedFrobenius_span_range.{u_1} (A : Type u_1) [CommRing A] (E : A) (hE : IsRegular E)
+  (σ : A →+* A) : Submodule.span A (Set.range ⇑(VasiuICM.regularPrincipalDividedFrobenius A E hE σ)) = ⊤
+'VasiuICM.regularPrincipalDividedFrobenius_span_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 139ms
+	import 1.4s
+	initialization 39.7ms
+	interpretation 163ms
+	linting 2ms
+	parsing 0.687ms

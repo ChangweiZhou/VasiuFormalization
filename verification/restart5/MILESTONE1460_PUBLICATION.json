@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T16:54:33.264435+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1459,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.SemilinearCorrectionBasisFormula",
+    "RequestProject.Reuse.IdealNormalRepresentationBasis",
+    "RequestProject.Reuse.IdealNormalKernelColumnMap",
+    "RequestProject.Reuse.IdealNormalKernelColumnRepresentation"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalKernelColumnMap.lean",
+      "original_sha256": "ca28ebc73285f8ca7319cc4e377ebd02b22bd69d5e26dafeb922c6b338d61a5c"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalKernelColumnRepresentation.lean",
+      "original_sha256": "16dfc4da2a0cf2f103c433004b56e2a783a6c214be4ea5aaa2e3fe30f00a74e7"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalRepresentationBasis.lean",
+      "original_sha256": "81a4425a9385f7182e562c8c2680ddcdc2b2dfa8c75d9dc54804bc2866f9b610"
+    },
+    {
+      "path": "RequestProject/Reuse/SemilinearCorrectionBasisFormula.lean",
+      "original_sha256": "7b8823baaa4a44dc8bffab1a6399cf0e0ec5513b08b97ef724da2536ab974ed6"
+    },
+    {
+      "path": "verification/restart5/M1460_NORMAL_FEEDBACK_COLUMNS_REVIEW.json",
+      "original_sha256": "98a4941379513f57a11a1eb5f4b83e763326e695fdd74fe3546bc8d0d0d576c0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1460.md",
+      "original_sha256": "d1dca46b233e61c758e118a2bd115247b58cb9a1d69d599970f0b9915de6a5d9"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalKernelColumnMap-independent-20261103T165200Z.json",
+      "original_sha256": "28f712fb907c541282145d74027b42fba3b1c312d6c156dc9486520b17d613a5"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalKernelColumnMap-independent-20261103T165200Z.log",
+      "original_sha256": "a6a82ddda260bc963d248264258cb3a855424cf6f887833c45ca961956694b8e"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalKernelColumnRepresentation-independent-complete-20261103T165259Z.json",
+      "original_sha256": "bc0af909dee732d01378f87a252aa39c06d29f855d064f7d7bee3e64ad7c5e79"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalKernelColumnRepresentation-independent-complete-20261103T165259Z.log",
+      "original_sha256": "b27dabe65e25efb0441796226eb439d1f4361bc44085a93c1dca58909eb7ec73"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalRepresentationBasis-independent-20261103T165155Z.json",
+      "original_sha256": "17151b319b681112b64c1e459782412f0de86f7d09f6ea53ba29e61b63786b89"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalRepresentationBasis-independent-20261103T165155Z.log",
+      "original_sha256": "d5163f6ce4b35dc71e0f5a47d0783b7d0587d31ab2d653face4c137a9ba7e839"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalKernelColumnMap.json",
+      "original_sha256": "e953b944875b70bddfae367ed59bcbd46c9e205c0c2f198e82c07802c81a746f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalKernelColumnMap.log",
+      "original_sha256": "6fe452657a13f67a720cdbed7776f7c58ed44e500e01e99ddb2fe0ca3e2752e4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalKernelColumnRepresentation.json",
+      "original_sha256": "7d992ddbcd8caf7d9260f8ce50a4053c6ddb092edda3779a9a0755f42a2900eb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalKernelColumnRepresentation.log",
+      "original_sha256": "04cf400de507dce5a0e5384270512b838c613e3b62b6f6b7eb74cb54358fbc7d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalRepresentationBasis.json",
+      "original_sha256": "7c2c52c3f86d08a73ef0269740a5dba6065a5b40f528d9c41979c8ea495dff8d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalRepresentationBasis.log",
+      "original_sha256": "fa2414ec8b659f15739796e47e2c0a5e3eb151741cbd246d2f2bd0703b9e990b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearCorrectionBasisFormula.json",
+      "original_sha256": "ab55d1a8941909cad77fad9620c94257a2ad0846d90f42daf91e61628cad2b5b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearCorrectionBasisFormula.log",
+      "original_sha256": "87859574f74c151a5188aa1feea6d8db0334a9f117401869a2089c7460d795c4"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearCorrectionBasisFormula-independent-20261103T165150Z.json",
+      "original_sha256": "6e829446f514cb14bf01f0eb9acfc6ee78fc98aed423ca14c4d0cd18d399e96c"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearCorrectionBasisFormula-independent-20261103T165150Z.log",
+      "original_sha256": "ef81d0327cf5be870967d681536ef8ce092a36f83424890f004656c69722a048"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalKernelColumnMapIndependent.lean",
+      "original_sha256": "e37dbbda031d04e71d478e70440e45b1baf17d0536ff72990f59303bf336a351"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalKernelColumnRepresentationIndependent.lean",
+      "original_sha256": "321e75e8efd67b541b639987aa1b9dc9e91b29d5f578c4a91f0f353de644e301"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalRepresentationBasisIndependent.lean",
+      "original_sha256": "8ff9247b0a8c1288f515c11169c91d7ba2f1f3906a93fbc5051f89a6827c9b6d"
+    },
+    {
+      "path": "verification/restart5/probes/SemilinearCorrectionBasisFormulaIndependent.lean",
+      "original_sha256": "46505d3d4300ce2aefb0281faf04b4816d2cbb885874264b627822a558aa1917"
+    }
+  ]
+}

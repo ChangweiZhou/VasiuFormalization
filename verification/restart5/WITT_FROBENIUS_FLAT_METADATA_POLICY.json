@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "Reuse.WittFrobeniusDecomposition",
+    "Reuse.WittFrobeniusBasis",
+    "Reuse.WittFrobeniusFlat",
+    "Vasiu.ActualModularStageWittFrobeniusFlat"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact named+independent standard axioms; literal Module.compHom sigma action readback; actual residue perfectness produced internally."
+}

@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCoordinateAuxiliaryNormalGeneration",
+  "start_utc": "2026-11-03T08:18:38.967374+00:00",
+  "source_sha256": "10b2e772d454600536e214a75b1c86649915edeb6f8e729c6ebec7906f56b03f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryNormalGeneration.olean",
+    "RequestProject/Reuse/WittCoordinateAuxiliaryNormalGeneration.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCoordinateAuxiliaryTheta": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryTheta.olean",
+        "bytes": 522552,
+        "sha256": "439501a783a2dc3e01183438a51d89c9374df6605a0ccaf1479744bd7bd888a4"
+      }
+    ],
+    "RequestProject.Reuse.IdealNormalGeneration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalGeneration.olean",
+        "bytes": 263464,
+        "sha256": "1f8513e03ea57b97b136e6bab8869ae58dcf38ad5fe75d3cab391c516038e96b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T08:18:42.793845+00:00",
+  "log_sha256": "66670235a8c513707d0d17524f8847f7e63ebbc9f4a06aefa21cfc642dc1328b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateAuxiliaryNormalGeneration.olean",
+      "bytes": 516552,
+      "sha256": "5a110282cc39df81123c05c3fcaf4e1c81aef49c0235fc4449065815bf7c22d3"
+    }
+  ]
+}

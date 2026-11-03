@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "Reuse.PrincipalNormalQuotient",
+    "Reuse.PrincipalNormalQuotientAction",
+    "Reuse.PrincipalQuotientTensorAction",
+    "Reuse.PrincipalNormalQuotientBasis"
+  ],
+  "excluded_declarations": [],
+  "policy": "Named+independent all declarations. Literal P/Q, canonical torsion-derived residue action and explicit mk-scalar readback. Quotient-ring linearity proved before basis transport."
+}

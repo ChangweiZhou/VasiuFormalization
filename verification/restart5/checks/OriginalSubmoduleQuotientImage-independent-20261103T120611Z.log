@@ -1,0 +1,19 @@
+import took 1.79s
+VasiuICM.originalSubmodule_quotientImage_preimage.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (Q : Submodule A P) (hIP : VasiuICM.idealModuleProduct A P I ≤ Q) :
+  Submodule.comap (VasiuICM.idealProductQuotientProjection A P I)
+      (Submodule.map (VasiuICM.idealProductQuotientProjection A P I) Q) =
+    Q
+'VasiuICM.originalSubmodule_quotientImage_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinate_idealModuleProduct_le.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (I : Ideal A) (l : Type u_3) (t : Type u_4) (Q : Submodule A P)
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) :
+  VasiuICM.idealModuleProduct A P I ≤ Q
+'VasiuICM.normalCoordinate_idealModuleProduct_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 115ms
+	import 1.79s
+	initialization 49ms
+	interpretation 187ms
+	linting 0.79ms
+	parsing 0.195ms

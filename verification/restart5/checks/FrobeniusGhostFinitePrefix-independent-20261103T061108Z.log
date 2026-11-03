@@ -1,0 +1,12 @@
+import took 1.1s
+VasiuICM.frobeniusGhost_finite_prefix.{u_1} (A : Type u_1) [CommRing A] (p : ℕ) (σ : A →+* A)
+  (hσ : ∀ (a : A), ↑p ∣ σ a - a ^ p) (x : A) (n : ℕ) :
+  ∃ c, ∀ j ≤ n, (⇑σ)^[j] x = ∑ i ∈ Finset.range (j + 1), ↑p ^ i * c i ^ p ^ (j - i)
+'VasiuICM.frobeniusGhost_finite_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 90.8ms
+	import 1.1s
+	initialization 33.5ms
+	interpretation 120ms
+	linting 0.532ms
+	parsing 0.0924ms

@@ -1,0 +1,9 @@
+import RequestProject.Reuse.FrameKernelSubmoduleCertificate
+#check VasiuICM.idealModuleProduct
+#print axioms VasiuICM.idealModuleProduct
+#check VasiuICM.idealModuleProduct_eq
+#print axioms VasiuICM.idealModuleProduct_eq
+#check VasiuICM.idealModuleProduct_frobenius_kernel
+#print axioms VasiuICM.idealModuleProduct_frobenius_kernel
+#check VasiuICM.idealModuleProduct_divided_kernel
+#print axioms VasiuICM.idealModuleProduct_divided_kernel

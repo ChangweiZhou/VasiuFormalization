@@ -1,0 +1,16 @@
+import took 1.85s
+VasiuICM.semilinear_ideal_smul_le_ker.{u_1, u_2} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  [AddCommGroup M] [Module A M] (K : Ideal A) (hK : ∀ a ∈ K, σ a = 0) (F : M →ₛₗ[σ] M) : K • ⊤ ≤ F.ker
+'VasiuICM.semilinear_ideal_smul_le_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.divided_ideal_smul_le_kernel_image.{u_1, u_2} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  [AddCommGroup M] [Module A M] (I K : Ideal A) (hKI : K ≤ I) (F1 : ↥I →ₛₗ[σ] A) (hK : ∀ (a : ↥I), ↑a ∈ K → F1 a = 0)
+  (Q : Submodule A M) (hIQ : ∀ (a : ↥I) (v : M), ↑a • v ∈ Q) (D : ↥Q →ₛₗ[σ] M) (F : M →ₛₗ[σ] M)
+  (hact : ∀ (a : ↥I) (v : M), D ⟨↑a • v, ⋯⟩ = F1 a • F v) : K • ⊤ ≤ Submodule.map Q.subtype D.ker
+'VasiuICM.divided_ideal_smul_le_kernel_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 53.9ms
+	import 1.85s
+	initialization 42.5ms
+	interpretation 220ms
+	linting 0.747ms
+	parsing 0.278ms

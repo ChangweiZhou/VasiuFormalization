@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFiniteTargetStepOrdinarySurjective
+#check VasiuICM.wittFiniteTargetStepKernelMap_surjective
+#print axioms VasiuICM.wittFiniteTargetStepKernelMap_surjective
+#check VasiuICM.wittFiniteTargetStepMap_ordinary_ideal
+#print axioms VasiuICM.wittFiniteTargetStepMap_ordinary_ideal

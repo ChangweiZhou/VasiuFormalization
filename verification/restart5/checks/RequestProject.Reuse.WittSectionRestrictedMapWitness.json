@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittSectionRestrictedMapWitness",
+  "start_utc": "2026-11-03T13:42:17.377728+00:00",
+  "source_sha256": "bb62e4e00de899fde1fe95beec575665129cbd3e8604d780e8c1141671a50bcd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedMapWitness.olean",
+    "RequestProject/Reuse/WittSectionRestrictedMapWitness.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittRestrictedIdealMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRestrictedIdealMap.olean",
+        "bytes": 87272,
+        "sha256": "8ae786e3deae7e840d7ebbc6f835912325182b2347c8b3a24767385763b51511"
+      }
+    ],
+    "RequestProject.Reuse.WittSectionRestrictedSubring": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedSubring.olean",
+        "bytes": 180168,
+        "sha256": "8fe5c187c9ea2bd70c04e492a1ac784c8bc965addf9e7a27dc3fb070770b1477"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:42:19.664359+00:00",
+  "log_sha256": "508a624cf102287380b7fab087b9f46d8be467419bd387e22245d5ed96f1d870",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedMapWitness.olean",
+      "bytes": 87832,
+      "sha256": "688ac058169796d99461756437d0c10e9e3e95861ad456cd0535e607bf68a170"
+    }
+  ]
+}

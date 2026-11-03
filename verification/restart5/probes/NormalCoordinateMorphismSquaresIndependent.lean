@@ -1,0 +1,7 @@
+import RequestProject.Reuse.NormalCoordinateMorphismSquares
+#check VasiuICM.normalCoordinateQMorphism_readback
+#print axioms VasiuICM.normalCoordinateQMorphism_readback
+#check VasiuICM.normalCoordinateMorphism_divided_square
+#print axioms VasiuICM.normalCoordinateMorphism_divided_square
+#check VasiuICM.normalCoordinateMorphism_frobenius_square
+#print axioms VasiuICM.normalCoordinateMorphism_frobenius_square

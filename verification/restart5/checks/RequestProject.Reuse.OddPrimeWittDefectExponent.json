@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.OddPrimeWittDefectExponent",
+  "start_utc": "2026-11-03T07:19:05.743402+00:00",
+  "source_sha256": "61d7b684ce1ae8d6919feeadb6e241973aa53ccb2f9f26c0fc26c68fad71cf22",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OddPrimeWittDefectExponent.olean",
+    "RequestProject/Reuse/OddPrimeWittDefectExponent.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.ilean",
+        "bytes": 78626,
+        "sha256": "15ea93a0bb0aef5d372a964ada19e57b8609fb4ef400ff99f424ae854b7e12e5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.ilean.hash",
+        "bytes": 16,
+        "sha256": "2f9c1ba071ac30549e8819356f60c2d8011b3d0c43b95ce3d5505cdc992ea74e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.ir",
+        "bytes": 2568,
+        "sha256": "dd4e6a56598818e16e89c4822eb918c5907b64114fc4d7f655478d8f9b818b65"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.ir.hash",
+        "bytes": 16,
+        "sha256": "cea95e8b8f8ec40a97c06621e1fe98b82c5e4e613672a920d90b0d694d22e182"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean",
+        "bytes": 314552,
+        "sha256": "3faa686a3baae7d477cd44901544fafa6bb5a7cfe2ab79b97cd7f7c439888996"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.hash",
+        "bytes": 16,
+        "sha256": "072d0e3de8e32fd7ecee097a10e83fde7f02a5e7382cf7035e49f509d7a74c4a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.private",
+        "bytes": 771760,
+        "sha256": "5d6c20f0a5c546b16da5bae076c0c813a35280823e1762109f6fcd141bcc43e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.private.hash",
+        "bytes": 16,
+        "sha256": "21b5f307203485b9ba65283bc2a4cbe399a56792fa231ac98c70f0f30ed03969"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.server",
+        "bytes": 37784,
+        "sha256": "b4c95076a3935f890c891b0d97e6188a132952cbb7462c7c720f0febcb15779f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean.server.hash",
+        "bytes": 16,
+        "sha256": "76dfd373499150a14292b9304514bfc67492dc6dfbd8e18edb65597b4ebc64fb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.trace",
+        "bytes": 247,
+        "sha256": "8766fc33a7300bc6a4b22178e62e7e1790fe3d7d81c19021c889250a063f305a"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:19:07.037675+00:00",
+  "log_sha256": "fa49597b50ea42f3b7861c102a0840789c5043ea071208c064754026a3581c7d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/OddPrimeWittDefectExponent.olean",
+      "bytes": 110376,
+      "sha256": "e644489ca5787253832b56ba76a46ee2e705bc4151f8d50d4b9a248a2a1af529"
+    }
+  ]
+}

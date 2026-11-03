@@ -1,0 +1,30 @@
+import took 1.51s
+VasiuICM.wittFinTwoRestrictedSubring_verschiebung_mem.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (hp : 3 ≤ p)
+  (w : WittVector p (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}))
+  (hw : w ∈ VasiuICM.wittFinTwoRestrictedSubring p k) :
+  WittVector.verschiebung w ∈ VasiuICM.wittFinTwoRestrictedSubring p k
+'VasiuICM.wittFinTwoRestrictedSubring_verschiebung_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 598ms
+VasiuICM.wittFinTwoRestrictedVerschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) :
+  ↥(VasiuICM.wittFinTwoRestrictedSubring p k) →+ ↥(VasiuICM.wittFinTwoRestrictedSubring p k)
+'VasiuICM.wittFinTwoRestrictedVerschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 628ms
+VasiuICM.wittFinTwoRestrictedVerschiebung_coe.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) (w : ↥(VasiuICM.wittFinTwoRestrictedSubring p k)) :
+  ↑((VasiuICM.wittFinTwoRestrictedVerschiebung p k hp) w) = WittVector.verschiebung ↑w
+'VasiuICM.wittFinTwoRestrictedVerschiebung_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 617ms
+VasiuICM.wittFinTwoRestricted_frobenius_verschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (w : ↥(VasiuICM.wittFinTwoRestrictedSubring p k)) :
+  (VasiuICM.wittFinTwoRestrictedFrobenius p k) ((VasiuICM.wittFinTwoRestrictedVerschiebung p k hp) w) = w * ↑p
+'VasiuICM.wittFinTwoRestricted_frobenius_verschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 654ms
+cumulative profiling times:
+	elaboration 2.5s
+	import 1.51s
+	initialization 35.9ms
+	interpretation 174ms
+	linting 1.33ms
+	parsing 0.424ms

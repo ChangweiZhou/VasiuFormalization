@@ -1,0 +1,24 @@
+{
+  "milestone": "M1354",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic/source review; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedQuotientReadbacks.lean",
+      "sha256": "8298f4ca69eccadd09450f2d47f30010f46001cac549172c1c1b53e84326e34f"
+    }
+  ],
+  "findings": [
+    "cc composed with restricted kappa is exactly the original quotient mk. Surjectivity uses its actual preimage from Ideal.Quotient.mk_surjective, not an assumed section Q to B.",
+    "B/ker(cc) equivalence Q is the canonical quotient-kernel equivalence, with rfl mk readback. These statements do not require oddness.",
+    "VOne is the actual restricted Verschiebung of one, with zero constant coefficient proved directly.",
+    "F1(VOne)=1 uses full V injectivity and the already proved inverse identity.",
+    "Generation is Submodule.span B of Set.range F1 equal top, using the explicit preimage of one. It is not falsely formulated as a linear-map range for the semilinear map."
+  ],
+  "scope_limits": [
+    "F1 and VOne assertions retain explicit p>=3.",
+    "No Jacobson containment or restricted Frobenius mod-p congruence yet.",
+    "No classification or crystalline comparison conclusion."
+  ],
+  "compiler_status": "Parent reports named and independent acceptance; not rerun."
+}

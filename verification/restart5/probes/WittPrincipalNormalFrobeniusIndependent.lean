@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittPrincipalNormalFrobenius
+#check VasiuICM.wittPrincipalNormal_regular
+#print axioms VasiuICM.wittPrincipalNormal_regular
+#check VasiuICM.wittPrincipalNormalCoordinateEquiv
+#print axioms VasiuICM.wittPrincipalNormalCoordinateEquiv
+#check VasiuICM.wittPrincipalNormalDividedMap_ideal_smul
+#print axioms VasiuICM.wittPrincipalNormalDividedMap_ideal_smul

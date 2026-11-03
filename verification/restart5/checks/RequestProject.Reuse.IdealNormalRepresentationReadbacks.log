@@ -1,0 +1,28 @@
+import took 1.62s
+RequestProject/Reuse/IdealNormalRepresentationReadbacks.lean:9:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.idealNormalRepresentation_decomposition`:
+  [Fintype l]
+  [Fintype t]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype l] [Fintype t] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 78.9ms
+	attribute application 0.171ms
+	compilation (IR) 2.73ms
+	compilation (LCNF base) 9.35ms
+	compilation (LCNF mono) 2.7ms
+	elaboration 60.2ms
+	fix level params 0.875ms
+	import 1.62s
+	initialization 45.7ms
+	instantiate metavars 0.63ms
+	interpretation 203ms
+	let-to-have transformation 0.105ms
+	linting 2.95ms
+	parsing 1.73ms
+	process pre-definitions 5.71ms
+	share common exprs 2.18ms
+	tactic execution 80ms
+	type checking 29.1ms
+	typeclass inference 278ms

@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.WittCoordinateIdealSaturation",
+  "start_utc": "2026-11-03T07:47:49.937235+00:00",
+  "source_sha256": "4b5c92f362af47777c0a0a51bd334ab233136c4530e83e0d899dec6595724a8c",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCoordinateIdealSaturation.olean",
+    "RequestProject/Reuse/WittCoordinateIdealSaturation.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.PowerSeriesVariableIdealOrder": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PowerSeriesVariableIdealOrder.olean",
+        "bytes": 124160,
+        "sha256": "d264eac90eee91141595e84a93befcbb37fe6254770e5f81dd088cd704c8e667"
+      }
+    ],
+    "RequestProject.Reuse.WittFinTwoDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+        "bytes": 432248,
+        "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256"
+      }
+    ],
+    "Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ilean",
+        "bytes": 23583,
+        "sha256": "02cc409eb6715db0680fd47cc805042f006d070135739fda6bd9cb425f0e8d26"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ilean.hash",
+        "bytes": 16,
+        "sha256": "87d1ad495a714b7a41aa99c12b941359caaeb902ca5b92b72206e824ef74f8df"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ir",
+        "bytes": 1400,
+        "sha256": "86a5d0857bed523057e2d99fc3e97393a24169f6440971f675b9286d3b162373"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ir.hash",
+        "bytes": 16,
+        "sha256": "c52097a32b13633ccddbe61491038496a4a6021b76f747cbf81dcb62fcefa034"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean",
+        "bytes": 73368,
+        "sha256": "12bd0bf46510dbc5b6103c8aaa13219bfe8cbb895a1e5dfff1ec678dfd182e9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.hash",
+        "bytes": 16,
+        "sha256": "c844c67feaa39ce3be29aa135f2e7d245216047ced1afbb0bc3be7fd1fcc8ca3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.private",
+        "bytes": 253544,
+        "sha256": "aca979ac13f84b61fa42c8263b394ce814b1e9bd937fda62019d58f7245c2800"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.private.hash",
+        "bytes": 16,
+        "sha256": "e5f8ea1875902be1a235b90639846a6c328146be7e55b085a68ba0b9dcc75e71"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.server",
+        "bytes": 6064,
+        "sha256": "6a8a408177c4996bf4f38762bd28ecb462f674b6cfd46d8db7a0bb828b004ba1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.server.hash",
+        "bytes": 16,
+        "sha256": "7b6eb2468bfe2df431f8981379af0a7a1863a41496338352795feb1533ae13de"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.trace",
+        "bytes": 247,
+        "sha256": "958075754067504d4da6137d9f65987e3da67e19109fcb46ff13b6147fa1adeb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:47:52.561780+00:00",
+  "log_sha256": "3dfcca76140dae8c1a62028c88ee7ff6f1c0e1347a05d99e4b2a990ccb74bcfd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoordinateIdealSaturation.olean",
+      "bytes": 426464,
+      "sha256": "23e6488f8ae7c4f1245257f8d0b854f59398485ea3e860681eee0fdf1ce50eb4"
+    }
+  ]
+}

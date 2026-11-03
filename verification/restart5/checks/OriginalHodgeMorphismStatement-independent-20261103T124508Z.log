@@ -1,0 +1,46 @@
+import took 1.59s
+VasiuICM.OriginalHodgeMorphismStatement.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (H I : Ideal A) (hHI : H ≤ I) (Q : Submodule A P)
+  (Q' : Submodule A P') (σ : A →+* A) (δ : ↥I →ₛₗ[σ] A) : Prop
+'VasiuICM.OriginalHodgeMorphismStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.originalHodgeMorphismStatement_readback.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3)
+  [CommRing A] [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (H I : Ideal A) (hHI : H ≤ I)
+  (Q : Submodule A P) (Q' : Submodule A P') (σ : A →+* A) (δ : ↥I →ₛₗ[σ] A) :
+  VasiuICM.OriginalHodgeMorphismStatement A P P' H I hHI Q Q' σ δ ↔
+    ∀ (V : Submodule (A ⧸ H) (P ⧸ H • ⊤)) (V' : Submodule (A ⧸ H) (P' ⧸ H • ⊤)),
+      ⇑(VasiuICM.idealProductQuotientFactor A P H I hHI) '' ↑V =
+          ↑(Submodule.map (VasiuICM.idealProductQuotientProjection A P I) Q) →
+        ⇑(VasiuICM.idealProductQuotientFactor A P' H I hHI) '' ↑V' =
+            ↑(Submodule.map (VasiuICM.idealProductQuotientProjection A P' I) Q') →
+          ∀ (D : ↥Q →ₛₗ[σ] P) (F : P →ₛₗ[σ] P) (D' : ↥Q' →ₛₗ[σ] P') (F' : P' →ₛₗ[σ] P') (g : P →ₗ[A] P'),
+            (∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δ a • F v) →
+              (∀ (a : ↥I) (v : P') (q : ↥Q'), ↑q = ↑a • v → D' q = δ a • F' v) →
+                (∀ (v : P), g (F v) = F' (g v)) →
+                  ∃ (hinc : Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V ≤ Q) (hinc' :
+                    Submodule.comap (VasiuICM.idealProductQuotientProjection A P' H) V' ≤ Q'),
+                    (∃ gH,
+                        (∀ (q : ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V)), ↑(gH q) = g ↑q) ∧
+                          ∀ (q : ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V)),
+                            g ((D ∘ₛₗ Submodule.inclusion hinc) q) = (D' ∘ₛₗ Submodule.inclusion hinc') (gH q)) ↔
+                      Submodule.map (VasiuICM.idealProductQuotientMap A P P' H g) V ≤ V' ∧
+                        ∃ gI, (∀ (q : ↥Q), ↑(gI q) = g ↑q) ∧ ∀ (q : ↥Q), g (D q) = D' (gI q)
+'VasiuICM.originalHodgeMorphismStatement_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.originalHodgeMorphismStatement_of_normalCoordinates.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} (A : Type u_1)
+  (P : Type u_2) (P' : Type u_3) [CommRing A] [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P']
+  (H I : Ideal A) (hHI : H ≤ I) (Q : Submodule A P) (Q' : Submodule A P') (σ : A →+* A) (δ : ↥I →ₛₗ[σ] A) (l : Type u_4)
+  (t : Type u_5) [Fintype l] [Fintype t] (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hc : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) (l' : Type u_6) (t' : Type u_7)
+  [Fintype l'] [Fintype t'] (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hc' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) :
+  VasiuICM.OriginalHodgeMorphismStatement A P P' H I hHI Q Q' σ δ
+'VasiuICM.originalHodgeMorphismStatement_of_normalCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 369ms
+cumulative profiling times:
+	elaboration 512ms
+	import 1.59s
+	initialization 38.3ms
+	interpretation 188ms
+	linting 1.19ms
+	parsing 0.753ms

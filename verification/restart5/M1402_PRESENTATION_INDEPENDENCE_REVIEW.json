@@ -1,0 +1,38 @@
+{
+  "milestone": "M1402",
+  "verdict": "PASS",
+  "method": "Read-only source and existing receipt inspection; no compilation performed by reviewer.",
+  "sources": [
+    {
+      "module": "WittCoordinateOriginalIsoLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateOriginalIsoLift.lean",
+      "sha256": "9a603dbd958941603fdd9cef9bdca7cb6571e125cc929ead0fea717f14b79ffd",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateOriginalIsoLift.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateOriginalIsoLift-independent-20261103T100440Z.json",
+      "named_finish": "2026-11-03T10:04:40.626049+00:00",
+      "independent_finish": "2026-11-03T10:04:43.289081+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "WittCoordinateOriginalPresentationIso",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateOriginalPresentationIso.lean",
+      "sha256": "0963ed721df6b34ce6a8253ce83e3745ef25f5c14cf45fc2f81c6edaa756522b",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateOriginalPresentationIso.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateOriginalPresentationIso-independent-20261103T100518Z.json",
+      "named_finish": "2026-11-03T10:05:18.840992+00:00",
+      "independent_finish": "2026-11-03T10:05:21.714024+00:00",
+      "status": "accepted"
+    }
+  ],
+  "findings": [
+    "Original iso lift conjugates the genuine original ambient and Q equivalences by the supplied coordinate equivalences. Existing operator conjugation proves both downstairs laws; the checked unique normal iso-pair theorem produces the upstairs pair.",
+    "The reduction iff transfers both existence and uniqueness to the ORIGINAL reduction square, with no new reduction or action.",
+    "The same-object theorem specializes original ambient and Q maps to identity. It supplies no comparison between coordinate presentations; that comparison is constructed. Different finite coordinate ranks are allowed.",
+    "Canonical reduced-U original D/F readbacks remain explicit hypotheses for these chosen presentations. They are compatible with the produced M1400 witnesses, not newly assumed existence or classification."
+  ],
+  "scope_limits": [
+    "Unique equivalence pair over identity on the fixed original object; not equality of chosen matrices or presentations.",
+    "No arbitrary auxiliary-window reduction/descent equivalence, inverse-limit construction, crystalline comparison or finite-flat group association is asserted."
+  ],
+  "next_gate": "Normalize a genuine auxiliary object using M1393, descend its produced U canonically, and construct the original ambient and Q reduction maps by inverse coordinate transport. Prove their D/F squares, Q preimage and surjectivity, and canonical ambient tensor comparison. This makes reduction of an arbitrary auxiliary object real before attempting an inverse-limit statement; do not assert a Q tensor isomorphism."
+}

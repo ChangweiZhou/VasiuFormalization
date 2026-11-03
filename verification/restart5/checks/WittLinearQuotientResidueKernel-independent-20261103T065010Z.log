@@ -1,0 +1,14 @@
+import took 1.47s
+VasiuICM.wittLinearQuotientResidue_kernel.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  RingHom.ker (VasiuICM.wittLinearQuotientResidue p k) =
+    Ideal.span {↑p, (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 1)}
+'VasiuICM.wittLinearQuotientResidue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 391ms
+cumulative profiling times:
+	elaboration 391ms
+	import 1.47s
+	initialization 34.2ms
+	interpretation 161ms
+	linting 0.514ms
+	parsing 0.0929ms

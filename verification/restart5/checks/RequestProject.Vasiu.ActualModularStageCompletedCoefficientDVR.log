@@ -1,0 +1,32 @@
+import took 2.27s
+.olean serialization took 7.72s
+typeclass inference of NonAssocSemiring took 107ms
+tactic execution of Lean.Parser.Tactic.obtain took 302ms
+tactic execution of Lean.Parser.Tactic.refine took 109ms
+tactic execution of Lean.Parser.Tactic.exact took 107ms
+type checking took 449ms
+elaboration took 771ms
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_completedCoefficientDVR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.02s
+cumulative profiling times:
+	.olean serialization 7.72s
+	attribute application 0.969ms
+	compilation (IR) 5.53ms
+	compilation (LCNF base) 39.5ms
+	compilation (LCNF mono) 8.44ms
+	elaboration 5.94s
+	fix level params 2.03ms
+	import 2.27s
+	initialization 38.1ms
+	instantiate metavars 41.5ms
+	interpretation 306ms
+	let-to-have transformation 0.235ms
+	linting 16.4ms
+	parsing 4.53ms
+	process pre-definitions 33.1ms
+	share common exprs 13ms
+	tactic execution 614ms
+	type checking 451ms
+	typeclass inference 3.17s

@@ -1,0 +1,61 @@
+{
+  "milestone": "M1420",
+  "verdict": "PASS",
+  "review_type": "Read-only exact-source semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:00:08.823258+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeRestrictedGenerationValue",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeRestrictedGenerationValue.lean",
+      "sha256": "be6b0e7aa03c30fcc5df1beabadf04c210c21a0c2fa08e118dd899a598f90c82",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeRestrictedGenerationValue.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T11:58:24.589102+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeRestrictedGenerationValue-independent-20261103T115824Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T11:58:26.484819+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.IdealRestrictionAction",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealRestrictionAction.lean",
+      "sha256": "b2c14c41b372dee74ba9306845e77989c6c00ef1e85265540460b1783cea12a7",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealRestrictionAction.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T11:58:43.686320+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealRestrictionAction-independent-20261103T115843Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T11:58:45.441900+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeRestrictedGeneration",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeRestrictedGeneration.lean",
+      "sha256": "755492beeb82d200e188f982d7635d8341061782e1bc729b03ffe55ec687dff6",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeRestrictedGeneration.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T11:59:17.305006+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeRestrictedGeneration-independent-20261103T115917Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T11:59:19.168175+00:00"
+    }
+  ],
+  "statement_identity": {
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261103T113730Z-KernelDeterministicTimeout/OriginalHodgeRestrictedGeneration.lean",
+    "old_sha256": "fc90ec6fe2a34e783b4f52a5b9dc2c5359b7ae9f4f89b8f6c6a021cd9356bddb",
+    "comparison": "Entire context from noncomputable section through theorem statement before := by is byte-identical. Imports and proof body changed only.",
+    "identical": true
+  },
+  "semantic_findings": [
+    "GenerationValue isolates the generation proof for explicit hinc. Original QH+IP=QI and IP inclusion are produced from the genuine quotient factor-image hypothesis; the existing generator and same ideal action discharge the accepted generic generation donor.",
+    "IdealRestrictionAction is abstract in QH/QI and proves the exact arbitrary-q H-action from the same hact, hdelta, and inclusion, retaining original F. No quotient action is replaced.",
+    "The existential receiver derives the same hsup/hinc and combines the two opaque theorem applications. It produces inclusion, literal D.comp inclusion generation and H-action on original P. No additional theorem premise is introduced."
+  ],
+  "failure_history": {
+    "prior_outcome": "Deterministic kernel timeout; rejected source preserved under KernelDeterministicTimeout and parent reports retained in source347.",
+    "repair": "Split generation and action into separately checked opaque declarations, then reassemble unchanged theorem statement under unchanged caps.",
+    "measured_conclusion": "The split version and both helpers pass named and independent checks. This resolves observed checking cost; it does not establish which internal kernel conversion caused the original timeout."
+  },
+  "scope_limits": [
+    "Supplied e and genuine factor-image, delta agreement, generator-one, auxiliary ideal-action and D-generation inputs remain explicit. They are not desired restricted-generation conclusions.",
+    "No actual arithmetic specialization, relative target comparison, crystalline/inverse-limit theorem or group association is claimed by this generic packet."
+  ]
+}

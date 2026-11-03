@@ -1,0 +1,30 @@
+import took 1.49s
+RequestProject/Reuse/WittCoefficientCanonicalDelta.lean:10:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittCoefficient_prime_regular`:
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 62.5ms
+	attribute application 0.615ms
+	blocked (unaccounted) 3.42ms
+	compilation (IR) 5.31ms
+	compilation (LCNF base) 18.2ms
+	compilation (LCNF mono) 4.99ms
+	congr simp thm 2.27ms
+	elaboration 59.7ms
+	fix level params 0.537ms
+	import 1.49s
+	initialization 36.5ms
+	instantiate metavars 0.332ms
+	interpretation 202ms
+	let-to-have transformation 0.383ms
+	linting 3.65ms
+	parsing 2.16ms
+	process pre-definitions 12.9ms
+	share common exprs 1.87ms
+	simp 40.3ms
+	tactic execution 58.3ms
+	type checking 33.6ms
+	typeclass inference 221ms

@@ -1,0 +1,28 @@
+{
+  "milestone": "M1352",
+  "verdict": "PASS",
+  "review_kind": "Independent source/semantic review; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittSectionRestrictedInverse.lean",
+      "sha256": "b1b83fa700c6ac743b5d796c0dc10cd5b03d971faf4a4c9ef77644b946b124d6"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedComparisonMultiplierUnit.lean",
+      "sha256": "52283a051774ecbad0bbe8c4e55a838e02bd64b1d61ea9f4959fb3bf2e507f07"
+    }
+  ],
+  "findings": [
+    "Generic inverse closure uses the actual split residue map, the inverse equation w*v=1 and the identity v-s(b)=-(w-s(a))*(v*s(b)). Arbitrary full-ring-factor absorption of the genuine restricted ideal justifies membership.",
+    "The generic IsUnit result constructs an inverse subtype and proves its multiplication equation; it does not confuse ambient and subring units.",
+    "The actual restricted multiplier is literally the original full comparison multiplier paired with its proved membership; the coercion readback is rfl.",
+    "Its membership is produced by inverse-V reflection under p>=3. Ambient IsUnit is supplied by the accepted full-Witt unit theorem and upgraded using the produced split coefficient section.",
+    "The equation V(u)=kappa(E) is the original full equation transported by subtype ext, on the same restricted V and kappa."
+  ],
+  "scope_limits": [
+    "No completeness premise is needed for generic inverse closure.",
+    "Actual restricted multiplier retains explicit p>=3.",
+    "No F1 restriction, full frame axioms, crystalline comparison or classification is concluded by this packet."
+  ],
+  "compiler_status": "Parent reports named and independent checks accepted; not rerun."
+}

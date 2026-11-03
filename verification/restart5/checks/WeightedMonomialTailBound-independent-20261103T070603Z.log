@@ -1,0 +1,11 @@
+import took 1.25s
+VasiuICM.weightedMonomial_tail_bound.{u_1} {ι : Type u_1} (s : Finset ι) (d w v : ι → ℕ) (C N : ℕ) (hC : 0 < C)
+  (hv : ∀ j ∈ s, v j < N → w j ≤ C * v j) (hw : C * N ≤ ∑ j ∈ s, d j * w j) : N ≤ ∑ j ∈ s, d j * v j
+'VasiuICM.weightedMonomial_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 59.8ms
+	import 1.25s
+	initialization 29.3ms
+	interpretation 117ms
+	linting 0.465ms
+	parsing 0.0996ms

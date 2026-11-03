@@ -1,0 +1,134 @@
+{
+  "module": "RequestProject.Vasiu.ActualModularStageFinTwoLinearQuotient",
+  "start_utc": "2026-11-03T05:01:34.625489+00:00",
+  "source_sha256": "845612eae0a1d58cefbfd887ee977cf3f3c53fa729d0083ccb128b473f3af15f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageFinTwoLinearQuotient.olean",
+    "RequestProject/Vasiu/ActualModularStageFinTwoLinearQuotient.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FinTwoLinearQuotientComposition": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FinTwoLinearQuotientComposition.olean",
+        "bytes": 291392,
+        "sha256": "5465e3900029ec8379ef7db98f3dc6a9c053a5719659ec955887aa6a6d143c75"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageWittPowerSeriesEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageWittPowerSeriesEquiv.olean",
+        "bytes": 688664,
+        "sha256": "0ecdfa4581c64ff227dd46269dd332598155f3d95a511281b2ed8881185e8229"
+      }
+    ],
+    "RequestProject.Reuse.FinTwoLinearQuotientReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FinTwoLinearQuotientReadbacks.olean",
+        "bytes": 351688,
+        "sha256": "c4e8fb926afca5488fe3d8ba1fae734843cf367a70d18def724f29375890cadc"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageCompletionMaximalComplete": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionMaximalComplete.olean",
+        "bytes": 244776,
+        "sha256": "e59c82d4918e827e33999b438bdd77b3eee8d72138659aeea4103324d2b1568e"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageWittCoefficientEmbedding": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageWittCoefficientEmbedding.olean",
+        "bytes": 594200,
+        "sha256": "3283921d00ae8f270eaa5916c6f02567c94e51a0b7ab40c1a8ad4c65e7898417"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageCompletionParameterGenerators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionParameterGenerators.olean",
+        "bytes": 446496,
+        "sha256": "be3da1d33859be233e511b73a89af906929c23f1fdcd1baf7260be6023162d11"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageCompletedPolynomialSurjection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletedPolynomialSurjection.olean",
+        "bytes": 495776,
+        "sha256": "0dded00fef2f03e34f8e733c0d6577524af0e0d107e05eca18e880ce99403d26"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStagePowerSeriesEvaluation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStagePowerSeriesEvaluation.olean",
+        "bytes": 612312,
+        "sha256": "150b77778d03a5ac78b2bbe7b658009a83dbcc2a8071a0e667c6789635e7d34d"
+      }
+    ],
+    "RequestProject.Reuse.AdicPowerSeriesSurjection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicPowerSeriesSurjection.olean",
+        "bytes": 129512,
+        "sha256": "1fba6837500ea11e1576a70645aa83d7ed7da2c33f832e1cd69265e374bf6512"
+      }
+    ],
+    "RequestProject.Reuse.WittPowerSeriesMaximalComplete": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittPowerSeriesMaximalComplete.olean",
+        "bytes": 60008,
+        "sha256": "6cf80af8d2044aedbf695b52806bd71047d0833828debd6e4a6ab22ac91f39f8"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStagePowerSeriesSurjection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStagePowerSeriesSurjection.olean",
+        "bytes": 636352,
+        "sha256": "cdf16d6c58c8a12f549c645cad58a53cc3b679561f20e96aaf740452c3ca2819"
+      }
+    ],
+    "RequestProject.Vasiu.ActualModularStageCompletionDimension": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageCompletionDimension.olean",
+        "bytes": 343656,
+        "sha256": "a3e19efdfbf56bd0f70f506269a17df5e2e04b745ed2c623ae20ca235f0f7d15"
+      }
+    ],
+    "RequestProject.Reuse.WittPowerSeriesDimension": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittPowerSeriesDimension.olean",
+        "bytes": 62896,
+        "sha256": "8d4491f21faf898568078ae057fe34b55ca9e80eb199822a2a52bfc172aabf3d"
+      }
+    ],
+    "RequestProject.Reuse.SurjectiveDimensionKernelZero": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/SurjectiveDimensionKernelZero.olean",
+        "bytes": 79064,
+        "sha256": "39c3594670104b565d06c54f1f7d6477811ae9dab57830f44f840239e1ce05ca"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T05:01:47.623249+00:00",
+  "log_sha256": "99b3ec659e3891b3c7cfe3b68c4f447a94f30c6e8e6597ac6264784e6c6d6bd1",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Vasiu/ActualModularStageFinTwoLinearQuotient.olean",
+      "bytes": 713360,
+      "sha256": "3c84cfbb31cd370ba7087751564ae9e404dbfa2cb74738a560242e160145773e"
+    }
+  ]
+}

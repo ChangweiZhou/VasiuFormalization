@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.PolynomialSupportedIdealEvaluation",
+  "start_utc": "2026-11-03T07:07:23.491191+00:00",
+  "source_sha256": "8a08fa253286aadc0fd32879294cd08253b36e41adb3f1b9a1ee3bee9ce99ff2",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/PolynomialSupportedIdealEvaluation.olean",
+    "RequestProject/Reuse/PolynomialSupportedIdealEvaluation.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WeightedPolynomialIdealEvaluation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WeightedPolynomialIdealEvaluation.olean",
+        "bytes": 132488,
+        "sha256": "ea038e03d2deece3f3ca538c4fc649f3699f2e36bf4c29fab5af6930a268798d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:07:25.628808+00:00",
+  "log_sha256": "6d7185720c1e215bb9a32923acebe99c645d7d5ce0c569fb9ac297ee5d43b341",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/PolynomialSupportedIdealEvaluation.olean",
+      "bytes": 125488,
+      "sha256": "2ba1e91e29f393db7e1b9a68959e517e189ceb5073e3f9dd9c78b7bb5fc8a272"
+    }
+  ]
+}

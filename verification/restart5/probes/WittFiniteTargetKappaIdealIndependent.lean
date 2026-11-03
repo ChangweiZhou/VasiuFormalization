@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittFiniteTargetKappaIdeal
+#check VasiuICM.wittFiniteTargetKappaMap_constantCoeff
+#print axioms VasiuICM.wittFiniteTargetKappaMap_constantCoeff
+#check VasiuICM.wittFiniteTargetKappaQuotient_relation_mem
+#print axioms VasiuICM.wittFiniteTargetKappaQuotient_relation_mem
+#check VasiuICM.wittFiniteTargetKappaQuotient_ideal_le
+#print axioms VasiuICM.wittFiniteTargetKappaQuotient_ideal_le
+#check VasiuICM.wittFiniteTargetKappaIdealMap
+#print axioms VasiuICM.wittFiniteTargetKappaIdealMap
+#check VasiuICM.wittFiniteTargetKappaIdealMap_coe
+#print axioms VasiuICM.wittFiniteTargetKappaIdealMap_coe

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittMultiplicationRemainderSquareZero
+#check VasiuICM.wittMultiplication_remainder_squareZero
+#print axioms VasiuICM.wittMultiplication_remainder_squareZero

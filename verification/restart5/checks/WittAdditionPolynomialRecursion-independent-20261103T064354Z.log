@@ -1,0 +1,14 @@
+import took 1.41s
+VasiuICM.wittAdditionPolynomial_sum (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) :
+  ∑ i ∈ Finset.range (n + 1), MvPolynomial.C (↑p ^ i) * WittVector.wittAdd p i ^ p ^ (n - i) =
+    ∑ i ∈ Finset.range (n + 1), MvPolynomial.C (↑p ^ i) * MvPolynomial.X (0, i) ^ p ^ (n - i) +
+      ∑ i ∈ Finset.range (n + 1), MvPolynomial.C (↑p ^ i) * MvPolynomial.X (1, i) ^ p ^ (n - i)
+'VasiuICM.wittAdditionPolynomial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 265ms
+cumulative profiling times:
+	elaboration 265ms
+	import 1.41s
+	initialization 30.4ms
+	interpretation 155ms
+	linting 0.593ms
+	parsing 0.125ms

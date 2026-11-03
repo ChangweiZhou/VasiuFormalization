@@ -1,0 +1,12 @@
+import took 1.41s
+VasiuICM.wittRestricted_neg_tail.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (x : WittVector p A) (hx : VasiuICM.wittIdealRestricted p A J x) (N : ℕ) : ∃ M, ∀ n ≥ M, (-x).coeff n ∈ J ^ N
+'VasiuICM.wittRestricted_neg_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 346ms
+cumulative profiling times:
+	elaboration 346ms
+	import 1.41s
+	initialization 39.2ms
+	interpretation 165ms
+	linting 0.544ms
+	parsing 0.0979ms

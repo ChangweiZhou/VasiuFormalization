@@ -1,0 +1,14 @@
+import took 1.85s
+VasiuICM.wittFullCoefficientSection_frobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : WittVector p k) :
+  WittVector.frobenius ((VasiuICM.wittFullCoefficientSection p k) a) =
+    (VasiuICM.wittFullCoefficientSection p k) (WittVector.frobenius a)
+'VasiuICM.wittFullCoefficientSection_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 636ms
+cumulative profiling times:
+	elaboration 636ms
+	import 1.85s
+	initialization 44.4ms
+	interpretation 195ms
+	linting 0.545ms
+	parsing 0.109ms

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.CompletionPrincipalNatPowersInjection
+#check VasiuICM.completionPrincipal_natPowersMap_injective
+#print axioms VasiuICM.completionPrincipal_natPowersMap_injective

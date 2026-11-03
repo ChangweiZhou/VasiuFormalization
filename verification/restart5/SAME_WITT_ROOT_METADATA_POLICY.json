@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "Reuse.WittHenselianIntegerRoot",
+    "Reuse.WittRootSameResidue",
+    "Reuse.WittEtaleResidueReadback",
+    "Vasiu.ActualModularStageSamePolynomialWittRoot"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact declaration names; no prefix exclusions; all named and independent checked."
+}

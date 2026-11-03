@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittEtaleCompletedEquiv
+#check VasiuICM.wittEtaleCompletedEquiv
+#print axioms VasiuICM.wittEtaleCompletedEquiv
+#check VasiuICM.wittEtaleCompletedEquiv_toRingHom
+#print axioms VasiuICM.wittEtaleCompletedEquiv_toRingHom
+#check VasiuICM.wittEtaleCompletedEquiv_of
+#print axioms VasiuICM.wittEtaleCompletedEquiv_of

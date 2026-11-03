@@ -1,0 +1,150 @@
+{
+  "module": "RequestProject.Reuse.IdealPowerResidueMap",
+  "start_utc": "2026-11-03T13:31:39.065682+00:00",
+  "source_sha256": "a2a008fe98db01b6f7fd6ab6ac380c642da466673eefae549f515d6be5866dd3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealPowerResidueMap.olean",
+    "RequestProject/Reuse/IdealPowerResidueMap.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Ideal.Quotient.Operations": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean",
+        "bytes": 126393,
+        "sha256": "243496bbd47b73e0bdc5e791f81a04eab96b1cb7492e3a0f1b8704d3d75e77c6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean.hash",
+        "bytes": 16,
+        "sha256": "2ca9dc91315aba5b05e067123dde43111c966423d2c81ce4ab50d523939263fe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir",
+        "bytes": 49632,
+        "sha256": "b8bd4c00aa2c9daf8ea172084b6239565ec4318a1ca6eb1c049654a88a4aeade"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir.hash",
+        "bytes": 16,
+        "sha256": "f03ce02bc67780051c81dcadb1cbaacc11783de6ee449adc42e76e381a7b3b59"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean",
+        "bytes": 1525464,
+        "sha256": "ec57902d4edbd8322c9adc3d405c4d674d8ef6d65b45fe1bdca925b46c1cf8b8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.hash",
+        "bytes": 16,
+        "sha256": "99d3cc14dfa8c2e2cb1d1f738821483bc6a5c68c35c262dbe6b88c6e34a3fe47"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+        "bytes": 1537864,
+        "sha256": "ceac64c89f86420e6b44a85aec074e1f5b525f9315e4de3eb6d2e99dabea1cf8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private.hash",
+        "bytes": 16,
+        "sha256": "768183cdd38655c62479708bda4e19d93e8d1a250fa31205b26861c9f2e0938f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server",
+        "bytes": 52160,
+        "sha256": "645d7a7340f909ee000646a21c38832a3bb41d0dafa27d648c3efa749428c177"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server.hash",
+        "bytes": 16,
+        "sha256": "c00929894a7583bfcc8a1f0ed3f8c7c75e9ec9bdbee4f5b0b81784ad0fdd9d4a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.trace",
+        "bytes": 247,
+        "sha256": "58b1a3885bdbb505dbb2a313a82bb7e739d170b9d7d252a5e28d1ba21ca161a4"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.Operations": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean",
+        "bytes": 171876,
+        "sha256": "ef22226e78254129933cc7d89f668b800c1930c74ff23020b3d5644545d5af2e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean.hash",
+        "bytes": 16,
+        "sha256": "d4e138f95ffb4b6783222690ce9ef4f9cfd43f2d69b37076ae6d82066b82476c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir",
+        "bytes": 17584,
+        "sha256": "ff573a3fa1d05c532001a58a1c6c38436776e4418cd9e4f1b0451018c1dba0d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir.hash",
+        "bytes": 16,
+        "sha256": "e4dcfb058adedbec8936e23a3cc88e7be42ddf944bdb858abbfd75cc2ac16b07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean",
+        "bytes": 715152,
+        "sha256": "77ec51ed55777fea4bf3a888dc59f38b73f1bb4fb90283303f25e0aaba3ad3eb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.hash",
+        "bytes": 16,
+        "sha256": "8743c43a766ed47efd54b28bfb32b004ee273d69372108f7fa3e692858972123"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+        "bytes": 2350160,
+        "sha256": "5bd874c0e00875d6012b9c8126dd06f3e728ec12e332f59e939e30c9b43a453d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1844a664e556a8d576d9a36c1c217511493f2f3b0d2f77136218a1f24b4be410"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server",
+        "bytes": 53512,
+        "sha256": "a3261d34eaebd63f732e3a013384e099f8824ad3ce38c8076a6cf9b2aaedc8a9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server.hash",
+        "bytes": 16,
+        "sha256": "a42ee051bd490688cc3ad6f9b56555a8fd39cc4d7fef52eee9b7e0827512693a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.trace",
+        "bytes": 247,
+        "sha256": "8c0fd97716f1b4f7eda8ac8ca2aab7b9bce2ccee55449653c91cb3c4fe1d6cc2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:31:41.145934+00:00",
+  "log_sha256": "9fa6f692a1a8d1f4332ba582544809829a92cf9df085e898db7e0f6dd6b640ba",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealPowerResidueMap.olean",
+      "bytes": 96832,
+      "sha256": "285cb77696fbcd4e307b2fac7fbea69fce6ccdd6e880e1ab3719f90aaceb1b57"
+    }
+  ]
+}

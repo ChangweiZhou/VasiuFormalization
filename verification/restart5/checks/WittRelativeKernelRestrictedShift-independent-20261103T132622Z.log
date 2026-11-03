@@ -1,0 +1,23 @@
+import took 1.7s
+VasiuICM.wittRelativeKernelDividedFrobenius_restricted.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (f : A →+* B) (hK : RingHom.ker f ^ 2 = ⊥) (J : Ideal A) (N : ℕ)
+  (hJ : J ^ N = ⊥) (hker : RingHom.ker f ≤ J) (z : ↥(RingHom.ker (WittVector.map f)))
+  (hz : ↑z ∈ VasiuICM.wittRestrictedIdeal p A J) :
+  ↑((VasiuICM.wittRelativeKernelDividedFrobenius p A B f hK) z) ∈ VasiuICM.wittRestrictedIdeal p A J
+'VasiuICM.wittRelativeKernelDividedFrobenius_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 532ms
+VasiuICM.wittRelativeKernelDividedFrobenius_restricted_nilpotent.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (f : A →+* B) (hK : RingHom.ker f ^ 2 = ⊥) (J : Ideal A) (N : ℕ)
+  (hJ : J ^ N = ⊥) (z : ↥(RingHom.ker (WittVector.map f))) (hz : ↑z ∈ VasiuICM.wittRestrictedIdeal p A J) :
+  ∃ r, (⇑(VasiuICM.wittRelativeKernelDividedFrobenius p A B f hK))^[r] z = 0
+'VasiuICM.wittRelativeKernelDividedFrobenius_restricted_nilpotent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 540ms
+cumulative profiling times:
+	elaboration 1.07s
+	import 1.7s
+	initialization 36.7ms
+	interpretation 185ms
+	linting 0.772ms
+	parsing 0.264ms

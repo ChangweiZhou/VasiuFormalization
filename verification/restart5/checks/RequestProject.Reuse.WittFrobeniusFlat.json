@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.WittFrobeniusFlat",
+  "start_utc": "2026-11-03T05:25:12.716809+00:00",
+  "source_sha256": "89c59645ce6287b5e219ac6ef05345af92085df907bd9a3c130257025dabeae5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusFlat.olean",
+    "RequestProject/Reuse/WittFrobeniusFlat.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFrobeniusBasis": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusBasis.olean",
+        "bytes": 402488,
+        "sha256": "e0338d1c6735031c5ef8b79efabe8e192e6655d0a79768c8c1a0657a9732e464"
+      }
+    ],
+    "Mathlib.RingTheory.RingHom.Flat": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.ilean",
+        "bytes": 21361,
+        "sha256": "3e7ac10e3ca5751556e535b0eb3b8686dcd128ac6fed014b9ba3ada8962e770e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.ilean.hash",
+        "bytes": 16,
+        "sha256": "49285fc738ca81491a744e8415e077dcff340e6d062c9b873cde02ae95a7a54e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.ir",
+        "bytes": 1400,
+        "sha256": "70342a3c27ea1fb167af9eaab130cf3f3fefb6e33e1fab7ffae5ab9134eea5d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.ir.hash",
+        "bytes": 16,
+        "sha256": "88163df3118aac2db12183380019e06dab7ef27885361cb966c93f5be96f1a32"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.olean",
+        "bytes": 94560,
+        "sha256": "edff36669066a2a03df271b1ffa448de6ccd10a539e99203ad66d61814803d96"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.olean.hash",
+        "bytes": 16,
+        "sha256": "4f3dd5f90382460ee9bb1a604f6850816460e3ab30c0a56256b908897d562378"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.olean.private",
+        "bytes": 218952,
+        "sha256": "8b3d89f2195531411ff1c66135be019adb2c6a16d84949763d11a7e46417f59e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.olean.private.hash",
+        "bytes": 16,
+        "sha256": "ba150b5ca58606d5e544bd40967f1dfe16d4693d18a7ffa98d63cb2a10fb0e66"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.olean.server",
+        "bytes": 7576,
+        "sha256": "b090ee1a368b50326532bd25c4fb36647065153670f592ae8fc8c8c82ed60db6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2e456c32e6256e6485ad08d4f11466220f9989f58bb51d8f337fac6d3abf18af"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RingHom/Flat.trace",
+        "bytes": 247,
+        "sha256": "4a9253ea01eb24065320c8fe8c1531523e195d4701d86fa532f16c44d2168ff9"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T05:25:16.576212+00:00",
+  "log_sha256": "f872d0eae4c0d5e703f5da7cee047c3aa88e692236b2b0b358635aa2e6dab393",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusFlat.olean",
+      "bytes": 251216,
+      "sha256": "8fe586229fbe41589d56c6005d87e6aef6298320d258c2db25f9f44bfe7bdd21"
+    }
+  ]
+}

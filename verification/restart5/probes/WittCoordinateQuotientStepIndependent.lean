@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittCoordinateQuotientStep
+#check VasiuICM.wittCoordinateQuotientStep
+#print axioms VasiuICM.wittCoordinateQuotientStep
+#check VasiuICM.wittCoordinateQuotientStep_mk
+#print axioms VasiuICM.wittCoordinateQuotientStep_mk
+#check VasiuICM.wittCoordinateQuotientStep_surjective
+#print axioms VasiuICM.wittCoordinateQuotientStep_surjective
+#check VasiuICM.wittCoordinateQuotientStep_kernel
+#print axioms VasiuICM.wittCoordinateQuotientStep_kernel
+#check VasiuICM.wittCoordinateQuotientStep_frobenius
+#print axioms VasiuICM.wittCoordinateQuotientStep_frobenius

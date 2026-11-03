@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.FrobeniusModPrimeSurjectiveTransport",
+  "start_utc": "2026-11-03T14:15:51.119281+00:00",
+  "source_sha256": "2426235ee832f44f573d743a97a6bbca49271a25f2e45d8f1a28915d0ba5c5d0",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FrobeniusModPrimeSurjectiveTransport.olean",
+    "RequestProject/Reuse/FrobeniusModPrimeSurjectiveTransport.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Ideal.Maps": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean",
+        "bytes": 154006,
+        "sha256": "f9ea0d1c6e15b94519866178d2b4d72b0a6b92c908b2812f87e5ad0c8184107b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean.hash",
+        "bytes": 16,
+        "sha256": "a39eaa801e225614233fee1042d0f3a0d68b9d3b18092be4ac4d52fc4dbf1b9c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir",
+        "bytes": 18040,
+        "sha256": "aff82fa8e0e03d4ede2362115b07cd93689ea900b324ce52a6b9b22dc59ac6a2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir.hash",
+        "bytes": 16,
+        "sha256": "db1a0e5b84803fb42527ccbe16898e304c4823f767b00a3424fc27df1eadc58e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean",
+        "bytes": 906872,
+        "sha256": "65cb4d3e3b9ca3f13db4ead7621912b58d013b1285ee6f366554d273c249cfa1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.hash",
+        "bytes": 16,
+        "sha256": "3a9433172e1bf1f72cd115c820c7000ca4d0c868adb22723e638a564b07cc0c8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+        "bytes": 1695240,
+        "sha256": "258e97836eea88c76a9812020713a4f5be7d672478f1cc7b9a5128b1558a2e05"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private.hash",
+        "bytes": 16,
+        "sha256": "8e216be63c31ecfae52e5afbf9e515080a00d4498607274ff7eaa640a1ecd582"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server",
+        "bytes": 54272,
+        "sha256": "fa052469c2e2b298eeb6d16ef68152ac7b68e3d0a96e39eee3d9551037d483b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server.hash",
+        "bytes": 16,
+        "sha256": "65a41f4f9a9e2d091fc4eadc25347fb45a77828793f2a6624d76f5d2fdc96773"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.trace",
+        "bytes": 247,
+        "sha256": "a7d2ade34954bafee07b35fdb23c307881ec0aa5f116155650db3121ad361904"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T14:15:53.098391+00:00",
+  "log_sha256": "adb47d0af97c8305cca883a06d95fdab8a3dc64f27609a27865b9ca722b82af4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/FrobeniusModPrimeSurjectiveTransport.olean",
+      "bytes": 90064,
+      "sha256": "089f152563f4ccb3d908b5a225dfb8d2de0609748e1e2cc0e32814c2f1ca3886"
+    }
+  ]
+}

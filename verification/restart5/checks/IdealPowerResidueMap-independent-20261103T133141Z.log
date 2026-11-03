@@ -1,0 +1,20 @@
+import took 1.52s
+VasiuICM.idealPowerResidueMap.{u_1, u_2} (A : Type u_1) (k : Type u_2) [CommRing A] [CommRing k] (m : Ideal A)
+  (ρ : A →+* k) (hm : RingHom.ker ρ = m) (n : ℕ) (hn : 1 ≤ n) : A ⧸ m ^ n →+* k
+'VasiuICM.idealPowerResidueMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerResidueMap_mk.{u_1, u_2} (A : Type u_1) (k : Type u_2) [CommRing A] [CommRing k] (m : Ideal A)
+  (ρ : A →+* k) (hm : RingHom.ker ρ = m) (n : ℕ) (hn : 1 ≤ n) (x : A) :
+  (VasiuICM.idealPowerResidueMap A k m ρ hm n hn) ((Ideal.Quotient.mk (m ^ n)) x) = ρ x
+'VasiuICM.idealPowerResidueMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealPowerResidueMap_kernel.{u_1, u_2} (A : Type u_1) (k : Type u_2) [CommRing A] [CommRing k] (m : Ideal A)
+  (ρ : A →+* k) (hm : RingHom.ker ρ = m) (n : ℕ) (hn : 1 ≤ n) :
+  RingHom.ker (VasiuICM.idealPowerResidueMap A k m ρ hm n hn) = Ideal.map (Ideal.Quotient.mk (m ^ n)) m
+'VasiuICM.idealPowerResidueMap_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 128ms
+cumulative profiling times:
+	elaboration 276ms
+	import 1.52s
+	initialization 37.8ms
+	interpretation 176ms
+	linting 2.08ms
+	parsing 0.542ms

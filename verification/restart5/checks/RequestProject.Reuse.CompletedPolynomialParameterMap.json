@@ -1,0 +1,164 @@
+{
+  "module": "RequestProject.Reuse.CompletedPolynomialParameterMap",
+  "start_utc": "2026-11-03T04:14:26.414517+00:00",
+  "source_sha256": "a8f9a4b4637685dd9a7e044437c3e4d3f51d2417db8882470cb824977eec3c57",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CompletedPolynomialParameterMap.olean",
+    "RequestProject/Reuse/CompletedPolynomialParameterMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AdicCompletionRingMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdicCompletionRingMap.olean",
+        "bytes": 185880,
+        "sha256": "54d383220ddebb8689df9f51058d7642a119b72b982ad459fe415622417ae9d5"
+      }
+    ],
+    "RequestProject.Reuse.PinnedCompletionFGComplete": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PinnedCompletionFGComplete.olean",
+        "bytes": 283768,
+        "sha256": "45cea8331db90ec70948313922d0fc3fec1f49201105bb8f7b7c8f02d633bfb5"
+      }
+    ],
+    "Mathlib.RingTheory.LocalRing.ResidueField.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ilean",
+        "bytes": 30820,
+        "sha256": "70de2b7585e414e000a88759329d698f20d92889fa4e45bbb30a9611a907a275"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "5203e85b47baa032c4fd205600a6c5ec225970b92e63d16bd2efd71efe1aa00f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ir",
+        "bytes": 6352,
+        "sha256": "5e0bd45f7b34c31ea528953801c1c7af815e22b821e380ad0c9d130b00acedc2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "c5921c87dd1661924bafdc30df1db7e5052032adfcb6114eac39ec27b47e60af"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean",
+        "bytes": 269184,
+        "sha256": "68bd5e5f53c4a7a3db45c884c56e9be6aab2bb1bc1d4b60406596e16c2d0a229"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "c28770c59d2d1f0fcf8b19dad318b0f91d8e506cd56775d48e64cce3d7d88748"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.private",
+        "bytes": 140608,
+        "sha256": "49fa6e4d6af4e444664de8d25264c4b3200b5c3cf54fa7e367f11652e5e43aba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "e856a0f34bee607c8184472faf58ef067ec6d160f74573fd77989f425a75c772"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.server",
+        "bytes": 12152,
+        "sha256": "7309e544a9ffd8c1df1d044535ea51467203b8a111801ab12ac6d05660b0bf93"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "63acdb7b198dc3a6f3466c2a486d962c8721b472bdc8b631a08011877ffd7974"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/ResidueField/Basic.trace",
+        "bytes": 247,
+        "sha256": "1f316627ca650004aaab6a073774a3eade54ff38670ed761601e3241976465da"
+      }
+    ],
+    "Mathlib.RingTheory.Polynomial.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ilean",
+        "bytes": 137032,
+        "sha256": "8ff11a53a1dbad2ee5db620d0750918bb685c20fd32232462743aaaf0bd54636"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "a83af764baa3c823a6977ba62f6bc52e20eb72665241fd6d82229154043597c5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ir",
+        "bytes": 7624,
+        "sha256": "b4d7a2f2174c7123939186980b85b4d201418a166feb8c0ee70bf6cfc3ae02e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "d68f9be21cd204f1b5e27c542e9a41fd62b0b20bfb33c7014c12c1f0a845f01e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean",
+        "bytes": 352680,
+        "sha256": "4093924437fbc37da53d1d8a0c86bb3dbf01636f01109371eb215709a43ac3b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "51794d38f3eb8a0662aef3f6c8b6f910139b2e328fd23eaf145bf729208d8f96"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.private",
+        "bytes": 1699216,
+        "sha256": "31a05d03ed7f58dda694ab93ac506a0d629a484e9edd971e70a046912e356809"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "0ef560194d64a73f5c517d936c458739bc14f20a2c9fe5f76b8a576ebfbf3d14"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.server",
+        "bytes": 25304,
+        "sha256": "7947b172dbbfc9bb768b58d27c1947e8bb0644f1bd7e7c0694d3004260638743"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "cf681773fa8185c0d7b375b368c14c31aa14e2154bddd35693462ebf6b9f2696"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.trace",
+        "bytes": 247,
+        "sha256": "1eb214b556176e53ede271b30b2a3757172dd187292c109ba3bd25a16eaf7bb6"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T04:14:29.690989+00:00",
+  "log_sha256": "ebf0ae818881879540b3a9d55ec2dc9bcb9b55b3925c59a9f6577041f0354668",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/CompletedPolynomialParameterMap.olean",
+      "bytes": 115832,
+      "sha256": "2beafbe398f7f18b609c86f52c9a163cfd5079d8d8ecc249d46f8e9d2b4dd8c1"
+    }
+  ]
+}

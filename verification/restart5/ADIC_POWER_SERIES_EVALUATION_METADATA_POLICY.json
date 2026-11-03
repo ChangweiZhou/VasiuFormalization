@@ -1,0 +1,9 @@
+{
+  "modules": [
+    "Reuse.AdicRingMapContinuity",
+    "Reuse.AdicPowerSeriesEvaluation",
+    "Vasiu.ActualModularStagePowerSeriesEvaluation"
+  ],
+  "excluded_declarations": [],
+  "policy": "Exact exported declarations; named and independent standard axioms. No prefix exclusions."
+}

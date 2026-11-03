@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittSquareZeroKernelTail
+#check VasiuICM.wittIdealKernel_coeff
+#print axioms VasiuICM.wittIdealKernel_coeff
+#check VasiuICM.wittSquareZeroKernelTail
+#print axioms VasiuICM.wittSquareZeroKernelTail
+#check VasiuICM.wittSquareZeroKernelTail_coeff
+#print axioms VasiuICM.wittSquareZeroKernelTail_coeff
+#check VasiuICM.wittSquareZeroKernelTail_add
+#print axioms VasiuICM.wittSquareZeroKernelTail_add

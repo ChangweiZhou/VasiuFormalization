@@ -1,0 +1,3 @@
+import RequestProject.Reuse.LocalTwoGeneratorDimension
+#check VasiuICM.localTwoGenerator_dimension_le_two
+#print axioms VasiuICM.localTwoGenerator_dimension_le_two

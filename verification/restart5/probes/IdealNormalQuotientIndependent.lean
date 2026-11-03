@@ -1,0 +1,11 @@
+import RequestProject.Reuse.IdealNormalQuotient
+#check VasiuICM.idealNormalQuotientProjection
+#print axioms VasiuICM.idealNormalQuotientProjection
+#check VasiuICM.idealNormalQuotientProjection_surjective
+#print axioms VasiuICM.idealNormalQuotientProjection_surjective
+#check VasiuICM.idealNormalQuotientProjection_kernel
+#print axioms VasiuICM.idealNormalQuotientProjection_kernel
+#check VasiuICM.idealNormalQuotientEquiv
+#print axioms VasiuICM.idealNormalQuotientEquiv
+#check VasiuICM.idealNormalQuotientEquiv_mk
+#print axioms VasiuICM.idealNormalQuotientEquiv_mk

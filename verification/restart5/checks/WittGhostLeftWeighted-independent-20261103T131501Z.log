@@ -1,0 +1,13 @@
+import took 2.02s
+VasiuICM.wittGhost_leftWeightedHomogeneous (p : ℕ) [Fact (Nat.Prime p)] (n : ℕ) (j : Fin 2) :
+  MvPolynomial.IsWeightedHomogeneous (fun v => if v.1 = 0 then p ^ v.2 else 0)
+    ((MvPolynomial.rename (Prod.mk j)) (wittPolynomial p ℤ n)) (if j = 0 then p ^ n else 0)
+'VasiuICM.wittGhost_leftWeightedHomogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 231ms
+cumulative profiling times:
+	elaboration 231ms
+	import 2.02s
+	initialization 50.3ms
+	interpretation 204ms
+	linting 1.09ms
+	parsing 0.111ms

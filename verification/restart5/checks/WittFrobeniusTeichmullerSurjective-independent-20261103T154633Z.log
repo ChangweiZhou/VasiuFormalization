@@ -1,0 +1,13 @@
+import took 2.1s
+VasiuICM.wittFrobenius_teichmuller_surjective.{u} (p : ℕ) [Fact (Nat.Prime p)] (A B : Type u) [CommRing A] [CommRing B]
+  (f : A →+* B) (hf : Function.Surjective ⇑f) (hp : IsRegular ↑p) (b : B) :
+  WittVector.frobenius ((WittVector.teichmuller p) b) = (WittVector.teichmuller p) (b ^ p)
+'VasiuICM.wittFrobenius_teichmuller_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 529ms
+cumulative profiling times:
+	elaboration 529ms
+	import 2.1s
+	initialization 36.5ms
+	interpretation 217ms
+	linting 0.538ms
+	parsing 0.17ms

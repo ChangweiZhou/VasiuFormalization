@@ -1,0 +1,50 @@
+{
+  "milestone": "M1390",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source and receipt review; no compilation",
+  "sources": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BasisIdealMultipleCoordinates.lean",
+      "sha256": "3a6b5e3567dc2182840c11e076fb358afac9a5c7b8fca0a7f5ffaa968740ccd5"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalDecompositionCoordinates.lean",
+      "sha256": "b59e741739ebbae01986ac25a9955ef546f387073b40a15959984b1da8d5fb8a"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalNormalCoordinatePresentation.lean",
+      "sha256": "424bab8a677bf84a64dfbb0e4ca3a83ee006464a24e9b9c6ac50258eaca8340d"
+    }
+  ],
+  "compiler_status": {
+    "status": "All named and independent exit-zero receipts inspected; production hashes match",
+    "receipts": [
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BasisIdealMultipleCoordinates.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/BasisIdealMultipleCoordinates-independent-20261103T093340Z.json",
+        "finish": "2026-11-03T09:33:41.793160+00:00"
+      },
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalDecompositionCoordinates.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalDecompositionCoordinates-independent-20261103T093457Z.json",
+        "finish": "2026-11-03T09:34:59.560891+00:00"
+      },
+      {
+        "named": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalNormalCoordinatePresentation.json",
+        "independent": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/LocalNormalCoordinatePresentation-independent-20261103T093519Z.json",
+        "finish": "2026-11-03T09:35:22.552324+00:00"
+      }
+    ]
+  },
+  "findings": [
+    "Membership in I times top is equivalent to all finite basis coordinates lying in I; reverse direction is actual finite basis expansion.",
+    "Coordinate equivalence is exactly inverse coefficient-basis equivalences on L and T followed by the supplied original decomposition d.",
+    "Exact Q comap identity follows from genuine Q=map d(top_L times I top_T), injectivity of d, and coordinate membership; no approximate inclusion or carrier replacement.",
+    "Local receiver produces finite bases and coordinate equivalence from finite-projective P and legitimate normal decomposition, not supplied coordinate data."
+  ],
+  "scope_limits": [
+    "No D/F conjugation in this packet.",
+    "No construction of a normal decomposition from quotient projectivity.",
+    "No crystalline comparison, general category equivalence, inverse-limit descent or group association."
+  ]
+}

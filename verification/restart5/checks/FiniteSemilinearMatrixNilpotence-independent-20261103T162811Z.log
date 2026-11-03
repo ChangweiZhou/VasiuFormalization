@@ -1,0 +1,26 @@
+import took 1.27s
+VasiuICM.semilinearIterateKernel.{u_1, u_2} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2) [AddCommGroup M]
+  [Module A M] (T : M →ₛₗ[σ] M) (r : ℕ) : Submodule A M
+'VasiuICM.semilinearIterateKernel' depends on axioms: [propext, Quot.sound]
+VasiuICM.finiteSemilinearMatrixValue.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  [AddCommGroup M] [Module A M] (T : M →ₛₗ[σ] M) {ι : Type u_3} [Fintype ι] (a : ι → ι → A) (x : ι → M) : ι → M
+'VasiuICM.finiteSemilinearMatrixValue' depends on axioms: [propext, Quot.sound]
+VasiuICM.finiteSemilinearMatrixValue_lowers.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A) (M : Type u_2)
+  [AddCommGroup M] [Module A M] (T : M →ₛₗ[σ] M) {ι : Type u_3} [Fintype ι] (a : ι → ι → A) (r : ℕ) (x : ι → M)
+  (hx : ∀ (j : ι), (⇑T)^[r + 1] (x j) = 0) (i : ι) : (⇑T)^[r] (VasiuICM.finiteSemilinearMatrixValue A σ M T a x i) = 0
+'VasiuICM.finiteSemilinearMatrixValue_lowers' depends on axioms: [propext, Quot.sound]
+VasiuICM.finiteSemilinearMatrixValue_iterate_zero.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) [AddCommGroup M] [Module A M] (T : M →ₛₗ[σ] M) {ι : Type u_3} [Fintype ι] (a : ι → ι → A) (r : ℕ)
+  (x : ι → M) (hx : ∀ (j : ι), (⇑T)^[r] (x j) = 0) : (VasiuICM.finiteSemilinearMatrixValue A σ M T a)^[r] x = 0
+'VasiuICM.finiteSemilinearMatrixValue_iterate_zero' depends on axioms: [propext, Quot.sound]
+VasiuICM.finiteSemilinearMatrixValue_locally_nilpotent.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) [AddCommGroup M] [Module A M] (T : M →ₛₗ[σ] M) {ι : Type u_3} [Fintype ι] (a : ι → ι → A)
+  (hT : ∀ (x : M), ∃ r, (⇑T)^[r] x = 0) (x : ι → M) : ∃ r, (VasiuICM.finiteSemilinearMatrixValue A σ M T a)^[r] x = 0
+'VasiuICM.finiteSemilinearMatrixValue_locally_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 66.7ms
+	import 1.27s
+	initialization 33.7ms
+	interpretation 148ms
+	linting 1.52ms
+	parsing 0.72ms

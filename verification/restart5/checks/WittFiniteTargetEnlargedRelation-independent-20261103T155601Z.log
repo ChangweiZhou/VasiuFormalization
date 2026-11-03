@@ -1,0 +1,18 @@
+import took 2.27s
+typeclass inference of LinearOrder took 234ms
+VasiuICM.wittFiniteTargetEnlargedDivided_frobenius_relation.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (x :
+    ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+        RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) ↑x = ↑p * (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) x
+'VasiuICM.wittFiniteTargetEnlargedDivided_frobenius_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+cumulative profiling times:
+	elaboration 1.06s
+	import 2.27s
+	initialization 44ms
+	interpretation 232ms
+	linting 0.468ms
+	parsing 0.154ms
+	typeclass inference 255ms

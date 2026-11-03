@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T06:43:01.030858+00:00",
+  "status": "checked-local; literal quotient residue and split coefficient section; post-publication cutoff",
+  "parent_milestone": 1338,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittLinearQuotientResidue",
+    "RequestProject.Reuse.WittFullCoefficientSection",
+    "RequestProject.Reuse.WittKappaResidueReadback",
+    "RequestProject.Reuse.WittKappaAugmentationKernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFullCoefficientSection.lean",
+      "original_sha256": "f845fa34db6e44a9776d14c7680d23f5ffa4df3f98668e62044f5459dba395c6"
+    },
+    {
+      "path": "RequestProject/Reuse/WittKappaAugmentationKernel.lean",
+      "original_sha256": "0e28cb4a3115222fd544ba1ad93171de7a83307892889fe78f62204a697ec858"
+    },
+    {
+      "path": "RequestProject/Reuse/WittKappaResidueReadback.lean",
+      "original_sha256": "f1542bc280d817c9cbca271fba7e84c08529e417604285c108fbb44b6d22cdd7"
+    },
+    {
+      "path": "RequestProject/Reuse/WittLinearQuotientResidue.lean",
+      "original_sha256": "b6de641b2ad5b3e8df56055d34367142af66c018709d6d7dced685fcd9ff085c"
+    },
+    {
+      "path": "verification/restart5/M1339_QUOTIENT_SECTION_REVIEW.json",
+      "original_sha256": "e5f17990bec49ade52b61faad69afcbd94970be0cd0787c07de1511bb6323ac7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1339.md",
+      "original_sha256": "90ef7edc60001da151f38a0f663339051b6037b79876d247d49862bcde3ccead"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullCoefficientSection.json",
+      "original_sha256": "c4fb1bf2a400ed688c2ce80a10886adb3df326a3e1faf8d1f3386e548bcc9120"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullCoefficientSection.log",
+      "original_sha256": "be15c00751db1f876f7408af2084330a7d2b1e5be85d5eb5f52b28a763ca4aca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittKappaAugmentationKernel.json",
+      "original_sha256": "fd36fc3473ea15fba7a8ec1e63068c52c54f36fa14adcc7d019f43e067eeb540"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittKappaAugmentationKernel.log",
+      "original_sha256": "0663deac215a0cb9096bd998c68306f5ef0195de22a641b96a9a82f1cf2e72a1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittKappaResidueReadback.json",
+      "original_sha256": "5cad71f70f506378efe1f65024a42a742739acd0148a37a6629ac11bfa95312e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittKappaResidueReadback.log",
+      "original_sha256": "6a64921139da9c41f8b4007fef90c6eb484a8409c87415e6992dcd58211b0ece"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittLinearQuotientResidue.json",
+      "original_sha256": "7c82ebad311e9a83de4ddeb46d7e42c301d8fcf64b17f89103bd583f69509541"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittLinearQuotientResidue.log",
+      "original_sha256": "46f302d09085d8770e8973f8a66b077c359f130c3343c4559ea809c31b6133e0"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullCoefficientSection-independent-20261103T064011Z.json",
+      "original_sha256": "c317788c8ab1212a8a81f27c2b34846717b4b0009d67591f00d09284eed585ba"
+    },
+    {
+      "path": "verification/restart5/checks/WittFullCoefficientSection-independent-20261103T064011Z.log",
+      "original_sha256": "a0f1847e10367bc6df2b51f6ab6532546de70b2914982621fa6c646a63db8132"
+    },
+    {
+      "path": "verification/restart5/checks/WittKappaAugmentationKernel-independent-20261103T064147Z.json",
+      "original_sha256": "4fac90da1a2b041661f3291bcb1506eeb54a48978f7e6772cdf61b78d4f3642e"
+    },
+    {
+      "path": "verification/restart5/checks/WittKappaAugmentationKernel-independent-20261103T064147Z.log",
+      "original_sha256": "1a7b97b6ed1fd031e4d4374df1341f3c2ea5294f7bbc23c456de168c72540dfc"
+    },
+    {
+      "path": "verification/restart5/checks/WittKappaResidueReadback-independent-20261103T064132Z.json",
+      "original_sha256": "f54a65697ecd5728d52a851820890380684c1c4d9aadd7dd424c25a9098f0188"
+    },
+    {
+      "path": "verification/restart5/checks/WittKappaResidueReadback-independent-20261103T064132Z.log",
+      "original_sha256": "dc9e4251286725f305fbc439057e33431cbc9b8ab3c547899eeb20f5256c04a5"
+    },
+    {
+      "path": "verification/restart5/checks/WittLinearQuotientResidue-independent-20261103T063954Z.json",
+      "original_sha256": "8bf9733848fb3f66ff100ab5172b7ca473af66002596d84dab06e1374bd47e35"
+    },
+    {
+      "path": "verification/restart5/checks/WittLinearQuotientResidue-independent-20261103T063954Z.log",
+      "original_sha256": "48653952bd715f49d29482cf8073affe6df9561367ba603d026c65c1e7165e68"
+    },
+    {
+      "path": "verification/restart5/probes/WittFullCoefficientSectionIndependent.lean",
+      "original_sha256": "023897c32e413f1fbd2901ef03cf03a8711c9e448e00e5ba6eb0eb8d4e948e6a"
+    },
+    {
+      "path": "verification/restart5/probes/WittKappaAugmentationKernelIndependent.lean",
+      "original_sha256": "4092deb355625aea3a08cd770a86ec6d469caef227a479dd432ab52806b6f7a7"
+    },
+    {
+      "path": "verification/restart5/probes/WittKappaResidueReadbackIndependent.lean",
+      "original_sha256": "64d04b2895a8a417f77be20bdcbe1a73ae4af315ae21d75ea1cbd76aa04f9330"
+    },
+    {
+      "path": "verification/restart5/probes/WittLinearQuotientResidueIndependent.lean",
+      "original_sha256": "68ca99a07fb804e16693cc9138ec6c641db4481cdb5808692539f1ca5ed541af"
+    }
+  ]
+}

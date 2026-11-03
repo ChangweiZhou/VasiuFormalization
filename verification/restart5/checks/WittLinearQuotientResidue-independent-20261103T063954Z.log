@@ -1,0 +1,25 @@
+import took 1.41s
+VasiuICM.wittLinearQuotientResidue.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p] :
+  MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0} →+* k
+'VasiuICM.wittLinearQuotientResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 316ms
+VasiuICM.wittLinearQuotientResidue_mk.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (VasiuICM.wittLinearQuotientResidue p k) ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) a) =
+    WittVector.constantCoeff (MvPowerSeries.constantCoeff a)
+'VasiuICM.wittLinearQuotientResidue_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 303ms
+VasiuICM.wittLinearQuotientResidue_C.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : WittVector p k) :
+  (VasiuICM.wittLinearQuotientResidue p k)
+      ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.C a)) =
+    WittVector.constantCoeff a
+'VasiuICM.wittLinearQuotientResidue_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 315ms
+cumulative profiling times:
+	elaboration 934ms
+	import 1.41s
+	initialization 31.3ms
+	interpretation 154ms
+	linting 0.955ms
+	parsing 0.277ms

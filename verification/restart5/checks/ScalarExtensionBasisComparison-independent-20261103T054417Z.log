@@ -1,0 +1,19 @@
+import took 1.44s
+VasiuICM.ringHomTensorBasesEquiv.{u_1, u_2, u_3, u_4, u_5} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N] {ι : Type u_5}
+  (b : Module.Basis ι R M) (c : Module.Basis ι S N) : VasiuICM.ringHomTensorCarrier R S f M ≃ₗ[S] N
+'VasiuICM.ringHomTensorBasesEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 165ms
+VasiuICM.ringHomTensorBasesEquiv_basis.{u_1, u_2, u_3, u_4, u_5} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N] {ι : Type u_5}
+  (b : Module.Basis ι R M) (c : Module.Basis ι S N) (i : ι) :
+  (VasiuICM.ringHomTensorBasesEquiv R S f M N b c) (VasiuICM.ringHomTensorTmul R S f M 1 (b i)) = c i
+'VasiuICM.ringHomTensorBasesEquiv_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 170ms
+cumulative profiling times:
+	elaboration 336ms
+	import 1.44s
+	initialization 37.3ms
+	interpretation 165ms
+	linting 1.52ms
+	parsing 0.354ms

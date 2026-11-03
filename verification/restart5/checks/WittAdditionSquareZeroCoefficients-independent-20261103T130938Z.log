@@ -1,0 +1,13 @@
+import took 1.58s
+VasiuICM.wittAddition_squareZero_coeff.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (hJ : J ^ 2 = ⊥) (x y : WittVector p A) (hx : ∀ (i : ℕ), x.coeff i ∈ J) (hy : ∀ (i : ℕ), y.coeff i ∈ J) (n : ℕ) :
+  (x + y).coeff n = x.coeff n + y.coeff n
+'VasiuICM.wittAddition_squareZero_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 318ms
+cumulative profiling times:
+	elaboration 318ms
+	import 1.58s
+	initialization 35.2ms
+	interpretation 172ms
+	linting 0.465ms
+	parsing 0.103ms

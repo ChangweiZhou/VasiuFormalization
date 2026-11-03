@@ -1,0 +1,38 @@
+import took 1.48s
+RequestProject/Reuse/IdealNormalRepresentationBasis.lean:20:69: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  simp [idealNormalFrobeniusCoordinates, Pi.basisFun_apply, h,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/IdealNormalRepresentationBasis.lean:27:69: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  simp [idealNormalFrobeniusCoordinates, Pi.basisFun_apply, h,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+simp took 126ms
+cumulative profiling times:
+	.olean serialization 52ms
+	attribute application 0.225ms
+	compilation (IR) 3.26ms
+	compilation (LCNF base) 9.92ms
+	compilation (LCNF mono) 3.23ms
+	congr simp thm 7.72ms
+	elaboration 31.7ms
+	fix level params 1.08ms
+	import 1.48s
+	initialization 38ms
+	instantiate metavars 3.9ms
+	interpretation 198ms
+	let-to-have transformation 0.0462ms
+	linting 2.6ms
+	parsing 1.73ms
+	process pre-definitions 6.14ms
+	share common exprs 3.22ms
+	simp 352ms
+	tactic execution 24.5ms
+	type checking 27ms
+	typeclass inference 133ms

@@ -1,0 +1,21 @@
+import took 1.99s
+VasiuICM.wittCoordinateQuotientStep_kernel_mul.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (x y : MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+  (hx : (VasiuICM.wittCoordinateQuotientStep p k n) x = 0) (hy : (VasiuICM.wittCoordinateQuotientStep p k n) y = 0) :
+  x * y = 0
+'VasiuICM.wittCoordinateQuotientStep_kernel_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 429ms
+VasiuICM.wittCoordinateQuotientStep_matrix_lift.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (ι : Type u_2) [Fintype ι] [DecidableEq ι]
+  (M : Matrix ι ι (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n))
+  (hM : IsUnit M) : ∃ L, L.map ⇑(VasiuICM.wittCoordinateQuotientStep p k n) = M ∧ IsUnit L
+'VasiuICM.wittCoordinateQuotientStep_matrix_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 379ms
+cumulative profiling times:
+	elaboration 808ms
+	import 1.99s
+	initialization 34.9ms
+	interpretation 239ms
+	linting 0.746ms
+	parsing 0.209ms

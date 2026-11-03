@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittFullComparisonGhosts
+#check VasiuICM.wittFinTwoFrobenius_X
+#print axioms VasiuICM.wittFinTwoFrobenius_X
+#check VasiuICM.wittFinTwoFrobenius_iterate_E
+#print axioms VasiuICM.wittFinTwoFrobenius_iterate_E
+#check VasiuICM.wittFinTwoFullWittKappa_ghost
+#print axioms VasiuICM.wittFinTwoFullWittKappa_ghost
+#check VasiuICM.wittFinTwoQuotient_X_zero
+#print axioms VasiuICM.wittFinTwoQuotient_X_zero
+#check VasiuICM.wittFullComparisonMultiplier_prime_ghost
+#print axioms VasiuICM.wittFullComparisonMultiplier_prime_ghost

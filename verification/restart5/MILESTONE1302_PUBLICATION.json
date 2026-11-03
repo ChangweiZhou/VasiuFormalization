@@ -1,0 +1,149 @@
+{
+  "created_at_utc": "2026-11-03T03:16:18.323648+00:00",
+  "status": "checked-local; actual canonical completed coefficient map; post-publication cutoff",
+  "parent_milestone": 1301,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.AdicCompletionQuotientMaps",
+    "RequestProject.Reuse.AdicCompletionRingMap",
+    "RequestProject.Reuse.LocalMapCompletionExtension",
+    "RequestProject.Vasiu.ActualModularStageCoefficientCompletionMap",
+    "RequestProject.Vasiu.ActualModularStageCoefficientCompletion"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AdicCompletionQuotientMaps.lean",
+      "original_sha256": "976301af1de812ccb9816f2e18d7df27d53df132adb1536d5416f05ba88a3c69"
+    },
+    {
+      "path": "RequestProject/Reuse/AdicCompletionRingMap.lean",
+      "original_sha256": "3cccef17d06b3631703fa10e7f3830f5bbf6352c63eb2820510edb023b0ad87d"
+    },
+    {
+      "path": "RequestProject/Reuse/LocalMapCompletionExtension.lean",
+      "original_sha256": "67c29fe44567efff3058e026e06789a7177cb629402533fbf28fdd444ddc8133"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCoefficientCompletion.lean",
+      "original_sha256": "80e2e4be8562fb994d65963094a0a2809ea19f31c4f9b099d6dd29289cdac82e"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageCoefficientCompletionMap.lean",
+      "original_sha256": "696cf82c8f765534bf61c57162883c1e2c087128506058b5d3df63b60cbafaa0"
+    },
+    {
+      "path": "verification/restart5/COEFFICIENT_COMPLETION_METADATA_POLICY.json",
+      "original_sha256": "4415025707a0a2783b8b080bcfd99ff78f19d09bd626b5416ef62645c6be8db7"
+    },
+    {
+      "path": "verification/restart5/M1302_COEFFICIENT_COMPLETION_REVIEW.json",
+      "original_sha256": "20f31403c1131921c0f742af73beae7fd6e98f5ac3e5b36bd10cc42acf56b8ce"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1302.md",
+      "original_sha256": "3aa649b552ef2ea8a7d4f1d20371159d44126722c809be0c8ff1985fef36d71d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCoefficientCompletion-independent-20261103T031518Z.json",
+      "original_sha256": "83614f1eaa84b29ec3327f6be1343421c3cace01347b53fc6c6f159a50130d5c"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCoefficientCompletion-independent-20261103T031518Z.log",
+      "original_sha256": "886d7d9fda1a9be6705d4efabb91bfb94fbb8ef68f1242e0051d155f59c740e2"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCoefficientCompletionMap-independent-20261103T031419Z.json",
+      "original_sha256": "edd70ac9e923d7a13842eb37fc7a819448b4391ef21888e86842d583e67c2f0d"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageCoefficientCompletionMap-independent-20261103T031419Z.log",
+      "original_sha256": "c6b82bb36a53556b738c6288fbb070cee37c1d3d4546b9c16cb143b181d819cf"
+    },
+    {
+      "path": "verification/restart5/checks/AdicCompletionQuotientMapsIndependentComplete-20261103T031212Z.json",
+      "original_sha256": "4f72bd0c6d33aafda972f65e0debb8a904a62e296bbd8fd9bcf386db3e939129"
+    },
+    {
+      "path": "verification/restart5/checks/AdicCompletionQuotientMapsIndependentComplete-20261103T031212Z.log",
+      "original_sha256": "ac1a798b7159446ff8dd2902840212dd7f3628f4421977fa936134269ac715d4"
+    },
+    {
+      "path": "verification/restart5/checks/AdicCompletionRingMap-independent-20261103T031145Z.json",
+      "original_sha256": "2c2ae6c36f6849afa3e051f4a76c0c71b0987850ac8dedc6d8d83d11eefb4dd6"
+    },
+    {
+      "path": "verification/restart5/checks/AdicCompletionRingMap-independent-20261103T031145Z.log",
+      "original_sha256": "1e16bdd603868e2522d88e4a55ff20c69ff008d1b7edb91d2139d15e6cf04803"
+    },
+    {
+      "path": "verification/restart5/checks/LocalMapCompletionExtension-independent-20261103T031217Z.json",
+      "original_sha256": "ffa3e1de8786e7062d59cbaebae5dcdd534867a051283f6d57be3a2dffb7dc3d"
+    },
+    {
+      "path": "verification/restart5/checks/LocalMapCompletionExtension-independent-20261103T031217Z.log",
+      "original_sha256": "ebd3bb1193144d894e772fd76066bc59e7ba69f29316331565970713894636a2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AdicCompletionQuotientMaps.json",
+      "original_sha256": "46a56b5d1bdb3f38108d3ab25abcc8e75ba5f53b315f487b4bc5b1f73a367a74"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AdicCompletionQuotientMaps.log",
+      "original_sha256": "82d19f7165a233ac70d5a71af745cc502ddcd16056066504ee3bc7f13d824a83"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AdicCompletionRingMap.json",
+      "original_sha256": "1d1099ea713fdcd1cbb6727f6a6e980858eddc9006ffa577d648c3a8c9c663be"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AdicCompletionRingMap.log",
+      "original_sha256": "25df2974719797cdba8ed68b292f1693f64426e45c941dace9d9c087ce82f9b1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalMapCompletionExtension.json",
+      "original_sha256": "8a8c6016f456d956f3c7223d37b4af41081b7016fe29e152de301ea21be628fa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalMapCompletionExtension.log",
+      "original_sha256": "29c0d26655e280762b51371e881d007f5aba8625d32ebcc15e73767b7ddc3740"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCoefficientCompletion.json",
+      "original_sha256": "9224d8f15c458ce421f8d77c4db3cc275ef3ee7323a7872c16775f5d707c5998"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCoefficientCompletion.log",
+      "original_sha256": "05c52a92d7cea6fc471b321351a1139dd4100b938d9e20ee580a31913165bc5b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCoefficientCompletionMap.json",
+      "original_sha256": "b64c857e1d32b793b1f54841f3cfbf535ab8027ea5226e43f3ab156ae9c9b822"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageCoefficientCompletionMap.log",
+      "original_sha256": "a2832e5d34e8f8ffb83e5cf4a41d9aba7927199883f426524ddf1e9ef7f4ba02"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCoefficientCompletionIndependent.lean",
+      "original_sha256": "6fd0bccb5de5c341ab43cb9833ffcfeb9ecad81bc40c263a7169ffdb9def714b"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageCoefficientCompletionMapIndependent.lean",
+      "original_sha256": "8a2974bff8653d5ea786b2accbbda2d8ca7b8c5a0e8c7955622304dc795dcdc2"
+    },
+    {
+      "path": "verification/restart5/probes/AdicCompletionQuotientMapsIndependent.lean",
+      "original_sha256": "31560262e87d726b18b5aaa9a29e318367542a7f22b62b3bda277662e0a27a77"
+    },
+    {
+      "path": "verification/restart5/probes/AdicCompletionRingMapIndependent.lean",
+      "original_sha256": "75f8939ccbc7225cd637a71dcbb06b50c94cec7bdab16b99d3bca833c369c25d"
+    },
+    {
+      "path": "verification/restart5/probes/LocalMapCompletionExtensionIndependent.lean",
+      "original_sha256": "c9ba2d8c4cea31cdc13d254b12b09016936c7149b3c9b5971d6a6063e0c6bf98"
+    }
+  ]
+}

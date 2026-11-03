@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-03T06:47:25.251612+00:00",
+  "reviewer": "source_iso_design",
+  "verdict": "PASS",
+  "scope": "Five leaves: Teich-product coefficients over regular-p A; exact integer Witt-add recursion and weight p^n; weighted ideal eval and addition closure in arbitrary commring. Cancellation only in integer polynomial proof; actual augmentation assembly/decay separate.",
+  "failures": "Notation projection precheck and Nat cast readback corrected without cap changes; evaluation import explicitly added; rejected evidence retained."
+}

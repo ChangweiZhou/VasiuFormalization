@@ -1,0 +1,3 @@
+# M1459 — Importable actual normal divided coordinates
+
+The exact actual D-coordinate theorem is exported with type-level sharing of H, its inclusion proof, and the existing D/T operators. The literal base ring and every scalar action are unchanged. Normal named and independent checks passed under unchanged caps; named profile records 164 seconds of olean serialization and 1.39 seconds elaboration. An additional independent imported consumer proves the exact original unanchored statement and prints standard axioms. Prior combined/split wall failures and the diagnostic-only quotation-hygiene error remain preserved, not promoted. Actual feedback identification and crystalline/group classification remain open. Private after M1299.

@@ -1,0 +1,29 @@
+import took 1.63s
+typeclass inference of LinearOrder took 432ms
+VasiuICM.wittCoordinateQuotientFrobenius_mod_p.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (x : MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n) :
+  (VasiuICM.wittCoordinateQuotientFrobenius p k n) x - x ^ p ∈ Ideal.span {↑p}
+'VasiuICM.wittCoordinateQuotientFrobenius_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 595ms
+VasiuICM.wittCoordinateQuotient_relation_prime_le_jacobson.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) :
+  Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)} ⊔
+      Ideal.span {↑p} ≤
+    Ring.jacobson (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+'VasiuICM.wittCoordinateQuotient_relation_prime_le_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 550ms
+VasiuICM.wittCoordinateQuotientFrameData.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) :
+  VasiuICM.FrobeniusFrameData p (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+    (Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)})
+    (VasiuICM.wittCoordinateQuotientFrobenius p k n)
+'VasiuICM.wittCoordinateQuotientFrameData' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 723ms
+cumulative profiling times:
+	elaboration 1.87s
+	import 1.63s
+	initialization 38.3ms
+	interpretation 203ms
+	linting 1.03ms
+	parsing 0.354ms
+	typeclass inference 437ms

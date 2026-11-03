@@ -1,0 +1,23 @@
+import took 1.58s
+typeclass inference of LinearOrder took 340ms
+VasiuICM.wittCoordinateAuxiliaryDivided_kernel_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (a :
+    ↥(Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+        Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+          (Ideal.span (Set.range MvPowerSeries.X) ^ n)))
+  (ha :
+    ↑a ∈
+      Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+        (Ideal.span (Set.range MvPowerSeries.X) ^ n)) :
+  (VasiuICM.wittCoordinateAuxiliaryDivided p k n hn) a = 0
+'VasiuICM.wittCoordinateAuxiliaryDivided_kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 610ms
+cumulative profiling times:
+	elaboration 610ms
+	import 1.58s
+	initialization 38.7ms
+	interpretation 174ms
+	linting 0.411ms
+	parsing 0.095ms
+	typeclass inference 344ms

@@ -1,0 +1,26 @@
+import took 1.91s
+typeclass inference of LinearOrder took 471ms
+VasiuICM.wittCoordinateQuotientStep_principal_map.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) :
+  Ideal.map (VasiuICM.wittCoordinateQuotientStep p k n)
+      (Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)}) =
+    Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)}
+'VasiuICM.wittCoordinateQuotientStep_principal_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 428ms
+VasiuICM.wittCoordinateAuxiliaryIdeal_preimage.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) :
+  Ideal.comap (VasiuICM.wittCoordinateQuotientStep p k n)
+      (Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ n)) (↑p - MvPowerSeries.X 0)}) =
+    Ideal.span {(Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))) (↑p - MvPowerSeries.X 0)} ⊔
+      Ideal.map (Ideal.Quotient.mk (Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)))
+        (Ideal.span (Set.range MvPowerSeries.X) ^ n)
+'VasiuICM.wittCoordinateAuxiliaryIdeal_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 426ms
+cumulative profiling times:
+	elaboration 855ms
+	import 1.91s
+	initialization 61.3ms
+	interpretation 208ms
+	linting 0.749ms
+	parsing 0.21ms
+	typeclass inference 477ms

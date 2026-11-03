@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-03T05:54:00.087625+00:00",
+  "status": "PASS four named and independent plus extended structure audit",
+  "review": "source_iso_design PASS fixed-normal operator record, exact inverse F/F1 reconstruction and finite-basis equivalence semantics; Witt specialization follows reviewed thin route.",
+  "primary": "Lau Definition2.3 and Lemma2.6 pp548-549 https://ems.press/content/serial-article-files/26086",
+  "construction": "Fixed normal decomposition P=L\u00d7T,Q=range D_E. Genuine inverse equivalence between normalized operators and spanning semilinear representations, then invertible canonical linearizations. Witt specialization derives E cancellation from T basis, uses product basis, proves any-operator arbitrary ideal sigma1 relation, and supplies P/PQ finite-free statements.",
+  "hypotheses": "Finite bases of both L and T supplied for concrete equivalence. No supplied flatness/regularity, no Psi-surjectivity. Operators do not assert a group/window association.",
+  "repairs": [
+    "Use LinearMap.ext explicitly, avoiding recursive pair-coordinate ext",
+    "Generic operator record ext avoids dependent elimination on self-referential recovered fields"
+  ],
+  "limits": "Concrete finite-free object-level normal-representation theorem only. Not arbitrary projective window deformation, crystalline comparison, display-pdiv classification, BBM group presentation or finite-flat exactness."
+}

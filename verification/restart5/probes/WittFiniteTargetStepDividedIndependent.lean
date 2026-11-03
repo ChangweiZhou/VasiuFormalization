@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittFiniteTargetStepDivided
+#check VasiuICM.wittFiniteTargetStepKernelMap
+#print axioms VasiuICM.wittFiniteTargetStepKernelMap
+#check VasiuICM.wittFiniteTargetStepKernelMap_coe
+#print axioms VasiuICM.wittFiniteTargetStepKernelMap_coe
+#check VasiuICM.wittFiniteTargetStepMap_divided
+#print axioms VasiuICM.wittFiniteTargetStepMap_divided

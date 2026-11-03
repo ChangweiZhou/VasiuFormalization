@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.IdealNormalReductionNaturality",
+  "start_utc": "2026-11-03T09:04:10.500849+00:00",
+  "source_sha256": "16df944982098b2e641ec2f0ab4bf3983e06aa527d989689baeecc6a73691249",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealNormalReductionNaturality.olean",
+    "RequestProject/Reuse/IdealNormalReductionNaturality.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealNormalReductionSplitting": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalReductionSplitting.olean",
+        "bytes": 115000,
+        "sha256": "4215b2339040d8169711f1ac17e7fe726acda9f71ff867d0b9e326e168474a8c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:04:13.850588+00:00",
+  "log_sha256": "66697289d4f92c389a1f9da4353d5c21e631b260e2ace6a8e22d39707fd622bf",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalReductionNaturality.olean",
+      "bytes": 651736,
+      "sha256": "49f926902cd46186955d78f9cc53b6b8420a75dfb87ab60f7e5a7fc961e86443"
+    }
+  ]
+}

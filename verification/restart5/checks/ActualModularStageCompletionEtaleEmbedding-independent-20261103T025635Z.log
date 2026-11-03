@@ -1,0 +1,46 @@
+import took 2.15s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleLocalEmbedding (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ F a,
+    ∃ (ha :
+      (Polynomial.map
+            (Int.castRingHom
+              (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+            F).IsRoot
+        a)
+      (hF : F.Monic) (hu :
+      IsUnit
+        (Polynomial.eval a
+          (Polynomial.derivative
+            (Polynomial.map
+              (Int.castRingHom
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)))
+              F)))),
+      Irreducible F ∧
+        Function.Surjective
+            ⇑(VasiuICM.monicIntegerEtaleResidueMap
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+                hu) ∧
+          Function.Injective
+            ⇑(VasiuICM.monicIntegerEtaleLocalMap
+                (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)) F hF a ha
+                hu)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleLocalEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.03s
+cumulative profiling times:
+	elaboration 5.03s
+	import 2.15s
+	initialization 31ms
+	interpretation 220ms
+	linting 0.43ms
+	parsing 0.105ms

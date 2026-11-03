@@ -1,0 +1,24 @@
+import took 1.39s
+VasiuICM.idealProductQuotientProjection.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) : P →ₛₗ[Ideal.Quotient.mk I] P ⧸ I • ⊤
+'VasiuICM.idealProductQuotientProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealProductQuotientProjection_apply.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (v : P) : (VasiuICM.idealProductQuotientProjection A P I) v = Submodule.Quotient.mk v
+'VasiuICM.idealProductQuotientProjection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealProductQuotientProjection_kernel.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) : (VasiuICM.idealProductQuotientProjection A P I).ker = VasiuICM.idealModuleProduct A P I
+'VasiuICM.idealProductQuotientProjection_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealProductQuotientProjection_surjective.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (I : Ideal A) : Function.Surjective ⇑(VasiuICM.idealProductQuotientProjection A P I)
+'VasiuICM.idealProductQuotientProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealProductQuotientPreimage_scalar_mem.{u_1, u_2} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (V : Submodule (A ⧸ I) (P ⧸ I • ⊤)) (a : ↥I) (v : P) :
+  ↑a • v ∈ Submodule.comap (VasiuICM.idealProductQuotientProjection A P I) V
+'VasiuICM.idealProductQuotientPreimage_scalar_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 272ms
+	import 1.39s
+	initialization 31.7ms
+	interpretation 158ms
+	linting 1.5ms
+	parsing 0.694ms

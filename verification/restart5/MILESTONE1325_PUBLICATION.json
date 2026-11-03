@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-03T05:45:09.318619+00:00",
+  "status": "checked-local; canonical linearization and finite-basis invertibility; post-publication cutoff",
+  "parent_milestone": 1324,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.ScalarExtensionLinearization",
+    "RequestProject.Reuse.ScalarExtensionLinearizationRange",
+    "RequestProject.Reuse.ScalarExtensionBasisComparison",
+    "RequestProject.Reuse.FrobeniusLinearizationBasis"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FrobeniusLinearizationBasis.lean",
+      "original_sha256": "582434d6e8e3c1248b9fc8b7f39d15f706ba0839944e64fdf6365a2ec7cd5c60"
+    },
+    {
+      "path": "RequestProject/Reuse/ScalarExtensionBasisComparison.lean",
+      "original_sha256": "348af73b18f68c63e24db105293617d1b570ee7c3fcf51fc2c872007fee507d5"
+    },
+    {
+      "path": "RequestProject/Reuse/ScalarExtensionLinearization.lean",
+      "original_sha256": "5eadf8bc423b39bd8d3c04f07f0fdfa4d9f80136ec19ed8e18b60ef3086332e8"
+    },
+    {
+      "path": "RequestProject/Reuse/ScalarExtensionLinearizationRange.lean",
+      "original_sha256": "21974150391b4f0ecfc5e76fadc478212a65d67d5e2c2f8d4ff682910a136b0a"
+    },
+    {
+      "path": "verification/restart5/LINEARIZATION_BASIS_METADATA_POLICY.json",
+      "original_sha256": "4d7c3faee209e9ff8629b157b893ab85bc96ba0403c7c8da93fa92a527af4747"
+    },
+    {
+      "path": "verification/restart5/M1325_LINEARIZATION_BASIS_REVIEW.json",
+      "original_sha256": "d243955c9bcf790a7c4e96c2953e86f153eaa173792274ec7dd3f5c58fbeab3f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1325.md",
+      "original_sha256": "763101ac5975ee424f6453d83d389ebfddbc397922b154984a7ea02265bc9bec"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusLinearizationBasis-independent-20261103T054437Z.json",
+      "original_sha256": "45cbf92f79ee3132b9c6bb2b35efd41458e5675afad7d1a7007d2790650badc3"
+    },
+    {
+      "path": "verification/restart5/checks/FrobeniusLinearizationBasis-independent-20261103T054437Z.log",
+      "original_sha256": "c1a8463801691da5d0a468cb0788f2bf09e721e010a9de682211ce09cbc417ab"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusLinearizationBasis.json",
+      "original_sha256": "95948217485b507c2400aad4b0ccaedecabc244e6dcbcb163e240430b8e355d9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusLinearizationBasis.log",
+      "original_sha256": "d752851b3a7ad5e8df39f63993006f2fa76203cd1d1f34f1b2ebdc9bfbb4c4d7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionBasisComparison.json",
+      "original_sha256": "7756cece6cb677c52aa232693e8096dbee613a9b991e90a2d0b6a303d07c577d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionBasisComparison.log",
+      "original_sha256": "100e34ada7307dcc96cda4bd335a7bbcd7fc36e2bf000a203d6ad29a49865b5e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionLinearization.json",
+      "original_sha256": "a864706fcd569840602aa007e07884a358c5d82152ca657fd57b12253b3c2803"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionLinearization.log",
+      "original_sha256": "b93650ddb4b41196d448b22036f966adabfbbc8e8e46ef638c4b22f2b6024a1e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionLinearizationRange.json",
+      "original_sha256": "f4e9c70d84e78fcd45f98a8077cf997974e14d84acc53463b89813ed36ad6c87"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ScalarExtensionLinearizationRange.log",
+      "original_sha256": "de6bd2fea391037d2fbd888385c9fea901d04c6e61e2d26b3a21a966addcaeaf"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionBasisComparison-independent-20261103T054417Z.json",
+      "original_sha256": "5fd3148344278c4a54cbb2bb418f75a5e58b314aa451888bd5b1e43082b7a831"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionBasisComparison-independent-20261103T054417Z.log",
+      "original_sha256": "b9e5001a8a46cf711b67c386bc82ae77ea58bfd4d4c45e673642539ac4082a2e"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionLinearization-independent-20261103T054153Z.json",
+      "original_sha256": "a1189ccf6d737b677458ec31a26193b8735f196bad53b0e8d723e4b98238a1a3"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionLinearization-independent-20261103T054153Z.log",
+      "original_sha256": "7b6de5852ca544ae803b4c3250c130864677f9a25d75c2149b561a4777ff543a"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionLinearizationRange-independent-20261103T054215Z.json",
+      "original_sha256": "57e9e4e09580f302cbeda713b20c5bd073dc0ca319284d757fa6f9c85b5df613"
+    },
+    {
+      "path": "verification/restart5/checks/ScalarExtensionLinearizationRange-independent-20261103T054215Z.log",
+      "original_sha256": "2c56445d5f3d6f7592a6790c82657b9a0a30357bffbb4f971a70213683f6277a"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusLinearizationBasisIndependent.lean",
+      "original_sha256": "2027d97166b87fbfb17cb133011f02d2e3a39108b8de35846193e7e9b8d8eacd"
+    },
+    {
+      "path": "verification/restart5/probes/ScalarExtensionBasisComparisonIndependent.lean",
+      "original_sha256": "39c332fe08331a2bcdb2faef8605c1f1da869e0bd735c6a07ac8b0dcfc68cc5d"
+    },
+    {
+      "path": "verification/restart5/probes/ScalarExtensionLinearizationIndependent.lean",
+      "original_sha256": "6dbaeffddb632b259300f288fd141fd0d6391620f78e7303548b5e87c859aa91"
+    },
+    {
+      "path": "verification/restart5/probes/ScalarExtensionLinearizationRangeIndependent.lean",
+      "original_sha256": "8c5a7971432ae5e89bc5eff225e0c22df80be544e2cf847b4c9b2120a0b2ec72"
+    }
+  ]
+}

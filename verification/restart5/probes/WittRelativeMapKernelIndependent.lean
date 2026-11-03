@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittRelativeMapKernel
+#check VasiuICM.wittRelativeMapKernel_coeff_iff
+#print axioms VasiuICM.wittRelativeMapKernel_coeff_iff
+#check VasiuICM.wittRelativeMapKernel_restricted_iff
+#print axioms VasiuICM.wittRelativeMapKernel_restricted_iff

@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-11-03T08:22:01.127208+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1368,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalQuotient",
+    "RequestProject.Reuse.IdealNormalQuotientAction"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalQuotient.lean",
+      "original_sha256": "5cf83419f62ae64c88825a22c51cbb3eff86f51763d6111c6e2e3558d1ea25bb"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalQuotientAction.lean",
+      "original_sha256": "01ff264b34929e4e3f1d52d767aca47a41818d8797dd373a0b2376a1b731f65f"
+    },
+    {
+      "path": "verification/restart5/M1369_QUOTIENT_FINITE_FREE_REVIEW.json",
+      "original_sha256": "de48fd5b5bbae15c55a685d16bb2f9e93bb7dc18edff9ed3f5c6b8c190ad0869"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1369.md",
+      "original_sha256": "b35beb0a1a147a943f3b5e06dd1439f30c5d62d7a6b06f096dc3a6ce5e67d420"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalQuotient-independent-20261103T081858Z.json",
+      "original_sha256": "fd0da70573136fd16cf625a7bad599282a4a268b5252fa17850d5b3ca0fcc187"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalQuotient-independent-20261103T081858Z.log",
+      "original_sha256": "82544a3a82929ab12823be83bfbbd899f94b8879f26ad8b9099da295516eacd1"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalQuotientAction-independent-20261103T082020Z.json",
+      "original_sha256": "faebd81688cd4d619a177f05885cc50581d08e7f9a5efe6f72c5d4e17a90aff8"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalQuotientAction-independent-20261103T082020Z.log",
+      "original_sha256": "5a8c573095cb8acbcc212de0105f8f6404d7ead65d03eaa3fd6aa9c7949ac431"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalQuotient.json",
+      "original_sha256": "86acfd28e4a1e9f948473e3e52bb70589ca9575625a9d5f218add8d70cf8a9ed"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalQuotient.log",
+      "original_sha256": "500084ca8dd0e2fb493f06c1529e3945d8f7706707af9f6405f86fd63e3ed7b4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalQuotientAction.json",
+      "original_sha256": "688244f371caf71d49bc298522a9d063abf1d29544b65fb2f9bcae225d917cb2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalQuotientAction.log",
+      "original_sha256": "64931c833f2e0acf1443f60f81f226f31ff89907a973c33c09bfd284c96ec5c4"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalQuotientActionIndependent.lean",
+      "original_sha256": "d82ae6772489ffbc3c8d8f73dead905db3bd113e0b8d9e7bdd4042f10ee6629d"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalQuotientIndependent.lean",
+      "original_sha256": "50bbce2eb2ff97a79942e85d3ab3045322484d06d7127b496841e8c335f35737"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T12:39:32.906170+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1423,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.OriginalHodgeMorphismCorrespondence"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/OriginalHodgeMorphismCorrespondence.lean",
+      "original_sha256": "60930f8c8a4513cb0e6df238b6ad9ee25d2baf8de7af3a1280277e64c7b65333"
+    },
+    {
+      "path": "verification/restart5/M1424_HODGE_MORPHISM_CORRESPONDENCE_REVIEW.json",
+      "original_sha256": "d186f3b47eae6aa2c72d40e3a7ea8daa6655e9f349f3dc921cc40c026f26b33b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1424.md",
+      "original_sha256": "5bb2f4b151fa838d96b5370ef3ec6365d2b56aa59ac02564c0d2850d90798f45"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismCorrespondence-independent-20261103T123738Z.json",
+      "original_sha256": "a00a2052ce11a86b552d76b673f84a687e116c72ff2550f04d0aa8b63dbd773d"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismCorrespondence-independent-20261103T123738Z.log",
+      "original_sha256": "28858f45508f2e19f419a153446e3f5cd05938b255a9379411fcf9228077f662"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismCorrespondence.json",
+      "original_sha256": "d61263f3525109a06fdf5a7f878fb2fa0d37638fe9a7b500d76fcb6c6af66ae2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismCorrespondence.log",
+      "original_sha256": "dda2aa514070b7558b275de21509174cc5597ebe65a0e016ce883d1ed27c5cbb"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalHodgeMorphismCorrespondenceIndependent.lean",
+      "original_sha256": "f82f0574be6ef94e17bb972ceee53a6d89be856705ad10dbba7f4556a23d6b90"
+    }
+  ]
+}

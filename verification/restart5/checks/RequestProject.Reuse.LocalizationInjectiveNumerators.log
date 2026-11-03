@@ -1,0 +1,19 @@
+import took 1s
+'VasiuICM.localizationMap_injective_of_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 24.4ms
+	attribute application 0.00708ms
+	elaboration 25.2ms
+	fix level params 0.0536ms
+	import 1s
+	initialization 29.6ms
+	instantiate metavars 0.0341ms
+	interpretation 123ms
+	let-to-have transformation 0.03ms
+	linting 1.33ms
+	parsing 0.691ms
+	process pre-definitions 0.184ms
+	share common exprs 0.145ms
+	tactic execution 3.84ms
+	type checking 1.07ms
+	typeclass inference 14.3ms

@@ -1,0 +1,19 @@
+import took 1.8s
+VasiuICM.finiteCoordinateAutomorphismReduction_eq_of_readback.{u_1, u_2, u_3, u_4} (A : Type u_1) (B : Type u_2)
+  [CommRing A] [CommRing B] (f : A →+* B) (l : Type u_3) (t : Type u_4) [Fintype l] [Fintype t]
+  (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) (V : ((l → B) × (t → B)) ≃ₗ[B] (l → B) × (t → B))
+  (h :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.finiteCoordinateReduction A B f l t) (U v) = V ((VasiuICM.finiteCoordinateReduction A B f l t) v)) :
+  VasiuICM.finiteCoordinateAutomorphismReduction A B f l t U = V
+'VasiuICM.finiteCoordinateAutomorphismReduction_eq_of_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 156ms
+cumulative profiling times:
+	elaboration 157ms
+	import 1.8s
+	initialization 40ms
+	interpretation 216ms
+	linting 0.514ms
+	parsing 0.101ms

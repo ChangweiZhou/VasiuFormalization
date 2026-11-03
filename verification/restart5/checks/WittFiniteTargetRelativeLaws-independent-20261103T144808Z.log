@@ -1,0 +1,24 @@
+import took 1.64s
+VasiuICM.wittFiniteTargetRelativeDividedValue_add.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n)
+  (z w : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  have added := z + w;
+  VasiuICM.wittFiniteTargetRelativeDividedValue p k n hn added =
+    VasiuICM.wittFiniteTargetRelativeDividedValue p k n hn z + VasiuICM.wittFiniteTargetRelativeDividedValue p k n hn w
+'VasiuICM.wittFiniteTargetRelativeDividedValue_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 742ms
+VasiuICM.wittFiniteTargetRelativeDividedValue_smul.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (a : ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+  (z : ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) :
+  have scaled := a • z;
+  VasiuICM.wittFiniteTargetRelativeDividedValue p k n hn scaled =
+    (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) a • VasiuICM.wittFiniteTargetRelativeDividedValue p k n hn z
+'VasiuICM.wittFiniteTargetRelativeDividedValue_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 782ms
+cumulative profiling times:
+	elaboration 1.52s
+	import 1.64s
+	initialization 33.1ms
+	interpretation 176ms
+	linting 0.915ms
+	parsing 0.206ms

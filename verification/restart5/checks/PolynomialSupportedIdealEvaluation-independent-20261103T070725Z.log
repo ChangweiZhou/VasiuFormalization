@@ -1,0 +1,13 @@
+import took 1.6s
+VasiuICM.polynomial_supported_eval_mem_ideal_pow.{u_1, u_2} (A : Type u_1) [CommRing A] (ι : Type u_2) (J : Ideal A)
+  (v : ι → ℕ) (x : ι → A) (hx : ∀ (i : ι), x i ∈ J ^ v i) (f : MvPolynomial ι ℤ) (N : ℕ)
+  (hf : ∀ d ∈ f.support, N ≤ (Finsupp.weight v) d) : MvPolynomial.eval₂ (Int.castRingHom A) x f ∈ J ^ N
+'VasiuICM.polynomial_supported_eval_mem_ideal_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 177ms
+cumulative profiling times:
+	elaboration 177ms
+	import 1.6s
+	initialization 52.7ms
+	interpretation 189ms
+	linting 0.514ms
+	parsing 0.107ms

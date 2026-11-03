@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-11-03T07:28:17.560190+00:00",
+  "status": "checked-local; odd-prime same-subring Verschiebung; post-publication cutoff",
+  "parent_milestone": 1349,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittSectionVerschiebungDefect",
+    "RequestProject.Reuse.WittRestrictedSubringVerschiebung"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittRestrictedSubringVerschiebung.lean",
+      "original_sha256": "da3e4d08f0d32c2e7f90ae308f14cde59ff44d67e6a213b3a337da9a6bde826b"
+    },
+    {
+      "path": "RequestProject/Reuse/WittSectionVerschiebungDefect.lean",
+      "original_sha256": "d330b1110827916ad5a18f72a7c472b5230eff147f0926639df63ec56a53e66c"
+    },
+    {
+      "path": "verification/restart5/M1350_RESTRICTED_VERSCHIEBUNG_REVIEW.json",
+      "original_sha256": "439e8ec56cce9dd295f63215e6deebf774fe41eafabcdbcb7dd00c9a88676e64"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1350.md",
+      "original_sha256": "39844df7154c949f59152f02e826e7ea32a7cde3e02bb6c1f87c148f4071ede2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedSubringVerschiebung.json",
+      "original_sha256": "11b852e43876f3a0485ab8b4e11cd529634c0f6371a5350145e6ef0457b960a1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedSubringVerschiebung.log",
+      "original_sha256": "d1502f2f5f54681b2ba3d7d609519d5d0cd8518ad3b73ec44ed5f33667ae5c4f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittSectionVerschiebungDefect.json",
+      "original_sha256": "e7bfc72d09098e011b7df89e2bb982085e8dd15260efd5e7e43642a81e3d3231"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittSectionVerschiebungDefect.log",
+      "original_sha256": "132a87e0838ef24704604aeb91599cc512672110b5a09784386999f45284a93e"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedSubringVerschiebung-independent-20261103T072704Z.json",
+      "original_sha256": "9cda5230b6a099338b1fec76fef8b78e8417f5878c23a757df6fef99b0dcfaf4"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedSubringVerschiebung-independent-20261103T072704Z.log",
+      "original_sha256": "ca0356ab2cdec539ac3e6dcb75a06b17eff762e2349a8efb860535866cb51f1d"
+    },
+    {
+      "path": "verification/restart5/checks/WittSectionVerschiebungDefect-independent-20261103T072630Z.json",
+      "original_sha256": "b2c9d0f8245b61c591b78df899b9ee6ac2e69dcb70e6ca64497ec68aeb85b3ed"
+    },
+    {
+      "path": "verification/restart5/checks/WittSectionVerschiebungDefect-independent-20261103T072630Z.log",
+      "original_sha256": "66ed8e15b984e1ef3da6bb5f05368f3f218fa70934b7974b7465e539b93936f1"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedSubringVerschiebungIndependent.lean",
+      "original_sha256": "d11f2f9f7810335a589f33e101be5d491e22241cc5b122683b118e28c3aef415"
+    },
+    {
+      "path": "verification/restart5/probes/WittSectionVerschiebungDefectIndependent.lean",
+      "original_sha256": "e6f69060551f34e5b20123b40a2209be7df4996718066febe6d98e0e9cdaa20d"
+    }
+  ]
+}

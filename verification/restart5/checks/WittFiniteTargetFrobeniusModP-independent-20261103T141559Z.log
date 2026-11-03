@@ -1,0 +1,13 @@
+import took 2.23s
+VasiuICM.wittFiniteTarget_frobenius_mod_p.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (w : ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) :
+  (VasiuICM.wittFiniteTargetFrobenius p k n hn) w - w ^ p ∈ Ideal.span {↑p}
+'VasiuICM.wittFiniteTarget_frobenius_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 785ms
+cumulative profiling times:
+	elaboration 785ms
+	import 2.23s
+	initialization 46.7ms
+	interpretation 220ms
+	linting 0.657ms
+	parsing 0.102ms

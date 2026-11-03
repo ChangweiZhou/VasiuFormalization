@@ -1,0 +1,22 @@
+import took 1.73s
+typeclass inference of LinearOrder took 158ms
+VasiuICM.wittRestricted_residue_kernel.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  RingHom.ker (VasiuICM.wittRestrictedResidue p k) =
+    IsLocalRing.maximalIdeal ↥(VasiuICM.wittFinTwoRestrictedSubring p k)
+'VasiuICM.wittRestricted_residue_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 770ms
+VasiuICM.wittRestricted_kernel_prime_le_jacobson.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k) ⊔ Ideal.span {↑p} ≤
+    Ring.jacobson ↥(VasiuICM.wittFinTwoRestrictedSubring p k)
+'VasiuICM.wittRestricted_kernel_prime_le_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 697ms
+cumulative profiling times:
+	elaboration 1.47s
+	import 1.73s
+	initialization 36.8ms
+	interpretation 197ms
+	linting 0.711ms
+	parsing 0.295ms
+	typeclass inference 164ms

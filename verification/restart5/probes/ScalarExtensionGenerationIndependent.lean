@@ -1,0 +1,5 @@
+import RequestProject.Reuse.ScalarExtensionGeneration
+#check VasiuICM.ringHomTensor_span_of_surjective
+#print axioms VasiuICM.ringHomTensor_span_of_surjective
+#check VasiuICM.ringHomTensor_span_of_equiv
+#print axioms VasiuICM.ringHomTensor_span_of_equiv

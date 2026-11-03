@@ -1,0 +1,36 @@
+import took 1.68s
+VasiuICM.finTwoLinearQuotientEquiv_mk.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (z : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (VasiuICM.finTwoLinearQuotientEquiv p k) ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) z) =
+    (VasiuICM.wittIteratedLinearQuotientEquiv p k)
+      ((Ideal.Quotient.mk (Ideal.span {↑(Polynomial.X - Polynomial.C ↑p)})) (VasiuICM.finTwoSeriesEquiv z))
+'VasiuICM.finTwoLinearQuotientEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 572ms
+VasiuICM.finTwoLinearQuotientEquiv_C.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : WittVector p k) :
+  (VasiuICM.finTwoLinearQuotientEquiv p k)
+      ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.C a)) =
+    PowerSeries.C a
+'VasiuICM.finTwoLinearQuotientEquiv_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 543ms
+VasiuICM.finTwoLinearQuotientEquiv_X_zero.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  (VasiuICM.finTwoLinearQuotientEquiv p k)
+      ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 0)) =
+    ↑p
+'VasiuICM.finTwoLinearQuotientEquiv_X_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 540ms
+VasiuICM.finTwoLinearQuotientEquiv_X_one.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  (VasiuICM.finTwoLinearQuotientEquiv p k)
+      ((Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X 1)) =
+    PowerSeries.X
+'VasiuICM.finTwoLinearQuotientEquiv_X_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 538ms
+cumulative profiling times:
+	elaboration 2.19s
+	import 1.68s
+	initialization 32.9ms
+	interpretation 212ms
+	linting 1.36ms
+	parsing 0.539ms

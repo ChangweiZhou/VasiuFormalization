@@ -1,0 +1,25 @@
+import took 1.58s
+VasiuICM.wittIdealRestricted_teichmuller.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (a : A) (ha : a ∈ J) : VasiuICM.wittIdealRestricted p A J ((WittVector.teichmuller p) a)
+'VasiuICM.wittIdealRestricted_teichmuller' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 352ms
+VasiuICM.wittIdealRestricted_shift.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (w : WittVector p A) (hw : VasiuICM.wittIdealRestricted p A J w) : VasiuICM.wittIdealRestricted p A J (w.shift 1)
+'VasiuICM.wittIdealRestricted_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.wittIdealRestricted_verschiebung.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (J : Ideal A)
+  (w : WittVector p A) (hw : VasiuICM.wittIdealRestricted p A J w) :
+  VasiuICM.wittIdealRestricted p A J (WittVector.verschiebung w)
+'VasiuICM.wittIdealRestricted_verschiebung' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 368ms
+VasiuICM.wittIdealRestricted_frobenius.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A]
+  (hp : IsRegular ↑p) (J : Ideal A) (w : WittVector p A) (hw : VasiuICM.wittIdealRestricted p A J w) :
+  VasiuICM.wittIdealRestricted p A J (WittVector.frobenius w)
+'VasiuICM.wittIdealRestricted_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 406ms
+cumulative profiling times:
+	elaboration 1.16s
+	import 1.58s
+	initialization 47.5ms
+	interpretation 160ms
+	linting 1.27ms
+	parsing 1.19ms

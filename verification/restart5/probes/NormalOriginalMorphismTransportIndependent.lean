@@ -1,0 +1,11 @@
+import RequestProject.Reuse.NormalOriginalMorphismTransport
+#check VasiuICM.normalOriginalMorphism
+#print axioms VasiuICM.normalOriginalMorphism
+#check VasiuICM.normalOriginalQMorphism
+#print axioms VasiuICM.normalOriginalQMorphism
+#check VasiuICM.normalOriginalMorphism_readback
+#print axioms VasiuICM.normalOriginalMorphism_readback
+#check VasiuICM.normalOriginalQMorphism_readback
+#print axioms VasiuICM.normalOriginalQMorphism_readback
+#check VasiuICM.normalOriginalQMorphism_coe
+#print axioms VasiuICM.normalOriginalQMorphism_coe

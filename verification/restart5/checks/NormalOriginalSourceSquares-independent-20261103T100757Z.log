@@ -1,0 +1,46 @@
+import took 1.33s
+VasiuICM.normalOriginalSourceQReduction_equiv.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P]
+  [Module A P] (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) (hIJ : Ideal.comap r J = I)
+  (q : ↥(VasiuICM.idealNormalInclusion A I l t).range) :
+  (VasiuICM.normalOriginalSourceQReduction A B r I J l t P Q e hQ hIJ)
+      ((VasiuICM.normalCoordinateSubmoduleEquiv A P I l t Q e hQ) q) =
+    (VasiuICM.idealNormalSubmoduleReduction A B r I J l t hIJ) q
+'VasiuICM.normalOriginalSourceQReduction_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalOriginalSource_divided_square.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P]
+  [Module A P] (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) (hIJ : Ideal.comap r J = I)
+  (σ : A →+* A) (τ : B →+* B) (DA : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A))
+  (DB : ↥(VasiuICM.idealNormalInclusion B J l t).range →ₛₗ[τ] (l → B) × (t → B)) (D : ↥Q →ₛₗ[σ] P)
+  (he :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+      e (DA q) = D ((VasiuICM.normalCoordinateSubmoduleEquiv A P I l t Q e hQ) q))
+  (hr :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+      (VasiuICM.finiteCoordinateReduction A B r l t) (DA q) =
+        DB ((VasiuICM.idealNormalSubmoduleReduction A B r I J l t hIJ) q))
+  (q : ↥Q) :
+  (VasiuICM.normalOriginalSourceReduction A B r l t P e) (D q) =
+    DB ((VasiuICM.normalOriginalSourceQReduction A B r I J l t P Q e hQ hIJ) q)
+'VasiuICM.normalOriginalSource_divided_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalOriginalSource_frobenius_square.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (l : Type u_3) (t : Type u_4) (P : Type u_5) [AddCommGroup P] [Module A P]
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (σ : A →+* A) (τ : B →+* B) (FA : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A))
+  (FB : (l → B) × (t → B) →ₛₗ[τ] (l → B) × (t → B)) (F : P →ₛₗ[σ] P)
+  (he : ∀ (v : (l → A) × (t → A)), e (FA v) = F (e v))
+  (hr :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.finiteCoordinateReduction A B r l t) (FA v) = FB ((VasiuICM.finiteCoordinateReduction A B r l t) v))
+  (v : P) :
+  (VasiuICM.normalOriginalSourceReduction A B r l t P e) (F v) =
+    FB ((VasiuICM.normalOriginalSourceReduction A B r l t P e) v)
+'VasiuICM.normalOriginalSource_frobenius_square' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 57.5ms
+	import 1.33s
+	initialization 38.2ms
+	interpretation 163ms
+	linting 1.31ms
+	parsing 0.283ms

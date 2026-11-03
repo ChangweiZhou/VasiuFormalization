@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittSquareZeroKernelTailSemilinear
+#check VasiuICM.wittSquareZeroKernelTail_smul
+#print axioms VasiuICM.wittSquareZeroKernelTail_smul
+#check VasiuICM.wittSquareZeroKernelDividedFrobenius
+#print axioms VasiuICM.wittSquareZeroKernelDividedFrobenius
+#check VasiuICM.wittSquareZeroKernelDividedFrobenius_coeff
+#print axioms VasiuICM.wittSquareZeroKernelDividedFrobenius_coeff

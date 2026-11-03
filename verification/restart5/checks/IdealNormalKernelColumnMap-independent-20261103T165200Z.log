@@ -1,0 +1,57 @@
+import took 1.51s
+VasiuICM.idealNormalKernelVectorLinear.{u_1, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A) (l' : Type u_4)
+  (t' : Type u_5) : (l' → ↥K) × (t' → ↥K) →ₗ[A] (l' → A) × (t' → A)
+'VasiuICM.idealNormalKernelVectorLinear' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealNormalKernelVectorToNormal.{u_1, u_4, u_5} (A : Type u_1) [CommRing A] (I K : Ideal A) (hKI : K ≤ I)
+  (l' : Type u_4) (t' : Type u_5) : (l' → ↥K) × (t' → ↥K) →ₗ[A] ↥(VasiuICM.idealNormalInclusion A I l' t').range
+'VasiuICM.idealNormalKernelVectorToNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalKernelColumns.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A) (l : Type u_2)
+  (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t] (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) :
+  (l → A) × (t → A) →ₗ[A] (l' → ↥K) × (t' → ↥K)
+'VasiuICM.idealNormalKernelColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 143ms
+VasiuICM.idealNormalKernelColumnMap.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A) (l : Type u_2)
+  (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t] (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) :
+  (l → A) × (t → A) →ₗ[A] (l' → A) × (t' → A)
+'VasiuICM.idealNormalKernelColumnMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 142ms
+VasiuICM.idealNormalKernelColumnMap_apply.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A)
+  (l : Type u_2) (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t]
+  (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) (v : (l → A) × (t → A)) :
+  (VasiuICM.idealNormalKernelColumnMap A K l t l' t' x) v =
+    VasiuICM.idealNormalKernelVector A K l' t' ((VasiuICM.idealNormalKernelColumns A K l t l' t' x) v)
+'VasiuICM.idealNormalKernelColumnMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 133ms
+VasiuICM.idealNormalKernelColumns_basis.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A)
+  (l : Type u_2) (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t]
+  (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) (c : l ⊕ t) :
+  (VasiuICM.idealNormalKernelColumns A K l t l' t' x) (((Pi.basisFun A l).prod (Pi.basisFun A t)) c) = x c
+'VasiuICM.idealNormalKernelColumns_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 137ms
+VasiuICM.idealNormalKernelColumnMap_basis.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A)
+  (l : Type u_2) (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t]
+  (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) (c : l ⊕ t) :
+  (VasiuICM.idealNormalKernelColumnMap A K l t l' t' x) (((Pi.basisFun A l).prod (Pi.basisFun A t)) c) =
+    VasiuICM.idealNormalKernelVector A K l' t' (x c)
+'VasiuICM.idealNormalKernelColumnMap_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 138ms
+VasiuICM.idealNormalKernelColumnRestriction.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (I K : Ideal A)
+  (hKI : K ≤ I) (l : Type u_2) (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t]
+  (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) :
+  ↥(VasiuICM.idealNormalInclusion A I l t).range →ₗ[A] ↥(VasiuICM.idealNormalInclusion A I l' t').range
+'VasiuICM.idealNormalKernelColumnRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+VasiuICM.idealNormalKernelColumnRestriction_coe.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (I K : Ideal A)
+  (hKI : K ≤ I) (l : Type u_2) (t : Type u_3) (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t]
+  (x : l ⊕ t → (l' → ↥K) × (t' → ↥K)) (q : ↥(VasiuICM.idealNormalInclusion A I l t).range) :
+  ↑((VasiuICM.idealNormalKernelColumnRestriction A I K hKI l t l' t' x) q) =
+    (VasiuICM.idealNormalKernelColumnMap A K l t l' t' x) ↑q
+'VasiuICM.idealNormalKernelColumnRestriction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 140ms
+cumulative profiling times:
+	elaboration 1.01s
+	import 1.51s
+	initialization 45.1ms
+	interpretation 178ms
+	linting 2.9ms
+	parsing 0.89ms

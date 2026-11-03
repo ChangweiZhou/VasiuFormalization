@@ -1,0 +1,7 @@
+import RequestProject.Reuse.IdealNormalSubmoduleReduction
+#check VasiuICM.idealNormalSubmoduleReduction
+#print axioms VasiuICM.idealNormalSubmoduleReduction
+#check VasiuICM.idealNormalSubmoduleReduction_coe
+#print axioms VasiuICM.idealNormalSubmoduleReduction_coe
+#check VasiuICM.idealNormalSubmoduleReduction_coordinate
+#print axioms VasiuICM.idealNormalSubmoduleReduction_coordinate

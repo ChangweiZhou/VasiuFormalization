@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "Reuse.PrincipalNormalOperators",
+    "Reuse.PrincipalNormalRepresentationInverse",
+    "Reuse.NormalRepresentationEquivalence",
+    "Reuse.WittNormalRepresentationEquivalence"
+  ],
+  "excluded_declarations": [],
+  "policy": "All named+independent; operator structure constructor and fields explicitly printed/axiom-audited in extended probe. Finite bases explicit; literal Q/S/E/sigma retained."
+}

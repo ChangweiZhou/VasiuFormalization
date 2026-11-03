@@ -1,0 +1,36 @@
+import took 1.39s
+VasiuICM.scalarExtensionBalancedMap.{u_1, u_2, u_3, u_4} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N]
+  (Ψ : M →ₛₗ[f] N) : S →+ M →+ N
+'VasiuICM.scalarExtensionBalancedMap' depends on axioms: [propext, Quot.sound]
+VasiuICM.scalarExtensionBalancedMap_balance.{u_1, u_2, u_3, u_4} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N]
+  (Ψ : M →ₛₗ[f] N) (r : R) (s : S) (m : M) :
+  ((VasiuICM.scalarExtensionBalancedMap R S f M N Ψ) (r • s)) m =
+    ((VasiuICM.scalarExtensionBalancedMap R S f M N Ψ) s) (r • m)
+'VasiuICM.scalarExtensionBalancedMap_balance' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorLinearizationAdd.{u_1, u_2, u_3, u_4} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N]
+  (Ψ : M →ₛₗ[f] N) : VasiuICM.ringHomTensorCarrier R S f M →+ N
+'VasiuICM.ringHomTensorLinearizationAdd' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorLinearizationAdd_tmul.{u_1, u_2, u_3, u_4} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N]
+  (Ψ : M →ₛₗ[f] N) (s : S) (m : M) :
+  (VasiuICM.ringHomTensorLinearizationAdd R S f M N Ψ) (VasiuICM.ringHomTensorTmul R S f M s m) = s • Ψ m
+'VasiuICM.ringHomTensorLinearizationAdd_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorLinearization.{u_1, u_2, u_3, u_4} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N]
+  (Ψ : M →ₛₗ[f] N) : VasiuICM.ringHomTensorCarrier R S f M →ₗ[S] N
+'VasiuICM.ringHomTensorLinearization' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorLinearization_tmul.{u_1, u_2, u_3, u_4} (R : Type u_1) (S : Type u_2) [CommRing R] [CommRing S]
+  (f : R →+* S) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module R M] [AddCommGroup N] [Module S N]
+  (Ψ : M →ₛₗ[f] N) (s : S) (m : M) :
+  (VasiuICM.ringHomTensorLinearization R S f M N Ψ) (VasiuICM.ringHomTensorTmul R S f M s m) = s • Ψ m
+'VasiuICM.ringHomTensorLinearization_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 192ms
+	import 1.39s
+	initialization 35.9ms
+	interpretation 163ms
+	linting 1.72ms
+	parsing 0.595ms

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalOriginalReductionReadback
+#check VasiuICM.normalOriginalReduction_divided_readback
+#print axioms VasiuICM.normalOriginalReduction_divided_readback
+#check VasiuICM.normalOriginalReduction_frobenius_readback
+#print axioms VasiuICM.normalOriginalReduction_frobenius_readback

@@ -1,0 +1,3 @@
+# M1426 — Literal target maximal-ideal quotient step kernel
+
+For actual Q=S/(p-X0) and m=maximalIdeal Q, the canonical Q/m^(n+1) to Q/m^n map is surjective with exact kernel image(m^n). The kernel is square-zero for n>=1 and p annihilates it for every n, by actual p membership in m. Generic receiver requires only a commutative ring and ideal; no domain, Noetherian, or finite-quotient p-regularity is used. Both named and independent checks pass unchanged caps/standard axioms. A rejected dependent-subtype rewrite was repaired by applying the same equality as an inclusion. This begins the genuine target leg, not a restricted Witt/logarithmic F1 or group-classification theorem. Private after M1299.

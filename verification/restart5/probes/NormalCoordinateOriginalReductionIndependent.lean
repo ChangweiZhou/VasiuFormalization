@@ -1,0 +1,13 @@
+import RequestProject.Reuse.NormalCoordinateOriginalReduction
+#check VasiuICM.normalCoordinateOriginalReduction
+#print axioms VasiuICM.normalCoordinateOriginalReduction
+#check VasiuICM.normalCoordinateOriginalQReduction
+#print axioms VasiuICM.normalCoordinateOriginalQReduction
+#check VasiuICM.normalCoordinateOriginalQReduction_coe
+#print axioms VasiuICM.normalCoordinateOriginalQReduction_coe
+#check VasiuICM.normalCoordinateOriginalReduction_preimage
+#print axioms VasiuICM.normalCoordinateOriginalReduction_preimage
+#check VasiuICM.normalCoordinateOriginalReduction_surjective
+#print axioms VasiuICM.normalCoordinateOriginalReduction_surjective
+#check VasiuICM.normalCoordinateOriginalQReduction_surjective
+#print axioms VasiuICM.normalCoordinateOriginalQReduction_surjective

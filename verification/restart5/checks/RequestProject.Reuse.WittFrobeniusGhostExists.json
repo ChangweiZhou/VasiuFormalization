@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittFrobeniusGhostExists",
+  "start_utc": "2026-11-03T06:11:39.252536+00:00",
+  "source_sha256": "35ccc3046f5fd68bf1d32019b5187448e6c088d9cef90831f3193f7fe2010b07",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusGhostExists.olean",
+    "RequestProject/Reuse/WittFrobeniusGhostExists.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FrobeniusGhostFinitePrefix": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FrobeniusGhostFinitePrefix.olean",
+        "bytes": 162216,
+        "sha256": "2d5b1ecd90989ff573f751964ad3e34d3d1c1d0db9058649e628b1214169388d"
+      }
+    ],
+    "RequestProject.Reuse.WittGhostPrefixUnique": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittGhostPrefixUnique.olean",
+        "bytes": 86408,
+        "sha256": "96e9a5edf9ff2b55796a5cf0e36840cfb77ed1348a92ed5cffab47559d4720eb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T06:11:40.999864+00:00",
+  "log_sha256": "ced4c407ff8a257df170a5549718dbb3a8fc23b1cd403e79f90acca6d071f18d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFrobeniusGhostExists.olean",
+      "bytes": 103744,
+      "sha256": "7b9f76024cb891dfa3031418ace456c36a9a5f2a9d66c28c76bd49d5a74249ab"
+    }
+  ]
+}

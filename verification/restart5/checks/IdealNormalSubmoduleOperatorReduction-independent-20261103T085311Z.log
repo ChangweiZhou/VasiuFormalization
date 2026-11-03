@@ -1,0 +1,22 @@
+import took 1.46s
+VasiuICM.idealNormalSubmoduleDivided_reduction.{u_1, u_2, u_3, u_4} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (σ : A →+* A) (τ : B →+* B) (F1 : ↥I →ₛₗ[σ] A)
+  (G1 : ↥J →ₛₗ[τ] B) (l : Type u_3) (t : Type u_4) (iMap : ↥I → ↥J) (hσ : ∀ (a : A), f (σ a) = τ (f a))
+  (hF1 : ∀ (a : ↥I), f (F1 a) = G1 (iMap a)) (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A))
+  (V : ((l → B) × (t → B)) ≃ₗ[B] (l → B) × (t → B))
+  (hU :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.finiteCoordinateReduction A B f l t) (U v) = V ((VasiuICM.finiteCoordinateReduction A B f l t) v))
+  (v : (l → A) × (t → ↥I)) :
+  (VasiuICM.finiteCoordinateReduction A B f l t)
+      ((VasiuICM.idealNormalSubmoduleDivided A I σ F1 l t U) ((VasiuICM.idealNormalCoordinateEquiv A I l t) v)) =
+    (VasiuICM.idealNormalSubmoduleDivided B J τ G1 l t V)
+      ((VasiuICM.idealNormalCoordinateEquiv B J l t) (VasiuICM.idealNormalCoordinateReduction A B f I J l t iMap v))
+'VasiuICM.idealNormalSubmoduleDivided_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 20.9ms
+	import 1.46s
+	initialization 40.2ms
+	interpretation 159ms
+	linting 0.441ms
+	parsing 0.133ms

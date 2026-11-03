@@ -1,0 +1,47 @@
+import took 1.77s
+VasiuICM.wittRestrictedConstantCoeff_kappa.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (a : MvPowerSeries (Fin 2) (WittVector p k)) :
+  (VasiuICM.wittRestrictedConstantCoeff p k) ((VasiuICM.wittFinTwoRestrictedKappa p k) a) =
+    (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) a
+'VasiuICM.wittRestrictedConstantCoeff_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 762ms
+VasiuICM.wittRestrictedConstantCoeff_surjective.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : Function.Surjective ⇑(VasiuICM.wittRestrictedConstantCoeff p k)
+'VasiuICM.wittRestrictedConstantCoeff_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 682ms
+VasiuICM.wittRestrictedQuotientEquiv.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  ↥(VasiuICM.wittFinTwoRestrictedSubring p k) ⧸ RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k) ≃+*
+    MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span {↑p - MvPowerSeries.X 0}
+'VasiuICM.wittRestrictedQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 671ms
+VasiuICM.wittRestrictedQuotientEquiv_mk.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (w : ↥(VasiuICM.wittFinTwoRestrictedSubring p k)) :
+  (VasiuICM.wittRestrictedQuotientEquiv p k)
+      ((Ideal.Quotient.mk (RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))) w) =
+    (VasiuICM.wittRestrictedConstantCoeff p k) w
+'VasiuICM.wittRestrictedQuotientEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 737ms
+VasiuICM.wittRestrictedVOne.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p] [PerfectRing k p]
+  (hp : 3 ≤ p) : ↥(RingHom.ker (VasiuICM.wittRestrictedConstantCoeff p k))
+'VasiuICM.wittRestrictedVOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 654ms
+VasiuICM.wittRestrictedDividedFrobenius_VOne.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (hp : 3 ≤ p) :
+  (VasiuICM.wittRestrictedDividedFrobenius p k hp) (VasiuICM.wittRestrictedVOne p k hp) = 1
+'VasiuICM.wittRestrictedDividedFrobenius_VOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 776ms
+VasiuICM.wittRestrictedDividedFrobenius_span_range.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) :
+  Submodule.span (↥(VasiuICM.wittFinTwoRestrictedSubring p k))
+      (Set.range ⇑(VasiuICM.wittRestrictedDividedFrobenius p k hp)) =
+    ⊤
+'VasiuICM.wittRestrictedDividedFrobenius_span_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 778ms
+cumulative profiling times:
+	elaboration 5.06s
+	import 1.77s
+	initialization 45.4ms
+	interpretation 220ms
+	linting 2.38ms
+	parsing 0.84ms

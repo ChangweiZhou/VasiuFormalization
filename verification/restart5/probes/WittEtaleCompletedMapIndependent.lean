@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittEtaleCompletedMap
+#check VasiuICM.wittEtalePointLocalMap_maximal_le
+#print axioms VasiuICM.wittEtalePointLocalMap_maximal_le
+#check VasiuICM.wittEtaleCompletedMap
+#print axioms VasiuICM.wittEtaleCompletedMap
+#check VasiuICM.wittEtaleCompletedMap_of
+#print axioms VasiuICM.wittEtaleCompletedMap_of
+#check VasiuICM.wittEtaleCompletedMap_numerator
+#print axioms VasiuICM.wittEtaleCompletedMap_numerator

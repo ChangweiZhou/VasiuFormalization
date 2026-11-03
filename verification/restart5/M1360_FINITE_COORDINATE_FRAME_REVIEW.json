@@ -1,0 +1,28 @@
+{
+  "milestone": "M1360",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only semantic/source audit; no Lean execution",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RegularPrincipalDividedFrobenius.lean",
+      "sha256": "f1aaefebca1cf12bf6fdf86774094df0ca3c098de46e82d93b96c0aff2aa606f"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCoordinateQuotientFrame.lean",
+      "sha256": "34b1949eb72f228f03d5d5afb617568b1c805aa9e2b14034298cdb918223e9fa"
+    }
+  ],
+  "findings": [
+    "Generic F1 is exactly sigma composed with the inverse regular-element principal coordinate equivalence. Semilinearity follows from its linear inverse and sigma multiplicativity, without domain or sigma-surjectivity assumptions.",
+    "The generator maps to one, yielding the span of the set image equal top. The relation sigma(z)=sigma(E)*F1(z) retains the actual scalar sigma(E).",
+    "On literal S/J^n, mod-p congruence transports an explicit source divisibility witness through quotient mk.",
+    "Jacobson containment transports the established source generator memberships along the quotient map and then takes their ideal spans.",
+    "The finite coordinate frame uses produced regularity, descended sigma and these actual axioms; no conclusion-shaped frame premise is supplied.",
+    "All n>=0 are included consistently, with n=0 the zero quotient; no domain instance on finite quotients is introduced."
+  ],
+  "scope_limits": [
+    "Source projection F1 compatibility and inter-level strict transitions remain separate statements.",
+    "No identification of target auxiliary frames or crystalline/window equivalence; no group association."
+  ],
+  "compiler_status": "Parent reports both named and independent checks accepted; not rerun."
+}

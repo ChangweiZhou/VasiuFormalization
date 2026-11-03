@@ -1,0 +1,23 @@
+import took 1.42s
+VasiuICM.originalHodge_restrictedDivided_generationValue.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (H I : Ideal A) (hHI : H ≤ I) (l : Type u_3) (t : Type u_4) [Fintype l] [Fintype t]
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (V : Submodule (A ⧸ H) (P ⧸ H • ⊤)) (VI : Submodule (A ⧸ I) (P ⧸ I • ⊤))
+  (hV : ⇑(VasiuICM.idealProductQuotientFactor A P H I hHI) '' ↑V = ↑VI) (σ : A →+* A) (δH : ↥H →ₛₗ[σ] A)
+  (δI : ↥I →ₛₗ[σ] A) (hδ : ∀ (a : ↥H), δI ⟨↑a, ⋯⟩ = δH a) (z : ↥H) (hz : δH z = 1)
+  (hinc :
+    Submodule.comap (VasiuICM.idealProductQuotientProjection A P H) V ≤
+      Submodule.comap (VasiuICM.idealProductQuotientProjection A P I) VI)
+  (D : ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P I) VI) →ₛₗ[σ] P) (F : P →ₛₗ[σ] P)
+  (hact :
+    ∀ (a : ↥I) (v : P) (q : ↥(Submodule.comap (VasiuICM.idealProductQuotientProjection A P I) VI)),
+      ↑q = ↑a • v → D q = δI a • F v)
+  (hD : Submodule.span A (Set.range ⇑D) = ⊤) : Submodule.span A (Set.range ⇑(D ∘ₛₗ Submodule.inclusion hinc)) = ⊤
+'VasiuICM.originalHodge_restrictedDivided_generationValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 200ms
+cumulative profiling times:
+	elaboration 200ms
+	import 1.42s
+	initialization 31.9ms
+	interpretation 145ms
+	linting 0.523ms
+	parsing 0.102ms

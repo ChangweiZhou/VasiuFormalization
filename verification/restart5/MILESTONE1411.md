@@ -1,0 +1,3 @@
+# M1411 — Produced normal coordinates for a Hodge preimage
+
+For a local commutative A and H below its Jacobson radical, any complementary pair V,W in the literal quotient coordinate module has produced finite summand bases and an upstairs lifted basis. This yields new finite block ranks and a linear equivalence identifying the preimage of V with the literal normal submodule QH. Quotient nontriviality and basis-index equivalence are derived, not assumed; no desired normal decomposition premise. Generic finite-coordinate result only: no reconstructed window operators/generation, target relative-frame equivalence or group classification. Private after M1299.

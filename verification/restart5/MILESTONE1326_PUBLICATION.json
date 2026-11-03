@@ -1,0 +1,124 @@
+{
+  "created_at_utc": "2026-11-03T05:49:29.764770+00:00",
+  "status": "checked-local; normal quotient and residue-ring basis; post-publication cutoff",
+  "parent_milestone": 1325,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.PrincipalNormalQuotient",
+    "RequestProject.Reuse.PrincipalNormalQuotientAction",
+    "RequestProject.Reuse.PrincipalQuotientTensorAction",
+    "RequestProject.Reuse.PrincipalNormalQuotientBasis"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalQuotient.lean",
+      "original_sha256": "eca33eb7aab000e457a1135aa23311582bee0b99321a428dc08a2e67a6d72102"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalQuotientAction.lean",
+      "original_sha256": "b2671cb2466b866de9f8585c112e15166e45548497dcd8a17e8b1024aadbaaed"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalQuotientBasis.lean",
+      "original_sha256": "072f8e526d8b1bf66d3ba423974af799e6f018610878f1e6e5b0098d28acfd77"
+    },
+    {
+      "path": "RequestProject/Reuse/PrincipalQuotientTensorAction.lean",
+      "original_sha256": "4dc7ddbfe5ba34e2c4d6c3a726d88823fbeced2f8b256721cd1a3d13bb0e3a13"
+    },
+    {
+      "path": "verification/restart5/M1326_NORMAL_QUOTIENT_REVIEW.json",
+      "original_sha256": "9f944276b882736ce82e9484cd7d74a5a2fb5e31821bcc8bd0088389def96124"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1326.md",
+      "original_sha256": "1c1d36c8bcb1713b80dc49e3a90d8607cb1c0a3c757045ba9cbf950640bdeccc"
+    },
+    {
+      "path": "verification/restart5/NORMAL_QUOTIENT_METADATA_POLICY.json",
+      "original_sha256": "1c92ee83dd5931dd9dd897ab726794480aafca0f33cb849b89ca50de71e1ca3e"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalQuotient-independent-20261103T054605Z.json",
+      "original_sha256": "eaefe5667ced14c4ac4dd9008868cadf824f14214e76a57b463d6967f6f5d10b"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalQuotient-independent-20261103T054605Z.log",
+      "original_sha256": "2c45aef4d6e0f31cbb28e7e42651ec2ecefde3ef8b73cced160c9681f655a56b"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalQuotientAction-independent-20261103T054723Z.json",
+      "original_sha256": "36f6c355a9df8936eec8f7f0b8aa8c9ed473c88d0f6f15a184c4989d9c87dc27"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalQuotientAction-independent-20261103T054723Z.log",
+      "original_sha256": "0fc38b1627dc99cecb7ae67692a70ec76c9d81c5dce5f1a7ce163180d61c5402"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalQuotientBasis-independent-20261103T054847Z.json",
+      "original_sha256": "dd191b2f3a6b75e31795acc1fd24f67419b02c153f5b6477d62116c47437e14b"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalNormalQuotientBasis-independent-20261103T054847Z.log",
+      "original_sha256": "4bb852a71450fe8343856b70e7736942556c3f2be8ef56c52b7aba0a86a66f7f"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalQuotientTensorAction-independent-20261103T054827Z.json",
+      "original_sha256": "a1849a8707245a42ba614ccd4ae581d0c7768ef617c4d12dea94f264e1f58e6a"
+    },
+    {
+      "path": "verification/restart5/checks/PrincipalQuotientTensorAction-independent-20261103T054827Z.log",
+      "original_sha256": "0dcd8a31d1f3ac95aa196188fe4e469dbf10ffe3f38ca274bc0af90835eed0da"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalQuotient.json",
+      "original_sha256": "c45196605dcfcb32c97f88896bb946ed0ece0e0aed51347a6243c353a479dbfd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalQuotient.log",
+      "original_sha256": "33efc375a9571ce29b972e7427b98c620f807c3f56d936de9f0f8a1c3be36c85"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalQuotientAction.json",
+      "original_sha256": "b0ce5b3faa9a31106012b24d811803494ff9a22b07e1f293a8346805f87ae354"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalQuotientAction.log",
+      "original_sha256": "114f81cfeb0c302ed542b6da9fed676e0c7c6adf669f92d553e6766a69949520"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalQuotientBasis.json",
+      "original_sha256": "500cb56d48b9759427c6955edad7c32bd852496efbdb099abc48117bd670a31a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalQuotientBasis.log",
+      "original_sha256": "383ab1ad879a4f6ad6ce22e8fd807d238cac41d4c8b08791ff7a7b94258d59c2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalQuotientTensorAction.json",
+      "original_sha256": "560a2a35dd7224e81c1fe9dad1d75fa833f407693cd9f3f687432b385895b35a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalQuotientTensorAction.log",
+      "original_sha256": "997d3813059a4b4622ca81138707480e426fcb62b53401bd511d841ba2e78e5a"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalQuotientActionIndependent.lean",
+      "original_sha256": "9e916a6afd700ca9026b812b578b3cc1d006deb496392bb4433b10ae5f81dd5c"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalQuotientBasisIndependent.lean",
+      "original_sha256": "bd0e3ded81d3debdb996eb6928d1f4bfbd67f14515a57a34dd377368a9cd349d"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalQuotientIndependent.lean",
+      "original_sha256": "b2794042aab2c045684270d80bf99bae7b4a32aa3d82a9a1e94cc0c92bdff064"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalQuotientTensorActionIndependent.lean",
+      "original_sha256": "aca7f1c2fa909ef8641a7b40e076f5e3c7bd1dd1d6e3758e0aa290dc47cac1c9"
+    }
+  ]
+}

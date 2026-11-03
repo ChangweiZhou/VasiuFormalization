@@ -1,0 +1,23 @@
+import took 1.63s
+VasiuICM.wittGhost_eq_of_coeff_prefix.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A]
+  (x y : WittVector p A) (n : ℕ) (h : ∀ i ≤ n, x.coeff i = y.coeff i) :
+  (WittVector.ghostComponent n) x = (WittVector.ghostComponent n) y
+'VasiuICM.wittGhost_eq_of_coeff_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 389ms
+VasiuICM.wittCoeff_eq_of_ghost_prefix.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (hp : IsRegular ↑p)
+  (x y : WittVector p A) (n : ℕ) (h : ∀ i ≤ n, (WittVector.ghostComponent i) x = (WittVector.ghostComponent i) y) :
+  x.coeff n = y.coeff n
+'VasiuICM.wittCoeff_eq_of_ghost_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 327ms
+VasiuICM.wittMul_coeff_eq_of_right_prefix.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A]
+  (hp : IsRegular ↑p) (w x y : WittVector p A) (n : ℕ) (h : ∀ i ≤ n, x.coeff i = y.coeff i) :
+  (w * x).coeff n = (w * y).coeff n
+'VasiuICM.wittMul_coeff_eq_of_right_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 372ms
+cumulative profiling times:
+	elaboration 1.09s
+	import 1.63s
+	initialization 37.9ms
+	interpretation 178ms
+	linting 1.18ms
+	parsing 0.326ms

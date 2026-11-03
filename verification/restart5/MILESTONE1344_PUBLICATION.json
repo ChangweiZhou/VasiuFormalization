@@ -1,0 +1,170 @@
+{
+  "created_at_utc": "2026-11-03T07:03:20.098645+00:00",
+  "status": "checked-local; finite-residue section uniqueness; post-publication cutoff",
+  "parent_milestone": 1343,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.LocalPrimeToResidueRootUnique",
+    "RequestProject.Reuse.WittGhostResidueFormula",
+    "RequestProject.Reuse.WittFiniteResidueSectionTeichUnique",
+    "RequestProject.Reuse.WittTeichmullerLocalHomExt",
+    "RequestProject.Reuse.WittFiniteResidueSectionUnique",
+    "RequestProject.Reuse.WittLinearQuotientSectionUnique"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/LocalPrimeToResidueRootUnique.lean",
+      "original_sha256": "57461937683c95a54301cc446c79f094879326793865eb1ff060c8b1c2944842"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteResidueSectionTeichUnique.lean",
+      "original_sha256": "dcc255459b44d02c8881610551fd83b1cd88f711ffa578057d1da178f46cfc6e"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteResidueSectionUnique.lean",
+      "original_sha256": "44130899b738e2b36d2ed8148fc864e5e5f6712b0d44d19293dcf8621fa16765"
+    },
+    {
+      "path": "RequestProject/Reuse/WittGhostResidueFormula.lean",
+      "original_sha256": "51a5c1bbafcf293c6f6b0dc54badd32c83988e871d0989cf129afd568dac8e7a"
+    },
+    {
+      "path": "RequestProject/Reuse/WittLinearQuotientSectionUnique.lean",
+      "original_sha256": "626a67202fc1694e03d7ebd86e6abdaf31503bc0e6f2fc3c35c0d3df53c9d124"
+    },
+    {
+      "path": "RequestProject/Reuse/WittTeichmullerLocalHomExt.lean",
+      "original_sha256": "62f66ebbcc9f20b5c407637dfc1c45bec0a469fcd054bc1e07016ddd3ee46ae6"
+    },
+    {
+      "path": "verification/restart5/M1344_SECTION_UNIQUENESS_REVIEW.json",
+      "original_sha256": "a793a11f483f1c5e0d16f8be5e4ea08ac1926881862a527a6944d0645b1e865a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1344.md",
+      "original_sha256": "bc680df8e2efe4914ebdccaa94d025d970381e2f120d696f2dd2ab3c9d35a69e"
+    },
+    {
+      "path": "verification/restart5/checks/LocalPrimeToResidueRootUnique-independent-20261103T065805Z.json",
+      "original_sha256": "8dbd3f0f0354c0c4ceae225e6438711ed92caf88d65379a19cbbd4cd0d684e11"
+    },
+    {
+      "path": "verification/restart5/checks/LocalPrimeToResidueRootUnique-independent-20261103T065805Z.log",
+      "original_sha256": "4c292fb1d5d0ee2c138c7f305ac6a5cbb92cff6fa293a8bf42bc123dec79ae67"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalPrimeToResidueRootUnique.json",
+      "original_sha256": "8dacfd6aa26bc8599d45b37031aece6b562fb362bc526d4080dbe195395a7eb3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalPrimeToResidueRootUnique.log",
+      "original_sha256": "1407ad21f33d9bd8c0cdfb5c440222036cab2535632c9e00565f0fe6b0406db5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteResidueSectionTeichUnique.json",
+      "original_sha256": "9fcca8ea57b996593ee34b1f87cc569a0fde0243c55eb51b534d188cd151ad81"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteResidueSectionTeichUnique.log",
+      "original_sha256": "cbbea7acbd6a94bae74590dda808e812c8d061731a1b8626002fd609783742aa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteResidueSectionUnique.json",
+      "original_sha256": "b94e2c915e205622189a2bddbc217188f9675da4e37573ca1c28cd0dfbb8df91"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteResidueSectionUnique.log",
+      "original_sha256": "922dee80db658bb525c79716e92bdf479b0588853e719ca961d25cf5ce5cbe9f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittGhostResidueFormula.json",
+      "original_sha256": "0db9ec015bc3e782f10c9fa13842d3f3970c42c6c97c6c2af6b9cf548deed0e3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittGhostResidueFormula.log",
+      "original_sha256": "985c252ad736cfdca5a38486a9f9e9078d4a60aa2d9a36137546cc2f1072fba0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittLinearQuotientSectionUnique.json",
+      "original_sha256": "c37bb97d32ea5aedd809e8f5caa6a13f9a45031704c2f7c094fa83045c36d03c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittLinearQuotientSectionUnique.log",
+      "original_sha256": "4bfe86daf26d10f118fba12183eff9051c059d064d93a5e978a4c3194c8bee2d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTeichmullerLocalHomExt.json",
+      "original_sha256": "2b780414e76a78a9ef63844c0004d822d4a4e884df3cb5bc0ebbd51a3137f62f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTeichmullerLocalHomExt.log",
+      "original_sha256": "22aedbdbb776a8c416a28e56db2438bd82ba426e6e461e60710a0fa06114bb5f"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteResidueSectionTeichUnique-independent-20261103T065927Z.json",
+      "original_sha256": "f13df0faf778bb9bfc0e905ae026b0d706ed2d43dfbf8afd33ed06b8b0856f55"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteResidueSectionTeichUnique-independent-20261103T065927Z.log",
+      "original_sha256": "346b5a5f4266224607a6d28839d89e2d3c4a3772755d87b5bb1189eca7532301"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteResidueSectionUnique-independent-20261103T070038Z.json",
+      "original_sha256": "32ba61b6379dcc0baa1cb81d0f6d450f89607f496e414e1fd0c5b10bef7ae4ee"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteResidueSectionUnique-independent-20261103T070038Z.log",
+      "original_sha256": "1eb2d2af8ec8f93522f307e8cfa001a4d2090788aff19d985ed4ed78ad0421be"
+    },
+    {
+      "path": "verification/restart5/checks/WittGhostResidueFormula-independent-20261103T065834Z.json",
+      "original_sha256": "5cfab5ff90f62078843caa1c97eeaab75041d19be8c10fb3da283586166511f5"
+    },
+    {
+      "path": "verification/restart5/checks/WittGhostResidueFormula-independent-20261103T065834Z.log",
+      "original_sha256": "e1df50eb0bc8018aa65366414227e76b4653527761fe61f4071abc5749e45a96"
+    },
+    {
+      "path": "verification/restart5/checks/WittLinearQuotientSectionUnique-independent-20261103T070129Z.json",
+      "original_sha256": "e63b6740a92007665503c8e0a7af134d7ce5a575f6f2213fcbfbecabb23b935d"
+    },
+    {
+      "path": "verification/restart5/checks/WittLinearQuotientSectionUnique-independent-20261103T070129Z.log",
+      "original_sha256": "bfd8dcdb33f8d2fc2af11a140f7562a5b6259f67786973a9b10ca702e410f0e3"
+    },
+    {
+      "path": "verification/restart5/checks/WittTeichmullerLocalHomExt-independent-20261103T070011Z.json",
+      "original_sha256": "76b45021383b0beab795abed10efc3fefc140608d904ff7cf85d32daa18bc84d"
+    },
+    {
+      "path": "verification/restart5/checks/WittTeichmullerLocalHomExt-independent-20261103T070011Z.log",
+      "original_sha256": "d149e6bad14447c93423331ae64dca4393649acc58d4834393affb1cf6df4e3d"
+    },
+    {
+      "path": "verification/restart5/probes/LocalPrimeToResidueRootUniqueIndependent.lean",
+      "original_sha256": "9ff4cd37b4782c20221a394d6b6ed9149d19bc5905a85859e43ded793097a5f1"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteResidueSectionTeichUniqueIndependent.lean",
+      "original_sha256": "b9b9b66a34232b363d58aa61edee8eb5ecc4cc0de50801de073dd46e4e8139d3"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteResidueSectionUniqueIndependent.lean",
+      "original_sha256": "1ec86b9cdc96e6d13bfc7242c8ab4d990336cd5fd5c530ce45c2e0afe9901fc1"
+    },
+    {
+      "path": "verification/restart5/probes/WittGhostResidueFormulaIndependent.lean",
+      "original_sha256": "acd523844e4f51b878a9dc77c8635bb922d9f106f9d4e2a44e942ec9c6215aac"
+    },
+    {
+      "path": "verification/restart5/probes/WittLinearQuotientSectionUniqueIndependent.lean",
+      "original_sha256": "5e97ccc00f51fc4623545c8f45eecea3bf76c7070a3ce43d879e87c5423baa43"
+    },
+    {
+      "path": "verification/restart5/probes/WittTeichmullerLocalHomExtIndependent.lean",
+      "original_sha256": "f2caaaf5947f3909da8b428252f03efd5b8297b10f589ac2a1aa4c786592a8c9"
+    }
+  ]
+}

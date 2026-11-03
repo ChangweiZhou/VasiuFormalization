@@ -1,0 +1,20 @@
+import took 1.35s
+VasiuICM.idealEnlargement_morphism_divided.{u_1, u_2, u_3} (A : Type u_1) (P : Type u_2) (P' : Type u_3) [CommRing A]
+  [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P'] (I : Ideal A) (σ : A →+* A) (δ : ↥I →ₛₗ[σ] A)
+  (QH QI : Submodule A P) (QH' QI' : Submodule A P') (hinc : QH ≤ QI) (hinc' : QH' ≤ QI')
+  (hI : VasiuICM.idealModuleProduct A P I ≤ QI) (hI' : VasiuICM.idealModuleProduct A P' I ≤ QI')
+  (hsup : QH ⊔ VasiuICM.idealModuleProduct A P I = QI) (D : ↥QI →ₛₗ[σ] P) (F : P →ₛₗ[σ] P) (D' : ↥QI' →ₛₗ[σ] P')
+  (F' : P' →ₛₗ[σ] P') (g : P →ₗ[A] P') (gH : ↥QH →ₗ[A] ↥QH') (gI : ↥QI →ₗ[A] ↥QI') (hgH : ∀ (q : ↥QH), ↑(gH q) = g ↑q)
+  (hgI : ∀ (q : ↥QI), ↑(gI q) = g ↑q) (hact : ∀ (a : ↥I) (v : P), D ⟨↑a • v, ⋯⟩ = δ a • F v)
+  (hact' : ∀ (a : ↥I) (v : P'), D' ⟨↑a • v, ⋯⟩ = δ a • F' v) (hF : ∀ (v : P), g (F v) = F' (g v))
+  (hDH : ∀ (q : ↥QH), g (D ((Submodule.inclusion hinc) q)) = D' ((Submodule.inclusion hinc') (gH q))) (q : ↥QI) :
+  g (D q) = D' (gI q)
+'VasiuICM.idealEnlargement_morphism_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 27.8ms
+	import 1.35s
+	initialization 32.7ms
+	interpretation 154ms
+	linting 0.446ms
+	parsing 0.0922ms
+	typeclass inference 0.698ms

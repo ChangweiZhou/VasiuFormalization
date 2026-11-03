@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-11-03T07:31:09.784469+00:00",
+  "status": "checked-local; inverse Verschiebung and multiplier membership; post-publication cutoff",
+  "parent_milestone": 1350,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittRestrictedVerschiebungReflection",
+    "RequestProject.Reuse.WittRestrictedInverseVerschiebung"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittRestrictedInverseVerschiebung.lean",
+      "original_sha256": "635f52b50a41e6ae4076b0adcbe69ab3796feb97597917fb85ec6024145f6d69"
+    },
+    {
+      "path": "RequestProject/Reuse/WittRestrictedVerschiebungReflection.lean",
+      "original_sha256": "5325cd7e46dac1021c9543cc992d0f07c66a3ca4d2fbeda0c7c527e7edd9ecde"
+    },
+    {
+      "path": "verification/restart5/M1351_RESTRICTED_INVERSE_V_REVIEW.json",
+      "original_sha256": "129c79a7945c51c68aee7395fe697ed1f28beb32693021b220cacd138672e7a6"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1351.md",
+      "original_sha256": "27b59f151968b7428be85eedb07323696ab3e597d4ae422a09ba5168af7295f7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedInverseVerschiebung.json",
+      "original_sha256": "e59bb0437a051d6474929e3dfa45ad59e47fb26c36515e238de9475a01837091"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedInverseVerschiebung.log",
+      "original_sha256": "ed96e5e11ec95383132213d29523470ed2c69e4820077b768aea01579e4aab5b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedVerschiebungReflection.json",
+      "original_sha256": "3f17fb91d84252c337104ec13068604be86da14b4506d908610d2116b7d494b2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedVerschiebungReflection.log",
+      "original_sha256": "638534e1821a2cf4bab8ea7cf566eeb9187a0b22336816ca4ba24f685eb7a7c2"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedInverseVerschiebung-independent-20261103T072944Z.json",
+      "original_sha256": "23213bae7f81b71b24c524bac5e8d5f4a07103a31e49e3ba3b43158e8708578f"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedInverseVerschiebung-independent-20261103T072944Z.log",
+      "original_sha256": "950dcb613edbd37bad745c543ca1325fe67c2c00a2a4b42609f86c971b9df622"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedVerschiebungReflection-independent-20261103T072829Z.json",
+      "original_sha256": "dcdede00ca2a89ba9fdb2baf61a451ef69c9b0b98c45aa2a4f36d011a68f7fc0"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedVerschiebungReflection-independent-20261103T072829Z.log",
+      "original_sha256": "bc344178478e6f7391b006357d1eb2e543ac94f72dffb5fee545f8c5c9ab42c5"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedInverseVerschiebungIndependent.lean",
+      "original_sha256": "432bbadeecea6b99ab08973410a70d63b3a386a395db4360bf402c71df0161a7"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedVerschiebungReflectionIndependent.lean",
+      "original_sha256": "cd45d80e5f2b3d90de3f8e0aa2ccbb8e1927026813a0155180550eb45a60dcd0"
+    }
+  ]
+}

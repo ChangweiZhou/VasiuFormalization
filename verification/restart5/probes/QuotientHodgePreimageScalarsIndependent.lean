@@ -1,0 +1,5 @@
+import RequestProject.Reuse.QuotientHodgePreimageScalars
+#check VasiuICM.quotientHodgePreimage_ideal_product_le
+#print axioms VasiuICM.quotientHodgePreimage_ideal_product_le
+#check VasiuICM.quotientHodgePreimage_scalar_mem
+#print axioms VasiuICM.quotientHodgePreimage_scalar_mem

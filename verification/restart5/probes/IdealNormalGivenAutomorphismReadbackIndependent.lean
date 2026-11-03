@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealNormalGivenAutomorphismReadback
+#check VasiuICM.idealNormalGivenAutomorphism_representation
+#print axioms VasiuICM.idealNormalGivenAutomorphism_representation

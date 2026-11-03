@@ -1,0 +1,32 @@
+import took 1.39s
+VasiuICM.normalCoordinateSubmoduleEquiv.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (l : Type u_3) (t : Type u_4) (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) :
+  ↥(VasiuICM.idealNormalInclusion A I l t).range ≃ₗ[A] ↥Q
+'VasiuICM.normalCoordinateSubmoduleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateSubmoduleEquiv_coe.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (I : Ideal A) (l : Type u_3) (t : Type u_4) (Q : Submodule A P)
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (q : ↥(VasiuICM.idealNormalInclusion A I l t).range) :
+  ↑((VasiuICM.normalCoordinateSubmoduleEquiv A P I l t Q e hQ) q) = e ↑q
+'VasiuICM.normalCoordinateSubmoduleEquiv_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinateSubmoduleEquiv_scalar_coe.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (I : Ideal A) (l : Type u_3) (t : Type u_4) (Q : Submodule A P)
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (a : ↥I) (v : (l → A) × (t → A)) :
+  ↑((VasiuICM.normalCoordinateSubmoduleEquiv A P I l t Q e hQ)
+        (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v)) =
+    ↑a • e v
+'VasiuICM.normalCoordinateSubmoduleEquiv_scalar_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalCoordinate_ideal_smul_mem.{u_1, u_2, u_3, u_4} (A : Type u_1) (P : Type u_2) [CommRing A]
+  [AddCommGroup P] [Module A P] (I : Ideal A) (l : Type u_3) (t : Type u_4) (Q : Submodule A P)
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (a : ↥I) (v : P) : ↑a • v ∈ Q
+'VasiuICM.normalCoordinate_ideal_smul_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 77.6ms
+	import 1.39s
+	initialization 32ms
+	interpretation 150ms
+	linting 1.35ms
+	parsing 0.396ms

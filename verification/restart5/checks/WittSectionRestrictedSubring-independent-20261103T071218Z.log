@@ -1,0 +1,17 @@
+import took 1.6s
+VasiuICM.wittSectionRestrictedSubring.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (k : Type u_2) [CommRing A]
+  [CommRing k] (ρ : A →+* k) (s : WittVector p k →+* WittVector p A) : Subring (WittVector p A)
+'VasiuICM.wittSectionRestrictedSubring' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 384ms
+VasiuICM.mem_wittSectionRestrictedSubring.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) (k : Type u_2)
+  [CommRing A] [CommRing k] (ρ : A →+* k) (s : WittVector p k →+* WittVector p A) (w : WittVector p A) :
+  w ∈ VasiuICM.wittSectionRestrictedSubring p A k ρ s ↔ w ∈ VasiuICM.wittSectionRestrictedCarrier p A k ρ s
+'VasiuICM.mem_wittSectionRestrictedSubring' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 392ms
+cumulative profiling times:
+	elaboration 777ms
+	import 1.6s
+	initialization 41.1ms
+	interpretation 172ms
+	linting 0.987ms
+	parsing 0.216ms

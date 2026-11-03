@@ -1,0 +1,11 @@
+import took 1.59s
+VasiuICM.surjectiveRingHom_map_mem_jacobson.{u_1, u_2} (A : Type u_1) (B : Type u_2) [CommRing A] [CommRing B]
+  (f : A →+* B) (hf : Function.Surjective ⇑f) (x : A) (hx : x ∈ Ring.jacobson A) : f x ∈ Ring.jacobson B
+'VasiuICM.surjectiveRingHom_map_mem_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 30.2ms
+	import 1.59s
+	initialization 42.4ms
+	interpretation 201ms
+	linting 0.501ms
+	parsing 0.143ms

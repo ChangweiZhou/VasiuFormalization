@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-11-03T05:13:18.582448+00:00",
+  "status": "checked-local; actual strict Frobenius module vanishing; post-publication cutoff",
+  "parent_milestone": 1318,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.FinTwoStrictFrobeniusVanishing",
+    "RequestProject.Vasiu.ActualModularStageStrictFrobeniusVanishing"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FinTwoStrictFrobeniusVanishing.lean",
+      "original_sha256": "7ede73f41ab559443681a85bad44edb8d54342575dc5477cccff95833a0212c9"
+    },
+    {
+      "path": "RequestProject/Vasiu/ActualModularStageStrictFrobeniusVanishing.lean",
+      "original_sha256": "340bd611b357b56301d87d8ed78fc8c7d98c8173e08453ea66df90e1fcc4006e"
+    },
+    {
+      "path": "verification/restart5/FIN_TWO_STRICT_METADATA_POLICY.json",
+      "original_sha256": "2cdc0f06f576cc58a53545b5e7464940753222233a5e91a9224e87e85de4fe66"
+    },
+    {
+      "path": "verification/restart5/M1319_STRICT_CONSUMER_REVIEW.json",
+      "original_sha256": "8ae329661fda025222fd88d902f32c93db246de89002f32226ed20f79dd8e896"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1319.md",
+      "original_sha256": "72566596099f0cc9ed5996775642ff91acb93ca3601f5dfc32bff2bdde25a1cf"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageStrictFrobeniusVanishing-independent-20261103T051210Z.json",
+      "original_sha256": "1921f3cc936cc53af4fba3d99ad7d8e997154b654e9d68e7a288285c6c7daa7a"
+    },
+    {
+      "path": "verification/restart5/checks/ActualModularStageStrictFrobeniusVanishing-independent-20261103T051210Z.log",
+      "original_sha256": "6ffd255afd76bd639291119b0561d8199dc95e4a436b8947e71206c4b3433f66"
+    },
+    {
+      "path": "verification/restart5/checks/FinTwoStrictFrobeniusVanishing-definition-independent-20261103T051228Z.json",
+      "original_sha256": "9b38fa697e0ab03b56dc67ae24555d7f345a12d9e43c1a690b668b74a2e0eed7"
+    },
+    {
+      "path": "verification/restart5/checks/FinTwoStrictFrobeniusVanishing-definition-independent-20261103T051228Z.log",
+      "original_sha256": "2a80b2bf8b88cb60ec932b0a8814d43bd8eef48ecca984d6c782d49d2a5c6c8e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FinTwoStrictFrobeniusVanishing.json",
+      "original_sha256": "e38e0d6c6e10cf132534e8cb0583f819b100045ebd2eca52198f661e34376cd6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FinTwoStrictFrobeniusVanishing.log",
+      "original_sha256": "ac4c2aceaeffaf74aadab0fae3a2220231a3c751e4983761001dba18c37ac70e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageStrictFrobeniusVanishing.json",
+      "original_sha256": "8c5a9439a95769e2273acfd6daeec9c744f5633664f8016a7732af674894cf1d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Vasiu.ActualModularStageStrictFrobeniusVanishing.log",
+      "original_sha256": "eb1117b55edd6fc63a8f2b7a43189d1678390841e389334a15993fb35d5e9154"
+    },
+    {
+      "path": "verification/restart5/probes/ActualModularStageStrictFrobeniusVanishingIndependent.lean",
+      "original_sha256": "1693155566911df706ba4af5b719e1d88397e91396f02f70d0a1e236fe489768"
+    },
+    {
+      "path": "verification/restart5/probes/FinTwoStrictFrobeniusVanishingIndependent.lean",
+      "original_sha256": "a066a1b806f84561932b86e1d7c6351ccf640b28c76155d19bd42337ca479a2f"
+    }
+  ]
+}

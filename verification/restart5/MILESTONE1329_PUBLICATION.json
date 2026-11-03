@@ -1,0 +1,49 @@
+{
+  "created_at_utc": "2026-11-03T06:00:58.210037+00:00",
+  "status": "checked-local; elementwise-nilpotent correction; post-publication cutoff",
+  "parent_milestone": 1328,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.ElementwiseNilpotentCorrection"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/ElementwiseNilpotentCorrection.lean",
+      "original_sha256": "b8631a76b52167ca7082ce5bb15d30a3fea3dc7c08fd60a508549f95bf4adb05"
+    },
+    {
+      "path": "verification/restart5/ELEMENTWISE_CORRECTION_METADATA_POLICY.json",
+      "original_sha256": "70357cd545cd25afd1f34d1fa8bcd027b2ce797ab146ed088ed2824dacdd49f2"
+    },
+    {
+      "path": "verification/restart5/M1329_ELEMENTWISE_CORRECTION_REVIEW.json",
+      "original_sha256": "8ec14a9a75034e332a53cb4b9ebe898bbf90f7f9835c41c73709dafcc64d8f37"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1329.md",
+      "original_sha256": "f50e09e794b84826b7f309ec0d42ebb571fe241be46f665fcd14a865f9caa5fd"
+    },
+    {
+      "path": "verification/restart5/checks/ElementwiseNilpotentCorrection-independent-20261103T055942Z.json",
+      "original_sha256": "a9a4ec79e1dc371768b85435f361f21981df5a6acbbc78817b8e36a16ae87a1f"
+    },
+    {
+      "path": "verification/restart5/checks/ElementwiseNilpotentCorrection-independent-20261103T055942Z.log",
+      "original_sha256": "bafc5fb5e12a08581f4e13f97a6e4ac7b99dff93c4f4da47da6e2fb6d6ad53d0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ElementwiseNilpotentCorrection.json",
+      "original_sha256": "5471719fbc6dae02bc416680a9b668503b82c6d0029339538690906e68f897f7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ElementwiseNilpotentCorrection.log",
+      "original_sha256": "8e628abf6a0f462d1adf807dfdf48afd9128ccf8a29dcd807fc979a5c88f4510"
+    },
+    {
+      "path": "verification/restart5/probes/ElementwiseNilpotentCorrectionIndependent.lean",
+      "original_sha256": "31c9612419b735b74c14d1ce6812027e7d43f61ff59439feb61913ce46f0dece"
+    }
+  ]
+}

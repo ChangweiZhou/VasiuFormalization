@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittGhostPrefixReadbacks
+#check VasiuICM.wittGhost_eq_of_coeff_prefix
+#print axioms VasiuICM.wittGhost_eq_of_coeff_prefix
+#check VasiuICM.wittCoeff_eq_of_ghost_prefix
+#print axioms VasiuICM.wittCoeff_eq_of_ghost_prefix
+#check VasiuICM.wittMul_coeff_eq_of_right_prefix
+#print axioms VasiuICM.wittMul_coeff_eq_of_right_prefix

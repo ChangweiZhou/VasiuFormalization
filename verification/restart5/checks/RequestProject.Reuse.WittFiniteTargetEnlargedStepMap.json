@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetEnlargedStepMap",
+  "start_utc": "2026-11-03T16:00:11.903057+00:00",
+  "source_sha256": "30e45e5685cda7e85d0f1eec31ca761a30b15c1469ce7098d9a895c16f80338e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepMap.olean",
+    "RequestProject/Reuse/WittFiniteTargetEnlargedStepMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+        "bytes": 410872,
+        "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetEnlargedDivided": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedDivided.olean",
+        "bytes": 595944,
+        "sha256": "097a509dac45598adf6e4089479360cdb43ab9f38dd6ccf41800d77a29ad7912"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T16:00:51.371163+00:00",
+  "log_sha256": "7610efed9aef15e74240fa639b94c8259a02c6c452dac60b03446929544dbe04",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepMap.olean",
+      "bytes": 676824,
+      "sha256": "a0f67e35af65749aa6708246e65589111a16942a41203ce7b9bb7f47b385bea2"
+    }
+  ]
+}

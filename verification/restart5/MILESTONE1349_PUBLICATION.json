@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T07:27:43.197514+00:00",
+  "status": "checked-local; odd-prime integral defect and restricted ideal; post-publication cutoff",
+  "parent_milestone": 1348,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.OddPrimeWittDefectExponent",
+    "RequestProject.Reuse.OddPrimeWittGhostZeroDivisibility",
+    "RequestProject.Reuse.OddPrimeWittDefectDivisibility",
+    "RequestProject.Reuse.OddPrimeWittDefectRestricted"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/OddPrimeWittDefectDivisibility.lean",
+      "original_sha256": "41e48d342b6f1e8e5e8a08171278a4433361c2c9ef745b8b5c826bab89127bc9"
+    },
+    {
+      "path": "RequestProject/Reuse/OddPrimeWittDefectExponent.lean",
+      "original_sha256": "61d7b684ce1ae8d6919feeadb6e241973aa53ccb2f9f26c0fc26c68fad71cf22"
+    },
+    {
+      "path": "RequestProject/Reuse/OddPrimeWittDefectRestricted.lean",
+      "original_sha256": "d321934d695d985ffe266442511de263e5b70a3593ef1d5c005b4c2001d7c906"
+    },
+    {
+      "path": "RequestProject/Reuse/OddPrimeWittGhostZeroDivisibility.lean",
+      "original_sha256": "a5b14f21f9c39ffbee30fdf4f67d1269576263f8627039be16d1885a2fbe9616"
+    },
+    {
+      "path": "verification/restart5/M1349_ODD_PRIME_DEFECT_REVIEW.json",
+      "original_sha256": "bb8068dac33493fefed88e06acc74df782efea3d60aabe82642287a3d2b2a20f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1349.md",
+      "original_sha256": "c35aa337aec5246e3109e972cdb164536b7606b5bd9be37521401d179b36b024"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittDefectDivisibility-independent-20261103T072521Z.json",
+      "original_sha256": "c25d2d08c624dc7b49bab3dc183fbb810f30678aa2796c75ec4cd41201b95102"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittDefectDivisibility-independent-20261103T072521Z.log",
+      "original_sha256": "ad10c0011bc01eaf4a04214467de19b2903da7f55fa2fc1517b647f02593119e"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittDefectExponent-independent-20261103T071907Z.json",
+      "original_sha256": "52ddbd8cea5fbed1dfbb406ad5618ac7b9e17cc59ce177c643a6fd3bdc12c987"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittDefectExponent-independent-20261103T071907Z.log",
+      "original_sha256": "4bf7bf258c75b697f6314e0eb2daad73fda0530e7c50f728946501648a09366e"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittDefectRestricted-independent-20261103T072612Z.json",
+      "original_sha256": "88755baaa9ac965a96ee644587af5b59a317bb6c78a12bb2b2edb408a0c2a056"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittDefectRestricted-independent-20261103T072612Z.log",
+      "original_sha256": "6f41a3fabc870198cb92327dac297e99d21b97bb67ff64bb7218e7b69de0bd9c"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittGhostZeroDivisibility-independent-20261103T072400Z.json",
+      "original_sha256": "90ab1a84159c5560cd725d237fab20a493874061aba954c377b7b09c19a1971e"
+    },
+    {
+      "path": "verification/restart5/checks/OddPrimeWittGhostZeroDivisibility-independent-20261103T072400Z.log",
+      "original_sha256": "12fc7e518deb8a9e82544fe41526a2a1caf9e29f738e62b6805293fc1a5a6ea1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittDefectDivisibility.json",
+      "original_sha256": "2868b703495a25db6bf394103f79f8aeccb8b004caebe69408199c83a04e3da0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittDefectDivisibility.log",
+      "original_sha256": "86afd58c736fa9ac478c9c94c769e30e5326748f5cccc98489bbfd9bb7471607"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittDefectExponent.json",
+      "original_sha256": "370878fda67c217c8009e7f6f8ea203375fa6d6b552b1634dbf62b3352cf58dd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittDefectExponent.log",
+      "original_sha256": "fa49597b50ea42f3b7861c102a0840789c5043ea071208c064754026a3581c7d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittDefectRestricted.json",
+      "original_sha256": "52804de4652400fd6fc340995fdb98630b074f0a8118ab194f0805b099061f81"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittDefectRestricted.log",
+      "original_sha256": "e3197874764f8df041aafdc274e046c4c8e7ff30538c447b46cfe2316a1d4f9f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittGhostZeroDivisibility.json",
+      "original_sha256": "8785c5f1b7b92ea4d98159a24393e83f708bb961d391a5cbf818dc7697ecdf17"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OddPrimeWittGhostZeroDivisibility.log",
+      "original_sha256": "5eb8f435713ef3d401dfa62d1ef741fa115552a4d6b14c58d3d203a91839aec1"
+    },
+    {
+      "path": "verification/restart5/probes/OddPrimeWittDefectDivisibilityIndependent.lean",
+      "original_sha256": "a32c9e41800c952f4b45540a7350d0b1afff8c1c70465c84e774cd6eba12a936"
+    },
+    {
+      "path": "verification/restart5/probes/OddPrimeWittDefectExponentIndependent.lean",
+      "original_sha256": "de0db3a2cd47234753e109e1c8cc8acc1d1ecb4126d1466df59d129755ad833d"
+    },
+    {
+      "path": "verification/restart5/probes/OddPrimeWittDefectRestrictedIndependent.lean",
+      "original_sha256": "43f55040fe8ea2e191b58aa9d6d5aeef9a9db2bdd80f3f187614a00a49075708"
+    },
+    {
+      "path": "verification/restart5/probes/OddPrimeWittGhostZeroDivisibilityIndependent.lean",
+      "original_sha256": "cc506e5d944a995e99ddfc8ff950a175fb85ef732250ea58989e1b67c65c1edf"
+    }
+  ]
+}

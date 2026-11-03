@@ -1,0 +1,48 @@
+{
+  "milestone": "M1440",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetStepMap",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetStepMap.lean",
+      "sha256": "d0c9af24ae6c75f63f264318f50ede326c68a7039b2f5891d13e39bf89450877",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetStepMap.json",
+      "named_finish": "2026-11-03T14:20:11.983093+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetStepMap-independent-20261103T142012Z.json",
+      "independent_finish": "2026-11-03T14:20:16.649739+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetStepReadbacks",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetStepReadbacks.lean",
+      "sha256": "b0497c7dd31e840e75c15386818e8ebe6fc5f0232f5c44cd933e3857761f94f0",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetStepReadbacks.json",
+      "named_finish": "2026-11-03T14:20:30.002578+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetStepReadbacks-independent-20261103T142030Z.json",
+      "independent_finish": "2026-11-03T14:20:36.089150+00:00",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetStepDivided",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetStepDivided.lean",
+      "sha256": "6628e89f71fe3875a138e4c69a0a6514b23f7237eaf0b9a4708f67ccb78f8e3f",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetStepDivided.json",
+      "named_finish": "2026-11-03T14:21:37.858551+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetStepDivided-independent-20261103T142137Z.json",
+      "independent_finish": "2026-11-03T14:21:42.457549+00:00",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Canonical finite target step is the codrestriction of literal Witt.map on Q/m^(n+1) -> Q/m^n; membership is produced by a full restricted lift.",
+    "Step after full reduction equals reduction to level n. Surjectivity is produced from full-to-level-n surjectivity.",
+    "Exact Frobenius/Verschiebung naturality and constantCoeff square are proved.",
+    "Ordinary constantCoeff-kernel semilinear map uses canonical ideal actions. Ordinary F1 compatibility is proved coefficientwise."
+  ],
+  "not_claimed": [
+    "No enlarged relative ideal F1 or gluing.",
+    "No relative-frame crystalline comparison, inverse-limit equivalence or classification.",
+    "No finite-ring p-regularity or ghost injectivity."
+  ]
+}

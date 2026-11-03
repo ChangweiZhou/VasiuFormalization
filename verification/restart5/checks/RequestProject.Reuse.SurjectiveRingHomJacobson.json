@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.SurjectiveRingHomJacobson",
+  "start_utc": "2026-11-03T14:08:54.477422+00:00",
+  "source_sha256": "856d8073860e97a8a788efd490b2979416a1b6c8de86e4653ce3b63dc72fa370",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SurjectiveRingHomJacobson.olean",
+    "RequestProject/Reuse/SurjectiveRingHomJacobson.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Jacobson.Ideal": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ilean",
+        "bytes": 48306,
+        "sha256": "60eb280ca016eb0b7c4c14753e967b902db6e9303ed50e2cf221fe63c8a9f008"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ilean.hash",
+        "bytes": 16,
+        "sha256": "ca4bed59abc4bd2fd90c89f61438de7f74fb347659059ff41962ceddbc9d9e90"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ir",
+        "bytes": 3056,
+        "sha256": "42c9fb5086ebdc7770eaa032ea3a18d98c7bedbbd0a276620802181db6f8be31"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ir.hash",
+        "bytes": 16,
+        "sha256": "44d30fff13013cb74c73348a1926dd17ec2210bf34e040f7019b97399a037bf8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean",
+        "bytes": 137352,
+        "sha256": "517225f2a77d515a48a50c084863f277c9e623efa4e99a1d2160b63e51966f09"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.hash",
+        "bytes": 16,
+        "sha256": "295cf4bca62254078a6ed544e9264229e9c5a0ac12999b532db887e2f3d690d3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.private",
+        "bytes": 659488,
+        "sha256": "75d7d998c5ba121dfb5d1e19676988cd586aec0f09be4dd3d45bfb423782d5e3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.private.hash",
+        "bytes": 16,
+        "sha256": "3a0c334d40e07f58aca51ea82cd89bd1a027428bf5c3901c0269e2eeb960b697"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.server",
+        "bytes": 14224,
+        "sha256": "3d6506589662216fc7f21c3fa8c8f34fbfb0c83ca9df1378f61e1fbf0ff8250d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.server.hash",
+        "bytes": 16,
+        "sha256": "171aaebb1f08b11ce125100119697f440538e4e4b16bcf1c12eb77e748a27ae1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.trace",
+        "bytes": 247,
+        "sha256": "91a6f660fb975eabf93a0a900d10391062065bd0bde878361db9c38f36407a67"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T14:08:56.457585+00:00",
+  "log_sha256": "c8cb3835e5e269f241f1683dcb14eaf49b545088560ba10c090fb38e1d8c9f5d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/SurjectiveRingHomJacobson.olean",
+      "bytes": 57040,
+      "sha256": "ce3456807de563c7bd6ba62eefc3fabb61da2564fa2fd210f0168d426f6300b4"
+    }
+  ]
+}

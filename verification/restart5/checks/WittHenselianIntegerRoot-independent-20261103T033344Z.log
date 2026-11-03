@@ -1,0 +1,15 @@
+import took 1.58s
+VasiuICM.wittHenselian_integerRoot.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (F : Polynomial ℤ) (hF : F.Monic) (α : k)
+  (hr : Polynomial.eval α (Polynomial.map (Int.castRingHom k) F) = 0)
+  (hd : Polynomial.eval α (Polynomial.derivative (Polynomial.map (Int.castRingHom k) F)) ≠ 0) :
+  ∃ a, (Polynomial.map (Int.castRingHom (WittVector p k)) F).IsRoot a ∧ WittVector.constantCoeff a = α
+'VasiuICM.wittHenselian_integerRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 471ms
+cumulative profiling times:
+	elaboration 471ms
+	import 1.58s
+	initialization 36.9ms
+	interpretation 158ms
+	linting 0.481ms
+	parsing 0.101ms

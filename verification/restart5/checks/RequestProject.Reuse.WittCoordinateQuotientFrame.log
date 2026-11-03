@@ -1,0 +1,24 @@
+import took 2.06s
+typeclass inference of AddMonoidHomClass took 121ms
+cumulative profiling times:
+	.olean serialization 78.6ms
+	attribute application 1.6ms
+	compilation (IR) 13.1ms
+	compilation (LCNF base) 86.9ms
+	compilation (LCNF mono) 21.9ms
+	congr simp thm 1.33ms
+	elaboration 277ms
+	fix level params 1.39ms
+	import 2.06s
+	initialization 39ms
+	instantiate metavars 2.22ms
+	interpretation 363ms
+	let-to-have transformation 0.264ms
+	linting 11.1ms
+	parsing 4.79ms
+	process pre-definitions 61ms
+	share common exprs 4.11ms
+	simp 20ms
+	tactic execution 397ms
+	type checking 102ms
+	typeclass inference 1.65s

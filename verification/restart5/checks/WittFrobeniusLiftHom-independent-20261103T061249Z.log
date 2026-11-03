@@ -1,0 +1,26 @@
+import took 1.79s
+VasiuICM.wittFrobeniusLiftFun.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (hp : IsRegular ↑p) (hσ : ∀ (a : A), ↑p ∣ σ a - a ^ p) (x : A) : WittVector p A
+'VasiuICM.wittFrobeniusLiftFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 404ms
+VasiuICM.wittFrobeniusLiftFun_ghost.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (hp : IsRegular ↑p) (hσ : ∀ (a : A), ↑p ∣ σ a - a ^ p) (x : A) (n : ℕ) :
+  (WittVector.ghostComponent n) (VasiuICM.wittFrobeniusLiftFun p A σ hp hσ x) = (⇑σ)^[n] x
+'VasiuICM.wittFrobeniusLiftFun_ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 364ms
+VasiuICM.wittFrobeniusLiftHom.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (hp : IsRegular ↑p) (hσ : ∀ (a : A), ↑p ∣ σ a - a ^ p) : A →+* WittVector p A
+'VasiuICM.wittFrobeniusLiftHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 334ms
+VasiuICM.wittFrobeniusLiftHom_ghost.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (hp : IsRegular ↑p) (hσ : ∀ (a : A), ↑p ∣ σ a - a ^ p) (x : A) (n : ℕ) :
+  (WittVector.ghostComponent n) ((VasiuICM.wittFrobeniusLiftHom p A σ hp hσ) x) = (⇑σ)^[n] x
+'VasiuICM.wittFrobeniusLiftHom_ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 329ms
+cumulative profiling times:
+	elaboration 1.43s
+	import 1.79s
+	initialization 35.5ms
+	interpretation 190ms
+	linting 1.48ms
+	parsing 0.645ms

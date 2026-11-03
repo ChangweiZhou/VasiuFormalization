@@ -1,0 +1,38 @@
+import took 1.8s
+VasiuICM.principalNormalMap.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A] [AddCommGroup L]
+  [Module A L] [AddCommGroup T] [Module A T] (E : A) : L × T →ₗ[A] L × T
+'VasiuICM.principalNormalMap' depends on axioms: [propext, Quot.sound]
+VasiuICM.principalNormalMap_injective.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (hE : IsSMulRegular T E) :
+  Function.Injective ⇑(VasiuICM.principalNormalMap A L T E)
+'VasiuICM.principalNormalMap_injective' depends on axioms: [propext, Quot.sound]
+VasiuICM.principalNormalCoordinateEquiv.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (hE : IsSMulRegular T E) :
+  (L × T) ≃ₗ[A] ↥(VasiuICM.principalNormalMap A L T E).range
+'VasiuICM.principalNormalCoordinateEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalCoordinateEquiv_apply.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (hE : IsSMulRegular T E) (z : L × T) :
+  ↑((VasiuICM.principalNormalCoordinateEquiv A L T E hE) z) = (z.1, E • z.2)
+'VasiuICM.principalNormalCoordinateEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalCoordinateEquiv_inverse.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3)
+  [CommRing A] [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (hE : IsSMulRegular T E)
+  (q : ↥(VasiuICM.principalNormalMap A L T E).range) :
+  ((VasiuICM.principalNormalCoordinateEquiv A L T E hE).symm q).1 = (↑q).1 ∧
+    E • ((VasiuICM.principalNormalCoordinateEquiv A L T E hE).symm q).2 = (↑q).2
+'VasiuICM.principalNormalCoordinateEquiv_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalMap_mem_range.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) (z : L × T) :
+  z ∈ (VasiuICM.principalNormalMap A L T E).range ↔ ∃ t, E • t = z.2
+'VasiuICM.principalNormalMap_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalNormalMap_injective_of_flat.{u_1, u_2, u_3} (A : Type u_1) (L : Type u_2) (T : Type u_3) [CommRing A]
+  [AddCommGroup L] [Module A L] [AddCommGroup T] [Module A T] (E : A) [Module.Flat A T] (hE : IsRegular E) :
+  Function.Injective ⇑(VasiuICM.principalNormalMap A L T E)
+'VasiuICM.principalNormalMap_injective_of_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 231ms
+cumulative profiling times:
+	elaboration 304ms
+	import 1.8s
+	initialization 32.3ms
+	interpretation 212ms
+	linting 1.78ms
+	parsing 0.752ms

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealNormalReductionNaturality
+#check VasiuICM.idealNormalSubmoduleReduction_natural
+#print axioms VasiuICM.idealNormalSubmoduleReduction_natural

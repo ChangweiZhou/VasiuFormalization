@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittRestrictedSubringVerschiebung",
+  "start_utc": "2026-11-03T07:27:01.732082+00:00",
+  "source_sha256": "da3e4d08f0d32c2e7f90ae308f14cde59ff44d67e6a213b3a337da9a6bde826b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRestrictedSubringVerschiebung.olean",
+    "RequestProject/Reuse/WittRestrictedSubringVerschiebung.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittSectionVerschiebungDefect": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSectionVerschiebungDefect.olean",
+        "bytes": 179936,
+        "sha256": "27c587394284e64318963345c769ccc8cded103842792715b201f581cd44b97e"
+      }
+    ],
+    "RequestProject.Reuse.WittRestrictedSubringFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRestrictedSubringFrobenius.olean",
+        "bytes": 398552,
+        "sha256": "c364459cb1d211b083c9056f678871b2317d13168ae8315ad842fb2204452221"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T07:27:04.838035+00:00",
+  "log_sha256": "d1502f2f5f54681b2ba3d7d609519d5d0cd8518ad3b73ec44ed5f33667ae5c4f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRestrictedSubringVerschiebung.olean",
+      "bytes": 388560,
+      "sha256": "8b59c43e0c08612d70e84e6c6474e549ca6d2c80b884250eb8a169b8012b4207"
+    }
+  ]
+}

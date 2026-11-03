@@ -1,0 +1,36 @@
+import took 1.88s
+VasiuICM.wittCoordinateNormalAutomorphism_exists_lift.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (V :
+    ((l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n) ×
+        (t →
+          MvPowerSeries (Fin 2) (WittVector p k) ⧸
+            Ideal.span (Set.range MvPowerSeries.X) ^
+              n)) ≃ₗ[MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n]
+      (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n) ×
+        (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)) :
+  ∃ U,
+    ∀
+      (v :
+        (l → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1)) ×
+          (t → MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))),
+      (VasiuICM.finiteCoordinateReduction
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+            (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+            (VasiuICM.wittCoordinateQuotientStep p k n) l t)
+          (U v) =
+        V
+          ((VasiuICM.finiteCoordinateReduction
+              (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ (n + 1))
+              (MvPowerSeries (Fin 2) (WittVector p k) ⧸ Ideal.span (Set.range MvPowerSeries.X) ^ n)
+              (VasiuICM.wittCoordinateQuotientStep p k n) l t)
+            v)
+'VasiuICM.wittCoordinateNormalAutomorphism_exists_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 471ms
+cumulative profiling times:
+	elaboration 471ms
+	import 1.88s
+	initialization 55.4ms
+	interpretation 213ms
+	linting 1.28ms
+	parsing 0.129ms

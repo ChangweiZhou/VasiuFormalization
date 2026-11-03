@@ -1,0 +1,45 @@
+{
+  "created_at_utc": "2026-11-03T07:36:05.830002+00:00",
+  "status": "checked-local; canonical quotient and F1 generation; post-publication cutoff",
+  "parent_milestone": 1353,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittRestrictedQuotientReadbacks"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittRestrictedQuotientReadbacks.lean",
+      "original_sha256": "8298f4ca69eccadd09450f2d47f30010f46001cac549172c1c1b53e84326e34f"
+    },
+    {
+      "path": "verification/restart5/M1354_QUOTIENT_READBACKS_REVIEW.json",
+      "original_sha256": "7d12fff1f73749523ed4349707be1221cb1892f524e6927151ad746526914fd2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1354.md",
+      "original_sha256": "e0230fc7af6a0100eab8b8841761b99cefabb60f20719c730584dce00ef5289b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedQuotientReadbacks.json",
+      "original_sha256": "318b02801079618bdf02561a914fe9a8f2c24a4619aae01e7e558a6cc9ef4c0e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittRestrictedQuotientReadbacks.log",
+      "original_sha256": "d41a7d6611c8f172ae028dd77ca050206472b9ae8b97c5d7a2c39dd51d3796d6"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedQuotientReadbacks-independent-20261103T073434Z.json",
+      "original_sha256": "584fe0d213994d28c9e2964e7efa02853b3b5e9a3cc3788212184867af4d9b53"
+    },
+    {
+      "path": "verification/restart5/checks/WittRestrictedQuotientReadbacks-independent-20261103T073434Z.log",
+      "original_sha256": "b36216f1a15bd2b1d9a93a13928d85bcfc379f1964fcb6abd2dbc1ed79f50c1f"
+    },
+    {
+      "path": "verification/restart5/probes/WittRestrictedQuotientReadbacksIndependent.lean",
+      "original_sha256": "ca72047da014b3c064a44609329f9b7f10fa292d0b09dcbbae1f330c779003a3"
+    }
+  ]
+}

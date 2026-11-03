@@ -1,0 +1,29 @@
+import took 2.02s
+VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_normalizedRamification (p : ℕ)
+  (hp : Nat.Prime p) (h5 : 5 ≤ p)
+  (i :
+    VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel
+      (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing)
+  (Q :
+    Ideal
+      (VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra
+          (VasiuICM.ModularCurveLiteralSemantics.basePrime p hp).localRing ↑i ⋯).carrier)
+  [Q.IsPrime] (hpQ : ↑p ∈ Q) (hd : 2 ≤ ringKrullDim (Localization.AtPrime Q)) :
+  ∃ e,
+    have mq :=
+      Ideal.comap e.toRingHom
+        (IsLocalRing.maximalIdeal
+          (AdicCompletion (IsLocalRing.maximalIdeal (Localization.AtPrime Q)) (Localization.AtPrime Q)));
+    (∀ (j : Fin 2), (Ideal.Quotient.mk (Ideal.span {↑p - MvPowerSeries.X 0})) (MvPowerSeries.X j) ∈ mq) ∧
+      ↑p ∉ mq ^ (p - 1)
+'VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_exists_normalizedRamification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.77s
+cumulative profiling times:
+	elaboration 4.77s
+	import 2.02s
+	initialization 37.5ms
+	interpretation 209ms
+	linting 0.431ms
+	parsing 0.0977ms

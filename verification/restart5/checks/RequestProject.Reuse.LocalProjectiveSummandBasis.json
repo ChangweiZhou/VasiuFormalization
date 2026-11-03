@@ -1,0 +1,207 @@
+{
+  "module": "RequestProject.Reuse.LocalProjectiveSummandBasis",
+  "start_utc": "2026-11-03T09:32:31.979783+00:00",
+  "source_sha256": "ce7835b31112378dcd157f6b610ba9e84497afe1d2395ffd1d50973870f9f8cf",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalProjectiveSummandBasis.olean",
+    "RequestProject/Reuse/LocalProjectiveSummandBasis.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.LocalRing.Module": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ilean",
+        "bytes": 69138,
+        "sha256": "6a9c049b327165144560c1c5a180e9cb5ad935792c3acddd40e1318f6a941996"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ilean.hash",
+        "bytes": 16,
+        "sha256": "ab6483c672fbfda236a856f7c26d99c9ce6eb42951f09fe211664781dac82670"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ir",
+        "bytes": 33688,
+        "sha256": "22391187c68e869ed149d58d9baea060cba67d5b667e14733fcd5ec440e0c89e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ir.hash",
+        "bytes": 16,
+        "sha256": "722dc8ab8f0f70b8f1f16e2a5fdb7dbf0e8023165e1efc225893beb372dc224e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean",
+        "bytes": 250464,
+        "sha256": "7ccd6fdd12b61a1c3a77f8bd88945a13464fb9ab8f69a418b812bd58a79e6397"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.hash",
+        "bytes": 16,
+        "sha256": "d1b1310c3e782306d62a51021c8670c8f9f481c0c004d86e102fd69606ab7ad9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.private",
+        "bytes": 2359688,
+        "sha256": "c7de7e9e612f9305b00c56f573e16e123620069a44e57993d0f71fdcc34ff62b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.private.hash",
+        "bytes": 16,
+        "sha256": "f07a07f7afe92677bdf44cb0225cd3f17232b3b5890d62fce67653e727562073"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.server",
+        "bytes": 9976,
+        "sha256": "0992b853cb9ee5ba41a3879141714becf6dd1a257f914913027abfb96f66667b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.server.hash",
+        "bytes": 16,
+        "sha256": "271d75434d735ab066618862ec737c5f2843cdacb55f4c80f930308c87925e1d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.trace",
+        "bytes": 247,
+        "sha256": "d6a7f9392d3da3e4bf8401471a37ba95697c78385935c1ddc324c84b252a423e"
+      }
+    ],
+    "Mathlib.LinearAlgebra.Dimension.Free": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ilean",
+        "bytes": 40697,
+        "sha256": "a8d0e1e2124c54c61bdf98e7f7bce080b0fb58e8bce28b3e6f110648b969e4d3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ilean.hash",
+        "bytes": 16,
+        "sha256": "edab38220e4ce264fe295ee66775bb952fa2ba761acb7c744dbdcd5f6175b532"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ir",
+        "bytes": 1760,
+        "sha256": "36379a61d74cbecd91f8767ac1077c0f46a03c2bfc3a2d5a825464e5dd9d7f21"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ir.hash",
+        "bytes": 16,
+        "sha256": "5b503081d2116ff42061d5fc49fd17328e1173d5eb8de61bd57cdc0a044306d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean",
+        "bytes": 218112,
+        "sha256": "0d457701693752acbd6616488a18558e2af9caac211146a9c582846124c0ce2e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.hash",
+        "bytes": 16,
+        "sha256": "65e655614d8bc567237289c1adeb87178e4a485c8943da3d82ecc279a594a034"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.private",
+        "bytes": 317952,
+        "sha256": "e3b33e56973764a48b7667f77d6faadd5a0e9efd835fdf1024236819b70af0c5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.private.hash",
+        "bytes": 16,
+        "sha256": "58275bab5a9522dd50086f7095a9e8bf65cc0a92be8db8b24fcbe578cccc17fb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.server",
+        "bytes": 13696,
+        "sha256": "6388efb4e482707047be8d0a96825e5bb6e8418654f51ac8dfdcf7a9467412e8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.server.hash",
+        "bytes": 16,
+        "sha256": "5b57ed01ae21e21460e2272ecb05b2a6b474e6893e7a3d421247f561be61411b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.trace",
+        "bytes": 247,
+        "sha256": "c6fab5fbddcbdf65175f69334a487239d67c2a93d12862bf614bea0f2cb10e95"
+      }
+    ],
+    "Mathlib.Algebra.Module.Projective": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean",
+        "bytes": 25354,
+        "sha256": "e7a38fe46d49ac3c09653807d938cdf71ab38248372cf914c229a25e5b6a7218"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean.hash",
+        "bytes": 16,
+        "sha256": "bf94cd1d243a1e9bff8b3d95d8920fd89cf84515b70d4f5ee4fa26bd518f363b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir",
+        "bytes": 1456,
+        "sha256": "834690e4981eb482352408e2cf46f991349bb71a7b951d7a1c6b603d41275eef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir.hash",
+        "bytes": 16,
+        "sha256": "ff579a1e6d92f3f5e0a41551c2c6ecf553689da9fb2df9ddaeae1f3167389a84"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean",
+        "bytes": 158336,
+        "sha256": "4d951dd83f510fd57b001bac804c991446df279cd33e05069b92ac6da2c3f864"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.hash",
+        "bytes": 16,
+        "sha256": "8e9828b4af9a94b26e0c86c388113200fe044e232259cb114806368b65893555"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private",
+        "bytes": 680808,
+        "sha256": "f80b410d424a28658973cf7a42c361766518d722fd550c8343235af211b8d8e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private.hash",
+        "bytes": 16,
+        "sha256": "25c1b9b4062eb27606b4065ee292f0cb5c28ba2741deb2c12fb9de94ac0b67dd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server",
+        "bytes": 10464,
+        "sha256": "524054867983850c522ed7d8e19c0c1ef796276290c2c8950aefa656eedb4f07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server.hash",
+        "bytes": 16,
+        "sha256": "b5739dff59eb8470d7b8e35fd87f60ae73a5e0956cdc7ad88ed417012908ad4a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.trace",
+        "bytes": 247,
+        "sha256": "f28c25caa2c2f4bb5b0eb33f0c299d6e62098af80495d3fa52bcff3d10d2a244"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:32:34.765810+00:00",
+  "log_sha256": "edbceb3f8e250342a2b4a09ca1d91edb392e31a53be2d0528419341ecfbd9832",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalProjectiveSummandBasis.olean",
+      "bytes": 64744,
+      "sha256": "387c7f2f954a59562d1c89bf78ac2937696b2ca36c468d851dd74f4d12e8cb3f"
+    }
+  ]
+}

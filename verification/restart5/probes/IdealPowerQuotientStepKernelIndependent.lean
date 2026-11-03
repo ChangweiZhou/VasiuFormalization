@@ -1,0 +1,15 @@
+import RequestProject.Reuse.IdealPowerQuotientStepKernel
+#check VasiuICM.idealPowerQuotientStep
+#print axioms VasiuICM.idealPowerQuotientStep
+#check VasiuICM.idealPowerQuotientStep_mk
+#print axioms VasiuICM.idealPowerQuotientStep_mk
+#check VasiuICM.idealPowerQuotientStep_surjective
+#print axioms VasiuICM.idealPowerQuotientStep_surjective
+#check VasiuICM.idealPowerQuotientStep_mem_image
+#print axioms VasiuICM.idealPowerQuotientStep_mem_image
+#check VasiuICM.idealPowerQuotientStep_kernel
+#print axioms VasiuICM.idealPowerQuotientStep_kernel
+#check VasiuICM.idealPowerQuotientStep_kernel_mul_zero
+#print axioms VasiuICM.idealPowerQuotientStep_kernel_mul_zero
+#check VasiuICM.idealPowerQuotientStep_kernel_annihilator
+#print axioms VasiuICM.idealPowerQuotientStep_kernel_annihilator

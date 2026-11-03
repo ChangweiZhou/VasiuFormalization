@@ -1,0 +1,44 @@
+{
+  "milestone": "M1425",
+  "verdict": "PASS",
+  "review_type": "Read-only source-semantic and receipt review; no reviewer compilation",
+  "reviewed_utc": "2026-11-03T12:46:10.651751+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.OriginalHodgeMorphismStatement",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalHodgeMorphismStatement.lean",
+      "sha256": "e83932de5248fa2737efe9b5441a9091657a661cbaf8e9db872378bcb645394d",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalHodgeMorphismStatement.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:45:08.333462+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalHodgeMorphismStatement-independent-20261103T124508Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:45:10.783902+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.WittOriginalHodgeMorphismCorrespondence",
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittOriginalHodgeMorphismCorrespondence.lean",
+      "sha256": "3b9c368e7af684ae6e3386e4e4e97993c1e16c8d4640c7ff50004731cf4ac322",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittOriginalHodgeMorphismCorrespondence.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T12:45:24.318363+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittOriginalHodgeMorphismCorrespondence-independent-20261103T124524Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T12:45:28.578069+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "OriginalHodgeMorphismStatement is a transparent universal Prop preserving the native V/Vprime, both factor-image conditions, original D/F and Dprime/Fprime, ambient g, both ideal actions and F compatibility, followed by produced inclusions and the exact restricted-versus-auxiliary morphism existence iff. The explicit readback is Iff.rfl.",
+    "The generic producer derives IP inclusions and source/target Hodge preimage inclusions from supplied exact normal coordinates, then proves the Prop by the accepted correspondence. It does not assume the Prop.",
+    "The actual endpoint retains the original finite-projective modules and legitimate normal decomposition data; it internally produces both coordinate presentations and applies the generic producer with the actual auxiliary divided map. No e, U, desired morphism lift or correspondence premise is supplied by the caller.",
+    "Complementary Hodge summands and D generation are not required for this morphism-only result. Object validity for complemented lifts is supplied separately by M1422."
+  ],
+  "failure_history": [
+    "Two inline actual statement attempts were rejected under unchanged caps and preserved: implicit-q endpoint WHNF failure, then explicit-q attempt failing earlier at native hVprime image binder. The precise internal culprit is not established.",
+    "Accepted endpoint exposes the exact universal Prop instead of re-elaborating inline native quantifiers at the concrete arithmetic type. No inline raw endpoint acceptance is claimed; the generic Iff.rfl readback preserves all quantifiers and actions."
+  ],
+  "scope_limits": [
+    "Chosen-Hodge morphism existence iff, not a bundled category equivalence or equivalence after forgetting lifted Hodge data.",
+    "No target-relative Witt comparison, crystalline/inverse-limit result or group association/classification."
+  ]
+}

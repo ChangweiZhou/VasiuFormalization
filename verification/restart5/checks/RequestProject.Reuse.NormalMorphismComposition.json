@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.NormalMorphismComposition",
+  "start_utc": "2026-11-03T09:23:01.803871+00:00",
+  "source_sha256": "095ea31225b4962dbe8ac3da1085ec6d26ba944074b6b95f396fd443d659e220",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalMorphismComposition.olean",
+    "RequestProject/Reuse/NormalMorphismComposition.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.LinearAlgebra.Span.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.ilean",
+        "bytes": 108508,
+        "sha256": "8ef3f9bd7434944a3c274adc0a1aa139d8aba77f7f76faedaaefa8d593c58f42"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "e9de3ddd39a7e8f4d7532f5b5e8ca8cfd0f9677aac2c3a41e937a53e7179e55d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.ir",
+        "bytes": 8480,
+        "sha256": "8eaafda48ccf3ce69703e20b256a54a66a4646c06b93c2e97077e3a186b1c190"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "125734779def5b1142e250a615ceb1d82864a2a0c6e9c5bd5325da09be31d3bd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean",
+        "bytes": 599944,
+        "sha256": "3e3192ab4ff61e654a735fb5877f79f428737c027d071762fa24a6d081f39d76"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "10209a33d2d6175db49d10ed1cb37c5b29b7dfd16578be334bd688089c6acc51"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.private",
+        "bytes": 1530104,
+        "sha256": "c493ed0aea7c698556adde36f3d841b0b957ada144ba978d60da1b36bb5a1c49"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "b0bc1543008c0758d82832d9da8d6c8cbe876163a1727e99f36b5697322347c3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.server",
+        "bytes": 35912,
+        "sha256": "c639c98ee56f9a1c188827c6463f243fb1123ef0ffb87c1b3cf589cb401b66e6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "1b37f9ca505f83da26d1a04791932d31fed250f2652348196b0c1c7e0c0f3634"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.trace",
+        "bytes": 247,
+        "sha256": "e3ab11d5ce919bea7a7e60e2ed29254fc7f7b6ea4803d7bef7bef76aa32d8b21"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:23:03.566584+00:00",
+  "log_sha256": "115d1f50f573341cc57f84fc41bb65c7b180dbd39e06ec7a43190d1cf29dd8e7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalMorphismComposition.olean",
+      "bytes": 159008,
+      "sha256": "d755ffc4e6903c9d8dce19c342be9b486b2fcdf04c019f2a0169e3522bafacb8"
+    }
+  ]
+}

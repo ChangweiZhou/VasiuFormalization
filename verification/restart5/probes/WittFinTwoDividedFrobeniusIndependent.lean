@@ -1,0 +1,19 @@
+import RequestProject.Reuse.WittFinTwoDividedFrobenius
+#check VasiuICM.wittFinTwo_isDomain
+#print axioms VasiuICM.wittFinTwo_isDomain
+#check VasiuICM.wittFinTwoRelation_ne_zero
+#print axioms VasiuICM.wittFinTwoRelation_ne_zero
+#check VasiuICM.wittFinTwoDividedFrobenius
+#print axioms VasiuICM.wittFinTwoDividedFrobenius
+#check VasiuICM.wittFinTwoDividedFrobenius_coordinate
+#print axioms VasiuICM.wittFinTwoDividedFrobenius_coordinate
+#check VasiuICM.wittFinTwoDividedFrobenius_generator
+#print axioms VasiuICM.wittFinTwoDividedFrobenius_generator
+#check VasiuICM.wittFinTwoDividedFrobenius_relation
+#print axioms VasiuICM.wittFinTwoDividedFrobenius_relation
+#check VasiuICM.wittFinTwoFrobenius_mod_p
+#print axioms VasiuICM.wittFinTwoFrobenius_mod_p
+#check VasiuICM.wittFinTwoRelation_prime_le_maximal
+#print axioms VasiuICM.wittFinTwoRelation_prime_le_maximal
+#check VasiuICM.wittFinTwoRelation_prime_le_jacobson
+#print axioms VasiuICM.wittFinTwoRelation_prime_le_jacobson

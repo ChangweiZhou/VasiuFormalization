@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittFiniteTargetFrameData
+#check VasiuICM.wittFiniteTargetFrameData
+#print axioms VasiuICM.wittFiniteTargetFrameData
+#check VasiuICM.wittFiniteTargetFrameData_divided
+#print axioms VasiuICM.wittFiniteTargetFrameData_divided
+#check VasiuICM.wittFiniteTargetFrameData_theta
+#print axioms VasiuICM.wittFiniteTargetFrameData_theta

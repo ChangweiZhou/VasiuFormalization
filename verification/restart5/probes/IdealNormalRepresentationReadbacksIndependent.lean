@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalRepresentationReadbacks
+#check VasiuICM.idealNormalRepresentation_decomposition
+#print axioms VasiuICM.idealNormalRepresentation_decomposition
+#check VasiuICM.idealNormalRepresentationLinearization_operator_readback
+#print axioms VasiuICM.idealNormalRepresentationLinearization_operator_readback

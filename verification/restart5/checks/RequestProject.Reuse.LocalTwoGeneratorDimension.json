@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.LocalTwoGeneratorDimension",
+  "start_utc": "2026-11-03T04:38:11.126388+00:00",
+  "source_sha256": "73147fb99ce9e24f49f941bd96ffdbd3d8d7fc3cd70e64c22d128d77f585d472",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalTwoGeneratorDimension.olean",
+    "RequestProject/Reuse/LocalTwoGeneratorDimension.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Ideal.KrullsHeightTheorem": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.ilean",
+        "bytes": 92650,
+        "sha256": "200bc34d0515e94124d5b3b22e75b3a7f131b63ec3b48e6b426ce45633bf4a8e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.ilean.hash",
+        "bytes": 16,
+        "sha256": "ae7dc60a3b14111fa0b093f896bca6b1902ea0a420a5f14409f0bba1a73dbe3a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.ir",
+        "bytes": 1744,
+        "sha256": "3b955ce75bcb5746ef60695dba5d3006e6131ab5f4b3433b61fb3696a451811c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.ir.hash",
+        "bytes": 16,
+        "sha256": "5d5a59ef2e2ea776067d5012b5449ac9e61db07d86b2aa6fffd3d15e7e3d1c89"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean",
+        "bytes": 123776,
+        "sha256": "c9e1095970fc4c62660c950a8fb603738537583a5aec9fab0aae40f81188c6ed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.hash",
+        "bytes": 16,
+        "sha256": "9d65345c1485ce27eed156c20c63ffbc95b6d4024897e917fb80629d6e5351ae"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.private",
+        "bytes": 1143072,
+        "sha256": "ab95680748eb30d8454c0487d18e1cd00d39cdb31303c62a086ae38c3b229a9c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.private.hash",
+        "bytes": 16,
+        "sha256": "85bb773757be1bbd34c0132686b350f29180926a5e58f8e6b3c9982055d58c8d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.server",
+        "bytes": 12688,
+        "sha256": "d9ccee901fa5758ee6647a221e88dce4d87c4d370be2bea907140cc75ac15cb8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.olean.server.hash",
+        "bytes": 16,
+        "sha256": "63996cbbbfd726a6be03a9c12c8dbf126b90cc8cbd5853a0e8918483d031cd5f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.trace",
+        "bytes": 247,
+        "sha256": "5cbf80981170d49edb9e853f9d1209825677b823897411826c10d8f795be7389"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T04:38:12.991661+00:00",
+  "log_sha256": "f43326bea8a0efde97129297cd6c3ea20458cef94f78e93a63dfbebef575ae21",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalTwoGeneratorDimension.olean",
+      "bytes": 70472,
+      "sha256": "87c2e3706af9bf5d78a4171561d1dd41613a2eb53dd78706abe96800edb1ffce"
+    }
+  ]
+}

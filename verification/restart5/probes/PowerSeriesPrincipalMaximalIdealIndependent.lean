@@ -1,0 +1,3 @@
+import RequestProject.Reuse.PowerSeriesPrincipalMaximalIdeal
+#check VasiuICM.powerSeries_maximalIdeal_span_pair
+#print axioms VasiuICM.powerSeries_maximalIdeal_span_pair

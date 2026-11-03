@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T12:23:05.399344+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1422,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealProductQuotientMap",
+    "RequestProject.Reuse.OriginalHodgeMorphismRestriction",
+    "RequestProject.Reuse.OriginalHodgeMorphismDivided",
+    "RequestProject.Reuse.OriginalHodgeMorphismCriterion"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealProductQuotientMap.lean",
+      "original_sha256": "4c77d47f71560da1b44e2548742314d5ec51b57d2ce3c9e93944d4312ae706ac"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalHodgeMorphismCriterion.lean",
+      "original_sha256": "a08f87c17aac4642b7e40bf446eafee6514528d74f2982420b54f23b75106a5f"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalHodgeMorphismDivided.lean",
+      "original_sha256": "1c92e0a7a6ba234df5e766df96dd0e3ba29d7e0a5cb153280c9d1e5991aa04c7"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalHodgeMorphismRestriction.lean",
+      "original_sha256": "a18644f2faa239da5bc6c630d40241512d7dbb716d9d8db7180ee84367b950bc"
+    },
+    {
+      "path": "verification/restart5/M1423_ORIGINAL_HODGE_MORPHISM_REVIEW.json",
+      "original_sha256": "20f9f6efed1041d22701fd66c51941f22722fd6f65c107ee7c2c591ebc07a167"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1423.md",
+      "original_sha256": "a7c7aac03de67be84480565b51b08e0987262a5ba3995855a9930e10fa55c1ef"
+    },
+    {
+      "path": "verification/restart5/checks/IdealProductQuotientMap-independent-20261103T122104Z.json",
+      "original_sha256": "e3d0c077660e0ebc72645c4622e6c40ab13c1dbd1ffd4737e27d784d345d0bdf"
+    },
+    {
+      "path": "verification/restart5/checks/IdealProductQuotientMap-independent-20261103T122104Z.log",
+      "original_sha256": "6e9f25c465abdd5d57dfb4f30a8d435210a028b69a1f1c7499cba32c22cd133d"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismCriterion-independent-20261103T122156Z.json",
+      "original_sha256": "86f39d5f477d36770d76b8a07b6e0db54a18d302b0638376aedb8b3a4bd9ed07"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismCriterion-independent-20261103T122156Z.log",
+      "original_sha256": "8e7d99bca93b02ab76c68cbfba9447e5a609a7a2d3ee02a247cf6e9b5fb2256e"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismDivided-independent-20261103T122137Z.json",
+      "original_sha256": "54e1024f0a8374ea47a963dd93581b3d4dee0564dce85b71dae6bb900d331d8b"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismDivided-independent-20261103T122137Z.log",
+      "original_sha256": "98965641103b7580957e586708fc3002cb07a1f3e7eb37c6e1fde33e908756b7"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismRestriction-independent-20261103T122109Z.json",
+      "original_sha256": "f682a5da338615dfbe5bd37f47e96b4b37725b46ea344d753d2a6a94fef03de7"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeMorphismRestriction-independent-20261103T122109Z.log",
+      "original_sha256": "02775804afb2c3cc74b1c362f1187a97ab98409e3dad38bcc470aca88b5762d3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealProductQuotientMap.json",
+      "original_sha256": "269ae4466072d79d2389f1bfe4bf022f26cd25f7b8e76a325e9c913a69de15ae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealProductQuotientMap.log",
+      "original_sha256": "fa525ce0f7244e4a286a0cefc5df12beae257ddd161c2d7106fe0bd0bde05f8c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismCriterion.json",
+      "original_sha256": "4c668a130c2ed051fbc3c86d6cbbe210dad7342f9948d44838f3065f5700b39b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismCriterion.log",
+      "original_sha256": "a8d77489e14a5935e68a6345fc33c0fe807f554bd808668ae7f1aa9aac1a374d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismDivided.json",
+      "original_sha256": "688e2485a606ed73d05aa0b9aa0f216aa7a10da0d861c929e04f3d062fd008cb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismDivided.log",
+      "original_sha256": "3ee0bb5037556094bf40fbd2c8bde699bf8d83278ad2f49f5e69782e4fbe7e34"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismRestriction.json",
+      "original_sha256": "11831592a3652c08c54c208406444a7625475176d86e2dfd02e07ca324fff66c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeMorphismRestriction.log",
+      "original_sha256": "cbd353c6b06a5b902fb9e336a94ef8c8fa27a7b7e95c59f46b8f1973081f7739"
+    },
+    {
+      "path": "verification/restart5/probes/IdealProductQuotientMapIndependent.lean",
+      "original_sha256": "888f40cd6acf2d088108a72c336cf78cc7bd1c4f6550eb08f5a4d93b0633c81f"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalHodgeMorphismCriterionIndependent.lean",
+      "original_sha256": "2179c6ff2fc48efd0675e56029770b1001cbf350a31cfaf7550d5bcf1f11c148"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalHodgeMorphismDividedIndependent.lean",
+      "original_sha256": "84b1a5ed4b9bf2c80f4295d2795df66abab92d5575d8c937152b8e18c79964af"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalHodgeMorphismRestrictionIndependent.lean",
+      "original_sha256": "0f6710d55a45c2a769a7612ef943b9a6e480cb41e7d5b4e7ff9bc142f6f9721f"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WeightedPolynomialIdealEvaluation
+#check VasiuICM.weightedPolynomial_eval_mem_ideal_pow
+#print axioms VasiuICM.weightedPolynomial_eval_mem_ideal_pow

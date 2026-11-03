@@ -1,0 +1,61 @@
+{
+  "milestone": "M1457",
+  "verdict": "PASS for the three listed accepted leaves only",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "FiniteSemilinearMatrixNilpotence",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/FiniteSemilinearMatrixNilpotence.lean",
+      "sha256": "3a0433ecf1c012e5ede91fc7fc727dd2b10f489fccd6f12b2b6877bd82a33fce",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.FiniteSemilinearMatrixNilpotence.json",
+      "named_finish": "2026-11-03T16:28:11.613301+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/FiniteSemilinearMatrixNilpotence-independent-20261103T162811Z.json",
+      "independent_finish": "2026-11-03T16:28:13.242537+00:00",
+      "independent_consumer_sha256": "454f776978c56c75e6124559b2cb6a2e444a204d9eb72e8f4a877ff91b4fb3f2",
+      "status": "PASS"
+    },
+    {
+      "module": "IdealNormalKernelCoordinates",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalKernelCoordinates.lean",
+      "sha256": "d75cef823d10ed31370ebdf52ded7774d472e78dcb6baa2a515d194c55f1bc05",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalKernelCoordinates.json",
+      "named_finish": "2026-11-03T16:28:15.929700+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalKernelCoordinates-independent-20261103T162815Z.json",
+      "independent_finish": "2026-11-03T16:28:17.903325+00:00",
+      "independent_consumer_sha256": "3a655637bbc23328ff94d9bc8fb74efba979aea05abc1c07935ce6e603a021cb",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetMatrixNilpotence",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetMatrixNilpotence.lean",
+      "sha256": "54e3c24bb525bd40189443bc217b493c9129dbaded38ba0bf45d5baca4a87391",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetMatrixNilpotence.json",
+      "named_finish": "2026-11-03T16:32:00.908296+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetMatrixNilpotence-independent-20261103T163200Z.json",
+      "independent_finish": "2026-11-03T16:32:03.577696+00:00",
+      "independent_consumer_sha256": "900c99fa83073ac97ce4615e568e94f387cc13ad4fd7701138c86e6646f14c2c",
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Generic semilinear iterate kernels are genuine submodules. Finite matrix C(x)i=sum_j aij*T(xj) lowers their coordinate filtration; a common input-dependent exponent is produced by Finset.sup of finitely many annihilation witnesses. This proves pointwise, not uniform, nilpotence.",
+    "Generic original normal D/F operators have kernel-coordinate readbacks under explicit scalar hypotheses K<=I, sigma|K=pT and D|K=T. The literal ambient and normal-submodule vectors are produced, with coe rfl. No finite-rank or vanishing assumption is introduced for these coordinate identities.",
+    "Actual finite target matrix nilpotence instantiates the generic theorem with literal Bup, step kernel K, actual sigma/T and accepted pointwise nilpotence of T. The coefficient matrix remains arbitrary; it is not identified with a window feedback operator."
+  ],
+  "failure_history": [
+    "Generic matrix first baseline rejected because Set membership wrappers prevented rewriting in zero_mem/add_mem. Explicit change to definitionally identical iterate-zero equations repaired this; no actions or mathematical statement changed.",
+    "Combined actual WittFiniteTargetNormalKernelCoordinates reached exit124 at180s with import-only output and was quarantined as ActualNormalKernelWallCap. No declaration-level culprit, proof failure or serialization cause is established. This module is excluded from accepted scope."
+  ],
+  "uncompiled_split": [
+    "WittFiniteTargetKernelScalarReadback",
+    "WittFiniteTargetNormalDividedKernel",
+    "WittFiniteTargetNormalFrobeniusKernel"
+  ],
+  "split_scope": "TA-only module split retains exact scalar, D and F theorem bodies/statements. Unused D notation omitted from F-only import closure. No compilation or production edits by reviewer.",
+  "not_claimed": [
+    "No accepted actual normal-coordinate specialization in this milestone.",
+    "No actual correction-group/feedback map or identification with the finite matrix formula.",
+    "No global nilpotence exponent, finite-target p-regularity, crystalline equivalence, inverse-limit construction or group association."
+  ],
+  "verification": "Production and TA bytes agree for accepted modules; source and independent consumer/log hashes verified against successful receipts; axiom outputs contain no sorryAx."
+}

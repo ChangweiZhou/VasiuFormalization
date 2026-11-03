@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-11-03T07:19:18.889808+00:00",
+  "status": "checked-local; restricted Witt subring and kappa; post-publication cutoff",
+  "parent_milestone": 1346,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittSectionRestrictedSubring",
+    "RequestProject.Reuse.WittKappaRestrictedSubring"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittKappaRestrictedSubring.lean",
+      "original_sha256": "3da7c770cfd0ec5c592e72f55f41896ae5b0eae4247cd1d0d2a0ff00614c5543"
+    },
+    {
+      "path": "RequestProject/Reuse/WittSectionRestrictedSubring.lean",
+      "original_sha256": "3934233eeb6db8831ef3d8dd4ee5102a37bca98cedd86c57eea98e8d0637a947"
+    },
+    {
+      "path": "verification/restart5/M1347_RESTRICTED_SUBRING_REVIEW.json",
+      "original_sha256": "e25d6e42655702aec037153669da1fc47cd968296131f4462b3eb6681a60eaff"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1347.md",
+      "original_sha256": "154e24ee570d37fe9fd9b02a5880f99baa56991de41315559d98d2c9e5b440e9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittKappaRestrictedSubring.json",
+      "original_sha256": "2df039bc3004365dddd00223091092b605dd18439dab8fc22a7e41ddb6bb46ae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittKappaRestrictedSubring.log",
+      "original_sha256": "bca5bf42c541d8116bd47cd85e49a8083e736dfca1e6fa9ea2059c7512a34567"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittSectionRestrictedSubring.json",
+      "original_sha256": "9a9d7597d07d88250e0e3eed2275e6f69257d4c741f6538ba92b1f3c75482c72"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittSectionRestrictedSubring.log",
+      "original_sha256": "0d26ab7ea1ba6f6fd05e1f87a4377eb76f7f919ca1bf291c76f8ed26579e5ae2"
+    },
+    {
+      "path": "verification/restart5/checks/WittKappaRestrictedSubring-independent-20261103T071256Z.json",
+      "original_sha256": "960e96aa5c4a51054a4e31e9918b21988fcc732957d5fe83550548c3d6c7ad29"
+    },
+    {
+      "path": "verification/restart5/checks/WittKappaRestrictedSubring-independent-20261103T071256Z.log",
+      "original_sha256": "4192ceb0a52577d713cb928c603d28574f5c940663095f48355d75504e58cd96"
+    },
+    {
+      "path": "verification/restart5/checks/WittSectionRestrictedSubring-independent-20261103T071218Z.json",
+      "original_sha256": "1a1a6ed2a20d6d5c2454ba732fceb34cc955bf35ec2e830dd1f0f597857ed34b"
+    },
+    {
+      "path": "verification/restart5/checks/WittSectionRestrictedSubring-independent-20261103T071218Z.log",
+      "original_sha256": "9045db38182e3812f6546220d343dd3a28c7edbdb2e00775aaeb4850c0a065cf"
+    },
+    {
+      "path": "verification/restart5/probes/WittKappaRestrictedSubringIndependent.lean",
+      "original_sha256": "c4676d851ab951cc8be14d447bda03ff7129db72dafcba5255f581db25cb2cc6"
+    },
+    {
+      "path": "verification/restart5/probes/WittSectionRestrictedSubringIndependent.lean",
+      "original_sha256": "fc30a3e48aa91b1c12ba96e5d6cb3f9388c3f51f822a53415c57dc54507cc2ae"
+    }
+  ]
+}

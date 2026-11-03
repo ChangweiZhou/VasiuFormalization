@@ -1,0 +1,95 @@
+{
+  "created_at_utc": "2026-11-03T12:03:33.286002+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1419,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.OriginalHodgeRestrictedGenerationValue",
+    "RequestProject.Reuse.IdealRestrictionAction",
+    "RequestProject.Reuse.OriginalHodgeRestrictedGeneration"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealRestrictionAction.lean",
+      "original_sha256": "b2c14c41b372dee74ba9306845e77989c6c00ef1e85265540460b1783cea12a7"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalHodgeRestrictedGeneration.lean",
+      "original_sha256": "755492beeb82d200e188f982d7635d8341061782e1bc729b03ffe55ec687dff6"
+    },
+    {
+      "path": "RequestProject/Reuse/OriginalHodgeRestrictedGenerationValue.lean",
+      "original_sha256": "be6b0e7aa03c30fcc5df1beabadf04c210c21a0c2fa08e118dd899a598f90c82"
+    },
+    {
+      "path": "verification/restart5/M1420_ORIGINAL_HODGE_GENERATION_REVIEW.json",
+      "original_sha256": "fd3bf43dfa3d072a45acd478d9e12bb7f0987caad90bda3200866351fea9f09c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1420.md",
+      "original_sha256": "38ee9b22f341b7301c21b0f76ef29b458205292a906e4091c14a1f6c2f34af1a"
+    },
+    {
+      "path": "verification/restart5/checks/IdealRestrictionAction-independent-20261103T115843Z.json",
+      "original_sha256": "ea837303e685e71c619f8d17464bc5a8092ce78b3d6aad84d6b7fe9710dec52d"
+    },
+    {
+      "path": "verification/restart5/checks/IdealRestrictionAction-independent-20261103T115843Z.log",
+      "original_sha256": "13f937997f818adc9ff13d7fda2036338282d63734e6670cdd7564eb3a23dd20"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeRestrictedGeneration-independent-20261103T115917Z.json",
+      "original_sha256": "d60131790beaba3ffcce9aba66c3591af723093046c5cf380a7f85b5398ff7e9"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeRestrictedGeneration-independent-20261103T115917Z.log",
+      "original_sha256": "2d725fe2c7004e796a59e7902c2fa0370edca7e726bd0cb5919b502ead6b4730"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeRestrictedGenerationValue-independent-20261103T115824Z.json",
+      "original_sha256": "95473f62aa2e5f70bd9e8fd22f2f9a86c0109af6e850d2a7d40db8deab4a172e"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalHodgeRestrictedGenerationValue-independent-20261103T115824Z.log",
+      "original_sha256": "1209403484d8014579191123873da994d252baaaab01b92a1732cf6aad15fab6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealRestrictionAction.json",
+      "original_sha256": "302130aafa0a5839668eb1dde45ecbf135cacd0a3b0f7185bceda9fe237d3e0d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealRestrictionAction.log",
+      "original_sha256": "c966d672717022b9f09d125e97ecfaed61e2b5051f0885254ddbd2f078f8b276"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeRestrictedGeneration.json",
+      "original_sha256": "1764a5acb7fd5892558acdd00c79518247cc97fba784bbf07147fee4dc565951"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeRestrictedGeneration.log",
+      "original_sha256": "250bc4b6a6c730656a18de4689bd3241d5d7cae568e661b03c2899a7902a0d11"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeRestrictedGenerationValue.json",
+      "original_sha256": "15a78e74119279dec8d92b1f5a8d349d99c4ae8c616d2e8c15682d1b1121f52d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalHodgeRestrictedGenerationValue.log",
+      "original_sha256": "8fd557f2ec74f1689781816cb3097af12b4dab17efc720656fef12df4de1d19c"
+    },
+    {
+      "path": "verification/restart5/probes/IdealRestrictionActionIndependent.lean",
+      "original_sha256": "ef51f48481acdb6bd7a6ab4b6f5cd1e5ffa7a73c71a652caa61d7d6ce413a589"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalHodgeRestrictedGenerationIndependent.lean",
+      "original_sha256": "3f307e181a5b3aadf3fcfcd6a8a45f6015a3be4f12980d4124ecf3f32816f734"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalHodgeRestrictedGenerationValueIndependent.lean",
+      "original_sha256": "2bc059099434c53551a854dd452b45bf3d6d2aca18bbee4d19d25bfc4f19efc8"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+import took 1.5s
+.olean serialization took 101ms
+RequestProject/Reuse/WittFrameTauTheta.lean:10:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFrameFrobenius_constantCoeff`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+tactic execution of Lean.Parser.Tactic.congr took 137ms
+cumulative profiling times:
+	.olean serialization 101ms
+	attribute application 0.621ms
+	compilation (IR) 7.59ms
+	compilation (LCNF base) 40.5ms
+	compilation (LCNF mono) 9.51ms
+	congr simp thm 1.35ms
+	elaboration 84.8ms
+	fix level params 0.754ms
+	import 1.5s
+	initialization 34.7ms
+	instantiate metavars 1.45ms
+	interpretation 214ms
+	let-to-have transformation 0.148ms
+	linting 5.34ms
+	parsing 2.43ms
+	process pre-definitions 23.4ms
+	share common exprs 2.28ms
+	simp 10.9ms
+	tactic execution 226ms
+	type checking 22.3ms
+	typeclass inference 405ms

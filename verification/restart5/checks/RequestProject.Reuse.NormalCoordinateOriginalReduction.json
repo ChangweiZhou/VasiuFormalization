@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.NormalCoordinateOriginalReduction",
+  "start_utc": "2026-11-03T09:47:54.000176+00:00",
+  "source_sha256": "b999da00a3250e1408083979d9e466fc924c2b4ea0f79dfac2662a864ce534bb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalReduction.olean",
+    "RequestProject/Reuse/NormalCoordinateOriginalReduction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalCoordinateSubmoduleEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateSubmoduleEquiv.olean",
+        "bytes": 417056,
+        "sha256": "f91355d5948321b2a57583196f0b639e55c8b71441c161e7ad9a3ec5b00e1747"
+      }
+    ],
+    "RequestProject.Reuse.IdealNormalSubmoduleReduction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalSubmoduleReduction.olean",
+        "bytes": 205520,
+        "sha256": "a7d752d9e94bc900fd2f48f27be2c83f12f7706f760d53056f7271eb27731fa0"
+      }
+    ],
+    "RequestProject.Reuse.IdealNormalReductionLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalReductionLift.olean",
+        "bytes": 230840,
+        "sha256": "84c769466fb5ef66dd33e9caf066889046144ad6368b55f9884ffd0f362d254b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T09:47:56.857342+00:00",
+  "log_sha256": "020a85da397ec3ca1355fa94d56ac7a41542b5cca1cda3ba259bb3ced6134c57",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalReduction.olean",
+      "bytes": 480288,
+      "sha256": "05a9bbde23c5b4e6b91f48a3daa2994def61221b80f3ef89874fde55ee784b1a"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+import took 1.42s
+VasiuICM.finTwoLinearRelation_map.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] : VasiuICM.finTwoSeriesEquiv (↑p - MvPowerSeries.X 0) = -↑(Polynomial.X - Polynomial.C ↑p)
+'VasiuICM.finTwoLinearRelation_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 345ms
+VasiuICM.finTwoLinearIdeal_map.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] :
+  Ideal.span {↑(Polynomial.X - Polynomial.C ↑p)} =
+    Ideal.map VasiuICM.finTwoSeriesEquiv.toRingHom (Ideal.span {↑p - MvPowerSeries.X 0})
+'VasiuICM.finTwoLinearIdeal_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 341ms
+cumulative profiling times:
+	elaboration 686ms
+	import 1.42s
+	initialization 32.8ms
+	interpretation 167ms
+	linting 0.688ms
+	parsing 0.181ms

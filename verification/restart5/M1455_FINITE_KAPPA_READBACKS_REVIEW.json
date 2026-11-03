@@ -1,0 +1,56 @@
+{
+  "milestone": "M1455",
+  "verdict": "PASS",
+  "review_mode": "Read-only exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetKappaFrobenius",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKappaFrobenius.lean",
+      "sha256": "333cd64a00eec4ec42386f8a01db313644ace9ce25f0d95c91ad01361585602e",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKappaFrobenius.json",
+      "named_finish": "2026-11-03T16:18:50.706270+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKappaFrobenius-independent-20261103T161850Z.json",
+      "independent_finish": "2026-11-03T16:18:54.318344+00:00",
+      "independent_consumer_sha256": "4dc58b81d8ff32eea9616a28e46ec863b74dd576dfd05f09a5b34d27ded7e9ab",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetKappaIdeal",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetKappaIdeal.lean",
+      "sha256": "a1253995565e549920c21426b41c77447f682bbd9586cc3a00517ad6d045fb76",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetKappaIdeal.json",
+      "named_finish": "2026-11-03T16:19:16.486300+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetKappaIdeal-independent-20261103T161916Z.json",
+      "independent_finish": "2026-11-03T16:19:21.843201+00:00",
+      "independent_consumer_sha256": "f817b637b505ec3644749bef4edcd9f40f41f75ee1d1018f4c459251d9ed9b61",
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetComparisonMultiplier",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetComparisonMultiplier.lean",
+      "sha256": "47aa0e78fc7ba71867df508b5b584008475568a0fdba9f7bee56680b196dee64",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetComparisonMultiplier.json",
+      "named_finish": "2026-11-03T16:19:43.313879+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetComparisonMultiplier-independent-20261103T161943Z.json",
+      "independent_finish": "2026-11-03T16:19:48.217653+00:00",
+      "independent_consumer_sha256": "bcca2607b4bfbc6b45f0e8692144db39539e30da0e3b5040ba1636b0b73878fa",
+      "status": "PASS"
+    }
+  ],
+  "literal_model": "S=MvPowerSeries (Fin 2) (WittVector p k), E=p-X0, Q=S/(E), J=span(range X), Sn=S/J^n, Rn=Q/m^n, intrinsic restricted Bn; n>=1.",
+  "scope": [
+    "Full-to-finite Frobenius naturality and full restricted kappa compatibility produce the finite kappa Frobenius square, descending to Sn by quotient surjectivity.",
+    "Constant-coefficient readback is exactly q(pi(a)); pi(E)=0 proves the principal source ideal maps into the ordinary finite constant-coefficient kernel. The semilinear ideal map is a codrestriction of the same quotient kappa with canonical actions.",
+    "For p>=3, the finite multiplier is the image of the original full restricted multiplier. Its unit status is transported by the same ring hom, its full-Witt value is read back by rfl, and Verschiebung naturality proves V(u_n)=kappa_n(Ebar)."
+  ],
+  "failure_history": [
+    "Multiplier first attempt rejected only an unused local notation In referring to unimported wittFiniteTargetConstantCoeff. The unused notation was removed; declarations and mathematical content unchanged. Rejected baseline preserved by compiler owner.",
+    "No cap increases, replacement actions or finite-target regularity assumptions."
+  ],
+  "not_claimed": [
+    "No divided u-square in this packet; subsequent three TA-only drafts remain uncompiled.",
+    "No strictness of kappa (multiplier is retained), crystalline equivalence, inverse-limit construction or group association/classification.",
+    "No general ramified p-h producer; literal linear model p-X0 only."
+  ],
+  "verification": "Current production and TA bytes agree; named receipt source hashes and latest successful independent consumer hashes/log hashes verified; independent axiom outputs contain no sorryAx."
+}

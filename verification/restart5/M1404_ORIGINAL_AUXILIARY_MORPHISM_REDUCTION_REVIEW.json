@@ -1,0 +1,59 @@
+{
+  "milestone": "M1404",
+  "verdict": "PASS",
+  "method": "Read-only source and existing receipt inspection, no compiler runs.",
+  "sources": [
+    {
+      "module": "NormalOriginalSourceMorphismReduction",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceMorphismReduction.lean",
+      "sha256": "f4837fe958cd63fbef7dbdcec83c5f5a7b4c6ad745ce3d45afb5964be856a9ce",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceMorphismReduction.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceMorphismReduction-independent-20261103T101002Z.json",
+      "named_finish": "2026-11-03T10:10:02.176338+00:00",
+      "independent_finish": "2026-11-03T10:10:04.700622+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "NormalOriginalSourceQMorphismReduction",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceQMorphismReduction.lean",
+      "sha256": "c05407df5a52ec6be9f195b22f9fc50233b49964175b1e9fe16564075449b172",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceQMorphismReduction.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceQMorphismReduction-independent-20261103T101028Z.json",
+      "named_finish": "2026-11-03T10:10:28.650080+00:00",
+      "independent_finish": "2026-11-03T10:10:30.790682+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "NormalOriginalSourceMorphismSquares",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceMorphismSquares.lean",
+      "sha256": "02af4b22dccd14226643b9476f0a05bb5583f514ecf0c5c5fdd2a54b2d98da86",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceMorphismSquares.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceMorphismSquares-independent-20261103T101156Z.json",
+      "named_finish": "2026-11-03T10:11:56.016236+00:00",
+      "independent_finish": "2026-11-03T10:11:58.400639+00:00",
+      "status": "accepted"
+    },
+    {
+      "module": "WittCoordinateAuxiliaryOriginalMorphismReduction",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoordinateAuxiliaryOriginalMorphismReduction.lean",
+      "sha256": "b23093f2c4c46b1adcefc99a05251d0be1f801cad116e2a67e428a928bcd1001",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCoordinateAuxiliaryOriginalMorphismReduction.json",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittCoordinateAuxiliaryOriginalMorphismReduction-independent-20261103T101258Z.json",
+      "named_finish": "2026-11-03T10:12:58.421932+00:00",
+      "independent_finish": "2026-11-03T10:13:01.638740+00:00",
+      "status": "accepted"
+    }
+  ],
+  "findings": [
+    "The ambient downstairs map is produced by basis extension of original-map images, with its original reduction readback proved on the transported basis.",
+    "Downstairs Q preservation is proved using surjectivity of original Q reduction and the original upstairs Q preservation; it is not an input. Its Q map is literal codRestrict, coe rfl.",
+    "D and F compatibility descend by cancellation of surjective Q and ambient reductions, respectively. The original Q-morphism reduction readback follows by subtype ext.",
+    "The actual endpoint produces both reduction models from genuine original auxiliary windows before universally quantifying over original morphisms. No caller ranks, coordinate equivalences, U, reduction squares or downstairs preservation premise.",
+    "Uniqueness in the displayed endpoint is for ambient gB with an existential gqB. It follows already from the original ambient reduction square and source reduction surjectivity. Literal Q-map uniqueness is implied by the coe readback, but no separate unique-pair conclusion is printed."
+  ],
+  "scope_limits": [
+    "This endpoint retains four operator reduction squares plus morphism readbacks; M1403 supplies the separate object preimage/surjectivity/tensor comparison conjunctions.",
+    "No inverse-limit, categorical crystalline equivalence, or group classification is asserted."
+  ],
+  "next_gate": "For arbitrary upstairs objects normalized by M1393, transport a downstairs morphism to the canonical normal models, apply existing unique normal morphism lifting, and conjugate the result back through the upstairs e/eQ. This yields actual Hom bijectivity for the produced reductions, beyond one-way morphism descent, without an inverse-limit claim."
+}

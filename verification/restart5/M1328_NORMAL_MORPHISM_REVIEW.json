@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-03T05:59:42.369217+00:00",
+  "status": "PASS three named and independent; source_iso_design PASS",
+  "construction": "g=(a+b,E*c+d), gHat=(a+E*b,c+d). Prove Dprime*gHat=g*D and actual Q restriction. F1 commutation iff g*Psi=PsiPrime*gHat; F commutation follows from normalized ideal_action at1. Every Q-preserving map admits blocks via target inverse normal coordinates, no supplied lift.",
+  "scope": "Converse uses only target E regularity. Coordinate criterion also uses source regularity. No finiteness/projectivity/flatness assumptions. Block existence only, not uniqueness.",
+  "repair": "Retain preservation hypothesis via include hg; infer projection equality before expected-type specialization.",
+  "limits": "Single-frame arrows only; no frame comparison kernel, deformation lifting, group association or classification.",
+  "next_primary": "Lau Theorem3.2 p553 elementwise-nilpotent additive correction inverse is relevant next primitive; actual U/kernel/nilpotence still unproduced."
+}

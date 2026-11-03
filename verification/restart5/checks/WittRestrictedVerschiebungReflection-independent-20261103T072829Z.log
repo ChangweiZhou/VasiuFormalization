@@ -1,0 +1,17 @@
+import took 1.5s
+VasiuICM.wittSectionRestrictedSubring_verschiebung_reflect.{u_1, u_2} (p : ℕ) [Fact (Nat.Prime p)] (A : Type u_1)
+  (k : Type u_2) [CommRing A] [CommRing k] [CharP k p] [PerfectRing k p] (hp : 3 ≤ p) (ρ : A →+* k)
+  (s : WittVector p k →+* WittVector p A)
+  (hs : ∀ (a : WittVector p k), WittVector.frobenius (s a) = s (WittVector.frobenius a))
+  (hsplit : (WittVector.map ρ).comp s = RingHom.id (WittVector p k)) (w : WittVector p A)
+  (hw : WittVector.verschiebung w ∈ VasiuICM.wittSectionRestrictedSubring p A k ρ s) :
+  w ∈ VasiuICM.wittSectionRestrictedSubring p A k ρ s
+'VasiuICM.wittSectionRestrictedSubring_verschiebung_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 451ms
+cumulative profiling times:
+	elaboration 451ms
+	import 1.5s
+	initialization 29.9ms
+	interpretation 160ms
+	linting 0.53ms
+	parsing 0.102ms

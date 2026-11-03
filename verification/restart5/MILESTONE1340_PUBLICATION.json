@@ -1,0 +1,145 @@
+{
+  "created_at_utc": "2026-11-03T06:47:25.432102+00:00",
+  "status": "checked-local; weighted Witt addition and Teichmuller multiplication; post-publication cutoff",
+  "parent_milestone": 1339,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittTeichmullerProductCoefficients",
+    "RequestProject.Reuse.WittAdditionPolynomialRecursion",
+    "RequestProject.Reuse.WittAdditionWeightedHomogeneous",
+    "RequestProject.Reuse.WeightedPolynomialIdealEvaluation",
+    "RequestProject.Reuse.WittAdditionWeightedIdeal"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WeightedPolynomialIdealEvaluation.lean",
+      "original_sha256": "7dfcd15c675f6d446926b360db3e1dac531b40bd6dfa222789135d51602dd582"
+    },
+    {
+      "path": "RequestProject/Reuse/WittAdditionPolynomialRecursion.lean",
+      "original_sha256": "634497f985bc3d868879d024d8ddd05d965d39a1dc83063fc1867b789c6e5516"
+    },
+    {
+      "path": "RequestProject/Reuse/WittAdditionWeightedHomogeneous.lean",
+      "original_sha256": "a0dff85e5e45d964b86ed12738598b391265019e06daea9fa5d79692c4cb7516"
+    },
+    {
+      "path": "RequestProject/Reuse/WittAdditionWeightedIdeal.lean",
+      "original_sha256": "0f0026a85d05c92486526804850085743647220ddd733d1af90088475b212197"
+    },
+    {
+      "path": "RequestProject/Reuse/WittTeichmullerProductCoefficients.lean",
+      "original_sha256": "d91167081983a9b24885de5796144ef6153a216106e906c6fff9efde473b3146"
+    },
+    {
+      "path": "verification/restart5/M1340_WEIGHTED_ADDITION_REVIEW.json",
+      "original_sha256": "0924b7f5bf3b92b0839a0cd91aedae594981da07747a6fdf9d27036fee5f6c64"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1340.md",
+      "original_sha256": "9c2ce9c7fe68d403ba5ba9fecc94f1c9e93bcd44839f27ff51d5fd89f4e3da06"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WeightedPolynomialIdealEvaluation.json",
+      "original_sha256": "737488aede5eac9c9142a06f2f5fd7537c2d27f5c092896a43865af41127bab0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WeightedPolynomialIdealEvaluation.log",
+      "original_sha256": "e2540ef2d624fd9fd953583dbedd12eb873169be35e92ea39a9b3605a95698d0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittAdditionPolynomialRecursion.json",
+      "original_sha256": "1b42075096ff837d866631cb00a448929550682f9c93c967d704fa364b7a16d2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittAdditionPolynomialRecursion.log",
+      "original_sha256": "65c89079fcd3ca9e2a92f7f5c74a40570358b0c62a790197e0d7151ccc8a1ec0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittAdditionWeightedHomogeneous.json",
+      "original_sha256": "2799d98c7a6daabba202972a2f48a58ac6c8228fe854e705ee571283e89df400"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittAdditionWeightedHomogeneous.log",
+      "original_sha256": "d95b8f8cb2e3d3b93ae12bdfd819089e15145af687b66cd69365dae77cbb4107"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittAdditionWeightedIdeal.json",
+      "original_sha256": "427ace2b366573c12388fef1f3841d9a8b849a53eea31dd7429d01842bf020f4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittAdditionWeightedIdeal.log",
+      "original_sha256": "868887f9d6466ce8dd073e6e6665f1d71863c719956b2067ea30c34571cba5db"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTeichmullerProductCoefficients.json",
+      "original_sha256": "7bd80720a7a83388ff44ab0f46033787910ef5b8a843bada660ca78485d3c31c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittTeichmullerProductCoefficients.log",
+      "original_sha256": "a29723f8514db277ffaae9fc3cee27891bab8718cb627ee838181da81af605dd"
+    },
+    {
+      "path": "verification/restart5/checks/WeightedPolynomialIdealEvaluation-independent-20261103T064607Z.json",
+      "original_sha256": "c10f659efb02170482611b5a58a763c396e88c3268c35362c7a822fb22d59499"
+    },
+    {
+      "path": "verification/restart5/checks/WeightedPolynomialIdealEvaluation-independent-20261103T064607Z.log",
+      "original_sha256": "51168966dec4c24f356bc5e07a8490ddaba370509a0a55d3be6938250e193e39"
+    },
+    {
+      "path": "verification/restart5/checks/WittAdditionPolynomialRecursion-independent-20261103T064354Z.json",
+      "original_sha256": "5d56c4edadb2dd230984ee14995d2d64c36e359921b38c10950bf4eaa5a71826"
+    },
+    {
+      "path": "verification/restart5/checks/WittAdditionPolynomialRecursion-independent-20261103T064354Z.log",
+      "original_sha256": "f2e088a96afa80662f6c44ae9f40abb7fa7f9874f5dcc90e70736207b6ca4553"
+    },
+    {
+      "path": "verification/restart5/checks/WittAdditionWeightedHomogeneous-independent-20261103T064515Z.json",
+      "original_sha256": "224b31b626bc2f9d52df0f0a67c3e01f2c8e621bf62a907b30bc4ed57347cabb"
+    },
+    {
+      "path": "verification/restart5/checks/WittAdditionWeightedHomogeneous-independent-20261103T064515Z.log",
+      "original_sha256": "d79bf265c31886f3f152ea09a7e4ca02ea54bd797f6cf576a944db78ece70933"
+    },
+    {
+      "path": "verification/restart5/checks/WittAdditionWeightedIdeal-independent-20261103T064627Z.json",
+      "original_sha256": "7b09cd742796108c514466a8caa317d0dc32bfd80336e417e3d69b4d3d9c7ce3"
+    },
+    {
+      "path": "verification/restart5/checks/WittAdditionWeightedIdeal-independent-20261103T064627Z.log",
+      "original_sha256": "42275a92715cc98639a21ecb8220b271539c66d915de89838091ba58467b02be"
+    },
+    {
+      "path": "verification/restart5/checks/WittTeichmullerProductCoefficients-independent-20261103T064215Z.json",
+      "original_sha256": "33794f6142db8a53a30cde481760c68d52465afd145edd6deb56e7c22a15fcdd"
+    },
+    {
+      "path": "verification/restart5/checks/WittTeichmullerProductCoefficients-independent-20261103T064215Z.log",
+      "original_sha256": "424ded0fd1d45d04a57229bd7d9ae87eebbe3723bde40be7711e5720e63e7f0e"
+    },
+    {
+      "path": "verification/restart5/probes/WeightedPolynomialIdealEvaluationIndependent.lean",
+      "original_sha256": "5cd94bcba394a4c54d515a2beab01431cd80c2bc0e4a15191d482ef4226119d7"
+    },
+    {
+      "path": "verification/restart5/probes/WittAdditionPolynomialRecursionIndependent.lean",
+      "original_sha256": "8e46a81483de05a3b1189fcf13f057a52d6a9b18f75b57ac6d9487392e68ac6f"
+    },
+    {
+      "path": "verification/restart5/probes/WittAdditionWeightedHomogeneousIndependent.lean",
+      "original_sha256": "1d0c7b7f437cbd6ff5a60c6347829fdac549e583e3b29ec4866b671978480485"
+    },
+    {
+      "path": "verification/restart5/probes/WittAdditionWeightedIdealIndependent.lean",
+      "original_sha256": "6b9c8e05831031b23543db05bc6282872b4a0950d21c65e5022523bb03ac5b2c"
+    },
+    {
+      "path": "verification/restart5/probes/WittTeichmullerProductCoefficientsIndependent.lean",
+      "original_sha256": "13aca041485bc3d726e4ff6e9aab19a1da469a889052136abb34ca1580c1cfef"
+    }
+  ]
+}

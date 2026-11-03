@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFrobeniusLiftNaturality
+#check VasiuICM.wittFrobeniusLiftHom_naturality
+#print axioms VasiuICM.wittFrobeniusLiftHom_naturality

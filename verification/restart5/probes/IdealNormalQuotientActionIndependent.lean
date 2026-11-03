@@ -1,0 +1,13 @@
+import RequestProject.Reuse.IdealNormalQuotientAction
+#check VasiuICM.idealNormalQuotient_torsion
+#print axioms VasiuICM.idealNormalQuotient_torsion
+#check VasiuICM.idealNormalQuotientModule
+#print axioms VasiuICM.idealNormalQuotientModule
+#check VasiuICM.idealNormalQuotientModule_mk_smul
+#print axioms VasiuICM.idealNormalQuotientModule_mk_smul
+#check VasiuICM.idealNormalQuotientResidueEquiv
+#print axioms VasiuICM.idealNormalQuotientResidueEquiv
+#check VasiuICM.idealNormalQuotientBasis
+#print axioms VasiuICM.idealNormalQuotientBasis
+#check VasiuICM.idealNormalQuotient_finite_free
+#print axioms VasiuICM.idealNormalQuotient_finite_free

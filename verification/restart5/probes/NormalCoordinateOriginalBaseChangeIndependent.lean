@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalCoordinateOriginalBaseChange
+#check VasiuICM.normalCoordinateOriginalBaseChange
+#print axioms VasiuICM.normalCoordinateOriginalBaseChange
+#check VasiuICM.normalCoordinateOriginalBaseChange_tmul
+#print axioms VasiuICM.normalCoordinateOriginalBaseChange_tmul

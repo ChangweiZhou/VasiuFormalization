@@ -1,0 +1,54 @@
+{
+  "milestone": "M1415",
+  "verdict": "PASS",
+  "review_type": "Read-only exact-source semantic and receipt review; no compilation by reviewer",
+  "reviewed_utc": "2026-11-03T11:05:43.606890+00:00",
+  "sources": [
+    {
+      "module": "RequestProject.Reuse.IdealEnlargementMorphism",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealEnlargementMorphism.lean",
+      "sha256": "dfb10c3ea9f49a7c57b64bf3019ea8fe8b92b92623444614a20abc7340353fc6",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealEnlargementMorphism.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T11:04:28.307739+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealEnlargementMorphism-independent-20261103T110428Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T11:04:30.092970+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.IdealEnlargementMorphismDivided",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealEnlargementMorphismDivided.lean",
+      "sha256": "fc8b55e7fff62ea3de1ceaf35243337dee571afb05dcbd4edc73dcb69b3d4322",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealEnlargementMorphismDivided.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T11:04:46.531358+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealEnlargementMorphismDivided-independent-20261103T110446Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T11:04:48.189925+00:00"
+    },
+    {
+      "module": "RequestProject.Reuse.IdealEnlargementMorphismLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealEnlargementMorphismLift.lean",
+      "sha256": "f0ef9a5543b10183c5d93eee25438833a71fef5f23abc8d367270a327c4fad9b",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealEnlargementMorphismLift.json",
+      "named_exit_code": 0,
+      "named_finish_utc": "2026-11-03T11:05:39.077916+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealEnlargementMorphismLift-independent-20261103T110539Z.json",
+      "independent_exit_code": 0,
+      "independent_finish_utc": "2026-11-03T11:05:40.875410+00:00"
+    }
+  ],
+  "semantic_findings": [
+    "The first leaf produces gI:QI -> QIprime as the codrestriction of the SAME ordinary ambient map g. Source QH + IP = QI and target IPprime <= QIprime suffice; no target sup equality is used. Scalar/additive induction proves preservation on IP, then the source sup decomposition proves preservation of QI.",
+    "The produced gI has exact ambient coe readback and commutes with the QH inclusions. A separate theorem proves uniqueness from its ambient coe readback alone.",
+    "The divided compatibility leaf applies to any gI with that exact coe readback. It derives the inclusion square from hgH/hgI, proves compatibility on IP from both common-delta ideal actions plus ambient F compatibility and ordinary linearity, then uses additive induction and the source sup decomposition. No codrestriction unfolding is needed.",
+    "idealModuleProduct is the existing canonical ideal-times-top submodule; no scalar action or carrier is replaced.",
+    "The third joint receiver produces ExistsUnique gI carrying all three exact coe, inclusion-square and divided-compatibility conclusions. It invokes the two reviewed producers and proves uniqueness solely from the coe property. No initial gI or additional premise is introduced."
+  ],
+  "scope_limits": [
+    "No sigma surjectivity, divided-map generation, local-ring, finite-generation, finite-free, or projectivity assumptions are used.",
+    "The divided leaf retains legitimate ideal-action, restricted divided-compatibility and F-compatibility hypotheses; these are not conclusions silently assumed.",
+    "This is the identity-ring ideal-enlargement morphism leg for chosen Hodge data, not target relative-frame comparison, crystalline classification, inverse-limit equivalence, or group association."
+  ],
+  "failure_history": "Proof-only section include omissions, explicit ordinary smul eliminator application, and indentation-only failed attempts were repaired and preserved by the parent; final receipts verify unchanged standard resource caps."
+}

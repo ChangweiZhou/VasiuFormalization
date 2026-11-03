@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittIdealPowerSectionSplit
+#check VasiuICM.wittIdealPowerSection
+#print axioms VasiuICM.wittIdealPowerSection
+#check VasiuICM.wittIdealPowerSection_coeff
+#print axioms VasiuICM.wittIdealPowerSection_coeff
+#check VasiuICM.wittIdealPowerSection_splitting
+#print axioms VasiuICM.wittIdealPowerSection_splitting

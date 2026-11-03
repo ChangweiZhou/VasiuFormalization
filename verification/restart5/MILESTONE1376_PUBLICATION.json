@@ -1,0 +1,145 @@
+{
+  "created_at_utc": "2026-11-03T08:51:06.395570+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1375,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittCoordinateAuxiliaryIdealPreimage",
+    "RequestProject.Reuse.IdealNormalCoordinatePreimage",
+    "RequestProject.Reuse.BasisSemilinearReductionLift",
+    "RequestProject.Reuse.IdealNormalReductionLift",
+    "RequestProject.Reuse.WittCoordinateAuxiliaryNormalReductionLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BasisSemilinearReductionLift.lean",
+      "original_sha256": "91ae7a137e0d363a2abf8166d7f216c871a9065d14d81049223a0c0601d603be"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalCoordinatePreimage.lean",
+      "original_sha256": "34d39e644eb620fcb054e0992c412deea94dc695295344831c7d4b3a038fc895"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalReductionLift.lean",
+      "original_sha256": "b71aa3bc475603311378166e5f087d4e498eb76ab0cee0a83621a3832b6e3beb"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCoordinateAuxiliaryIdealPreimage.lean",
+      "original_sha256": "8fdccb0347ec0605ae1b7a12802a4f4c7ca62e1b9f8e0162008571303c21c0bf"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCoordinateAuxiliaryNormalReductionLift.lean",
+      "original_sha256": "202fc1d7ec6996e0459966eb2a109abc4c1df3181fc00993dbedede18cca80d9"
+    },
+    {
+      "path": "verification/restart5/M1376_NORMAL_REDUCTION_LIFT_REVIEW.json",
+      "original_sha256": "7380b3f5df75d36b7ae9bd46783fcb5d9c3b8180a146e3fea6d9b1382b05ed76"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1376.md",
+      "original_sha256": "151cb9371816b73e71c4c8905758c22097367b75bb4a6e85978c15ca2bca2c20"
+    },
+    {
+      "path": "verification/restart5/checks/BasisSemilinearReductionLift-independent-20261103T084821Z.json",
+      "original_sha256": "1e4de1f77924a33239175bfb83ce7812f4169a46147db8cc213b50ef42bd13fa"
+    },
+    {
+      "path": "verification/restart5/checks/BasisSemilinearReductionLift-independent-20261103T084821Z.log",
+      "original_sha256": "1ea81508e0908e8ed05b22cd914798bd6f3d7bd32d59c2fa654ae7b112f4aecc"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalCoordinatePreimage-independent-20261103T084727Z.json",
+      "original_sha256": "fdecb701b46a484796b3ba33030fc488dedebebd87be9ceac97e0d99def17c2b"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalCoordinatePreimage-independent-20261103T084727Z.log",
+      "original_sha256": "0c9c04626a4ed5e666a19f9a2855d89533344e4db8d9755248d98b07d0e319a7"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalReductionLift-independent-20261103T084935Z.json",
+      "original_sha256": "efc5f893385b2cdd03d115e819f5a0e701d61aa0f02aa57759bbfcf114b41c15"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalReductionLift-independent-20261103T084935Z.log",
+      "original_sha256": "3e2d6385de776917e02ee82d3715ab3d9f021771cb8c45cc94017bceb259ea72"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BasisSemilinearReductionLift.json",
+      "original_sha256": "edfd3c8890f3650ade7a48e63e312899eeec0699a228c2c9164f8298148d832a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BasisSemilinearReductionLift.log",
+      "original_sha256": "e6eb5d74d589e59daaf5c090144480c152e0eddeb7e647d546356e9cfa88db52"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalCoordinatePreimage.json",
+      "original_sha256": "08807d244eb1cb6b8a68bffc95399dfd58ad89690127acb2bf6b0a5c1ee41a71"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalCoordinatePreimage.log",
+      "original_sha256": "daf761fae0888a9f2e49eba5fb035c9d2e839b90d59074bb52877fafa300a3ae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalReductionLift.json",
+      "original_sha256": "aab3649dd9e6438d5e4112c72abf5942cde67eb4b68e6c37245b76bd774dbaa1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalReductionLift.log",
+      "original_sha256": "b95392a69e246668dcb7002b4899eb8ea4ee10dfd5cc8b177f0cb941cdd98d04"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryIdealPreimage.json",
+      "original_sha256": "f2a36bba5342acc9b521988ca519cd1ca0db843400a84919955ee9063e5ec374"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryIdealPreimage.log",
+      "original_sha256": "88f88b14d439c730828854a0bd2657467f8977d51053886f5335bb1d1fdf2fe9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryNormalReductionLift.json",
+      "original_sha256": "34f154a5256c2d3a7be483a30b49389e667397f938225466e0e39f1c889749e8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCoordinateAuxiliaryNormalReductionLift.log",
+      "original_sha256": "82f0e18bbd5ec7030205626c3eac51fec87ffdafef43a8ff648419f3bb8fbf3c"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryIdealPreimage-independent-20261103T084721Z.json",
+      "original_sha256": "98d3754164ddcdbf217f5dde44b7828d6818dfdc61a943b7224f8f92b089f54b"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryIdealPreimage-independent-20261103T084721Z.log",
+      "original_sha256": "1dc5073fe35788756a998b2948015ad921567098114309f2b129e8ee3c91c321"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryNormalReductionLift-independent-20261103T084956Z.json",
+      "original_sha256": "553a92640989cd4cf238c9b06f451ce06d5979446d3cd711a9b5cea62c44a5aa"
+    },
+    {
+      "path": "verification/restart5/checks/WittCoordinateAuxiliaryNormalReductionLift-independent-20261103T084956Z.log",
+      "original_sha256": "7ca3edc78c2155d8accdb2144a23087e6ee5b48f51a40144961c2cae90d0e36d"
+    },
+    {
+      "path": "verification/restart5/probes/BasisSemilinearReductionLiftIndependent.lean",
+      "original_sha256": "2feb11e0a930bb847de75612f966b465f597ee774754443e9eaf64101029d65a"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalCoordinatePreimageIndependent.lean",
+      "original_sha256": "467130defc36abe810e5f1c0f6d66c636a8f6f3d32297228d82b467b6f720409"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalReductionLiftIndependent.lean",
+      "original_sha256": "2fc4dfde0297bb44f11259db8b3f8e65380ae0b7edea7068e55bfe25860ad4be"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateAuxiliaryIdealPreimageIndependent.lean",
+      "original_sha256": "c855c2cd80b308cc24d9e55f411851b4e8da678a8091bdea76e040e81be43122"
+    },
+    {
+      "path": "verification/restart5/probes/WittCoordinateAuxiliaryNormalReductionLiftIndependent.lean",
+      "original_sha256": "440a3d7e7c4c0b0cee05b6f5240c9d3ecb827d1c918de87155308db246f6ab24"
+    }
+  ]
+}

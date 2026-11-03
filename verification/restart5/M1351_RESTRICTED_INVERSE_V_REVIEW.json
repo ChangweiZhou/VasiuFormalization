@@ -1,0 +1,32 @@
+{
+  "milestone": "M1351",
+  "verdict": "PASS",
+  "review_kind": "Independent read-only source/semantic review; no compiler invocation",
+  "sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedVerschiebungReflection.lean",
+      "sha256": "5325cd7e46dac1021c9543cc992d0f07c66a3ca4d2fbeda0c7c527e7edd9ecde"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittRestrictedInverseVerschiebung.lean",
+      "sha256": "635f52b50a41e6ae4076b0adcbe69ab3796feb97597917fb85ec6024145f6d69"
+    }
+  ],
+  "findings": [
+    "Generic V reflection uses the split section to identify the witness of V(w) with V(W(rho)(w)). The defect is subtracted, with correct sign, to obtain restriction of V(w-s(W(rho)(w))).",
+    "Only V is used additively. Raw shift closure is applied to this single resulting Witt vector, then shift(V(z))=z is proved coefficientwise. No false raw-shift additivity is assumed.",
+    "Actual reflection uses the same quotient, residue map, produced Frobenius-equivariant split section and explicit p>=3.",
+    "Zero-coefficient shift membership follows from the exact Teichmuller-plus-V-shift decomposition. The zero coefficient premise is retained.",
+    "The same previously defined full comparison multiplier u is restricted because V(u)=kappa(E), and kappa(E) already belongs. No replacement multiplier or assumed membership is introduced."
+  ],
+  "scope_limits": [
+    "These leaves prove membership, not by themselves invertibility in the subring or a complete frame/classification."
+  ],
+  "compiler_status": "Parent reports named and independent acceptance; not rerun.",
+  "subsequent_inverse_review": {
+    "path": "/tmp/vasiu-arithmetic-base/WittSectionRestrictedInverse.lean",
+    "sha256": "b1b83fa700c6ac743b5d796c0dc10cd5b03d971faf4a4c9ef77644b946b124d6",
+    "verdict": "PASS",
+    "finding": "Given w*v=1, splitting gives a*b=1 for residue witnesses. Hence v-s(b)=-(w-s(a))*(v*s(b)); arbitrary full-ring-factor absorption of the genuine restricted ideal proves inverse membership. The isUnit corollary constructs the actual inverse subtype. No completeness, oddness, perfectness, characteristic, regularity or localness premise is required beyond the stated commutative rings/prime and split ring section."
+  }
+}

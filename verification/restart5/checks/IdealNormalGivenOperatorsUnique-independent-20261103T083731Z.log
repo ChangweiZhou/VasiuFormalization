@@ -1,0 +1,31 @@
+import took 1.42s
+VasiuICM.idealNormalGivenFrobenius_unique.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (σ : A →+* A)
+  (l : Type u_2) (t : Type u_3) (F1 : ↥I →ₛₗ[σ] A)
+  (D D' : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A))
+  (F F' : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A))
+  (hact : ∀ (a : ↥I) (v : (l → A) × (t → A)), D (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v) = F1 a • F v)
+  (hact' :
+    ∀ (a : ↥I) (v : (l → A) × (t → A)), D' (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v) = F1 a • F' v)
+  (e : ↥I) (he : F1 e = 1)
+  (hrep :
+    VasiuICM.idealNormalGivenRepresentation A I σ l t D F = VasiuICM.idealNormalGivenRepresentation A I σ l t D' F') :
+  F = F'
+'VasiuICM.idealNormalGivenFrobenius_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealNormalGivenDivided_unique.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (σ : A →+* A)
+  (l : Type u_2) (t : Type u_3) [Fintype t] (F1 : ↥I →ₛₗ[σ] A)
+  (D D' : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A))
+  (F F' : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A))
+  (hact : ∀ (a : ↥I) (v : (l → A) × (t → A)), D (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v) = F1 a • F v)
+  (hact' :
+    ∀ (a : ↥I) (v : (l → A) × (t → A)), D' (VasiuICM.idealNormalSubmoduleScalarElement A I l t a v) = F1 a • F' v)
+  (hrep :
+    VasiuICM.idealNormalGivenRepresentation A I σ l t D F = VasiuICM.idealNormalGivenRepresentation A I σ l t D' F') :
+  D = D'
+'VasiuICM.idealNormalGivenDivided_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 107ms
+	import 1.42s
+	initialization 36ms
+	interpretation 163ms
+	linting 0.71ms
+	parsing 0.249ms

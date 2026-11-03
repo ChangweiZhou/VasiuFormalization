@@ -1,0 +1,23 @@
+import took 1.47s
+VasiuICM.powerSeriesLinearQuotientEquiv.{u_1} {A : Type u_1} [CommRing A] [Nontrivial A] (I : Ideal A)
+  [IsAdicComplete I A] (a : A) (ha : a ∈ I) : (PowerSeries A ⧸ Ideal.span {↑(Polynomial.X - Polynomial.C a)}) ≃ₐ[A] A
+'VasiuICM.powerSeriesLinearQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 267ms
+VasiuICM.powerSeriesLinearQuotientEquiv_polynomial.{u_1} {A : Type u_1} [CommRing A] [Nontrivial A] (I : Ideal A)
+  [IsAdicComplete I A] (a : A) (ha : a ∈ I) (P : Polynomial A) :
+  (VasiuICM.powerSeriesLinearQuotientEquiv I a ha)
+      ((Ideal.Quotient.mk (Ideal.span {↑(Polynomial.X - Polynomial.C a)})) ↑P) =
+    Polynomial.eval a P
+'VasiuICM.powerSeriesLinearQuotientEquiv_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 265ms
+VasiuICM.powerSeriesLinearQuotient_relation.{u_1} {A : Type u_1} [CommRing A] [Nontrivial A] (a : A) :
+  ↑(Polynomial.X - Polynomial.C a) = PowerSeries.X - PowerSeries.C a
+'VasiuICM.powerSeriesLinearQuotient_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 134ms
+cumulative profiling times:
+	elaboration 667ms
+	import 1.47s
+	initialization 34.7ms
+	interpretation 141ms
+	linting 1.06ms
+	parsing 0.286ms

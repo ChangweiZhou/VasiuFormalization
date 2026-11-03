@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T10:29:14.199532+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1407,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalIdealEnlargement",
+    "RequestProject.Reuse.IdealNormalIdealEnlargementOperators",
+    "RequestProject.Reuse.IdealNormalStandardHodge",
+    "RequestProject.Reuse.IdealNormalHodgeFactor"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalHodgeFactor.lean",
+      "original_sha256": "460e12dc2a8a47c821260df746f2f941c1364c03553e2532094b1637afe81249"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalIdealEnlargement.lean",
+      "original_sha256": "297a2dca1b307787e401bc049f9823652babea0cc582c507bc3b151bfe468a2f"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalIdealEnlargementOperators.lean",
+      "original_sha256": "6d44a1c9ef4c2143c4936fe7b22b64b5d5b8bc14716240d1b2f43c8de70f656a"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalStandardHodge.lean",
+      "original_sha256": "5f580140c79b19dc4206099b12f809ab9f17d303c1cd915c9ad7d92dabb9d2d0"
+    },
+    {
+      "path": "verification/restart5/M1408_STANDARD_HODGE_GENERIC_REVIEW.json",
+      "original_sha256": "81b4bd5bcdb8d88be1d67726aa184e5720dcd854d9f7d6776343868e005e3bb7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1408.md",
+      "original_sha256": "7eef91fad5dcbb565e7c987413d1843f1a3dee0839891d8d1de7bd167dd2c4d2"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalHodgeFactor-independent-20261103T102621Z.json",
+      "original_sha256": "540b9677fa84930c9e09456720f41266e287c0f285f8a321a55264ac96eb6f0b"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalHodgeFactor-independent-20261103T102621Z.log",
+      "original_sha256": "3074242d2ed7d53318f37d746642b74f7be327e7997b91450b9ce8903e56a982"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalIdealEnlargement-independent-20261103T102444Z.json",
+      "original_sha256": "429de2d784998c1de0d90171af25ed1a40c045e177c23ad61e02d79f91a861fe"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalIdealEnlargement-independent-20261103T102444Z.log",
+      "original_sha256": "b0312104ca5c45c97166c4d83d8d28e03537987fd02c3bd88a601f2c65cbea78"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalIdealEnlargementOperators-independent-20261103T102506Z.json",
+      "original_sha256": "4323da179f764483827d43d6aab677a1b14f8db4fec64a41443c0281cd904e98"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalIdealEnlargementOperators-independent-20261103T102506Z.log",
+      "original_sha256": "04d2fe30f0ade51b1a99769455e6ccc7bf6d6ea310be50c60e69131f8718044e"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalStandardHodge-independent-20261103T102526Z.json",
+      "original_sha256": "74441f382c4cf9e9077a8905de1c750156e5b93209157ec550beff20bcc0a4e7"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalStandardHodge-independent-20261103T102526Z.log",
+      "original_sha256": "c755ace5ace2017966dc242ace33c35b792a0efade30b232fbc8affb8ddf569d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalHodgeFactor.json",
+      "original_sha256": "43794d777b7064b0376f383a20fddfc5949d6787c6961a0fcc7cc26d249fb418"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalHodgeFactor.log",
+      "original_sha256": "114191c9c6478eda4ae036feccecdc322bc999b57741bbed086b5a16b8800a83"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalIdealEnlargement.json",
+      "original_sha256": "64db667ff70345af9404a34bdeff44bd5decf0c602fc55d2980468a67a113874"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalIdealEnlargement.log",
+      "original_sha256": "3b766a3f90dfd74d425cc8e6256dc7b064adcfeac7418b7ea8207d47c4f90641"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalIdealEnlargementOperators.json",
+      "original_sha256": "edcc035db0d019a64ff311a8426c45e2c94ad0cd45182493f26a54744d7fde1e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalIdealEnlargementOperators.log",
+      "original_sha256": "73fe765ad185e3ac98d49af0868899e8affcf8c6c9a3ac328a458956ed6c866d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalStandardHodge.json",
+      "original_sha256": "36d4eacc800f3bbca11dcfb83ff3c5d80ab9121dee510dc4768ad72bf70b8020"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalStandardHodge.log",
+      "original_sha256": "b59e2cd3de0f4208654f18aa9ef3a3074dd8b3407876ea3479405eecf0fb979e"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalHodgeFactorIndependent.lean",
+      "original_sha256": "0a8d057908ba402445fc56adb7e2121dd0e7efb100eae763b0fa0ad5eed55f3f"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalIdealEnlargementIndependent.lean",
+      "original_sha256": "1831bf272c3b6877aeb4da620315462ef3ef67c0c7aac6c4b79ac07759d854ae"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalIdealEnlargementOperatorsIndependent.lean",
+      "original_sha256": "16bbeff264a7d4c0933031b420e00bafc271be0beb271c01d521b9e8adc52c46"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalStandardHodgeIndependent.lean",
+      "original_sha256": "59499a5c1ec45aa196e367a86afa0dc8cc1539e1f78e00b3f869f16dbcbc2b17"
+    }
+  ]
+}

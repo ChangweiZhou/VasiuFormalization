@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetNormalDividedKernelCompact
+#check VasiuICM.wittFiniteTargetNormalDivided_kernel_coordinates_compact
+#print axioms VasiuICM.wittFiniteTargetNormalDivided_kernel_coordinates_compact

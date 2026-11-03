@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.WittRelativeKernelDividedFinite",
+  "start_utc": "2026-11-03T13:26:12.173472+00:00",
+  "source_sha256": "b9bb6ec59b71dc2e653419e50937094690eab42358059ba8fb15b62995f1aded",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRelativeKernelDividedFinite.olean",
+    "RequestProject/Reuse/WittRelativeKernelDividedFinite.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittRelativeKernelDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRelativeKernelDividedFrobenius.olean",
+        "bytes": 349096,
+        "sha256": "ef0af00bac31446edb045ba89239cc588c490d528c647be9a76060861fa0ef1f"
+      }
+    ],
+    "Mathlib.Logic.Function.Iterate": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.ilean",
+        "bytes": 24269,
+        "sha256": "0e8fe9f2b7352ba159ff716a15a14d43ef1d5e2b15e9cb150e0c0759f6ecbe21"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.ilean.hash",
+        "bytes": 16,
+        "sha256": "18585fcd8ccc55e3f94f75e9b69f2a48ee8849540c39f7d62c8ba0d21e1ec6cc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.ir",
+        "bytes": 24008,
+        "sha256": "8f1ab81949694c2f6d365681da17db30b211b686874d8a38a3494d2093b93882"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.ir.hash",
+        "bytes": 16,
+        "sha256": "7b2b73357c92d222529df662329281dcf5eb132269a555dd191af78c692091ac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.olean",
+        "bytes": 118352,
+        "sha256": "a1e84d36ef8cea2dd5b8aeed9d122c328948909a5717a5229dde337c5b27570d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.olean.hash",
+        "bytes": 16,
+        "sha256": "9b9ff302e85b3ecb5f643e76a930fba0e5abad9546d94b31db21eb9054dd7d28"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.olean.private",
+        "bytes": 165528,
+        "sha256": "1533697f6a5d6d906edebc0574ad92043039754aaeb8f24e55a22df3d4037ae2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.olean.private.hash",
+        "bytes": 16,
+        "sha256": "9139aef1949fd2c8e30283dfb6c91fdbf12ec4cf2a2e21de13ab80b030e298b3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.olean.server",
+        "bytes": 13448,
+        "sha256": "57e917bb2ded67548ad8002f3827ff119a5372fe3d49711f995ae18af350709e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.olean.server.hash",
+        "bytes": 16,
+        "sha256": "96302208e205fb314733f0d759b004a222ddc67920d47a5b395880523832db2b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Function/Iterate.trace",
+        "bytes": 247,
+        "sha256": "3ed07c4e2fde4f618b5d7feae51872076e80045aa7b70f5f2c92792704c2d7c6"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T13:26:15.376374+00:00",
+  "log_sha256": "8814e1d3d730b762a70bbc998d22ce1a5fec304a845121f0c5a34c295536fba8",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRelativeKernelDividedFinite.olean",
+      "bytes": 383216,
+      "sha256": "84045406622ce43c27fd1d80eaf1bf4c5752fcb01b047ee68e4db31f4b2ca550"
+    }
+  ]
+}

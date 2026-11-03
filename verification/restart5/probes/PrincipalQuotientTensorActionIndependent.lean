@@ -1,0 +1,9 @@
+import RequestProject.Reuse.PrincipalQuotientTensorAction
+#check VasiuICM.principalQuotientTensorResidueEquiv
+#print axioms VasiuICM.principalQuotientTensorResidueEquiv
+#check VasiuICM.principalQuotientTensorResidueEquiv_mk
+#print axioms VasiuICM.principalQuotientTensorResidueEquiv_mk
+#check VasiuICM.principalQuotientBasis
+#print axioms VasiuICM.principalQuotientBasis
+#check VasiuICM.principalQuotientBasis_apply
+#print axioms VasiuICM.principalQuotientBasis_apply

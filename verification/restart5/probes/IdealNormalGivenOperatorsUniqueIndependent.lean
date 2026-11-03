@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalGivenOperatorsUnique
+#check VasiuICM.idealNormalGivenFrobenius_unique
+#print axioms VasiuICM.idealNormalGivenFrobenius_unique
+#check VasiuICM.idealNormalGivenDivided_unique
+#print axioms VasiuICM.idealNormalGivenDivided_unique

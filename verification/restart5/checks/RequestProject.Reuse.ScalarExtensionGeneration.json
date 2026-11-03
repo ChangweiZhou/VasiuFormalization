@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.ScalarExtensionGeneration",
+  "start_utc": "2026-11-03T05:38:58.340565+00:00",
+  "source_sha256": "6a77e69a93d1e8ac82c96fc7e137d6e201d722c79606f7f467cd0f0ddff9883a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionGeneration.olean",
+    "RequestProject/Reuse/ScalarExtensionGeneration.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RingHomScalarExtensionData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomScalarExtensionData.olean",
+        "bytes": 138944,
+        "sha256": "89edb79ba9a776b067a51dffa853587014a5c63c304b8e8c16acedbdc6bf8595"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T05:39:00.332533+00:00",
+  "log_sha256": "8dab2a4bd2cf39165168beeadc62edd543ae0ac8ef5d7feef78d28af58cd4b2a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionGeneration.olean",
+      "bytes": 126616,
+      "sha256": "d73835edb297386c95c7ffa120362cc5c228a16afe99112f396dc384cb19db26"
+    }
+  ]
+}
